@@ -5,7 +5,7 @@
 - Spun off from the **Drugs: Kaplan + Stahl** section of her PsychStudy app (repo `isaymotion/PsychStudy`, `#/drugs`, PsychStudy 1.9.0).
 - Repo: `isaymotion/PsychDrugs` (Git URLs work in lowercase too). `main` = app. `dev-tools` = this doc and helper scripts (never published).
 - Web: https://isaymotion.github.io/PsychDrugs/ once Isay turns on Pages (Settings → Pages → main, / root). Privacy URL for both stores: …/PsychDrugs/privacy.html
-- Live version: **0.1.3** (commit 1f34876): batch 01 reviewed, navy-purple top bar.
+- Live version: **0.1.5** (commit e1df161): batches 02–08 drafted (59 drafts awaiting review), batch 01 reviewed. 0.1.4 (65181b3) = batch 02 + boxed-warning layout fix.
 - Project doc `claude/PsychDrugs store roadmap.md` holds the decisions and store plan. Gap tracker: Claude Sheet "PsychDrugs data gaps" https://claude.ai/artifact/J3psaQ6g9d1rfLdmMCj56i (255 drugs × 19 fields, 69 v1 core rows flagged, Status dropdown; Summary tab).
 
 ## 2. Fixed rules
@@ -57,6 +57,7 @@ Profile levels: N none/minimal, L low, M moderate, H high, using the class's pro
 ## 4. Per-batch recipe (about 10 drugs)
 1. Pick the batch from the v1 core list (Sheet, "v1 core" = Yes). Read the seed entries in data/drugs.js for structure only.
 2. For each drug, WebFetch the DailyMed label (search "DailyMed <drug>" first; shell curl is blocked) and the relevant guideline; write the entry in your own words; every number traceable to a source; add a `sources` item per page used. PH brands: only from a source (PH FDA verification portal or PNF); else leave `ph: []`.
+   Faster flow used for batches 03–08: research agents write fact sheets from `pd-dev/research/BRIEF-v2.md` (any class), then Sonnet entry-writer agents turn fact sheets into entries from `pd-dev/research/ENTRY-BRIEF.md`; Claude reviews each entry (`node ../pd-dev/tools/numcheck.js <entry.js> <facts.md>` flags any number not in the fact sheet; `node ../pd-dev/tools/patch.js <entry.js> '<js mutating e>'` edits safely), then independent checker agents verify safety-critical numbers against the live label URLs before merge.
 3. Write each entry as `/home/claude/bNN/<id>.js` (`module.exports = {…}`), assemble and check with `node ../pd-dev/tools/build_batch.js /home/claude/bNN build/batches/batchNN.json <ids…>` (commit the JSON, it is the review record), then `node tools/merge_batch.js build/batches/batchNN.json`. Save the subagent fact sheets to `pd-dev/research/batchNN/`.
 4. Run the smoke test (Commands) and look at one drug page: `python3 ../pd-dev/qa/shot.py <id> /tmp/x.png`, then Read the PNG.
 5. Bump version (patch): `data/app-meta.js`, `sw.js` VERSION, `package.json`, README line; add a What's new entry (`type: 'content'`); run `make_offline_list.py .` and `check_sw.py .`.
@@ -86,20 +87,22 @@ Capacitor 9.2 needs Node 24+ (container has older Node; native builds happen on 
 | App shell, drug screens, deck, compare, monitoring sheet, safety gate, privacy page | done (0.1.0) |
 | Icon (Isay's pixel-art bottle), splash sources | done (0.1.1); replaced with STUDY / PSYCH DRUGS version (0.1.2) |
 | Capacitor config, release gate, STORE.md | done; ios/ and android/ not yet added (on her Mac) |
-| Drugs in data | 198 (188 seed, 10 reviewed); flupenthixol and zuclopenthixol added in batch 01 |
-| Drafts rewritten from labels | 10 (batch 01, 0.1.2): haloperidol, fluphenazine, flupenthixol, zuclopenthixol, risperidone, paliperidone, aripiprazole, olanzapine, clozapine, quetiapine. Sheet rows Done |
+| Drugs in data | 200 (131 seed, 59 draft, 10 reviewed); amisulpride (0.1.4) and varenicline (0.1.5) added. New substance-class group `smoking` ("Smoking cessation") and indication key `smoking` for varenicline |
+| Drafts rewritten from labels | 59 awaiting Isay's review, every one with linked label sources: batch 02 (0.1.4) asenapine, brexpiprazole, cariprazine, chlorpromazine, lurasidone, ziprasidone, amisulpride; batches 03–08 (0.1.5) the other 52 v1 core drugs (list in Sheet, Status "In progress"). Research record: `pd-dev/research/batch02`–`batch08`; review records `build/batches/batch02.json`–`batch08.json` |
 | Reviewed | 10 (all of batch 01, Isay, 2026-12-17; shipped in 0.1.3). Each shows its linked sources and "Last reviewed" date on the drug page |
-| v1 core list | 69 Sheet rows with v1 core = Yes, plus 5 wanted but absent from PsychStudy (biperiden, dexmedetomidine, droperidol, levomepromazine, thiamine). Of the 69: 10 reviewed, 57 unreviewed seeds, 2 not yet in data (amisulpride, varenicline) |
+| v1 core list | 69 Sheet rows: 10 reviewed (Done), 59 drafted (In progress). Still absent: biperiden, dexmedetomidine, droperidol, levomepromazine, thiamine |
+| Independent check (0.1.5) | Separate agents checked 24 high-risk drafts against live labels; fixes applied (missing contraindications for imipramine, carbamazepine, valproate, methadone, midazolam, ziprasidone, chlorpromazine, amisulpride, rivastigmine, asenapine; methadone day-1 50 mg cap wording; paroxetine QT/CYP2D6 class contraindication; cariprazine CYP3A4 starts) |
+| Philippine formulary feature | requested by Isay 2026-12-17; options proposed (see Next step), awaiting her choice |
 | GitHub Pages on | not yet (Isay) |
 | Pro unlock / IAP | not started |
 
 Key gaps (from audit, whole PsychStudy section): 59 Stahl-only drugs have no dosing; Kaplan drugs missing start 22, range 12, max 47, half-life 65; special populations missing for about 200; no LAI initiation/loading or oral-overlap schedules; 78 Kaplan drugs without post-publication updates.
 
 ## 7. Next step
-Batch 01 is reviewed and live (0.1.3). Isay accepted all 10 drafts as written, and asked that every drug carry linked sources: keep at least one label link per drug, plus a link for every non-label fact (news, AHFS, PH FDA).
-Then **batch 02** = remaining antipsychotics: chlorpromazine, ziprasidone, lurasidone, amisulpride (UK SmPC), brexpiprazole, cariprazine, asenapine. Next version 0.1.4; next What's new entry goes first in data/changelog.js.
-**Unreviewed v1 core (57 in data)**, suggested batch order: batch 02 antipsychotics (asenapine, brexpiprazole, cariprazine, chlorpromazine, lurasidone, ziprasidone + amisulpride new); batch 03 antidepressants (amitriptyline, bupropion, citalopram, clomipramine, desvenlafaxine, duloxetine, escitalopram, esketamine, fluoxetine, fluvoxamine); batch 04 antidepressants (imipramine, mirtazapine, nortriptyline, paroxetine, sertraline, trazodone, venlafaxine, vortioxetine, agomelatine); batch 05 mood stabilizers (lithium, valproate, carbamazepine, lamotrigine, oxcarbazepine, topiramate); batch 06 anxiolytics/hypnotics (alprazolam, buspirone, chlordiazepoxide, clonazepam, diazepam, lorazepam, midazolam, propranolol, hydroxyzine, melatonin, zolpidem); batch 07 substance + ADHD + cognitive (acamprosate, buprenorphine, disulfiram, methadone, naltrexone, varenicline new, atomoxetine, methylphenidate, modafinil, donepezil, galantamine, memantine, rivastigmine); batch 08 side-effect drugs (benztropine, diphenhydramine, trihexyphenidyl) + the 5 absent drugs. The other 131 seeds are not v1 core. Full list any time: `node tools/check_release.js data/drugs.js`.
-Research record: label fact sheets per drug in `pd-dev/research/batchNN/` (written by Sonnet subagents from WebFetch; brief in `research/batch01/BRIEF.md`). Reuse that brief for batch 02.
+All 57 former seeds plus amisulpride and varenicline are drafted (0.1.4, 0.1.5). Isay's earlier message called the 57 "reviewed", but they were textbook-derived seeds, so she chose (2026-12-17) to have all 57 rewritten as sourced drafts first; **they still need her review**. When she approves a set: `status:"reviewed"`, `reviewed:"YYYY-MM-DD"` in its batch JSON, merge, bump version, Sheet row → Done.
+Points for her review: profile levels (N/L/M/H) are judgement calls; hydroxyzine has no class `ind` key that fits (ind []); lithium shows label targets (0.8–1.2 / 0.8–1.0 mEq/L) with the NICE 0.6–0.8 mmol/L target as a separate note; bupropion XL max set to 300 mg (label §5.3) with the 450 mg wording noted; trazodone half-life from a Canadian monograph (labelled); agomelatine and melatonin from UK SmPCs; PH brands confirmed only for Latuda and Spravato.
+**Then**: (a) Philippine formulary feature once Isay picks an option; (b) batch 09 = the 5 absent drugs (biperiden, dexmedetomidine, droperidol, levomepromazine, thiamine); (c) Pages on, Pro unlock, native builds.
+Briefs: `pd-dev/research/BRIEF-v2.md` (fact sheets, any class) and `ENTRY-BRIEF.md` (entry writing).
 
 ## 8. Pitfalls
 - WebFetch returns a small model's summary of each label, not raw text, and long labels truncate at 100k characters: verify key tables (LAI conversions, ANC thresholds, missed-dose rules) with a targeted WebFetch prompt asking for verbatim text before writing them.
@@ -111,7 +114,11 @@ Research record: label fact sheets per drug in `pd-dev/research/batchNN/` (writt
 - `make_offline_list.py` includes any folder not in its skip list: keep native asset sources in `build/`.
 - Pushed PNG icons are quantized to 256 colours to keep the offline cache small (0.8 MB total).
 - `gh` CLI token in the container is invalid; git push over HTTPS works after `add_repo` with push access.
-- Sheets edits go through the Claude Docs connector (`update` with workbook engine); the Sheet node id came from its creation result: d1d66bb4-f50b.
+- Sheets edits go through the Claude Docs connector (`update` with workbook engine); the Sheet node id came from its creation result: d1d66bb4-f50b. Status col F, notes col G, rows 2–70 = v1 core. Write only the rows you change (null clears a cell).
+- css/drugs.css had a stray `.dbox` checkbox rule that squeezed every boxed warning into a 38 px column (live since 0.1.0); removed in 0.1.4. `.dbox` is the boxed-warning callout only.
+- Sub-agents share the account usage limit; on a 5-hour limit they stop without output. Resume each with SendMessage after the reset rather than restarting.
+- Entry writers tended to add meta text ("not captured", "labels reviewed", "not verified this pass") and content-free "label revised" notes; grep for these before merging. Notes `year` must be a string.
+- Remote moved to `https://github.com/isaymotion/PsychDrugs.git` (old lowercase URL still redirects).
 
 ## 9. Files to re-attach
 None needed for batches (sources are online). PsychStudy is public (clone it to rebuild the gap audit). Re-attach the icon only if it changes.
