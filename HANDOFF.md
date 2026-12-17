@@ -5,7 +5,7 @@
 - Spun off from the **Drugs: Kaplan + Stahl** section of her PsychStudy app (repo `isaymotion/PsychStudy`, `#/drugs`, PsychStudy 1.9.0).
 - Repo: `isaymotion/PsychDrugs` (Git URLs work in lowercase too). `main` = app. `dev-tools` = this doc and helper scripts (never published).
 - Web: https://isaymotion.github.io/PsychDrugs/ once Isay turns on Pages (Settings → Pages → main, / root). Privacy URL for both stores: …/PsychDrugs/privacy.html
-- Live version: **0.1.2** (commit 05206ca): batch 01 drafts + updated icon.
+- Live version: **0.1.3** (commit 1f34876): batch 01 reviewed, navy-purple top bar.
 - Project doc `claude/PsychDrugs store roadmap.md` holds the decisions and store plan. Gap tracker: Claude Sheet "PsychDrugs data gaps" https://claude.ai/artifact/J3psaQ6g9d1rfLdmMCj56i (255 drugs × 19 fields, 70 v1 core drugs flagged, Status dropdown; Summary tab).
 
 ## 2. Fixed rules
@@ -14,7 +14,7 @@
 - Claude keeps clinical content decisions and final review; use subagents (Sonnet) for mechanical work (her standing preference).
 - Attribution, exact: `App created by Isabella Navarro, MD. Latest version <Month YYYY>. isaymotion@gmail.com`
 - Storage prefix `pd:v1:` (PsychStudy uses `p:v1:`, same origin). Cache prefix `psychdrugs-`. Bundle ID `io.github.isaymotion.psychdrugs`.
-- Design: isaymotion app design system (skill `isaymotion-app-design`), hue 200 (top bar #1C536E). Icon = Isay's pixel-art bottle, updated 0.1.2: green STUDY bottle with PSYCH DRUGS banner (source `build/assets/icon-only.png`; maskable/splash background navy #252E71). Regenerate the whole set from her art with `python3 ../pd-dev/tools/icons_from_art.py <art.png> PsychDrugs` (fills the black outer corners: frame blue for full-bleed icons, transparent/navy for maskable, foreground and splash; FASTOCTREE quantize keeps the purple beads).
+- Design: isaymotion app design system (skill `isaymotion-app-design`), **hue 244 since 0.1.3** (top bar #211C6E navy-purple, dark #0F0E20; Isay chose navy-purple to match the icon; hue 233 = exact icon navy was rejected because palette.py flags it as within 2° of Kaplan's indigo 235). Was hue 200 (#1C536E) before; theme-color, manifest, capacitor.config.json and STORE.md updated too. Icon = Isay's pixel-art bottle, updated 0.1.2: green STUDY bottle with PSYCH DRUGS banner (source `build/assets/icon-only.png`; maskable/splash background navy #252E71). Regenerate the whole set from her art with `python3 ../pd-dev/tools/icons_from_art.py <art.png> PsychDrugs` (fills the black outer corners: frame blue for full-bleed icons, transparent/navy for maskable, foreground and splash; FASTOCTREE quantize keeps the purple beads).
 - Decisions: Education category (secondary Medical), paid / Pro unlock later, Isay has a Mac with Xcode and both developer accounts (Apple, Google). Positioning: study and review aid, not a prescribing tool; first-launch safety note must stay.
 
 ## 3. Architecture and data
@@ -86,9 +86,9 @@ Capacitor 9.2 needs Node 24+ (container has older Node; native builds happen on 
 | App shell, drug screens, deck, compare, monitoring sheet, safety gate, privacy page | done (0.1.0) |
 | Icon (Isay's pixel-art bottle), splash sources | done (0.1.1); replaced with STUDY / PSYCH DRUGS version (0.1.2) |
 | Capacitor config, release gate, STORE.md | done; ios/ and android/ not yet added (on her Mac) |
-| Drugs in data | 198 (188 seed, 10 draft); flupenthixol and zuclopenthixol added in batch 01 |
-| Drafts rewritten from labels | 10 (batch 01, 0.1.2): haloperidol, fluphenazine, flupenthixol, zuclopenthixol, risperidone, paliperidone, aripiprazole, olanzapine, clozapine, quetiapine. Sheet rows set to In progress |
-| Reviewed | 0 |
+| Drugs in data | 198 (188 seed, 10 reviewed); flupenthixol and zuclopenthixol added in batch 01 |
+| Drafts rewritten from labels | 10 (batch 01, 0.1.2): haloperidol, fluphenazine, flupenthixol, zuclopenthixol, risperidone, paliperidone, aripiprazole, olanzapine, clozapine, quetiapine. Sheet rows Done |
+| Reviewed | 10 (all of batch 01, Isay, 2026-12-17; shipped in 0.1.3). Each shows its linked sources and "Last reviewed" date on the drug page |
 | v1 core list | 70 drugs (Sheet). Missing from data entirely: biperiden, dexmedetomidine, droperidol, levomepromazine, thiamine |
 | GitHub Pages on | not yet (Isay) |
 | Pro unlock / IAP | not started |
@@ -96,22 +96,13 @@ Capacitor 9.2 needs Node 24+ (container has older Node; native builds happen on 
 Key gaps (from audit, whole PsychStudy section): 59 Stahl-only drugs have no dosing; Kaplan drugs missing start 22, range 12, max 47, half-life 65; special populations missing for about 200; no LAI initiation/loading or oral-overlap schedules; 78 Kaplan drugs without post-publication updates.
 
 ## 7. Next step
-**Isay reviews batch 01** (10 drafts above). Points to check first:
-- Clozapine: June 2025 label changes (REMS ended 13 Jun 2025; restart rule 1 day missed → 40–50%, 2 days → ~25%, longer → 12.5 mg). Troponin/CRP weekly × 4 is stated as local practice, not label: keep or drop?
-- Flupenthixol/zuclopenthixol from UK SmPCs (EMC); flupenthixol `ph: ["Fluanxol Depot"]` from the PH FDA list (DR-XY3945, valid to 30 Jul 2026, renewal unverified). Zuclopenthixol group set to fga-mid. Fluanxol low-dose depression use mentioned as UK-only.
-- Risperidone: Uzedy bipolar I maintenance (Oct 2025) from a news report; the current Uzedy label (bipolar doses) was not read. Risvan US marketing status unknown.
-- Paliperidone: Erzofri label taken from Luye's site (DailyMed copy not read); its missed-dose table was partly garbled, so only the Sustenna/Trinza/Hafyera missed-dose rules are given.
-- Haloperidol/fluphenazine: old non-PLR labels have no kinetics, renal or missed-dose sections; oral PK and fluphenazine kinetics come from AHFS (drugs.com monograph), cited.
-- Aripiprazole: PH brand Abilify Maintena from a PH FDA-hosted PI. Oral titration "no sooner than every 2 weeks" and adolescent steps are from Claude's knowledge of the label, not the fetched text: verify.
-- Olanzapine Relprevv Table 1 verified directly. Profiles set: olanzapine sedation H, prolactin M, ach M (seed had ach H).
-When she approves: set `status:"reviewed"`, `reviewed:"YYYY-MM-DD"` per drug in `build/batches/batch01.json`, merge, bump to 0.1.N, Sheet → Done.
-
-Then **batch 02** = remaining antipsychotics: chlorpromazine, ziprasidone, lurasidone, amisulpride (UK SmPC), brexpiprazole, cariprazine, asenapine. Then the 5 v1 core drugs missing from data (biperiden, dexmedetomidine, droperidol, levomepromazine, thiamine). Next version 0.1.3; next What's new entry goes first in data/changelog.js.
+Batch 01 is reviewed and live (0.1.3). Isay accepted all 10 drafts as written, and asked that every drug carry linked sources: keep at least one label link per drug, plus a link for every non-label fact (news, AHFS, PH FDA).
+Then **batch 02** = remaining antipsychotics: chlorpromazine, ziprasidone, lurasidone, amisulpride (UK SmPC), brexpiprazole, cariprazine, asenapine. Then the 5 v1 core drugs missing from data (biperiden, dexmedetomidine, droperidol, levomepromazine, thiamine). Next version 0.1.4; next What's new entry goes first in data/changelog.js.
 Research record: label fact sheets per drug in `pd-dev/research/batchNN/` (written by Sonnet subagents from WebFetch; brief in `research/batch01/BRIEF.md`). Reuse that brief for batch 02.
-Open question for Isay: change the app's top-bar colour to the icon's navy-purple, or keep the blue.
 
 ## 8. Pitfalls
 - WebFetch returns a small model's summary of each label, not raw text, and long labels truncate at 100k characters: verify key tables (LAI conversions, ANC thresholds, missed-dose rules) with a targeted WebFetch prompt asking for verbatim text before writing them.
+- css/drugs.css had a leftover `.dupd` pill rule (from PsychStudy) that overrode the Recent-changes box; removed in 0.1.3. Don't reuse `.dupd` for anything else.
 - `merge_batch.js` does not check `ind` and `profile` keys against the class; batch 01 checked them with a one-off node snippet (class indication keys are e.g. `schizophrenia`, not `scz` as in the example above).
 - Shell network is allowlisted: use WebFetch/WebSearch for DailyMed, not curl.
 - `new_app.py` defaulted the storage prefix to `p:v1:` (PsychStudy's); already changed to `pd:v1:`. Check on any re-scaffold.
