@@ -1,0 +1,813 @@
+[
+ {
+  "id": "lithium",
+  "name": "Lithium",
+  "cls": "mood-stabilizers",
+  "group": "lithium",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "lithium carbonate (generic)",
+    "lithium citrate oral solution (generic)"
+   ],
+   "ph": []
+  },
+  "summary": "Labelled for bipolar I mania and maintenance from age 7. **Toxicity can occur close to the therapeutic level, so levels are essential.** Narrow margin: kidneys, thyroid and calcium need regular checks, and many common drugs (NSAIDs, diuretics, ACE inhibitors, ARBs) raise levels.",
+  "mechanism": "**Mood stabiliser**; the mechanism is not established. Not metabolised: absorbed completely from the upper gut, not protein bound, and cleared by the kidneys (about 80% is reabsorbed in the proximal tubule). Brain levels can lag serum levels by up to 24 hours.",
+  "ind": [
+   "mania",
+   "bp-maint",
+   "bp-dep"
+  ],
+  "indications": {
+   "approved": [
+    "Bipolar I disorder, monotherapy: acute manic or mixed episodes and maintenance, age 7 and over (current capsule, tablet and oral solution labels)",
+    "Older extended-release 450 mg label: acute manic episodes, and maintenance to prevent or lessen later manic episodes in patients with a history of mania. Not recommended under 12 years",
+    "No depression or antidepressant-augmentation indication on any label"
+   ],
+   "other": [
+    "Bipolar I depression and bipolar maintenance: the CANMAT/ISBD 2018 guideline lists lithium as first-line (abstract-level source only)"
+   ]
+  },
+  "boxed": [
+   "**Lithium toxicity** is closely related to serum levels and can occur at doses close to the therapeutic level. Facilities for prompt serum lithium measurement should be available before starting."
+  ],
+  "forms": "Capsules 150, 300, 600 mg. Tablets 300 mg. Oral solution 8 mEq/5 mL (equals 300 mg lithium carbonate; 150 mg = 4 mEq = 2.5 mL, 600 mg = 16 mEq = 10 mL). Extended-release tablets 450 mg (scored, swallow whole, never chew or crush)",
+  "dose": {
+   "start": "Adults and children over 30 kg: 300 mg three times a day (solution: 8 mEq/5 mL three times a day). Children 20 to 30 kg: 300 mg twice a day",
+   "titration": "Adults and children over 30 kg: increase by 300 mg (8 mEq) every 3 days. Children 20 to 30 kg: increase by 300 mg weekly. Check a level 3 days after starting, 12 hours after the last dose, then regularly until stable",
+   "range": "Current labels (adults and over 30 kg): acute mania usual 600 mg two to three times a day (1,200 to 1,800 mg/day); maintenance usual 300 to 600 mg two to three times a day. Children 20 to 30 kg: acute 600 to 1,500 mg/day, maintenance 600 to 1,200 mg/day, divided",
+   "max": "No fixed maximum dose in the label. Dose is set by serum level. Toxic levels begin at 1.5 mEq/L, close to the therapeutic range",
+   "notes": [
+    "**Label target levels (current capsule, tablet and solution labels): acute 0.8 to 1.2 mEq/L; maintenance 0.8 to 1.0 mEq/L.** Sample 12 hours after the last dose.",
+    "Older extended-release 450 mg label: usually twice a day about 12 hours apart. Acute about 1,800 mg/day divided, target 1.0 to 1.5 mEq/L; long term usually 900 to 1,200 mg/day divided, target 0.6 to 1.2 mEq/L; most maintenance patients are stable on 900 mg/day. Do not exceed 2.0 mEq/L in the acute phase. Some sensitive patients show toxicity below 1.0 mEq/L.",
+    "NICE target (separate source, CG185 / QS95): an optimum plasma range of 0.6 to 0.8 mmol/L. Below 0.6 is less effective and above 0.8 carries more toxicity. This differs from the label targets above; local practice decides which to follow.",
+    "Switching from immediate to extended release (older ER label): keep the same total daily dose where possible, using the 450 mg multiple just below the old dose (for example 1,500 mg becomes 1,350 mg). Monitor every 1 to 2 weeks.",
+    "Re-check the level after dose changes, changes in interacting drugs, major changes in activity, and intercurrent illness. Do not rely on levels alone.",
+    "Renal: CrCl 30 to 89 mL/min, start lower and titrate slowly. **Avoid if CrCl is under 30 mL/min.**",
+    "Pregnancy and postpartum: monitor levels and adjust. Decrease or stop 2 to 3 days before delivery; restart at the pre-pregnancy dose when the patient is medically stable."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "May cause fetal and neonatal harm. Early registry reports linked it to Ebstein's anomaly, but case-control and cohort data suggest the cardiac risk is probably small. **Consider fetal echocardiography at 16 to 20 weeks after first-trimester exposure.** Neonates may need monitoring for up to 14 days. See dosing notes for peripartum adjustment.",
+   "lactation": "Milk levels are 40 to 45% of maternal plasma. Breastfeeding is not recommended.",
+   "renal": "Check kidney function before and during treatment and avoid dehydration. CrCl 30 to 89 mL/min: start lower, titrate slowly. **CrCl under 30 mL/min: avoid.**",
+   "hepatic": "No adjustment expected: lithium is not metabolised by the liver.",
+   "elderly": "Start at the low end of the range. Renal clearance falls with age; monitor kidney function.",
+   "pediatric": "Established for ages 7 to 17; not established under 7. Weight-banded dosing (see dose). Older ER label: not recommended under 12."
+  },
+  "effects": {
+   "common": [
+    "Adults: fine tremor, polyuria, thirst and nausea are common early",
+    "Paediatric 8-week trial, lithium vs placebo: nausea or vomiting 57% vs 29%; polyuria 38% vs 14%; tremor 32% vs 7%; thirst 28% vs 11%; fatigue 26% vs 4%; raised TSH 25% vs 0%; dizziness 23% vs 7%; ataxia 13% vs 0%; rash 13% vs 0%"
+   ],
+   "serious": [
+    "**Lithium toxicity** at levels from 1.5 mEq/L; may progress to seizures, coma and irreversible brain damage above 3 mEq/L. No antidote; haemodialysis is preferred for severe toxicity",
+    "Polyuria and nephrogenic diabetes insipidus (amiloride may be considered); chronic kidney disease",
+    "Hyponatraemia; correct sodium no faster than 10 to 12 mEq/L per 24 hours",
+    "Encephalopathic syndrome (risk with antipsychotics); serotonin syndrome",
+    "Thyroid abnormalities; hypercalcaemia and hyperparathyroidism",
+    "Brugada syndrome: avoid if present or suspected; pseudotumor cerebri"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "L",
+   "cognitive": "L",
+   "rash": "L",
+   "blood": "N",
+   "liver": "N",
+   "renal": "H",
+   "teratogen": "M",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Serum lithium** 3 days after starting (12 hours post-dose) and until stable, then after dose or interacting-drug changes (label)",
+   "Older ER label: levels twice weekly in the acute phase until stable; at least every 2 months in remission",
+   "NICE (CG185 / QS95): for adults needing a level above 0.8 mmol/L, check levels at least every 3 months; also monitor kidney and thyroid function",
+   "NHS Specialist Pharmacy Service (Dec 2024): before starting check BMI, eGFR, FBC, calcium, thyroid, U&E, pregnancy, and ECG if cardiovascular risk. Level 1 week after starting or a dose change, then weekly until stable, then every 3 months for the first year. Once stable, weight, eGFR, calcium, thyroid, U&E and level every 3 to 6 months",
+   "NHS SPS: check at least every 3 months if age 65 or over, on interacting drugs, kidney or thyroid risk, raised calcium, sodium or fluid changes, poor control or adherence, last level 0.8 or above, or pregnancy",
+   "Label: thyroid tests before starting, at 3 months, then every 6 to 12 months; serum calcium; kidney function; sodium",
+   "Toxicity can occur at a normal level; treat symptoms seriously (NHS SPS: toxicity about 1.5 mmol/L and above)"
+  ],
+  "interactions": [
+   "**Raise lithium levels:** diuretics, NSAIDs, ACE inhibitors and ARBs, nitroimidazoles such as metronidazole. Older ER label: celecoxib raised lithium about 17%; indomethacin and piroxicam named.",
+   "Lower levels: acetazolamide, urea, xanthines, alkalinising agents such as sodium bicarbonate; SGLT2 inhibitors may also lower levels.",
+   "Serotonergic drugs: serotonin syndrome. Antipsychotics: neurotoxicity and neuroleptic malignant syndrome.",
+   "Calcium channel blockers: neurological adverse effects. Neuromuscular blockers: prolonged effect.",
+   "Methyldopa, phenytoin and carbamazepine: more adverse reactions. Iodide: hypothyroidism."
+  ],
+  "pk": {
+   "half": "18 to 36 hours (older ER label: about 24 hours)",
+   "notes": [
+    "Absorbed completely from the upper gut. Peak 0.25 to 3 hours immediate release; 2 to 6 hours sustained release.",
+    "Volume of distribution 0.7 to 1 L/kg; negligible protein binding; not metabolised; renal excretion.",
+    "Paediatric clearance 0.59, 0.79 and 1.17 L/h at 20, 30 and 50 kg."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2022",
+    "title": "Current-format labels add Brugada and pseudotumor warnings, age 7 indication",
+    "text": "Capsule and tablet labels revised 10 to 12/2022 added warnings for Brugada syndrome and pseudotumor cerebri, the paediatric indication from age 7, and weight-banded paediatric dosing. The oral solution label page was updated 10/2026; the change was not itemised.",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lithium carbonate 300 mg tablet (PD-Rx), DailyMed, rev 10/2022",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d20ed2aa-aa56-4709-9e7a-9243c71465c9",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lithium oral solution 8 mEq/5 mL (RemedyRepack), DailyMed, rev 10/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be1346df-4a39-45e8-874b-e2a496847fd5",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lithium carbonate ER tablets 450 mg (Hikma), DailyMed, older-format label, updated 11/2025",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d276da3c-9952-4674-a54d-b1258df71b8a",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE QS95 quality statement 5: maintaining plasma lithium levels (from CG185)",
+    "url": "https://www.nice.org.uk/guidance/qs95/chapter/Quality-statement-5-Maintaining-plasma-lithium-levels",
+    "date": "2026-12"
+   },
+   {
+    "label": "NHS Specialist Pharmacy Service: lithium monitoring, Dec 2024",
+    "url": "https://www.sps.nhs.uk/monitorings/lithium-monitoring/",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), abstract",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "name": "Valproate (divalproex)",
+  "cls": "mood-stabilizers",
+  "group": "acms",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Depakote",
+    "Depakote ER",
+    "Depakote Sprinkle",
+    "Stavzor (valproic acid)"
+   ],
+   "ph": []
+  },
+  "summary": "Labelled for bipolar mania, epilepsy and migraine prevention. **Boxed warnings for liver failure, fetal harm and pancreatitis.** Avoid in women who could become pregnant unless other drugs have failed and contraception is effective.",
+  "mechanism": "**Anticonvulsant and mood stabiliser**; the label suggests it works by raising brain GABA levels, but the mechanism in mania is not established. Cleared mainly by glucuronidation (30 to 50%) and mitochondrial beta-oxidation (over 40%); under 3% is excreted unchanged. Protein binding falls as concentration rises, so free levels climb at higher doses.",
+  "ind": [
+   "mania",
+   "bp-maint",
+   "epilepsy",
+   "migraine"
+  ],
+  "indications": {
+   "approved": [
+    "Mania of bipolar disorder (Depakote DR; Depakote ER for acute manic or mixed episodes; Stavzor): efficacy shown only in 3-week trials, long-term use not demonstrated",
+    "Epilepsy: complex partial seizures (monotherapy or adjunct, from age 10) and simple and complex absence seizures",
+    "Migraine prophylaxis, adults only (no evidence for acute migraine)",
+    "Depakote Sprinkle capsules: epilepsy only (complex partial seizures, adults and age 10 and over)",
+    "No paediatric bipolar approval stated"
+   ],
+   "other": [
+    "Bipolar maintenance: the CANMAT/ISBD 2018 guideline lists divalproex as first-line for acute mania and for maintenance (abstract-level source only)"
+   ]
+  },
+  "boxed": [
+   "**Hepatotoxicity**, including fatalities, mostly in the first 6 months. Highest risk in children under 2 years and in POLG mitochondrial disease.",
+   "**Fetal risk**: neural tube defects, other major malformations and decreased IQ.",
+   "**Pancreatitis**, including fatal haemorrhagic cases."
+  ],
+  "forms": "Depakote delayed-release tablets 125, 250, 500 mg. Depakote ER tablets 250, 500 mg. Depakote Sprinkle capsules 125 mg. Stavzor delayed-release capsules 125, 250, 500 mg. Tablets swallowed whole. Valproic acid capsules, oral solution and injection not verified",
+  "dose": {
+   "start": "Mania, delayed release: 750 mg/day in divided doses. Mania, extended release: 25 mg/kg/day once daily. Epilepsy, complex partial: 10 to 15 mg/kg/day. Absence: 15 mg/kg/day",
+   "titration": "Mania: increase as rapidly as possible to the lowest effective dose. Complex partial seizures: increase by 5 to 10 mg/kg per week. Absence: increase by 5 to 10 mg/kg/day weekly",
+   "range": "Mania: titrate to trough level (see notes). Complex partial seizures: usually under 60 mg/kg/day. Migraine (adult): delayed release 250 mg twice a day, up to 1,000 mg/day; extended release 500 mg once daily for 1 week then 1,000 mg once daily",
+   "max": "60 mg/kg/day. Safety of higher doses is not established",
+   "notes": [
+    "**Mania target trough: 50 to 125 mcg/mL (delayed release); 85 to 125 mcg/mL in the extended-release trial.** Epilepsy usual range 50 to 100 mcg/mL.",
+    "**No oral loading regimen is given in the label.** Rapid titration from the starting dose is the label approach.",
+    "Divide the dose if the total is over 250 mg/day (delayed release).",
+    "Thrombocytopenia risk rises significantly at trough levels of 110 mcg/mL or more in women and 135 mcg/mL or more in men.",
+    "Delayed to extended release (epilepsy label): extended-release total daily dose is 8 to 20% higher, once daily. Examples: 500 to 625 mg becomes 750 mg; 1,750 mg becomes 2,000 mg; 3,000 to 3,125 mg becomes 3,500 mg.",
+    "Converting epilepsy patients from other drugs: reduce the other drug about 25% every 2 weeks. If the patient already takes rufinamide, start valproate low.",
+    "Elderly: lower starting dose, slower titration; monitor fluid and nutrition intake and somnolence."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Congenital malformation rate about 4 times other antiseizure monotherapies.** Spina bifida about 1 to 2% vs 0.06 to 0.07% in the general population. North American registry: major malformations 9 to 11% at a mean of about 1,000 mg/day. Mean IQ at age 6: 97 with valproate vs 108 lamotrigine, 105 carbamazepine, 108 phenytoin. Contraindicated for migraine prophylaxis in pregnancy or in women of childbearing potential not using effective contraception. For other indications in such women, use only if other drugs have failed, with effective contraception. Folic acid may reduce risk.",
+   "lactation": "Milk level 0.4 to 3.9 mcg/mL (about 1 to 10% of maternal serum). Infant serum 0.7 to 4 mcg/mL.",
+   "renal": "CrCl under 10 mL/min: unbound clearance down 27%. Haemodialysis lowers concentrations about 20%. No dose adjustment figures are stated.",
+   "hepatic": "**Contraindicated in hepatic disease or significant hepatic dysfunction.** Cirrhosis: free clearance down 50% (small study).",
+   "elderly": "Reduce the starting dose. Intrinsic clearance 39% lower and free fraction 44% higher. Monitor for somnolence.",
+   "pediatric": "Children under 2 years carry a considerably higher risk of fatal hepatotoxicity. Clearance in ages 3 months to 10 years is about 50% higher than in adults. No paediatric bipolar approval."
+  },
+  "effects": {
+   "common": [
+    "Mania trial, Depakote vs placebo: nausea 22% vs 15%; somnolence 19% vs 12%; dizziness 12% vs 4%; vomiting 12% vs 3%; rash 6% vs 3%",
+    "Epilepsy adjunct: nausea 48% vs 14%; somnolence 27% vs 11%; tremor 25% vs 6%; asthenia 27% vs 7%; vomiting 27% vs 7%; alopecia 6% vs 1%",
+    "Migraine: nausea 31% vs 10%; asthenia 20% vs 9%; somnolence 17% vs 5%; weight gain 8% vs 2%; alopecia 7% vs 1%"
+   ],
+   "serious": [
+    "**Liver failure**, pancreatitis, structural birth defects and lower IQ (boxed warnings)",
+    "Thrombocytopenia: 27% of monotherapy patients had platelets at or below 75 x10^9/L at some point",
+    "Hyperammonaemia, including with topiramate; hypothermia (under 35 C)",
+    "DRESS, serious skin reactions, angioedema",
+    "Suicidality (relative risk 1.8, about 1 extra case per 530 patients)",
+    "Urea cycle disorders (contraindicated); somnolence in elderly dementia patients"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "M",
+   "cognitive": "M",
+   "rash": "L",
+   "blood": "M",
+   "liver": "H",
+   "renal": "N",
+   "teratogen": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Liver function tests** before starting and frequently, especially in the first 6 months",
+   "CBC with platelets and coagulation tests before starting and periodically",
+   "Ammonia if lethargy, vomiting or mental status change",
+   "Watch for pancreatitis symptoms (abdominal pain, nausea, vomiting)",
+   "Plasma valproate levels as needed; free fraction rises at higher concentrations",
+   "Suicidality and mood; pregnancy status and contraception in women of childbearing potential"
+  ],
+  "interactions": [
+   "**Contraindicated in:** hepatic disease or significant liver dysfunction; known POLG mitochondrial disorders (and suspected ones in children under 2); urea cycle disorders; hypersensitivity; migraine prevention in pregnancy.",
+   "**Carbapenems** drop valproate levels to subtherapeutic.",
+   "Inducers (phenytoin, carbamazepine, phenobarbital, primidone, rifampin) raise valproate clearance; felbamate lowers it.",
+   "Aspirin, estrogen-containing contraceptives and methotrexate: monitor valproate levels.",
+   "Valproate raises lamotrigine about 2-fold (see lamotrigine dosing), and raises diazepam, ethosuximide and phenytoin. Adjust amitriptyline or nortriptyline, propofol, warfarin and zidovudine.",
+   "Topiramate: hyperammonaemia and encephalopathy. Cannabidiol: ALT and AST elevation."
+  ],
+  "pk": {
+   "half": "9 to 16 hours (monotherapy, 250 to 1,000 mg)",
+   "notes": [
+    "Delayed-release tablet peak 4 hours fasting, 8 hours with food. Extended release median peak 4 to 17 hours; bioavailability about 90%.",
+    "Once-daily extended release is about 89% of delayed release at the same daily dose, with lower peak and equal or higher trough.",
+    "Free fraction about 10% at 40 mcg/mL rising to 18.5% at 130 mcg/mL.",
+    "Total clearance 0.56 L/h/1.73 m2."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Depakote family labels revised 3/2026",
+    "text": "Depakote, Depakote Sprinkle and Stavzor labels all carry 3/2026 revisions. The specific changes were not itemised in the label. The Depakote ER label (2/2023) may not be the latest.",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f",
+    "date": "2026-12"
+   },
+   {
+    "label": "Depakote ER label, FDA PDF, rev 2/2023 (may not be latest)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021168s044lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Depakote Sprinkle capsules, FDA PDF, rev 3/2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019680s060lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Stavzor (valproic acid) delayed-release capsules, FDA PDF, rev 3/2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022152s010lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), abstract",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "carbamazepine",
+  "name": "Carbamazepine",
+  "cls": "mood-stabilizers",
+  "group": "acms",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Tegretol",
+    "Tegretol-XR",
+    "Equetro (bipolar)",
+    "Epitol"
+   ],
+   "ph": []
+  },
+  "summary": "Labelled for epilepsy and trigeminal neuralgia; the Equetro capsule is labelled for bipolar I mania. **Boxed warnings: serious skin reactions linked to HLA-B*1502, and aplastic anaemia or agranulocytosis.** Strong enzyme inducer with many interactions.",
+  "mechanism": "**Anticonvulsant** that blocks voltage-gated sodium channels; how it stabilises mood is not established. Metabolised by CYP3A4 to the active carbamazepine-10,11-epoxide. Induces its own metabolism over 3 to 5 weeks, and induces CYP3A4, 1A2, 2B6, 2C8, 2C9 and 2C19.",
+  "ind": [
+   "mania",
+   "epilepsy",
+   "pain"
+  ],
+  "indications": {
+   "approved": [
+    "Equetro (extended-release capsule): acute manic or mixed episodes of bipolar I disorder in adults (two 3-week trials); also trigeminal neuralgia and epilepsy. Safety and effectiveness for bipolar disorder not established in children",
+    "Tegretol and Tegretol-XR: epilepsy (partial seizures with complex symptoms, generalised tonic-clonic, mixed patterns; not absence) and trigeminal neuralgia. No bipolar indication on these labels"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Serious skin reactions (SJS/TEN) and HLA-B*1502:** about 1 to 6 per 10,000 new users in mainly Caucasian countries, roughly 10 times higher in some Asian countries. Screen patients of at-risk ancestry before starting; do not use if positive unless the benefit clearly outweighs the risk.",
+   "**Aplastic anaemia and agranulocytosis:** risk 5 to 8 times the general population. Get a complete pretreatment blood count. Consider stopping if significant bone marrow depression develops."
+  ],
+  "forms": "Tegretol tablets 200 mg; Tegretol-XR 100, 200, 400 mg; suspension 100 mg/5 mL. Equetro extended-release capsules 100, 200, 300 mg",
+  "dose": {
+   "start": "Bipolar mania (Equetro): 200 mg twice a day (400 mg/day). Epilepsy over 12 years (Tegretol): 200 mg twice a day. Age 6 to 12: 100 mg twice a day. Under 6: 10 to 20 mg/kg/day",
+   "titration": "Bipolar: increase by 200 mg/day. Epilepsy: increase by up to 200 mg/day weekly (age 6 to 12: up to 100 mg/day weekly)",
+   "range": "Epilepsy over 12 years: maintenance 800 to 1,200 mg/day. Age 6 to 12: 400 to 800 mg/day. Trigeminal neuralgia: 400 to 800 mg/day. Bipolar: not studied above 1,600 mg/day",
+   "max": "Bipolar: doses above 1,600 mg/day not studied. Epilepsy (Tegretol): 1,000 mg/day age 12 to 15; 1,200 mg/day over 15 (rarely 1,600 mg/day); 1,000 mg/day age 6 to 12. Trigeminal neuralgia 1,200 mg/day",
+   "notes": [
+    "**Test HLA-B*1502 before starting in patients of at-risk ancestry.** The label states the allele is present in more than 15% of people in Hong Kong, Thailand, Malaysia and parts of the Philippines (about 10% Taiwan, about 4% North China, 2 to 4% South Asia, under 1% Japan and Korea). Do not start if positive unless the benefit clearly outweighs the risk.",
+    "HLA-B*1502 does not predict maculopapular rash or DRESS. HLA-A*3101 has a moderate association with hypersensitivity in European, Korean and Japanese ancestry; weigh risks and benefits if positive.",
+    "Equetro: swallow whole, or open and sprinkle the beads on a teaspoon of applesauce; do not crush or chew the beads. Food optional. Switching from immediate release: same total daily dose. Taper gradually.",
+    "Epilepsy dosing (Equetro): children under 12 usually below 35 mg/kg/24 hours. Tegretol suspension: do not give with other liquid medicines.",
+    "Tegretol label usual therapeutic range 4 to 12 mcg/mL (observed 0.5 to 25, no clear dose relationship). The Equetro label states no range; levels help with dosing, toxicity and adherence.",
+    "Trigeminal neuralgia: try dose reduction at least every 3 months (Tegretol).",
+    "Hepatic impairment (Equetro): consider a lower dose; effect on pharmacokinetics unknown. No renal dose guidance."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Can cause fetal harm (spina bifida, craniofacial and cardiovascular malformations). Equetro advises dietary folic acid before conception and in pregnancy. Do not stop an antiepileptic abruptly in pregnancy. North American registry 1-888-233-2334.",
+   "lactation": "Milk to plasma ratio about 0.4 (carbamazepine) and 0.5 (epoxide). Estimated infant dose 2 to 5 mg/day carbamazepine and 1 to 2 mg/day epoxide (Tegretol label).",
+   "renal": "No dosing guidance. Monitor urinalysis and BUN.",
+   "hepatic": "Check liver tests at baseline and periodically; stop if liver dysfunction develops. Equetro: consider a lower dose.",
+   "elderly": "No systematic studies. Greater risk of hyponatraemia, confusion and agitation. Equetro had too few patients aged 65 and over.",
+   "pediatric": "Bipolar use not established. Suspension carries propylene glycol toxicity risk, highest under 5 years."
+  },
+  "effects": {
+   "common": [
+    "Bipolar trials, Equetro vs placebo: dizziness 44% vs 12%; somnolence 32% vs 13%; nausea 29% vs 10%; vomiting 18% vs 3%; ataxia 15% vs 0.4%",
+    "Tegretol label gives no percentages; most common are dizziness, drowsiness, unsteadiness, nausea and vomiting"
+   ],
+   "serious": [
+    "**SJS/TEN** (HLA-B*1502 association); DRESS and multiorgan hypersensitivity",
+    "**Aplastic anaemia and agranulocytosis**",
+    "Hyponatraemia and SIADH",
+    "Liver damage, including vanishing bile duct; AV block",
+    "Suicidality (about 1 per 530 on antiepileptics, Tegretol label)",
+    "Cognitive and motor impairment; raised intraocular pressure; hepatic porphyria",
+    "Reduced virologic response to some NNRTIs"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "M",
+   "cognitive": "M",
+   "rash": "H",
+   "blood": "H",
+   "liver": "M",
+   "renal": "M",
+   "teratogen": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**HLA-B*1502 genotyping before starting** in at-risk ancestry (the label's prevalence statement includes the Philippines)",
+   "Complete blood count with platelets before starting (reticulocytes and serum iron possibly), then periodically",
+   "Liver function tests, urinalysis, BUN, sodium, cholesterol and thyroid tests at baseline and periodically; eye examination (slit-lamp, funduscopy, tonometry)",
+   "Thyroid test results may be lowered; pregnancy-test interference reported",
+   "Suicidality and mood; skin and blood signs (rash, fever, bruising, sore throat)"
+  ],
+  "interactions": [
+   "**Contraindicated:** bone marrow depression; hypersensitivity to carbamazepine or tricyclic compounds; MAOIs (or within 14 days); nefazodone; Equetro also delavirdine and other CYP3A4-substrate NNRTIs.",
+   "CYP3A4 inhibitors raise carbamazepine: macrolides, azoles, grapefruit juice, protease inhibitors, verapamil, diltiazem. Inducers lower it: rifampin, phenobarbital, phenytoin.",
+   "Carbamazepine lowers many drugs: **aripiprazole dose should be doubled when carbamazepine is added**; clozapine levels may fall (no dose given); hormonal contraceptives and DOACs become less effective.",
+   "Lithium: neurotoxicity risk; consider lowering the lithium or carbamazepine dose. Monitor valproate levels.",
+   "Equetro: raises clomipramine, phenytoin and primidone levels; isoniazid, chloroquine and mefloquine interactions.",
+   "Chlorpromazine and thioridazine liquids form a precipitate with the suspension."
+  ],
+  "pk": {
+   "half": "25 to 65 hours at first, falling to 12 to 17 hours with repeated dosing (autoinduction complete in 3 to 5 weeks)",
+   "notes": [
+    "Active epoxide metabolite half-life about 34 hours (Equetro).",
+    "Peak: suspension about 1.5 hours; tablets 4 to 5 hours; XR 3 to 12 hours; Equetro single 200 mg about 19 hours.",
+    "Tegretol-XR bioavailability 89% of suspension. Protein binding 76%. Excretion 72% urine, 28% faeces."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Equetro (Validus) extended-release capsules, DailyMed, text rev 10/2022, effective 2025-08-19",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=be478f3c-40f6-47cc-8ab9-f420a9372b1c&type=display",
+    "date": "2026-12"
+   },
+   {
+    "label": "Equetro label rev 7/2010 (HLA-B*1502 prevalence list, cross-check)",
+    "url": "https://chemoinfo.ipmc.cnrs.fr/MOLDB/labels/21710.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "lamotrigine",
+  "name": "Lamotrigine",
+  "cls": "mood-stabilizers",
+  "group": "acms",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Lamictal",
+    "Lamictal ODT",
+    "Lamictal XR",
+    "Subvenite"
+   ],
+   "ph": []
+  },
+  "summary": "Labelled for epilepsy and for **maintenance** in adults with bipolar I; **not for acute mood episodes**. **Boxed warning for serious rash.** Rash risk rises with valproate, too-high starting doses and too-fast titration, so follow the table exactly.",
+  "mechanism": "**Anticonvulsant**: thought to block voltage-sensitive sodium channels, stabilising neuronal membranes and reducing glutamate release; how it prevents mood episodes is unknown. Cleared by glucuronidation to an inactive metabolite (about 94% of radiolabel in urine). Half-life changes sharply with valproate (longer) or enzyme inducers (shorter). The label also describes class IB antiarrhythmic activity.",
+  "ind": [
+   "bp-maint",
+   "bp-dep",
+   "epilepsy"
+  ],
+  "indications": {
+   "approved": [
+    "Bipolar I disorder: maintenance treatment to delay mood episodes in adults treated for acute episodes with standard therapy. Not recommended for acute mood episodes",
+    "Epilepsy: adjunct for partial-onset, primary generalised tonic-clonic and Lennox-Gastaut seizures from age 2; conversion to monotherapy from age 16 in partial-onset seizures",
+    "Lamictal XR: epilepsy only (not bipolar)"
+   ],
+   "other": [
+    "Bipolar I depression (monotherapy and adjunct): the CANMAT/ISBD 2018 guideline lists lamotrigine as first-line for bipolar I depression and for maintenance (abstract-level source only)"
+   ]
+  },
+  "boxed": [
+   "**Serious skin rashes** needing hospitalisation, including Stevens-Johnson syndrome, toxic epidermal necrolysis and rash-related death. Rate about 0.3 to 0.8% in children (2 to 17 years) and 0.08 to 0.3% in adults. Risk rises with valproate, exceeding the recommended starting dose, or exceeding the recommended escalation. It can still occur without these. **Stop at the first sign of rash** unless clearly not drug-related."
+  ],
+  "forms": "Tablets 25, 100, 150, 200 mg. Chewable dispersible tablets 2, 5, 25 mg. ODT 25, 50, 100, 200 mg. XR tablets 25, 50, 100, 200, 250, 300 mg. Titration starter kits for the first 5 weeks",
+  "dose": {
+   "start": "Bipolar I, adults, weeks 1 to 2: with valproate 25 mg every other day; neither valproate nor inducers 25 mg/day; inducers without valproate 50 mg/day",
+   "titration": "Follow the week-by-week table in the notes. **Never exceed the starting dose or escalation steps.**",
+   "range": "Target 200 mg/day usually; 100 mg/day with valproate; 400 mg/day with inducers (no valproate)",
+   "max": "Doses above 200 mg/day are not recommended for most patients (no added benefit). Inducer group up to 400 mg/day",
+   "notes": [
+    "**Bipolar I titration, mg/day (column order: with valproate / neither valproate nor inducers / inducers without valproate):**",
+    "Weeks 1 to 2: 25 every other day / 25 / 50. Weeks 3 to 4: 25 / 50 / 100 (inducer group divided). Week 5: 50 / 100 / 200 (divided). Week 6: 100 / 200 / 300 (divided). Week 7: 100 / 200 / up to 400 (divided).",
+    "Inducers: carbamazepine, phenytoin, phenobarbital, primidone (footnote also lists rifampin and lopinavir/ritonavir).",
+    "**Restart rule: if stopped for more than 5 half-lives, re-titrate from the initial dosing.** Do not restart after a rash-related discontinuation unless the benefit clearly outweighs the risk.",
+    "Stopping: taper over at least 2 weeks (about 50% per week) unless safety requires faster. Two bipolar-trial adults had seizures after abrupt withdrawal.",
+    "Estrogen-containing contraceptives: starting in a woman not on inducers, maintenance may need up to a 2-fold increase, raised no faster than 50 to 100 mg/day weekly. Stopping: maintenance may need to fall by up to 50%, by no more than 25% of the daily dose per week over 2 weeks. Levels may roughly double in the pill-free week. Progestogen-only pills have no effect.",
+    "Hepatic: mild, no change; moderate or severe without ascites, reduce starting, escalation and maintenance doses by about 25%; severe with ascites about 50%.",
+    "Epilepsy, adjunct age over 12, mg/day: weeks 1 to 2 with valproate 25 every other day / neither 25 / inducers 50; weeks 3 to 4: 25 / 50 / 100; from week 5 increase by 25 to 50 / 50 / 100 every 1 to 2 weeks. Usual maintenance 100 to 200 (valproate alone), 225 to 375 (neither), 300 to 500 (inducers).",
+    "No therapeutic level range is given in the label."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Levels may fall in pregnancy and return to normal after delivery; dose adjustment may be needed. Major malformations 2.2% (95% CI 1.6 to 3.1) in the International Lamotrigine Pregnancy Registry.",
+   "lactation": "Infant plasma levels have been reported up to 50% of maternal levels. Reported infant events: rash, apnoea, drowsiness, poor sucking, poor weight gain.",
+   "renal": "Half-life about twice as long in chronic renal failure; reduced maintenance doses may work. Caution in severe impairment.",
+   "hepatic": "Moderate to severe: reduce doses by about 25% (about 50% with severe ascites). Mild: no adjustment.",
+   "elderly": "Start at the low end of the dose range.",
+   "pediatric": "Bipolar use not established (safety not established ages 10 to 17). Epilepsy from age 2. Paediatric rash rate is higher."
+  },
+  "effects": {
+   "common": [
+    "Bipolar trials (5% or more and above placebo): headache 25%, rash 11%, dizziness 10%, diarrhoea 8%, abnormal dreams 6%, itching 6%"
+   ],
+   "serious": [
+    "**Serious rash:** hospitalisation or discontinuation in adult epilepsy 0.3% (11 of 3,348); bipolar monotherapy 0.08% (1 of 1,233); bipolar adjunctive 0.13% (2 of 1,538). With valproate 1.2% vs 0.6% in paediatric epilepsy and 1% vs 0.16% in adults. One rash-related death in 1,983 children",
+    "Haemophagocytic lymphohistiocytosis (onset 8 to 24 days); DRESS and multiorgan hypersensitivity (fatal in 2 of 3,796 adults and 4 of 2,435 children in epilepsy trials)",
+    "Cardiac rhythm and conduction abnormalities (can widen the QRS; proarrhythmia in structural or functional heart disease)",
+    "Blood dyscrasias; aseptic meningitis (onset 1 day to 1.5 months)",
+    "Suicidality (relative risk 1.8; 0.43% vs 0.24%; about 1 per 530)",
+    "Withdrawal seizures; status epilepticus in epilepsy"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "L",
+   "cognitive": "L",
+   "rash": "H",
+   "blood": "L",
+   "liver": "L",
+   "renal": "N",
+   "teratogen": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Check for rash at every titration step** and teach patients to report any rash, fever or mouth sores at once",
+   "No routine laboratory tests required; levels not required",
+   "Watch for haemophagocytic lymphohistiocytosis (fever, rash, organ signs) and for cardiac conduction problems in heart disease",
+   "Reassess dosing when starting or stopping estrogen-containing contraceptives and during pregnancy",
+   "Suicidality and mood"
+  ],
+  "interactions": [
+   "**Valproate raises lamotrigine slightly more than 2-fold**: use the valproate column of the titration table.",
+   "Estrogen-containing oral contraceptives lower lamotrigine about 50%. Carbamazepine, phenytoin, phenobarbital and primidone lower it about 40%. Lopinavir/ritonavir about 50%; atazanavir/ritonavir AUC down about 32%; rifampin AUC down about 40%."
+  ],
+  "pk": {
+   "half": "About 25 hours alone (multiple dose); about 70 hours with valproate; about 13 hours with carbamazepine, phenytoin, phenobarbital or primidone",
+   "notes": [
+    "Single-dose half-life: 32.8 hours alone, 48.3 hours with valproate, 14.4 hours with inducers.",
+    "Protein binding about 55%. Volume of distribution 0.9 to 1.3 L/kg. Food does not affect bioavailability.",
+    "XR median peak: 4 to 6 hours with inducers, 9 to 11 hours with valproate, 6 to 10 hours with other antiepileptics.",
+    "Overdose up to 15 g reported, some fatal; no antidote."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Lamictal label revised 10/2025 (boxed warning updated)",
+    "text": "The combined Lamictal label was revised 10/2025 with an updated boxed warning. Other changes were not itemised in the label.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lamictal prescribing information (GSK HCP site), rev 10/2025",
+    "url": "https://gskpro.com/content/dam/global/hcpportal/en_US/Prescribing_Information/Lamictal/pdf/LAMICTAL-PI-MG.PDF",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), abstract",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "oxcarbazepine",
+  "name": "Oxcarbazepine",
+  "cls": "mood-stabilizers",
+  "group": "acms",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Trileptal",
+    "Oxtellar XR"
+   ],
+   "ph": []
+  },
+  "summary": "Carbamazepine relative licensed only for partial-onset seizures. Lower rash and blood risk than carbamazepine but **hyponatraemia** is the signature problem. Evidence for bipolar mania is inadequate.",
+  "mechanism": "Prodrug reduced to the active **monohydroxy derivative (MHD)** by cytosolic reductase, then glucuronidated. Structurally related to carbamazepine but does not auto-induce its own metabolism. Over 95% leaves in urine.",
+  "ind": [
+   "epilepsy"
+  ],
+  "indications": {
+   "approved": [
+    "Partial-onset seizures, Trileptal: adults as monotherapy or adjunct; monotherapy from age 4; adjunct from age 2",
+    "Partial-onset seizures, Oxtellar XR (extended release): age 6 and over"
+   ],
+   "other": [
+    "Bipolar mania: not supported. A Cochrane review (7 studies, 368 participants) found too few adequate trials; no difference from placebo in one paediatric study, none from valproate in adults, and no data against lithium"
+   ]
+  },
+  "boxed": [],
+  "forms": "Trileptal: tablets 150, 300, 600 mg; suspension 300 mg/5 mL. Oxtellar XR: extended-release tablets 150, 300, 600 mg",
+  "dose": {
+   "start": "Adults, Trileptal: 600 mg a day in 2 doses (adjunct, conversion or monotherapy). Children 4 to 16: 8 to 10 mg/kg/day in 2 doses, generally not above 600 mg/day. Oxtellar XR adults: 600 mg once daily",
+   "titration": "Adjunct: increase by up to 600 mg/day about weekly. Monotherapy initiation: add 300 mg/day every third day to 1200 mg/day. Oxtellar XR: add 600 mg weekly",
+   "range": "Adjunct 1200 mg/day (recommended); monotherapy up to 2400 mg/day. Oxtellar XR 1200 to 2400 mg once daily. Children by weight: 20 to 29 kg 900 mg/day; 29.1 to 39 kg 1200 mg/day; over 39 kg 1800 mg/day",
+   "max": "Adjunct 1200 mg/day recommended (2400 mg poorly tolerated); monotherapy 2400 mg/day",
+   "notes": [
+    "**Renal impairment (CrCl under 30 mL/min): start at half dose (300 mg/day)** and titrate slowly.",
+    "Withdraw gradually; stop rapidly only for a serious adverse event.",
+    "Oxtellar XR: food raises adverse-effect likelihood; use immediate-release in dialysis; severe hepatic impairment not recommended. Elderly: consider starting 300 or 450 mg/day.",
+    "Hepatic: no adjustment stated for mild to moderate impairment. No therapeutic level range in the label.",
+    "No psychiatric dose is established."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "A Nordic cohort (1,313 exposed) and a registry (443) showed no increase in major malformations. MHD levels may fall in pregnancy: monitor through to the postpartum period. North American registry 1-888-233-2334.",
+   "lactation": "Present in milk; effects on the infant are unknown.",
+   "renal": "CrCl under 30 mL/min: half starting dose; MHD half-life about 19 hours.",
+   "hepatic": "No adjustment for mild to moderate impairment; Oxtellar XR not recommended in severe impairment.",
+   "elderly": "MHD exposure 30 to 60% higher. **Monitor sodium.**",
+   "pediatric": "Weight-based dosing. Monotherapy not established under 4 years; adjunct not established under 2 years."
+  },
+  "effects": {
+   "common": [
+    "Dizziness, somnolence, diplopia, fatigue, nausea, vomiting, ataxia, abnormal vision, headache, nystagmus, tremor, abnormal gait (each 10% or more above placebo)",
+    "Adult adjunct 2400 mg vs placebo: dizziness 49% vs 13%, diplopia 40% vs 5%, vomiting 36% vs 5%, somnolence 36% vs 12%, ataxia 31% vs 5%",
+    "About 23% stopped treatment for adverse effects"
+   ],
+   "serious": [
+    "**Hyponatraemia**: sodium under 125 mmol/L in 2.5% (38 of 1,524); mostly in the first 3 months, some after 1 year",
+    "Stevens-Johnson syndrome and toxic epidermal necrolysis (median onset 19 days); DRESS",
+    "Anaphylaxis and angioedema; 25 to 30% cross-hypersensitivity with carbamazepine",
+    "Pancytopenia, agranulocytosis, leukopenia",
+    "Suicidality (about 0.43% vs 0.24% on placebo); seizure aggravation"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "M",
+   "cognitive": "M",
+   "rash": "M",
+   "blood": "L",
+   "liver": "N",
+   "renal": "M",
+   "teratogen": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Serum sodium** during maintenance, especially with other sodium-lowering drugs, in older adults or with symptoms",
+   "Consider HLA-B*1502 testing before starting in at-risk ancestry; avoid if positive unless benefit clearly outweighs risk",
+   "Phenytoin levels during titration; MHD levels with strong inducers",
+   "Skin and blood signs (rash, fever, bruising, infection)",
+   "Mood and suicidality"
+  ],
+  "interactions": [
+   "**Oral contraceptives**: ethinylestradiol AUC falls 48 to 52%, levonorgestrel 32 to 52%. Use non-hormonal contraception.",
+   "**Phenytoin** levels rise up to 40% at oxcarbazepine doses above 1200 mg/day.",
+   "Inducers lower MHD: carbamazepine 40%, phenytoin 30%, phenobarbital 25%, valproate 18%; verapamil 20%.",
+   "Felodipine AUC falls 28%. No effect from lamotrigine, cimetidine, erythromycin or warfarin."
+  ],
+  "pk": {
+   "half": "Parent about 2 hours; MHD about 9 hours (about 19 hours if CrCl under 30 mL/min)",
+   "notes": [
+    "Tablet peak median 4.5 hours; suspension 6 hours; steady state in 2 to 3 days.",
+    "MHD about 40% protein bound; volume of distribution about 49 L; no auto-induction.",
+    "Oxtellar XR: MHD half-life 9 to 11 hours, peak 7 hours; at the same dose MHD AUC is about 19% lower than immediate release."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Trileptal label revision",
+    "text": "Label revised 9/2025; the administration section (2.8) was flagged as a major change. The reason is not stated in the label.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021014s049%2C021285s041lbl.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Trileptal (Novartis) label, FDA PDF, rev. 9/2025",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021014s049%2C021285s041lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Oxtellar XR (Supernus) SPL, effective 2026-10-05",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/aa610e56-1d1d-11e1-8bc2-0800200c9a66/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane CD004857: oxcarbazepine for acute bipolar episodes (2021)",
+    "url": "https://www.cochrane.org/evidence/CD004857_oxcarbazepine-acute-affective-episodes-bipolar-disorder",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "topiramate",
+  "name": "Topiramate",
+  "cls": "mood-stabilizers",
+  "group": "otherac",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Topamax"
+   ],
+   "ph": []
+  },
+  "summary": "Anticonvulsant for epilepsy and migraine prevention. Causes weight loss, paraesthesia and cognitive slowing; teratogenic. In psychiatry used off-label for alcohol use disorder and antipsychotic-related weight gain.",
+  "mechanism": "Anticonvulsant whose actions include **carbonic anhydrase inhibition**, which explains metabolic acidosis and kidney stones. About 70% leaves unchanged in urine. Mild CYP2C19 inhibitor and mild CYP3A4 inducer.",
+  "ind": [
+   "epilepsy",
+   "migraine",
+   "alcohol",
+   "weightloss"
+  ],
+  "indications": {
+   "approved": [
+    "Epilepsy monotherapy: partial-onset or primary generalised tonic-clonic seizures, age 2 and over",
+    "Epilepsy adjunct: partial-onset, primary generalised tonic-clonic and Lennox-Gastaut seizures, age 2 and over",
+    "Migraine prophylaxis, age 12 and over"
+   ],
+   "other": [
+    "Alcohol use disorder: APA guideline suggests topiramate or gabapentin (grade 2C) for moderate to severe AUD when the patient wants to cut down or stop, prefers them, or failed naltrexone or acamprosate",
+    "Antipsychotic-induced weight gain: network meta-analysis (27 RCTs, 1,349 participants, mostly 6 months or less) found weight lower by 3.07 kg (95% CI -5.57 to -0.48) and BMI lower by 1.59 kg/m2 versus placebo"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 25, 50, 100, 200 mg. Sprinkle capsules 15, 25 mg",
+  "dose": {
+   "start": "Adjunct epilepsy, adults and age 17 and over: 25 to 50 mg a day. Monotherapy: 25 mg twice a day. Migraine: 25 mg in the evening",
+   "titration": "Adjunct: add 25 to 50 mg weekly. Monotherapy: weekly to 200 mg twice a day. Migraine: reach 100 mg/day (50 mg twice a day) by week 4. Children 2 to 16 adjunct: start 25 mg nightly (1 to 3 mg/kg/day), add 1 to 3 mg/kg/day every 1 to 2 weeks",
+   "range": "Adjunct 200 to 400 mg/day divided (400 mg for primary generalised tonic-clonic); monotherapy 400 mg/day in 2 doses; migraine 100 mg/day; children adjunct 5 to 9 mg/kg/day",
+   "max": "Adjunct: more than 400 mg/day gives no added benefit. Children adjunct maximum 400 mg/day",
+   "notes": [
+    "**Renal impairment: give half the usual dose if CrCl is under 70 mL/min/1.73 m2.** Haemodialysis clears it 4 to 6 times faster; a supplemental dose may be needed.",
+    "Taper gradually; stop quickly only for acute myopia or rash.",
+    "Tablets must not be broken. Sprinkle capsules may be opened onto soft food. Take with or without food.",
+    "Psychiatric-use doses are not in the label and are not established here."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Increased major malformations, especially oral clefts**, and small-for-gestational-age infants. North American registry 1-888-233-2334.",
+   "lactation": "Present in milk; infant diarrhoea or sleepiness possible.",
+   "renal": "Clearance falls 42% (CrCl 30 to 69) and 54% (under 30). Halve the dose if CrCl is under 70.",
+   "hepatic": "Clearance falls 26% in moderate to severe impairment.",
+   "elderly": "Few patients over 65 studied; clearance 21% lower in elderly volunteers.",
+   "pediatric": "Epilepsy under 2 years and migraine under 12 years not established. Bone density reduction in paediatric trials (21% vs 0%); growth effects warned."
+  },
+  "effects": {
+   "common": [
+    "Monotherapy 400 mg vs 50 mg: paraesthesia 40% vs 21%, weight loss 17% vs 6%, anorexia 14%",
+    "Adjunct adults: somnolence 29% vs 12%, dizziness 25% vs 15%, speech disorders 13% vs 2%, abnormal vision 13% vs 2%",
+    "Migraine 100 mg: paraesthesia and taste change most frequent; weight loss 9% vs 1%"
+   ],
+   "serious": [
+    "**Acute myopia and secondary angle-closure glaucoma**; visual field defects",
+    "Metabolic acidosis; kidney stones (1.5%)",
+    "Oligohidrosis and hyperthermia, especially in children",
+    "Cognitive and neuropsychiatric effects; suicidality (relative risk 1.8, about 1 in 530)",
+    "Hyperammonaemia (paediatric migraine 26% at 100 mg vs 9%); hypothermia with valproate",
+    "Serious skin reactions; fetal toxicity"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "M",
+   "cognitive": "H",
+   "rash": "L",
+   "blood": "N",
+   "liver": "N",
+   "renal": "M",
+   "teratogen": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Serum bicarbonate** at baseline and periodically",
+   "Consider ammonia if lethargy or vomiting develops",
+   "Eye symptoms (sudden blurred vision or eye pain): stop and assess urgently",
+   "Mood and suicidality; weight; contraception counselling"
+  ],
+  "interactions": [
+   "**Enzyme inducers lower topiramate**: phenytoin 48%, carbamazepine 40%. Valproate: topiramate falls 14%, valproate 11%.",
+   "**Carbonic anhydrase inhibitors** (zonisamide, acetazolamide): additive acidosis and stones.",
+   "**CNS depressants and alcohol**: extreme caution.",
+   "Oral contraceptives: no significant change at 50 to 200 mg/day alone, but breakthrough bleeding or failure possible (more likely above 200 mg/day).",
+   "Lithium up to 600 mg/day: Cmax +27%, AUC +26%. Risperidone exposure falls 16% (250 mg) and 33% (400 mg). Metformin AUC +25%; hydrochlorothiazide topiramate AUC +29%; glyburide AUC -25%."
+  ],
+  "pk": {
+   "half": "About 21 hours",
+   "notes": [
+    "Peak about 2 hours; bioavailability about 80% with no food effect; steady state about 4 days.",
+    "Protein binding 15 to 41%; about 70% excreted unchanged in urine; no metabolite over 5%; clearance 20 to 30 mL/min."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Topamax (Janssen) label, FDA PDF, rev. 5/2023",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/020505s065,020844s056lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "APA guideline on alcohol use disorder (topiramate statement)",
+    "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zhuo et al., Front Pharmacol 2018;9:1393 (network meta-analysis, weight gain)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6280187",
+    "date": "2026-12"
+   }
+  ]
+ }
+]

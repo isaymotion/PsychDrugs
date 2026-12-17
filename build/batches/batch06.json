@@ -1,0 +1,1283 @@
+[
+ {
+  "id": "alprazolam",
+  "name": "Alprazolam",
+  "cls": "anxiolytics",
+  "group": "bzd",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Xanax",
+    "Xanax XR"
+   ],
+   "ph": []
+  },
+  "summary": "Short-acting benzodiazepine with a fast onset: effective for panic and generalised anxiety, but the most sedating and the hardest to stop; strong CYP3A inhibitors are contraindicated.",
+  "mechanism": "**Benzodiazepine: enhances GABA-A receptor activity**, increasing inhibition in the brain. Cleared by the liver through **CYP3A4**; the two active metabolites each reach under 4% of the parent level. About 80% protein bound, excreted mainly in urine.",
+  "ind": [
+   "gad",
+   "panic"
+  ],
+  "indications": {
+   "approved": [
+    "Generalised anxiety disorder, acute treatment: adults (immediate-release)",
+    "Panic disorder with or without agoraphobia: adults (immediate-release and extended-release)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Using with **opioids** can cause profound sedation, respiratory depression, coma and death. Reserve combined use for patients with no alternative, at the lowest dose and shortest time.",
+   "**Abuse, misuse and addiction**: can lead to overdose or death, especially with other drugs or alcohol. Assess each patient's risk before and during treatment.",
+   "**Dependence and withdrawal reactions**: stopping suddenly or cutting the dose quickly can cause life-threatening withdrawal. Use a gradual taper."
+  ],
+  "forms": "Immediate-release tablets 0.25, 0.5, 1, 2 mg. Extended-release tablets 0.5, 1, 2, 3 mg",
+  "dose": {
+   "start": "Generalised anxiety: 0.25 to 0.5 mg three times a day. Panic (immediate-release): 0.5 mg three times a day. Panic (extended-release): 0.5 to 1 mg once daily in the morning. Elderly or liver disease: 0.25 mg two to three times a day (extended-release 0.5 mg once daily)",
+   "titration": "Raise every 3 to 4 days. Panic: no more than 1 mg/day per step. Switching immediate-release to extended-release: same total daily dose, given once a day",
+   "range": "Generalised anxiety: up to 4 mg/day. Panic: trial doses were 1 to 10 mg/day (mean about 5 to 6 mg/day immediate-release); extended-release 3 to 6 mg/day recommended",
+   "max": "Generalised anxiety: 4 mg/day in divided doses. Panic: reassess the benefit above 4 mg/day; the label gives no single stated maximum",
+   "notes": [
+    "**Taper slowly**: reduce by no more than 0.5 mg every 3 days; some patients need slower. If withdrawal appears, pause or return to the previous dose, then slow down.",
+    "**Ritonavir**: halve the alprazolam dose; return to target after 10 to 14 days.",
+    "No therapeutic blood level range applies."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Crosses the placenta. Late-pregnancy use can cause neonatal sedation and withdrawal. No clear evidence of major malformations. A pregnancy registry exists.",
+   "lactation": "Passes into milk and may cause sedation or withdrawal in the infant. **Breastfeeding is not recommended.**",
+   "renal": "No renal dosing section in the label.",
+   "hepatic": "Half-life was 19.7 h vs 11.4 h in alcoholic liver disease. Lower the dose.",
+   "elderly": "Clearance is lower and levels higher (half-life about 16 h). Start low.",
+   "pediatric": "Not approved for children; not established."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness: 41% vs 22% placebo in anxiety; 77% vs 43% in panic",
+    "Impaired coordination (40% vs 18% in panic) and dysarthria (23% vs 6%)",
+    "Fatigue 49% vs 42%; increased appetite 33% vs 23% (panic)",
+    "Extended-release in panic: sedation 45% vs 23%, memory impairment 15% vs 7%",
+    "Hypotension, dry mouth, light-headedness, increased libido"
+   ],
+   "serious": [
+    "**Respiratory depression** with opioids, alcohol or other CNS depressants",
+    "Abuse, misuse, addiction, physical dependence",
+    "Withdrawal reactions, possibly life-threatening, on abrupt or rapid reduction",
+    "Neonatal sedation and withdrawal after late-pregnancy exposure",
+    "Worsening depression or suicidal thoughts; mania or hypomania triggered in depressed patients",
+    "Impaired driving and complex tasks"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "H",
+   "overdose": "M",
+   "cognitive": "H",
+   "onset": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Assess risk of abuse and misuse before starting and during treatment",
+   "Sedation and breathing, especially with opioids, alcohol or other sedatives",
+   "Review need regularly; reduce slowly and watch for withdrawal when stopping",
+   "No routine laboratory tests required"
+  ],
+  "interactions": [
+   "**Strong CYP3A inhibitors** (ketoconazole, itraconazole, clarithromycin) are contraindicated; ketoconazole raised levels about 4-fold and itraconazole about 2.7-fold. Ritonavir: halve the dose.",
+   "**Opioids**: boxed warning; alcohol and other CNS depressants add to sedation.",
+   "Nefazodone, fluvoxamine, cimetidine, erythromycin: avoid or lower the dose.",
+   "Carbamazepine and phenytoin (inducers): may lower levels; use caution."
+  ],
+  "pk": {
+   "half": "Immediate-release about 11 h (range 6.3 to 26.9); elderly 16 h; obese 22 h; extended-release 10.7 to 15.8 h",
+   "notes": [
+    "Peak 1 to 2 h (immediate-release) or about 10 h (extended-release). Extended-release bioavailability about 90%; a high-fat meal raises peak by 25%.",
+    "Smokers have up to 50% lower levels."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Xanax tablets (Pfizer) FDA label, revised 3/2021",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/018276s055lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Alprazolam extended-release tablets (Teva), DailyMed label, revised 5/2023",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f6e4656-689f-46a6-a8ed-54ee55583357",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "buspirone",
+  "name": "Buspirone",
+  "cls": "anxiolytics",
+  "group": "azap",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "BuSpar (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "Non-sedating, non-habit-forming anxiolytic for chronic anxiety; works slowly (weeks), does not treat benzodiazepine withdrawal; avoid MAOIs and watch CYP3A4 interactions.",
+  "mechanism": "**Azapirone anxiolytic**: high affinity for serotonin 5-HT1A receptors (partial agonist) and moderate affinity for dopamine D2 receptors; no benzodiazepine or GABA action. Metabolised mainly by **CYP3A4** with extensive first-pass loss, so absorption is low and variable. Its main active metabolite, 1-PP, has about a quarter of the activity.",
+  "ind": [
+   "anxiety"
+  ],
+  "indications": {
+   "approved": [
+    "Anxiety disorders and short-term relief of anxiety symptoms: adults. Trials were mainly in generalised anxiety; benefit beyond 3 to 4 weeks was not shown in controlled trials."
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 5, 7.5, 10, 15, 30 mg",
+  "dose": {
+   "start": "15 mg/day, given as 7.5 mg twice a day",
+   "titration": "Increase by 5 mg/day every 2 to 3 days",
+   "range": "20 to 30 mg/day in divided doses is common",
+   "max": "60 mg/day",
+   "notes": [
+    "Take the same way every day, always with or without food (food raises levels: AUC +84%).",
+    "**Interacting drugs need a low dose**: with itraconazole 2.5 mg daily; with erythromycin 2.5 mg twice a day; with nefazodone 2.5 mg daily.",
+    "**Does not block benzodiazepine withdrawal.** Taper any earlier sedative gradually before or while switching.",
+    "No taper is needed for buspirone itself."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "The label uses the older Category B wording. Use only if clearly needed.",
+   "lactation": "Avoid if possible; it is excreted in rat milk (human data not given).",
+   "renal": "Creatinine clearance 10 to 70: AUC about 4-fold higher. **Not recommended in severe impairment.**",
+   "hepatic": "Steady-state AUC about 13-fold higher. **Not recommended in severe impairment.**",
+   "elderly": "605 patients aged 65 or over showed similar safety.",
+   "pediatric": "Not effective: two 6-week trials in 559 patients aged 6 to 17 showed no benefit over placebo."
+  },
+  "effects": {
+   "common": [
+    "Dizziness 12% vs 3% placebo",
+    "Nausea 8% vs 5%; headache 6% vs 3%",
+    "Nervousness 5% vs 1%",
+    "Drowsiness 10% vs 9%; light-headedness 3% vs 0%; insomnia 3% vs 3%",
+    "About 10% of 2200 patients stopped for side effects"
+   ],
+   "serious": [
+    "**Serotonin syndrome**, especially with other serotonergic drugs",
+    "Rare: dystonia, parkinsonism, akathisia, restless legs, urinary retention",
+    "Hypertensive reaction with MAOIs"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "dependence": "N",
+   "overdose": "L",
+   "cognitive": "N",
+   "onset": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "No routine monitoring required",
+   "Response takes weeks; reassess after 3 to 4 weeks",
+   "Watch for serotonin syndrome when combined with SSRIs, SNRIs or triptans",
+   "May cause false-positive urine catecholamine and metanephrine tests: stop at least 48 h before such tests"
+  ],
+  "interactions": [
+   "**MAOIs are contraindicated** (also within 14 days of stopping), and starting with linezolid or IV methylene blue.",
+   "**Strong CYP3A4 inhibitors** raise levels sharply: nefazodone up to 50-fold AUC, itraconazole 19-fold, erythromycin 6-fold, diltiazem 5.5-fold, verapamil 3.4-fold, grapefruit juice 9-fold.",
+   "**Rifampin** lowers levels by about 90%.",
+   "Serotonergic drugs (SSRIs, SNRIs, triptans): risk of serotonin syndrome.",
+   "May raise haloperidol levels."
+  ],
+  "pk": {
+   "half": "About 2 to 3 hours",
+   "notes": [
+    "Peak 40 to 90 minutes; about 86% protein bound; bioavailability low and variable.",
+    "Urine 29 to 63% and faeces 18 to 38% of the dose in 24 h."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Buspirone hydrochloride tablets (Mylan, repackaged), DailyMed label, revised 8/2021",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef90af23-d97e-4094-971b-1d8114218b10",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "name": "Chlordiazepoxide",
+  "cls": "anxiolytics",
+  "group": "bzd",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Librium (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "Long-acting benzodiazepine capsule, used for anxiety and especially alcohol withdrawal; smooth, self-tapering effect but accumulates in the elderly and the sick.",
+  "mechanism": "**Benzodiazepine: enhances GABA-A receptor activity.** Long-acting, with a half-life of 24 to 48 hours per the label. Mostly metabolised, with only 1 to 2% excreted unchanged in urine.",
+  "ind": [
+   "anxiety",
+   "alcohol"
+  ],
+  "indications": {
+   "approved": [
+    "Anxiety disorders and short-term relief of anxiety symptoms",
+    "Withdrawal symptoms of acute alcoholism",
+    "Preoperative apprehension and anxiety"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Using with **opioids** can cause profound sedation, respiratory depression, coma and death. Reserve combined use for patients with no alternative.",
+   "**Abuse, misuse and addiction**: can lead to overdose or death. Assess risk before and during treatment.",
+   "**Dependence and withdrawal reactions**: abrupt or rapid dose reduction can be life-threatening. Taper gradually."
+  ],
+  "forms": "Capsules 5, 10, 25 mg",
+  "dose": {
+   "start": "Mild to moderate anxiety: 5 or 10 mg three to four times a day. Severe anxiety: 20 or 25 mg three to four times a day. Elderly or debilitated: 5 mg two to four times a day, not above 10 mg/day at the start",
+   "titration": "Adjust to response. Alcohol withdrawal: 50 to 100 mg, repeated as needed",
+   "range": "Use the per-dose ranges above. Children 6 and over: 5 mg two to four times a day, may rise to 10 mg two to three times a day",
+   "max": "Alcohol withdrawal: up to 300 mg/day, then reduce to maintenance. No other maximum stated",
+   "notes": [
+    "**Alcohol withdrawal**: 50 to 100 mg by mouth, repeated as needed up to 300 mg a day, then reduced.",
+    "Preoperative: 5 to 10 mg three to four times a day on the days before surgery, or 50 to 100 mg IM 1 hour before.",
+    "**Not recommended under 6 years.**",
+    "Taper gradually and individually; if withdrawal occurs, pause or return to the previous dose, then slow down."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Late use can cause neonatal sedation and withdrawal (a registry exists). First-trimester use may raise malformation risk; avoid.",
+   "lactation": "Breastfeeding is not recommended.",
+   "renal": "No specific adjustment; usual precautions.",
+   "hepatic": "No specific adjustment; usual precautions. Check liver tests with long use.",
+   "elderly": "Start at 5 mg two to four times a day; confusion and ataxia are more likely.",
+   "pediatric": "From age 6: 5 mg two to four times a day. Not recommended under 6."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness, ataxia",
+    "Confusion, especially in elderly or debilitated patients",
+    "Nausea, constipation, edema, skin eruptions",
+    "Libido changes, menstrual irregularities",
+    "The label gives no percentages"
+   ],
+   "serious": [
+    "**Respiratory depression** with opioids, alcohol or other sedatives",
+    "Abuse, misuse, addiction; dependence; protracted withdrawal lasting weeks to over 12 months",
+    "Paradoxical reactions; suicidality",
+    "Blood dyscrasias including agranulocytosis; jaundice and liver dysfunction",
+    "Syncope; extrapyramidal symptoms"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "dependence": "H",
+   "overdose": "M",
+   "cognitive": "M",
+   "onset": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Blood counts and liver tests periodically with prolonged use",
+   "Sedation and breathing, especially with opioids or alcohol",
+   "Withdrawal signs during dose reduction",
+   "Abuse risk assessment before and during treatment"
+  ],
+  "interactions": [
+   "**Opioids**: boxed warning; alcohol and other CNS depressants add to sedation.",
+   "MAOIs and phenothiazines potentiate its effect.",
+   "Oral anticoagulants: variable effects.",
+   "Contraindicated in known hypersensitivity."
+  ],
+  "pk": {
+   "half": "24 to 48 hours per label",
+   "notes": [
+    "Peak levels after several hours. Urine: 1 to 2% unchanged, 3 to 6% as conjugate.",
+    "Active metabolite half-lives and protein binding were not established in the source."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Chlordiazepoxide HCl capsules (Teva, repackaged RemedyRepack), DailyMed label, revised 9/2023",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=693972a1-cc37-4c33-8ca2-af955c09f951",
+    "date": "2026-12"
+   },
+   {
+    "label": "Chlordiazepoxide professional label text, Drugs.com (Rev. 04-2021-00)",
+    "url": "https://drugs.com/pro/chlordiazepoxide.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "clonazepam",
+  "name": "Clonazepam",
+  "cls": "anxiolytics",
+  "group": "bzd",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Klonopin"
+   ],
+   "ph": []
+  },
+  "summary": "Long-acting benzodiazepine for panic disorder and certain seizure types; steady levels, less peak sedation than shorter-acting agents, but still dependence-forming.",
+  "mechanism": "**Benzodiazepine: enhances GABA-A receptor activity.** Reduced via a 7-nitro pathway to a 7-amino metabolite, with **CYP3A** involved. Bioavailability about 90%, about 85% protein bound, and under 2% excreted unchanged.",
+  "ind": [
+   "panic",
+   "seizure"
+  ],
+  "indications": {
+   "approved": [
+    "Panic disorder with or without agoraphobia: adults (not established under 18)",
+    "Seizure disorders: Lennox-Gastaut, akinetic and myoclonic seizures; absence seizures refractory to succinimides"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Using with **opioids** can cause profound sedation, respiratory depression, coma and death.",
+   "**Abuse, misuse and addiction**: can lead to overdose or death. Assess risk before and during treatment.",
+   "**Dependence and withdrawal reactions**: abrupt or rapid dose reduction can be life-threatening. Taper gradually."
+  ],
+  "forms": "Tablets 0.5, 1, 2 mg",
+  "dose": {
+   "start": "Panic: 0.25 mg twice a day. Seizures, adults: up to 1.5 mg/day in 3 divided doses. Seizures, children up to 10 years or 30 kg: 0.01 to 0.03 mg/kg/day in 2 to 3 doses",
+   "titration": "Panic: target 1 mg/day after 3 days; raise by 0.125 to 0.25 mg twice a day every 3 days. Seizures, adults: raise by 0.5 to 1 mg every 3 days",
+   "range": "Panic: 1 mg/day was the effective target. Children seizures maintenance: 0.1 to 0.2 mg/kg/day",
+   "max": "Panic: 4 mg/day. Seizures, adults: 20 mg/day. Children: not above 0.05 mg/kg/day at initiation",
+   "notes": [
+    "**In panic, 1 mg/day worked as well as 2, 3 or 4 mg/day with fewer side effects.** A single bedtime dose may reduce daytime sleepiness.",
+    "Effectiveness beyond 9 weeks in panic was not systematically studied; reassess regularly.",
+    "**Taper**: in panic reduce by 0.125 mg twice a day every 3 days. If withdrawal occurs, pause or go back to the prior dose, then slow down.",
+    "Elderly: start low and observe closely."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Late use can cause neonatal sedation (breathing depression, lethargy, low tone) and withdrawal (tremor, irritability, feeding difficulty). No clear link to major malformations in humans. A pregnancy registry exists.",
+   "lactation": "Passes into milk. Watch the infant for sedation, poor feeding and poor weight gain.",
+   "renal": "Metabolites are renally excreted; use caution. No numeric adjustment.",
+   "hepatic": "**Contraindicated in clinical or biochemical evidence of significant liver disease**; caution otherwise.",
+   "elderly": "Too few patients 65 and over were studied; start low.",
+   "pediatric": "Panic not established under 18. Used for seizures in children; long-term use may affect development."
+  },
+  "effects": {
+   "common": [
+    "Somnolence 37% vs 10% placebo (panic)",
+    "Depression 7% vs 1%; abnormal coordination 6% vs 0%; ataxia 5% vs 0%",
+    "Stopping for side effects: 17% vs 9%",
+    "Seizure trials: drowsiness about 50%, ataxia about 30%, behaviour problems about 25%"
+   ],
+   "serious": [
+    "**Respiratory depression** with opioids, alcohol or other sedatives",
+    "Abuse, misuse, addiction; acute and protracted withdrawal",
+    "Suicidal ideation (antiepileptic class warning)",
+    "Worsening seizures; loss of anticonvulsant effect (up to 30%)",
+    "Paradoxical reactions; hypersalivation; neonatal sedation and withdrawal"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "dependence": "H",
+   "overdose": "M",
+   "cognitive": "M",
+   "onset": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Periodic blood counts and liver tests on long-term therapy",
+   "Breathing and sedation, especially with opioids or alcohol",
+   "Suicidal thoughts and behaviour",
+   "Neonates exposed late in pregnancy"
+  ],
+  "interactions": [
+   "**Opioids and other CNS depressants** (alcohol, barbiturates): additive sedation.",
+   "CYP3A inhibitors (for example fluconazole) may raise levels.",
+   "**Enzyme inducers** (phenytoin, carbamazepine, lamotrigine, phenobarbital) lower clonazepam levels by about 38%.",
+   "Monitor phenytoin levels. Valproate may precipitate absence status.",
+   "Sertraline, fluoxetine, felbamate, ranitidine: no meaningful pharmacokinetic effect."
+  ],
+  "pk": {
+   "half": "30 to 40 hours",
+   "notes": [
+    "Peak 1 to 4 hours; PK is dose-independent.",
+    "Full clinical pharmacology section was not available to the source reader."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Klonopin tablets (H2-Pharma), DailyMed label, page updated 12/2025",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "diazepam",
+  "name": "Diazepam",
+  "cls": "anxiolytics",
+  "group": "bzd",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Valium"
+   ],
+   "ph": []
+  },
+  "summary": "Long-acting benzodiazepine with active metabolites: tablets for anxiety and alcohol withdrawal, injection for acute agitation, status epilepticus and procedures; accumulates in the elderly and in liver disease.",
+  "mechanism": "**Benzodiazepine: enhances GABA-A receptor activity.** Metabolised by **CYP3A4 and CYP2C19** to the active desmethyldiazepam, then to oxazepam. Over 90% absorbed orally and about 98% protein bound.",
+  "ind": [
+   "anxiety",
+   "alcohol",
+   "seizure"
+  ],
+  "indications": {
+   "approved": [
+    "Anxiety disorders and short-term relief of anxiety symptoms (tablets, injection)",
+    "Acute alcohol withdrawal: agitation, tremor, impending or acute delirium tremens, hallucinosis (tablets, injection)",
+    "Adjunct for skeletal muscle spasm, spasticity, athetosis and stiff-man syndrome (tablets); muscle spasm and tetanus (injection)",
+    "Adjunct in convulsive disorders (tablets); status epilepticus (injection)",
+    "Injection: before endoscopy, premedication (IM), and cardioversion (IV)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Using with **opioids** can cause profound sedation, respiratory depression, coma and death.",
+   "**Abuse, misuse and addiction**: can lead to overdose or death. Assess risk before and during treatment.",
+   "**Dependence and withdrawal reactions**: abrupt stop or rapid reduction can be life-threatening. Taper gradually."
+  ],
+  "forms": "Tablets 2, 5, 10 mg. Injection 10 mg/2 mL (5 mg/mL) prefilled syringe, IM or IV",
+  "dose": {
+   "start": "Tablets, adults: anxiety 2 to 10 mg two to four times a day. Alcohol withdrawal: 10 mg three to four times in the first 24 h, then 5 mg three to four times a day as needed. Elderly or debilitated: 2 to 2.5 mg once or twice a day. Children from 6 months: 1 to 2.5 mg three to four times a day",
+   "titration": "Injection, adults: 2 to 20 mg IM or IV by indication; repeat in 3 to 4 h (within 1 h in acute states). Elderly, debilitated or on other sedatives: 2 to 5 mg",
+   "range": "Tablets: muscle spasm 2 to 10 mg three to four times a day; convulsive disorders 2 to 10 mg two to four times a day. Injection: moderate anxiety 2 to 5 mg, severe 5 to 10 mg",
+   "max": "Tablets: no maximum stated. Injection for status epilepticus: 30 mg total",
+   "notes": [
+    "**IV: no faster than 5 mg/min** (at least 1 minute per 5 mg). Do not mix or dilute; avoid intra-arterial injection and extravasation. Have resuscitation equipment available.",
+    "**Status epilepticus**: adults 5 to 10 mg IV, repeat every 10 to 15 minutes, to a maximum of 30 mg. Children 3 months to 17 years: 0.2 mg/kg (maximum 8 mg) IV over 1 minute, then 0.1 mg/kg (maximum 4 mg) after 5 minutes.",
+    "Endoscopy: up to 10 mg IV (up to 20 mg if no narcotic) or 5 to 10 mg IM about 30 minutes before; reduce any narcotic by at least one third. Premedication 10 mg IM; cardioversion 5 to 15 mg IV 5 to 10 minutes before.",
+    "Alcohol withdrawal, injection: 10 mg, then 5 to 10 mg in 3 to 4 hours. A 2020 ASAM guideline favours long-acting agents (diazepam, chlordiazepoxide) and symptom-triggered dosing in inpatients; an example front-loading regimen is 20 mg hourly until CIWA-Ar is under 10 or the patient is sedated.",
+    "Taper gradually; if withdrawal occurs, pause or return to the prior dose, then slow down."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Late use can cause neonatal sedation and withdrawal. Malformations occurred in mice and hamsters at 100 mg/kg/day or more. High single doses in labour can cause fetal heart-rate irregularity, low tone and neonatal breathing depression. A registry exists.",
+   "lactation": "Present in milk (about one tenth of maternal plasma). **Breastfeeding is not recommended.**",
+   "renal": "No dosing section; metabolites are renally excreted, so use caution.",
+   "hepatic": "**Contraindicated in severe hepatic insufficiency.** In cirrhosis half-life rises 2 to 5 times; in chronic active hepatitis clearance is about halved.",
+   "elderly": "Start at 2 to 2.5 mg; diazepam and desmethyldiazepam accumulate.",
+   "pediatric": "Not established under 6 months (tablets). Injection not established in neonates (30 days or younger); benzyl alcohol can cause gasping syndrome in neonates."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness, fatigue, muscle weakness, ataxia",
+    "Antegrade amnesia",
+    "The label gives no incidence figures"
+   ],
+   "serious": [
+    "**Respiratory depression** and apnoea, with opioids or alcohol; apnoea or cardiac arrest especially with IV use in the elderly",
+    "Abuse, misuse, addiction; dependence and withdrawal",
+    "Injection: venous thrombosis or phlebitis; **propylene glycol toxicity** (reported above 900 mg/day in alcohol withdrawal)",
+    "Neonatal sedation and withdrawal"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "dependence": "H",
+   "overdose": "M",
+   "cognitive": "M",
+   "onset": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Blood counts and liver tests on long-term therapy",
+   "Breathing, pulse and blood pressure in overdose and with IV use",
+   "Sedation level during alcohol withdrawal treatment",
+   "Abuse risk before and during treatment; withdrawal signs when reducing"
+  ],
+  "interactions": [
+   "**Opioids**: boxed warning; alcohol and other CNS depressants add to sedation.",
+   "Cimetidine, ketoconazole, fluvoxamine, fluoxetine and omeprazole may increase or prolong sedation.",
+   "Antacids lower peak level by about 30% (extent unchanged).",
+   "Phenytoin elimination may fall.",
+   "**Flumazenil** can precipitate withdrawal or seizures."
+  ],
+  "pk": {
+   "half": "Initial about 1 h; terminal up to 48 h; desmethyldiazepam up to 100 h. Elderly gain about 1 h per year of age after 20. Children 3 to 8 years about 18 h; term neonates about 30 h",
+   "notes": [
+    "Peak 1 to 1.5 h orally. Food lowers peak by about 20% and AUC by 27%.",
+    "Volume of distribution 0.8 to 1.0 L/kg; clearance 20 to 30 mL/min."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Valium tablets (Roche), DailyMed label, revised 2/2021",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554baee5-b171-4452-a50a-41a0946f956c",
+    "date": "2026-12"
+   },
+   {
+    "label": "Diazepam injection 10 mg/2 mL prefilled syringe (RemedyRepack), DailyMed label, revised 2/2024",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c57af2a2-aa9a-4dac-a200-e0d845005d05",
+    "date": "2026-12"
+   },
+   {
+    "label": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020",
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "name": "Lorazepam",
+  "cls": "anxiolytics",
+  "group": "bzd",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Ativan"
+   ],
+   "ph": []
+  },
+  "summary": "Intermediate-acting benzodiazepine with no CYP metabolism: tablets for anxiety, injection for status epilepticus and pre-anaesthetic sedation. Sedating and habit-forming; catatonia and agitation use is off-label.",
+  "mechanism": "**Enhances GABA-A receptor inhibition** (benzodiazepine site). Cleared by glucuronidation, not by CYP enzymes, to an inactive metabolite, so it is less affected by CYP inhibitors and by liver disease than many benzodiazepines.",
+  "ind": [
+   "anxiety",
+   "insomnia",
+   "seizure",
+   "catatonia",
+   "agitation"
+  ],
+  "indications": {
+   "approved": [
+    "Anxiety disorders, and short-term relief of anxiety or anxiety with depressive symptoms (tablets). Use beyond 4 months has not been systematically assessed",
+    "Status epilepticus, adults (injection)",
+    "Pre-anaesthetic sedation, relief of anxiety and reduced recall, adults (injection)"
+   ],
+   "other": [
+    "Catatonia: benzodiazepines are generally first-line; lorazepam challenge of 1 to 2 mg IV, 1 to 2 mg IM or 2 mg by mouth (British Association for Psychopharmacology guideline, 2023)",
+    "Acute severe agitation: haloperidol plus lorazepam is listed as an option (ACEP 2024 clinical policy, Level B)"
+   ]
+  },
+  "boxed": [
+   "Taking it with **opioids** can cause profound sedation, respiratory depression, coma and death.",
+   "Abuse, misuse and addiction can occur.",
+   "Physical dependence and withdrawal reactions, including life-threatening ones, can follow abrupt stopping or a dose cut."
+  ],
+  "forms": "Tablets 0.5, 1, 2 mg. Injection 2 mg/mL and 4 mg/mL (1 mL vials; 10 mL multiple-dose vials). Keep injection refrigerated and protected from light",
+  "dose": {
+   "start": "Anxiety (tablets): 2 to 3 mg a day in 2 or 3 divided doses. Insomnia due to anxiety: 2 to 4 mg at bedtime. Elderly or debilitated: 1 to 2 mg a day. Status epilepticus (IV, adults): 4 mg",
+   "titration": "Raise the evening dose first. Elderly: start no higher than 2 mg. Status epilepticus: give IV slowly at 2 mg/min; repeat 4 mg if seizures continue or return after 10 to 15 minutes. IM is not preferred",
+   "range": "Anxiety: usually 2 to 6 mg a day (range 1 to 10 mg), largest dose at bedtime",
+   "max": "Tablets: 10 mg a day (top of labelled range). Pre-anaesthetic: total 4 mg",
+   "notes": [
+    "**Taper gradually** after prolonged use. If withdrawal appears, pause the taper or return to the previous dose; the label gives no fixed schedule.",
+    "Pre-anaesthetic: IM 0.05 mg/kg, maximum 4 mg, at least 2 hours before. IV 2 mg or 0.044 mg/kg (whichever is smaller; up to 0.05 mg/kg, total 4 mg) 15 to 20 minutes before. Over 50 years, usually do not exceed the initial dose. Not recommended under 18.",
+    "IV: dilute 1:1 with sterile water, saline or dextrose 5%; maximum rate 2 mg/min. IM: give undiluted, deep into muscle.",
+    "Catatonia challenge: reassess about 5 minutes after IV, 15 minutes after IM and 30 minutes after oral dosing. A positive response is about a 50% fall in catatonic signs.",
+    "Children: tablets not established under 12. Status epilepticus in children is not established (a trial in ages 3 months to 17 years did not show efficacy); contraindicated in premature infants because of benzyl alcohol."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Avoid in the first trimester (anomalies in rabbits). Late use can cause neonatal withdrawal and respiratory depression.",
+   "lactation": "Passes into milk. Not for breastfeeding women unless benefit outweighs risk.",
+   "renal": "No specific adjustment. Injection: no change for a single dose; caution with frequent doses and not recommended in hepatic and/or renal failure.",
+   "hepatic": "Caution in severe insufficiency or encephalopathy; lower doses may be enough.",
+   "elderly": "Tablet start dose no more than 2 mg. Clearance is about 20% lower (IV study).",
+   "pediatric": "Tablets not established under 12. Injection not recommended under 18 for sedation."
+  },
+  "effects": {
+   "common": [
+    "Sedation (15.9% in about 3,500 anxiety patients)",
+    "Dizziness (6.9%), weakness (4.2%), unsteadiness (3.4%)",
+    "Injection for status epilepticus: somnolence 3.5%, hypotension 2.4%",
+    "Pre-anaesthetic use: IM pain or burning about 17%; excessive sleepiness about 6%"
+   ],
+   "serious": [
+    "**Respiratory depression**, especially with opioids (respiratory failure 2.4% in status epilepticus)",
+    "Abuse, dependence, and protracted withdrawal lasting weeks to over 12 months",
+    "Depression, paradoxical reactions, airway obstruction",
+    "Propylene glycol, polyethylene glycol and benzyl alcohol toxicity (injection)"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "H",
+   "overdose": "M",
+   "cognitive": "M",
+   "onset": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Respiration, especially with opioids or other sedatives; airway control in status epilepticus",
+   "Long-term use: CBC and liver tests (leukopenia and LDH rises have been reported)",
+   "Signs of misuse, dependence and withdrawal; mood and suicidality",
+   "Fall risk and sedation in older adults"
+  ],
+  "interactions": [
+   "**Opioids**: profound sedation, respiratory depression, coma, death.",
+   "**Valproate** and **probenecid** raise lorazepam levels: cut the lorazepam dose by about 50%.",
+   "**Clozapine**: marked sedation, hypotension, delirium and respiratory arrest reported.",
+   "Haloperidol (injection label): apnoea, coma, arrhythmia and death reported. Also loxapine and scopolamine.",
+   "Oral contraceptives may call for a higher lorazepam dose. Flumazenil can precipitate withdrawal."
+  ],
+  "pk": {
+   "half": "About 12 hours (glucuronide about 18 hours); injection terminal half-life 14 hours",
+   "notes": [
+    "Oral bioavailability 90%; peak about 2 hours. IM peak within 3 hours.",
+    "Protein binding about 85 to 91%; volume of distribution about 1.3 L/kg.",
+    "Glucuronidation, no CYP involvement; neonates with asphyxia clear it about 80% slower."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "ATIVAN tablets (Bausch Health), DailyMed, Rev. 07/2025",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89057c93-8155-4040-acec-64e877bd2b4c",
+    "date": "2026-12"
+   },
+   {
+    "label": "ATIVAN tablets label, FDA PDF, Rev. 02/2021 (detailed text)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/017794s048lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "ATIVAN injection (Hikma) label, revised January 2023 (drugs.com mirror)",
+    "url": "https://www.drugs.com/pro/ativan-injection.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "BAP catatonia guideline, Rogers et al., J Psychopharmacol 2023;37(4):327-369",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10101189/",
+    "date": "2026-12"
+   },
+   {
+    "label": "ACEP clinical policy on severe agitation, 2024",
+    "url": "https://www.acep.org/siteassets/new-pdfs/clinical-policies/severe-agitation-cp.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "midazolam",
+  "name": "Midazolam",
+  "cls": "anxiolytics",
+  "group": "bzd",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Very short-acting injectable benzodiazepine for procedural sedation, anaesthesia induction and ICU sedation. Needs continuous monitoring; respiratory depression is the main danger. Not labelled for agitation.",
+  "mechanism": "**Enhances GABA-A receptor inhibition** (benzodiazepine site). Cleared by CYP3A4, mostly to an active 1-hydroxy metabolite, so CYP3A4 inhibitors prolong its effect.",
+  "ind": [
+   "agitation"
+  ],
+  "indications": {
+   "approved": [
+    "Pre-operative sedation, anxiolysis and amnesia (IM or IV)",
+    "Sedation, anxiolysis and amnesia for procedures (IV)",
+    "Induction of general anaesthesia (IV)",
+    "Continuous IV sedation of intubated, ventilated patients"
+   ],
+   "other": [
+    "Acute agitation: with droperidol or an atypical antipsychotic it is recommended (ACEP 2024 clinical policy, Level B); as a single agent, droperidol or an atypical antipsychotic is preferred (Level B). The policy excludes children, pregnancy, prehospital care and patients over 65"
+   ]
+  },
+  "boxed": [
+   "Give only where **personnel and equipment for continuous respiratory and cardiac monitoring and resuscitation** are present.",
+   "Used with **opioids** or other CNS depressants: profound sedation, respiratory depression, coma and death.",
+   "Respiratory adverse events, including death or permanent neurological injury; individualise the dose.",
+   "Neonates: never give rapid IV injection; contains benzyl alcohol."
+  ],
+  "forms": "Injection 1 mg/mL (10 mg/10 mL) and 5 mg/mL (25 mg/5 mL, 50 mg/10 mL) multiple-dose vials. Store at 20 to 25 C",
+  "dose": {
+   "start": "IM pre-operative (adults under 60): 0.07 to 0.08 mg/kg (about 5 mg) up to 1 hour before; age 60 or over: 2 to 3 mg (0.02 to 0.05 mg/kg). IV procedural sedation (under 60): some respond to 1 mg",
+   "titration": "IV sedation: give over at least 2 minutes, no more than 2.5 mg at a time, and wait to judge effect. Age 60 or over or debilitated: 1.5 mg or less over at least 2 minutes, then 1 mg or less every 2 minutes",
+   "range": "IV sedation total usually 5 mg or less (3.5 mg or less if 60 or over or debilitated). Infusion: loading 0.01 to 0.05 mg/kg (about 0.5 to 4 mg), maintenance 0.02 to 0.10 mg/kg/h (1 to 7 mg/h)",
+   "max": "Not stated as a single ceiling; doses are titrated to effect. Children: total usually 10 mg or less IM or 6 to 10 mg IV by age",
+   "notes": [
+    "**Reduce the dose** by about 30% in healthy adults and by at least 50% in older or debilitated patients when opioids or other CNS depressants are used.",
+    "Induction: unpremedicated under 55 years 0.3 to 0.35 mg/kg over 20 to 30 seconds (up to 0.6 mg/kg); over 55, 0.3 mg/kg; premedicated 0.15 to 0.35 mg/kg.",
+    "Children IM 0.1 to 0.15 mg/kg (up to 0.5 mg/kg). IV: 6 months to 5 years 0.05 to 0.1 mg/kg (total up to 0.6 mg/kg); 6 to 12 years 0.025 to 0.05 mg/kg (total up to 0.4 mg/kg); 12 to 16 years adult dosing.",
+    "Neonates: infusion 0.03 mg/kg/h (under 32 weeks) or 0.06 mg/kg/h (over 32 weeks), no loading dose.",
+    "**No psychiatric agitation dose is given on the label** and none is established in this entry; follow your hospital protocol."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Late use causes neonatal sedation and withdrawal. Human data show no clear link to major birth defects.",
+   "lactation": "Low levels in milk. The mother may pump and discard milk for at least 4 to 8 hours after a dose.",
+   "renal": "Acute renal failure slows elimination; use smaller doses and monitor closely.",
+   "hepatic": "Alcoholic cirrhosis: half-life up 2.5 times, clearance down 50%. Heart failure: half-life doubled, clearance down 25%.",
+   "elderly": "Use lower doses (see dosing); more sensitive to respiratory depression.",
+   "pediatric": "Weight-based dosing by age (see dosing). Neonates: no rapid IV injection. Paediatric neurotoxicity warning applies."
+  },
+  "effects": {
+   "common": [
+    "Reduced tidal volume or respiratory rate (23.3% IV, 10.8% IM); apnoea 15.4% IV",
+    "IV adults: tenderness 5.6%, injection pain 5.0%, hiccups 3.9%, nausea 2.8%, vomiting 2.6%",
+    "IM: injection-site pain 3.7%, headache 1.3%",
+    "Children: desaturation 4.6%, apnoea 2.8%, hypotension 2.7%, paradoxical reactions 2.0%"
+   ],
+   "serious": [
+    "**Respiratory depression and apnoea**, including death or permanent brain injury",
+    "Profound sedation with opioids",
+    "Hypotension, especially in neonates and the elderly",
+    "Paradoxical agitation; abuse and dependence"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "M",
+   "overdose": "H",
+   "cognitive": "H",
+   "onset": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Continuous respiratory and cardiac monitoring with dedicated personnel",
+   "Resuscitation equipment and airway support available",
+   "Level of sedation and oxygen saturation until fully recovered"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity; acute narrow-angle glaucoma; premature infants (contains benzyl alcohol). Not for intrathecal or epidural use.",
+   "**CYP3A4 inhibitors** prolong sedation: erythromycin (about doubles half-life), diltiazem, verapamil, cimetidine, ketoconazole, itraconazole; saquinavir cut clearance by 56%.",
+   "**Opioids** and other CNS depressants: profound sedation and respiratory depression; reduce the dose."
+  ],
+  "pk": {
+   "half": "1.8 to 6.4 hours (mean about 3 hours) in adults",
+   "notes": [
+    "IM bioavailability over 90%; peak at 0.5 hours.",
+    "Protein binding about 97%; volume of distribution 1.0 to 3.1 L/kg; clearance 0.25 to 0.54 L/h/kg.",
+    "CYP3A4: 60 to 70% to 1-hydroxymidazolam, up to 5% to the 4-hydroxy metabolite."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Midazolam HCl injection (Hospira/Pfizer) label, rev. 1/2023 and 2/2023",
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4526",
+    "date": "2026-12"
+   },
+   {
+    "label": "ACEP clinical policy on severe agitation, Ann Emerg Med 2024",
+    "url": "https://www.acep.org/siteassets/new-pdfs/clinical-policies/severe-agitation-cp.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Searles Quick et al., Front Psychiatry 2021;12:750686",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8688542",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "name": "Propranolol",
+  "cls": "anxiolytics",
+  "group": "beta",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Inderal LA",
+    "InnoPran XL"
+   ],
+   "ph": []
+  },
+  "summary": "Non-selective beta-blocker for hypertension, angina, migraine and essential tremor. In psychiatry it is used off-label for antipsychotic akathisia and performance anxiety. Never stop it abruptly.",
+  "mechanism": "**Blocks beta-1 and beta-2 adrenergic receptors**, dampening the heart-rate and tremor effects of adrenaline. Cleared mostly by CYP2D6 (ring hydroxylation) and CYP1A2 (side-chain), with some glucuronidation.",
+  "ind": [
+   "akathisia",
+   "tremor",
+   "anxiety"
+  ],
+  "indications": {
+   "approved": [
+    "Hypertension; angina; hypertrophic subaortic stenosis (tablets and Inderal LA)",
+    "Migraine prophylaxis (tablets and Inderal LA)",
+    "Atrial fibrillation rate control; reduction of cardiovascular mortality after myocardial infarction; essential tremor; adjunct in pheochromocytoma (tablets)"
+   ],
+   "other": [
+    "Antipsychotic-induced akathisia: 20 to 120 mg a day; 6 of 7 placebo-controlled trials (194 patients, 2 to 12 days) showed improvement (Thippaiah et al., 2021)",
+    "Performance anxiety: typically 40 mg about 1 hour before; the review concludes evidence is insufficient for routine use (Szeleszczuk and Fraczkowski, 2022). Anxiety itself is not an approved use"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 10, 20, 40, 60, 80 mg. Inderal LA extended-release capsules 60, 80, 120, 160 mg once daily",
+  "dose": {
+   "start": "Essential tremor (tablets): 40 mg twice a day. Hypertension: 40 mg twice a day (tablets) or 80 mg once daily (Inderal LA). Migraine: 80 mg a day",
+   "titration": "Raise gradually by response. Inderal LA angina: increase every 3 to 7 days. Migraine: stop if no response after 4 to 6 weeks at the maximum dose",
+   "range": "Essential tremor usually 120 mg a day (sometimes 240 to 320 mg). Migraine 160 to 240 mg a day. Hypertension 120 to 240 mg a day (tablets) or 120 to 160 mg (Inderal LA)",
+   "max": "Hypertension up to 640 mg a day",
+   "notes": [
+    "**Do not stop abruptly**: angina and myocardial infarction can worsen. Taper over weeks.",
+    "Psychiatric doses are off-label (see Other uses): akathisia 20 to 120 mg a day; performance anxiety about 40 mg an hour before, other regimens 10 to 80 mg titrated to a pulse of 55 to 65.",
+    "Food rich in protein raises tablet bioavailability by about 50%.",
+    "Contraindicated in cardiogenic shock, sinus bradycardia, heart block beyond first degree, bronchial asthma and hypersensitivity."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Use only if benefit justifies risk. Growth restriction, small placentas and congenital abnormalities reported; newborns may have bradycardia, low blood sugar and respiratory depression.",
+   "lactation": "Passes into milk; use caution.",
+   "renal": "In chronic renal failure peak levels are 2 to 3 times higher with reduced clearance; not significantly removed by dialysis.",
+   "hepatic": "Cirrhosis raises steady-state levels about 2.5 times (long-acting label) and prolongs half-life.",
+   "elderly": "Start at the low end of the dose range.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "Label lists effects by body system without percentages",
+    "Bradycardia, hypotension, fatigue, dizziness",
+    "Cold extremities; bronchospasm in susceptible patients"
+   ],
+   "serious": [
+    "**Angina or myocardial infarction on abrupt cessation**",
+    "Cardiac failure; bronchospasm in non-allergic asthma or chronic lung disease",
+    "Masks hypoglycaemia and thyrotoxicosis symptoms in diabetes and thyroid disease",
+    "Hypersensitivity and skin reactions, including Stevens-Johnson syndrome and toxic epidermal necrolysis"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "dependence": "N",
+   "overdose": "L",
+   "cognitive": "N",
+   "onset": "M",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Pulse and blood pressure before and during treatment; hold for symptomatic bradycardia",
+   "Potassium, transaminases and alkaline phosphatase in hypertension; BUN in severe heart failure",
+   "Prothrombin time if on warfarin",
+   "Hypoglycaemia symptoms may be masked in diabetes; thyroid tests may be altered"
+  ],
+  "interactions": [
+   "**CYP2D6 inhibitors** (fluoxetine, paroxetine, amiodarone, quinidine, ritonavir) raise propranolol levels.",
+   "**Thioridazine** levels rise 55 to 369% and chlorpromazine about 70% (thioridazine at 160 mg/day or more with the long-acting form).",
+   "**Verapamil, diltiazem, digitalis**: bradycardia and AV block.",
+   "**Clonidine**: antagonised, with rebound hypertension on withdrawal. Epinephrine: hypertension.",
+   "Rifampin, phenytoin, phenobarbital and smoking lower levels. Propafenone AUC rises over 200%; lidocaine about 25%; theophylline clearance falls 30 to 52%; also affects warfarin."
+  ],
+  "pk": {
+   "half": "3 to 6 hours (tablets); about 10 hours (Inderal LA, apparent)",
+   "notes": [
+    "Tablets peak at 1 to 4 hours; Inderal LA at about 6 hours.",
+    "About 90% protein bound; systemic bioavailability about 25%; volume of distribution about 4 L/kg.",
+    "Hydroxylation about 42% (CYP2D6), side-chain about 41% (CYP1A2), glucuronidation about 17%."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Inderal LA capsules (ANI Pharmaceuticals) label, FDA PDF, Rev. 11/2023",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018553s048s052lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Propranolol HCl tablets (Endo) label, DailyMed, revised 08/2024",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2b41246b-dff7-42ca-8591-d6e51e578aa8",
+    "date": "2026-12"
+   },
+   {
+    "label": "Thippaiah et al., Psychopharmacol Bull 2021;51(3):72-78 (akathisia)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8374932",
+    "date": "2026-12"
+   },
+   {
+    "label": "Szeleszczuk and Fraczkowski, Int J Mol Sci 2022;23(17):10099 (performance anxiety)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9456064",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "hydroxyzine",
+  "name": "Hydroxyzine",
+  "cls": "sideeffect",
+  "group": "ah",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Vistaril"
+   ],
+   "ph": []
+  },
+  "summary": "Sedating antihistamine licensed for anxiety and tension, itching from allergy, and pre- or post-anaesthetic sedation. Drowsy and dry mouth are common; it can prolong the QT interval.",
+  "mechanism": "**H1 histamine receptor antagonist** with sedative and anxiolytic effects. Absorbed quickly from the gut, with effect within 15 to 30 minutes. Half-life, peak time and metabolism are not given in the label.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "Symptomatic relief of anxiety and tension in psychoneurosis, and adjunct in organic disease with anxiety",
+    "Itching from allergic conditions (chronic urticaria, atopic and contact dermatoses, histamine-mediated pruritus)",
+    "Sedation as pre-medication and after general anaesthesia"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "HCl tablets 10, 25, 50 mg. Vistaril (pamoate) capsules 25 and 50 mg. Oral suspension 25 mg (as HCl) per 5 mL. An IM injection exists but was not reviewed",
+  "dose": {
+   "start": "Anxiety, adults: 50 to 100 mg four times a day. Pruritus, adults: 25 mg three or four times a day. Sedation, adults: 50 to 100 mg",
+   "titration": "No titration schedule on the label. Elderly: use the low end of the range and monitor",
+   "range": "Children anxiety: under 6 years 50 mg a day divided; over 6 years 50 to 100 mg a day divided. Pruritus: same by age. Sedation in children 0.6 mg/kg",
+   "max": "No maximum stated on the labels",
+   "notes": [
+    "**Contraindicated** with prolonged QT interval, in early pregnancy, and with hypersensitivity to hydroxyzine, cetirizine or levocetirizine.",
+    "Reduce the dose of narcotics and barbiturates given with it; it potentiates meperidine and barbiturates.",
+    "No taper or blood levels are specified.",
+    "Overdose: do not give epinephrine; haemodialysis is of doubtful value."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Contraindicated in early pregnancy.** Fetal abnormalities occurred in rats and mice at doses well above the human range.",
+   "lactation": "Should not be given to nursing mothers.",
+   "renal": "Extent of excretion not determined; no dosing guidance.",
+   "hepatic": "No dosing guidance.",
+   "elderly": "Start low and monitor for confusion and over-sedation.",
+   "pediatric": "Dosing by age as above."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness (usually transient)",
+    "Dry mouth",
+    "Headache; rash, itching, urticaria (no percentages on the labels)"
+   ],
+   "serious": [
+    "**QT prolongation and Torsade de Pointes**",
+    "Acute generalised exanthematous pustulosis: stop at first rash and avoid cetirizine and levocetirizine",
+    "Allergic reactions, hallucination, fixed drug eruptions",
+    "Tremor or convulsions at much higher doses"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "M",
+   "sedation": "M",
+   "cardiac": "M",
+   "psych": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "No routine laboratory tests; the label states no required baseline ECG",
+   "Consider ECG with QT risk factors (congenital or family long QT, recent MI, uncompensated heart failure, bradyarrhythmia) and in overdose",
+   "Sedation and confusion, especially in older adults"
+  ],
+  "interactions": [
+   "**QT-prolonging drugs**: class IA and III antiarrhythmics, antipsychotics, citalopram, fluoxetine, azithromycin, methadone, ondansetron, droperidol, pentamidine.",
+   "CNS depressants (narcotics, non-narcotic analgesics, barbiturates): reduce their dose; effects of meperidine and barbiturates are potentiated.",
+   "Does not interfere with the actions of atropine or digitalis."
+  ],
+  "pk": {
+   "half": "Not established in the label",
+   "notes": [
+    "Rapid absorption; clinical effect within 15 to 30 minutes.",
+    "Peak time, cetirizine metabolite and CYP involvement are not stated in the label."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Hydroxyzine HCl tablets label, DailyMed (A-S Medication Solutions), updated Sept 2023",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d2e63c6-993c-42b9-91a0-616246789a7b",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vistaril (hydroxyzine pamoate) label, Pfizer, revised May 2023",
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=672",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "melatonin",
+  "name": "Melatonin",
+  "cls": "hypnotics",
+  "group": "mel",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Hormone-based sleep aid. In the US it is a dietary supplement with no FDA-approved product; in the UK, prolonged-release tablets are licensed for insomnia in people 55 and over (Circadin) and for children with autism, neurogenetic disorders or ADHD (Slenyto).",
+  "mechanism": "**MT1 and MT2 melatonin receptor agonist**, the same hormone the pineal gland releases at night. Cleared by **CYP1A1 and CYP1A2** (possibly 2C19) into an inactive metabolite, 6-sulphatoxy-melatonin. Strong CYP1A2 inhibitors raise levels sharply.",
+  "ind": [
+   "onset"
+  ],
+  "indications": {
+   "approved": [
+    "UK only, Circadin 2 mg: short-term monotherapy for primary insomnia with poor sleep quality in patients aged 55 or over",
+    "UK only, Slenyto: insomnia in children and adolescents aged 2 to 18 with autism spectrum disorder and/or neurogenetic disorders (e.g. Smith-Magenis syndrome) when sleep hygiene is not enough",
+    "UK only, Slenyto: insomnia in children and adolescents aged 6 to 17 with ADHD when sleep hygiene is not enough",
+    "**US: no approved drug.**"
+   ],
+   "other": [
+    "**In the US, melatonin is sold as a dietary supplement**, regulated less strictly than drugs (NCCIH). Short-term use appears safe for most people, but long-term safety data are lacking and no standard dose is given.",
+    "Adult insomnia: the AASM 2017 guideline gives a weak recommendation **against** melatonin for sleep-onset or sleep-maintenance insomnia. Evidence came from 2 mg prolonged-release trials in adults over 55 and was rated very low quality; other doses were not pooled."
+   ]
+  },
+  "boxed": [],
+  "forms": "UK: Circadin 2 mg prolonged-release tablets (contains lactose). Slenyto 1 mg prolonged-release tablets; a 5 mg strength also exists. US: supplements only.",
+  "dose": {
+   "start": "Circadin: 2 mg once a day. Slenyto, autism or neurogenetic: 2 mg. Slenyto, ADHD: 1 to 2 mg",
+   "titration": "Slenyto, autism or neurogenetic: if inadequate, increase to 5 mg. Slenyto, ADHD: adjust to 5 mg a day regardless of age",
+   "range": "Circadin 2 mg. Slenyto 2 to 5 mg; 10 mg if clinically needed",
+   "max": "Circadin 2 mg a day (up to 13 weeks). Slenyto 10 mg a day",
+   "notes": [
+    "Circadin: 1 to 2 hours before bedtime and **after food**; swallow whole, do not crush or chew. Not established under 18.",
+    "Slenyto: 0.5 to 1 hour before bedtime, with or after food. Can be mixed into yoghurt, orange juice or ice cream and taken at once; do not break, crush or chew the tablet.",
+    "Slenyto: use the lowest effective dose for the shortest time. Assess after 3 months and consider stopping if there is no clinically relevant effect. Review at least every 6 months. Down-titrate before stopping. For ADHD, attempt discontinuation at least once a year.",
+    "Slenyto missed dose: take it at bedtime that night; do not take another before the next scheduled dose.",
+    "No therapeutic drug level."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Circadin: no clinical data; not recommended in pregnancy or when planning pregnancy. Slenyto: no human data; avoid as a precaution.",
+   "lactation": "Probably secreted in human milk. Circadin: not recommended. Slenyto: weigh benefit against risk.",
+   "renal": "Not studied; use caution.",
+   "hepatic": "No experience; not recommended.",
+   "elderly": "Circadin is for age 55 and over. Absorption may fall by up to 50% in older people.",
+   "pediatric": "Circadin: not established under 18. Slenyto is licensed for ages 2 to 18 (autism or neurogenetic) and 6 to 17 (ADHD). US: talk to the child's provider before use (NCCIH)."
+  },
+  "effects": {
+   "common": [
+    "Circadin: no common or very common reactions listed; headache, nasopharyngitis, back pain and arthralgia occurred about equally on placebo",
+    "Slenyto: mood swings, aggression, irritability",
+    "Slenyto: somnolence, sudden onset of sleep, hangover feeling, fatigue, headache, sinusitis"
+   ],
+   "serious": [
+    "Drowsiness that can affect attention and driving (moderate effect on driving)",
+    "Hypersensitivity and angioedema (frequency not known)",
+    "Rare: hyponatraemia, thrombocytopenia, leukopenia, syncope, priapism",
+    "**US supplements are inconsistently made**: a 2023 study found 22 of 25 over-the-counter gummies mislabelled (74 to 347% of the stated amount). About 11,000 emergency visits (2019 to 2022) involved unsupervised ingestion by children aged 5 or under (NCCIH)."
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "dependence": "N",
+   "complex": "N",
+   "onset": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "No laboratory tests required",
+   "Slenyto: assess response at 3 months and review at least every 6 months",
+   "Daytime drowsiness, especially in children with ADHD",
+   "Keep supplements out of reach of children"
+  ],
+  "interactions": [
+   "**Avoid fluvoxamine**: it raised melatonin exposure about 17-fold (AUC).",
+   "Alcohol reduces the effect. Benzodiazepines and Z-drugs: additive sedation.",
+   "Slenyto label also says to avoid thioridazine and imipramine.",
+   "Caution with CYP1A2 inhibitors (quinolones such as ciprofloxacin), cimetidine, methoxypsoralens and oestrogens.",
+   "CYP1A2 inducers (carbamazepine, rifampicin) and smoking lower levels.",
+   "Evening NSAIDs may suppress natural melatonin by up to 75%. Give beta-blockers in the morning."
+  ],
+  "pk": {
+   "half": "About 3.5 to 4 hours (terminal)",
+   "notes": [
+    "Bioavailability about 15% (first-pass loss about 85%); protein binding about 60%.",
+    "Circadin peaks at 3 hours fed vs 0.75 hours fasted.",
+    "About 89% is excreted by the kidneys as conjugates, 2% unchanged.",
+    "Women reach 3 to 4 times higher peak levels than men."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "NCCIH supplement quality and child-ingestion data",
+    "text": "NCCIH (May 2024) reported that most tested OTC melatonin gummies were inaccurately labelled and that child emergency visits for unsupervised ingestion were rising.",
+    "source": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Circadin 2 mg prolonged-release tablets SmPC (emc, UK), text revised 07/12/2026",
+    "url": "https://www.medicines.org.uk/emc/product/2809/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Slenyto 1 mg prolonged-release tablets SmPC (emc, UK), text revised 25/06/2025",
+    "url": "https://www.medicines.org.uk/emc/product/10023/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "NCCIH: Melatonin, What You Need To Know (US supplement status), updated May 2024",
+    "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know",
+    "date": "2026-12"
+   },
+   {
+    "label": "AASM clinical practice guideline for pharmacologic treatment of chronic insomnia (Sateia et al., J Clin Sleep Med 2017)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "zolpidem",
+  "name": "Zolpidem",
+  "cls": "hypnotics",
+  "group": "z",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Ambien (immediate-release)",
+    "Ambien CR (extended-release)",
+    "Edluar (sublingual)",
+    "Intermezzo-type sublingual 1.75 and 3.5 mg (generic)",
+    "Generic zolpidem tablets"
+   ],
+   "ph": []
+  },
+  "summary": "Short-acting sleeping pill for short-term insomnia. **Women get lower doses than men (5 mg IR, 6.25 mg CR). Boxed warning: complex sleep behaviours such as sleep-walking and sleep-driving; stop at once if one occurs.**",
+  "mechanism": "Z-drug hypnotic. The label do not describe its receptor action. It has inactive metabolites and is cleared by the kidneys. CYP3A4 inducers and inhibitors change its levels (see interactions). Women clear it more slowly than men, which is the basis of sex-specific dosing.",
+  "ind": [
+   "onset",
+   "maint",
+   "mid"
+  ],
+  "indications": {
+   "approved": [
+    "Ambien (5 and 10 mg): short-term treatment of insomnia with difficulty falling asleep",
+    "Ambien CR (6.25 and 12.5 mg): short-term treatment of insomnia with difficulty falling asleep and/or staying asleep",
+    "Edluar (sublingual 5 and 10 mg): short-term treatment of insomnia with difficulty falling asleep",
+    "Sublingual 1.75 and 3.5 mg: as-needed treatment of insomnia when a middle-of-the-night awakening is followed by trouble returning to sleep, only if at least 4 hours of bedtime remain",
+    "Adults only. Not established under 18."
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Complex sleep behaviours:** sleep-walking, sleep-driving and other activities while not fully awake (for example preparing or eating food, phone calls, sex). Some caused serious injury, including death. **Stop at once if a complex sleep behaviour occurs.** Applies to all four products.",
+   "Zolpidem is **contraindicated** after any previous complex sleep behaviour with zolpidem."
+  ],
+  "forms": "Ambien: 5 mg (pink) and 10 mg (white) film-coated, not scored. Ambien CR: 6.25 mg (pink) and 12.5 mg (blue) bilayer, not scored; swallow whole. Edluar: 5 mg and 10 mg sublingual. Sublingual 1.75 mg and 3.5 mg",
+  "dose": {
+   "start": "IR: **women 5 mg; men 5 or 10 mg.** CR: women 6.25 mg; men 6.25 or 12.5 mg. Edluar: women 5 mg; men 5 or 10 mg. Sublingual 1.75/3.5 mg: women 1.75 mg; men 3.5 mg",
+   "titration": "IR: if 5 mg does not work, may raise to 10 mg. Use the lowest effective dose",
+   "range": "IR 5 to 10 mg; CR 6.25 to 12.5 mg; Edluar 5 to 10 mg; sublingual 1.75 to 3.5 mg",
+   "max": "IR and Edluar 10 mg once a night; CR 12.5 mg once a night; sublingual 3.5 mg, once a night as needed",
+   "notes": [
+    "**IR, CR and Edluar: take immediately before bed with 7 to 8 hours left before waking; never a second dose the same night.** **Sublingual 1.75/3.5 mg is for middle-of-the-night waking: take in bed only if at least 4 hours remain before planned waking.**",
+    "Elderly or debilitated: IR 5 mg, CR 6.25 mg, Edluar 5 mg, sublingual 1.75 mg.",
+    "Hepatic: mild to moderate: IR 5 mg, CR 6.25 mg, Edluar 5 mg, sublingual 1.75 mg. Severe: avoid (may contribute to encephalopathy).",
+    "With other CNS depressants the dose may need adjusting; the sublingual product is then 1.75 mg for both sexes.",
+    "Food delays onset; do not take with or right after a meal. Edluar goes under the tongue; do not swallow or take with water. Sublingual 1.75/3.5 mg: take in bed, not with or after a meal.",
+    "Long-term use is not recommended. Use for as short a time as possible and re-evaluate if used longer. Re-evaluate if insomnia continues after 7 to 10 days.",
+    "No taper schedule is given; withdrawal signs can follow a rapid dose decrease or abrupt stop.",
+    "Other sedative-hypnotics (including other zolpidem) are not recommended at bedtime or in the middle of the night with the sublingual product."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Exposure late in the third trimester may cause neonatal respiratory depression and sedation. Monitor newborns for excess sedation, low tone and breathing depression.",
+   "lactation": "Present in breast milk. Monitor the infant for excess sedation, low tone and breathing depression. The label mentions pumping and discarding milk for 23 hours after a dose as an option.",
+   "renal": "In 11 haemodialysis patients (mean CrCl 6.5 mL/min) given 10 mg daily for 14 to 21 days there was no accumulation. Not removed by dialysis. No dose change.",
+   "hepatic": "Cirrhosis (IR 20 mg, n=8): peak about 2 times higher, exposure about 5 times higher, half-life 9.9 vs 2.2 hours. **Use the lower dose in mild to moderate impairment; avoid in severe.**",
+   "elderly": "Use the lower dose. In older adults (over 70, IR 20 mg) peak was 50% higher and half-life 32% longer. In non-US trials, falls 1.5% (93% of those in patients 70 or older) and confusion 1.2%.",
+   "pediatric": "Not established. In ages 6 to 17 with ADHD-associated insomnia, 0.25 mg/kg did not beat placebo. Dizziness 23.5% vs 1.5%, headache 12.5% vs 9.2%, hallucinations 7% vs 0%."
+  },
+  "effects": {
+   "common": [
+    "IR, short term (up to 10 nights): drowsiness 2%, dizziness 1%, diarrhoea 1%",
+    "IR, 28 to 35 nights: drowsiness 8% vs 5%, dizziness 5%, drugged feeling 3%",
+    "CR 12.5 mg, 3 weeks (vs placebo): headache 19% vs 16%, somnolence 15% vs 2%, dizziness 12% vs 5%, nausea 7% vs 4%, hallucinations 4% vs 0%",
+    "CR 6.25 mg in older adults: headache 14% vs 11%, dizziness 8% vs 3%, somnolence 6% vs 5%",
+    "Edluar short term: headache 7% vs 6%, drowsiness 2% vs 0%"
+   ],
+   "serious": [
+    "**Complex sleep behaviours** (boxed warning), including sleep-driving, with serious injury or death",
+    "Next-day impairment and CNS depression; impaired driving",
+    "Abnormal thinking and behaviour changes; worsening depression",
+    "Severe anaphylactic or anaphylactoid reactions",
+    "Respiratory depression in susceptible patients; may precipitate hepatic encephalopathy",
+    "Withdrawal effects after rapid dose reduction or abrupt stop",
+    "Anxiety (6.3% vs 2.6% in 6-month CR data)"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "dependence": "M",
+   "complex": "H",
+   "onset": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "No laboratory monitoring and no REMS",
+   "Re-evaluate if insomnia persists after 7 to 10 days; look for another cause",
+   "Ask about complex sleep behaviours (sleep-walking, sleep-driving, eating or calling while asleep); stop at once if reported",
+   "Next-day sedation and driving ability, especially at the 10 mg or 12.5 mg dose and in women",
+   "Signs of tolerance, abuse or dependence; mood and thinking changes"
+  ],
+  "interactions": [
+   "**Alcohol and other CNS depressants:** additive effects. Opioids: more respiratory depression.",
+   "**Rifampin** (AUC down 73%) and **St. John's wort** (CYP3A4 inducers): not recommended.",
+   "Ketoconazole raises exposure about 70%; consider a lower zolpidem dose. Itraconazole raises exposure 34% without a change in effect. Fluvoxamine and ciprofloxacin are likely to raise exposure.",
+   "Sertraline: peak up 43%. Fluoxetine: half-life up 17%.",
+   "Imipramine: lower peak imipramine and decreased alertness. Chlorpromazine: reduced alertness and psychomotor performance.",
+   "No interaction with cimetidine, ranitidine, digoxin, warfarin or haloperidol.",
+   "No MAOI contraindication is listed."
+  ],
+  "pk": {
+   "half": "About 2.5 to 3 hours",
+   "notes": [
+    "IR 10 mg: peak 1.6 hours, half-life 2.5 hours; protein binding 92.5%; linear from 5 to 20 mg.",
+    "Food: IR peak lower 25% and delayed from 1.4 to 2.2 hours. CR: peak median 1.5 hours; food delays to 4 hours.",
+    "Edluar peak median 82 minutes; equivalent to Ambien tablets. Sublingual 1.75/3.5 mg: peak 35 to 75 minutes; food lowers peak by 42%.",
+    "Women: peak and exposure about 45% higher with IR (CR: peak about 50% and exposure about 75% higher), which is the basis of lower female doses."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Ambien and Ambien CR labels now Cosette",
+    "text": "Ambien and Ambien CR labels effective February 7, 2025 are from Cosette Pharmaceuticals. No new boxed warning change for 2023 to 2026 was found on the pages reviewed.",
+    "source": "Ambien and Ambien CR labels (Cosette, effective 2025-02-07)"
+   }
+  ],
+  "sources": [
+   {
+    "label": "AMBIEN (zolpidem tartrate) tablets, Cosette, label effective 2025-02-07 (FDALabel mirror)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/747949c5-2c91-4909-8a07-71b6826f8e97/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "AMBIEN CR extended-release tablets, Cosette, effective 2025-02-07 (FDALabel mirror)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/2d934da3-bd77-4470-e063-6294a90a64f5/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "EDLUAR sublingual tablets, Viatris, effective Aug 15, 2022 (FDALabel mirror)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/a32884d0-85b5-11de-8a39-0800200c9a66/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zolpidem sublingual tablets 1.75/3.5 mg, Lupin, effective Nov 18, 2020 (FDALabel mirror)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/6db679f6-b1f8-4fbf-9e87-9cef4650c45a/spl-doc",
+    "date": "2026-12"
+   }
+  ]
+ }
+]

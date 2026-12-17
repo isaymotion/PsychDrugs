@@ -1,0 +1,1170 @@
+[
+ {
+  "id": "imipramine",
+  "name": "Imipramine",
+  "cls": "antidepressants",
+  "group": "tca",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Tofranil",
+    "Tofranil-PM",
+    "Generic imipramine tablets"
+   ],
+   "ph": []
+  },
+  "summary": "Tertiary tricyclic for depression, and for bedwetting in children 6 and over: strongly anticholinergic, can disturb heart conduction, dangerous in overdose.",
+  "mechanism": "**Tricyclic antidepressant.** Cleared largely through CYP2D6, so levels vary a lot between people: about 7 to 10% of Caucasians are poor metabolisers, with exposure up to about 8 times higher. CYP2D6 inhibitors (SSRIs, quinidine, cimetidine, phenothiazines) can push levels into the toxic range.",
+  "ind": [
+   "mdd",
+   "enuresis"
+  ],
+  "indications": {
+   "approved": [
+    "Depression, adults (tablets and Tofranil-PM capsules); endogenous depression is more likely to respond",
+    "Childhood enuresis, as a temporary adjunct in children 6 years and older, after organic causes are excluded (tablets only)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Suicidal thoughts and behaviour** in children, adolescents and young adults. Not approved for depression in children. No increase in risk above age 24; risk fell in those 65 and over."
+  ],
+  "forms": "Tablets 10, 25, 50 mg. Tofranil-PM capsules (imipramine pamoate) 75, 100, 125, 150 mg (DailyMed lists marketing as ended in 2016)",
+  "dose": {
+   "start": "Outpatient depression: 75 mg a day. Hospitalised: 100 mg a day in divided doses. Adolescent or elderly: 30 to 40 mg a day. Enuresis: 25 mg one hour before bedtime",
+   "titration": "Outpatient: up to 150 mg a day. Hospitalised: up to 200 mg a day; if no response after 2 weeks, 250 to 300 mg a day. Enuresis: if no response in 1 week, 50 mg nightly under age 12, up to 75 mg nightly at 12 and over",
+   "range": "Maintenance 50 to 150 mg a day (lowest dose that keeps remission). Adolescent or elderly: generally not above 100 mg a day",
+   "max": "Outpatient: above 200 mg a day not recommended. Hospitalised: 300 mg a day. Enuresis: 75 mg a day and not above 2.5 mg/kg a day",
+   "notes": [
+    "**Optimal antidepressant effect takes 1 to 3 weeks.**",
+    "Enuresis: early bedwetters may take 25 mg mid-afternoon plus 25 mg at bedtime. After an adequate trial, consider a drug-free period. Taper gradually to reduce relapse. Not established under age 6.",
+    "Tofranil-PM: once the optimum dose is set (above 75 mg outpatient, above 150 mg hospitalised) it can be given once daily, preferably at bedtime. Maintenance 75 to 150 mg a day.",
+    "**Wait at least 14 days between an MAOI and imipramine in either direction.** After fluoxetine, wait at least 5 weeks before starting a tricyclic.",
+    "Stopping abruptly after long use may cause nausea, headache and malaise: taper. Stop before elective surgery.",
+    "The label give no therapeutic plasma level range."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No well-controlled human studies. Congenital malformations have been reported; cause not established. Use only if the need justifies the risk.",
+   "lactation": "Data on excretion into milk are limited; the label advises against nursing.",
+   "renal": "Use caution in significant impairment. No numeric dose adjustment given.",
+   "hepatic": "Use caution in significant impairment. No numeric dose adjustment given.",
+   "elderly": "Start at the low end (30 to 40 mg a day). Four controlled studies (651 subjects) found no differences.",
+   "pediatric": "Antidepressant use in children and adolescents is not approved. Enuresis use from age 6; not established under 6."
+  },
+  "effects": {
+   "common": [
+    "Anticholinergic: dry mouth, blurred vision, constipation, urinary retention",
+    "Orthostatic hypotension, tachycardia",
+    "Tremor, confusion, ataxia, tinnitus (the label gives no percentages)",
+    "Enuresis in children: nervousness, sleep disorders, tiredness, GI upset",
+    "Nausea, rash, photosensitivity"
+   ],
+   "serious": [
+    "**Arrhythmias, heart block, ECG changes**, heart failure, myocardial infarction, stroke",
+    "Seizures (lowers the seizure threshold)",
+    "Agranulocytosis, eosinophilia, thrombocytopenia: fever or sore throat needs a white cell count",
+    "Hyponatraemia and SIADH: stop if symptomatic",
+    "Angle-closure glaucoma, paralytic ileus, hallucinations, hypomania",
+    "Overdose: a QRS of 0.10 s or more suggests severity; observe at least 6 hours on cardiac monitoring"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "weight": "M",
+   "sexual": "L",
+   "ach": "H",
+   "ortho": "H",
+   "qtc": "H",
+   "overdose": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**ECG** before larger-than-usual doses and at intervals until steady state; cardiac surveillance at all doses in cardiovascular disease",
+   "Suicidality and behaviour change, especially at the start and with dose changes",
+   "White cell count and differential if fever or sore throat",
+   "Sodium if symptoms of hyponatraemia",
+   "The label says plasma levels should not guide overdose management"
+  ],
+  "interactions": [
+   "**Contraindicated during the acute recovery period after a myocardial infarction.**",
+   "**MAOIs are contraindicated**, including linezolid. Allow 14 days between them.",
+   "Cimetidine and fluoxetine raise imipramine levels; other CYP2D6 inhibitors (SSRIs, quinidine, phenothiazines) can cause toxicity.",
+   "Barbiturates and phenytoin lower levels.",
+   "Methylphenidate may mean a lower imipramine dose is needed.",
+   "Blocks the effect of guanethidine and clonidine.",
+   "Alcohol adds to CNS depression. Avoid sympathomimetic amines."
+  ],
+  "pk": {
+   "half": "Not stated in the label",
+   "notes": [
+    "The label give no half-life, peak time or protein binding.",
+    "CYP2D6 poor metabolisers (about 7 to 10% of Caucasians) can have exposure up to about 8 times higher."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Imipramine hydrochloride tablets (PD-Rx, Oxford Pharmaceuticals), DailyMed, Rev 06/25, updated 9 July 2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=830cb1cb-20a1-4617-a748-24241257a244",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tofranil-PM capsules (Mallinckrodt), DailyMed, revised 6/2014",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75bf3473-2d70-4d41-93cd-afa1015e45bb",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "mirtazapine",
+  "name": "Mirtazapine",
+  "cls": "antidepressants",
+  "group": "atypical",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Remeron",
+    "RemeronSolTab"
+   ],
+   "ph": []
+  },
+  "summary": "Sedating antidepressant taken at night: increases appetite and weight, little sexual dysfunction; rare agranulocytosis.",
+  "mechanism": "**Alpha-2 adrenergic antagonist** that boosts noradrenaline and serotonin release, and a potent **5-HT2, 5-HT3 and histamine H1 antagonist** (H1 blockade explains the sedation and appetite gain). Moderate alpha-1 and muscarinic blockade. Cleared by CYP2D6 and CYP1A2 (8-hydroxy metabolite) and by CYP3A (N-desmethyl and N-oxide metabolites). About 75% is excreted in urine. Strong CYP3A inducers and inhibitors change its levels.",
+  "ind": [
+   "mdd",
+   "panic",
+   "social",
+   "gad",
+   "ptsd",
+   "ocd",
+   "insomnia"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder, adults. Not approved for children or adolescents."
+   ],
+   "other": [
+    "Anxiety disorders (panic, PTSD, OCD, GAD, social anxiety): small trials only",
+    "Insomnia (shorter sleep latency, better quality), depression with anxiety, depression in older adults, alcohol and methamphetamine use disorders: reviewed in small studies; larger trials needed"
+   ]
+  },
+  "boxed": [
+   "**Suicidal thoughts and behaviour** in children, adolescents and young adults. Not approved for paediatric use."
+  ],
+  "forms": "Tablets (film-coated) 15 mg and 30 mg, scored. RemeronSolTab orally disintegrating tablets 15, 30, 45 mg",
+  "dose": {
+   "start": "15 mg once a day, preferably in the evening before sleep",
+   "titration": "Change the dose no more often than every 1 to 2 weeks",
+   "range": "15 to 45 mg a day (the original trials used 5 to 35 mg)",
+   "max": "45 mg a day",
+   "notes": [
+    "**ODT: keep in the blister, use dry hands, place on the tongue straight away.** Do not split or chew. Contains phenylalanine (caution in PKU).",
+    "**Wait at least 14 days between an MAOI and mirtazapine in either direction.**",
+    "Taper gradually when stopping where possible.",
+    "The label gives no therapeutic plasma level."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No teratogenicity in rats (up to 20 times the 45 mg human dose) or rabbits (up to 17 times); postimplantation loss in rats at 20 times. Background rates: birth defects 2 to 4%, miscarriage 15 to 20%. A pregnancy registry exists (1-844-405-6185).",
+   "lactation": "Relative infant dose 0.6 to 2.8%.",
+   "renal": "Clearance falls about 30% at GFR 11 to 39 and about 50% below 10. A lower dose may be needed in moderate to severe impairment; the current label gives no GFR cut-offs.",
+   "hepatic": "A single 15 mg dose showed oral clearance about 30% lower.",
+   "elderly": "Start low. Clearance is about 40% lower in elderly men and 10% lower in elderly women. Higher risk of hyponatraemia and oversedation.",
+   "pediatric": "Not established. Two placebo-controlled trials (258 patients) were insufficient. In one 8-week trial, weight gain of 7% or more occurred in 49% versus 5.7% on placebo."
+  },
+  "effects": {
+   "common": [
+    "**Somnolence 54% vs 18% placebo**",
+    "Dry mouth 25% vs 15%",
+    "Increased appetite 17% vs 2%; weight gain 12% vs 2%",
+    "Constipation 13% vs 7%",
+    "Asthenia 8% vs 5%; dizziness 7% vs 3%; abnormal dreams 4% vs 1%",
+    "Stopped for side effects about 16% vs 7%"
+   ],
+   "serious": [
+    "**Agranulocytosis**: 2 of 2,796 patients, plus 1 with severe neutropenia, onset at days 61, 9 and 14, all recovered. Stop if sore throat or fever occurs with a low white count.",
+    "Serotonin syndrome; angle-closure glaucoma; mania; seizures (1 of 2,796)",
+    "DRESS (added to the label in 11/2021): stop immediately if suspected",
+    "Hyponatraemia (sodium below 110 reported)",
+    "Raised cholesterol (15% vs 7%) and triglycerides (6% vs 3%); ALT 3 times upper limit in 2.0% vs 0.3%",
+    "QT prolongation and torsades reported after marketing, mostly in overdose or with risk factors"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "weight": "H",
+   "sexual": "L",
+   "ach": "L",
+   "ortho": "L",
+   "qtc": "L",
+   "overdose": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Suicidality, especially at the start and with dose changes",
+   "Signs of serotonin syndrome",
+   "INR if on warfarin",
+   "White cell count if signs of infection (fever, sore throat, stomatitis)",
+   "Sodium if symptoms appear",
+   "Weight. The label sets no routine ECG, liver or lipid schedule."
+  ],
+  "interactions": [
+   "**MAOIs are contraindicated**, including linezolid and IV methylene blue.",
+   "Carbamazepine (levels down about 60%) and phenytoin (down about 45%) may mean a dose increase.",
+   "Strong CYP3A inhibitors (ketoconazole, itraconazole, ritonavir, nefazodone) and cimetidine may mean a lower dose.",
+   "Warfarin: INR rose by 0.2; monitor.",
+   "Alcohol and benzodiazepines add to impairment. Other serotonergic drugs raise the risk of serotonin syndrome. Caution with QT-prolonging drugs."
+  ],
+  "pk": {
+   "half": "About 20 to 40 hours (female 37 h, male 26 h)",
+   "notes": [
+    "Peak about 2 hours; bioavailability about 50%; protein binding about 85%; food has a minimal effect.",
+    "Steady state within 5 days, accumulation about 1.5 times.",
+    "About 75% is excreted in urine and about 15% in faeces."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Remeron / RemeronSolTab FDA label, effective 6 August 2025 (version 8), via FDALabel",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98ad1917-a094-44f5-a28f-a64a8cfcd887/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Remeron / RemeronSolTab prescribing information, revised 4/2020 (FDA)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020415s034s036%2C021208s024s026lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Alam A, Voronovich Z, Carley JA. A review of therapeutic uses of mirtazapine in psychiatric and medical conditions. Prim Care Companion CNS Disord 2013",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3907331",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "nortriptyline",
+  "name": "Nortriptyline",
+  "cls": "antidepressants",
+  "group": "tca",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Pamelor",
+    "Generic nortriptyline capsules and oral solution"
+   ],
+   "ph": []
+  },
+  "summary": "Secondary-amine tricyclic for depression with a labelled plasma level window (50 to 150 ng/mL); cardiac and overdose cautions as for other tricyclics.",
+  "mechanism": "**Tricyclic antidepressant** with an active metabolite, 10-hydroxynortriptyline. Cleared through CYP2D6: about 7 to 10% of Caucasians are poor metabolisers (exposure up to about 8 times higher), and CYP2D6 inhibitors can turn normal metabolisers into poor ones.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Relief of depressive symptoms, adults; endogenous depression is more likely to respond. Not approved for bipolar depression or for children."
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Suicidal thoughts and behaviour** in children, adolescents and young adults. Drug minus placebo per 1,000 treated: under 18 +14; 18 to 24 +5; 25 to 64 -1; 65 and over -6."
+  ],
+  "forms": "Capsules 10, 25, 50, 75 mg (Pamelor). Oral solution 10 mg/5 mL, contains 4% alcohol (generic)",
+  "dose": {
+   "start": "Usual adult dose is 25 mg three or four times a day: start low and increase. Elderly and adolescents: 30 to 50 mg a day",
+   "titration": "Increase gradually. The daily total may be given once daily. The label gives no fixed step schedule",
+   "range": "Usual adult 25 mg three or four times a day. Elderly and adolescents 30 to 50 mg a day, divided or once daily",
+   "max": "Doses above 150 mg a day are not recommended",
+   "notes": [
+    "**Check plasma levels when the dose goes above 100 mg a day.** The labelled optimum range is 50 to 150 ng/mL.",
+    "Not recommended under 18.",
+    "**Wait at least 14 days between an MAOI and nortriptyline in either direction.** After stopping fluoxetine, wait at least 5 weeks before a tricyclic.",
+    "Linezolid or IV methylene blue: do not start during treatment. If urgent, stop nortriptyline and watch for serotonin syndrome for 2 weeks or until 24 hours after the last dose, whichever comes first.",
+    "No taper schedule is given. Stopping abruptly after long use may cause nausea, headache and malaise. Stop several days before elective surgery if possible."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safety not established. Weigh benefit against hazard; animal studies were inconclusive.",
+   "lactation": "Safety not established. Weigh benefit against hazard.",
+   "renal": "Not addressed in the label.",
+   "hepatic": "No dosing guidance. Rare jaundice and liver enzyme rises; isolated cholestatic deaths reported.",
+   "elderly": "Too few patients 65 and over to compare. Use the smallest effective dose, watch cardiovascular function and confusion. Levels of 10-hydroxynortriptyline are higher.",
+   "pediatric": "Not established and not recommended."
+  },
+  "effects": {
+   "common": [
+    "Anticholinergic: dry mouth, blurred vision, constipation, urinary retention",
+    "Hypotension, tachycardia",
+    "Tremor, ataxia, confusion",
+    "Weight change",
+    "The label lists effects by system without percentages"
+   ],
+   "serious": [
+    "**Arrhythmias, heart block, myocardial infarction, stroke**; Brugada syndrome reported after marketing (avoid in Brugada)",
+    "Seizures (lowers the threshold)",
+    "Agranulocytosis, thrombocytopenia",
+    "Paralytic ileus, angle-closure glaucoma, serotonin syndrome",
+    "Jaundice, liver enzyme elevation",
+    "Overdose: ECG and cardiac monitoring, observe at least 6 hours; a QRS of 0.10 s or more suggests severity; keep serum pH 7.45 to 7.55; haemodialysis is generally ineffective"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "weight": "M",
+   "sexual": "L",
+   "ach": "M",
+   "ortho": "M",
+   "qtc": "M",
+   "overdose": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Plasma level** when the dose exceeds 100 mg a day (optimum range 50 to 150 ng/mL)",
+   "Suicidality and behaviour change",
+   "Screen for bipolar disorder before starting",
+   "Close cardiovascular supervision in heart disease; the label gives no ECG schedule",
+   "Contraindicated in the acute recovery phase after myocardial infarction"
+  ],
+  "interactions": [
+   "**MAOIs are contraindicated.** Allow 14 days between them.",
+   "Contraindicated after a recent myocardial infarction and with cross-sensitivity to dibenzazepines.",
+   "Quinidine, cimetidine, SSRIs (fluoxetine, sertraline, paroxetine), phenothiazines, propafenone and flecainide raise tricyclic levels: lower the dose and monitor levels.",
+   "Blocks the antihypertensive effect of guanethidine.",
+   "Alcohol gives an exaggerated response.",
+   "Chlorpropamide: hypoglycaemia reported in one patient."
+  ],
+  "pk": {
+   "half": "Not stated in the label",
+   "notes": [
+    "The label text reviewed gives no half-life, peak time or protein binding.",
+    "Active metabolite: 10-hydroxynortriptyline."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Pamelor capsules (SpecGx), DailyMed, Rev 09/2024, updated 4 December 2024",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e17dc299-f52d-414d-ab6e-e809bd6f8acb",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nortriptyline oral solution 10 mg/5 mL (PAI Pharma), label rev 12/25, Drugs.com copy",
+    "url": "https://www.drugs.com/pro/nortriptyline-oral-solution.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "paroxetine",
+  "name": "Paroxetine",
+  "cls": "antidepressants",
+  "group": "ssri",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Paxil",
+    "Paxil CR",
+    "Brisdelle (7.5 mg; menopausal hot flushes only, not a psychiatric product)"
+   ],
+   "ph": []
+  },
+  "summary": "SSRI with a broad anxiety-disorder label: strong CYP2D6 inhibitor, more sexual side effects, nausea and discontinuation symptoms than most SSRIs, and extra caution in pregnancy.",
+  "mechanism": "**SSRI and a strong CYP2D6 inhibitor.** Its own CYP2D6 metabolism is saturable, so kinetics are nonlinear and levels rise more than proportionally with dose. Metabolites have at most 1/50 the potency of the parent. Raises levels of other CYP2D6 substrates; no clinically significant CYP3A4 effect.",
+  "ind": [
+   "mdd",
+   "ocd",
+   "panic",
+   "social",
+   "gad",
+   "ptsd",
+   "pmdd"
+  ],
+  "indications": {
+   "approved": [
+    "Paxil (immediate-release), adults: major depressive disorder, OCD, panic disorder, social anxiety disorder, generalised anxiety disorder, PTSD",
+    "Paxil CR (controlled-release), adults: major depressive disorder, panic disorder, social anxiety disorder, premenstrual dysphoric disorder. Not labelled for GAD, OCD or PTSD.",
+    "Children and adolescents: efficacy not shown (three placebo-controlled MDD trials, 752 paroxetine patients)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Suicidal thoughts and behaviour** in children, adolescents and young adults. Not approved for paediatric use. Drug minus placebo per 1,000: under 18 +14; 18 to 24 +5; 25 to 64 -1; 65 and over -6."
+  ],
+  "forms": "Paxil tablets 10 mg (scored), 20 mg (scored), 30 mg, 40 mg; oral suspension 10 mg/5 mL (not marketed per the 11/2024 label). Paxil CR tablets 12.5, 25, 37.5 mg: swallow whole. Brisdelle capsules 7.5 mg",
+  "dose": {
+   "start": "Paxil, once daily in the morning. MDD, OCD, PTSD and SAD: 20 mg. Panic disorder: 10 mg. GAD: 10 mg. Paxil CR: MDD 25 mg; panic 12.5 mg; SAD 12.5 mg; PMDD 12.5 mg",
+   "titration": "Paxil: increase by 10 mg a day at intervals of at least 1 week. GAD (9/2026 label): 10 mg for 1 week, then 20 mg, then +10 mg a day weekly. SAD (9/2026 label): after 1 to 2 weeks may raise by 10 mg a day weekly. Paxil CR: increase by 12.5 mg a day at least 1 week apart",
+   "range": "Paxil maximum by indication: MDD 50, OCD 60, panic 60, PTSD 50, SAD 60, GAD 50 mg a day. Paxil CR: MDD 62.5, panic 75, SAD 37.5, PMDD 25 mg a day",
+   "max": "Paxil 60 mg a day (OCD, panic, SAD) or 50 mg (MDD, PTSD, GAD). Paxil CR 75 mg a day (panic)",
+   "notes": [
+    "**GAD and SAD titration: use the 9/2026 wording above.** The 11/2024 label said 20 mg start and recommended dose for both (SAD effective range 20 to 60 mg; GAD 20 to 50 mg); the 9/2026 supplement clarified the titration.",
+    "**Older adults, severe renal impairment, severe hepatic impairment:** Paxil start 10 mg, maximum 40 mg a day. Paxil CR start 12.5 mg; maximum 50 (MDD, panic), 37.5 (SAD), 25 (PMDD).",
+    "PMDD (Paxil CR): continuous, or in the 14 days before expected menses until onset.",
+    "Screen for bipolar disorder before starting.",
+    "Taper: lower by 10 mg a day each week, then 1 week at 20 mg a day before stopping.",
+    "**Wait at least 14 days between an MAOI and paroxetine in either direction.**",
+    "The label gives no therapeutic plasma level."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**First-trimester cardiovascular malformation risk is under 2-fold, with right-ventricular outflow tract defects about 2 to 2.5-fold and atrial septal defects pooled OR 2.38 (95% CI 1.14 to 4.97).** Persistent pulmonary hypertension of the newborn baseline is 1 to 2 per 1,000. Postpartum haemorrhage risk under 2-fold. Background 2 to 4% birth defects, 15 to 20% miscarriage. Registry 1-866-961-2388. Brisdelle is contraindicated in pregnancy.",
+   "lactation": "Relative infant dose 0.4 to 2.2%; milk to plasma ratio under 1. Watch the infant for agitation, irritability, poor feeding and poor weight gain.",
+   "renal": "Exposure rises with severity. Severe: start 10 mg, maximum 40 mg a day (Paxil). The label gives no creatinine clearance cut-off.",
+   "hepatic": "Exposure rises with severity. Severe: start 10 mg, maximum 40 mg a day (Paxil). The label gives no Child-Pugh cut-off.",
+   "elderly": "About 17% of trial patients were 65 or over. Trough levels are higher and clearance lower. Higher hyponatraemia risk. Start 10 mg, maximum 40 mg a day.",
+   "pediatric": "Not established; efficacy was not shown in the MDD trials."
+  },
+  "effects": {
+   "common": [
+    "Nausea (36.3% at 40 mg vs 13.7% placebo in MDD), diarrhoea, constipation, dry mouth, decreased appetite",
+    "Somnolence, insomnia, asthenia, dizziness, tremor, nervousness, sweating, yawning",
+    "**Sexual: males ejaculatory disturbance 13 to 28% vs 0 to 2%, decreased libido 6 to 15%, impotence 2 to 9%; females orgasm disturbance 2 to 9%**",
+    "Paxil CR in MDD: abnormal ejaculation 26% vs 1%, somnolence 22% vs 8%, nausea 22% vs 10%, diarrhoea 18% vs 7%",
+    "Stopped for side effects 9.4 to 20% (20% in MDD)"
+   ],
+   "serious": [
+    "Serotonin syndrome; bleeding; mania (about 1% vs 0.3%); seizures (0.1%)",
+    "Discontinuation syndrome: nausea, dizziness, paraesthesia, irritability, insomnia, seizures",
+    "Hyponatraemia (sodium below 110 reported)",
+    "Angle-closure glaucoma; bone fracture",
+    "QTc prolongation reported; a causal relationship is not established (9/2026 label)",
+    "Reduced tamoxifen effect through CYP2D6 inhibition"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "L",
+   "sexual": "H",
+   "ach": "M",
+   "ortho": "L",
+   "qtc": "L",
+   "overdose": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Suicidality, especially at the start and with dose changes",
+   "Signs of serotonin syndrome",
+   "INR if on warfarin; bleeding with antiplatelets",
+   "Sodium in older adults, on diuretics or when volume-depleted",
+   "Seizures; sexual function",
+   "The label sets no routine laboratory or ECG schedule."
+  ],
+  "interactions": [
+   "**MAOIs are contraindicated**, including linezolid and IV methylene blue. **Contraindicated with drugs that prolong QTc and are CYP2D6 substrates** (for example thioridazine, pimozide).",
+   "**Strong CYP2D6 inhibitor:** lower the dose of CYP2D6 substrates. Severe hypotension reported with chronic metoprolol.",
+   "**Tamoxifen:** lowers endoxifen and may reduce efficacy; consider an antidepressant with little or no CYP2D6 inhibition.",
+   "Fosamprenavir/ritonavir lowers paroxetine levels significantly; theophylline levels rise.",
+   "Antiplatelets and anticoagulants raise bleeding risk. Other serotonergic drugs raise the risk of serotonin syndrome."
+  ],
+  "pk": {
+   "half": "Paxil about 21 hours; Paxil CR about 15 to 20 hours (single dose)",
+   "notes": [
+    "Paxil peak 5.2 hours at steady state; steady state in about 10 days. Paxil CR peak 6 to 10 hours; steady state within 2 weeks on 25 mg.",
+    "Protein binding about 95%.",
+    "Food raises Paxil AUC by 6% and peak by 29%.",
+    "About 64% excreted in urine (2% as parent drug) and 36% in faeces."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Paxil and Paxil CR labels updated (9/2026)",
+    "text": "FDA approved label supplements on 23 September 2026. They **clarified SAD and GAD titration (Paxil)** and MDD, panic and SAD titration (Paxil CR). They also made the 10 and 20 mg tablets functionally scored, revised the QTc text, reorganised adverse reactions, removed example drugs from the CYP2D6 interaction text, added a Dependence subsection (paroxetine is not a controlled substance) and removed the GI decontamination recommendation for overdose.",
+    "source": "FDA approval letter, NDA 020031/S-081, 020710/S-049, 020936/S-062, 23 September 2026; Paxil DailyMed revised 9/2026"
+   },
+   {
+    "year": "2023",
+    "title": "Serotonin syndrome, embryofetal toxicity and bleeding warnings updated",
+    "text": "The 8/2023 Paxil CR label revised the warnings on serotonin syndrome, embryofetal toxicity and bleeding.",
+    "source": "Paxil CR prescribing information (FDA), Recent Major Changes 8/2023"
+   },
+   {
+    "year": "2024",
+    "title": "Pexeva discontinued",
+    "text": "The NDC directory lists Pexeva (paroxetine mesylate) with a marketing end date of 31 May 2024. This comes from a directory listing, not a label.",
+    "source": "NDC List, Pexeva 54766-202"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Paxil tablets and oral suspension (Apotex), DailyMed, revised 9/2026, updated 29 September 2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e",
+    "date": "2026-12"
+   },
+   {
+    "label": "Paxil CR (Apotex), DailyMed, revised 9/2026, updated 30 September 2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=483bd97f-c4d0-4e23-aaa8-6334f4471e0c",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval letter for Paxil and Paxil CR supplements, 23 September 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/020031Orig1s081,020710Orig1s049,020936Orig1s062ltr.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Paxil tablets and oral suspension FDA label, revised 11/2024 (used for sections not changed in 9/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020031s083%2C020710s051lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Paxil CR FDA label, revised 02/2024",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020936Orig1s065lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Brisdelle FDA label, revised 2/2025",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204516s009s014lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pexeva NDC directory listing (not a label)",
+    "url": "https://ndclist.com/ndc/54766-202/label",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "sertraline",
+  "name": "Sertraline",
+  "cls": "antidepressants",
+  "group": "ssri",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Zoloft"
+   ],
+   "ph": []
+  },
+  "summary": "First-choice SSRI with the widest set of labelled uses: nausea, diarrhoea and sexual side effects are the main problems; relatively few drug interactions and safe in overdose compared with older drugs.",
+  "mechanism": "**SSRI.** Extensive first-pass metabolism, mainly N-demethylation to desmethylsertraline, which is much less active. It inhibits CYP2D6 in a dose-dependent way, so doses of other CYP2D6 substrates may need to come down.",
+  "ind": [
+   "mdd",
+   "ocd",
+   "panic",
+   "ptsd",
+   "social",
+   "pmdd"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder, adults",
+    "Obsessive-compulsive disorder: adults and children 6 to 17",
+    "Panic disorder, PTSD, social anxiety disorder, premenstrual dysphoric disorder: adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Suicidal thoughts and behaviour** in children, adolescents and young adults; monitor for worsening and new suicidality."
+  ],
+  "forms": "Tablets (scored) 25, 50, 100 mg. Oral concentrate 20 mg/mL (12% alcohol; dropper contains dry natural rubber)",
+  "dose": {
+   "start": "MDD and OCD: 50 mg once daily. Panic, PTSD, social anxiety: 25 mg once daily. PMDD: 50 mg a day",
+   "titration": "Increase by 25 to 50 mg a day, no more often than once a week, as tolerated. PMDD continuous: raise 50 mg per cycle to 150 mg a day",
+   "range": "OCD 50 to 200 mg a day. Children with OCD: 6 to 12 start 25 mg, 13 to 17 start 50 mg, range 50 to 200 mg",
+   "max": "200 mg a day. PMDD luteal-phase dosing: 100 mg a day",
+   "notes": [
+    "**Screen for personal or family bipolar disorder, mania or hypomania before starting.**",
+    "PMDD luteal-phase option: start 14 days before expected menses through onset of menses. If no response, next cycle 50 mg on days 1 to 3, then 100 mg.",
+    "**Mild hepatic impairment: half the usual start and range. Not recommended in moderate or severe impairment** (the label gives Child-Pugh 7 to 9 in one place and 7 to 10 in another).",
+    "Concentrate: dilute in 4 oz (half a cup) of water, ginger ale, lemon-lime soda, lemonade or orange juice only. Take immediately; do not pre-mix.",
+    "**Wait at least 14 days between an MAOI and sertraline in either direction.** Stop sertraline before starting linezolid or IV methylene blue.",
+    "Taper gradually when stopping. Discontinuation symptoms: nausea, dizziness, paraesthesias, irritability, insomnia, seizures."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Third-trimester exposure can cause neonatal complications (prolonged hospital stay, respiratory support, tube feeding). Persistent pulmonary hypertension of the newborn was about 6 times higher in one case-control study (exposure after week 20). SSRIs in the month before delivery: postpartum haemorrhage risk under 2-fold. First trimester: no clear overall rise in major birth defects. Background 2 to 4% birth defects, 15 to 20% miscarriage. The concentrate contains 12% alcohol and is not recommended in pregnancy. Registry 1-866-961-2388.",
+   "lactation": "Milk levels are low; infants averaged 2% of the maternal serum level (range 0 to 15%, 53 pairs). No adverse effects were observed.",
+   "renal": "No adjustment from mild to severe impairment. Haemodialysis exposure unchanged.",
+   "hepatic": "**Mild: half the usual start and range. Moderate or severe: not recommended.** Mild impairment gives about 3 times the sertraline exposure.",
+   "elderly": "Start at the low end of the range. Higher hyponatraemia risk; clearance about 40% lower.",
+   "pediatric": "Approved for OCD at 6 to 17 only. Two placebo-controlled MDD trials were insufficient. Monitor weight and growth: in MDD trials children lost about 1 kg more than placebo and 7% lost over 7% of body weight versus 0% on placebo."
+  },
+  "effects": {
+   "common": [
+    "**Nausea 26% vs 12% placebo; diarrhoea or loose stool 20% vs 10%**",
+    "Insomnia 20% vs 13%; dry mouth 14% vs 9%; fatigue 12% vs 8%; dizziness 12% vs 8%; somnolence 11% vs 6%",
+    "Tremor 9% vs 2%; dyspepsia 8% vs 4%; agitation 8% vs 5%; decreased appetite 7% vs 2%; sweating 7% vs 3%",
+    "Sexual: ejaculation failure 8% vs 1% (men); decreased libido 6% vs 2% (men 7% vs 2%, women 4% vs 2%); erectile dysfunction 4% vs 1%",
+    "Stopped for side effects 12% vs 4%"
+   ],
+   "serious": [
+    "Serotonin syndrome; bleeding (higher with antiplatelets or anticoagulants)",
+    "Mania or hypomania; seizures; angle-closure glaucoma",
+    "Hyponatraemia, especially in older adults, on diuretics or volume-depleted",
+    "QTc prolongation: largest mean change 10 ms at twice the maximum dose",
+    "Discontinuation syndrome if stopped abruptly",
+    "False-positive urine benzodiazepine screens"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "L",
+   "sexual": "H",
+   "ach": "L",
+   "ortho": "L",
+   "qtc": "L",
+   "overdose": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Suicidality, especially in the first months and with dose changes",
+   "Signs of serotonin syndrome",
+   "INR if on warfarin; bleeding with antiplatelets",
+   "Sodium in high-risk groups (older adults, diuretics, volume depletion)",
+   "QTc when other risk factors are present",
+   "Sexual function; weight and growth in children",
+   "The label sets no routine laboratory or ECG schedule."
+  ],
+  "interactions": [
+   "**MAOIs are contraindicated**, including linezolid and IV methylene blue.",
+   "**Pimozide is contraindicated** (200 mg sertraline raised pimozide levels about 40%). Disulfiram is contraindicated with the oral concentrate because of its alcohol.",
+   "Dose-dependent CYP2D6 inhibition: lower the dose of propafenone, flecainide, atomoxetine, metoprolol or venlafaxine as needed.",
+   "Warfarin and antiplatelets raise bleeding risk: monitor INR.",
+   "Cimetidine raises sertraline AUC about 50%. Phenytoin levels may rise.",
+   "No significant effect with lithium, digoxin, atenolol or carbamazepine."
+  ],
+  "pk": {
+   "half": "Sertraline about 26 hours; desmethylsertraline 62 to 104 hours (much less active)",
+   "notes": [
+    "Peak 4.5 to 8.4 hours; steady state in about 1 week, with about 2-fold accumulation.",
+    "98% protein bound.",
+    "Excretion over 9 days: about 40 to 45% urine and 40 to 45% faeces.",
+    "Food slightly raises peak and AUC; tablet and solution are equivalent."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Serotonin syndrome and bleeding warnings revised",
+    "text": "The 8/2023 Zoloft label revised the **serotonin syndrome** and **bleeding** warnings (sections 5.2 and 5.3). No later label revision was found.",
+    "source": "Zoloft prescribing information, revised 8/2023 (FDA, DailyMed)"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Zoloft prescribing information, revised 8/2023 (FDA); page notes it may not be the latest",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zoloft tablets and oral concentrate (Viatris Specialty), DailyMed, revised 8/2023",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "trazodone",
+  "name": "Trazodone",
+  "cls": "antidepressants",
+  "group": "atypical",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "trazodone (generic)"
+   ],
+   "ph": []
+  },
+  "summary": "Sedating antidepressant licensed in the US only for major depression; very drowsy and dizzying, with a risk of priapism and QT prolongation. Often used off-label for sleep, but a US sleep guideline advises against that.",
+  "mechanism": "**Serotonin modulator**: the label attributes its effect to enhanced serotonergic activity; it also blocks 5-HT2A, histamine H1 and alpha-1 receptors (sedation, orthostasis, priapism). It is broken down mainly by **CYP3A4** into an active metabolite, mCPP. Less than 1% leaves unchanged in the urine.",
+  "ind": [
+   "mdd",
+   "insomnia"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder, adults. Not established in children."
+   ],
+   "other": [
+    "Insomnia (off-label): the AASM 2017 guideline gives a weak recommendation **against** using trazodone for sleep-onset or sleep-maintenance insomnia in adults. Its one trial (50 mg) showed gains below clinical thresholds: about 10 minutes faster sleep onset and about 22 minutes more sleep versus placebo, with somnolence 23% vs 8%."
+   ]
+  },
+  "boxed": [
+   "Suicidal thoughts and behaviour with antidepressants in children, adolescents and young adults. Not approved for use in children."
+  ],
+  "forms": "Scored tablets 50, 100, 150 and 300 mg",
+  "dose": {
+   "start": "150 mg a day in divided doses",
+   "titration": "Increase by 50 mg a day every 3 to 4 days",
+   "range": "Not given beyond the start dose and ceiling; titrate to response",
+   "max": "Outpatients: usually not above 400 mg a day in divided doses. Inpatients: up to 600 mg a day in divided doses",
+   "notes": [
+    "Take **shortly after a meal or light snack**. Swallow whole or halve on the score line; do not chew or crush.",
+    "Screen for bipolar disorder, mania or hypomania before starting.",
+    "**MAOI gap: at least 14 days** in either direction.",
+    "Strong CYP3A4 inhibitor: consider a lower dose. Strong CYP3A4 inducer: consider a higher dose.",
+    "Taper gradually rather than stopping abruptly where possible.",
+    "No insomnia dose in the label (off-label use)."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Published cohort and case data have not linked it to major birth defects or miscarriage, though the data have limits. Animal studies showed fetal harm only at several times the human dose. A pregnancy registry exists (1-844-405-6185).",
+   "lactation": "Passes into breast milk. Data are limited and no adverse effects in breastfed infants have been identified.",
+   "renal": "Not studied; use with caution. No numeric threshold given.",
+   "hepatic": "Not studied; use with caution. No numeric threshold given.",
+   "elderly": "Limited experience; use caution. Higher risk of **hyponatraemia**.",
+   "pediatric": "Not established. Boxed warning applies."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness (outpatients 41% vs 20% placebo; inpatients 24% vs 6%)",
+    "Dry mouth (outpatients 34% vs 20%)",
+    "Dizziness (outpatients 28% vs 15%; inpatients 20% vs 5%)",
+    "Blurred vision (outpatients 15% vs 4%)",
+    "Hypertension in inpatients (20% vs 1%)",
+    "Skin condition or oedema (7% vs 1%); weight loss (6% vs 3%) in outpatients"
+   ],
+   "serious": [
+    "Suicidality in young patients (excess of 14 per 1,000 under 18 and 5 per 1,000 at 18 to 24)",
+    "Serotonin syndrome",
+    "**QT prolongation, torsade de pointes and ventricular tachycardia**, reported even at 100 mg a day or less",
+    "Orthostatic hypotension and syncope",
+    "**Priapism**: erection over 6 hours reported. A man with an erection over 4 hours should stop the drug and seek care.",
+    "Increased bleeding risk",
+    "Activation of mania or hypomania",
+    "Hyponatraemia (sodium below 110 mmol/L reported)",
+    "Cognitive and motor impairment; angle-closure glaucoma; discontinuation syndrome"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "weight": "L",
+   "sexual": "L",
+   "ach": "L",
+   "ortho": "H",
+   "qtc": "M",
+   "overdose": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Suicidality, especially early on and at dose changes",
+   "Serotonin syndrome signs",
+   "Cardiac and QT risk, particularly with other QT-prolonging drugs",
+   "Orthostatic blood pressure and falls",
+   "Sodium in older adults, those on diuretics or volume-depleted",
+   "INR with warfarin; bleeding with antiplatelets and NSAIDs",
+   "Digoxin or phenytoin levels if co-prescribed",
+   "Ask about prolonged erection and eye pain or halos"
+  ],
+  "interactions": [
+   "**MAOIs, linezolid and IV methylene blue are contraindicated** (14-day gap).",
+   "Ritonavir (CYP3A4 inhibitor) raised trazodone exposure 2.4-fold and half-life 2.2-fold: consider a lower dose.",
+   "Carbamazepine (CYP3A4 inducer) cut trazodone levels by 76%: a higher dose may be needed.",
+   "May raise digoxin and phenytoin levels and change INR on warfarin.",
+   "Adds to alcohol, barbiturates and other CNS depressants.",
+   "Avoid other QT-prolonging drugs (class 1A and 3 antiarrhythmics, some antipsychotics, gatifloxacin).",
+   "Serotonergic drugs, NSAIDs, aspirin, antiplatelets and anticoagulants: monitor."
+  ],
+  "pk": {
+   "half": "About 5 to 9 hours (terminal phase). Secondary source: Canadian generic monograph, not the US label.",
+   "notes": [
+    "Peak about 1 hour fasting, about 2 hours with food.",
+    "Protein binding 89 to 95% in vitro. May accumulate in some patients.",
+    "The half-life is biphasic: initial phase about 3 to 6 hours."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Trazodone hydrochloride tablets (Zydus source label), DailyMed, repackager A-S Medication, revised 7/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=007f38e0-653b-43e4-a1c1-b59997b2762a",
+    "date": "2026-12"
+   },
+   {
+    "label": "Trazodone hydrochloride tablets (Zydus source label), DailyMed, repackager Aphena, revised 10/2022",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2d3f1d0b-3686-f4d7-e063-6394a90a1a76",
+    "date": "2026-12"
+   },
+   {
+    "label": "Trazodone hydrochloride tablets (Zydus source label), DailyMed, A-S Medication, revised 4/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51e1ef06-d2c8-46db-a2b4-f20d4cc1abf3",
+    "date": "2026-12"
+   },
+   {
+    "label": "Half-life only (secondary source): Health Canada product monograph, PrZym-TRAZODONE generic, 2009",
+    "url": "https://pdf.hres.ca/dpd_pm/00008933.PDF",
+    "date": "2026-12"
+   },
+   {
+    "label": "AASM clinical practice guideline for pharmacologic treatment of chronic insomnia (Sateia et al., J Clin Sleep Med 2017)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "venlafaxine",
+  "name": "Venlafaxine",
+  "cls": "antidepressants",
+  "group": "snri",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Effexor XR"
+   ],
+   "ph": []
+  },
+  "summary": "SNRI for depression, generalised anxiety, social anxiety and panic (XR capsule). Nausea is the usual early complaint; blood pressure rises with dose and stopping suddenly causes a marked discontinuation syndrome.",
+  "mechanism": "Serotonin and noradrenaline reuptake inhibitor. Converted by **CYP2D6** to the active metabolite O-desmethylvenlafaxine (ODV).",
+  "ind": [
+   "mdd",
+   "gad",
+   "social",
+   "panic"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder, adults (XR capsule and IR tablet)",
+    "Generalised anxiety disorder, adults (XR capsule)",
+    "Social anxiety disorder, adults (XR capsule)",
+    "Panic disorder, adults (XR capsule)",
+    "Not approved in children: studies at 6 to 17 years did not support use"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Suicidal thoughts and behaviour with antidepressants in children, adolescents and young adults. Not approved for use in children."
+  ],
+  "forms": "XR capsules 37.5, 75 and 150 mg. IR tablets 25, 37.5, 50, 75 and 100 mg",
+  "dose": {
+   "start": "XR, depression or GAD: 75 mg once a day (37.5 mg for the first 4 to 7 days is an option). Social anxiety: 75 mg. Panic: 37.5 mg for 7 days. IR, depression: 75 mg a day in 2 to 3 divided doses with food",
+   "titration": "XR, depression or GAD: increase by up to 75 mg at intervals of 4 days or more. Panic: then increase by up to 75 mg at intervals of 7 days or more. IR: increments up to 75 mg a day at 4-day intervals or more",
+   "range": "XR up to 225 mg a day. Social anxiety: 75 mg a day, with no added benefit from higher doses",
+   "max": "XR 225 mg a day. IR 375 mg a day in 3 divided doses (severely depressed inpatients; outpatients get no added benefit above 225 mg)",
+   "notes": [
+    "XR: once daily **with food**, same time each day. Swallow whole, or sprinkle contents on applesauce.",
+    "IR to XR: use the nearest equivalent daily dose (for example 37.5 mg twice a day becomes 75 mg XR once a day).",
+    "**Hepatic**: mild to moderate impairment, cut the total daily dose by 50%. Severe impairment or cirrhosis: cut by 50% or more.",
+    "**Renal** (XR): CLcr 30 to 89, reduce by 25 to 50%. CLcr under 30 or on haemodialysis: reduce by 50% or more.",
+    "**Taper gradually.** In trials 75 mg was reduced at 1-week steps; some patients need months. If symptoms are intolerable, go back to the previous dose and taper more slowly.",
+    "**MAOI gap**: 14 days or more after stopping an MAOI before starting; 7 days or more after stopping venlafaxine before an MAOI.",
+    "No age-based dose change in older adults."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Third-trimester SNRI exposure can cause neonatal adaptation problems. Late-pregnancy use is linked to preeclampsia, and exposure near delivery to postpartum haemorrhage (less than 2-fold). No malformations in animals at the doses tested.",
+   "lactation": "Present in milk. Estimated infant dose 8.1% (venlafaxine) and 6.4% (ODV) of the mother's weight-adjusted dose. No adverse reactions in infants were reported.",
+   "renal": "Reduce dose (see dosing notes).",
+   "hepatic": "Reduce dose by 50% or more (see dosing notes).",
+   "elderly": "No age-based dose change. Higher hyponatraemia risk. People aged 65 and over were only 1 to 6% of trial subjects.",
+   "pediatric": "Not approved. Studies at 6 to 17 years (depression n=766, GAD n=793) did not support use. Weight, height and appetite effects."
+  },
+  "effects": {
+   "common": [
+    "Nausea (XR 30% vs 11.8% placebo)",
+    "Insomnia (XR 17.8% vs 9.5%)",
+    "Somnolence 15.3%, dry mouth 14.8%, sweating 11.4% (XR)",
+    "Abnormal ejaculation 9.9%, decreased libido 5.1%, impotence 5.3% (XR)",
+    "Anorexia 9.8%, constipation 9.3% (XR)",
+    "Nervousness (IR 13% vs 6%)",
+    "Stopped for adverse events: XR 12% vs 4% placebo; IR 19%"
+   ],
+   "serious": [
+    "**Sustained blood pressure rise**, dose-related (IR sustained diastolic rise 3% at under 100 mg a day, 13% above 300 mg, vs 2% placebo)",
+    "Suicidality in young patients",
+    "Serotonin syndrome",
+    "Bleeding",
+    "Angle-closure glaucoma",
+    "Mania or hypomania",
+    "**Discontinuation syndrome**",
+    "Seizures (0.26% on IR)",
+    "Hyponatraemia",
+    "Interstitial lung disease or eosinophilic pneumonia",
+    "Sexual dysfunction",
+    "Weight and height effects in children"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "L",
+   "sexual": "H",
+   "ach": "N",
+   "ortho": "L",
+   "qtc": "L",
+   "overdose": "M",
+   "interact": "L"
+  },
+  "monitoring": [
+   "**Blood pressure** before starting and regularly; reduce the dose or stop if the rise is sustained",
+   "Suicidality, especially early and at dose changes",
+   "Serotonin syndrome signs",
+   "INR with warfarin; bleeding with antiplatelets and NSAIDs",
+   "Sodium in older adults and those on diuretics",
+   "Sexual function",
+   "Weight and height in children",
+   "Cholesterol during long-term treatment (IR label says consider)"
+  ],
+  "interactions": [
+   "**MAOIs, linezolid and IV methylene blue are contraindicated.**",
+   "Serotonergic drugs: serotonin syndrome risk. Antiplatelets, anticoagulants, NSAIDs: bleeding.",
+   "CYP3A inhibitors: consider a lower XR dose. CYP2D6 substrates: consider lowering their dose.",
+   "IR label figures: cimetidine cut venlafaxine clearance 43%; haloperidol levels rose (AUC +70%); metoprolol levels rose 30 to 40%.",
+   "Weight-loss agents are not recommended with it.",
+   "Can cause false-positive urine screens for PCP and amphetamine."
+  ],
+  "pk": {
+   "half": "Venlafaxine about 5 hours; ODV about 11 hours",
+   "notes": [
+    "XR 150 mg peaks at 5.5 hours (venlafaxine) and 9 hours (ODV). IR peaks at about 2 and 3 hours.",
+    "Absolute bioavailability about 45%; no food effect; steady state within 3 days.",
+    "Protein binding 27% (venlafaxine) and 30% (ODV). About 87% of a dose is in urine within 48 hours.",
+    "CYP2D6 poor metabolisers have more venlafaxine and less ODV; no dose change advised."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Effexor XR label revised (8/2023)",
+    "text": "Warnings on serotonin syndrome and bleeding were revised.",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Effexor XR (Viatris) label, DailyMed, revised 8/2023",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e",
+    "date": "2026-12"
+   },
+   {
+    "label": "Venlafaxine IR tablets (Rising Health, repackaged), DailyMed, page updated 2026-06-10",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53e5c5a2-b8e7-3d75-e063-6294a90a508b",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "vortioxetine",
+  "name": "Vortioxetine",
+  "cls": "antidepressants",
+  "group": "ssri",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Trintellix"
+   ],
+   "ph": []
+  },
+  "summary": "Once-daily antidepressant for major depression in adults. Nausea is the main side effect; no dose change for kidney or liver disease; long half-life makes missed doses forgiving.",
+  "mechanism": "**Serotonin reuptake inhibitor with direct receptor actions**: blocks the serotonin transporter, antagonises 5-HT3, 5-HT7 and 5-HT1D receptors, and is a 5-HT1B partial agonist and 5-HT1A agonist. Cleared mainly by **CYP2D6**, so poor metabolisers and strong 2D6 inhibitors need a lower dose. The main metabolite is inactive.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder, adults. Not approved in children: two 8-week trials did not separate from placebo."
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Suicidal thoughts and behaviour with antidepressants in children, adolescents and young adults. Not approved for use in children."
+  ],
+  "forms": "Tablets 5, 10 and 20 mg (expressed as vortioxetine)",
+  "dose": {
+   "start": "10 mg once a day, with or without food",
+   "titration": "Increase to 20 mg a day as tolerated",
+   "range": "5 to 20 mg a day",
+   "max": "20 mg a day (higher doses not evaluated)",
+   "notes": [
+    "Consider 5 mg a day if higher doses are not tolerated.",
+    "Screen for bipolar disorder, mania or hypomania before starting.",
+    "Can be stopped abruptly. From 15 or 20 mg a day, dropping to 10 mg for 1 week first is recommended.",
+    "**CYP2D6 poor metabolisers: maximum 10 mg a day.** **Strong CYP2D6 inhibitors** (bupropion, fluoxetine, paroxetine, quinidine): halve the dose, and restore it when the inhibitor stops.",
+    "Strong CYP inducers (rifampin, carbamazepine, phenytoin) for over 14 days: consider an increase, up to 3 times the original dose. Return to the original dose within 14 days of stopping the inducer.",
+    "**MAOI gap**: 14 days or more after a psychiatric MAOI before starting; 21 days or more after vortioxetine before an MAOI.",
+    "No adjustment for renal or hepatic impairment, or for age."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Late-third-trimester SSRI or SNRI exposure can cause neonatal complications and persistent pulmonary hypertension. Postpartum haemorrhage risk is under 2-fold. Human data are limited. No malformations in animals at up to 77 times the human dose. Registry: 1-844-405-6185.",
+   "lactation": "No human milk data. Present in rat milk.",
+   "renal": "No dose adjustment; clearance is not affected by mild to severe impairment.",
+   "hepatic": "No dose adjustment; clearance is not affected by mild to severe impairment.",
+   "elderly": "No dose adjustment. Higher hyponatraemia risk. 11% of 2,616 trial subjects were 65 or older.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Nausea** (21 to 32% across 5 to 20 mg vs 9% placebo; dose-related)",
+    "Constipation (3 to 6% vs 3%)",
+    "Vomiting (3 to 6% vs 1%)",
+    "Diarrhoea 7 to 10% vs 6%; dry mouth 6 to 8% vs 6%; dizziness 6 to 9% vs 6%",
+    "Stopped for adverse events: 5 to 8% vs 4% placebo",
+    "Sexual dysfunction (women 22 to 34% vs 20%; men 16 to 29% vs 14%)"
+   ],
+   "serious": [
+    "Suicidality in young patients",
+    "Serotonin syndrome",
+    "Bleeding",
+    "Mania or hypomania",
+    "Discontinuation syndrome",
+    "Angle-closure glaucoma",
+    "Hyponatraemia"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "L",
+   "sexual": "M",
+   "ach": "N",
+   "ortho": "N",
+   "qtc": "N",
+   "overdose": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Suicidality, especially early and at dose changes",
+   "Serotonin syndrome signs",
+   "Bleeding; INR with warfarin",
+   "Sodium in older adults",
+   "Bipolar screening before starting",
+   "Sexual function",
+   "Eye pain or halos (angle closure)"
+  ],
+  "interactions": [
+   "**MAOIs, linezolid and IV methylene blue are contraindicated.**",
+   "Strong CYP2D6 inhibitors: halve the dose. Strong CYP inducers: may need up to 3 times the dose.",
+   "Serotonergic drugs: monitor. Antiplatelets and anticoagulants: bleeding.",
+   "No clinically relevant effect on lithium or diazepam; warfarin INR not significantly changed.",
+   "Can cause false-positive methadone urine immunoassay."
+  ],
+  "pk": {
+   "half": "About 66 hours",
+   "notes": [
+    "Peak 7 to 11 hours; steady state in about 2 weeks.",
+    "Bioavailability 75%; no food effect; protein binding 98%.",
+    "Steady-state Cmax 9, 18 and 33 ng/mL at 5, 10 and 20 mg a day.",
+    "Excreted about 59% in urine and 26% in faeces."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Trintellix (Takeda) label, DailyMed, revised 2/2025",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a5b68e2-14d0-419d-9ec6-1ca97145e838",
+    "date": "2026-12"
+   },
+   {
+    "label": "Trintellix (RemedyRepack) label, DailyMed, revised 9/2025",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bd0107e5-1cb9-4b40-a6af-fa65fcbe6b4e",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "agomelatine",
+  "name": "Agomelatine",
+  "cls": "hypnotics",
+  "group": "mel",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Melatonin-receptor agonist antidepressant used in the UK and Europe, not approved in the US. Taken at bedtime; needs liver tests before and during treatment because of rare serious liver injury.",
+  "mechanism": "**MT1 and MT2 melatonin receptor agonist and 5-HT2C antagonist.** About 90% is cleared by CYP1A2 and about 10% by CYP2C9 and 2C19, which explains its sensitivity to CYP1A2 inhibitors.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive episodes, adults (UK licence: Valdoxan). **Not FDA-approved.**"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Valdoxan 25 mg film-coated tablets (UK). Contains lactose.",
+  "dose": {
+   "start": "25 mg once a day at bedtime, with or without food",
+   "titration": "If no improvement after 2 weeks, may raise to 50 mg once a day (two 25 mg tablets at bedtime), judged on benefit and risk, with strict liver test monitoring",
+   "range": "25 to 50 mg a day",
+   "max": "50 mg a day",
+   "notes": [
+    "Treat for **at least 6 months**.",
+    "**Liver tests**: before starting; at about 3, 6, 12 and 24 weeks; then as clinically indicated. Repeat on the same schedule after any dose increase. Repeat within 48 hours if any transaminase is raised.",
+    "**Do not start if ALT or AST is over 3 times the upper limit of normal**; caution if 1 to 3 times. **Stop if ALT or AST rises over 3 times the limit**, or liver injury symptoms appear.",
+    "Switching from an SSRI or SNRI: agomelatine can start straight away while the other drug is tapered.",
+    "No taper needed when stopping.",
+    "Not for patients aged 75 and over (no benefit seen)."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Fewer than 300 pregnancy outcomes available; avoid as a precaution.",
+   "lactation": "Excretion in milk unknown and a risk cannot be excluded; weigh benefit against risk.",
+   "renal": "Caution in moderate or severe impairment (limited data).",
+   "hepatic": "**Contraindicated.** Exposure is about 70 times higher in Child-Pugh A and about 140 times in B.",
+   "elderly": "Not for those 75 or older. At 25 mg, exposure (AUC) is about 4 times higher in people aged 75 and over.",
+   "pediatric": "Not recommended under 18. In a paediatric trial, hepatic events were 6.3% in adolescents vs 1.7% in adults."
+  },
+  "effects": {
+   "common": [
+    "**Headache** (very common, 1 in 10 or more)",
+    "Dizziness, somnolence, insomnia, anxiety",
+    "Nausea, diarrhoea, constipation, abdominal pain",
+    "Back pain, fatigue, weight increase, abnormal dreams"
+   ],
+   "serious": [
+    "**Liver injury**, including rare fatal cases and transplants, mostly in the first months. Risk is higher with obesity, fatty liver, diabetes, alcohol or other liver-toxic drugs. ALT or AST over 3 times the limit: 1.2% on 25 mg, 2.6% on 50 mg, 0.5% placebo.",
+    "Suicidal ideation or behaviour (uncommon)",
+    "Mania or hypomania (uncommon)",
+    "Aggression, agitation, hallucinations",
+    "Hepatitis, jaundice, angioedema, urinary retention (rare)"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "dependence": "N",
+   "complex": "N",
+   "onset": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Liver function tests** at baseline, about 3, 6, 12 and 24 weeks, after dose increases, and as indicated",
+   "Symptoms of liver injury (dark urine, pale stools, jaundice, abdominal pain, fatigue)",
+   "Suicidality",
+   "Mood switch to mania"
+  ],
+  "interactions": [
+   "**Contraindicated: potent CYP1A2 inhibitors (fluvoxamine, ciprofloxacin).** Fluvoxamine raises agomelatine exposure about 60-fold.",
+   "Caution with moderate CYP1A2 inhibitors (propranolol, enoxacin) and with oestrogens (several-fold rise).",
+   "Smoking (especially 15 or more a day) and rifampicin may lower levels.",
+   "Alcohol is not advisable.",
+   "No significant interaction with benzodiazepines, lithium, paroxetine, fluconazole or theophylline."
+  ],
+  "pk": {
+   "half": "1 to 2 hours",
+   "notes": [
+    "Absorption 80% or more but absolute bioavailability under 5% (highly variable).",
+    "Peak 1 to 2 hours; no food effect; protein binding 95%.",
+    "Women have higher exposure; oral contraceptives raise levels.",
+    "About 80% leaves in urine as inactive metabolites."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Valdoxan 25 mg film-coated tablets SmPC (emc, UK), text revised 15/04/2026. No US label exists.",
+    "url": "https://www.medicines.org.uk/emc/product/6564/smpc",
+    "date": "2026-12"
+   }
+  ]
+ }
+]

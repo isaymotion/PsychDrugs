@@ -89,7 +89,8 @@
    "Signs of tardive dyskinesia"
   ],
   "interactions": [
-   "**Fluvoxamine** (strong CYP1A2 inhibitor) raises asenapine levels; a lower asenapine dose may be needed.",
+   "**Contraindicated:** severe hepatic impairment (Child-Pugh C); hypersensitivity to asenapine.",
+   "**Fluvoxamine** (strong CYP1A2 inhibitor) raised asenapine exposure modestly at a low fluvoxamine dose; reduce the asenapine dose if needed.",
    "Asenapine roughly doubles **paroxetine** levels (weak CYP2D6 inhibition): halve the paroxetine dose.",
    "Adds to the effect of antihypertensives; avoid other QT-prolonging drugs."
   ],
@@ -274,7 +275,7 @@
    "notes": [
     "Once a day with or without food.",
     "Titrating faster than every 14 days raised adverse effects in trials.",
-    "**Strong CYP3A4 inhibitor** already present (schizophrenia, mania): start 0.5 mg, may go to 0.75 mg; moderate inhibitor: start 0.75 mg, may go to 1.5 mg. Inhibitor added to a stable dose of 1.5 or 3 mg: strong → 0.5 mg, moderate → 0.75 mg; from 4.5 or 6 mg: strong → 0.75 mg, moderate → 1.5 mg. Do not start with an inhibitor in children.",
+    "**CYP3A4 inhibitor already present**: schizophrenia and mania, strong → start 0.5 mg (may go to 0.75 mg), moderate → start 0.75 mg (may go to 1.5 mg); bipolar depression and depression adjunct, strong → 0.5 mg, moderate → 0.75 mg. Inhibitor added to a stable dose of 1.5 or 3 mg: strong → 0.5 mg, moderate → 0.75 mg; from 4.5 or 6 mg: strong → 0.75 mg, moderate → 1.5 mg. Do not start with an inhibitor in children.",
     "CYP3A4 inducers: not recommended.",
     "Because of the long half-life, side effects can appear weeks after a start or dose change, and levels fall only slowly after stopping."
    ]
@@ -447,6 +448,7 @@
    "Abnormal movements"
   ],
   "interactions": [
+   "**Contraindicated:** hypersensitivity to phenothiazines; comatose states; large amounts of CNS depressants (alcohol, barbiturates, opioids).",
    "Do not use **epinephrine** for chlorpromazine-induced hypotension (it can drop blood pressure further); use norepinephrine or phenylephrine.",
    "Strengthens CNS depressants (opioids, barbiturates, anaesthetics, alcohol); reduce their doses.",
    "Raises **propranolol** levels and vice versa; may raise **phenytoin** levels; weakens oral anticoagulants; thiazides add to hypotension.",
@@ -680,7 +682,8 @@
    "CBC if prior low WBC"
   ],
   "interactions": [
-   "**Contraindicated** with other drugs that prolong QT (e.g. dofetilide, sotalol, quinidine, thioridazine, chlorpromazine, pimozide, droperidol, moxifloxacin, mefloquine) and with MAOIs (or within 14 days of one).",
+   "**Contraindicated** in known QT prolongation (including congenital long QT), recent acute myocardial infarction and uncompensated heart failure.",
+   "**Contraindicated** with other drugs that prolong QT (e.g. dofetilide, sotalol, quinidine, thioridazine, chlorpromazine, pimozide, droperidol, moxifloxacin, mefloquine) and with MAOIs (or within 14 days of one; allow at least 3 days after stopping ziprasidone before an MAOI).",
    "Carbamazepine lowers ziprasidone exposure about 35%; ketoconazole raises it 35 to 40%.",
    "Caution with diuretics that lower potassium or magnesium."
   ],
@@ -788,7 +791,7 @@
    "Taper rather than stop abruptly (withdrawal nausea, vomiting, insomnia)"
   ],
   "interactions": [
-   "**Contraindicated with levodopa** (mutual antagonism).",
+   "**Contraindicated:** prolactin-dependent tumours (prolactinoma, breast cancer); phaeochromocytoma; children before puberty; levodopa; hypersensitivity.",
    "Avoid with other QT-prolonging drugs and with causes of bradycardia or low potassium.",
    "Opposes dopamine agonists (bromocriptine, ropinirole). Clozapine may raise amisulpride levels.",
    "Alcohol and CNS depressants add sedation; antihypertensives add hypotension."

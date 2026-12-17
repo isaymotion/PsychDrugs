@@ -1,0 +1,1690 @@
+[
+ {
+  "id": "acamprosate",
+  "name": "Acamprosate",
+  "cls": "substance",
+  "group": "alcohol",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Generic acamprosate delayed-release tablets (brand Campral)"
+   ],
+   "ph": []
+  },
+  "summary": "Delayed-release tablet that helps keep alcohol-dependent patients abstinent once they have stopped drinking. Three times a day, with psychosocial support. **Contraindicated if creatinine clearance is 30 mL/min or less; watch mood and suicidal thoughts.**",
+  "mechanism": "**Glutamate and GABA modulator** (mechanism not fully understood); thought to rebalance excitatory and inhibitory signalling disturbed by long-term drinking. Not metabolised: it is absorbed poorly (about 11% bioavailability), has negligible protein binding, and is cleared by the kidneys as unchanged drug. No effect on CYP enzymes in vitro, so liver interactions are not expected.",
+  "ind": [
+   "aud"
+  ],
+  "indications": {
+   "approved": [
+    "Maintaining abstinence from alcohol in alcohol-dependent adults who are already abstinent when treatment starts, as part of a full programme with psychosocial support",
+    "**Not shown to work** in patients who were not detoxified and abstinent first, or in polysubstance users"
+   ],
+   "other": [
+    "APA 2018 AUD guideline: naltrexone or acamprosate is recommended for moderate to severe AUD (this is the labelled use). Acamprosate is not advised in severe renal impairment, and is not first choice in mild to moderate renal impairment."
+   ]
+  },
+  "boxed": [],
+  "forms": "333 mg delayed-release (enteric-coated) tablets",
+  "dose": {
+   "start": "666 mg (two 333 mg tablets) three times a day",
+   "titration": "None needed. A lower dose may work in some patients. Reduce for renal impairment (below)",
+   "range": "666 mg three times a day; 333 mg three times a day if CrCl is 30 to 50 mL/min",
+   "max": "666 mg three times a day (1,998 mg a day)",
+   "notes": [
+    "**Start as soon as possible after withdrawal is over and the patient is abstinent.** Continue even if the patient relapses.",
+    "With or without food. Trials gave it with meals, and meals are suggested for patients who regularly eat three times a day.",
+    "**CrCl 30 to 50 mL/min: 333 mg three times a day. CrCl 30 or below: contraindicated.**",
+    "It does not reduce alcohol withdrawal symptoms.",
+    "No taper is described in the label."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human studies. Harm to the fetus was seen in rats and rabbits at doses near or above the human dose, not at lower doses. Use only if the benefit justifies the risk.",
+   "lactation": "Passes into rat milk; not known in humans. Use caution.",
+   "renal": "Moderate impairment: peak level about 2 times higher and half-life 1.8 times longer. Severe: about 4 times and 2.6 times. **Reduce dose at CrCl 30 to 50; contraindicated at 30 or below.**",
+   "hepatic": "No dose change in mild to moderate impairment (Child-Pugh A or B).",
+   "elderly": "Only 41 of 4,234 trial patients were 65 or older and none were 75 or older. Check renal function.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "Diarrhoea (16% vs 10% placebo)",
+    "Insomnia (7% vs 7%), asthenia (6% vs 5%), anxiety (6% vs 6%), depression (5% vs 5%)",
+    "Nausea (4% vs 3%), pruritus (4% vs 3%)",
+    "Accidental injury, pain, flatulence, anorexia, dizziness (3% each)",
+    "Dry mouth, paraesthesia, sweating (2%)"
+   ],
+   "serious": [
+    "**Suicide-related events**: 1.4% vs 0.5% in studies of up to 6 months; 2.4% vs 0.8% in year-long studies",
+    "Depression can emerge during treatment; tell family and carers to watch for it",
+    "Acute kidney failure reported after marketing outside the US (at least 3 patients)",
+    "Stopping because of side effects: 8% vs 6%; only diarrhoea was above 1% (2% vs 0.7%)"
+   ]
+  },
+  "profile": {
+   "abuse": "N",
+   "resp": "N",
+   "sedation": "N",
+   "liver": "N",
+   "interact": "N"
+  },
+  "monitoring": [
+   "Mood and suicidal thoughts throughout treatment",
+   "Renal function before starting and during treatment, especially in older patients",
+   "No REMS and no lab schedule beyond renal function in the label"
+  ],
+  "interactions": [
+   "No pharmacokinetic effect from alcohol, diazepam or disulfiram.",
+   "Naltrexone raises acamprosate peak level by 33% and exposure by 25%; no dose change needed.",
+   "Antidepressant users reported more weight gain and more weight loss than placebo users.",
+   "No CYP inhibition or induction in vitro (1A2, 2C9, 2C19, 2D6, 2E1, 3A4). No MAOI contraindication is listed."
+  ],
+  "pk": {
+   "half": "About 20 to 33 hours",
+   "notes": [
+    "Absolute bioavailability about 11%; steady state within 5 days; peak in 3 to 8 hours.",
+    "Food lowers peak by about 42% and exposure by about 23%, which is not clinically significant.",
+    "Volume of distribution 72 to 109 L; negligible protein binding; eliminated unchanged by the kidneys."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Generic label revised",
+    "text": "The generic delayed-release tablet label was revised in May 2025. No safety change was seen in the label.",
+    "source": "Acamprosate calcium DR tablets 333 mg, DailyMed (updated Feb 2026; highlights revised 5/2025)"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Acamprosate calcium delayed-release tablets 333 mg, Major Pharmaceuticals/Glenmark, DailyMed (updated Feb 11, 2026; highlights revised 5/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ae6e79c0-a307-4888-b647-1b7be4cb9127",
+    "date": "2026-12"
+   },
+   {
+    "label": "APA Practice Guideline for Alcohol Use Disorder, 2018",
+    "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "buprenorphine",
+  "name": "Buprenorphine",
+  "cls": "substance",
+  "group": "agonist",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Suboxone (film)",
+    "Zubsolv (sublingual tablet)",
+    "Generic buprenorphine and buprenorphine/naloxone sublingual tablets and film",
+    "Sublocade (monthly injection)",
+    "Brixadi (weekly and monthly injection)"
+   ],
+   "ph": []
+  },
+  "summary": "Partial opioid agonist for opioid use disorder, as daily sublingual or buccal doses or as a long-acting injection (Sublocade, Brixadi). **Wait for objective withdrawal before the first dose, and avoid combining with benzodiazepines or other sedatives. The injections must never be given IV.**",
+  "mechanism": "**Partial mu-opioid agonist.** It relieves withdrawal and craving with a ceiling on its effects. Combination products add naloxone, which is poorly absorbed under the tongue and only matters if the product is injected. Buprenorphine is about 96% protein bound and is metabolised mainly by **CYP3A4** to norbuprenorphine.",
+  "ind": [
+   "oud"
+  ],
+  "indications": {
+   "approved": [
+    "Suboxone film, Zubsolv, and sublingual tablets: opioid dependence, as part of a complete treatment plan with counselling and psychosocial support (adults)",
+    "Sublocade: moderate to severe opioid use disorder in adults who have started treatment with a transmucosal buprenorphine product, with counselling and psychosocial support",
+    "Brixadi: moderate to severe opioid use disorder in adults who have started with a single dose of transmucosal buprenorphine or are already taking buprenorphine",
+    "Pediatric safety and effectiveness not established. Not a treatment for neonatal abstinence syndrome."
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Sublingual tablets, film and Zubsolv: none.",
+   "**Sublocade and Brixadi: risk of serious harm or death with intravenous administration.** Sublocade forms a solid mass on contact with body fluids; Brixadi forms a liquid crystalline gel. Occlusion, local tissue damage and thromboembolic events (including pulmonary emboli) can result.",
+   "Both injections are available only through a REMS. They are dispensed directly to a healthcare provider, never to the patient."
+  ],
+  "forms": "Suboxone film (buprenorphine/naloxone): 2/0.5, 4/1, 8/2, 12/3 mg. Zubsolv SL tablets: 0.7/0.18, 1.4/0.36, 2.9/0.71, 5.7/1.4, 8.6/2.1, 11.4/2.9 mg. Buprenorphine SL tablets: 2 mg, 8 mg. Sublocade: 100 mg/0.5 mL and 300 mg/1.5 mL prefilled syringes. Brixadi weekly: 8, 16, 24, 32 mg; monthly: 64, 96, 128 mg",
+  "dose": {
+   "start": "Short-acting opioids: wait for objective **moderate withdrawal**, at least 6 hours after the last use (combination labels). Suboxone film: day 1 up to 8/2 mg (start 2/0.5 or 4/1 mg, then 2 or 4 mg steps about 2 hours apart). Zubsolv: start 1.4/0.36 mg, day 1 up to 5.7/1.4 mg in 1 to 2 tablet doses 1.5 to 2 hours apart",
+   "titration": "Day 2: Suboxone film up to 16/4 mg once daily (SL tablet study: 8 mg day 1, 16 mg day 2). Zubsolv day 2: single dose up to 11.4/2.9 mg. Adjust from day 3. Zubsolv steps no more than 2.9/0.71 mg",
+   "range": "Film: usual 4/1 to 24/6 mg a day, target 16/4 mg. SL tablets: 4 to 24 mg a day, target 16 mg. Zubsolv: usual 2.9/0.71 to 17.2/4.2 mg a day",
+   "max": "Doses above 24/6 mg (film) or 17.2/4.2 mg (Zubsolv) were not studied in randomised trials and showed no advantage. Injections: see below",
+   "notes": [
+    "**Patients on methadone or other long-acting opioids: use buprenorphine alone for induction** (the combination is not studied well enough), then change to the combination.",
+    "Buprenorphine alone is preferred for induction; the combination is preferred for maintenance. Use of buprenorphine alone unsupervised is limited to patients who cannot tolerate the combination.",
+    "The buprenorphine-alone label says at least 4 hours after short-acting opioids (24 hours after long-acting); the combination labels say 6 hours. Wait for objective withdrawal either way.",
+    "Once daily under the tongue (film: under the tongue or inside the cheek). Do not cut, chew or swallow. No food or drink until dissolved. Zubsolv dissolves in about 5 minutes (median); wait at least 1 hour before brushing teeth.",
+    "Supervised start. Weekly visits in the first month are ideal. No maximum duration.",
+    "Switching film from tablets: same dose first, then adjust. Films are not all bioequivalent to tablets, so do not substitute strengths without the prescriber. Zubsolv 5.7/1.4 mg gives the same buprenorphine as an 8/2 mg Suboxone tablet. Conversion: 2/0.5 to 1.4/0.36; 4/1 to 2.9/0.71; 8/2 to 5.7/1.4; 12/3 to 8.6/2.1; 16/4 to 11.4/2.9.",
+    "**Hepatic:** mild, no change. Moderate, combination may not suit, not for induction, use with caution for maintenance if already stable. Severe: avoid the combination (naloxone exposure rises far more than buprenorphine).",
+    "Stopping: taper to ease withdrawal and warn about relapse risk."
+   ]
+  },
+  "lai": {
+   "product": "**Sublocade** (monthly, subcutaneous): 100 mg or 300 mg. **Brixadi** (weekly 8, 16, 24, 32 mg; monthly 64, 96, 128 mg). **Never IV.** Both are REMS-restricted and dispensed only to a healthcare provider. Sublocade follows the December 2025 label; Brixadi the 2023 label.",
+   "start": "**Sublocade:** if not already on buprenorphine, give a single transmucosal dose and observe for 1 hour for tolerability, then the first injection; recommended start 300 mg. (Older 2022 label required at least 7 days of transmucosal 8 to 24 mg a day first.) **Brixadi:** if not on buprenorphine, give a 4 mg transmucosal test dose when mild to moderate withdrawal is present. If tolerated, give weekly 16 mg, then a further 8 mg within 3 days to reach 24 mg. An extra 8 mg is allowed in week 1 at least 24 hours after the previous injection (total 32 mg). Starting monthly in new patients was not studied. Patients already on buprenorphine can start weekly or monthly.",
+   "maintenance": "**Sublocade:** second injection 300 mg, 1 week to 1 month after the first. Then 100 mg monthly with at least 26 days between doses; raise to 300 mg monthly if the response to 100 mg is poor. Patients stable on 8 to 18 mg a day may get 100 mg as the second dose. **Brixadi** (daily SL dose to weekly / monthly): up to 6 mg to 8 mg / none; 8 to 10 mg to 16 mg / 64 mg; 12 to 16 mg to 24 mg / 96 mg; 18 to 24 mg to 32 mg / 128 mg. Maximum 32 mg a week or 128 mg a month. Weekly doses cannot be combined into a monthly dose.",
+   "overlap": "Both injections need a transmucosal buprenorphine start first (a single observed dose for Sublocade since the 2025 label change; a 4 mg test dose for Brixadi). In the older 2022 Sublocade table, patients stable on 8 to 18 mg a day got 300 mg then 100 mg, and those on 20 to 24 mg got 300 mg twice, before 100 mg monthly.",
+   "missed": "**Sublocade:** give the next dose as soon as possible, then the following dose at least 26 days later. Delays up to 2 weeks are not expected to matter clinically. **Brixadi:** weekly dose may be given up to 2 days early or late; monthly up to 1 week early or late. Beyond that, give the next dose as soon as practically possible."
+  },
+  "special": {
+   "pregnancy": "Human data are limited and show no increased risk of major malformations. Neonatal opioid withdrawal syndrome is expected and treatable. The dose may need to rise. In rats and rabbits, fetal death occurred at about 6 times and 0.3 times the 16 mg a day human dose.",
+   "lactation": "Low levels in milk; the infant gets under 1% of the maternal dose. Watch the infant for drowsiness and breathing difficulty.",
+   "renal": "Sublocade: no trial data; a small IV study found no PK difference on dialysis.",
+   "hepatic": "Mild: no change. Moderate: not recommended for induction. Severe: avoid the combination. Sublocade and Brixadi: not for moderate to severe impairment.",
+   "elderly": "Few patients 65 or older studied. Be cautious and monitor.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "Sublingual tablet trial (16/4 mg, 4 weeks): headache 36.4% (placebo 22.4%), withdrawal syndrome 25.2%, nausea 15.0%, insomnia 14.0%, constipation 12.1%",
+    "Film: oral numbness (hypoesthesia) most common",
+    "Sublocade: constipation 8 to 9.4%, headache 8.5 to 9.4%, nausea 8 to 8.9%, vomiting 5.5 to 9.4%, injection-site pain 7.2%, pruritus 6.6%, fatigue about 6%",
+    "Brixadi: injection-site pain 9.9%, headache 7.5%, constipation 7.5%, nausea 7.0%, injection-site redness 6.6%, pruritus 6.1%, insomnia 5.6%, UTI 5.2%"
+   ],
+   "serious": [
+    "**Respiratory and CNS depression, especially with benzodiazepines or alcohol**",
+    "**Precipitated withdrawal** if given too early; overdose risk in opioid-naive people",
+    "Hepatitis and raised liver enzymes (ALT over 3 times normal in 12.4% on Sublocade 300/300 mg)",
+    "Adrenal insufficiency; serotonin syndrome; anaphylaxis; androgen deficiency (postmarketing)",
+    "Dental problems: caries, tooth fracture, tooth loss",
+    "QTc prolongation of up to 15 msec; orthostatic hypotension",
+    "Neonatal opioid withdrawal syndrome",
+    "**IV injection of Sublocade or Brixadi**: occlusion, tissue damage, pulmonary emboli"
+   ]
+  },
+  "profile": {
+   "abuse": "M",
+   "resp": "M",
+   "sedation": "L",
+   "liver": "M",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Liver function tests before treatment and periodically; for Sublocade and Brixadi, baseline and monthly (especially Sublocade 300 mg)",
+   "Withdrawal and sedation after injections, until stable or improving (Sublocade, December 2025 label)",
+   "Signs of respiratory depression or sedation, especially with other CNS depressants",
+   "QTc risk factors; dental health counselling",
+   "REMS for both injections (Sublocade: SublocadeREMS.com; Brixadi: BRIXADIREMS.com)",
+   "Brixadi: the label says to strongly consider prescribing naloxone at start and renewal"
+  ],
+  "interactions": [
+   "**Benzodiazepines and other CNS depressants, including alcohol:** respiratory depression, sedation, coma, death. Stopping or tapering them is preferred in most cases.",
+   "CYP3A4 inhibitors (erythromycin, ketoconazole, ritonavir, atazanavir) raise levels; consider a lower dose.",
+   "CYP3A4 inducers (rifampin, carbamazepine, phenytoin, phenobarbital) lower levels; consider a higher dose.",
+   "NNRTIs: monitor. Serotonergic drugs: serotonin syndrome risk.",
+   "MAOIs: not recommended, including within 14 days of stopping.",
+   "Muscle relaxants, diuretics, anticholinergics: monitor. The label gives no exact numeric dose changes."
+  ],
+  "pk": {
+   "half": "Transmucosal 24 to 42 hours (SL tablets mean 31 to 35 hours). Sublocade terminal 43 to 60 days. Brixadi weekly 3 to 5 days, monthly 19 to 26 days (apparent)",
+   "notes": [
+    "SL tablets: peak about 1.3 to 1.4 hours at 8 to 16 mg. Naloxone half-life 2 to 12 hours.",
+    "Protein binding about 96% (buprenorphine) and 45% (naloxone). Mostly faecal elimination (69%) over 11 days; 30% in urine.",
+    "Sublocade: peak around 24 hours (median); steady state at 4 to 6 months; average level 2.87 ng/mL (100 mg) and 6.32 ng/mL (300 mg). Levels persist after the last dose: watch for withdrawal for several months; detectable in plasma or urine for 12 months or more. The depot can be surgically removed under local anaesthesia within 14 days of injection (most recent depot only).",
+    "Brixadi: weekly and monthly doses correspond (16/24/32 mg weekly to 64/96/128 mg monthly)."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "X-waiver removed",
+    "text": "**The DATA-Waiver (X-waiver) is no longer needed to prescribe buprenorphine for OUD.** A standard DEA registration is enough, the waiver number is no longer needed on prescriptions, and patient caps are gone. From **mid-2023**, new and renewing DEA registrants must attest to 8 hours of substance use disorder training (MATE Act). Sources give slightly different start dates for the training rule. Methadone is not affected.",
+    "source": "SAMHSA MAT Act page; DEA Dear Registrant letter, Jan 12, 2023"
+   },
+   {
+    "year": "2023",
+    "title": "Brixadi approved",
+    "text": "Brixadi (weekly and monthly buprenorphine injection) was approved in May 2023 with a REMS. Label revised again in December 2023. The REMS was last updated in March 2025 and is still required.",
+    "source": "Brixadi label (Braeburn, revised 05/2023 and 12/2023); Brixadi REMS document, 2026"
+   },
+   {
+    "year": "2025",
+    "title": "Sublocade faster start, more injection sites",
+    "text": "From the February 2025 label change, Sublocade can start after a **single transmucosal dose with 1 hour of observation**. Sites now include abdomen, thigh, buttock and back of the upper arm. Further label update in December 2025.",
+    "source": "Indivior release, Feb 24, 2025; Sublocade PI (revised 12/2025)"
+   },
+   {
+    "year": "2025",
+    "title": "Suboxone and Zubsolv labels updated",
+    "text": "The May 2025 labels no longer carry the old DATA-waiver prescriber text.",
+    "source": "Suboxone and Zubsolv FDA labels (revised 05/2025)"
+   }
+  ],
+  "sources": [
+   {
+    "label": "SUBOXONE film, Indivior, FDA label revised 05/2025",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022410s056lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "ZUBSOLV sublingual tablets, Orexo, FDA label revised 05/2025",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204242s031lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Buprenorphine sublingual tablets, generic, DailyMed (revised Oct 16, 2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22412030-a641-28d8-e063-6294a90a2fef",
+    "date": "2026-12"
+   },
+   {
+    "label": "SUBLOCADE prescribing information, Indivior, revised 12/2025",
+    "url": "https://www.indivior.com/dam/documents/our-products/country-medicines/us/Sublocade_PI.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "SUBLOCADE FDA label, revised 06/2022 (older initiation rules, depot removal, PK)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/209819s020lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "BRIXADI FDA label, revised 05/2023",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/210136Orig1s000Lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "BRIXADI FDA label, revised 12/2023 (conversion table)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/210136Orig1s004correctedlbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "BRIXADI REMS document (REMS update 03/2025), FDA 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210136s008lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "SAMHSA: MAT Act (X-waiver removal, 8-hour training)",
+    "url": "https://www.samhsa.gov/substance-use/treatment/resources/mat-act",
+    "date": "2026-12"
+   },
+   {
+    "label": "DEA Dear Registrant letter, Jan 12, 2023 (X-waiver elimination)",
+    "url": "https://deadiversion.usdoj.gov/pubs/docs/dear-registrant-AM-01122023.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Indivior: FDA approves Sublocade label changes, Feb 24, 2025",
+    "url": "https://www.indivior.com/latest/news/2025/indivior-announces-fda-approval-of-label-changes-for-sublocade-injection",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "disulfiram",
+  "name": "Disulfiram",
+  "cls": "substance",
+  "group": "alcohol",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Antabuse",
+    "Generic disulfiram tablets"
+   ],
+   "ph": []
+  },
+  "summary": "Daily tablet that makes drinking alcohol cause a severe, unpleasant reaction, to support enforced sobriety. **Never give to an intoxicated patient or without the patient's full knowledge. Can cause liver failure.**",
+  "mechanism": "Blocks **acetaldehyde dehydrogenase**, so blood acetaldehyde rises 5 to 10 times after alcohol. This causes the disulfiram-alcohol reaction. It does not change how fast alcohol is cleared. It is slowly absorbed and slowly eliminated, so alcohol sensitivity lasts 1 to 2 weeks after the last dose.",
+  "ind": [
+   "aud"
+  ],
+  "indications": {
+   "approved": [
+    "Adults: aid in managing selected chronic alcohol patients who want to stay in a state of enforced sobriety so that supportive and psychotherapeutic treatment can be applied. **It is not a cure.**"
+   ],
+   "other": [
+    "APA 2018 AUD guideline: for moderate to severe AUD in patients who want abstinence and prefer it, or who cannot take or did not respond to naltrexone and acamprosate. They must have no contraindications and understand the risk of drinking on disulfiram.",
+    "Cocaine use disorder: a Cochrane review (13 trials, 1,191 participants) found disulfiram may increase point abstinence versus placebo or no medicine (low certainty). It had little or no effect on amount of use, continuous abstinence or dropout. Evidence on adverse events was very uncertain."
+   ]
+  },
+  "boxed": [
+   "**Never give disulfiram to a patient who is intoxicated, or without the patient's full knowledge.** The physician should instruct relatives."
+  ],
+  "forms": "Tablets 250 mg and 500 mg",
+  "dose": {
+   "start": "Up to 500 mg once a day for 1 to 2 weeks, morning or bedtime (can lower the dose if sedation)",
+   "titration": "Then reduce to the maintenance dose",
+   "range": "Maintenance average 250 mg a day (range 125 to 500 mg)",
+   "max": "500 mg a day",
+   "notes": [
+    "**Start only after at least 12 hours without alcohol.**",
+    "Continue until the patient is fully recovered socially and has a basis for self-control; this can take months or years.",
+    "The old alcohol-test reaction is largely abandoned. The label says never to give it to patients over 50, and only under supervision in hospital or similar if used.",
+    "Elderly: use the low end of the range.",
+    "No taper is specified."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safe use not established. Use only if the benefit outweighs the risk.",
+   "lactation": "Not known if excreted in milk; the label advises it should not be given to nursing mothers.",
+   "renal": "Use caution in chronic or acute nephritis. No dose numbers are given.",
+   "hepatic": "Use caution in cirrhosis or hepatic insufficiency; hepatotoxicity is a warning for all patients. No dose numbers are given.",
+   "elderly": "Start at the low end of the range.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "Early drowsiness, fatigue, headache",
+    "Metallic taste",
+    "Impotence, acneform skin eruptions",
+    "Frequencies are not given in the label"
+   ],
+   "serious": [
+    "**Hepatotoxicity, including liver failure needing transplant or causing death, even after months of treatment**",
+    "**Disulfiram-alcohol reaction**: flushing, throbbing headache, breathlessness, nausea, vomiting, sweating, chest pain, palpitations, low blood pressure, fainting. Severe cases: cardiovascular collapse, MI, arrhythmia, heart failure, convulsions, death. It lasts 30 to 60 minutes, or hours if severe.",
+    "Reactions can occur with alcohol up to 14 days after the last dose",
+    "Optic neuritis, peripheral neuritis, polyneuritis",
+    "Psychotic reactions (high dose, with metronidazole or isoniazid, or from unmasked psychosis)",
+    "Skin eruptions; cholestatic or fulminant hepatitis"
+   ]
+  },
+  "profile": {
+   "abuse": "N",
+   "resp": "N",
+   "sedation": "L",
+   "liver": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Liver function tests at baseline and follow-up (the label suggests 10 to 14 days)",
+   "Full blood count and serum chemistries",
+   "Watch for psychosis, neuritis and signs of hepatitis",
+   "Give the patient an identification card about the alcohol reaction; advise avoiding hidden alcohol (cough syrups, tonics)"
+  ],
+  "interactions": [
+   "**Contraindicated with metronidazole, paraldehyde, and alcohol or alcohol-containing products** (cough syrups, tonics).",
+   "Phenytoin: check baseline levels and watch for a rise.",
+   "Warfarin and other oral anticoagulants: PT may rise; adjust on starting and stopping.",
+   "Isoniazid: watch for unsteady gait or mental change; stop disulfiram if they occur.",
+   "Barbiturates: used together without problems, but consider abuse potential.",
+   "Benzodiazepines, tricyclics and MAOIs are not mentioned in this label.",
+   "Contraindicated in severe myocardial disease and psychoses."
+  ],
+  "pk": {
+   "half": "Not given in the label",
+   "notes": [
+    "Slowly absorbed and slowly eliminated.",
+    "No tolerance develops. Alcohol sensitivity persists 1 to 2 weeks after the last dose.",
+    "Disulfiram-alcohol reaction is fully developed at a blood alcohol level of 50 mg/100 mL; unconsciousness is usual at 125 to 150 mg/100 mL."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Disulfiram tablets USP, Sigmapharm Laboratories, label effective Aug 20, 2024 (FDALabel mirror)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/40f5497f-fe84-43b2-8ff4-32d59edf3917/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "APA Practice Guideline for Alcohol Use Disorder, 2018",
+    "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane review CD007024: disulfiram for cocaine dependence (Traccis et al., Jan 2024)",
+    "url": "https://www.cochrane.org/CD007024",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "methadone",
+  "name": "Methadone",
+  "cls": "substance",
+  "group": "agonist",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Dolophine (tablets)",
+    "Methadose (tablets, dispersible 40 mg, oral concentrate)",
+    "Diskets (dispersible tablets)",
+    "Generic methadone tablets, tablets for oral suspension and oral concentrate"
+   ],
+   "ph": []
+  },
+  "summary": "Long-acting full opioid agonist for opioid use disorder (and, for the 5 and 10 mg tablets, severe pain). In the US, treatment of opioid addiction is dispensed only through certified opioid treatment programmes. **Start low and titrate slowly. QT prolongation, respiratory depression, and sedative interactions are the main risks.**",
+  "mechanism": "**Full mu-opioid agonist** with a long and variable half-life, which allows once-daily dosing. It is metabolised by N-demethylation through **CYP3A4, 2B6, 2C19, 2C9 and 2D6**, so many drugs change its levels. About 85 to 90% protein bound.",
+  "ind": [
+   "oud",
+   "detox",
+   "pain"
+  ],
+  "indications": {
+   "approved": [
+    "Tablets 5 and 10 mg: severe and persistent pain needing an opioid when alternatives are inadequate (not as needed)",
+    "Tablets 5 and 10 mg: detoxification treatment of opioid addiction (heroin or other morphine-like drugs)",
+    "Tablets 5 and 10 mg: maintenance treatment of opioid addiction, with appropriate social and medical services",
+    "Oral concentrate 10 mg/mL and the 40 mg dispersible tablets: only detoxification and maintenance treatment of opioid addiction",
+    "Adults. Under 18: not established.",
+    "**Treatment of opioid addiction may be dispensed only by SAMHSA-certified opioid treatment programmes (42 CFR 8.12), by mouth only.** Exceptions: inpatient care for another condition, and an emergency period of up to 3 days."
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Tablets: addiction, abuse and misuse; life-threatening respiratory depression; accidental ingestion; risks from use with benzodiazepines or other CNS depressants; neonatal opioid withdrawal syndrome; Opioid Analgesic REMS; **life-threatening QT prolongation**; interactions with drugs affecting cytochrome P450; conditions for distribution and use of methadone for opioid addiction treatment.",
+   "Products for opioid addiction only (concentrate, dispersible tablets): respiratory depression, QT prolongation, accidental ingestion, abuse potential, CYP450 interactions, benzodiazepine and CNS depressant risks, and the opioid treatment programme restriction."
+  ],
+  "forms": "Tablets 5 and 10 mg. Oral concentrate 10 mg/mL (30 mL or 1 L bottles, raspberry; oral use only, never inject). Dispersible tablets or tablets for oral suspension 40 mg, cross-scored: dissolve in about 120 mL (4 oz) of water, orange juice or other acidic fruit drink; do not chew or swallow whole",
+  "dose": {
+   "start": "Opioid addiction: a single **20 to 30 mg** dose under supervision. The initial dose should not exceed 30 mg",
+   "titration": "If withdrawal persists after 2 to 4 hours, give 5 to 10 mg more. Label: first-day total **should not ordinarily exceed 40 mg**. Short-term detoxification: titrate to about 40 mg a day in divided doses, then taper after 2 to 3 days",
+   "range": "Maintenance: clinical stability is most often reached at 80 to 120 mg a day",
+   "max": "No absolute maximum is labelled. QT prolongation cases were mostly at doses above 200 mg a day",
+   "notes": [
+    "**First-day limit: the label says not ordinarily above 40 mg. The 2024 federal OTP rule (42 CFR 8.12(h)(3)(ii), effective April 2, 2024) caps day 1 at 50 mg, with more only if the OTP practitioner documents a medical rationale** (for example, a verified higher dose at a transferring programme).",
+    "Take-home doses (42 CFR 8.12(i)(3), 2024 rule): days 1 to 14, up to 7 days of take-home; from day 15, up to 14 days; from day 31, up to 28 days. These are caps, and decisions rest on clinical judgement.",
+    "Medically supervised withdrawal: cut the established dose by under 10% at a time, with 10 to 14 days between reductions.",
+    "Pregnancy: clearance rises and trough levels fall, so higher or split doses may be needed.",
+    "Acute pain in maintenance patients may need higher or more frequent doses.",
+    "Pain (tablets): steady state takes 3 to 5 days; titrate no more often than every 3 to 5 days (some patients up to 12 days). Parenteral-to-oral conversion is 1 mg to 2 mg.",
+    "**Methadone is not affected by the removal of the buprenorphine X-waiver**: it still needs an opioid treatment programme.",
+    "Elderly and hepatic or renal impairment: start low, titrate slowly, monitor."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Most data show no increased risk of major malformations. Neonatal opioid withdrawal syndrome is expected and treatable. Trough levels fall and clearance rises, so higher or divided doses may be needed.",
+   "lactation": "Monitor the breastfed infant for drowsiness and breathing difficulty.",
+   "renal": "Not extensively studied. Start at lower doses, titrate slowly, and consider longer dosing intervals. No numeric thresholds.",
+   "hepatic": "Not extensively studied. Start at lower doses, titrate slowly and monitor. No numeric thresholds.",
+   "elderly": "Start low and titrate slowly.",
+   "pediatric": "Not established under 18."
+  },
+  "effects": {
+   "common": [
+    "Lightheadedness, dizziness, sedation",
+    "Nausea, vomiting",
+    "Sweating",
+    "No percentages are given in the label"
+   ],
+   "serious": [
+    "**Life-threatening respiratory depression**, especially with benzodiazepines or other CNS depressants",
+    "**QT prolongation and torsades de pointes**, mostly at more than 200 mg a day. Risk factors: low potassium or magnesium, cardiac hypertrophy, diuretics, conduction abnormalities, other QT-prolonging drugs. Use in known QT prolongation has not been studied systematically.",
+    "Addiction, abuse and misuse; accidental ingestion",
+    "Neonatal opioid withdrawal syndrome",
+    "Adrenal insufficiency; serotonin syndrome; low blood pressure with phenothiazines or anaesthetics"
+   ]
+  },
+  "profile": {
+   "abuse": "H",
+   "resp": "H",
+   "sedation": "M",
+   "liver": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Close monitoring during start and titration, especially in patients with QT risk factors (the schedule for ECGs is not stated in the label)",
+   "Watch for sedation and breathing problems, especially after dose or drug changes",
+   "Tell patients and carers about naloxone or nalmefene and strongly consider prescribing it. Naloxone wears off sooner than methadone, so keep monitoring until spontaneous breathing is reliably restored.",
+   "Counsel on safe storage (Opioid Analgesic REMS: providers are strongly encouraged to complete the education)",
+   "Check other drugs for CYP and QT interactions whenever the regimen changes"
+  ],
+  "interactions": [
+   "**Contraindicated:** significant respiratory depression; acute or severe bronchial asthma in an unmonitored setting; known or suspected GI obstruction, including paralytic ileus; hypersensitivity.",
+   "**Benzodiazepines and other CNS depressants:** profound sedation, respiratory depression, coma, death.",
+   "CYP3A4, 2B6, 2C19, 2C9 and 2D6 inhibitors raise methadone levels. **Stopping** a CYP3A4, 2B6, 2C19 or 2C9 inducer can also raise levels. Exact numbers are not given in the label.",
+   "Serotonergic drugs (SSRIs, SNRIs, tricyclics, tramadol, MAOIs): serotonin syndrome. Avoid MAOIs within 14 days of stopping.",
+   "**Buprenorphine and other mixed agonist-antagonist or partial agonist opioids: avoid** (risk of precipitated withdrawal).",
+   "QT-prolonging drugs: use caution."
+  ],
+  "pk": {
+   "half": "Terminal 8 to 59 hours (highly variable)",
+   "notes": [
+    "Oral bioavailability 36 to 100%; peak in 1 to 7.5 hours; protein binding 85 to 90%, mainly to alpha-1 acid glycoprotein.",
+    "Steady state takes 3 to 5 days. Analgesic effect lasts 4 to 8 hours, much shorter than the half-life."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "Federal OTP rule (42 CFR Part 8)",
+    "text": "The final rule (89 FR 7528, published Feb 2, 2024) took effect **April 2, 2024**, with a compliance date of October 2, 2024. It caps the first-day dose at 50 mg unless a medical rationale is documented, and sets take-home caps of 7 days (days 1 to 14), 14 days (from day 15) and 28 days (from day 31). It removed the one-year opioid-use-history requirement, lets methadone start by audio-visual telehealth (audio-only if audio-visual is not feasible and the patient is with a licensed practitioner), and extended the interim treatment window from 120 to 180 days. The term is now medications for the treatment of opioid use disorder.",
+    "source": "Federal Register, 89 FR 7528; SAMHSA 42 CFR Part 8 pages"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Methadone HCl tablets 5/10 mg, SpecGx, DailyMed (revised 4/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eddf7077-02fb-4771-9823-31984f4ff2bb",
+    "date": "2026-12"
+   },
+   {
+    "label": "Methadone HCl oral concentrate 10 mg/mL, SpecGx, DailyMed (revised 7/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14f7b1d8-344a-4eaa-a1bf-bc1a00c3ab58",
+    "date": "2026-12"
+   },
+   {
+    "label": "Methadose dispersible tablets 40 mg and methadone tablets for oral suspension, SpecGx (effective 2026-08-04), FDALabel",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/544483e6-6f9d-4371-9e93-313e54e0ea05/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Medications for the Treatment of Opioid Use Disorder, final rule, 89 FR 7528 (Feb 2, 2024), Federal Register",
+    "url": "https://www.federalregister.gov/documents/2024/02/02/2024-01693/medications-for-the-treatment-of-opioid-use-disorder",
+    "date": "2026-12"
+   },
+   {
+    "label": "Same final rule, govinfo HTML (42 CFR 8.12 text)",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2024-02-02/html/2024-01693.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "SAMHSA: 42 CFR Part 8 changes",
+    "url": "https://www.samhsa.gov/substance-use/treatment/opioid-treatment-program/42-cfr-part-8/changes",
+    "date": "2026-12"
+   },
+   {
+    "label": "SAMHSA: 42 CFR Part 8 FAQs (updated 03/30/2026)",
+    "url": "https://www.samhsa.gov/substance-use/treatment/opioid-treatment-program/42-cfr-part-8/faqs",
+    "date": "2026-12"
+   },
+   {
+    "label": "Epstein Becker Green summary of the 2024 SAMHSA OTP final rule",
+    "url": "https://www.ebglaw.com/health-law-advisor/samhsa-final-rule-regarding-otps-expands-access-increases-flexibility-for-patients",
+    "date": "2026-12"
+   },
+   {
+    "label": "SAMHSA: MAT Act (methadone not affected by X-waiver removal)",
+    "url": "https://www.samhsa.gov/substance-use/treatment/resources/mat-act",
+    "date": "2026-12"
+   },
+   {
+    "label": "eCFR 42 CFR 8.12 (opioid treatment programme standards, 2024 rule)",
+    "url": "https://www.ecfr.gov/current/title-42/chapter-I/subchapter-A/part-8/subpart-C/section-8.12",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "naltrexone",
+  "name": "Naltrexone",
+  "cls": "substance",
+  "group": "antagonist",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Vivitrol (monthly injection)",
+    "Generic naltrexone tablets"
+   ],
+   "ph": []
+  },
+  "summary": "Opioid blocker for alcohol dependence and for staying opioid-free after detox. Daily tablet or monthly injection. **Must be opioid-free first; no help for pain or withdrawal.**",
+  "mechanism": "**Competitive opioid-receptor antagonist.** It blocks the effects of opioids taken from outside, so it gives no opioid effect of its own. Tablets are mostly cleared on first pass (oral bioavailability 5 to 40%) and converted to the active 6-beta-naltrexol. The injection releases from microspheres over a month. Not metabolised by CYP enzymes.",
+  "ind": [
+   "aud",
+   "relapse"
+  ],
+  "indications": {
+   "approved": [
+    "Tablets: alcohol dependence; blocking the effects of opioids given from outside",
+    "Vivitrol injection: alcohol dependence in patients who can stay abstinent as outpatients before starting and are not actively drinking at the first dose",
+    "Vivitrol injection: preventing relapse to opioid dependence after opioid detoxification"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 50 mg. Vivitrol 380 mg vial: powder for extended-release injectable suspension (given by a health professional)",
+  "dose": {
+   "start": "Tablets, alcohol dependence: 50 mg once a day. Tablets, opioid blockade: 25 mg first; if no withdrawal after 1 hour, 50 mg. Vivitrol: 380 mg",
+   "titration": "Tablets need no titration beyond the first-dose test. Alternative tablet schedules: 50 mg on weekdays plus 100 mg on Saturday, 100 mg every other day, or 150 mg every third day. Vivitrol: no titration",
+   "range": "Tablets 50 mg a day; Vivitrol 380 mg every 4 weeks",
+   "max": "Single oral doses above 50 mg carry a higher risk of liver injury. Vivitrol: one 380 mg dose every 4 weeks",
+   "notes": [
+    "**Be sure the patient is opioid-free before the first dose.** Short-acting opioids: at least 7 to 10 days. After buprenorphine or methadone: up to 2 weeks. Otherwise withdrawal can be precipitated.",
+    "Tablet label: confirm by urine opioid screen or a naloxone challenge if there is any doubt (IV 0.2 mg, watch 30 seconds, then 0.6 mg, watch 20 minutes; or SC 0.8 mg, watch 20 minutes). If positive, repeat in 24 hours.",
+    "Alcohol dependence with tablets was studied for up to 12 weeks.",
+    "Vivitrol does not need oral naltrexone first. The label advises counselling on overdose-reversal drugs (naloxone, nalmefene) at each injection and strongly considering a prescription for them.",
+    "Blocked receptors can be overcome by large opioid doses: **risk of overdose** when the blockade wears off or if the patient tries to override it. No taper is stated for stopping."
+   ]
+  },
+  "lai": {
+   "product": "**Vivitrol** (naltrexone extended-release injectable suspension) 380 mg per vial. **Deep gluteal IM only**, alternating buttocks, by a health professional. Aspirate before injecting; customised needles of 1.5 or 2 inches are supplied, so choose by body habitus. Store at 2 to 8 C (up to 7 days at 25 C or below).",
+   "start": "**380 mg IM.** Oral naltrexone first is not required. For opioid dependence the patient should be opioid-free for 7 to 10 days; switching from buprenorphine or methadone may cause withdrawal for up to 2 weeks.",
+   "maintenance": "**380 mg every 4 weeks.** The label advises the same schedule for alcohol dependence and for opioid relapse prevention.",
+   "overlap": "No oral overlap is needed. The key is an **opioid-free period** of 7 to 10 days before the first injection (up to 2 weeks after buprenorphine or methadone), plus a clean urine screen or negative naloxone challenge if in doubt.",
+   "missed": "Give the next dose as soon as possible."
+  },
+  "special": {
+   "pregnancy": "Human data are insufficient. Animal studies showed early fetal loss at exposures about 2 to 11 times the human dose (oral label: rats 30 mg/kg/day, rabbits 60 mg/kg/day).",
+   "lactation": "Naltrexone and 6-beta-naltrexol pass into milk (injection label). Oral label: unknown, use caution.",
+   "renal": "Vivitrol: no change in mild impairment (CrCl 50 to 80 mL/min); use caution in moderate or severe, where it is not studied. Tablets: caution.",
+   "hepatic": "Vivitrol: no change in Child-Pugh A or B; severe not studied. Tablet exposure rises about 5-fold in compensated and 10-fold in decompensated cirrhosis.",
+   "elderly": "Too few patients over 65 in the alcohol trials (2.6%) to say.",
+   "pediatric": "Not established under 18."
+  },
+  "effects": {
+   "common": [
+    "Nausea (33% vs 11% placebo with Vivitrol in alcohol trials; about 10% with tablets)",
+    "Injection-site induration (35%) and pain (17%)",
+    "Headache (25% vs 18%), dizziness or syncope (13% vs 4%), vomiting (14% vs 6%), diarrhoea (13%)",
+    "Opioid trial: raised ALT (13%) and AST (10%), nasopharyngitis, insomnia (6%)",
+    "Tablets: nervousness, tiredness, insomnia, anxiety (2 to 4% each)"
+   ],
+   "serious": [
+    "**Injection-site reactions** including necrosis that may need surgical excision",
+    "**Precipitated opioid withdrawal** if not opioid-free",
+    "**Opioid overdose** after the blockade fades, or from taking large opioid doses to override it",
+    "Hepatotoxicity (transaminases rose in 19% of obese subjects on 300 mg a day vs 0%)",
+    "Depressed mood (10% vs 5%) and suicidal events (1% vs 0%) in alcohol trials",
+    "Eosinophilic pneumonia; hypersensitivity and anaphylaxis",
+    "Opioid analgesics may not work for pain while on treatment"
+   ]
+  },
+  "profile": {
+   "abuse": "N",
+   "resp": "N",
+   "sedation": "L",
+   "liver": "M",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Confirm no opioid use before the first dose (history, urine screen, naloxone challenge if unsure)",
+   "No routine LFT schedule in the injection label; stop and investigate for signs of acute hepatitis (dark urine, jaundice, abdominal pain)",
+   "Mood and suicidal thoughts at every visit",
+   "Injection site: pain, swelling, hardness, blistering that persists",
+   "Counsel on overdose risk and overdose-reversal drugs",
+   "Opioid immunoassays may be affected by cross-reactivity (injection label)"
+  ],
+  "interactions": [
+   "**Contraindicated with opioid analgesics**, current physiological opioid dependence, acute opioid withdrawal, or a positive opioid screen or failed naloxone challenge.",
+   "Opioid-containing cough, cold, antidiarrhoeal and analgesic products will not work.",
+   "Not a CYP substrate, inhibitor or inducer of CYP3A4 or 1A2 (injection label).",
+   "Tablet label: **thioridazine** with naltrexone caused lethargy and somnolence; safety with disulfiram not known; avoid combining two potentially liver-toxic drugs."
+  ],
+  "pk": {
+   "half": "Tablets: naltrexone about 4 hours, 6-beta-naltrexol about 13 hours. Vivitrol: 5 to 10 days (both)",
+   "notes": [
+    "Tablets peak within 1 hour; more than 98% is metabolised, with oral bioavailability of 5 to 40%.",
+    "Vivitrol: first peak about 2 hours, second peak 2 to 3 days later; levels last more than a month. Protein binding 21%. Mostly excreted by the kidney."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Vivitrol overdose-reversal counselling",
+    "text": "The Vivitrol label sections on dosing and opioid overdose vulnerability were updated in December 2025. At each injection **counsel on overdose-reversal agents** (naloxone, nalmefene) and strongly consider prescribing one.",
+    "source": "Vivitrol prescribing information (Alkermes, revised 05/2026)"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Vivitrol prescribing information (Alkermes, revised 05/2026)",
+    "url": "https://labeling.alkermes.com/uspi_vivitrol.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Naltrexone hydrochloride tablets 50 mg, DailyMed (SpecGx product, repackager label, revised 05/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cbd0cad-7c56-ac0a-e063-6294a90a80e4",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "varenicline",
+  "name": "Varenicline",
+  "cls": "substance",
+  "group": "smoking",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Chantix",
+    "Generic varenicline"
+   ],
+   "ph": []
+  },
+  "summary": "Tablet for quitting smoking, started a week before the quit date and taken for 12 weeks. Nausea is the main side effect. The boxed warning on neuropsychiatric events was removed in 2016, but mood and behaviour still need watching.",
+  "mechanism": "**Partial agonist at the nicotinic acetylcholine receptor.** Little is metabolised: about 92% leaves unchanged in the urine, so drug interactions are minimal.",
+  "ind": [
+   "smoking"
+  ],
+  "indications": {
+   "approved": [
+    "Aid to smoking cessation treatment, adults (Chantix)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 0.5 mg and 1 mg (film-coated). The nasal spray Tyrvaya (0.03 mg per spray) contains varenicline but is for dry eye only",
+  "dose": {
+   "start": "0.5 mg once a day on days 1 to 3",
+   "titration": "Days 4 to 7: 0.5 mg twice a day. From day 8: 1 mg twice a day. Dose may be lowered if not tolerated",
+   "range": "1 mg twice a day",
+   "max": "1 mg twice a day (0.5 mg twice a day in severe renal impairment)",
+   "notes": [
+    "Treatment lasts 12 weeks. **If the patient has quit, a further 12 weeks is recommended.**",
+    "Flexible quit date: start 1 week before the quit date, or start and quit sometime between days 8 and 35.",
+    "Gradual approach: cut smoking by 50% from baseline in weeks 1 to 4, by a further 50% in weeks 5 to 8, and be abstinent by week 12; total 24 weeks.",
+    "Severe renal impairment (CrCl under 30 mL/min): start 0.5 mg once a day, maximum 0.5 mg twice a day. Dialysis (end-stage renal disease): maximum 0.5 mg once a day. Mild to moderate renal impairment and hepatic impairment: no change.",
+    "A taper is not stated in the label."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Data neither establish nor exclude a risk. Major malformations were 3.6% in one varenicline cohort.",
+   "lactation": "No human milk data. Monitor the infant for seizures and excessive vomiting.",
+   "renal": "Severe (CrCl under 30 mL/min): lower doses, see notes. Dialysis: 0.5 mg once a day at most.",
+   "hepatic": "No dose adjustment.",
+   "elderly": "No adjustment; watch renal function.",
+   "pediatric": "Not recommended: efficacy was not shown in patients 16 and under."
+  },
+  "effects": {
+   "common": [
+    "**Nausea**: 30% on 1 mg twice a day vs 10% placebo",
+    "Abnormal dreams, constipation, flatulence and vomiting (each over 5% and at least twice placebo)",
+    "Stopped for side effects: 12% vs 10% on placebo"
+   ],
+   "serious": [
+    "**Neuropsychiatric events**, including suicidal thoughts: stop and call the prescriber for agitation, low mood, behaviour change or suicidal thinking",
+    "Seizures",
+    "Accidental injury; sleepwalking",
+    "Cardiovascular events",
+    "Angioedema and hypersensitivity; serious skin reactions",
+    "Alcohol interaction (section 5.3)"
+   ]
+  },
+  "profile": {
+   "abuse": "N",
+   "resp": "N",
+   "sedation": "L",
+   "liver": "N",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Mood, behaviour and suicidal thoughts during treatment, and when stopping",
+   "Tell patients to stop and call at once for agitation, depressed mood or suicidal thoughts",
+   "Rash, mouth or face swelling: stop the drug",
+   "Renal function in older patients and in those with kidney disease",
+   "No laboratory tests or REMS are required"
+  ],
+  "interactions": [
+   "No clinically meaningful pharmacokinetic interactions.",
+   "**Transdermal nicotine** plus varenicline caused more side effects (36% stopped vs 6% on nicotine patch plus placebo).",
+   "Quitting smoking can change levels or needs for **theophylline, warfarin and insulin**: monitor.",
+   "Alcohol: the label has a warning on alcohol interaction (section 5.3)."
+  ],
+  "pk": {
+   "half": "About 24 hours",
+   "notes": [
+    "Peak 3 to 4 hours after a dose. Minimal metabolism; 92% excreted unchanged in urine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Chantix prescribing information (Pfizer, revised 9/2025; Medication Guide 6/2025)",
+    "url": "https://labeling.pfizer.com/showlabeling.aspx?id=557",
+    "date": "2026-12"
+   },
+   {
+    "label": "Boxed warning removed on smoking cessation medication (Pharmacy Times, 19 Dec 2016)",
+    "url": "https://www.pharmacytimes.com/view/boxed-warning-removed-on-smokingcessation-medication",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tyrvaya (varenicline nasal spray) label, rev 10/2021",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/213978s000lbl.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "atomoxetine",
+  "name": "Atomoxetine",
+  "cls": "stimulants",
+  "group": "nonstim",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Strattera",
+    "Generic atomoxetine"
+   ],
+   "ph": []
+  },
+  "summary": "Non-stimulant, once-daily ADHD capsule that is not a controlled drug. Slow to work, causes nausea and appetite loss, and **carries a boxed warning for suicidal thoughts in children and adolescents.** Big interaction with paroxetine and fluoxetine.",
+  "mechanism": "**Selective norepinephrine reuptake inhibitor.** Cleared mainly by CYP2D6, so exposure varies widely: poor metabolisers have a half-life of about 21.6 hours versus 5.2 hours in extensive metabolisers, and strong CYP2D6 inhibitors raise levels sharply.",
+  "ind": [
+   "adhd"
+  ],
+  "indications": {
+   "approved": [
+    "ADHD in adults and children 6 years and older, as part of a total treatment programme"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Suicidal thoughts in children and adolescents (the label's pediatric patients aged 6 and over): monitor closely for suicidality, clinical worsening and behaviour change, especially at the start or when the dose changes. Consider stopping if suicidality emerges."
+  ],
+  "forms": "Capsules 10, 18, 25, 40, 60, 80, 100 mg",
+  "dose": {
+   "start": "Children under 70 kg: 0.5 mg/kg a day. Children 70 kg or more and adults: 40 mg a day",
+   "titration": "Children under 70 kg: increase after at least 3 days to the target of 1.2 mg/kg a day. 70 kg or more and adults: increase to the target of 80 mg a day",
+   "range": "Under 70 kg: 1.2 mg/kg a day. 70 kg or more and adults: 80 mg a day",
+   "max": "Under 70 kg: 1.4 mg/kg a day or 100 mg, whichever is less. 70 kg or more and adults: 100 mg a day (go to 100 mg after a further 2 to 4 weeks if response to 80 mg is suboptimal)",
+   "notes": [
+    "**Screen for bipolar disorder first.**",
+    "Give once a day in the morning, or split into morning and late afternoon or early evening doses. With or without food. **Swallow whole; do not open the capsule.**",
+    "No added benefit above 1.2 mg/kg a day.",
+    "**Hepatic impairment**: Child-Pugh B: 50% of the usual start and target doses; Child-Pugh C: 25%.",
+    "**CYP2D6 poor metabolisers or on a strong CYP2D6 inhibitor**: start and target doses are unchanged, but wait 4 weeks between steps if there is no improvement. Genetic testing may be considered.",
+    "MAOIs: wait at least 14 days in either direction. Missed dose: take it as soon as remembered without exceeding the daily total. No taper is needed when stopping."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Human data are insufficient; animal studies showed developmental effects. A pregnancy registry exists (1-866-961-2388).",
+   "lactation": "No human milk data.",
+   "renal": "Not stated in the label.",
+   "hepatic": "**Reduce the dose** in Child-Pugh B (50%) and C (25%); exposure is about 2 times higher in moderate and 4 times higher in severe impairment.",
+   "elderly": "Not evaluated; few patients were 65 or older.",
+   "pediatric": "Established from age 6. **Boxed warning for suicidality.** Height and weight should be followed."
+  },
+  "effects": {
+   "common": [
+    "Children: headache 19%, abdominal pain 18%, **decreased appetite 16% (vs 4%)**, somnolence 11%, vomiting 11%, nausea 10%",
+    "Adults: **nausea 26% (vs 6%)**, dry mouth 20%, decreased appetite 16%, insomnia 15%, fatigue 10%",
+    "Adults: erectile dysfunction 8% (vs 1%), constipation 8%, dizziness 8%, urinary hesitation 6% (vs 1%)",
+    "Stopped for side effects: 3% of children and 11.3% of adults (vs 1.4% and 3% on placebo)"
+   ],
+   "serious": [
+    "**Suicidal ideation** in children and adolescents (boxed warning)",
+    "**Severe liver injury**: stop and do not restart after jaundice or laboratory evidence of liver injury",
+    "Serious cardiovascular reactions; increases in blood pressure and heart rate",
+    "New psychotic or manic symptoms; aggression and hostility",
+    "Hypersensitivity; urinary outflow problems; **priapism**",
+    "Slower growth in children"
+   ]
+  },
+  "profile": {
+   "abuse": "N",
+   "appetite": "M",
+   "insomnia": "M",
+   "cardio": "M",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Blood pressure and heart rate at baseline, after dose increases and periodically",
+   "Children: height and weight",
+   "Children and adolescents: **daily observation by a caregiver** for suicidal thoughts, mood and behaviour, especially early on and at dose changes",
+   "Liver tests only if symptoms of liver injury appear",
+   "Cardiac evaluation if chest pain, fainting or other cardiac symptoms appear",
+   "Urinary symptoms and priapism",
+   "Screen for bipolar disorder before starting"
+  ],
+  "interactions": [
+   "**Contraindicated with MAOIs** (including linezolid and IV methylene blue) or within 14 days.",
+   "**Strong CYP2D6 inhibitors**: paroxetine raised atomoxetine exposure about 6.5-fold and fluoxetine 6 to 8-fold in extensive metabolisers; see dosing notes.",
+   "Antihypertensives and pressor drugs: monitor blood pressure.",
+   "Albuterol and other beta-2 agonists: monitor blood pressure and heart rate.",
+   "Contraindicated also in narrow-angle glaucoma, pheochromocytoma and severe cardiac or vascular disorders."
+  ],
+  "pk": {
+   "half": "About 5.2 hours in extensive metabolisers; 21.6 hours in CYP2D6 poor metabolisers",
+   "notes": [
+    "Peak at 1 hour (extensive) or 2.5 hours (poor metabolisers). Bioavailability 63% vs 94%; protein binding 98%.",
+    "Poor metabolisers are about 7% of White, 2% of Asian and 2% of Black patients.",
+    "Food lowers peak by 37% and delays it by about 3 hours, but total exposure is unchanged. Over 80% is excreted in urine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Strattera prescribing information (Lilly, FDA label PDF, revised 6/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021411s053lbl.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "name": "Methylphenidate",
+  "cls": "stimulants",
+  "group": "mph",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Ritalin",
+    "Ritalin LA",
+    "Concerta",
+    "Daytrana (patch)",
+    "Jornay PM",
+    "QuilliChew ER"
+   ],
+   "ph": []
+  },
+  "summary": "First-line stimulant for ADHD. Many forms (immediate-release, long-acting, patch, evening-dosed). **Boxed warning: abuse, misuse and addiction.** Watch appetite, sleep, blood pressure and pulse.",
+  "mechanism": "**CNS stimulant** that blocks reuptake of noradrenaline and dopamine into presynaptic neurons. Cleared by de-esterification to ritalinic acid, which is excreted in the urine (Concerta: about 80% of the dose).",
+  "ind": [
+   "adhd",
+   "narcolepsy",
+   "depression"
+  ],
+  "indications": {
+   "approved": [
+    "Ritalin tablets: ADHD in children 6 and older and adults; narcolepsy. Not established under 6",
+    "Concerta: ADHD, ages 6 to 65 (not recommended under 6; not indicated over 65)",
+    "Ritalin LA: ADHD, ages 6 to 12 (the only label found was from 2021)",
+    "Daytrana patch: ADHD, ages 6 to 17",
+    "Jornay PM: ADHD, ages 6 and older",
+    "QuilliChew ER: ADHD, ages 6 to 17"
+   ],
+   "other": [
+    "Added to citalopram in late-life depression: one randomised trial found faster and greater improvement than citalopram alone, with no distinct benefit for apathy (Lavretsky et al., Am J Psychiatry 2015). A single trial, not a guideline."
+   ]
+  },
+  "boxed": [
+   "**Abuse, misuse and addiction** (wording updated 2023): high potential for abuse and misuse, which can lead to a substance use disorder including addiction. Misuse and abuse can cause overdose and death, with higher risk at higher doses or when snorted or injected. Assess risk before prescribing, educate the patient and family, and reassess throughout treatment."
+  ],
+  "forms": "Ritalin tablets 5, 10, 20 mg. Ritalin LA capsules 10, 20, 30, 40 mg. Concerta ER tablets 18, 27, 36, 54 mg (72 mg by dosing table). Daytrana patch 10, 15, 20, 30 mg per 9 hours. Jornay PM capsules 20, 40, 60, 80, 100 mg. QuilliChew ER chewable tablets 20, 30, 40 mg",
+  "dose": {
+   "start": "Ritalin, children: 5 mg twice a day before breakfast and lunch. Concerta: 18 mg every morning (adults 18 or 36 mg). Ritalin LA: 20 mg every morning (10 mg may be used). Jornay PM: 20 mg in the evening. QuilliChew ER: 20 mg every morning. Daytrana: 10 mg patch",
+   "titration": "Ritalin, children: add 5 to 10 mg a week. Concerta: add 18 mg a week. Ritalin LA: add 10 mg a week. Jornay PM, QuilliChew ER and Daytrana: weekly steps (Jornay 20 mg; QuilliChew 10, 15 or 20 mg; Daytrana 10, 15, 20, 30 mg patch)",
+   "range": "Ritalin, adults: usual average 20 to 30 mg a day in 2 or 3 divided doses. Concerta: 18 to 54 mg (ages 6 to 12); 18 to 72 mg (ages 13 to 65)",
+   "max": "Ritalin: 60 mg a day (not recommended above 60 mg in children). Ritalin LA: 60 mg. Concerta: 54 mg (6 to 12), 72 mg (12 to 65); adolescents also 2 mg/kg a day. Jornay PM: 100 mg. QuilliChew ER: 60 mg a day",
+   "notes": [
+    "**Products are not mg-for-mg interchangeable.** Jornay PM and QuilliChew ER carry their own conversion advice; Concerta from immediate-release: 5 mg twice or three times a day to 18 mg, 10 mg to 36 mg, 15 mg to 54 mg, 20 mg to 72 mg (ages 12 to 65).",
+    "Ritalin: give 30 to 45 minutes before meals; last dose before 6 pm; stop if no improvement after about 1 month.",
+    "Concerta: every morning, swallow whole. Ritalin LA: may be sprinkled on cool applesauce.",
+    "**Jornay PM**: take between 6:30 and 9:30 pm; skip a missed dose if it is already the next morning. Alcohol may speed its release.",
+    "**Daytrana**: apply to a hip about 2 hours before effect is needed; remove after 9 hours; alternate hips. Heat raises absorption more than 2-fold.",
+    "Ritalin tablet narcolepsy dosing was not in the extract reviewed. No taper is stated."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No major birth-defect risk identified in published studies; spina bifida in rabbits at a high dose. Pregnancy registry: 1-866-961-2388.",
+   "lactation": "Present in milk; monitor the infant.",
+   "renal": "Not stated in the label.",
+   "hepatic": "Not stated in the label.",
+   "elderly": "Not studied; Concerta is not indicated over 65.",
+   "pediatric": "Not recommended under 6 (higher exposure, weight loss). Growth suppression: about 2 cm and 2.7 kg less over 3 years (Concerta, ages 7 to 13)."
+  },
+  "effects": {
+   "common": [
+    "Adults on Concerta: **decreased appetite 25% (vs 7%)**, headache 22%, dry mouth 14%, nausea 13%, **insomnia 12% (vs 6%)**, anxiety 8%, weight loss 7%, tachycardia 5%",
+    "Children on Concerta: upper abdominal pain 6%, insomnia 3%, vomiting 3%",
+    "Jornay PM (ages 6 to 12): **insomnia 33% (vs 9%)**, decreased appetite 19%, headache 10%, vomiting 9%",
+    "Daytrana: application-site reactions are most common",
+    "Stopped for side effects: Concerta adults 6% vs 3%; Daytrana children 7.1% vs 1.2%"
+   ],
+   "serious": [
+    "**Abuse, misuse and addiction** (boxed warning), overdose and death",
+    "Serious cardiac events in those with heart disease; raised BP (average 2 to 4 mm Hg) and heart rate (3 to 6 bpm)",
+    "New psychosis or mania (about 0.1% on Concerta)",
+    "Priapism; peripheral vasculopathy including Raynaud",
+    "Long-term growth suppression",
+    "Angle-closure glaucoma; raised intraocular pressure",
+    "Tics and Tourette worsening",
+    "Concerta: GI obstruction. Daytrana: chemical leukoderma, contact sensitisation, seizures"
+   ]
+  },
+  "profile": {
+   "abuse": "H",
+   "appetite": "H",
+   "insomnia": "M",
+   "cardio": "M",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Blood pressure and pulse at baseline and during treatment",
+   "Children: height and weight",
+   "Reassess abuse, misuse and diversion risk throughout; counsel on safe storage and disposal",
+   "Mood, psychosis, mania and new tics",
+   "Fingers and toes for colour change or ulcers (vasculopathy)",
+   "Intraocular pressure if glaucoma",
+   "Daytrana: skin changes at the patch site; Concerta: GI obstruction symptoms"
+  ],
+  "interactions": [
+   "**Contraindicated with MAOIs** or within 14 days of stopping one.",
+   "Antihypertensives: monitor blood pressure.",
+   "Halogenated anaesthetics: avoid methylphenidate on the day of surgery.",
+   "Risperidone: monitor for extrapyramidal symptoms.",
+   "Alcohol can speed release of Jornay PM."
+  ],
+  "pk": {
+   "half": "About 3.5 hours in adults for immediate-release; about 2.5 hours in children. Long-acting forms vary (Jornay PM about 5.9 hours; Daytrana 4 to 5 hours)",
+   "notes": [
+    "Ritalin: peak about 2 hours; bioavailability 22% (d-isomer) and 5% (l-isomer); protein binding 10 to 33%; urine excretion 78 to 97%.",
+    "Ritalin LA: two peaks about 4 hours apart. Concerta: peak about 6.8 hours (18 mg). QuilliChew ER: peak about 5 hours. Daytrana: peak about 10 hours after a first patch.",
+    "Jornay PM: peak about 14 hours; 5% or less released in the first 10 hours."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Stimulant class boxed warning updated",
+    "text": "In May 2023 FDA updated all stimulant labels: the boxed warning was retitled **abuse, misuse and addiction** (old: abuse and dependence). Labels also gained a new warning section, new definitions in the drug-abuse section, a reorganised overdosage section (Poison Help 1-800-222-1222; dialysis does not help for methylphenidate) and counselling on safe storage and disposal.",
+    "source": "FDA Drug Safety Communication, 11 May 2023"
+   },
+   {
+    "year": "2025",
+    "title": "Concerta label changes",
+    "text": "The Concerta label changed its indication (September 2025) and growth-suppression warning (September 2025); the current label is dated February 2026 (dosing sections 2.3 and 2.4 revised). Ritalin LA's available label (2021) still shows the old boxed-warning wording and may be out of date.",
+    "source": "Concerta prescribing information, revised 2/2026; Ritalin LA label, revised 6/2021"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Ritalin tablets (Sandoz/Novartis), DailyMed, revised 2/2025",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6fb2750-cdab-4749-ba0d-7534840a5892",
+    "date": "2026-12"
+   },
+   {
+    "label": "Concerta prescribing information (Janssen, revised 2/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ritalin LA prescribing information (Novartis, revised 6/2021; may be superseded)",
+    "url": "https://www.novartis.com/us-en/sites/novartis_us/files/ritalin_la.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Daytrana label, DailyMed (Noven, revised 9/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c312c31-3198-4775-91ab-294e0b4b9e7f",
+    "date": "2026-12"
+   },
+   {
+    "label": "Jornay PM label, DailyMed (revised 9/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d95dede0-b1ff-4489-8f91-3bbe122852bf",
+    "date": "2026-12"
+   },
+   {
+    "label": "QuilliChew ER label (Tris/Pfizer, revised 3/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/207960Orig1s021lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Drug Safety Communication, stimulant warnings update (11 May 2023)",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-updating-warnings-improve-safe-use-prescription-stimulants-used-treat-adhd-and-other-conditions",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lavretsky et al., methylphenidate with citalopram in late-life depression, Am J Psychiatry 2015",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4451432",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "name": "Modafinil",
+  "cls": "stimulants",
+  "group": "wake",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Provigil",
+    "Generic modafinil"
+   ],
+   "ph": []
+  },
+  "summary": "Wake-promoting tablet for sleepiness in narcolepsy, sleep apnoea and shift work. Headache and nausea are common. **Stop at the first sign of rash**, and it can weaken hormonal contraceptives.",
+  "mechanism": "**Wake-promoting agent**, not an amphetamine. The exact mechanism is unknown; it binds the dopamine transporter and inhibits dopamine reuptake. Metabolised mainly in the liver (about 90%); modafinil induces CYP3A4/5 and may raise levels of CYP2C19 substrates.",
+  "ind": [
+   "narcolepsy",
+   "osa",
+   "shift"
+  ],
+  "indications": {
+   "approved": [
+    "Improve wakefulness in adults with excessive sleepiness from narcolepsy",
+    "Improve wakefulness in adults with excessive sleepiness from obstructive sleep apnoea (treats sleepiness only; CPAP stays first-line if it is the chosen treatment)",
+    "Improve wakefulness in adults with excessive sleepiness from shift work disorder"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 100 mg and 200 mg",
+  "dose": {
+   "start": "Narcolepsy and sleep apnoea: 200 mg once a day in the morning. Shift work disorder: 200 mg about 1 hour before the shift",
+   "titration": "None needed",
+   "range": "200 mg a day",
+   "max": "400 mg a day was tolerated but with no consistent added benefit",
+   "notes": [
+    "**Severe hepatic impairment: halve the dose.**",
+    "Older adults: consider lower doses.",
+    "Continue CPAP in sleep apnoea. No taper is stated in the label."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Animal developmental toxicity; use only if the benefit justifies the risk. Pregnancy registry: 1-866-404-4106.",
+   "lactation": "Unknown; use caution.",
+   "renal": "Not stated in the label.",
+   "hepatic": "**Halve the dose in severe impairment.** In cirrhosis clearance falls by about 60% and steady-state levels double.",
+   "elderly": "Clearance may be lower; consider lower doses.",
+   "pediatric": "Not approved."
+  },
+  "effects": {
+   "common": [
+    "**Headache 34% (vs 23% placebo)**",
+    "Nausea 11% (vs 3%)",
+    "Nervousness 7%, rhinitis 7%, back pain 6%, diarrhoea 6%",
+    "Anxiety 5% (vs 1%), **insomnia 5% (vs 1%)**, dizziness 5%, dyspepsia 5%",
+    "Stopped for side effects: 8% vs 3%"
+   ],
+   "serious": [
+    "**Serious rash including Stevens-Johnson syndrome**: mostly in weeks 1 to 5; stop at the first sign. Also TEN and DRESS mentioned in the label",
+    "Angioedema and anaphylaxis; multi-organ hypersensitivity (median onset 13 days, range 4 to 33)",
+    "Persistent sleepiness; driving and machinery risk",
+    "Psychiatric symptoms",
+    "Cardiovascular events; avoid in left ventricular hypertrophy or mitral valve prolapse syndrome"
+   ]
+  },
+  "profile": {
+   "abuse": "L",
+   "appetite": "L",
+   "insomnia": "L",
+   "cardio": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Reassess sleepiness at each visit; warn about driving",
+   "Rash: stop at the first sign",
+   "Psychiatric symptoms",
+   "BP and heart rate in cardiovascular disease",
+   "INR with warfarin; cyclosporine levels",
+   "Continue CPAP in sleep apnoea"
+  ],
+  "interactions": [
+   "**Hormonal contraceptives may be less effective** (CYP3A4/5 induction): use alternative or additional contraception during treatment and for 1 month after.",
+   "May lower cyclosporine, midazolam and triazolam levels.",
+   "CYP2C19 substrates (phenytoin, diazepam, propranolol, omeprazole, clomipramine) may rise.",
+   "Warfarin: monitor INR. MAOIs: caution. Strong CYP3A inducers or inhibitors may change modafinil levels.",
+   "Contraindicated if hypersensitive to modafinil, armodafinil or the inactive ingredients."
+  ],
+  "pk": {
+   "half": "About 15 hours (effective); sulfone metabolite about 40 hours",
+   "notes": [
+    "Racemic: the R-enantiomer half-life is about 3 times that of the S. Peak 2 to 4 hours (food delays it by about 1 hour). Protein binding about 60%; steady state in 2 to 4 days; less than 10% unchanged in urine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Provigil prescribing information, DailyMed (Cephalon/Teva, revised 12/2022)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e16c26ad-7bc2-d155-3a5d-da83ad6492c8",
+    "date": "2026-12"
+   },
+   {
+    "label": "Provigil prescribing information PDF (Teva, revised 11/2018)",
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "donepezil",
+  "name": "Donepezil",
+  "cls": "cognitive",
+  "group": "chei",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Aricept",
+    "Aricept ODT",
+    "Adlarity (patch)",
+    "Generic donepezil"
+   ],
+   "ph": []
+  },
+  "summary": "Once-daily cholinesterase inhibitor for Alzheimer dementia at all stages, taken in the evening. Nausea, vomiting, diarrhoea and insomnia are the usual problems, and **the 23 mg tablet causes clearly more nausea than 10 mg.** Very long half-life. Also available as a weekly patch.",
+  "mechanism": "**Reversible cholinesterase inhibitor**: raises acetylcholine in the brain. Cleared by CYP2D6 and CYP3A4 and by glucuronidation; the 6-O-desmethyl metabolite is active.",
+  "ind": [
+   "mild",
+   "severe"
+  ],
+  "indications": {
+   "approved": [
+    "Dementia of the Alzheimer type, mild, moderate and severe (tablet, orally disintegrating tablet, weekly patch)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 5, 10, 23 mg. Orally disintegrating tablets 5, 10 mg. Transdermal patch (Adlarity) 5 mg/day and 10 mg/day, changed every 7 days",
+  "dose": {
+   "start": "5 mg once a day in the evening. Patch: 5 mg/day",
+   "titration": "Go to 10 mg only after 4 to 6 weeks at 5 mg. For moderate to severe disease, 23 mg only after at least 3 months on 10 mg. Patch: may go to 10 mg/day after 4 to 6 weeks",
+   "range": "Mild to moderate: 5 to 10 mg a day. Moderate to severe: 10 or 23 mg a day",
+   "max": "Tablet 23 mg a day. Patch 10 mg/day (higher patch doses not evaluated)",
+   "notes": [
+    "Take in the evening, with or without food. Let the orally disintegrating tablet dissolve on the tongue, then drink water.",
+    "**Do not split, crush or chew the 23 mg tablet.**",
+    "Patch: replace every 7 days on the back (avoid the spine), upper buttock or upper outer thigh. Do not reuse a site for 14 days or more; avoid red, cut or irritated skin; do not shave.",
+    "Oral to patch: 5 mg/day oral becomes 5 mg/day patch (or 10 mg/day after 4 to 6 weeks); 10 mg/day oral becomes 10 mg/day patch. Apply the first patch with the last oral dose.",
+    "Missed or fallen-off patch: put on a new one at once, then change it 7 days later.",
+    "Label gives no taper and no hepatic or renal dose change."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data. Rat and rabbit studies showed no malformations; dosing late in pregnancy and lactation in rats raised stillbirths at 10 mg/kg/day.",
+   "lactation": "No data on human milk.",
+   "renal": "Clearance was no different in 11 patients with ClCr under 18 mL/min/1.73 m2 compared with healthy people.",
+   "hepatic": "Clearance was 20% lower in 10 patients with stable alcoholic cirrhosis.",
+   "elderly": "Trial patients averaged 73 years; 49% were 75 or older. No important differences in side effects by age. **Under 55 kg on 23 mg: more nausea, vomiting, weight loss and dropouts.**",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Mild to moderate AD, 10 mg (1-week titration) vs placebo: **nausea 19% vs 6%**, diarrhoea 15% vs 5%, insomnia 14% vs 6%, fatigue 8% vs 3%, vomiting 8% vs 3%, muscle cramps 8% vs 2%, anorexia 7% vs 2%",
+    "Severe AD vs placebo: diarrhoea 10% vs 4%, vomiting 8% vs 4%, anorexia 8% vs 4%, nausea 6% vs 2%, ecchymosis 5% vs 2%",
+    "23 mg vs 10 mg: **nausea 12% vs 3%**, vomiting 9% vs 3%, diarrhoea 8% vs 5%, anorexia 5% vs 2%, weight decrease 5% vs 3%. Stopped for side effects 19% vs 8%",
+    "Patch (healthy volunteers, 10 mg/day): headache 15%, application-site itch 9%, muscle spasms 9%"
+   ],
+   "serious": [
+    "**Bradycardia, heart block and syncope** (vagotonic effect)",
+    "GI bleeding and peptic ulcer, especially with NSAIDs or a history of ulcer; weight loss",
+    "Seizures; urinary outflow obstruction; worsening asthma or COPD",
+    "Patch: application-site skin reactions",
+    "Postmarketing: neuroleptic malignant syndrome, hyponatraemia, pancreatitis, hepatitis",
+    "Overdose causes cholinergic crisis; atropine 1 to 2 mg IV is the initial treatment"
+   ]
+  },
+  "profile": {
+   "gi": "H",
+   "cardiac": "M",
+   "liver": "L",
+   "interact": "M",
+   "burden": "L"
+  },
+  "monitoring": [
+   "Weight and food intake, especially at 23 mg and in people under 55 kg",
+   "Heart rate; ask about fainting, dizziness or falls",
+   "Black stools or other signs of GI bleeding, especially if also taking an NSAID",
+   "Application-site skin (patch)",
+   "No laboratory monitoring or REMS required by the label"
+  ],
+  "interactions": [
+   "**CYP3A and CYP2D6 inhibitors** (ketoconazole raised donepezil exposure 36%) can raise levels.",
+   "**CYP3A inducers** (phenytoin, carbamazepine, rifampin, phenobarbital, dexamethasone) can lower levels.",
+   "**Anticholinergic drugs** (including benztropine, trihexyphenidyl, diphenhydramine) work against it.",
+   "Additive effect with succinylcholine and other neuromuscular blockers, bethanechol and other cholinergic drugs."
+  ],
+  "pk": {
+   "half": "About 70 hours (tablet); about 91 hours (patch)",
+   "notes": [
+    "Tablet peak about 3 hours (10 mg) and about 8 hours (23 mg); the 23 mg peak is about twice the 10 mg peak. Steady state in about 15 days (tablet) or 22 days (patch).",
+    "Protein binding about 96%. About 57% of a dose is recovered in urine and 15% in faeces over 10 days."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2022",
+    "title": "First donepezil patch",
+    "text": "Adlarity, a once-weekly donepezil transdermal system, was approved by the FDA (label 3/2022). Current DailyMed revision not verified.",
+    "source": "FDA NDA 212304 label"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Aricept / Aricept ODT prescribing information (Eisai, DailyMed, revised 12/2021)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975",
+    "date": "2026-12"
+   },
+   {
+    "label": "Aricept FDA label PDF (2012 revision; adverse-event tables)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/020690s035,021720s008,022568s005lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Adlarity (donepezil transdermal) FDA label, revised 3/2022",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/212304Orig1s000lbl.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "galantamine",
+  "name": "Galantamine",
+  "cls": "cognitive",
+  "group": "chei",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Razadyne",
+    "Razadyne ER",
+    "Generic galantamine"
+   ],
+   "ph": []
+  },
+  "summary": "Cholinesterase inhibitor for mild to moderate Alzheimer dementia, as twice-daily tablets or once-daily extended-release capsules. Nausea and vomiting are common. **If doses are missed for more than 3 days, restart at the lowest dose.** Dose limits in kidney and liver impairment.",
+  "mechanism": "**Reversible cholinesterase inhibitor** that raises acetylcholine. Metabolised by CYP2D6 and CYP3A4 and by glucuronidation.",
+  "ind": [
+   "mild"
+  ],
+  "indications": {
+   "approved": [
+    "Mild to moderate dementia of the Alzheimer type (tablets and extended-release capsules)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 4, 8, 12 mg. Extended-release capsules 8, 16, 24 mg. An oral solution exists (strength not verified)",
+  "dose": {
+   "start": "Tablets: 4 mg twice a day. Extended-release: 8 mg once a day in the morning",
+   "titration": "Tablets: 8 mg twice a day after at least 4 weeks, then 12 mg twice a day after at least 4 more weeks. Extended-release: 16 mg after at least 4 weeks, then 24 mg after at least 4 more weeks",
+   "range": "Tablets 16 to 24 mg a day. Extended-release 16 to 24 mg a day",
+   "max": "Extended-release 24 mg a day. Tablets: 32 mg a day was less well tolerated and no more effective",
+   "notes": [
+    "Give tablets with the morning and evening meals; make sure fluid intake is good. Extended-release: once a day in the morning, preferably with food.",
+    "**Stopped for more than 3 days: restart at the lowest dose and build up again.**",
+    "Switching tablets to extended-release: last tablet in the evening, extended-release capsule next morning, same total daily dose.",
+    "**Hepatic**: moderate (Child-Pugh 7 to 9) generally not above 16 mg a day; **severe (10 to 15) not recommended.**",
+    "**Renal**: CrCl 9 to 59 mL/min generally not above 16 mg a day; **CrCl under 9 mL/min not recommended.**",
+    "No taper described in the label."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data; animal studies showed developmental toxicity at doses near or above the clinical dose.",
+   "lactation": "No data on human milk.",
+   "renal": "**Cap at 16 mg a day** for CrCl 9 to 59 mL/min; not recommended below 9 mL/min.",
+   "hepatic": "**Cap at 16 mg a day** in moderate impairment; not recommended in severe impairment.",
+   "elderly": "Trial patients averaged 75 years; about 10% were 85 or older.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Nausea 20.7% (vs 5.5%)**, vomiting 10.5% (vs 2.3%), decreased appetite 7.4% (vs 2.1%)",
+    "Dizziness 7.5% (vs 3.4%), diarrhoea 7.4% (vs 4.9%), headache 7.1% (vs 5.5%)",
+    "Weight decrease 4.7% (vs 1.5%), fall 3.9% (vs 3.0%)",
+    "Most frequent reasons to stop: nausea 6.2%, vomiting 3.3%, decreased appetite 1.5%, dizziness 1.3%"
+   ],
+   "serious": [
+    "**Serious skin reactions** (section 5.1 of the label)",
+    "Bradycardia (1.0% vs 0.3%), syncope (1.4% vs 0.6%); heart block reported, including one patient also taking digoxin",
+    "GI bleeding and ulcer risk; urinary outflow obstruction; seizures; worsening of lung disease",
+    "**Higher deaths in mild cognitive impairment trials** (13 of 1026 vs 1 of 1022 on placebo); not approved for that use"
+   ]
+  },
+  "profile": {
+   "gi": "H",
+   "cardiac": "M",
+   "liver": "M",
+   "interact": "M",
+   "burden": "L"
+  },
+  "monitoring": [
+   "Weight and food and fluid intake",
+   "Heart rate; ask about fainting, dizziness, falls",
+   "Skin: stop and review if a rash appears",
+   "Kidney and liver function status when choosing the dose cap",
+   "No laboratory monitoring or REMS required by the label"
+  ],
+  "interactions": [
+   "**CYP2D6 inhibitors** (amitriptyline, fluoxetine, fluvoxamine, quinidine) lower galantamine clearance by 25 to 33%; paroxetine raised bioavailability by about 40%.",
+   "Ketoconazole raised exposure about 30%; erythromycin about 10%; cimetidine about 16%.",
+   "**Anticholinergic drugs** are antagonised. Additive effect with succinylcholine, other cholinesterase inhibitors and bethanechol.",
+   "Heart block was seen in one patient also given digoxin; no meaningful PK effect of memantine, warfarin or digoxin."
+  ],
+  "pk": {
+   "half": "About 7 hours (tablet)",
+   "notes": [
+    "Tablet: peak about 1 hour; bioavailability about 90%; food lowers peak 25% and delays it 1.5 hours with no change in total exposure. Protein binding 18%; Vd 175 L.",
+    "Extended-release: median peak 4.5 to 5 hours, peak about 25% lower than tablets; steady state in about 1 week.",
+    "Over 7 days about 95% is recovered in urine and about 5% in faeces."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Galantamine tablets (Upsher-Smith, DailyMed, highlights revised 7/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10497273-d907-0514-e063-6294a90a1362",
+    "date": "2026-12"
+   },
+   {
+    "label": "Galantamine extended-release capsules (Sun Pharma, DailyMed, revised 10/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1697161-ebe8-42b0-83e7-c9de4412546c",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "memantine",
+  "name": "Memantine",
+  "cls": "cognitive",
+  "group": "nmda",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Namenda",
+    "Namenda XR",
+    "Namzaric (with donepezil)",
+    "Generic memantine"
+   ],
+   "ph": []
+  },
+  "summary": "NMDA-receptor blocker for moderate to severe Alzheimer dementia, alone or with donepezil. Usually well tolerated: dizziness, headache, confusion and constipation are the most common. **Lower the target dose in severe renal impairment**, and be careful with anything that makes the urine alkaline.",
+  "mechanism": "**Uncompetitive NMDA glutamate-receptor antagonist.** Not a cholinesterase inhibitor, so it combines with donepezil. Little CYP involvement; about 48% leaves unchanged in urine, with pH-dependent reabsorption.",
+  "ind": [
+   "severe"
+  ],
+  "indications": {
+   "approved": [
+    "Moderate to severe dementia of the Alzheimer type (immediate-release and extended-release)",
+    "Namzaric (memantine ER plus donepezil): moderate to severe Alzheimer dementia in patients stabilised on donepezil 10 mg once a day"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Immediate-release tablets 5, 10 mg. Extended-release capsules (Namenda XR) 7, 14, 21, 28 mg. Namzaric capsules 7/10, 14/10, 21/10, 28/10 mg (memantine/donepezil). An oral solution exists (strength not verified)",
+  "dose": {
+   "start": "Immediate-release: 5 mg once a day. Extended-release: 7 mg once a day",
+   "titration": "Immediate-release: 5 mg twice a day, then 15 mg a day (5 mg and 10 mg), then 10 mg twice a day, at least 1 week between steps. Extended-release: add 7 mg at least 1 week apart if tolerated",
+   "range": "Immediate-release target 20 mg a day (10 mg twice). Extended-release target 28 mg once a day",
+   "max": "Immediate-release 20 mg a day. Extended-release 28 mg a day",
+   "notes": [
+    "**Severe renal impairment (CrCl 5 to 29 mL/min, Cockcroft-Gault): target 5 mg twice a day (immediate-release) or 14 mg once a day (extended-release).**",
+    "Extended-release: with or without food; swallow whole or open and sprinkle the whole contents on applesauce. Do not divide, chew or crush.",
+    "Immediate-release to extended-release: 10 mg twice a day becomes 28 mg once a day starting the day after the last dose; severe renal 5 mg twice a day becomes 14 mg once a day.",
+    "Namzaric: if on donepezil alone start 7/10 mg once a day in the evening and add 7 mg memantine steps at least 1 week apart (maintenance 28/10 mg). From separate memantine (10 mg twice or 28 mg XR) plus donepezil 10 mg, start 28/10 mg the next day. Severe renal maintenance 14/10 mg. Missed dose: take the next at the usual time; do not double.",
+    "No adjustment in mild or moderate hepatic impairment; severe not studied. No taper described."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data; rat studies showed fetal skeletal and body-weight effects above the human maximum dose.",
+   "lactation": "No data on human milk.",
+   "renal": "Exposure (AUC) rises 4% in mild, 60% in moderate and 115% in severe impairment. **Reduce the target dose in severe impairment**; no change for mild or moderate.",
+   "hepatic": "No adjustment in mild or moderate impairment (moderate: half-life 16% longer, exposure unchanged). Severe: not studied, use caution.",
+   "elderly": "Trial patients averaged about 76 years; over 90% were 65 or older.",
+   "pediatric": "Not established. It failed to show benefit in two 12-week autism trials in ages 6 to 12."
+  },
+  "effects": {
+   "common": [
+    "Immediate-release vs placebo: dizziness 7% vs 5%, headache 6% vs 3%, confusion 6% vs 5%, constipation 5% vs 3%, hypertension 4% vs 2%",
+    "Also: cough 4% vs 3%, vomiting 3% vs 2%, somnolence 3% vs 2%, hallucination 3% vs 2%, pain 3% vs 1%",
+    "Extended-release 28 mg vs placebo: dizziness 5% vs 1%, diarrhoea 5% vs 4%, anxiety 4% vs 3%, somnolence 3% vs 1%, depression 3% vs 1%, weight increase 3% vs 1%, aggression 2% vs 1%",
+    "Stopped for side effects: 10.1% vs 11.5% (immediate-release); 10.0% vs 6.3% (extended-release)"
+   ],
+   "serious": [
+    "Seizures (0.3% vs 0.6% on placebo in immediate-release trials); use caution if seizure history",
+    "Genitourinary: conditions that raise urine pH reduce elimination and may raise levels",
+    "Hypersensitivity is a contraindication"
+   ]
+  },
+  "profile": {
+   "gi": "L",
+   "cardiac": "L",
+   "liver": "L",
+   "interact": "L",
+   "burden": "L"
+  },
+  "monitoring": [
+   "Renal function (Cockcroft-Gault CrCl) to choose the target dose",
+   "Urine pH risk factors: severe UTI, renal tubular acidosis, diet change, alkalinising drugs",
+   "Seizure history; new confusion, dizziness or falls",
+   "No laboratory monitoring or REMS required by the label"
+  ],
+  "interactions": [
+   "**Urine alkalinisers** (carbonic anhydrase inhibitors such as acetazolamide, sodium bicarbonate): clearance falls about 80% at urine pH 8; use caution.",
+   "**Other NMDA antagonists** (amantadine, ketamine, dextromethorphan): use caution.",
+   "Little CYP effect; no PK interaction with donepezil or bupropion.",
+   "Drugs secreted by the same kidney transport (hydrochlorothiazide, triamterene, metformin, cimetidine, ranitidine, quinidine, nicotine) may change levels; hydrochlorothiazide bioavailability fell 20%.",
+   "In Namzaric, donepezil interactions also apply (CYP3A4 and 2D6 inhibitors and inducers, anticholinergics, succinylcholine, bethanechol)."
+  ],
+  "pk": {
+   "half": "About 60 to 80 hours",
+   "notes": [
+    "Immediate-release peak about 3 to 7 hours. Extended-release peak about 9 to 12 hours on repeated dosing. Protein binding 45%; Vd 9 to 11 L/kg.",
+    "About 48% is excreted unchanged in urine; parent plus N-glucuronide about 74% of the dose. Namzaric is bioequivalent to separate memantine XR plus donepezil; food has no effect."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Namzaric label updated",
+    "text": "The Namzaric prescribing information was revised 3/2026. No boxed warning or REMS change found. Current Namenda brand label not located on DailyMed.",
+    "source": "DailyMed Namzaric"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Memantine tablets (Zydus/Viona, DailyMed, revised 5/2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f05e381f-850d-42ea-9dd8-6d1f8dac4f62",
+    "date": "2026-12"
+   },
+   {
+    "label": "Namenda XR (repackager label, revised 3/2016; older)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=617dcd31-3215-4dd8-9b6e-d888d3bf30f3",
+    "date": "2026-12"
+   },
+   {
+    "label": "Namzaric (memantine ER/donepezil) prescribing information, DailyMed, revised 3/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "rivastigmine",
+  "name": "Rivastigmine",
+  "cls": "cognitive",
+  "group": "chei",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Exelon Patch",
+    "Exelon capsules and oral solution (older label)",
+    "Generic rivastigmine"
+   ],
+   "ph": []
+  },
+  "summary": "Cholinesterase inhibitor for Alzheimer dementia and Parkinson disease dementia, as a 24-hour patch or capsules. The patch causes much less nausea than capsules. **If doses are missed for more than 3 days, restart at the lowest dose.** Never wear more than one patch.",
+  "mechanism": "**Cholinesterase inhibitor** that is broken down by esterases rather than liver CYP enzymes, so few CYP interactions. Protein binding about 40%.",
+  "ind": [
+   "mild",
+   "severe",
+   "pdd"
+  ],
+  "indications": {
+   "approved": [
+    "Dementia of the Alzheimer type, mild to severe (patch)",
+    "Mild to moderate dementia of the Alzheimer type (capsules, oral solution)",
+    "Dementia associated with Parkinson disease, mild to moderate (patch, capsules, oral solution)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Patch 4.6, 9.5, 13.3 mg/24 h. Capsules 1.5, 3, 4.5, 6 mg and oral solution 2 mg/mL (from the 2015 label; current US availability not verified)",
+  "dose": {
+   "start": "Patch: 4.6 mg/24 h once a day. Capsules: 1.5 mg twice a day with meals",
+   "titration": "Patch: increase only after at least 4 weeks and if tolerated. Capsules: step to 3, 4.5, then 6 mg twice a day, at least 2 weeks per step in Alzheimer disease and at least 4 weeks per step in Parkinson dementia",
+   "range": "Patch 9.5 mg/24 h is the effective dose in mild to moderate Alzheimer and Parkinson dementia; 13.3 mg/24 h for severe Alzheimer. Capsules 6 to 12 mg a day",
+   "max": "Patch 13.3 mg/24 h (no added benefit above). Capsules 6 mg twice a day (12 mg a day)",
+   "notes": [
+    "**Restart rule, patch**: after 3 days or fewer off, restart at the same or a lower strength; **after more than 3 days, restart at 4.6 mg/24 h and retitrate.**",
+    "**Restart rule, capsules**: after 3 days or fewer off, restart at the same or a lower dose; **after more than 3 days, restart at 1.5 mg twice a day and retitrate.** For intolerance, stop for several doses, then restart at the same or next lower dose.",
+    "Patch to oral conversion: not established in the label. For oral to patch: under 6 mg a day oral becomes 4.6 mg/24 h; 6 to 12 mg a day becomes 9.5 mg/24 h; put on the first patch the day after the last oral dose.",
+    "Missed or fallen-off patch: apply a new one at once, then resume the usual schedule next day.",
+    "Patch site: upper or lower back preferred; upper arm or chest if the back is not reachable. Clean, dry, hairless, intact skin; no lotion, cream or powder; press for 30 seconds; rotate sites and do not reuse the same spot for 14 days. **One patch at a time**; remove the old one first.",
+    "Hepatic (patch): in mild to moderate impairment consider 4.6 mg/24 h to start and for maintenance. Body weight under 50 kg: titrate carefully and consider 4.6 mg if toxicity appears.",
+    "Capsules, moderate to severe renal impairment: may tolerate only lower doses. No taper described."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data. No embryo-fetal effects in rats or rabbits up to 2.3 mg/kg/day (2 and 4 times the 12 mg/day human dose). Background major birth defects 2 to 4%, miscarriage 15 to 20%.",
+   "lactation": "No human data; rat milk levels were about twice maternal plasma.",
+   "renal": "No patch study; no clear effect of CrCl at steady state. Oral label: only lower doses may be tolerated in moderate to severe impairment.",
+   "hepatic": "Exposure is higher in mild to moderate impairment; **consider the 4.6 mg/24 h patch dose.** No data in severe impairment.",
+   "elderly": "In patch trials 88% were 65 or older and 55% were 75 or older; no overall differences. **Low body weight raises exposure** (about 2 times at 35 kg vs 65 kg).",
+   "pediatric": "Not established; not recommended under 18."
+  },
+  "effects": {
+   "common": [
+    "Patch 9.5 mg vs placebo: nausea 7% vs 5%, vomiting 6% vs 3%, diarrhoea 6% vs 3%, depression 4% vs 1%, decreased appetite 3% vs 2%, weight decrease 3% vs 1%",
+    "Patch 13.3 vs 9.5 mg: **nausea 12% vs 5%**, vomiting 10% vs 5%, weight decrease 7% vs 3%, fall 8% vs 6%, application-site erythema 6% vs 6%",
+    "Severe AD, patch 13.3 vs 4.6 mg: erythema 13% vs 12%, agitation 12% vs 14%, vomiting 7% vs 3%, nausea 6% vs 3%; stopped for side effects 21% vs 14%",
+    "**Capsules 6 to 12 mg a day vs placebo: nausea 47% vs 12%, vomiting 31% vs 6%**, anorexia 17% vs 3%, dizziness 21% vs 11%. In Parkinson dementia, tremor 10% vs 4%"
+   ],
+   "serious": [
+    "**Medication errors causing overdose** (patch not removed, several patches at once)",
+    "Severe GI effects with weight loss and dehydration; skin reactions at the patch site",
+    "Other cholinergic effects: bradycardia and heart block, GI bleeding, seizures, urinary obstruction, worsening of asthma or COPD",
+    "Can impair driving or machinery use",
+    "Postmarketing (capsules): hepatitis, aggression, Stevens-Johnson syndrome, disseminated allergic dermatitis",
+    "Overdose: remove the patch and give no new patch for 24 hours; dialysis not indicated"
+   ]
+  },
+  "profile": {
+   "gi": "H",
+   "cardiac": "M",
+   "liver": "L",
+   "interact": "M",
+   "burden": "L"
+  },
+  "monitoring": [
+   "Weight, appetite and hydration; nausea and vomiting, especially during titration and at 13.3 mg/24 h",
+   "Skin at patch sites",
+   "Caregiver check that only one patch is on at a time and the old patch is removed",
+   "Heart rate; ask about fainting",
+   "No laboratory monitoring or REMS required by the label"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to rivastigmine or other carbamates; previous application-site reaction suggesting allergic contact dermatitis (oral label: unless allergy testing is negative).",
+   "**Metoclopramide**: not recommended (additive extrapyramidal effects).",
+   "**Other cholinomimetic or anticholinergic drugs** (for example oxybutynin, tolterodine): not recommended unless necessary.",
+   "**Beta-blockers**, especially atenolol and other cardioselective ones: additive bradycardia and syncope; not recommended when there are signs of bradycardia.",
+   "Additive with succinylcholine, other neuromuscular blockers and bethanechol.",
+   "Minimal CYP involvement; oral studies showed no PK interaction with digoxin, warfarin, diazepam or fluoxetine."
+  ],
+  "pk": {
+   "half": "Patch: about 3.4 hours after application (about 3 hours after removal). Oral: about 1.5 hours",
+   "notes": [
+    "Patch: peak typically about 8 hours; about 50% of the drug is released in 24 hours; cholinesterase inhibition lasts about 9 hours. Back, chest and upper arm absorb best; abdomen and thigh are 20 to 30% lower. The 9.5 mg/24 h patch is similar in exposure to 6 mg twice a day oral.",
+    "Oral: peak about 1 hour; bioavailability about 36% (3 mg); 97% in urine over 120 hours. Over 90% of the patch dose is excreted in urine in 24 hours."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Exelon Patch prescribing information (Novartis, DailyMed, revised 5/2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c12e14-bbd5-4ec8-84e4-fbe7b5ba10e0",
+    "date": "2026-12"
+   },
+   {
+    "label": "Exelon capsules and oral solution label (FDA PDF, revised 1/2015; older)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/020823s032,021025s022lbl.pdf",
+    "date": "2026-12"
+   }
+  ]
+ }
+]

@@ -4,6 +4,15 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.1.5',
+    date: '2026-12-17',
+    title: '52 more drugs rewritten from current labels',
+    items: [
+      { type: 'content', text: "Drafts written from current US labels (UK product information for agomelatine and melatonin), each with linked sources: 19 antidepressants, 6 mood stabilisers, 11 anxiolytics and hypnotics, 13 substance-use, ADHD and dementia drugs, and 3 side-effect drugs. Varenicline is new, under a new Smoking cessation group. Awaiting Dr. Navarro's review.", href: '#/drugs' },
+      { type: 'correction', text: 'Seven antipsychotic drafts from 0.1.4 now list their full contraindications (ziprasidone, chlorpromazine, amisulpride, asenapine), and cariprazine shows its CYP3A4 starting doses for bipolar depression and add-on use.' }
+    ]
+  },
+  {
     version: '0.1.4',
     date: '2026-12-17',
     title: 'Seven more antipsychotics rewritten from current labels',

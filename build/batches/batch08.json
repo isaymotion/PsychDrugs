@@ -1,0 +1,348 @@
+[
+ {
+  "id": "benztropine",
+  "name": "Benztropine",
+  "cls": "sideeffect",
+  "group": "achol",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Cogentin (brand no longer listed on DailyMed)",
+    "Generic benztropine mesylate"
+   ],
+   "ph": []
+  },
+  "summary": "Anticholinergic for parkinsonism and for movement side effects of antipsychotics. A single IM or IV dose usually settles an acute dystonic reaction within minutes. **Not for tardive dyskinesia (can worsen it).** Dry mouth, constipation, urinary retention and confusion; **heat stroke risk** with other anticholinergics.",
+  "mechanism": "**Anticholinergic (antimuscarinic)** that restores the balance between acetylcholine and dopamine in the basal ganglia. Its effects are cumulative with repeated dosing.",
+  "ind": [
+   "dystonia",
+   "park"
+  ],
+  "indications": {
+   "approved": [
+    "Adjunct in the treatment of all forms of parkinsonism",
+    "Control of extrapyramidal disorders (except tardive dyskinesia) caused by neuroleptic drugs such as phenothiazines (tablet and injection)"
+   ],
+   "other": [
+    "Acute dystonia in children (off-label): anticholinergic IV or IM is first-line (StatPearls, Dystonic Reactions)"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 0.5, 1, 2 mg. Injection 1 mg/mL, 2 mg/2 mL vial",
+  "dose": {
+   "start": "Parkinsonism: 0.5 to 1 mg at bedtime (postencephalitic: 2 mg a day; highly sensitive patients 0.5 mg at bedtime). Drug-induced EPS: 1 to 4 mg once or twice a day",
+   "titration": "Parkinsonism: increase by 0.5 mg every 5 to 6 days. Early neuroleptic EPS: 1 to 2 mg two or three times a day; review after 1 to 2 weeks",
+   "range": "Parkinsonism 1 to 2 mg a day usual, 0.5 to 6 mg overall. Drug-induced EPS 1 to 4 mg once or twice a day",
+   "max": "6 mg a day",
+   "notes": [
+    "**Acute dystonic reaction**: 1 to 2 mg IM or IV usually relieves it quickly. IM and IV have similar onset, so IV is usually unnecessary (label). NHS guidance: repeat if no response after 30 minutes (IM) or 10 minutes (IV); effect can last 24 to 48 hours after 2 mg IM. Children 3 years and over: 20 to 50 micrograms/kg (maximum 2 mg).",
+    "To prevent recurrence: 1 to 2 mg by mouth twice a day, for up to 7 days (StatPearls). Response usually within 10 to 30 minutes.",
+    "**Older and thin patients usually tolerate only small doses**; start low.",
+    "No taper is given in the label."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safe use in pregnancy has not been established.",
+   "lactation": "Not addressed in the label.",
+   "renal": "Not addressed in the label.",
+   "hepatic": "Not addressed in the label.",
+   "elderly": "Start low; older and thin patients generally cannot tolerate large doses. No pharmacokinetic data.",
+   "pediatric": "**Contraindicated under 3 years** (atropine-like effects); use caution in older children."
+  },
+  "effects": {
+   "common": [
+    "Dry mouth, nausea, vomiting, constipation",
+    "Blurred vision, dilated pupils",
+    "Tachycardia",
+    "Urinary retention, dysuria",
+    "Rash, fever (the label does not give percentages)"
+   ],
+   "serious": [
+    "**Paralytic ileus**, especially with phenothiazines, haloperidol or tricyclics",
+    "**Anhidrosis, hyperthermia and heat stroke**, which can be fatal",
+    "**Toxic psychosis**: confusion, excitement, visual hallucinations at large doses",
+    "Depression; worsening of angle-closure glaucoma; urinary retention",
+    "Overdose is atropine-like; physostigmine salicylate 1 to 2 mg SC or IV, repeated after 2 hours if needed, otherwise supportive care"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "H",
+   "sedation": "L",
+   "cardiac": "M",
+   "psych": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Bowel function and urinary output; abdominal distension",
+   "Temperature and sweating, especially in hot weather or with other anticholinergics",
+   "Confusion, hallucinations, new agitation",
+   "Heart rate",
+   "Eye symptoms; avoid in angle-closure glaucoma",
+   "Reassess the need after 1 to 2 weeks in drug-induced EPS"
+  ],
+  "interactions": [
+   "**Phenothiazines, haloperidol and tricyclic antidepressants**: added anticholinergic effect, with risk of paralytic ileus, hyperthermia and heat stroke.",
+   "Other anticholinergic drugs add to the effect.",
+   "No MAOI-specific statement in the label."
+  ],
+  "pk": {
+   "half": "Not given in the label",
+   "notes": [
+    "No pharmacokinetic values in the label. Long duration with cumulative action."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "UK injection is an unlicensed import",
+    "text": "NHS SPS notes benzatropine injection is supplied as an unlicensed import in the UK, and procyclidine 10 mg/2 mL injection has been discontinued. No US boxed warning or REMS change found.",
+    "source": "NHS SPS, updated 25 Sep 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Benztropine mesylate injection (Zydus, DailyMed, revised October 2022)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ecaeaadf-0847-4605-a205-a674f75f8bb2",
+    "date": "2026-12"
+   },
+   {
+    "label": "Benztropine mesylate tablets (Par, DailyMed, updated January 2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53b134eb-b341-4fe4-a3ca-90a7da011974",
+    "date": "2026-12"
+   },
+   {
+    "label": "NHS SPS: Benzatropine injection for acute dystonic reactions (updated 25 Sep 2026)",
+    "url": "https://sps.nhs.uk/articles/benzatropine-injection-for-acute-dystonic-reactions/",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls: Dystonic Reactions (page dated 11/19/2020)",
+    "url": "https://www.statpearls.com/articlelibrary/viewarticle/30350",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "diphenhydramine",
+  "name": "Diphenhydramine",
+  "cls": "sideeffect",
+  "group": "ah",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Benadryl",
+    "Generic diphenhydramine injection",
+    "OTC: ZzzQuil, Unisom and others"
+   ],
+   "ph": []
+  },
+  "summary": "Sedating antihistamine with strong anticholinergic action. In psychiatry it is mainly used by injection for acute antipsychotic-induced dystonia (off-label), and occasionally for short-term sleeplessness. **Sedating and anticholinergic: avoid in elderly and in glaucoma, prostate or bladder-outlet problems.**",
+  "mechanism": "**H1-histamine receptor antagonist with marked antimuscarinic and sedating effects.** The anticholinergic action is what relieves dystonia and drug-induced parkinsonism.",
+  "ind": [
+   "dystonia",
+   "park",
+   "sleep"
+  ],
+  "indications": {
+   "approved": [
+    "Injection, adults and children other than premature infants and neonates, when oral treatment is impractical: allergic reactions to blood or plasma, adjunct to epinephrine in anaphylaxis, other uncomplicated immediate-type allergic conditions",
+    "Injection: motion sickness",
+    "Injection: antiparkinsonism, when oral therapy is not possible, in elderly patients unable to tolerate more potent agents, and with centrally acting anticholinergics",
+    "OTC 50 mg tablet: relieves occasional sleeplessness (adults and children 12 and over)"
+   ],
+   "other": [
+    "Acute dystonia from antipsychotics (off-label): first-line IV or IM treatment (StatPearls, Dystonic Reactions). The injection label does not name it."
+   ]
+  },
+  "boxed": [],
+  "forms": "Injection 50 mg/mL in 1 mL prefilled single-use syringes. OTC tablets 25 and 50 mg",
+  "dose": {
+   "start": "Injection, adults: 10 to 50 mg IV (no faster than 25 mg/min) or deep IM. Acute dystonia (StatPearls): 50 mg IV in adults; 1 mg/kg up to 50 mg in children",
+   "titration": "Up to 100 mg if required. Acute dystonia: IV is preferred over IM because it is faster",
+   "range": "Injection adults 10 to 50 mg per dose (up to 100 mg). Children: 5 mg/kg/24 h or 150 mg/m2/24 h in 4 divided doses",
+   "max": "Adults 400 mg a day. Children 300 mg a day",
+   "notes": [
+    "**Acute dystonia**: response in 10 to 30 minutes. Then give oral doses every 6 hours for 1 to 2 days to prevent recurrence (StatPearls). Second-line: lorazepam IV or IM 0.05 to 0.10 mg/kg, or diazepam IV 0.1 mg/kg.",
+    "Injection is for IV or IM use only; **do not give subcutaneously or intradermally (local necrosis).**",
+    "OTC sleep aid: one 50 mg tablet at bedtime for adults and children 12 and over; ask a doctor for children under 12.",
+    "No taper or blood levels needed."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Category B: no harm in animal studies; no adequate human studies.",
+   "lactation": "**Injection is contraindicated in nursing mothers.**",
+   "renal": "Not in the label.",
+   "hepatic": "Not in the label.",
+   "elderly": "People about 60 and older are more prone to dizziness, sedation and hypotension.",
+   "pediatric": "**Contraindicated in neonates and premature infants.** Overdose in children can cause hallucinations, convulsions and death; excitation is possible."
+  },
+  "effects": {
+   "common": [
+    "Sedation, dizziness, confusion, excitation",
+    "Anticholinergic effects: constipation, urinary retention",
+    "Nausea, vomiting, headache",
+    "Hypotension, palpitations, tachycardia (the label gives no percentages)"
+   ],
+   "serious": [
+    "**Anaphylaxis**, urticaria, rash, photosensitivity",
+    "Convulsions; paradoxical excitation, especially in children",
+    "Haemolytic anaemia, thrombocytopenia, agranulocytosis",
+    "Local necrosis with subcutaneous or intradermal injection",
+    "Overdose: CNS depression or stimulation (stimulation more likely in children) with atropine-like signs; do not use stimulants; vasopressors for hypotension"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "H",
+   "sedation": "H",
+   "cardiac": "M",
+   "psych": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Sedation, breathing and blood pressure after injection",
+   "Do not drive or use machinery after a dose",
+   "Caution in narrow-angle glaucoma, stenosing peptic ulcer, pyloroduodenal obstruction, prostatic hypertrophy, bladder-neck obstruction",
+   "Use caution in asthma, raised eye pressure, hyperthyroidism, cardiovascular disease and hypertension",
+   "No laboratory monitoring required"
+  ],
+  "interactions": [
+   "**MAOIs** prolong and intensify the anticholinergic effect.",
+   "**Alcohol and CNS depressants** (hypnotics, sedatives, tranquillisers) add to sedation.",
+   "Do not combine with other diphenhydramine products.",
+   "No CYP data in the label."
+  ],
+  "pk": {
+   "half": "Not in the label",
+   "notes": [
+    "No pharmacokinetic values in the label."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "Injection label revised",
+    "text": "The Fresenius Kabi prefilled-syringe label was revised November 2024. No boxed warning or shortage verified.",
+    "source": "DailyMed"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Diphenhydramine HCl injection (Fresenius Kabi prefilled syringes, DailyMed, revised November 2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d1aa0e2-036d-4382-a458-fc0300dba7cb",
+    "date": "2026-12"
+   },
+   {
+    "label": "Diphenhydramine HCl 50 mg OTC tablet (Advance Pharmaceutical, DailyMed, effective 2017-10-30)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1f51b7b-da65-4637-8199-f7d59e6dd1c1",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls: Dystonic Reactions (page dated 11/19/2020)",
+    "url": "https://www.statpearls.com/articlelibrary/viewarticle/30350",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "trihexyphenidyl",
+  "name": "Trihexyphenidyl",
+  "cls": "sideeffect",
+  "group": "achol",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Generic trihexyphenidyl tablets and elixir (Artane brand discontinued, not verified)"
+   ],
+   "ph": []
+  },
+  "summary": "Oral anticholinergic for parkinsonism and for movement side effects of antipsychotics. Dry mouth, blurred vision and dizziness are common. **Contraindicated in narrow-angle glaucoma; check eye pressure.** Do not stop abruptly, and do not give routinely to prevent parkinsonism.",
+  "mechanism": "**Anticholinergic (antimuscarinic)** that reduces cholinergic overactivity in the basal ganglia.",
+  "ind": [
+   "park"
+  ],
+  "indications": {
+   "approved": [
+    "Adjunct in all forms of parkinsonism (postencephalitic, arteriosclerotic, idiopathic), often with levodopa",
+    "Extrapyramidal disorders caused by dibenzoxazepines, phenothiazines, thioxanthenes and butyrophenones"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 2 mg and 5 mg. Elixir exists (strength not verified)",
+  "dose": {
+   "start": "Idiopathic parkinsonism: 1 mg on day 1. Drug-induced parkinsonism: 1 mg",
+   "titration": "Idiopathic: add 2 mg every 3 to 5 days. Drug-induced: if not controlled within a few hours, increase step by step",
+   "range": "Idiopathic: usual total 6 to 10 mg a day, some need 12 to 15 mg. Drug-induced: usually 5 to 15 mg a day, sometimes as little as 1 mg. With levodopa: usually 3 to 6 mg a day in divided doses",
+   "max": "Not stated in the label",
+   "notes": [
+    "Give in 3 doses at mealtimes; if more than 10 mg a day, may split into 4 with the fourth at bedtime.",
+    "When used with levodopa, lower either drug as needed.",
+    "**Do not stop abruptly**: neuroleptic malignant syndrome has been reported after dose reduction or discontinuation.",
+    "**Routine prophylaxis against antipsychotic-induced parkinsonism is not recommended.**",
+    "Not for tardive dyskinesia unless parkinsonism is also present."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Category C: no animal reproduction studies; use only if clearly needed.",
+   "lactation": "Excretion in milk unknown; may suppress lactation; use caution.",
+   "renal": "Monitor closely in kidney disease.",
+   "hepatic": "Monitor closely in liver disease.",
+   "elderly": "**Sensitivity rises with age, especially over 60.** Start low; cognitive impairment is seen.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "Dry mouth, blurred vision, dizziness, mild nausea and nervousness in 30 to 50% of patients",
+    "Constipation, urinary retention",
+    "Tachycardia"
+   ],
+   "serious": [
+    "**Angle-closure glaucoma** and blindness reported",
+    "Heat intolerance, anhidrosis and hyperthermia in hot weather",
+    "**Neuroleptic malignant syndrome** with dose reduction or stopping",
+    "Psychiatric symptoms and cognitive dysfunction; ileus",
+    "Suppurative parotitis; rash"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "H",
+   "sedation": "L",
+   "cardiac": "L",
+   "psych": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Gonioscopy before starting and intraocular pressure during treatment** (glaucoma)",
+   "Temperature and sweating in hot weather",
+   "Mental status, especially in older patients",
+   "Bowel and bladder function",
+   "Close monitoring in cardiac, liver, kidney disease and hypertension; avoid alcohol and CNS depressants",
+   "No REMS"
+  ],
+  "interactions": [
+   "**MAOIs and tricyclic antidepressants with anticholinergic action** can intensify anticholinergic effects.",
+   "Additive effects with cannabinoids, barbiturates, opiates and alcohol.",
+   "Levodopa: dose reduction of either drug may be needed."
+  ],
+  "pk": {
+   "half": "Not in the label",
+   "notes": [
+    "No pharmacokinetic values were available in the label."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Trihexyphenidyl tablets (NATCO / Bionpharma) professional label, Drugs.com page updated Jul 7, 2025",
+    "url": "https://www.drugs.com/pro/trihexyphenidyl.html",
+    "date": "2026-12"
+   }
+  ]
+ }
+]
