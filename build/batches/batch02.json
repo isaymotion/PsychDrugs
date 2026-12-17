@@ -1,0 +1,830 @@
+[
+ {
+  "id": "asenapine",
+  "name": "Asenapine",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Saphris",
+    "Secuado"
+   ],
+   "ph": []
+  },
+  "summary": "Sublingual (or patch) second-generation drug: useless if swallowed, numbs the mouth, sedating, modest weight gain; schizophrenia and bipolar mania.",
+  "mechanism": "**Dopamine D2 and serotonin 5-HT2A antagonist** with broad affinity for other serotonin, adrenergic and histamine H1 receptors (little muscarinic binding). Swallowed tablets are almost entirely cleared on first pass, so it must be absorbed under the tongue or through the skin. Cleared by glucuronidation (UGT1A4) and CYP1A2.",
+  "ind": [
+   "schizophrenia",
+   "mania",
+   "bp-maint"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia, adults (sublingual; patch)",
+    "Bipolar I manic or mixed episodes, monotherapy: adults and children 10 to 17 (sublingual)",
+    "Bipolar I mania, adjunct to lithium or valproate: adults (sublingual)",
+    "Bipolar I maintenance, monotherapy: adults (sublingual)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use."
+  ],
+  "forms": "Sublingual tablets 2.5, 5, 10 mg (black cherry). Transdermal system (Secuado) 3.8, 5.7, 7.6 mg/24 h",
+  "dose": {
+   "start": "Schizophrenia: 5 mg sublingual twice a day. Bipolar mania, adults: 5 to 10 mg twice a day (5 mg twice a day when added to lithium or valproate). Patch: 3.8 mg/24 h",
+   "titration": "Schizophrenia: may go to 10 mg twice a day after 1 week. Children 10 to 17 with mania: 2.5 mg twice a day, then 5 mg twice a day after 3 days and 10 mg twice a day after 3 more days. Patch: may increase to 5.7 or 7.6 mg/24 h after 1 week",
+   "range": "5 to 10 mg twice a day (children 2.5 to 10 mg twice a day); patch 3.8 to 7.6 mg/24 h",
+   "max": "10 mg twice a day (higher doses not studied); patch 7.6 mg/24 h",
+   "notes": [
+    "**Place under the tongue** and let it dissolve; do not split, crush, chew or swallow. **No food or drink for 10 minutes** afterwards.",
+    "Bioavailability is about 35% sublingually and under 2% if swallowed.",
+    "Patch 3.8 mg/24 h gives exposure similar to 5 mg twice a day sublingual. Apply one patch every 24 hours to hip, abdomen, upper arm or upper back, rotating sites.",
+    "Maintenance: keep the dose that stabilised the patient; 10 mg twice a day can be lowered to 5 mg twice a day."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data. Third-trimester exposure may cause neonatal EPS or withdrawal signs.",
+   "lactation": "No human data; present in rat milk. Weigh benefit against risk.",
+   "renal": "No dose change (studied down to GFR 15 mL/min).",
+   "hepatic": "**Contraindicated in severe impairment (Child-Pugh C)**: exposure about 7 times higher. No change for Child-Pugh A or B.",
+   "elderly": "No adjustment for age alone, though exposure is 30 to 40% higher. Boxed dementia warning.",
+   "pediatric": "Mania from age 10 (sublingual). Efficacy in adolescent schizophrenia (12 to 17) was not shown. Patch not studied under 18."
+  },
+  "effects": {
+   "common": [
+    "Somnolence (13% in schizophrenia, 23% in adult mania, 49% in children)",
+    "**Oral hypoesthesia** (numb mouth): 5 to 10% in adults, 27% in children",
+    "Akathisia (about 6% in adults)",
+    "Dizziness, EPS in mania trials",
+    "Weight gain: 7% or more of body weight in about 5% of adults and 8 to 12% of children",
+    "Patch: application-site reactions"
+   ],
+   "serious": [
+    "Hypersensitivity, including anaphylaxis and angioedema, sometimes after the first dose",
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "Orthostatic hypotension, syncope, falls",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "QT prolongation",
+    "Hyperprolactinaemia; seizures; dysphagia; heat dysregulation; stroke in elderly dementia patients"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "M",
+   "eps": "L",
+   "prolactin": "L",
+   "qtc": "L",
+   "ach": "N",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "Weight at baseline and often; fasting glucose and lipids at baseline and periodically",
+   "Orthostatic vital signs in those at risk; fall risk",
+   "CBC if low WBC before or a history of drug-induced leukopenia",
+   "Watch for allergic reactions (swelling of tongue or throat, wheeze, rash)",
+   "Signs of tardive dyskinesia"
+  ],
+  "interactions": [
+   "**Fluvoxamine** (strong CYP1A2 inhibitor) raises asenapine levels; a lower asenapine dose may be needed.",
+   "Asenapine roughly doubles **paroxetine** levels (weak CYP2D6 inhibition): halve the paroxetine dose.",
+   "Adds to the effect of antihypertensives; avoid other QT-prolonging drugs."
+  ],
+  "pk": {
+   "half": "About 24 hours (sublingual)",
+   "notes": [
+    "Peak 0.5 to 1.5 hours after a sublingual dose; steady state within 3 days."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Saphris prescribing information (AbbVie, revised 1/2025)",
+    "url": "https://www.rxabbvie.com/pdf/saphris_pi.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Secuado (asenapine transdermal) label, DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=685eaf44-5944-4f38-afba-0a4fc0b3462b",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "brexpiprazole",
+  "name": "Brexpiprazole",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Rexulti"
+   ],
+   "ph": []
+  },
+  "summary": "D2 partial agonist like aripiprazole but with less akathisia; once daily for schizophrenia, add-on in depression, and agitation in Alzheimer dementia.",
+  "mechanism": "**Partial agonist at dopamine D2 and serotonin 5-HT1A receptors** and antagonist at 5-HT2A and noradrenergic alpha-1B/2C receptors. Lower intrinsic D2 activity than aripiprazole. Metabolised by CYP3A4 and CYP2D6; the main metabolite is thought not to contribute to effect.",
+  "ind": [
+   "schizophrenia",
+   "mdd-adj",
+   "ad-agitation"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia: adults and children 13 and older",
+    "Adjunct to antidepressants in major depression, adults",
+    "Agitation associated with dementia due to Alzheimer disease (not for as-needed use)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for dementia-related psychosis without Alzheimer agitation.",
+   "Suicidal thoughts and behaviour in children, adolescents and young adults taking antidepressants; not established for depression under 18."
+  ],
+  "forms": "Tablets 0.25, 0.5, 1, 2, 3, 4 mg",
+  "dose": {
+   "start": "Schizophrenia, adults: 1 mg once a day (days 1 to 4). Depression adjunct: 0.5 or 1 mg. Alzheimer agitation: 0.5 mg (days 1 to 7). Adolescents with schizophrenia: 0.5 mg (days 1 to 4)",
+   "titration": "Schizophrenia, adults: 2 mg on days 5 to 7, then up to 4 mg from day 8. Adolescents: 1 mg days 5 to 7, 2 mg on day 8, then weekly 1 mg steps. Depression: up to 1 mg then 2 mg at weekly intervals. Alzheimer agitation: 1 mg days 8 to 14, 2 mg from day 15; may go to 3 mg after at least 14 more days",
+   "range": "Schizophrenia 2 to 4 mg; depression adjunct 2 mg; Alzheimer agitation 2 mg",
+   "max": "Schizophrenia 4 mg; depression adjunct 3 mg; Alzheimer agitation 3 mg",
+   "notes": [
+    "Once a day with or without food.",
+    "**CYP adjustments**: CYP2D6 poor metaboliser, or strong CYP2D6 or CYP3A4 inhibitor: **half dose**; poor metaboliser plus moderate or strong 3A4 inhibitor, or 2D6 plus 3A4 inhibitors together: **quarter dose**; strong 3A4 inducer: **double** over 1 to 2 weeks. In depression trials no change was made for paroxetine or fluoxetine.",
+    "Moderate or severe hepatic impairment (Child-Pugh 7 or more) or creatinine clearance under 60 mL/min: maximum 3 mg in schizophrenia, 2 mg in depression or agitation."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No human data; animal studies showed no malformations. Third-trimester exposure may cause neonatal EPS or withdrawal. Registry available.",
+   "lactation": "No human data; present in rat milk.",
+   "renal": "Creatinine clearance under 60 mL/min: lower maximums (see notes).",
+   "hepatic": "Child-Pugh 7 or more: lower maximums (see notes).",
+   "elderly": "Start low in depression and schizophrenia. Approved for Alzheimer agitation, a mostly elderly population, but carries the boxed mortality warning.",
+   "pediatric": "Schizophrenia from age 13. Not established for depression in children."
+  },
+  "effects": {
+   "common": [
+    "Weight gain (7% vs 2% on placebo in depression trials)",
+    "Akathisia (9% in depression, 6% in schizophrenia)",
+    "Somnolence, headache, nasopharyngitis",
+    "Adolescents: EPS and nausea about 6%",
+    "Alzheimer agitation: headache, insomnia, dizziness, urinary tract infection"
+   ],
+   "serious": [
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "Metabolic changes (glucose, lipids, weight)",
+    "**Pathological gambling and other compulsive urges** (shopping, eating, sex)",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Orthostatic hypotension, falls, seizures, dysphagia",
+    "Stroke in elderly dementia patients"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "L",
+   "eps": "L",
+   "prolactin": "N",
+   "qtc": "N",
+   "ach": "N",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "Weight at baseline and often; fasting glucose and lipids at baseline and periodically",
+   "Ask about new compulsive urges",
+   "Orthostatic vital signs and fall risk in older patients",
+   "CBC if prior low WBC",
+   "Mood and suicidality when used in depression"
+  ],
+  "interactions": [
+   "Dose changes with CYP2D6 and CYP3A4 inhibitors and with strong 3A4 inducers (see dose notes).",
+   "Little effect on other drugs' metabolism."
+  ],
+  "pk": {
+   "half": "About 91 hours (metabolite DM-3411 86 hours)",
+   "notes": [
+    "Peak within 4 hours; oral bioavailability 95%; steady state in 10 to 12 days.",
+    "Over 99% protein bound."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "PTSD application not approved",
+    "text": "FDA issued a complete response letter for brexpiprazole plus sertraline in adult PTSD after an advisory committee voted 10 to 1 that efficacy was not established. PTSD is not an approved use.",
+    "source": "Otsuka news release, September 2025"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rexulti prescribing information (FDA, revised 4/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/205422s017lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Otsuka: complete response letter for Rexulti in PTSD (Sept 2025)",
+    "url": "https://otsuka-us.com/news/otsuka-and-lundbeck-receive-complete-response-letter-us-fda-snda-rexultir-brexpiprazole",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "cariprazine",
+  "name": "Cariprazine",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Vraylar"
+   ],
+   "ph": []
+  },
+  "summary": "D3-preferring D2/D3 partial agonist with a very long-lived active metabolite: schizophrenia, mania, bipolar depression and add-on in depression; akathisia is the main problem.",
+  "mechanism": "**Partial agonist at dopamine D3 and D2 receptors** (higher affinity for D3) and at 5-HT1A, antagonist at 5-HT2A. Metabolised by CYP3A4 (less by 2D6) to two active metabolites, DCAR and DDCAR; DDCAR lasts 1 to 3 weeks, so effects and side effects build up and fade slowly.",
+  "ind": [
+   "schizophrenia",
+   "mania",
+   "bp-dep",
+   "mdd-adj"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia: adults and children 13 and older",
+    "Bipolar I manic or mixed episodes: adults and children 10 and older",
+    "Bipolar I depression, adults",
+    "Adjunct to antidepressants in major depression, adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use.",
+   "Suicidal thoughts and behaviour in children, adolescents and young adults taking antidepressants."
+  ],
+  "forms": "Capsules 0.5, 0.75, 1.5, 3, 4.5, 6 mg",
+  "dose": {
+   "start": "Adults: 1.5 mg once a day for every indication. Children (schizophrenia from 13, mania from 10): 0.5 mg",
+   "titration": "Schizophrenia and mania, adults: 3 mg on day 2, then by 1.5 or 3 mg steps. Bipolar depression and depression adjunct: may go to 3 mg on day 15. Children: 1.5 mg on day 3, 3 mg on day 5, 4.5 mg on day 8",
+   "range": "Schizophrenia 1.5 to 6 mg; mania 3 to 6 mg; bipolar depression and depression adjunct 1.5 or 3 mg; children 1.5 to 4.5 mg",
+   "max": "6 mg (schizophrenia, mania); 3 mg (bipolar depression, depression adjunct); 4.5 mg in children",
+   "notes": [
+    "Once a day with or without food.",
+    "Titrating faster than every 14 days raised adverse effects in trials.",
+    "**Strong CYP3A4 inhibitor** already present (schizophrenia, mania): start 0.5 mg, may go to 0.75 mg; moderate inhibitor: start 0.75 mg, may go to 1.5 mg. Inhibitor added to a stable dose of 1.5 or 3 mg: strong → 0.5 mg, moderate → 0.75 mg; from 4.5 or 6 mg: strong → 0.75 mg, moderate → 1.5 mg. Do not start with an inhibitor in children.",
+    "CYP3A4 inducers: not recommended.",
+    "Because of the long half-life, side effects can appear weeks after a start or dose change, and levels fall only slowly after stopping."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No human data; animal data suggest possible fetal harm. Third-trimester exposure may cause neonatal EPS or withdrawal.",
+   "lactation": "No human data; present in rat milk.",
+   "renal": "No change if creatinine clearance 30 mL/min or more; not recommended below 30.",
+   "hepatic": "No change for Child-Pugh 5 to 9; not recommended in severe impairment (10 to 15).",
+   "elderly": "Few studied; start at the low end. Boxed dementia warning.",
+   "pediatric": "Schizophrenia from 13 and mania from 10; not established for bipolar or unipolar depression."
+  },
+  "effects": {
+   "common": [
+    "**Akathisia** (9 to 14% in schizophrenia, about 20% in mania, up to 23% at 3 mg as a depression add-on) and restlessness",
+    "EPS",
+    "Nausea, dyspepsia, vomiting, constipation",
+    "Somnolence or insomnia; fatigue; increased appetite"
+   ],
+   "serious": [
+    "Late-occurring adverse effects (EPS, akathisia) weeks after starting",
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "Metabolic changes",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Orthostatic hypotension, falls, seizures, dysphagia",
+    "Stroke in elderly dementia patients"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "L",
+   "eps": "M",
+   "prolactin": "N",
+   "qtc": "N",
+   "ach": "N",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "Akathisia and EPS for several weeks after each start or dose change",
+   "Weight, fasting glucose and lipids at baseline and periodically",
+   "CBC if prior low WBC",
+   "Mood and suicidality in depression"
+  ],
+  "interactions": [
+   "**CYP3A4 inhibitors** (ketoconazole, clarithromycin, diltiazem, etc.): dose reductions as in the dose notes.",
+   "**CYP3A4 inducers** (carbamazepine, rifampin, phenytoin): not recommended."
+  ],
+  "pk": {
+   "half": "Cariprazine 2 to 4 days; DCAR 1 to 2 days; DDCAR 1 to 3 weeks",
+   "notes": [
+    "Steady state: parent and DCAR in 1 to 2 weeks; DDCAR in 4 to 8 weeks or more.",
+    "Total active drug falls by about half one week after stopping."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Paediatric indications added",
+    "text": "The label revised in December 2025 (changes to indications and dosing) lists schizophrenia from age 13 and mania from age 10, with a 0.5 mg pediatric starting dose; earlier labels were adults only.",
+    "source": "Vraylar prescribing information, revised 12/2025"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Vraylar prescribing information (AbbVie, revised 12/2025)",
+    "url": "https://www.rxabbvie.com/pdf/vraylar_pi.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vraylar label, DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b5f7c65-aa2d-452a-b3db-bc85c06ff12f",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "chlorpromazine",
+  "name": "Chlorpromazine",
+  "cls": "antipsychotics",
+  "group": "fga-low",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "chlorpromazine (generic)"
+   ],
+   "ph": []
+  },
+  "summary": "The first phenothiazine: low-potency, very sedating and hypotensive, anticholinergic; still used for psychosis, mania, nausea and intractable hiccups.",
+  "mechanism": "**Dopamine D2 antagonist** of low potency, with strong alpha-adrenergic blockade, weaker anticholinergic activity and some antihistamine and antiserotonin effects. Extensively metabolised in the liver to many active and inactive metabolites; levels vary widely between people.",
+  "ind": [
+   "schizophrenia",
+   "mania",
+   "agitation",
+   "nausea"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia and other psychotic disorders",
+    "Manic episodes of bipolar disorder",
+    "Nausea and vomiting",
+    "Restlessness and apprehension before surgery",
+    "Intractable hiccups",
+    "Acute intermittent porphyria",
+    "Adjunct in tetanus",
+    "Severe behavioural problems in children 1 to 12 (combative, explosive); short-term use in hyperactive children with conduct problems"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use."
+  ],
+  "forms": "Tablets 10, 25, 50, 100, 200 mg. Injection 25 mg/mL (deep IM; IV only for hiccups, surgery and tetanus, diluted)",
+  "dose": {
+   "start": "Outpatients: 10 mg three or four times a day, or 25 mg two or three times a day. More severe cases: 25 mg three times a day. Acutely disturbed inpatients: 25 mg IM, with 25 to 50 mg more after 1 hour if needed",
+   "titration": "Oral: after 1 to 2 days raise by 20 to 50 mg twice a week until controlled. IM: raise gradually over several days; once the patient settles (usually 24 to 48 h), change to oral",
+   "range": "Usually about 200 to 800 mg a day; around 400 mg in less acute illness; about 500 mg a day usually enough in acute inpatients",
+   "max": "Up to 2,000 mg a day has been used, but there is usually little added benefit above 1,000 mg a day for long periods. IM up to 400 mg every 4 to 6 hours only in exceptionally severe cases",
+   "notes": [
+    "**Nausea and vomiting**: 10 to 25 mg orally every 4 to 6 h as needed, or 25 mg IM then 25 to 50 mg every 3 to 4 h if no hypotension.",
+    "**Intractable hiccups**: 25 to 50 mg orally three or four times a day; if no response in 2 to 3 days, 25 to 50 mg IM, then slow IV infusion (25 to 50 mg in 500 to 1,000 mL saline) with the patient lying flat.",
+    "**Injection**: inject slowly, deep into the upper outer buttock; keep the patient lying down for at least 30 minutes and watch blood pressure. Do not inject undiluted into a vein.",
+    "**Children 6 months to 12 years**: 0.25 mg/lb (about 0.55 mg/kg) every 4 to 6 h orally, or every 6 to 8 h IM, as needed. IM ceiling: 40 mg a day up to age 5 (or 50 lb), 75 mg a day at 5 to 12. Not for infants under 6 months except when lifesaving.",
+    "Elderly and debilitated: lower doses, slower increases."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Third-trimester exposure may cause neonatal EPS or withdrawal; use only if clearly needed.",
+   "lactation": "Excreted in breast milk; decide whether to stop breastfeeding or the drug.",
+   "renal": "Use with caution in renal disease.",
+   "hepatic": "Use with caution; cholestatic jaundice can occur (usually weeks 2 to 4, reversible).",
+   "elderly": "More prone to hypotension, sedation, falls and EPS; lower doses. Boxed dementia warning.",
+   "pediatric": "Approved from 6 months for severe behaviour problems and nausea; avoid in children with possible Reye syndrome."
+  },
+  "effects": {
+   "common": [
+    "**Sedation** and drowsiness",
+    "**Orthostatic hypotension**, dizziness, tachycardia",
+    "Anticholinergic effects: dry mouth, constipation, blurred vision, urinary retention",
+    "Weight gain",
+    "Photosensitivity: advise sun protection"
+   ],
+   "serious": [
+    "Neuroleptic malignant syndrome; tardive dyskinesia; EPS",
+    "Agranulocytosis and leukopenia (stop if ANC under 1,000/mm³)",
+    "Cholestatic jaundice",
+    "Seizures (lowers the threshold)",
+    "ECG changes and sudden death",
+    "Long-term high doses: skin pigmentation and lens or corneal deposits",
+    "Aspiration and respiratory problems, especially in children"
+   ]
+  },
+  "profile": {
+   "weight": "H",
+   "sedation": "H",
+   "eps": "M",
+   "prolactin": "M",
+   "qtc": "M",
+   "ach": "H",
+   "ortho": "H"
+  },
+  "monitoring": [
+   "Blood pressure (lying and standing), especially after injections",
+   "CBC if risk factors, or with fever or sore throat",
+   "Weight, glucose and lipids",
+   "Liver tests if jaundice or fever",
+   "Periodic eye examination on long-term treatment",
+   "Abnormal movements"
+  ],
+  "interactions": [
+   "Do not use **epinephrine** for chlorpromazine-induced hypotension (it can drop blood pressure further); use norepinephrine or phenylephrine.",
+   "Strengthens CNS depressants (opioids, barbiturates, anaesthetics, alcohol); reduce their doses.",
+   "Raises **propranolol** levels and vice versa; may raise **phenytoin** levels; weakens oral anticoagulants; thiazides add to hypotension.",
+   "May blunt the effect of guanethidine-type antihypertensives.",
+   "Encephalopathy reported with lithium.",
+   "Stop at least 48 h before metrizamide myelography."
+  ],
+  "pk": {
+   "half": "Variable (wide inter-individual variation; many active metabolites)",
+   "notes": [
+    "IM action may last up to 12 hours.",
+    "Not removed by dialysis."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Chlorpromazine hydrochloride tablets label, DailyMed (updated Jan 2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e8cebc0-7fcf-dca8-e053-2a95a90a3369",
+    "date": "2026-12"
+   },
+   {
+    "label": "Chlorpromazine hydrochloride injection prescribing information (Hikma, via Drugs.com)",
+    "url": "https://www.drugs.com/pro/chlorpromazine.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "lurasidone",
+  "name": "Lurasidone",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Latuda"
+   ],
+   "ph": [
+    "Latuda"
+   ]
+  },
+  "summary": "Weight- and metabolism-friendly second-generation drug for schizophrenia and bipolar depression; must be taken with food; akathisia and sedation are common.",
+  "mechanism": "**Dopamine D2 and serotonin 5-HT2A antagonist**, also a strong 5-HT7 antagonist and 5-HT1A partial agonist, with little histamine H1 or muscarinic binding. Metabolised mainly by CYP3A4.",
+  "ind": [
+   "schizophrenia",
+   "bp-dep"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia: adults and adolescents 13 to 17",
+    "Bipolar I depression, monotherapy: adults and children 10 to 17",
+    "Bipolar I depression, adjunct to lithium or valproate: adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use.",
+   "Suicidal thoughts and behaviour in children, adolescents and young adults taking antidepressants."
+  ],
+  "forms": "Tablets 20, 40, 60, 80, 120 mg",
+  "dose": {
+   "start": "Schizophrenia: 40 mg once a day (no titration needed). Bipolar depression: 20 mg once a day",
+   "titration": "No titration needed; adjust within the range to response",
+   "range": "Schizophrenia adults 40 to 160 mg, adolescents 40 to 80 mg. Bipolar depression adults 20 to 120 mg, children 20 to 80 mg",
+   "max": "160 mg (adult schizophrenia); 120 mg (adult bipolar depression); 80 mg in young people",
+   "notes": [
+    "**Take with food (at least 350 calories)**: food raises absorption about 2- to 3-fold.",
+    "Creatinine clearance under 50 mL/min: start 20 mg, maximum 80 mg.",
+    "Hepatic impairment: start 20 mg; maximum 80 mg (Child-Pugh 7 to 9) or 40 mg (Child-Pugh 10 to 15).",
+    "**Strong CYP3A4 inhibitors and strong inducers are contraindicated.** Moderate inhibitor added: halve the dose; starting on a moderate inhibitor: 20 mg, maximum 80 mg. Avoid grapefruit."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Third-trimester exposure may cause neonatal EPS or withdrawal. Registry available.",
+   "lactation": "No human data; present in rat milk.",
+   "renal": "Lower maximum below creatinine clearance 50 mL/min (see notes).",
+   "hepatic": "Lower maximums in moderate and severe impairment (see notes).",
+   "elderly": "Levels at 20 mg similar to younger adults; no age-based adjustment known. Boxed dementia warning.",
+   "pediatric": "Schizophrenia from 13; bipolar depression from 10."
+  },
+  "effects": {
+   "common": [
+    "**Somnolence** (about 17% in adult schizophrenia)",
+    "**Akathisia** (about 13% in adult schizophrenia, 9% in bipolar depression)",
+    "EPS (about 14% in schizophrenia)",
+    "Nausea (10 to 16%)",
+    "Children with bipolar depression: weight gain about 7% vs 2%, insomnia"
+   ],
+   "serious": [
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "Metabolic changes (usually small)",
+    "Hyperprolactinaemia",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Orthostatic hypotension, falls, seizures, dysphagia",
+    "Switch to mania or hypomania",
+    "Greater sensitivity in Parkinson disease and Lewy body dementia"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "M",
+   "eps": "M",
+   "prolactin": "L",
+   "qtc": "N",
+   "ach": "N",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "Weight, fasting glucose and lipids at baseline and periodically",
+   "Mood (mania switch, suicidality) in bipolar depression",
+   "Akathisia and EPS",
+   "CBC if prior low WBC"
+  ],
+  "interactions": [
+   "**Contraindicated** with strong CYP3A4 inhibitors (ketoconazole, clarithromycin, ritonavir, voriconazole) and strong inducers (rifampin, carbamazepine, phenytoin, St John's wort).",
+   "Moderate 3A4 inhibitors (diltiazem, erythromycin, fluconazole): halve the dose. Moderate inducers: may need a higher dose after 7 days."
+  ],
+  "pk": {
+   "half": "About 18 hours (40 mg dose)",
+   "notes": [
+    "Peak 1 to 3 hours; steady state within 7 days.",
+    "About 99% protein bound; two active minor metabolites."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Latuda prescribing information (revised 1/2025)",
+    "url": "https://www.latuda.com/LatudaPrescribingInformation.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Latuda label, DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8",
+    "date": "2026-12"
+   },
+   {
+    "label": "Latuda Philippine product information (PH FDA registration DR-XY48585)",
+    "url": "https://verification.fda.gov.ph/files/DR-XY48585_PI_01.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "ziprasidone",
+  "name": "Ziprasidone",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Geodon"
+   ],
+   "ph": []
+  },
+  "summary": "Weight-neutral second-generation drug taken twice daily with food; the main concern is QT prolongation; an IM form treats acute agitation.",
+  "mechanism": "**Dopamine D2 and serotonin 5-HT2A antagonist** (also 5-HT1D antagonist and 5-HT1A agonist) that modestly blocks reuptake of serotonin and noradrenaline. About two-thirds is cleared by aldehyde oxidase and glutathione reduction, the rest by CYP3A4.",
+  "ind": [
+   "schizophrenia",
+   "mania",
+   "bp-maint",
+   "agitation"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia, adults (oral)",
+    "Bipolar I manic or mixed episodes, monotherapy, adults (oral)",
+    "Bipolar I maintenance, adjunct to lithium or valproate, adults (oral)",
+    "Acute agitation in schizophrenia, adults (IM)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use."
+  ],
+  "forms": "Capsules 20, 40, 60, 80 mg. Injection 20 mg/mL (IM)",
+  "dose": {
+   "start": "Schizophrenia: 20 mg twice a day with food. Mania: 40 mg twice a day with food. IM agitation: 10 or 20 mg",
+   "titration": "Schizophrenia: adjust no faster than every 2 days. Mania: 60 or 80 mg twice a day from day 2. IM: 10 mg every 2 hours or 20 mg every 4 hours as needed",
+   "range": "Schizophrenia 20 to 80 mg twice a day; mania and maintenance 40 to 80 mg twice a day",
+   "max": "80 mg twice a day (above this not generally recommended). IM: 40 mg a day; more than 3 consecutive days not studied",
+   "notes": [
+    "**Take with food**: absorption rises up to two-fold (bioavailability about 60% fed). Swallow whole.",
+    "Replace IM with oral as soon as possible; giving both together has not been studied.",
+    "No dose change for renal or hepatic impairment orally; the IM form contains cyclodextrin, cleared by the kidneys: use with caution in renal impairment."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Teratogenic in rabbits at 3 times the human dose. Third-trimester exposure may cause neonatal EPS or withdrawal.",
+   "lactation": "Found in human milk (case report); watch the infant for sedation, poor feeding and EPS.",
+   "renal": "Oral: no change; not dialysable. IM: caution (cyclodextrin).",
+   "hepatic": "Mild to moderate cirrhosis raised exposure 13 to 34%; no specific adjustment.",
+   "elderly": "Lower start and slower titration; IM not studied over 65. Boxed dementia warning.",
+   "pediatric": "Not established (a trial in bipolar ages 10 to 17 did not establish a dose)."
+  },
+  "effects": {
+   "common": [
+    "Somnolence (14% in schizophrenia, 31% in mania)",
+    "EPS (14% in schizophrenia, 31% in mania); akathisia",
+    "Respiratory tract infection, dizziness, nausea",
+    "IM: somnolence, headache, nausea, injection-site pain"
+   ],
+   "serious": [
+    "**QT prolongation**: about 10 ms at 160 mg a day (9 to 14 ms more than several comparators)",
+    "**DRESS** and other severe skin reactions, sometimes fatal",
+    "Serotonin syndrome",
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Orthostatic hypotension, seizures, dysphagia, priapism, hyperprolactinaemia"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "M",
+   "eps": "M",
+   "prolactin": "L",
+   "qtc": "H",
+   "ach": "N",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "Baseline potassium and magnesium in anyone at risk of electrolyte disturbance (e.g. diuretics); correct before starting. Stop if QTc is persistently over 500 ms. Routine screening ECGs are of uncertain value; investigate palpitations or fainting (e.g. Holter)",
+   "Ask about palpitations, fainting, dizziness",
+   "Rash with fever or swollen glands (DRESS)",
+   "Weight, glucose and lipids",
+   "CBC if prior low WBC"
+  ],
+  "interactions": [
+   "**Contraindicated** with other drugs that prolong QT (e.g. dofetilide, sotalol, quinidine, thioridazine, chlorpromazine, pimozide, droperidol, moxifloxacin, mefloquine) and with MAOIs (or within 14 days of one).",
+   "Carbamazepine lowers ziprasidone exposure about 35%; ketoconazole raises it 35 to 40%.",
+   "Caution with diuretics that lower potassium or magnesium."
+  ],
+  "pk": {
+   "half": "About 7 hours (oral); 2 to 5 hours (IM)",
+   "notes": [
+    "Oral peak 6 to 8 hours; steady state in 1 to 3 days.",
+    "IM bioavailability 100%, peak within 60 minutes.",
+    "Over 99% protein bound."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Geodon prescribing information (FDA, revised 1/2025)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020825s065%2C020919s053lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Geodon label (Pfizer)",
+    "url": "https://labeling.pfizer.com/showlabeling.aspx?id=584",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "amisulpride",
+  "name": "Amisulpride",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Selective D2/D3 blocker (UK/EU, not US as an antipsychotic): high doses for positive symptoms, low doses for negative symptoms; renally cleared, raises prolactin, QT risk.",
+  "mechanism": "**Selective dopamine D2 and D3 antagonist** with no meaningful affinity for D1, D4, D5, serotonin, adrenergic, histamine or cholinergic receptors. At high doses it blocks postsynaptic D2 receptors, preferring limbic over striatal areas; at low doses it blocks presynaptic D2/D3 autoreceptors and increases dopamine release, the rationale for low-dose use in negative symptoms. Barely metabolised; excreted unchanged by the kidneys.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Acute and chronic schizophrenia with positive and/or negative symptoms, including predominantly negative symptoms (UK SmPC)"
+   ],
+   "other": [
+    "US: an IV form (Barhemsys, 2020) is approved only to prevent and treat postoperative nausea and vomiting in adults, not for psychiatric use"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 50, 100, 200 mg (UK generics); other strengths and liquid forms exist in some countries",
+  "dose": {
+   "start": "No titration needed; start in the target range",
+   "titration": "Adjust to response",
+   "range": "Acute psychosis 400 to 800 mg a day; predominantly negative symptoms 50 to 300 mg a day",
+   "max": "1,200 mg a day (higher doses not adequately studied for safety)",
+   "notes": [
+    "Once daily up to 300 to 400 mg (wording varies by manufacturer); split higher doses into two.",
+    "Maintenance: the lowest effective dose.",
+    "**Renal impairment**: creatinine clearance 30 to 60 mL/min, halve the dose; 10 to 30 mL/min, give one third; below 10 mL/min, no experience (avoid or use extreme care).",
+    "A carbohydrate-rich meal lowers absorption."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Crosses the placenta; not recommended unless benefit justifies risk. Third-trimester exposure may cause neonatal EPS or withdrawal.",
+   "lactation": "Passes into breast milk in rather large amounts; choose between breastfeeding and treatment.",
+   "renal": "Dose reduction by creatinine clearance (see notes).",
+   "hepatic": "No reduction needed (weakly metabolised), though severe liver injury has been reported.",
+   "elderly": "Limited data; caution because of hypotension, sedation and reduced renal function. Increased mortality and stroke risk in dementia.",
+   "pediatric": "Contraindicated before puberty; not recommended from puberty to 18."
+  },
+  "effects": {
+   "common": [
+    "**EPS** (very common): tremor, rigidity, hypersalivation, acute dystonia",
+    "**Prolactin-related**: galactorrhoea, amenorrhoea, gynaecomastia, breast pain, sexual dysfunction",
+    "Insomnia, anxiety, agitation, somnolence",
+    "Nausea, vomiting, constipation, dry mouth",
+    "Hypotension; weight gain"
+   ],
+   "serious": [
+    "**QT prolongation**, torsades de pointes (rare)",
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "Seizures",
+    "Hyperglycaemia; venous thromboembolism",
+    "Agranulocytosis, neutropenia (rare)",
+    "Pituitary prolactinoma (stop if confirmed)",
+    "Stroke and increased mortality in elderly dementia patients"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "L",
+   "eps": "M",
+   "prolactin": "H",
+   "qtc": "M",
+   "ach": "N",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "Renal function before dosing and in older patients",
+   "ECG at baseline when there are cardiac risk factors, a family history or QT-prolonging drugs",
+   "Prolactin-related symptoms; prolactin and pituitary imaging if very high or symptomatic",
+   "Glucose in diabetes or risk factors; weight",
+   "Taper rather than stop abruptly (withdrawal nausea, vomiting, insomnia)"
+  ],
+  "interactions": [
+   "**Contraindicated with levodopa** (mutual antagonism).",
+   "Avoid with other QT-prolonging drugs and with causes of bradycardia or low potassium.",
+   "Opposes dopamine agonists (bromocriptine, ropinirole). Clozapine may raise amisulpride levels.",
+   "Alcohol and CNS depressants add sedation; antihypertensives add hypotension."
+  ],
+  "pk": {
+   "half": "About 12 hours",
+   "notes": [
+    "Two absorption peaks: about 1 hour and 3 to 4 hours.",
+    "Bioavailability 48%; protein binding 16%.",
+    "Mostly excreted unchanged in urine; not removed well by haemodialysis."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Not an approved antipsychotic in the US",
+    "text": "Oral amisulpride is licensed for schizophrenia in the UK and EU but not in the US, where the only amisulpride product is an IV antiemetic for postoperative nausea. Philippine registration not confirmed.",
+    "source": "UK SmPC; US Barhemsys label"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Amisulpride 100 mg tablets SmPC (Milpharm, UK, revised 06/2026)",
+    "url": "https://www.medicines.org.uk/emc/product/591/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Amisulpride 50 mg tablets SmPC (UK)",
+    "url": "https://www.medicines.org.uk/emc/product/102854/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Barhemsys (amisulpride injection) prescribing information, US antiemetic",
+    "url": "https://www.drugs.com/pro/barhemsys.html",
+    "date": "2026-12"
+   }
+  ]
+ }
+]

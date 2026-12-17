@@ -4,6 +4,15 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.1.4',
+    date: '2026-12-17',
+    title: 'Seven more antipsychotics rewritten from current labels',
+    items: [
+      { type: 'content', text: "Drafts written from current US labels (and the UK product information for amisulpride), each with linked sources: asenapine, brexpiprazole, cariprazine, chlorpromazine, lurasidone, ziprasidone, and amisulpride, which is new to the app. Awaiting Dr. Navarro's review.", href: '#/drugs' },
+      { type: 'correction', text: 'Boxed warnings on drug pages show in a full-width red-edged box again (a leftover style was squeezing them into a narrow column).' }
+    ]
+  },
+  {
     version: '0.1.3',
     date: '2026-12-17',
     title: 'First reviewed drugs and a navy-purple look',

@@ -103,7 +103,6 @@ input.dinput{flex:1 1 220px}
 .dmon__h h2 a{color:var(--ink)}
 .dtab--mon th.dstd,.dtab--mon td.dstd{background:color-mix(in srgb,var(--tint) 60%,transparent);font-size:.86rem}
 .dtick{width:48px;text-align:center}
-.dbox{display:inline-block;width:16px;height:16px;border:1.5px solid var(--ink-3);border-radius:3px}
 .dlist--tick{list-style:none;padding-left:0}
 .dlist--tick li{padding-left:26px;position:relative}
 .dlist--tick li::before{content:"";position:absolute;left:0;top:.25em;width:14px;height:14px;border:1.5px solid var(--ink-3);border-radius:3px}
