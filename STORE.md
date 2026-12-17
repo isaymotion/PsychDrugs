@@ -15,7 +15,7 @@ Only drugs with `status: "reviewed"` ship. `npm run build:release` copies only t
    npm run build
    npx cap add ios
    npx cap add android
-   npx @capacitor/assets generate --assetPath build/assets --iconBackgroundColor "#1C536E" --splashBackgroundColor "#1C536E"
+   npx @capacitor/assets generate --assetPath build/assets --iconBackgroundColor "#211C6E" --splashBackgroundColor "#211C6E"
    ```
    The last line makes every icon and splash size from `build/assets/`.
 3. Commit the new `ios/` and `android/` folders.

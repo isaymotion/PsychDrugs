@@ -149,7 +149,7 @@
     if (mode === 'light' || mode === 'dark') root.setAttribute('data-theme', mode); else root.removeAttribute('data-theme');
     var dark = mode === 'dark' || (mode !== 'light' && darkMQ && darkMQ.matches);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', dark ? '#0E1A20' : '#1C536E');
+    if (meta) meta.setAttribute('content', dark ? '#0F0E20' : '#211C6E');
     var btn = document.getElementById('theme-btn');
     if (btn) {
       var label = tf('theme.label', { name: t('theme.' + mode) });

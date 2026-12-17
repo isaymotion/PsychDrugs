@@ -131,9 +131,6 @@ input.dinput{flex:1 1 220px}
 .dlow{width:100%}
 .dkonly{width:100%;margin:2px 0 0;font-size:.88rem;color:var(--ink-2);display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
 .drow__b{grid-column:1/-1;color:var(--ink-3);font-size:.84rem;margin-top:-1px}
-.dupd{display:inline-block;margin-left:6px;padding:1px 7px;border:1px dashed #C98A1B;border-radius:999px;font-size:.66rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#9A6408;vertical-align:2px}
-:root[data-theme="dark"] .dupd{color:#F2C14E;border-color:#F2C14E}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .dupd{color:#F2C14E;border-color:#F2C14E}}
 .dmini{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px}
 .dmini__i{display:inline-flex;align-items:center;gap:6px}
 .dmini__l{font:600 .7rem/1 var(--sans,inherit);letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3)}

@@ -2,10 +2,10 @@
   "appId": "io.github.isaymotion.psychdrugs",
   "appName": "PsychDrugs",
   "webDir": "www",
-  "backgroundColor": "#1C536E",
+  "backgroundColor": "#211C6E",
   "plugins": {
-    "SplashScreen": { "launchShowDuration": 600, "backgroundColor": "#1C536E", "showSpinner": false },
-    "LocalNotifications": { "iconColor": "#1C536E" }
+    "SplashScreen": { "launchShowDuration": 600, "backgroundColor": "#211C6E", "showSpinner": false },
+    "LocalNotifications": { "iconColor": "#211C6E" }
   },
   "ios": { "contentInset": "never" },
   "android": { "allowMixedContent": false }

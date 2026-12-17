@@ -3,7 +3,7 @@
    The two dark blocks below MUST stay identical (data-theme="dark" and the prefers-color-scheme copy).
    Token names follow the isaymotion "Companion" family (DSMVapp / Stahl). */
 :root{
---night:#1C536E;--night-deep:#10384C;--night-ink:#EFF7FB;--night-ink-2:#C8DEEA;--leaf-ink:#303AA6;--paper:#F4F8FB;--surface:#FFFFFF;--tint:#E5F0F5;--side:#EDF4F7;--ink:#142229;--ink-2:#3D525C;--ink-3:#5E6F78;--rule:#D2E2E9;--accent:#1D29AF;--accent-ink:#FFFFFF;--good:#2E7D4F;--bad:#C8364B;--focus:#2B6CB0;--mark:#FFE3B8;--upd-bg:#FFF3DE;--hero-a:#DFEEF6;--hero-b:#DEE0F7;--hero-c:#EEE9FB;--petal-a:#EEEFFC;--petal-b:#C2E0F0;
+--night:#211C6E;--night-deep:#14104C;--night-ink:#EFEFFB;--night-ink-2:#CAC8EA;--leaf-ink:#7D30A6;--paper:#F4F4FB;--surface:#FFFFFF;--tint:#E6E5F5;--side:#EEEDF7;--ink:#151429;--ink-2:#3F3D5C;--ink-3:#605E78;--rule:#D4D2E9;--accent:#7C1DAF;--accent-ink:#FFFFFF;--good:#2E7D4F;--bad:#C8364B;--focus:#2B6CB0;--mark:#FFE3B8;--upd-bg:#FFF3DE;--hero-a:#E1DFF6;--hero-b:#EEDEF7;--hero-c:#FBE9FB;--petal-a:#F7EEFC;--petal-b:#C5C2F0;
   --serif:'Source Serif 4',Georgia,'Times New Roman',serif;
   --sans:'Figtree',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
   --display:'Fraunces',Georgia,serif;
@@ -12,8 +12,8 @@
   --top:64px;--side-w:276px;
   color-scheme:light;
 }
-:root[data-theme="dark"]{--night:#0E1A20;--night-deep:#081216;--night-ink:#EBF1F4;--night-ink-2:#C2CFD6;--leaf-ink:#4753D1;--paper:#0C1418;--surface:#141F24;--tint:#19272E;--side:#0D171C;--ink:#E8EFF3;--ink-2:#BDCAD1;--ink-3:#92A2AA;--rule:#22353F;--accent:#3E4CEA;--accent-ink:#080B2B;--good:#6FD39A;--bad:#FF7F8E;--focus:#8EC2FF;--mark:#5A3A14;--upd-bg:#2A1E10;--hero-a:#122630;--hero-b:#0F122E;--hero-c:#140F24;--petal-a:#BFD0D9;--petal-b:#7AA3B8;color-scheme:dark}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--night:#0E1A20;--night-deep:#081216;--night-ink:#EBF1F4;--night-ink-2:#C2CFD6;--leaf-ink:#4753D1;--paper:#0C1418;--surface:#141F24;--tint:#19272E;--side:#0D171C;--ink:#E8EFF3;--ink-2:#BDCAD1;--ink-3:#92A2AA;--rule:#22353F;--accent:#3E4CEA;--accent-ink:#080B2B;--good:#6FD39A;--bad:#FF7F8E;--focus:#8EC2FF;--mark:#5A3A14;--upd-bg:#2A1E10;--hero-a:#122630;--hero-b:#0F122E;--hero-c:#140F24;--petal-a:#BFD0D9;--petal-b:#7AA3B8;color-scheme:dark}}
+:root[data-theme="dark"]{--night:#0F0E20;--night-deep:#090816;--night-ink:#ECEBF4;--night-ink-2:#C3C2D6;--leaf-ink:#A147D1;--paper:#0C0C18;--surface:#151424;--tint:#1A192E;--side:#0E0D1C;--ink:#E9E8F3;--ink-2:#BEBDD1;--ink-3:#9492AA;--rule:#24223F;--accent:#AE3EEA;--accent-ink:#1F082B;--good:#6FD39A;--bad:#FF7F8E;--focus:#8EC2FF;--mark:#5A3A14;--upd-bg:#2A1E10;--hero-a:#141230;--hero-b:#230F2E;--hero-c:#230F24;--petal-a:#C1BFD9;--petal-b:#7E7AB8;color-scheme:dark}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--night:#0F0E20;--night-deep:#090816;--night-ink:#ECEBF4;--night-ink-2:#C3C2D6;--leaf-ink:#A147D1;--paper:#0C0C18;--surface:#151424;--tint:#1A192E;--side:#0E0D1C;--ink:#E9E8F3;--ink-2:#BEBDD1;--ink-3:#9492AA;--rule:#24223F;--accent:#AE3EEA;--accent-ink:#1F082B;--good:#6FD39A;--bad:#FF7F8E;--focus:#8EC2FF;--mark:#5A3A14;--upd-bg:#2A1E10;--hero-a:#141230;--hero-b:#230F2E;--hero-c:#230F24;--petal-a:#C1BFD9;--petal-b:#7E7AB8;color-scheme:dark}}
 
 /* ---------- Global helpers ---------- */
 *,*::before,*::after{box-sizing:border-box}

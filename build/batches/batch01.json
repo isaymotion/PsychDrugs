@@ -4,8 +4,8 @@
   "name": "Haloperidol",
   "cls": "antipsychotics",
   "group": "fga-high",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-17",
   "brands": {
    "us": [
     "Haldol",
@@ -151,8 +151,8 @@
   "name": "Fluphenazine",
   "cls": "antipsychotics",
   "group": "fga-high",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-17",
   "brands": {
    "us": [
     "Prolixin (discontinued brand; generics)"
@@ -282,8 +282,8 @@
   "name": "Flupenthixol",
   "cls": "antipsychotics",
   "group": "fga-high",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-17",
   "brands": {
    "us": [],
    "ph": [
@@ -411,8 +411,8 @@
   "name": "Zuclopenthixol",
   "cls": "antipsychotics",
   "group": "fga-mid",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-17",
   "brands": {
    "us": [],
    "ph": []
@@ -532,8 +532,8 @@
   "name": "Risperidone",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-17",
   "brands": {
    "us": [
     "Risperdal",
@@ -703,8 +703,8 @@
   "name": "Paliperidone",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-17",
   "brands": {
    "us": [
     "Invega",
@@ -864,8 +864,8 @@
   "name": "Aripiprazole",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-17",
   "brands": {
    "us": [
     "Abilify",
@@ -1042,8 +1042,8 @@
   "name": "Olanzapine",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-17",
   "brands": {
    "us": [
     "Zyprexa",
@@ -1183,8 +1183,8 @@
   "name": "Clozapine",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-17",
   "brands": {
    "us": [
     "Clozaril",
@@ -1343,8 +1343,8 @@
   "name": "Quetiapine",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-17",
   "brands": {
    "us": [
     "Seroquel",

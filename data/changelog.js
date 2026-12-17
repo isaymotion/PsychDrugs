@@ -4,6 +4,16 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.1.3',
+    date: '2026-12-17',
+    title: 'First reviewed drugs and a navy-purple look',
+    items: [
+      { type: 'content', text: 'Reviewed by Dr. Navarro: haloperidol, fluphenazine, flupenthixol, zuclopenthixol, risperidone, paliperidone, aripiprazole, olanzapine, clozapine and quetiapine. Each page ends with its sources, linked to the label or product information used.', href: '#/drugs' },
+      { type: 'update', text: 'The top bar and menus are now navy-purple to match the app icon.' },
+      { type: 'correction', text: 'Recent-changes notes on drug pages show as readable boxes again (they were shrinking into small capital-letter tags).' }
+    ]
+  },
+  {
     version: '0.1.2',
     date: '2026-12-17',
     title: 'Antipsychotics rewritten from current labels, with long-acting injection schedules',
