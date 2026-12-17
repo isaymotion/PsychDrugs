@@ -6,7 +6,7 @@
 - Repo: `isaymotion/PsychDrugs` (Git URLs work in lowercase too). `main` = app. `dev-tools` = this doc and helper scripts (never published).
 - Web: https://isaymotion.github.io/PsychDrugs/ once Isay turns on Pages (Settings → Pages → main, / root). Privacy URL for both stores: …/PsychDrugs/privacy.html
 - Live version: **0.1.7** (commit ae6c6ec): batch 09 drafts (biperiden, dexmedetomidine, droperidol, levomepromazine, thiamine), PNF links for biperiden and thiamine. 0.1.6 (834d6c4): Philippine Formulary feature. 0.1.5 (e1df161): batches 02–08 drafted (59 drafts awaiting review), batch 01 reviewed. 0.1.4 (65181b3) = batch 02 + boxed-warning layout fix.
-- Project doc `claude/PsychDrugs store roadmap.md` holds the decisions and store plan. Gap tracker: Claude Sheet "PsychDrugs data gaps" https://claude.ai/artifact/J3psaQ6g9d1rfLdmMCj56i (255 drugs × 19 fields, 69 v1 core rows flagged, Status dropdown; Summary tab).
+- Project doc `claude/PsychDrugs store roadmap.md` holds the decisions and store plan. Gap tracker: Claude Sheet "PsychDrugs data gaps" https://claude.ai/artifact/J3psaQ6g9d1rfLdmMCj56i (255 audited drugs × 19 fields + 5 batch-09 rows, 74 v1 core rows flagged, Status dropdown; Summary tab).
 
 ## 2. Fixed rules
 - **Content is rewritten independently** from US FDA labeling (DailyMed) and current guidelines (APA, NICE, CANMAT, WFSBP, Philippine FDA for local brands). Textbooks (Kaplan & Sadock, Stahl) are never quoted or closely paraphrased and never named in entries; at most "further reading" on the Sources page. No "Kaplan/Stahl" in app name, listing, screenshots.
