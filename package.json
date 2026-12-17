@@ -1,0 +1,27 @@
+{
+  "name": "psychdrugs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PsychDrugs: psychiatric drug reviewer for iOS, Android and the web",
+  "scripts": {
+    "build": "node tools/build_www.js",
+    "build:release": "node tools/build_www.js --release",
+    "check:release": "node tools/check_release.js data/drugs.js",
+    "sync": "npm run build && npx cap sync",
+    "sync:release": "npm run build:release && npx cap sync",
+    "ios": "npx cap open ios",
+    "android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.2.0",
+    "@capacitor/local-notifications": "^9.0.0",
+    "@capacitor/share": "^9.0.0",
+    "@capacitor/splash-screen": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0"
+  }
+}

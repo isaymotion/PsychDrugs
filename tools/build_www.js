@@ -1,0 +1,21 @@
+/* Copies the web app into www/ for Capacitor. With --release, ships only drugs with status "reviewed" and runs the
+   release gate on the result; the build fails if any shipped drug is not ready or none is reviewed yet.
+   The service worker is left out of www/: the native apps load from the device, so it is not needed there. */
+var fs = require('fs'), path = require('path'), cp = require('child_process');
+var release = process.argv.indexOf('--release') >= 0, root = path.resolve(__dirname, '..'), out = path.join(root, 'www');
+var FILES = ['index.html', 'manifest.webmanifest', 'privacy.html', 'css', 'js', 'data', 'icons'];
+fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out);
+FILES.forEach(function (f) { var s = path.join(root, f); if (fs.existsSync(s)) fs.cpSync(s, path.join(out, f), { recursive: true }); });
+// no service worker inside the native shell
+var idx = path.join(out, 'index.html');
+fs.writeFileSync(idx, fs.readFileSync(idx, 'utf8').replace(/<script src="js\/offline\.js"[^>]*><\/script>\s*/, ''));
+fs.rmSync(path.join(out, 'js', 'offline.js'), { force: true });
+if (release) {
+  global.window = {}; require(path.join(root, 'data', 'drugs.js'));
+  var D = window.PD, keep = D.drugs.filter(function (d) { return d.status === 'reviewed'; });
+  if (!keep.length) { console.error('Release build refused: no drug is reviewed yet.'); process.exit(1); }
+  D.drugs = keep;
+  fs.writeFileSync(path.join(out, 'data', 'drugs.js'), 'window.PD = ' + JSON.stringify(D) + ';\n');
+  cp.execFileSync(process.execPath, [path.join(root, 'tools', 'check_release.js'), path.join(out, 'data', 'drugs.js')], { stdio: 'inherit' });
+  console.log('Release www/ built with ' + keep.length + ' reviewed drugs.');
+} else console.log('Development www/ built (all drugs, including unreviewed).');

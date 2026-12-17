@@ -1,0 +1,12 @@
+{
+  "appId": "io.github.isaymotion.psychdrugs",
+  "appName": "PsychDrugs",
+  "webDir": "www",
+  "backgroundColor": "#1C536E",
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 600, "backgroundColor": "#1C536E", "showSpinner": false },
+    "LocalNotifications": { "iconColor": "#1C536E" }
+  },
+  "ios": { "contentInset": "never" },
+  "android": { "allowMixedContent": false }
+}
