@@ -57,8 +57,8 @@ Profile levels: N none/minimal, L low, M moderate, H high, using the class's pro
 ## 4. Per-batch recipe (about 10 drugs)
 1. Pick the batch from the v1 core list (Sheet, "v1 core" = Yes). Read the seed entries in data/drugs.js for structure only.
 2. For each drug, WebFetch the DailyMed label (search "DailyMed <drug>" first; shell curl is blocked) and the relevant guideline; write the entry in your own words; every number traceable to a source; add a `sources` item per page used. PH brands: only from a source (PH FDA verification portal or PNF); else leave `ph: []`.
-3. Save as `build/batches/batchNN.json` (commit it, it is the review record), run `node tools/merge_batch.js build/batches/batchNN.json`.
-4. Run the smoke test (Commands) and look at one drug page screenshot.
+3. Write each entry as `/home/claude/bNN/<id>.js` (`module.exports = {…}`), assemble and check with `node ../pd-dev/tools/build_batch.js /home/claude/bNN build/batches/batchNN.json <ids…>` (commit the JSON, it is the review record), then `node tools/merge_batch.js build/batches/batchNN.json`. Save the subagent fact sheets to `pd-dev/research/batchNN/`.
+4. Run the smoke test (Commands) and look at one drug page: `python3 ../pd-dev/qa/shot.py <id> /tmp/x.png`, then Read the PNG.
 5. Bump version (patch): `data/app-meta.js`, `sw.js` VERSION, `package.json`, README line; add a What's new entry (`type: 'content'`); run `make_offline_list.py .` and `check_sw.py .`.
 6. Commit "0.1.N: batch NN drafts (<drugs>)" and push; confirm with `git ls-remote origin main`.
 7. Update the Sheet Status column (In progress / Done) for those rows; update this doc's status table and next step (dev-tools + project `claude/handoff.md`).
@@ -89,7 +89,7 @@ Capacitor 9.2 needs Node 24+ (container has older Node; native builds happen on 
 | Drugs in data | 198 (188 seed, 10 reviewed); flupenthixol and zuclopenthixol added in batch 01 |
 | Drafts rewritten from labels | 10 (batch 01, 0.1.2): haloperidol, fluphenazine, flupenthixol, zuclopenthixol, risperidone, paliperidone, aripiprazole, olanzapine, clozapine, quetiapine. Sheet rows Done |
 | Reviewed | 10 (all of batch 01, Isay, 2026-12-17; shipped in 0.1.3). Each shows its linked sources and "Last reviewed" date on the drug page |
-| v1 core list | 70 drugs (Sheet). Missing from data entirely: biperiden, dexmedetomidine, droperidol, levomepromazine, thiamine |
+| v1 core list | 69 Sheet rows with v1 core = Yes, plus 5 wanted but absent from PsychStudy (biperiden, dexmedetomidine, droperidol, levomepromazine, thiamine). Of the 69: 10 reviewed, 57 unreviewed seeds, 2 not yet in data (amisulpride, varenicline) |
 | GitHub Pages on | not yet (Isay) |
 | Pro unlock / IAP | not started |
 
@@ -98,12 +98,13 @@ Key gaps (from audit, whole PsychStudy section): 59 Stahl-only drugs have no dos
 ## 7. Next step
 Batch 01 is reviewed and live (0.1.3). Isay accepted all 10 drafts as written, and asked that every drug carry linked sources: keep at least one label link per drug, plus a link for every non-label fact (news, AHFS, PH FDA).
 Then **batch 02** = remaining antipsychotics: chlorpromazine, ziprasidone, lurasidone, amisulpride (UK SmPC), brexpiprazole, cariprazine, asenapine. Then the 5 v1 core drugs missing from data (biperiden, dexmedetomidine, droperidol, levomepromazine, thiamine). Next version 0.1.4; next What's new entry goes first in data/changelog.js.
+**Unreviewed v1 core (57 in data)**, suggested batch order: batch 02 antipsychotics (asenapine, brexpiprazole, cariprazine, chlorpromazine, lurasidone, ziprasidone + amisulpride new); batch 03 antidepressants (amitriptyline, bupropion, citalopram, clomipramine, desvenlafaxine, duloxetine, escitalopram, esketamine, fluoxetine, fluvoxamine); batch 04 antidepressants (imipramine, mirtazapine, nortriptyline, paroxetine, sertraline, trazodone, venlafaxine, vortioxetine, agomelatine); batch 05 mood stabilizers (lithium, valproate, carbamazepine, lamotrigine, oxcarbazepine, topiramate); batch 06 anxiolytics/hypnotics (alprazolam, buspirone, chlordiazepoxide, clonazepam, diazepam, lorazepam, midazolam, propranolol, hydroxyzine, melatonin, zolpidem); batch 07 substance + ADHD + cognitive (acamprosate, buprenorphine, disulfiram, methadone, naltrexone, varenicline new, atomoxetine, methylphenidate, modafinil, donepezil, galantamine, memantine, rivastigmine); batch 08 side-effect drugs (benztropine, diphenhydramine, trihexyphenidyl) + the 5 absent drugs. The other 131 seeds are not v1 core. Full list any time: `node tools/check_release.js data/drugs.js`.
 Research record: label fact sheets per drug in `pd-dev/research/batchNN/` (written by Sonnet subagents from WebFetch; brief in `research/batch01/BRIEF.md`). Reuse that brief for batch 02.
 
 ## 8. Pitfalls
 - WebFetch returns a small model's summary of each label, not raw text, and long labels truncate at 100k characters: verify key tables (LAI conversions, ANC thresholds, missed-dose rules) with a targeted WebFetch prompt asking for verbatim text before writing them.
 - css/drugs.css had a leftover `.dupd` pill rule (from PsychStudy) that overrode the Recent-changes box; removed in 0.1.3. Don't reuse `.dupd` for anything else.
-- `merge_batch.js` does not check `ind` and `profile` keys against the class; batch 01 checked them with a one-off node snippet (class indication keys are e.g. `schizophrenia`, not `scz` as in the example above).
+- `merge_batch.js` does not check `ind` and `profile` keys against the class; `tools/build_batch.js` (dev-tools) does. Class indication keys are e.g. `schizophrenia`, not `scz`.
 - Shell network is allowlisted: use WebFetch/WebSearch for DailyMed, not curl.
 - `new_app.py` defaulted the storage prefix to `p:v1:` (PsychStudy's); already changed to `pd:v1:`. Check on any re-scaffold.
 - The first-launch gate blocks Playwright clicks; it skips when `navigator.webdriver` is true. Keep that line.
