@@ -1,0 +1,1464 @@
+[
+ {
+  "id": "haloperidol",
+  "name": "Haloperidol",
+  "cls": "antipsychotics",
+  "group": "fga-high",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Haldol",
+    "Haldol Decanoate"
+   ],
+   "ph": []
+  },
+  "summary": "High-potency butyrophenone: oral, short-acting IM for agitation, and a monthly decanoate depot; strong EPS, little weight gain.",
+  "mechanism": "Potent **dopamine D2 antagonist** (butyrophenone). Little histamine, muscarinic or alpha-1 blockade, so sedation, anticholinergic effects and hypotension are modest while EPS and prolactin rise are prominent.",
+  "ind": [
+   "schizophrenia",
+   "agitation",
+   "tourette"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia and other psychotic disorders (oral, IM lactate)",
+    "Tics and vocal utterances of Tourette disorder, children and adults (oral)",
+    "Severe behaviour problems in children aged 3 to 12 only after psychotherapy and non-antipsychotic drugs have failed (oral)",
+    "Decanoate: schizophrenia needing prolonged parenteral treatment"
+   ],
+   "other": [
+    "Acute agitation and delirium (IM, common practice; IV use is off-label and needs ECG monitoring)"
+   ]
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use."
+  ],
+  "forms": "Tablets 0.5, 1, 2, 5, 10, 20 mg; oral concentrate 2 mg/mL; haloperidol lactate injection 5 mg/mL (IM); haloperidol decanoate 50 and 100 mg/mL (haloperidol base) in sesame oil, deep IM only",
+  "dose": {
+   "start": "Adults: 0.5 to 2 mg two or three times a day (moderate illness); 3 to 5 mg two or three times a day (severe or resistant illness)",
+   "titration": "Adjust to response; a few patients need more, but experience above 100 mg a day is limited",
+   "range": "Most adults respond to well under 20 mg a day",
+   "max": "Oral: no fixed label maximum (above 100 mg a day not established); IM lactate: 20 mg a day",
+   "notes": [
+    "**IM lactate for agitation**: 2 to 5 mg, repeated as often as hourly if needed, though every 4 to 8 hours is often enough; up to 20 mg a day.",
+    "Switching IM to oral: give the first oral dose 12 to 24 hours after the last injection, starting from the total IM dose of the previous 24 hours.",
+    "Children 3 to 12 years (15 to 40 kg): start 0.5 mg a day, raise by 0.5 mg every 5 to 7 days; psychosis 0.05 to 0.15 mg/kg/day, Tourette and behaviour disorders 0.05 to 0.075 mg/kg/day. Not for children under 3.",
+    "The injection is labelled for IM use only. If given IV, monitor the ECG: QTc prolongation and torsades are more likely with IV use and high doses."
+   ]
+  },
+  "lai": {
+   "product": "Haloperidol decanoate 50 or 100 mg/mL (Haldol Decanoate and generics); deep IM, 21-gauge needle, no more than 3 mL per site",
+   "start": "Only in patients stable on an antipsychotic, ideally after tolerating short-acting haloperidol. First dose = **10 to 15 times** the daily oral dose (elderly, debilitated, or stable on 10 mg a day or less) or **up to 20 times** (higher oral doses or high relapse risk). **First injection at most 100 mg**; give any balance 3 to 7 days later.",
+   "maintenance": "About 10 to 15 times the previous daily oral dose, usually **every 4 weeks**; adjust dose and interval to response. Little experience above 450 mg a month.",
+   "overlap": "No fixed oral overlap in the label. Short-acting haloperidol may be added while the dose is being adjusted or during exacerbations.",
+   "missed": "The label gives no missed-dose rule. Steady state takes 3 to 4 monthly doses, so judge late doses clinically."
+  },
+  "special": {
+   "pregnancy": "Human data are limited; use only if benefit outweighs risk. Third-trimester exposure can cause EPS or withdrawal signs in the newborn.",
+   "lactation": "Passes into breast milk; the label advises against breastfeeding.",
+   "renal": "No specific dose guidance in the label.",
+   "hepatic": "Not studied; mainly hepatically cleared, so use lower doses and caution.",
+   "elderly": "Start low (0.5 to 2 mg two or three times a day) and titrate slowly; tardive dyskinesia is most common in older patients; boxed dementia warning.",
+   "pediatric": "Oral use from age 3 for Tourette disorder, psychosis and severe behaviour problems (doses above). IM and decanoate not established in children."
+  },
+  "effects": {
+   "common": [
+    "EPS: parkinsonism, akathisia, acute dystonia (about half of patients in oral trials vs 16% placebo)",
+    "Tremor, rigidity, bradykinesia",
+    "Somnolence",
+    "Constipation",
+    "Hyperprolactinaemia"
+   ],
+   "serious": [
+    "**QTc prolongation**, torsades and sudden death, especially IV or high doses",
+    "Neuroleptic malignant syndrome",
+    "Tardive dyskinesia",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Encephalopathic syndrome reported with lithium",
+    "Falls; worsening in Parkinson disease and dementia with Lewy bodies (contraindicated)"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "L",
+   "eps": "H",
+   "prolactin": "H",
+   "qtc": "M",
+   "ach": "L",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "EPS and akathisia at each visit; AIMS for tardive dyskinesia",
+   "ECG if IV use, high doses, cardiac disease or other QT-prolonging drugs",
+   "CBC in the first months if baseline WBC is low or there is past drug-induced leukopenia; stop if ANC below 1,000/mm³",
+   "Weight and metabolic panel per antipsychotic routine",
+   "Fall risk in the elderly"
+  ],
+  "interactions": [
+   "**CYP3A4 and CYP2D6** clear haloperidol: inhibitors (itraconazole, ketoconazole, ritonavir, paroxetine, fluoxetine, fluvoxamine, sertraline, quinidine) raise levels; consider a lower dose.",
+   "**Inducers** (carbamazepine, phenytoin, phenobarbital, rifampicin, St John's wort) can cut levels by roughly two-thirds; re-adjust when they are started or stopped.",
+   "Avoid other QT-prolonging drugs (class IA and III antiarrhythmics, methadone, citalopram, some macrolides and quinolones).",
+   "Haloperidol inhibits CYP2D6 and can raise tricyclic levels.",
+   "For hypotension do not use epinephrine (paradoxical fall); use phenylephrine or norepinephrine.",
+   "Blocks levodopa and dopamine agonists; adds to CNS depressants."
+  ],
+  "pk": {
+   "half": "Decanoate: about 3 weeks (peak about day 6)",
+   "notes": [
+    "Hepatic: glucuronidation, ketone reduction and CYP3A4 (main) with some CYP2D6.",
+    "Decanoate reaches steady state after the 3rd or 4th monthly dose; wide variation between patients."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Current injection labels",
+    "text": "The haloperidol lactate prefilled-syringe label (revised April 2026) lists schizophrenia only, and current labels add **dementia with Lewy bodies** to Parkinson disease as a contraindication.",
+    "source": "Haloperidol lactate injection prescribing information, Fresenius Kabi, April 2026 (DailyMed)"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Haldol and Haldol Decanoate prescribing information (FDA label)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/015923s095,018701s073lbl.pdf",
+    "date": "2019-03"
+   },
+   {
+    "label": "Haloperidol lactate injection, Fresenius Kabi (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9970612-0ab3-4a8b-ae84-231738d913a4",
+    "date": "2026-04"
+   },
+   {
+    "label": "Haloperidol decanoate injection (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f9876b88-3caa-4c08-9a59-9b4a455e101d",
+    "date": "2025-09"
+   },
+   {
+    "label": "Haloperidol tablets (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b9b2f65-b953-46e2-a5ef-20f1854857e7",
+    "date": "2018-09"
+   },
+   {
+    "label": "Haloperidol oral solution 2 mg/mL (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=862d9bcd-aaaf-4b10-9013-f696f4cf9581",
+    "date": "2025-02"
+   }
+  ]
+ },
+ {
+  "id": "fluphenazine",
+  "name": "Fluphenazine",
+  "cls": "antipsychotics",
+  "group": "fga-high",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Prolixin (discontinued brand; generics)"
+   ],
+   "ph": []
+  },
+  "summary": "High-potency piperazine phenothiazine; oral and a decanoate depot given every 2 to 4 weeks (IM or SC); high EPS.",
+  "mechanism": "Potent **dopamine D2 antagonist** of the piperazine phenothiazine family. Weaker histamine, muscarinic and alpha-1 blockade than low-potency phenothiazines, so EPS dominate the side-effect picture.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Psychotic disorders (oral)",
+    "Decanoate: patients needing prolonged parenteral antipsychotic treatment, such as chronic schizophrenia"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use."
+  ],
+  "forms": "Tablets 1, 2.5, 5, 10 mg; oral concentrate 5 mg/mL (contains alcohol); elixir and fluphenazine HCl injection 2.5 mg/mL where available; fluphenazine decanoate 25 mg/mL multi-dose vial (sesame oil), IM or SC",
+  "dose": {
+   "start": "Oral: 2.5 to 10 mg a day in divided doses every 6 to 8 hours; elderly 1 to 2.5 mg a day",
+   "titration": "Raise by response; lower doses often enough once symptoms settle",
+   "range": "Usually under 20 mg a day; maintenance 1 to 5 mg once a day",
+   "max": "40 mg a day oral (long-term safety at that dose not shown); decanoate 100 mg per dose",
+   "notes": [
+    "Oral doses are roughly 2 to 3 times the equivalent parenteral dose.",
+    "Concentrate: mix each dose in at least 60 mL of juice, milk or water just before taking; avoid tea, coffee, caffeinated drinks and apple juice (they make it precipitate).",
+    "Not established in children; the decanoate is contraindicated under 12 years."
+   ]
+  },
+  "lai": {
+   "product": "Fluphenazine decanoate 25 mg/mL; IM or SC with a dry syringe and needle of 21 gauge or wider (moisture clouds the solution)",
+   "start": "**12.5 to 25 mg** for most patients. Effect begins within 1 to 3 days. In very agitated patients treat first with short-acting fluphenazine HCl, then give 25 mg decanoate once acute symptoms settle. In poor-risk patients establish tolerance with oral or short-acting fluphenazine first.",
+   "maintenance": "One injection usually lasts **2 to 4 weeks**, sometimes up to 6. Raise doses above 50 mg cautiously in 12.5 mg steps; **maximum 100 mg** per dose. Rough conversion: 10 mg a day oral HCl ≈ 12.5 mg decanoate every 3 weeks.",
+   "overlap": "The label gives no fixed oral overlap; taper the oral drug according to response after the first injections.",
+   "missed": "No missed-dose rule in the label."
+  },
+  "special": {
+   "pregnancy": "Safety not established; third-trimester exposure can cause neonatal EPS or withdrawal signs.",
+   "lactation": "Not well studied; breastfeeding is generally advised against.",
+   "renal": "Use with caution; check BUN periodically and stop if it becomes abnormal.",
+   "hepatic": "Contraindicated in liver damage; check liver tests periodically.",
+   "elderly": "Start 1 to 2.5 mg a day; high risk of tardive dyskinesia and falls; boxed dementia warning.",
+   "pediatric": "Not established; decanoate contraindicated under 12 years."
+  },
+  "effects": {
+   "common": [
+    "EPS: parkinsonism, akathisia, dystonia",
+    "Drowsiness",
+    "Blurred vision, dry mouth",
+    "Hyperprolactinaemia: galactorrhoea, gynaecomastia, menstrual change",
+    "Weight change, oedema"
+   ],
+   "serious": [
+    "Tardive dyskinesia",
+    "Neuroleptic malignant syndrome",
+    "Leukopenia, agranulocytosis",
+    "Cholestatic jaundice",
+    "Hypotension or hypertension, tachycardia",
+    "Lupus-like syndrome, pigmentary retinopathy, lens and corneal deposits"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "L",
+   "eps": "H",
+   "prolactin": "H",
+   "qtc": "L",
+   "ach": "L",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "EPS at each visit; AIMS for tardive dyskinesia",
+   "Periodic CBC (more often with low baseline WBC or past leukopenia); stop if ANC below 1,000/mm³",
+   "Periodic liver tests and BUN",
+   "Weight and metabolic panel per antipsychotic routine",
+   "Fall risk at start and periodically"
+  ],
+  "interactions": [
+   "Adds to CNS depressants and alcohol.",
+   "Adds to anticholinergic effects (atropine-like drugs).",
+   "For hypotension use norepinephrine, not epinephrine.",
+   "Lithium: rare encephalopathic syndrome reported.",
+   "May lower the seizure threshold; anticonvulsant doses may need adjustment."
+  ],
+  "pk": {
+   "half": "Oral HCl about 15 hours; decanoate about 7 to 10 days",
+   "notes": [
+    "Decanoate acts within 1 to 3 days and lasts 1 to 6 weeks.",
+    "Hepatic metabolism to sulfoxide and 7-hydroxy metabolites."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Fluphenazine hydrochloride tablets (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=85720b55-3419-4e2c-95dd-22eec035d6f1",
+    "date": "2026-04"
+   },
+   {
+    "label": "Fluphenazine decanoate injection (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d7ba627-cf3f-4b94-aee8-8b44cc9400be",
+    "date": "2025-02"
+   },
+   {
+    "label": "Fluphenazine decanoate injection, Fresenius Kabi (prescribing information)",
+    "url": "https://www.drugs.com/pro/fluphenazine-injection.html",
+    "date": "2026-08"
+   },
+   {
+    "label": "Fluphenazine oral concentrate (prescribing information)",
+    "url": "https://www.drugs.com/pro/fluphenazine-oral-solution.html",
+    "date": "2024-11"
+   },
+   {
+    "label": "Fluphenazine monograph, AHFS (kinetics)",
+    "url": "https://www.drugs.com/monograph/fluphenazine.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "flupenthixol",
+  "name": "Flupenthixol",
+  "cls": "antipsychotics",
+  "group": "fga-high",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": [
+    "Fluanxol Depot"
+   ]
+  },
+  "summary": "High-potency thioxanthene (INN flupentixol); decanoate depot every 2 to 4 weeks for schizophrenia. Not US-approved: this entry follows the UK SmPCs.",
+  "mechanism": "**Dopamine D1 and D2 antagonist** of the thioxanthene class, with weaker serotonin 5-HT2A and alpha-1 blockade and little anticholinergic or antihistamine action.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia and other psychoses (tablets 3 mg and decanoate depot; depot for patients already stabilised)",
+    "UK only: depression with or without anxiety at low dose (0.5 and 1 mg tablets)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Not marketed in the US. UK: tablets 0.5, 1 mg (Fluanxol) and 3 mg (Depixol); flupentixol decanoate in thin vegetable oil 20 mg/mL, 100 mg/mL (Conc) and 200 mg/mL (Low Volume). Philippines: Fluanxol Depot 20 mg/mL IM.",
+  "dose": {
+   "start": "Psychosis, oral: 3 to 9 mg twice a day, started and raised under close supervision",
+   "titration": "Titrate to response; elderly or frail start at a quarter to half the usual dose",
+   "range": "3 to 9 mg twice a day",
+   "max": "18 mg a day oral; decanoate 400 mg per injection",
+   "notes": [
+    "Low-dose use for depression (UK, Fluanxol): 1 mg each morning, 2 mg after a week if needed, maximum 3 mg a day; stop if no effect after a week at the maximum. Not for mania, or for depression needing ECT or admission.",
+    "Not recommended in children.",
+    "Not US-approved; doses here are from the UK SmPCs. Check the Philippine product leaflet for local brands."
+   ]
+  },
+  "lai": {
+   "product": "Flupentixol decanoate (Depixol, Fluanxol Depot): 20 mg/mL, 100 mg/mL Conc, 200 mg/mL Low Volume. Deep IM into the upper outer buttock or lateral thigh after aspirating; no more than 2 mL per site (use a stronger product for doses above 40 to 60 mg).",
+   "start": "In depot-naive patients a **20 mg test dose**, then the next injection at least **1 week** later at the planned dose.",
+   "maintenance": "Usually **50 mg every 4 weeks to 300 mg every 2 weeks**; some patients do well on 20 to 40 mg every 2 to 4 weeks, a few need up to 400 mg weekly. Maximum single dose 400 mg. Use the lowest dose that prevents relapse; full response in severe illness can take 4 to 6 months.",
+   "overlap": "Do not stop oral antipsychotics abruptly: withdraw them gradually over several days after the first injection.",
+   "missed": "No missed-dose rule in the SmPC. Levels fall over weeks, so stopping the depot needs no taper."
+  },
+  "special": {
+   "pregnancy": "Safety not established; avoid, especially in the first and last trimesters, unless benefit outweighs risk. Monitor the newborn for EPS and withdrawal after third-trimester exposure.",
+   "lactation": "Excreted in breast milk; if treatment is essential, stop breastfeeding.",
+   "renal": "Not studied; severe impairment may increase brain sensitivity, so use caution.",
+   "hepatic": "Not studied; extensively metabolised by the liver. Use caution, start with low oral doses before the depot, and consider levels.",
+   "elderly": "Quarter to half the usual starting dose; watch for sedation, hypotension, confusion and temperature dysregulation. Not licensed for dementia-related behaviour.",
+   "pediatric": "Not recommended (no experience)."
+  },
+  "effects": {
+   "common": [
+    "Akathisia, hyperkinesia, hypokinesia, tremor, dystonia",
+    "Somnolence or insomnia",
+    "Dry mouth, constipation, blurred vision",
+    "Increased appetite and weight",
+    "Tachycardia, dizziness, headache"
+   ],
+   "serious": [
+    "Tardive dyskinesia",
+    "Neuroleptic malignant syndrome (very rare)",
+    "QT prolongation, ventricular arrhythmia, sudden death (rare)",
+    "Venous thromboembolism",
+    "Agranulocytosis and other blood dyscrasias (rare)",
+    "Hyperprolactinaemia; hyperglycaemia"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "L",
+   "eps": "H",
+   "prolactin": "H",
+   "qtc": "L",
+   "ach": "L",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "EPS and akathisia; AIMS for tardive dyskinesia",
+   "ECG, potassium and magnesium when there are QT risk factors",
+   "Glucose in diabetes; weight and metabolic panel per routine",
+   "CBC if there are signs of persistent infection",
+   "VTE risk factors before and during treatment"
+  ],
+  "interactions": [
+   "Adds to alcohol, barbiturates and other CNS depressants.",
+   "Avoid other QT-prolonging drugs (class IA and III antiarrhythmics, thioridazine, some macrolides, quinolones and antihistamines).",
+   "Lithium: neurotoxicity reported.",
+   "Opposes levodopa and adrenergic drugs; may lower seizure threshold.",
+   "Metoclopramide adds to EPS; may inhibit tricyclic metabolism."
+  ],
+  "pk": {
+   "half": "Oral about 35 hours; decanoate acts for 2 to 4 weeks (peak about day 7)",
+   "notes": [
+    "Oral bioavailability about 40 to 55%; peak about 4 hours.",
+    "Metabolised by sulphoxidation, N-dealkylation and glucuronidation."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Depixol Injection and Depixol Conc SmPC, UK (EMC) — used because flupentixol is not US-approved",
+    "url": "https://www.medicines.org.uk/emc/product/995/smpc",
+    "date": "2021-01"
+   },
+   {
+    "label": "Depixol Low Volume Injection SmPC, UK (EMC)",
+    "url": "https://www.medicines.org.uk/emc/product/996/smpc",
+    "date": "2021-01"
+   },
+   {
+    "label": "Depixol 3 mg tablets SmPC, UK (EMC)",
+    "url": "https://www.medicines.org.uk/emc/product/997/smpc",
+    "date": "2021-01"
+   },
+   {
+    "label": "Fluanxol 0.5 mg and 1 mg tablets SmPC, UK (EMC)",
+    "url": "https://www.medicines.org.uk/emc/product/998/smpc",
+    "date": "2021-01"
+   },
+   {
+    "label": "Philippine FDA drug product verification list (Fluanxol Depot, DR-XY3945)",
+    "url": "https://verification.fda.gov.ph/ALL_DrugProductslist.php?start=4081",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "zuclopenthixol",
+  "name": "Zuclopenthixol",
+  "cls": "antipsychotics",
+  "group": "fga-mid",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Thioxanthene with three forms: oral, a 2 to 3 day acetate injection (Acuphase) for acute psychosis, and a decanoate depot every 1 to 4 weeks. Not US-approved: this entry follows the UK SmPCs.",
+  "mechanism": "**Dopamine D1 and D2 antagonist** (thioxanthene; the cis-isomer of clopenthixol) with alpha-1 and 5-HT2 blockade and some antihistamine effect, so more sedating than flupenthixol.",
+  "ind": [
+   "schizophrenia",
+   "agitation"
+  ],
+  "indications": {
+   "approved": [
+    "Psychoses, especially schizophrenia (tablets)",
+    "Maintenance treatment of schizophrenia and paranoid psychoses (decanoate)",
+    "Initial treatment of acute psychosis, including mania, and acute exacerbations of chronic psychosis (acetate, Acuphase)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Not marketed in the US. UK: tablets 2, 10, 25 mg (Clopixol); zuclopenthixol acetate 50 mg/mL (Clopixol-Acuphase); zuclopenthixol decanoate 200 mg/mL and 500 mg/mL (Conc), all oily IM injections.",
+  "dose": {
+   "start": "Oral: 20 to 30 mg a day in divided doses (more in acute illness)",
+   "titration": "Raise as needed; single doses no larger than 40 mg",
+   "range": "Maintenance 20 to 50 mg a day (overall range 4 to 150 mg)",
+   "max": "150 mg a day oral; Acuphase 400 mg per course; decanoate 600 mg per injection",
+   "notes": [
+    "**Acuphase (acetate) for acute psychosis**: 50 to 150 mg deep IM, repeated after 2 to 3 days if needed (a few need a second dose 1 to 2 days after the first). Course limit: **400 mg, 4 injections, 2 weeks**. Elderly: at most 100 mg per injection. Not for long-term use.",
+    "After Acuphase: oral zuclopenthixol 20 to 60 mg a day from 2 to 3 days after the last injection, or the first decanoate injection (200 to 400 mg) given with the last Acuphase dose (they can share a syringe).",
+    "Elderly or frail: quarter to half the usual dose. Not for children.",
+    "Not US-approved; doses here are from the UK SmPCs."
+   ]
+  },
+  "lai": {
+   "product": "Zuclopenthixol decanoate (Clopixol) 200 mg/mL and 500 mg/mL Conc. Deep IM into the upper outer buttock or lateral thigh after aspirating; split volumes over 2 mL between two sites.",
+   "start": "In depot-naive patients a **100 mg test dose**, then at least **1 week** before the next injection.",
+   "maintenance": "Usually **200 to 500 mg every 1 to 4 weeks**; a few need up to 600 mg weekly. Maximum single dose 600 mg. Full response in severe illness can take 4 to 6 months.",
+   "overlap": "Withdraw the oral antipsychotic gradually over several days after the first injection rather than stopping it at once.",
+   "missed": "No missed-dose rule in the SmPC."
+  },
+  "special": {
+   "pregnancy": "Avoid unless benefit outweighs risk; monitor the newborn for EPS and withdrawal after third-trimester exposure.",
+   "lactation": "Low levels in milk (infant dose under 1% of the weight-adjusted maternal dose); breastfeeding may continue with infant observation, especially in the first 4 weeks.",
+   "renal": "Usual doses; halve the dose in renal failure.",
+   "hepatic": "Give half the usual dose and consider serum levels.",
+   "elderly": "Quarter to half the usual dose; Acuphase at most 100 mg per injection. Not licensed for dementia-related behaviour.",
+   "pediatric": "Not recommended."
+  },
+  "effects": {
+   "common": [
+    "Somnolence, sedation",
+    "Akathisia, EPS, tremor, dystonia",
+    "Dry mouth, constipation, blurred vision",
+    "Increased appetite and weight",
+    "Tachycardia, dizziness"
+   ],
+   "serious": [
+    "Tardive dyskinesia",
+    "Neuroleptic malignant syndrome (very rare)",
+    "QT prolongation (rare)",
+    "Venous thromboembolism",
+    "Agranulocytosis and other blood dyscrasias (rare)",
+    "Hyperprolactinaemia, hyperglycaemia, hyperlipidaemia"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "H",
+   "eps": "H",
+   "prolactin": "H",
+   "qtc": "L",
+   "ach": "M",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "EPS and sedation, especially during Acuphase courses",
+   "ECG, potassium and magnesium with QT risk factors",
+   "Glucose in diabetes; weight and metabolic panel",
+   "CBC if persistent infection",
+   "Serum levels in hepatic impairment"
+  ],
+  "interactions": [
+   "**CYP2D6 inhibitors** (fluoxetine, paroxetine and others) raise levels and the risk of adverse and cardiac effects.",
+   "Avoid other QT-prolonging drugs.",
+   "Adds to alcohol and CNS depressants.",
+   "Lithium: neurotoxicity reported.",
+   "Opposes levodopa and adrenergic drugs; hypotension with antihypertensives such as hydralazine or doxazosin."
+  ],
+  "pk": {
+   "half": "Oral about 1 day; Acuphase effect 2 to 3 days (peak about 36 hours)",
+   "notes": [
+    "Oral peak 3 to 6 hours.",
+    "Metabolised by sulphoxidation, N-dealkylation (partly CYP2D6) and glucuronidation; mostly faecal excretion.",
+    "Decanoate levels rise over the first week then decline slowly."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Clopixol tablets SmPC, UK (EMC) — used because zuclopenthixol is not US-approved",
+    "url": "https://www.medicines.org.uk/emc/product/994/smpc",
+    "date": "2026-04"
+   },
+   {
+    "label": "Clopixol Injection and Clopixol Conc (decanoate) SmPC, UK (EMC)",
+    "url": "https://www.medicines.org.uk/emc/product/6414/smpc",
+    "date": "2026-04"
+   },
+   {
+    "label": "Clopixol-Acuphase SmPC, UK (EMC)",
+    "url": "https://www.medicines.org.uk/emc/product/993/smpc",
+    "date": "2026-04"
+   }
+  ]
+ },
+ {
+  "id": "risperidone",
+  "name": "Risperidone",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Risperdal",
+    "Risperdal M-Tab",
+    "Risperdal Consta",
+    "Perseris",
+    "Uzedy",
+    "Rykindo",
+    "Risvan"
+   ],
+   "ph": []
+  },
+  "summary": "Serotonin–dopamine antagonist with the widest choice of long-acting injections (IM every 2 weeks, monthly IM or SC, or SC every 2 months); dose-related EPS and the highest prolactin of the second generation.",
+  "mechanism": "**5-HT2A and D2 antagonist** (benzisoxazole) with alpha-1, alpha-2 and H1 blockade and no meaningful muscarinic action. CYP2D6 converts it to **9-hydroxyrisperidone (paliperidone)**, which is equally active; the two together are the \"active moiety\".",
+  "ind": [
+   "schizophrenia",
+   "mania",
+   "bp-maint",
+   "autism"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia: adults and adolescents 13 to 17 (oral); adults (all long-acting injections)",
+    "Bipolar I mania or mixed episodes: adults (alone or with lithium or valproate) and children 10 to 17 (alone), oral",
+    "Bipolar I maintenance, alone or with lithium or valproate: Risperdal Consta, Rykindo, and Uzedy (added October 2025)",
+    "Irritability with autistic disorder, ages 5 to 17 (oral)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use."
+  ],
+  "forms": "Tablets 0.5, 1, 2, 3, 4 mg; orally disintegrating tablets (M-Tab); oral solution 1 mg/mL. Long-acting: Risperdal Consta 12.5, 25, 37.5, 50 mg (IM every 2 weeks); Rykindo 25, 37.5, 50 mg (gluteal IM every 2 weeks); Perseris 90, 120 mg (SC monthly); Uzedy 50 to 250 mg prefilled syringes (SC monthly or every 2 months); Risvan 75, 100 mg (IM monthly)",
+  "dose": {
+   "start": "Schizophrenia, adults: 2 mg a day. Mania, adults: 2 to 3 mg once a day",
+   "titration": "Schizophrenia: raise by 1 to 2 mg a day at intervals of 24 hours or more; mania: by 1 mg a day",
+   "range": "Schizophrenia 4 to 8 mg a day (maintenance 2 to 8 mg); mania 1 to 6 mg",
+   "max": "16 mg a day studied, but doses above 6 mg a day added no benefit and more EPS; 8 mg a day with fluoxetine or paroxetine",
+   "notes": [
+    "Once or twice a day; if somnolent, split the dose.",
+    "Adolescent schizophrenia: start 0.5 mg, target 3 mg (range 1 to 6). Paediatric mania: start 0.5 mg, target 1 to 2.5 mg.",
+    "Autism irritability: start 0.25 mg (under 20 kg) or 0.5 mg (20 kg or more); by day 4 go to 0.5 or 1 mg; then adjust every 2 weeks or more by 0.25 or 0.5 mg; usual 0.5 to 3 mg a day.",
+    "**Elderly, severe renal (CrCl under 30) or severe hepatic impairment**: start 0.5 mg twice a day, raise by no more than 0.5 mg twice a day; above 1.5 mg twice a day raise only weekly.",
+    "Oral solution mixes with water, coffee, orange juice or low-fat milk, but not cola or tea."
+   ]
+  },
+  "lai": {
+   "product": "**Risperdal Consta** (IM every 2 weeks, deltoid or gluteal); **Rykindo** (IM every 2 weeks, gluteal only); **Perseris** (SC monthly, abdomen or upper arm); **Uzedy** (SC monthly or every 2 months, abdomen or upper arm); **Risvan** (IM monthly, deltoid or gluteal). Confirm tolerability with oral risperidone first in anyone who has never taken it.",
+   "start": "**Consta**: 25 mg every 2 weeks (12.5 mg possible for hepatic or renal impairment or interacting drugs). **Rykindo**: 25 mg every 2 weeks. **Perseris**: 90 mg if stable on 3 mg a day oral, 120 mg if on 4 mg a day, given the day after the last oral dose. **Uzedy** (start the day after the last oral dose): oral 2 mg → 50 mg monthly or 100 mg every 2 months; 3 mg → 75 or 150 mg; 4 mg → 100 or 200 mg; 5 mg → 125 or 250 mg. **Risvan**: 75 mg if on 3 mg a day oral, 100 mg if on 4 mg a day, the day after the last oral dose. No loading doses for any of them.",
+   "maintenance": "**Consta and Rykindo**: 25 to 50 mg every 2 weeks; raise no more often than every 4 weeks (effect of a higher dose shows about 3 weeks later); maximum 50 mg. **Perseris, Risvan**: same dose monthly. **Uzedy**: as converted, monthly or every 2 months; when changing interval give the new regimen on the next scheduled date. Never combine two strengths in one injection.",
+   "overlap": "**Consta**: oral risperidone (or the previous antipsychotic) for **3 weeks** after the first injection, because the main release starts about week 3. **Rykindo**: oral risperidone for **7 days**. **Perseris, Uzedy, Risvan**: no oral overlap needed. Switching Consta → Rykindo: same dose 4 weeks after the last Consta (no later than 5), no oral overlap.",
+   "missed": "**Perseris, Uzedy, Risvan**: give the missed dose as soon as possible, but not more often than the labelled interval. **Consta and Rykindo**: no missed-dose table; when restarting after a gap, add oral supplementation again."
+  },
+  "special": {
+   "pregnancy": "Neonatal EPS or withdrawal after third-trimester exposure. A large cohort found a small rise in major malformations after first-trimester use (relative risk about 1.26). Pregnancy registry available.",
+   "lactation": "Passes into milk (relative infant dose about 2 to 5%); watch the infant for sedation, poor feeding, jitteriness and EPS.",
+   "renal": "Active-moiety clearance falls about 60% in moderate to severe impairment: oral start 0.5 mg twice a day. Before an injection, show tolerance to at least 2 mg (Consta, Rykindo, Uzedy) or 3 mg a day oral (Perseris, Risvan) and use the lowest strength.",
+   "hepatic": "Free drug rises about 35%: same cautious oral start and injection approach as in renal impairment.",
+   "elderly": "Oral start 0.5 mg twice a day; more orthostatic hypotension and falls. Consta 25 mg every 2 weeks with 3 weeks of oral cover. Boxed dementia warning; cerebrovascular events reported in dementia trials.",
+   "pediatric": "Oral: schizophrenia from 13, mania from 10, autism irritability from 5. Long-acting injections not established under 18. Prolactin rise and weight gain are frequent in young people."
+  },
+  "effects": {
+   "common": [
+    "Parkinsonism, akathisia, dystonia (dose-related)",
+    "Sedation, somnolence",
+    "**Hyperprolactinaemia**: galactorrhoea, amenorrhoea, sexual dysfunction, gynaecomastia",
+    "Weight gain, increased appetite",
+    "Orthostatic dizziness",
+    "Injection-site pain or nodules (injections)"
+   ],
+   "serious": [
+    "Neuroleptic malignant syndrome",
+    "Tardive dyskinesia",
+    "Hyperglycaemia, diabetes, dyslipidaemia",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Seizures (0.3%)",
+    "Priapism; dysphagia; body temperature dysregulation",
+    "Strokes in elderly patients with dementia"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "L",
+   "eps": "M",
+   "prolactin": "H",
+   "qtc": "L",
+   "ach": "N",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "Weight, BMI and waist; fasting glucose or HbA1c and lipids at baseline, 12 weeks, then yearly",
+   "Prolactin-related symptoms; prolactin level if symptomatic",
+   "EPS and tardive dyskinesia",
+   "Orthostatic blood pressure during titration and in the elderly",
+   "CBC in the first months if there is past leukopenia; stop if ANC below 1,000/mm³",
+   "Injection sites"
+  ],
+  "interactions": [
+   "**Strong CYP2D6 inhibitors**: fluoxetine raises the active moiety about 1.4 to 1.5 times and paroxetine up to 1.8 times; cap oral dose at 8 mg a day. For injections lower the dose 2 to 4 weeks before starting the inhibitor (Consta 12.5 mg, Perseris 90 mg, Risvan 75 mg).",
+   "**CYP3A4 inducers** (carbamazepine, phenytoin, rifampicin, phenobarbital) roughly halve levels: oral dose may be doubled at most; with injections watch the first 4 to 8 weeks and consider a higher strength or oral cover; re-check when the inducer stops.",
+   "Adds to CNS depressants, alcohol and antihypertensives.",
+   "Opposes levodopa and dopamine agonists.",
+   "Methylphenidate dose changes: watch for EPS."
+  ],
+  "pk": {
+   "half": "Oral active moiety about 20 hours; Consta 3 to 6 days after release (release starts week 3, lasts to week 7); Perseris 8 to 11 days; Uzedy 14 to 22 days; Rykindo 3 to 6 days; Risvan about 7 to 9 days",
+   "notes": [
+    "Oral bioavailability about 70%; peak about 1 hour; food has no effect.",
+    "CYP2D6 poor metabolisers have higher risperidone and lower 9-OH levels; the active moiety is similar.",
+    "Consta steady state after 4 injections; Uzedy gives therapeutic levels within 6 to 24 hours of the first injection."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Uzedy for bipolar I maintenance",
+    "text": "In October 2025 the subcutaneous Uzedy gained an indication for **bipolar I maintenance**, alone or with lithium or valproate. Check the current label for the bipolar dosing.",
+    "source": "Teva announcement, October 2025 (HCPLive report)"
+   },
+   {
+    "year": "2024",
+    "title": "Two more risperidone injections",
+    "text": "**Rykindo** (2023) is a gluteal IM injection every 2 weeks that needs only 7 days of oral cover. **Risvan** (March 2024) is a monthly IM injection (deltoid or gluteal) with no loading dose or oral overlap.",
+    "source": "Rykindo and Risvan prescribing information"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Risperdal tablets, oral solution and M-Tab prescribing information (FDALabel)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/701e1cd8-2868-4d29-85a9-a2212c88165f/spl-doc",
+    "date": "2026-08"
+   },
+   {
+    "label": "Risperdal Consta prescribing information (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb34ee82-d2c2-43b8-ba21-2825c0954691",
+    "date": "2025-01"
+   },
+   {
+    "label": "Perseris prescribing information (FDALabel)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/a4f21b1a-5691-4b14-a56d-651962d06f39/spl-doc",
+    "date": "2025-01"
+   },
+   {
+    "label": "Uzedy prescribing information (Teva)",
+    "url": "https://tevaproducts.tevapharm.com/globalassets/uzedy/prescribing-information.pdf",
+    "date": "2024-04"
+   },
+   {
+    "label": "Uzedy bipolar I approval (HCPLive)",
+    "url": "https://www.hcplive.com/view/fda-approves-risperidone-extended-release-injectable-bipolar-i-disorder",
+    "date": "2025-10"
+   },
+   {
+    "label": "Rykindo prescribing information (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58534c96-96f5-4c2e-a061-92d4506aee91",
+    "date": "2026-01"
+   },
+   {
+    "label": "Risvan prescribing information (FDA label)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/214835s000lbl.pdf",
+    "date": "2024-03"
+   }
+  ]
+ },
+ {
+  "id": "paliperidone",
+  "name": "Paliperidone",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Invega",
+    "Invega Sustenna",
+    "Invega Trinza",
+    "Invega Hafyera",
+    "Erzofri"
+   ],
+   "ph": []
+  },
+  "summary": "Active metabolite of risperidone, cleared mainly by the kidneys; palmitate injections run monthly, 3-monthly or 6-monthly.",
+  "mechanism": "**9-hydroxyrisperidone**: 5-HT2A and D2 antagonist with alpha-1, alpha-2 and H1 blockade. Little hepatic metabolism (no pathway over 10%); about 60% is excreted unchanged in urine, so **dose by kidney function**.",
+  "ind": [
+   "schizophrenia",
+   "schizoaffective"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia: adults and adolescents 12 to 17 (oral); adults (Sustenna, Erzofri)",
+    "Schizoaffective disorder, adults, alone or with mood stabilisers or antidepressants (oral, Sustenna, Erzofri)",
+    "Trinza (every 3 months): adults with schizophrenia treated with monthly palmitate for at least 4 months",
+    "Hafyera (every 6 months): adults with schizophrenia after at least 4 months of monthly or one 3-monthly cycle"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use."
+  ],
+  "forms": "Extended-release tablets 3, 6, 9 mg (swallow whole; the empty shell passes in stool). Paliperidone palmitate: Invega Sustenna 39, 78, 117, 156, 234 mg (monthly); Erzofri 39 to 351 mg (monthly); Invega Trinza 273, 410, 546, 819 mg (every 3 months); Invega Hafyera 1,092 and 1,560 mg (every 6 months, gluteal only)",
+  "dose": {
+   "start": "Schizophrenia or schizoaffective disorder, adults: 6 mg once a day in the morning (no titration needed)",
+   "titration": "Raise only after reassessment, in 3 mg steps at intervals over 4 to 5 days",
+   "range": "3 to 12 mg a day",
+   "max": "12 mg a day (adolescents under 51 kg: 6 mg)",
+   "notes": [
+    "Take consistently with or without food (a high-fat meal raises levels about 50 to 60%).",
+    "Adolescents 12 to 17 (schizophrenia): start 3 mg; range 3 to 6 mg under 51 kg, 3 to 12 mg at 51 kg or more.",
+    "**Renal**: CrCl 50 to 79: start 3 mg, maximum 6 mg. CrCl 10 to 49: 3 mg every other day, maximum 3 mg a day. Under 10: not recommended.",
+    "No change for mild or moderate hepatic impairment. Avoid combining with risperidone (same active drug)."
+   ]
+  },
+  "lai": {
+   "product": "**Sustenna / Erzofri** (monthly, deltoid or gluteal); **Trinza** (every 3 months, deltoid or gluteal); **Hafyera** (every 6 months, gluteal only, its own 20G thin-wall needle). Deltoid needle: 1 inch 23G under 90 kg, 1.5 inch 22G at 90 kg or more; gluteal 1.5 inch 22G. Establish tolerability with oral paliperidone or risperidone first if never treated.",
+   "start": "**Sustenna**: **234 mg day 1 and 156 mg day 8, both deltoid** (day 8 dose may be given ±4 days). Then monthly from week 5. **Erzofri**: a single **351 mg** deltoid dose on day 1 (no day-8 dose), first monthly dose 4 weeks later. **Trinza**: after at least 4 months of Sustenna (last two doses the same), when the next monthly dose is due: 78 → 273, 117 → 410, 156 → 546, 234 → 819 mg. **Hafyera**: from Sustenna 156 → 1,092 mg or 234 → 1,560 mg, or from Trinza 546 → 1,092 mg or 819 → 1,560 mg, when the next dose is due.",
+   "maintenance": "**Sustenna**: usually 117 mg monthly (range 39 to 234 mg; schizoaffective 78 to 234), ±7 days. Oral ER equivalents: 3 mg ≈ 39 to 78 mg, 6 mg ≈ 117 mg, 9 mg ≈ 156 mg, 12 mg ≈ 234 mg. **Erzofri**: same monthly range, or 351 mg every 6 weeks (≈ 234 mg monthly). **Trinza**: every 3 months, ±2 weeks. **Hafyera**: every 6 months, up to 2 weeks early or 3 weeks late.",
+   "overlap": "**No oral overlap needed**: the deltoid initiation doses reach levels quickly; stop or taper oral antipsychotics at initiation. Switching from another long-acting injection: give the first monthly palmitate in place of the next scheduled injection, without the day 1/day 8 initiation.",
+   "missed": "**Sustenna, day-8 dose missed**: under 4 weeks since day 1, give 156 mg deltoid now and 117 mg at week 5; 4 to 7 weeks, two 156 mg deltoid doses a week apart; over 7 weeks, restart 234/156. **Sustenna maintenance**: 4 to 6 weeks since the last dose, give the usual dose now; over 6 weeks to 6 months, usual dose deltoid now and again 1 week later (use 156 mg twice if stabilised on 234), then monthly; over 6 months, full restart. **Trinza**: 3.5 to 4 months, give the usual dose now; 4 to 9 months, Sustenna day 1 and day 8 deltoid (273 → 78/78, 410 → 117/117, 546 or 819 → 156/156) then Trinza 1 month later; over 9 months, restart Sustenna. **Hafyera**: over 6 months 3 weeks but under 8 months, Sustenna 156 mg deltoid then Hafyera 1 month later; 8 to 11 months, Sustenna 156 mg day 1 and day 8 then Hafyera 1 month later; over 11 months, restart from Sustenna."
+  },
+  "special": {
+   "pregnancy": "Neonatal EPS or withdrawal after third-trimester exposure. A large US cohort did not show an overall rise in malformations. Pregnancy registry available.",
+   "lactation": "Present in breast milk; after a palmitate injection levels persist for months. Monitor the infant for sedation, poor feeding and EPS.",
+   "renal": "Exposure rises 1.5 to 4.8 times as CrCl falls. Oral: see dose notes. **Sustenna in mild impairment (CrCl 50 to 79)**: 156 mg day 1, 117 mg day 8 (deltoid), then 78 mg monthly (maximum 156). Trinza and Hafyera only after stabilising on monthly palmitate. **CrCl under 50: injections not recommended.**",
+   "hepatic": "No dose change in mild or moderate impairment; severe impairment not studied.",
+   "elderly": "Dose by renal function; more orthostasis and falls; boxed dementia warning.",
+   "pediatric": "Oral for schizophrenia from age 12 (weight-based limits above). Schizoaffective disorder and injections not established under 18."
+  },
+  "effects": {
+   "common": [
+    "Akathisia, parkinsonism, tremor (dose-related)",
+    "Somnolence, sedation, dizziness",
+    "Tachycardia, orthostatic hypotension",
+    "**Hyperprolactinaemia**",
+    "Weight gain",
+    "Injection-site pain (more with deltoid and high doses)"
+   ],
+   "serious": [
+    "**QTc prolongation**: avoid with other QT-prolonging drugs",
+    "Neuroleptic malignant syndrome",
+    "Tardive dyskinesia",
+    "Hyperglycaemia, dyslipidaemia",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Seizures, priapism, dysphagia",
+    "Oral tablet: GI obstruction in patients with severe GI narrowing (non-deformable shell)"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "L",
+   "eps": "M",
+   "prolactin": "H",
+   "qtc": "M",
+   "ach": "N",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "**Creatinine clearance** before starting and before choosing an injection",
+   "Weight, glucose or HbA1c and lipids at baseline, 12 weeks, then yearly",
+   "Prolactin-related symptoms",
+   "EPS and tardive dyskinesia",
+   "ECG if QT risk factors or other QT-prolonging drugs",
+   "CBC in the first months if past leukopenia"
+  ],
+  "interactions": [
+   "**Strong CYP3A4/P-gp inducers** (carbamazepine, rifampicin, St John's wort) cut levels by about a third: raise the oral dose; avoid them with the injections (use oral paliperidone instead if the inducer is needed).",
+   "Valproate raises paliperidone levels about 50%: consider a lower oral dose.",
+   "Avoid other QT-prolonging drugs.",
+   "Do not combine with risperidone.",
+   "Adds to CNS depressants and antihypertensives; opposes levodopa."
+  ],
+  "pk": {
+   "half": "Oral about 23 hours; Sustenna 25 to 49 days; Erzofri about 27 days; Trinza 84 to 95 days (deltoid), 118 to 139 days (gluteal); Hafyera about 150 to 160 days",
+   "notes": [
+    "Oral peak about 24 hours; steady state 4 to 5 days; bioavailability 28%.",
+    "Deltoid injections give higher early peaks than gluteal (about 28% for Sustenna), which is why initiation is deltoid.",
+    "Palmitate is released for months: about 18% of steady-state level remains 18 months after Hafyera 1,560 mg."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "Erzofri: one-injection start",
+    "text": "**Erzofri** (July 2024) is a monthly paliperidone palmitate started with a single 351 mg deltoid dose instead of the day 1 and day 8 pair, and it also allows 351 mg every 6 weeks.",
+    "source": "Erzofri prescribing information; FDA approval report, July 2024"
+   },
+   {
+    "year": "2021",
+    "title": "6-monthly paliperidone",
+    "text": "**Invega Hafyera** gives two injections a year after stabilisation on monthly or 3-monthly palmitate.",
+    "source": "Invega Hafyera prescribing information"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Invega extended-release tablets prescribing information (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916",
+    "date": "2025-01"
+   },
+   {
+    "label": "Invega Sustenna prescribing information (FDA label)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/022264s037lbl.pdf",
+    "date": "2024-09"
+   },
+   {
+    "label": "Invega Trinza prescribing information (FDA label)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/207946s017lbl.pdf",
+    "date": "2025-01"
+   },
+   {
+    "label": "Invega Hafyera prescribing information (FDA label)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022264s038lbl.pdf",
+    "date": "2025-01"
+   },
+   {
+    "label": "Erzofri prescribing information (Luye Pharma)",
+    "url": "https://luye.cn/lvye_en/erzofri.pdf",
+    "date": "2026"
+   },
+   {
+    "label": "Erzofri FDA approval (Pharmaceutical Executive)",
+    "url": "https://www.pharmexec.com/view/fda-approves-luye-pharma-group-s-erzofri-for-adults-with-schizophrenia-schizoaffective-disorder",
+    "date": "2024-07"
+   }
+  ]
+ },
+ {
+  "id": "aripiprazole",
+  "name": "Aripiprazole",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Abilify",
+    "Abilify Maintena",
+    "Abilify Asimtufii",
+    "Aristada",
+    "Aristada Initio"
+   ],
+   "ph": [
+    "Abilify Maintena"
+   ]
+  },
+  "summary": "D2 partial agonist: little weight gain, sedation or prolactin rise, but akathisia is common; injections monthly to every 2 months.",
+  "mechanism": "**Dopamine D2 and serotonin 5-HT1A partial agonist** and 5-HT2A antagonist. Acting as a partial agonist it lowers dopamine signalling where it is excessive without blocking it fully, so prolactin usually falls and EPS are modest. Metabolised by CYP2D6 and CYP3A4 to dehydro-aripiprazole (active).",
+  "ind": [
+   "schizophrenia",
+   "mania",
+   "bp-maint",
+   "mdd-adj",
+   "autism",
+   "tourette"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia: adults and adolescents 13 to 17 (oral); adults (Maintena, Asimtufii, Aristada)",
+    "Bipolar I mania or mixed episodes, alone or with lithium or valproate: adults and children 10 to 17 (oral)",
+    "Bipolar I maintenance, monotherapy: adults (Maintena, Asimtufii)",
+    "Adjunct to antidepressants in major depression, adults (oral)",
+    "Irritability with autistic disorder, ages 6 to 17 (oral)",
+    "Tourette disorder, ages 6 to 18 (oral)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use.",
+   "Oral: suicidal thoughts and behaviour in children, adolescents and young adults taking antidepressants (applies to the depression indication)."
+  ],
+  "forms": "Tablets 2, 5, 10, 15, 20, 30 mg. Long-acting: Abilify Maintena 300, 400 mg (monthly, deltoid or gluteal); Abilify Asimtufii 720, 960 mg (every 2 months, gluteal); Aristada (aripiprazole lauroxil) 441, 662, 882, 1,064 mg; Aristada Initio 675 mg (start only)",
+  "dose": {
+   "start": "Schizophrenia, adults: 10 to 15 mg once a day. Mania: 15 mg (10 to 15 mg with lithium or valproate). Adjunct in depression: 2 to 5 mg",
+   "titration": "Adults: dose increases usually no sooner than every 2 weeks (steady state takes about 2 weeks). Adjunct in depression: steps of up to 5 mg at least a week apart",
+   "range": "Schizophrenia 10 to 15 mg; mania 15 mg; depression adjunct 5 to 10 mg",
+   "max": "30 mg a day (depression adjunct, autism 15 mg; Tourette 10 mg under 50 kg, 20 mg at 50 kg or more)",
+   "notes": [
+    "Adolescents with schizophrenia and children with mania: start 2 mg, target 10 mg.",
+    "Autism irritability: start 2 mg, usual 5 to 10 mg. Tourette: start 2 mg, target 5 mg (under 50 kg) or 10 mg.",
+    "**CYP adjustments (oral)**: known CYP2D6 poor metaboliser, or strong CYP2D6 or CYP3A4 inhibitor: **half dose**; poor metaboliser plus strong 3A4 inhibitor, or both kinds of inhibitor: **quarter dose**; strong 3A4 inducer: **double** over 1 to 2 weeks.",
+    "Food does not change absorption."
+   ]
+  },
+  "lai": {
+   "product": "**Abilify Maintena** (aripiprazole monohydrate, monthly, deltoid or gluteal); **Abilify Asimtufii** (monohydrate, every 2 months, gluteal only); **Aristada** (aripiprazole lauroxil: 441 mg deltoid or gluteal; 662, 882, 1,064 mg gluteal only) with **Aristada Initio** 675 mg for starting. In aripiprazole-naive patients confirm tolerability with oral aripiprazole first (up to 2 weeks).",
+   "start": "**Maintena**, either a one-day start: two 400 mg injections at two different sites plus one oral 20 mg dose; or 400 mg plus oral aripiprazole 10 to 20 mg (or the current oral antipsychotic) for 14 days. **Asimtufii**: 960 mg plus either Maintena 400 mg and oral 20 mg on day 1, or 14 days of oral cover. **Aristada**: first injection plus either Initio 675 mg and one oral 30 mg dose (same day, up to 10 days before), or 21 days of oral aripiprazole. Aristada strength from the oral dose: 10 mg → 441 mg monthly; 15 mg → 662 mg monthly, 882 mg every 6 weeks or 1,064 mg every 2 months; 20 mg or more → 882 mg monthly.",
+   "maintenance": "**Maintena**: 400 mg monthly (no sooner than 26 days after the last); 300 mg if not tolerated. **Asimtufii**: 960 mg every 2 months (±2 weeks); 720 mg if not tolerated; switch from Maintena 400 mg by giving 960 mg when the next monthly dose is due. **Aristada**: 441, 662 or 882 mg monthly, 882 mg every 6 weeks, or 1,064 mg every 2 months; no sooner than 14 days after the previous dose.",
+   "overlap": "Built into the start: Maintena or Asimtufii 14 days of oral (or a one-day start), Aristada 21 days of oral (or Initio plus 30 mg oral). After that no oral cover is needed.",
+   "missed": "**Maintena**, 2nd or 3rd dose: 4 to 5 weeks since the last, give now; over 5 weeks, restart with either start option. 4th dose or later: 4 to 6 weeks, give now; over 6 weeks, restart. **Asimtufii**: 8 to 14 weeks, give now; over 14 weeks, restart. **Aristada** (no extra cover needed up to): 441 mg 6 weeks, 662 or 882 mg 8 weeks, 1,064 mg 10 weeks. Beyond that up to 7 weeks (441) or 12 weeks (others), give the dose with Initio 675 mg or 7 days of oral; later still, full re-initiation."
+  },
+  "special": {
+   "pregnancy": "Neonatal EPS or withdrawal after third-trimester exposure. Pregnancy registry available.",
+   "lactation": "Present in breast milk and may reduce milk supply; watch the infant for poor weight gain.",
+   "renal": "No dose change.",
+   "hepatic": "No dose change (oral, any Child-Pugh class).",
+   "elderly": "No routine oral adjustment; use the lower end for injections. Boxed dementia warning; strokes reported in dementia trials.",
+   "pediatric": "Oral: schizophrenia from 13, mania from 10, autism irritability and Tourette disorder from 6. Injections not established under 18."
+  },
+  "effects": {
+   "common": [
+    "**Akathisia** and restlessness (up to about 1 in 4 in adjunct depression trials)",
+    "Insomnia or, in children, somnolence",
+    "Nausea, vomiting, headache",
+    "Weight gain (less than most second-generation drugs)",
+    "Injection-site pain"
+   ],
+   "serious": [
+    "**Impulse-control problems**: pathological gambling, compulsive shopping, eating or sexual behaviour; ask directly and reduce or stop",
+    "Neuroleptic malignant syndrome",
+    "Tardive dyskinesia",
+    "Hyperglycaemia, dyslipidaemia",
+    "Orthostatic hypotension, falls, seizures",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Dysphagia, body temperature dysregulation"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "L",
+   "eps": "L",
+   "prolactin": "N",
+   "qtc": "N",
+   "ach": "N",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "Akathisia early in treatment and after dose rises",
+   "Ask about gambling and other compulsive urges",
+   "Weight, glucose or HbA1c and lipids at baseline, 12 weeks, then yearly",
+   "Suicidality early in the depression indication",
+   "CBC in the first months if past leukopenia",
+   "Weight against growth charts in children"
+  ],
+  "interactions": [
+   "**Strong CYP2D6 inhibitors** (fluoxetine, paroxetine, quinidine) and **strong CYP3A4 inhibitors** (itraconazole, clarithromycin): reduce the dose (oral half or quarter, see dose notes). Maintena 400 → 300 mg (both kinds of inhibitor: 200 mg); Asimtufii 960 → 720 mg; Aristada to the next lower strength. Only adjust when the interacting drug runs for over 2 weeks.",
+   "**Strong CYP3A4 inducers** (carbamazepine, rifampicin): oral dose doubled; avoid with Maintena and Asimtufii; Aristada 441 → 662 mg.",
+   "No adjustment needed with valproate, lithium, lamotrigine, sertraline, famotidine.",
+   "Monitor blood pressure with antihypertensives and sedation with benzodiazepines."
+  ],
+  "pk": {
+   "half": "Oral about 75 hours (about 146 hours in CYP2D6 poor metabolisers); Maintena 30 to 47 days; Asimtufii similar level profile every 2 months; Aristada about 54 to 57 days; Initio 15 to 18 days",
+   "notes": [
+    "Oral bioavailability 87%; peak 3 to 5 hours; steady state in 2 weeks.",
+    "Aristada (a prodrug) appears in blood 5 to 6 days after injection, which is why it needs a start regimen; steady state takes about 4 months.",
+    "Maintena steady state by the 4th injection."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Every-2-months aripiprazole",
+    "text": "**Abilify Asimtufii** (960 mg gluteal every 2 months) gives levels similar to Maintena 400 mg monthly and can replace any Maintena dose from the second onward.",
+    "source": "Abilify Asimtufii prescribing information"
+   },
+   {
+    "year": "2025",
+    "title": "Oral film",
+    "text": "An aripiprazole oral film (**Mezofy**) was approved for schizophrenia in April 2025.",
+    "source": "Drugs.com new drug approval report, April 2025"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Abilify tablets prescribing information (Otsuka)",
+    "url": "https://otsuka-us.com/media/static/Abilify-PI.pdf",
+    "date": "2025-01"
+   },
+   {
+    "label": "Abilify Maintena prescribing information (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee49f3b1-1650-47ff-9fb1-ea53fe0b92b6",
+    "date": "2026-02"
+   },
+   {
+    "label": "Abilify Maintena and Abilify Asimtufii prescribing information (FDA label)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/202971s018,217006s001lbl.pdf",
+    "date": "2025-03"
+   },
+   {
+    "label": "Abilify Asimtufii prescribing information (Otsuka)",
+    "url": "https://www.otsuka-us.com/media/static/Abilify-Asimtufii-PI.pdf",
+    "date": "2025-03"
+   },
+   {
+    "label": "Aristada prescribing information (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=17a8d11b-73b0-4833-a0b4-cf1ef85edefb",
+    "date": "2025-01"
+   },
+   {
+    "label": "Aristada Initio prescribing information (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b18fdfd9-31cd-4a2f-9f1c-ebc70d7a9403",
+    "date": "2025-01"
+   },
+   {
+    "label": "Abilify Maintena product information, Philippine FDA (DR-XY45936)",
+    "url": "https://verification.fda.gov.ph/files/DR-XY45936_PI_01.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mezofy approval (Drugs.com)",
+    "url": "https://www.drugs.com/newdrugs/fda-approves-mezofy-aripiprazole-oral-film-schizophrenia-6513.html",
+    "date": "2025-04"
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "name": "Olanzapine",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Zyprexa",
+    "Zyprexa Zydis",
+    "Zyprexa IntraMuscular",
+    "Zyprexa Relprevv",
+    "Symbyax (with fluoxetine)"
+   ],
+   "ph": []
+  },
+  "summary": "Highly effective, sedating, and the most weight gain after clozapine; short-acting IM for agitation; pamoate depot every 2 or 4 weeks needs 3 hours of observation after each injection.",
+  "mechanism": "**5-HT2A and D2 antagonist** (thienobenzodiazepine) with strong H1, muscarinic and moderate alpha-1 blockade, which explains sedation, appetite and weight gain, and anticholinergic effects. Cleared by glucuronidation and **CYP1A2**, so smoking speeds clearance.",
+  "ind": [
+   "schizophrenia",
+   "mania",
+   "bp-maint",
+   "bp-dep",
+   "trd",
+   "agitation"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia: adults and adolescents 13 to 17 (oral); adults (Relprevv)",
+    "Bipolar I mania or mixed episodes: adults and adolescents 13 to 17 alone; adults with lithium or valproate; maintenance (oral)",
+    "With fluoxetine: bipolar I depression (adults and ages 10 to 17) and treatment-resistant depression (adults). Olanzapine alone is not indicated for these",
+    "Agitation in schizophrenia or bipolar I mania, adults (IM)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use.",
+   "**Relprevv: post-injection delirium/sedation syndrome** — observe for at least 3 hours after every injection in a registered facility."
+  ],
+  "forms": "Tablets 2.5, 5, 7.5, 10, 15, 20 mg; orally disintegrating (Zydis) 5, 10, 15, 20 mg; IM injection 10 mg vial (short-acting); Zyprexa Relprevv (olanzapine pamoate) 210, 300, 405 mg vials, gluteal IM only",
+  "dose": {
+   "start": "Schizophrenia: 5 to 10 mg once a day, aiming for 10 mg within a few days. Mania: 10 to 15 mg once a day (10 mg with lithium or valproate)",
+   "titration": "Steps of 5 mg; at least a week apart in schizophrenia, at least 24 hours apart in mania",
+   "range": "10 to 20 mg a day",
+   "max": "20 mg a day (higher doses not shown to be safer or better)",
+   "notes": [
+    "Start at 5 mg in the debilitated, those prone to hypotension, slow metabolisers (for example non-smoking women over 65) or the frail elderly.",
+    "Adolescents: start 2.5 or 5 mg, target 10 mg.",
+    "**IM for agitation**: 10 mg (5 or 7.5 mg if needed; elderly 5 mg; debilitated 2.5 mg). May repeat up to 3 doses of 10 mg, 2 to 4 hours apart; check for orthostatic hypotension before each repeat. Not IV or SC. Avoid giving with parenteral benzodiazepines (excess sedation, cardiorespiratory depression).",
+    "With fluoxetine (evening): start olanzapine 5 mg plus fluoxetine 20 mg; olanzapine 5 to 12.5 mg for bipolar depression, 5 to 20 mg for resistant depression."
+   ]
+  },
+  "lai": {
+   "product": "**Zyprexa Relprevv** (olanzapine pamoate), deep gluteal IM only with a 19-gauge 1.5 inch needle (2 inch in obesity); aspirate first and use a new kit if blood appears. Confirm tolerability with oral olanzapine first. **REMS program**: prescriber, facility and patient must be enrolled.",
+   "start": "From the stable oral dose, for the first 8 weeks: **10 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 15 mg → 300 mg every 2 weeks; 20 mg → 300 mg every 2 weeks.** Debilitated or hypotension-prone patients: 150 mg every 4 weeks, raised cautiously.",
+   "maintenance": "After 8 weeks: **10 mg → 150 mg every 2 weeks or 300 mg every 4 weeks; 15 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 20 mg → 300 mg every 2 weeks.** Doses above 300 mg every 2 weeks or 405 mg every 4 weeks not studied.",
+   "overlap": "No oral overlap is required; the higher first-8-week doses do the loading.",
+   "missed": "The label gives no missed-dose rule. **After every injection**: continuous observation for at least **3 hours** in a registered facility with emergency access; confirm the patient is alert before release, accompanied home, and does not drive for the rest of the day."
+  },
+  "special": {
+   "pregnancy": "Neonatal EPS or withdrawal after third-trimester exposure; no teratogenicity in animal studies. Pregnancy registry available. Screen for gestational diabetes.",
+   "lactation": "Passes into breast milk; watch the infant for sedation, irritability, poor feeding and EPS.",
+   "renal": "No dose change (only 7% excreted unchanged); not removed by dialysis.",
+   "hepatic": "Little effect on kinetics in mild to moderate impairment; use caution and check liver tests.",
+   "elderly": "Start 5 mg (IM 5 mg); half-life about 1.5 times longer; orthostasis, falls and anticholinergic effects. Boxed dementia warning.",
+   "pediatric": "Oral for schizophrenia and mania from 13 years (with fluoxetine for bipolar depression from 10). Adolescents gain more weight and have larger rises in lipids, prolactin and liver enzymes than adults. Relprevv not studied under 18."
+  },
+  "effects": {
+   "common": [
+    "**Weight gain** and increased appetite",
+    "Somnolence, sedation",
+    "Dry mouth, constipation, dyspepsia",
+    "Dizziness, orthostatic hypotension",
+    "Asthenia, tremor, akathisia",
+    "Raised ALT, prolactin, lipids"
+   ],
+   "serious": [
+    "Hyperglycaemia, diabetes (including ketoacidosis), marked dyslipidaemia",
+    "**Post-injection delirium/sedation syndrome** (Relprevv): in under 0.1% of injections, about 2% of patients over time",
+    "DRESS (drug reaction with eosinophilia and systemic symptoms)",
+    "Neuroleptic malignant syndrome",
+    "Tardive dyskinesia",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Seizures; anticholinergic toxicity (ileus, urinary retention)"
+   ]
+  },
+  "profile": {
+   "weight": "H",
+   "sedation": "H",
+   "eps": "L",
+   "prolactin": "M",
+   "qtc": "L",
+   "ach": "M",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "Weight and BMI monthly for the first 3 months, then quarterly",
+   "Fasting glucose or HbA1c and lipids at baseline, 12 weeks, then yearly (more often if gaining weight)",
+   "Blood pressure and orthostasis during titration and with IM use",
+   "Liver tests if symptoms or hepatic disease",
+   "CBC if past leukopenia",
+   "Relprevv: 3-hour post-injection observation and REMS documentation"
+  ],
+  "interactions": [
+   "**Smoking** (CYP1A2 induction) raises clearance about 40%: levels rise when a patient stops smoking, for example on admission to a smoke-free ward.",
+   "**Fluvoxamine** (CYP1A2 inhibitor) raises levels 50 to 100%: use a lower olanzapine dose.",
+   "**Carbamazepine** raises clearance about 50%; rifampicin and omeprazole may also lower levels.",
+   "IM olanzapine with parenteral benzodiazepines: excess sedation and cardiorespiratory depression.",
+   "Adds to alcohol, diazepam and antihypertensives (orthostasis); opposes levodopa; adds to anticholinergics."
+  ],
+  "pk": {
+   "half": "Oral about 30 hours (21 to 54); Relprevv about 30 days",
+   "notes": [
+    "Oral peak about 6 hours; food has no effect.",
+    "IM short-acting peaks in 15 to 45 minutes with a peak about 5 times that of the same oral dose.",
+    "Clearance is about 30% lower in women and higher in smokers.",
+    "Relprevv reaches steady state about 3 months after switching from oral."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Hyperprolactinaemia warning",
+    "text": "The US label added a separate warning on **hyperprolactinaemia** in January 2025.",
+    "source": "Zyprexa prescribing information, revised January 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Zyprexa, Zyprexa Zydis and Zyprexa IntraMuscular prescribing information (FDA label)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/20592s079lbl.pdf",
+    "date": "2026-01"
+   },
+   {
+    "label": "Zyprexa Relprevv prescribing information (FDA label)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022173s043lbl022173s040lbl.pdf",
+    "date": "2026-05"
+   }
+  ]
+ },
+ {
+  "id": "clozapine",
+  "name": "Clozapine",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Clozaril",
+    "Versacloz (suspension)",
+    "clozapine ODT (generic; formerly FazaClo)"
+   ],
+   "ph": []
+  },
+  "summary": "The one antipsychotic proven for treatment-resistant schizophrenia and for lowering suicidal behaviour; needs slow titration and ANC monitoring. The US REMS ended in 2025, but monitoring is still recommended.",
+  "mechanism": "Weak **D2** and stronger **D4, 5-HT2A** antagonist with strong H1, muscarinic and alpha-1 blockade. Low D2 occupancy explains the near-absent EPS and prolactin rise. Cleared mainly by **CYP1A2** (also 2D6, 3A4) to norclozapine.",
+  "ind": [
+   "trs",
+   "suicide"
+  ],
+  "indications": {
+   "approved": [
+    "Treatment-resistant schizophrenia: severely ill patients who have not responded adequately to standard antipsychotics",
+    "Reducing the risk of recurrent suicidal behaviour in schizophrenia or schizoaffective disorder"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Severe neutropenia** (ANC below 500/µL): can cause serious infection and death; check ANC before and during treatment.",
+   "Orthostatic hypotension, bradycardia and syncope, highest during initial titration.",
+   "Seizures, dose-related.",
+   "Myocarditis, pericarditis and cardiomyopathy.",
+   "Increased mortality in elderly patients with dementia-related psychosis."
+  ],
+  "forms": "Tablets 25, 50, 100, 200 mg; orally disintegrating tablets 25, 100, 150, 200 mg (contain phenylalanine); oral suspension 50 mg/mL (Versacloz). No injection.",
+  "dose": {
+   "start": "**12.5 mg once or twice a day** (needs a normal baseline ANC)",
+   "titration": "Raise the total daily dose by 25 to 50 mg a day if tolerated, to **300 to 450 mg a day in divided doses by the end of 2 weeks**; then by up to 100 mg once or twice a week",
+   "range": "300 to 450 mg a day; some patients need more, guided by response, adverse effects and levels",
+   "max": "900 mg a day (450 mg twice a day)",
+   "notes": [
+    "**Do not start** if ANC is below 1,500/µL, or below 1,000/µL in benign ethnic neutropenia (BEN; get at least two baseline counts).",
+    "**Restarting after missed doses** (June 2025 label): 1 day missed → resume at 40 to 50% of the previous dose; 2 days missed → about 25%; longer gaps → 12.5 mg once or twice a day. Re-titration can be faster than the first time if tolerated.",
+    "Stopping: taper over 1 to 2 weeks when possible; watch for rebound psychosis and cholinergic rebound (sweating, headache, nausea, vomiting, diarrhoea). Stop at once for moderate or severe neutropenia.",
+    "Suspension: shake 10 seconds, measure with the oral syringe, give at once."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Data have not shown a clear rise in major malformations; neonatal EPS or withdrawal after third-trimester exposure. Watch for gestational diabetes; constipation worsens in pregnancy.",
+   "lactation": "Present in breast milk; infant sedation and agranulocytosis reported. Breastfeeding is generally avoided; if it happens, monitor the infant for sedation and ANC.",
+   "renal": "No PK studies; reduce the dose in significant impairment.",
+   "hepatic": "No PK studies; reduce the dose in significant impairment; stop for jaundice or marked enzyme rises.",
+   "elderly": "Few data; more orthostasis, tachycardia and anticholinergic effects. Boxed dementia warning.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Hypersalivation** (especially at night)",
+    "Sedation, somnolence",
+    "Tachycardia",
+    "**Constipation**",
+    "Dizziness, orthostatic hypotension",
+    "Weight gain (at least 7% gain in about a third)",
+    "Benign fever in the first 3 weeks",
+    "Nocturnal enuresis"
+   ],
+   "serious": [
+    "**Severe neutropenia / agranulocytosis** (highest risk in the first 18 weeks)",
+    "**Myocarditis** (mostly in the first 2 months) and cardiomyopathy",
+    "**GI hypomotility**: ileus, bowel obstruction, perforation, can be fatal",
+    "Seizures (about 5% by 1 year, dose-related)",
+    "QTc prolongation (stop if over 500 ms)",
+    "Hyperglycaemia, diabetes, hypertriglyceridaemia",
+    "Eosinophilia, hepatotoxicity, pulmonary embolism, NMS, anticholinergic toxicity"
+   ]
+  },
+  "profile": {
+   "weight": "H",
+   "sedation": "H",
+   "eps": "N",
+   "prolactin": "N",
+   "qtc": "M",
+   "ach": "H",
+   "ortho": "H"
+  },
+  "monitoring": [
+   "**ANC (general population)**: weekly for 6 months, every 2 weeks for months 7 to 12, then monthly. ANC 1,000 to 1,499: continue, test 3 times a week until 1,500 or more. ANC 500 to 999: interrupt, haematology consult, test daily; resume at 1,000 or more. **ANC below 500: stop**; rechallenge only if benefit outweighs risk.",
+   "**ANC in BEN**: normal is 1,000/µL or more (and at or above the patient's baseline). 500 to 999: haematology consult, continue, test 3 times a week. Below 500: stop.",
+   "After an interruption of 30 days or more, restart the weekly ANC schedule.",
+   "Temperature: for fever of 38.5 °C or more, hold clozapine and check ANC.",
+   "Myocarditis watch in the first 2 months: chest pain, tachycardia, fever, dyspnoea, flu-like illness; many services also check troponin and CRP weekly for the first 4 weeks (local protocol; not in the US label).",
+   "Bowel habit before starting and at every visit; laxatives if at risk.",
+   "Baseline ECG and electrolytes; weight, glucose or HbA1c and lipids at baseline and regularly.",
+   "Smoking status (levels rise when a patient stops)."
+  ],
+  "interactions": [
+   "**Strong CYP1A2 inhibitors** (fluvoxamine, ciprofloxacin, enoxacin): give **one third** of the clozapine dose; fluvoxamine can triple levels.",
+   "**Stopping smoking** (removes CYP1A2 induction) raises levels substantially: reduce the dose and check levels. Starting smoking lowers them.",
+   "Oral contraceptives and caffeine (weaker 1A2 inhibitors) and CYP2D6 or 3A4 inhibitors (paroxetine, fluoxetine, sertraline, bupropion, erythromycin, cimetidine): consider a lower dose.",
+   "**Strong CYP3A4 inducers** (carbamazepine, phenytoin, rifampicin, St John's wort): not recommended. Carbamazepine also adds bone-marrow risk.",
+   "Avoid other anticholinergics where possible (benztropine, diphenhydramine) and use caution with QT-prolonging drugs.",
+   "Benzodiazepines, especially parenteral, during titration: collapse and respiratory arrest reported."
+  ],
+  "pk": {
+   "half": "About 12 hours at steady state (range 4 to 66)",
+   "notes": [
+    "Peak about 2.5 hours; food has no effect; 97% protein bound.",
+    "Kinetics are concentration-dependent: half-life lengthens with repeated dosing.",
+    "Women, non-smokers and CYP1A2 inhibitor use give higher levels for the same dose."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Clozapine REMS removed (US)",
+    "text": "From February 2025 the FDA stopped requiring REMS enrolment and ANC reporting before dispensing, and the REMS ended on **13 June 2025**. The labels (June 2025) keep the boxed neutropenia warning and the **same ANC monitoring schedule**, which FDA still recommends. Local rules (for example hospital clozapine protocols) still apply.",
+    "source": "FDA Drug Safety Communication, 27 August 2025; Clozaril prescribing information, June 2025"
+   },
+   {
+    "year": "2025",
+    "title": "New restart rule",
+    "text": "The June 2025 label replaced \"restart at 12.5 mg after 2 or more days off\" with a graded rule: one missed day → 40 to 50% of the previous dose, two days → about 25%, longer → 12.5 mg.",
+    "source": "Clozaril prescribing information, June 2025"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Clozaril prescribing information (FDA label)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf",
+    "date": "2025-06"
+   },
+   {
+    "label": "Clozaril prescribing information (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90876802-0e3a-44c9-9ff7-1754dfbe736a",
+    "date": "2025-06"
+   },
+   {
+    "label": "Clozapine orally disintegrating tablets (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09231d80-6343-4a34-bd5b-100c547fd3c9",
+    "date": "2025-06"
+   },
+   {
+    "label": "Versacloz oral suspension prescribing information",
+    "url": "https://drugs.com/pro/versacloz.html",
+    "date": "2025-06"
+   },
+   {
+    "label": "FDA removes the clozapine REMS (Drug Safety Communication)",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine",
+    "date": "2025-08"
+   },
+   {
+    "label": "FDA officially eliminates clozapine REMS (Psychiatric Times)",
+    "url": "https://www.psychiatrictimes.com/view/fda-officially-eliminates-clozapine-rems",
+    "date": "2025-06"
+   }
+  ]
+ },
+ {
+  "id": "quetiapine",
+  "name": "Quetiapine",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Seroquel",
+    "Seroquel XR"
+   ],
+   "ph": []
+  },
+  "summary": "Sedating second-generation drug with almost no EPS or prolactin rise; approved for bipolar depression and (XR) as an antidepressant add-on; needs titration because of orthostasis.",
+  "mechanism": "**5-HT2A and weak, loosely bound D2 antagonist** (dibenzothiazepine) with strong H1 and alpha-1 blockade. Its active metabolite **norquetiapine** blocks the noradrenaline transporter and is a 5-HT1A partial agonist, which is thought to add the antidepressant effect. Cleared by **CYP3A4**.",
+  "ind": [
+   "schizophrenia",
+   "mania",
+   "bp-dep",
+   "bp-maint",
+   "mdd-adj"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia: adults and adolescents 13 to 17",
+    "Bipolar I mania: adults (alone or with lithium or divalproex) and children 10 to 17 (alone)",
+    "Bipolar depression, adults",
+    "Bipolar I maintenance, adults, with lithium or divalproex",
+    "Adjunct to antidepressants in major depression, adults (**XR only**)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use.",
+   "Suicidal thoughts and behaviour in children, adolescents and young adults (antidepressant class warning); not approved under 10 years."
+  ],
+  "forms": "Immediate-release tablets 25, 50, 100, 200, 300, 400 mg; extended-release (XR) tablets 50, 150, 200, 300, 400 mg (swallow whole). No injection or liquid.",
+  "dose": {
+   "start": "Schizophrenia (IR): 25 mg twice a day. Mania (IR): 50 mg twice a day. Bipolar depression: 50 mg at bedtime. XR schizophrenia: 300 mg once a day; XR depression add-on: 50 mg",
+   "titration": "IR schizophrenia: raise by 25 to 50 mg two or three times a day to 300 to 400 mg a day by day 4. IR mania: 100 mg a day steps to 400 mg on day 4, then up to 800 mg by day 6 (steps of 200 mg or less). Bipolar depression: 50, 100, 200, 300 mg on days 1 to 4. XR schizophrenia: steps up to 300 mg a day, as little as a day apart. XR mania: 300 mg day 1, 600 mg day 2. XR depression add-on: 50 mg days 1 and 2, 150 mg day 3",
+   "range": "Schizophrenia 150 to 750 mg (IR) or 400 to 800 mg (XR); mania 400 to 800 mg; bipolar depression 300 mg; depression add-on 150 to 300 mg",
+   "max": "Schizophrenia 750 mg (IR) or 800 mg (XR) adults, 800 mg adolescents; mania 800 mg (600 mg in children); bipolar depression 300 mg; depression add-on 300 mg",
+   "notes": [
+    "Adolescents (schizophrenia) and children (mania): 50, 100, 200, 300, 400 mg a day on days 1 to 5.",
+    "IR → XR: same total daily dose once a day, in the evening. XR is taken without food or with a light meal (a fatty meal raises the peak about 50%).",
+    "**Elderly**: start 50 mg a day, rise by 50 mg a day. **Hepatic impairment**: IR start 25 mg a day (+25 to 50 mg a day); XR start 50 mg (+50 mg a day).",
+    "Off treatment over a week: re-titrate. Under a week: the maintenance dose can usually be resumed.",
+    "Taper rather than stop abruptly (withdrawal insomnia, nausea)."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Human data show no clear link to major malformations; neonatal EPS or withdrawal after third-trimester exposure. Pregnancy registry available.",
+   "lactation": "Infant dose under 1% of the weight-adjusted maternal dose; no consistent infant effects reported. Monitor for sedation.",
+   "renal": "No dose change (clearance about 25% lower in severe impairment).",
+   "hepatic": "Clearance about 30% lower and some patients have threefold exposure: start low and titrate slowly (see dose notes).",
+   "elderly": "Clearance 30 to 50% lower: start 50 mg a day and titrate slowly; orthostasis and falls. Boxed dementia warning.",
+   "pediatric": "Schizophrenia from 13, mania from 10. Children have more **blood pressure rises** (check BP), weight gain, and somnolence; bipolar depression and maintenance not established under 18."
+  },
+  "effects": {
+   "common": [
+    "**Somnolence and sedation** (over half in bipolar depression trials)",
+    "Dry mouth",
+    "Dizziness, orthostatic hypotension, tachycardia",
+    "Weight gain, increased appetite",
+    "Constipation, dyspepsia",
+    "Headache, fatigue"
+   ],
+   "serious": [
+    "Hyperglycaemia, dyslipidaemia",
+    "QTc prolongation (overdose, other QT drugs, hypokalaemia)",
+    "Orthostatic hypotension and syncope during titration",
+    "Hypothyroidism (T4 falls)",
+    "Lens changes and cataracts (lens checks recommended)",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Seizures, NMS, tardive dyskinesia (lower risk), suicidality in young people"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "H",
+   "eps": "N",
+   "prolactin": "N",
+   "qtc": "M",
+   "ach": "L",
+   "ortho": "H"
+  },
+  "monitoring": [
+   "Weight, fasting glucose or HbA1c and lipids at baseline, 12 weeks, then yearly",
+   "Orthostatic blood pressure during titration; **blood pressure in children and adolescents**",
+   "TSH and free T4 at baseline and follow-up",
+   "Eye (lens) examination at or soon after start, then every 6 months (US label)",
+   "Suicidality early in treatment in young people",
+   "CBC if leukopenia risk; ECG with QT risk factors"
+  ],
+  "interactions": [
+   "**Strong CYP3A4 inhibitors** (ketoconazole, itraconazole, clarithromycin, ritonavir): ketoconazole raises exposure about sixfold. Cut the quetiapine dose to **one sixth**; restore it when the inhibitor stops.",
+   "**Strong CYP3A4 inducers** (phenytoin, carbamazepine, rifampicin): phenytoin raises clearance fivefold. Dose may need up to a **fivefold** increase; return to the original dose within 7 to 14 days after the inducer stops.",
+   "Avoid other QT-prolonging drugs.",
+   "Adds to alcohol and CNS depressants; adds to antihypertensives."
+  ],
+  "pk": {
+   "half": "IR about 6 hours; XR about 7 hours (norquetiapine about 12 hours)",
+   "notes": [
+    "IR peak about 1.5 hours; XR peak about 6 hours; steady state in about 2 days.",
+    "CYP3A4 gives the active metabolite norquetiapine; little CYP2D6 role."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Seroquel prescribing information (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0584dda8-bc3c-48fe-1a90-79608f78e8a0",
+    "date": "2025-01"
+   },
+   {
+    "label": "Seroquel XR prescribing information (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=473a3ac4-67f4-4782-baa9-7f9bdd8761f4",
+    "date": "2025-01"
+   }
+  ]
+ }
+]

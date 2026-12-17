@@ -4,6 +4,17 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.1.2',
+    date: '2026-12-17',
+    title: 'Antipsychotics rewritten from current labels, with long-acting injection schedules',
+    items: [
+      { type: 'content', text: 'Ten antipsychotics rewritten from current prescribing information: haloperidol, fluphenazine, flupenthixol, zuclopenthixol, risperidone, paliperidone, aripiprazole, olanzapine, clozapine and quetiapine. Each lists its sources. They are drafts until reviewed.', href: '#/drugs' },
+      { type: 'content', text: 'Long-acting injections: start, maintenance, oral overlap and missed-dose rules for haloperidol and fluphenazine decanoate, flupenthixol and zuclopenthixol depots, Risperdal Consta, Perseris, Uzedy, Rykindo, Risvan, Invega Sustenna, Trinza, Hafyera, Erzofri, Abilify Maintena, Asimtufii, Aristada and Zyprexa Relprevv.' },
+      { type: 'content', text: 'Clozapine: the 2025 end of the US REMS and the new restart rule after missed doses.', href: '#/drugs/d/clozapine' },
+      { type: 'update', text: 'Updated app icon: the STUDY bottle with the PSYCH DRUGS banner.' }
+    ]
+  },
+  {
     version: '0.1.1',
     date: '2026-12-17',
     title: 'New app icon',
