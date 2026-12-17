@@ -68,7 +68,7 @@ Also fix the same gaps in PsychStudy's Drugs section when she asks (its data is 
 ## 5. Commands
 ```
 git clone https://github.com/isaymotion/psychdrugs PsychDrugs
-git -C PsychDrugs worktree add ../pd-dev dev-tools      # this doc + audit/ + qa/
+git -C PsychDrugs worktree add ../pd-dev dev-tools      # this doc + audit/ qa/ tools/ research/ (see its README)
 S=<path to isaymotion-app-design skill>
 python3 $S/scripts/check_design.py PsychDrugs --browser   # PASS — design contract met (delete _qa/ after)
 python3 $S/scripts/check_sw.py PsychDrugs                 # PASS ok
@@ -97,7 +97,7 @@ Key gaps (from audit, whole PsychStudy section): 59 Stahl-only drugs have no dos
 
 ## 7. Next step
 Batch 01 is reviewed and live (0.1.3). Isay accepted all 10 drafts as written, and asked that every drug carry linked sources: keep at least one label link per drug, plus a link for every non-label fact (news, AHFS, PH FDA).
-Then **batch 02** = remaining antipsychotics: chlorpromazine, ziprasidone, lurasidone, amisulpride (UK SmPC), brexpiprazole, cariprazine, asenapine. Then the 5 v1 core drugs missing from data (biperiden, dexmedetomidine, droperidol, levomepromazine, thiamine). Next version 0.1.4; next What's new entry goes first in data/changelog.js.
+Then **batch 02** = remaining antipsychotics: chlorpromazine, ziprasidone, lurasidone, amisulpride (UK SmPC), brexpiprazole, cariprazine, asenapine. Next version 0.1.4; next What's new entry goes first in data/changelog.js.
 **Unreviewed v1 core (57 in data)**, suggested batch order: batch 02 antipsychotics (asenapine, brexpiprazole, cariprazine, chlorpromazine, lurasidone, ziprasidone + amisulpride new); batch 03 antidepressants (amitriptyline, bupropion, citalopram, clomipramine, desvenlafaxine, duloxetine, escitalopram, esketamine, fluoxetine, fluvoxamine); batch 04 antidepressants (imipramine, mirtazapine, nortriptyline, paroxetine, sertraline, trazodone, venlafaxine, vortioxetine, agomelatine); batch 05 mood stabilizers (lithium, valproate, carbamazepine, lamotrigine, oxcarbazepine, topiramate); batch 06 anxiolytics/hypnotics (alprazolam, buspirone, chlordiazepoxide, clonazepam, diazepam, lorazepam, midazolam, propranolol, hydroxyzine, melatonin, zolpidem); batch 07 substance + ADHD + cognitive (acamprosate, buprenorphine, disulfiram, methadone, naltrexone, varenicline new, atomoxetine, methylphenidate, modafinil, donepezil, galantamine, memantine, rivastigmine); batch 08 side-effect drugs (benztropine, diphenhydramine, trihexyphenidyl) + the 5 absent drugs. The other 131 seeds are not v1 core. Full list any time: `node tools/check_release.js data/drugs.js`.
 Research record: label fact sheets per drug in `pd-dev/research/batchNN/` (written by Sonnet subagents from WebFetch; brief in `research/batch01/BRIEF.md`). Reuse that brief for batch 02.
 
