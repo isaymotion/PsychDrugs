@@ -120,7 +120,7 @@ Briefs: `pd-dev/research/BRIEF-v2.md` (fact sheets, any class) and `ENTRY-BRIEF.
 - `make_offline_list.py` includes any folder not in its skip list: keep native asset sources in `build/`.
 - Pushed PNG icons are quantized to 256 colours to keep the offline cache small (0.8 MB total).
 - `gh` CLI token in the container is invalid; git push over HTTPS works after `add_repo` with push access.
-- Sheets edits go through the Claude Docs connector (`update` with workbook engine); the Sheet node id came from its creation result: d1d66bb4-f50b. Status col F, notes col G, rows 2–70 = v1 core. Write only the rows you change (null clears a cell).
+- Sheets edits go through the Claude Docs connector (`update` with workbook engine); the Sheet node id came from its creation result: d1d66bb4-f50b. Status col F, notes col G, rows 2–70 = v1 core, plus rows 257–261 = batch 09 (v1 core, appended in 0.1.7). Read cells with payload `{"kind":"readCells","sheet":"Drug gaps","range":…}` and container `{"kind":"project","id":"8a1058d0-28cb-4f99-adcd-d5df488e609b"}`. Write only the rows you change (null clears a cell).
 - css/drugs.css had a stray `.dbox` checkbox rule that squeezed every boxed warning into a 38 px column (live since 0.1.0); removed in 0.1.4. `.dbox` is the boxed-warning callout only.
 - Sub-agents share the account usage limit; on a 5-hour limit they stop without output. Resume each with SendMessage after the reset rather than restarting.
 - Entry writers tended to add meta text ("not captured", "labels reviewed", "not verified this pass") and content-free "label revised" notes; grep for these before merging. Notes `year` must be a string.
