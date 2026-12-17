@@ -60,7 +60,7 @@ window.PH_FORMULARY = {
     { name: 'Memantine', id: 'memantine', section: 'Dementia', forms: ['5 and 10 mg film-coated tablet'], note: '', pnf: true, mapmh: false, src: [0] },
     { name: 'Rivastigmine', id: 'rivastigmine', section: 'Dementia', forms: ['1.5, 3 and 6 mg capsule'], note: '', pnf: true, mapmh: false, src: [0] },
 
-    { name: 'Biperiden', id: null, section: 'Side-effect and emergency medicines', forms: ['2 mg tablet', '5 mg/mL, 1 mL ampul (IM, IV)'], note: 'MAP-MH: 2 mg tablet.', pnf: true, mapmh: true, src: [0, 3] },
+    { name: 'Biperiden', id: 'biperiden', section: 'Side-effect and emergency medicines', forms: ['2 mg tablet', '5 mg/mL, 1 mL ampul (IM, IV)'], note: 'MAP-MH: 2 mg tablet.', pnf: true, mapmh: true, src: [0, 3] },
     { name: 'Diphenhydramine', id: 'diphenhydramine', section: 'Side-effect and emergency medicines', forms: ['25 and 50 mg capsule', '12.5 mg/5 mL syrup', '50 mg/mL, 1 mL ampul (IM, IV)'], note: 'MAP-MH: 50 mg/mL ampul.', pnf: true, mapmh: true, src: [0, 3] },
     { name: 'Bromocriptine', id: 'bromocriptine', section: 'Side-effect and emergency medicines', forms: ['2.5 mg tablet'], note: 'Specialist use; limited indications (PNF notes 1, 2).', pnf: true, mapmh: false, src: [0] },
     { name: 'Flumazenil', id: 'flumazenil', section: 'Side-effect and emergency medicines', forms: ['100 mcg/mL, 5 mL ampul (slow IV, IV infusion)'], note: 'Specialist use; limited indications (PNF notes 1, 2).', pnf: true, mapmh: false, src: [0] },
@@ -70,7 +70,7 @@ window.PH_FORMULARY = {
     { name: 'Naltrexone', id: 'naltrexone', section: 'Substance use and smoking cessation', forms: ['50 mg tablet'], note: '', pnf: true, mapmh: false, src: [0] },
     { name: 'Naloxone', id: 'naloxone', section: 'Substance use and smoking cessation', forms: ['400 mcg/mL, 1 mL ampul (IM, IV, SC)'], note: 'Specialist use; limited indications (PNF notes 1, 2).', pnf: true, mapmh: false, src: [0] },
     { name: 'Clonidine', id: 'clonidine', section: 'Substance use and smoking cessation', forms: ['75 and 150 mcg tablet', '150 mcg/mL, 1 mL ampul (IV)'], note: 'Listed for general use.', pnf: true, mapmh: false, src: [0] },
-    { name: 'Thiamine', id: null, section: 'Substance use and smoking cessation', forms: ['100 and 300 mg tablet', '100 mg/mL, 1 mL and 10 mL ampul or vial (IM, IV)'], note: '', pnf: true, mapmh: false, src: [0] },
+    { name: 'Thiamine', id: 'thiamine', section: 'Substance use and smoking cessation', forms: ['100 and 300 mg tablet', '100 mg/mL, 1 mL and 10 mL ampul or vial (IM, IV)'], note: '', pnf: true, mapmh: false, src: [0] },
     { name: 'Nicotine', id: null, section: 'Substance use and smoking cessation', forms: ['1 and 2 mg pastille', '1 and 2 mg gum', '7, 14 and 21 mg patch'], note: '', pnf: true, mapmh: false, src: [0] },
     { name: 'Varenicline', id: 'varenicline', section: 'Substance use and smoking cessation', forms: ['0.5 and 1 mg tablet'], note: '', pnf: true, mapmh: false, src: [0] }
   ]

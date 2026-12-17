@@ -1,0 +1,630 @@
+[
+ {
+  "id": "biperiden",
+  "name": "Biperiden",
+  "cls": "sideeffect",
+  "group": "achol",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": [
+    "Aketon"
+   ]
+  },
+  "summary": "Oral and injectable anticholinergic for parkinsonism and for movement side effects of antipsychotics (acute dystonia, early dyskinesia, parkinsonism). **Based on European product information: there is no current US label.** Anticholinergic effects (dry mouth, urinary retention, confusion) are more likely in older people. **Contraindicated in narrow-angle glaucoma, GI stenosis and megacolon.**",
+  "mechanism": "**Anticholinergic** that acts on the central nervous system to counter cholinergic overactivity in drug-induced and idiopathic parkinsonism. Hepatic metabolism is near complete; no unchanged drug appears in urine.",
+  "ind": [
+   "dystonia",
+   "park",
+   "akath"
+  ],
+  "indications": {
+   "approved": [
+    "Parkinsonism (tablet and injection, Swedish SmPC)",
+    "Drug-induced extrapyramidal symptoms: acute dystonia and early dyskinesia (tablet and injection, Swedish SmPC)",
+    "Prolonged-release 4 mg, adults only (Irish SmPC): parkinsonian syndromes, especially rigidity and tremor; extrapyramidal symptoms such as early dyskinesia, akathisia and neuroleptic-induced parkinsonism"
+   ],
+   "other": [
+    "Antipsychotic-induced parkinsonism: first-line oral choice in MSF Essential Drugs guidance, which is also a labelled use in the European SmPCs"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablet 2 mg (biperiden hydrochloride). Prolonged-release tablet 4 mg (Akineton Retard, Ireland). Injection 5 mg/mL in 1 mL ampoules (biperiden lactate). Tablets and ampoules are European products; not confirmed as current US products.",
+  "dose": {
+   "start": "Parkinsonism, oral: 1 mg (half a 2 mg tablet) twice a day. Drug-induced EPS, oral: 1 to 2 mg, as an add-on to the antipsychotic. Acute dystonia: 2.5 to 5 mg IM or slow IV",
+   "titration": "Parkinsonism: increase gradually to the individual best dose. Acute dystonia: stop injecting once symptoms clear; may repeat after 30 minutes",
+   "range": "Parkinsonism, oral: usually 1 to 4 mg three or four times a day. Drug-induced EPS, oral: 1 to 2 mg (up to 4 mg) one to four times a day. Severe parkinsonism, parenteral: 10 mg (up to 20 mg) IM or slow IV, divided over the day. Prolonged-release: average 4 to 8 mg a day",
+   "max": "Prolonged-release tablet: 12 mg a day (3 tablets). Not stated for tablets or injection in the Swedish SmPC; MSF guidance gives 12 mg a day",
+   "notes": [
+    "**Entry is based on European SmPCs (Sweden, Ireland) and MSF guidance; no current US label exists.** Brands: Akineton (Europe), Aketon 2 mg tablet (Philippines).",
+    "**Acute dystonia:** inject slowly and stop as soon as symptoms resolve.",
+    "Prolonged-release tablet: first tablet in the morning; swallow whole with liquid, with or after meals.",
+    "MSF guidance (not a label): 2 mg once a day, up to 2 mg two or three times a day; older patients lowest dose, not above 10 mg a day; continue while the antipsychotic continues.",
+    "**Older patients: use the lowest possible dose and raise gradually.**"
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Limited clinical experience and incomplete animal data (Swedish SmPC). Irish SmPC: use only if the physician thinks it essential. MSF: lowest effective dose and watch the newborn after third-trimester exposure.",
+   "lactation": "Passes into breast milk, in amounts that may affect the infant even at usual doses. MSF: lowest dose and monitor the infant.",
+   "renal": "No dose adjustment and no pharmacokinetic data given.",
+   "hepatic": "No dose adjustment and no pharmacokinetic data given.",
+   "elderly": "**More sensitive to anticholinergics.** Lowest possible dose, shortest treatment, reassess often. Exposure (AUC) about 4 to 5 times that of young volunteers.",
+   "pediatric": "No dosing in the Swedish SmPC. Irish SmPC: safety in children and adolescents not established."
+  },
+  "effects": {
+   "common": [
+    "Dry mouth, nausea, stomach discomfort",
+    "Tachycardia, tiredness, dizziness, drowsiness",
+    "Memory problems, muscle twitching",
+    "Listed as rare in the Swedish SmPC; no percentages given"
+   ],
+   "serious": [
+    "**Psychiatric effects, mainly at higher doses:** excitation, agitation, fear, confusion, delirium, hallucinations, insomnia (reduced REM sleep)",
+    "Urinary difficulty or retention, constipation, blurred vision, **closed-angle glaucoma** (very rare)",
+    "Bradycardia; blood pressure drop after parenteral dosing; convulsions; decreased sweating; rash (very rare)",
+    "Euphoria, dyskinesia, ataxia, hypersensitivity (very rare); parotitis (frequency unknown)",
+    "Central stimulation is common in people with intellectual disability; the dose may need reducing"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "H",
+   "sedation": "L",
+   "cardiac": "L",
+   "psych": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Eye symptoms; avoid in narrow-angle glaucoma**",
+   "Bowel and bladder function; caution in prostatic hypertrophy",
+   "Heart rate (caution in tachycardia) and seizure tendency",
+   "Mental state, especially in older patients and at higher doses",
+   "Reassess need continually in older patients",
+   "No laboratory monitoring required in the sources used; no REMS"
+  ],
+  "interactions": [
+   "**Additive anticholinergic effects** with antipsychotics, antihistamines, other antiparkinson drugs, spasmolytics and quinidine.",
+   "Levodopa: dyskinesia may be increased.",
+   "Avoid alcohol.",
+   "Contraindicated: hypersensitivity; GI stenosis, megacolon; narrow chamber angle with risk of acute glaucoma; tardive dyskinesia (Swedish SmPC). Irish SmPC adds paralytic ileus, prostatic adenoma and conditions that can cause dangerous tachycardia.",
+   "No CYP interaction data in the sources used."
+  ],
+  "pk": {
+   "half": "About 24 h after IV; oral repeated dosing 16 to 33 h in young adults, 26 to 41 h in older adults",
+   "notes": [
+    "Oral bioavailability about 33%. Peak about 4 ng/mL at about 1.5 h after 4 mg.",
+    "Protein binding about 90 to 95%. Almost fully metabolised in the liver; no unchanged drug in urine. Plasma clearance about 50 L/h.",
+    "No pharmacokinetic data in the Irish prolonged-release SmPC. No therapeutic blood level."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Akineton 2 mg tablets and 5 mg/mL injection, Swedish MPA SmPC (revised 2018-08-24; machine-translated text)",
+    "url": "https://docetp.mpa.se/LMF/Akineton%20tablet,%20solution%20for%20injection%20SmPC_09001bee807a18b5.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Akineton Retard 4 mg prolonged-release tablets, Irish HPRA licence/SmPC (17 Dec 2020)",
+    "url": "https://assets.hpra.ie/products/Human/25754/Licence_PA1253-002-001_17122020173233.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "MSF Essential Drugs: Biperiden oral",
+    "url": "https://medicalguidelines.msf.org/viewport/EssDr/english/biperiden-oral-16685328.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Philippine FDA verification portal, drug products list (Aketon 2 mg tablet, DR-XY35222)",
+    "url": "https://verification.fda.gov.ph/ALL_DrugProductslist.php?start=2221",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "dexmedetomidine",
+  "name": "Dexmedetomidine",
+  "cls": "anxiolytics",
+  "group": "a2",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Igalmi",
+    "Precedex"
+   ],
+   "ph": []
+  },
+  "summary": "Alpha-2 agonist sedative. The Igalmi film (sublingual or buccal) treats acute agitation in schizophrenia and bipolar disorder; IV Precedex is for ICU and procedural sedation. Main risks are sleepiness, low blood pressure and slow heart rate.",
+  "mechanism": "Selective **alpha-2 adrenergic agonist**. It calms and sedates without the GABA-A action of benzodiazepines, and it lowers blood pressure and heart rate.",
+  "ind": [
+   "agitation"
+  ],
+  "indications": {
+   "approved": [
+    "Igalmi film: acute treatment of agitation linked to schizophrenia, schizoaffective disorder, or bipolar I or II disorder in adults, given under healthcare supervision or, since November 2026, self-administered at home. It does not treat the underlying illness, and daily long-term use has not been studied.",
+    "Precedex IV: sedation of intubated, ventilated adults in intensive care (infusion not longer than 24 hours)",
+    "Precedex IV: sedation of non-intubated adults before and during surgical and other procedures",
+    "Precedex IV: sedation of non-intubated patients aged 1 month to under 18 years for non-invasive procedures"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Igalmi: sublingual or buccal film, 120 mcg and 180 mcg (the 180 mcg film is for supervised use only) (a film can be halved by staff to give 60 or 90 mcg). Precedex: 200 mcg/2 mL vial (100 mcg/mL) to dilute in saline to 4 mcg/mL; ready-to-use 4 mcg/mL vials, bottles and flexible containers (80 mcg to 1000 mcg).",
+  "dose": {
+   "start": "Igalmi, supervised, adults: **120 mcg** for mild to moderate agitation; **180 mcg** for severe agitation",
+   "titration": "If agitation continues, up to two more doses at least 2 hours apart: 60 mcg (after 120 mcg start) or 90 mcg (after 180 mcg start). Check blood pressure and heart rate, including standing readings, before each repeat dose.",
+   "range": "Adults: 120 mcg or 180 mcg first dose, then 60 mcg or 90 mcg repeats",
+   "max": "Igalmi per 24 hours: 240 mcg (mild to moderate) or 360 mcg (severe)",
+   "notes": [
+    "**Igalmi at home (unsupervised), adults:** 120 mcg once for an episode; if agitation recurs, another 120 mcg only after at least 12 hours. **Never more than one dose in 12 hours.** Not recommended at home for people aged 65 or over or with any hepatic impairment (Child-Pugh A, B or C). Do not split the film at home.",
+    "**Igalmi administration**: sublingual or buccal; do not chew or swallow the film. Open the pouch just before use. No food or drink for at least 15 minutes after sublingual use and at least 1 hour after buccal use. The film dissolves in about 6 to 8 minutes under the tongue and about 18 minutes in the cheek.",
+    "Skip half-doses if systolic BP is below 90, diastolic BP below 60, pulse below 60, or standing drops are 20 mmHg systolic or 10 mmHg diastolic or more.",
+    "Age 65 and over: 120 mcg first dose, 60 mcg repeats, 240 mcg per 24 hours, whatever the severity.",
+    "Hepatic impairment, supervised dosing (first / repeat / daily max). Mild to moderate impairment: 90 / 60 / 210 mcg for mild-to-moderate agitation, 120 / 60 / 240 mcg for severe agitation. Severe impairment: 60 / 60 / 180 mcg for mild-to-moderate agitation, 90 / 60 / 210 mcg for severe agitation.",
+    "Consider a lower dose when given with anaesthetics, sedatives, hypnotics or opioids. Before dosing check pulse, BP (including standing) and fall or fainting risk; patients should be alert and free of dizziness before walking.",
+    "**Precedex IV is a separate use, by controlled infusion with continuous monitoring and never beyond 24 hours.** Adult ICU: optional 1 mcg/kg over 10 minutes, then 0.2 to 0.7 mcg/kg/h.",
+    "Precedex adult procedures: 1 mcg/kg over 10 minutes (0.5 mcg/kg for less invasive procedures such as eye surgery), then usually start 0.6 mcg/kg/h, range 0.2 to 1 mcg/kg/h. Awake fibreoptic intubation: 1 mcg/kg over 10 minutes, then 0.7 mcg/kg/h until the tube is secure.",
+    "Precedex children undergoing non-invasive procedures: load 1.5 mcg/kg (1 month to under 2 years) or 2 mcg/kg (2 to under 18 years) over 10 minutes, then start 1.5 mcg/kg/h, range 0.5 to 1.5 mcg/kg/h.",
+    "Precedex over 65 years: for procedures load 0.5 mcg/kg and consider a lower maintenance rate; consider a reduction in ICU too and in hepatic impairment.",
+    "Not compatible with amphotericin B or diazepam; do not give through the same catheter as blood or plasma. No taper is specified at stopping, but clonidine-like withdrawal can occur."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Igalmi: no specific data. IV data show no clear malformation signal. Precedex crosses the placenta; rats given a maternally toxic dose had pregnancy loss, rabbits had none.",
+   "lactation": "Passes into breast milk in small amounts (relative infant dose about 0.02 to 0.098%) and is undetectable by 24 hours; watch the infant for irritability.",
+   "renal": "No significant change in drug levels with creatinine clearance below 30 mL/min.",
+   "hepatic": "Clearance falls with liver disease (to about 74%, 64% and 53% of normal in mild, moderate and severe impairment). Igalmi doses are lowered (see dosing).",
+   "elderly": "Only 33 of 1,027 Igalmi trial patients were 65 or over; use the lower doses. With IV use, hypotension was more frequent in those 65 and over (72%) than under 65 (47%).",
+   "pediatric": "Igalmi: not established. Precedex IV is approved from 1 month to under 18 years for non-invasive procedures only; not for under 1 month, and ICU sedation is not established in children."
+  },
+  "effects": {
+   "common": [
+    "Somnolence (Igalmi 22 to 23% vs 6% placebo)",
+    "Oral numbness or tingling, dizziness, dry mouth",
+    "Low blood pressure and orthostatic hypotension",
+    "Nausea",
+    "IV Precedex: hypotension (25% in ICU), hypertension, bradycardia, atrial fibrillation"
+   ],
+   "serious": [
+    "**Hypotension, orthostatic hypotension and bradycardia**: heart rate 50 or below in 6 to 7% on Igalmi vs 1% on placebo; avoid in low BP, advanced heart block, severe ventricular dysfunction, or previous fainting",
+    "QT prolongation (mean QTcF rise of 6 to 11 ms with Igalmi); avoid in known QT prolongation, arrhythmia, symptomatic slow heart rate, low potassium or magnesium",
+    "Sleepiness impairs driving and machinery use for at least 8 hours",
+    "Withdrawal after abrupt stop (raised pulse and BP, vomiting in volunteers after a week of dosing)",
+    "IV: sinus arrest, transient hypertension during loading, hyperthermia, tolerance past 24 hours, diabetes insipidus"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "L",
+   "overdose": "M",
+   "cognitive": "M",
+   "onset": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Heart rate and BP, including standing readings, before dosing and during treatment; assess fall and fainting risk",
+   "Igalmi: keep the patient under supervision until alert and free of orthostatic symptoms before walking",
+   "Precedex: continuous ECG, BP and respiratory monitoring",
+   "Precedex: urine output and sodium if diabetes insipidus is suspected (polyuria, dilute urine, high sodium)"
+  ],
+  "interactions": [
+   "**Other QT-prolonging drugs**: avoid combining with Igalmi.",
+   "**Additive sedation** with anaesthetics, sedatives, hypnotics and opioids: reduce the dose of Igalmi or of the other drug.",
+   "IV dexmedetomidine showed no clinically relevant CYP enzyme interactions in laboratory tests, and no kinetic interaction with isoflurane, propofol, alfentanil or midazolam.",
+   "At home, avoid sedatives, hypnotics and opioids with Igalmi."
+  ],
+  "pk": {
+   "half": "About 2.8 hours (Igalmi); about 2 hours terminal (IV)",
+   "notes": [
+    "Igalmi bioavailability about 72% sublingual and 82% buccal; peak about 2 hours; dose-proportional from 20 to 180 mcg.",
+    "IV: protein binding about 94%; metabolised mainly by glucuronidation plus CYP2A6 hydroxylation and N-methylation; about 95% excreted in urine, none unchanged.",
+    "Not a controlled substance."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Igalmi approved for at-home use",
+    "text": "In November 2026 the FDA approved Igalmi for self-administration at home (120 mcg, at most one dose every 12 hours), based on the SERENITY At-Home trial. It was previously approved only for use under healthcare supervision.",
+    "source": "Teva announcement, 16 Nov 2026; Igalmi prescribing information revised 11/2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Igalmi prescribing information, revised 11/2026 (Drugs.com copy of the label)",
+    "url": "https://drugs.com/pro/igalmi.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Igalmi prescribing information, BioXcel, revised 4/2022",
+    "url": "https://pi.bioxceltherapeutics.com/igalmi-pi.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Precedex FDA label, revised 05/2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021038s061lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Precedex (Hospira) DailyMed, label revised 5/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4419162d-81d4-49bd-96de-1729440bdb74",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approves Igalmi for at-home use (Psychiatric Times, 16 Nov 2026)",
+    "url": "https://www.psychiatrictimes.com/view/fda-approves-igalmi-for-agitation-associated-with-schizophrenia-schizoaffective-disorder-or-bipolar-i-or-ii-disorder",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "droperidol",
+  "name": "Droperidol",
+  "cls": "antipsychotics",
+  "group": "fga-high",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Injectable butyrophenone approved only for nausea and vomiting around surgery. It carries a boxed warning for QT prolongation and torsades, so an ECG is required before every dose. Sometimes used for emergency-department agitation (trial evidence).",
+  "mechanism": "Butyrophenone **dopamine D2 antagonist** given by injection. It is sedating and antiemetic, and its main danger is delayed cardiac repolarisation (QT prolongation).",
+  "ind": [
+   "nausea",
+   "agitation"
+  ],
+  "indications": {
+   "approved": [
+    "Reduce nausea and vomiting linked to surgical and diagnostic procedures (adults; children 2 to 12 years with a lower dose). The label limits use to patients in whom other treatments fail or are unsuitable."
+   ],
+   "other": [
+    "Acute agitation in the emergency department: in the randomised trial by Taylor et al. (Ann Emerg Med 2017) (349 adults aged 18 to 65), IV droperidol 10 mg alone, midazolam 5 mg with droperidol 5 mg, and olanzapine 10 mg were compared; the combination gave adequate sedation at 10 minutes more often, by about 25 percentage points, and about 6 minutes sooner, with no difference in adverse events. This is trial evidence, not a labelled use or a guideline recommendation, and trial doses exceed the label's initial dose."
+   ]
+  },
+  "boxed": [
+   "**QT prolongation and torsades de pointes**, some fatal, can occur at or below recommended doses, including in patients with no known risk factors. Reserve for patients who fail or cannot take other treatments.",
+   "Get a **12-lead ECG before every dose**; do not give if QTc is above 440 ms in men or 450 ms in women. Contraindicated with known or suspected QT prolongation, including congenital long QT. Monitor the ECG before and for 2 to 3 hours after the dose.",
+   "Use extreme caution with heart failure, slow heart rate, diuretics, cardiac hypertrophy, low potassium or magnesium, other QT-prolonging drugs, age over 65, alcohol abuse, benzodiazepines, volatile anaesthetics and IV opioids. Start low and titrate carefully."
+  ],
+  "forms": "Injection 2.5 mg/mL; 5 mg/2 mL single-dose vial. IV or IM only. Store at 20 to 25 C, protected from light.",
+  "dose": {
+   "start": "Adults: maximum initial dose **2.5 mg**, IM or slow IV",
+   "titration": "An extra 1.25 mg may be given with caution, only if the benefit outweighs the risk",
+   "range": "Label: 2.5 mg initial, then 1.25 mg increments",
+   "max": "No fixed label maximum. Further 1.25 mg doses only with caution, when benefit outweighs risk. Children 2 to 12 years: initial dose not above 0.1 mg/kg; not established under 2 years.",
+   "notes": [
+    "**ECG before every dose and for 2 to 3 hours after** (see boxed warning).",
+    "Lower the initial dose in elderly, debilitated and poor-risk patients, and when other CNS depressants are given.",
+    "Liver or kidney disease: use with caution; the label gives no numeric adjustment.",
+    "Doses used for agitation in trials (5 to 10 mg) are above the label's 2.5 mg initial dose."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Animal studies showed newborn deaths at some doses and no malformations; use in labour and delivery is not recommended.",
+   "lactation": "Excretion in milk is unknown; use caution.",
+   "renal": "Use caution; no numeric dose advice.",
+   "hepatic": "Use caution; no numeric dose advice.",
+   "elderly": "Reduce the initial dose; age over 65 raises QT risk.",
+   "pediatric": "Children 2 to 12 years: initial dose up to 0.1 mg/kg. Not established under 2 years."
+  },
+  "effects": {
+   "common": [
+    "Hypotension and fast heart rate (usually short-lived)",
+    "Drowsiness, restlessness, anxiety",
+    "Dysphoria and hallucinations"
+   ],
+   "serious": [
+    "**QT prolongation, torsades de pointes, ventricular tachycardia, cardiac arrest and death**",
+    "Extrapyramidal effects: dystonia, oculogyric crisis, akathisia",
+    "Neuroleptic malignant syndrome (rare)",
+    "Anaphylaxis, laryngospasm and bronchospasm (rare)",
+    "Hypertension in pheochromocytoma"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "M",
+   "eps": "M",
+   "prolactin": "L",
+   "qtc": "H",
+   "ach": "L",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "12-lead ECG before each dose and for 2 to 3 hours afterwards",
+   "Heart rate, blood pressure and vital signs",
+   "Potassium and magnesium before use in at-risk patients",
+   "Watch for dystonia, akathisia and signs of neuroleptic malignant syndrome"
+  ],
+  "interactions": [
+   "**Avoid other QT-prolonging drugs**: class I and III antiarrhythmics, some antihistamines, antimalarials, antipsychotics, antidepressants and calcium channel blockers.",
+   "Caution with drugs that lower potassium or magnesium, and with MAOIs.",
+   "Additive CNS depression with barbiturates, opioids and anaesthetics; reduce the dose.",
+   "Fentanyl combinations may raise blood pressure.",
+   "Epinephrine given for hypotension may paradoxically lower blood pressure further."
+  ],
+  "pk": {
+   "half": "Not given in the current US label",
+   "notes": [
+    "Onset 3 to 10 minutes after IM or IV; peak effect up to 30 minutes; sedation lasts about 2 to 4 hours and altered alertness up to 12 hours.",
+    "QT effect begins within 10 minutes and is dose-dependent; in one study of 40 patients, 0.1, 0.175 and 0.25 mg/kg raised median QTc by 37, 44 and 59 ms."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Droperidol Injection USP, American Regent (DailyMed), label updated March 2023",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=147e033d-d997-4ef6-8bb5-a9ba372590b2",
+    "date": "2026-12"
+   },
+   {
+    "label": "Taylor DMcD et al. Midazolam-droperidol, droperidol, or olanzapine for acute agitation: a randomized clinical trial. Ann Emerg Med 2017;69(3):318-326 (PubMed 27745766)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27745766/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "levomepromazine",
+  "name": "Levomepromazine",
+  "cls": "antipsychotics",
+  "group": "fga-low",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Low-potency phenothiazine, also called methotrimeprazine. **Not marketed in the US; this entry is based on UK product information.** Very sedating. Used for schizophrenia when reduced psychomotor activity is wanted, and for pain, restlessness and distress in terminal illness. **Watch blood pressure and QT; several contraindicated combinations (citalopram, escitalopram, hydroxyzine, domperidone, piperaquine).**",
+  "mechanism": "**Phenothiazine neuroleptic** (low-potency dopamine antagonist). **Strong CYP2D6 inhibitor** (UK SmPC). Half-life is long, about 30 h.",
+  "ind": [
+   "schizophrenia",
+   "agitation",
+   "nausea"
+  ],
+  "indications": {
+   "approved": [
+    "Tablets (UK): neuroleptic for psychiatry and general medicine, mainly in terminal illness; psychiatric use as an alternative to chlorpromazine in schizophrenia, especially when reduced psychomotor activity is wanted; adjunct for pain and distress in terminal illness",
+    "Injection (UK): pain and accompanying restlessness or distress in the terminally ill patient"
+   ],
+   "other": [
+    "Severe agitation or delirium in dying patients, second-line with a benzodiazepine (Scottish Palliative Care Guidelines)",
+    "Refractory nausea and vomiting in palliative care, second or third line (Scottish Palliative Care Guidelines)"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablet 25 mg (levomepromazine maleate). Solution for injection or infusion 25 mg/mL ampoule (contains sulphites). Lower-strength tablets were not checked.",
+  "dose": {
+   "start": "Psychiatric, ambulant adults: 25 to 50 mg a day in 3 doses, with the larger part at bedtime. Terminal illness, tablets: 12.5 to 50 mg every 4 to 8 h. Injection: 12.5 to 25 mg IM or IV",
+   "titration": "Psychiatric: increase to the most effective dose that is tolerated. Injection: IV doses diluted 1:1 with normal saline",
+   "range": "Psychiatric: bed patients 100 to 200 mg a day in 3 doses. Continuous subcutaneous infusion: 25 to 200 mg over 24 h",
+   "max": "Psychiatric, tablets: up to 1 g a day if needed. Injection for severe agitation: up to 50 mg per dose, repeatable every 6 to 8 h",
+   "notes": [
+    "**Entry is based on UK SmPCs (Nozinan); there is no US label.**",
+    "Antiemetic and agitation doses below come from the Scottish palliative care guideline, not the SmPC: oral 3 mg once or twice a day for nausea; SC bolus 2.5 to 5 mg 12-hourly as needed; SC infusion 5 to 15 mg over 24 h. For agitation, SC bolus 10 to 25 mg 2-hourly as needed (lower if drug-naive or frail) and infusion 25 to 100 mg over 24 h; above 50 mg a day needs specialist advice.",
+    "**Elderly ambulant patients over 50: not advised unless the risk of hypotension has been assessed.**",
+    "Children: tablets, total daily dose not above 37.5 mg (1.5 tablets). Injection: limited experience; 0.35 to 3.0 mg/kg a day where indicated."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safety not established; avoid. Third-trimester exposure may cause neonatal withdrawal or EPS.",
+   "lactation": "Small amounts in breast milk; infant risk not excluded. Raised prolactin may affect fertility.",
+   "renal": "No dose adjustment given. Caution in severe renal failure (accumulation).",
+   "hepatic": "No dose adjustment given. Caution in severe hepatic failure (accumulation).",
+   "elderly": "**Hypotension risk; dementia-related mortality and stroke warning (UK SmPC section 4.4).** See the age-over-50 advice above.",
+   "pediatric": "Limited experience; doses are in the dosing notes. Not established as safe."
+  },
+  "effects": {
+   "common": [
+    "**Sedation and drowsiness; dry mouth** (very common)",
+    "Postural hypotension, weakness, heat stroke (common; heat stroke listed on the tablet SmPC)"
+   ],
+   "serious": [
+    "**QT prolongation and torsade de pointes** (rare)",
+    "**Agranulocytosis**, convulsions, constipation, parkinsonism (uncommon)",
+    "Jaundice (rare)",
+    "Neuroleptic malignant syndrome, tardive dyskinesia, venous thromboembolism, ileus (frequency not known)",
+    "Increased mortality in elderly patients with dementia, and stroke risk"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "H",
+   "eps": "M",
+   "prolactin": "M",
+   "qtc": "M",
+   "ach": "M",
+   "ortho": "H"
+  },
+  "monitoring": [
+   "**Blood pressure, especially in elderly, cardiac and debilitated patients**",
+   "**ECG and electrolytes** (QT prolongation)",
+   "Blood count if persistent fever, sore throat or infection",
+   "Blood glucose (hyperglycaemia is listed)",
+   "Abnormal movements; signs of NMS",
+   "No REMS"
+  ],
+  "interactions": [
+   "**Contraindicated:** citalopram, escitalopram, hydroxyzine, piperaquine, domperidone; hypersensitivity.",
+   "Not recommended: adrenaline (avoid in neuroleptic overdose), dopaminergics, levodopa.",
+   "Caution: QT-prolonging drugs, drugs causing low potassium, drugs lowering seizure threshold, beta blockers for heart failure, CYP2D6 substrates, lithium.",
+   "Additive sedation with anticholinergics, sedatives and alcohol."
+  ],
+  "pk": {
+   "half": "About 30 h",
+   "notes": [
+    "Peak at 2 to 3 h, depending on route.",
+    "Cleared in urine and faeces. Metabolism and protein binding were not established from the sources used."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Nozinan 25 mg/mL solution for injection/infusion, UK SmPC (EMC, revised 28/04/2026)",
+    "url": "https://www.medicines.org.uk/emc/product/1428/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nozinan 25 mg tablets, UK SmPC (EMC, revised 28/04/2026)",
+    "url": "https://www.medicines.org.uk/emc/product/1429/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Scottish Palliative Care Guidelines: Levomepromazine (undated)",
+    "url": "https://www.palliativecareguidelines.scot.nhs.uk/scottish-palliative-care-guidelines/medicines/medicines-information/levomepromazine/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "thiamine",
+  "name": "Thiamine",
+  "cls": "substance",
+  "group": "alcohol",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Vitamin B1 replacement. In psychiatry its key use is preventing and treating Wernicke's encephalopathy in people with alcohol use disorder: **give it before or with glucose**. Rare but serious anaphylaxis with injections; do not let that stop treatment when Wernicke's is possible.",
+  "mechanism": "Thiamine is converted in the body (with ATP) to thiamine pyrophosphate, a cofactor for carbohydrate metabolism. Replacing it corrects the deficiency that drives Wernicke's encephalopathy and beriberi. It reaches all tissues, with the highest levels in liver, brain, kidney and heart.",
+  "ind": [
+   "aud"
+  ],
+  "indications": {
+   "approved": [
+    "US injection: thiamine deficiency or beriberi (dry or wet); rapid restoration in Wernicke's encephalopathy, infantile beriberi with acute collapse, heart disease from thiamine deficiency, and neuritis of pregnancy with severe vomiting",
+    "US injection: with IV dextrose in people with marginal thiamine status, to avoid precipitating heart failure",
+    "UK 125 mg/mL injection: prevention and treatment of vitamin B1 deficiency, including beriberi, deficiency from chronic alcoholism, and Wernicke-Korsakoff syndrome",
+    "UK tablets (50 mg, 100 mg): treatment of thiamine deficiency",
+    "UK Pabrinex (combined B and C injection): rapid treatment of severe B and C vitamin depletion or malabsorption in adults and children, particularly in alcoholism, after acute infections, after surgery and in psychiatric states"
+   ],
+   "other": [
+    "Prophylaxis in harmful or dependent drinkers: NICE CG100 recommends oral thiamine, and parenteral thiamine followed by oral if malnourished, at risk of malnourishment or with decompensated liver disease and attending hospital with acute illness or injury"
+   ]
+  },
+  "boxed": [],
+  "forms": "US injection 100 mg/mL (multiple-dose vials, 200 mg/2 mL; IM or slow IV; contains aluminium). UK injection 125 mg/mL (2 mL ampoule = 250 mg). UK tablets 50 mg and 100 mg. Pabrinex (UK): pairs of ampoules, IV and IM products (each pair has thiamine 250 mg with riboflavin, pyridoxine, ascorbic acid and nicotinamide)",
+  "dose": {
+   "start": "US label, Wernicke-Korsakoff: 100 mg IV first, then 50 to 100 mg IM daily until the person eats a regular balanced diet. UK SmPC (125 mg/mL), prophylaxis: 250 mg IM or IV once daily for 3 to 5 days",
+   "titration": "UK SmPC (125 mg/mL), treatment of Wernicke-Korsakoff: 500 to 750 mg IV three times daily for at least 2 days (up to 1000 mg per dose in the first 12 hours), then 250 mg IM or IV daily for 5 days or until no further improvement. Maintenance is oral thiamine",
+   "range": "Guidelines: EFNS 200 mg three times daily, preferably IV, for suspected or manifest Wernicke's. NICE CG100: oral thiamine prophylaxis for harmful or dependent drinkers; parenteral thiamine for suspected Wernicke's (minimum 5 days unless Wernicke's is excluded), then oral. NICE gives no doses on the page reviewed",
+   "max": "Not set in the labels. UK SmPC allows up to 1000 mg per dose in the first 12 hours of Wernicke-Korsakoff treatment. Single parenteral doses of 100 to 500 mg caused no toxic effects (label overdose data)",
+   "notes": [
+    "**Give thiamine before or with glucose** in anyone at risk; carbohydrate first can precipitate Wernicke's. EFNS says the same.",
+    "**Do not withhold parenteral thiamine over anaphylaxis fear** when Wernicke's is possible. Have resuscitation facilities available.",
+    "UK SmPC, IV: dilute in 50 to 250 mL of 5% glucose or 0.9% saline and **infuse over 30 minutes**. IM: undiluted into a large muscle.",
+    "UK tablets (adults, elderly, children over 3): mild chronic deficiency 50 mg daily; severe deficiency 100 mg three times daily. Not recommended under 3 years.",
+    "US label, beriberi (adults): 10 to 20 mg IM three times daily for up to 2 weeks, then an oral multivitamin with 5 to 10 mg thiamine daily for 1 month.",
+    "US label, with IV dextrose in marginal status: 100 mg in each of the first few litres of IV fluid.",
+    "Pabrinex IV high potency (UK label): 2 to 3 pairs in 50 to 100 mL saline or 5% glucose over 30 minutes every 8 hours (or as the physician decides) for severe depletion. **IV product is for IV use only and the IM product for IM use only**; wrong-route errors have been reported. Pabrinex IM: 1 pair (7 mL) twice daily for up to 7 days.",
+    "US label test dose: if allergy is suspected or there was a prior reaction, give 1/100 of the dose intradermally and watch for 30 minutes. People who react should not receive thiamine by injection."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "US label lists neuritis of pregnancy with severe vomiting as an indication (5 to 10 mg IM daily). UK 125 mg/mL: limited data, use only if benefit outweighs risk. UK Pabrinex: no adverse effects reported at recommended doses; animal data insufficient, so use with caution. UK tablets are not intended for pregnant or breastfeeding women.",
+   "lactation": "US: not known if excreted in milk; use caution. UK 125 mg/mL: excreted in milk; no risk expected at recommended intakes, but it cannot be excluded above 50 mg/day.",
+   "renal": "UK 125 mg/mL: no dose change; monitor carefully. US: the injection contains aluminium, which can accumulate with prolonged parenteral use in renal impairment (above 4 to 5 mcg/kg/day); premature neonates are also at risk. Pabrinex IM contains benzyl alcohol: caution in renal or hepatic impairment.",
+   "hepatic": "UK 125 mg/mL: no dose change. Not formally studied.",
+   "elderly": "No dose adjustment.",
+   "pediatric": "UK tablets: not under 3 years. UK 125 mg/mL, paediatric beriberi: 10 to 25 mg/day IM or slow IV for 2 weeks; severe, 100 mg/day or more. US infantile beriberi with collapse: 25 mg IV given cautiously. Pabrinex IV: under 6 years one quarter of the adult dose, 6 to 10 one third, 10 to 14 half to two thirds, 14 and over adult dose. Pabrinex IM has a benzyl alcohol warning in neonates."
+  },
+  "effects": {
+   "common": [
+    "Injection-site pain or burning with fast IV injection; tenderness or hardness after IM injection",
+    "Mild stomach upset with tablets",
+    "Pabrinex (frequency not known): paraesthesia, low blood pressure, injection-site reactions",
+    "Contact dermatitis (UK 125 mg/mL)"
+   ],
+   "serious": [
+    "**Anaphylaxis or serious hypersensitivity**, including deaths with IV or IM use; risk rises with repeated doses. Early signs include sneezing or mild asthma",
+    "Other reported reactions: warmth, itching, hives, weakness, sweating, nausea, restlessness, throat tightness, angioneurotic oedema, cyanosis, pulmonary oedema, GI bleeding",
+    "Aluminium accumulation with prolonged parenteral use in renal impairment"
+   ]
+  },
+  "profile": {
+   "abuse": "N",
+   "resp": "N",
+   "sedation": "N",
+   "liver": "N",
+   "interact": "N"
+  },
+  "monitoring": [
+   "No laboratory monitoring is required by the labels",
+   "**Have resuscitation facilities available** for parenteral doses; watch for sneezing, wheeze, rash, throat tightness or collapse, and keep the person under observation for at least 30 minutes if a test dose is given",
+   "EFNS: measure whole-blood thiamine immediately before the first dose, but do not delay treatment (good practice point)"
+  ],
+  "interactions": [
+   "**Contraindicated** in hypersensitivity to thiamine or any ingredient.",
+   "**Glucose:** give thiamine before or with IV glucose in at-risk patients.",
+   "5-fluorouracil and thiosemicarbazones antagonise thiamine (UK tablets). UK 125 mg/mL: 5-fluorouracil, capecitabine, ifosfamide and furosemide may reduce its effect.",
+   "Pabrinex: pyridoxine in the product may reduce the effect of levodopa.",
+   "High doses can give a false-positive urobilinogen test and may interfere with spectrophotometric theophylline assays."
+  ],
+  "pk": {
+   "half": "Not given in the labels",
+   "notes": [
+    "IM absorption is rapid and complete (US label). Oral absorption is good, but large doses are absorbed only to a limited extent and thiamine is not stored in meaningful amounts.",
+    "Mainly bound to albumin, metabolised in the liver and excreted in urine; excess is excreted unchanged. Depletion can occur after about 3 weeks with no intake."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "New UK thiamine 125 mg/mL injection",
+    "text": "A UK thiamine 125 mg/mL solution for injection (Brancaster) was first authorised on 19 May 2025. Its label gives separate prophylaxis and treatment regimens for Wernicke-Korsakoff syndrome.",
+    "source": "https://www.medicines.org.uk/emc/product/101445/smpc"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Thiamine HCl injection 100 mg/mL (Mylan Institutional), DailyMed, updated 2025-09-26",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c006eca3-137a-493f-bbc4-f04e463d66f9",
+    "date": "2026-12"
+   },
+   {
+    "label": "Thiamine 125 mg/mL solution for injection (Brancaster), UK SmPC, revised 20/02/2026",
+    "url": "https://www.medicines.org.uk/emc/product/101445/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Thiamine HCl 50 mg tablets (Flamingo), UK SmPC, revised 18/02/2025",
+    "url": "https://www.medicines.org.uk/emc/product/13527/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Thiamine HCl 100 mg tablets (Flamingo), UK SmPC, revised 18/02/2025",
+    "url": "https://www.medicines.org.uk/emc/product/13528/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vitamin B & C Intravenous High Potency (Pabrinex IVHP), UK SmPC, revised July 2025",
+    "url": "https://www.medicines.org.uk/emc/product/1427/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pabrinex Intramuscular High Potency, UK SmPC, revised July 2018",
+    "url": "https://www.medicines.org.uk/emc/product/1426/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE CG100 Alcohol-use disorders: diagnosis, assessment and management of harmful drinking and alcohol dependence (physical complications), recommendations [2010]",
+    "url": "https://www.nice.org.uk/guidance/cg100/chapter/Recommendations",
+    "date": "2026-12"
+   },
+   {
+    "label": "EFNS guidelines on diagnosis, therapy and prevention of Wernicke encephalopathy (Galvin et al., Eur J Neurol 2010), abstract",
+    "url": "https://pesquisa.bvsalud.org/mtci/resource/pt/mdl-20642790",
+    "date": "2026-12"
+   }
+  ]
+ }
+]

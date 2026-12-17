@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.1.7',
+    date: '2026-12-17',
+    title: 'Five more drugs',
+    items: [
+      { type: 'content', text: 'Added draft entries for biperiden, dexmedetomidine (including the November 2026 at-home Igalmi approval), droperidol, levomepromazine and thiamine, each written from current product information with linked sources. Biperiden and thiamine on the Philippine Formulary page now open their drug pages.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.1.6',
     date: '2026-12-17',
     title: 'Philippine Formulary',
