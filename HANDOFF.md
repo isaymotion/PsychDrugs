@@ -6,7 +6,7 @@
 - Repo: `isaymotion/PsychDrugs` (Git URLs work in lowercase too). `main` = app. `dev-tools` = this doc and helper scripts (never published).
 - Web: https://isaymotion.github.io/PsychDrugs/ once Isay turns on Pages (Settings → Pages → main, / root). Privacy URL for both stores: …/PsychDrugs/privacy.html
 - Live version: **0.1.3** (commit 1f34876): batch 01 reviewed, navy-purple top bar.
-- Project doc `claude/PsychDrugs store roadmap.md` holds the decisions and store plan. Gap tracker: Claude Sheet "PsychDrugs data gaps" https://claude.ai/artifact/J3psaQ6g9d1rfLdmMCj56i (255 drugs × 19 fields, 70 v1 core drugs flagged, Status dropdown; Summary tab).
+- Project doc `claude/PsychDrugs store roadmap.md` holds the decisions and store plan. Gap tracker: Claude Sheet "PsychDrugs data gaps" https://claude.ai/artifact/J3psaQ6g9d1rfLdmMCj56i (255 drugs × 19 fields, 69 v1 core rows flagged, Status dropdown; Summary tab).
 
 ## 2. Fixed rules
 - **Content is rewritten independently** from US FDA labeling (DailyMed) and current guidelines (APA, NICE, CANMAT, WFSBP, Philippine FDA for local brands). Textbooks (Kaplan & Sadock, Stahl) are never quoted or closely paraphrased and never named in entries; at most "further reading" on the Sources page. No "Kaplan/Stahl" in app name, listing, screenshots.
