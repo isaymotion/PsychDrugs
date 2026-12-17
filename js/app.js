@@ -115,6 +115,7 @@
     { label: 'Drug deck', href: '#/drugs/deck', icon: 'star', group: 'Screens', meta: function () { var n = window.PDView ? PDView.due() : 0; return n ? n + ' due today' : 'Spaced repetition'; } },
     { label: 'Compare', href: '#/drugs/compare', icon: 'grid', group: 'Screens', meta: '2 to 4 drugs side by side' },
     { label: 'Monitoring sheet', href: '#/drugs/monitor', icon: 'check', group: 'Screens', meta: 'Printable checklist' },
+    { label: 'Philippine Formulary', href: '#/ph', icon: 'book', group: 'Screens', meta: function () { return window.PH_FORMULARY ? 'PNF and MAP-MH medicines' : ''; } },
     { label: 'Sources and safety', href: '#/sources', icon: 'info', group: 'App', tile: false },
     /* ===== add your screens' NAV entries here, e.g. { label: 'Birthdays', href: '#/birthdays', icon: 'calendar', group: 'Screens' }, ===== */
     { label: 'What’s new', tkey: 'nav.whatsNew', href: '#/whats-new', icon: 'news', group: 'App', tile: false, badge: 'news' },
@@ -125,7 +126,7 @@
 
   /* ===== Search index: fill with {title, text, href, kind}. Rebuild it from your own data if you like.
      The shell's own entries (What's new, About) are added by shellIndex() so they follow the language. ===== */
-  var SEARCH_INDEX = window.PDView ? PDView.index() : [];
+  var SEARCH_INDEX = (window.PDView ? PDView.index() : []).concat(window.PDPH ? PDPH.index() : []);
   function shellIndex() {
     return [
       { title: t('nav.whatsNew'), text: t('search.newsText'), href: '#/whats-new', kind: t('nav.app') },
@@ -602,6 +603,10 @@
     PDView.after([].slice.call(arguments), function () { route({ keepScroll: true }); });
     document.title = PDView.title() + ' — ' + APP_NAME;
   };
+  /* ===== Philippine Formulary (js/ph.js) ===== */
+  TITLES.ph = 'Philippine Formulary';
+  VIEWS.ph = function () { return window.PDPH ? PDPH.view(function (id) { return window.PDView && PDView.has(id); }) : missingView(); };
+  AFTER.ph = function () { if (window.PDPH) PDPH.after(function () { route({ keepScroll: true }); }); };
   VIEWS.sources = function () {
     var n = window.PDView ? PDView.count : 0, r = window.PDView ? PDView.reviewed : 0;
     return '<div class="wrap page">' + crumb('#/', 'Home') + '<header class="page__head"><h1>Sources and safety</h1><p>How the drug entries are written and checked.</p></header><div class="prose">' +

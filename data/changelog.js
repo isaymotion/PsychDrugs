@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.1.6',
+    date: '2026-12-17',
+    title: 'Philippine Formulary',
+    items: [
+      { type: 'feature', text: 'New Philippine Formulary page: the psychiatric medicines in the Philippine National Formulary with their listed forms, and the DOH MAP-MH free-medicine list. Drug pages now say whether a drug is in the PNF, and the drug list has In the PNF and MAP-MH filters.', href: '#/ph' }
+    ]
+  },
+  {
     version: '0.1.5',
     date: '2026-12-17',
     title: '52 more drugs rewritten from current labels',

@@ -150,3 +150,37 @@ input.dinput{flex:1 1 220px}
 .dpage .table-wrap{position:relative}
 .dsel .dscope{min-width:0;max-width:100%}
 .dsel .dscope select{max-width:calc(100vw - 130px)}
+/* Philippine formulary (0.1.6): MAP-MH badge, drug-page PNF line, list chips, #/ph page */
+.dtag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.03em;padding:3px 6px;border-radius:5px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+.dtag--mapmh{background:color-mix(in srgb,var(--accent) 16%,var(--surface));color:var(--ink);border:1px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.dph{margin:10px 0 4px;padding:9px 12px;border:1px solid var(--rule);border-radius:var(--r-md,10px);background:var(--surface)}
+.dph__l{margin:0;line-height:1.45}
+.dph .dtag{margin-left:4px}
+.dph__f{margin:3px 0 0;font-size:.9rem;line-height:1.45;color:var(--ink-2)}
+.dph__n{margin:3px 0 0;font-size:.86rem;line-height:1.45;color:var(--ink-3)}
+.dph__s{margin:4px 0 0;font-size:.82rem;color:var(--ink-3)}
+.dphf{align-items:center}
+.dphf__a{font-size:.88rem;font-weight:600;margin-left:4px}
+.phsec{margin:22px 0 0}
+.phsec h2 small{color:var(--ink-3);font-weight:500;font-size:.8em}
+.phtab{min-width:560px}
+.phtab tbody th{width:26%}
+.phtab td:last-child,.phtab th:last-child{width:76px;text-align:center}
+.phtab tr.is-out th,.phtab tr.is-out td{color:var(--ink-3)}
+.phtab__out{display:block;font-size:.76rem;font-weight:500;font-style:italic;color:var(--ink-3)}
+.phtab__src{display:block;font-size:.76rem;color:var(--ink-3);margin-top:3px}
+.phtab .dtag{margin-left:0}
+.phtab__m{display:none}
+@media (max-width:720px){
+  .phtab{min-width:0}
+  .phtab thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .phtab tr{display:block;padding:10px 12px;border-bottom:1px solid var(--rule)}
+  .phtab tbody th,.phtab td{display:block;width:auto!important;padding:0;border:0;text-align:left!important}
+  .phtab td[data-l]{margin-top:4px;font-size:.9rem}
+  .phtab td[data-l]::before{content:attr(data-l) ": ";font-weight:600;color:var(--ink-2)}
+  .phtab td.phtab__mc{display:none}
+  .phtab td.phtab__empty{margin-top:2px}
+  .phtab__m{display:inline}
+  .phtab__m .dtag{margin-left:6px}
+  .phtab__out{display:inline;margin-left:6px}
+}
