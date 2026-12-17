@@ -1,11 +1,11 @@
-# PsychDrugs handoff (updated 2026-12-17)
+# PsychDrugs handoff (updated 2026-12-17, 0.1.6)
 
 ## 1. Project and audience
 - **PsychDrugs**: a paid psychiatric drug reviewer for iOS (App Store) and Android (Google Play), plus a free web version. Owner: Ma. Isabella P. Navarro, MD (Isay), incoming psychiatry first year, MMWGH, Mariveles, Bataan. Users: psychiatry residents, students and nurses (Philippines first).
 - Spun off from the **Drugs: Kaplan + Stahl** section of her PsychStudy app (repo `isaymotion/PsychStudy`, `#/drugs`, PsychStudy 1.9.0).
 - Repo: `isaymotion/PsychDrugs` (Git URLs work in lowercase too). `main` = app. `dev-tools` = this doc and helper scripts (never published).
 - Web: https://isaymotion.github.io/PsychDrugs/ once Isay turns on Pages (Settings → Pages → main, / root). Privacy URL for both stores: …/PsychDrugs/privacy.html
-- Live version: **0.1.5** (commit e1df161): batches 02–08 drafted (59 drafts awaiting review), batch 01 reviewed. 0.1.4 (65181b3) = batch 02 + boxed-warning layout fix.
+- Live version: **0.1.6** (commit 834d6c4): Philippine Formulary feature. 0.1.5 (e1df161): batches 02–08 drafted (59 drafts awaiting review), batch 01 reviewed. 0.1.4 (65181b3) = batch 02 + boxed-warning layout fix.
 - Project doc `claude/PsychDrugs store roadmap.md` holds the decisions and store plan. Gap tracker: Claude Sheet "PsychDrugs data gaps" https://claude.ai/artifact/J3psaQ6g9d1rfLdmMCj56i (255 drugs × 19 fields, 69 v1 core rows flagged, Status dropdown; Summary tab).
 
 ## 2. Fixed rules
@@ -22,6 +22,7 @@
 index.html css/app.css js/app.js       shell (starter from the design skill)
 js/drugs.js css/drugs.css              drug screens: #/drugs, #/drugs/d/<id>, /compare/<a,b>, /deck[/scope], /monitor
 js/native.js                           Capacitor haptics, share, daily reminder (no-op on web)
+js/ph.js data/ph-formulary.js          Philippine formulary layer (window.PDPH / window.PH_FORMULARY): #/ph page, PNF line on drug pages, In the PNF + MAP-MH chips, MAP-MH badge
 data/drugs.js                          window.PD = {built, classes:[…], drugs:[…]}  (one-line JSON)
 data/app-meta.js changelog.js hospital.js strings.js
 sw.js js/offline.js offline-files.json web offline cache
@@ -94,7 +95,7 @@ Capacitor 9.2 needs Node 24+ (container has older Node; native builds happen on 
 | Reviewed | 10 (all of batch 01, Isay, 2026-12-17; shipped in 0.1.3). Each shows its linked sources and "Last reviewed" date on the drug page |
 | v1 core list | 69 Sheet rows: 10 reviewed (Done), 59 drafted (In progress). Still absent: biperiden, dexmedetomidine, droperidol, levomepromazine, thiamine |
 | Independent check (0.1.5) | Separate agents checked 24 high-risk drafts against live labels; fixes applied (missing contraindications for imipramine, carbamazepine, valproate, methadone, midazolam, ziprasidone, chlorpromazine, amisulpride, rivastigmine, asenapine; methadone day-1 50 mg cap wording; paroxetine QT/CYP2D6 class contraindication; cariprazine CYP3A4 starts) |
-| Philippine formulary feature | **approved 2026-12-17: all three parts** (PNF filter + drug-page line, Philippine Formulary page, MAP-MH tag). Not started; spec in Next step |
+| Philippine formulary feature | **done (0.1.6)**: `#/ph` page (47 PNF psychiatric items in 8 use groups, 43 linked to app drugs, 4 greyed: biperiden, bromazepam, nicotine, thiamine), PNF line + MAP-MH badge on drug pages and list rows, "In the PNF" and "MAP-MH" chips on `#/drugs`, menu + home tile + search. MAP-MH = 19 medicines from the AO 2021-0012 requisition list (Form 1). Record: `pd-dev/research/ph-formulary/README.md` |
 | GitHub Pages on | not yet (Isay) |
 | Pro unlock / IAP | not started |
 
@@ -103,21 +104,12 @@ Key gaps (from audit, whole PsychStudy section): 59 Stahl-only drugs have no dos
 ## 7. Next step
 All 57 former seeds plus amisulpride and varenicline are drafted (0.1.4, 0.1.5). Isay's earlier message called the 57 "reviewed", but they were textbook-derived seeds, so she chose (2026-12-17) to have all 57 rewritten as sourced drafts first; **they still need her review**. When she approves a set: `status:"reviewed"`, `reviewed:"YYYY-MM-DD"` in its batch JSON, merge, bump version, Sheet row → Done.
 Points for her review: profile levels (N/L/M/H) are judgement calls; hydroxyzine has no class `ind` key that fits (ind []); lithium shows label targets (0.8–1.2 / 0.8–1.0 mEq/L) with the NICE 0.6–0.8 mmol/L target as a separate note; bupropion XL max set to 300 mg (label §5.3) with the 450 mg wording noted; trazodone half-life from a Canadian monograph (labelled); agomelatine and melatonin from UK SmPCs; PH brands confirmed only for Latuda and Spravato.
-**Next: Philippine Formulary feature (version 0.1.6)**. Isay approved all three parts:
-1. **PNF filter chip** on `#/drugs` (beside the class/group filters) and a line on each drug page: "Philippine National Formulary: listed — <forms>" (or "Not in the PNF"), with a source link.
-2. **Philippine Formulary page** `#/ph`, menu item "Philippine Formulary" (add to NAV, home tile, SEARCH_INDEX): every PNF psychiatric medicine grouped by PNF section, its PNF forms and any restriction note, linking to the app's drug page; PNF drugs not in the app shown greyed with "not yet in the app".
-3. **MAP-MH tag**: drugs on DOH's Medicine Access Program for Mental Health list (DOH AO 2021-0012) get a "MAP-MH" badge, a second filter chip, and a column on the page.
-Sources (WebFetch only; cite each in the data and on the page):
-- PNF EML 8th ed. 2019, as of 2 Nov 2022 (PhilHealth): https://www.philhealth.gov.ph/partners/providers/pdf/PNF-EML_11022022.pdf
-- Later HTAC additions in PhilHealth advisories: https://www.philhealth.gov.ph/advisories/2024/PA2024-0026.pdf and https://www.philhealth.gov.ph/advisories/2025/PA2025-0013.pdf (search for newer advisories too; DOH Pharmaceutical Division pharmadiv.gov.ph may host a newer PNF).
-- MAP-MH: DOH AO 2021-0012 https://law.upd.edu.ph/wp-content/uploads/2021/05/DOH-Administrative-Order-No-2021-0012.pdf (check for a newer MAP-MH medicine list).
-Data plan: new file `data/ph-formulary.js` → `window.PH_FORMULARY = {asOf, sources:[{label,url,date}], items:[{name, id|null, section, forms:[...], note, mapmh:true|false, src:[source index]}]}` (id = app drug id, null when not in the app). Keep it separate from data/drugs.js so merges don't touch it; add it to index.html scripts and the offline list. js/drugs.js reads it for the chip, the drug-page line and the badge; the page view goes in js/drugs.js (or a new js/ph.js, added to index.html).
-Steps: (a) Sonnet agent extracts every psychiatric/neurologic-psychiatric entry (antipsychotics, antidepressants, mood stabilisers, anxiolytics/hypnotics, ADHD, dementia, substance use, anticholinergics for EPS) from the PNF PDF + advisories + MAP-MH list into a fact table with page refs; (b) Claude checks it and maps names to app ids; (c) build UI with the design skill's components (`.filter`, `.card`, `.row`, `.table-wrap`, `.callout`); (d) `check_design.py --browser`, smoke test (add `#/ph` to qa/smoke.py routes), screenshots; (e) bump 0.1.6 with `tools/bump_version.py`, offline list, check_sw, commit, push; (f) update this doc.
-Also confirm PH brand names stay `brands.ph` only from PH FDA verification (the PNF lists generics, not brands).
-**After that**: batch 09 = the 5 absent drugs (biperiden — PNF-listed and common locally, dexmedetomidine, droperidol, levomepromazine, thiamine); Isay's review of the 59 drafts whenever she sends approvals; Pages on, Pro unlock, native builds.
+**Philippine Formulary (0.1.6) is done.** Data in `data/ph-formulary.js` (edit by hand; schema in its header comment; `id` = app drug id or null, `pnf`, `mapmh`, `src` = source indexes, `notes` = page footnotes). When a drug is added to the app (e.g. biperiden, thiamine), set its `id` there so the page links it. Open points for Isay: (1) spot-check forms against the PNF PDF (WebFetch gives summaries, not raw text; page refs varied ±1); (2) PNF symbol (1) legend was read ambiguously, shown as "specialist use (PNF note 1)"; (3) amitriptyline, lorazepam, imipramine, mirtazapine, paroxetine, trihexyphenidyl, benztropine are confirmed absent from the 8th-ed. list (two reads); (4) the live ePNF (pnf.doh.gov.ph, PA 2025-0060, as of 19 Sep 2025) could not be read, so additions after Jan 2025 are unverified; (5) HTA Council preliminary recommendation (Apr 2026) on paroxetine and vortioxetine not yet final, mentioned on the page only.
+**Next**: batch 09 = the 5 absent drugs (biperiden — PNF-listed and common locally, dexmedetomidine, droperidol, levomepromazine, thiamine); Isay's review of the 59 drafts whenever she sends approvals; Pages on, Pro unlock, native builds.
 Briefs: `pd-dev/research/BRIEF-v2.md` (fact sheets, any class) and `ENTRY-BRIEF.md` (entry writing).
 
 ## 8. Pitfalls
+- philhealth.gov.ph and law.upd.edu.ph are blocked for the shell (proxy 403); WebFetch works. The AO 2021-0012 PDF is a scan: its MAP-MH requisition list is past character 100000 (use WebFetch `offset: 100000`).
 - WebFetch returns a small model's summary of each label, not raw text, and long labels truncate at 100k characters: verify key tables (LAI conversions, ANC thresholds, missed-dose rules) with a targeted WebFetch prompt asking for verbatim text before writing them.
 - css/drugs.css had a leftover `.dupd` pill rule (from PsychStudy) that overrode the Recent-changes box; removed in 0.1.3. Don't reuse `.dupd` for anything else.
 - `merge_batch.js` does not check `ind` and `profile` keys against the class; `tools/build_batch.js` (dev-tools) does. Class indication keys are e.g. `schizophrenia`, not `scz`.

@@ -1,0 +1,21 @@
+# Philippine formulary research record (0.1.6, checked 2026-12-17)
+
+Method: WebFetch only (philhealth.gov.ph is blocked for the shell). Two Sonnet agents extracted; Claude re-fetched the doubtful points with targeted prompts. WebFetch returns a model summary, so wording is "as reported", not guaranteed character-for-character. Ask Isay to spot-check against the PDFs.
+
+## Sources
+- PNF EML Vol. I, 8th ed. (2019; inside pages say 2017), as of 2 Nov 2022: https://www.philhealth.gov.ph/partners/providers/pdf/PNF-EML_11022022.pdf . One A–Z list by generic name (no ATC/therapeutic sections), pp. 1–49; symbols on the "Abbreviations and System of Measurements" page.
+- PA 2024-0026 (signed 30 May 2024): additions to 25 Apr 2024 — no psychiatric medicines (remdesivir, deferasirox, epoetin, filgrastim, dapagliflozin, DOACs, rotavirus vaccine).
+- PA 2025-0013 (signed 17 Feb 2025): additions to 27 Jan 2025 — "Donepezil hydrochloride 23 mg film-coated tablet DOH-DC No. 2024-0498 November 22, 2024". Rest non-psychiatric.
+- PA 2025-0060 (signed 23 Oct 2025): announces the electronic PNF at https://pnf.doh.gov.ph (as of 19 Sep 2025). No list in the PDF; ePNF site not reachable by WebFetch. **Unverified gap: anything added between Jan and Sep 2025 or later.**
+- DOH DC 2025-0341 (11 Aug 2025): non-psychiatric additions (pancreatin, pretomanid, Tdap, etc.).
+- HTA Council preliminary recommendation, 23 Apr 2026 (https://hta.dost.gov.ph/hta-council-preliminary-recommendation-on-paroxetine-vortioxetine-and-brexpiprazole-for-treatment-of-mental-health-conditions/): paroxetine 20 mg and vortioxetine 5/10/20 mg recommended for financing in SSRI non-responders; brexpiprazole pending. No final DC found → not marked as PNF.
+- DOH AO 2021-0012, Implementing Guidelines on the MAP-MH: https://law.upd.edu.ph/wp-content/uploads/2021/05/DOH-Administrative-Order-No-2021-0012.pdf . Scanned; AO number partly garbled in OCR, stamps 14 Jan 2021 / 4 Feb 2021. Body: essential MNS medicines identified by a Therapeutic Committee, procured via Requisition Issuance Slip; Annex A pharmacotherapeutic guidelines. No newer MAP-MH list found (2026 news article describes the program only).
+
+## MAP-MH list used (Form 1 RIS, "Psychotropic Medicines", AO text from offset 100000)
+Carbamazepine 200 mg tab; lithium carbonate 450 mg MR tab; valproate disodium + valproic acid 250 mg tab; sodium valproate 250 mg/5 mL syrup; valproic acid + sodium valproate 500 mg MR; biperiden HCl 2 mg tab; chlorpromazine 200 mg tab; clozapine 100 mg tab; fluphenazine decanoate 25 mg/mL 1 mL amp; diphenhydramine 50 mg/mL 1 mL amp; haloperidol 5 mg tab; haloperidol 5 mg/mL 1 mL amp; olanzapine 10 mg tab; olanzapine 10 mg ODT; quetiapine 200 mg tab; risperidone 2 mg tab; risperidone 2 mg ODT; escitalopram 10 mg tab; fluoxetine 20 mg cap; sertraline 50 mg tab; lamotrigine 100 mg tab; donepezil 10 mg tab; flupentixol 20 mg/mL; paliperidone palmitate 150 mg PFS; paliperidone palmitate 100 mg PFS. (25 lines = 19 medicines.) Memantine, oxcarbazepine and levetiracetam appear in Annex A guidelines but not on the requisition list → MAP-MH false.
+
+## PNF psychiatric entries
+See data/ph-formulary.js (47 items) for forms as listed. Confirmed ABSENT from the PNF by two separate reads: amitriptyline, lorazepam, imipramine, clomipramine, mirtazapine, paroxetine, trihexyphenidyl, benztropine; single read: venlafaxine, fluvoxamine, citalopram, trazodone, bupropion, levomepromazine, zuclopenthixol, droperidol, dexmedetomidine, chlordiazepoxide, melatonin, atomoxetine, galantamine, promethazine, methadone, buprenorphine, disulfiram, acamprosate, prazosin, cyproheptadine.
+
+Symbol notes (paraphrased in the app): (1) "Specific expertise, diagnostic precision, or special equipment required for proper use" — the summariser also returned a "30 mg per day … acute coronary events" text for (1), which is likely a neighbouring footnote; check. (2) limited indications or narrow spectrum. (A1) dangerous drug, DOH official yellow prescription form. ⊗ personalised prescription with S2 licence, no refill. (B) bioequivalence list (not shown in the app). Methylphenidate: ⊗ not reported.
+Page numbers varied ±1 between fetches, so they are not shown in the app.
