@@ -4,8 +4,8 @@
   "name": "Dexmethylphenidate",
   "cls": "stimulants",
   "group": "mph",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Focalin",
@@ -129,8 +129,8 @@
   "name": "Dextroamphetamine",
   "cls": "stimulants",
   "group": "amph",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Dexedrine",
@@ -279,8 +279,8 @@
   "name": "Daridorexant",
   "cls": "hypnotics",
   "group": "dora",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Quviviq"
@@ -399,8 +399,8 @@
   "name": "Zaleplon",
   "cls": "hypnotics",
   "group": "z",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Sonata"
@@ -510,8 +510,8 @@
   "name": "Extended-release buprenorphine injection",
   "cls": "substance",
   "group": "agonist",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Sublocade",
@@ -657,8 +657,8 @@
   "name": "Nalmefene",
   "cls": "substance",
   "group": "antagonist",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Opvee",
@@ -809,8 +809,8 @@
   "name": "Lofexidine",
   "cls": "substance",
   "group": "a2",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Lucemyra"
@@ -921,8 +921,8 @@
   "name": "Guanfacine",
   "cls": "substance",
   "group": "a2",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Tenex"
@@ -1064,8 +1064,8 @@
   "name": "Verapamil",
   "cls": "mood-stabilizers",
   "group": "ccb",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Calan",
@@ -1244,8 +1244,8 @@
   "name": "Atenolol",
   "cls": "anxiolytics",
   "group": "beta",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Tenormin"
