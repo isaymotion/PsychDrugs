@@ -1,0 +1,1214 @@
+[
+ {
+  "id": "clonidine",
+  "name": "Clonidine",
+  "cls": "substance",
+  "group": "a2",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Catapres",
+    "Catapres-TTS"
+   ],
+   "ph": []
+  },
+  "summary": "Alpha-2 agonist antihypertensive used off-label to ease opioid withdrawal, for tics and as a second-line smoking aid. Watch blood pressure and never stop suddenly.",
+  "mechanism": "**Central alpha-2 adrenergic agonist** that lowers sympathetic outflow, which reduces blood pressure and heart rate and calms the autonomic signs of withdrawal.",
+  "ind": [
+   "detox",
+   "tics",
+   "adhd",
+   "nicotine"
+  ],
+  "indications": {
+   "approved": [
+    "Hypertension (tablets and weekly patch); not established in children"
+   ],
+   "other": [
+    "Opioid withdrawal (off-label): effective, but methadone and buprenorphine work better",
+    "Tics and Tourette disorder, particularly with ADHD (off-label)",
+    "Smoking cessation, second-line (off-label)"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 0.1, 0.2, 0.3 mg. Weekly transdermal patch delivering 0.1, 0.2, 0.3 mg a day",
+  "dose": {
+   "start": "Hypertension, tablets: 0.1 mg twice a day (morning and bedtime). Patch: 0.1 mg/24 h",
+   "titration": "Tablets: add 0.1 mg a day at weekly intervals. Patch: add or size up after 1 to 2 weeks",
+   "range": "Hypertension: 0.2 to 0.6 mg a day in divided doses",
+   "max": "2.4 mg a day (tablets). Patch doses above 0.3 mg/24 h usually add nothing",
+   "notes": [
+    "**Opioid withdrawal (off-label, ASAM 2020):** 0.1 to 0.3 mg every 6 to 8 hours, no more than 1.2 mg a day.",
+    "**Taper over 2 to 4 days.** Stopping suddenly can cause agitation, headache and rebound hypertension. With a beta-blocker, stop the beta-blocker several days first.",
+    "Patch: one every 7 days on hairless intact skin of the upper outer arm or chest; rotate sites. Use the plain cover only if it loosens.",
+    "Switching from tablets: the patch takes 2 to 3 days to work, so taper the oral drug gradually.",
+    "Surgery: give tablets up to 4 hours before and restart soon after; leave the patch on.",
+    "Smoking (guideline): 0.1 mg twice a day or 0.1 mg/24 h patch, raised by 0.1 mg a day each week if needed; trials ran 3 to 10 weeks."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Use only if clearly needed. Not shown to help pregnant smokers quit.",
+   "lactation": "Passes into milk; use caution.",
+   "renal": "Consider a lower starting dose; half-life can reach 41 hours in severe impairment.",
+   "hepatic": "No specific label guidance.",
+   "elderly": "Consider a lower starting dose.",
+   "pediatric": "Not established for the labelled use. Small ingestions (as little as 0.1 mg) can be toxic to children."
+  },
+  "effects": {
+   "common": [
+    "Dry mouth (about 40%)",
+    "Drowsiness (about 33%), sedation (10%)",
+    "Dizziness (about 16%), constipation (10%)",
+    "Patch: local skin reactions (about half in a 3-month trial), contact dermatitis"
+   ],
+   "serious": [
+    "**Rebound hypertension** on abrupt stop",
+    "Bradycardia, AV block, sinus node dysfunction",
+    "Hypotension, depression, hallucinations",
+    "Overdose: hypotension, bradycardia, respiratory depression, hypothermia, small pupils"
+   ]
+  },
+  "profile": {
+   "abuse": "L",
+   "resp": "L",
+   "sedation": "H",
+   "liver": "N",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Blood pressure and heart rate at baseline, with dose changes and during withdrawal treatment",
+   "Sedation and falls; caution with driving",
+   "Patch site skin reactions",
+   "**Remove the patch before MRI, cardioversion or defibrillation**"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to clonidine or any component of the patch.",
+   "**Alcohol, barbiturates, sedatives:** more CNS depression.",
+   "**Tricyclics** may weaken the blood pressure effect.",
+   "**Antipsychotics** may worsen orthostatic hypotension.",
+   "**Beta-blockers, digoxin, diltiazem, verapamil:** bradycardia and AV block; monitor heart rate."
+  ],
+  "pk": {
+   "half": "12 to 16 hours (up to 41 hours in severe renal impairment)",
+   "notes": [
+    "Tablets peak at 1 to 3 hours; 40 to 60% excreted unchanged in urine within 24 hours.",
+    "After patch removal, levels fall with a half-life of about 20 hours."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Clonidine hydrochloride tablets label, DailyMed (updated 1/2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22fbd302-46b5-4bdc-87e2-fda94cb22530",
+    "date": "2026-12"
+   },
+   {
+    "label": "Clonidine transdermal system label, DailyMed (revised 11/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fcfcdb5-0662-41d9-919b-c66d4f4f0c8b",
+    "date": "2026-12"
+   },
+   {
+    "label": "ASAM National Practice Guideline, 2020 focused update (executive summary)",
+    "url": "https://www.asam.org/docs/default-source/quality-science/jam-exec-summary.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "AAN practice guideline on tics, 2019",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6537133",
+    "date": "2026-12"
+   },
+   {
+    "label": "AHRQ Treating Tobacco Use and Dependence, 2008: clonidine",
+    "url": "https://www.ahrq.gov/prevention/guidelines/tobacco/clinicians/presentations/2008update-full/slide151.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "ASAM National Practice Guideline, 2020 focused update (full guideline)",
+    "url": "https://downloads.asam.org/sitefinity-production-blobs/docs/default-source/guidelines/npg_2020_focus_update-final.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "valbenazine",
+  "name": "Valbenazine",
+  "cls": "sideeffect",
+  "group": "vmat2",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Ingrezza",
+    "Ingrezza Sprinkle"
+   ],
+   "ph": []
+  },
+  "summary": "Once-daily VMAT2 inhibitor for tardive dyskinesia and Huntington chorea. Watch for sleepiness, QT, parkinsonism and, in Huntington disease, suicidality.",
+  "mechanism": "**Reversible VMAT2 inhibitor**: less dopamine is loaded into presynaptic vesicles, so less is released. An active metabolite contributes. Cleared via CYP3A4 and CYP2D6.",
+  "ind": [
+   "td"
+  ],
+  "indications": {
+   "approved": [
+    "Tardive dyskinesia, adults",
+    "Chorea associated with Huntington disease, adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Huntington disease:** VMAT2 inhibitors can increase the risk of depression and suicidal thoughts and behaviour. Weigh this against the need to treat chorea. Monitor closely, especially with past depression or suicidal ideation or attempts."
+  ],
+  "forms": "Capsules 40, 60, 80 mg; sprinkle capsules 40, 60, 80 mg",
+  "dose": {
+   "start": "40 mg once daily",
+   "titration": "Tardive dyskinesia: 80 mg once daily after 1 week. Huntington chorea: increase by 20 mg every 2 weeks to 80 mg",
+   "range": "40 to 80 mg once daily",
+   "max": "80 mg/day; **40 mg/day** with the adjustments below",
+   "notes": [
+    "40 or 60 mg may be enough, depending on response and tolerability.",
+    "**40 mg once daily** if: moderate or severe hepatic impairment, known CYP2D6 poor metaboliser, or on a strong CYP3A4 or CYP2D6 inhibitor.",
+    "With or without food. Sprinkle: swallow whole with water, or open onto soft food (not milk or water). Do not crush or chew; not for feeding tubes."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "May cause fetal harm; little human data. Rats had more stillbirths and pup deaths below the maximum human dose.",
+   "lactation": "**Do not breastfeed** during treatment and for 5 days after the last dose.",
+   "renal": "No dose change (mild to severe).",
+   "hepatic": "Moderate or severe (Child-Pugh 7 to 15): 40 mg once daily.",
+   "elderly": "No dose change.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "Somnolence or sedation (tardive dyskinesia 10.9% vs 4.2% placebo; Huntington 18.8% vs 3.2%)",
+    "Fatigue (Huntington 14.1%)",
+    "Urticaria and rash (Huntington 9.4% and 7.8%)",
+    "Anticholinergic effects (5.4%), balance problems or falls (4.1%)",
+    "Akathisia (2.7%), vomiting (2.6%), insomnia"
+   ],
+   "serious": [
+    "Depression and suicidality (Huntington disease)",
+    "Hypersensitivity including angioedema",
+    "QT prolongation",
+    "Neuroleptic malignant syndrome",
+    "Parkinsonism"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "L",
+   "sedation": "M",
+   "cardiac": "L",
+   "psych": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Mood and suicidal thoughts, especially in Huntington disease",
+   "Sleepiness; caution with driving",
+   "Parkinsonism, falls",
+   "QT before a dose increase if at risk",
+   "AIMS or another movement rating to judge response (clinical practice)"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to valbenazine or any ingredient.",
+   "**MAOIs:** avoid, including within 14 days of stopping one.",
+   "**Strong CYP3A4 or CYP2D6 inhibitors:** 40 mg once daily.",
+   "**Strong CYP3A4 inducers:** not recommended.",
+   "Digoxin: levels can rise; monitor.",
+   "Avoid in congenital long QT syndrome or arrhythmia with a long QT. QT effect may matter with strong 2D6 or 3A4 inhibitors or in 2D6 poor metabolisers."
+  ],
+  "pk": {
+   "half": "About 15 to 22 hours (drug and active metabolite)",
+   "notes": [
+    "Capsule peaks in 0.5 to 1 hour; active metabolite in 4 to 8 hours.",
+    "Protein binding over 99% (metabolite about 64%)."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "Sprinkle capsules",
+    "text": "A sprinkle formulation that can be opened onto soft food was approved.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218390s000lbl.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Ingrezza prescribing information (Neurocrine, revised 04/2026)",
+    "url": "https://pi.neurocrine.com/ingrezza/INGREZZA-Full-Prescribing-Information.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ingrezza label, FDA (revised 2/2025)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209241s029lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ingrezza Sprinkle approval label, FDA (2024)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218390s000lbl.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "deutetrabenazine",
+  "name": "Deutetrabenazine",
+  "cls": "sideeffect",
+  "group": "vmat2",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Austedo",
+    "Austedo XR"
+   ],
+   "ph": []
+  },
+  "summary": "VMAT2 inhibitor for tardive dyskinesia and Huntington chorea, titrated weekly. Contraindicated in liver impairment and, in Huntington disease, with suicidality or untreated depression.",
+  "mechanism": "**VMAT2 inhibitor** (deuterated form of tetrabenazine): depletes presynaptic dopamine and other monoamines. Active metabolites are cleared mainly by CYP2D6.",
+  "ind": [
+   "td"
+  ],
+  "indications": {
+   "approved": [
+    "Tardive dyskinesia, adults",
+    "Chorea associated with Huntington disease, adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Huntington disease:** can increase the risk of depression and suicidal thoughts and behaviour. **Contraindicated if suicidal or if depression is untreated or inadequately treated.** Monitor closely."
+  ],
+  "forms": "Austedo tablets 6, 9, 12 mg (twice daily). Austedo XR tablets 6, 12, 18, 24, 30, 36, 42, 48 mg (once daily)",
+  "dose": {
+   "start": "Austedo XR: 12 mg once daily. Austedo: 6 mg twice daily",
+   "titration": "Increase weekly by 6 mg/day",
+   "range": "12 to 48 mg/day",
+   "max": "48 mg/day; **36 mg/day** in CYP2D6 poor metabolisers or with strong CYP2D6 inhibitors",
+   "notes": [
+    "Austedo: take with food; give 12 mg/day or more in two doses. Austedo XR: with or without food. Swallow whole.",
+    "From tetrabenazine: stop it and start the next day. Examples: 25 mg/day becomes XR 12 mg daily or 6 mg twice daily; 100 mg/day becomes XR 48 mg daily or 24 mg twice daily.",
+    "Can be stopped without taper. Off for more than 1 week: re-titrate. Less than 1 week: resume the previous dose."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data. Rat organogenesis studies showed no clear fetal effect.",
+   "lactation": "No data.",
+   "renal": "Not studied.",
+   "hepatic": "**Contraindicated** in hepatic impairment.",
+   "elderly": "Little data; start at the low end.",
+   "pediatric": "Not established. Tourette trials (ages 6 to 16) did not show efficacy."
+  },
+  "effects": {
+   "common": [
+    "Huntington trial: somnolence (11% vs 4% placebo), diarrhoea (9%), dry mouth (9%), fatigue (9%), insomnia and urinary infection (7% each)",
+    "Tardive dyskinesia trials: nasopharyngitis and insomnia (4% each), depression and akathisia or agitation (2% each)"
+   ],
+   "serious": [
+    "Depression and suicidality (Huntington disease)",
+    "QT prolongation",
+    "Neuroleptic malignant syndrome (reported with tetrabenazine)",
+    "Akathisia, agitation, parkinsonism",
+    "Sedation; raised prolactin",
+    "Binds to melanin-containing tissue"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "L",
+   "sedation": "M",
+   "cardiac": "L",
+   "psych": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Mood and suicidal thoughts",
+   "Akathisia, parkinsonism, sleepiness",
+   "QT risk factors: bradycardia, low potassium or magnesium, other QT drugs",
+   "AIMS or another movement rating to judge response (clinical practice)"
+  ],
+  "interactions": [
+   "**Contraindicated:** Huntington disease with suicidality or untreated or inadequately treated depression; hepatic impairment.",
+   "**Contraindicated:** MAOIs (including within 14 days of stopping); reserpine (wait at least 20 days after stopping); tetrabenazine or valbenazine.",
+   "**Strong CYP2D6 inhibitors** (paroxetine, fluoxetine, bupropion, quinidine): about 3-fold higher metabolite exposure; max 36 mg/day.",
+   "Antipsychotics and other dopamine blockers: more parkinsonism, akathisia, NMS.",
+   "Alcohol and sedatives: added sleepiness.",
+   "Avoid in congenital long QT or a history of arrhythmia."
+  ],
+  "pk": {
+   "half": "Total active metabolites about 9 to 11 hours",
+   "notes": [
+    "Peak about 3 hours (XR) or 3 to 4 hours (Austedo).",
+    "Converted by carbonyl reductase to active metabolites, then mainly CYP2D6.",
+    "Food raises Austedo peak about 50% (total exposure unchanged); no food effect for XR."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Austedo and Austedo XR label, DailyMed (revised 2/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "amantadine",
+  "name": "Amantadine",
+  "cls": "sideeffect",
+  "group": "da",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Gocovri",
+    "Osmolex ER"
+   ],
+   "ph": []
+  },
+  "summary": "Dopaminergic option for drug-induced extrapyramidal symptoms without strong anticholinergic action. Kidney-cleared, so dose by creatinine clearance.",
+  "mechanism": "Promotes **dopamine** activity and is a weak NMDA receptor antagonist. It is cleared by the kidneys.",
+  "ind": [
+   "park",
+   "prl"
+  ],
+  "indications": {
+   "approved": [
+    "Drug-induced extrapyramidal reactions (immediate-release; Osmolex ER in adults)",
+    "Parkinson disease and parkinsonism",
+    "Influenza A (still on the immediate-release label, but the **CDC does not recommend it** because of resistance)",
+    "Gocovri only: levodopa-related dyskinesia and 'off' episodes in Parkinson disease"
+   ],
+   "other": [
+    "Neuroleptic malignant syndrome (off-label)"
+   ]
+  },
+  "boxed": [],
+  "forms": "Immediate-release capsules and tablets 100 mg. Gocovri extended-release capsules 68.5, 137 mg. Osmolex ER tablets 129, 193 mg",
+  "dose": {
+   "start": "Drug-induced EPS, immediate-release: 100 mg twice a day. Osmolex ER: 129 mg each morning",
+   "titration": "Immediate-release: raise if 200 mg a day is not enough. Osmolex ER: increase weekly",
+   "range": "Immediate-release 200 to 300 mg a day in divided doses",
+   "max": "EPS: 300 mg a day (immediate-release); Osmolex ER 322 mg a day. Parkinson disease: up to 400 mg a day under supervision",
+   "notes": [
+    "**Renal dosing, immediate-release (CrCl):** 30 to 50: 200 mg day 1, then 100 mg daily. 15 to 29: 200 mg day 1, then 100 mg every other day. Under 15 or haemodialysis: 200 mg every 7 days.",
+    "Gocovri: 137 mg at bedtime for 1 week, then 274 mg. CrCl 30 to 59: start 68.5 mg, max 137 mg; 15 to 29: 68.5 mg only; under 15: contraindicated.",
+    "Osmolex ER: CrCl 30 to 59 dose every 48 hours (increase every 3 weeks); 15 to 29 every 96 hours (every 4 weeks); under 15 contraindicated.",
+    "**Extended-release products are not simply interchangeable**; swallow Osmolex ER whole.",
+    "**Do not stop abruptly.** Taper Osmolex ER to 129 mg daily for 1 to 2 weeks before stopping.",
+    "NMS (off-label, published review): start 200 to 400 mg a day in divided doses. No formal guideline dose exists."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data; fetal harm in animals.",
+   "lactation": "Passes into milk; immediate-release label advises against use.",
+   "renal": "**Accumulates.** Reduce by creatinine clearance (see dose notes); ER products contraindicated below 15.",
+   "hepatic": "Use with care; rare reversible enzyme rises.",
+   "elderly": "Reduce the dose at 65 and over; half-life about 29 hours.",
+   "pediatric": "Not established under 1 year; labelled paediatric dosing is for influenza."
+  },
+  "effects": {
+   "common": [
+    "Nausea, dizziness, insomnia (5 to 10%)",
+    "Anxiety, depression, confusion, hallucinations, dry mouth, constipation, headache (1 to 5%)",
+    "Gocovri: hallucinations 21%, dizziness, dry mouth and peripheral oedema 16%"
+   ],
+   "serious": [
+    "**Suicide attempts** and suicidal ideation",
+    "**Impulse control problems** (gambling, sexual urges, spending)",
+    "Psychosis",
+    "Heart failure and peripheral oedema",
+    "NMS-like syndrome or parkinsonian crisis on dose reduction",
+    "Fatal overdose (as little as 1 g)",
+    "Falling asleep during activities; corneal oedema (Gocovri: taper and stop)",
+    "Possible increase in seizures with a seizure history"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "L",
+   "sedation": "L",
+   "cardiac": "M",
+   "psych": "H",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Kidney function before and during treatment",
+   "Mood, suicidal thoughts, hallucinations and psychosis",
+   "Ask about gambling, sexual and spending urges",
+   "Oedema, heart failure signs, orthostatic blood pressure",
+   "Skin checks for melanoma in Parkinson disease",
+   "Before starting: ask about seizures, heart failure and oedema",
+   "Vision changes"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to amantadine or any ingredient; **end-stage renal disease (CrCl below 15) for Gocovri and Osmolex ER**.",
+   "Avoid in untreated angle-closure glaucoma.",
+   "**Anticholinergics** add anticholinergic effects; CNS stimulants need close watching.",
+   "**Quinine, quinidine** (clearance down about 30%), triamterene/hydrochlorothiazide and urine alkalinisers raise levels.",
+   "**Live nasal flu vaccine:** not within 2 weeks before or 48 hours after amantadine.",
+   "Gocovri: avoid alcohol. Thioridazine may worsen tremor in older people with Parkinson disease."
+  ],
+  "pk": {
+   "half": "About 17 hours (29 hours in the elderly; far longer in renal failure, about 8 days on haemodialysis)",
+   "notes": [
+    "Immediate-release peaks at about 2 to 4 hours; Gocovri at about 12 hours."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Amantadine hydrochloride capsules label, DailyMed (updated 7/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8e578f11-6112-4a1f-8de4-a76870bb62c7",
+    "date": "2026-12"
+   },
+   {
+    "label": "Gocovri prescribing information (revised 7/2025)",
+    "url": "https://www.supernus.com/sites/default/files/gocovri-prescribing-information.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Osmolex ER prescribing information (revised 3/2021, Drugs.com copy)",
+    "url": "https://drugs.com/pro/osmolex-er.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ware et al. 2018: neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+    "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/",
+    "date": "2026-12"
+   },
+   {
+    "label": "CDC: influenza antiviral medicines, summary for clinicians",
+    "url": "https://cdc.gov/flu/hcp/antivirals/summary-clinicians.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "bromocriptine",
+  "name": "Bromocriptine",
+  "cls": "sideeffect",
+  "group": "da",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Parlodel"
+   ],
+   "ph": []
+  },
+  "summary": "Ergot dopamine agonist for high prolactin, and used off-label in neuroleptic malignant syndrome. Antipsychotics oppose it and it can worsen psychosis.",
+  "mechanism": "**Dopamine D2 receptor agonist** (ergot derivative). It suppresses prolactin release from the pituitary and restores dopamine signalling. Metabolised by CYP3A4.",
+  "ind": [
+   "prl"
+  ],
+  "indications": {
+   "approved": [
+    "Hyperprolactinaemia-related amenorrhoea (with or without galactorrhoea), infertility or hypogonadism, adults",
+    "Prolactin-secreting adenomas, adults and children 11 and older",
+    "Acromegaly, adults",
+    "Parkinson disease and postencephalitic parkinsonism, adults"
+   ],
+   "other": [
+    "Neuroleptic malignant syndrome (off-label)"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 2.5 mg; capsules 5 mg",
+  "dose": {
+   "start": "Hyperprolactinaemia: 1.25 to 2.5 mg once a day, with food",
+   "titration": "Increase by up to 2.5 mg every 2 to 7 days as tolerated",
+   "range": "Hyperprolactinaemia 2.5 to 15 mg once a day",
+   "max": "Hyperprolactinaemia: 15 mg a day. **Prolactin-secreting adenoma: 10 mg a day** (adults and age 11 and older)",
+   "notes": [
+    "**Moderate CYP3A4 inhibitor, maximum dose:** hyperprolactinaemia 3.75 mg a day; adenoma 2.5 mg a day; acromegaly 25 mg once a day; Parkinson disease 12.5 mg twice a day. Avoid strong inhibitors.",
+    "Acromegaly: 1.25 to 2.5 mg at bedtime, usually 20 to 30 mg, max 100 mg. Parkinson disease: 1.25 mg twice a day, max 100 mg a day.",
+    "NMS (off-label, published reviews): start 2.5 mg two or three times a day. Reviews give a maximum of **40 to 45 mg a day**; no formal guideline dose exists."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "For hyperprolactinaemia or adenoma, generally **stop when pregnancy is diagnosed**.",
+   "lactation": "Avoid while breastfeeding; **never use to suppress postpartum lactation** (stroke, seizures, MI, death).",
+   "renal": "Little renal elimination; no specific adjustment.",
+   "hepatic": "Not evaluated.",
+   "elderly": "Too few studied at 65 and over.",
+   "pediatric": "Only for prolactin-secreting adenoma from age 11."
+  },
+  "effects": {
+   "common": [
+    "**Nausea (49%)**",
+    "Headache (19%), dizziness (17%)",
+    "Fatigue (7%), vomiting and light-headedness (5%)",
+    "Abdominal cramps, nasal congestion, constipation, diarrhoea, drowsiness"
+   ],
+   "serious": [
+    "Hypotension and fainting on standing",
+    "Cardiac valve disease; pericardial, pleural, lung or retroperitoneal fibrosis",
+    "**Worsening psychosis**, hallucinations",
+    "Impulse control disorders; sudden sleep",
+    "After childbirth: hypertension, stroke, seizures, MI"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "M",
+   "cardiac": "H",
+   "psych": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Blood pressure, including standing, at baseline and during treatment",
+   "**Echocardiogram and cardiovascular evaluation before starting**, then echocardiogram every 6 to 12 months; stop if new valve disease or fibrosis",
+   "Visual fields in macroprolactinoma",
+   "Psychotic symptoms, impulse urges, daytime sleep attacks"
+  ],
+  "interactions": [
+   "**Contraindicated:** history of heart valve disease or pericardial fibrosis; history of pleural, lung or retroperitoneal fibrosis; **uncontrolled hypertension**; hypersensitivity to bromocriptine, excipients or other ergot alkaloids.",
+   "**Antipsychotics** and other dopamine antagonists reduce its effect; not recommended in severe psychotic disorders.",
+   "**CYP3A4:** avoid strong inhibitors; lower the maximum with moderate ones.",
+   "Other ergot alkaloids not recommended. Alcohol may worsen side effects. Avoid in hereditary galactose intolerance (contains lactose)."
+  ],
+  "pk": {
+   "half": "About 4.9 hours",
+   "notes": [
+    "Peaks at about 2.5 hours; extensive first-pass metabolism by CYP3A; 90 to 96% protein bound; mostly faecal excretion."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "New contraindications and CYP3A4 dosing",
+    "text": "The June 2026 label added contraindications for past valve disease and fibrotic disorders and set dose limits with CYP3A4 inhibitors.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017962s080s089lbl.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Parlodel prescribing information (revised 6/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017962s080s089lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ware et al. 2018: neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+    "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/",
+    "date": "2026-12"
+   },
+   {
+    "label": "EMCrit IBCC: neuroleptic malignant syndrome",
+    "url": "https://emcrit.org/ibcc/nms/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "metformin",
+  "name": "Metformin",
+  "cls": "sideeffect",
+  "group": "wt",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Glucophage",
+    "Glucophage XR"
+   ],
+   "ph": []
+  },
+  "summary": "Diabetes drug used off-label to prevent or limit antipsychotic weight gain. Check eGFR first; GI upset is common; watch B12.",
+  "mechanism": "**Biguanide** antihyperglycaemic. Not metabolised; leaves unchanged through the kidneys, so renal function decides safety.",
+  "ind": [
+   "weight"
+  ],
+  "indications": {
+   "approved": [
+    "Type 2 diabetes, with diet and exercise: immediate release from age 10; XR in adults"
+   ],
+   "other": [
+    "**Antipsychotic-induced weight gain (OFF-LABEL)**: prevention and treatment. Consensus guideline (2025; strong recommendations, low-certainty evidence): start with olanzapine or clozapine; with quetiapine, risperidone or paliperidone if there is a cardiometabolic risk factor or age 10 to 25; with any antipsychotic if weight rises more than 3% in the first year."
+   ]
+  },
+  "boxed": [
+   "**Lactic acidosis**, sometimes fatal. Risks: renal impairment, age 65 or over, iodinated contrast, surgery, hypoxia, heavy alcohol use, hepatic impairment, mitochondrial disease, some drugs. If suspected, stop, admit, and consider prompt haemodialysis."
+  ],
+  "forms": "Tablets 500, 850, 1000 mg; extended-release tablets 500, 750 mg",
+  "dose": {
+   "start": "500 mg twice daily or 850 mg once daily with meals. XR: 500 mg with the evening meal",
+   "titration": "Label: up by 500 mg weekly or 850 mg every 2 weeks. XR: up by 500 mg weekly",
+   "range": "Weight gain (off-label): about 1 to 2 g/day",
+   "max": "2550 mg/day (IR, adults); 2000 mg/day (XR; children 10 and over)",
+   "notes": [
+    "Weight-gain guideline: start 500 mg twice daily, titrate weekly to 1 g/day, then every 2 weeks as tolerated. Above 2 g/day is not commonly used.",
+    "Above 2000 mg/day, three doses may be better tolerated.",
+    "Swallow XR whole.",
+    "Guideline: stop if the antipsychotic stops, BMI falls below 20, eGFR falls below 30 or lactic acidosis risk appears."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Limited data; animal studies showed no harm to development. Uncontrolled diabetes carries its own risk.",
+   "lactation": "Small amounts reach milk; weigh benefit and risk.",
+   "renal": "**eGFR below 30: contraindicated.** 30 to 45: do not start. Falls below 45: reassess benefit; below 30: stop.",
+   "hepatic": "Not recommended (lactic acidosis).",
+   "elderly": "Dose cautiously; check renal function more often.",
+   "pediatric": "Immediate release established from age 10; XR not established."
+  },
+  "effects": {
+   "common": [
+    "**Diarrhoea** (53% vs 12% placebo; XR 10%)",
+    "Nausea or vomiting (26% vs 8%; XR 7%)",
+    "Flatulence (12%), weakness, indigestion, abdominal discomfort, headache"
+   ],
+   "serious": [
+    "Lactic acidosis",
+    "Vitamin B12 deficiency",
+    "Hypoglycaemia with insulin or sulfonylureas"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "N",
+   "cardiac": "N",
+   "psych": "N",
+   "interact": "L"
+  },
+  "monitoring": [
+   "**eGFR** before starting and periodically",
+   "Blood count yearly; **B12** every 2 to 3 years",
+   "Weight, glucose or HbA1c, lipids",
+   "Alcohol use (guideline: avoid if harmful use, AUDIT 8 or more)"
+  ],
+  "interactions": [
+   "**Contraindicated:** eGFR below 30; hypersensitivity to metformin; acute or chronic metabolic acidosis, including diabetic ketoacidosis.",
+   "**Iodinated contrast:** stop at or before the study if eGFR 30 to 60, liver disease, alcoholism, heart failure or intra-arterial contrast. Recheck eGFR after 48 hours; restart if stable.",
+   "**Topiramate**, acetazolamide and other carbonic anhydrase inhibitors: more lactic acidosis risk.",
+   "Cimetidine, dolutegravir, ranolazine, vandetanib: higher metformin exposure.",
+   "Alcohol: raises lactic acidosis risk.",
+   "Insulin or sulfonylureas may need a lower dose."
+  ],
+  "pk": {
+   "half": "About 6.2 hours in plasma (17.6 hours in blood)",
+   "notes": [
+    "Excreted unchanged by renal tubular secretion."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Antipsychotic weight gain guideline",
+    "text": "A consensus guideline recommends starting metformin alongside higher-risk antipsychotics.",
+    "source": "https://kclpure.kcl.ac.uk/ws/portalfiles/portal/360015268/Metformin_for_the_Prevention_of_Antipsychotic-Induced_Weight_Gain_Version_of_Record.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Metformin tablets label, DailyMed (revised 04/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2387a618-24d8-4813-aa83-9114edb35374",
+    "date": "2026-12"
+   },
+   {
+    "label": "Glucophage and Glucophage XR label, DailyMed (revised 12/2019)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a0166c7-7097-4e4a-9036-6c9a60d08fc6",
+    "date": "2026-12"
+   },
+   {
+    "label": "Carolan et al., metformin for antipsychotic weight gain guideline, Schizophr Bull 2025",
+    "url": "https://kclpure.kcl.ac.uk/ws/portalfiles/portal/360015268/Metformin_for_the_Prevention_of_Antipsychotic-Induced_Weight_Gain_Version_of_Record.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "gabapentin",
+  "name": "Gabapentin",
+  "cls": "mood-stabilizers",
+  "group": "otherac",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Neurontin"
+   ],
+   "ph": []
+  },
+  "summary": "Renally cleared gabapentinoid for postherpetic neuralgia and focal seizures; used off-label in alcohol use disorder and anxiety. Sedation, respiratory depression and misuse are the cautions.",
+  "mechanism": "Gabapentinoid: binds the **alpha-2-delta subunit of voltage-gated calcium channels**. Does not act at benzodiazepine, opioid or CB1 binding sites. Not metabolised.",
+  "ind": [
+   "pain",
+   "epilepsy",
+   "alcohol",
+   "gad"
+  ],
+  "indications": {
+   "approved": [
+    "Postherpetic neuralgia, adults",
+    "Adjunct for partial onset seizures, adults and children 3 and older"
+   ],
+   "other": [
+    "**Alcohol use disorder (off-label)**: APA suggests it for moderate to severe cases aiming to cut down or abstain, when preferred or when naltrexone and acamprosate fail or are not tolerated",
+    "Anxiety (off-label): weak direct evidence. A 2021 review found moderate evidence for gabapentinoids as a group; gabapentin's clearest result was before surgery"
+   ]
+  },
+  "boxed": [],
+  "forms": "Capsules 100, 300, 400 mg; scored tablets 600, 800 mg; oral solution 250 mg/5 mL (refrigerate)",
+  "dose": {
+   "start": "Neuralgia: 300 mg on day 1. Epilepsy (12 and older): 300 mg three times a day",
+   "titration": "Neuralgia: 600 mg/day on day 2, 900 mg/day on day 3, then as needed",
+   "range": "Neuralgia up to 1800 mg/day; epilepsy 300 to 600 mg three times a day",
+   "max": "3600 mg/day (adults with CrCl 60 or more; short-term experience only at this level in epilepsy)",
+   "notes": [
+    "Epilepsy: no more than 12 hours between doses.",
+    "Children 3 to 11: 10 to 15 mg/kg/day in 3 doses, titrate over about 3 days; 40 mg/kg/day (ages 3 to 4) or 25 to 35 mg/kg/day (5 to 11).",
+    "**CrCl over 30 to 59:** 400 to 1400 mg/day in 2 doses (200, 300, 400, 500 or 700 mg twice daily).",
+    "**CrCl over 15 to 29:** 200 to 700 mg once daily.",
+    "**CrCl 15:** 100 to 300 mg once daily; below 15 reduce in proportion.",
+    "**Haemodialysis:** dose by CrCl, plus 125 to 350 mg after each 4 hours of dialysis.",
+    "**Taper over at least 1 week.**"
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Cohort studies show no clear rise in major malformations or miscarriage; animal toxicity seen. Neonatal withdrawal with opioids near delivery. Pregnancy registry.",
+   "lactation": "Passes into milk; effect on the infant unknown.",
+   "renal": "**Dose by CrCl** (see dosing).",
+   "hepatic": "Not metabolised by the liver.",
+   "elderly": "Dose by CrCl; more caution.",
+   "pediatric": "Neuralgia not established; epilepsy not established under 3."
+  },
+  "effects": {
+   "common": [
+    "**Dizziness** (28% neuralgia) and **somnolence** (21% neuralgia, 19% epilepsy)",
+    "Ataxia (13%), fatigue (11%), nystagmus (8%) in epilepsy",
+    "Peripheral oedema (8% neuralgia); weight gain",
+    "Children 3 to 12: hostility, emotional lability, hyperactivity, thought problems"
+   ],
+   "serious": [
+    "**Respiratory depression** with opioids, other sedatives or lung disease",
+    "DRESS; anaphylaxis and angioedema, even after the first dose",
+    "Suicidal thoughts or behaviour (antiepileptic class)",
+    "Withdrawal after abrupt stop, including seizures",
+    "Misuse and dependence"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "M",
+   "cognitive": "M",
+   "rash": "L",
+   "blood": "N",
+   "liver": "N",
+   "renal": "N",
+   "teratogen": "L",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Renal function (CrCl) for dosing",
+   "Sedation and breathing, especially with opioids or lung disease",
+   "Mood and suicidal thoughts",
+   "Misuse: early refills, self-raised doses; ask about substance use",
+   "No driving until the effect is known"
+  ],
+  "interactions": [
+   "**Contraindicated:** known hypersensitivity to gabapentin or its ingredients.",
+   "**Opioids and other CNS depressants:** sometimes fatal respiratory depression; start low and monitor.",
+   "Morphine raises gabapentin exposure about 44%.",
+   "Aluminium or magnesium antacids lower absorption about 20%: take gabapentin at least 2 hours later."
+  ],
+  "pk": {
+   "half": "5 to 7 hours (longer in renal impairment)",
+   "notes": [
+    "**Absorption falls as dose rises**: about 60% at 900 mg/day, 27% at 4800 mg/day.",
+    "Protein binding under 3%; excreted unchanged; removed by dialysis. Not a federal controlled substance per the label."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Neurontin prescribing information, FDA (revised 4/2025)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020235s079,020882s060,021129s059lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "APA alcohol use disorder guideline summary, Psychiatric News 2018",
+    "url": "https://psychiatryonline.org/doi/full/10.1176/appi.pn.2018.pp1b4",
+    "date": "2026-12"
+   },
+   {
+    "label": "Hong et al., gabapentinoids review, Mol Psychiatry (2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9095464",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "pregabalin",
+  "name": "Pregabalin",
+  "cls": "mood-stabilizers",
+  "group": "otherac",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Lyrica"
+   ],
+   "ph": []
+  },
+  "summary": "Renally cleared gabapentinoid for neuropathic pain, fibromyalgia and focal seizures; licensed for generalised anxiety in the UK but not the US. Schedule V: taper and watch for misuse.",
+  "mechanism": "Gabapentinoid: binds the **alpha-2-delta subunit of voltage-gated calcium channels**. Absorbed well and excreted unchanged.",
+  "ind": [
+   "pain",
+   "epilepsy",
+   "gad"
+  ],
+  "indications": {
+   "approved": [
+    "Neuropathic pain of diabetic peripheral neuropathy, adults",
+    "Postherpetic neuralgia, adults",
+    "Adjunct for partial onset seizures, age 1 month and older",
+    "Fibromyalgia, adults",
+    "Neuropathic pain of spinal cord injury, adults"
+   ],
+   "other": [
+    "**Generalised anxiety disorder**: off-label in the US; **licensed for adults in the UK** (150 to 600 mg/day)"
+   ]
+  },
+  "boxed": [],
+  "forms": "Capsules 25, 50, 75, 100, 150, 200, 225, 300 mg; oral solution 20 mg/mL",
+  "dose": {
+   "start": "150 mg/day (50 mg three times a day or 75 mg twice a day, by indication)",
+   "titration": "Pain: up to 300 mg/day within 1 week. Seizures: raise about weekly",
+   "range": "150 to 600 mg/day, by indication",
+   "max": "600 mg/day (diabetic neuropathy 300; fibromyalgia 450)",
+   "notes": [
+    "Postherpetic neuralgia: up to 600 mg/day only after 2 to 4 weeks at 300. Spinal cord pain: up to 600 after 2 to 3 weeks.",
+    "UK GAD: 150 mg/day in 2 to 3 doses, then 300, 450 and 600 mg/day at weekly steps; review need regularly.",
+    "Child seizures: 30 kg or more, 2.5 up to 10 mg/kg/day (max 600 mg); under 30 kg, 3.5 up to 14 mg/kg/day.",
+    "**CrCl 30 to 60:** 75 to 300 mg/day (half of the usual 150 to 600), in 2 to 3 doses.",
+    "**CrCl 15 to 30:** 25 to 150 mg/day in 1 to 2 doses.",
+    "**CrCl under 15:** 25 to 75 mg once daily.",
+    "**Haemodialysis:** extra dose after each 4-hour session (25 or 50 mg up to 100 or 150 mg, by daily regimen).",
+    "**Do not stop abruptly.** US label: taper gradually, no fixed minimum; withdrawal has occurred even after tapering over weeks or months. UK: at least 1 week from 150 to 300 mg a day, at least 3 weeks from 600 mg a day."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Possible small rise in major birth defects (Nordic study 5.9% vs 4.1%; not significant after adjustment); harm in animals. UK: avoid unless clearly needed and use contraception. Neonatal withdrawal with opioids. Registry: 1-888-233-2334.",
+   "lactation": "**Breastfeeding not recommended.**",
+   "renal": "**Dose by CrCl** (see dosing).",
+   "hepatic": "Excreted unchanged, about 90% in urine.",
+   "elderly": "Adjust for renal function; more dizziness, blurred vision and balance problems in fibromyalgia trials.",
+   "pediatric": "Seizures from 1 month. Neuralgia and spinal cord pain not established; fibromyalgia trial not significant."
+  },
+  "effects": {
+   "common": [
+    "**Dizziness** and **somnolence** (about 30% and 23% vs 8% each on placebo, all adult trials)",
+    "Dry mouth, blurred vision, poor concentration",
+    "**Weight gain** (7% or more in 9% vs 2%); peripheral oedema (6% vs 2%)",
+    "Euphoria (4% vs 1%)"
+   ],
+   "serious": [
+    "Angioedema and hypersensitivity",
+    "**Respiratory depression** with opioids, sedatives or lung disease",
+    "Suicidal thoughts or behaviour, also after stopping",
+    "Withdrawal, including seizures, sometimes despite a slow taper",
+    "Raised creatine kinase, low platelets, longer PR interval"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "M",
+   "cognitive": "M",
+   "rash": "L",
+   "blood": "L",
+   "liver": "N",
+   "renal": "N",
+   "teratogen": "L",
+   "interact": "L"
+  },
+  "monitoring": [
+   "CrCl for dosing",
+   "Sedation and breathing, especially with opioids",
+   "Mood and suicidal thoughts",
+   "Weight and oedema (caution with thiazolidinediones)",
+   "Misuse and withdrawal; ask about substance use history"
+  ],
+  "interactions": [
+   "**Contraindicated:** known hypersensitivity to pregabalin or its components.",
+   "**Opioids and other CNS depressants:** respiratory depression; added cognitive and motor impairment.",
+   "No important pharmacokinetic interactions found with antiepileptics, lorazepam, oxycodone or ethanol (effects still add).",
+   "Thiazolidinediones: more oedema and weight gain."
+  ],
+  "pk": {
+   "half": "About 6 hours",
+   "notes": [
+    "At least 90% absorbed; peak about 1.5 hours fasting; steady state in 24 to 48 hours.",
+    "About 90% excreted unchanged in urine."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Withdrawal warning revised",
+    "text": "The November 2026 label revision updated dosing section 2.2 and warning 5.4 on discontinuation: withdrawal can occur even after a slow taper, and suicidal thoughts have followed stopping.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021446s047lbl.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Lyrica prescribing information, FDA (revised 11/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021446s047lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lyrica capsule labeling, Pfizer (revised 6/2020)",
+    "url": "https://labeling.pfizer.com/showlabeling.aspx?id=561",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pregabalin SmPC, emc (revised 02/2026)",
+    "url": "https://www.medicines.org.uk/emc/medicine/40689/spc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Hong et al., gabapentinoids review, Mol Psychiatry (2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9095464",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "lecanemab",
+  "name": "Lecanemab",
+  "cls": "cognitive",
+  "group": "amyloid",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Leqembi",
+    "Leqembi Iqlik"
+   ],
+   "ph": []
+  },
+  "summary": "Anti-amyloid antibody for early Alzheimer disease (MCI or mild dementia) with confirmed amyloid. IV or weekly SC; needs ApoE4 testing and serial MRI for ARIA.",
+  "mechanism": "**Monoclonal antibody against aggregated amyloid beta** that lowers amyloid plaque.",
+  "ind": [
+   "early"
+  ],
+  "indications": {
+   "approved": [
+    "Alzheimer disease, starting at the mild cognitive impairment or mild dementia stage, with confirmed amyloid pathology"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**ARIA** (amyloid-related imaging abnormalities: oedema and haemorrhage), including brain haemorrhage over 1 cm; can be fatal.",
+   "**ApoE4 homozygotes** have a higher risk. Test ApoE4 before treatment, with counselling.",
+   "Think of ARIA before giving a thrombolytic for stroke-like symptoms."
+  ],
+  "forms": "IV vials 200 mg/2 mL and 500 mg/5 mL; SC autoinjectors 250 mg/1.25 mL and 360 mg/1.8 mL",
+  "dose": {
+   "start": "IV 10 mg/kg every 2 weeks (about 1 hour), or SC 500 mg weekly (two 250 mg injections)",
+   "titration": "None",
+   "range": "After 18 months: continue, or maintenance IV 10 mg/kg every 4 weeks or SC 360 mg weekly",
+   "max": "Fixed regimens above",
+   "notes": [
+    "**Switching during initiation:** IV to SC after 1 week; SC to IV after 2 to 3 weeks. During maintenance: 1 week either way.",
+    "**Moving to maintenance:** first IV dose 2 weeks after IV initiation (2 to 3 weeks after SC); first SC dose 1 week after the last initiation dose.",
+    "Missed IV: give as soon as possible. Missed SC: give within 6 days, then keep the usual day."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No data.",
+   "lactation": "No data.",
+   "renal": "Not studied; not expected to be cleared by the kidneys.",
+   "hepatic": "Not studied; not expected to be metabolised by the liver.",
+   "elderly": "Most trial patients were 65 or older; no overall difference seen.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Infusion reactions** (26% vs 7% placebo), mostly at the first infusion",
+    "ARIA-H (14% vs 8%) and ARIA-E (13% vs 2%)",
+    "Headache (11% vs 8%)",
+    "SC: injection-site reactions, mostly with the first dose"
+   ],
+   "serious": [
+    "**ARIA**: any 21% vs 9%; ApoE4 homozygotes 45%, heterozygotes 19%, noncarriers 13%",
+    "Brain haemorrhage over 1 cm (0.7% vs 0.1%)",
+    "Anaphylaxis, angioedema, bronchospasm"
+   ]
+  },
+  "profile": {
+   "gi": "N",
+   "cardiac": "N",
+   "liver": "N",
+   "interact": "M",
+   "burden": "H"
+  },
+  "monitoring": [
+   "**MRI:** recent baseline, then at 1, 2, 3 and 6 months (1 month: before 3rd IV or 5th SC dose), reviewed before the next dose",
+   "Extra vigilance in the first 14 weeks; urgent review and MRI for headache, confusion, vision change, focal signs or seizure",
+   "ApoE4 status and amyloid confirmation before starting",
+   "Watch for infusion and allergic reactions"
+  ],
+  "interactions": [
+   "**Contraindicated:** serious hypersensitivity to lecanemab or its excipients.",
+   "**Anticoagulants:** haemorrhage over 1 cm in 2.5% of those on them in the trial; use great caution. All antithrombotics: 0.9% vs 0.6% without.",
+   "**Thrombolytics:** a fatal brain haemorrhage occurred; exclude ARIA first.",
+   "Trials excluded: more than 4 microhaemorrhages, prior haemorrhage over 1 cm, superficial siderosis, vasogenic oedema, aneurysm or vascular malformation.",
+   "**ARIA-E:** continue if asymptomatic and mild on MRI (mild symptoms: clinical judgment); suspend if moderate or severe on MRI or symptoms moderate or severe.",
+   "**ARIA-H:** continue only if asymptomatic and mild; otherwise suspend. Resume only after resolution (E) or stability (H) with symptoms gone. **Severe ARIA-H: also decide whether to stop for good.**",
+   "Microhaemorrhages (new): mild up to 4, moderate 5 to 9, severe 10 or more. New areas of superficial siderosis: mild 1, moderate 2, severe more than 2. Haemorrhage over 1 cm: suspend, then decide on stopping.",
+   "Infusion reaction: slow or stop, treat; consider premedication (antihistamine, paracetamol, NSAID, steroid)."
+  ],
+  "pk": {
+   "half": "5 to 7 days",
+   "notes": [
+    "Steady state by 6 weeks with 10 mg/kg every 2 weeks."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Weekly SC maintenance",
+    "text": "Subcutaneous maintenance with the autoinjector was approved in August 2025.",
+    "source": "https://www.eisai.com/news/2026/news202640.html"
+   },
+   {
+    "year": "2026",
+    "title": "SC initiation",
+    "text": "Weekly 500 mg subcutaneous initiation was approved on 14 July 2026, so treatment can start without IV infusions.",
+    "source": "https://www.eisai.com/news/2026/news202640.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Leqembi and Leqembi Iqlik prescribing information, FDA (revised 7/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761375s001lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Eisai announcement, 14 July 2026",
+    "url": "https://www.eisai.com/news/2026/news202640.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "donanemab",
+  "name": "Donanemab",
+  "cls": "cognitive",
+  "group": "amyloid",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Kisunla"
+   ],
+   "ph": []
+  },
+  "summary": "Monthly anti-amyloid antibody infusion for early Alzheimer disease with confirmed amyloid; can be stopped once plaque clears. ARIA is the main risk.",
+  "mechanism": "**Monoclonal antibody against a modified form of amyloid beta in plaques**, clearing plaque.",
+  "ind": [
+   "early"
+  ],
+  "indications": {
+   "approved": [
+    "Alzheimer disease at the mild cognitive impairment or mild dementia stage, with confirmed amyloid pathology"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**ARIA** (oedema and haemorrhage) can be fatal; brain haemorrhage over 1 cm has occurred.",
+   "**ApoE4 homozygotes** (about 15% of patients) have more ARIA, including symptomatic, serious and severe. Test before starting.",
+   "ARIA-E can mimic ischaemic stroke: consider it before giving a thrombolytic."
+  ],
+  "forms": "IV vial 350 mg/20 mL",
+  "dose": {
+   "start": "Infusion 1: 350 mg",
+   "titration": "Infusion 2: 700 mg; infusion 3: 1050 mg",
+   "range": "1400 mg from infusion 4, every 4 weeks",
+   "max": "1400 mg per infusion",
+   "notes": [
+    "**Every 4 weeks**, over about 30 minutes; observe at least 30 minutes afterwards.",
+    "**Consider stopping** when amyloid PET shows plaque reduced to minimal levels.",
+    "Missed dose: give the same dose as soon as possible, then every 4 weeks.",
+    "Dilute in 0.9% sodium chloride to 4 to 10 mg/mL."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No data.",
+   "lactation": "Unknown.",
+   "renal": "Not studied; not renally cleared.",
+   "hepatic": "Not studied; not hepatically cleared.",
+   "elderly": "Trial mean age 73; no overall difference seen.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "ARIA-H microhaemorrhage (25% vs 11% placebo), superficial siderosis (15% vs 3%)",
+    "**ARIA-E** (24% vs 2%) with the original titration",
+    "Headache (13% vs 10%)",
+    "Infusion reactions (9% vs 0.5%): chills, flushing, rash, nausea, breathlessness, blood pressure change, chest pain"
+   ],
+   "serious": [
+    "**ARIA**: by ApoE4, homozygotes 55%, heterozygotes 36%, noncarriers 25% (original titration)",
+    "Brain haemorrhage over 1 cm",
+    "Anaphylaxis and angioedema"
+   ]
+  },
+  "profile": {
+   "gi": "N",
+   "cardiac": "N",
+   "liver": "N",
+   "interact": "M",
+   "burden": "H"
+  },
+  "monitoring": [
+   "**MRI:** recent baseline, before infusions 2, 3, 4 and 7, and for any symptoms",
+   "Extra vigilance in the first 24 weeks",
+   "Amyloid confirmation and ApoE4 status before starting",
+   "Infusion and allergic reactions",
+   "Amyloid PET to decide on stopping"
+  ],
+  "interactions": [
+   "**Contraindicated:** serious hypersensitivity to donanemab or its excipients.",
+   "**Anticoagulants, antiplatelets, thrombolytics:** use extra caution; data beyond aspirin are limited; two fatal haemorrhages followed thrombolytics.",
+   "**ARIA-E:** continue if asymptomatic and mild (mild symptoms with mild MRI: clinical judgment); suspend if moderate or severe. Resume after MRI resolution and symptoms gone.",
+   "**ARIA-H:** continue only if asymptomatic and mild; otherwise suspend until stable. **Severe ARIA-H: also decide whether to stop for good.**",
+   "Microhaemorrhages (new): mild up to 4, moderate 5 to 9, severe 10 or more. New areas of superficial siderosis: mild 1, moderate 2, severe more than 2. Haemorrhage over 1 cm: suspend, then decide on stopping.",
+   "Infusion reaction: slow or stop; consider premedication (antihistamine, paracetamol, steroid)."
+  ],
+  "pk": {
+   "half": "About 12.1 days",
+   "notes": [
+    "Broken down by proteolysis."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Slower titration",
+    "text": "A July 2025 label change moved one vial from the first dose to the third. ARIA-E at 24 weeks was 14% vs 24% with the old schedule.",
+    "source": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-updated-label-lillys-kisunla-donanemab-azbt-new"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Kisunla label, DailyMed (revised 8/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lilly announcement, 9 July 2025",
+    "url": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-updated-label-lillys-kisunla-donanemab-azbt-new",
+    "date": "2026-12"
+   }
+  ]
+ }
+]
