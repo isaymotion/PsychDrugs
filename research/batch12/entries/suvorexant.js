@@ -41,7 +41,7 @@ module.exports = {
  "lai": null,
  "special": {
   "pregnancy": "Data insufficient; animal effects only at high multiples of the human dose.",
-  "lactation": "Present in milk at low levels (relative infant dose under 1%).",
+  "lactation": "Present in milk at low levels (relative infant dose under 1%). No data on effects in the breastfed infant.",
   "renal": "No dose change.",
   "hepatic": "Mild or moderate: no change. Severe: not studied, not recommended.",
   "elderly": "No dose change; higher fall risk.",

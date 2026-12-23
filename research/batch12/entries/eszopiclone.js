@@ -33,6 +33,7 @@ module.exports = {
   "range": "1 to 3 mg once a night",
   "max": "3 mg; **2 mg** if elderly, debilitated, severe hepatic impairment or on a potent CYP3A4 inhibitor",
   "notes": [
+   "Take only with a **full night (7 to 8 hours)** left for sleep. Re-assess if insomnia persists after 7 to 10 days.",
    "A heavy, high-fat meal slows absorption and may weaken sleep onset.",
    "Lower doses may be needed with other CNS depressants.",
    "Avoid rapid dose reduction: withdrawal effects can occur.",
@@ -76,7 +77,8 @@ module.exports = {
   "Ask about complex sleep behaviours",
   "Next-day alertness and driving, falls in older people",
   "Mood and suicidal thoughts",
-  "Misuse and withdrawal (schedule IV)"
+  "Misuse and withdrawal (schedule IV)",
+  "Breathing: caution with compromised respiratory function"
  ],
  "interactions": [
   "**Contraindicated:** previous complex sleep behaviour with eszopiclone; hypersensitivity to eszopiclone (anaphylaxis, angioedema).",

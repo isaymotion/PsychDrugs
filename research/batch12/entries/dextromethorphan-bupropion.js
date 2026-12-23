@@ -65,7 +65,8 @@ module.exports = {
    "Serotonin syndrome",
    "Angle-closure glaucoma",
    "Hyponatraemia",
-   "Embryo-fetal toxicity"
+   "Embryo-fetal toxicity",
+   "Dizziness and falls: take fall precautions, especially with gait problems"
   ]
  },
  "profile": {
@@ -83,7 +84,8 @@ module.exports = {
   "Mood, suicidal thoughts, mania and psychosis",
   "Digoxin levels if on digoxin",
   "Sodium if symptoms or older",
-  "Signs of misuse in people with a drug-abuse history"
+  "Signs of misuse in people with a drug-abuse history",
+  "Fall risk, especially in Alzheimer disease"
  ],
  "interactions": [
   "**Contraindicated:** seizure disorder; current or past **bulimia or anorexia nervosa**; **abrupt stopping of alcohol, benzodiazepines, barbiturates or antiepileptics**; MAOI use or within 14 days (including linezolid and IV methylene blue); hypersensitivity to bupropion, dextromethorphan or other ingredients.",

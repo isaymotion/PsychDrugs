@@ -41,7 +41,7 @@ module.exports = {
  "lai": null,
  "special": {
   "pregnancy": "May cause fetal harm. **Effective contraception** during treatment and for 1 week after the last dose. National Pregnancy Registry for Antidepressants: 1-844-405-6185.",
-  "lactation": "Low levels in milk (study of 14 women; mean relative infant dose 0.357%). Undetectable 4 to 6 days after the last dose.",
+  "lactation": "Low levels in milk (study of 14 women; mean relative infant dose 0.357%). Undetectable 4 to 6 days after the last dose. No data on effects in the breastfed infant.",
   "renal": "eGFR under 60: 30 mg. eGFR 60 to 89: no change.",
   "hepatic": "Severe (Child-Pugh C): 30 mg. Mild or moderate: no change.",
   "elderly": "No experience in older adults.",
@@ -90,7 +90,7 @@ module.exports = {
   "notes": [
    "Peak at 5 to 6 hours.",
    "Food raises exposure a lot: take it with a fat-containing meal every time.",
-   "Stopping after 6 to 7 days of 50 mg in healthy people caused mild to moderate insomnia and palpitations."
+   "Stopping after 6 to 7 days of 50 mg in healthy people caused mild to moderate symptoms, including insomnia, palpitations, poor appetite, nightmares, nausea, sweating and paranoia."
   ]
  },
  "notes": [
@@ -103,7 +103,7 @@ module.exports = {
  ],
  "sources": [
   {
-   "label": "Zurzuvae FDA label (FDALabel, revised 6/2026)",
+   "label": "Zurzuvae FDA label (FDALabel, effective 6/2026)",
    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/f18e53b0-d0bb-422d-8de7-ab64b7292b29/spl-doc?hl",
    "date": "2026-12"
   },
