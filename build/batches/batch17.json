@@ -1,0 +1,1441 @@
+[
+ {
+  "id": "tadalafil",
+  "name": "Tadalafil",
+  "cls": "sexual",
+  "group": "pde5",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Cialis",
+    "Adcirca",
+    "Tadliq",
+    "Opsynvi (with macitentan)"
+   ],
+   "ph": []
+  },
+  "summary": "Long-acting PDE5 inhibitor for erectile dysfunction and benign prostatic hyperplasia (Cialis) and pulmonary arterial hypertension (Adcirca, Tadliq). **Never with nitrates.** Limited evidence for antidepressant-related erectile dysfunction.",
+  "mechanism": "**PDE5 inhibitor**: slows cGMP breakdown, strengthening nitric oxide-driven smooth muscle relaxation.",
+  "ind": [
+   "ed",
+   "ssri",
+   "other"
+  ],
+  "indications": {
+   "approved": [
+    "Cialis: erectile dysfunction (ED); signs and symptoms of benign prostatic hyperplasia (BPH); ED with BPH (not for women or children)",
+    "Adcirca and Tadliq: pulmonary arterial hypertension (WHO Group 1), to improve exercise ability"
+   ],
+   "other": [
+    "**Antidepressant-related erectile dysfunction (OFF-LABEL)**: evidence is thin. One small trial (54 men) found more reports of improved erections than with placebo, with a very wide confidence interval.",
+    "Antipsychotic-related erectile dysfunction (OFF-LABEL): one 6-week trial (16 patients) improved a global improvement rating and a sexual-function questionnaire, but not the IIEF erection scale."
+   ]
+  },
+  "boxed": [],
+  "forms": "Cialis tablets 5, 10, 20 mg (2.5 mg in earlier labels). Adcirca tablets 20 mg. Tadliq oral suspension 20 mg/5 mL",
+  "dose": {
+   "start": "ED as needed: 10 mg before sex. ED daily: 2.5 mg. BPH (with or without ED): 5 mg daily. PAH: 40 mg once daily",
+   "titration": "ED as needed: raise to 20 mg or lower to 5 mg. ED daily: may raise to 5 mg",
+   "range": "As needed 5 to 20 mg; daily 2.5 to 5 mg; PAH 40 mg daily",
+   "max": "ED: once a day, 20 mg as needed or 5 mg daily. PAH: 40 mg daily",
+   "notes": [
+    "Can be taken with or without food.",
+    "PAH: take the 40 mg as one daily dose (two 20 mg tablets, or 10 mL); do not split it.",
+    "**Kidneys, as needed:** CrCl 30 to 50: start 5 mg once a day, at most 10 mg in 48 hours. CrCl under 30 or haemodialysis: at most 5 mg in 72 hours.",
+    "**Kidneys, daily:** CrCl under 30 or dialysis: not recommended. BPH with CrCl 30 to 50: start 2.5 mg.",
+    "**Strong CYP3A4 inhibitors:** as needed at most 10 mg in 72 hours; daily at most 2.5 mg.",
+    "With finasteride to start BPH treatment: up to 26 weeks."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Cialis is not for use in women. In PAH, limited data show no drug-linked risk of major birth defects or miscarriage; untreated PAH carries high maternal and fetal risk. **Opsynvi (with macitentan) is contraindicated in pregnancy** (fetal harm; REMS).",
+   "lactation": "No human milk data; present in rat milk. Weigh need against breastfeeding.",
+   "renal": "Cialis: reduce or avoid by CrCl (see dose notes). Adcirca: CrCl 31 to 80 start 20 mg; under 30 or dialysis, avoid.",
+   "hepatic": "Cialis as needed: Child-Pugh A or B at most 10 mg a day; daily use with caution. Adcirca: A or B consider 20 mg. Severe (C): not recommended or avoid.",
+   "elderly": "No change for age alone.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Headache (11 to 15% vs 5% placebo, as needed)",
+    "Dyspepsia (4 to 10% vs 1%)",
+    "**Back pain** (3 to 6% vs 3%) and muscle pain (1 to 4% vs 1%)",
+    "Nasal congestion, flushing, limb pain"
+   ],
+   "serious": [
+    "**Priapism**: urgent care if an erection lasts over 4 hours",
+    "**Sudden vision loss** (possible NAION): stop and seek care",
+    "Sudden hearing loss",
+    "Hypotension",
+    "Serious skin reactions, including Stevens-Johnson syndrome",
+    "PAH: not recommended in pulmonary veno-occlusive disease; suspect it if pulmonary oedema appears"
+   ]
+  },
+  "profile": {
+   "cardiac": "M",
+   "interact": "H",
+   "ae": "M",
+   "burden": "L"
+  },
+  "monitoring": [
+   "**Ask about nitrates** (including recreational nitrites) and riociguat before every prescription",
+   "Cardiac fitness for sexual activity",
+   "Kidney and liver function when choosing the dose",
+   "Blood pressure with antihypertensives or alpha-blockers",
+   "Vision, hearing and prolonged erections; **caution** with sickle cell disease, myeloma, leukaemia, penile deformity, or past NAION. Not recommended in retinitis pigmentosa",
+   "Before treating BPH: consider prostate cancer and other causes of the symptoms"
+  ],
+  "interactions": [
+   "**Contraindicated:** nitrates in any form, regular or intermittent. In a life-threatening emergency, **wait at least 48 hours** after the last dose and monitor closely.",
+   "**Contraindicated:** riociguat and other guanylate cyclase stimulators; serious hypersensitivity to tadalafil.",
+   "**Alpha-blockers:** additive hypotension. ED: be stable on the alpha-blocker first, then use the lowest dose. BPH: not recommended together; stop the alpha-blocker at least a day before daily tadalafil.",
+   "Ketoconazole raises exposure (AUC up to 312% higher); ritonavir also raises it.",
+   "Rifampin cuts exposure by 88%.",
+   "Adcirca: **avoid potent CYP3A inhibitors and inducers**. On ritonavir for a week or more: start 20 mg. Starting ritonavir: stop Adcirca at least 24 hours before and resume at 20 mg after a week.",
+   "Alcohol (about 5 units or more) adds dizziness and headache.",
+   "Do not combine with another PDE5 inhibitor.",
+   "Heart: not recommended after heart attack within 90 days, stroke within 6 months, unstable angina or angina during sex, NYHA class 2 or higher heart failure within 6 months, uncontrolled arrhythmia or blood pressure, or BP below 90/50."
+  ],
+  "pk": {
+   "half": "About 17.5 hours (about 35 hours in PAH without bosentan)",
+   "notes": [
+    "Effect can last up to **36 hours**.",
+    "Peak at a median of 2 hours (30 minutes to 6 hours).",
+    "Mainly CYP3A4. Protein binding 94%."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "Opsynvi approved",
+    "text": "Once-daily macitentan and tadalafil tablet for adults with PAH (functional class II to III). It carries a boxed warning for fetal harm.",
+    "source": "Johnson & Johnson press release, 22 March 2024"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Cialis label, Eli Lilly (revised 6/2026)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/bcd8f8ab-81a2-4891-83db-24a0b0e25895/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cialis repackager label, DailyMed (revised 5/2017)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1da40b7c-c96a-45d2-a3f2-fafad429afd6",
+    "date": "2026-12"
+   },
+   {
+    "label": "Adcirca label, Lilly (revised 12/2025)",
+    "url": "https://uspl.lilly.com/adcirca/adcirca.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tadliq label, FDA (revised 6/2022)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/214522Orig1s000lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Opsynvi approval, Johnson & Johnson (March 2024)",
+    "url": "https://www.jnj.com/media-center/press-releases/u-s-fda-approves-opsynvi-macitentan-and-tadalafil-as-the-first-and-onlyonce-daily-single-tablet-combination-therapy-for-patients-with-pulmonary-arterial-hypertension-pah",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane review, antidepressant sexual dysfunction (Taylor et al., 2013)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12052305/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meta-analysis, PDE5 inhibitors with antipsychotics (Neuropsychiatric Disease and Treatment)",
+    "url": "https://www.dovepress.com/efficacy-and-safety-of-phosphodiesterase-5-inhibitors-for-erectile-dys-peer-reviewed-fulltext-article-NDT",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "vardenafil",
+  "name": "Vardenafil",
+  "cls": "sexual",
+  "group": "pde5",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Levitra",
+    "Staxyn"
+   ],
+   "ph": []
+  },
+  "summary": "PDE5 inhibitor for erectile dysfunction, as film-coated or orally disintegrating tablets. **Never with nitrates; avoid with QT risk.** The US brands are discontinued; generics remain.",
+  "mechanism": "**PDE5 inhibitor**: slows cGMP breakdown, strengthening nitric oxide-driven smooth muscle relaxation.",
+  "ind": [
+   "ed"
+  ],
+  "indications": {
+   "approved": [
+    "Erectile dysfunction in men (not for women or children)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Film-coated tablets 2.5, 5, 10, 20 mg. Orally disintegrating tablet (ODT) 10 mg",
+  "dose": {
+   "start": "10 mg about 60 minutes before sex; consider 5 mg if 65 or older",
+   "titration": "Film-coated: raise to 20 mg or lower to 5 mg by response and tolerance",
+   "range": "Film-coated 5 to 20 mg as needed; ODT 10 mg only",
+   "max": "Once a day: 20 mg film-coated, or one 10 mg ODT",
+   "notes": [
+    "Can be taken with or without food.",
+    "**ODT is not interchangeable** with the 10 mg film-coated tablet (higher exposure). Place on the tongue without liquid.",
+    "**Ritonavir or cobicistat:** at most 2.5 mg in 72 hours.",
+    "**2.5 mg in 24 hours:** indinavir, saquinavir, atazanavir, clarithromycin, or ketoconazole or itraconazole 400 mg a day.",
+    "**5 mg in 24 hours:** erythromycin, or ketoconazole or itraconazole 200 mg a day.",
+    "Stable on an alpha-blocker: start 5 mg film-coated (2.5 mg with some CYP3A4 inhibitors)."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Not for use in women; no human data.",
+   "lactation": "Not for use in women; no human data.",
+   "renal": "No adjustment at CrCl 30 to 80. **Not for dialysis.**",
+   "hepatic": "Child-Pugh B: start 5 mg, at most 10 mg; no ODT. Child-Pugh C: do not use.",
+   "elderly": "65 and older: exposure is higher (AUC up 52%); consider 5 mg.",
+   "pediatric": "Not indicated."
+  },
+  "effects": {
+   "common": [
+    "Headache (15% vs 4% placebo)",
+    "Flushing (11% vs 1%)",
+    "Rhinitis (9% vs 3%)",
+    "Dyspepsia, dizziness, nausea, raised creatine kinase"
+   ],
+   "serious": [
+    "**QT prolongation** (about 4 to 8 ms at 10 mg, depending on the correction used)",
+    "**Priapism**: urgent care if an erection lasts over 4 hours",
+    "**Sudden vision loss** (possible NAION): stop and seek care",
+    "Sudden hearing loss",
+    "Hypotension"
+   ]
+  },
+  "profile": {
+   "cardiac": "H",
+   "interact": "H",
+   "ae": "M",
+   "burden": "L"
+  },
+  "monitoring": [
+   "**Ask about nitrates** (including recreational nitrites) and riociguat before every prescription",
+   "**QT history and QT-prolonging drugs** (include antipsychotics and other psychotropics in the review)",
+   "Cardiac fitness for sexual activity",
+   "Blood pressure with antihypertensives or alpha-blockers",
+   "Vision, hearing and prolonged erections; **caution** with sickle cell disease, myeloma, leukaemia, penile deformity, or past NAION. Not recommended in retinitis pigmentosa"
+  ],
+  "interactions": [
+   "**Contraindicated:** nitrates or nitric oxide donors in any form. No safe interval after a dose is established.",
+   "**Contraindicated:** riociguat and other guanylate cyclase stimulators.",
+   "**Avoid** in congenital long QT and with class IA (quinidine, procainamide) or class III (amiodarone, sotalol) antiarrhythmics.",
+   "**CYP3A4 inhibitors** raise levels, ritonavir 49-fold (AUC). Follow the dose caps. **No ODT** with moderate or potent inhibitors.",
+   "**Alpha-blockers:** additive hypotension. Be stable on the alpha-blocker first; do not start therapy with the ODT.",
+   "Nifedipine and other antihypertensives: extra blood pressure fall.",
+   "Heart: not recommended with unstable angina, severe heart failure, systolic BP below 90, BP above 170/110, or heart attack, stroke or serious arrhythmia in the past 6 months.",
+   "ODT contains phenylalanine (aspartame); Staxyn also lists sorbitol (avoid in hereditary fructose intolerance).",
+   "Other erection treatments: combination not recommended."
+  ],
+  "pk": {
+   "half": "About 4 to 5 hours (parent and active metabolite)",
+   "notes": [
+    "Peak at a median of 60 minutes fasting; a high-fat meal lowers the peak.",
+    "Mainly CYP3A4, also CYP3A5 and CYP2C. Protein binding about 95%."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Levitra label, FDA (revised 3/2023)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021400s023lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vardenafil tablets label, Zydus, DailyMed (revised 1/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5876e062-e604-42a7-99c3-5da30b8dac06",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vardenafil ODT label, Alembic, DailyMed (revised 1/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dce0b31b-4522-4cb4-9dba-3aea2b2bb082",
+    "date": "2026-12"
+   },
+   {
+    "label": "Staxyn label (revised 8/2017)",
+    "url": "https://gskpro.com/content/dam/global/hcpportal/en_US/Prescribing_Information/Staxyn/pdf/STAXYN_PI.PDF",
+    "date": "2026-12"
+   },
+   {
+    "label": "Staxyn brand status, Drugs.com",
+    "url": "https://drugs.com/staxyn.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Federal Register notice on Levitra discontinuation (May 2023)",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2023-05-03/html/2023-09365.htm",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "avanafil",
+  "name": "Avanafil",
+  "cls": "sexual",
+  "group": "pde5",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Stendra"
+   ],
+   "ph": []
+  },
+  "summary": "Fast-acting PDE5 inhibitor for erectile dysfunction, taken as early as 15 minutes before sex. **Never with nitrates or strong CYP3A4 inhibitors.**",
+  "mechanism": "**PDE5 inhibitor**: slows cGMP breakdown, strengthening nitric oxide-driven smooth muscle relaxation.",
+  "ind": [
+   "ed"
+  ],
+  "indications": {
+   "approved": [
+    "Erectile dysfunction in adult men"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 50, 100, 200 mg",
+  "dose": {
+   "start": "100 mg as needed, as early as about 15 minutes before sex",
+   "titration": "Raise to 200 mg or lower to 50 mg (about 30 minutes before sex); use the lowest effective dose",
+   "range": "50 to 200 mg as needed",
+   "max": "Once a day, 200 mg",
+   "notes": [
+    "Can be taken with or without food.",
+    "**Alpha-blocker:** be stable on it first, then start 50 mg.",
+    "**Moderate CYP3A4 inhibitors** (e.g. erythromycin, diltiazem, fluconazole, verapamil): at most 50 mg in 24 hours."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Not for use in women; no human data.",
+   "lactation": "Not for use in women; no human data.",
+   "renal": "No adjustment at CrCl 30 to under 90. **Severe disease or dialysis: do not use.**",
+   "hepatic": "No adjustment for Child-Pugh A or B. **Severe: do not use.**",
+   "elderly": "No adjustment for age; no overall differences in trials.",
+   "pediatric": "Not established under 18."
+  },
+  "effects": {
+   "common": [
+    "Headache (5 to 11% vs 2% placebo, dose-related)",
+    "Flushing (3 to 4% vs 0%)",
+    "Nasal congestion, nasopharyngitis, back pain"
+   ],
+   "serious": [
+    "**Priapism**: urgent care if an erection lasts over 4 hours",
+    "**Sudden vision loss** (possible NAION): stop and seek care",
+    "Sudden hearing loss",
+    "Hypotension",
+    "Cardiac events linked to sexual activity"
+   ]
+  },
+  "profile": {
+   "cardiac": "M",
+   "interact": "H",
+   "ae": "L",
+   "burden": "L"
+  },
+  "monitoring": [
+   "**Ask about nitrates** (including recreational nitrites) and riociguat before every prescription",
+   "Cardiac fitness for sexual activity",
+   "Blood pressure with antihypertensives or alpha-blockers",
+   "Vision, hearing and prolonged erections; **caution** with sickle cell disease, myeloma, leukaemia, penile deformity, or past NAION. Not recommended in retinitis pigmentosa"
+  ],
+  "interactions": [
+   "**Contraindicated:** nitrates in any form. In a life-threatening emergency, **wait at least 12 hours** after the last dose and monitor closely.",
+   "**Contraindicated:** guanylate cyclase stimulators (riociguat, vericiguat); hypersensitivity to the tablet.",
+   "**Strong CYP3A4 inhibitors** (e.g. ketoconazole, itraconazole, ritonavir, clarithromycin, **nefazodone**): **do not use**. Ketoconazole and ritonavir raise exposure about 13-fold.",
+   "CYP inducers: not studied; not recommended. Grapefruit juice is likely to raise levels.",
+   "**Alpha-blockers** and antihypertensives (e.g. amlodipine): additive blood pressure fall.",
+   "Alcohol over 3 units raises the risk of dizziness on standing.",
+   "Other PDE5 inhibitors or erection treatments: combinations not studied and not recommended.",
+   "Heart: not recommended within 6 months of heart attack, stroke, serious arrhythmia or revascularisation; or with unstable angina, angina during sex, NYHA class 2 or higher heart failure, BP below 90/50 or above 170/100."
+  ],
+  "pk": {
+   "half": "About 5 hours",
+   "notes": [
+    "Peak at 30 to 45 minutes fasting; a high-fat meal delays it by just over an hour.",
+    "Mainly CYP3A4, minor CYP2C. Protein binding about 99%."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Stendra label, Metuchen, DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=fa7d93e3-b69b-4e02-8146-89760cd8e9d6&type=pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Avanafil tablets label, Camber, DailyMed (revised 11/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d04e17d-7399-430a-a8bb-fa1912b155e9",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "pramipexole",
+  "name": "Pramipexole",
+  "cls": "sideeffect",
+  "group": "da",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Mirapex",
+    "Mirapex ER"
+   ],
+   "ph": []
+  },
+  "summary": "Dopamine agonist for Parkinson disease and restless legs, used off-label to augment antidepressants. **Ask about gambling, sex, spending and eating urges**, and watch for psychosis. The US brands are discontinued; generics remain.",
+  "mechanism": "Non-ergot **dopamine agonist** that stimulates D2-family receptors directly.",
+  "ind": [
+   "dep"
+  ],
+  "indications": {
+   "approved": [
+    "Parkinson disease (immediate-release and ER)",
+    "Moderate to severe primary restless legs syndrome (immediate-release only)",
+    "Not established in children"
+   ],
+   "other": [
+    "**Treatment-resistant unipolar depression**, add-on: one UK placebo-controlled trial (PAX-D, 2025) showed benefit, but many could not tolerate it",
+    "Bipolar I or II depression: CANMAT/ISBD **third-line** add-on"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 0.125, 0.25, 0.5, 0.75, 1, 1.5 mg. ER tablets 0.375, 0.75, 1.5, 2.25, 3, 3.75, 4.5 mg",
+  "dose": {
+   "start": "Parkinson disease: 0.125 mg three times daily (ER 0.375 mg once daily)",
+   "titration": "Increase no more often than every 5 to 7 days",
+   "range": "Parkinson disease: up to 1.5 mg three times daily. Restless legs: 0.125 to 0.5 mg once daily, 2 to 3 hours before bed",
+   "max": "Parkinson disease: **4.5 mg a day**",
+   "notes": [
+    "**Restless legs:** step 0.125, 0.25, 0.5 mg every 4 to 7 days. 0.75 mg added no benefit.",
+    "**Depression (PAX-D, off-label):** immediate-release at night, 0.25 mg, raised every 3 days toward 2.5 mg over 4 weeks as tolerated (doses as the salt, as on US labels).",
+    "**ER:** swallow whole. Switch from immediate-release overnight at the same daily dose.",
+    "**Taper (Parkinson disease):** cut by 0.75 mg a day down to 0.75 mg a day, then by 0.375 mg a day. Do not stop suddenly."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data; embryo loss in rats at high dose.",
+   "lactation": "Expected to suppress milk supply; no human milk data.",
+   "renal": "**Kidney function sets the dose.** Parkinson disease, immediate-release: CrCl 30 to 50, 0.125 mg twice daily (max 0.75 mg three times daily); CrCl 15 to 30, 0.125 mg once daily (max 1.5 mg once daily); under 15 or on dialysis, not adequately studied. Restless legs, CrCl 20 to 60: 14 days between steps. ER: CrCl 30 to 50, start every other day, max 2.25 mg a day; not recommended under 30 or on dialysis.",
+   "hepatic": "Not studied; little effect expected because it leaves in the urine.",
+   "elderly": "Clearance about 30% lower over 65; more hallucinations.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Nausea**, dizziness, sleepiness",
+    "Constipation, insomnia, fatigue",
+    "Dyskinesia and postural hypotension, mainly in advanced Parkinson disease"
+   ],
+   "serious": [
+    "**Impulse control problems** (gambling, sex, spending, binge eating)",
+    "**Hallucinations and psychotic-like behaviour**",
+    "Falling asleep without warning, including while driving",
+    "Orthostatic hypotension, mostly during dose increases",
+    "Restless legs **augmentation** (earlier, stronger, spreading symptoms) and rebound",
+    "Withdrawal apathy, anxiety, depression, insomnia, pain",
+    "NMS-like fever and confusion on rapid reduction",
+    "Abnormal posture (neck or trunk bending)"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "M",
+   "cardiac": "M",
+   "psych": "H",
+   "interact": "L"
+  },
+  "monitoring": [
+   "**Ask directly** about gambling, sexual, spending and eating urges",
+   "Hallucinations, psychosis and mood switch",
+   "Daytime sleepiness and driving safety",
+   "Standing and lying blood pressure",
+   "Kidney function",
+   "Restless legs: augmentation and iron status"
+  ],
+  "interactions": [
+   "**Antipsychotics and metoclopramide** (dopamine antagonists) may reduce the effect.",
+   "**Alcohol and other sedatives:** added sleepiness.",
+   "Cimetidine raises exposure by about 50%.",
+   "Little liver metabolism, so CYP interactions are unlikely.",
+   "Raises levodopa peak levels by about 40%.",
+   "No labelled contraindications."
+  ],
+  "pk": {
+   "half": "About 8 hours (about 12 hours in older people)",
+   "notes": [
+    "About 90% leaves in the urine, almost all unchanged.",
+    "Peak about 2 hours (ER about 6 hours)."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "Restless legs guideline changed",
+    "text": "AASM now advises against standard use of pramipexole for restless legs because of long-term augmentation. It favours gabapentinoids and IV ferric carboxymaltose, with iron checks.",
+    "source": "AASM guideline summary, November 2024"
+   },
+   {
+    "year": "2025",
+    "title": "PAX-D depression trial",
+    "text": "Add-on pramipexole beat placebo at 12 weeks in resistant unipolar depression. 20% stopped for side effects (placebo 5%); impulse control disorder in 2 people.",
+    "source": "Lancet Psychiatry 2025"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Pramipexole tablets label, Drugs.com copy (revised 3/2026)",
+    "url": "https://drugs.com/pro/pramipexole.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mirapex ER label, DailyMed (revised 2/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e2902ed1-cfeb-4815-adc3-129c577917a1",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pramipexole tablets label, DailyMed (revised 12/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a3ed933-ef5b-4091-8ae9-5768ae18514f",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mirapex tablets label, Drugs.com copy (revised 4/2020)",
+    "url": "https://drugs.com/pro/mirapex.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "PAX-D trial, Lancet Psychiatry 2025 (King's College London copy)",
+    "url": "https://kclpure.kcl.ac.uk/ws/files/343489984/1-s2.0-S2215036625001944-main.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT/ISBD bipolar guideline summary and 2023 update",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11058959/",
+    "date": "2026-12"
+   },
+   {
+    "label": "AASM restless legs guideline summary (November 2024)",
+    "url": "https://aasm.org/summary-of-new-clinical-practice-guideline-for-rls-and-plmd/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mirapex ER label, Drugs.com copy (revised 6/2024)",
+    "url": "https://www.drugs.com/pro/mirapex-er.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mirapex brand status, Drugs.com",
+    "url": "https://www.drugs.com/availability/generic-mirapex.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "PAX-D trial protocol (salt and base doses)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9046747/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "ropinirole",
+  "name": "Ropinirole",
+  "cls": "sideeffect",
+  "group": "da",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Requip",
+    "Requip XL"
+   ],
+   "ph": []
+  },
+  "summary": "Dopamine agonist for Parkinson disease and restless legs. Psychiatric uses rest on very weak evidence. **Ask about compulsive urges**, sudden sleep and psychosis. The US brands are discontinued; generics remain.",
+  "mechanism": "Non-ergot **dopamine agonist** that stimulates D2-family receptors directly.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "Parkinson disease (immediate-release and ER)",
+    "Moderate to severe primary restless legs syndrome (immediate-release only)",
+    "Not established in children"
+   ],
+   "other": [
+    "SSRI sexual dysfunction, add-on: **very weak evidence** (a review cites a single study)",
+    "Bipolar II depression, add-on: **very weak evidence** (small open chart review); not an established option"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 0.25, 0.5, 1, 2, 3, 4, 5 mg. ER tablets 2, 4, 6, 8, 12 mg",
+  "dose": {
+   "start": "Parkinson disease: 0.25 mg three times daily (ER 2 mg once daily). Restless legs: 0.25 mg once daily, 1 to 3 hours before bed (immediate-release only)",
+   "titration": "Parkinson disease: weekly steps. Restless legs: 0.5 mg from day 3, 1 mg in week 2, then weekly up to 4 mg by week 7",
+   "range": "Restless legs: up to 4 mg once daily. Parkinson disease: up to 24 mg a day",
+   "max": "**Restless legs: 4 mg a day.** Parkinson disease: 24 mg a day",
+   "notes": [
+    "**Parkinson disease:** 0.25, 0.5, 0.75, then 1 mg three times daily in weeks 1 to 4. Then add 1.5 mg a day weekly up to 9 mg a day, then up to 3 mg a day weekly.",
+    "**ER:** 2 mg for 1 to 2 weeks, then add 2 mg a day at intervals of a week or more. Swallow whole.",
+    "**Taper:** over 7 days in Parkinson disease; reduce gradually in restless legs.",
+    "SSRI sexual dysfunction (off-label): 0.25 to 4 mg a day reported."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data; birth defects and embryo loss in animals at high doses.",
+   "lactation": "Expected to suppress milk supply; no human milk data.",
+   "renal": "No change for CrCl 30 to 50. On dialysis, maximum 18 mg a day (Parkinson disease) or 3 mg a day (restless legs). Severe impairment without dialysis not studied.",
+   "hepatic": "Not studied.",
+   "elderly": "No set adjustment; clearance about 15% lower over 65.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Nausea** and vomiting",
+    "Sleepiness, dizziness, weakness",
+    "Dyskinesia, confusion, sweating and headache in advanced Parkinson disease"
+   ],
+   "serious": [
+    "**Falling asleep without warning**, including while driving",
+    "**Impulse control problems** (gambling, sex, spending, binge eating)",
+    "**Hallucinations and psychotic-like behaviour**",
+    "Syncope and orthostatic hypotension",
+    "Restless legs **augmentation** and early-morning rebound",
+    "NMS-like fever and confusion, or withdrawal symptoms, on reducing or stopping",
+    "Fibrotic complications"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "H",
+   "cardiac": "M",
+   "psych": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Ask directly** about gambling, sexual, spending and eating urges",
+   "Hallucinations and psychosis",
+   "Daytime sleepiness and driving safety",
+   "Standing and lying blood pressure",
+   "Smoking status, which changes levels",
+   "Restless legs: augmentation and iron status"
+  ],
+  "interactions": [
+   "**CYP1A2:** ciprofloxacin raises exposure by 84%; adjust the dose when a strong inhibitor is started or stopped.",
+   "**Smoking** lowers levels (about 38% lower exposure in one trial); watch when smoking starts or stops.",
+   "Oestrogens reduce clearance by 36%.",
+   "**Alcohol and other sedatives** (benzodiazepines, antipsychotics, antidepressants): added sleepiness.",
+   "**Antipsychotics and metoclopramide** (dopamine antagonists) may reduce the effect.",
+   "Only labelled contraindication: hypersensitivity."
+  ],
+  "pk": {
+   "half": "About 6 hours",
+   "notes": [
+    "Extensively metabolised in the liver, mainly by CYP1A2.",
+    "Peak 1 to 2 hours (ER 6 to 10 hours)."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "Restless legs guideline changed",
+    "text": "AASM now advises against standard use of ropinirole for restless legs because of long-term augmentation. It favours gabapentinoids and IV ferric carboxymaltose, with iron checks.",
+    "source": "AASM guideline summary, November 2024"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Ropinirole tablets label, DailyMed (revised 1/2022)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=febd4b37-6039-5522-e053-6394a90a855f",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ropinirole ER tablets label, DailyMed (revised 1/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e01dbdd-f439-45d7-9085-2d92a1a1fee2",
+    "date": "2026-12"
+   },
+   {
+    "label": "Requip label, FDA (8/2014)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/020658s024s026s027s030s032lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "AASM: GSK discontinuation of Requip strengths (2019)",
+    "url": "https://aasm.org/gsk-discontinue-rls-treatment-ropinirole/",
+    "date": "2026-12"
+   },
+   {
+    "label": "AASM restless legs guideline summary (November 2024)",
+    "url": "https://aasm.org/summary-of-new-clinical-practice-guideline-for-rls-and-plmd/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review: management of antidepressant sexual dysfunction (PMC7182464)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7182464",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review: dopaminergic augmentation in mood disorders",
+    "url": "https://air.unimi.it/retrieve/dfa8b991-909f-748b-e053-3a05fe0a3a96/augmentativedopaminergic.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "cyproheptadine",
+  "name": "Cyproheptadine",
+  "cls": "sideeffect",
+  "group": "ah",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Sedating antihistamine that also blocks serotonin receptors. Used off-label for **serotonin syndrome**; it may **undo an SSRI antidepressant effect**.",
+  "mechanism": "**Histamine and serotonin antagonist** with anticholinergic and sedative effects.",
+  "ind": [
+   "sexual"
+  ],
+  "indications": {
+   "approved": [
+    "Allergic rhinitis and conjunctivitis, urticaria, angioedema and other allergic reactions, age 2 and over",
+    "Add-on in anaphylaxis after acute symptoms are controlled"
+   ],
+   "other": [
+    "**Serotonin syndrome**: add-on to stopping serotonergic drugs and supportive care; efficacy not proven",
+    "SSRI sexual dysfunction: thin evidence",
+    "Akathisia: conflicting evidence; **not currently recommended** by a network meta-analysis",
+    "PTSD nightmares: **not supported** (no significant effect in meta-analysis)",
+    "Appetite and weight gain: gain in most studies reviewed; little or none in HIV or cancer"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 4 mg. Oral solution or syrup 2 mg/5 mL (some contain alcohol)",
+  "dose": {
+   "start": "Adults (allergy): 4 mg three times daily",
+   "titration": "Adjust to response",
+   "range": "Adults 4 to 20 mg a day; most need 12 to 16 mg",
+   "max": "32 mg a day, and **not above 0.5 mg/kg a day** (allergy labelling)",
+   "notes": [
+    "**Serotonin syndrome (off-label):** 12 mg, then 2 mg every 2 hours until symptoms settle, up to 32 mg in 24 hours; one series then used 8 mg every 6 hours.",
+    "**Sexual dysfunction (off-label):** 4 to 12 mg before intercourse.",
+    "**Akathisia (trial dose):** 16 mg a day.",
+    "Children 2 to 6: 2 mg two or three times daily, max 12 mg a day. Age 7 to 14: 4 mg two or three times daily, max 16 mg a day."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Category B labelling; use only if clearly needed.",
+   "lactation": "**Contraindicated** in nursing mothers.",
+   "renal": "Elimination is reduced; no set dose.",
+   "hepatic": "No label guidance.",
+   "elderly": "**Label lists elderly or debilitated patients as a contraindication**; if used, start low.",
+   "pediatric": "Not for newborns or premature infants; not established under 2. Overdose can cause hallucinations, seizures and death."
+  },
+  "effects": {
+   "common": [
+    "**Sedation** and dizziness",
+    "Dry mouth, blurred vision, urinary retention",
+    "Confusion, nausea, increased appetite and weight"
+   ],
+   "serious": [
+    "**Return of depression** on an SSRI (case reports)",
+    "Excitation in children; overdose toxicity",
+    "Hypotension",
+    "Agranulocytosis"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "H",
+   "sedation": "H",
+   "cardiac": "L",
+   "psych": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Serotonin syndrome: temperature, heart rate, blood pressure, clonus and mental state",
+   "Sedation, falls and driving safety",
+   "Mood and depressive symptoms if on an antidepressant",
+   "Urinary retention and constipation",
+   "Weight and appetite"
+  ],
+  "interactions": [
+   "**Contraindicated with MAOIs** (stronger, longer anticholinergic effects).",
+   "**Alcohol and sedatives:** additive drowsiness.",
+   "**Serotonergic antidepressants:** may oppose their effect; serotonin toxicity can appear when cyproheptadine is stopped.",
+   "Other contraindications: angle-closure glaucoma, stenosing peptic ulcer, symptomatic prostate enlargement, bladder neck or pyloroduodenal obstruction.",
+   "Use with care in asthma, raised eye pressure, hyperthyroidism, heart disease or hypertension."
+  ],
+  "pk": {
+   "half": "Not established",
+   "notes": [
+    "Metabolised mainly to a glucuronide, excreted largely in urine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Cyproheptadine tablets label, DailyMed (revised 10/2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c0b47c0-ecd2-450f-9dcb-c262db92866e",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cyproheptadine tablets label, Drugs.com copy (revised 1/2025)",
+    "url": "https://drugs.com/pro/cyproheptadine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cyproheptadine oral solution label, DailyMed (revised 2/2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=996dd4c6-ebcf-42e8-a950-9d34bb6f404f",
+    "date": "2026-12"
+   },
+   {
+    "label": "Serotonin syndrome treated with cyproheptadine: retrospective series",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11142004",
+    "date": "2026-12"
+   },
+   {
+    "label": "Serotonin syndrome: case and review of cyproheptadine dosing",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6413434",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review: management of antidepressant sexual dysfunction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7182464",
+    "date": "2026-12"
+   },
+   {
+    "label": "Case report: reversal of fluoxetine effect by cyproheptadine",
+    "url": "https://pesquisa.bvsalud.org/bvsiec/resource/pt/mdl-2016249",
+    "date": "2026-12"
+   },
+   {
+    "label": "Case report: serotonin syndrome after cyproheptadine withdrawal",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4578901",
+    "date": "2026-12"
+   },
+   {
+    "label": "Network meta-analysis: akathisia treatments",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10921255",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review: akathisia evidence",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6299189",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meta-analysis: drug treatment of nightmares",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9820008",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review: PTSD nightmares",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6263296",
+    "date": "2026-12"
+   },
+   {
+    "label": "Systematic review: cyproheptadine for appetite and weight",
+    "url": "https://www.epistemonikos.org/en/documents/8c2351c02fa4979f7e31541be682e8a07af39133",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "orlistat",
+  "name": "Orlistat",
+  "cls": "sideeffect",
+  "group": "wt",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Xenical",
+    "alli (OTC)"
+   ],
+   "ph": [
+    "Lesofat"
+   ]
+  },
+  "summary": "Gut-acting weight-loss capsule that blocks fat absorption. In antipsychotic weight gain the benefit is **small and inconsistent**. It can **reduce absorption of other medicines**, so check the medicine list first.",
+  "mechanism": "**Lipase inhibitor** in the gut: less dietary fat is digested and absorbed. Very little reaches the blood.",
+  "ind": [
+   "weight"
+  ],
+  "indications": {
+   "approved": [
+    "Prescription 120 mg (US): weight loss and long-term maintenance in obesity in adults and children 12 years and older; overweight adults with at least one weight-related condition",
+    "OTC 60 mg (alli): weight loss in overweight adults 18 years and older, with a reduced-calorie, low-fat diet"
+   ],
+   "other": [
+    "Antipsychotic weight gain (off-label): **weak, mixed evidence**. A 16-week trial on clozapine or olanzapine without a set diet showed no overall effect (men lost weight, women did not). A small 8-week trial with high dropout found a modest benefit"
+   ]
+  },
+  "boxed": [],
+  "forms": "Capsules 60 mg (US OTC) and 120 mg (US prescription; Lesofat 120 mg is registered as OTC in the Philippines)",
+  "dose": {
+   "start": "120 mg three times a day with each main meal containing fat (during the meal or up to 1 hour after). OTC: 60 mg with each meal containing fat",
+   "titration": "No titration",
+   "range": "120 mg three times a day; OTC 60 mg up to three times a day",
+   "max": "Three capsules a day",
+   "notes": [
+    "Skip the dose if a meal is missed or has no fat.",
+    "Take a **multivitamin** with fat-soluble vitamins at least 2 hours before or after, for example at bedtime.",
+    "Meals with more than 30% of calories from fat bring more bowel effects."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Weight loss gives no benefit in pregnancy and may lead to a small-for-gestational-age baby: **stop once pregnancy is recognised**. No longer a formal contraindication on the prescription label; OTC: do not use.",
+   "lactation": "No data. Contraindicated in the UK label; US OTC label: do not use.",
+   "renal": "Risk of oxalate kidney stones and kidney injury; monitor renal function if at risk.",
+   "hepatic": "Contraindicated in cholestasis. Rare severe liver injury.",
+   "elderly": "Too few patients 65 and over were studied.",
+   "pediatric": "Prescription: 12 years and older. OTC: adults only. Not established under 12."
+  },
+  "effects": {
+   "common": [
+    "**Oily spotting** (27%)",
+    "Wind with discharge (24%), urgent need to pass stool (22%)",
+    "Fatty or oily stool (20%), oily evacuation (12%)",
+    "More frequent stools (11%), faecal incontinence (8%)"
+   ],
+   "serious": [
+    "Severe liver injury, sometimes fatal or needing transplant",
+    "Oxalate kidney stones and kidney failure",
+    "Gallbladder disease, pancreatitis",
+    "Loss of effect of other medicines",
+    "Lower gut bleeding, anaphylaxis, vasculitis"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "N",
+   "cardiac": "N",
+   "psych": "N",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Weight and response",
+   "Liver: ask about jaundice, dark urine, loss of appetite",
+   "Renal function if at risk",
+   "Glucose if diabetic (medicine doses may need lowering)",
+   "Levels or effect of interacting medicines",
+   "**Mental state** in the first weeks if on psychotropics"
+  ],
+  "interactions": [
+   "**Contraindicated:** chronic malabsorption, cholestasis, hypersensitivity. OTC also: organ transplant, ciclosporin, pregnancy, breastfeeding, not overweight.",
+   "**Antidepressants, antipsychotics, lithium, benzodiazepines:** case reports of reduced effect after starting orlistat in stable patients (UK label). Weigh this first and watch for relapse; check lithium levels.",
+   "**Ciclosporin:** never together; give it 3 hours after orlistat and check levels more often.",
+   "**Levothyroxine:** at least 4 hours apart; monitor thyroid tests.",
+   "**Antiepileptics:** effect may fall and seizures have been reported; watch seizure frequency.",
+   "**HIV antiretrovirals:** loss of viral control; monitor HIV RNA and stop orlistat if a rise is confirmed.",
+   "**Warfarin:** monitor clotting. **Amiodarone:** levels fall; monitor.",
+   "**Oral contraceptives:** severe diarrhoea can make them fail; add a backup method (UK label)."
+  ],
+  "pk": {
+   "half": "Absorbed drug about 1 to 2 hours",
+   "notes": [
+    "Minimal absorption; about 97% of the dose leaves in the faeces.",
+    "Over 99% protein bound."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Pregnancy contraindication removed",
+    "text": "The US prescription label no longer lists pregnancy as a contraindication. The advice is still to stop orlistat once pregnancy is recognised.",
+    "source": "FDA approval letter, Xenical S-039, 30 September 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Orlistat 120 mg capsule label (revised 9/2026), Drugs.com",
+    "url": "https://drugs.com/pro/orlistat-capsules.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Xenical label, FDA (SPL 7/2024)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/6240792b-9224-2d10-e053-2a91aa0a2c3e/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Xenical label, FDA (1/2012): dosing and older data",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/020766s029lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval letter, Xenical S-039 (9/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/020766Orig1s039ltr.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "alli OTC drug facts, Drugs.com",
+    "url": "https://drugs.com/pro/alli.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Philippine FDA drug product list (Lesofat, orlistat)",
+    "url": "https://verification.fda.gov.ph/ALL_DrugProductslist.php?start=2941",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tchoukhine 2008: orlistat with clozapine or olanzapine, J Clin Psychiatry",
+    "url": "https://www.psychiatrist.com/jcp/schizophrenia/orlistat-clozapine-olanzapine-treated-patients-overweight-16-week-rct-randomized-controlled-trial",
+    "date": "2026-12"
+   },
+   {
+    "label": "Xie 2024: orlistat for antipsychotic weight gain",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11267745/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Orlistat 120 mg SmPC, UK (EMC)",
+    "url": "https://www.medicines.org.uk/emc/product/2592/smpc",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "zonisamide",
+  "name": "Zonisamide",
+  "cls": "mood-stabilizers",
+  "group": "otherac",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Zonegran",
+    "Zonisade"
+   ],
+   "ph": []
+  },
+  "summary": "Sulfonamide antiseizure drug, used off-label for weight and binge eating. **It did not work for bipolar mania** in a controlled trial. Watch for serious rash, acidosis, mood or thinking changes and kidney stones.",
+  "mechanism": "Not fully known. Appears to block **sodium and T-type calcium channels**; also inhibits carbonic anhydrase.",
+  "ind": [
+   "epilepsy",
+   "weightloss"
+  ],
+  "indications": {
+   "approved": [
+    "Capsules: add-on treatment of partial seizures in adults",
+    "Oral suspension: add-on treatment of partial-onset seizures, 16 years and older",
+    "No psychiatric indication"
+   ],
+   "other": [
+    "Weight loss in obesity (off-label): one 1-year trial; 400 mg a day added to lifestyle counselling helped moderately (200 mg did not), with more side effects",
+    "Binge-eating disorder with obesity (off-label): one small 16-week trial reduced binges and weight, but was **poorly tolerated**",
+    "Olanzapine weight gain (off-label): one small trial showed less gain, with more cognitive complaints",
+    "Bipolar mania or mixed states (off-label): **a controlled add-on trial found no benefit**"
+   ]
+  },
+  "boxed": [],
+  "forms": "Capsules 25, 50 (generic) and 100 mg. Oral suspension 100 mg per 5 mL (discard 30 days after opening)",
+  "dose": {
+   "start": "100 mg once a day",
+   "titration": "Raise by 100 mg a day no faster than **every 2 weeks**",
+   "range": "Up to 400 mg a day, once or twice daily, with or without food",
+   "max": "600 mg a day (no added seizure benefit above 400 mg in controlled trials)",
+   "notes": [
+    "**Do not stop suddenly**: taper, because of seizure and status epilepticus risk.",
+    "Encourage fluids (kidney stones).",
+    "Weight and binge-eating trials used 100 to 600 mg a day; there is no approved psychiatric dose."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Teratogenic in animals; human data limited; more small-for-gestational-age babies. Use **effective contraception** during treatment and for 1 month after. Monitor the newborn for metabolic acidosis. Pregnancy registry available.",
+   "lactation": "Passes into milk. Watch the infant for sleepiness, poor feeding, weight loss, low muscle tone or fever.",
+   "renal": "**Avoid if eGFR is below 50**. Titrate more slowly and monitor in renal impairment.",
+   "hepatic": "Not studied; use caution.",
+   "elderly": "Start at the low end of the range.",
+   "pediatric": "Not established under 16. Children can develop **poor sweating and heat stroke**."
+  },
+  "effects": {
+   "common": [
+    "**Sleepiness** (17%)",
+    "Loss of appetite (13%), dizziness (13%)",
+    "Headache, nausea, agitation or irritability (9 to 10%)",
+    "Poor memory or concentration, depression, unsteadiness, double vision (6%)"
+   ],
+   "serious": [
+    "**Stevens-Johnson syndrome, toxic epidermal necrolysis, DRESS**",
+    "Aplastic anaemia, agranulocytosis",
+    "**Metabolic acidosis**, even at 25 mg a day",
+    "Acute myopia and angle-closure glaucoma (usually in the first month): stop",
+    "Suicidal thoughts, depression, psychosis, cognitive slowing",
+    "High ammonia with encephalopathy",
+    "Kidney stones (4% of adults); reduced sweating and hyperthermia"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "M",
+   "cognitive": "M",
+   "rash": "M",
+   "blood": "L",
+   "liver": "N",
+   "renal": "M",
+   "teratogen": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Serum bicarbonate** at baseline and periodically",
+   "Renal function (creatinine may rise by about 8%)",
+   "Mood, suicidal thoughts and thinking",
+   "Skin rash, eye pain or blurred vision",
+   "Ammonia if unexplained drowsiness or confusion"
+  ],
+  "interactions": [
+   "**Contraindicated:** allergy to sulfonamides or zonisamide.",
+   "**Topiramate, acetazolamide** and other carbonic anhydrase inhibitors: more acidosis, stones and high ammonia.",
+   "**Valproate:** higher risk of high ammonia.",
+   "**Carbamazepine, phenytoin, phenobarbital** (CYP3A4 inducers): shorten half-life to 27 to 38 hours; dose may need adjusting.",
+   "Alcohol and other sedatives: use caution."
+  ],
+  "pk": {
+   "half": "About 63 hours in plasma",
+   "notes": [
+    "About 40% protein bound; concentrates in red cells.",
+    "Acetylation and CYP3A4; excreted mainly in urine.",
+    "Steady state within 14 days."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Zonegran capsules label, DailyMed (revised 11/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d12de43e-3ac3-4335-bc85-70d7366a91eb",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zonegran prescribing information, Drugs.com (11/2023)",
+    "url": "https://www.drugs.com/pro/zonegran.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zonisade oral suspension label, FDA (2023)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/214273Orig1s000lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zonisade label, DailyMed (revised 1/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=37c8dec2-2d0b-f984-e063-6294a90a9555",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zonisamide 2006 trial in binge-eating disorder, J Clin Psychiatry",
+    "url": "https://www.psychiatrist.com/jcp/zonisamide-treatment-binge-eating-disorder-obesity",
+    "date": "2026-12"
+   },
+   {
+    "label": "Gadde 2012: zonisamide for weight reduction, 1-year trial",
+    "url": "https://scholars.duke.edu/publication/772328",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zonisamide for weight loss (reviews the olanzapine prevention trial)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3979054",
+    "date": "2026-12"
+   },
+   {
+    "label": "Adjunctive zonisamide for bipolar mania or mixed states: randomized trial",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5044556",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zonisamide capsules label with 50 mg strength, DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab0631ca-5339-4570-bc27-f1dd92de1d6f",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zonisade label, Drugs.com (revised 5/2025)",
+    "url": "https://www.drugs.com/pro/zonisade.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "amlodipine",
+  "name": "Amlodipine",
+  "cls": "mood-stabilizers",
+  "group": "ccb",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Norvasc",
+    "Katerzia",
+    "Norliqva"
+   ],
+   "ph": [
+    "Amlosyl",
+    "Besylon"
+   ]
+  },
+  "summary": "Blood pressure and angina medicine. **It is not a proven mood stabilizer**: no amlodipine trial in bipolar disorder was found. In psychiatric patients, treat it as a heart drug and watch blood pressure and ankle swelling.",
+  "mechanism": "**Dihydropyridine calcium channel blocker**: relaxes blood vessel walls and lowers blood pressure.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "Hypertension: adults and children 6 years and older",
+    "Coronary artery disease: chronic stable angina, vasospastic angina, and angiographically confirmed disease without heart failure or ejection fraction under 40%",
+    "No psychiatric indication"
+   ],
+   "other": [
+    "Bipolar disorder: **no adequate evidence**. Controlled calcium channel blocker trials did not include amlodipine. Database studies of the drug class are observational and conflicting; do not use it as a mood stabilizer",
+    "Schizophrenia: **observational only**. One register study linked dihydropyridines (the amlodipine class) as add-ons with fewer psychiatric rehospitalisations (HR 0.79); the authors call for randomised trials"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 2.5, 5, 10 mg. Oral suspension and oral solution 1 mg per mL",
+  "dose": {
+   "start": "5 mg once a day. **2.5 mg** if elderly, small, frail or liver impaired",
+   "titration": "Adjust every 7 to 14 days",
+   "range": "5 to 10 mg once a day",
+   "max": "10 mg a day",
+   "notes": [
+    "Children 6 to 17: 2.5 to 5 mg once a day; above 5 mg not studied.",
+    "Angina: 5 to 10 mg once a day.",
+    "Shake the suspension before use."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Limited human data. Animal studies showed no malformations, but fewer live pups at high doses in rats.",
+   "lactation": "Passes into milk (infant dose about 4.2%); no adverse effects seen in breastfed infants.",
+   "renal": "Usual dose.",
+   "hepatic": "Start at 2.5 mg; titrate slowly if severe.",
+   "elderly": "Start at 2.5 mg.",
+   "pediatric": "Approved for hypertension from age 6."
+  },
+  "effects": {
+   "common": [
+    "**Ankle swelling** (dose-related; 10.8% at 10 mg)",
+    "Palpitations, dizziness, flushing",
+    "Fatigue, nausea, sleepiness, abdominal pain"
+   ],
+   "serious": [
+    "Symptomatic low blood pressure, especially with severe aortic stenosis",
+    "Worse angina or heart attack after starting or raising the dose (severe coronary disease)",
+    "Overdose: marked hypotension; dialysis unlikely to help"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "L",
+   "cognitive": "N",
+   "rash": "N",
+   "blood": "N",
+   "liver": "N",
+   "renal": "N",
+   "teratogen": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Blood pressure and heart rate",
+   "Ankle swelling",
+   "Chest pain after starting or increasing"
+  ],
+  "interactions": [
+   "**Contraindicated:** known sensitivity to amlodipine.",
+   "**Simvastatin:** no more than 20 mg a day.",
+   "**Strong or moderate CYP3A inhibitors** raise amlodipine levels (diltiazem by about 60% in older people).",
+   "**CYP3A inducers** (carbamazepine is one, though the label does not name it): effect on amlodipine not measured; monitor blood pressure closely.",
+   "**Ciclosporin, tacrolimus:** their levels may rise; check troughs.",
+   "**Sildenafil** and other blood-pressure-lowering medicines: watch for hypotension."
+  ],
+  "pk": {
+   "half": "30 to 50 hours",
+   "notes": [
+    "Peak at 6 to 12 hours; 93% protein bound.",
+    "About 90% converted in the liver to inactive metabolites; food has no effect."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Norvasc label, Pfizer (revised 1/2019)",
+    "url": "https://labeling.pfizer.com/showlabeling.aspx?id=562",
+    "date": "2026-12"
+   },
+   {
+    "label": "Norliqva oral solution label, FDA (revised 2/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214439s001lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Katerzia oral suspension label, FDA (2019)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/211340s000lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Philippine FDA drug product list (Amlosyl, Besylon)",
+    "url": "https://verification.fda.gov.ph/ALL_DrugProductslist.php?start=3581",
+    "date": "2026-12"
+   },
+   {
+    "label": "Systematic review of calcium channel antagonists in bipolar disorder",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5030455/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Colbourne 2021: antihypertensive classes and psychiatric disorders",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8155006",
+    "date": "2026-12"
+   },
+   {
+    "label": "Hayes 2019: calcium channel antagonists and hospitalisation in serious mental illness",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6450278/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Register study: calcium channel blockers as add-ons in schizophrenia (NPJ Schizophrenia 2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7820462",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "solriamfetol",
+  "name": "Solriamfetol",
+  "cls": "stimulants",
+  "group": "wake",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Sunosi"
+   ],
+   "ph": []
+  },
+  "summary": "Wake-promoting drug for sleepiness in narcolepsy and sleep apnoea. **Never with an MAOI**, and watch **blood pressure and heart rate**. Can worsen anxiety, insomnia and irritability.",
+  "mechanism": "Not fully known; probably **blocks dopamine and noradrenaline reuptake**.",
+  "ind": [
+   "narcolepsy",
+   "osa",
+   "adhd"
+  ],
+  "indications": {
+   "approved": [
+    "Excessive daytime sleepiness in narcolepsy (adults)",
+    "Excessive daytime sleepiness in obstructive sleep apnoea (adults); it does not treat the airway obstruction"
+   ],
+   "other": [
+    "Adult ADHD (off-label): **early evidence**. A small pilot trial and one company-reported phase 3 trial were positive at 150 mg or less; 300 mg did not separate from placebo in phase 3",
+    "Major depression (off-label): **not shown to work**. The main depression outcome was missed in a company-reported trial; a possible benefit in very sleepy patients is exploratory"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 75 and 150 mg",
+  "dose": {
+   "start": "Once on waking. Narcolepsy **75 mg**; sleep apnoea **37.5 mg**",
+   "titration": "Double the dose no sooner than every 3 days",
+   "range": "Up to 150 mg once a day",
+   "max": "150 mg a day",
+   "notes": [
+    "**Not within 9 hours of bedtime.**",
+    "Control blood pressure before starting.",
+    "Sleep apnoea: treat the airway (for example CPAP) for at least 1 month first, and continue it.",
+    "eGFR 30 to 59: start 37.5 mg, may rise to 75 mg after at least 7 days. eGFR 15 to 29: **37.5 mg maximum**. eGFR under 15: not recommended."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Human data insufficient; malformations in animals at high doses. Pregnancy registry available. The EU label asks for effective contraception.",
+   "lactation": "Passes into milk. Watch the infant for agitation, poor sleep and poor weight gain.",
+   "renal": "Dose caps by eGFR (see dosing); not recommended in end-stage disease.",
+   "hepatic": "Very little is metabolised; mainly cleared by the kidneys.",
+   "elderly": "Consider lower doses and monitor closely (kidney function).",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Headache** (narcolepsy 16%)",
+    "Less appetite, nausea",
+    "Anxiety, insomnia, irritability",
+    "Dry mouth, diarrhoea or constipation, palpitations"
+   ],
+   "serious": [
+    "**Raised blood pressure and heart rate**, dose-related",
+    "New or worse psychiatric symptoms; care with psychosis or bipolar disorder",
+    "Misuse potential (controlled, Schedule IV in the US)"
+   ]
+  },
+  "profile": {
+   "abuse": "L",
+   "appetite": "L",
+   "insomnia": "L",
+   "cardio": "M",
+   "interact": "L"
+  },
+  "monitoring": [
+   "**Blood pressure and heart rate** before and during treatment",
+   "Anxiety, sleep, irritability, psychosis or mania",
+   "Renal function for dosing",
+   "Misuse, especially with past stimulant or alcohol misuse"
+  ],
+  "interactions": [
+   "**Contraindicated:** MAOIs, or within **14 days** of stopping one.",
+   "**Also contraindicated in the EU label:** heart attack in the past year, unstable angina, uncontrolled hypertension, serious arrhythmia or other serious heart problems.",
+   "Drugs that raise blood pressure or heart rate: use caution.",
+   "Dopaminergic drugs: use caution (not studied).",
+   "Can widen the pupils: care with raised eye pressure or angle-closure risk (EU label)."
+  ],
+  "pk": {
+   "half": "About 7.1 hours (longer in renal impairment)",
+   "notes": [
+    "Peak about 2 hours when fasting.",
+    "Low protein binding and minimal metabolism; mainly cleared by the kidneys."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Sunosi label, DailyMed (revised 5/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=362f206b-73e7-4009-8c34-5a9df55679ab",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sunosi prescribing information, Drugs.com (5/2026)",
+    "url": "https://www.drugs.com/pro/sunosi.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Surman 2023: solriamfetol in adult ADHD, pilot trial",
+    "url": "https://www.psychiatrist.com/jcp/solriamfetol-attention-deficit-hyperactivity-disorder-in-adults-double-blind-placebo-controlled-pilot-study/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Axsome: FOCUS phase 3 ADHD topline (3/2025, company release)",
+    "url": "https://www.globenewswire.com/news-release/2025/03/25/3048592/33090/en/Axsome-Therapeutics-Announces-FOCUS-Phase-3-Trial-of-Solriamfetol-in-Adults-with-Attention-Deficit-Hyperactivity-Disorder-ADHD-Achieves-Primary-Endpoint.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Axsome: PARADIGM depression topline (company release)",
+    "url": "https://axsometherapeuticsinc.gcs-web.com/node/11956/pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sunosi product information, European Medicines Agency",
+    "url": "https://www.ema.europa.eu/documents/product-information/sunosi-epar-product-information_en.pdf",
+    "date": "2026-12"
+   }
+  ]
+ }
+]
