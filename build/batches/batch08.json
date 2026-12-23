@@ -4,8 +4,8 @@
   "name": "Benztropine",
   "cls": "sideeffect",
   "group": "achol",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Cogentin (brand no longer listed on DailyMed)",
@@ -129,8 +129,8 @@
   "name": "Diphenhydramine",
   "cls": "sideeffect",
   "group": "ah",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Benadryl",
@@ -252,8 +252,8 @@
   "name": "Trihexyphenidyl",
   "cls": "sideeffect",
   "group": "achol",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Generic trihexyphenidyl tablets and elixir (Artane brand discontinued, not verified)"

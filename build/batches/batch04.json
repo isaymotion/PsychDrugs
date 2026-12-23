@@ -4,8 +4,8 @@
   "name": "Imipramine",
   "cls": "antidepressants",
   "group": "tca",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Tofranil",
@@ -123,8 +123,8 @@
   "name": "Mirtazapine",
   "cls": "antidepressants",
   "group": "atypical",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Remeron",
@@ -252,8 +252,8 @@
   "name": "Nortriptyline",
   "cls": "antidepressants",
   "group": "tca",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Pamelor",
@@ -366,8 +366,8 @@
   "name": "Paroxetine",
   "cls": "antidepressants",
   "group": "ssri",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Paxil",
@@ -537,8 +537,8 @@
   "name": "Sertraline",
   "cls": "antidepressants",
   "group": "ssri",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Zoloft"
@@ -669,8 +669,8 @@
   "name": "Trazodone",
   "cls": "antidepressants",
   "group": "atypical",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "trazodone (generic)"
@@ -810,8 +810,8 @@
   "name": "Venlafaxine",
   "cls": "antidepressants",
   "group": "snri",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Effexor XR"
@@ -952,8 +952,8 @@
   "name": "Vortioxetine",
   "cls": "antidepressants",
   "group": "ssri",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Trintellix"
@@ -1072,8 +1072,8 @@
   "name": "Agomelatine",
   "cls": "hypnotics",
   "group": "mel",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [],
    "ph": []

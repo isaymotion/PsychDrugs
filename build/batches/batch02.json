@@ -4,8 +4,8 @@
   "name": "Asenapine",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Saphris",
@@ -119,8 +119,8 @@
   "name": "Brexpiprazole",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Rexulti"
@@ -237,8 +237,8 @@
   "name": "Cariprazine",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Vraylar"
@@ -357,8 +357,8 @@
   "name": "Chlorpromazine",
   "cls": "antipsychotics",
   "group": "fga-low",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "chlorpromazine (generic)"
@@ -482,8 +482,8 @@
   "name": "Lurasidone",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Latuda"
@@ -600,8 +600,8 @@
   "name": "Ziprasidone",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Geodon"
@@ -714,8 +714,8 @@
   "name": "Amisulpride",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [],
    "ph": []

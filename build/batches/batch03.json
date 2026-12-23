@@ -4,8 +4,8 @@
   "name": "Amitriptyline",
   "cls": "antidepressants",
   "group": "tca",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [],
    "ph": []
@@ -129,8 +129,8 @@
   "name": "Bupropion",
   "cls": "antidepressants",
   "group": "atypical",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Wellbutrin SR",
@@ -289,8 +289,8 @@
   "name": "Citalopram",
   "cls": "antidepressants",
   "group": "ssri",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Celexa"
@@ -417,8 +417,8 @@
   "name": "Clomipramine",
   "cls": "antidepressants",
   "group": "tca",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Anafranil"
@@ -533,8 +533,8 @@
   "name": "Desvenlafaxine",
   "cls": "antidepressants",
   "group": "snri",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Pristiq"
@@ -657,8 +657,8 @@
   "name": "Duloxetine",
   "cls": "antidepressants",
   "group": "snri",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Cymbalta"
@@ -777,8 +777,8 @@
   "name": "Escitalopram",
   "cls": "antidepressants",
   "group": "ssri",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Lexapro"
@@ -904,8 +904,8 @@
   "name": "Esketamine",
   "cls": "antidepressants",
   "group": "rapid",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Spravato"
@@ -1064,8 +1064,8 @@
   "name": "Fluoxetine",
   "cls": "antidepressants",
   "group": "ssri",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Prozac",
@@ -1210,8 +1210,8 @@
   "name": "Fluvoxamine",
   "cls": "antidepressants",
   "group": "ssri",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Generic tablets and extended-release capsules (Luvox CR discontinued)"

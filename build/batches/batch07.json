@@ -4,8 +4,8 @@
   "name": "Acamprosate",
   "cls": "substance",
   "group": "alcohol",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Generic acamprosate delayed-release tablets (brand Campral)"
@@ -117,8 +117,8 @@
   "name": "Buprenorphine",
   "cls": "substance",
   "group": "agonist",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Suboxone (film)",
@@ -319,8 +319,8 @@
   "name": "Disulfiram",
   "cls": "substance",
   "group": "alcohol",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Antabuse",
@@ -438,8 +438,8 @@
   "name": "Methadone",
   "cls": "substance",
   "group": "agonist",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Dolophine (tablets)",
@@ -607,8 +607,8 @@
   "name": "Naltrexone",
   "cls": "substance",
   "group": "antagonist",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Vivitrol (monthly injection)",
@@ -732,8 +732,8 @@
   "name": "Varenicline",
   "cls": "substance",
   "group": "smoking",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Chantix",
@@ -841,8 +841,8 @@
   "name": "Atomoxetine",
   "cls": "stimulants",
   "group": "nonstim",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Strattera",
@@ -949,8 +949,8 @@
   "name": "Methylphenidate",
   "cls": "stimulants",
   "group": "mph",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Ritalin",
@@ -1121,8 +1121,8 @@
   "name": "Modafinil",
   "cls": "stimulants",
   "group": "wake",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Provigil",
@@ -1230,8 +1230,8 @@
   "name": "Donepezil",
   "cls": "cognitive",
   "group": "chei",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Aricept",
@@ -1352,8 +1352,8 @@
   "name": "Galantamine",
   "cls": "cognitive",
   "group": "chei",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Razadyne",
@@ -1459,8 +1459,8 @@
   "name": "Memantine",
   "cls": "cognitive",
   "group": "nmda",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Namenda",
@@ -1577,8 +1577,8 @@
   "name": "Rivastigmine",
   "cls": "cognitive",
   "group": "chei",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Exelon Patch",
