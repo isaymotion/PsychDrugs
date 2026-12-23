@@ -18,21 +18,22 @@ module.exports = {
  ],
  "indications": {
   "approved": [
-   "Major depressive episodes, adults (UK licence). Not approved or marketed in the US."
+   "Major depressive episodes, adults (UK licence)",
+   "Social phobia (social anxiety), adults (UK licence, Manerix brand only)",
+   "Not approved or marketed in the US"
   ],
-  "other": [
-   "Social anxiety disorder, after an SSRI or SNRI has not worked (NICE)"
-  ]
+  "other": []
  },
  "boxed": [],
- "forms": "Tablets 150 mg (UK); 300 mg also marketed in Australia",
+ "forms": "Tablets 150 and 300 mg (UK, Australia; supply varies)",
  "dose": {
-  "start": "300 mg a day in divided doses, **taken after meals**",
-  "titration": "May increase after the first week, not during it",
+  "start": "Depression: 300 mg a day in divided doses, **taken after meals**. Social phobia: 300 mg a day",
+  "titration": "Depression: may increase after the first week, not during it. Social phobia: 600 mg a day in 2 doses from day 4; do not stay on 300 mg beyond 3 days",
   "range": "150 to 600 mg a day",
   "max": "600 mg a day",
   "notes": [
    "Give at least 4 to 6 weeks; continue 4 to 6 months after symptoms clear, then taper gradually.",
+   "Social phobia: treat for 8 to 12 weeks, then reassess. NICE keeps MAOIs for people who have not responded to a first SSRI and then to another SSRI or an SNRI.",
    "Severe liver impairment, or an enzyme inhibitor such as **cimetidine**: **halve the daily dose or cut it to a third**."
   ]
  },
@@ -84,8 +85,9 @@ module.exports = {
   "**Diet:** avoid **large amounts** of tyramine-rich food (mature cheese, yeast extract, fermented soya), especially with hypertension. No period of restriction after stopping is specified.",
   "**Cimetidine** slows clearance: reduce the dose.",
   "Not recommended: St John's wort, buspirone, sibutramine, dextropropoxyphene.",
-  "Caution: ephedrine, pseudoephedrine, phenylpropanolamine; buprenorphine; morphine, codeine and fentanyl (may need dose changes).",
-  "Moclobemide inhibits **CYP2C19**: levels of omeprazole, fluoxetine and fluvoxamine can rise."
+  "**Avoid ephedrine, pseudoephedrine and phenylpropanolamine** (decongestants). Caution: buprenorphine; morphine, codeine and fentanyl (may need dose changes).",
+  "Moclobemide inhibits **CYP2C19**: levels of omeprazole, fluoxetine and fluvoxamine can rise.",
+  "**QT:** caution in congenital long QT or heart disease; avoid other QT-prolonging drugs."
  ],
  "pk": {
   "half": "1 to 4 hours, longer at higher doses",
@@ -97,7 +99,7 @@ module.exports = {
  "notes": [],
  "sources": [
   {
-   "label": "Manerix 150 mg SmPC, emc (Viatris, revised October 2026)",
+   "label": "Manerix 150 mg SmPC, emc (Viatris, revised February 2026)",
    "url": "https://www.medicines.org.uk/emc/product/10614/smpc",
    "date": "2026-12"
   },
@@ -112,13 +114,18 @@ module.exports = {
    "date": "2026-12"
   },
   {
-   "label": "Aurorix 300 mg listing, TGA",
-   "url": "https://tga.gov.au/node/326713",
+   "label": "Aurorix 300 mg listing, PBS Australia",
+   "url": "https://www.pbs.gov.au/medicine/item/14442D",
    "date": "2026-12"
   },
   {
    "label": "NICE CG159 social anxiety disorder (May 2013), recommendation 1.3.11",
    "url": "https://www.nice.org.uk/guidance/cg159/chapter/Recommendations",
+   "date": "2026-12"
+  },
+  {
+   "label": "Manerix 300 mg SmPC, emc (updated March 2026)",
+   "url": "https://www.medicines.org.uk/emc/product/6661/smpc",
    "date": "2026-12"
   }
  ]

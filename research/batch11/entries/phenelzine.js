@@ -25,7 +25,7 @@ module.exports = {
    "Rarely the first antidepressant; better suited to patients who have not responded to commoner drugs"
   ],
   "other": [
-   "Social anxiety disorder, after an SSRI or SNRI has not worked (NICE)"
+   "Social anxiety disorder, only after a first SSRI and then another SSRI or an SNRI have not worked (NICE)"
   ]
  },
  "boxed": [
@@ -90,12 +90,12 @@ module.exports = {
  "interactions": [
   "**Contraindicated:** other MAOIs (including tranylcypromine, isocarboxazid, procarbazine, furazolidone, pargyline); SSRIs, venlafaxine and other serotonergic agents (including fluoxetine, fluvoxamine, paroxetine, sertraline, citalopram, dexfenfluramine); bupropion; buspirone; meperidine; dextromethorphan; sympathomimetics (amphetamines, methylphenidate, cocaine, dopamine, epinephrine, norepinephrine); methyldopa, L-dopa, L-tryptophan, L-tyrosine, phenylalanine; guanethidine; alcohol, certain narcotics and other CNS depressants.",
   "**Contraindicated conditions:** pheochromocytoma, heart failure, severe renal disease, liver disease or abnormal liver tests, hypersensitivity.",
-  "**Washout before starting:** 14 days after another MAOI or an SSRI or other serotonergic drug; **5 weeks after fluoxetine**.",
+  "**Washout before starting:** 14 days after another MAOI or an SSRI; **5 weeks after fluoxetine**. Other serotonergic drugs: allow time for the drug and its active metabolites to clear (the label gives no number).",
   "**Washout after stopping:** 14 days before another MAOI, antidepressant (including fluoxetine), buspirone, bupropion or guanethidine.",
   "**Diet, during treatment and for 2 weeks after:** no aged or fermented protein foods, cheese (cottage and cream cheese allowed), yogurt, pickled herring, liver, dry sausages (salami, pepperoni, bologna), fava bean pods, sauerkraut, yeast or meat extracts, beer or wine (even alcohol-free), spoiled food; no excess chocolate or caffeine.",
   "Avoid cold, cough, decongestant, hay fever, asthma inhalant, appetite or weight-loss and \"pep\" products.",
-  "**Tricyclics and related drugs** (including carbamazepine, cyclobenzaprine, mirtazapine): the label warns about interactions if combined or given within 10 days of each other; the 14-day washout above still applies to switching antidepressants.",
-  "Anaesthesia: avoid local anaesthetics with sympathomimetic vasoconstrictors and cocaine; spinal anaesthesia can add to hypotension.",
+  "**Tricyclics and related drugs** (including carbamazepine, cyclobenzaprine, mirtazapine): the US label warns against using them with phenelzine, or starting phenelzine less than 10 days after stopping them. The New Zealand datasheet contraindicates the combination.",
+  "**Contraindicated around procedures:** cocaine; local anaesthetics with sympathomimetic vasoconstrictors; elective surgery under general anaesthesia. Spinal anaesthesia can add to hypotension.",
   "Antihypertensives, including thiazides and beta-blockers, can cause marked hypotension. Barbiturate doses may need reducing.",
   "**Hypertensive crisis** (occipital headache, stiff neck, palpitations, sweating, vomiting, dilated pupils, photophobia): **stop phenelzine**, lower blood pressure at once; label advises **phentolamine 5 mg IV, given slowly**; cool fever externally."
  ],
@@ -121,6 +121,11 @@ module.exports = {
   {
    "label": "NICE CG159 social anxiety disorder (May 2013), recommendation 1.3.11",
    "url": "https://www.nice.org.uk/guidance/cg159/chapter/Recommendations",
+   "date": "2026-12"
+  },
+  {
+   "label": "Nardil datasheet, Medsafe New Zealand",
+   "url": "https://www.medsafe.govt.nz/profs/Datasheet/n/nardiltab.pdf",
    "date": "2026-12"
   }
  ]

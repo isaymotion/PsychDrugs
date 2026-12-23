@@ -84,13 +84,14 @@ module.exports = {
  ],
  "interactions": [
   "**Contraindicated:** SSRIs (e.g. fluoxetine, sertraline, paroxetine); SNRIs (e.g. venlafaxine, duloxetine); clomipramine and imipramine; meperidine, tramadol, methadone, pentazocine, propoxyphene; dextromethorphan; carbamazepine (doubles selegiline exposure); age under 12; pheochromocytoma.",
+  "**All serotonergic drugs are contraindicated as a class** (label warnings). By the same logic, treat other tricyclics, mirtazapine, triptans, linezolid and St John’s wort as unsafe, although the label does not name them.",
   "**Washout before starting:** 4 to 5 half-lives (about 1 week) after a contraindicated drug; **at least 5 weeks after fluoxetine**.",
   "**Washout after stopping:** at least **2 weeks** before any contraindicated drug.",
   "**Diet:** 6 mg/24 h needs no modified diet. At **9 or 12 mg/24 h**, avoid tyramine-rich food and drink from the first day and for **2 weeks after** dropping to 6 mg or stopping.",
   "Buspirone, amphetamines and sympathomimetics (decongestants such as pseudoephedrine, weight-loss products): monitor blood pressure.",
   "The contraindication list does not name other MAOIs or bupropion; check the partner drug's own label and do not assume it is safe.",
   "Alcohol is not recommended.",
-  "**Hypertensive crisis** (severe headache, stiff neck, palpitations, sweating, dilated pupils, chest pain): **remove and stop the patch**, start blood-pressure-lowering treatment at once, cool fever externally, monitor until stable."
+  "**Hypertensive crisis** (occipital headache, stiff neck, palpitations, nausea or vomiting, sweating, dilated pupils, light sensitivity, chest pain): **remove and stop the patch**, start blood-pressure-lowering treatment at once, cool fever externally, monitor until stable."
  ],
  "pk": {
   "half": "18 to 25 hours (selegiline and metabolites)",
