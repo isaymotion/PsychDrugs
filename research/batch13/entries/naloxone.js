@@ -31,7 +31,7 @@ module.exports = {
  "dose": {
   "start": "Nasal: **1 spray into one nostril and call emergency services.** Injection, adult overdose: 0.4 to 2 mg IV (IM or SC if no IV access)",
   "titration": "**Repeat every 2 to 3 minutes** if no response or if drowsiness returns. Nasal: new device each time, alternate nostrils",
-  "range": "Child overdose (injection): 0.01 mg/kg IV, then 0.1 mg/kg if needed. Neonate: 0.01 mg/kg IV, IM or SC",
+  "range": "Child overdose (injection): 0.01 mg/kg IV, then 0.1 mg/kg if needed; IM or SC in divided doses if no IV access. Newborn with opioid-induced depression: 0.01 mg/kg IV, IM or SC, repeated if needed",
   "max": "Keep giving nasal doses until help arrives. Injection: if no response after 10 mg, question the diagnosis",
   "notes": [
    "**Re-narcotisation:** long-acting opioids outlast naloxone. Keep under observation and repeat as needed.",
@@ -58,7 +58,7 @@ module.exports = {
   "serious": [
    "**Precipitated opioid withdrawal**",
    "Return of respiratory depression",
-   "Hypotension or hypertension, ventricular arrhythmia, pulmonary oedema, cardiac arrest (notably after abrupt postoperative reversal)"
+   "Hypotension or hypertension, seizures, ventricular arrhythmia, pulmonary oedema, cardiac arrest, death (notably after abrupt postoperative reversal)"
   ]
  },
  "profile": {

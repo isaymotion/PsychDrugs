@@ -38,6 +38,7 @@ module.exports = {
   "range": "Hypertension: 0.2 to 0.6 mg a day in divided doses",
   "max": "2.4 mg a day (tablets). Patch doses above 0.3 mg/24 h usually add nothing",
   "notes": [
+   "**Opioid withdrawal (off-label, ASAM 2020):** 0.1 to 0.3 mg every 6 to 8 hours, no more than 1.2 mg a day.",
    "**Taper over 2 to 4 days.** Stopping suddenly can cause agitation, headache and rebound hypertension. With a beta-blocker, stop the beta-blocker several days first.",
    "Patch: one every 7 days on hairless intact skin of the upper outer arm or chest; rotate sites. Use the plain cover only if it loosens.",
    "Switching from tablets: the patch takes 2 to 3 days to work, so taper the oral drug gradually.",
@@ -120,6 +121,11 @@ module.exports = {
   {
    "label": "AHRQ Treating Tobacco Use and Dependence, 2008: clonidine",
    "url": "https://www.ahrq.gov/prevention/guidelines/tobacco/clinicians/presentations/2008update-full/slide151.html",
+   "date": "2026-12"
+  },
+  {
+   "label": "ASAM National Practice Guideline, 2020 focused update (full guideline)",
+   "url": "https://downloads.asam.org/sitefinity-production-blobs/docs/default-source/guidelines/npg_2020_focus_update-final.pdf",
    "date": "2026-12"
   }
  ]

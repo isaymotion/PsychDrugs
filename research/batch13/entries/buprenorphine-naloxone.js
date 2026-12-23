@@ -45,7 +45,7 @@ module.exports = {
   "pregnancy": "Limited data; no clear rise in major malformations from buprenorphine. **Dose may need to go up.** Watch the newborn for neonatal opioid withdrawal syndrome, which is expected and treatable.",
   "lactation": "Low levels in milk (infant gets under 1% of the maternal dose).",
   "renal": "Buprenorphine levels unchanged on dialysis; effect on naloxone unknown.",
-  "hepatic": "**Avoid in severe impairment**; may not be suitable in moderate impairment (naloxone rises more than buprenorphine).",
+  "hepatic": "**Avoid in severe impairment.** Moderate impairment: not recommended for induction and may not suit maintenance (naloxone rises more than buprenorphine).",
   "elderly": "65 and over: use cautiously; monitor sedation and breathing.",
   "pediatric": "Safety and effectiveness not established."
  },
@@ -58,6 +58,7 @@ module.exports = {
   ],
   "serious": [
    "**Respiratory depression**, especially with benzodiazepines, alcohol or other sedatives",
+   "**Deaths in people not used to opioids**, even after a 2 mg dose",
    "**Accidental ingestion by a child** can be fatal",
    "**Dental caries**, tooth fracture and tooth loss",
    "Hepatitis and liver injury",

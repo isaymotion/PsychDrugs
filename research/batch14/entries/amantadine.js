@@ -22,7 +22,7 @@ module.exports = {
   "approved": [
    "Drug-induced extrapyramidal reactions (immediate-release; Osmolex ER in adults)",
    "Parkinson disease and parkinsonism",
-   "Influenza A prophylaxis and treatment (immediate-release label)",
+   "Influenza A (still on the immediate-release label, but the **CDC does not recommend it** because of resistance)",
    "Gocovri only: levodopa-related dyskinesia and 'off' episodes in Parkinson disease"
   ],
   "other": [
@@ -41,7 +41,8 @@ module.exports = {
    "Gocovri: 137 mg at bedtime for 1 week, then 274 mg. CrCl 30 to 59: start 68.5 mg, max 137 mg; 15 to 29: 68.5 mg only; under 15: contraindicated.",
    "Osmolex ER: CrCl 30 to 59 dose every 48 hours (increase every 3 weeks); 15 to 29 every 96 hours (every 4 weeks); under 15 contraindicated.",
    "**Extended-release products are not simply interchangeable**; swallow Osmolex ER whole.",
-   "**Do not stop abruptly.** Taper Osmolex ER to 129 mg daily for 1 to 2 weeks before stopping."
+   "**Do not stop abruptly.** Taper Osmolex ER to 129 mg daily for 1 to 2 weeks before stopping.",
+   "NMS (off-label, published review): start 200 to 400 mg a day in divided doses. No formal guideline dose exists."
   ]
  },
  "lai": null,
@@ -65,7 +66,9 @@ module.exports = {
    "Psychosis",
    "Heart failure and peripheral oedema",
    "NMS-like syndrome or parkinsonian crisis on dose reduction",
-   "Fatal overdose (as little as 1 g)"
+   "Fatal overdose (as little as 1 g)",
+   "Falling asleep during activities; corneal oedema (Gocovri: taper and stop)",
+   "Possible increase in seizures with a seizure history"
   ]
  },
  "profile": {
@@ -80,7 +83,9 @@ module.exports = {
   "Mood, suicidal thoughts, hallucinations and psychosis",
   "Ask about gambling, sexual and spending urges",
   "Oedema, heart failure signs, orthostatic blood pressure",
-  "Skin checks for melanoma in Parkinson disease"
+  "Skin checks for melanoma in Parkinson disease",
+  "Before starting: ask about seizures, heart failure and oedema",
+  "Vision changes"
  ],
  "interactions": [
   "**Contraindicated:** hypersensitivity to amantadine or any ingredient; **end-stage renal disease (CrCl below 15) for Gocovri and Osmolex ER**.",
@@ -114,8 +119,13 @@ module.exports = {
    "date": "2026-12"
   },
   {
-   "label": "Ngo et al. 2019: NMS treatment report with dosing table",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6366389",
+   "label": "Ware et al. 2018: neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+   "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/",
+   "date": "2026-12"
+  },
+  {
+   "label": "CDC: influenza antiviral medicines, summary for clinicians",
+   "url": "https://cdc.gov/flu/hcp/antivirals/summary-clinicians.html",
    "date": "2026-12"
   }
  ]
