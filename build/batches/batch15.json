@@ -1,0 +1,1475 @@
+[
+ {
+  "id": "phenytoin",
+  "name": "Phenytoin",
+  "cls": "mood-stabilizers",
+  "group": "otherac",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Dilantin",
+    "Dilantin Infatabs",
+    "Dilantin-125"
+   ],
+   "ph": []
+  },
+  "summary": "Older sodium-channel anticonvulsant with saturable kinetics, a narrow range and many interactions. Use in mania is off-label and rests on small trials.",
+  "mechanism": "Blocks voltage-gated **sodium channels**. Metabolism saturates, so **small dose increases can raise levels out of proportion**.",
+  "ind": [
+   "epilepsy",
+   "mania"
+  ],
+  "indications": {
+   "approved": [
+    "Tonic-clonic and psychomotor (temporal lobe) seizures",
+    "Prevention and treatment of seizures during or after neurosurgery",
+    "Status epilepticus (intravenous injection)"
+   ],
+   "other": [
+    "**Mania (off-label, weak evidence)**: one small add-on trial with haloperidol (30 patients analysed) found benefit mainly in bipolar mania, not schizoaffective disorder",
+    "Bipolar relapse prevention (off-label, weak): a small cross-over trial (23 patients) saw 3 relapses on phenytoin and 9 on placebo"
+   ]
+  },
+  "boxed": [
+   "**Injection only: cardiovascular risk with rapid IV infusion.** Do not exceed 50 mg/min in adults; in children 1 to 3 mg/kg/min or 50 mg/min, whichever is slower. Monitor the heart during and after; events also occur at or below these rates."
+  ],
+  "forms": "Extended capsules (sodium salt) 30, 100 mg; chewable tablets (free acid) 50 mg; suspension (free acid) 125 mg/5 mL; injection 50 mg/mL",
+  "dose": {
+   "start": "Adult capsules: 100 mg three times a day",
+   "titration": "Guided by levels. Steady state takes 7 to 10 days, so do not change the dose more often than that",
+   "range": "Usually 100 mg three or four times a day. **Total level 10 to 20 mcg/mL; unbound 1 to 2 mcg/mL**",
+   "max": "Capsules: 200 mg three times a day",
+   "notes": [
+    "Once-daily 300 mg only if seizures are already controlled on 300 mg a day in divided doses. Chewable tablets are not for once-daily use.",
+    "Oral load (hospital only, not with kidney or liver disease): 1 g as 400, 300, 300 mg two hours apart; maintenance starts 24 hours later.",
+    "Children: 5 mg/kg/day in 2 or 3 doses (max 300 mg/day); maintenance usually 4 to 8 mg/kg/day.",
+    "**IV status epilepticus, adult:** 10 to 15 mg/kg at no more than 50 mg/min, then 100 mg oral or IV every 6 to 8 hours.",
+    "**IV status epilepticus, child:** 15 to 20 mg/kg at 1 to 3 mg/kg/min or 50 mg/min, whichever is slower.",
+    "Dilute in 0.9% saline (not dextrose) to at least 5 mg/mL, use an in-line filter and finish within 1 to 4 hours. Large vein, saline flush before and after (**purple glove syndrome**).",
+    "Avoid IM (tissue injury, erratic absorption); never for status.",
+    "Free acid (suspension, chewables) holds about 8% more drug than the sodium salt: check levels when switching.",
+    "**Low albumin or kidney or liver disease: measure the unbound level.** If unavailable, the Winter-Tozer formula gives an albumin-adjusted **total** level: measured total ÷ (0.2 × albumin in g/dL + 0.1). Compare it with the 10 to 20 range, not the unbound range; it can mislead dose decisions.",
+    "**Taper; do not stop abruptly** (status epilepticus). A serious reaction may require a faster switch to a non-hydantoin."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Teratogen**: orofacial clefts, heart defects, fetal hydantoin syndrome; about 2.4-fold risk of major malformation. Levels fall in pregnancy. Give vitamin K to mother before delivery and to the newborn. Pregnancy registry (NAAED).",
+   "lactation": "Passes into milk; weigh benefit against risk.",
+   "renal": "Unbound fraction rises: monitor unbound levels.",
+   "hepatic": "Toxicity may appear early; monitor unbound levels. Never restart after phenytoin liver injury.",
+   "elderly": "Clearance about 20% lower over age 70; lower or less frequent doses may be needed.",
+   "pediatric": "Weight-based dosing; over 6 years may need the adult minimum of 300 mg/day. **CYP2C9** intermediate or poor metabolisers have higher levels and may need less."
+  },
+  "effects": {
+   "common": [
+    "**Nystagmus, ataxia, slurred speech**, poor coordination, somnolence, confusion (dose-related)",
+    "Gum overgrowth, excess hair",
+    "Dizziness, insomnia, nervousness, headache, nausea, constipation"
+   ],
+   "serious": [
+    "**SJS/TEN and DRESS**, usually within 28 days: stop at the first rash unless clearly unrelated",
+    "Bradycardia and cardiac arrest; hypotension with IV",
+    "Liver failure; low blood counts; lymphadenopathy and lymphoma",
+    "**Delirium, psychosis or encephalopathy** at high levels; rarely lasting cerebellar damage",
+    "Suicidal thoughts (antiepileptic class)",
+    "Bone loss and low vitamin D; high glucose; porphyria flare; angioedema"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "M",
+   "cognitive": "M",
+   "rash": "H",
+   "blood": "M",
+   "liver": "M",
+   "renal": "N",
+   "teratogen": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Levels: after changes and whenever toxicity is suspected; unbound level if albumin is low",
+   "**HLA-B*1502** (and CYP2C9*3): consider avoiding phenytoin as an alternative to carbamazepine in carriers; testing does not replace watching the skin",
+   "Blood counts, liver tests, glucose, vitamin D and bone health",
+   "IV: continuous ECG, blood pressure and breathing",
+   "Mood and suicidal thoughts"
+  ],
+  "interactions": [
+   "**Contraindicated:** delavirdine; hydantoin hypersensitivity; prior phenytoin liver injury. **Injection also:** sinus bradycardia, sino-atrial block, second or third degree AV block, Adams-Stokes syndrome.",
+   "**Lowers levels of psychiatric drugs**: clozapine, quetiapine, paroxetine; also methadone, lamotrigine.",
+   "**Also weakens** oral contraceptives, direct oral anticoagulants, some statins, corticosteroids and azoles; warfarin effect can change either way.",
+   "**Raises phenytoin:** fluoxetine, fluvoxamine, sertraline, trazodone, methylphenidate, disulfiram, acute alcohol, isoniazid, cimetidine, omeprazole, azoles, amiodarone.",
+   "**Lowers phenytoin:** carbamazepine, chronic alcohol, rifampicin, St John's wort, folic acid, antacids, enteral feeds (do not give together).",
+   "**Valproate:** levels can move either way; watch for high ammonia."
+  ],
+  "pk": {
+   "half": "About 22 hours on average (7 to 42)",
+   "notes": [
+    "Peak 4 to 12 hours after capsules. Highly protein-bound.",
+    "Saturable metabolism, mainly CYP2C9: a dose rise of 10% or more may cause toxicity.",
+    "Toxicity guide: nystagmus near 20, ataxia near 30, slurred speech and lethargy above 40 mcg/mL."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Dilantin capsules prescribing information, DailyMed (revised 10/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83",
+    "date": "2026-12"
+   },
+   {
+    "label": "Phenytoin sodium injection label, DailyMed (effective 12/2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a52cf1bd-dc1f-47be-aba8-29066d9a50fb&type=display",
+    "date": "2026-12"
+   },
+   {
+    "label": "Dilantin Infatabs labeling, Pfizer (revised 7/2024)",
+    "url": "https://labeling.pfizer.com/showlabeling.aspx?id=544",
+    "date": "2026-12"
+   },
+   {
+    "label": "Dilantin-125 suspension label, FDA (revised 3/2022)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/008762s066lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Free phenytoin prediction equations study (PMC5008422)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5008422",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mishory et al., phenytoin in mania, Am J Psychiatry (2000)",
+    "url": "https://psychiatryonline.org/doi/10.1176/appi.ajp.157.3.463",
+    "date": "2026-12"
+   },
+   {
+    "label": "Phenytoin prophylaxis in bipolar disorder, cross-over trial record",
+    "url": "https://cris.bgu.ac.il/en/publications/prophylactic-effect-of-phenytoin-in-bipolar-disorder-a-controlled-2/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "levetiracetam",
+  "name": "Levetiracetam",
+  "cls": "mood-stabilizers",
+  "group": "otherac",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Keppra",
+    "Keppra XR"
+   ],
+   "ph": []
+  },
+  "summary": "Renally cleared anticonvulsant with few interactions. **Behavioural and psychiatric reactions** are the main issue for psychiatry; psychiatric uses are off-label and poorly supported.",
+  "mechanism": "Exact action unknown. It binds the synaptic vesicle protein **SV2A**, which may contribute to its antiseizure effect.",
+  "ind": [
+   "epilepsy"
+  ],
+  "indications": {
+   "approved": [
+    "Partial-onset seizures, age 1 month and older",
+    "Adjunct for myoclonic seizures in juvenile myoclonic epilepsy, 12 and older",
+    "Adjunct for primary generalised tonic-clonic seizures, 6 and older",
+    "Extended release: partial-onset seizures, 12 and older"
+   ],
+   "other": [
+    "**Mania (off-label, very limited)**: one trial (72 inpatients, added to lithium, 24 days) found more improvement than placebo",
+    "**Bipolar depression (off-label): negative** small add-on trial; no better than placebo",
+    "**Social anxiety disorder (off-label): negative** 12-week trial in 217 adults"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 250, 500, 750, 1000 mg; oral solution 100 mg/mL; extended-release tablets 500, 750 mg; injection 500 mg/5 mL",
+  "dose": {
+   "start": "Adults: 500 mg twice a day. Extended release: 1000 mg once a day",
+   "titration": "Raise by 1000 mg/day every 2 weeks",
+   "range": "1000 to 3000 mg/day",
+   "max": "3000 mg/day",
+   "notes": [
+    "**Kidneys, immediate release (CrCl in mL/min/1.73 m²):** over 80: 500 to 1500 mg every 12 hours.",
+    "**CrCl 50 to 80:** 500 to 1000 mg every 12 hours.",
+    "**CrCl 30 to 50:** 250 to 750 mg every 12 hours.",
+    "**CrCl under 30:** 250 to 500 mg every 12 hours.",
+    "**Dialysis:** 500 to 1000 mg every 24 hours, plus 250 to 500 mg after dialysis.",
+    "**Extended release, once daily:** over 80: 1000 to 3000 mg; 50 to 80: 1000 to 2000; 30 to 50: 500 to 1500; under 30: 500 to 1000. On dialysis, use immediate release instead.",
+    "Children (partial-onset, twice daily): 1 to under 6 months 7 up to 21 mg/kg; 6 months to under 4 years 10 up to 25 mg/kg; 4 to under 16 years 10 up to 30 mg/kg. Use solution at 20 kg or less.",
+    "IV only while oral is not possible: dilute and infuse over 15 minutes.",
+    "Swallow tablets whole. **Withdraw gradually** (seizures, status epilepticus)."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Levels can fall, especially in the third trimester**: monitor, also after birth. Human data show no link with major birth defects or miscarriage; animal toxicity seen.",
+   "lactation": "Passes into milk; effects on the infant unknown.",
+   "renal": "**Dose by CrCl** (see dosing).",
+   "hepatic": "Does not depend on liver CYP metabolism.",
+   "elderly": "Check kidney function when choosing the dose.",
+   "pediatric": "More behavioural effects than adults; watch blood pressure under 4 years."
+  },
+  "effects": {
+   "common": [
+    "**Somnolence** (15% vs 8% on placebo, adults) and weakness (15% vs 9%)",
+    "Dizziness (9% vs 4%), headache, infection",
+    "**Behavioural symptoms**: 13% vs 6% adults; 38% vs 19% aged 4 to 16",
+    "Irritability (12% vs 0% under 4 years)"
+   ],
+   "serious": [
+    "**Psychotic symptoms** (1% adults; 17% vs 5% under 4 years); aggression",
+    "Suicidal thoughts or behaviour (antiepileptic class)",
+    "**DRESS**, usually 2 to 8 weeks after starting; fever and swollen nodes may come before rash",
+    "Anaphylaxis, angioedema, SJS/TEN",
+    "Low blood counts; poor coordination; acute kidney injury; worsening seizures"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "M",
+   "cognitive": "L",
+   "rash": "L",
+   "blood": "L",
+   "liver": "N",
+   "renal": "L",
+   "teratogen": "L",
+   "interact": "N"
+  },
+  "monitoring": [
+   "**Mood, irritability, aggression, psychosis and suicidal thoughts**, at each visit and after dose changes; ask family",
+   "CrCl for dosing",
+   "Rash, fever, swollen nodes",
+   "Somnolence and coordination; no driving until the effect is known",
+   "Blood pressure in children under 4; blood counts if unwell"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to levetiracetam.",
+   "**No important CYP interactions.** No effect found on phenytoin, valproate, carbamazepine, lamotrigine, oral contraceptives, warfarin or digoxin.",
+   "Probenecid raises the inactive metabolite."
+  ],
+  "pk": {
+   "half": "About 7 hours in adults (longer in renal impairment)",
+   "notes": [
+    "Peak about 1 hour fasting. Protein binding under 10%.",
+    "About 66% excreted unchanged in urine."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "DRESS warning",
+    "text": "In November 2023 FDA required a warning for DRESS, a rare but potentially fatal reaction. Get urgent care for fever, rash or swollen nodes; stop if no other cause is found.",
+    "source": "https://www.fda.gov/drugs/drug-safety-communications/fda-warns-rare-serious-drug-reaction-antiseizure-medicines-levetiracetam-keppra-keppra-xr-elepsia-xr"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Keppra prescribing information, FDA label (effective 1/2026)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/3ca9df05-a506-4ec8-a4fe-320f1219ab21/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Keppra XR prescribing information, FDA label (6/2025)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/2919e43b-69a8-434c-a2d2-1f3ecd7554c0/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Keppra XR label with renal table, FDA (revised 3/2024)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/022285s036lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Levetiracetam injection label, DailyMed (revised 11/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8e381590-1147-46f3-9cbd-dc9716013444",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Drug Safety Communication, DRESS (11/2023)",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-warns-rare-serious-drug-reaction-antiseizure-medicines-levetiracetam-keppra-keppra-xr-elepsia-xr",
+    "date": "2026-12"
+   },
+   {
+    "label": "Levetiracetam add-on in mania, randomised trial (PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34979513/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Levetiracetam in bipolar depression, J Clin Psychiatry",
+    "url": "https://www.psychiatrist.com/jcp/levetiracetam-management-bipolar-depression-randomized",
+    "date": "2026-12"
+   },
+   {
+    "label": "Levetiracetam in social anxiety disorder, randomised trial (PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20021997",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "tramadol",
+  "name": "Tramadol",
+  "cls": "substance",
+  "group": "agonist",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Ultram"
+   ],
+   "ph": []
+  },
+  "summary": "Schedule IV opioid analgesic with serotonergic effects. **Seizures, serotonin syndrome, respiratory depression and addiction** are the risks. It is not an established antidepressant.",
+  "mechanism": "**Mu-opioid agonist** that also weakly inhibits noradrenaline and serotonin reuptake. CYP2D6 converts it to **M1**, a much stronger mu-opioid binder, so effect and toxicity depend on CYP2D6 activity.",
+  "ind": [
+   "pain"
+  ],
+  "indications": {
+   "approved": [
+    "Adults: pain severe enough to need an opioid, when other treatments are inadequate",
+    "Extended release: severe, persistent pain not controlled by alternatives, including immediate-release opioids; not as needed"
+   ],
+   "other": [
+    "**OCD (off-label, very weak)**: only a 7-person open trial and a case report; SSRIs add serotonin syndrome and CYP2D6 interaction risk",
+    "**Depression:** not an approved or established use"
+   ]
+  },
+  "boxed": [
+   "**Addiction, abuse and misuse**, with overdose and death.",
+   "**Life-threatening respiratory depression**, especially at the start or after a dose increase.",
+   "**Benzodiazepines, alcohol and other CNS depressants:** profound sedation, respiratory depression, coma, death.",
+   "**Children:** ultra-rapid metabolism can be fatal; contraindicated under 12, and under 18 after tonsillectomy or adenoidectomy.",
+   "Accidental ingestion, especially by children; neonatal opioid withdrawal; **CYP450 interactions**; opioid REMS."
+  ],
+  "forms": "Tablets 50, 100 mg; extended-release tablets and capsules (strengths vary by product)",
+  "dose": {
+   "start": "If quick relief is not needed: 25 mg a day",
+   "titration": "Raise by 25 mg every 3 days to 25 mg four times a day, then by 50 mg/day every 3 days up to 50 mg four times a day",
+   "range": "50 to 100 mg every 4 to 6 hours as needed",
+   "max": "**400 mg/day**; over age 75, 300 mg/day",
+   "notes": [
+    "If rapid relief is needed: 50 to 100 mg every 4 to 6 hours, same maximum. Use the lowest dose for the shortest time.",
+    "**CrCl under 30:** every 12 hours, max 200 mg/day.",
+    "**Severe liver impairment:** 50 mg every 12 hours.",
+    "Extended release: 100 mg once daily, up by 100 mg every 5 days, max 300 mg/day; not recommended in severe kidney or liver impairment.",
+    "**Dependence: do not stop or cut quickly.** Reduce by no more than 10% to 25% of the daily dose every 2 to 4 weeks.",
+    "Discuss access to **naloxone or nalmefene**."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Prolonged use can cause **neonatal opioid withdrawal syndrome**; harm in animals.",
+   "lactation": "**Breastfeeding not recommended**; infants of ultra-rapid metabolisers may get more M1.",
+   "renal": "Reduce below CrCl 30 (see dosing).",
+   "hepatic": "50 mg every 12 hours if severe.",
+   "elderly": "Start low, go slow; max 300 mg/day over 75. More risk of respiratory depression and low sodium.",
+   "pediatric": "**Contraindicated under 12** and after tonsil or adenoid surgery under 18; avoid at 12 to 18 with breathing risk factors. **CYP2D6 ultra-rapid metabolisers of any age should not take it**; poor metabolisers (about 7%) make less M1."
+  },
+  "effects": {
+   "common": [
+    "Dizziness (26% by 7 days, 33% by 90), nausea (24%, 40%), constipation (24%, 46%)",
+    "Headache, somnolence, vomiting, itching",
+    "CNS stimulation, weakness, sweating, dry mouth"
+   ],
+   "serious": [
+    "**Seizures**, even at recommended doses",
+    "**Serotonin syndrome**, especially with serotonergic drugs",
+    "**Respiratory depression**; addiction and withdrawal",
+    "**Suicide risk**: do not prescribe to suicidal or addiction-prone patients",
+    "Low sodium (mostly women over 65, first week); low blood sugar",
+    "Adrenal insufficiency, severe hypotension, anaphylaxis, opioid-induced hyperalgesia"
+   ]
+  },
+  "profile": {
+   "abuse": "M",
+   "resp": "M",
+   "sedation": "M",
+   "liver": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Suicide risk, substance use history** before and during treatment",
+   "Breathing and sedation, especially at start and dose increases",
+   "Seizure history and interacting drugs",
+   "Signs of serotonin syndrome",
+   "Sodium and glucose in at-risk patients",
+   "Misuse, tolerance and worsening pain"
+  ],
+  "interactions": [
+   "**Contraindicated:** MAOIs now or within 14 days; significant respiratory depression; unmonitored severe asthma; bowel obstruction; opioid hypersensitivity.",
+   "**SSRIs, SNRIs, TCAs, triptans:** serotonin syndrome; SSRIs, TCAs and antipsychotics also add seizure risk.",
+   "**Fluoxetine, paroxetine, bupropion (CYP2D6 inhibitors):** more tramadol, less M1; stopping them can cause opioid toxicity.",
+   "**Carbamazepine: not recommended**; inducers (also rifampicin, phenytoin) lower levels. CYP3A4 inhibitors (macrolides, azoles, ritonavir) raise them.",
+   "**Benzodiazepines, alcohol, gabapentinoids, other depressants:** respiratory depression.",
+   "**Buprenorphine, nalbuphine, butorphanol, pentazocine:** avoid."
+  ],
+  "pk": {
+   "half": "About 6.3 hours (M1 7.4 hours); longer in cirrhosis",
+   "notes": [
+    "Peak about 2 hours (M1 3 hours). Bioavailability about 75%; protein binding about 20%.",
+    "Metabolised by CYP2D6 and CYP3A4; about 30% excreted unchanged.",
+    "Overdose: coma, seizures, respiratory depression. Naloxone may raise seizure risk; dialysis removes little."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Opioid class label changes",
+    "text": "In July 2025 FDA required updates to opioid labels: clearer risks of long-term and higher-dose use, no abrupt stopping, overdose reversal agents, gabapentinoid interaction, and oesophageal and brain (toxic leukoencephalopathy) harms.",
+    "source": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-opioid-pain-medicine-manufacturers-update-prescribing-information-regarding-long-term"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Tramadol tablets prescribing information (generic), DailyMed (revised 6/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=855905c7-1481-4b2d-a318-3254ad8ed73c",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tramadol extended-release tablets label, DailyMed (revised 3/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6bb5be12-59ff-40f4-9841-9c7ab93be2ea",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Drug Safety Communication, opioid labels (7/2025)",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-opioid-pain-medicine-manufacturers-update-prescribing-information-regarding-long-term",
+    "date": "2026-12"
+   },
+   {
+    "label": "Brown and Davies, tramadol in OCD, Can J Psychiatry (2016)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4841283",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "carbidopa-levodopa",
+  "name": "Carbidopa–levodopa",
+  "cls": "sideeffect",
+  "group": "da",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Sinemet",
+    "Dhivy",
+    "Rytary",
+    "Crexont",
+    "Duopa"
+   ],
+   "ph": []
+  },
+  "summary": "Parkinson disease drug: levodopa replaces dopamine and carbidopa protects it outside the brain. It can **cause or worsen psychosis**, and it is not a labelled or routine treatment for antipsychotic parkinsonism.",
+  "mechanism": "**Levodopa** is a dopamine precursor. **Carbidopa** blocks its breakdown outside the brain, cutting the levodopa needed by about 75%.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "Parkinson disease, post-encephalitic parkinsonism, and parkinsonism after carbon monoxide or manganese poisoning (tablets and ER capsules)",
+    "Duopa (enteral) and Vyalev (foscarbidopa–foslevodopa, subcutaneous): motor fluctuations in advanced Parkinson disease",
+    "Inbrija (inhaled levodopa): 'off' episodes in people already on carbidopa–levodopa",
+    "Not established under 18"
+   ],
+   "other": [
+    "Drug-induced parkinsonism: **not a labelled use and not commonly used**. A trial may help tell it apart from unmasked Parkinson disease; take care in psychosis"
+   ]
+  },
+  "boxed": [],
+  "forms": "Carbidopa/levodopa (mg). Tablets 10/100, 25/100. ODT 10/100, 25/100, 25/250. Dhivy scored 25/100. CR tablets 25/100, 50/200. Rytary ER capsules 23.75/95 to 61.25/245. Crexont ER capsules 35/140 to 87.5/350. Duopa enteral suspension 4.63/20 per mL. Vyalev subcutaneous infusion. Inbrija inhaled levodopa 42 mg capsules",
+  "dose": {
+   "start": "Immediate-release 25/100: 1 tablet three times a day (75 mg carbidopa a day)",
+   "titration": "Add 1 tablet daily or every other day, as needed and tolerated",
+   "range": "Give at least 70 to 100 mg of carbidopa a day",
+   "max": "Immediate-release: 8 tablets a day of 25/100 (or 8 of 25/250)",
+   "notes": [
+    "**CR tablets:** start 50/200 twice daily, at least 6 hours apart; usual 400 to 1600 mg levodopa a day. Do not crush or chew. Allow 3 days between changes.",
+    "**Rytary:** 23.75/95 three times daily for 3 days, then 36.25/145; max 612.5/2450 a day.",
+    "**Crexont:** 35/140 twice daily for 3 days, then increase; max 525/2100 a day.",
+    "ER products are **not swapped mg for mg** with immediate-release.",
+    "**Do not stop or cut suddenly**: an NMS-like syndrome can occur. Watch closely, especially with antipsychotics.",
+    "From plain levodopa: stop it at least 12 hours before and start at about 25% of the old levodopa dose."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate studies; levodopa crosses the placenta and rabbits had malformations. Weigh benefit and risk.",
+   "lactation": "Levodopa passes into milk; use caution.",
+   "renal": "Use with caution; no set dose adjustment.",
+   "hepatic": "Use with caution; check liver function during long treatment.",
+   "elderly": "Levodopa levels are higher at 65 and over; may be more prone to hallucinations.",
+   "pediatric": "Not recommended under 18."
+  },
+  "effects": {
+   "common": [
+    "**Dyskinesia** (involuntary movements) and nausea",
+    "Orthostatic hypotension, vomiting, constipation, dry mouth",
+    "Sleepiness or insomnia; dark urine, sweat or saliva"
+   ],
+   "serious": [
+    "**Hallucinations, delusions, paranoia, agitation, aggression, delirium**, usually early; may ease with a lower dose. **Generally avoid in major psychotic disorder**",
+    "**Impulse control problems** (gambling, sex, spending, binge eating)",
+    "NMS-like fever and confusion on dose reduction or withdrawal",
+    "Falling asleep without warning, including while driving",
+    "Depression with suicidal tendencies",
+    "Vitamin B6 deficiency with seizures that resist usual drugs",
+    "Syncope, arrhythmia, melanoma (higher risk in Parkinson disease)"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "M",
+   "cardiac": "M",
+   "psych": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Psychosis, mood and suicidal thoughts",
+   "**Ask directly** about gambling, sexual, spending and eating urges",
+   "Daytime sleepiness",
+   "Standing and lying blood pressure",
+   "Vitamin B6 before and during treatment",
+   "Skin checks for melanoma",
+   "Liver function; eye pressure in wide-angle glaucoma"
+  ],
+  "interactions": [
+   "**Contraindicated: nonselective MAOIs** (stop at least 2 weeks before). Also narrow-angle glaucoma and hypersensitivity.",
+   "Selegiline is allowed at its usual dose but can cause severe orthostatic hypotension.",
+   "**Dopamine antagonists** (antipsychotics such as phenothiazines, butyrophenones, risperidone; also metoclopramide) and isoniazid can oppose the effect.",
+   "Phenytoin and papaverine can reverse benefit; reserpine and tetrabenazine are not recommended.",
+   "Iron and high-protein meals reduce or delay absorption.",
+   "Additive hypotension with antihypertensives; tricyclics rarely cause hypertension and dyskinesia.",
+   "**Major psychotic disorder:** generally should not be used."
+  ],
+  "pk": {
+   "half": "Levodopa about 1.5 hours with carbidopa (about 50 minutes alone)",
+   "notes": [
+    "CR levodopa is less bioavailable than immediate-release, so switching may need about 10% more, sometimes up to 30%.",
+    "ODT contains phenylalanine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Sinemet tablets label, DailyMed (revised 7/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b17b028-964a-473c-823d-81423535bd66",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sinemet prescribing information, Organon (revised 7/2026)",
+    "url": "https://www.organon.com/product/usa/pi_circulars/s/sinemet/sinemet_pi.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sinemet CR label, DailyMed (revised 12/2020)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setid=69e575b9-f8a5-494f-b736-2520ef505cb0",
+    "date": "2026-12"
+   },
+   {
+    "label": "Carbidopa–levodopa ODT label, DailyMed (revised 6/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=48e0f2ec-b217-4c25-a71c-20e173d05edb",
+    "date": "2026-12"
+   },
+   {
+    "label": "Dhivy label, FDA (2022)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/214869Orig1s000lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Rytary prescribing information, Drugs.com copy (revised 3/2026)",
+    "url": "https://drugs.com/pro/rytary.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Crexont label, FDA (revised 5/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217186s008lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Duopa label, FDA (2015)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/203952s000lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vyalev prescribing information (revised 3/2026)",
+    "url": "https://www.rxabbvie.com/pdf/vyalev_pi.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Inbrija prescribing information, Drugs.com copy (revised 7/2026)",
+    "url": "https://Drugs.com/pro/inbrija.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Feldman et al. 2022: management of drug-induced parkinsonism",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9789682",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "promethazine",
+  "name": "Promethazine",
+  "cls": "sideeffect",
+  "group": "ah",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Phenergan",
+    "Promethegan"
+   ],
+   "ph": []
+  },
+  "summary": "Very sedating phenothiazine antihistamine, also given IM with haloperidol for rapid tranquillisation. **Never under age 2**; injections can cause gangrene.",
+  "mechanism": "**H1 antagonist** of the phenothiazine family with strong antimuscarinic effects; it can also cause extrapyramidal effects and NMS.",
+  "ind": [
+   "sleep"
+  ],
+  "indications": {
+   "approved": [
+    "Sedation (including before and after surgery and in labour), age 2 and over",
+    "Allergic conditions; adjunct in anaphylaxis",
+    "Nausea and vomiting, motion sickness, add-on to pain relief after surgery"
+   ],
+   "other": [
+    "Rapid tranquillisation: **IM haloperidol plus IM promethazine** (off-label; Cochrane 2016 and NICE NG10)"
+   ]
+  },
+  "boxed": [
+   "**Under 2 years: contraindicated** because of fatal respiratory depression. Use caution at 2 and over.",
+   "Injection: **severe tissue injury and gangrene** by any parenteral route. Deep IM preferred. IV above 1 mg/mL, intra-arterial and subcutaneous injection are contraindicated."
+  ],
+  "forms": "Tablets 12.5, 25, 50 mg. Oral solution 6.25 mg/5 mL. Suppositories 12.5, 25 mg. Injection 25, 50 mg/mL",
+  "dose": {
+   "start": "Sedation, adults: 25 to 50 mg",
+   "titration": "No titration schedule; use the lowest dose that works",
+   "range": "Allergy: 25 mg at bedtime or 6.25 to 12.5 mg three times daily. Nausea: 12.5 to 25 mg every 4 to 6 hours. Motion sickness: 25 mg twice daily",
+   "max": "No general daily maximum established (injection in labour: 100 mg in 24 hours)",
+   "notes": [
+    "**Rapid tranquillisation (off-label):** trials used haloperidol 5 to 10 mg with promethazine 25 to 50 mg, both IM.",
+    "NICE NG10: with evidence of cardiovascular disease (including a long QT) or no ECG on record, avoid the combination and use IM lorazepam instead.",
+    "**IV only if unavoidable:** dilute in 0.9% sodium chloride to no more than 1 mg/mL, infuse over 20 to 40 minutes through a large vein (ideally central), never hand or wrist. Stop if it hurts.",
+    "Children 2 and over: oral sedation 12.5 to 25 mg; nausea 0.5 mg per lb (about 1.1 mg/kg) per dose; injection no more than half the adult dose.",
+    "Reduce the dose from about age 60."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate studies. Use within 2 weeks of delivery may impair the newborn's platelet function.",
+   "lactation": "Not known whether it passes into milk.",
+   "renal": "No label dose adjustment.",
+   "hepatic": "No label dose adjustment; cleared by the liver.",
+   "elderly": "Reduce the dose; more prone to sedation and excitation.",
+   "pediatric": "**Contraindicated under 2.** Excess doses have caused hallucinations, convulsions and sudden death."
+  },
+  "effects": {
+   "common": [
+    "**Drowsiness**, dizziness, confusion",
+    "Dry mouth, blurred vision, tachycardia",
+    "Blood pressure changes, photosensitivity, nausea"
+   ],
+   "serious": [
+    "**Respiratory depression** and apnoea",
+    "**Tissue necrosis and gangrene** after injection",
+    "NMS and extrapyramidal reactions",
+    "Lowered seizure threshold",
+    "Low white cells including agranulocytosis; cholestatic jaundice",
+    "Paradoxical excitement, hallucinations",
+    "Sulfite allergy (injection)"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "H",
+   "sedation": "H",
+   "cardiac": "M",
+   "psych": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Breathing and level of sedation, especially with other sedatives",
+   "Injection or infusion site: pain, burning, swelling",
+   "After rapid tranquillisation: vital signs; ECG status for haloperidol",
+   "Temperature and rigidity (NMS)",
+   "Blood count if infection signs appear"
+  ],
+  "interactions": [
+   "**Contraindicated:** age under 2, coma, phenothiazine hypersensitivity; asthma and other lower airway symptoms (tablet label).",
+   "**Alcohol, sedatives, opioids:** more sedation; cut barbiturates at least by half and opioids by 25 to 50%.",
+   "**Anticholinergics** add effects; caution also in narrow-angle glaucoma, prostate enlargement and bowel or bladder obstruction.",
+   "**MAOIs** can increase extrapyramidal effects.",
+   "**Do not use adrenaline** for promethazine-related hypotension.",
+   "Avoid in COPD and sleep apnoea.",
+   "May upset pregnancy tests and raise blood glucose."
+  ],
+  "pk": {
+   "half": "About 10 hours IM (9 to 16 hours IV)",
+   "notes": [
+    "Onset about 20 minutes IM, 5 minutes IV; effect usually 4 to 6 hours, up to 12.",
+    "Peak about 2 hours after IM; oral bioavailability only about 25%.",
+    "Can prolong the QT interval (Cookson 2018), which matters when it is given with haloperidol."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Injection labelling tightened",
+    "text": "FDA (December 2023): prefer deep IM; if IV is needed, dilute to no more than 1 mg/mL and infuse over 20 to 40 minutes.",
+    "source": "FDA safety communication, 27 December 2023"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Promethazine injection label, DailyMed (revised 12/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c525cb2c-9a01-4a9b-ad2c-08630719953d",
+    "date": "2026-12"
+   },
+   {
+    "label": "Promethazine tablets label, DailyMed (updated 3/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7a137adf-39b7-4b14-80da-c3cac9ad562a",
+    "date": "2026-12"
+   },
+   {
+    "label": "Promethazine oral solution label, DailyMed (updated 2/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32022e66-6f76-430a-8ad2-1e9e2872fee1",
+    "date": "2026-12"
+   },
+   {
+    "label": "Promethegan suppositories label, Drugs.com copy (issued 3/2020)",
+    "url": "https://www.drugs.com/pro/promethegan.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA: labeling updates for promethazine injection (27 December 2023)",
+    "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-requires-updates-labeling-promethazine-hydrochloride-injection-products",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane 2016: haloperidol plus promethazine for psychosis-induced aggression",
+    "url": "https://www.cochrane.org/evidence/CD005146_haloperidol-plus-promethazine-psychosis-induced-aggression",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane review CD005146, full text (trial doses)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6464403",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cookson 2018: rapid tranquillisation and NICE NG10, BJPsych Advances",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EE970FE23792875F2F3A7F71ACE17705/S2056467818000257a.pdf/rapid-tranquillisation-the-science-and-advice.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE NG10: violence and aggression, recommendations",
+    "url": "https://www.nice.org.uk/guidance/ng10/chapter/Recommendations",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "metoprolol",
+  "name": "Metoprolol",
+  "cls": "anxiolytics",
+  "group": "beta",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Lopressor",
+    "Toprol-XL",
+    "Kapspargo Sprinkle"
+   ],
+   "ph": []
+  },
+  "summary": "Beta-1 selective blocker for heart disease and blood pressure. Psychiatric use is limited: weak evidence in antipsychotic akathisia, where propranolol is better studied. **Do not stop suddenly.**",
+  "mechanism": "**Beta-1 selective adrenergic antagonist** that slows the heart and lowers blood pressure. Selectivity is lost as levels rise.",
+  "ind": [
+   "akathisia"
+  ],
+  "indications": {
+   "approved": [
+    "Tartrate: hypertension, angina, after myocardial infarction (adults)",
+    "Succinate ER: hypertension (age 6 and over), angina, heart failure",
+    "No psychiatric indication"
+   ],
+   "other": [
+    "Antipsychotic akathisia (off-label): small studies only; Cochrane (2004) found too little data to recommend beta-blockers. **Propranolol has the stronger evidence**"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tartrate tablets 25, 50, 100 mg; IV injection. Succinate ER tablets and sprinkle capsules 25, 50, 100, 200 mg",
+  "dose": {
+   "start": "Hypertension: tartrate 100 mg a day (single or divided); succinate 25 to 100 mg once daily",
+   "titration": "Raise at weekly or longer intervals by heart rate and blood pressure",
+   "range": "Tartrate 100 to 450 mg a day for hypertension. No established psychiatric dose",
+   "max": "Tartrate 450 mg a day (hypertension); succinate above 400 mg a day not studied",
+   "notes": [
+    "**Never stop abruptly: taper over 1 to 2 weeks**; angina or myocardial infarction can follow. Restart if angina returns. Older labels carried this as a boxed warning; current ones list it first among the warnings.",
+    "Take tartrate with or straight after food.",
+    "Succinate is once daily; the tablet may be split but not crushed or chewed.",
+    "Heart failure (succinate): start 12.5 or 25 mg daily and double every 2 weeks, up to 200 mg.",
+    "**Tartrate and succinate are different release forms**; do not swap without checking the schedule."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Crosses the placenta: watch the newborn for low heart rate, low blood pressure and low glucose.",
+   "lactation": "Small amounts in milk (0.5 to 2% of maternal dose); watch the infant for bradycardia and hypoglycaemia.",
+   "renal": "No dose change.",
+   "hepatic": "Start low and raise slowly; levels can rise a lot.",
+   "elderly": "Start low.",
+   "pediatric": "Tartrate not established. Succinate for hypertension from age 6: 1 mg/kg once daily, first dose no more than 50 mg."
+  },
+  "effects": {
+   "common": [
+    "Tiredness, dizziness (about 10%)",
+    "**Depression** (about 5%), diarrhoea, itch or rash",
+    "Bradycardia, breathlessness, cold hands and feet, hypotension"
+   ],
+   "serious": [
+    "**Rebound angina or MI** on abrupt stop",
+    "Heart block, worsening heart failure",
+    "Bronchospasm",
+    "Hidden signs of **hypoglycaemia** or thyrotoxicosis",
+    "Overdose: bradycardia, hypotension, cardiogenic shock"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "dependence": "N",
+   "overdose": "H",
+   "cognitive": "L",
+   "onset": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Heart rate and blood pressure before and during treatment",
+   "Signs of heart failure and wheeze",
+   "Glucose in diabetes",
+   "Mood"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to metoprolol; severe bradycardia, second or third degree heart block, cardiogenic shock, decompensated heart failure, sick sinus syndrome without a pacemaker. IV in myocardial infarction also: heart rate under 45, PR interval 0.24 s or more, systolic BP under 100.",
+   "**Fluoxetine and paroxetine** (strong CYP2D6 inhibitors, also quinidine, propafenone) can double metoprolol levels. **Bupropion** also raises them; the dose may need lowering.",
+   "**MAOIs** and reserpine: additive hypotension and bradycardia.",
+   "**Clonidine, diltiazem, verapamil, digitalis:** bradycardia. Stop the beta-blocker several days before tapering clonidine.",
+   "Adrenaline may work less well in anaphylaxis."
+  ],
+  "pk": {
+   "half": "Tartrate 3 to 4 hours (7 to 9 in CYP2D6 poor metabolisers); succinate ER 3 to 7 hours",
+   "notes": [
+    "Cleared mainly by liver **CYP2D6**; tartrate bioavailability about 50%.",
+    "Poor metabolisers have much higher levels and lose beta-1 selectivity."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Wellbutrin XL label, FDA (revised 11/2025): bupropion raises metoprolol levels",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021515s049lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lopressor label, FDA (revised 9/2023)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/017963Orig1s076lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Toprol-XL label, FDA (3/2023)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019962s050s052lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Toprol-XL prescribing information, Drugs.com copy (revised 2/2025)",
+    "url": "https://drugs.com/pro/toprol-xl.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Metoprolol tartrate tablets label, DailyMed (revised 2024 to 2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b0b19b1-4c3c-4ecb-8153-8c58ba29e5ee",
+    "date": "2026-12"
+   },
+   {
+    "label": "Kapspargo Sprinkle label, FDA (2023)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/210428s006lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Akathisia treatment review, Psychopharmacology Bulletin 2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8374932",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane 2004: central-acting beta-blockers for akathisia",
+    "url": "https://www.cochrane.org/evidence/CD001946_central-action-beta-blockers-versus-placebo-neuroleptic-induced-acute-akathisia",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lopressor injection prescribing information, Drugs.com copy (updated 3/2025)",
+    "url": "https://www.drugs.com/pro/lopressor-injection.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "liothyronine",
+  "name": "Liothyronine (T3)",
+  "cls": "antidepressants",
+  "group": "augment",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Cytomel"
+   ],
+   "ph": []
+  },
+  "summary": "Thyroid hormone (T3) used off-label to **augment an antidepressant**. Never for weight loss. Watch the heart and thyroid function.",
+  "mechanism": "Synthetic **triiodothyronine (T3)**, the active thyroid hormone. How it boosts antidepressant response is not established.",
+  "ind": [
+   "mdd-adj"
+  ],
+  "indications": {
+   "approved": [
+    "Hypothyroidism: replacement therapy, adults and children",
+    "Well-differentiated thyroid cancer: adjunct to surgery and radioiodine",
+    "Diagnostic agent in thyroid suppression tests"
+   ],
+   "other": [
+    "**Augmenting an antidepressant in major depression (OFF-LABEL)**: CANMAT 2023 keeps it second-line. The supporting trials are old, small and added it to tricyclics only.",
+    "STAR*D, after two failed treatments: remission 24.7% with T3 and 15.9% with lithium (difference not significant). Fewer stopped T3 for side effects (9.6% vs 23.2%)."
+   ]
+  },
+  "boxed": [
+   "**Not for obesity or weight loss.** Normal-range doses do not reduce weight in euthyroid people. Larger doses can cause serious or life-threatening toxicity, especially with sympathomimetic amines."
+  ],
+  "forms": "Tablets 5, 25, 50 mcg",
+  "dose": {
+   "start": "Augmentation (off-label, STAR*D): 25 mcg once daily. Hypothyroidism: 25 mcg once daily",
+   "titration": "Augmentation: 50 mcg/day after 1 week. Hypothyroidism: up by 25 mcg every 1 to 2 weeks",
+   "range": "Augmentation: up to 50 mcg/day. Hypothyroidism maintenance: 25 to 75 mcg/day",
+   "max": "Augmentation trial ceiling 50 mcg/day; the label states no adult maximum for hypothyroidism",
+   "notes": [
+    "Elderly or heart disease: **start 5 mcg** and increase in 5 mcg steps.",
+    "Children (hypothyroidism): start 5 mcg, increase every 3 to 4 days.",
+    "Switching from levothyroxine: stop it, then start liothyronine at a low dose."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Hypothyroidism needs may rise: check TSH each trimester and return to the earlier dose after delivery.",
+   "lactation": "Present in human milk; weigh benefit and need.",
+   "renal": "No specific label dose guidance; thyroid hormones are cleared mainly by the kidneys.",
+   "hepatic": "No specific label dose guidance.",
+   "elderly": "Higher cardiac risk; start low. **Atrial fibrillation** is the commonest arrhythmia with overtreatment.",
+   "pediatric": "Labelled for hypothyroidism; dose by age and weight."
+  },
+  "effects": {
+   "common": [
+    "Mostly signs of too much hormone: nervousness, tremor, insomnia, headache, diarrhoea"
+   ],
+   "serious": [
+    "Arrhythmias, myocardial infarction",
+    "Acute adrenal crisis if adrenal insufficiency is untreated",
+    "Lower bone density with over-replacement",
+    "Worse glucose control in diabetes",
+    "Hypersensitivity: rash, urticaria, angioedema",
+    "Children: pseudotumor cerebri, slipped capital femoral epiphysis"
+   ]
+  },
+  "profile": {
+   "sedation": "N",
+   "weight": "N",
+   "sexual": "N",
+   "ach": "N",
+   "ortho": "N",
+   "qtc": "L",
+   "overdose": "M",
+   "interact": "L"
+  },
+  "monitoring": [
+   "**TSH** and thyroid levels before and during augmentation",
+   "Pulse, rhythm and heart symptoms, especially in older or cardiac patients",
+   "Glucose in diabetes",
+   "Bone health with long-term over-replacement"
+  ],
+  "interactions": [
+   "**Contraindicated:** uncorrected adrenal insufficiency.",
+   "**Tricyclics and tetracyclics:** effects of both may rise, with arrhythmia risk.",
+   "**Ketamine:** marked hypertension and tachycardia can occur.",
+   "**Sympathomimetics:** stronger effects and risk of coronary insufficiency.",
+   "**Sertraline** may increase the thyroid hormone requirement.",
+   "Oral anticoagulants: stronger effect; dose may need lowering.",
+   "Insulin and antidiabetics: needs may rise. Digitalis: effect may fall.",
+   "Phenobarbital and rifampicin raise requirements. Amiodarone, glucocorticoids and propranolol above 160 mg/day lower T3.",
+   "Bile acid sequestrants and ion exchange resins: take liothyronine at least 4 hours before.",
+   "Oestrogens raise thyroid-binding globulin and affect test results."
+  ],
+  "pk": {
+   "half": "About 2.5 days",
+   "notes": [
+    "About 95% absorbed within 4 hours.",
+    "Not firmly bound to serum proteins."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Cytomel label, DailyMed (revised 4/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51452b31-ff68-4e0c-b982-c15502ebf1d3",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cytomel label, Pfizer (revised 4/2025)",
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=703",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT 2023 update on major depressive disorder",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nierenberg et al., lithium vs T3 augmentation (STAR*D), Am J Psychiatry 2006",
+    "url": "https://ajp.psychiatryonline.org/doi/10.1176/ajp.2006.163.9.1519",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "name": "Sildenafil",
+  "cls": "sexual",
+  "group": "pde5",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Viagra",
+    "Revatio"
+   ],
+   "ph": []
+  },
+  "summary": "PDE5 inhibitor for erectile dysfunction (Viagra) and pulmonary arterial hypertension (Revatio). **Never with nitrates.** Used off-label for antidepressant sexual dysfunction.",
+  "mechanism": "**PDE5 inhibitor**: slows cGMP breakdown, strengthening nitric oxide-driven smooth muscle relaxation.",
+  "ind": [
+   "ed",
+   "ssri",
+   "other"
+  ],
+  "indications": {
+   "approved": [
+    "Viagra: erectile dysfunction (not for women or children)",
+    "Revatio: pulmonary arterial hypertension (WHO Group I) in adults and children 1 to 17"
+   ],
+   "other": [
+    "**Antidepressant (SRI) sexual dysfunction (OFF-LABEL)**, depression in remission. Men (6-week RCT): much or very much improved in 54.5% vs 4.4% on placebo.",
+    "Women (8-week RCT): no improvement in 28% vs 73% on placebo."
+   ]
+  },
+  "boxed": [],
+  "forms": "Viagra tablets 25, 50, 100 mg. Revatio tablets 20 mg, injection 10 mg/12.5 mL. An oral suspension 10 mg/mL is in earlier Revatio labels",
+  "dose": {
+   "start": "Viagra: 50 mg about 1 hour before sex. Revatio adults: 20 mg three times a day",
+   "titration": "Viagra: raise to 100 mg or lower to 25 mg by response and tolerance",
+   "range": "Viagra: 25 to 100 mg as needed. Revatio: 20 to 80 mg three times a day",
+   "max": "Viagra: once a day, 100 mg. Revatio adults: 80 mg three times a day",
+   "notes": [
+    "Viagra can be taken 30 minutes to 4 hours before sex.",
+    "**Start Viagra at 25 mg** if over 65, hepatic impairment, CrCl under 30, strong CYP3A4 inhibitor, erythromycin or alpha-blocker.",
+    "**Ritonavir:** 25 mg, no more than 25 mg in 48 hours.",
+    "SRI sexual dysfunction trials: 50 mg, adjustable to 100 mg.",
+    "Revatio IV: 10 mg bolus three times a day.",
+    "Revatio children (oral, three times a day): 20 to 45 kg 20 mg; over 45 kg 20 mg, up to 40 mg. The current label gives no dose under 20 kg."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Limited data show no clear link with major birth defects or miscarriage (Revatio).",
+   "lactation": "Sildenafil and its active metabolite reach breast milk; limited data.",
+   "renal": "Viagra: CrCl under 30 about doubles exposure; start 25 mg. Revatio: no adjustment.",
+   "hepatic": "Viagra: start 25 mg. Revatio: no adjustment if mild or moderate; severe not studied.",
+   "elderly": "Over 65: exposure is higher; consider 25 mg (Viagra).",
+   "pediatric": "Viagra not indicated. Revatio from age 1; deaths rose with dose in long-term paediatric data (label: likely disease progression)."
+  },
+  "effects": {
+   "common": [
+    "Headache (Viagra 16 to 28% vs 7%, dose-related)",
+    "Flushing (10 to 19% vs 2%)",
+    "Dyspepsia (3 to 17%)",
+    "Abnormal vision (11% at 100 mg)",
+    "Nasal congestion, back pain, muscle pain, dizziness"
+   ],
+   "serious": [
+    "**Priapism**: urgent care if an erection lasts over 4 hours",
+    "**Sudden vision loss** (possible NAION): stop and seek care",
+    "Sudden hearing loss",
+    "Hypotension",
+    "Cardiac events linked to sexual activity"
+   ]
+  },
+  "profile": {
+   "cardiac": "M",
+   "interact": "H",
+   "ae": "M",
+   "burden": "L"
+  },
+  "monitoring": [
+   "**Ask about nitrates** (including recreational nitrites) and riociguat before every prescription",
+   "Cardiac fitness for sexual activity",
+   "Blood pressure with antihypertensives or alpha-blockers",
+   "Vision, hearing and prolonged erections"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to sildenafil.",
+   "**Contraindicated:** nitrates or nitric oxide donors in any form, regular or intermittent. No safe interval after a dose is established.",
+   "**Contraindicated:** riociguat and other guanylate cyclase stimulators.",
+   "**Alpha-blockers:** additive hypotension. Be stable on the alpha-blocker first, then start 25 mg.",
+   "**Ritonavir** raises exposure 11-fold. Other strong CYP3A inhibitors: start Viagra low; **not recommended with Revatio**.",
+   "CYP3A inducers such as bosentan lower levels.",
+   "Do not combine with another PDE5 inhibitor.",
+   "Antihypertensives (e.g. amlodipine): extra blood pressure fall.",
+   "Heart caution: heart attack, stroke or serious arrhythmia in the past 6 months; BP below 90/50 or above 170/110; heart failure; unstable angina."
+  ],
+  "pk": {
+   "half": "About 4 hours (parent and active metabolite)",
+   "notes": [
+    "Peak at 30 to 120 minutes fasting; a high-fat meal delays it by about 60 minutes.",
+    "Mainly CYP3A4, some CYP2C9. Protein binding about 96%."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Viagra label, Pfizer (revised 12/2017)",
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652",
+    "date": "2026-12"
+   },
+   {
+    "label": "Revatio tablets and injection label, FDA (revised 12/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021845s030lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Revatio tablets, suspension and injection label, FDA (revised 10/2024)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203109s019lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nurnberg et al., sildenafil for SRI sexual dysfunction in men, RCT (2003)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12503977/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nurnberg et al., JAMA 2008 trial in women (summary)",
+    "url": "https://www.sciencedaily.com/releases/2008/07/080722162119.htm",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "name": "Armodafinil",
+  "cls": "stimulants",
+  "group": "wake",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Nuvigil"
+   ],
+   "ph": []
+  },
+  "summary": "Wake-promoting drug (R-modafinil) for sleepiness in narcolepsy, sleep apnoea and shift work. **Stop at the first rash.** Weakens hormonal contraception.",
+  "mechanism": "**R-enantiomer of modafinil**, a wakefulness-promoting agent. The exact mechanism of its wake effect is not established.",
+  "ind": [
+   "narcolepsy",
+   "osa",
+   "shift"
+  ],
+  "indications": {
+   "approved": [
+    "Excessive sleepiness in adults from obstructive sleep apnoea, narcolepsy or shift work disorder. In sleep apnoea it treats sleepiness, not the obstruction: optimise CPAP first."
+   ],
+   "other": [
+    "**Adjunct for bipolar I depression (OFF-LABEL, weak evidence)**: an 8-week trial of 150 mg/day missed its primary outcome, though some secondary outcomes improved. Development stopped after two of three trials failed."
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 50, 150, 200, 250 mg (Schedule IV controlled drug in the US)",
+  "dose": {
+   "start": "150 mg once daily: morning (apnoea, narcolepsy) or about 1 hour before the shift (shift work)",
+   "titration": "No label titration schedule",
+   "range": "Apnoea and narcolepsy: 150 to 250 mg/day. Shift work: 150 mg",
+   "max": "250 mg/day",
+   "notes": [
+    "In sleep apnoea, doses above 150 mg add no consistent benefit.",
+    "**Severe hepatic impairment:** reduce the dose.",
+    "Older adults: consider a lower dose."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Human data are insufficient. Growth restriction and miscarriage have been reported with armodafinil or modafinil; animal studies show developmental toxicity. Registry: 1-866-404-4106.",
+   "lactation": "No human data.",
+   "renal": "Severe renal failure barely changed modafinil levels, but an acid metabolite rose about 9-fold.",
+   "hepatic": "Severe impairment: reduce dose (cirrhosis roughly halves clearance).",
+   "elderly": "Clearance may be lower; use lower doses and monitor.",
+   "pediatric": "Not established or approved; serious rash seen with modafinil in children."
+  },
+  "effects": {
+   "common": [
+    "Headache (17% vs 9%; 23% at 250 mg)",
+    "Nausea (7% vs 3%)",
+    "Dizziness, insomnia (5% each)",
+    "Anxiety, diarrhoea, dry mouth (4% each)"
+   ],
+   "serious": [
+    "**Stevens-Johnson syndrome or toxic epidermal necrolysis**: stop at first rash",
+    "DRESS / multiorgan hypersensitivity",
+    "Angioedema, anaphylaxis",
+    "**Psychiatric symptoms**: mania, psychosis, hallucinations, depression, aggression, suicidal ideation",
+    "Cardiovascular events"
+   ]
+  },
+  "profile": {
+   "abuse": "L",
+   "appetite": "L",
+   "insomnia": "M",
+   "cardio": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Rash** and hypersensitivity signs",
+   "Mood, psychosis, mania and suicidality, especially with a psychiatric history",
+   "Blood pressure and pulse",
+   "Persisting sleepiness and fitness to drive",
+   "Misuse; pregnancy and contraception"
+  ],
+  "interactions": [
+   "**Hormonal contraceptives:** less effective during treatment and for **1 month after**. Add a barrier or use a non-hormonal method.",
+   "**CYP3A induction:** lowers ciclosporin, midazolam, triazolam and quetiapine (about 29% at 250 mg).",
+   "**CYP2C19 inhibition:** raises phenytoin, diazepam, propranolol, omeprazole and clomipramine; lower doses may be needed.",
+   "Warfarin: check INR more often.",
+   "MAOIs: use caution.",
+   "Avoid in left ventricular hypertrophy, or mitral valve prolapse with earlier stimulant-related symptoms.",
+   "**Contraindicated:** hypersensitivity to armodafinil or modafinil."
+  ],
+  "pk": {
+   "half": "About 15 hours",
+   "notes": [
+    "Peak about 2 hours fasting; food may delay it by 2 to 4 hours.",
+    "Steady state within 7 days.",
+    "Mainly deamidation, partly CYP3A4/5; under 10% unchanged in urine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Nuvigil prescribing information, Teva (revised 12/2022)",
+    "url": "https://nuvigilpp.tevapharm.com/globalassets/nuvigil-consumer/prescribinginformation.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nuvigil SPL, FDA label",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d878aed0-ddbf-8fa1-abf7-d3e480260845/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Frye et al., adjunctive armodafinil in bipolar I depression, Int J Bipolar Disord 2015",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4556715",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "semaglutide",
+  "name": "Semaglutide",
+  "cls": "sideeffect",
+  "group": "wt",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Ozempic",
+    "Wegovy",
+    "Rybelsus"
+   ],
+   "ph": []
+  },
+  "summary": "GLP-1 agonist for diabetes (Ozempic) and weight (Wegovy), used off-label for antipsychotic weight gain. **No MTC or MEN 2.** With clozapine, watch the bowels.",
+  "mechanism": "**GLP-1 receptor agonist**: increases glucose-dependent insulin release, slows gastric emptying and reduces appetite.",
+  "ind": [
+   "weight"
+  ],
+  "indications": {
+   "approved": [
+    "**Wegovy injection:** weight reduction in obesity (age 12+) or adult overweight with a comorbidity; fewer major cardiac events in adults with heart disease and excess weight; MASH with F2 to F3 fibrosis in adults (accelerated approval)",
+    "**Wegovy tablets:** adults only, for weight and cardiac risk; not MASH",
+    "**Ozempic injection:** adult type 2 diabetes; cardiac risk reduction with heart disease; kidney and cardiac protection with chronic kidney disease",
+    "**Ozempic tablets:** adult type 2 diabetes; cardiac risk reduction if high risk"
+   ],
+   "other": [
+    "**Antipsychotic-associated weight gain (OFF-LABEL)**, unless a Wegovy indication applies. Meta-analysis of 3 trials (258 people with schizophrenia spectrum disorders, 1 or 2 mg weekly, 26 to 36 weeks): about **11.3 kg** more weight loss than placebo and HbA1c 0.37% lower. More vomiting, abdominal pain and constipation."
+   ]
+  },
+  "boxed": [
+   "**Thyroid C-cell tumours** in rodents; human relevance unknown. **Contraindicated** with personal or family history of medullary thyroid carcinoma or MEN 2."
+  ],
+  "forms": "Wegovy pens or syringes 0.25, 0.5, 1, 1.7, 2.4 mg; pen 7.2 mg; FlexTouch 9.6 mg/3 mL; tablets 1.5, 4, 9, 25 mg. Ozempic pens and syringes; tablets 1.5, 4, 9, 25 mg",
+  "dose": {
+   "start": "Wegovy or Ozempic injection: 0.25 mg weekly. Wegovy or Ozempic tablets: 1.5 mg daily",
+   "titration": "Wegovy injection: 0.5, 1, then 1.7 mg at 4-week steps, maintenance from week 17. Tablets: 4 mg after 30 days, then 9 and 25 mg at 30-day steps (Ozempic only if more glucose control is needed)",
+   "range": "Wegovy: 1.7 or 2.4 mg weekly, or 25 mg daily. Ozempic: 0.5 to 2 mg weekly, or 4 to 25 mg daily",
+   "max": "Wegovy injection 7.2 mg weekly (adults, weight). Ozempic injection 2 mg weekly. Tablets 25 mg daily",
+   "notes": [
+    "**Wegovy 7.2 mg:** only after at least 4 weeks on 2.4 mg, if more weight loss is needed.",
+    "**Tablets:** empty stomach on waking, up to 4 oz plain water, swallow whole, wait 30 minutes before food, drink or other oral drugs.",
+    "Wegovy missed injection: give if the next is more than 2 days away. After 2 or more missed, restart at a lower dose.",
+    "Ozempic missed injection: give within 5 days, otherwise skip. Missed tablet: skip.",
+    "Ozempic injection: step up after at least 4 weeks; 1 mg for chronic kidney disease.",
+    "Not mg for mg between old Rybelsus and Ozempic tablets: 3 to 1.5, 7 to 4, 14 to 9 mg."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "May harm the fetus. **Stop when pregnancy is recognised** if used for weight or cardiac risk reduction, and **2 months before** a planned pregnancy.",
+   "lactation": "Tablets: breastfeeding not recommended. Injection: no human data.",
+   "renal": "No clinically significant change in levels down to eGFR 30. Watch kidney function if vomiting or diarrhoea.",
+   "hepatic": "No clinically significant change in levels.",
+   "elderly": "Age 75 and over: more serious adverse reactions and hip or pelvis fractures (Wegovy trials).",
+   "pediatric": "Wegovy injection from age 12 for obesity. Tablets and Ozempic not established."
+  },
+  "effects": {
+   "common": [
+    "**Nausea** (Wegovy 2.4 mg 44% vs 16%)",
+    "Diarrhoea (30%), vomiting (24%), constipation (24%)",
+    "Abdominal pain, headache, fatigue, dyspepsia, dizziness",
+    "**Dysaesthesia** (22% at 7.2 mg vs 6% at 2.4 mg)"
+   ],
+   "serious": [
+    "Acute pancreatitis",
+    "Gallbladder disease",
+    "Severe gut reactions; avoid in severe gastroparesis",
+    "Acute kidney injury from dehydration",
+    "Diabetic retinopathy complications",
+    "**NAION** (sudden painless vision loss in one eye)",
+    "Aspiration under anaesthesia or deep sedation",
+    "Anaphylaxis, angioedema"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "N",
+   "cardiac": "L",
+   "psych": "N",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Weight, BMI, HbA1c or glucose",
+   "**Bowel habit**, especially on clozapine or other constipating drugs: assess before starting",
+   "Hydration and renal function",
+   "Heart rate (rises about 1 to 4 bpm)",
+   "Vision; retinopathy history",
+   "Gallbladder and pancreatitis symptoms",
+   "Mood as part of usual psychiatric care"
+  ],
+  "interactions": [
+   "**Contraindicated:** history of medullary thyroid carcinoma or MEN 2; serious hypersensitivity to semaglutide.",
+   "**Insulin or sulfonylureas:** hypoglycaemia; consider lowering them.",
+   "**Slows gastric emptying:** monitor narrow-therapeutic-index oral drugs. The tablet raised levothyroxine exposure 33%.",
+   "**Clozapine:** it can itself cause gut hypomotility and rarely obstruction, so treat constipation early.",
+   "Do not combine with another semaglutide product or GLP-1 agonist.",
+   "Tell the anaesthetist before surgery or deep sedation."
+  ],
+  "pk": {
+   "half": "About 1 week",
+   "notes": [
+    "Stays in the body 5 to 7 weeks after the last dose.",
+    "Tablet bioavailability about 1 to 2%; injection 89%.",
+    "Over 99% albumin bound; broken down by proteolysis."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Suicidality warning removed",
+    "text": "In January 2026 FDA asked for the suicidal behaviour and ideation warning to be removed from Wegovy after finding no increased risk. The Wegovy label no longer carries it.",
+    "source": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp"
+   },
+   {
+    "year": "2026",
+    "title": "NAION warning",
+    "text": "In November 2026 FDA required a NAION warning for all GLP-1 agonists. The Ozempic tablet label (12/2026) carries it; a causal link is not established.",
+    "source": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential"
+   },
+   {
+    "year": "2026",
+    "title": "Ozempic tablets 25 mg; Rybelsus formulation gone",
+    "text": "A 25 mg Ozempic tablet dose was approved in December 2026. The Rybelsus 3, 7 and 14 mg formulation is no longer distributed in the US.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032,%20213051Orig1s035ltr.pdf"
+   },
+   {
+    "year": "2026",
+    "title": "Wegovy 7.2 mg",
+    "text": "Wegovy injection now allows 7.2 mg weekly for adults needing more weight loss. Dysaesthesia is much commoner at this dose.",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wegovy injection and tablets label, DailyMed (revised 6/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
+    "date": "2026-12"
+   },
+   {
+    "label": "Wegovy label, FDA (05/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s031lbl218316s003lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ozempic injection label, DailyMed (revised 5/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ozempic tablets label, FDA (12/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Rybelsus and Ozempic tablets label, DailyMed (revised 1/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27f15fac-7d98-4114-a2ec-92494a91da98",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval letter, Ozempic tablets (2 December 2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032,%20213051Orig1s035ltr.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA safety communication, suicidality warning (January 2026)",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA safety communication, NAION (November 2026)",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential",
+    "date": "2026-12"
+   },
+   {
+    "label": "Trott et al., semaglutide in schizophrenia meta-analysis, BJPsych Open 2026",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13202607/",
+    "date": "2026-12"
+   },
+   {
+    "label": "De et al., semaglutide in psychiatric inpatients, Schizophr Bull 2026",
+    "url": "https://academic.oup.com/schizophreniabulletin/article/52/3/sbaf236/8708284",
+    "date": "2026-12"
+   },
+   {
+    "label": "Clozapine with tirzepatide: bowel obstruction case, BJPsych Open 2026",
+    "url": "https://www.cambridge.org/core/journals/bjpsych-open/article/recurrent-small-bowel-obstruction-following-combined-use-of-clozapine-and-tirzepatide-a-case-illustrating-additive-gastrointestinal-hypomotility/C90D8046ECA915C1AB5B9921E3B0E76B",
+    "date": "2026-12"
+   }
+  ]
+ }
+]

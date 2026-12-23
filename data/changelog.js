@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.3.0',
+    date: '2026-12-23',
+    title: 'Ten more drugs: phenytoin, levetiracetam, semaglutide and more',
+    items: [
+      { type: 'content', text: 'Rewritten entries with linked label sources, awaiting review: phenytoin, levetiracetam, tramadol, carbidopa–levodopa, promethazine, metoprolol, liothyronine (T3), sildenafil, armodafinil and semaglutide. Philippine formulary: tramadol injection and levodopa–carbidopa ER tablet added.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.2.9',
     date: '2026-12-23',
     title: 'Thirty more drugs reviewed',

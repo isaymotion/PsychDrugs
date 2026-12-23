@@ -85,7 +85,7 @@ window.PH_FORMULARY.general = {
   amlodipine: { forms: ['5 mg and 10 mg tablet'] },
   verapamil: { forms: ['80 mg tablet', '240 mg MR tablet', '2.5 mg/mL, 2 mL ampul (IV)'] },
   nimodipine: { forms: ['30 mg tablet'] },
-  'carbidopa-levodopa': { forms: ['levodopa 100 mg + carbidopa 25 mg tablet', 'levodopa 250 mg + carbidopa 25 mg tablet'] },
-  tramadol: { forms: ['50 mg capsule', '50 mg dispersible tablet', '100 mg, 150 mg and 200 mg MR tablet'] },
+  'carbidopa-levodopa': { forms: ['levodopa 100 mg + carbidopa 25 mg tablet', 'levodopa 250 mg + carbidopa 25 mg tablet', 'levodopa 200 mg + carbidopa 50 mg ER tablet'] },
+  tramadol: { forms: ['50 mg capsule', '50 mg dispersible tablet', '100 mg, 150 mg and 200 mg MR tablet', '50 mg/mL, 1 mL and 2 mL ampul (IM, IV, SC)'], note: 'Specialist use (PNF note 1).' },
   phenylephrine: { forms: ['2.5% eye drops, 5 mL'], note: 'Eye drops only; no injection for priapism is listed.' }
 };
