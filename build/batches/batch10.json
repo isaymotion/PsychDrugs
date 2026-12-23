@@ -4,8 +4,8 @@
   "name": "Perphenazine",
   "cls": "antipsychotics",
   "group": "fga-mid",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [],
    "ph": []
@@ -118,8 +118,8 @@
   "name": "Trifluoperazine",
   "cls": "antipsychotics",
   "group": "fga-high",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [],
    "ph": []
@@ -227,8 +227,8 @@
   "name": "Thioridazine",
   "cls": "antipsychotics",
   "group": "fga-low",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [],
    "ph": []
@@ -340,8 +340,8 @@
   "name": "Pimozide",
   "cls": "antipsychotics",
   "group": "fga-high",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Orap"
@@ -450,8 +450,8 @@
   "name": "Loxapine",
   "cls": "antipsychotics",
   "group": "fga-mid",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Loxitane",
@@ -572,8 +572,8 @@
   "name": "Iloperidone",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Fanapt"
@@ -700,8 +700,8 @@
   "name": "Lumateperone",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Caplyta"
@@ -835,8 +835,8 @@
   "name": "Pimavanserin",
   "cls": "antipsychotics",
   "group": "new",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Nuplazid"
@@ -937,8 +937,8 @@
   "name": "Xanomeline–trospium",
   "cls": "antipsychotics",
   "group": "new",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Cobenfy"
@@ -1056,8 +1056,8 @@
   "name": "Olanzapine/samidorphan",
   "cls": "antipsychotics",
   "group": "sga",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Lybalvi"

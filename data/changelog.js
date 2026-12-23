@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.2.4',
+    date: '2026-12-23',
+    title: 'Twenty more drugs reviewed',
+    items: [
+      { type: 'content', text: 'Dr. Navarro has reviewed 20 more entries: ten antipsychotics (perphenazine, trifluoperazine, thioridazine, pimozide, loxapine, iloperidone, lumateperone, pimavanserin, xanomeline–trospium, olanzapine/samidorphan) and ten sedatives, hypnotics and newer antidepressants (dextromethorphan–bupropion, zuranolone, oxazepam, temazepam, triazolam, phenobarbital, flumazenil, eszopiclone, suvorexant, lemborexant). That makes 94 reviewed drugs.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.2.3',
     date: '2026-12-23',
     title: 'Ten more drugs: sleep, sedation and newer antidepressants',

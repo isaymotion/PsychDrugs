@@ -4,8 +4,8 @@
   "name": "Dextromethorphan–bupropion",
   "cls": "antidepressants",
   "group": "newad",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Auvelity"
@@ -131,8 +131,8 @@
   "name": "Zuranolone",
   "cls": "antidepressants",
   "group": "newad",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Zurzuvae"
@@ -243,8 +243,8 @@
   ]
  },
  {
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "lai": null,
   "notes": [],
   "id": "oxazepam",
@@ -342,8 +342,8 @@
   ]
  },
  {
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "lai": null,
   "notes": [],
   "id": "temazepam",
@@ -449,8 +449,8 @@
   ]
  },
  {
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "lai": null,
   "notes": [],
   "id": "triazolam",
@@ -568,8 +568,8 @@
   ]
  },
  {
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "lai": null,
   "notes": [],
   "id": "phenobarbital",
@@ -692,8 +692,8 @@
   ]
  },
  {
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "lai": null,
   "notes": [],
   "id": "flumazenil",
@@ -804,8 +804,8 @@
   "name": "Eszopiclone",
   "cls": "hypnotics",
   "group": "z",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Lunesta"
@@ -908,8 +908,8 @@
   "name": "Suvorexant",
   "cls": "hypnotics",
   "group": "dora",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Belsomra"
@@ -1022,8 +1022,8 @@
   "name": "Lemborexant",
   "cls": "hypnotics",
   "group": "dora",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Dayvigo"
