@@ -4,8 +4,8 @@
   "name": "Phenytoin",
   "cls": "mood-stabilizers",
   "group": "otherac",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Dilantin",
@@ -155,8 +155,8 @@
   "name": "Levetiracetam",
   "cls": "mood-stabilizers",
   "group": "otherac",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Keppra",
@@ -311,8 +311,8 @@
   "name": "Tramadol",
   "cls": "substance",
   "group": "agonist",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Ultram"
@@ -447,8 +447,8 @@
   "name": "Carbidopa–levodopa",
   "cls": "sideeffect",
   "group": "da",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Sinemet",
@@ -610,8 +610,8 @@
   "name": "Promethazine",
   "cls": "sideeffect",
   "group": "ah",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Phenergan",
@@ -769,8 +769,8 @@
   "name": "Metoprolol",
   "cls": "anxiolytics",
   "group": "beta",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Lopressor",
@@ -914,8 +914,8 @@
   "name": "Liothyronine (T3)",
   "cls": "antidepressants",
   "group": "augment",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Cytomel"
@@ -1039,8 +1039,8 @@
   "name": "Sildenafil",
   "cls": "sexual",
   "group": "pde5",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Viagra",
@@ -1170,8 +1170,8 @@
   "name": "Armodafinil",
   "cls": "stimulants",
   "group": "wake",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Nuvigil"
@@ -1285,8 +1285,8 @@
   "name": "Semaglutide",
   "cls": "sideeffect",
   "group": "wt",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Ozempic",

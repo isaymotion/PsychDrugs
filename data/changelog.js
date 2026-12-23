@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.3.1',
+    date: '2026-12-23',
+    title: 'Ten more drugs reviewed; buprenorphine dose wording',
+    items: [
+      { type: 'content', text: 'Batch 15 is reviewed, so 134 drugs are now reviewed. Buprenorphine: there is no fixed maximum dose; doses above 24/6 mg were not studied in randomised trials but may suit some patients, and the old 16 mg target wording is removed.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.3.0',
     date: '2026-12-23',
     title: 'Ten more drugs: phenytoin, levetiracetam, semaglutide and more',

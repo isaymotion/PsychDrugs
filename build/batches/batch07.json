@@ -152,8 +152,8 @@
   "dose": {
    "start": "Short-acting opioids: wait for objective **moderate withdrawal**, at least 6 hours after the last use (combination labels). Suboxone film: day 1 up to 8/2 mg (start 2/0.5 or 4/1 mg, then 2 or 4 mg steps about 2 hours apart). Zubsolv: start 1.4/0.36 mg, day 1 up to 5.7/1.4 mg in 1 to 2 tablet doses 1.5 to 2 hours apart",
    "titration": "Day 2: Suboxone film up to 16/4 mg once daily (SL tablet study: 8 mg day 1, 16 mg day 2). Zubsolv day 2: single dose up to 11.4/2.9 mg. Adjust from day 3. Zubsolv steps no more than 2.9/0.71 mg",
-   "range": "Film: usual 4/1 to 24/6 mg a day, target 16/4 mg. SL tablets: 4 to 24 mg a day, target 16 mg. Zubsolv: usual 2.9/0.71 to 17.2/4.2 mg a day",
-   "max": "Doses above 24/6 mg (film) or 17.2/4.2 mg (Zubsolv) were not studied in randomised trials and showed no advantage. Injections: see below",
+   "range": "Film: usual 4/1 to 24/6 mg a day. SL tablets: 4 to 24 mg a day. Zubsolv: usual 2.9/0.71 to 17.2/4.2 mg a day",
+   "max": "**No fixed maximum.** Doses above 24/6 mg (film) or 17.2/4.2 mg (Zubsolv) were not studied in randomised trials but may suit some patients. Injections: see below",
    "notes": [
     "**Patients on methadone or other long-acting opioids: use buprenorphine alone for induction** (the combination is not studied well enough), then change to the combination.",
     "Buprenorphine alone is preferred for induction; the combination is preferred for maintenance. Use of buprenorphine alone unsupervised is limited to patients who cannot tolerate the combination.",
@@ -310,6 +310,11 @@
    {
     "label": "Indivior: FDA approves Sublocade label changes, Feb 24, 2025",
     "url": "https://www.indivior.com/latest/news/2025/indivior-announces-fda-approval-of-label-changes-for-sublocade-injection",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA recommended labelling changes for transmucosal buprenorphine (12/2024)",
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-changes-labeling-transmucosal-buprenorphine-products-indicated-treat-opioid-use",
     "date": "2026-12"
    }
   ]
