@@ -80,8 +80,8 @@ module.exports = {
   "**Contraindicated:** serious hypersensitivity to donanemab or its excipients.",
   "**Anticoagulants, antiplatelets, thrombolytics:** use extra caution; data beyond aspirin are limited; two fatal haemorrhages followed thrombolytics.",
   "**ARIA-E:** continue if asymptomatic and mild (mild symptoms with mild MRI: clinical judgment); suspend if moderate or severe. Resume after MRI resolution and symptoms gone.",
-  "**ARIA-H:** continue only if asymptomatic and mild; otherwise suspend until stable.",
-  "Microhaemorrhages (new): mild up to 4, moderate 5 to 9, severe 10 or more. Haemorrhage over 1 cm: suspend, then decide on stopping.",
+  "**ARIA-H:** continue only if asymptomatic and mild; otherwise suspend until stable. **Severe ARIA-H: also decide whether to stop for good.**",
+  "Microhaemorrhages (new): mild up to 4, moderate 5 to 9, severe 10 or more. New areas of superficial siderosis: mild 1, moderate 2, severe more than 2. Haemorrhage over 1 cm: suspend, then decide on stopping.",
   "Infusion reaction: slow or stop; consider premedication (antihistamine, paracetamol, steroid)."
  ],
  "pk": {

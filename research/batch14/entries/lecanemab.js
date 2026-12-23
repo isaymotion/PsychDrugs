@@ -81,8 +81,8 @@ module.exports = {
   "**Thrombolytics:** a fatal brain haemorrhage occurred; exclude ARIA first.",
   "Trials excluded: more than 4 microhaemorrhages, prior haemorrhage over 1 cm, superficial siderosis, vasogenic oedema, aneurysm or vascular malformation.",
   "**ARIA-E:** continue if asymptomatic and mild on MRI (mild symptoms: clinical judgment); suspend if moderate or severe on MRI or symptoms moderate or severe.",
-  "**ARIA-H:** continue only if asymptomatic and mild; otherwise suspend. Resume only after resolution (E) or stability (H) with symptoms gone.",
-  "Microhaemorrhages (new): mild up to 4, moderate 5 to 9, severe 10 or more. Haemorrhage over 1 cm: suspend, then decide on stopping.",
+  "**ARIA-H:** continue only if asymptomatic and mild; otherwise suspend. Resume only after resolution (E) or stability (H) with symptoms gone. **Severe ARIA-H: also decide whether to stop for good.**",
+  "Microhaemorrhages (new): mild up to 4, moderate 5 to 9, severe 10 or more. New areas of superficial siderosis: mild 1, moderate 2, severe more than 2. Haemorrhage over 1 cm: suspend, then decide on stopping.",
   "Infusion reaction: slow or stop, treat; consider premedication (antihistamine, paracetamol, NSAID, steroid)."
  ],
  "pk": {

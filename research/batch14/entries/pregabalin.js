@@ -45,7 +45,7 @@ module.exports = {
    "**CrCl 15 to 30:** 25 to 150 mg/day in 1 to 2 doses.",
    "**CrCl under 15:** 25 to 75 mg once daily.",
    "**Haemodialysis:** extra dose after each 4-hour session (25 or 50 mg up to 100 or 150 mg, by daily regimen).",
-   "**Do not stop abruptly**; taper gradually (at least 1 week, often longer)."
+   "**Do not stop abruptly.** US label: taper gradually, no fixed minimum; withdrawal has occurred even after tapering over weeks or months. UK: at least 1 week from 150 to 300 mg a day, at least 3 weeks from 600 mg a day."
   ]
  },
  "lai": null,
@@ -59,7 +59,7 @@ module.exports = {
  },
  "effects": {
   "common": [
-   "**Dizziness** and **somnolence** (seizure trials about 30% and 23%, vs 8% placebo)",
+   "**Dizziness** and **somnolence** (about 30% and 23% vs 8% each on placebo, all adult trials)",
    "Dry mouth, blurred vision, poor concentration",
    "**Weight gain** (7% or more in 9% vs 2%); peripheral oedema (6% vs 2%)",
    "Euphoria (4% vs 1%)"
