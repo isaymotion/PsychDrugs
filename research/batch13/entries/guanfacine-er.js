@@ -64,7 +64,7 @@ module.exports = {
   "abuse": "N",
   "appetite": "N",
   "insomnia": "L",
-  "cardio": "M",
+  "cardio": "N",
   "interact": "M"
  },
  "monitoring": [
