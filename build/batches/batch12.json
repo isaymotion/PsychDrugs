@@ -1,0 +1,1135 @@
+[
+ {
+  "id": "dextromethorphan-bupropion",
+  "name": "Dextromethorphan–bupropion",
+  "cls": "antidepressants",
+  "group": "newad",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Auvelity"
+   ],
+   "ph": []
+  },
+  "summary": "Extended-release combination tablet for major depression and Alzheimer agitation. Check seizure, eating disorder, withdrawal and MAOI history first.",
+  "mechanism": "Dextromethorphan is an **uncompetitive NMDA antagonist and sigma-1 agonist**. Bupropion weakly blocks noradrenaline and dopamine reuptake and **inhibits CYP2D6, raising dextromethorphan levels** (half-life about 3 times longer). How the pair works in these illnesses is unclear.",
+  "ind": [
+   "mdd",
+   "ad-agitation"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder, adults",
+    "Agitation in dementia due to Alzheimer disease, adults (not for as-needed use)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Suicidal thoughts and behaviour** with antidepressants in children and young adults. Monitor every patient closely. Not approved for children."
+  ],
+  "forms": "Extended-release tablets (dextromethorphan/bupropion) 30 mg/105 mg and 45 mg/105 mg",
+  "dose": {
+   "start": "Depression: 45/105 mg once in the morning. Alzheimer agitation: 30/105 mg once in the morning",
+   "titration": "Depression: 45/105 mg twice a day from day 4. Agitation: 30/105 mg twice a day from day 8, then up to 45/105 mg twice a day from day 15, as tolerated",
+   "range": "45/105 mg twice a day (depression); 30/105 to 45/105 mg twice a day (agitation)",
+   "max": "**No more than 2 doses a day**, at least 8 hours apart",
+   "notes": [
+    "Swallow whole: do not crush, divide or chew. With or without food.",
+    "**Moderate renal impairment (eGFR 30 to 59), strong CYP2D6 inhibitor or CYP2D6 poor metaboliser:** depression 45/105 mg once a day only; agitation 30/105 mg once a day, up to 45/105 mg once a day from day 8.",
+    "**MAOIs:** leave at least 14 days in either direction.",
+    "Before starting: check blood pressure, screen for bipolar history, and look for other medicines containing bupropion or dextromethorphan."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Not recommended**; animal data suggest fetal harm. Stop if pregnancy occurs. Human first-trimester bupropion data showed no overall rise in malformations. A pregnancy registry exists.",
+   "lactation": "**No breastfeeding** during treatment and for 5 days after the last dose. Bupropion enters milk; seizures have been reported in breastfed infants.",
+   "renal": "Moderate (eGFR 30 to 59): reduce as above. Severe (eGFR 15 to 29): not recommended.",
+   "hepatic": "No change for mild or moderate impairment. Not recommended if severe.",
+   "elderly": "No overall difference in safety or effect; watch for hyponatraemia.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Dizziness (16% vs 6% placebo in depression; 9% vs 3% in agitation)",
+    "Nausea (13% vs 9% in depression)",
+    "Somnolence (7 to 8%)",
+    "Headache, diarrhoea, dry mouth",
+    "Sexual dysfunction (6% in depression), sweating (5%)",
+    "Agitation trial: dyspepsia and fatigue (6% each)"
+   ],
+   "serious": [
+    "**Seizure** (dose related)",
+    "Raised blood pressure and hypertension",
+    "Activation of mania or hypomania; psychosis and neuropsychiatric reactions",
+    "Serotonin syndrome",
+    "Angle-closure glaucoma",
+    "Hyponatraemia",
+    "Embryo-fetal toxicity",
+    "Dizziness and falls: take fall precautions, especially with gait problems"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "N",
+   "sexual": "L",
+   "ach": "L",
+   "ortho": "L",
+   "qtc": "L",
+   "overdose": "M",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Blood pressure before starting and periodically",
+   "Mood, suicidal thoughts, mania and psychosis",
+   "Digoxin levels if on digoxin",
+   "Sodium if symptoms or older",
+   "Signs of misuse in people with a drug-abuse history",
+   "Fall risk, especially in Alzheimer disease"
+  ],
+  "interactions": [
+   "**Contraindicated:** seizure disorder; current or past **bulimia or anorexia nervosa**; **abrupt stopping of alcohol, benzodiazepines, barbiturates or antiepileptics**; MAOI use or within 14 days (including linezolid and IV methylene blue); hypersensitivity to bupropion, dextromethorphan or other ingredients.",
+   "**Strong CYP2D6 inhibitors:** use the reduced dose.",
+   "**Strong CYP2B6 inducers:** avoid.",
+   "Care with other serotonergic drugs, drugs that lower the seizure threshold, and dopaminergic drugs (levodopa, amantadine).",
+   "Can affect CYP2D6 substrates; may lower digoxin levels.",
+   "Minimise or avoid alcohol.",
+   "Urine immunoassay may give a **false-positive for amphetamines**."
+  ],
+  "pk": {
+   "half": "Dextromethorphan about 22 hours (with bupropion); bupropion about 15 hours",
+   "notes": [
+    "Active bupropion metabolites: hydroxybupropion about 35 hours, erythrohydroxybupropion about 44 hours, threohydroxybupropion about 33 hours.",
+    "Peak: dextromethorphan about 3 hours, bupropion about 2 hours.",
+    "Oral use only: seizures and deaths reported when bupropion is snorted or injected."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Approved for Alzheimer agitation",
+    "text": "FDA added agitation due to Alzheimer dementia in adults on April 30, 2026.",
+    "source": "https://fda.gov/news-events/press-announcements/fda-approves-first-non-antipsychotic-drug-treat-agitation-associated-dementia"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Auvelity prescribing information (FDA, revised 4/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215430s009s018lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA press release: Auvelity for Alzheimer agitation (April 30, 2026)",
+    "url": "https://fda.gov/news-events/press-announcements/fda-approves-first-non-antipsychotic-drug-treat-agitation-associated-dementia",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "zuranolone",
+  "name": "Zuranolone",
+  "cls": "antidepressants",
+  "group": "newad",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Zurzuvae"
+   ],
+   "ph": []
+  },
+  "summary": "Oral 14-day course for postpartum depression in adults. Sedating: **no driving for 12 hours after each dose**. Schedule IV.",
+  "mechanism": "Neuroactive steroid that acts as a **positive modulator of GABA-A receptors**. Cleared mainly by CYP3A4.",
+  "ind": [
+   "ppd"
+  ],
+  "indications": {
+   "approved": [
+    "Postpartum depression, adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Impaired driving and hazardous activities:** do not drive or do hazardous tasks until at least 12 hours after each dose, for the whole 14-day course. Patients may not be able to judge their own impairment."
+  ],
+  "forms": "Capsules 20, 25, 30 mg",
+  "dose": {
+   "start": "50 mg once in the evening, **with fat-containing food**",
+   "titration": "None. Consider reducing to 40 mg if CNS depressant effects occur",
+   "range": "30 to 50 mg each evening for 14 days",
+   "max": "50 mg a day; one 14-day course (longer use in a course not established)",
+   "notes": [
+    "Food: about 400 to 1,000 calories with 25% to 50% fat.",
+    "**30 mg** each evening with a strong CYP3A4 inhibitor, severe hepatic impairment or eGFR under 60.",
+    "Can be used alone or with an oral antidepressant.",
+    "Missed evening dose: take the next one the following evening, no extra capsules; continue until the 14-day course is complete."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "May cause fetal harm. **Effective contraception** during treatment and for 1 week after the last dose. National Pregnancy Registry for Antidepressants: 1-844-405-6185.",
+   "lactation": "Low levels in milk (study of 14 women; mean relative infant dose 0.357%). Undetectable 4 to 6 days after the last dose. No data on effects in the breastfed infant.",
+   "renal": "eGFR under 60: 30 mg. eGFR 60 to 89: no change.",
+   "hepatic": "Severe (Child-Pugh C): 30 mg. Mild or moderate: no change.",
+   "elderly": "No experience in older adults.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "**Somnolence** (36% vs 6% placebo at 50 mg)",
+    "Dizziness (13% vs 9%)",
+    "Diarrhoea (6%)",
+    "Fatigue (5%)",
+    "Urinary tract infection (5% vs 4%)"
+   ],
+   "serious": [
+    "Driving impairment",
+    "CNS depression: marked somnolence and confusion",
+    "Suicidal thoughts and behaviour (watch those 24 and younger)",
+    "Embryo-fetal toxicity",
+    "Abuse potential comparable to alprazolam"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "weight": "N",
+   "sexual": "N",
+   "ach": "N",
+   "ortho": "N",
+   "qtc": "N",
+   "overdose": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Somnolence and confusion; confirm no driving within 12 hours of a dose",
+   "Mood and suicidal thoughts",
+   "Pregnancy status and contraception",
+   "History of substance misuse"
+  ],
+  "interactions": [
+   "**Contraindicated:** none listed in the label.",
+   "**Alcohol, benzodiazepines, opioids, tricyclics:** additive CNS depression; consider a lower dose if unavoidable.",
+   "**Strong CYP3A4 inhibitors:** 30 mg. Moderate inhibitors: no change.",
+   "**CYP3A4 inducers:** avoid."
+  ],
+  "pk": {
+   "half": "About 19.7 to 24.6 hours",
+   "notes": [
+    "Peak at 5 to 6 hours.",
+    "Food raises exposure a lot: take it with a fat-containing meal every time.",
+    "Stopping after 6 to 7 days of 50 mg in healthy people caused mild to moderate symptoms, including insomnia, palpitations, poor appetite, nightmares, nausea, sweating and paranoia."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "First oral drug for postpartum depression",
+    "text": "FDA approved zuranolone on August 4, 2023.",
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-treatment-postpartum-depression"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Zurzuvae FDA label (FDALabel, effective 6/2026)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/f18e53b0-d0bb-422d-8de7-ab64b7292b29/spl-doc?hl",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA press release: Zurzuvae approval (2023)",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-treatment-postpartum-depression",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "status": "draft",
+  "reviewed": null,
+  "lai": null,
+  "notes": [],
+  "id": "oxazepam",
+  "name": "Oxazepam",
+  "cls": "anxiolytics",
+  "group": "bzd",
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Oral benzodiazepine for anxiety and alcohol withdrawal; cleared by glucuronide conjugation to an inactive metabolite.",
+  "mechanism": "**Benzodiazepine**: enhances GABA-A receptor inhibition. It is turned into a single major **inactive glucuronide** that leaves in the urine.",
+  "ind": [
+   "anxiety",
+   "alcohol"
+  ],
+  "indications": {
+   "approved": [
+    "Anxiety disorders, or short-term relief of anxiety symptoms",
+    "Anxiety associated with depression",
+    "Anxiety, tension, agitation and irritability in older patients",
+    "Alcohol: acute inebriation, tremulousness or withdrawal anxiety"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Opioids together:** profound sedation, respiratory depression, coma and death.",
+   "**Abuse, misuse and addiction**, which can lead to overdose or death.",
+   "**Dependence and withdrawal:** stopping suddenly or cutting fast can cause life-threatening reactions; taper gradually."
+  ],
+  "forms": "Capsules 10, 15, 30 mg",
+  "dose": {
+   "start": "Mild to moderate anxiety: 10 to 15 mg 3 or 4 times a day. Older patients: 10 mg 3 times a day",
+   "titration": "Older patients: if needed, increase cautiously to 15 mg 3 or 4 times a day",
+   "range": "Severe anxiety, agitation or anxiety with depression: 15 to 30 mg 3 or 4 times a day. **Alcohol withdrawal or acute inebriation: 15 to 30 mg 3 or 4 times a day**",
+   "max": "Highest labelled dose: 30 mg 4 times a day",
+   "notes": [
+    "**Taper** to stop or reduce. If withdrawal appears, pause the taper or go back to the last dose, then go more slowly.",
+    "Use beyond 4 months has not been studied systematically."
+   ]
+  },
+  "special": {
+   "pregnancy": "Late-pregnancy use can cause neonatal sedation (breathing depression, floppiness) and withdrawal. A pregnancy registry is available (1-866-961-2388).",
+   "lactation": "Passes into breast milk. Watch the infant for sedation, poor feeding and poor weight gain.",
+   "renal": "No specific dose adjustment given.",
+   "hepatic": "No specific dose adjustment given. Glucuronidation produces no active metabolite.",
+   "elderly": "**Start low: 10 mg 3 times a day.** Take care if a fall in blood pressure could cause cardiac problems.",
+   "pediatric": "Safety and effectiveness not established under age 6. No established dose for ages 6 to 12."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness, usually mild and early",
+    "Dizziness, vertigo, headache"
+   ],
+   "serious": [
+    "Respiratory depression and coma, especially with opioids or alcohol",
+    "Withdrawal, including seizures; protracted symptoms can last more than 12 months",
+    "Paradoxical excitement, mostly in psychiatric patients in the first 2 weeks",
+    "Amnesia",
+    "Rare: leukopenia, liver dysfunction with jaundice"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "dependence": "H",
+   "overdose": "L",
+   "cognitive": "M",
+   "onset": "L",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Abuse and dependence risk before and during treatment",
+   "Sedation and breathing, especially with opioids",
+   "Periodic blood counts and liver tests",
+   "No driving or machinery until effects are known"
+  ],
+  "interactions": [
+   "**Contraindicated:** previous hypersensitivity to oxazepam. It is also not indicated for psychoses.",
+   "**Opioids:** limit dose and duration; monitor for sedation and breathing depression.",
+   "Alcohol and other CNS depressants add to the effect."
+  ],
+  "pk": {
+   "half": "About 8.2 hours (range 5.7 to 10.9)",
+   "notes": [
+    "Peak about 3 hours after a dose.",
+    "No active metabolites."
+   ]
+  },
+  "sources": [
+   {
+    "label": "Oxazepam capsule label (Epic Pharma), DailyMed, revised 9/2025",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6d9142-3647-4591-8f84-31b61b755634",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "status": "draft",
+  "reviewed": null,
+  "lai": null,
+  "notes": [],
+  "id": "temazepam",
+  "name": "Temazepam",
+  "cls": "anxiolytics",
+  "group": "bzd-hyp",
+  "brands": {
+   "us": [
+    "Restoril"
+   ],
+   "ph": []
+  },
+  "summary": "Benzodiazepine hypnotic for short-term insomnia; cleared by conjugation, with no active metabolites.",
+  "mechanism": "**Benzodiazepine** hypnotic: enhances GABA-A receptor inhibition. Cleared by **conjugation**, leaving no active metabolites.",
+  "ind": [
+   "insomnia"
+  ],
+  "indications": {
+   "approved": [
+    "Short-term treatment of insomnia (generally 7 to 10 days) in adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Opioids together:** profound sedation, respiratory depression, coma and death.",
+   "**Abuse, misuse and addiction**, which can lead to overdose or death.",
+   "**Dependence and withdrawal:** stopping suddenly or cutting fast can cause life-threatening reactions; taper gradually."
+  ],
+  "forms": "Capsules 7.5, 15, 22.5, 30 mg",
+  "dose": {
+   "start": "15 mg at bedtime. **Elderly or debilitated: 7.5 mg**",
+   "titration": "Some patients need 7.5 mg or 30 mg. For transient insomnia, 7.5 mg may be enough to shorten sleep onset",
+   "range": "7.5 to 30 mg at bedtime",
+   "max": "Highest labelled dose: 30 mg at bedtime",
+   "notes": [
+    "**Taper** to stop or reduce. If withdrawal appears, pause or return to the last dose, then go more slowly.",
+    "If insomnia does not clear after 7 to 10 days, look for a psychiatric or medical cause."
+   ]
+  },
+  "special": {
+   "pregnancy": "Late-pregnancy use can cause neonatal sedation and withdrawal. Crosses the placenta; observational data show no clear link to major birth defects.",
+   "lactation": "Passes into breast milk. Watch the infant for sedation, poor feeding and poor weight gain.",
+   "renal": "Usual precautions; no specific dose given.",
+   "hepatic": "Usual precautions; no specific dose given.",
+   "elderly": "**Start 7.5 mg.** Oversedation, dizziness, confusion, ataxia and falls increase with larger doses.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness 9.1% (placebo 5.6%)",
+    "Headache 8.5% (placebo 9.1%)",
+    "Fatigue 4.8%, nervousness 4.6%",
+    "Lethargy 4.5%, dizziness 4.5%",
+    "Nausea 3.1%"
+   ],
+   "serious": [
+    "**Sleep-driving** and other complex sleep behaviours",
+    "Angioedema, possibly fatal: never give again",
+    "Withdrawal, including seizures",
+    "Worsening depression and suicidal thinking",
+    "Rare: amnesia, hallucinations, paradoxical agitation"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "H",
+   "overdose": "L",
+   "cognitive": "M",
+   "onset": "M",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Abuse and dependence risk before and during treatment",
+   "Sleep behaviours: strongly consider stopping after a sleep-driving episode",
+   "Mood and suicidal thinking in depressed patients",
+   "Falls in the elderly; breathing in chronic lung disease"
+  ],
+  "interactions": [
+   "**Contraindicated:** allergy to temazepam or any ingredient (from the Medication Guide; the current label shows no separate contraindications section).",
+   "**Opioids:** limit dose and duration; monitor breathing and sedation.",
+   "Alcohol, barbiturates, antipsychotics, sedatives and other CNS depressants add to the effect and raise the risk of complex behaviours.",
+   "**Diphenhydramine:** possible synergy (one term stillbirth reported after the pair; cause not proven).",
+   "Cimetidine does not meaningfully change levels."
+  ],
+  "pk": {
+   "half": "Terminal 3.5 to 18.4 hours (mean 8.8), after a short first phase of 0.4 to 0.6 hours",
+   "notes": [
+    "Peak about 1.2 to 1.6 hours after a 30 mg dose.",
+    "96% protein bound; 80 to 90% excreted in urine as conjugates."
+   ]
+  },
+  "sources": [
+   {
+    "label": "Restoril (temazepam) label, FDA, revised 1/2023",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018163s071lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Temazepam capsule label, DailyMed, updated 11/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=432252c6-648f-4c53-976c-ee271ba435bd",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "status": "draft",
+  "reviewed": null,
+  "lai": null,
+  "notes": [],
+  "id": "triazolam",
+  "name": "Triazolam",
+  "cls": "anxiolytics",
+  "group": "bzd-hyp",
+  "brands": {
+   "us": [
+    "Halcion"
+   ],
+   "ph": []
+  },
+  "summary": "Short-half-life benzodiazepine hypnotic for brief use; strong CYP3A inhibitors are contraindicated.",
+  "mechanism": "**Benzodiazepine** hypnotic: enhances GABA-A receptor inhibition. Broken down mainly by **CYP3A**, then glucuronidated.",
+  "ind": [
+   "insomnia"
+  ],
+  "indications": {
+   "approved": [
+    "Short-term treatment of insomnia (generally 7 to 10 days) in adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Opioids together:** profound sedation, respiratory depression, coma and death.",
+   "**Abuse, misuse and addiction**, which can lead to overdose or death.",
+   "**Dependence and withdrawal:** stopping suddenly or cutting fast can cause life-threatening reactions; taper gradually."
+  ],
+  "forms": "Tablets 0.125 and 0.25 mg (Halcion brand: 0.25 mg scored)",
+  "dose": {
+   "start": "0.25 mg at bedtime; 0.125 mg may be enough (for example, low body weight). **Elderly: 0.125 mg**",
+   "titration": "**0.5 mg only if a lower dose has not worked.** Elderly: 0.25 mg only if 0.125 mg has not worked",
+   "range": "0.125 to 0.25 mg at bedtime",
+   "max": "**Adults 0.5 mg a day; elderly 0.25 mg a day**",
+   "notes": [
+    "Short term (7 to 10 days). Use beyond 3 weeks needs assessment for a psychiatric or medical cause. Prescribe no more than a 1-month supply.",
+    "**Taper** to stop or reduce. If withdrawal appears, pause or return to the last dose, then go more slowly."
+   ]
+  },
+  "special": {
+   "pregnancy": "Late-pregnancy use can cause neonatal sedation and withdrawal. Observational studies show no clear link to major birth defects.",
+   "lactation": "Watch the infant for sedation, poor feeding and poor weight gain. May pump and discard during treatment and for 28 hours after a dose.",
+   "renal": "No specific dosing given.",
+   "hepatic": "No specific dosing given. Cleared by liver CYP3A.",
+   "elderly": "Higher levels from slower clearance. **Start 0.125 mg; maximum 0.25 mg.**",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness 14.0% (placebo 6.4%)",
+    "Headache 9.7%",
+    "Dizziness 7.8%",
+    "Nervousness 5.2%",
+    "Light-headedness 4.9%",
+    "Ataxia 4.6%, nausea or vomiting 4.6%"
+   ],
+   "serious": [
+    "**Sleep-driving and other complex sleep behaviours**, usually not remembered",
+    "**Anterograde amnesia**, paradoxical reactions, abnormal behaviour",
+    "Daytime anxiety, even after 10 days of use",
+    "Withdrawal, including seizures; may persist beyond 12 months",
+    "Worsening depression or insomnia",
+    "Respiratory depression and apnoea in lung disease",
+    "Falls; next-day impairment for driving",
+    "Hypersensitivity: angioedema, throat closing"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "H",
+   "overdose": "M",
+   "cognitive": "H",
+   "onset": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Abuse and dependence risk before and during treatment",
+   "Sleep behaviours: strongly consider stopping after a sleep-driving episode",
+   "Suicidal ideation in depression",
+   "Breathing in compromised lung function",
+   "Reassess if use goes beyond 3 weeks"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to triazolam or other benzodiazepines; **strong CYP3A inhibitors** (including ketoconazole, itraconazole, nefazodone, ritonavir, lopinavir, indinavir, nelfinavir, saquinavir).",
+   "**Clarithromycin: avoid.** The Halcion label only advises caution, but the FDA classes it as a strong CYP3A inhibitor, and strong inhibitors are contraindicated.",
+   "**Moderate or weak CYP3A inhibitors** (erythromycin, cimetidine): caution; consider a lower dose.",
+   "**Avoid grapefruit juice** (exposure up 48%).",
+   "Strong CYP3A inducers may make it much less effective.",
+   "Isoniazid and oral contraceptives also slow clearance.",
+   "**Opioids**, alcohol and other CNS depressants: additive sedation and breathing depression."
+  ],
+  "pk": {
+   "half": "1.5 to 5.5 hours",
+   "notes": [
+    "Peak within 2 hours.",
+    "CYP3A hydroxylation, then glucuronides."
+   ]
+  },
+  "sources": [
+   {
+    "label": "Halcion (triazolam) prescribing information, Pfizer, revised 7/2026",
+    "url": "https://labeling.pfizer.com/showlabeling.aspx?id=586",
+    "date": "2026-12"
+   },
+   {
+    "label": "Triazolam tablet label, DailyMed, revised 11/2025",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a96c618-1869-4cb6-b9f3-549e8581af72",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA: examples of drugs that interact with CYP enzymes and transporters",
+    "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "status": "draft",
+  "reviewed": null,
+  "lai": null,
+  "notes": [],
+  "id": "phenobarbital",
+  "name": "Phenobarbital",
+  "cls": "anxiolytics",
+  "group": "barb",
+  "brands": {
+   "us": [
+    "Sezaby"
+   ],
+   "ph": []
+  },
+  "summary": "Very long-acting barbiturate and enzyme inducer. US oral tablets are **unapproved**; only the neonatal IV product (Sezaby) is FDA approved.",
+  "mechanism": "**Barbiturate** sedative and anticonvulsant that enhances GABA-A inhibition. A **liver enzyme inducer**, so it lowers many other drugs.",
+  "ind": [
+   "seizure",
+   "sedwd",
+   "alcohol"
+  ],
+  "indications": {
+   "approved": [
+    "**Sezaby IV only:** neonatal seizures in term and preterm infants",
+    "**Oral tablets are not FDA approved.** Their labelling lists sedation, and generalised and partial seizures",
+    "Tablet labelling also gives barbiturate-withdrawal dosing"
+   ],
+   "other": [
+    "Alcohol withdrawal (ASAM 2020), by experienced clinicians: an option when benzodiazepines cannot be used, or added to them in severe withdrawal with close monitoring"
+   ]
+  },
+  "boxed": [
+   "**Sezaby:** with opioids, profound sedation, respiratory depression, coma and death.",
+   "**Sezaby:** dependence and life-threatening withdrawal if used longer than recommended; taper.",
+   "**Sezaby:** abuse, misuse and addiction with unapproved use in adolescents and adults.",
+   "The unapproved tablet labelling has no boxed warning, but the dependence risk still applies."
+  ],
+  "forms": "Tablets 16.2, 32.4, 64.8, 97.2 mg (unapproved). Sezaby 100 mg vial for IV use (equals 91.35 mg phenobarbital)",
+  "dose": {
+   "start": "Unapproved tablet labelling. Sedation: single dose 30 to 120 mg. Adult daytime sedation: 30 to 120 mg a day in 2 to 3 doses. Sleep: 100 to 200 mg",
+   "titration": "**Barbiturate withdrawal:** 30 mg phenobarbital for each 100 to 200 mg of the barbiturate taken, in 3 or 4 doses; then reduce by 30 mg a day (or by 10% a day) as tolerated",
+   "range": "Seizures: adults 60 to 200 mg a day; children 3 to 6 mg/kg a day",
+   "max": "Sedation: generally no more than 400 mg in 24 hours. Withdrawal substitution: **no more than 600 mg a day**",
+   "notes": [
+    "As a sleep aid it tends to stop working after about 2 weeks.",
+    "Withdrawal: an extra IM loading dose of 100 to 200 mg may be given if signs appear on day 1.",
+    "Children and infants, seizure loading: 15 to 20 mg/kg gives about 20 mcg/mL.",
+    "Neonatal barbiturate dependence: 3 to 10 mg/kg a day, then taper over about 2 weeks.",
+    "**Sezaby:** 20 mg/kg IV over 15 minutes into a large vein; a second load of 20 mg/kg (term) or 10 or 20 mg/kg (preterm); total load up to 40 mg/kg. From 8 to 12 hours after the first load: 4.5 mg/kg a day (1.5 mg/kg every 8 hours or 2.25 mg/kg every 12 hours), up to 5 days."
+   ]
+  },
+  "special": {
+   "pregnancy": "**Can harm the fetus.** Third-trimester exposure can cause neonatal withdrawal.",
+   "lactation": "Passes into milk and may build up. **Sedation, breathing depression and withdrawal** have been reported in exposed infants.",
+   "renal": "Reduce the dose.",
+   "hepatic": "Reduce the dose in liver disease. **Contraindicated in marked impairment.**",
+   "elderly": "Reduce the dose. May cause excitement, depression or confusion.",
+   "pediatric": "May cause excitement instead of sedation; linked to cognitive deficits."
+  },
+  "effects": {
+   "common": [
+    "Somnolence (about 1 to 3 in 100)",
+    "Less often: agitation, confusion, ataxia, nightmares, nausea, vomiting",
+    "Neonates (Sezaby): abnormal breathing 25%, sedation, feeding problems and low blood pressure 16% each"
+   ],
+   "serious": [
+    "**Respiratory depression**, apnoea, bradycardia, hypotension",
+    "Dependence; withdrawal with delirium, seizures, possibly death",
+    "Stevens-Johnson syndrome, toxic epidermal necrolysis, DRESS",
+    "Porphyria attacks",
+    "Liver damage; megaloblastic anaemia with chronic use",
+    "Sezaby: QT prolongation, tissue damage at the infusion site"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "H",
+   "overdose": "H",
+   "cognitive": "H",
+   "onset": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Levels:** sedated therapeutic range 5 to 40 mcg/mL; usual lethal level 100 to 200 mcg/mL",
+   "Breathing and sedation",
+   "Blood, kidney and liver tests during long use",
+   "Withdrawal signs: minor from 8 to 12 hours (anxiety, tremor, insomnia, orthostasis); convulsions or delirium may start within 16 hours",
+   "Mood and suicide risk; limit the quantity supplied",
+   "Sezaby: ECG and electrolytes in higher-risk infants"
+  ],
+  "interactions": [
+   "**Contraindicated:** barbiturate hypersensitivity; **porphyria** (manifest or latent; acute porphyrias for Sezaby); marked liver impairment; respiratory disease with obvious breathlessness or obstruction.",
+   "**Enzyme induction** (CYP3A, 2B6, 2C, UGT): lowers warfarin effect, corticosteroids, doxycycline and oestrogen contraceptives (consider another method).",
+   "Griseofulvin absorption falls; avoid the pair. Phenytoin levels vary; monitor.",
+   "**Valproate raises phenobarbital levels.** CYP2C9, 2C19, 2E1 or UGT inhibitors may also raise them; inducers lower them.",
+   "**Opioids**, alcohol and other CNS depressants add to sedation and breathing depression; MAOIs prolong the effect.",
+   "Sezaby: avoid other QT-prolonging drugs."
+  ],
+  "pk": {
+   "half": "Adults 53 to 118 hours (mean 79); children about 110 hours; neonates about 1 week (Sezaby)",
+   "notes": [
+    "Oral onset 1 hour or longer; action lasts 10 to 12 hours.",
+    "Metabolised in the liver (mainly CYP2C9); 25 to 50% leaves unchanged in urine."
+   ]
+  },
+  "sources": [
+   {
+    "label": "Phenobarbital tablet label (unapproved drug), DailyMed, updated 8/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c7189e8-949e-4ecd-bfdf-5347d4f1a387",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sezaby (phenobarbital sodium) label, DailyMed, revised 2/2025",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8c7d0402-4977-4c25-bc4b-11db91339e9a",
+    "date": "2026-12"
+   },
+   {
+    "label": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020",
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "status": "draft",
+  "reviewed": null,
+  "lai": null,
+  "notes": [],
+  "id": "flumazenil",
+  "name": "Flumazenil",
+  "cls": "anxiolytics",
+  "group": "antag",
+  "brands": {
+   "us": [
+    "Romazicon"
+   ],
+   "ph": []
+  },
+  "summary": "IV benzodiazepine antagonist to reverse sedation or overdose; **can trigger seizures**, and sedation can return.",
+  "mechanism": "**Competitive antagonist at the benzodiazepine site** of the GABA-A receptor. Also blocks non-benzodiazepine agonists such as zopiclone. Short acting.",
+  "ind": [
+   "overdose"
+  ],
+  "indications": {
+   "approved": [
+    "Adults: reversal of benzodiazepine sedation after general anaesthesia or diagnostic or therapeutic sedation",
+    "Adults: suspected benzodiazepine overdose",
+    "Children 1 to 17: reversal of benzodiazepine conscious sedation only"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Seizures**, most often after long-term benzodiazepine sedation or in overdose with serious cyclic antidepressant toxicity. Individualise the dose and be ready to manage seizures."
+  ],
+  "forms": "IV injection 0.1 mg/mL in 5 mL and 10 mL multiple-use vials",
+  "dose": {
+   "start": "**Sedation or anaesthesia:** 0.2 mg IV over 15 seconds. **Overdose:** 0.2 mg IV over 30 seconds",
+   "titration": "Sedation: after 45 more seconds give 0.2 mg, then every 60 seconds, up to 4 more times. Overdose: if no response after 30 seconds, 0.3 mg over 30 seconds; then 0.5 mg over 30 seconds every 1 minute",
+   "range": "Sedation: most respond to 0.6 to 1 mg",
+   "max": "**Sedation 1 mg. Overdose 3 mg** (partial responders up to 5 mg). **Resedation: no more than 1 mg at a time and 3 mg in any hour**",
+   "notes": [
+    "Secure the airway and IV access first. Give into a freely running infusion in a large vein.",
+    "Resedation: may repeat at 20-minute intervals.",
+    "**Children over 1 year:** 0.01 mg/kg (up to 0.2 mg) over 15 seconds, repeated at 60-second intervals up to 4 more times; total 0.05 mg/kg or 1 mg, whichever is lower.",
+    "No response 5 minutes after a total of 5 mg: benzodiazepines are unlikely to be the cause.",
+    "High risk: smallest effective dose; full effect of a dose takes 6 to 10 minutes. If tolerant or dependent, slow to 0.1 mg per minute."
+   ]
+  },
+  "special": {
+   "pregnancy": "No adequate studies; use only if the benefit justifies the risk. Not recommended in labour and delivery.",
+   "lactation": "Not known whether it passes into milk; use caution.",
+   "renal": "Kidney failure and haemodialysis do not significantly change levels.",
+   "hepatic": "Clearance falls (to 25% of normal if severe). Same first dose; **give smaller or less frequent repeats**.",
+   "elderly": "Usual flumazenil doses.",
+   "pediatric": "Conscious sedation reversal from age 1; not established under 1. Watch for resedation (7 of 60 alert children)."
+  },
+  "effects": {
+   "common": [
+    "Nausea and vomiting 11%",
+    "Dizziness 10%",
+    "Injection-site pain, sweating, headache, abnormal vision, agitation (3 to 9%)"
+   ],
+   "serious": [
+    "**Convulsions**",
+    "**Resedation** and breathing depression",
+    "Acute withdrawal in long-term benzodiazepine users, especially with rapid injection",
+    "Panic attacks in panic disorder",
+    "Deaths, mostly in seriously ill patients or mixed overdose"
+   ]
+  },
+  "profile": {
+   "sedation": "N",
+   "dependence": "N",
+   "overdose": "L",
+   "cognitive": "N",
+   "onset": "H",
+   "interact": "L"
+  },
+  "monitoring": [
+   "**Watch for resedation and breathing depression for up to 120 minutes**; overdose patients until stable",
+   "Seizures: have treatment ready",
+   "It does not reliably reverse hypoventilation: support airway and breathing",
+   "After discharge, for 24 hours: no driving or machinery, no alcohol or non-prescription drugs; give written advice"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to flumazenil or benzodiazepines; benzodiazepine given for a life-threatening condition (raised intracranial pressure, status epilepticus); signs of serious cyclic antidepressant overdose.",
+   "**Mixed overdose:** other drugs' toxicity, especially cyclic antidepressants, can emerge once the benzodiazepine is reversed.",
+   "Higher seizure risk: sedative withdrawal, recent repeated parenteral benzodiazepines, myoclonus or seizures in overdose. Not for people with epilepsy on long-term benzodiazepines.",
+   "Do not use until neuromuscular blockade has fully worn off.",
+   "Caution in head injury, ICU patients, alcohol or drug dependence."
+  ],
+  "pk": {
+   "half": "Terminal 40 to 80 minutes (children about 40 minutes)",
+   "notes": [
+    "Onset 1 to 2 minutes; peak 6 to 10 minutes. A long-acting benzodiazepine can outlast it.",
+    "About 99% metabolised by the liver; about 50% protein bound."
+   ]
+  },
+  "sources": [
+   {
+    "label": "Romazicon (flumazenil) label, FDA, 2/2007",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/020073s016lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Flumazenil injection label, DailyMed, updated 7/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56452ba8-521d-1f84-e063-6294a90af6fc",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "eszopiclone",
+  "name": "Eszopiclone",
+  "cls": "hypnotics",
+  "group": "z",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Lunesta"
+   ],
+   "ph": []
+  },
+  "summary": "Z-drug for sleep-onset and sleep-maintenance insomnia. Start 1 mg. Bitter taste, next-day impairment, complex sleep behaviours.",
+  "mechanism": "A \"Z-drug\" thought to act on **GABA-A receptor complexes at or near benzodiazepine sites**; the exact mechanism is not fully understood. Cleared by CYP3A4 and CYP2E1.",
+  "ind": [
+   "onset",
+   "maint"
+  ],
+  "indications": {
+   "approved": [
+    "Insomnia, adults (shorter time to sleep and better sleep maintenance)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Complex sleep behaviours** (sleep-walking, sleep-driving, other activities while not fully awake) can cause serious injury or death. **Stop at once** if one occurs."
+  ],
+  "forms": "Film-coated tablets 1, 2, 3 mg",
+  "dose": {
+   "start": "**1 mg** immediately before bed",
+   "titration": "May raise to 2 or 3 mg if needed",
+   "range": "1 to 3 mg once a night",
+   "max": "3 mg; **2 mg** if elderly, debilitated, severe hepatic impairment or on a potent CYP3A4 inhibitor",
+   "notes": [
+    "Take only with a **full night (7 to 8 hours)** left for sleep. Re-assess if insomnia persists after 7 to 10 days.",
+    "A heavy, high-fat meal slows absorption and may weaken sleep onset.",
+    "Lower doses may be needed with other CNS depressants.",
+    "Avoid rapid dose reduction: withdrawal effects can occur.",
+    "3 mg: warn against driving the next day. Impairment can persist to 11.5 hours, even when the patient does not feel sleepy."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Human data insufficient. Not teratogenic in animals, but rat pups showed toxicity.",
+   "lactation": "No data on presence in milk.",
+   "renal": "No dose change.",
+   "hepatic": "Mild or moderate: no change. Severe: exposure doubled, max 2 mg.",
+   "elderly": "Max 2 mg; exposure 41% higher at 65 and older.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "**Unpleasant (bitter) taste** (17% at 2 mg, 34% at 3 mg vs 3% placebo)",
+    "Headache (17 to 21% vs 13%)",
+    "Somnolence (8 to 10%)",
+    "Dry mouth",
+    "Dizziness in the elderly (6% at 2 mg)"
+   ],
+   "serious": [
+    "Complex sleep behaviours",
+    "CNS depression and next-day impairment at 2 or 3 mg",
+    "Anaphylaxis and angioedema (do not rechallenge)",
+    "Abnormal thinking and behaviour changes",
+    "Worsening depression or suicidal thoughts",
+    "Withdrawal effects"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "dependence": "M",
+   "complex": "H",
+   "onset": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Ask about complex sleep behaviours",
+   "Next-day alertness and driving, falls in older people",
+   "Mood and suicidal thoughts",
+   "Misuse and withdrawal (schedule IV)",
+   "Breathing: caution with compromised respiratory function"
+  ],
+  "interactions": [
+   "**Contraindicated:** previous complex sleep behaviour with eszopiclone; hypersensitivity to eszopiclone (anaphylaxis, angioedema).",
+   "**Alcohol and other CNS depressants:** additive impairment (olanzapine also lowered psychomotor test scores).",
+   "**Potent CYP3A4 inhibitors** (ketoconazole): max 2 mg.",
+   "**CYP3A4 inducers** (rifampicin): may reduce effect."
+  ],
+  "pk": {
+   "half": "About 6 hours (about 9 in the elderly)",
+   "notes": [
+    "Peak about 1 hour; a high-fat meal delays it by about 1 hour.",
+    "Controlled substance: schedule IV."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Lunesta label, DailyMed (revised 7/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3821f4b7-a3c8-4920-ba80-18aa96532c09",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "suvorexant",
+  "name": "Suvorexant",
+  "cls": "hypnotics",
+  "group": "dora",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Belsomra"
+   ],
+   "ph": []
+  },
+  "summary": "Orexin receptor antagonist for sleep-onset and sleep-maintenance insomnia. Contraindicated in narcolepsy. Schedule IV.",
+  "mechanism": "**Orexin receptor antagonist**: blocks orexin A and B at OX1 and OX2 receptors, thought to **suppress wake drive**. Cleared mainly by CYP3A.",
+  "ind": [
+   "onset",
+   "maint"
+  ],
+  "indications": {
+   "approved": [
+    "Insomnia with difficulty falling and/or staying asleep, adults"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Film-coated tablets 5, 10, 15, 20 mg",
+  "dose": {
+   "start": "10 mg once a night, within 30 minutes of bed",
+   "titration": "If tolerated but not effective, may increase",
+   "range": "10 to 20 mg (lowest effective dose)",
+   "max": "20 mg once a night",
+   "notes": [
+    "Take only with **at least 7 hours** left before waking.",
+    "Food can delay onset.",
+    "**Moderate CYP3A inhibitor:** 5 mg, generally not above 10 mg. **Strong inhibitor:** not recommended.",
+    "Exposure is higher in obese patients and women; weigh this before raising the dose.",
+    "Re-assess if insomnia persists after 7 to 10 days."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Data insufficient; animal effects only at high multiples of the human dose.",
+   "lactation": "Present in milk at low levels (relative infant dose under 1%). No data on effects in the breastfed infant.",
+   "renal": "No dose change.",
+   "hepatic": "Mild or moderate: no change. Severe: not studied, not recommended.",
+   "elderly": "No dose change; higher fall risk.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "**Somnolence** (7% vs 3% placebo at 15 or 20 mg)",
+    "Headache",
+    "Dizziness, dry mouth, diarrhoea",
+    "Cough, upper respiratory infection, abnormal dreams"
+   ],
+   "serious": [
+    "Daytime impairment and impaired driving (caution at 20 mg)",
+    "Worsening depression, suicidal ideation (dose related)",
+    "Complex sleep behaviours: stop",
+    "Sleep paralysis, hallucinations on falling asleep or waking, cataplexy-like symptoms",
+    "Not studied in severe sleep apnoea or severe COPD"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "dependence": "L",
+   "complex": "L",
+   "onset": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Next-day sleepiness, driving and falls",
+   "Mood and suicidal thoughts",
+   "Complex sleep behaviours and sleep paralysis",
+   "Breathing in lung disease or sleep apnoea",
+   "Digoxin levels if on digoxin"
+  ],
+  "interactions": [
+   "**Contraindicated:** narcolepsy.",
+   "**Strong CYP3A inhibitors:** not recommended. **Moderate:** 5 mg.",
+   "**Strong CYP3A inducers** (rifampin, carbamazepine, phenytoin): may reduce effect.",
+   "**Alcohol and CNS depressants:** additive; may need lower doses.",
+   "Slightly raises digoxin levels: monitor."
+  ],
+  "pk": {
+   "half": "About 12 hours",
+   "notes": [
+    "Median peak 2 hours fasted (0.5 to 6 hours).",
+    "Over 99% protein bound.",
+    "Controlled substance: schedule IV."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "DEA proposes moving to schedule V",
+    "text": "A **proposed** rule of August 11, 2026 would move orexin antagonists from schedule IV to V. No final rule found as of December 2026, so it **remains schedule IV**.",
+    "source": "https://www.federalregister.gov/documents/2026/08/11/2026-16375/schedules-of-controlled-substances-rescheduling-of-suvorexant-lemborexant-and-daridorexant-from"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Belsomra label, DailyMed (revised 3/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951",
+    "date": "2026-12"
+   },
+   {
+    "label": "Federal Register: proposed rescheduling of orexin antagonists (August 11, 2026)",
+    "url": "https://www.federalregister.gov/documents/2026/08/11/2026-16375/schedules-of-controlled-substances-rescheduling-of-suvorexant-lemborexant-and-daridorexant-from",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "lemborexant",
+  "name": "Lemborexant",
+  "cls": "hypnotics",
+  "group": "dora",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Dayvigo"
+   ],
+   "ph": []
+  },
+  "summary": "Orexin receptor antagonist for sleep-onset and sleep-maintenance insomnia. Contraindicated in narcolepsy; many CYP3A limits. Schedule IV.",
+  "mechanism": "**Orexin receptor antagonist**: blocks orexin A and B at OX1 and OX2 receptors, thought to **suppress wake drive**. Cleared mainly by CYP3A4.",
+  "ind": [
+   "onset",
+   "maint"
+  ],
+  "indications": {
+   "approved": [
+    "Insomnia with difficulty falling and/or staying asleep, adults"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Film-coated tablets 5, 10 mg",
+  "dose": {
+   "start": "5 mg once a night, right before bed",
+   "titration": "May increase according to response and tolerability",
+   "range": "5 to 10 mg",
+   "max": "10 mg once a night",
+   "notes": [
+    "Take only with **at least 7 hours** left before waking.",
+    "A meal can delay sleep onset.",
+    "**Strong or moderate CYP3A inhibitors or inducers: avoid.** Weak inhibitors: max 5 mg.",
+    "Moderate hepatic impairment: max 5 mg.",
+    "Re-assess if insomnia persists after 7 to 10 days."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No human data; animal toxicity only at high multiples of the human dose. Pregnancy registry: 1-866-961-2388.",
+   "lactation": "Passes into milk (relative infant dose under 2%). Watch the infant for sedation.",
+   "renal": "No dose change; severe impairment raises exposure and may increase somnolence.",
+   "hepatic": "**Moderate: max 5 mg. Severe: not recommended.**",
+   "elderly": "Caution above 5 mg: somnolence on 10 mg 9.8% at 65 and older vs 7.7% younger. Higher fall risk.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "**Somnolence** (10% at 10 mg, 7% at 5 mg, 1% placebo)",
+    "Headache (4.5 to 5.9% vs 3.4%)",
+    "Nightmares or abnormal dreams (2.2% at 10 mg)",
+    "Sleep paralysis (1.3 to 1.6%)"
+   ],
+   "serious": [
+    "Daytime impairment and impaired driving (seen at 10 mg)",
+    "Sleep paralysis, hallucinations, cataplexy-like symptoms",
+    "Complex sleep behaviours: stop at once",
+    "Worsening depression or suicidal thoughts",
+    "Caution with compromised breathing"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "dependence": "L",
+   "complex": "L",
+   "onset": "M",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Next-day sleepiness, driving and falls",
+   "Mood and suicidal thoughts; prescribe the fewest tablets practical",
+   "Complex sleep behaviours",
+   "Breathing in lung disease or sleep apnoea",
+   "Effect of bupropion or methadone if co-prescribed"
+  ],
+  "interactions": [
+   "**Contraindicated:** narcolepsy.",
+   "**Avoid** strong or moderate CYP3A inhibitors (itraconazole, clarithromycin, fluconazole, verapamil).",
+   "Weak CYP3A inhibitors (ranitidine, chlorzoxazone): max 5 mg.",
+   "**Avoid** strong or moderate CYP3A inducers (rifampin, carbamazepine, St John's wort, modafinil).",
+   "**Alcohol:** raises lemborexant levels; avoid.",
+   "Lowers exposure to CYP2B6 substrates (bupropion, methadone): monitor."
+  ],
+  "pk": {
+   "half": "About 17 hours (5 mg) to 19 hours (10 mg)",
+   "notes": [
+    "Peak about 1 to 3 hours.",
+    "About 94% protein bound in clinical samples.",
+    "Controlled substance: schedule IV."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "DEA proposes moving to schedule V",
+    "text": "A **proposed** rule of August 11, 2026 would move orexin antagonists from schedule IV to V. No final rule found as of December 2026, so it **remains schedule IV**.",
+    "source": "https://www.federalregister.gov/documents/2026/08/11/2026-16375/schedules-of-controlled-substances-rescheduling-of-suvorexant-lemborexant-and-daridorexant-from"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Dayvigo label, DailyMed (revised 2/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=7074cb65-77b3-45d2-8e8d-da8dc0f70bfd&type=display",
+    "date": "2026-12"
+   },
+   {
+    "label": "Federal Register: proposed rescheduling of orexin antagonists (August 11, 2026)",
+    "url": "https://www.federalregister.gov/documents/2026/08/11/2026-16375/schedules-of-controlled-substances-rescheduling-of-suvorexant-lemborexant-and-daridorexant-from",
+    "date": "2026-12"
+   }
+  ]
+ }
+]
