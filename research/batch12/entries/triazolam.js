@@ -84,8 +84,9 @@ module.exports = {
   "Reassess if use goes beyond 3 weeks"
  ],
  "interactions": [
-  "**Contraindicated:** hypersensitivity to triazolam or other benzodiazepines; **strong CYP3A inhibitors** (ketoconazole, itraconazole, nefazodone, ritonavir, lopinavir, indinavir, nelfinavir, saquinavir).",
-  "**Moderate or weak CYP3A inhibitors** (erythromycin, clarithromycin, other macrolides, cimetidine): caution; consider a lower dose.",
+  "**Contraindicated:** hypersensitivity to triazolam or other benzodiazepines; **strong CYP3A inhibitors** (including ketoconazole, itraconazole, nefazodone, ritonavir, lopinavir, indinavir, nelfinavir, saquinavir).",
+  "**Clarithromycin: avoid.** The Halcion label only advises caution, but the FDA classes it as a strong CYP3A inhibitor, and strong inhibitors are contraindicated.",
+  "**Moderate or weak CYP3A inhibitors** (erythromycin, cimetidine): caution; consider a lower dose.",
   "**Avoid grapefruit juice** (exposure up 48%).",
   "Strong CYP3A inducers may make it much less effective.",
   "Isoniazid and oral contraceptives also slow clearance.",
@@ -107,6 +108,11 @@ module.exports = {
   {
    "label": "Triazolam tablet label, DailyMed, revised 11/2025",
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a96c618-1869-4cb6-b9f3-549e8581af72",
+   "date": "2026-12"
+  },
+  {
+   "label": "FDA: examples of drugs that interact with CYP enzymes and transporters",
+   "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
    "date": "2026-12"
   }
  ]

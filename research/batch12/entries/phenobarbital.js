@@ -43,6 +43,7 @@ module.exports = {
   "range": "Seizures: adults 60 to 200 mg a day; children 3 to 6 mg/kg a day",
   "max": "Sedation: generally no more than 400 mg in 24 hours. Withdrawal substitution: **no more than 600 mg a day**",
   "notes": [
+   "As a sleep aid it tends to stop working after about 2 weeks.",
    "Withdrawal: an extra IM loading dose of 100 to 200 mg may be given if signs appear on day 1.",
    "Children and infants, seizure loading: 15 to 20 mg/kg gives about 20 mcg/mL.",
    "Neonatal barbiturate dependence: 3 to 10 mg/kg a day, then taper over about 2 weeks.",
@@ -51,7 +52,7 @@ module.exports = {
  },
  "special": {
   "pregnancy": "**Can harm the fetus.** Third-trimester exposure can cause neonatal withdrawal.",
-  "lactation": "Small amounts pass into milk; use caution.",
+  "lactation": "Passes into milk and may build up. **Sedation, breathing depression and withdrawal** have been reported in exposed infants.",
   "renal": "Reduce the dose.",
   "hepatic": "Reduce the dose in liver disease. **Contraindicated in marked impairment.**",
   "elderly": "Reduce the dose. May cause excitement, depression or confusion.",

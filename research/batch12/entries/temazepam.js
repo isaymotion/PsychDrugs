@@ -79,7 +79,7 @@ module.exports = {
   "Falls in the elderly; breathing in chronic lung disease"
  ],
  "interactions": [
-  "**Contraindicated:** allergy to temazepam or any ingredient.",
+  "**Contraindicated:** allergy to temazepam or any ingredient (from the Medication Guide; the current label shows no separate contraindications section).",
   "**Opioids:** limit dose and duration; monitor breathing and sedation.",
   "Alcohol, barbiturates, antipsychotics, sedatives and other CNS depressants add to the effect and raise the risk of complex behaviours.",
   "**Diphenhydramine:** possible synergy (one term stillbirth reported after the pair; cause not proven).",

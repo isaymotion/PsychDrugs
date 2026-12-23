@@ -48,7 +48,7 @@ module.exports = {
   "renal": "No specific dose adjustment given.",
   "hepatic": "No specific dose adjustment given. Glucuronidation produces no active metabolite.",
   "elderly": "**Start low: 10 mg 3 times a day.** Take care if a fall in blood pressure could cause cardiac problems.",
-  "pediatric": "Not indicated under age 6. No established dose for ages 6 to 12."
+  "pediatric": "Safety and effectiveness not established under age 6. No established dose for ages 6 to 12."
  },
  "effects": {
   "common": [
