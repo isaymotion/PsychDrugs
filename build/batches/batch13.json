@@ -822,8 +822,7 @@
   "summary": "Sublingual partial opioid agonist with naloxone to deter injection; used for induction and maintenance in opioid dependence. Start only once withdrawal has begun.",
   "mechanism": "**Buprenorphine is a partial mu-opioid agonist** that eases withdrawal and craving. Naloxone is an opioid antagonist added so that injecting the product tends to **cause withdrawal** in people dependent on full agonists. Buprenorphine is cleared mainly by CYP3A4.",
   "ind": [
-   "oud",
-   "detox"
+   "oud"
   ],
   "indications": {
    "approved": [

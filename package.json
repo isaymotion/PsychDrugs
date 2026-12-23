@@ -1,6 +1,6 @@
 {
   "name": "psychdrugs",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "private": true,
   "description": "PsychDrugs: psychiatric drug reviewer for iOS, Android and the web",
   "scripts": {
