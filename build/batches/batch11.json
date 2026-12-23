@@ -1,0 +1,1273 @@
+[
+ {
+  "id": "prochlorperazine",
+  "name": "Prochlorperazine",
+  "cls": "antipsychotics",
+  "group": "fga-mid",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Compro",
+    "Compazine (former brand)"
+   ],
+   "ph": []
+  },
+  "summary": "Phenothiazine used mostly for severe nausea and vomiting; also labelled for schizophrenia and short-term anxiety. **High watch for dystonia and other EPS**, especially in children.",
+  "mechanism": "**Dopamine D2 antagonist** of the phenothiazine family. Dopamine blockade explains the antiemetic and antipsychotic effects and also the movement side effects and raised prolactin.",
+  "ind": [
+   "schizophrenia",
+   "nausea"
+  ],
+  "indications": {
+   "approved": [
+    "Severe nausea and vomiting (adults; children from 2 years and 20 lb by oral or IM route)",
+    "Schizophrenia",
+    "Generalized non-psychotic anxiety, short term only; not a first choice (tablets)",
+    "Surgery-related severe nausea and vomiting, adults (injection)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use."
+  ],
+  "forms": "Tablets 5, 10 mg. Injection 5 mg/mL (IM or IV). Rectal suppository 25 mg (adults, nausea and vomiting)",
+  "dose": {
+   "start": "Oral, nausea: 5 or 10 mg 3 or 4 times a day. Oral, schizophrenia: 5 or 10 mg 3 or 4 times a day if mild; 10 mg 3 or 4 times a day if moderate to severe. IM, schizophrenia: 10 to 20 mg. Oral, anxiety: 5 mg 3 or 4 times a day",
+   "titration": "Increase gradually, more slowly in elderly or debilitated patients. IM for schizophrenia: may repeat every 2 to 4 hours (hourly in resistant cases); more than 3 or 4 doses are seldom needed. Then switch to oral at the same dose or higher",
+   "range": "Nausea: up to 40 mg a day orally. More severe schizophrenia: usually 100 to 150 mg a day orally",
+   "max": "**Anxiety: 20 mg a day, and no longer than 12 weeks.** Nausea: IM 40 mg a day; IV 10 mg per dose and 40 mg a day. Oral above 40 mg a day only for resistant nausea. Rectal: 25 mg twice a day",
+   "notes": [
+    "**IM:** 5 to 10 mg deep into the upper outer buttock every 3 to 4 hours if needed for nausea; 40 mg a day in total. Long parenteral treatment of schizophrenia: 10 to 20 mg every 4 to 6 hours (the label states no daily maximum for this use).",
+    "**IV (nausea):** 2.5 to 10 mg by slow injection or infusion, **no faster than 5 mg per minute, never as a bolus**.",
+    "**Surgery:** IM 5 to 10 mg 1 to 2 hours before induction (may repeat once after 30 minutes), or IV 5 to 10 mg 15 to 30 minutes before; 40 mg a day parenteral limit.",
+    "**Injection handling:** not subcutaneous; do not mix with other drugs in the syringe; avoid skin contact; protect from light. Keep the patient lying down for at least 30 minutes after injection.",
+    "**Children, oral nausea:** 20 to 29 lb: 2.5 mg once or twice a day (max 7.5 mg); 30 to 39 lb: 2.5 mg 2 or 3 times a day (max 10 mg); 40 to 85 lb: 2.5 mg 3 times or 5 mg twice a day (max 15 mg a day).",
+    "**Children, schizophrenia (2 to 12 years), oral:** 2.5 mg 2 or 3 times a day, no more than 10 mg on day 1; usual ceiling 20 mg a day (2 to 5 years) or 25 mg (6 to 12 years).",
+    "**Children, IM:** 0.06 mg per lb, deep IM (usually one dose for nausea), then oral. No paediatric IV dose.",
+    "Review long-term treatment regularly. Sudden stopping after long psychiatric use may cause nausea, vomiting, dizziness and tremor."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safety not established; use only for severe, intractable nausea and vomiting when benefit outweighs risk. Jaundice, EPS and abnormal reflexes have been reported in newborns exposed to phenothiazines.",
+   "lactation": "Phenothiazines pass into breast milk; use caution.",
+   "renal": "No specific dose guidance in the label.",
+   "hepatic": "No specific dose guidance. Stop if liver tests are abnormal.",
+   "elderly": "Lower doses are usually enough; increase slowly. More prone to side effects and falls. Boxed dementia warning.",
+   "pediatric": "**Not under 2 years or under 20 lb, and not in paediatric surgery.** Children get EPS more easily, even at moderate doses. Avoid if Reye syndrome is suspected."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness, dizziness",
+    "**Extrapyramidal reactions:** acute dystonia, restlessness, parkinsonism",
+    "Blurred vision",
+    "Hypotension",
+    "Amenorrhoea, skin reactions"
+   ],
+   "serious": [
+    "Tardive dyskinesia",
+    "Neuroleptic malignant syndrome",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Cholestatic jaundice",
+    "Seizures (lower threshold)",
+    "Falls",
+    "Heat dysregulation",
+    "Q and T wave ECG changes; sudden death has been reported with phenothiazines",
+    "Pigmentary retinopathy and eye deposits with long high-dose use"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "M",
+   "eps": "H",
+   "prolactin": "H",
+   "qtc": "L",
+   "ach": "L",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "Abnormal movements (dystonia, akathisia, tardive dyskinesia)",
+   "CBC often in the first months if low WBC or past drug-induced leukopenia; stop if ANC under 1000",
+   "Blood pressure, especially after parenteral doses; fall risk",
+   "Liver tests if fever with flu-like symptoms",
+   "Review need for long-term treatment"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to phenothiazines; coma or large amounts of CNS depressants (alcohol, barbiturates, opioids); paediatric surgery; children under 2 years or under 20 lb; children with a condition that has no established paediatric dose.",
+   "**Do not give epinephrine for low blood pressure** (may drop it further); use norepinephrine or phenylephrine.",
+   "Metrizamide myelography: stop at least 48 hours before.",
+   "Propranolol raises levels of both drugs. Thiazides add to orthostatic hypotension.",
+   "May weaken oral anticoagulants and interfere with phenytoin metabolism; anticonvulsant doses may need adjustment.",
+   "The antiemetic effect can hide overdose of other drugs, bowel obstruction, brain tumour or Reye syndrome.",
+   "**Lithium**: rare encephalopathy, sometimes with irreversible brain damage; watch closely and stop if signs appear."
+  ],
+  "pk": {
+   "half": "About 8 to 9 hours after a single dose; about 18 hours with repeated dosing (small study in healthy young men)",
+   "notes": [
+    "Oral bioavailability is low."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Prochlorperazine maleate tablets label, DailyMed (updated 10/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86ac7223-b840-bc0c-e053-2991aa0a32f2",
+    "date": "2026-12"
+   },
+   {
+    "label": "Prochlorperazine edisylate injection label, DailyMed (rev. 11/2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e913d678-7a5d-4e74-9e9c-1b9a3affd265",
+    "date": "2026-12"
+   },
+   {
+    "label": "Prochlorperazine suppository label, DailyMed (rev. 1/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9595346e-76e5-e155-341b-ffaaafb885ab",
+    "date": "2026-12"
+   },
+   {
+    "label": "Clinical pharmacology of prochlorperazine in healthy young males (PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1768559/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "desipramine",
+  "name": "Desipramine",
+  "cls": "antidepressants",
+  "group": "tca",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Norpramin"
+   ],
+   "ph": []
+  },
+  "summary": "Secondary-amine tricyclic, mainly noradrenergic. **Overdose has a higher death rate than with other tricyclics**; also dangerous in cardiac disease; needs ECG care.",
+  "mechanism": "Tricyclic that mainly **blocks noradrenaline reuptake**, with relatively less anticholinergic and sedative action than tertiary-amine tricyclics. Levels depend heavily on CYP2D6.",
+  "ind": [
+   "mdd",
+   "pain"
+  ],
+  "indications": {
+   "approved": [
+    "Depression in adults"
+   ],
+   "other": [
+    "Neuropathic pain: guideline support is for tricyclics as a class (first line), not desipramine specifically"
+   ]
+  },
+  "boxed": [
+   "Antidepressants increase suicidal thoughts and behaviour in children, adolescents and young adults; monitor closely for worsening, especially early and at dose changes."
+  ],
+  "forms": "Tablets 10, 25, 50, 75, 100, 150 mg",
+  "dose": {
+   "start": "Start low; lower still for elderly, adolescents and outpatients",
+   "titration": "Raise according to response and tolerance. Divided or once daily at first; maintenance may be once daily",
+   "range": "Adults 100 to 200 mg a day. Elderly and adolescents 25 to 100 mg a day",
+   "max": "Adults 300 mg a day (severely ill). **Elderly and adolescents 150 mg a day**",
+   "notes": [
+    "Doses up to 300 mg should generally be started in hospital, with frequent ECGs.",
+    "**Plasma levels:** no optimal range is established for desipramine. Check levels when a CYP2D6 inhibitor is added.",
+    "QRS or QT widening, PR prolongation, drowsiness, dizziness or postural hypotension mean the dose is too high.",
+    "Some effect in 2 to 5 days; full benefit usually takes 2 to 3 weeks.",
+    "Sudden stopping after long use can cause nausea, headache and malaise; taper."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safety not established; weigh benefit against risk.",
+   "lactation": "Safety not established; weigh benefit against risk.",
+   "renal": "No specific dose in the label; monitoring renal function may help in the elderly.",
+   "hepatic": "No specific dose in the label; cleared by the liver.",
+   "elderly": "Use lower doses (25 to 100 mg, max 150 mg). Watch for falls and confusion.",
+   "pediatric": "**Not recommended in children**; sudden deaths have been reported. Adolescents: 25 to 100 mg, max 150 mg."
+  },
+  "effects": {
+   "common": [
+    "Dry mouth, constipation, blurred vision, urinary retention",
+    "Tachycardia, palpitations, blood pressure changes",
+    "Insomnia, anxiety, agitation",
+    "Tremor, dizziness, fatigue",
+    "Weight and libido changes, rash"
+   ],
+   "serious": [
+    "**Arrhythmia, heart block, sudden death**",
+    "Seizures",
+    "Serotonin syndrome",
+    "Suicidality",
+    "Hypomania or worsening psychosis",
+    "Angle-closure glaucoma",
+    "Agranulocytosis, thrombocytopenia",
+    "Hepatitis, SIADH"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "L",
+   "sexual": "M",
+   "ach": "L",
+   "ortho": "M",
+   "qtc": "H",
+   "overdose": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**ECG**, frequently at doses up to 300 mg (watch QRS, QT, PR)",
+   "Ask about heart disease and **family history of sudden death, arrhythmia or conduction disorder**",
+   "Suicide risk and mood switch",
+   "Blood pressure, pulse",
+   "Levels when interacting drugs are used",
+   "White cell count if fever and sore throat"
+  ],
+  "interactions": [
+   "**Contraindicated:** MAOIs, including **within 14 days** of stopping an MAOI and 14 days after stopping desipramine; starting it in a patient on linezolid or IV methylene blue; acute recovery after myocardial infarction; prior hypersensitivity.",
+   "**Extreme caution:** heart disease, family history of sudden death or conduction disorder, seizures, urinary retention or glaucoma, thyroid disease or thyroid hormone.",
+   "**CYP2D6 inhibitors** (quinidine, cimetidine, many antidepressants, phenothiazines, propafenone, flecainide) can raise levels sharply; poor metabolisers can have up to 8-fold higher exposure.",
+   "SSRIs: use caution; after stopping fluoxetine, at least 5 weeks may be needed before starting.",
+   "Blocks the effect of guanethidine-like drugs. Watch closely with anticholinergics and sympathomimetics.",
+   "Alcohol adds to effects and overdose danger. Stop as early as possible before elective surgery."
+  ],
+  "pk": {
+   "half": "7 to more than 60 hours",
+   "notes": [
+    "Liver metabolism; about 70% excreted in urine.",
+    "Levels can differ up to 36-fold between people on the same dose.",
+    "Overdose: QRS over 100 ms signals risk of seizures and arrhythmia; treat with IV sodium bicarbonate. Levels do not guide management."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Norpramin prescribing information, FDA (revised 11/2018)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/014399s071lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Desipramine tablets label, DailyMed (revised 6/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee14dd2c-c54b-4cd1-a3a0-f7ad5a5a0ed0",
+    "date": "2026-12"
+   },
+   {
+    "label": "Desipramine AHFS monograph (Drugs.com, reviewed 1/2026)",
+    "url": "https://www.drugs.com/monograph/desipramine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "NeuPSIG neuropathic pain review, Finnerup 2015 (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4493167",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "doxepin",
+  "name": "Doxepin",
+  "cls": "antidepressants",
+  "group": "tca",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Sinequan",
+    "Silenor"
+   ],
+   "ph": []
+  },
+  "summary": "Sedating tertiary-amine tricyclic. **Two very different products:** capsules or concentrate (antidepressant doses) and Silenor 3 or 6 mg tablets (insomnia).",
+  "mechanism": "Tertiary-amine tricyclic that blocks noradrenaline and serotonin reuptake, with strong antihistamine sedation and anticholinergic effects at antidepressant doses. **Silenor doses are 10 to 100 times lower.**",
+  "ind": [
+   "mdd",
+   "insomnia"
+  ],
+  "indications": {
+   "approved": [
+    "Capsules and oral concentrate: major depressive disorder, adults (current labels)",
+    "Capsules and concentrate, older-format generic labels: depression and/or anxiety",
+    "Silenor: insomnia with difficulty staying asleep, adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Capsules and concentrate: antidepressants increase suicidal thoughts and behaviour in children, adolescents and young adults; monitor all patients."
+  ],
+  "forms": "Capsules 10, 25, 50, 75, 100, 150 mg. Oral concentrate (solution) 10 mg/mL. Silenor tablets 3, 6 mg",
+  "dose": {
+   "start": "**Depression (capsules/concentrate):** 25 mg 3 times a day or 75 mg once a day. **Insomnia (Silenor):** 6 mg; 3 mg if 65 or older or liver impairment",
+   "titration": "Depression: adjust within the target range; reduce if anticholinergic effects appear; taper when stopping. Insomnia: assess before raising from 3 mg in the elderly",
+   "range": "Depression 75 to 150 mg a day, once or divided. Insomnia 3 to 6 mg",
+   "max": "Depression: 100 mg 3 times a day. **Silenor: 6 mg a day; 3 mg with cimetidine**",
+   "notes": [
+    "**Silenor:** take within 30 minutes of bedtime, **not within 3 hours of a meal**. If insomnia persists after 7 to 10 days, look for another cause.",
+    "**Concentrate:** measure with the dropper and mix just before giving in 120 mL of water, milk, or orange, grapefruit, tomato, prune or pineapple juice. Do not use other liquids.",
+    "Older-format labels (anxiety and/or depression) allow up to 300 mg a day in severe cases, at most 150 mg a day if taken once daily, and 25 to 50 mg a day for very mild symptoms.",
+    "Screen for personal or family history of bipolar disorder or mania before antidepressant doses.",
+    "No therapeutic level range is given; levels guide dose reduction with CYP2D6 inhibitors or poor metabolisers."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Third-trimester exposure may cause poor neonatal adaptation; monitor the newborn. Pregnancy registry available for antidepressants.",
+   "lactation": "**Breastfeeding not recommended** (infant sedation and breathing depression reported).",
+   "renal": "Not studied. Silenor label: under 3% is excreted unchanged in urine.",
+   "hepatic": "Silenor: start at 3 mg. Capsules: not studied; levels may be higher, consider measuring them.",
+   "elderly": "Capsules: start lower; watch for confusion and oversedation. Silenor: start at 3 mg from age 65.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "**Sleepiness** (17% at depression doses; 6% at 3 mg and 9% at 6 mg Silenor, vs 4% placebo)",
+    "Dry mouth 15%, constipation 5%, blurred vision 3%",
+    "Dizziness 6%, fatigue 5%",
+    "Tachycardia and hypotension 3%",
+    "Weight gain, tremor, nausea, sweating, insomnia (2% each)",
+    "Silenor: upper respiratory infection, nausea"
+   ],
+   "serious": [
+    "Suicidality",
+    "Serotonin syndrome",
+    "Angle-closure glaucoma",
+    "Seizures",
+    "Mania or psychosis activation",
+    "Agranulocytosis, tardive dyskinesia (postmarketing)",
+    "Silenor: complex sleep behaviours such as sleep-driving (consider stopping)"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "weight": "M",
+   "sexual": "M",
+   "ach": "H",
+   "ortho": "M",
+   "qtc": "M",
+   "overdose": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Suicide risk and mood switch",
+   "Daytime sedation, falls, confusion in the elderly",
+   "Anticholinergic effects, urinary retention, eye symptoms",
+   "Glucose if taking tolazamide",
+   "Levels when CYP2D6 inhibitors are added or in poor metabolisers"
+  ],
+  "interactions": [
+   "**Contraindicated (capsules/concentrate):** hypersensitivity; glaucoma; current or past urinary retention; MAOIs or **within 14 days** of stopping one (and wait 14 days after doxepin before an MAOI), including linezolid and IV methylene blue.",
+   "**Contraindicated (Silenor):** hypersensitivity to doxepin, its ingredients or other dibenzoxepines; MAOIs now or in the past 2 weeks; untreated narrow-angle glaucoma; severe urinary retention.",
+   "**Cimetidine** roughly doubles exposure: Silenor maximum 3 mg; consider a lower antidepressant dose.",
+   "Strong CYP2D6 inhibitors raise levels; carbamazepine lowers them. CYP2C19 also metabolises doxepin.",
+   "**Avoid alcohol.** Other CNS depressants and sedating antihistamines add to sedation. Watch serotonergic drugs.",
+   "Severe hypoglycaemia reported in one patient on tolazamide."
+  ],
+  "pk": {
+   "half": "Doxepin about 15 to 17 hours; active metabolite nordoxepin about 31 to 51 hours",
+   "notes": [
+    "Antidepressant dose: peak 2 to 4 hours; large first-pass metabolism (CYP2D6, CYP2C19).",
+    "Silenor: peak 3.5 hours fasting; a high-fat meal delays it about 3 hours and raises exposure."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Capsule and solution label rewritten",
+    "text": "The July 2025 Sinequan labelling lists **major depressive disorder in adults** as the indication; anxiety is no longer listed. Some older generic labels still show it.",
+    "source": "Sinequan prescribing information, FDA (revised 7/2025)"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Sinequan capsules and oral solution prescribing information, FDA (revised 7/2025)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/016798s057%2C017516s026lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Doxepin capsules label, DailyMed (revised 9/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54616c93-2325-4719-e063-6394a90a3910",
+    "date": "2026-12"
+   },
+   {
+    "label": "Doxepin oral solution label, DailyMed (revised 9/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f350afed-120b-422d-9e6e-3aaa0f72a5fb",
+    "date": "2026-12"
+   },
+   {
+    "label": "Doxepin older-format generic label, DailyMed (revised 10/2014)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83a42950-7b6f-4c86-b604-68e7f4c07859",
+    "date": "2026-12"
+   },
+   {
+    "label": "Silenor (doxepin) label, DailyMed (revised 12/2022)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1bec1223-5239-4eb6-a9e8-62444106d2c0",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "phenelzine",
+  "name": "Phenelzine",
+  "cls": "antidepressants",
+  "group": "maoi",
+  "status": "draft",
+  "reviewed": null,
+  "lai": null,
+  "brands": {
+   "us": [
+    "Nardil"
+   ],
+   "ph": []
+  },
+  "summary": "Irreversible MAOI, usually not a first-choice antidepressant; strict food and drug rules, weight gain, low blood pressure on standing.",
+  "mechanism": "**Inhibits monoamine oxidase**, the enzyme that breaks down monoamines. The same block stops tyramine from being cleared, hence the diet. Treat the food and drug rules as lasting **2 weeks after the last dose**.",
+  "ind": [
+   "mdd",
+   "atypical",
+   "social"
+  ],
+  "indications": {
+   "approved": [
+    "Depression described as atypical, nonendogenous or neurotic, often with anxiety, phobic or hypochondriacal features (adults)",
+    "Rarely the first antidepressant; better suited to patients who have not responded to commoner drugs"
+   ],
+   "other": [
+    "Social anxiety disorder, only after a first SSRI and then another SSRI or an SNRI have not worked (NICE)"
+   ]
+  },
+  "boxed": [
+   "**Suicidal thoughts and behaviour** increased with antidepressants in children, adolescents and young adults. Monitor patients of all ages. Not approved for children."
+  ],
+  "forms": "Film-coated tablets 15 mg",
+  "dose": {
+   "start": "15 mg three times a day",
+   "titration": "Raise fairly quickly, as tolerated, to at least 60 mg a day",
+   "range": "60 mg a day or more for the early phase; maintenance may be as low as 15 mg daily or every other day",
+   "max": "90 mg a day",
+   "notes": [
+    "Response may take **4 weeks at 60 mg a day**.",
+    "After full benefit, reduce slowly over several weeks to the maintenance dose.",
+    "Taper rather than stop suddenly: withdrawal (nightmares, agitation, rarely psychosis or convulsions) can start 24 to 72 hours after stopping."
+   ]
+  },
+  "special": {
+   "pregnancy": "Safety not established.",
+   "lactation": "Safety not established.",
+   "renal": "**Contraindicated** in severe renal impairment or renal disease.",
+   "hepatic": "**Contraindicated** with a history of liver disease or abnormal liver tests.",
+   "elderly": "Use cautiously, starting at the low end of the range; watch for falls from low blood pressure.",
+   "pediatric": "Not approved; safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "**Low blood pressure on standing**, dizziness",
+    "Headache, drowsiness, sleep disturbance, fatigue",
+    "Tremor, twitching, myoclonus, brisk reflexes",
+    "**Weight gain**, oedema",
+    "Sexual dysfunction",
+    "Constipation, dry mouth, raised transaminases"
+   ],
+   "serious": [
+    "**Hypertensive crisis** (can be fatal), with intracranial bleeding",
+    "Serotonin syndrome",
+    "Liver damage, very rarely fatal necrosis",
+    "Mania in bipolar disorder",
+    "Convulsions; leukopenia; lupus-like syndrome",
+    "Death reported in overdose"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "weight": "H",
+   "sexual": "H",
+   "ach": "L",
+   "ortho": "H",
+   "qtc": "N",
+   "overdose": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Blood pressure**, lying and standing; report headache at once",
+   "Suicidality and mood, including switch to mania",
+   "Liver tests if symptoms suggest liver injury (liver disease is a contraindication)",
+   "Glucose in diabetes: insulin or tablet needs may fall",
+   "Diet and medicine adherence, including over-the-counter products",
+   "**Surgery:** avoid elective surgery under general anaesthesia; **stop at least 10 days before** elective surgery"
+  ],
+  "interactions": [
+   "**Contraindicated:** other MAOIs (including tranylcypromine, isocarboxazid, procarbazine, furazolidone, pargyline); SSRIs, venlafaxine and other serotonergic agents (including fluoxetine, fluvoxamine, paroxetine, sertraline, citalopram, dexfenfluramine); bupropion; buspirone; meperidine; dextromethorphan; sympathomimetics (amphetamines, methylphenidate, cocaine, dopamine, epinephrine, norepinephrine); methyldopa, L-dopa, L-tryptophan, L-tyrosine, phenylalanine; guanethidine; alcohol, certain narcotics and other CNS depressants.",
+   "**Contraindicated conditions:** pheochromocytoma, heart failure, severe renal disease, liver disease or abnormal liver tests, hypersensitivity.",
+   "**Washout before starting:** 14 days after another MAOI or an SSRI; **5 weeks after fluoxetine**. Other serotonergic drugs: allow time for the drug and its active metabolites to clear (the label gives no number).",
+   "**Washout after stopping:** 14 days before another MAOI, antidepressant (including fluoxetine), buspirone, bupropion or guanethidine.",
+   "**Diet, during treatment and for 2 weeks after:** no aged or fermented protein foods, cheese (cottage and cream cheese allowed), yogurt, pickled herring, liver, dry sausages (salami, pepperoni, bologna), fava bean pods, sauerkraut, yeast or meat extracts, beer or wine (even alcohol-free), spoiled food; no excess chocolate or caffeine.",
+   "Avoid cold, cough, decongestant, hay fever, asthma inhalant, appetite or weight-loss and \"pep\" products.",
+   "**Tricyclics and related drugs** (including carbamazepine, cyclobenzaprine, mirtazapine): the US label warns against using them with phenelzine, or starting phenelzine less than 10 days after stopping them. The New Zealand datasheet contraindicates the combination.",
+   "**Contraindicated around procedures:** cocaine; local anaesthetics with sympathomimetic vasoconstrictors; elective surgery under general anaesthesia. Spinal anaesthesia can add to hypotension.",
+   "Antihypertensives, including thiazides and beta-blockers, can cause marked hypotension. Barbiturate doses may need reducing.",
+   "**Hypertensive crisis** (occipital headache, stiff neck, palpitations, sweating, vomiting, dilated pupils, photophobia): **stop phenelzine**, lower blood pressure at once; label advises **phentolamine 5 mg IV, given slowly**; cool fever externally."
+  ],
+  "pk": {
+   "half": "11.6 hours (single 30 mg dose); MAO inhibition outlasts the drug",
+   "notes": [
+    "Peak level about 43 minutes after a dose.",
+    "Extensively metabolised, mainly by oxidation through MAO."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Nardil prescribing information (Pfizer, revised 11/2026)",
+    "url": "https://labeling.pfizer.com/showlabeling.aspx?id=638",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nardil label, DailyMed (updated November 2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=513a41d0-37d4-4355-8a6d-a2c643bce6fa",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE CG159 social anxiety disorder (May 2013), recommendation 1.3.11",
+    "url": "https://www.nice.org.uk/guidance/cg159/chapter/Recommendations",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nardil datasheet, Medsafe New Zealand",
+    "url": "https://www.medsafe.govt.nz/profs/Datasheet/n/nardiltab.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "tranylcypromine",
+  "name": "Tranylcypromine",
+  "cls": "antidepressants",
+  "group": "maoi",
+  "status": "draft",
+  "reviewed": null,
+  "lai": null,
+  "brands": {
+   "us": [
+    "Parnate"
+   ],
+   "ph": []
+  },
+  "summary": "Irreversible MAOI for adult depression that has not responded to other antidepressants; boxed warning for hypertensive crisis; taper to stop.",
+  "mechanism": "**Irreversible inhibitor of monoamine oxidase.** The drug is gone within about 24 hours, but enzyme activity takes **3 to 5 days** to recover, so food and drug risks outlast the last dose.",
+  "ind": [
+   "mdd",
+   "trd"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder in adults who have not responded adequately to other antidepressants; not for first-line use"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Suicidal thoughts and behaviour** increased with antidepressants in children and young adults. Monitor all patients. Not approved for children.",
+   "**Hypertensive crisis** with high-tyramine food or drink, or certain drugs, during treatment or after stopping. Monitor blood pressure, keep medication-free intervals and avoid high-tyramine foods."
+  ],
+  "forms": "Film-coated tablets 10 mg",
+  "dose": {
+   "start": "30 mg a day in divided doses",
+   "titration": "If response is inadequate, add 10 mg a day every 1 to 3 weeks; go more slowly in older people or if hypotension is a risk",
+   "range": "30 to 60 mg a day in divided doses",
+   "max": "30 mg twice a day (60 mg a day)",
+   "notes": [
+    "Before starting: ask about mania and measure blood pressure.",
+    "**Taper slowly.** Stopping suddenly can cause delirium, even from low doses; it starts within 1 to 3 days and may last weeks. Watch for at least 1 week.",
+    "Misuse has been reported; higher doses raise the risk of serious harm."
+   ]
+  },
+  "special": {
+   "pregnancy": "Limited reports of placental infarction and congenital anomalies. Advise of possible fetal risk.",
+   "lactation": "Passes into breast milk; advise not to breastfeed during treatment.",
+   "renal": "No dose guidance in the label.",
+   "hepatic": "No dose guidance in the label; watch for liver injury. In cirrhosis, sedation has occurred: watch for excess drowsiness.",
+   "elderly": "More postural hypotension and serious reactions; start low and raise gradually.",
+   "pediatric": "Not approved; safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Over 30%: **dry mouth, dizziness, insomnia, sedation, headache**",
+    "Over 10%: overexcitement, constipation, blurred vision, tremor",
+    "**Low blood pressure on standing**, a major reaction above 30 mg a day"
+   ],
+   "serious": [
+    "**Hypertensive crisis**, which can occur even without tyramine",
+    "Serotonin syndrome",
+    "Mania or hypomania",
+    "Liver injury; low blood counts, including agranulocytosis",
+    "Low glucose with glucose-lowering drugs; SIADH",
+    "Seizures with withdrawal from misuse or in overdose",
+    "Overdose can be fatal"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "weight": "L",
+   "sexual": "L",
+   "ach": "M",
+   "ortho": "H",
+   "qtc": "N",
+   "overdose": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Blood pressure** often, lying and standing; do not rely on readings alone",
+   "Headache or palpitations: pause and assess",
+   "Suicidality, agitation, anxiety, mania",
+   "Liver enzymes",
+   "Blood glucose in people on insulin or other glucose-lowering drugs",
+   "**Surgery:** stop **at least 10 days before** elective surgery and avoid contraindicated anaesthetic agents. If it cannot be stopped in time, weigh the risks of spinal or epidural anaesthesia and of vasoconstrictors"
+  ],
+  "interactions": [
+   "**Contraindicated:** other MAOIs; SSRIs; SNRIs; tricyclics; amoxapine, bupropion, maprotiline, mirtazapine, nefazodone, trazodone, vilazodone, vortioxetine; non-selective H1 antihistamines; amphetamines and methylphenidates; sympathomimetics (cold, hay fever and weight-loss products and supplements); triptans; buspirone, carbamazepine, cyclobenzaprine, dextromethorphan, dopamine, hydroxytryptophan, levodopa, meperidine, methyldopa, milnacipran, rasagiline, reserpine, SAM-e, tapentadol, tetrabenazine, tryptophan, **St John’s wort and other serotonergic drugs**; linezolid and IV methylene blue (if urgently needed, stop tranylcypromine first).",
+   "**Contraindicated conditions:** pheochromocytoma and other catecholamine-releasing paragangliomas.",
+   "**Washout before starting:** 4 to 5 half-lives of the stopped antidepressant or its active metabolite; **at least 5 weeks after fluoxetine**; after another MAOI, 1 week or 4 to 5 half-lives, whichever is longer.",
+   "**Washout after stopping:** at least 1 week before another MAOI or a contraindicated antidepressant. Check the next drug's own label, which may ask for longer.",
+   "**Diet, during treatment and for 2 weeks after:** no aged cheeses, aged or air-dried meats and salamis, pickled herring, spoiled meat, fish or liver, fava bean pods, tap or unpasteurised beer, yeast extract, sauerkraut, most soy products, tyramine supplements or chocolate, and no excess caffeine. Alcohol is not advised.",
+   "Use with caution: antihypertensives and beta-blockers, sedatives, opioids and alcohol, glucose-lowering drugs, lithium, tramadol, fentanyl, methadone, metoclopramide, chlorpromazine, droperidol, entacapone, tolcapone, oxcarbazepine, altretamine.",
+   "**Hypertensive crisis** (occipital headache, stiff neck, palpitations, sweating, nausea or vomiting; emergency if above 180/120 mm Hg with organ damage): **stop tranylcypromine** and the suspected food or drug, lower blood pressure immediately, cool fever externally. The label names no particular antihypertensive."
+  ],
+  "pk": {
+   "half": "Not stated in the label; eliminated within about 24 hours",
+   "notes": [
+    "MAO activity takes 3 to 5 days to recover (inhibition may persist up to 10 days)."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "PARNATE prescribing information, DailyMed (revised 11/2023; page updated 7/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b72d8187-dfcc-4ea0-b5e9-c0be95b69a27",
+    "date": "2026-12"
+   },
+   {
+    "label": "PARNATE FDA label (2018)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/012342s064lbl.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "selegiline-td",
+  "name": "Selegiline (transdermal)",
+  "cls": "antidepressants",
+  "group": "maoi",
+  "status": "draft",
+  "reviewed": null,
+  "lai": null,
+  "brands": {
+   "us": [
+    "Emsam"
+   ],
+   "ph": []
+  },
+  "summary": "MAOI skin patch for adult depression. The 6 mg/24 h patch needs no special diet; 9 and 12 mg/24 h do.",
+  "mechanism": "**Irreversible MAO inhibitor** delivered through the skin, so it is absorbed without being swallowed. Diet restriction applies from **9 mg/24 h**.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder in adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Suicidal thoughts and behaviour** increased with antidepressants in children and young adults.",
+   "**Contraindicated under age 12** because of the risk of hypertensive crisis."
+  ],
+  "forms": "Transdermal patch 6, 9 and 12 mg per 24 hours (20, 30 and 40 cm²)",
+  "dose": {
+   "start": "6 mg/24 h, one patch daily (also the target dose)",
+   "titration": "If needed, add 3 mg/24 h at intervals of at least 2 weeks",
+   "range": "6 to 12 mg/24 h",
+   "max": "12 mg/24 h; age 65 and over: 6 mg/24 h",
+   "notes": [
+    "Screen for bipolar disorder before starting.",
+    "Apply to dry, intact skin of the upper torso, upper thigh or outer upper arm. One patch at a time; change every 24 hours; do not use the same site two days running.",
+    "**Do not cut the patch.** Wash hands after applying and keep them from the eyes.",
+    "**No direct heat** on the patch: heating pads, electric blankets, heat lamps, saunas, hot tubs, heated water beds, long sun exposure."
+   ]
+  },
+  "special": {
+   "pregnancy": "Human data insufficient; animal studies showed slight malformations and lower fetal weight. Weigh hypertensive-crisis risk.",
+   "lactation": "Do not breastfeed during treatment or for **5 days after** the last patch.",
+   "renal": "No adjustment for mild to severe impairment; not studied in end-stage disease or dialysis.",
+   "hepatic": "No adjustment for mild or moderate impairment; not studied in severe (Child-Pugh 10 to 15).",
+   "elderly": "Age 65 and over: 6 mg/24 h. Rash was more frequent from age 50.",
+   "pediatric": "**Contraindicated under 12.** Not shown to work at 12 to 17; not approved."
+  },
+  "effects": {
+   "common": [
+    "**Application-site reaction** (24% vs 12% placebo)",
+    "Insomnia (12% vs 7%)",
+    "Headache (18% vs 17%)",
+    "Diarrhoea, dry mouth, dyspepsia",
+    "Rash, sinusitis, pharyngitis",
+    "Blood pressure fall on standing (9.8% vs 6.7%)"
+   ],
+   "serious": [
+    "**Hypertensive crisis**, mainly a concern with diet lapses at 9 to 12 mg or interacting drugs",
+    "Serotonin syndrome",
+    "Mania or hypomania",
+    "Suicidality",
+    "Overdose: effects may be delayed up to 12 hours and peak at 24 to 48 hours"
+   ]
+  },
+  "profile": {
+   "sedation": "N",
+   "weight": "N",
+   "sexual": "L",
+   "ach": "L",
+   "ortho": "M",
+   "qtc": "N",
+   "overdose": "M",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Blood pressure**, especially with buspirone, amphetamines or sympathomimetics",
+   "Suicidality, mood, switch to mania",
+   "Skin at patch sites",
+   "Diet adherence at 9 and 12 mg/24 h",
+   "**Surgery:** the current US label sets no stop-before-surgery interval; tell the anaesthetist and agree a plan early"
+  ],
+  "interactions": [
+   "**Contraindicated:** SSRIs (e.g. fluoxetine, sertraline, paroxetine); SNRIs (e.g. venlafaxine, duloxetine); clomipramine and imipramine; meperidine, tramadol, methadone, pentazocine, propoxyphene; dextromethorphan; carbamazepine (doubles selegiline exposure); age under 12; pheochromocytoma.",
+   "**All serotonergic drugs are contraindicated as a class** (label warnings). By the same logic, treat other tricyclics, mirtazapine, triptans, linezolid and St John’s wort as unsafe, although the label does not name them.",
+   "**Washout before starting:** 4 to 5 half-lives (about 1 week) after a contraindicated drug; **at least 5 weeks after fluoxetine**.",
+   "**Washout after stopping:** at least **2 weeks** before any contraindicated drug.",
+   "**Diet:** 6 mg/24 h needs no modified diet. At **9 or 12 mg/24 h**, avoid tyramine-rich food and drink from the first day and for **2 weeks after** dropping to 6 mg or stopping.",
+   "Buspirone, amphetamines and sympathomimetics (decongestants such as pseudoephedrine, weight-loss products): monitor blood pressure.",
+   "The contraindication list does not name other MAOIs or bupropion; check the partner drug's own label and do not assume it is safe.",
+   "Alcohol is not recommended.",
+   "**Hypertensive crisis** (occipital headache, stiff neck, palpitations, nausea or vomiting, sweating, dilated pupils, light sensitivity, chest pain): **remove and stop the patch**, start blood-pressure-lowering treatment at once, cool fever externally, monitor until stable."
+  ],
+  "pk": {
+   "half": "18 to 25 hours (selegiline and metabolites)",
+   "notes": [
+    "About 25 to 30% of the patch dose is delivered over 24 hours; about 90% protein bound.",
+    "Metabolised mainly by CYP2B6, 2C9 and 3A4/5 to N-desmethylselegiline, methamphetamine and amphetamine (R forms)."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "EMSAM prescribing information, DailyMed (revised 5/2020)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b891bd9f-fdb8-4862-89c5-ecdd700398a3",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "moclobemide",
+  "name": "Moclobemide",
+  "cls": "antidepressants",
+  "group": "maoi",
+  "status": "draft",
+  "reviewed": null,
+  "lai": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Reversible MAO-A inhibitor for depression, not marketed in the United States; lighter diet rules than older MAOIs, but still dangerous with serotonergic drugs.",
+  "mechanism": "**Reversible inhibitor of MAO-A.** Routine diet restriction is usually not needed, and another antidepressant can generally start the day after stopping it.",
+  "ind": [
+   "mdd",
+   "social"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive episodes, adults (UK licence)",
+    "Social phobia (social anxiety), adults (UK licence, Manerix brand only)",
+    "Not approved or marketed in the US"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 150 and 300 mg (UK, Australia; supply varies)",
+  "dose": {
+   "start": "Depression: 300 mg a day in divided doses, **taken after meals**. Social phobia: 300 mg a day",
+   "titration": "Depression: may increase after the first week, not during it. Social phobia: 600 mg a day in 2 doses from day 4; do not stay on 300 mg beyond 3 days",
+   "range": "150 to 600 mg a day",
+   "max": "600 mg a day",
+   "notes": [
+    "Give at least 4 to 6 weeks; continue 4 to 6 months after symptoms clear, then taper gradually.",
+    "Social phobia: treat for 8 to 12 weeks, then reassess. NICE keeps MAOIs for people who have not responded to a first SSRI and then to another SSRI or an SNRI.",
+    "Severe liver impairment, or an enzyme inhibitor such as **cimetidine**: **halve the daily dose or cut it to a third**."
+   ]
+  },
+  "special": {
+   "pregnancy": "No fetal risk in animals; human safety not established. Weigh benefit against risk.",
+   "lactation": "About 1/30 of the maternal dose passes into milk; weigh benefit against risk.",
+   "renal": "No dose change.",
+   "hepatic": "Severe impairment of liver metabolism: **half to one third** of the daily dose.",
+   "elderly": "No dose change.",
+   "pediatric": "Not recommended under 18."
+  },
+  "effects": {
+   "common": [
+    "Sleep disturbance, dizziness, headache, dry mouth, nausea (very common)",
+    "Agitation, anxiety, restlessness, irritability",
+    "Paraesthesia, low blood pressure",
+    "Vomiting, diarrhoea, constipation, rash"
+   ],
+   "serious": [
+    "**Serotonin syndrome** (rare), especially with interacting drugs",
+    "Suicidal thoughts or behaviour, especially early in treatment",
+    "QT prolongation",
+    "Hyponatraemia, raised liver enzymes, delusions, confusion",
+    "Mania in bipolar disorder; worsening psychosis in schizophrenia",
+    "Overdose alone is usually mild; mixed overdose can be life-threatening"
+   ]
+  },
+  "profile": {
+   "sedation": "N",
+   "weight": "N",
+   "sexual": "N",
+   "ach": "L",
+   "ortho": "L",
+   "qtc": "L",
+   "overdose": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Suicidality, especially early and after dose changes",
+   "Blood pressure, particularly with hypertension or thyrotoxicosis",
+   "ECG if QT risk, and after overdose",
+   "**Surgery:** no set stop interval; the patient must tell the anaesthetist about moclobemide"
+  ],
+  "interactions": [
+   "**Contraindicated:** SSRIs, tricyclics and other antidepressants; selegiline; linezolid; bupropion; triptans; pethidine; tramadol; dextromethorphan (in cough and cold medicines).",
+   "**Contraindicated conditions:** acute confusional states, pheochromocytoma, hypersensitivity, children.",
+   "**Washout before starting:** after a serotonin reuptake inhibitor wait **4 to 5 half-lives** of the drug and active metabolite (for **fluoxetine** this is much longer; no fixed figure is given). After an irreversible MAOI, generally 14 days.",
+   "**Washout after stopping:** a tricyclic or other antidepressant can generally start the next day.",
+   "**Diet:** avoid **large amounts** of tyramine-rich food (mature cheese, yeast extract, fermented soya), especially with hypertension. No period of restriction after stopping is specified.",
+   "**Cimetidine** slows clearance: reduce the dose.",
+   "Not recommended: St John's wort, buspirone, sibutramine, dextropropoxyphene.",
+   "**Avoid ephedrine, pseudoephedrine and phenylpropanolamine** (decongestants). Caution: buprenorphine; morphine, codeine and fentanyl (may need dose changes).",
+   "Moclobemide inhibits **CYP2C19**: levels of omeprazole, fluoxetine and fluvoxamine can rise.",
+   "**QT:** caution in congenital long QT or heart disease; avoid other QT-prolonging drugs."
+  ],
+  "pk": {
+   "half": "1 to 4 hours, longer at higher doses",
+   "notes": [
+    "Peak within 1 hour; bioavailability about 60% after one dose, 80% with repeated doses; about 50% protein bound.",
+    "Almost completely metabolised. CYP2C19 poor metabolisers have about 1.5 times the exposure."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Manerix 150 mg SmPC, emc (Viatris, revised February 2026)",
+    "url": "https://www.medicines.org.uk/emc/product/10614/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Moclobemide 150 mg SmPC, emc (Sandoz, October 2023)",
+    "url": "https://www.medicines.org.uk/emc/product/7295/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Aurorix product information, Australia (July 2023)",
+    "url": "https://medsinfo.com.au/api/documents/Aurorix_PI?format=pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Aurorix 300 mg listing, PBS Australia",
+    "url": "https://www.pbs.gov.au/medicine/item/14442D",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE CG159 social anxiety disorder (May 2013), recommendation 1.3.11",
+    "url": "https://www.nice.org.uk/guidance/cg159/chapter/Recommendations",
+    "date": "2026-12"
+   },
+   {
+    "label": "Manerix 300 mg SmPC, emc (updated March 2026)",
+    "url": "https://www.medicines.org.uk/emc/product/6661/smpc",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "vilazodone",
+  "name": "Vilazodone",
+  "cls": "antidepressants",
+  "group": "ssri",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Viibryd"
+   ],
+   "ph": []
+  },
+  "summary": "Antidepressant that blocks serotonin reuptake and partly activates 5-HT1A receptors. **Take with food**; step up from 10 mg. Diarrhoea and nausea are common.",
+  "mechanism": "**Serotonin reuptake inhibitor and 5-HT1A partial agonist**. The full mechanism of its antidepressant effect is not fully understood.",
+  "ind": [
+   "mdd",
+   "gad"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder, adults"
+   ],
+   "other": [
+    "Generalized anxiety disorder, adults (off-label): trials used 20 to 40 mg a day. In a fixed-dose trial only 40 mg beat placebo"
+   ]
+  },
+  "boxed": [
+   "Antidepressants **increased suicidal thoughts and behaviours in children and young adults** in short-term studies. Monitor all patients closely for worsening and new suicidal thoughts or behaviour. Not approved for children."
+  ],
+  "forms": "Film-coated tablets 10, 20, 40 mg",
+  "dose": {
+   "start": "10 mg once daily with food for 7 days",
+   "titration": "Then 20 mg once daily. May go to 40 mg after at least 7 more days",
+   "range": "20 to 40 mg once daily with food",
+   "max": "40 mg a day (up to 80 mg only with a strong CYP3A4 inducer)",
+   "notes": [
+    "**Take with food**: fasting lowers total exposure by about 50% and peak level by about 60%.",
+    "Before starting, ask about personal or family history of bipolar disorder, mania or hypomania.",
+    "**Strong CYP3A4 inhibitor:** no more than 20 mg a day. Return to the previous dose when it stops.",
+    "**Strong CYP3A4 inducer** for more than 14 days: may double the dose over 1 to 2 weeks (max 80 mg). When the inducer stops, go back down over 1 to 2 weeks.",
+    "Taper when stopping. From 40 mg: 20 mg daily for 4 days, then 10 mg for 3 days."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Late-pregnancy exposure may cause neonatal complications (breathing support, tube feeding) and persistent pulmonary hypertension of the newborn. SSRI use in the month before delivery raises postpartum haemorrhage risk (less than 2-fold). Registry: 1-844-405-6185.",
+   "lactation": "No human data. Present in rat milk.",
+   "renal": "No dose change (studied down to GFR 15).",
+   "hepatic": "No dose change, including severe impairment.",
+   "elderly": "No age-based dose change. Higher risk of hyponatraemia.",
+   "pediatric": "Not approved. No benefit shown in two 8-week trials (ages 7 to 17). Boxed suicidality warning."
+  },
+  "effects": {
+   "common": [
+    "**Diarrhoea** (26 to 29% vs 10% on placebo)",
+    "**Nausea** (22 to 24% vs 7%)",
+    "Insomnia (6 to 7%), dry mouth (7 to 8%)",
+    "Vomiting, dizziness, somnolence, abdominal pain",
+    "Sexual effects: lower libido, erectile, ejaculation or orgasm problems (mostly 4% or less)"
+   ],
+   "serious": [
+    "Serotonin syndrome",
+    "Bleeding, especially with NSAIDs, aspirin or anticoagulants",
+    "Activation of mania or hypomania",
+    "Seizures; angle-closure glaucoma",
+    "Hyponatraemia (SIADH)",
+    "Discontinuation symptoms: nausea, dizziness, paraesthesia, irritability, seizures",
+    "Overdose of 200 to 280 mg: serotonin syndrome, lethargy, restlessness, hallucinations, disorientation"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "L",
+   "sexual": "L",
+   "ach": "N",
+   "ortho": "N",
+   "qtc": "L",
+   "overdose": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Suicidal thoughts and behaviour, especially in the first months and at dose changes",
+   "Sexual function before and during treatment",
+   "Serum sodium if symptoms, or at higher risk (elderly, diuretics, volume depletion)",
+   "INR or coagulation when starting, changing or stopping with warfarin",
+   "Digoxin level before starting, if on digoxin"
+  ],
+  "interactions": [
+   "**Contraindicated:** MAOIs (including linezolid and IV methylene blue), or within 14 days of stopping one. After stopping vilazodone, wait at least **14 days** before starting an MAOI.",
+   "**Strong CYP3A4 inhibitors** (itraconazole, clarithromycin, voriconazole): max 20 mg.",
+   "**Strong CYP3A4 inducers** (carbamazepine, phenytoin, rifampin): may need up to double the dose (max 80 mg).",
+   "Serotonergic drugs (SSRIs, SNRIs, TCAs, triptans, opioids, lithium, buspirone, amphetamines, tryptophan, St John’s wort): watch for serotonin syndrome.",
+   "NSAIDs, aspirin, antiplatelets, anticoagulants: more bleeding.",
+   "**Digoxin** levels rise: measure and adjust."
+  ],
+  "pk": {
+   "half": "About 25 hours",
+   "notes": [
+    "Steady state in about 3 days; peak at 4 to 5 hours.",
+    "Bioavailability 72% with food. Protein binding 96 to 99%.",
+    "Cleared mainly by CYP3A4; only 1% unchanged in urine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Viibryd prescribing information (AbbVie, revised 10/2023)",
+    "url": "https://www.rxabbvie.com/pdf/viibryd_pi.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vilazodone in generalized anxiety disorder, randomized fixed-dose trial (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4676920",
+    "date": "2026-12"
+   },
+   {
+    "label": "Khan et al. Post hoc analyses of vilazodone in GAD, Prim Care Companion CNS Disord 2016",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956429",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "levomilnacipran",
+  "name": "Levomilnacipran",
+  "cls": "antidepressants",
+  "group": "snri",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Fetzima"
+   ],
+   "ph": []
+  },
+  "summary": "Extended-release SNRI for adult depression. **Check BP and heart rate**; watch for urinary hesitation. Lower ceiling in kidney disease. Not approved for fibromyalgia.",
+  "mechanism": "**Serotonin and noradrenaline reuptake inhibitor** (SNRI).",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder, adults (**not** approved for fibromyalgia)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Antidepressants **increased suicidal thoughts and behaviours in children and young adults** in short-term studies. Monitor all patients closely for worsening and new suicidal thoughts or behaviour. Not approved for children."
+  ],
+  "forms": "Extended-release capsules 20, 40, 80, 120 mg",
+  "dose": {
+   "start": "20 mg once daily for 2 days, with or without food",
+   "titration": "Then 40 mg once daily. Increase in 40 mg steps at intervals of at least 2 days",
+   "range": "40 to 120 mg once daily",
+   "max": "120 mg a day",
+   "notes": [
+    "**Swallow whole**: do not open, chew or crush.",
+    "**Renal (CrCl, mL/min):** 60 to 89, no change; 30 to 59, max 80 mg; 15 to 29, max 40 mg; end-stage renal disease, not recommended.",
+    "**Strong CYP3A4 inhibitor:** max 80 mg a day.",
+    "Control high BP and treat tachyarrhythmia before starting. Ask about bipolar disorder, mania or hypomania.",
+    "Reduce gradually when stopping."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Third-trimester exposure may cause neonatal complications (respiratory distress, unstable temperature, feeding problems, hypotonia, tremor, irritability). Use in the month before delivery raises postpartum haemorrhage risk (less than 2-fold). Registry: 1-844-405-6185.",
+   "lactation": "No data for levomilnacipran in human milk. For milnacipran, the estimated infant dose was up to 5% of the maternal weight-adjusted dose.",
+   "renal": "CrCl 30 to 59: max 80 mg. CrCl 15 to 29: max 40 mg. End-stage disease: not recommended.",
+   "hepatic": "No dose change, mild to severe.",
+   "elderly": "No age-based dose change. Higher risk of hyponatraemia.",
+   "pediatric": "Not approved. No better than placebo in two paediatric studies. Boxed suicidality warning."
+  },
+  "effects": {
+   "common": [
+    "**Nausea** (17% vs 6% on placebo)",
+    "Constipation and **sweating** (9% each)",
+    "**Faster heart rate** (6%), palpitations (5%), higher BP (3%)",
+    "Erectile dysfunction (6%), ejaculation disorder (5%), testicular pain (4%)",
+    "**Urinary hesitation** (4 to 6%, rises with dose)",
+    "Vomiting (5%)"
+   ],
+   "serious": [
+    "Serotonin syndrome",
+    "Sustained rise in BP or heart rate; mean heart rate up about 7 beats a minute",
+    "Urinary retention",
+    "Bleeding",
+    "Angle-closure glaucoma",
+    "Mania or hypomania; seizures",
+    "Hyponatraemia (SIADH)",
+    "Discontinuation syndrome"
+   ]
+  },
+  "profile": {
+   "sedation": "N",
+   "weight": "L",
+   "sexual": "M",
+   "ach": "L",
+   "ortho": "L",
+   "qtc": "L",
+   "overdose": "L",
+   "interact": "L"
+  },
+  "monitoring": [
+   "**BP and heart rate** before starting and periodically",
+   "Suicidal thoughts and behaviour, especially early and at dose changes",
+   "Urinary hesitation or retention",
+   "Kidney function (CrCl) to set the maximum dose",
+   "Serum sodium if symptoms or at higher risk"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to levomilnacipran, milnacipran or any excipient; MAOIs for psychiatric disorders; starting it in a patient on linezolid or IV methylene blue.",
+   "**MAOI washout:** MAOI to levomilnacipran, at least **14 days**; levomilnacipran to MAOI, at least **7 days**.",
+   "Strong CYP3A4 inhibitors (ketoconazole, itraconazole, clarithromycin): max 80 mg.",
+   "Serotonergic drugs (SSRIs, SNRIs, TCAs, triptans, opioids, lithium, buspirone, amphetamines, tryptophan, St John’s wort): watch for serotonin syndrome.",
+   "NSAIDs, aspirin, warfarin, other anticoagulants: more bleeding.",
+   "**Alcohol:** avoid; it may speed drug release from the capsule."
+  ],
+  "pk": {
+   "half": "About 12 hours",
+   "notes": [
+    "Peak at 6 to 8 hours; protein binding 22%.",
+    "Metabolised mainly by CYP3A4; about 58% leaves unchanged in urine."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Paediatric data added",
+    "text": "In March 2023 the FDA added safety information for ages 7 to 17 with depression. It remains unapproved for children.",
+    "source": "FDA supplement approval letter, NDA 204168/S-010"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fetzima prescribing information (AbbVie, revised 4/2024)",
+    "url": "https://www.rxabbvie.com/pdf/fetzima_pi.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval letter, Fetzima supplement S-010 (March 2023)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/204168Orig1s010ltr.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "ketamine",
+  "name": "Ketamine",
+  "cls": "antidepressants",
+  "group": "rapid",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Ketalar"
+   ],
+   "ph": []
+  },
+  "summary": "Racemic anaesthetic. **Approved for anaesthesia only**; low-dose IV use for treatment-resistant depression is off-label. Watch BP, dissociation, misuse, liver and bladder.",
+  "mechanism": "**Non-competitive NMDA receptor antagonist**. Its metabolite norketamine acts at the same receptor with about one third of the activity.",
+  "ind": [
+   "trd",
+   "suicidal"
+  ],
+  "indications": {
+   "approved": [
+    "Anaesthesia: sole agent for procedures not needing muscle relaxation, induction, or supplement to other anaesthetics. **No psychiatric approval**"
+   ],
+   "other": [
+    "Treatment-resistant depression, adults (**off-label**): IV 0.5 mg/kg over 40 minutes. CANMAT places it third-line",
+    "Depression with suicidal thoughts (**off-label**): may reduce them quickly, but evidence is preliminary"
+   ]
+  },
+  "boxed": [],
+  "forms": "Multiple-dose vials 10 mg/mL (200 mg/20 mL), 50 mg/mL (500 mg/10 mL), 100 mg/mL (500 mg/5 mL; dilute before IV use)",
+  "dose": {
+   "start": "**Depression (off-label):** 0.5 mg/kg IV over 40 minutes. **Anaesthesia (labelled, far higher):** IV induction 1 to 4.5 mg/kg over 60 seconds, or IM 6.5 to 13 mg/kg",
+   "titration": "Depression (off-label): single infusion, or 4 to 8 infusions, 2 to 3 times a week. Maintenance only case by case after other options",
+   "range": "Depression (off-label): 0.5 mg/kg is the standard dose; other doses have weaker evidence",
+   "max": "No maximum established for depression",
+   "notes": [
+    "**Never use anaesthetic doses for depression.** Anaesthetic maintenance (half to full induction dose, or 0.1 to 0.5 mg a minute) belongs to anaesthesia-trained staff.",
+    "A single infusion has the strongest evidence; repeated infusions much less. After a single infusion, relapse usually comes within 10 days.",
+    "Before treatment: confirm diagnosis, screen for psychosis and substance use, review medical history and medicines, get **written consent**.",
+    "Consensus advice: stop if infusions cannot be spaced to at least weekly by the second month.",
+    "If BMI is 30 or higher, dosing by ideal body weight may help (limited evidence)."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Caesarean-section data show no identified drug risk; animal studies show developmental delay. CANMAT: relative contraindication for depression.",
+   "lactation": "Passes into milk. The label limits use in breastfeeding to anaesthesia.",
+   "renal": "No specific dose guidance.",
+   "hepatic": "No specific dose guidance. Repeated use can injure the liver and bile ducts.",
+   "elderly": "Little studied; start at the low end of the dose range.",
+   "pediatric": "Not established under 16. Anaesthesia longer than 3 hours may harm the developing brain up to about age 3."
+  },
+  "effects": {
+   "common": [
+    "**Dissociation** and other perceptual changes",
+    "**Transient rise in BP and heart rate**",
+    "Drowsiness, blurred vision, headache, nausea, vomiting",
+    "Emergence reactions after anaesthesia (about 12%)",
+    "Nystagmus, double vision"
+   ],
+   "serious": [
+    "Severe hypertension, low BP, arrhythmia, cardiac decompensation",
+    "Respiratory depression or apnoea (overdose or rapid injection); laryngospasm",
+    "**Misuse and dependence**; tolerance",
+    "**Bladder and urinary tract injury** (cystitis, small bladder, ureteric stenosis, hydronephrosis) with long-term use or abuse",
+    "Liver and bile duct injury with repeated use",
+    "Raised intracranial or intraocular pressure; anaphylaxis"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "weight": "N",
+   "sexual": "N",
+   "ach": "N",
+   "ortho": "N",
+   "qtc": "N",
+   "overdose": "M",
+   "interact": "L"
+  },
+  "monitoring": [
+   "**BP, heart rate, oxygen saturation and consciousness** before, during and for at least 1 hour after an infusion (ECG monitoring available)",
+   "CANMAT: do not start if BP is above 140/90; pause if above 160/100",
+   "Dissociation with a validated scale; suicidality before discharge",
+   "Depression scale scores to decide whether to continue",
+   "**Liver tests including ALP and GGT** at baseline for repeated dosing, then periodically",
+   "Urinary symptoms; stop and refer urgently if obstruction or severe lower urinary symptoms",
+   "Misuse: urine toxicology if suspected; check for ketamine from other sources"
+  ],
+  "interactions": [
+   "**Contraindicated:** anyone in whom a significant rise in BP would be a serious hazard; hypersensitivity to ketamine or any excipient.",
+   "Benzodiazepines, opioids, alcohol and other sedatives: deep sedation, respiratory depression, coma, death. Opioids may slow recovery.",
+   "Theophylline or aminophylline: lower seizure threshold; consider an alternative.",
+   "Sympathomimetics and vasopressin: stronger pressor effect; monitor closely.",
+   "CANMAT relative cautions for depression: psychotic symptoms, poorly controlled hypertension, unstable medical conditions, substance use disorder, pregnancy, breastfeeding."
+  ],
+  "pk": {
+   "half": "Beta phase about 2.5 hours (alpha phase 10 to 15 minutes)",
+   "notes": [
+    "Converted to norketamine mainly by CYP2B6 and CYP3A4.",
+    "Schedule III controlled substance (US)."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "FDA warning on compounded ketamine",
+    "text": "On 10 October 2023 the FDA warned that ketamine is **not approved for any psychiatric disorder**. Compounded products, including oral ones, are unapproved, with no established safe psychiatric dose. **At-home use** adds risk: sedation, dissociation, BP rise, respiratory depression, misuse, psychiatric events and bladder symptoms can go unmonitored.",
+    "source": "FDA, compounded ketamine warning, October 2023"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Ketalar prescribing information (revised 3/2026), FDA",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/016812s057lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA warning on compounded ketamine for psychiatric disorders (10 October 2023)",
+    "url": "https://www.fda.gov/drugs/human-drug-compounding/fda-warns-patients-and-health-care-providers-about-potential-risks-associated-compounded-ketamine",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT recommendations for racemic ketamine in major depression (Swainson et al, Can J Psychiatry 2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7918868",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sanacora et al. Consensus statement on ketamine in mood disorders, JAMA Psychiatry 2017",
+    "url": "https://www.smchealth.org/sites/main/files/file-attachments/sanacora-ketamine-jama-psychiatry.pdf",
+    "date": "2026-12"
+   }
+  ]
+ }
+]
