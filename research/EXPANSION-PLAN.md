@@ -10,11 +10,11 @@ Isay's decision, 2026-12-23: all drugs should be in the app; next 50 in batches 
 
 valbenazine and deutetrabenazine have no seed: a class/group must be chosen (sideeffect).
 
-## After that: 83 seeds already in data/drugs.js (73 left after batch 15)
+## After that: 83 seeds already in data/drugs.js (63 left after batch 16)
 - **Batch 15 (reviewed 0.3.1)**: phenytoin, levetiracetam, tramadol, carbidopa-levodopa, promethazine, metoprolol, liothyronine, sildenafil, armodafinil, semaglutide
 - **Batch 16 (next)**: dexmethylphenidate, dextroamphetamine, daridorexant, zaleplon, buprenorphine-er, nalmefene, lofexidine, guanfacine, verapamil, atenolol
 
-Full list by class (batch 15 drugs still shown):
+Full list by class (batch 15 and 16 drugs still shown):
 - supplement (12): 5-Hydroxytryptophan, Ginkgo biloba, Ginseng, Huperzine A, Kava kava, Kratom, L-methylfolate, N-acetylcysteine, Omega-3 fatty acids, S-adenosyl-L-methionine, St. John's wort, Valerian
 - mood-stabilizers (8): Amlodipine, Isradipine, Levetiracetam, Nimodipine, Phenytoin, Tiagabine, Verapamil, Zonisamide
 - anxiolytics (13): Amobarbital, Atenolol, Chloral hydrate, Clorazepate, Estazolam, Flurazepam, Meprobamate, Methohexital, Metoprolol, Nadolol, Pentobarbital, Pindolol, Quazepam
