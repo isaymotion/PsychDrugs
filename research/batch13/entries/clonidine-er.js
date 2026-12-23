@@ -40,8 +40,8 @@ module.exports = {
  },
  "lai": null,
  "special": {
-  "pregnancy": "Animal studies showed fetal effects at some exposures; weigh benefit against risk.",
-  "lactation": "Passes into milk; watch the infant for sedation and poor feeding.",
+  "pregnancy": "Long human experience shows no drug-related risk of major birth defects or miscarriage; animal studies showed fetal loss at some doses.",
+  "lactation": "Passes into milk. **Watch the infant for low blood pressure and slow heart rate**; one report described sedation, floppiness and apnoea.",
   "renal": "Choose the starting dose by degree of impairment; titrate cautiously and watch for hypotension and bradycardia. No top-up after haemodialysis.",
   "hepatic": "No specific dose guidance established.",
   "elderly": "No specific dose guidance established.",

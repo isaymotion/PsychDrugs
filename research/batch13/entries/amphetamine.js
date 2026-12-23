@@ -21,7 +21,7 @@ module.exports = {
  ],
  "indications": {
   "approved": [
-   "Immediate-release: ADHD from age 3; narcolepsy",
+   "Immediate-release: ADHD, ages 3 to 17; narcolepsy, age 6 and older",
    "Adderall XR: ADHD, age 6 and older including adults",
    "Mydayis: ADHD, age 13 and older"
   ],
@@ -87,7 +87,7 @@ module.exports = {
  "interactions": [
   "**Contraindicated:** MAOIs or within **14 days** (includes linezolid, IV methylene blue); hypersensitivity to amphetamine or product ingredients; the current generic IR label also lists **pheochromocytoma** (now or past).",
   "Serotonergic drugs and CYP2D6 inhibitors: serotonin syndrome; start low and monitor.",
-  "Gut or urinary alkalinisers raise levels (avoid gut alkalinisers); acidifiers lower them.",
+  "Gut or urinary alkalinisers raise levels: avoid; acidifiers lower them.",
   "Tricyclics enhance effects. Proton pump inhibitors bring the peak earlier.",
   "Haloperidol and chlorpromazine blunt the stimulant effect.",
   "Can interfere with ioflupane (I-123) dopamine transporter scans."

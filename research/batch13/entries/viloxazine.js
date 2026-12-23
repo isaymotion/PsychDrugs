@@ -70,7 +70,8 @@ module.exports = {
   "**Suicidality and mood** closely, especially in the first months and at dose changes (insomnia, irritability, agitation may be early signs)",
   "Before starting, screen for bipolar risk: personal and family history of suicide, bipolar disorder, depression",
   "Heart rate and blood pressure before, after increases and periodically",
-  "Weight"
+  "Weight",
+  "Sleepiness and fatigue: no driving or hazardous tasks until effects are known"
  ],
  "interactions": [
   "**Contraindicated:** MAOIs or within 14 days of one (hypertensive crisis); **sensitive or narrow-therapeutic-index CYP1A2 substrates**.",

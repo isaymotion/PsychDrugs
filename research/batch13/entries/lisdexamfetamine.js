@@ -85,7 +85,7 @@ module.exports = {
   "**Contraindicated:** MAOIs or within **14 days** of one (includes linezolid and IV methylene blue); hypersensitivity to amphetamine products or ingredients.",
   "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease).",
   "Serotonergic drugs and CYP2D6 inhibitors: start lower and watch for serotonin syndrome.",
-  "Urinary or gut alkalinisers (e.g. sodium bicarbonate) raise amphetamine levels: avoid. Acidifiers (e.g. ascorbic acid) lower them.",
+  "Urinary alkalinisers (e.g. sodium bicarbonate) raise amphetamine levels: avoid. Acidifiers (e.g. ascorbic acid) lower them.",
   "Tricyclic antidepressants may potentiate effects; monitor."
  ],
  "pk": {
