@@ -4,8 +4,8 @@
   "name": "Prochlorperazine",
   "cls": "antipsychotics",
   "group": "fga-mid",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Compro",
@@ -137,8 +137,8 @@
   "name": "Desipramine",
   "cls": "antidepressants",
   "group": "tca",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Norpramin"
@@ -267,8 +267,8 @@
   "name": "Doxepin",
   "cls": "antidepressants",
   "group": "tca",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Sinequan",
@@ -408,8 +408,8 @@
   "name": "Phenelzine",
   "cls": "antidepressants",
   "group": "maoi",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "lai": null,
   "brands": {
    "us": [
@@ -540,8 +540,8 @@
   "name": "Tranylcypromine",
   "cls": "antidepressants",
   "group": "maoi",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "lai": null,
   "brands": {
    "us": [
@@ -653,8 +653,8 @@
   "name": "Selegiline (transdermal)",
   "cls": "antidepressants",
   "group": "maoi",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "lai": null,
   "brands": {
    "us": [
@@ -764,8 +764,8 @@
   "name": "Moclobemide",
   "cls": "antidepressants",
   "group": "maoi",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "lai": null,
   "brands": {
    "us": [],
@@ -897,8 +897,8 @@
   "name": "Vilazodone",
   "cls": "antidepressants",
   "group": "ssri",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Viibryd"
@@ -1020,8 +1020,8 @@
   "name": "Levomilnacipran",
   "cls": "antidepressants",
   "group": "snri",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Fetzima"
@@ -1143,8 +1143,8 @@
   "name": "Ketamine",
   "cls": "antidepressants",
   "group": "rapid",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Ketalar"

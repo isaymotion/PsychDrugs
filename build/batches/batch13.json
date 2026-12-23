@@ -4,8 +4,8 @@
   "name": "Ramelteon",
   "cls": "hypnotics",
   "group": "mel",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Rozerem"
@@ -100,8 +100,8 @@
   "name": "Prazosin",
   "cls": "hypnotics",
   "group": "praz",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Minipress"
@@ -218,8 +218,8 @@
   "name": "Lisdexamfetamine",
   "cls": "stimulants",
   "group": "amph",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Vyvanse"
@@ -342,8 +342,8 @@
   "name": "Mixed amphetamine salts",
   "cls": "stimulants",
   "group": "amph",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Adderall",
@@ -485,8 +485,8 @@
   "name": "Guanfacine ER",
   "cls": "stimulants",
   "group": "nonstim",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Intuniv"
@@ -584,8 +584,8 @@
   "name": "Clonidine ER",
   "cls": "stimulants",
   "group": "nonstim",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Kapvay",
@@ -707,8 +707,8 @@
   "name": "Viloxazine ER",
   "cls": "stimulants",
   "group": "nonstim",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Qelbree"
@@ -810,8 +810,8 @@
   "name": "Buprenorphine–naloxone",
   "cls": "substance",
   "group": "agonist",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Suboxone",
@@ -936,8 +936,8 @@
   "name": "Extended-release naltrexone",
   "cls": "substance",
   "group": "antagonist",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Vivitrol"
@@ -1049,8 +1049,8 @@
   "name": "Naloxone",
   "cls": "substance",
   "group": "antagonist",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Narcan",

@@ -4,8 +4,8 @@
   "name": "Clonidine",
   "cls": "substance",
   "group": "a2",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Catapres",
@@ -137,8 +137,8 @@
   "name": "Valbenazine",
   "cls": "sideeffect",
   "group": "vmat2",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Ingrezza",
@@ -258,8 +258,8 @@
   "name": "Deutetrabenazine",
   "cls": "sideeffect",
   "group": "vmat2",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Austedo",
@@ -360,8 +360,8 @@
   "name": "Amantadine",
   "cls": "sideeffect",
   "group": "da",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Gocovri",
@@ -492,8 +492,8 @@
   "name": "Bromocriptine",
   "cls": "sideeffect",
   "group": "da",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Parlodel",
@@ -618,8 +618,8 @@
   "name": "Metformin",
   "cls": "sideeffect",
   "group": "wt",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Glucophage",
@@ -735,8 +735,8 @@
   "name": "Gabapentin",
   "cls": "mood-stabilizers",
   "group": "otherac",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Neurontin"
@@ -856,8 +856,8 @@
   "name": "Pregabalin",
   "cls": "mood-stabilizers",
   "group": "otherac",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Lyrica",
@@ -999,8 +999,8 @@
   "name": "Lecanemab",
   "cls": "cognitive",
   "group": "amyloid",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Leqembi",
@@ -1119,8 +1119,8 @@
   "name": "Donanemab",
   "cls": "cognitive",
   "group": "amyloid",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
   "brands": {
    "us": [
     "Kisunla"
