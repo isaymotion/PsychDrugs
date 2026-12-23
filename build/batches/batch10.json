@@ -1,0 +1,1174 @@
+[
+ {
+  "id": "perphenazine",
+  "name": "Perphenazine",
+  "cls": "antipsychotics",
+  "group": "fga-mid",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Mid-potency phenothiazine for schizophrenia and severe nausea; **CYP2D6** status and interacting antidepressants change its levels.",
+  "mechanism": "Phenothiazine first-generation antipsychotic; antipsychotic effect is linked to **dopamine D2 blockade**. Extensively metabolised in the liver, with **CYP2D6** an important pathway.",
+  "ind": [
+   "schizophrenia",
+   "nausea"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia",
+    "Severe nausea and vomiting, adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use."
+  ],
+  "forms": "Tablets 2, 4, 8, 16 mg. A separate perphenazine-amitriptyline combination tablet also exists (2/10, 2/25, 4/10, 4/25, 4/50 mg), with its own label",
+  "dose": {
+   "start": "Schizophrenia, outpatient (moderately disturbed): 4 to 8 mg three times a day. Inpatient: 8 to 16 mg two to four times a day",
+   "titration": "Reduce to the minimum effective dose as soon as possible",
+   "range": "Nausea and vomiting: 8 to 16 mg a day in divided doses (24 mg occasionally)",
+   "max": "Avoid more than **64 mg a day** (inpatients)",
+   "notes": [
+    "Doses above 24 mg a day are only for inpatients or patients under continued observation.",
+    "Stopping high doses suddenly can cause gastritis, nausea, vomiting, dizziness and tremor; continuing antiparkinson medicine for several weeks may reduce this.",
+    "**Combination tablet with amitriptyline**: no more than 16 mg perphenazine or 200 mg amitriptyline a day. It also carries the boxed **suicidality warning** for antidepressants (children, adolescents and young adults) and is **contraindicated with MAOIs** (wait at least 14 days); not recommended in the acute recovery phase after a heart attack."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safety not established; use only if benefit justifies risk. Third-trimester exposure can cause neonatal EPS or withdrawal.",
+   "lactation": "Safety not established; weigh benefit against risk.",
+   "renal": "Use with caution; monitor renal function long term and **stop if BUN becomes abnormal**.",
+   "hepatic": "**Contraindicated with liver damage**. Stop if liver tests become abnormal.",
+   "elderly": "Levels rise with age: start lower. No set geriatric dose; may be given before bed. Boxed dementia warning.",
+   "pediatric": "Not recommended under age 12."
+  },
+  "effects": {
+   "common": [
+    "**EPS**: dystonia, akathisia, parkinsonism; more with higher doses",
+    "Sedation and drowsiness",
+    "Dry mouth, constipation, blurred vision, urinary retention",
+    "Orthostatic hypotension, tachycardia",
+    "Raised prolactin: galactorrhoea, menstrual changes, gynaecomastia"
+   ],
+   "serious": [
+    "**Tardive dyskinesia** (may be irreversible); neuroleptic malignant syndrome",
+    "Leukopenia, neutropenia, agranulocytosis (mostly weeks 4 to 10)",
+    "Jaundice (usually weeks 2 to 4, usually reversible)",
+    "Seizures (lower threshold); falls",
+    "Adynamic ileus",
+    "ECG changes and, rarely, sudden death",
+    "Skin pigmentation, retinal and corneal changes, photosensitivity, lupus-like syndrome"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "M",
+   "eps": "M",
+   "prolactin": "H",
+   "qtc": "L",
+   "ach": "L",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "Blood counts, liver and kidney function periodically",
+   "Frequent CBC in the first months if WBC was low or drug-induced leukopenia occurred before; stop at the first unexplained WBC fall, and if ANC is below 1000/mm³",
+   "Signs of tardive dyskinesia and EPS",
+   "Fall risk at the start and periodically"
+  ],
+  "interactions": [
+   "**Contraindicated:** comatose or greatly obtunded patients; large doses of CNS depressants (barbiturates, alcohol, opioids, analgesics, antihistamines); blood dyscrasias, bone marrow depression or liver damage; hypersensitivity to perphenazine or related drugs; suspected or known subcortical brain damage (risk of hyperthermia).",
+   "**CYP2D6 inhibitors** (tricyclics; SSRIs such as fluoxetine, sertraline, paroxetine) can raise levels: monitor and consider a lower dose.",
+   "**CYP2D6 poor metabolisers** (about 7 to 10% of Caucasians, a low percentage of Asians) have higher levels and may have more early side effects.",
+   "Potentiates CNS depressants (give less of the added drug); avoid alcohol.",
+   "Additive anticholinergic effects with atropine-like drugs.",
+   "**Do not use epinephrine** for hypotension (effect blocked and partly reversed); norepinephrine may be used."
+  ],
+  "pk": {
+   "half": "9 to 12 hours (7-hydroxy metabolite 9.9 to 18.8 hours)",
+   "notes": [
+    "Peak 1 to 3 hours after an oral dose; steady state within 72 hours."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Perphenazine tablets USP label, DailyMed (RemedyRepack, updated 4/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1fc98e41-17d1-4491-87ed-ff7651422b5b",
+    "date": "2026-12"
+   },
+   {
+    "label": "Perphenazine tablets label, DailyMed (Par; Bryant Ranch, updated 9/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=18c20201-ad92-40ac-8f99-6048c2d32c68",
+    "date": "2026-12"
+   },
+   {
+    "label": "Perphenazine and amitriptyline tablets label (Mylan), DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=e2937445-c015-c9a5-52f8-a2959da97290&type=pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "trifluoperazine",
+  "name": "Trifluoperazine",
+  "cls": "antipsychotics",
+  "group": "fga-high",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "High-potency phenothiazine with prominent EPS; schizophrenia, and short-term low-dose use in anxiety (not first choice).",
+  "mechanism": "Phenothiazine first-generation antipsychotic; antipsychotic effect is linked to **dopamine D2 blockade**.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia",
+    "Short-term treatment of generalised non-psychotic anxiety (not first choice; benzodiazepines are usually preferred)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use."
+  ],
+  "forms": "Film-coated tablets 1, 2, 5, 10 mg",
+  "dose": {
+   "start": "Schizophrenia, adults: 2 to 5 mg twice a day (lower if small or frail). Anxiety: 1 or 2 mg twice a day",
+   "titration": "Optimum level should be reached within 2 to 3 weeks",
+   "range": "Schizophrenia: most respond at 15 to 20 mg a day; some need 40 mg or more",
+   "max": "Anxiety: **no more than 6 mg a day or 12 weeks** (tardive dyskinesia risk). No absolute maximum stated for schizophrenia",
+   "notes": [
+    "Children 6 to 12 (inpatient or closely supervised): 1 mg once or twice a day, increase gradually; usually no more than 15 mg a day.",
+    "On long-term treatment, review regularly whether the dose can be lowered or stopped."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safety not established; use only if essential. Third-trimester exposure can cause neonatal EPS or withdrawal.",
+   "lactation": "Phenothiazines pass into breast milk: stop either breastfeeding or the drug.",
+   "renal": "No label guidance.",
+   "hepatic": "**Contraindicated with existing liver damage.**",
+   "elderly": "Lower doses usually enough; increase slowly and watch for hypotension and neuromuscular reactions. Boxed dementia warning.",
+   "pediatric": "Ages 6 to 12 under close supervision (see dose notes)."
+  },
+  "effects": {
+   "common": [
+    "**EPS**: dystonia (more in males and younger patients), akathisia, parkinsonism, restlessness",
+    "Drowsiness, dizziness, fatigue, insomnia",
+    "Dry mouth, blurred vision",
+    "Amenorrhoea, lactation (raised prolactin)",
+    "Rash and skin reactions; anorexia or weight and appetite gain"
+   ],
+   "serious": [
+    "**Tardive dyskinesia**; neuroleptic malignant syndrome",
+    "Blood dyscrasias including agranulocytosis and pancytopenia",
+    "Cholestatic jaundice, liver damage",
+    "Hypotension (sometimes fatal), cardiac arrest, rare sudden death",
+    "Seizures; falls",
+    "Pigmentary retinopathy and corneal deposits (prolonged high doses)",
+    "Encephalopathy with lithium"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "M",
+   "eps": "H",
+   "prolactin": "H",
+   "qtc": "L",
+   "ach": "L",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "Frequent CBC in the first months if WBC was low or drug-induced leukopenia occurred before; stop at the first unexplained WBC fall, and if ANC is below 1000/mm³",
+   "Liver tests if fever with flu-like symptoms; stop if abnormal",
+   "Eyes: stop if ophthalmoscopy or visual fields show retinal change; caution in glaucoma",
+   "EPS, tardive dyskinesia and fall risk"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to phenothiazines; coma or severe CNS depression from depressant drugs; existing blood dyscrasias, bone marrow depression or liver damage.",
+   "Do not re-expose someone who had a blood dyscrasia or jaundice on a phenothiazine unless benefit clearly outweighs risk.",
+   "**Lithium**: rare encephalopathy, sometimes with irreversible brain damage; stop promptly if neurotoxicity appears.",
+   "Adds to CNS depressants, including alcohol.",
+   "May raise **phenytoin** to toxic levels; anticonvulsant doses may need adjusting.",
+   "**Propranolol** raises levels of both drugs. Thiazides may worsen orthostatic hypotension. Weakens guanethidine-type antihypertensives and oral anticoagulants.",
+   "**Metrizamide** myelography: stop at least 48 hours before and do not restart for at least 24 hours after.",
+   "**Do not use epinephrine** for hypotension (paradoxical fall); use norepinephrine or phenylephrine.",
+   "Anticholinergics, heat and organophosphorus insecticides have intensified effects.",
+   "Avoid large doses in cardiovascular disease; angina may worsen. The antiemetic effect can mask overdose of other drugs, bowel obstruction, brain tumour or Reye syndrome."
+  ],
+  "pk": {
+   "half": "Not stated in the US label",
+   "notes": []
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Trifluoperazine tablets label, DailyMed (Mylan, revised 1/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c2575a86-19e5-44df-8603-ff066bb9c9c5",
+    "date": "2026-12"
+   },
+   {
+    "label": "Trifluoperazine tablets prescribing information, full text (Mylan, 1/2025), Drugs.com",
+    "url": "https://www.drugs.com/pro/trifluoperazine-tablets.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "thioridazine",
+  "name": "Thioridazine",
+  "cls": "antipsychotics",
+  "group": "fga-low",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "**Second-line only**: dose-related QTc prolongation, torsade and sudden death. Many contraindications; ECG and potassium first.",
+  "mechanism": "Low-potency phenothiazine first-generation antipsychotic (**dopamine D2 blockade**) with anticholinergic and hypotensive effects. Metabolised largely by **CYP2D6**.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia **only after inadequate response to other antipsychotics** (at least two different drugs tried first is advised)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**QTc prolongation**, dose related, linked to torsade de pointes and sudden death: reserve for schizophrenia that has failed other antipsychotics.",
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use."
+  ],
+  "forms": "Film-coated tablets 10, 25, 50, 100 mg",
+  "dose": {
+   "start": "Adults: 50 to 100 mg three times a day",
+   "titration": "Increase gradually; once controlled, reduce to the lowest maintenance dose",
+   "range": "200 to 800 mg a day in two to four divided doses",
+   "max": "**800 mg a day**",
+   "notes": [
+    "Before the first dose: ECG and serum potassium; correct potassium first.",
+    "Children (not responding to other drugs): 0.5 mg/kg a day in divided doses, increased gradually to at most 3 mg/kg a day."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Only if benefit justifies risk. Third-trimester exposure can cause neonatal EPS or withdrawal (agitation, abnormal tone, tremor, sleepiness, breathing or feeding problems).",
+   "lactation": "No label guidance.",
+   "renal": "No label guidance.",
+   "hepatic": "No dosing guidance; jaundice and biliary stasis have been reported.",
+   "elderly": "Older age lowers tolerance of phenothiazines. Boxed dementia warning.",
+   "pediatric": "Weight-based dosing only after other drugs fail (see dose notes)."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness (especially early or at high dose)",
+    "Dry mouth, blurred vision, constipation, urinary retention, nasal stuffiness",
+    "Orthostatic hypotension (women may be more prone)",
+    "Raised prolactin: galactorrhoea, breast engorgement, amenorrhoea",
+    "**Inhibited ejaculation**; peripheral oedema",
+    "EPS (infrequent)"
+   ],
+   "serious": [
+    "**QTc prolongation**, torsade de pointes, sudden death",
+    "**Pigmentary retinopathy**, mainly above recommended doses",
+    "Tardive dyskinesia; neuroleptic malignant syndrome",
+    "Leukopenia, agranulocytosis",
+    "Seizures; falls; paralytic ileus",
+    "Priapism; jaundice"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "H",
+   "eps": "L",
+   "prolactin": "H",
+   "qtc": "H",
+   "ach": "H",
+   "ortho": "H"
+  },
+  "monitoring": [
+   "**ECG and serum potassium at baseline**, then periodically, especially when the dose changes",
+   "**Do not start if QTc is over 450 ms; stop if over 500 ms**",
+   "Holter monitoring for dizziness, palpitations or syncope",
+   "Frequent CBC in the first months if WBC was low or drug-induced leukopenia occurred before; stop at the first unexplained WBC fall, and if ANC is below 1000/mm³",
+   "Vision (retinopathy); fall risk; tardive dyskinesia"
+  ],
+  "interactions": [
+   "**Contraindicated:** other QTc-prolonging drugs; congenital long QT syndrome or history of cardiac arrhythmia; CYP2D6 inhibitors (e.g. fluoxetine, paroxetine), **fluvoxamine, propranolol, pindolol**; reduced CYP2D6 activity (about 7% of people); severe CNS depression or coma; extreme hypertensive or hypotensive heart disease.",
+   "Why: fluvoxamine raised thioridazine and metabolites about 3-fold, propranolol raised levels about 50 to 400%, pindolol raised them dose-dependently.",
+   "Slow CYP2D6 metabolisers had 2.4-fold higher peak and 4.5-fold higher exposure after one 25 mg dose.",
+   "Potentiates alcohol, anaesthetics, barbiturates and opioids (severe respiratory depression with high-dose barbiturates); also atropine and phosphorus insecticides.",
+   "**Do not use epinephrine** for hypotension (reversed effect); use norepinephrine or phenylephrine.",
+   "Overdose: monitor ECG for several days; avoid quinidine, procainamide and disopyramide."
+  ],
+  "pk": {
+   "half": "Not stated in the US label",
+   "notes": [
+    "Active metabolites include mesoridazine and sulforidazine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Thioridazine tablets label, DailyMed (Mylan, revised 1/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56b3f4c2-52af-4947-b225-6808ae9f26f5",
+    "date": "2026-12"
+   },
+   {
+    "label": "Thioridazine label PDF, DailyMed (Mylan, 1/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=56b3f4c2-52af-4947-b225-6808ae9f26f5&type=pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Thioridazine prescribing information, full text (Mylan, 1/2025), Drugs.com",
+    "url": "https://www.drugs.com/pro/thioridazine.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "pimozide",
+  "name": "Pimozide",
+  "cls": "antipsychotics",
+  "group": "fga-high",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Orap"
+   ],
+   "ph": []
+  },
+  "summary": "First-generation antipsychotic approved only for Tourette disorder, after standard treatment has failed. QT prolongation, CYP2D6 genotype and a long list of contraindicated drugs govern its use.",
+  "mechanism": "**High-potency first-generation antipsychotic** (dopamine antagonist). Cleared mainly by CYP3A4, with smaller roles for CYP1A2 and CYP2D6, so inhibitors raise levels and QT risk.",
+  "ind": [
+   "tourette"
+  ],
+  "indications": {
+   "approved": [
+    "Tourette disorder: suppression of motor and phonic tics when standard treatment has not worked well enough (adults and children; limited data under 12)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 1, 2 mg",
+  "dose": {
+   "start": "Adults: 1 to 2 mg a day in divided doses. Children: 0.05 mg/kg a day, preferably once at bedtime",
+   "titration": "Adults: increase every other day. Children: increase every third day. **CYP2D6 poor metabolisers: increase no sooner than every 14 days**",
+   "range": "Adults: most need less than 0.2 mg/kg or 10 mg a day, whichever is less. Children: up to 0.2 mg/kg a day",
+   "max": "**0.2 mg/kg a day or 10 mg a day**, whichever is less. CYP2D6 poor metabolisers: adults 4 mg a day, children 0.05 mg/kg a day",
+   "notes": [
+    "**Genotype for CYP2D6 before going above 4 mg a day** (adults) or 0.05 mg/kg a day (children).",
+    "**ECG at baseline and periodically**, especially while changing dose. Stop increasing and consider a lower dose if QTc is over 0.47 s (children) or 0.52 s (adults), or more than 25% above baseline.",
+    "Correct low potassium before starting and keep it normal.",
+    "Not a first choice, and not for tics that are only annoying or cosmetic.",
+    "Taper gradually. Tics may flare briefly during reduction: wait 1 to 2 weeks before calling it relapse."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Use only if benefit clearly outweighs risk. Third-trimester exposure may cause neonatal EPS or withdrawal signs.",
+   "lactation": "Not known if it enters milk. Stop either breastfeeding or the drug.",
+   "renal": "Use with caution; no set dose adjustment.",
+   "hepatic": "Use with caution (liver-metabolised); no set dose adjustment.",
+   "elderly": "Tardive dyskinesia risk is higher on high doses, especially in older women. No geriatric dosing established.",
+   "pediatric": "Weight-based dosing. Data under 12 are limited. CYP2D6 limits apply."
+  },
+  "effects": {
+   "common": [
+    "Sedation (70% vs 25% on placebo in a small trial of 20 per group)",
+    "**Akathisia and akinesia** (40% each)",
+    "Drowsiness, dry mouth, behaviour changes",
+    "Blurred vision, poor accommodation, constipation",
+    "Impotence",
+    "Children (open study): somnolence, weakness, headache, more saliva"
+   ],
+   "serious": [
+    "**QT prolongation, ventricular arrhythmia and sudden death**",
+    "Tardive dyskinesia",
+    "Neuroleptic malignant syndrome",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Seizures (lower threshold)"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "M",
+   "eps": "H",
+   "prolactin": "M",
+   "qtc": "H",
+   "ach": "M",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "**ECG** at baseline, during titration and periodically",
+   "Potassium and magnesium",
+   "CYP2D6 genotype before higher doses",
+   "Full blood count if previous low white count; stop if neutrophils fall below 1000/mm³",
+   "EPS and abnormal movements"
+  ],
+  "interactions": [
+   "**Contraindicated:** tics other than Tourette disorder; congenital long QT syndrome; history of arrhythmia; low potassium or magnesium; severe CNS depression or coma; hypersensitivity to pimozide.",
+   "**Contraindicated with:** any other QT-prolonging drug; macrolides (clarithromycin, erythromycin, azithromycin, dirithromycin, troleandomycin); itraconazole, ketoconazole; ritonavir, saquinavir, indinavir, nelfinavir; nefazodone.",
+   "**Contraindicated with:** citalopram, escitalopram, sertraline, paroxetine and other strong CYP2D6 inhibitors. The label does not name **fluoxetine** here, but it is generally classed as a strong CYP2D6 inhibitor; rare bradycardia has also been reported with it.",
+   "**Contraindicated with:** drugs that can cause tics (pemoline, methylphenidate, amphetamines) until they have been withdrawn.",
+   "Avoid weaker CYP3A4 inhibitors (fluvoxamine, zileuton) and **grapefruit juice**.",
+   "Caution with alcohol and other CNS depressants."
+  ],
+  "pk": {
+   "half": "About 55 hours",
+   "notes": [
+    "Peak at 6 to 8 hours (range 4 to 12). More than 50% absorbed, with heavy first-pass metabolism.",
+    "Exposure varies about 13-fold between people. CYP2D6 poor metabolisers (about 5 to 10% of people) have higher levels and take about 2 weeks to reach steady state."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Pimozide tablets USP prescribing information (Par), DailyMed, revised 6/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70b079e2-a1f7-4a93-8685-d60a4d7c1280",
+    "date": "2026-12"
+   },
+   {
+    "label": "Orap (Teva) prescribing information, DailyMed, revised 6/2019",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=90c0086a-b62c-4cdd-a6af-2efed69cfd4d",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "loxapine",
+  "name": "Loxapine",
+  "cls": "antipsychotics",
+  "group": "fga-mid",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Loxitane",
+    "Adasuve"
+   ],
+   "ph": []
+  },
+  "summary": "First-generation antipsychotic. Capsules treat schizophrenia; an inhaled form (Adasuve) treats acute agitation but can cause dangerous bronchospasm and is restricted to certified settings.",
+  "mechanism": "**First-generation (dopamine-blocking) antipsychotic** of the dibenzoxazepine group. Metabolised by CYP1A2, CYP3A4, CYP2D6 and other pathways; one metabolite is amoxapine.",
+  "ind": [
+   "schizophrenia",
+   "agitation"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia, adults (capsules)",
+    "Acute agitation in schizophrenia or bipolar I disorder, adults (inhaled, certified healthcare settings only)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use (capsules and inhaled).",
+   "**Inhaled (Adasuve): bronchospasm** that can lead to respiratory distress and respiratory arrest. Available only through the ADASUVE REMS programme."
+  ],
+  "forms": "Capsules 5, 10, 25, 50 mg. Inhalation powder 10 mg in a single-use inhaler",
+  "dose": {
+   "start": "Oral: 10 mg twice a day (severely disturbed patients: up to 50 mg a day). Inhaled: 10 mg once",
+   "titration": "Oral: increase fairly quickly over the first 7 to 10 days until symptoms are controlled",
+   "range": "Oral: usually 60 to 100 mg a day in 2 to 4 doses; maintenance often 20 to 60 mg a day",
+   "max": "Oral: above 250 mg a day not recommended. **Inhaled: one 10 mg dose in 24 hours**",
+   "notes": [
+    "Maintain on the lowest dose that controls symptoms.",
+    "**Before inhaled dosing:** ask about asthma, COPD and other lung disease, and listen to the chest for wheeze.",
+    "**After inhaled dosing:** watch for bronchospasm for at least 1 hour. A short-acting bronchodilator (such as salbutamol) by spacer or nebuliser must be available.",
+    "A second inhaled dose caused more bronchospasm in trials."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Human data are insufficient. Third-trimester exposure may cause neonatal EPS or withdrawal signs.",
+   "lactation": "No human data; found in dog milk. The capsule label advises avoiding use while breastfeeding if possible.",
+   "renal": "No label dosing guidance.",
+   "hepatic": "No label dosing guidance; extensively metabolised in the liver.",
+   "elderly": "Boxed dementia warning; higher tardive dyskinesia risk. Inhaled trials included no one over 65.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Oral: **EPS** (tremor, rigidity, salivation, akathisia), often in the first days",
+    "Drowsiness, dizziness, orthostatic hypotension",
+    "Dry mouth, constipation, blurred vision",
+    "Weight gain or loss",
+    "Inhaled: bad taste (14%), sedation (12%), throat irritation (3%)"
+   ],
+   "serious": [
+    "**Bronchospasm** with the inhaled form",
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "Seizures (lowers threshold)",
+    "Hypotension, syncope, falls",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Urinary retention, paralytic ileus, worsening glaucoma",
+    "Liver enzyme rise, rarely hepatitis"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "M",
+   "eps": "M",
+   "prolactin": "M",
+   "qtc": "L",
+   "ach": "M",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "Inhaled: chest examination before; bronchospasm checks for at least 1 hour after (REMS)",
+   "Full blood count if low white count or previous drug-induced leukopenia",
+   "Blood pressure and fall risk",
+   "Abnormal movements and EPS",
+   "Eyes: watch for pigment changes in retina or lens"
+  ],
+  "interactions": [
+   "**Contraindicated:** comatose or severe drug-induced depressed states (alcohol, barbiturates, opioids); hypersensitivity to dibenzoxazepines.",
+   "**Contraindicated (inhaled):** current or past asthma, COPD or other bronchospastic lung disease; wheeze or other acute respiratory signs; current treatment for airway disease; previous bronchospasm with Adasuve; hypersensitivity to loxapine or amoxapine.",
+   "**Lorazepam:** rare serious respiratory depression, stupor or hypotension.",
+   "Alcohol, opioids, benzodiazepines and other sedatives add to sedation and respiratory depression; consider lowering their dose.",
+   "Anticholinergics add to urinary retention and glaucoma risk.",
+   "Adrenaline may not work for hypotension; do not use it for severe hypotension after inhaled loxapine.",
+   "**Extreme caution** with a history of seizures; caution in cardiovascular disease."
+  ],
+  "pk": {
+   "half": "Inhaled: about 7.6 hours (oral not stated in the label)",
+   "notes": [
+    "Inhaled loxapine peaks in about 2 minutes.",
+    "Oral: sedation starts 20 to 30 minutes after a dose and lasts through 12 hours."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Loxapine capsules prescribing information (revised 2/2023), Drugs.com",
+    "url": "https://drugs.com/pro/loxapine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Loxitane prescribing information (FDA, revised 2/2017)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/017525s051%2C017658s038%2C018039s024lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Adasuve (loxapine inhalation powder) label, DailyMed, revised 5/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50e11732-7387-452d-b3e6-db3a431d5c4a",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "iloperidone",
+  "name": "Iloperidone",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Fanapt"
+   ],
+   "ph": []
+  },
+  "summary": "Second-generation antipsychotic for schizophrenia and bipolar mania. Must be titrated to limit orthostasis; prolongs QT and needs half doses in CYP2D6 poor metabolisers or with strong inhibitors.",
+  "mechanism": "**Second-generation antipsychotic** (dopamine and serotonin antagonist) with alpha-blocking effects that explain the orthostasis. Cleared by CYP2D6, CYP3A4 and carbonyl reduction.",
+  "ind": [
+   "schizophrenia",
+   "mania"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia, adults",
+    "Bipolar I manic or mixed episodes, acute treatment, adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use."
+  ],
+  "forms": "Tablets 1, 2, 4, 6, 8, 10, 12 mg; titration packs",
+  "dose": {
+   "start": "1 mg twice a day",
+   "titration": "**Schizophrenia** (each dose twice a day), days 1 to 7: 1, 2, 4, 6, 8, 10, 12 mg. **Bipolar mania**, days 1 to 5: 1, 3, 6, 9, 12 mg",
+   "range": "Schizophrenia: 6 to 12 mg twice a day. Bipolar mania: 12 mg twice a day",
+   "max": "12 mg twice a day (24 mg a day)",
+   "notes": [
+    "**More than 3 days missed: restart the titration** from the beginning.",
+    "**CYP2D6 poor metabolisers: half dose.** Schizophrenia days 1 to 4: 1, 2, 4, 6 mg twice a day, then 3 to 6 mg twice a day. Mania days 1 to 3: 1, 3, 6 mg twice a day, then 6 mg twice a day.",
+    "**Strong CYP2D6 or CYP3A4 inhibitor: halve the dose** (also about half if both). Restore the dose when the inhibitor stops.",
+    "Take with or without food."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Limited human data. Third-trimester exposure may cause neonatal EPS or withdrawal signs. Pregnancy registry exists.",
+   "lactation": "**Advise not to breastfeed.**",
+   "renal": "No dose adjustment given, including CrCl below 30 mL/min.",
+   "hepatic": "Mild: no change. Moderate: lower dose if needed. **Severe: not recommended.**",
+   "elderly": "Too few patients aged 65 or over studied. Boxed dementia warning.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Dizziness (up to 20% vs 7% on placebo in schizophrenia)",
+    "**Tachycardia** (12% at high dose in schizophrenia, 23% in mania)",
+    "Dry mouth, somnolence, nasal congestion",
+    "Weight gain: 7% or more of body weight in 18% on 20 to 24 mg a day vs 4% on placebo",
+    "Orthostatic hypotension; raised liver enzymes (mania, 8%)",
+    "Akathisia uncommon (4% in mania)"
+   ],
+   "serious": [
+    "**QT prolongation**",
+    "**Orthostatic hypotension, syncope**, falls",
+    "Priapism",
+    "Intraoperative floppy iris syndrome",
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "High glucose and lipids; leukopenia, agranulocytosis; seizures",
+    "Hyperprolactinaemia, temperature dysregulation, dysphagia; stroke in elderly dementia patients"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "L",
+   "eps": "L",
+   "prolactin": "L",
+   "qtc": "M",
+   "ach": "L",
+   "ortho": "H"
+  },
+  "monitoring": [
+   "Orthostatic vital signs in those at risk, especially during titration",
+   "Potassium and magnesium at baseline and periodically if at risk; ECG if palpitations, dizziness or syncope",
+   "**Stop if QTc stays above 500 ms**",
+   "Weight at baseline and often; fasting glucose and lipids",
+   "Full blood count often in the first months if at risk",
+   "Abnormal movements"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to iloperidone or any ingredient (anaphylaxis and angioedema reported).",
+   "**Fluoxetine, paroxetine** (strong CYP2D6) and **ketoconazole, clarithromycin** (strong CYP3A4): halve the iloperidone dose.",
+   "**Avoid other QT-prolonging drugs** (including methadone); avoid in congenital long QT, past arrhythmia, recent heart attack or uncompensated heart failure.",
+   "Avoid alpha-blockers; other antihypertensives may need adjusting.",
+   "Do not start if cataract or glaucoma surgery is scheduled (floppy iris)."
+  ],
+  "pk": {
+   "half": "18 hours (33 hours in CYP2D6 poor metabolisers)",
+   "notes": [
+    "Active metabolites P88 (26 h; 37 h in poor metabolisers) and P95 (23 h; 31 h).",
+    "Peak 2 to 4 hours; steady state in 3 to 4 days.",
+    "QTc rose about 9 ms at 12 mg twice a day, about 19 ms with both CYP2D6 and CYP3A4 inhibited."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Milsaperidone (Bysanti) approved",
+    "text": "Approved in the US in February 2026 for schizophrenia and bipolar I mania in adults. It is closely related: it converts rapidly to and from iloperidone in the body, with similar exposure.",
+    "source": "https://assets.vandapharma.com/Bysanti/Prescribing_Information.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fanapt prescribing information, DailyMed, revised 5/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33f60b40-3fca-11de-8f56-0002a5d5c51b",
+    "date": "2026-12"
+   },
+   {
+    "label": "Bysanti (milsaperidone) prescribing information, revised 4/2026",
+    "url": "https://assets.vandapharma.com/Bysanti/Prescribing_Information.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Bysanti approval notice, Drugs.com",
+    "url": "https://www.drugs.com/newdrugs/fda-approves-bysanti-milsaperidone-bipolar-disorder-schizophrenia-6729.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "lumateperone",
+  "name": "Lumateperone",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Caplyta"
+   ],
+   "ph": []
+  },
+  "summary": "Once-daily 42 mg second-generation antipsychotic with no titration; schizophrenia, bipolar depression and add-on treatment in major depression.",
+  "mechanism": "Mechanism not fully known. Likely **5-HT2A antagonism** plus **partial agonism at D2**. Extensively metabolised, including by CYP3A4.",
+  "ind": [
+   "schizophrenia",
+   "bp-dep",
+   "mdd-adj"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia, adults",
+    "Depressive episodes of bipolar I or II, adults: alone or with lithium or valproate",
+    "Major depressive disorder, adults: add-on to an antidepressant"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for this use.",
+   "**Suicidal thoughts and behaviours**: antidepressants increased risk in children and young adults. Watch closely. Safety and efficacy not established in children."
+  ],
+  "forms": "Capsules 10.5, 21 and 42 mg",
+  "dose": {
+   "start": "42 mg once a day",
+   "titration": "None needed",
+   "range": "42 mg once a day (10.5 or 21 mg with CYP3A4 inhibitors or liver impairment)",
+   "max": "42 mg once a day",
+   "notes": [
+    "Take with or without food.",
+    "**Strong CYP3A4 inhibitor: 10.5 mg** once a day. **Moderate CYP3A4 inhibitor: 21 mg** once a day.",
+    "**Child-Pugh B or C: 21 mg** once a day. Child-Pugh A: 42 mg.",
+    "Avoid with CYP3A4 inducers."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Third-trimester exposure may cause neonatal EPS or withdrawal signs. Pregnancy registry: 1-866-961-2388.",
+   "lactation": "Passes into milk in low amounts (relative infant dose 0.06%). No data on effects in the infant.",
+   "renal": "No labelled dose change; kidney impairment changes exposure little.",
+   "hepatic": "**21 mg a day for moderate or severe impairment** (Child-Pugh B or C). No change for Child-Pugh A.",
+   "elderly": "Few older patients studied. Boxed dementia warning. Watch sodium if also on a serotonin reuptake inhibitor.",
+   "pediatric": "Safety and efficacy not established."
+  },
+  "effects": {
+   "common": [
+    "**Somnolence or sedation** (schizophrenia 24% vs 10% placebo; bipolar and MDD trials 12 to 13%)",
+    "Dizziness (up to 17% in MDD add-on)",
+    "Headache (bipolar depression 14%, MDD add-on 19%)",
+    "Nausea, dry mouth",
+    "Fatigue and diarrhoea (MDD add-on)"
+   ],
+   "serious": [
+    "Suicidal thoughts and behaviours",
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "Dystonia, mostly in the first days (more in males and younger patients)",
+    "Stroke and other cerebrovascular events in elderly dementia patients",
+    "Metabolic changes",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Orthostatic hypotension, syncope, falls",
+    "Seizures; impaired alertness and coordination; heat dysregulation; dysphagia"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "M",
+   "eps": "L",
+   "prolactin": "L",
+   "qtc": "L",
+   "ach": "L",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "Fasting glucose and lipids at baseline, then periodically",
+   "Weight at baseline, then often",
+   "**Mood and suicidality**, especially in the first months and at dose changes (depression use)",
+   "CBC in the first months if low WBC or ANC before; **stop if ANC below 1000/mm³**",
+   "EPS, tardive dyskinesia, falls"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to lumateperone or any ingredient.",
+   "**CYP3A4 inhibitors** raise levels: 10.5 mg with strong (e.g. itraconazole), 21 mg with moderate (e.g. diltiazem).",
+   "**CYP3A4 inducers** (e.g. rifampin) sharply lower levels: avoid.",
+   "With SSRIs or SNRIs, watch for serotonin syndrome and low sodium."
+  ],
+  "pk": {
+   "half": "About 18 hours",
+   "notes": [
+    "Peak about 1 to 2 hours; steady state in about 5 days.",
+    "Protein binding 97.4%; under 1% excreted unchanged in urine.",
+    "Mean placebo-corrected QTcF change at 42 mg was 4.9 ms."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Add-on approval for major depression",
+    "text": "FDA approved lumateperone on 6 November 2025 as add-on to antidepressants for adults with major depressive disorder.",
+    "source": "https://www.psychiatrictimes.com/view/fda-approves-caplyta-for-adjunctive-treatment-of-major-depressive-disorder"
+   },
+   {
+    "year": "2026",
+    "title": "Maintenance data added for schizophrenia",
+    "text": "In April 2026 the label gained results of a placebo-controlled randomised withdrawal (maintenance) study in schizophrenia.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/209500Orig1s017ltr.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Caplyta prescribing information (FDA, revised 4/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209500s017lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval letter, Caplyta supplement 17 (24 April 2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/209500Orig1s017ltr.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Psychiatric Times: Caplyta approval for MDD (6 November 2025)",
+    "url": "https://www.psychiatrictimes.com/view/fda-approves-caplyta-for-adjunctive-treatment-of-major-depressive-disorder",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "pimavanserin",
+  "name": "Pimavanserin",
+  "cls": "antipsychotics",
+  "group": "new",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Nuplazid"
+   ],
+   "ph": []
+  },
+  "summary": "Antipsychotic acting on serotonin, not dopamine, for hallucinations and delusions of Parkinson disease psychosis; main caution is QT prolongation.",
+  "mechanism": "Exact mechanism unclear. Likely **inverse agonist and antagonist at 5-HT2A**, less at 5-HT2C. Cleared mainly by CYP3A4 and 3A5.",
+  "ind": [
+   "pdp"
+  ],
+  "indications": {
+   "approved": [
+    "Hallucinations and delusions of Parkinson disease psychosis"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis. Not approved for dementia psychosis unless the hallucinations and delusions are related to Parkinson disease."
+  ],
+  "forms": "Capsule 34 mg; tablet 10 mg",
+  "dose": {
+   "start": "34 mg once a day",
+   "titration": "None",
+   "range": "34 mg once a day (10 mg with a strong CYP3A4 inhibitor)",
+   "max": "34 mg once a day",
+   "notes": [
+    "With or without food.",
+    "Capsule may be opened onto one tablespoon (15 mL) of applesauce, yogurt, pudding or liquid nutrition supplement; swallow at once, do not store.",
+    "**Strong CYP3A4 inhibitor: 10 mg** once a day.",
+    "Avoid strong or moderate CYP3A4 inducers."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No human data. In rats, maternal toxicity and lower pup survival at about twice the human dose.",
+   "lactation": "Unknown whether it enters breast milk. Weigh benefit and risk.",
+   "renal": "No dose change, including ESRD. **Use with caution in severe impairment and ESRD** (exposure higher below CrCl 30 mL/min). Dialysis has little effect.",
+   "hepatic": "No dose change.",
+   "elderly": "No dose change. Boxed dementia warning.",
+   "pediatric": "Safety and efficacy not established (a trial for autism irritability, ages 5 to 17, did not show benefit)."
+  },
+  "effects": {
+   "common": [
+    "Peripheral oedema (7% vs 2% placebo)",
+    "Confusion (6% vs 3%)",
+    "Nausea (7% vs 4%)",
+    "Hallucination (5% vs 3%)",
+    "Constipation, gait disturbance",
+    "No worsening of motor function vs placebo (UPDRS II+III)"
+   ],
+   "serious": [
+    "**QT prolongation** (about 5 to 8 ms mean at 34 mg)",
+    "Increased death in elderly dementia-related psychosis",
+    "Hypersensitivity: rash, urticaria, angioedema-like reactions",
+    "After marketing: somnolence, falls, agitation, aggression, faecal incontinence"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "L",
+   "eps": "N",
+   "prolactin": "N",
+   "qtc": "M",
+   "ach": "N",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "Before starting: cardiac history, QT risk and other QT drugs",
+   "Potassium and magnesium (avoid if low); ECG where there is QT risk",
+   "Falls, confusion, new or worse hallucinations"
+  ],
+  "interactions": [
+   "**Contraindicated:** history of hypersensitivity to pimavanserin or any ingredient.",
+   "**Avoid with QT-prolonging drugs** (class 1A or 3 antiarrhythmics, some antipsychotics and antibiotics), and in long QT, arrhythmia history, symptomatic bradycardia, low potassium or magnesium.",
+   "Strong CYP3A4 inhibitors: 10 mg a day.",
+   "Strong or moderate CYP3A4 inducers: avoid.",
+   "Carbidopa/levodopa: no dose change."
+  ],
+  "pk": {
+   "half": "About 57 hours; active metabolite about 200 hours",
+   "notes": [
+    "Peak about 6 hours (range 4 to 24).",
+    "Protein binding about 95%."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Nuplazid prescribing information (FDA, revised 4/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/207318s016lbl.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "xanomeline-trospium",
+  "name": "Xanomeline–trospium",
+  "cls": "antipsychotics",
+  "group": "new",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Cobenfy"
+   ],
+   "ph": []
+  },
+  "summary": "Antipsychotic that does not block dopamine: a muscarinic M1/M4 agonist with a peripheral antimuscarinic. Watch bladder, liver, gut and heart rate.",
+  "mechanism": "Mechanism unclear. **Xanomeline** is thought to act as an agonist at central **M1 and M4 muscarinic receptors**. **Trospium** is a mainly peripheral muscarinic antagonist that offsets side effects. It is not a dopamine blocker.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia, adults"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Capsules xanomeline/trospium 50/20, 100/20 and 125/30 mg",
+  "dose": {
+   "start": "50/20 mg twice a day for at least 2 days",
+   "titration": "Then 100/20 mg twice a day for at least 5 days; may then go to 125/30 mg twice a day as tolerated",
+   "range": "100/20 to 125/30 mg twice a day",
+   "max": "125/30 mg twice a day; elderly 100/20 mg twice a day",
+   "notes": [
+    "**Take at least 1 hour before or 2 hours after a meal** (food greatly lowers trospium). Do not open capsules.",
+    "Before starting: **liver enzymes, bilirubin and heart rate**.",
+    "Elderly: start 50/20 mg twice a day, titrate more slowly, max 100/20 mg twice a day."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No human data; toxicity in animals at high doses. Pregnancy registry: 1-866-961-2388.",
+   "lactation": "No human data; both drugs present in animal milk.",
+   "renal": "Mild (eGFR 60 to under 90): no change. **Not recommended if eGFR below 60**.",
+   "hepatic": "**Contraindicated in moderate or severe impairment** (Child-Pugh B or C). Not recommended in mild (Child-Pugh A).",
+   "elderly": "Not studied over 65. Higher urinary retention risk; lower maximum dose.",
+   "pediatric": "Safety and efficacy not established."
+  },
+  "effects": {
+   "common": [
+    "Nausea (19% vs 4% placebo), dyspepsia (18%)",
+    "Constipation (17%), vomiting (15%)",
+    "**Hypertension** (11% vs 2%)",
+    "Abdominal pain, diarrhoea, reflux",
+    "Tachycardia, dizziness"
+   ],
+   "serious": [
+    "**Urinary retention** (elderly, prostatic enlargement, diabetic bladder)",
+    "Liver enzyme rise (3 times normal or more: 2.8% vs 0.4%); biliary disease",
+    "Heart rate increase (mean 9.8 beats/min on 24-hour monitoring)",
+    "Reduced gut motility",
+    "Angioedema",
+    "Narrow-angle glaucoma",
+    "Dizziness, confusion, hallucinations, somnolence"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "L",
+   "eps": "N",
+   "prolactin": "N",
+   "qtc": "N",
+   "ach": "M",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "Liver enzymes and bilirubin at baseline, then as clinically indicated",
+   "Heart rate at baseline, then as clinically indicated (blood pressure also rose in trials)",
+   "Urinary retention symptoms",
+   "Constipation and gut symptoms",
+   "Dizziness or confusion; advise caution with driving until effects are known",
+   "**Stop if substantial liver injury** (jaundice, pruritus, or ALT over 5 times normal or 5 times baseline)"
+  ],
+  "interactions": [
+   "**Contraindicated:** urinary retention; moderate or severe hepatic impairment; gastric retention; hypersensitivity to Cobenfy or trospium; untreated narrow-angle glaucoma.",
+   "Not recommended: mild hepatic impairment, eGFR below 60, active biliary disease (e.g. symptomatic gallstones).",
+   "Caution: gut obstruction, ulcerative colitis, intestinal atony, myasthenia gravis; treated narrow-angle glaucoma only if benefit outweighs risk.",
+   "Strong CYP2D6 inhibitors may raise xanomeline: monitor.",
+   "Other antimuscarinics add anticholinergic effects.",
+   "Drugs cleared by renal tubular secretion: levels of either may rise.",
+   "Sensitive CYP3A4 or P-gp substrates: monitor for their side effects. Absorption of other oral drugs may change."
+  ],
+  "pk": {
+   "half": "Xanomeline 5 hours; trospium 6 hours",
+   "notes": [
+    "Peak: xanomeline about 2 hours, trospium about 1 hour; steady state in 3 to 5 days.",
+    "Xanomeline is metabolised by several CYPs (including 2D6); trospium is mainly excreted unchanged in urine.",
+    "No clinically relevant QT prolongation at the maximum dose."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "First approval",
+    "text": "FDA approved it on 26 September 2024 for schizophrenia in adults, the first antipsychotic for it that acts on cholinergic rather than dopamine receptors.",
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-drug-new-mechanism-action-treatment-schizophrenia"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Cobenfy prescribing information (FDA, revised 11/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/216158Orig1s005lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA news release: Cobenfy approval (26 September 2024)",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-drug-new-mechanism-action-treatment-schizophrenia",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "olanzapine-samidorphan",
+  "name": "Olanzapine/samidorphan",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Lybalvi"
+   ],
+   "ph": []
+  },
+  "summary": "Olanzapine with the opioid antagonist samidorphan to lessen weight gain, for schizophrenia and bipolar I. **Never with opioids.**",
+  "mechanism": "Exact mechanism unclear. **Olanzapine**: D2 and 5-HT2 antagonism. **Samidorphan**: opioid receptor antagonism, which reduces (does not remove) weight gain.",
+  "ind": [
+   "schizophrenia",
+   "mania",
+   "bp-maint"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia, adults",
+    "Bipolar I manic or mixed episodes, adults: alone or with lithium or valproate",
+    "Bipolar I maintenance, adults: monotherapy"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use."
+  ],
+  "forms": "Tablets olanzapine/samidorphan 5/10, 10/10, 15/10 and 20/10 mg",
+  "dose": {
+   "start": "Schizophrenia: 5/10 or 10/10 mg once a day. Bipolar alone: 10/10 or 15/10 mg. With lithium or valproate: 10/10 mg",
+   "titration": "Steps of 5 mg olanzapine: weekly in schizophrenia and add-on use; at least 24 hours apart for bipolar monotherapy",
+   "range": "10/10 to 20/10 mg once a day (maintenance 5/10 to 20/10 mg)",
+   "max": "20/10 mg once a day",
+   "notes": [
+    "**Before starting: opioid-free for at least 7 days (short-acting) or 14 days (long-acting).**",
+    "Start at 5/10 mg if prone to low blood pressure, slow olanzapine metabolism, or sensitive to olanzapine.",
+    "With or without food. **Do not split tablets or combine strengths**; samidorphan stays 10 mg."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data. Third-trimester exposure may cause neonatal EPS or withdrawal signs. Pregnancy registry: 1-866-961-2388.",
+   "lactation": "Both drugs in milk at low levels. Watch infant for sedation, irritability, poor feeding, EPS.",
+   "renal": "No change for mild to severe impairment. **Not recommended in end-stage disease** (eGFR below 15).",
+   "hepatic": "No change in moderate impairment; severe impairment not studied.",
+   "elderly": "Consider a lower olanzapine dose; half-life about 1.5 times longer. Boxed dementia warning.",
+   "pediatric": "Safety and efficacy not established."
+  },
+  "effects": {
+   "common": [
+    "**Weight gain** (19% vs 3% placebo over 4 weeks)",
+    "Somnolence (9% vs 2%)",
+    "Dry mouth (7% vs 1%)",
+    "Headache",
+    "Increased appetite (11% over 24 weeks)",
+    "Dizziness (bipolar)"
+   ],
+   "serious": [
+    "**Opioid withdrawal** precipitated; **opioid overdose** if blockade is overridden or after stopping",
+    "**DRESS** (can be fatal): rash, fever, lymph nodes, eosinophilia, organ inflammation; stop if suspected",
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "Hyperglycaemia, dyslipidaemia, weight gain",
+    "Orthostatic hypotension, syncope, falls",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Stroke in elderly dementia patients; seizures; dysphagia; heat dysregulation",
+    "Anticholinergic effects; hyperprolactinaemia; impaired alertness"
+   ]
+  },
+  "profile": {
+   "weight": "H",
+   "sedation": "M",
+   "eps": "L",
+   "prolactin": "M",
+   "qtc": "L",
+   "ach": "M",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "**Opioid history** before starting",
+   "Weight at baseline, then often",
+   "Fasting glucose and lipids at start, then periodically",
+   "CBC often in the first months if low WBC or ANC before; **stop if ANC below 1000/mm³**",
+   "Blood pressure and falls; signs of tardive dyskinesia",
+   "Urine opioid immunoassay may be falsely positive: confirm by chromatography"
+  ],
+  "interactions": [
+   "**Contraindicated:** patients using opioids; patients in acute opioid withdrawal; with lithium or valproate, also their contraindications.",
+   "**Emergency opioid need:** stop the drug; opioids given only by anaesthesia-trained staff, with continuous monitoring and resuscitation facilities.",
+   "Planned opioid treatment: stop at least 5 days before; consider olanzapine or another antipsychotic.",
+   "Strong CYP3A4 inducers (e.g. rifampin): not recommended.",
+   "CYP1A2 inhibitors (e.g. fluvoxamine): consider less olanzapine; CYP1A2 inducers (e.g. carbamazepine): consider more olanzapine.",
+   "Anticholinergics: risk of severe gut hypomotility.",
+   "Alcohol, diazepam, CNS depressants: more orthostasis; antihypertensives: monitor blood pressure.",
+   "Levodopa and dopamine agonists: not recommended."
+  ],
+  "pk": {
+   "half": "Olanzapine 35 to 52 hours; samidorphan 7 to 11 hours",
+   "notes": [
+    "Peak: olanzapine 4.5 to 7 hours, samidorphan 1 to 2 hours.",
+    "Olanzapine via UGT1A4 and CYP1A2; samidorphan mainly CYP3A4. Smokers clear olanzapine about 40% faster."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Lybalvi prescribing information (FDA, revised 1/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213378s011lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lybalvi label, DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32ffddd1-4e2b-45d9-9b36-bb730167ec80",
+    "date": "2026-12"
+   }
+  ]
+ }
+]
