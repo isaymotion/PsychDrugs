@@ -1,0 +1,1383 @@
+[
+ {
+  "id": "dexmethylphenidate",
+  "name": "Dexmethylphenidate",
+  "cls": "stimulants",
+  "group": "mph",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Focalin",
+    "Focalin XR"
+   ],
+   "ph": []
+  },
+  "summary": "The d-isomer of methylphenidate for ADHD: twice-daily tablets or once-daily XR. Switching from racemic methylphenidate, start at **half the total daily dose**.",
+  "mechanism": "**CNS stimulant:** the d-enantiomer of methylphenidate.",
+  "ind": [
+   "adhd"
+  ],
+  "indications": {
+   "approved": [
+    "Tablets (IR): ADHD, established for ages 6 to 17",
+    "XR capsules: ADHD, age 6 and older, including adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Abuse, misuse and addiction:** high potential for abuse and misuse, which can lead to substance use disorder, including addiction. Misuse can cause **overdose and death**, more so at higher doses or if snorted or injected. Assess risk before prescribing, teach patient and family safe storage and disposal, and keep reassessing."
+  ],
+  "forms": "Tablets 2.5, 5, 10 mg. Extended-release capsules 5, 10, 15, 20, 25, 30, 35, 40 mg. Schedule II",
+  "dose": {
+   "start": "**IR:** 2.5 mg twice daily. **XR:** 5 mg each morning (children), 10 mg (adults). **From methylphenidate: half its total daily dose**",
+   "titration": "Weekly. IR: by 2.5 to 5 mg a day. XR: by 5 mg (children) or 10 mg (adults)",
+   "range": "IR up to 20 mg a day; XR up to 30 mg (children) or 40 mg (adults)",
+   "max": "**IR 20 mg a day** (10 mg twice daily). **XR 30 mg a day in children, 40 mg in adults**",
+   "notes": [
+    "IR: two doses at least 4 hours apart, with or without food.",
+    "XR: once in the morning. Swallow whole, or sprinkle on applesauce and eat at once; do not crush, chew or divide.",
+    "Focalin IR to Focalin XR: same total daily dose.",
+    "Paradoxical worsening or adverse effects: reduce or stop. No improvement after a month of adjustment: stop."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Methylphenidate studies show no drug-linked rise in major birth defects or miscarriage. Vasoconstriction may reduce placental blood flow. Pregnancy registry: 1-866-961-2388.",
+   "lactation": "Methylphenidate passes into milk in small amounts (0.16 to 0.7% of the weight-adjusted maternal dose). Watch the infant for agitation, poor sleep, poor feeding and weight gain.",
+   "renal": "No specific dose guidance established.",
+   "hepatic": "No specific dose guidance established.",
+   "elderly": "Not studied.",
+   "pediatric": "Not established under 6. **XR is not recommended under 6** (higher exposure, more weight loss). Monitor growth."
+  },
+  "effects": {
+   "common": [
+    "IR, ages 6 to 17: abdominal pain (15% vs 6% placebo), nausea (9% vs 1%), anorexia, fever",
+    "XR, ages 6 to 17: **decreased appetite** (30% vs 9%), headache (25% vs 11%), dyspepsia, anxiety",
+    "Insomnia, more at higher doses (17% at XR 30 mg vs 3%)",
+    "XR, adults: headache, dry mouth, anxiety, feeling jittery, dizziness"
+   ],
+   "serious": [
+    "Sudden death with serious heart disease; BP up about 2 to 4 mm Hg, heart rate about 3 to 6 bpm",
+    "New psychotic or manic symptoms, or worsening of psychosis",
+    "**Priapism**",
+    "Peripheral vasculopathy, including Raynaud phenomenon",
+    "Long-term growth suppression in children",
+    "Angle-closure glaucoma and raised eye pressure",
+    "New or worse tics or Tourette syndrome"
+   ]
+  },
+  "profile": {
+   "abuse": "H",
+   "appetite": "H",
+   "insomnia": "H",
+   "cardio": "M",
+   "interact": "L"
+  },
+  "monitoring": [
+   "**Before starting:** cardiac history, family history of sudden death or ventricular arrhythmia, physical exam",
+   "Screen for tics and Tourette syndrome before and during treatment",
+   "Blood pressure and heart rate",
+   "Height and weight in children; interrupt if growth lags",
+   "Mood, psychotic or manic symptoms",
+   "Misuse and diversion",
+   "Eye pressure or ophthalmology review if at risk of glaucoma"
+  ],
+  "interactions": [
+   "**Contraindicated:** **MAOIs or within 14 days** of one (hypertensive crisis); hypersensitivity to methylphenidate or other ingredients.",
+   "Avoid with structural heart abnormality, cardiomyopathy, serious arrhythmia or coronary disease.",
+   "Antihypertensives may work less well: monitor BP and adjust.",
+   "Halogenated anaesthetics: do not give on the day of surgery.",
+   "Risperidone: a dose change in either drug may raise extrapyramidal symptoms."
+  ],
+  "pk": {
+   "half": "IR about 2.2 hours; XR about 3 hours in adults (2 to 3 in children)",
+   "notes": [
+    "IR peak 1 to 1.5 hours fasting (about 2.9 hours after a high-fat meal).",
+    "XR has two peaks, at about 1.5 and 6.5 hours.",
+    "Mainly converted to d-ritalinic acid, which has little or no activity."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Extended-release stimulants under age 6",
+    "text": "FDA required all extended-release ADHD stimulants to state a **limitation of use under 6**: higher drug exposure and more adverse reactions, including weight loss.",
+    "source": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended"
+   }
+  ],
+  "sources": [
+   {
+    "label": "FOCALIN XR label, DailyMed (revised 9/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a1da905-42a0-4748-9c39-67eca45deccc",
+    "date": "2026-12"
+   },
+   {
+    "label": "FOCALIN tablets label, FDALabel (effective May 2024)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/2016f5c2-95d2-4655-af65-c588c2bf5e6d/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Drug Safety Communication: ER stimulants under age 6 (30 Jun 2025)",
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "dextroamphetamine",
+  "name": "Dextroamphetamine",
+  "cls": "stimulants",
+  "group": "amph",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Dexedrine",
+    "Zenzedi",
+    "ProCentra",
+    "Xelstrym"
+   ],
+   "ph": []
+  },
+  "summary": "d-Amphetamine for ADHD and narcolepsy as tablets, liquid, ER capsules or a 9-hour patch. Ages and maxima differ by form.",
+  "mechanism": "**CNS stimulant** (amphetamine, d-isomer).",
+  "ind": [
+   "adhd",
+   "narcolepsy",
+   "depression"
+  ],
+  "indications": {
+   "approved": [
+    "Tablets and oral solution: ADHD ages 3 to 16; narcolepsy (dosing from age 6)",
+    "ER capsules (Spansule): ADHD ages 6 to 16; narcolepsy",
+    "Patch (Xelstrym): ADHD, age 6 and older, including adults"
+   ],
+   "other": [
+    "**OFF-LABEL, weak evidence:** depression. A 2008 Cochrane review found psychostimulants, including dexamfetamine, taken alone eased symptoms short term (up to 4 weeks) in a few small, low-quality trials; no long-term data. It does not establish use as an add-on"
+   ]
+  },
+  "boxed": [
+   "**Abuse, misuse and addiction:** high potential for abuse and misuse, which can lead to substance use disorder, including addiction. Misuse can cause **overdose and death**, more so at higher doses or if snorted or injected. Assess risk before prescribing, teach patient and family safe storage and disposal, and keep reassessing."
+  ],
+  "forms": "Tablets 2.5, 5, 7.5, 10, 15, 20, 30 mg. ER capsules 5, 10, 15 mg. Oral solution 5 mg/5 mL. Transdermal patch 4.5, 9, 13.5, 18 mg per 9 hours. Schedule II",
+  "dose": {
+   "start": "**ADHD oral:** age 3 to 5 (tablet or liquid) 2.5 mg daily; 6 and older 5 mg once or twice daily. **Narcolepsy:** 6 to 12 years 5 mg daily; 12 and older 10 mg daily. **Patch:** 6 to 17 years 4.5 mg/9 hours; adults 9 mg/9 hours",
+   "titration": "Weekly. ADHD: by 2.5 mg (age 3 to 5) or 5 mg (6 and older). Narcolepsy: by 5 mg (6 to 12) or 10 mg (12 and older). Patch in children: by 4.5 mg",
+   "range": "Narcolepsy 5 to 60 mg a day in divided doses. ADHD: over 40 mg a day is rarely needed",
+   "max": "**Patch 18 mg/9 hours.** Narcolepsy usual ceiling 60 mg a day",
+   "notes": [
+    "Tablets and liquid: first dose on waking, 1 or 2 more at 4 to 6 hour intervals. **Avoid late-evening doses.**",
+    "ER capsules can be once daily; not for children under 6.",
+    "Patch: apply **2 hours before** the effect is needed, remove within 9 hours, one patch per 24 hours. Use hip, upper arm, chest, upper back or flank and change site daily.",
+    "**No external heat** on the patch (heating pad raised exposure about 1.5 times).",
+    "Switching to the patch: stop the other amphetamine and titrate; **not mg for mg**."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Amphetamines are linked to premature delivery and low birth weight; babies of dependent mothers may have withdrawal. Use only if benefit justifies risk.",
+   "lactation": "Passes into milk; **breastfeeding not recommended**.",
+   "renal": "Patch: GFR 15 to under 30, max 13.5 mg/9 hours; end-stage disease, max 9 mg/9 hours. No renal dose guidance for oral forms.",
+   "hepatic": "No specific dose guidance established.",
+   "elderly": "Patch not studied over 65.",
+   "pediatric": "Tablets and liquid from age 3. **ER capsules and patch not recommended under 6** (higher exposure, weight loss). Monitor growth."
+  },
+  "effects": {
+   "common": [
+    "**Decreased appetite** and weight loss (patch, ages 6 to 17: 12% vs 2% placebo)",
+    "Insomnia, restlessness, headache, dizziness, tremor",
+    "Palpitations, fast heart rate, raised BP",
+    "Dry mouth, abdominal pain, nausea, diarrhoea or constipation",
+    "Patch: skin irritation at the site (very common)"
+   ],
+   "serious": [
+    "Sudden death with serious heart disease",
+    "Psychotic or manic symptoms",
+    "**Seizures**",
+    "**Serotonin syndrome**",
+    "Long-term growth suppression in children",
+    "Peripheral vasculopathy, including Raynaud phenomenon",
+    "New or worse tics or Tourette syndrome",
+    "Patch: allergic contact sensitisation (swelling or blisters not improving within 48 hours, or spreading: stop)"
+   ]
+  },
+  "profile": {
+   "abuse": "H",
+   "appetite": "H",
+   "insomnia": "H",
+   "cardio": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Before starting:** cardiac history, family history, physical exam; tics and Tourette syndrome",
+   "Blood pressure and heart rate",
+   "Height and weight in children",
+   "New psychotic or manic symptoms",
+   "Misuse and diversion",
+   "Patch: check the skin at application sites"
+  ],
+  "interactions": [
+   "**Contraindicated:** **MAOIs or within 14 days** of one, including linezolid and IV methylene blue; hypersensitivity to amphetamine products or ingredients (anaphylaxis and Stevens-Johnson syndrome reported with amphetamines).",
+   "Serotonergic drugs and **CYP2D6 inhibitors** (e.g. paroxetine, fluoxetine, quinidine, ritonavir): start lower, watch for serotonin syndrome.",
+   "**Alkalinisers raise levels** (sodium bicarbonate: avoid; acetazolamide reduces urinary loss).",
+   "**Acidifiers lower levels** (ascorbic acid, fruit juice, ammonium chloride, methenamine).",
+   "Tricyclics (desipramine, protriptyline) raise brain levels and add cardiac effects.",
+   "Also check: chlorpromazine, haloperidol, lithium, meperidine, noradrenaline, antihypertensives, antihistamines, phenytoin, phenobarbital, ethosuximide. PPIs speed the peak of ER capsules."
+  ],
+  "pk": {
+   "half": "About 12 hours (oral); patch 6.4 hours in children to 11.5 hours in adults",
+   "notes": [
+    "Peak: tablets about 3 hours, ER capsules about 8 hours, patch 6 to 9 hours.",
+    "Urine pH changes how fast it is excreted.",
+    "Partly metabolised by CYP2D6."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Extended-release stimulants under age 6",
+    "text": "FDA required all extended-release ADHD stimulants to state a **limitation of use under 6**: higher drug exposure and more adverse reactions, including weight loss.",
+    "source": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended"
+   }
+  ],
+  "sources": [
+   {
+    "label": "DEXEDRINE Spansule label, DailyMed (updated 9/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc717b9b-22ea-4c60-a1d4-ee38a40bce78",
+    "date": "2026-12"
+   },
+   {
+    "label": "ZENZEDI tablets label, DailyMed (revised 5/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6394df5-f2c9-47eb-b57e-f3e9cfd94f84",
+    "date": "2026-12"
+   },
+   {
+    "label": "ProCentra oral solution label, Drugs.com (revised 5/2025)",
+    "url": "https://drugs.com/pro/procentra.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "XELSTRYM label, FDALabel (effective 12/2025)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/0862f02a-72a8-41cc-8845-57cf4974bb6f/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane review: psychostimulants for depression (2008)",
+    "url": "https://www.cochrane.org/evidence/CD006722_psychostimulants-depression",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Drug Safety Communication: ER stimulants under age 6 (30 Jun 2025)",
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "daridorexant",
+  "name": "Daridorexant",
+  "cls": "hypnotics",
+  "group": "dora",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Quviviq"
+   ],
+   "ph": []
+  },
+  "summary": "Dual orexin receptor antagonist for adults with trouble falling or staying asleep. **Contraindicated in narcolepsy**; CYP3A4 drugs change the dose.",
+  "mechanism": "**Blocks orexin OX1 and OX2 receptors**, reducing wake drive.",
+  "ind": [
+   "onset",
+   "maint"
+  ],
+  "indications": {
+   "approved": [
+    "Insomnia with difficulty falling asleep and/or staying asleep (adults)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 25, 50 mg. Schedule IV",
+  "dose": {
+   "start": "25 to 50 mg once a night",
+   "titration": "None required",
+   "range": "25 to 50 mg nightly",
+   "max": "**50 mg a night; 25 mg** with a moderate CYP3A4 inhibitor or moderate hepatic impairment",
+   "notes": [
+    "Take **within 30 minutes of bed**, with **at least 7 hours** before planned waking.",
+    "A meal may delay sleep onset.",
+    "Strong CYP3A4 inhibitors, and strong or moderate inducers: avoid.",
+    "Insomnia still there after 7 to 10 days: look for a psychiatric or medical cause."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No human data; no fetal toxicity in animals at about 8 to 10 times the maximum human dose. Pregnancy registry: 1-833-400-9611.",
+   "lactation": "Low amounts in milk (relative infant dose 0.22%). Watch the infant for excess sedation.",
+   "renal": "No significant change in levels, including CrCl under 30 (not on dialysis).",
+   "hepatic": "Moderate (Child-Pugh 7 to 9): **max 25 mg**. Severe: not recommended.",
+   "elderly": "No dose change. Sleepiness and fatigue become more likely with age; watch for falls.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "Headache (6 to 7% vs 5% placebo)",
+    "Somnolence or fatigue (5 to 6% vs 4%)",
+    "Dizziness (2 to 3%), nausea (3% at 50 mg)"
+   ],
+   "serious": [
+    "Daytime impairment, including driving, which can persist for days after stopping",
+    "Worsening depression or suicidal thinking",
+    "**Sleep paralysis**, hallucinations on falling asleep or waking, cataplexy-like leg weakness",
+    "**Complex sleep behaviours** (stop at once)",
+    "Hypersensitivity, including angioedema",
+    "Respiratory effects cannot be excluded in sleep apnoea or COPD"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "dependence": "L",
+   "complex": "L",
+   "onset": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Sleep response; reassess at 7 to 10 days",
+   "Daytime sleepiness, driving and falls",
+   "Mood and suicidal thoughts",
+   "Ask about sleep paralysis, hallucinations and complex sleep behaviour",
+   "Review CYP3A4 drugs and alcohol use",
+   "Breathing status in lung disease or sleep apnoea"
+  ],
+  "interactions": [
+   "**Contraindicated:** **narcolepsy**; hypersensitivity to daridorexant or its ingredients (angioedema with throat involvement reported).",
+   "Strong CYP3A4 inhibitors: avoid (itraconazole raised exposure more than 400%).",
+   "Moderate CYP3A4 inhibitors: max 25 mg.",
+   "Strong or moderate CYP3A4 inducers: avoid (rifampin cut exposure by more than half).",
+   "**Alcohol: avoid.** Other CNS depressants add impairment.",
+   "Care with CYP3A4 or P-gp substrates that have a narrow therapeutic index."
+  ],
+  "pk": {
+   "half": "About 8 hours",
+   "notes": [
+    "Peak 1 to 2 hours; a high-fat meal delays it by 1.3 hours.",
+    "Metabolised mainly by CYP3A4.",
+    "99.7% protein bound."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Proposed move to Schedule V",
+    "text": "In August 2026 the DEA **proposed** moving daridorexant, with the other orexin antagonists, from Schedule IV to V. It was a proposal, not a final rule.",
+    "source": "https://www.federalregister.gov/documents/2026/08/11/2026-16375/schedules-of-controlled-substances-rescheduling-of-suvorexant-lemborexant-and-daridorexant-from"
+   }
+  ],
+  "sources": [
+   {
+    "label": "QUVIVIQ label, FDALabel (effective 2/2026)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/3a2d1503-b816-40c9-9fac-7e03c5a3bcef/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "QUVIVIQ prescribing information, FDA (2023)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/214985s004lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Federal Register proposed rule on orexin antagonist scheduling (Aug 2026)",
+    "url": "https://www.federalregister.gov/documents/2026/08/11/2026-16375/schedules-of-controlled-substances-rescheduling-of-suvorexant-lemborexant-and-daridorexant-from",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "zaleplon",
+  "name": "Zaleplon",
+  "cls": "hypnotics",
+  "group": "z",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Sonata"
+   ],
+   "ph": []
+  },
+  "summary": "Very short-acting Z drug (half-life about 1 hour) for trouble falling asleep, short term. **Boxed warning for complex sleep behaviour.**",
+  "mechanism": "**Non-benzodiazepine hypnotic** (Z drug) acting at the GABA-A receptor complex.",
+  "ind": [
+   "onset"
+  ],
+  "indications": {
+   "approved": [
+    "Short-term treatment of insomnia (adults): shortens time to fall asleep, shown for up to 30 days"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Complex sleep behaviours:** sleep-walking, sleep-driving and other activities while not fully awake, which can cause **serious injury or death**. Stop zaleplon immediately if one occurs."
+  ],
+  "forms": "Capsules 5, 10 mg. Schedule IV",
+  "dose": {
+   "start": "10 mg for most non-elderly adults. **5 mg:** elderly or debilitated, mild to moderate liver impairment, or on cimetidine (some low-weight adults too)",
+   "titration": "20 mg may be considered for the occasional patient who does not respond",
+   "range": "5 to 20 mg",
+   "max": "**20 mg**; elderly or debilitated, doses over 10 mg not recommended",
+   "notes": [
+    "Take right before bed, or once in bed and unable to sleep.",
+    "**Only with a full night (7 to 8 hours) available** before being active.",
+    "Not with or right after a heavy, high-fat meal.",
+    "Insomnia still there after 7 to 10 days: reassess.",
+    "Avoid rapid reduction or abrupt stopping (withdrawal effects)."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Not recommended; no studies in pregnant women.",
+   "lactation": "Small amounts in milk; do not take while breastfeeding.",
+   "renal": "No change for mild or moderate impairment; severe not adequately studied.",
+   "hepatic": "Mild to moderate: **5 mg**. Severe: not recommended.",
+   "elderly": "**5 mg**; do not exceed 10 mg. Watch for falls.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "Headache (30% at 5 or 10 mg vs 35% placebo)",
+    "Dizziness, nausea, abdominal pain",
+    "Somnolence, asthenia",
+    "Amnesia (4% at 20 mg vs 1%)"
+   ],
+   "serious": [
+    "**Complex sleep behaviours**",
+    "Next-day impairment, worse with short sleep, higher dose or alcohol",
+    "Falls, especially in older people",
+    "Anaphylaxis or angioedema (never rechallenge)",
+    "Abnormal thinking: disinhibition, agitation, hallucinations, depersonalisation",
+    "Withdrawal effects after abrupt stopping"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "dependence": "M",
+   "complex": "H",
+   "onset": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Ask about complex sleep behaviour at each review",
+   "Sleep response; reassess at 7 to 10 days",
+   "Next-day alertness, memory and falls",
+   "Mood, behaviour and misuse",
+   "No specific laboratory tests are recommended"
+  ],
+  "interactions": [
+   "**Contraindicated:** **previous complex sleep behaviour** on zaleplon; hypersensitivity to zaleplon or any excipient.",
+   "**Cimetidine** raises exposure about 85%: start at 5 mg.",
+   "**Rifampin** cuts exposure about 80%; with CYP3A4 inducers, consider a hypnotic not handled by CYP3A4.",
+   "Erythromycin raises peak level by about 34%; no routine dose change.",
+   "Alcohol, benzodiazepines, opioids and other CNS depressants add to sedation; so do imipramine and thioridazine.",
+   "Promethazine: caution."
+  ],
+  "pk": {
+   "half": "About 1 hour",
+   "notes": [
+    "Peak about 1 hour; a high-fat meal delays it about 2 hours and lowers it about 35%.",
+    "Metabolised mainly by aldehyde oxidase, less by CYP3A4.",
+    "Bioavailability about 30%.",
+    "In studies, memory and movement impairment had gone by 3 to 4 hours; still advise a full night."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Zaleplon capsules label, DailyMed (updated 10/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c83b71e-8344-4c77-b7f6-a9c862f9e7dd",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zaleplon prescribing information, Drugs.com (revised 10/2021)",
+    "url": "https://www.drugs.com/pro/zaleplon.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "buprenorphine-er",
+  "name": "Extended-release buprenorphine injection",
+  "cls": "substance",
+  "group": "agonist",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Sublocade",
+    "Brixadi"
+   ],
+   "ph": []
+  },
+  "summary": "Subcutaneous buprenorphine depots for opioid use disorder: Sublocade monthly, Brixadi weekly or monthly. Given by a healthcare provider under a REMS; **never IV**.",
+  "mechanism": "**Partial mu-opioid agonist** released slowly from a depot, easing withdrawal and craving without daily dosing. Cleared mainly by CYP3A4.",
+  "ind": [
+   "oud"
+  ],
+  "indications": {
+   "approved": [
+    "Sublocade: moderate to severe opioid use disorder in adults who have had a transmucosal buprenorphine dose or are already on buprenorphine",
+    "Brixadi: moderate to severe opioid use disorder in adults who have had a single transmucosal dose or are already on buprenorphine",
+    "Both: with counselling and psychosocial support"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Serious harm or death if injected intravenously.** Sublocade sets into a solid mass and Brixadi into a gel: risk of vessel blockage, tissue damage and clots, including pulmonary emboli.",
+   "Available only through a **REMS**; certified settings and pharmacies dispense it, and a healthcare provider gives it."
+  ],
+  "forms": "Sublocade prefilled syringes 100 mg/0.5 mL and 300 mg/1.5 mL. Brixadi weekly 8, 16, 24, 32 mg; monthly 64, 96, 128 mg. Subcutaneous only",
+  "dose": {
+   "start": "**Sublocade:** 300 mg (if new to buprenorphine, first a transmucosal dose, e.g. 4 mg, and 1 hour of observation). **Brixadi, new to buprenorphine:** 4 mg test dose once mild to moderate withdrawal is visible, then 16 mg weekly injection and 8 mg more within 3 days",
+   "titration": "Sublocade: second 300 mg 1 week to 1 month after the first. Brixadi: a further 8 mg is allowed in week 1, at least 24 hours after the last injection",
+   "range": "Sublocade maintenance 100 mg monthly (300 mg if the response is not satisfactory). Brixadi 8 to 32 mg weekly or 64 to 128 mg monthly",
+   "max": "Sublocade: 300 mg a month; maintenance doses at least 26 days apart (the second dose can come from 1 week). Brixadi: **32 mg a week or 128 mg a month**",
+   "notes": [
+    "Sublocade sites: abdomen, thigh, buttock, back of upper arm. Rotate.",
+    "Sublocade, day of the first injection: up to 8 mg more transmucosal buprenorphine may be given for withdrawal symptoms.",
+    "Brixadi sites: buttock, thigh, abdomen, upper arm. Rotate weekly sites and do not reuse one for at least 8 weeks; monthly doses need no rotation.",
+    "Weekly Brixadi in new patients: use the upper arm only after 4 doses (levels about 10% lower there).",
+    "**Do not add up weekly Brixadi doses to make a monthly one.** Monthly is not for people not yet on buprenorphine.",
+    "Strongly consider prescribing naloxone or nalmefene at the start and at renewal; reversal may need higher or repeated doses.",
+    "Sublocade depot can be cut out under local anaesthetic within 14 days (latest depot only)."
+   ]
+  },
+  "lai": {
+   "product": "**Sublocade** (monthly) 100 or 300 mg. **Brixadi** weekly 8 to 32 mg or monthly 64 to 128 mg. Subcutaneous; never IV, IM or intradermal",
+   "start": "**Sublocade:** 300 mg. Not on buprenorphine: transmucosal dose (e.g. 4 mg), observe 1 hour, inject. On 8 to 24 mg a day: inject directly. **Brixadi, not on buprenorphine:** 4 mg test dose in mild to moderate withdrawal; if tolerated 16 mg, then 8 mg within 3 days (24 mg); optional further 8 mg at least 24 hours later (32 mg)",
+   "maintenance": "**Sublocade:** second 300 mg 1 week to 1 month later (100 mg may be used for some stable on 8 to 18 mg a day), then 100 mg monthly; 300 mg monthly if response is poor. **Brixadi** (daily sublingual dose to weekly / monthly): up to 6 mg to 8 mg / none; 8 to 10 mg to 16 / 64 mg; 12 to 16 mg to 24 / 96 mg; 18 to 24 mg to 32 / 128 mg. An extra 8 mg weekly injection may be given between doses, within the maximum",
+   "overlap": "No ongoing oral overlap is scheduled. A transmucosal dose or existing buprenorphine treatment comes first",
+   "missed": "**Sublocade:** give as soon as possible; next dose at least 26 days later. Delays up to 2 weeks are not expected to matter. **Brixadi:** weekly may be 2 days early or late, monthly 1 week; if missed, give as soon as possible. Sublocade, stable on 100 mg monthly: one 300 mg dose can cover a 2-month gap (e.g. long travel); warn of higher peak levels and sedation"
+  },
+  "special": {
+   "pregnancy": "Limited human data. Expect neonatal opioid withdrawal syndrome, which is treatable. Animal studies showed fetal death at high exposure; the Brixadi label advises use only if benefit justifies risk.",
+   "lactation": "Low levels in milk (infant gets under 1% of the maternal dose). Watch for drowsiness and breathing difficulty.",
+   "renal": "Not studied in renal impairment. A small IV buprenorphine study found no change in levels on dialysis.",
+   "hepatic": "**Moderate or severe impairment: not recommended.**",
+   "elderly": "Few studied aged 65 and over: use with caution and monitor.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Sublocade: constipation (8 to 9.4% vs 0% placebo), headache (8.5 to 9.4%), nausea (8 to 8.9%), vomiting (5.5 to 9.4%)",
+    "Sublocade injection site: pain 7.2%, itch 6.6%",
+    "Brixadi: injection-site pain (9.9%), headache and constipation (7.5% each), nausea (7.0%)",
+    "Brixadi: injection-site redness 6.6% and itch 6.1%, insomnia 5.6%, urinary infection 5.2%"
+   ],
+   "serious": [
+    "**Respiratory and CNS depression**, especially with benzodiazepines",
+    "**Harm from IV injection**",
+    "Overdose or death in people not used to opioids",
+    "Raised liver enzymes (Sublocade: ALT over 3 times normal in 12.4% on 300 mg maintenance, 4.0% on placebo)",
+    "QTc prolongation of 15 msec or less in thorough QT studies",
+    "Injection-site abscess, ulcer or necrosis (Sublocade, post-marketing)"
+   ]
+  },
+  "profile": {
+   "abuse": "L",
+   "resp": "M",
+   "sedation": "L",
+   "liver": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Liver tests** before starting; then monthly on Sublocade (especially 300 mg) or periodically on Brixadi",
+   "Sedation and breathing, especially with other depressants",
+   "Injection site for infection or tampering",
+   "QT risk factors: low potassium, bradycardia, heart failure, digitalis, long baseline QT",
+   "After stopping: withdrawal for several months",
+   "Brixadi: ask about latex allergy (needle cap); caution with driving until effects are known"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to buprenorphine or any ingredient (Sublocade: including the ATRIGEL delivery system; Brixadi: e.g. anaphylactic shock).",
+   "**Benzodiazepines, alcohol and other CNS depressants:** respiratory depression, coma, death. Stopping them is preferred in most cases.",
+   "**CYP3A4 inhibitors** (ketoconazole, erythromycin, ritonavir, atazanavir): watch for excess effect; a Sublocade depot may need removal if within 2 weeks of injection.",
+   "**CYP3A4 inducers** (rifampin, carbamazepine, phenytoin, phenobarbital): watch for withdrawal or underdosing.",
+   "Serotonergic drugs: serotonin syndrome. **MAOIs:** not recommended, including within 14 days of stopping.",
+   "Muscle relaxants and anticholinergics: monitor breathing, urinary retention and constipation."
+  ],
+  "pk": {
+   "half": "Sublocade 43 to 60 days. Brixadi weekly 3 to 5 days; monthly 19 to 26 days",
+   "notes": [
+    "Sublocade: peak about 24 hours; steady state at 4 to 6 months; levels stay therapeutic about 2 to 5 months after stopping at steady state and may be detectable for 12 months or longer.",
+    "Brixadi: peak about 24 hours (weekly), 6 to 10 hours (monthly); steady state at the fourth dose; detectable about 1 month (weekly) or 4 months (monthly) after stopping.",
+    "About 96% protein bound; CYP3A4 to norbuprenorphine."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Brixadi approved",
+    "text": "FDA approved weekly and monthly Brixadi in May 2023.",
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-buprenorphine-treatment-option-opioid-use-disorder"
+   },
+   {
+    "year": "2025",
+    "title": "Sublocade rapid start and new sites",
+    "text": "February 2025 label changes to dosing: start after a single transmucosal dose with 1 hour of observation, and more injection sites.",
+    "source": "https://www.indivior.com/dam/documents/our-products/country-medicines/us/Sublocade_PI.pdf"
+   },
+   {
+    "year": "2025",
+    "title": "Overdose reversal agent advice",
+    "text": "December 2025 labels of both products advise strongly considering naloxone or nalmefene at the start and at renewal.",
+    "source": "https://www.brixadi.com/pdfs/brixadi-prescribing-information.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "SUBLOCADE prescribing information, Indivior (revised 12/2025)",
+    "url": "https://www.indivior.com/dam/documents/our-products/country-medicines/us/Sublocade_PI.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "BRIXADI prescribing information, Braeburn (revised 12/2025)",
+    "url": "https://www.brixadi.com/pdfs/brixadi-prescribing-information.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval of Brixadi (May 2023)",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-buprenorphine-treatment-option-opioid-use-disorder",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "nalmefene",
+  "name": "Nalmefene",
+  "cls": "substance",
+  "group": "antagonist",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Opvee",
+    "Zurnai"
+   ],
+   "ph": []
+  },
+  "summary": "Longer-acting opioid antagonist for overdose (injection, nasal spray, auto-injector). In the EU and UK a separate 18 mg tablet (Selincro), taken as needed, reduces drinking in alcohol dependence.",
+  "mechanism": "**Opioid receptor antagonist.** Reverses opioid respiratory depression and can set off sudden withdrawal in dependent people.",
+  "ind": [
+   "overdose",
+   "aud"
+  ],
+  "indications": {
+   "approved": [
+    "Injection (US): complete or partial reversal of opioid effects, including respiratory depression; known or suspected opioid overdose",
+    "Opvee nasal spray and Zurnai auto-injector (US): emergency treatment of opioid overdose, adults and children 12 and older",
+    "Selincro 18 mg (EU/UK): to reduce drinking in adults with alcohol dependence at high drinking risk, without physical withdrawal or need for immediate detox, with psychosocial support"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Injection 2 mg/2 mL (1 mg/mL). Opvee nasal spray 2.7 mg per device. Zurnai auto-injector 1.5 mg/0.5 mL (IM or SC). Selincro tablet 18 mg (EU/UK)",
+  "dose": {
+   "start": "**Opvee:** 1 spray in one nostril. **Zurnai:** 1.5 mg into the outer thigh. **Injection (adult not opioid dependent):** 0.5 mg/70 kg. **Selincro:** 1 tablet on a day with risk of drinking",
+   "titration": "Opvee and Zurnai: new device every 2 to 5 minutes if no response or if breathing worsens again. Injection: 1 mg/70 kg 2 to 5 minutes after the first, if needed",
+   "range": "Injection with suspected dependence: 0.1 mg/70 kg test dose; if no withdrawal in 2 minutes, continue as usual. No IV access: 1 mg IM or SC (works in 5 to 15 minutes)",
+   "max": "Injection: no response after 1.5 mg/70 kg total means more is unlikely to help. Selincro: 1 tablet a day. Nasal and auto-injector: repeat until help arrives",
+   "notes": [
+    "**Call emergency services after the first dose and stay with the patient**, even if they wake.",
+    "**Buprenorphine** and other partial or mixed agonists: reversal may be incomplete; repeat doses.",
+    "If depression returns, titrate again to effect; avoid over-reversal. Renal failure: push IV increments over 60 seconds.",
+    "**Selincro:** start only if drinking risk is still high 2 weeks after assessment (NICE: over 60 g a day for men, 40 g for women). Take 1 to 2 hours before drinking, or as soon as possible if already drinking. Swallow whole; do not split or crush.",
+    "Selincro: review regularly (e.g. monthly); caution beyond 1 year."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Do not withhold overdose treatment (Opvee, Zurnai); the injection label says only if clearly needed. **Selincro: not recommended.**",
+   "lactation": "No human data for the nasal spray or auto-injector; injection: use caution. Selincro: a risk to the infant cannot be excluded; stop either breastfeeding or Selincro.",
+   "renal": "Overdose: no dose change for a single episode, though clearance falls. **Selincro: contraindicated if eGFR under 30**; no change if mild or moderate.",
+   "hepatic": "Overdose: no dose change for a single episode, though clearance falls. **Selincro: contraindicated in severe impairment**; no change if mild or moderate.",
+   "elderly": "Little studied; choose injection doses cautiously. Selincro 65 and over: no dose change, use caution.",
+   "pediatric": "Opvee and Zurnai from age 12. Injection not established in children. Selincro not established under 18."
+  },
+  "effects": {
+   "common": [
+    "Overdose products: nausea (18%), vomiting (9%), tachycardia and hypertension (5% each) in pooled injection data",
+    "Opvee (healthy volunteers): nasal discomfort 28.7%, headache 26.7%, nausea 16.7%",
+    "Zurnai (small trials): feeling hot 25.0%, nausea and headache 18.2% each, dizziness 15.9%",
+    "Selincro: **nausea, dizziness, insomnia, headache** (each 1 in 10 or more); also sleepiness, palpitations, decreased appetite, confusion"
+   ],
+   "serious": [
+    "**Precipitated opioid withdrawal** (in newborns: convulsions, excessive crying, overactive reflexes)",
+    "**Return of respiratory depression**",
+    "Hypotension, hypertension, ventricular arrhythmia or pulmonary oedema after abrupt reversal",
+    "Overdose from trying to override the blockade",
+    "Selincro: confusion and other psychiatric effects"
+   ]
+  },
+  "profile": {
+   "abuse": "N",
+   "resp": "N",
+   "sedation": "L",
+   "liver": "N",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Breathing and consciousness until emergency care takes over; watch for relapse",
+   "Withdrawal signs; heart rhythm and blood pressure, especially with heart disease",
+   "**Selincro:** drinking diary (about 2 weeks before starting), response at regular reviews",
+   "Selincro: mood and suicide risk (it does not reduce suicide risk); liver and kidney function if impaired"
+  ],
+  "interactions": [
+   "**Contraindicated (all overdose products):** hypersensitivity to nalmefene or any ingredient.",
+   "**Contraindicated (Selincro):** hypersensitivity to nalmefene or excipients; **taking opioids** (painkillers, methadone, buprenorphine); current or recent opioid addiction; acute opioid withdrawal; suspected recent opioid use; severe hepatic impairment; eGFR under 30; recent acute alcohol withdrawal (hallucinations, seizures, delirium tremens).",
+   "**Selincro blocks opioids:** stop 1 week before planned opioid use, such as surgery. In emergencies higher opioid doses may be needed, with close breathing checks.",
+   "Selincro: opioid cough medicines may not work; caution with potent UGT2B7 inhibitors.",
+   "Buprenorphine reversal may be incomplete.",
+   "Flumazenil: each can cause seizures in animals (fewer than expected when combined)."
+  ],
+  "pk": {
+   "half": "Injection about 10.8 hours; Opvee 11.4 hours; Zurnai 9.07 hours; Selincro 12.5 hours",
+   "notes": [
+    "Opvee and Zurnai peak at about 0.25 hour.",
+    "Injection half-life rose to about 26.1 hours in end-stage kidney disease."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Opvee approved",
+    "text": "Nalmefene nasal spray 2.7 mg approved in May 2023 for ages 12 and older.",
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-prescription-nasal-spray-reverse-opioid-overdose"
+   },
+   {
+    "year": "2024",
+    "title": "Zurnai approved",
+    "text": "First nalmefene auto-injector (1.5 mg) approved in August 2024 for ages 12 and older.",
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-nalmefene-hydrochloride-auto-injector-reverse-opioid-overdose"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Nalmefene hydrochloride injection label, DailyMed (revised 05/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3abfbffc-9e52-4fc6-ae92-6e0a97f4afe7",
+    "date": "2026-12"
+   },
+   {
+    "label": "OPVEE label, FDALabel (January 2026)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/999a4269-9e54-4801-b2ac-2a7276f0b94f/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "ZURNAI label, DailyMed (revised 7/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a59a5847-9fe4-4341-a203-be0a5e6d3e36",
+    "date": "2026-12"
+   },
+   {
+    "label": "Selincro 18 mg SmPC, emc (revised 09/2022)",
+    "url": "https://www.medicines.org.uk/emc/product/3051/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "EMA EPAR Selincro (updated 10/2025)",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/selincro",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE TA325: nalmefene for alcohol dependence (2014)",
+    "url": "https://nice.org.uk/guidance/ta325/resources/nalmefene-for-reducing-alcohol-consumption-in-people-with-alcohol-dependence-82602488589253",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval of Opvee (May 2023)",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-prescription-nasal-spray-reverse-opioid-overdose",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval of Zurnai (August 2024)",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-nalmefene-hydrochloride-auto-injector-reverse-opioid-overdose",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "lofexidine",
+  "name": "Lofexidine",
+  "cls": "substance",
+  "group": "a2",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Lucemyra"
+   ],
+   "ph": []
+  },
+  "summary": "Non-opioid α2 agonist that eases opioid withdrawal during abrupt stopping, for up to 14 days. Watch blood pressure, pulse and QT. **It does not treat opioid use disorder.**",
+  "mechanism": "**Central α2-adrenergic agonist** that damps the noradrenergic surge of withdrawal; not an opioid.",
+  "ind": [
+   "detox"
+  ],
+  "indications": {
+   "approved": [
+    "Easing opioid withdrawal symptoms to allow abrupt opioid discontinuation (adults)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 0.18 mg (Lucemyra and generics)",
+  "dose": {
+   "start": "**3 tablets (0.54 mg) 4 times a day** during peak withdrawal (usually the first 5 to 7 days), doses 5 to 6 hours apart",
+   "titration": "Guide by symptoms and side effects",
+   "range": "Up to 14 days",
+   "max": "**2.88 mg a day (16 tablets); 0.72 mg (4 tablets) per dose**",
+   "notes": [
+    "**Taper over 2 to 4 days** (e.g. 1 tablet less per dose every 1 to 2 days): sudden stopping can raise blood pressure sharply.",
+    "With or without food.",
+    "Hepatic: Child-Pugh 5 to 6, 3 tablets 4 times daily (2.16 mg); 7 to 9, 2 tablets (1.44 mg); over 9, 1 tablet (0.72 mg).",
+    "Renal: eGFR 30 to 89.9, 2 tablets 4 times daily (1.44 mg); under 30 or dialysis, 1 tablet (0.72 mg).",
+    "Low blood pressure or slow pulse symptoms: reduce, delay or skip the next dose and call the prescriber."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safety not established; animal studies showed lower fetal weight and pregnancy loss below human exposure.",
+   "lactation": "Not known if it enters milk; use caution.",
+   "renal": "eGFR 30 to 89.9: 1.44 mg a day. Under 30, end-stage or dialysis: 0.72 mg a day, any time relative to dialysis. Watch QT.",
+   "hepatic": "Mild 2.16 mg, moderate 1.44 mg, severe 0.72 mg a day. Watch QT.",
+   "elderly": "Not studied over 65; use caution and consider the reduced (renal) doses.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Insomnia (51 to 55% vs 48% on placebo)",
+    "**Orthostatic hypotension** (29 to 42% vs 5%) and hypotension (30% vs 1%)",
+    "**Bradycardia** (24 to 32% vs 5%)",
+    "Dizziness (19 to 23%), sleepiness, sedation, dry mouth"
+   ],
+   "serious": [
+    "**QT prolongation**; torsades de pointes reported after marketing",
+    "Hypotension, bradycardia and syncope",
+    "Potentiated CNS depression with sedatives",
+    "**Fatal overdose** if opioids restart after tolerance has fallen",
+    "Blood pressure rebound on sudden stopping"
+   ]
+  },
+  "profile": {
+   "abuse": "N",
+   "resp": "L",
+   "sedation": "M",
+   "liver": "N",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Vital signs before doses**; ask about dizziness and fainting; outpatients self-monitor",
+   "**ECG** with heart failure, bradyarrhythmia, liver or kidney impairment, methadone or other QT drugs; correct electrolyte abnormalities first",
+   "Hydration; rise slowly; caution with driving",
+   "Overdose education at discharge"
+  ],
+  "interactions": [
+   "**Contraindicated:** none listed in the label.",
+   "**Avoid** with congenital long QT, severe coronary insufficiency, recent MI, cerebrovascular disease, chronic renal failure or marked bradycardia.",
+   "**Methadone** and other QT-prolonging drugs: additive QT; ECG.",
+   "**Oral naltrexone:** may work less well if taken within 2 hours of lofexidine.",
+   "Benzodiazepines (potentiated), alcohol, barbiturates and other sedatives: more CNS depression.",
+   "**Paroxetine** and other CYP2D6 inhibitors: lofexidine exposure about 28% higher with paroxetine; watch pressure and pulse."
+  ],
+  "pk": {
+   "half": "About 11 to 13 hours after the first dose; 17 to 22 hours at steady state",
+   "notes": [
+    "Peak 3 to 5 hours; about 55% protein bound.",
+    "CYP2D6 mainly (also CYP1A2, CYP2C19); CYP2D6 poor metabolisers have about 28% higher exposure."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "Generics",
+    "text": "Generic lofexidine 0.18 mg tablets have been approved in the US since August 2024.",
+    "source": "https://www.drugs.com/availability/generic-lucemyra.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "LUCEMYRA label, FDALabel (July 2026)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/b748f308-ba71-4fd9-84ec-ec7e0f210885/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com: generic Lucemyra availability",
+    "url": "https://www.drugs.com/availability/generic-lucemyra.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "guanfacine",
+  "name": "Guanfacine",
+  "cls": "substance",
+  "group": "a2",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Tenex"
+   ],
+   "ph": []
+  },
+  "summary": "Immediate-release alpha-2A agonist labelled only for high blood pressure. Off-label for tics, ADHD with tics and, on thin evidence, opioid withdrawal. **Do not stop suddenly, and do not swap mg for mg with the ER form.**",
+  "mechanism": "**Selective central alpha-2A adrenergic agonist** that lowers sympathetic outflow, reducing blood pressure and heart rate.",
+  "ind": [
+   "tics",
+   "adhd",
+   "detox"
+  ],
+  "indications": {
+   "approved": [
+    "Hypertension, alone or with other antihypertensives (not established under 12)",
+    "No psychiatric indication for this form; ADHD approval belongs to guanfacine ER"
+   ],
+   "other": [
+    "Tics and Tourette disorder (off-label): AAN 2019 supports alpha-2 agonists, especially with ADHD; guanfacine only **possibly** beats placebo, and a small ER trial found no tic benefit",
+    "ADHD with a tic disorder, children (off-label): one small 8-week trial was positive",
+    "Opioid withdrawal (off-label): **weak evidence**; small trials found it much like clonidine. Effectiveness conclusions rest on clonidine and lofexidine"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 1 mg and 2 mg",
+  "dose": {
+   "start": "Hypertension: 1 mg once daily at bedtime",
+   "titration": "If not enough after 3 to 4 weeks, increase to 2 mg",
+   "range": "Hypertension: 1 to 2 mg at bedtime",
+   "max": "Side effects rise sharply **above 3 mg a day**",
+   "notes": [
+    "Bedtime dosing limits daytime sleepiness.",
+    "**Do not stop abruptly.** Rebound, if it happens, comes 2 to 4 days later (later than with clonidine), so it can be missed. Taper.",
+    "**Not mg-for-mg with ER:** ER gives a peak about 60% lower and total exposure 43% lower.",
+    "Tics with ADHD (trial, ages 7 to 14): 0.5 mg at bedtime, built up to 1.5 to 3 mg a day in three doses.",
+    "Opioid withdrawal: no established dose."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Animal studies showed no harm; no adequate human studies. Use only if clearly needed.",
+   "lactation": "Unknown in human milk (present in rat milk); use caution.",
+   "renal": "About half is excreted unchanged: use the low end of the range. Dialysis removes little.",
+   "hepatic": "Caution in chronic liver failure.",
+   "elderly": "Start low; half-life is longer.",
+   "pediatric": "Label: not established under 12. Mania, aggression and hallucinations reported in children with ADHD."
+  },
+  "effects": {
+   "common": [
+    "**Dry mouth** (10% at 1 mg, 54% at 3 mg)",
+    "**Sleepiness** (10% at 1 mg, 39% at 3 mg)",
+    "Constipation (15% at 3 mg), dizziness, fatigue"
+   ],
+   "serious": [
+    "**Rebound hypertension** after sudden stopping",
+    "Low blood pressure, slow heart rate",
+    "Overdose: drowsiness, lethargy, bradycardia, hypotension"
+   ]
+  },
+  "profile": {
+   "abuse": "N",
+   "resp": "L",
+   "sedation": "M",
+   "liver": "N",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Blood pressure and heart rate** at baseline, with dose changes and during tapering",
+   "Sleepiness; caution with driving",
+   "Mood and behaviour in children",
+   "Adherence: missed doses and abrupt stops"
+  ],
+  "interactions": [
+   "**Contraindicated:** known hypersensitivity to guanfacine.",
+   "**CYP3A4 substrate:** strong or moderate inhibitors raise levels and inducers (rifampin, carbamazepine, efavirenz) lower them. The ER label halves or up to doubles its dose; the IR label gives no rule, so adjust by response.",
+   "**Phenytoin and phenobarbital** may shorten the half-life (seen in two patients with kidney disease); more frequent dosing may be needed.",
+   "**Alcohol and other CNS depressants:** more sedation.",
+   "Use caution with severe coronary disease, recent MI or cerebrovascular disease."
+  ],
+  "pk": {
+   "half": "About 17 hours (range 10 to 30)",
+   "notes": [
+    "About 80% bioavailable; peak at 1 to 4 hours.",
+    "About 70% protein bound; about 50% excreted unchanged in urine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Guanfacine tablets label, DailyMed (updated 5/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=400be431-ad6c-4783-a513-ca8b47bf43ee",
+    "date": "2026-12"
+   },
+   {
+    "label": "Guanfacine IR tablets prescribing information, Upsher-Smith (revised 5/2022)",
+    "url": "https://upsher-smith.com/wp-content/uploads/PI-Guanfacine-IR-Tablets.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tenex label, FDA (7/2013)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/019032s021lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Intuniv label, FDA (revised 11/2026): CYP3A4 and ER versus IR",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022037s021lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "AAN practice guideline on tics, 2019",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6537133",
+    "date": "2026-12"
+   },
+   {
+    "label": "Scahill 2001: guanfacine in ADHD with tics, Am J Psychiatry",
+    "url": "https://ajp.psychiatryonline.org/doi/abs/10.1176/appi.ajp.158.7.1067",
+    "date": "2026-12"
+   },
+   {
+    "label": "Murphy 2017: ER guanfacine pilot trial in tic disorders",
+    "url": "https://scholarship.miami.edu/esploro/outputs/journalArticle/Extended-Release-Guanfacine-Does-Not-Show-a/991031599956502976",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane review: alpha-2 agonists for opioid withdrawal",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7081129",
+    "date": "2026-12"
+   },
+   {
+    "label": "Randomised trial: clonidine versus guanfacine in opiate detoxification",
+    "url": "https://portalrecerca.uab.cat/ca/publications/comparative-effectiveness-of-alpha-2-adrenergic-agonists-clonidin/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "verapamil",
+  "name": "Verapamil",
+  "cls": "mood-stabilizers",
+  "group": "ccb",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Calan",
+    "Calan SR",
+    "Verelan",
+    "Verelan PM"
+   ],
+   "ph": []
+  },
+  "summary": "Heart and blood pressure drug once tried for mania. **Controlled trials do not show that it works**, and it interacts with lithium and carbamazepine. Watch for heart block and heart failure.",
+  "mechanism": "**Calcium channel blocker**: slows AV node conduction, relaxes blood vessels and weakens heart contraction.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "Tablets: angina, atrial fibrillation or flutter rate control, prevention of PSVT, hypertension (adults)",
+    "SR and ER forms: hypertension",
+    "IV: conversion of PSVT; temporary rate control in atrial fibrillation or flutter",
+    "No psychiatric indication"
+   ],
+   "other": [
+    "Acute mania (off-label): **negative or unproven**. Pooled small trials were no better than placebo; CANMAT/ISBD 2018 gives no recommendation. No controlled maintenance data"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 40, 80, 120 mg. SR tablets 120, 180, 240 mg. ER capsules 120, 180, 240, 360 mg; bedtime (PM) capsules including 100 mg. Injection 2.5 mg/mL (5 and 10 mg vials)",
+  "dose": {
+   "start": "Hypertension: tablets 80 mg three times a day (40 mg if elderly or small); SR 180 mg each morning with food (120 mg if elderly or small)",
+   "titration": "Raise by response; SR weekly",
+   "range": "Tablets 240 to 480 mg a day in divided doses. No established psychiatric dose",
+   "max": "480 mg a day",
+   "notes": [
+    "SR steps from 180 mg each morning: 240 mg each morning; then 180 mg twice daily, or 240 mg morning and 120 mg evening; then 240 mg every 12 hours. Switching from tablets, keep the same daily total.",
+    "Bedtime (PM) capsules: 200 mg, then 300 or 400 mg; 100 mg if frail, elderly, or kidney or liver impaired.",
+    "IV (adults): 5 to 10 mg over at least 2 minutes (3 minutes if older), then 10 mg after 30 minutes if needed. **Continuous ECG and blood pressure.**",
+    "Do not crush or chew ER capsules.",
+    "Mania trials used up to 480 mg a day, without proven benefit."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Crosses the placenta; no adequate human studies. Use only if clearly needed.",
+   "lactation": "Passes into milk. Most labels advise stopping breastfeeding.",
+   "renal": "Use with caution and monitor; dialysis does not remove it.",
+   "hepatic": "**Give about 30% of the usual dose** in severe impairment and watch the PR interval.",
+   "elderly": "Start low; half-life is longer.",
+   "pediatric": "Oral use not established. IV has caused severe, sometimes fatal, effects in neonates and infants."
+  },
+  "effects": {
+   "common": [
+    "**Constipation** (7%)",
+    "Dizziness, nausea, headache (2 to 3%)",
+    "Low blood pressure, ankle swelling, fatigue, slow heart rate"
+   ],
+   "serious": [
+    "**Heart block** and marked bradycardia",
+    "**Heart failure** or pulmonary oedema (about 2%)",
+    "Hypotension",
+    "Raised liver enzymes, liver injury",
+    "Dangerous ventricular rates in atrial fibrillation with an accessory pathway",
+    "Overdose: observe at least 48 hours"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "L",
+   "cognitive": "L",
+   "rash": "L",
+   "blood": "N",
+   "liver": "L",
+   "renal": "N",
+   "teratogen": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Blood pressure, heart rate and **ECG (PR interval)**",
+   "Signs of heart failure",
+   "Liver tests periodically",
+   "With lithium or carbamazepine: levels and signs of toxicity"
+  ],
+  "interactions": [
+   "**Contraindicated (oral):** hypersensitivity to verapamil; severe left ventricular dysfunction; systolic BP under 90 or cardiogenic shock; sick sinus syndrome or second or third degree AV block without a pacemaker; atrial fibrillation or flutter with an accessory pathway.",
+   "**Contraindicated (IV):** also IV beta-blockers within a few hours, severe heart failure (unless caused by a treatable SVT), and wide-complex ventricular tachycardia.",
+   "**Dofetilide: contraindicated together** (dofetilide label).",
+   "**Beta-blockers:** added bradycardia, heart block and weaker contraction. Avoid with any ventricular dysfunction.",
+   "**Lithium:** neurotoxicity; levels may rise, fall or stay the same. Monitor closely.",
+   "**Carbamazepine:** levels can rise (double vision, headache, ataxia, dizziness).",
+   "**Blocks CYP3A4:** buspirone levels up 3.4-fold; midazolam exposure nearly tripled; quetiapine levels may rise.",
+   "**Statins:** simvastatin no more than 10 mg a day, lovastatin 40 mg; atorvastatin may need less.",
+   "Erythromycin, ritonavir and grapefruit raise verapamil; rifampin and phenobarbital lower it. Telithromycin: low blood pressure and slow heart rhythms reported.",
+   "**Digoxin** up 50 to 75%. **Clonidine:** severe bradycardia. Avoid ivabradine.",
+   "Disopyramide: not within 48 hours before or 24 hours after. Care with flecainide, quinidine, alcohol, ciclosporin, sirolimus, anaesthetics and neuromuscular blockers."
+  ],
+  "pk": {
+   "half": "3 to 7 hours after one dose; 4.5 to 12 hours with repeated dosing",
+   "notes": [
+    "Only 20 to 35% bioavailable (first-pass); about 90% protein bound.",
+    "Extensive liver metabolism; norverapamil is the main metabolite."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Calan label, DailyMed (revised 11/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setid=55d5f933-42ff-4c80-a102-0ccb7f76b082",
+    "date": "2026-12"
+   },
+   {
+    "label": "Calan SR label, DailyMed (revised 5/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=acb6e57b-af44-432f-a4de-a293a2e20121",
+    "date": "2026-12"
+   },
+   {
+    "label": "Verapamil injection label, DailyMed (updated 8/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c89764e-ff07-4077-a40f-91eb1c179af2",
+    "date": "2026-12"
+   },
+   {
+    "label": "Verapamil ER capsules (PM) label, DailyMed (3/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=18f6d349-8c5c-4443-ac65-16bf6619ecdc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Verapamil ER capsules label, DailyMed (revised 11/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=522bafc3-4352-4840-b296-e399202c4162",
+    "date": "2026-12"
+   },
+   {
+    "label": "Verapamil tablets label, DailyMed (1/2020)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05d865d6-0582-46f1-a1fc-6df60d70b93c",
+    "date": "2026-12"
+   },
+   {
+    "label": "BuSpar label, DailyMed: verapamil interaction",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33accd6b-10a6-5bd3-e054-00144ff88e88",
+    "date": "2026-12"
+   },
+   {
+    "label": "Midazolam syrup label, DailyMed: verapamil interaction",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=9a443652-6aff-4e27-83fe-90c65fa0f3c1&type=pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com interaction checker: verapamil and quetiapine",
+    "url": "https://www.drugs.com/drug-interactions/calan-with-quetiapine-2297-1631-1979-0.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Systematic review of calcium channel antagonists in bipolar disorder",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5030455/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Janicak 1998: verapamil in acute mania, Am J Psychiatry",
+    "url": "https://ajp.psychiatryonline.org/doi/10.1176/ajp.155.7.972",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mallinger 2008: verapamil in lithium non-responders",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3387673",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT and ISBD bipolar guideline, 2018",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tikosyn (dofetilide) contraindications, Pfizer",
+    "url": "https://www.pfizermedical.com/tikosyn/contradictions",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "atenolol",
+  "name": "Atenolol",
+  "cls": "anxiolytics",
+  "group": "beta",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Tenormin"
+   ],
+   "ph": []
+  },
+  "summary": "Water-soluble beta-1 selective blocker for heart disease and blood pressure, cleared by the kidneys. Psychiatric use is weak: **it failed in social anxiety disorder**. **Do not stop suddenly.**",
+  "mechanism": "**Beta-1 selective adrenergic antagonist** with low fat solubility; slows the heart and lowers blood pressure.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "Hypertension, angina, acute myocardial infarction (adults)",
+    "No psychiatric indication"
+   ],
+   "other": [
+    "Performance anxiety (off-label): **weak evidence**. In 22 string players, 100 mg slowed the pulse and eased stage fright just after the concert, without a significant gain in playing. The Canadian 2014 guideline notes clinical use of beta-blockers for situations such as public speaking",
+    "Social anxiety disorder: **negative**. Response 30% vs 23% on placebo (phenelzine 64%); Canadian 2014 guideline does not recommend it"
+   ]
+  },
+  "boxed": [
+   "**Do not stop abruptly.** In coronary disease this has caused severe angina, myocardial infarction and ventricular arrhythmias. Taper under observation with limited activity; restart if angina worsens. Boxed on some current labels; others set it apart within the warnings."
+  ],
+  "forms": "Tablets 25, 50, 100 mg",
+  "dose": {
+   "start": "Hypertension: 50 mg once daily (25 mg for some elderly or renally impaired patients)",
+   "titration": "Increase to 100 mg if needed",
+   "range": "Hypertension 50 to 100 mg once daily. No established psychiatric dose",
+   "max": "Hypertension 100 mg a day (more adds little); angina up to 200 mg",
+   "notes": [
+    "**Renal limits** (creatinine clearance, mL/min/1.73 m²): 15 to 35, maximum 50 mg a day; under 15, maximum 25 mg a day.",
+    "Haemodialysis: 25 or 50 mg after each session, under hospital supervision.",
+    "Taper even when used only for blood pressure; coronary disease may be silent.",
+    "Acute MI: 5 mg IV over 5 minutes, repeated after 10 minutes; if tolerated, 50 mg orally 10 minutes later and again at 12 hours, then 100 mg a day for 6 to 9 days or until discharge."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Can harm the fetus.** From the second trimester linked to small babies; newborns may have bradycardia and low glucose.",
+   "lactation": "Concentrates in milk (1.5 to 6.8 times plasma); infant bradycardia reported. Use caution, especially with premature or renally impaired infants.",
+   "renal": "Cleared by the kidneys: cap the dose below a creatinine clearance of 35.",
+   "hepatic": "Little or no liver metabolism.",
+   "elderly": "Start low; half-life is longer.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Tiredness** (26% vs 13% on placebo)",
+    "Dizziness (13%), cold hands and feet (12%)",
+    "**Depression** (12% vs 9%)",
+    "Slow pulse, breathlessness, diarrhoea, nausea"
+   ],
+   "serious": [
+    "**Rebound angina or MI** on abrupt stop",
+    "Heart block, heart failure",
+    "Bronchospasm",
+    "Hidden signs of **hypoglycaemia** or thyrotoxicosis",
+    "Overdose: lethargy, wheeze, sinus pause, bradycardia"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "dependence": "N",
+   "overdose": "H",
+   "cognitive": "N",
+   "onset": "M",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Heart rate and blood pressure",
+   "Kidney function",
+   "Signs of heart failure and wheeze",
+   "Glucose in diabetes",
+   "Mood"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to atenolol or its components; sinus bradycardia; heart block greater than first degree; cardiogenic shock; overt heart failure.",
+   "**Verapamil, diltiazem** and other calcium channel blockers: bradycardia, heart block.",
+   "**Clonidine:** stop atenolol several days before tapering clonidine.",
+   "**Digoxin, amiodarone, disopyramide, reserpine:** added slowing of the heart or hypotension.",
+   "Indomethacin and similar drugs can blunt the blood pressure effect.",
+   "Adrenaline may work less well in anaphylaxis.",
+   "Generally avoid in asthma or other bronchospastic disease."
+  ],
+  "pk": {
+   "half": "6 to 7 hours (16 to 27 at creatinine clearance 15 to 35; over 27 below 15)",
+   "notes": [
+    "About 50% absorbed; peak at 2 to 4 hours; protein binding 6 to 16%.",
+    "Excreted by the kidneys; hydrophilic."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Tenormin label, DailyMed (revised 2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=746db603-a6e1-4dc3-c2d8-92314419098c",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tenormin label, Upsher-Smith (9/2025), FDA label service",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/6e850b1e-28a4-4ff8-8ed7-bb0b29faa28a/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Atenolol tablets label with boxed warning, FDA label service (revised 10/2025)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/bdbf6779-8e9b-4ce1-a361-ede4914dd2f3/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Atenolol tablets label, DailyMed (updated 8/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=15c0c2df-f195-45f9-a1e4-1ed2a43c2216",
+    "date": "2026-12"
+   },
+   {
+    "label": "Atenolol prescribing information, Drugs.com copy",
+    "url": "https://www.drugs.com/pro/atenolol-tablets.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Liebowitz 1992: phenelzine vs atenolol in social phobia",
+    "url": "https://einstein.elsevierpure.com/en/publications/phenelzine-vs-atenolol-in-social-phobia-a-placebo-controlled-comp/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Canadian anxiety disorders guideline, 2014",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4120194/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Atenolol in string players: controlled trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6129674/",
+    "date": "2026-12"
+   }
+  ]
+ }
+]
