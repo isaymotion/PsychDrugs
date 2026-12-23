@@ -16,8 +16,7 @@ module.exports = {
  "ind": [
   "pain",
   "epilepsy",
-  "alcohol",
-  "gad"
+  "alcohol"
  ],
  "indications": {
   "approved": [

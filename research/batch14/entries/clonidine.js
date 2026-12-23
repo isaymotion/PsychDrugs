@@ -18,7 +18,8 @@ module.exports = {
   "detox",
   "tics",
   "adhd",
-  "nicotine"
+  "nicotine",
+  "smoking"
  ],
  "indications": {
   "approved": [

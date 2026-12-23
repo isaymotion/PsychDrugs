@@ -7,7 +7,8 @@ module.exports = {
  "reviewed": null,
  "brands": {
   "us": [
-   "Lyrica"
+   "Lyrica",
+   "Lyrica CR"
   ],
   "ph": []
  },
@@ -31,7 +32,7 @@ module.exports = {
   ]
  },
  "boxed": [],
- "forms": "Capsules 25, 50, 75, 100, 150, 200, 225, 300 mg; oral solution 20 mg/mL",
+ "forms": "Capsules 25, 50, 75, 100, 150, 200, 225, 300 mg; oral solution 20 mg/mL; extended-release tablets (Lyrica CR) 82.5, 165, 330 mg",
  "dose": {
   "start": "150 mg/day (50 mg three times a day or 75 mg twice a day, by indication)",
   "titration": "Pain: up to 300 mg/day within 1 week. Seizures: raise about weekly",
@@ -45,7 +46,8 @@ module.exports = {
    "**CrCl 15 to 30:** 25 to 150 mg/day in 1 to 2 doses.",
    "**CrCl under 15:** 25 to 75 mg once daily.",
    "**Haemodialysis:** extra dose after each 4-hour session (25 or 50 mg up to 100 or 150 mg, by daily regimen).",
-   "**Do not stop abruptly.** US label: taper gradually, no fixed minimum; withdrawal has occurred even after tapering over weeks or months. UK: at least 1 week from 150 to 300 mg a day, at least 3 weeks from 600 mg a day."
+   "**Do not stop abruptly.** US label: taper gradually, no fixed minimum; withdrawal has occurred even after tapering over weeks or months. UK: at least 1 week from 150 to 300 mg a day, at least 3 weeks from 600 mg a day.",
+   "**Lyrica CR** (diabetic neuropathy and postherpetic neuralgia only): 165 mg once a day after the evening meal, swallowed whole, up to 330 mg (diabetic neuropathy) or 660 mg (postherpetic neuralgia). CrCl below 30 or on dialysis: use the immediate-release form."
   ]
  },
  "lai": null,
@@ -130,6 +132,11 @@ module.exports = {
   {
    "label": "Hong et al., gabapentinoids review, Mol Psychiatry (2021)",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9095464",
+   "date": "2026-12"
+  },
+  {
+   "label": "Lyrica CR prescribing information, FDA (revised 12/2023)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/022488s18lbl.pdf",
    "date": "2026-12"
   }
  ]

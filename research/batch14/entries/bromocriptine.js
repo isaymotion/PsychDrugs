@@ -7,7 +7,8 @@ module.exports = {
  "reviewed": null,
  "brands": {
   "us": [
-   "Parlodel"
+   "Parlodel",
+   "Cycloset"
   ],
   "ph": []
  },
@@ -21,14 +22,15 @@ module.exports = {
    "Hyperprolactinaemia-related amenorrhoea (with or without galactorrhoea), infertility or hypogonadism, adults",
    "Prolactin-secreting adenomas, adults and children 11 and older",
    "Acromegaly, adults",
-   "Parkinson disease and postencephalitic parkinsonism, adults"
+   "Parkinson disease and postencephalitic parkinsonism, adults",
+   "Type 2 diabetes, adults, with diet and exercise (Cycloset only)"
   ],
   "other": [
    "Neuroleptic malignant syndrome (off-label)"
   ]
  },
  "boxed": [],
- "forms": "Tablets 2.5 mg; capsules 5 mg",
+ "forms": "Parlodel tablets 2.5 mg, capsules 5 mg. Cycloset tablets 0.8 mg",
  "dose": {
   "start": "Hyperprolactinaemia: 1.25 to 2.5 mg once a day, with food",
   "titration": "Increase by up to 2.5 mg every 2 to 7 days as tolerated",
@@ -37,7 +39,8 @@ module.exports = {
   "notes": [
    "**Moderate CYP3A4 inhibitor, maximum dose:** hyperprolactinaemia 3.75 mg a day; adenoma 2.5 mg a day; acromegaly 25 mg once a day; Parkinson disease 12.5 mg twice a day. Avoid strong inhibitors.",
    "Acromegaly: 1.25 to 2.5 mg at bedtime, usually 20 to 30 mg, max 100 mg. Parkinson disease: 1.25 mg twice a day, max 100 mg a day.",
-   "NMS (off-label, published reviews): start 2.5 mg two or three times a day. Reviews give a maximum of **40 to 45 mg a day**; no formal guideline dose exists."
+   "NMS (off-label, published reviews): start 2.5 mg two or three times a day. Reviews give a maximum of **40 to 45 mg a day**; no formal guideline dose exists.",
+   "**Cycloset** (diabetes only): 0.8 mg within 2 hours of waking, with food; add one tablet a week to 1.6 to 4.8 mg a day."
   ]
  },
  "lai": null,
@@ -79,6 +82,7 @@ module.exports = {
  ],
  "interactions": [
   "**Contraindicated:** history of heart valve disease or pericardial fibrosis; history of pleural, lung or retroperitoneal fibrosis; **uncontrolled hypertension**; hypersensitivity to bromocriptine, excipients or other ergot alkaloids.",
+  "**Also contraindicated with Cycloset:** syncopal migraine; after childbirth; breastfeeding.",
   "**Antipsychotics** and other dopamine antagonists reduce its effect; not recommended in severe psychotic disorders.",
   "**CYP3A4:** avoid strong inhibitors; lower the maximum with moderate ones.",
   "Other ergot alkaloids not recommended. Alcohol may worsen side effects. Avoid in hereditary galactose intolerance (contains lactose)."
@@ -111,6 +115,11 @@ module.exports = {
   {
    "label": "EMCrit IBCC: neuroleptic malignant syndrome",
    "url": "https://emcrit.org/ibcc/nms/",
+   "date": "2026-12"
+  },
+  {
+   "label": "Cycloset prescribing information (revised 8/2020, Drugs.com copy)",
+   "url": "https://www.drugs.com/pro/cycloset.html",
    "date": "2026-12"
   }
  ]

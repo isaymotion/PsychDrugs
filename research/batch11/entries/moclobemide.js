@@ -87,7 +87,8 @@ module.exports = {
   "Not recommended: St John's wort, buspirone, sibutramine, dextropropoxyphene.",
   "**Avoid ephedrine, pseudoephedrine and phenylpropanolamine** (decongestants). Caution: buprenorphine; morphine, codeine and fentanyl (may need dose changes).",
   "Moclobemide inhibits **CYP2C19**: levels of omeprazole, fluoxetine and fluvoxamine can rise.",
-  "**QT:** caution in congenital long QT or heart disease; avoid other QT-prolonging drugs."
+  "**QT:** caution in congenital long QT or heart disease; avoid other QT-prolonging drugs.",
+  "**Schizophrenia or schizoaffective disorder:** the Manerix label advises against use; symptoms may worsen."
  ],
  "pk": {
   "half": "1 to 4 hours, longer at higher doses",
