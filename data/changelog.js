@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.2.7',
+    date: '2026-12-23',
+    title: 'Philippine formulary fix',
+    items: [
+      { type: 'content', text: 'Metformin, metoprolol, atenolol, amlodipine, verapamil, nimodipine, carbidopa–levodopa, tramadol and phenylephrine (eye drops) are in the Philippine National Formulary; their pages wrongly said they were not.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.2.6',
     date: '2026-12-23',
     title: 'Twenty more drugs: ADHD, opioid use, tardive dyskinesia and more',

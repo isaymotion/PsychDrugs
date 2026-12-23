@@ -75,3 +75,17 @@ window.PH_FORMULARY = {
     { name: 'Varenicline', id: 'varenicline', section: 'Substance use and smoking cessation', forms: ['0.5 and 1 mg tablet'], note: '', pnf: true, mapmh: false, src: [0] }
   ]
 };
+
+/* General medicines that are in the PNF but are not psychiatric items, so they are not on the #/ph page.
+   Used for the PNF line on drug pages and the "In the PNF" chip (read from the PNF EML, 23 Dec 2026). */
+window.PH_FORMULARY.general = {
+  metformin: { forms: ['500 mg and 850 mg tablet'] },
+  metoprolol: { forms: ['50 mg and 100 mg tablet'] },
+  atenolol: { forms: ['50 mg and 100 mg tablet'] },
+  amlodipine: { forms: ['5 mg and 10 mg tablet'] },
+  verapamil: { forms: ['80 mg tablet', '240 mg MR tablet', '2.5 mg/mL, 2 mL ampul (IV)'] },
+  nimodipine: { forms: ['30 mg tablet'] },
+  'carbidopa-levodopa': { forms: ['levodopa 100 mg + carbidopa 25 mg tablet', 'levodopa 250 mg + carbidopa 25 mg tablet'] },
+  tramadol: { forms: ['50 mg capsule', '50 mg dispersible tablet', '100 mg, 150 mg and 200 mg MR tablet'] },
+  phenylephrine: { forms: ['2.5% eye drops, 5 mL'], note: 'Eye drops only; no injection for priapism is listed.' }
+};

@@ -11,7 +11,8 @@
   var BY = {};
   F.items.forEach(function (it) { if (it.id) (BY[it.id] = BY[it.id] || []).push(it); });
   function items(id) { return BY[id] || []; }
-  function inPNF(id) { return items(id).some(function (it) { return it.pnf !== false; }); }
+  var GEN = F.general || {};
+  function inPNF(id) { return !!GEN[id] || items(id).some(function (it) { return it.pnf !== false; }); }
   function mapmh(id) { return items(id).some(function (it) { return it.mapmh; }); }
   function srcLinks(idx) {
     return (idx || []).map(function (i) { var s = F.sources[i]; return s ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.short || s.label) + '</a>' : ''; }).filter(Boolean).join(', ');
@@ -26,8 +27,10 @@
     if (!src.length) src = [0];
     var forms = [], notes = [];
     pnf.forEach(function (it) { it.forms.forEach(function (f) { if (forms.indexOf(f) < 0) forms.push(f); }); if (it.note && notes.indexOf(it.note) < 0) notes.push(it.note); });
-    return '<div class="dph"><p class="dph__l"><strong>Philippine National Formulary:</strong> ' + (pnf.length ? 'listed' : 'Not in the PNF') + (mapmh(id) ? ' ' + BADGE : '') + '</p>' +
-      (pnf.length ? '<p class="dph__f">' + esc(forms.join('; ')) + '</p>' : '') + (notes.length ? '<p class="dph__n">' + esc(notes.join(' ')) + '</p>' : '') +
+    var g = !pnf.length && GEN[id];
+    if (g) { forms = g.forms; notes = ['Listed as a general medicine, not for a psychiatric use.'].concat(g.note || []); }
+    return '<div class="dph"><p class="dph__l"><strong>Philippine National Formulary:</strong> ' + (pnf.length || g ? 'listed' : 'not found in the PNF list') + (mapmh(id) ? ' ' + BADGE : '') + '</p>' +
+      (forms.length ? '<p class="dph__f">' + esc(forms.join('; ')) + '</p>' : '') + (notes.length ? '<p class="dph__n">' + esc(notes.join(' ')) + '</p>' : '') +
       '<p class="dph__s">Source: ' + srcLinks(src) + ' · <a href="#/ph">Philippine Formulary</a></p></div>';
   }
 
