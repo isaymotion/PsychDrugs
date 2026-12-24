@@ -1,0 +1,54 @@
+/* How to Use: this app's own guide topics and tour steps. Shared topics (menu, Aa, backup, offline, install, updates) come from js/tour.js.
+   Format and writing rules: app-howto-tour skill. Test after any change: python scripts/check_howto.py <app>. */
+window.HOWTO = {
+  prefix: 'pd:v1:',
+  shared: window.Capacitor ? ['around', 'display', 'backup', 'updates'] : ['around', 'display', 'backup', 'offline', 'install', 'updates'],   // the store build has no Offline copy panel and is already installed
+  quick: ['around', 'find', 'deck', 'compare', 'display', 'backup'],
+  topics: [
+    {
+      id: 'find', title: 'Look up a drug', summary: 'Doses, side effects, monitoring, interactions',
+      body: [
+        { steps: ['Tap **Drugs** and type a generic or brand name.', 'Or choose a class or an indication, or a button such as **Low weight gain**.', 'Tap a drug to open its page. The links near the top jump to dosing, side effects, monitoring and more.'] },
+        '**In the PNF** shows drugs listed in the Philippine National Formulary. **MAP-MH** shows those in the DOH Medicine Access Program for Mental Health. The forms and sources are in **Philippine Formulary**, in the menu.',
+        { note: 'This is a study aid, not a prescribing tool. A banner marks entries that have not been reviewed yet. Check current labeling and your hospital’s protocols.' }
+      ],
+      tour: [
+        { quick: true, home: true, target: ['.tabbar a[href="#/drugs"]', { sel: '#sidenav a[href="#/drugs"]', text: 'Every drug in the app is here. Click to search by generic or brand name, class or indication.' }], title: 'Look up a drug', text: 'Every drug in the app is here. Search by generic or brand name, class or indication.' },
+        { at: '#/drugs', target: '#dq', title: 'Search and filter', text: 'Type a name here, or use the class, indication and side effect filters below.' },
+        { quick: true, at: '#/drugs/d/aripiprazole', target: 'main h1', title: 'One page per drug', text: 'Doses, side effects, monitoring, interactions and sources are all on this page.' },
+        { at: '#/drugs/d/aripiprazole', target: 'main a[href="#/drugs/deck/drug-aripiprazole"]', title: 'Drill this drug', text: 'Practice cards about this drug only. The buttons beside it compare it or add it to a monitoring sheet.' },
+        { at: '#/ph', target: 'main .filter', title: 'What is available here', text: 'See which medicines are in the Philippine formulary and the DOH access program, with their forms.' }
+      ]
+    },
+    {
+      id: 'deck', title: 'Memorize with the drug deck', summary: 'Spaced cards on dose, mechanism and more',
+      body: [
+        { steps: ['Tap **Deck**. Choose one class under **Cards from**, or keep all drugs.', 'Answer in your head, then tap **Show answer**.', 'Rate yourself **Again**, **Hard**, **Good** or **Easy**.'] },
+        'Cards you find hard come back sooner. New cards come 20 at a time.'
+      ],
+      tour: [
+        { quick: true, at: '#/drugs/deck', target: '#deck-area', title: 'Learn a few a day', text: 'Answer in your head, tap Show answer, then rate yourself. Cards you find hard come back sooner.' },
+        { at: '#/drugs/deck', target: ['#deck-show', { sel: '#deck-area', text: 'The answer is already open on this card.', look: true }], title: 'Check your answer', text: 'The answer opens under the question.', act: 'Tap Show answer.', try: true },
+        { at: '#/drugs/deck', target: ['#deck-area .drate', '#deck-area'], title: 'Rate how well you knew it', text: 'Again brings the card back in this session. Good and Easy save it for later.' },
+        { at: '#/drugs/deck', target: '#dscope', title: 'Study one class', text: 'Choose a class here if you do not want cards from every drug.' }
+      ]
+    },
+    {
+      id: 'compare', title: 'Compare drugs', summary: 'Two to four, side by side',
+      body: ['Tap **Compare** and choose two to four drugs. **Compare with…** on a drug page starts with that drug already filled in.'],
+      tour: [
+        { quick: true, at: '#/drugs/compare', target: 'main select', title: 'Compare drugs', text: 'Choose two to four drugs and see them side by side.' }
+      ]
+    },
+    {
+      id: 'monitor', title: 'Print a monitoring sheet', summary: 'One checklist for all the drugs',
+      body: [
+        { steps: ['Open **Monitoring sheet** from the menu or from Home.', 'Add each drug the patient is on.', 'Print the checklist.'] },
+        { note: 'Check the list against your hospital’s protocol and current labeling.' }
+      ],
+      tour: [
+        { at: '#/drugs/monitor', target: '#dmon-add', title: 'Add the drugs', text: 'Pick each drug the patient is on, then print one checklist for all of them.' }
+      ]
+    }
+  ]
+};

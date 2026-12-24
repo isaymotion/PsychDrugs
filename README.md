@@ -25,6 +25,7 @@ Each drug in `data/drugs.js` has a `status`:
 ```
 index.html, css/, js/app.js     isaymotion shell (menu, search, theme, text size, backup, What's new)
 js/drugs.js, css/drugs.css      drug screens: list, drug page, compare, deck, monitoring sheet
+js/tour.js, data/howto.js        How to Use guide and guided tour
 js/native.js                    haptics, share and daily reminder inside the native apps (no-op on the web)
 data/drugs.js                   window.PD: classes and drugs
 data/app-meta.js, changelog.js, hospital.js, strings.js
@@ -35,6 +36,8 @@ package.json, capacitor.config.json, build/assets/  native build (see STORE.md)
 ```
 
 Storage prefix `pd:v1:` (PsychStudy uses `p:v1:`; both live on isaymotion.github.io).
+
+- **How to Use** (menu > How to Use): short guides to each part of the app, with a guided tour on the real screens. The words and steps are in `data/howto.js`; `js/tour.js` is the shared engine and is the same file in every app.
 
 ## Publishing the web version
 
