@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.18',
+    date: '2026-12-26',
+    title: 'Corrections to the TCAs and MAOIs lesson and ten drug pages',
+    items: [
+      { type: 'content', text: 'TCAs and MAOIs lesson: dosulepin and lofepramine added to the boxed-warning card, heart, overdose, sedation, monitoring and special-groups parts; isocarboxazid diet after stopping explained. Drug pages corrected: sertraline, paroxetine (Brisdelle use), fluoxetine (tamoxifen), desvenlafaxine (half-life), escitalopram (CYP2C19 poor metabolisers), clomipramine and amitriptyline (after a heart attack), imipramine, isocarboxazid, perphenazine (schizophrenia dose range). Antipsychotics lesson and guide: boxed-warning list completed and four small wording fixes.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.17',
     date: '2026-12-26',
     title: 'Flashcards for the two antidepressant study guides',

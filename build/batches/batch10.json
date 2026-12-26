@@ -30,7 +30,7 @@
   "dose": {
    "start": "Schizophrenia, outpatient (moderately disturbed): 4 to 8 mg three times a day. Inpatient: 8 to 16 mg two to four times a day",
    "titration": "Reduce to the minimum effective dose as soon as possible",
-   "range": "Nausea and vomiting: 8 to 16 mg a day in divided doses (24 mg occasionally)",
+   "range": "Schizophrenia: 4 to 8 mg three times a day (outpatients) or 8 to 16 mg two to four times a day (inpatients), reduced to the lowest effective dose. Severe nausea and vomiting: 8 to 16 mg a day in divided doses (24 mg occasionally)",
    "max": "Avoid more than **64 mg a day** (inpatients)",
    "notes": [
     "Doses above 24 mg a day are only for inpatients or patients under continued observation.",

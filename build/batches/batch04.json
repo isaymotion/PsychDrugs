@@ -42,7 +42,7 @@
     "Tofranil-PM: once the optimum dose is set (above 75 mg outpatient, above 150 mg hospitalised) it can be given once daily, preferably at bedtime. Maintenance 75 to 150 mg a day.",
     "**Wait at least 14 days between an MAOI and imipramine in either direction.** After fluoxetine, wait at least 5 weeks before starting a tricyclic.",
     "Stopping abruptly after long use may cause nausea, headache and malaise: taper. Stop before elective surgery.",
-    "The label give no therapeutic plasma level range."
+    "The label gives no therapeutic plasma level range."
    ]
   },
   "lai": null,
@@ -100,7 +100,7 @@
   "pk": {
    "half": "Not stated in the label",
    "notes": [
-    "The label give no half-life, peak time or protein binding.",
+    "The label gives no half-life, peak time or protein binding.",
     "CYP2D6 poor metabolisers (about 7 to 10% of Caucasians) can have exposure up to about 8 times higher."
    ]
   },
@@ -391,6 +391,7 @@
    "approved": [
     "Paxil (immediate-release), adults: major depressive disorder, OCD, panic disorder, social anxiety disorder, generalised anxiety disorder, PTSD",
     "Paxil CR (controlled-release), adults: major depressive disorder, panic disorder, social anxiety disorder, premenstrual dysphoric disorder. Not labelled for GAD, OCD or PTSD.",
+    "Brisdelle 7.5 mg capsules, once a day at bedtime: moderate to severe hot flushes (vasomotor symptoms) of menopause. **Not indicated for any psychiatric condition.**",
     "Children and adolescents: efficacy not shown (three placebo-controlled MDD trials, 752 paroxetine patients)"
    ],
    "other": []
@@ -545,7 +546,7 @@
    ],
    "ph": []
   },
-  "summary": "First-choice SSRI with the widest set of labelled uses: nausea, diarrhoea and sexual side effects are the main problems; relatively few drug interactions and safe in overdose compared with older drugs.",
+  "summary": "First-choice SSRI with a broad set of labelled uses: nausea, diarrhoea and sexual side effects are the main problems; relatively few drug interactions and safe in overdose compared with older drugs.",
   "mechanism": "**SSRI.** Extensive first-pass metabolism, mainly N-demethylation to desmethylsertraline, which is much less active. It inhibits CYP2D6 in a dose-dependent way, so doses of other CYP2D6 substrates may need to come down.",
   "ind": [
    "mdd",

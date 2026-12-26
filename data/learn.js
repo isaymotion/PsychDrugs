@@ -61,10 +61,17 @@ window.PD_LEARN = {
     ],
     "none": [
      "amisulpride",
+     "blonanserin",
+     "cyamemazine",
      "flupenthixol",
      "levomepromazine",
+     "perospirone",
      "pimozide",
+     "pipothiazine",
+     "sertindole",
+     "sulpiride",
      "xanomeline-trospium",
+     "zotepine",
      "zuclopenthixol"
     ],
     "sources": [
@@ -574,7 +581,7 @@ window.PD_LEARN = {
      "drug": "paliperidone",
      "every": "Monthly, 3-monthly or 6-monthly by product",
      "cover": "No oral overlap needed",
-     "extra": "Injections not recommended if CrCl is under 50",
+     "extra": "Injections not recommended if creatinine clearance is under 50 mL/min",
      "sources": [
       {
        "label": "Invega Sustenna prescribing information (FDA label)",
@@ -2211,8 +2218,8 @@ window.PD_LEARN = {
       ]
      },
      {
-      "a": "Two QT-prolonging drugs",
-      "b": "each other",
+      "a": "Any QT-prolonging antipsychotic",
+      "b": "another QT-prolonging drug",
       "text": "The risk adds up. Ziprasidone, pimozide and thioridazine are contraindicated with other QT-prolonging drugs.",
       "dir": "risk",
       "from": [
@@ -6200,7 +6207,7 @@ window.PD_LEARN = {
     "snri"
    ],
    "boxed": {
-    "shared": "All except moclobemide carry the boxed warning on **suicidal thoughts and behaviour in children, adolescents and young adults**. Watch everyone who starts one, above all early and when the dose changes.",
+    "shared": "Every one sold in the US carries the boxed warning on **suicidal thoughts and behaviour in children, adolescents and young adults**. Dosulepin, lofepramine and moclobemide are not sold in the US, so they have no boxed warning, but their pages still list suicidal thoughts and behaviour early in treatment. Watch everyone who starts one, above all early and when the dose changes.",
     "exceptions": [
      {
       "drugs": [
@@ -6222,6 +6229,8 @@ window.PD_LEARN = {
      }
     ],
     "none": [
+     "dothiepin",
+     "lofepramine",
      "moclobemide"
     ],
     "sources": [
@@ -6240,6 +6249,18 @@ window.PD_LEARN = {
      {
       "label": "Sinequan capsules and oral solution prescribing information, FDA (revised 7/2025)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/016798s057%2C017516s026lbl.pdf"
+     },
+     {
+      "label": "Dosulepin 75 mg tablets SmPC, emc (Sovereign Medical, revised October 2026)",
+      "url": "https://www.medicines.org.uk/emc/product/101606/smpc"
+     },
+     {
+      "label": "Lofepramine 70 mg tablets SmPC, emc (Zentiva, April 2022)",
+      "url": "https://medicines.org.uk/emc/product/13706/smpc"
+     },
+     {
+      "label": "Manerix 150 mg SmPC, emc (Viatris, revised February 2026)",
+      "url": "https://www.medicines.org.uk/emc/product/10614/smpc"
      }
     ]
    },
@@ -6247,11 +6268,13 @@ window.PD_LEARN = {
     {
      "id": "tm-mk-01",
      "title": "Boxed warnings",
-     "text": "All except moclobemide are boxed for {{suicidal thoughts and behaviour}} in children, adolescents and young adults. {{Tranylcypromine}} is also boxed for {{hypertensive crisis}}.",
+     "text": "Every one sold in the US is boxed for {{suicidal thoughts and behaviour}} in children, adolescents and young adults. {{Tranylcypromine}} is also boxed for {{hypertensive crisis}}. Dosulepin, lofepramine and moclobemide are not sold in the US and have {{no boxed warning}}.",
      "drugs": [
       "amitriptyline",
       "phenelzine",
       "tranylcypromine",
+      "dothiepin",
+      "lofepramine",
       "moclobemide"
      ],
      "sources": [
@@ -6268,6 +6291,14 @@ window.PD_LEARN = {
        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b72d8187-dfcc-4ea0-b5e9-c0be95b69a27"
       },
       {
+       "label": "Dosulepin 75 mg tablets SmPC, emc (Sovereign Medical, revised October 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/101606/smpc"
+      },
+      {
+       "label": "Lofepramine 70 mg tablets SmPC, emc (Zentiva, April 2022)",
+       "url": "https://medicines.org.uk/emc/product/13706/smpc"
+      },
+      {
        "label": "Manerix 150 mg SmPC, emc (Viatris, revised February 2026)",
        "url": "https://www.medicines.org.uk/emc/product/10614/smpc"
       }
@@ -6276,14 +6307,16 @@ window.PD_LEARN = {
     {
      "id": "tm-mk-02",
      "title": "TCA overdose",
-     "text": "Every TCA here is rated high for danger in overdose. The ECG sign to look for is a {{QRS}} of {{0.10 seconds}} or more. Monitor the heart for at least {{6 hours}}. Several labels name {{sodium bicarbonate}}. {{Amoxapine}} differs: seizures are frequent, and a narrow QRS does not mean the overdose is mild.",
+     "text": "Every TCA here is rated high for danger in overdose except {{lofepramine}}, which is rated moderate and still needs hospital assessment. The ECG sign to look for is a {{QRS}} of {{0.10 seconds}} or more. Monitor the heart for at least {{6 hours}}. Several labels name {{sodium bicarbonate}}. {{Amoxapine}} differs: seizures are frequent, and a narrow QRS does not mean the overdose is mild.",
      "drugs": [
       "amitriptyline",
       "clomipramine",
       "desipramine",
       "imipramine",
       "trimipramine",
-      "amoxapine"
+      "amoxapine",
+      "lofepramine",
+      "dothiepin"
      ],
      "sources": [
       {
@@ -6309,19 +6342,32 @@ window.PD_LEARN = {
       {
        "label": "Amoxapine tablets label, Actavis, DailyMed (revised 10/2024)",
        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a16297df-3158-48db-85e5-5cd506885556"
+      },
+      {
+       "label": "Lofepramine 70 mg tablets SmPC, emc (Zentiva, April 2022)",
+       "url": "https://medicines.org.uk/emc/product/13706/smpc"
+      },
+      {
+       "label": "Dosulepin 75 mg tablets SmPC, emc (Sovereign Medical, revised October 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/101606/smpc"
       }
      ]
     },
     {
      "id": "tm-mk-03",
      "title": "TCAs and the heart",
-     "text": "Imipramine, nortriptyline, desipramine, protriptyline and trimipramine are contraindicated in the recovery phase after a {{heart attack}}. Before desipramine, ask about a family history of {{sudden death}}, arrhythmia or conduction disorder.",
+     "text": "Eight TCAs are contraindicated in the recovery phase after a {{heart attack}}: clomipramine, desipramine, dosulepin, imipramine, lofepramine, nortriptyline, protriptyline and trimipramine. Amitriptyline and amoxapine are {{not recommended}} in that phase. Before desipramine, ask about a family history of {{sudden death}}, arrhythmia or conduction disorder.",
      "drugs": [
       "imipramine",
       "nortriptyline",
       "desipramine",
       "protriptyline",
-      "trimipramine"
+      "trimipramine",
+      "clomipramine",
+      "dothiepin",
+      "lofepramine",
+      "amitriptyline",
+      "amoxapine"
      ],
      "sources": [
       {
@@ -6343,6 +6389,26 @@ window.PD_LEARN = {
       {
        "label": "Trimipramine capsules label, DailyMed (updated 6/2023)",
        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=326ef804-8d3a-425e-8513-8c9811856aa0"
+      },
+      {
+       "label": "Anafranil (clomipramine) capsules, Mallinckrodt, FDA label revised 03/2019 (may not be latest)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/019906s043lbl.pdf"
+      },
+      {
+       "label": "Dosulepin 75 mg tablets SmPC, emc (Sovereign Medical, revised October 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/101606/smpc"
+      },
+      {
+       "label": "Lofepramine 70 mg tablets SmPC, emc (Zentiva, April 2022)",
+       "url": "https://medicines.org.uk/emc/product/13706/smpc"
+      },
+      {
+       "label": "Amitriptyline hydrochloride tablets USP (Sandoz), FDA label, revised 05/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/085968s112lbl.pdf"
+      },
+      {
+       "label": "Amoxapine tablets label, Actavis, DailyMed (revised 10/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a16297df-3158-48db-85e5-5cd506885556"
       }
      ]
     },
@@ -6378,10 +6444,11 @@ window.PD_LEARN = {
     {
      "id": "tm-mk-05",
      "title": "Sedating or not",
-     "text": "{{Amitriptyline}}, {{clomipramine}}, {{doxepin}} and {{trimipramine}} are rated high for both sedation and anticholinergic effects. {{Desipramine}} is rated low for both. {{Protriptyline}} is activating, not sedating.",
+     "text": "{{Amitriptyline}}, {{clomipramine}}, {{dosulepin}}, {{doxepin}} and {{trimipramine}} are rated high for both sedation and anticholinergic effects. {{Desipramine}} is rated low for both. {{Protriptyline}} is activating, not sedating.",
      "drugs": [
       "amitriptyline",
       "clomipramine",
+      "dothiepin",
       "doxepin",
       "trimipramine",
       "desipramine",
@@ -6395,6 +6462,10 @@ window.PD_LEARN = {
       {
        "label": "Anafranil (clomipramine) capsules, Mallinckrodt, FDA label revised 03/2019 (may not be latest)",
        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/019906s043lbl.pdf"
+      },
+      {
+       "label": "Dosulepin 75 mg tablets SmPC, emc (Sovereign Medical, revised October 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/101606/smpc"
       },
       {
        "label": "Sinequan capsules and oral solution prescribing information, FDA (revised 7/2025)",
@@ -6479,7 +6550,7 @@ window.PD_LEARN = {
     {
      "id": "tm-mk-09",
      "title": "Who needs the diet",
-     "text": "Phenelzine, tranylcypromine and isocarboxazid need a strict low-{{tyramine}} diet. For phenelzine and tranylcypromine it goes on for {{2 weeks}} after the last dose. The selegiline patch needs it only from {{9 mg/24 h}}, and for 2 weeks after going back to 6 mg or stopping. With {{moclobemide}}, only large amounts are avoided.",
+     "text": "Phenelzine, tranylcypromine and isocarboxazid need a strict low-{{tyramine}} diet. For phenelzine and tranylcypromine it goes on for {{2 weeks}} after the last dose. The isocarboxazid label gives no figure. A 2022 prescriber’s guide says 2 weeks after stopping an irreversible MAOI. The selegiline patch needs it only from {{9 mg/24 h}}, and for 2 weeks after going back to 6 mg or stopping. With {{moclobemide}}, only large amounts are avoided.",
      "drugs": [
       "phenelzine",
       "tranylcypromine",
@@ -6507,6 +6578,10 @@ window.PD_LEARN = {
       {
        "label": "Manerix 150 mg SmPC, emc (Viatris, revised February 2026)",
        "url": "https://www.medicines.org.uk/emc/product/10614/smpc"
+      },
+      {
+       "label": "Van den Eynde 2022: the prescriber’s guide to the MAOI diet",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9172554/"
       }
      ]
     },
@@ -6602,7 +6677,7 @@ window.PD_LEARN = {
      "target": "Muscarinic receptors",
      "effect": "Dry mouth, constipation, blurred vision and urinary retention",
      "dim": "ach",
-     "note": "Strongest with amitriptyline, clomipramine, doxepin, imipramine and trimipramine.",
+     "note": "Strongest with amitriptyline, clomipramine, dosulepin, doxepin, imipramine and trimipramine.",
      "sources": [
       {
        "label": "StatPearls: Physiology, Acetylcholine",
@@ -6986,7 +7061,7 @@ window.PD_LEARN = {
       }
      ],
      "answer": 0,
-     "why": "The same rule is on imipramine, desipramine, protriptyline and trimipramine.",
+     "why": "The same rule is on clomipramine, desipramine, dosulepin, imipramine, lofepramine, protriptyline and trimipramine.",
      "whyNot": [
       "",
       "It is contraindicated in this phase.",
@@ -7582,6 +7657,14 @@ window.PD_LEARN = {
        {
         "when": "Protriptyline",
         "what": "Pulse, blood pressure lying and standing, and ECG. Close watch above 20 mg a day in older adults"
+       },
+       {
+        "when": "Dosulepin",
+        "what": "Pulse, blood pressure and **ECG**, particularly in older people and in heart disease"
+       },
+       {
+        "when": "Lofepramine",
+        "what": "Blood pressure before starting. Pulse, and an ECG when there is heart or QT risk"
        }
       ],
       "note": "The amitriptyline, clomipramine and nortriptyline entries say their labels set no routine ECG schedule.",
@@ -7590,6 +7673,8 @@ window.PD_LEARN = {
        "desipramine",
        "trimipramine",
        "protriptyline",
+       "dothiepin",
+       "lofepramine",
        "amitriptyline",
        "clomipramine",
        "nortriptyline"
@@ -7613,6 +7698,10 @@ window.PD_LEARN = {
         "what": "**White cell count**"
        },
        {
+        "when": "Lofepramine",
+        "what": "**Liver tests**, above all in the first 3 months. Blood count if there is fever, sore throat or another sign of infection, and consider periodic counts"
+       },
+       {
         "when": "Isocarboxazid",
         "what": "Liver tests from time to time. Stop at the first sign of liver trouble"
        },
@@ -7632,6 +7721,7 @@ window.PD_LEARN = {
        "desipramine",
        "clomipramine",
        "imipramine",
+       "lofepramine",
        "isocarboxazid",
        "tranylcypromine",
        "phenelzine"
@@ -7659,7 +7749,7 @@ window.PD_LEARN = {
         "what": "Diet for **2 more weeks** with phenelzine, tranylcypromine and the selegiline patch at 9 or 12 mg"
        }
       ],
-      "note": "The isocarboxazid entry gives no number of days for the diet after stopping, but the enzyme stays blocked, so it does not end with the last tablet. Moclobemide needs lighter food rules, but blood pressure is still watched in hypertension.",
+      "note": "The isocarboxazid label gives no number of days for the diet after stopping, though it says the enzyme block may last a substantial time. A 2022 prescriber’s guide says 2 weeks after stopping an irreversible MAOI, and one UK hospital diet sheet (2020) asks for 3 to 4 weeks: both are among the sources on the isocarboxazid page. Moclobemide needs lighter food rules, but blood pressure is still watched in hypertension.",
       "from": [
        "tranylcypromine",
        "phenelzine",
@@ -7709,10 +7799,15 @@ window.PD_LEARN = {
         "what": "Stop before surgery. Desipramine as early as possible"
        },
        {
+        "when": "Dosulepin",
+        "what": "The entry gives no stop interval. **Tell the anaesthetist**: adrenaline and noradrenaline, also in some local anaesthetics, act more strongly"
+       },
+       {
         "when": "Moclobemide and the selegiline patch",
         "what": "No set interval. **Tell the anaesthetist** early"
        }
       ],
+      "note": "The lofepramine entry gives no advice about surgery.",
       "from": [
        "phenelzine",
        "tranylcypromine",
@@ -7723,6 +7818,7 @@ window.PD_LEARN = {
        "trimipramine",
        "desipramine",
        "imipramine",
+       "dothiepin",
        "moclobemide",
        "selegiline-td"
       ]
@@ -8434,6 +8530,7 @@ window.PD_LEARN = {
         "label": "Contraindicated in severe impairment",
         "drugs": {
          "isocarboxazid": "Otherwise watch for build-up",
+         "lofepramine": "Caution in milder disease",
          "phenelzine": "Severe impairment or kidney disease"
         }
        },
@@ -8443,6 +8540,7 @@ window.PD_LEARN = {
          "amoxapine": "Take kidney function into account, above all in older adults",
          "clomipramine": "Significant impairment",
          "desipramine": "Checking kidney function may help in older adults",
+         "dothiepin": "Severe kidney disease: toxic levels can build up",
          "imipramine": "Significant impairment",
          "trimipramine": "Largely cleared by the kidney"
         }
@@ -8473,7 +8571,9 @@ window.PD_LEARN = {
        {
         "label": "Contraindicated",
         "drugs": {
+         "dothiepin": "Severe liver disease. Caution in milder impairment",
          "isocarboxazid": "Past liver disease or abnormal liver tests",
+         "lofepramine": "Severe impairment. Caution in milder disease: it can raise liver enzymes itself",
          "phenelzine": "Past liver disease or abnormal liver tests"
         }
        },
@@ -8522,6 +8622,7 @@ window.PD_LEARN = {
          "amitriptyline": "For example 10 mg three times a day plus 20 mg at bedtime",
          "amoxapine": "Start 25 mg two or three times a day, max 300 mg. Tardive dyskinesia risk highest in older women",
          "desipramine": "25 to 100 mg, max 150 mg",
+         "dothiepin": "Start 50 to 75 mg a day, or avoid. More heart toxicity and confusion",
          "doxepin": "Silenor: start 3 mg. Capsules: start lower",
          "imipramine": "Start 30 to 40 mg, generally not above 100 mg",
          "nortriptyline": "30 to 50 mg a day",
@@ -8531,9 +8632,10 @@ window.PD_LEARN = {
         }
        },
        {
-        "label": "Start low, no figure",
+        "label": "Lower dose, no figure",
         "drugs": {
          "clomipramine": "Higher risk of low sodium",
+         "lofepramine": "Lower doses may be enough. Watch for constipation and ileus",
          "phenelzine": "Low end of the range",
          "tranylcypromine": "Raise gradually. More serious reactions"
         }
@@ -8555,7 +8657,7 @@ window.PD_LEARN = {
      {
       "id": "children",
       "label": "Under 18",
-      "shared": "All except moclobemide carry the boxed warning on suicidal thoughts in young people.",
+      "shared": "Those sold in the US carry the boxed warning on suicidal thoughts in young people. Dosulepin, lofepramine and moclobemide are not sold there and have none.",
       "cats": [
        {
         "label": "Has a labelled use",
@@ -8585,8 +8687,10 @@ window.PD_LEARN = {
         "label": "No labelled use",
         "drugs": {
          "amoxapine": "",
+         "dothiepin": "Not recommended for children. Australia: not under 18",
          "doxepin": "",
          "isocarboxazid": "Not recommended under 16",
+         "lofepramine": "Not recommended under 18",
          "phenelzine": "",
          "tranylcypromine": ""
         }
@@ -8602,8 +8706,10 @@ window.PD_LEARN = {
         "label": "Problems reported in babies",
         "drugs": {
          "clomipramine": "Newborn withdrawal: jitteriness, tremor, seizures",
+         "dothiepin": "Late pregnancy: newborn symptoms. Avoid unless there is a compelling reason",
          "doxepin": "Third trimester: poor newborn adaptation",
          "imipramine": "Birth defects reported, cause not established. Only if the need justifies the risk",
+         "lofepramine": "Late pregnancy: newborn withdrawal, breathing depression, agitation. Only for compelling reasons",
          "tranylcypromine": "Limited reports of placental infarction and birth defects"
         }
        },
@@ -8992,8 +9098,8 @@ window.PD_LEARN = {
      {
       "id": "tm-mn-2",
       "kind": "app",
-      "title": "The four TCAs rated high for sedation",
-      "phrase": "All Cats Doze Together",
+      "title": "The five TCAs rated high for sedation",
+      "phrase": "All Cats Do Doze Together",
       "letters": [
        [
         "A",
@@ -9002,6 +9108,10 @@ window.PD_LEARN = {
        [
         "C",
         "Clomipramine"
+       ],
+       [
+        "D",
+        "Dosulepin (dothiepin)"
        ],
        [
         "D",
@@ -9015,6 +9125,7 @@ window.PD_LEARN = {
       "from": [
        "amitriptyline",
        "clomipramine",
+       "dothiepin",
        "doxepin",
        "trimipramine"
       ]

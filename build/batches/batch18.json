@@ -741,6 +741,7 @@
    "**Contraindicated drugs:** other MAOIs, tricyclic-type drugs, SSRIs, bupropion, buspirone, dextromethorphan, amphetamines and other sympathomimetics, narcotics, alcohol, antihypertensives, diuretics, antihistamines, sedatives, anaesthetics. **Avoid meperidine.**",
    "**Contraindicated conditions:** cerebrovascular or cardiovascular disease, hypertension, history of headache, pheochromocytoma.",
    "**Food:** avoid aged cheese, sour cream, yoghurt, cured or dry sausage, liver, tenderised meat, meat and yeast extracts, pickled herring, anchovies, caviar, soy sauce, sauerkraut, broad bean pods, overripe banana or avocado, raisins, canned figs, chocolate, beer (even alcohol-free), Chianti, sherry, liqueurs, and excess caffeine.",
+   "**Diet after stopping:** the label gives no number of days. It says the enzyme block may last a substantial time after the last dose. The phenelzine and tranylcypromine labels say 2 weeks, and a 2022 prescriber's guide says 2 weeks after stopping an irreversible MAOI. One UK hospital diet sheet (2020) asks for 3 to 4 weeks.",
    "Also avoid: cocaine, local anaesthetics with vasoconstrictors, methylphenidate, levodopa, methyldopa, reserpine, guanethidine, carbamazepine, cyclobenzaprine, tryptophan, tyrosine, phenylalanine, and **over-the-counter cold, hay fever and weight-loss products**. Caution with disulfiram.",
    "**Before starting:** wait 5 weeks after fluoxetine, 2 weeks after sertraline or paroxetine, 1 week after another MAOI or a tricyclic.",
    "**After stopping:** wait 14 days before an SSRI (the label also cites 10; use the longer) or bupropion, 10 days before buspirone. The label allows 1 week before another MAOI or a tricyclic, but **NHS advice is at least 14 days** (21 days before clomipramine or imipramine).",
@@ -791,6 +792,16 @@
    {
     "label": "ASHP drug shortage detail: isocarboxazid",
     "url": "https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=1194&loginreturnUrl=SSOCheckOnly",
+    "date": "2026-12"
+   },
+   {
+    "label": "Van den Eynde 2022: the prescriber's guide to the MAOI diet (Psychopharmacology Bulletin)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9172554/",
+    "date": "2026-12"
+   },
+   {
+    "label": "West Suffolk NHS: MAOIs and diet, patient sheet (2020)",
+    "url": "https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/NutritionandDieteticService/MAOI-Monoamine-Oxidase-Inhibitors-Diet-Sheet.pdf",
     "date": "2026-12"
    }
   ]

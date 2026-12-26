@@ -1,1354 +1,1383 @@
 [
-  {
-    "id": "amitriptyline",
-    "name": "Amitriptyline",
-    "cls": "antidepressants",
-    "group": "tca",
-    "status": "reviewed",
-    "reviewed": "2026-12-23",
-    "brands": {
-      "us": [],
-      "ph": []
-    },
-    "summary": "Older tricyclic for depression: effective but sedating, strongly anticholinergic, causes weight gain and is dangerous in overdose.",
-    "mechanism": "Tricyclic antidepressant. The label does not describe its receptor actions. It is **cleared mainly by CYP2D6**, so poor metabolisers (about 7 to 10% of Caucasians) can have up to roughly 8 times the usual exposure. Metabolism is by N-demethylation and hydroxylation, then conjugation.",
-    "ind": [
-      "mdd",
-      "pain"
-    ],
-    "indications": {
-      "approved": [
-        "Relief of symptoms of depression, adults; endogenous depression is more likely to respond. Not approved for children (not recommended under 12)."
-      ],
-      "other": [
-        "Neuropathic pain: listed as a first-line option in NICE guideline CG173 (rec. 1.1.8). Not a psychiatric use.",
-        "Depression with painful physical conditions: tricyclics are a second-line choice in CANMAT 2023."
-      ]
-    },
-    "boxed": [
-      "Suicidal thoughts and behaviour with antidepressants. Extra cases per 1,000 treated vs placebo: under 18 +14; ages 18 to 24 +5; ages 25 to 64 -1 (fewer); age 65 and over -6 (fewer). Not approved for children."
-    ],
-    "forms": "Tablets 10, 25, 50, 75, 100, 150 mg. Oral only in this label",
-    "dose": {
-      "start": "Outpatients: 75 mg a day in divided doses, or 50 to 100 mg at bedtime. Hospitalised: 100 mg a day",
-      "titration": "Outpatients: add 25 or 50 mg to reach 150 mg a day, preferably as late-afternoon or bedtime increases. Hospitalised: raise gradually to 200 mg a day",
-      "range": "Outpatients 75 to 150 mg a day; hospitalised 100 to 200 mg a day; maintenance 50 to 100 mg a day (40 mg is enough for some)",
-      "max": "Outpatients 150 mg a day; hospitalised 200 mg a day, and a few may need 300 mg",
-      "notes": [
-        "**Lower doses for adolescents and the elderly**: for example 10 mg three times a day plus 20 mg at bedtime if higher doses are not tolerated.",
-        "Sedation may appear before benefit; full effect can take up to 30 days.",
-        "Maintenance can be a single bedtime dose. Use the lowest effective dose and continue at least 3 months to lessen relapse.",
-        "**Do not stop abruptly** after prolonged use: nausea, headache and malaise can follow. The label gives no taper schedule.",
-        "Blood levels are not used to set the dose; they can help identify toxicity or non-adherence."
-      ]
-    },
-    "lai": null,
-    "special": {
-      "pregnancy": "No harm seen in mice, rats or rabbits at 2 to 40 mg/kg/day, but it crosses the placenta. Use only if benefit justifies the risk. The label is old and has no registry or newborn-syndrome text.",
-      "lactation": "Passes into breast milk. Decide whether to stop nursing or the drug. In one mother on 100 mg a day, milk levels were 135 to 151 ng/mL and no drug was detected in the infant's blood.",
-      "renal": "Not addressed in the label.",
-      "hepatic": "Use with caution in impaired liver function.",
-      "elderly": "Start low. More sensitive to anticholinergic effects and falls; higher blood levels are expected.",
-      "pediatric": "Not approved. **Boxed suicidality warning**; not recommended under 12."
-    },
-    "effects": {
-      "common": [
-        "Anticholinergic effects: dry mouth, blurred vision, constipation, urinary retention",
-        "Sedation, tremor, confusion",
-        "Orthostatic hypotension",
-        "Weight change; libido change",
-        "The label lists effects by category and gives no percentages"
-      ],
-      "serious": [
-        "**Cardiac**: heart attack, stroke, arrhythmia, conduction changes, syncope",
-        "Seizures; hallucinations; tardive dyskinesia; SIADH and hyponatraemia",
-        "Serotonin syndrome",
-        "Angle-closure glaucoma; paralytic ileus",
-        "Agranulocytosis, thrombocytopenia",
-        "Changes in blood sugar; gynaecomastia"
-      ]
-    },
-    "profile": {
-      "sedation": "H",
-      "weight": "H",
-      "sexual": "M",
-      "ach": "H",
-      "ortho": "H",
-      "qtc": "H",
-      "overdose": "H",
-      "interact": "M"
-    },
-    "monitoring": [
-      "Suicidality and behaviour change early and after dose changes",
-      "Sodium; stop if hyponatraemia has symptoms",
-      "Closer watch in heart disease, hyperthyroidism or on thyroid medicine; blood sugar",
-      "No routine baseline ECG is required in the label for treatment doses",
-      "Stop several days before elective surgery when possible",
-      "**Overdose**: ECG; a QRS of 0.10 s or more may signal severity; keep serum pH at 7.45 to 7.55; observe at least 6 hours"
-    ],
-    "interactions": [
-      "**MAOIs are contraindicated**: wait at least 14 days after stopping an MAOI. Do not start with linezolid or IV methylene blue. Cisapride is also contraindicated.",
-      "Allow at least 5 weeks after stopping fluoxetine before starting.",
-      "Serotonergic drugs (triptans, SSRIs and SNRIs, fentanyl, lithium, tramadol, tryptophan, buspirone, St John's wort) raise the risk of serotonin syndrome.",
-      "CYP2D6 inhibitors (fluoxetine and other SSRIs, quinidine, cimetidine, phenothiazines, propafenone, flecainide) raise amitriptyline levels; lower doses may be needed. Topiramate may raise levels greatly.",
-      "Alcohol, barbiturates and other CNS depressants add to sedation. Anticholinergics and neuroleptics risk hyperpyrexia and paralytic ileus. Disulfiram and ethchlorvynol have caused delirium. Guanethidine's effect is blocked. ECT raises hazard."
-    ],
-    "pk": {
-      "half": "Not established in the label used",
-      "notes": [
-        "Well absorbed. Metabolised by N-demethylation and hydroxylation, then excreted as conjugates.",
-        "Half-life, peak time and protein binding are not given in this label."
-      ]
-    },
-    "notes": [],
-    "sources": [
-      {
-        "label": "Amitriptyline hydrochloride tablets USP (Sandoz), FDA label, revised 05/2025",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/085968s112lbl.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "Amitriptyline tablets, DailyMed (page updated 26 Aug 2026)",
-        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5dc3c2d7-60a2-4754-be33-1f9401c925a4",
-        "date": "2026-12"
-      },
-      {
-        "label": "NICE CG173 neuropathic pain recommendations",
-        "url": "https://nice.org.uk/guidance/CG173/chapter/recommendations",
-        "date": "2026-12"
-      },
-      {
-        "label": "CANMAT 2023 depression guideline update (Can J Psychiatry 2024)",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
-        "date": "2026-12"
-      }
-    ]
+ {
+  "id": "amitriptyline",
+  "name": "Amitriptyline",
+  "cls": "antidepressants",
+  "group": "tca",
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
+  "brands": {
+   "us": [],
+   "ph": []
   },
-  {
-    "id": "bupropion",
-    "name": "Bupropion",
-    "cls": "antidepressants",
-    "group": "atypical",
-    "status": "reviewed",
-    "reviewed": "2026-12-23",
-    "brands": {
-      "us": [
-        "Wellbutrin SR",
-        "Wellbutrin XL",
-        "Aplenzin",
-        "Zyban (discontinued in the US)"
-      ],
-      "ph": []
-    },
-    "summary": "Activating non-serotonergic antidepressant: little sexual dysfunction or weight gain, but dose-related seizure risk and strong CYP2D6 inhibition. Also used for smoking cessation.",
-    "mechanism": "Atypical antidepressant that is **not serotonergic**. Its main metabolite, hydroxybupropion, reaches about 7 times the parent peak and has a similar half-life. Bupropion and hydroxybupropion **strongly inhibit CYP2D6**; bupropion itself is cleared via CYP2B6.",
-    "ind": [
-      "mdd",
-      "smoking"
-    ],
-    "indications": {
-      "approved": [
-        "Major depressive disorder, adults: Wellbutrin SR, Wellbutrin XL, Aplenzin",
-        "Prevention of seasonal depressive episodes (seasonal affective disorder) in adults with a history of major depression and an autumn-winter pattern: Wellbutrin XL, Aplenzin",
-        "Aid to smoking cessation, adults: Zyban only (US label 2019; UK Zyban with motivational support). Not for XL or Aplenzin",
-        "Not approved for bipolar depression. Not established in children"
-      ],
-      "other": [
-        "Adult ADHD: a non-stimulant option, not FDA approved; evidence is from small trials (AAFP 2024).",
-        "Depression: first-line in CANMAT 2023, with a lower rate of sexual side effects."
-      ]
-    },
-    "boxed": [
-      "Suicidal thoughts and behaviour in children, adolescents and young adults taking antidepressants."
-    ],
-    "forms": "Wellbutrin SR tablets 100, 150, 200 mg. Wellbutrin XL tablets 150, 300 mg. Aplenzin (bupropion hydrobromide) tablets 174, 348, 522 mg = 150, 300, 450 mg of the hydrochloride. Zyban 150 mg sustained-release tablets",
-    "dose": {
-      "start": "**XL** 150 mg every morning. **SR** 150 mg every morning. **Aplenzin** 174 mg every morning. **Zyban** (US) 150 mg daily for 3 days; UK 150 mg daily for 6 days",
-      "titration": "XL: after 4 days may go to 300 mg (SAD: after 7 days). SR: after 3 days 300 mg a day as 150 mg twice daily, at least 8 hours apart; if no improvement after several weeks, up to 400 mg a day as 200 mg twice daily. Aplenzin: after 4 days may go to 348 mg (SAD: after 7 days). Zyban US: then 150 mg twice daily; UK: from day 7",
-      "range": "XL 150 to 300 mg a day; SR 300 to 400 mg a day; Aplenzin 174 to 348 mg a day (522 mg maximum); Zyban 300 mg a day",
-      "max": "**SR 400 mg a day, never more than 200 mg in one dose.** **XL 300 mg once daily** (the 11/2025 label says the dose should not exceed 300 mg). **Aplenzin 522 mg once daily.** **Zyban 300 mg a day** in 150 mg doses",
-      "notes": [
-        "XL label wording: section 5.3 says the dose should not exceed 300 mg once daily, while the same section notes seizure risk is lower at or below 450 mg once daily. Aplenzin 522 mg is equivalent to about 450 mg bupropion hydrochloride.",
-        "**Seizure risk is dose-related**: about 0.1% at up to 300 mg a day (SR), about 0.4% at 400 mg SR or 300 to 450 mg immediate-release, and roughly a tenfold rise between 450 and 600 mg a day (immediate-release). Aplenzin: about 0.1% up to 348 mg, 0.4% at 348 to 522 mg, tenfold between 522 and 696 mg.",
-        "Swallow whole, not crushed, divided or chewed. Give in the morning. Increase gradually. XL may be taken with or without food.",
-        "SAD: start in autumn before symptoms, continue through winter, taper in early spring; go from 300 to 150 mg before stopping. Doses above 300 mg were not studied in SAD.",
-        "Switching from immediate-release or SR to XL: same total daily dose when possible.",
-        "**Do not combine with any other bupropion product.** Aplenzin and XL are not for smoking cessation.",
-        "Zyban: start about 1 week before the quit date; 7 to 12 weeks (US) or 7 to 9 weeks (UK; stop if no effect by week 7). UK: 150 mg daily only in the elderly and in mild to moderate liver or kidney impairment; not recommended under 18.",
-        "**Liver**: XL moderate to severe (Child-Pugh 7 to 15) maximum 150 mg every other day; SR maximum 100 mg a day or 150 mg every other day; Aplenzin maximum 174 mg every other day. Mild (5 to 6): consider a lower dose or less frequent dosing.",
-        "**Kidney**: consider a lower dose or less frequent dosing if GFR is under 90 mL/min."
-      ]
-    },
-    "lai": null,
-    "special": {
-      "pregnancy": "No overall rise in malformations; findings on heart defects (outflow tract obstruction, ventricular septal defect) are inconsistent. Pregnancy registry (XL): 1-844-405-6185.",
-      "lactation": "Present in milk; infant dose about 2% of the mother's weight-adjusted dose. Infant seizures have been reported after birth exposure; the link is unclear.",
-      "renal": "Consider a lower dose or less frequent dosing if GFR is under 90 mL/min; levels may accumulate.",
-      "hepatic": "**Moderate to severe impairment: sharply reduced dosing** (see dose notes). Contraindicated in severe cirrhosis in UK Zyban.",
-      "elderly": "About 275 patients were 65 or older and 47 were 75 or older in trials; no overall differences, but greater sensitivity cannot be excluded.",
-      "pediatric": "Not established for any product. **Boxed suicidality warning.** Zyban not recommended under 18 (UK)."
-    },
-    "effects": {
-      "common": [
-        "SR in depression (300 mg a day / 400 mg a day / placebo): headache 26 / 25 / 23%; dry mouth 17 / 24 / 7%; nausea 13 / 18 / 8%; insomnia 11 / 16 / 6%; dizziness 7 / 11 / 5%; constipation 10 / 5 / 7%; tremor 6 / 3 / 1%",
-        "XL in seasonal depression (drug vs placebo): headache 34 vs 26%; dry mouth 26 vs 15%; insomnia 20 vs 13%; nausea 13 vs 8%; tremor 3 vs under 1%",
-        "Weight loss of 5 lb or more: 23% vs 11% (XL, seasonal depression)",
-        "Stopped for adverse effects: SR 9% at 300 mg, 11% at 400 mg, 4% on placebo; XL 9% vs 5%"
-      ],
-      "serious": [
-        "**Seizure**, dose-related (see dose notes). Stop and never restart after a seizure",
-        "Raised blood pressure (2% vs 0% in seasonal depression trials)",
-        "Mania or hypomania; psychosis and other neuropsychiatric reactions; neuropsychiatric events in smoking cessation",
-        "Angle-closure glaucoma",
-        "Hypersensitivity including Stevens-Johnson syndrome and anaphylaxis"
-      ]
-    },
-    "profile": {
-      "sedation": "N",
-      "weight": "N",
-      "sexual": "N",
-      "ach": "L",
-      "ortho": "N",
-      "qtc": "N",
-      "overdose": "M",
-      "interact": "H"
-    },
-    "monitoring": [
-      "Blood pressure before starting and periodically",
-      "Screen for bipolar disorder before starting",
-      "Suicidality early and after dose changes",
-      "**Seizure risk factors**: head trauma, prior seizure, CNS tumour, severe cirrhosis, drugs that lower the threshold, alcohol or sedative use, stimulants, and diabetes treated with insulin or oral agents",
-      "No levels, ECG or REMS required",
-      "**Contraindicated**: seizure disorder; current or past bulimia or anorexia nervosa; abrupt stop of alcohol, benzodiazepines, barbiturates or antiepileptics; MAOIs within 14 days; other bupropion products. UK Zyban adds CNS tumour, severe cirrhosis and bipolar disorder"
-    ],
-    "interactions": [
-      "**MAOIs**: leave at least 14 days in each direction. Do not start with linezolid or IV methylene blue; if urgent, stop bupropion, monitor for 2 weeks or until 24 hours after the last dose, and resume 24 hours after.",
-      "**Bupropion inhibits CYP2D6**: desipramine AUC rises about 5-fold. Substrates (venlafaxine, nortriptyline, paroxetine, fluoxetine, sertraline, haloperidol, risperidone, metoprolol, flecainide) may need lower doses.",
-      "CYP2B6 inducers (ritonavir, lopinavir, efavirenz, carbamazepine, phenobarbital, phenytoin) can lower levels (ritonavir 600 mg twice daily -66%; efavirenz 600 mg -55%); do not exceed the maximum. CYP2B6 inhibitors raise levels (ticlopidine +85%, clopidogrel +60%).",
-      "Drugs that lower the seizure threshold: caution. Levodopa and amantadine: CNS toxicity. Minimise alcohol. May cause false-positive urine amphetamine screens."
-    ],
-    "pk": {
-      "half": "About 21 hours (bupropion); hydroxybupropion about 20 hours (Aplenzin 24 hours)",
-      "notes": [
-        "XL: peak about 5 hours; food does not change peak or AUC; steady state within 8 days; protein binding 84%. Hydroxybupropion AUC is about 13 times the parent.",
-        "SR: peak usually within 3 hours. Aplenzin: peak about 5 hours; food raises AUC 19%.",
-        "Excretion 87% urine, 10% faeces, 0.5% unchanged. Linear from 300 to 450 mg a day (XL)."
-      ]
-    },
-    "notes": [],
-    "sources": [
-      {
-        "label": "Wellbutrin XL FDA label, revised 11/2025",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021515s049lbl.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "Bupropion XL generic (Lupin) label, revised 07/2026",
-        "url": "https://www.lupin.com/US/cms/uploads/PI_Bupropion_HCL_XL_ER_Tabs_7_2026_8c593ffe10.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "Wellbutrin SR FDA label, revised 11/2025",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020358s070lbl.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "Aplenzin FDA label, revised 3/2024",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/022108s023lbl.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "Zyban US label text (drugs.com, revised 7/2019)",
-        "url": "https://www.drugs.com/pro/zyban.html",
-        "date": "2026-12"
-      },
-      {
-        "label": "Zyban UK SmPC (emc, updated 10 Sep 2026)",
-        "url": "https://www.medicines.org.uk/emc/medicine/2948/spc",
-        "date": "2026-12"
-      },
-      {
-        "label": "Olagunju and Ghoddusi, ADHD in adults, Am Fam Physician 2024",
-        "url": "https://www.aafp.org/pubs/afp/issues/2024/0800/attention-deficit-hyperactivity-disorder-adults.html",
-        "date": "2026-12"
-      },
-      {
-        "label": "CANMAT 2023 depression guideline update (Can J Psychiatry 2024)",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
-        "date": "2026-12"
-      },
-      {
-        "label": "Wellbutrin XL prescribing information, revised 11/2025 (Drugs.com copy; sections 2.2 and 5.3 checked)",
-        "url": "https://www.drugs.com/pro/wellbutrin-xl.html",
-        "date": "2026-12"
-      }
-    ]
+  "summary": "Older tricyclic for depression: effective but sedating, strongly anticholinergic, causes weight gain and is dangerous in overdose.",
+  "mechanism": "Tricyclic antidepressant. The label does not describe its receptor actions. It is **cleared mainly by CYP2D6**, so poor metabolisers (about 7 to 10% of Caucasians) can have up to roughly 8 times the usual exposure. Metabolism is by N-demethylation and hydroxylation, then conjugation.",
+  "ind": [
+   "mdd",
+   "pain"
+  ],
+  "indications": {
+   "approved": [
+    "Relief of symptoms of depression, adults; endogenous depression is more likely to respond. Not approved for children (not recommended under 12)."
+   ],
+   "other": [
+    "Neuropathic pain: listed as a first-line option in NICE guideline CG173 (rec. 1.1.8). Not a psychiatric use.",
+    "Depression with painful physical conditions: tricyclics are a second-line choice in CANMAT 2023."
+   ]
   },
-  {
-    "id": "citalopram",
-    "name": "Citalopram",
-    "cls": "antidepressants",
-    "group": "ssri",
-    "status": "reviewed",
-    "reviewed": "2026-12-23",
-    "brands": {
-      "us": [
-        "Celexa"
-      ],
-      "ph": []
-    },
-    "summary": "SSRI for adult depression with a hard dose ceiling because of dose-related QT prolongation: 40 mg a day, and 20 mg in people over 60.",
-    "mechanism": "Selective serotonin reuptake inhibitor. Metabolised by **CYP2C19 and CYP3A4** to metabolites at least 8 times less potent. Half-life about 35 hours, so steady state takes about a week.",
-    "ind": [
-      "mdd",
-      "ad-agitation"
-    ],
-    "indications": {
-      "approved": [
-        "Major depressive disorder, adults only. Not established in children."
-      ],
-      "other": [
-        "Agitation in Alzheimer dementia: the CitAD trial (JAMA 2014) found benefit at 30 mg a day, but that dose is above the 20 mg label limit for people over 60 and prolonged QTc.",
-        "Depression: first-line in CANMAT 2023, where the QTc risk is viewed as clinically low."
-      ]
-    },
-    "boxed": [
-      "Suicidal thoughts and behaviour in children and young adults. Extra cases per 1,000 treated vs placebo: under 18 +14; ages 18 to 24 +5; ages 25 to 64 -1 (fewer); age 65 and over -6 (fewer)."
-    ],
-    "forms": "Tablets 10, 20, 40 mg",
-    "dose": {
-      "start": "20 mg once a day",
-      "titration": "Increase only at intervals of at least 1 week",
-      "range": "20 to 40 mg once a day",
-      "max": "**40 mg a day**; higher doses are not recommended because of QT risk. **20 mg a day** if over 60, with liver impairment, in CYP2C19 poor metabolisers, or with a CYP2C19 inhibitor such as omeprazole or cimetidine",
-      "notes": [
-        "**Never exceed 40 mg a day.** The cap drops to 20 mg a day in the four groups above.",
-        "Wait at least 14 days after stopping an MAOI before starting, and at least 14 days after stopping citalopram before an MAOI.",
-        "Taper gradually when stopping. The label gives no blood-level targets.",
-        "Screen for bipolar disorder before starting."
-      ]
-    },
-    "lai": null,
-    "special": {
-      "pregnancy": "Late-pregnancy SSRI exposure may raise the risk of persistent pulmonary hypertension of the newborn (baseline 1 to 2 per 1,000 births). Postpartum haemorrhage risk is under 2-fold. Pregnancy registry: 1-844-405-6185.",
-      "lactation": "Relative infant dose 0.7 to 9.4%. Watch the infant for irritability, sedation, poor feeding and weight loss.",
-      "renal": "Mild to moderate impairment lowers clearance 17%; no adjustment. No data below creatinine clearance 20 mL/min.",
-      "hepatic": "**Maximum 20 mg a day.** Clearance is 37% lower and half-life doubles.",
-      "elderly": "**Maximum 20 mg a day over age 60.** Exposure is 23 to 30% higher and half-life 30 to 50% longer. Higher risk of low sodium.",
-      "pediatric": "Not established; two trials in 407 patients were insufficient."
-    },
-    "effects": {
-      "common": [
-        "Nausea (21% vs 14% placebo)",
-        "Dry mouth (20% vs 14%)",
-        "Somnolence (18% vs 10%)",
-        "Insomnia (15% vs 14%); increased sweating (11% vs 9%)",
-        "Tremor 8% vs 6%; diarrhoea 8% vs 5%",
-        "Ejaculation disorder in men 6% vs 1%; decreased libido 2% vs under 1%",
-        "Stopped for adverse effects: 16% vs 8%"
-      ],
-      "serious": [
-        "**QT prolongation**, torsades de pointes, ventricular tachycardia, sudden death",
-        "Serotonin syndrome (0.1%); mania or hypomania (0.1%)",
-        "Bleeding; hyponatraemia; seizures (0.3%)",
-        "Angle-closure glaucoma"
-      ]
-    },
-    "profile": {
-      "sedation": "L",
-      "weight": "L",
-      "sexual": "M",
-      "ach": "L",
-      "ortho": "N",
-      "qtc": "M",
-      "overdose": "L",
-      "interact": "M"
-    },
-    "monitoring": [
-      "Suicidality, especially early and after dose changes",
-      "In at-risk patients, check potassium and magnesium before starting, correct them, and recheck periodically",
-      "**ECG** where use is not generally recommended and with other QT-prolonging drugs. **Stop if QTc stays above 500 ms.** Evaluate dizziness, palpitations or syncope",
-      "INR when given with warfarin",
-      "Sodium in older patients"
-    ],
-    "interactions": [
-      "**Contraindicated**: MAOIs (including linezolid and IV methylene blue) within 14 days, and pimozide.",
-      "Avoid other QT-prolonging drugs. Avoid in congenital long QT, bradycardia, low potassium or magnesium, recent heart attack or uncompensated heart failure unless benefit clearly outweighs risk.",
-      "Cimetidine raises citalopram AUC 43%; CYP2C19 inhibitors such as omeprazole call for the 20 mg cap.",
-      "Citalopram raises desipramine about 50% (with imipramine) and roughly doubles metoprolol levels (no clinical BP or heart-rate change).",
-      "Antiplatelets and anticoagulants raise bleeding risk; serotonergic drugs raise serotonin-syndrome risk. No significant effect on digoxin, lithium, theophylline or triazolam."
-    ],
-    "pk": {
-      "half": "About 35 hours",
-      "notes": [
-        "Peak about 4 hours; bioavailability about 80%; food has no effect. Steady state in about 1 week; protein binding about 80%.",
-        "CYP2C19 poor metabolisers: peak +68%, AUC +107%.",
-        "About 20% of clearance is renal."
-      ]
-    },
-    "notes": [
-      {
-        "year": "2023",
-        "title": "Warnings 5.3 and 5.4 updated",
-        "text": "The label was revised in October 2023 with changes to warnings sections 5.3 and 5.4 (August 2023). The content of the change was not read.",
-        "source": "https://www.rxabbvie.com/pdf/celexa_pi.pdf"
-      }
-    ],
-    "sources": [
-      {
-        "label": "Celexa full prescribing information (AbbVie), revised 10/2023",
-        "url": "https://www.rxabbvie.com/pdf/celexa_pi.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "CitAD trial, Porsteinsson et al., JAMA 2014, summarised in Psychiatrist.com",
-        "url": "https://www.psychiatrist.com/pcc/targeted-treatment-agitation-alzheimers-dementia/",
-        "date": "2026-12"
-      },
-      {
-        "label": "CANMAT 2023 depression guideline update (Can J Psychiatry 2024)",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
-        "date": "2026-12"
-      }
-    ]
+  "boxed": [
+   "Suicidal thoughts and behaviour with antidepressants. Extra cases per 1,000 treated vs placebo: under 18 +14; ages 18 to 24 +5; ages 25 to 64 -1 (fewer); age 65 and over -6 (fewer). Not approved for children."
+  ],
+  "forms": "Tablets 10, 25, 50, 75, 100, 150 mg. Oral only in this label",
+  "dose": {
+   "start": "Outpatients: 75 mg a day in divided doses, or 50 to 100 mg at bedtime. Hospitalised: 100 mg a day",
+   "titration": "Outpatients: add 25 or 50 mg to reach 150 mg a day, preferably as late-afternoon or bedtime increases. Hospitalised: raise gradually to 200 mg a day",
+   "range": "Outpatients 75 to 150 mg a day; hospitalised 100 to 200 mg a day; maintenance 50 to 100 mg a day (40 mg is enough for some)",
+   "max": "Outpatients 150 mg a day; hospitalised 200 mg a day, and a few may need 300 mg",
+   "notes": [
+    "**Lower doses for adolescents and the elderly**: for example 10 mg three times a day plus 20 mg at bedtime if higher doses are not tolerated.",
+    "Sedation may appear before benefit; full effect can take up to 30 days.",
+    "Maintenance can be a single bedtime dose. Use the lowest effective dose and continue at least 3 months to lessen relapse.",
+    "**Do not stop abruptly** after prolonged use: nausea, headache and malaise can follow. The label gives no taper schedule.",
+    "Blood levels are not used to set the dose; they can help identify toxicity or non-adherence."
+   ]
   },
-  {
-    "id": "clomipramine",
-    "name": "Clomipramine",
-    "cls": "antidepressants",
-    "group": "tca",
-    "status": "reviewed",
-    "reviewed": "2026-12-23",
-    "brands": {
-      "us": [
-        "Anafranil"
-      ],
-      "ph": []
-    },
-    "summary": "Tricyclic approved in the US only for OCD (including ages 10 and up): effective but very anticholinergic, lowers the seizure threshold and is dangerous in overdose.",
-    "mechanism": "Tricyclic antidepressant. The label used does not detail receptor actions. Its active metabolite, desmethylclomipramine, has a longer half-life than the parent. **Cleared through CYP2D6** (inhibitors raise levels; fluvoxamine also inhibits CYP1A2). Levels are lower in smokers and in children under 15.",
-    "ind": [
-      "ocd",
-      "mdd"
-    ],
-    "indications": {
-      "approved": [
-        "Obsessions and compulsions in obsessive-compulsive disorder: adults and children and adolescents 10 to 17. Not established under 10. Not approved for depression in the US label."
-      ],
-      "other": [
-        "Depression with comorbid OCD: tricyclics are a second-line choice in CANMAT 2023."
-      ]
-    },
-    "boxed": [
-      "Suicidal thoughts and behaviour with antidepressants. Extra cases per 1,000 treated vs placebo: under 18 +14; ages 18 to 24 +5; ages 25 to 64 -1 (fewer); age 65 and over -6 (fewer). Not approved in children except for OCD."
-    ],
-    "forms": "Capsules 25, 50, 75 mg. Oral only",
-    "dose": {
-      "start": "25 mg a day (adults and children)",
-      "titration": "Adults: increase to about 100 mg a day over the first 2 weeks, then gradually. Children and adolescents: up to 3 mg/kg or 100 mg a day (whichever is smaller) over 2 weeks. Wait 2 to 3 weeks between later adjustments",
-      "range": "Adults up to 250 mg a day; children and adolescents up to 3 mg/kg or 200 mg a day (whichever is smaller)",
-      "max": "**Adults 250 mg a day.** Children and adolescents 3 mg/kg or 200 mg a day, whichever is smaller",
-      "notes": [
-        "Give in divided doses with meals while titrating, then the whole daily dose once at bedtime.",
-        "Maintenance: lowest effective dose; responders were continued up to 1 year in a double-blind study. Efficacy beyond 10 weeks was not tested in placebo-controlled trials.",
-        "**Taper gradually** when stopping.",
-        "No separate renal or hepatic dosing rule; start low in the elderly."
-      ]
-    },
-    "lai": null,
-    "special": {
-      "pregnancy": "No adequate studies in pregnant women. Newborns have shown withdrawal signs (jitteriness, tremor, seizures). No malformations in animals at doses up to 100 mg/kg.",
-      "lactation": "Passes into breast milk. Decide whether to stop nursing or the drug.",
-      "renal": "Effect on disposition not determined; use caution in significant impairment.",
-      "hepatic": "Not determined. Check liver enzymes periodically in patients with known liver disease.",
-      "elderly": "Start at the low end of the range. Higher risk of low sodium.",
-      "pediatric": "Approved for OCD from age 10. Controlled data are 46 outpatients aged 10 to 17 for up to 8 weeks; no long-term growth data. **Boxed suicidality warning.**"
-    },
-    "effects": {
-      "common": [
-        "Dry mouth 84% (vs 17% placebo)",
-        "Somnolence 54% (vs 16%); tremor 54% (vs 2%); dizziness 54% (vs 14%)",
-        "Headache 52% (vs 41%); constipation 47% (vs 11%); fatigue 39% (vs 18%); nausea 33% (vs 14%)",
-        "Increased sweating 29% (vs 3%); libido change 21% (vs 3%); micturition disorder 14% (vs 2%)",
-        "**Sexual**: ejaculatory failure in men 42% (vs 2%); impotence 20% (vs 3%)",
-        "Weight gain 18% (vs 1%); gain of 7% or more of body weight 28% (vs 4%)",
-        "About 20% of 3,616 patients stopped for adverse effects"
-      ],
-      "serious": [
-        "**Seizures**: 0.64% at 90 days, 1.12% at 180 days and 1.45% at 365 days at doses up to 300 mg a day. Keep to the dose ceiling",
-        "Orthostatic hypotension and tachycardia (each about 20%); ECG abnormalities",
-        "Serotonin syndrome; neuroleptic malignant syndrome",
-        "Angle-closure glaucoma; DRESS; hyponatraemia and SIADH",
-        "Raised liver enzymes (over 3 times the upper limit in about 1 to 3%)"
-      ]
-    },
-    "profile": {
-      "sedation": "H",
-      "weight": "H",
-      "sexual": "H",
-      "ach": "H",
-      "ortho": "H",
-      "qtc": "M",
-      "overdose": "H",
-      "interact": "H"
-    },
-    "monitoring": [
-      "Suicidality, especially early and after dose changes",
-      "The label sets no routine ECG schedule; titrate gradually and take care in heart disease",
-      "Liver enzymes periodically if liver disease is known",
-      "Blood counts if fever and sore throat develop",
-      "Watch for serotonin syndrome; TCA blood levels are advised with CYP2D6 inhibitors",
-      "**Overdose**: ECG and cardiac monitoring for at least 6 hours; bicarbonate to keep pH at 7.45 to 7.55. Lowest fatal dose reported outside the US was 750 mg"
-    ],
-    "interactions": [
-      "**MAOIs are contraindicated** within 14 days in either direction. Do not start with linezolid or IV methylene blue; if urgent, stop clomipramine first, monitor 2 weeks or until 24 hours after the last dose, and resume 24 hours later.",
-      "CYP2D6 inhibitors (quinidine, cimetidine, SSRIs, phenothiazines) raise levels; allow at least 5 weeks after stopping fluoxetine. Fluvoxamine also raises levels through CYP1A2.",
-      "Haloperidol raises clomipramine levels; phenytoin and barbiturates may lower them. Clomipramine raises phenobarbital.",
-      "May displace warfarin and digoxin. Blocks the effect of guanethidine and clonidine. ECT adds risk.",
-      "Serotonergic drugs raise the risk of serotonin syndrome."
-    ],
-    "pk": {
-      "half": "Clomipramine 19 to 37 hours (mean 32); active metabolite desmethylclomipramine 54 to 77 hours (mean 69)",
-      "notes": [
-        "Peak 2 to 6 hours (mean 4.7) after 50 mg. Steady state in 7 to 14 days. Protein binding about 97%. Food has no effect.",
-        "Levels rise more than proportionally above 150 mg a day. At 150 mg a day, steady-state clomipramine is 94 to 339 ng/mL and desmethylclomipramine 134 to 532 ng/mL."
-      ]
-    },
-    "notes": [],
-    "sources": [
-      {
-        "label": "Anafranil (clomipramine) capsules, Mallinckrodt, FDA label revised 03/2019 (may not be latest)",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/019906s043lbl.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "CANMAT 2023 depression guideline update (Can J Psychiatry 2024)",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
-        "date": "2026-12"
-      }
-    ]
+  "lai": null,
+  "special": {
+   "pregnancy": "No harm seen in mice, rats or rabbits at 2 to 40 mg/kg/day, but it crosses the placenta. Use only if benefit justifies the risk. The label is old and has no registry or newborn-syndrome text.",
+   "lactation": "Passes into breast milk. Decide whether to stop nursing or the drug. In one mother on 100 mg a day, milk levels were 135 to 151 ng/mL and no drug was detected in the infant's blood.",
+   "renal": "Not addressed in the label.",
+   "hepatic": "Use with caution in impaired liver function.",
+   "elderly": "Start low. More sensitive to anticholinergic effects and falls; higher blood levels are expected.",
+   "pediatric": "Not approved. **Boxed suicidality warning**; not recommended under 12."
   },
-  {
-    "id": "desvenlafaxine",
-    "name": "Desvenlafaxine",
-    "cls": "antidepressants",
-    "group": "snri",
-    "status": "reviewed",
-    "reviewed": "2026-12-23",
-    "brands": {
-      "us": [
-        "Pristiq"
-      ],
-      "ph": []
-    },
-    "summary": "SNRI for adult depression: one fixed 50 mg dose works, higher doses add side effects not benefit, and it avoids CYP2D6. Raises blood pressure.",
-    "mechanism": "Serotonin-noradrenaline reuptake inhibitor, the active metabolite of venlafaxine. Cleared mainly by **glucuronidation**, with minor CYP3A4 and **no CYP2D6 route**, so no genotype dosing.",
-    "ind": [
-      "mdd"
-    ],
-    "indications": {
-      "approved": [
-        "Major depressive disorder, adults. Not approved for bipolar depression. Not effective in children (587 patients aged 7 to 17)."
-      ],
-      "other": [
-        "Depression: first-line in CANMAT 2023, with fewer sexual side effects and a moderate risk of discontinuation symptoms."
-      ]
-    },
-    "boxed": [
-      "Suicidal thoughts and behaviour in children, adolescents and young adults. No increase after age 24; risk is reduced at age 65 and over."
-    ],
-    "forms": "Extended-release tablets 25, 50, 100 mg (as desvenlafaxine succinate 38, 76, 152 mg)",
-    "dose": {
-      "start": "50 mg once a day, with or without food (this is also the therapeutic dose)",
-      "titration": "Usually none. Doses of 50 to 400 mg a day were effective, but higher doses gave no added benefit and more adverse reactions",
-      "range": "50 mg a day",
-      "max": "Label does not state a ceiling; 50 mg is the recommended dose. Renal and hepatic limits below",
-      "notes": [
-        "**50 mg a day is the dose.** Doses above it add adverse reactions without added benefit.",
-        "**Renal**: moderate (creatinine clearance 30 to 50) maximum 50 mg a day. Severe (15 to 29) or end-stage (under 15): 25 mg a day or 50 mg every other day. No extra dose after dialysis.",
-        "**Hepatic**: moderate to severe (Child-Pugh 7 to 15): 50 mg a day; do not go above 100 mg a day.",
-        "**Taper gradually**; 25 mg a day is used for tapering, and it may take several months.",
-        "MAOIs: wait at least 14 days after stopping an MAOI before starting, and at least 7 days after stopping desvenlafaxine before an MAOI."
-      ]
-    },
-    "lai": null,
-    "special": {
-      "pregnancy": "Mid-to-late exposure may raise preeclampsia risk; postpartum haemorrhage risk under 2-fold with exposure in the month before delivery. Monitor newborns exposed in the third trimester. Registry 1-866-961-2388. Fetal toxicity in rats at 4.5 times human exposure.",
-      "lactation": "Relative infant dose averaged 6.8% (5.5 to 8.1%) in 10 women; no infant reactions reported.",
-      "renal": "Lower dose limits from creatinine clearance below 50 mL/min (see notes).",
-      "hepatic": "Moderate or severe impairment: 50 mg a day, not above 100 mg.",
-      "elderly": "Only 6% of 4,158 pre-marketing patients were 65 or older. Systolic orthostatic hypotension in 8% vs 0.9% of those under 65. Consider reduced renal clearance.",
-      "pediatric": "Not approved; efficacy was not shown in patients aged 7 to 17."
-    },
-    "effects": {
-      "common": [
-        "Nausea (22% vs 10% placebo)",
-        "Dizziness (13% vs 5%)",
-        "Hyperhidrosis (10% vs 4%)",
-        "Insomnia (9% vs 6%); constipation (9% vs 4%)",
-        "Decreased appetite (5% vs 2%)",
-        "Men: erectile dysfunction 3% vs 1%; decreased libido 4% vs 1%",
-        "Stopped for adverse effects: 12% across 50 to 400 mg vs 3% placebo (4.1% at 50 mg; 8.7% at 100 mg)"
-      ],
-      "serious": [
-        "**Raised blood pressure**; sustained diastolic hypertension 1.3% at 50 mg, 0.7% at 100 mg, 2.3% at 400 mg vs 0.5% placebo",
-        "Serotonin syndrome; bleeding; angle-closure glaucoma",
-        "Mania or hypomania; seizures",
-        "Hyponatraemia (sodium below 110 in some cases)",
-        "Discontinuation syndrome",
-        "Interstitial lung disease and eosinophilic pneumonia"
-      ]
-    },
-    "profile": {
-      "sedation": "L",
-      "weight": "N",
-      "sexual": "M",
-      "ach": "L",
-      "ortho": "L",
-      "qtc": "N",
-      "overdose": "L",
-      "interact": "L"
-    },
-    "monitoring": [
-      "**Blood pressure regularly**, and control hypertension before starting",
-      "Cholesterol: total cholesterol of 261 mg/dL or more with a rise of 50 or more in 2% on placebo, 3% on 50 mg and 4% on 100 mg. The label gives no schedule",
-      "Suicidality, serotonin syndrome, bleeding and sodium"
-    ],
-    "interactions": [
-      "**Contraindicated**: MAOIs (with or within 7 days of stopping desvenlafaxine; desvenlafaxine within 14 days of stopping an MAOI) and starting linezolid or IV methylene blue.",
-      "CYP2D6 substrates (desipramine, atomoxetine, metoprolol): no change with desvenlafaxine up to 100 mg; reduce the substrate by up to half with 400 mg.",
-      "No adjustment for CYP3A4 substrates such as midazolam. No significant interaction expected with tamoxifen or aripiprazole.",
-      "Serotonergic drugs raise serotonin-syndrome risk; antiplatelets and anticoagulants raise bleeding risk. Avoid alcohol."
-    ],
-    "pk": {
-      "half": "Not established from the current label",
-      "notes": [
-        "Bioavailability about 80%. A high-fat meal raises peak 16% with no change in total exposure. Steady state in 4 to 5 days.",
-        "Dose-proportional from 50 to 600 mg. Protein binding 30%; volume of distribution 3.4 L/kg.",
-        "About 45% is excreted unchanged in urine at 72 hours, 19% as glucuronide and under 5% as an oxidative metabolite."
-      ]
-    },
-    "notes": [],
-    "sources": [
-      {
-        "label": "Pristiq FDA label, revised 8/2023",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021992s051lbl.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "Pristiq labeling (Pfizer), revised 6/2025",
-        "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=497",
-        "date": "2026-12"
-      },
-      {
-        "label": "Pristiq, DailyMed (revised 6/2025, updated 28 Apr 2026)",
-        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce",
-        "date": "2026-12"
-      },
-      {
-        "label": "CANMAT 2023 depression guideline update (Can J Psychiatry 2024)",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
-        "date": "2026-12"
-      }
-    ]
+  "effects": {
+   "common": [
+    "Anticholinergic effects: dry mouth, blurred vision, constipation, urinary retention",
+    "Sedation, tremor, confusion",
+    "Orthostatic hypotension",
+    "Weight change; libido change",
+    "The label lists effects by category and gives no percentages"
+   ],
+   "serious": [
+    "**Cardiac**: heart attack, stroke, arrhythmia, conduction changes, syncope",
+    "Seizures; hallucinations; tardive dyskinesia; SIADH and hyponatraemia",
+    "Serotonin syndrome",
+    "Angle-closure glaucoma; paralytic ileus",
+    "Agranulocytosis, thrombocytopenia",
+    "Changes in blood sugar; gynaecomastia"
+   ]
   },
-  {
-    "id": "duloxetine",
-    "name": "Duloxetine",
-    "cls": "antidepressants",
-    "group": "snri",
-    "status": "reviewed",
-    "reviewed": "2026-12-23",
-    "brands": {
-      "us": [
-        "Cymbalta"
-      ],
-      "ph": []
-    },
-    "summary": "SNRI taken once daily for depression, generalised anxiety and chronic pain (diabetic neuropathy, fibromyalgia, musculoskeletal). Avoid in severe renal impairment or chronic liver disease.",
-    "mechanism": "Serotonin and noradrenaline reuptake inhibitor. Cleared by **CYP1A2 and CYP2D6**, and itself a moderate CYP2D6 inhibitor. Half-life about 12 hours; steady state in about 3 days.",
-    "ind": [
-      "mdd",
-      "gad",
-      "pain",
-      "fibro"
-    ],
-    "indications": {
-      "approved": [
-        "Major depressive disorder, adults",
-        "Generalised anxiety disorder, adults and children 7 and older",
-        "Diabetic peripheral neuropathic pain, adults",
-        "Fibromyalgia, adults and children 13 and older",
-        "Chronic musculoskeletal pain, adults",
-        "Not established for depression, neuropathic pain or musculoskeletal pain in children"
-      ],
-      "other": []
-    },
-    "boxed": [
-      "Suicidal thoughts and behaviour in children, adolescents and young adults. Monitor every patient who starts treatment."
-    ],
-    "forms": "Delayed-release capsules 20, 30, 60 mg. Swallow whole",
-    "dose": {
-      "start": "Depression, adults: 40 to 60 mg a day (may begin at 30 mg for 1 week). Anxiety, adults under 65: 60 mg a day (may begin at 30 mg). Pain and fibromyalgia, adults: 30 mg for 1 week, then 60 mg",
-      "titration": "Anxiety: increase in 30 mg steps. Older adults with anxiety: 30 mg for 2 weeks, then 60 mg. Children 7 to 17 with anxiety: 30 mg for 2 weeks, then 60 mg. Fibromyalgia ages 13 to 17: start 30 mg, may increase to 60 mg",
-      "range": "Depression 40 to 60 mg a day; anxiety 60 mg (children 30 to 60 mg); pain and fibromyalgia 60 mg",
-      "max": "**120 mg a day** for depression and anxiety, but no added benefit shown above 60 mg in depression. **60 mg a day** for neuropathic pain, fibromyalgia and musculoskeletal pain",
-      "notes": [
-        "Once a day, with or without food.",
-        "**Avoid** in chronic liver disease or cirrhosis, and in severe renal impairment (GFR under 30 mL/min).",
-        "Taper gradually when possible; discontinuation symptoms are a labelled warning.",
-        "Wait at least 14 days after stopping an MAOI before starting, and at least 5 days after stopping duloxetine before an MAOI.",
-        "Do not start with linezolid or IV methylene blue. If urgent, stop duloxetine and monitor for serotonin syndrome for 5 days or until 24 hours after the last dose of the other drug, whichever comes first.",
-        "The label gives no therapeutic blood levels."
-      ]
-    },
-    "lai": null,
-    "special": {
-      "pregnancy": "Use in the month before delivery is linked to postpartum haemorrhage (adjusted relative risk 1.53, 95% CI 1.08 to 2.18). No clear rise in major birth defects (2,532 first-trimester exposures). Late-third-trimester SNRI or SSRI exposure can cause neonatal complications. Pregnancy registry: 1-866-961-2388.",
-      "lactation": "In 6 women on 40 mg twice a day, milk held about 7 mcg a day; estimated infant dose about 2 mcg/kg a day, under 1% of the maternal dose. Watch the infant for sedation, poor feeding and poor weight gain.",
-      "renal": "**Avoid if GFR is under 30 mL/min.** In end-stage disease on dialysis, exposure doubles and metabolite exposure rises 7 to 9 times. No significant effect at CrCl 30 to 80 mL/min. A lower starting dose may be considered for neuropathic pain.",
-      "hepatic": "**Avoid in chronic liver disease or cirrhosis.** In Child-Pugh B (6 patients), clearance was about 15% of controls, AUC about 5 times higher and half-life about 3 times longer.",
-      "elderly": "No overall efficacy or safety difference, but higher risk of low sodium and falls. Older women: AUC about 25% higher, half-life about 4 hours longer. No age-based dose change.",
-      "pediatric": "Efficacy shown for anxiety at 7 to 17 and fibromyalgia at 13 to 17 only. Weight change over 10 weeks -0.1 kg vs +0.9 kg on placebo; weight loss of 3.5% or more in 16% vs 6%. **Monitor height and weight.** Steady-state levels about 30% lower than in adults."
-    },
-    "effects": {
-      "common": [
-        "Nausea (23% vs 8% placebo)",
-        "Dry mouth (13% vs 5%)",
-        "Somnolence, constipation, decreased appetite, increased sweating (each at least 5% and twice placebo)",
-        "Children: decreased weight 14% vs 6%, headache 18% vs 13%, vomiting 9% vs 4%, somnolence 11% vs 6%"
-      ],
-      "serious": [
-        "Liver injury (ALT above 3 times normal in 1.25% vs 0.45%)",
-        "Orthostatic hypotension, falls, syncope",
-        "Serotonin syndrome; abnormal bleeding",
-        "Severe skin reactions",
-        "Discontinuation syndrome",
-        "Mania or hypomania (0.1% vs 0.04%); seizures (0.02% vs 0.01%)",
-        "Angle-closure glaucoma; low sodium (below 110 mmol/L reported)",
-        "Raised blood pressure (mean +0.5 systolic, +0.8 diastolic); urinary hesitation or retention; sexual dysfunction"
-      ]
-    },
-    "profile": {
-      "sedation": "L",
-      "weight": "N",
-      "sexual": "M",
-      "ach": "L",
-      "ortho": "L",
-      "qtc": "N",
-      "overdose": "L",
-      "interact": "M"
-    },
-    "monitoring": [
-      "Suicidality at start and after dose changes; screen for bipolar disorder before starting",
-      "Blood pressure before treatment and periodically",
-      "Liver tests; sodium in patients at risk",
-      "Glucose and HbA1c in diabetes (HbA1c rose 0.5% in an extension study)",
-      "Height and weight in children",
-      "INR when given with warfarin",
-      "Signs of serotonin syndrome and bleeding"
-    ],
-    "interactions": [
-      "**Contraindicated**: MAOIs given together or within 5 days of stopping duloxetine; duloxetine started within 14 days of stopping an MAOI; starting linezolid or IV methylene blue.",
-      "**Avoid potent CYP1A2 inhibitors.** Fluvoxamine 100 mg raised duloxetine AUC about 6 times and half-life about 3 times. Paroxetine 20 mg raised AUC about 60%.",
-      "Duloxetine is a moderate CYP2D6 inhibitor: desipramine AUC rose about 3 times. Do not combine with thioridazine; monitor or reduce doses of tricyclics.",
-      "Warfarin: INR change was not significant, but monitor when starting or stopping. Theophylline AUC rose 7 to 20%."
-    ],
-    "pk": {
-      "half": "About 12 hours (range 8 to 17)",
-      "notes": [
-        "Peak about 6 hours; food delays this to about 10 hours and lowers AUC about 10%. Evening dosing delays absorption about 3 hours.",
-        "Over 90% protein bound. Extensively metabolised; about 70% leaves in urine as metabolites, about 20% in faeces, under 1% unchanged.",
-        "Smoking lowers AUC by about one third; no dose change needed.",
-        "No QT prolongation at 160 to 200 mg twice a day."
-      ]
-    },
-    "notes": [],
-    "sources": [
-      {
-        "label": "Cymbalta prescribing information (Lilly), revised 8/2023",
-        "url": "https://uspl.lilly.com/cymbalta/cymbalta.html",
-        "date": "2026-12"
-      }
-    ]
+  "profile": {
+   "sedation": "H",
+   "weight": "H",
+   "sexual": "M",
+   "ach": "H",
+   "ortho": "H",
+   "qtc": "H",
+   "overdose": "H",
+   "interact": "M"
   },
-  {
-    "id": "escitalopram",
-    "name": "Escitalopram",
-    "cls": "antidepressants",
-    "group": "ssri",
-    "status": "reviewed",
-    "reviewed": "2026-12-23",
-    "brands": {
-      "us": [
-        "Lexapro"
-      ],
-      "ph": []
-    },
-    "summary": "SSRI for depression and generalised anxiety with a simple once-daily 10 to 20 mg dose; 10 mg is the cap in older adults and liver impairment.",
-    "mechanism": "Selective serotonin reuptake inhibitor, the active S-enantiomer of citalopram. Cleared mainly by **CYP2C19 and CYP3A4**. Half-life 27 to 32 hours; steady state in about a week.",
-    "ind": [
-      "mdd",
-      "gad",
-      "social",
-      "panic"
-    ],
-    "indications": {
-      "approved": [
-        "Major depressive disorder: adults and children 12 and older",
-        "Generalised anxiety disorder: adults and children 7 and older",
-        "Not approved under age 7"
-      ],
-      "other": [
-        "Social anxiety disorder: NICE CG159 recommends escitalopram or sertraline as first-line drug treatment.",
-        "Panic disorder: not in the US label, but licensed in the UK and covered in NICE CG113."
-      ]
-    },
-    "boxed": [
-      "Suicidal thoughts and behaviour in children and young adults. Extra cases per 1,000 treated vs placebo: under 18 +14; ages 18 to 24 +5; ages 25 to 64 -1 (fewer); age 65 and over -6 (fewer)."
-    ],
-    "forms": "Tablets 5, 10, 20 mg. Oral solution 1 mg/mL (the label says it is not currently marketed)",
-    "dose": {
-      "start": "10 mg once a day (depression and anxiety, adults and children)",
-      "titration": "Adults: increase to 20 mg after at least 1 week. Depression at 12 to 17: at least 3 weeks between increases. Anxiety at 7 to 17: at least 2 weeks",
-      "range": "10 to 20 mg a day",
-      "max": "**20 mg a day**. **10 mg a day** in older adults and in hepatic impairment",
-      "notes": [
-        "Once a day, morning or evening, with or without food.",
-        "In depression, 20 mg showed no greater benefit than 10 mg.",
-        "Taper gradually; if symptoms are intolerable, go back to the previous dose and taper more slowly.",
-        "Wait at least 14 days between an MAOI and escitalopram in either direction.",
-        "No therapeutic blood level is given."
-      ]
-    },
-    "lai": null,
-    "special": {
-      "pregnancy": "Late-pregnancy SSRI exposure may raise the risk of persistent pulmonary hypertension of the newborn (baseline 1 to 2 per 1,000). Postpartum haemorrhage risk is under 2-fold.",
-      "lactation": "Infant receives about 3.9% of the weight-adjusted maternal dose (8 mothers).",
-      "renal": "No adjustment for mild or moderate impairment. Not studied below creatinine clearance 20 mL/min.",
-      "hepatic": "**10 mg a day.**",
-      "elderly": "**10 mg a day.** Half-life about 50% longer at 65 and over.",
-      "pediatric": "Depression from age 12; anxiety from age 7. Not approved younger."
-    },
-    "effects": {
-      "common": [
-        "Nausea (15% vs 7% in depression; 18% vs 8% in anxiety)",
-        "Ejaculation disorder (9% vs under 1% in depression; 14% vs 2% in anxiety)",
-        "Insomnia (9% vs 4% in depression)",
-        "Increased sweating, fatigue, somnolence, decreased libido, anorgasmia",
-        "Stopped for adverse effects: 6% vs 2% (depression), 8% vs 4% (anxiety)"
-      ],
-      "serious": [
-        "Serotonin syndrome; discontinuation syndrome",
-        "Mania or hypomania (0.1%)",
-        "Seizures; abnormal bleeding",
-        "Low sodium (below 110 mmol/L reported)",
-        "Angle-closure glaucoma",
-        "Dose-related QTc rise: 4.5 ms at 10 mg, 10.7 ms at 30 mg",
-        "Cognitive and motor impairment; sexual dysfunction"
-      ]
-    },
-    "profile": {
-      "sedation": "L",
-      "weight": "L",
-      "sexual": "M",
-      "ach": "N",
-      "ortho": "N",
-      "qtc": "L",
-      "overdose": "L",
-      "interact": "L"
-    },
-    "monitoring": [
-      "Suicidality, especially early and after dose changes",
-      "INR when given with warfarin",
-      "Sodium in older patients",
-      "Screen for bipolar disorder before starting",
-      "The label names no routine laboratory tests"
-    ],
-    "interactions": [
-      "**Contraindicated**: MAOIs (including within 14 days), linezolid or IV methylene blue started, pimozide.",
-      "Other serotonergic drugs raise serotonin-syndrome risk; combining with other SSRIs or SNRIs is not recommended.",
-      "NSAIDs, aspirin and warfarin raise bleeding risk; monitor INR.",
-      "Carbamazepine may raise escitalopram clearance.",
-      "Escitalopram 20 mg raised desipramine peak about 40% and AUC about 100% (CYP2D6 substrate)."
-    ],
-    "pk": {
-      "half": "27 to 32 hours",
-      "notes": [
-        "Peak about 5 hours; protein binding about 56%. Steady state in about 1 week with 2.2 to 2.5 times accumulation.",
-        "Oral clearance 600 mL/min, about 7% renal. Main metabolite S-DCT reaches about one third of parent level.",
-        "Exposure at 30 mg is similar to that of CYP2C19 poor metabolisers on 20 mg."
-      ]
-    },
-    "notes": [],
-    "sources": [
-      {
-        "label": "Lexapro prescribing information (FDA label PDF), revised 10/2023",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/021365s041lbl.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "NICE CG159: social anxiety disorder recommendations",
-        "url": "https://www.nice.org.uk/guidance/cg159/chapter/Recommendations",
-        "date": "2026-12"
-      },
-      {
-        "label": "NICE CG113: generalised anxiety disorder and panic disorder guidance",
-        "url": "https://www.nice.org.uk/guidance/cg113/chapter/1-Guidance",
-        "date": "2026-12"
-      }
-    ]
+  "monitoring": [
+   "Suicidality and behaviour change early and after dose changes",
+   "Sodium; stop if hyponatraemia has symptoms",
+   "Closer watch in heart disease, hyperthyroidism or on thyroid medicine; blood sugar",
+   "No routine baseline ECG is required in the label for treatment doses",
+   "Stop several days before elective surgery when possible",
+   "**Overdose**: ECG; a QRS of 0.10 s or more may signal severity; keep serum pH at 7.45 to 7.55; observe at least 6 hours"
+  ],
+  "interactions": [
+   "**Not recommended in the acute recovery phase after a heart attack** (listed under the label's contraindications).",
+   "**MAOIs are contraindicated**: wait at least 14 days after stopping an MAOI. Do not start with linezolid or IV methylene blue. Cisapride is also contraindicated.",
+   "Allow at least 5 weeks after stopping fluoxetine before starting.",
+   "Serotonergic drugs (triptans, SSRIs and SNRIs, fentanyl, lithium, tramadol, tryptophan, buspirone, St John's wort) raise the risk of serotonin syndrome.",
+   "CYP2D6 inhibitors (fluoxetine and other SSRIs, quinidine, cimetidine, phenothiazines, propafenone, flecainide) raise amitriptyline levels; lower doses may be needed. Topiramate may raise levels greatly.",
+   "Alcohol, barbiturates and other CNS depressants add to sedation. Anticholinergics and neuroleptics risk hyperpyrexia and paralytic ileus. Disulfiram and ethchlorvynol have caused delirium. Guanethidine's effect is blocked. ECT raises hazard."
+  ],
+  "pk": {
+   "half": "Not established in the label used",
+   "notes": [
+    "Well absorbed. Metabolised by N-demethylation and hydroxylation, then excreted as conjugates.",
+    "Half-life, peak time and protein binding are not given in this label."
+   ]
   },
-  {
-    "id": "esketamine",
-    "name": "Esketamine",
-    "cls": "antidepressants",
-    "group": "rapid",
-    "status": "reviewed",
-    "reviewed": "2026-12-23",
-    "brands": {
-      "us": [
-        "Spravato"
-      ],
-      "ph": [
-        "Spravato"
-      ]
-    },
-    "summary": "Nasal spray for treatment-resistant depression and depression with acute suicidal thoughts. Given only in a certified setting with at least 2 hours of observation after each dose (REMS).",
-    "mechanism": "S-enantiomer of ketamine, an NMDA receptor antagonist that acts as a rapid-acting antidepressant. Converted to noresketamine mainly by **CYP2B6 and CYP3A4** (minor CYP2C9 and CYP2C19).",
-    "ind": [
-      "trd",
-      "suicidal"
-    ],
-    "indications": {
-      "approved": [
-        "Treatment-resistant depression, adults: alone or with an oral antidepressant (monotherapy approved January 2025)",
-        "Depression with acute suicidal ideation or behaviour, adults: with an oral antidepressant"
-      ],
-      "other": []
-    },
-    "boxed": [
-      "Sedation, dissociation and respiratory depression after each dose; monitor for at least 2 hours.",
-      "Abuse and misuse risk (Schedule III).",
-      "Suicidal thoughts and behaviour in patients 24 and younger.",
-      "**Available only through the Spravato REMS programme.**"
-    ],
-    "forms": "Single-use nasal spray device delivering 28 mg esketamine in two sprays (one per nostril); the Philippine label lists 32.3 mg esketamine hydrochloride. 56 mg = 2 devices, 84 mg = 3 devices",
-    "dose": {
-      "start": "Treatment-resistant depression: 56 mg or 84 mg twice a week in weeks 1 to 4. Suicidal ideation: 84 mg twice a week for 4 weeks",
-      "titration": "Treatment-resistant depression: weeks 5 to 8 once a week; week 9 onward every 2 weeks or once a week. Suicidal ideation: may lower to 56 mg for tolerability; use beyond 4 weeks was not systematically studied",
-      "range": "56 to 84 mg per session",
-      "max": "84 mg per session",
-      "notes": [
-        "**Check blood pressure before each dose**, again about 40 minutes after, and observe for **at least 2 hours** with pulse oximetry. Discharge only when clinically stable and blood pressure is falling.",
-        "If baseline pressure is raised (for example above 140 systolic or 90 diastolic), weigh the risk of a further rise.",
-        "No food for 2 hours before and no liquids for 30 minutes before. Nasal corticosteroid or decongestant at least 1 hour before. Do not prime the device; rest 5 minutes between devices.",
-        "Patient needs a driver home and must not drive until the next day after restful sleep.",
-        "UK label: start at 28 mg on day 1 in patients 65 and older, then raise in 28 mg steps.",
-        "In the 4-week monotherapy study, the MADRS difference from placebo at day 28 was -5.1 at 56 mg and -6.8 at 84 mg."
-      ]
-    },
-    "lai": null,
-    "special": {
-      "pregnancy": "Not recommended; may cause fetal harm. A pregnancy registry exists.",
-      "lactation": "Breastfeeding is not recommended.",
-      "renal": "No data in dialysis patients.",
-      "hepatic": "Moderate impairment raises AUC and half-life. **Not recommended in severe impairment (Child-Pugh C).**",
-      "elderly": "12% of short-term trial patients were 65 or older; peak and AUC are higher.",
-      "pediatric": "Not established."
-    },
-    "effects": {
-      "common": [
-        "Dissociation (41% vs 9% in treatment-resistant depression; 48% vs 13% with suicidal ideation)",
-        "Dizziness (29% vs 8%; 45% vs 15%)",
-        "Nausea (28% vs 9%; 27% vs 14%)",
-        "Vertigo (23% vs 3%)",
-        "Stopped for adverse effects: 4.6% vs 1.4% (resistant depression, under 65); 6.2% vs 3.6% (suicidal ideation)"
-      ],
-      "serious": [
-        "**Sedation, dissociation, respiratory depression**",
-        "Abuse and misuse",
-        "Blood pressure rise",
-        "Cognitive impairment; impaired driving",
-        "Ulcerative or interstitial cystitis",
-        "Embryo-fetal toxicity",
-        "Suicidal thoughts in adolescents and young adults"
-      ]
-    },
-    "profile": {
-      "sedation": "H",
-      "weight": "N",
-      "sexual": "N",
-      "ach": "N",
-      "ortho": "N",
-      "qtc": "N",
-      "overdose": "L",
-      "interact": "L"
-    },
-    "monitoring": [
-      "Blood pressure before the dose, at about 40 minutes and through the observation period",
-      "Sedation, dissociation and respiratory status for at least 2 hours, with pulse oximetry",
-      "Screen for abuse and misuse risk before and during treatment",
-      "Suicidality",
-      "Bladder symptoms (cystitis)"
-    ],
-    "interactions": [
-      "**CNS depressants** (benzodiazepines, opioids, alcohol): additive sedation.",
-      "**Psychostimulants and MAOIs** may raise blood pressure.",
-      "No CYP-based dose adjustments were identified.",
-      "**Contraindicated** in aneurysmal vascular disease, arteriovenous malformation, history of intracerebral haemorrhage, or hypersensitivity to esketamine or ketamine."
-    ],
-    "pk": {
-      "half": "7 to 12 hours (esketamine); about 8 hours (noresketamine)",
-      "notes": [
-        "Bioavailability about 48%; peak 20 to 40 minutes after the last spray.",
-        "Protein binding 43 to 45%; volume of distribution 709 L; under 1% unchanged in urine.",
-        "No accumulation with twice-weekly dosing. No clinically relevant QT prolongation in a thorough QT study (60 subjects).",
-        "Body weight (39 to 170 kg) and sex made no significant difference."
-      ]
-    },
-    "notes": [
-      {
-        "year": "2025",
-        "title": "Monotherapy approved for treatment-resistant depression",
-        "text": "In January 2025 the FDA approved Spravato as a single treatment for adults with major depression who have not responded to at least 2 oral antidepressants. In the 4-week study, remission (MADRS 12 or below) at week 4 was 22.5% vs 7.6% on placebo.",
-        "source": "https://www.jnj.com/innovativemedicine/us/news-center/neuroscience/spravato-esketamine-approved-in-the-u-s-as-the-first-and-only-monotherapy-for-adults-with-treatment-resistant-depression"
-      },
-      {
-        "year": "2026",
-        "title": "REMS administrative updates",
-        "text": "In April 2026 Spanish translations of REMS materials were added, and in June 2026 the REMS website workflows were updated. The 2-hour monitoring requirement is unchanged.",
-        "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211243Orig1s029ltr.pdf"
-      }
-    ],
-    "sources": [
-      {
-        "label": "Spravato prescribing information (Janssen), revised 3/2026, via Drugs.com",
-        "url": "https://www.drugs.com/pro/spravato.html",
-        "date": "2026-12"
-      },
-      {
-        "label": "Spravato Medication Guide (FDA label PDF), revised 09/2026",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211243s026lbl.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "FDA approval letter S-028 (REMS), 13 April 2026",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211243Orig1s028ltr.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "FDA approval letter S-029 (REMS), 24 June 2026",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211243Orig1s029ltr.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "Janssen press release, 21 January 2025: Spravato approved as monotherapy",
-        "url": "https://www.jnj.com/innovativemedicine/us/news-center/neuroscience/spravato-esketamine-approved-in-the-u-s-as-the-first-and-only-monotherapy-for-adults-with-treatment-resistant-depression",
-        "date": "2026-12"
-      },
-      {
-        "label": "Spravato SmPC (UK, Janssen-Cilag), revised 18 July 2025",
-        "url": "https://www.medicines.org.uk/emc/medicine/37360/spc",
-        "date": "2026-12"
-      },
-      {
-        "label": "Spravato Philippine FDA prescribing information, DR-XY47611, revision 02 Aug 2022",
-        "url": "https://verification.fda.gov.ph/files/DR-XY47611_PI_01.pdf",
-        "date": "2026-12"
-      }
-    ]
+  "notes": [],
+  "sources": [
+   {
+    "label": "Amitriptyline hydrochloride tablets USP (Sandoz), FDA label, revised 05/2025",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/085968s112lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Amitriptyline tablets, DailyMed (page updated 26 Aug 2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5dc3c2d7-60a2-4754-be33-1f9401c925a4",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE CG173 neuropathic pain recommendations",
+    "url": "https://nice.org.uk/guidance/CG173/chapter/recommendations",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT 2023 depression guideline update (Can J Psychiatry 2024)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "bupropion",
+  "name": "Bupropion",
+  "cls": "antidepressants",
+  "group": "atypical",
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
+  "brands": {
+   "us": [
+    "Wellbutrin SR",
+    "Wellbutrin XL",
+    "Aplenzin",
+    "Zyban (discontinued in the US)"
+   ],
+   "ph": []
   },
-  {
-    "id": "fluoxetine",
-    "name": "Fluoxetine",
-    "cls": "antidepressants",
-    "group": "ssri",
-    "status": "reviewed",
-    "reviewed": "2026-12-26",
-    "brands": {
-      "us": [
-        "Prozac",
-        "Symbyax (with olanzapine)"
-      ],
-      "ph": []
-    },
-    "summary": "SSRI with a very long half-life that self-tapers on stopping, and a strong CYP2D6 inhibitor. Approved for depression, OCD, bulimia and panic; also used with olanzapine for bipolar depression.",
-    "mechanism": "Selective serotonin reuptake inhibitor. A CYP2D6 substrate and **strong CYP2D6 inhibitor**. The active metabolite norfluoxetine lasts days, so levels change slowly after any dose change.",
-    "ind": [
-      "mdd",
-      "ocd",
-      "bulimia",
-      "panic",
-      "trd"
-    ],
-    "indications": {
-      "approved": [
-        "Major depressive disorder: adults and children 8 to 18",
-        "Obsessive-compulsive disorder: adults and children 7 to 17",
-        "Bulimia nervosa, moderate to severe: adults",
-        "Panic disorder with or without agoraphobia: adults",
-        "With olanzapine: depressive episodes of bipolar I disorder (adults and ages 10 to 17)",
-        "With olanzapine: treatment-resistant depression (adults)",
-        "Not established under 8 for depression or under 7 for OCD"
-      ],
-      "other": []
-    },
-    "boxed": [
-      "Suicidal thoughts and behaviour in children, adolescents and young adults; no increase after age 24, and a reduction at 65 and over.",
-      "With olanzapine (Symbyax): increased mortality in elderly patients with dementia-related psychosis."
-    ],
-    "forms": "Capsules (Pulvules) 10, 20, 40 mg. Generic tablet 60 mg only. Prozac Weekly 90 mg delayed-release capsule (discontinued in the US). Symbyax capsules olanzapine/fluoxetine 3/25, 6/25, 6/50, 12/50 mg",
-    "dose": {
-      "start": "Depression, adults: 20 mg each morning. OCD, adults: 20 mg. Panic: 10 mg. Bulimia: 60 mg each morning. Children with depression: 10 or 20 mg",
-      "titration": "Panic: raise to 20 mg after 1 week. Depression in children: after 1 week at 10 mg, raise to 20 mg. OCD in adolescents and heavier children: 10 mg, then 20 mg after 2 weeks",
-      "range": "Depression 20 to 80 mg; OCD 20 to 60 mg (lower-weight children 20 to 30 mg); bulimia 60 mg",
-      "max": "**80 mg a day** for depression and OCD. Doses above 60 mg a day were not studied for bulimia or evaluated for panic",
-      "notes": [
-        "Full effect in depression may take at least 4 weeks; in OCD up to 5 weeks.",
-        "**Use a lower or less frequent dose** in older adults, hepatic impairment, or with concurrent illness or many drugs. No routine renal reduction.",
-        "The 60 mg tablet cannot give 10 or 20 mg doses; use another product for those.",
-        "With olanzapine, adult bipolar depression: olanzapine 5 mg with fluoxetine 20 mg in the evening (fluoxetine range 20 to 50 mg). Treatment-resistant depression: fluoxetine 20 to 50 mg, olanzapine 5 to 20 mg. Symbyax starts at 6/25 in the evening, maximum 12/50.",
-        "Stopping: reduce gradually; the long half-life gives some self-taper.",
-        "**MAOI gap**: at least 14 days after an MAOI before fluoxetine, and **at least 5 weeks** after stopping fluoxetine before an MAOI.",
-        "Linezolid or IV methylene blue: monitor for 5 weeks or until 24 hours after the last dose of the other drug, whichever comes first.",
-        "Levels on 40 mg a day for 30 days: fluoxetine 91 to 302 ng/mL, norfluoxetine 72 to 258 ng/mL. No therapeutic range is stated."
-      ]
-    },
-    "lai": null,
-    "special": {
-      "pregnancy": "Late-pregnancy SSRI exposure may raise the risk of persistent pulmonary hypertension of the newborn. Use in the month before delivery may raise the risk of postpartum haemorrhage (less than 2-fold).",
-      "lactation": "Fluoxetine was found in 30% and norfluoxetine in 85% of nursing infants' blood samples.",
-      "renal": "No routine reduction. In 12 dialysis patients on 20 mg for 2 months, levels were comparable to those with normal function.",
-      "hepatic": "**Lower or less frequent dosing.** In cirrhosis, fluoxetine half-life was 7.6 days (vs 2 to 3) and norfluoxetine 12 days (vs 7 to 9).",
-      "elderly": "Use lower or less frequent doses. Risk of low sodium. In 260 older patients on 20 mg for 6 weeks, combined fluoxetine and norfluoxetine averaged 209 ng/mL.",
-      "pediatric": "Depression from 8 and OCD from 7. **Monitor height and weight.** At 20 mg a day, steady-state fluoxetine was 171 ng/mL in children and 86 ng/mL in adolescents; steady state takes 3 to 4 weeks."
-    },
-    "effects": {
-      "common": [
-        "Nausea (21% vs 9% in depression)",
-        "Other reactions at least 5% and twice placebo in one or more indications; see the label tables",
-        "Anxiety or insomnia early on",
-        "Altered appetite and weight; sexual dysfunction"
-      ],
-      "serious": [
-        "Serotonin syndrome",
-        "Allergic reactions and rash",
-        "Mania or hypomania; seizures",
-        "**Abnormal bleeding**, from bruising and nosebleeds to life-threatening haemorrhage; higher with NSAIDs, aspirin or anticoagulants",
-        "Angle-closure glaucoma",
-        "Low sodium",
-        "QT prolongation",
-        "Discontinuation symptoms (milder than with short half-life SSRIs because of the long half-life)"
-      ]
-    },
-    "profile": {
-      "sedation": "L",
-      "weight": "L",
-      "sexual": "M",
-      "ach": "N",
-      "ortho": "N",
-      "qtc": "L",
-      "overdose": "L",
-      "interact": "H"
-    },
-    "monitoring": [
-      "Suicidality, especially early and after dose changes",
-      "Screen for bipolar disorder before starting",
-      "Weight and appetite; height and weight in children",
-      "Sodium in older patients",
-      "QT risk factors (the label warns of QT prolongation)",
-      "With olanzapine: follow the olanzapine metabolic monitoring",
-      "Bleeding with NSAIDs, aspirin or anticoagulants; INR with warfarin when starting or stopping fluoxetine"
-    ],
-    "interactions": [
-      "**Contraindicated**: MAOIs (within 5 weeks of stopping fluoxetine, or fluoxetine within 14 days of an MAOI), linezolid or IV methylene blue started, **pimozide**, **thioridazine**.",
-      "**NSAIDs, aspirin, warfarin and other anticoagulants:** higher bleeding risk, especially upper GI. On warfarin, monitor closely when fluoxetine is started or stopped.",
-      "**Strong CYP2D6 inhibitor**: tricyclic levels (imipramine, desipramine) rise 2 to 10 times and stay raised for 3 weeks or more after stopping. For narrow-margin CYP2D6 drugs, start at the low end if fluoxetine is current or was taken in the past 5 weeks.",
-      "Raises haloperidol, clozapine, phenytoin and carbamazepine levels. Olanzapine peak rose about 16%.",
-      "CYP2D6 inhibitors raise fluoxetine levels."
-    ],
-    "pk": {
-      "half": "Fluoxetine 1 to 3 days (acute), 4 to 6 days (chronic); norfluoxetine 4 to 16 days",
-      "notes": [
-        "Peak 6 to 8 hours; protein binding about 94.5%.",
-        "Dose changes take several weeks to show in blood levels.",
-        "About 7% of people are CYP2D6 poor metabolisers."
-      ]
-    },
-    "notes": [
-      {
-        "year": "2023",
-        "title": "Prozac label revised",
-        "text": "The Prozac label was revised in August 2023, with changes to warnings 5.2 (serotonin syndrome) and 5.7 (bleeding). A generic 60 mg tablet label followed in February 2024.",
-        "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
-      }
-    ],
-    "sources": [
-      {
-        "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "Fluoxetine tablets 60 mg label, DailyMed, revised 2/2024",
-        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7ba9184-7dad-4f82-a947-bb2cc6b760ce",
-        "date": "2026-12"
-      },
-      {
-        "label": "Prozac Weekly prescribing information, Drugs.com, revised 3/2017",
-        "url": "https://www.drugs.com/pro/prozac-weekly.html",
-        "date": "2026-12"
-      },
-      {
-        "label": "Symbyax prescribing information (FDA label PDF), revised 9/2021",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/021520s054lbl.pdf",
-        "date": "2026-12"
-      }
-    ]
+  "summary": "Activating non-serotonergic antidepressant: little sexual dysfunction or weight gain, but dose-related seizure risk and strong CYP2D6 inhibition. Also used for smoking cessation.",
+  "mechanism": "Atypical antidepressant that is **not serotonergic**. Its main metabolite, hydroxybupropion, reaches about 7 times the parent peak and has a similar half-life. Bupropion and hydroxybupropion **strongly inhibit CYP2D6**; bupropion itself is cleared via CYP2B6.",
+  "ind": [
+   "mdd",
+   "smoking"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder, adults: Wellbutrin SR, Wellbutrin XL, Aplenzin",
+    "Prevention of seasonal depressive episodes (seasonal affective disorder) in adults with a history of major depression and an autumn-winter pattern: Wellbutrin XL, Aplenzin",
+    "Aid to smoking cessation, adults: Zyban only (US label 2019; UK Zyban with motivational support). Not for XL or Aplenzin",
+    "Not approved for bipolar depression. Not established in children"
+   ],
+   "other": [
+    "Adult ADHD: a non-stimulant option, not FDA approved; evidence is from small trials (AAFP 2024).",
+    "Depression: first-line in CANMAT 2023, with a lower rate of sexual side effects."
+   ]
   },
-  {
-    "id": "fluvoxamine",
-    "name": "Fluvoxamine",
-    "cls": "antidepressants",
-    "group": "ssri",
-    "status": "reviewed",
-    "reviewed": "2026-12-23",
-    "brands": {
-      "us": [
-        "Generic tablets and extended-release capsules (Luvox CR discontinued)"
-      ],
-      "ph": []
-    },
-    "summary": "SSRI approved only for OCD in the US, and the most interaction-heavy SSRI: it blocks several CYP enzymes, so tizanidine, thioridazine, alosetron, pimozide and ramelteon are off-limits.",
-    "mechanism": "Selective serotonin reuptake inhibitor, cleared by hepatic oxidation (partly CYP2D6). It **inhibits CYP1A2, CYP2C9, CYP3A4 and CYP2C19** and weakly CYP2D6, which drives its many interactions.",
-    "ind": [
-      "ocd",
-      "social"
-    ],
-    "indications": {
-      "approved": [
-        "Obsessive-compulsive disorder, tablets: adults and children 8 to 17",
-        "Obsessive-compulsive disorder, extended-release capsules: adults (not studied in children)"
-      ],
-      "other": [
-        "Social anxiety disorder: NICE CG159 offers fluvoxamine if escitalopram or sertraline fail; it lacked UK marketing authorisation at the time.",
-        "OCD in children under 8: off-label use in the UK, covered in NICE CG31."
-      ]
-    },
-    "boxed": [
-      "Suicidal thoughts and behaviour in children, adolescents and young adults. The tablets are not approved in children except for OCD."
-    ],
-    "forms": "Tablets 25, 50, 100 mg. Extended-release capsules 100, 150 mg (do not crush or chew)",
-    "dose": {
-      "start": "Adults: 50 mg at bedtime (tablets) or 100 mg at bedtime (extended-release). Children 8 to 17: 25 mg at bedtime",
-      "titration": "Tablets, adults: add 50 mg every 4 to 7 days. Children: add 25 mg every 4 to 7 days. Extended-release: add 50 mg weekly",
-      "range": "Adults 100 to 300 mg a day; children 50 to 200 mg a day",
-      "max": "**300 mg a day** in adults and adolescents; **200 mg a day** in children up to age 11 (tablets)",
-      "notes": [
-        "Tablet doses above 100 mg in adults (above 50 mg in children) are split, with the larger dose at bedtime. Girls may respond to lower doses.",
-        "Older adults and hepatic impairment: lower start and slower titration.",
-        "Taper gradually; if symptoms are intolerable, resume the previous dose and taper more slowly.",
-        "Wait at least 14 days between an MAOI and fluvoxamine in either direction.",
-        "Linezolid or IV methylene blue: monitor for 2 weeks or until 24 hours after the last dose of the other drug, whichever comes first.",
-        "Reassess the need for treatment periodically."
-      ]
-    },
-    "lai": null,
-    "special": {
-      "pregnancy": "Late-pregnancy exposure may raise the risk of persistent pulmonary hypertension of the newborn (baseline 1 to 2 per 1,000). Registry: 1-844-405-6185.",
-      "lactation": "Milk levels reached 425 ng/mL at 25 to 300 mg a day. Monitor the infant.",
-      "renal": "No accumulation at creatinine clearance 5 to 45 mL/min.",
-      "hepatic": "Clearance about 30% lower (cross-study comparison). Use a lower start and slower titration.",
-      "elderly": "Clearance about 50% lower; risk of low sodium. Start low.",
-      "pediatric": "OCD from age 8 (tablets). **Monitor growth.** Levels in children 6 to 11 are 2 to 3 times those in adolescents. Female ER exposure is about 60% higher than male."
-    },
-    "effects": {
-      "common": [
-        "Nausea (40% vs 14% placebo)",
-        "Somnolence (22% vs 8%); insomnia (21% vs 10%)",
-        "Asthenia 14% vs 6%; nervousness 12% vs 5%; dyspepsia 10% vs 5%",
-        "Abnormal ejaculation (8% vs 1%); sweating 7% vs 3%",
-        "Anorexia, tremor, vomiting",
-        "22% of 1,087 patients stopped tablets for adverse effects; 19% on extended-release in the OCD trial"
-      ],
-      "serious": [
-        "Serotonin syndrome",
-        "Angle-closure glaucoma",
-        "Discontinuation syndrome",
-        "Abnormal bleeding; mania; seizures",
-        "Low sodium",
-        "Sexual dysfunction"
-      ]
-    },
-    "profile": {
-      "sedation": "M",
-      "weight": "N",
-      "sexual": "M",
-      "ach": "N",
-      "ortho": "N",
-      "qtc": "N",
-      "overdose": "L",
-      "interact": "H"
-    },
-    "monitoring": [
-      "Suicidality, especially early and after dose changes",
-      "Sodium, particularly in older patients",
-      "Growth in children",
-      "INR or prothrombin time with warfarin",
-      "Heart rate with beta-blockers or diltiazem (bradycardia)",
-      "No routine laboratory tests identified in the label"
-    ],
-    "interactions": [
-      "**Contraindicated (tablets)**: tizanidine (peak about 12 times, AUC about 33 times), thioridazine, alosetron (AUC about 6 times), pimozide; MAOIs in either direction; linezolid or IV methylene blue started.",
-      "**Ramelteon: contraindicated (ER label) / should not be used (tablet label).** Ramelteon AUC rose about 190 times and peak about 70 times.",
-      "Alprazolam exposure doubles: start at half the usual dose or less. Diazepam clearance falls 65%: not advisable. Theophylline clearance falls to a third: use one-third of the usual dose.",
-      "Warfarin levels rose 98% with longer prothrombin time. Propranolol trough levels rose about 5 times. Tacrine peak rose 5 times.",
-      "Tricyclics, carbamazepine, clozapine, lithium and methadone are also affected. No effect on digoxin or atenolol.",
-      "Smokers clear fluvoxamine about 25% faster."
-    ],
-    "pk": {
-      "half": "About 15.6 hours at steady state on 100 mg (longer in older adults)",
-      "notes": [
-        "Tablets: peak 3 to 8 hours; bioavailability 53%; protein binding about 80%. Not linear: peak 88, 283 and 546 ng/mL at 100, 200 and 300 mg a day.",
-        "About 2% unchanged in urine; about 94% of a radiolabelled dose recovered in urine by 71 hours.",
-        "Extended-release: peak 38% lower than tablets, relative bioavailability 84%."
-      ]
-    },
-    "notes": [
-      {
-        "year": "2026",
-        "title": "Luvox CR discontinued; generic ER capsules",
-        "text": "Luvox CR 100 and 150 mg is marked discontinued, and a generic fluvoxamine extended-release capsule is on the market (label 2026).",
-        "source": "https://www.drugs.com/availability/generic-luvox-cr.html"
-      }
-    ],
-    "sources": [
-      {
-        "label": "Fluvoxamine maleate tablets prescribing information (FDA label PDF), revised 8/2023",
-        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021519s026lbl.pdf",
-        "date": "2026-12"
-      },
-      {
-        "label": "Fluvoxamine extended-release capsules prescribing information, Drugs.com, revised 2026",
-        "url": "https://www.drugs.com/pro/fluvoxamine-er-capsules.html",
-        "date": "2026-12"
-      },
-      {
-        "label": "Luvox CR availability, Drugs.com",
-        "url": "https://www.drugs.com/availability/generic-luvox-cr.html",
-        "date": "2026-12"
-      },
-      {
-        "label": "NICE CG159: social anxiety disorder recommendations",
-        "url": "https://www.nice.org.uk/guidance/cg159/chapter/Recommendations",
-        "date": "2026-12"
-      },
-      {
-        "label": "NICE CG31: OCD and body dysmorphic disorder recommendations",
-        "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
-        "date": "2026-12"
-      }
-    ]
-  }
+  "boxed": [
+   "Suicidal thoughts and behaviour in children, adolescents and young adults taking antidepressants."
+  ],
+  "forms": "Wellbutrin SR tablets 100, 150, 200 mg. Wellbutrin XL tablets 150, 300 mg. Aplenzin (bupropion hydrobromide) tablets 174, 348, 522 mg = 150, 300, 450 mg of the hydrochloride. Zyban 150 mg sustained-release tablets",
+  "dose": {
+   "start": "**XL** 150 mg every morning. **SR** 150 mg every morning. **Aplenzin** 174 mg every morning. **Zyban** (US) 150 mg daily for 3 days; UK 150 mg daily for 6 days",
+   "titration": "XL: after 4 days may go to 300 mg (SAD: after 7 days). SR: after 3 days 300 mg a day as 150 mg twice daily, at least 8 hours apart; if no improvement after several weeks, up to 400 mg a day as 200 mg twice daily. Aplenzin: after 4 days may go to 348 mg (SAD: after 7 days). Zyban US: then 150 mg twice daily; UK: from day 7",
+   "range": "XL 150 to 300 mg a day; SR 300 to 400 mg a day; Aplenzin 174 to 348 mg a day (522 mg maximum); Zyban 300 mg a day",
+   "max": "**SR 400 mg a day, never more than 200 mg in one dose.** **XL 300 mg once daily** (the 11/2025 label says the dose should not exceed 300 mg). **Aplenzin 522 mg once daily.** **Zyban 300 mg a day** in 150 mg doses",
+   "notes": [
+    "XL label wording: section 5.3 says the dose should not exceed 300 mg once daily, while the same section notes seizure risk is lower at or below 450 mg once daily. Aplenzin 522 mg is equivalent to about 450 mg bupropion hydrochloride.",
+    "**Seizure risk is dose-related**: about 0.1% at up to 300 mg a day (SR), about 0.4% at 400 mg SR or 300 to 450 mg immediate-release, and roughly a tenfold rise between 450 and 600 mg a day (immediate-release). Aplenzin: about 0.1% up to 348 mg, 0.4% at 348 to 522 mg, tenfold between 522 and 696 mg.",
+    "Swallow whole, not crushed, divided or chewed. Give in the morning. Increase gradually. XL may be taken with or without food.",
+    "SAD: start in autumn before symptoms, continue through winter, taper in early spring; go from 300 to 150 mg before stopping. Doses above 300 mg were not studied in SAD.",
+    "Switching from immediate-release or SR to XL: same total daily dose when possible.",
+    "**Do not combine with any other bupropion product.** Aplenzin and XL are not for smoking cessation.",
+    "Zyban: start about 1 week before the quit date; 7 to 12 weeks (US) or 7 to 9 weeks (UK; stop if no effect by week 7). UK: 150 mg daily only in the elderly and in mild to moderate liver or kidney impairment; not recommended under 18.",
+    "**Liver**: XL moderate to severe (Child-Pugh 7 to 15) maximum 150 mg every other day; SR maximum 100 mg a day or 150 mg every other day; Aplenzin maximum 174 mg every other day. Mild (5 to 6): consider a lower dose or less frequent dosing.",
+    "**Kidney**: consider a lower dose or less frequent dosing if GFR is under 90 mL/min."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No overall rise in malformations; findings on heart defects (outflow tract obstruction, ventricular septal defect) are inconsistent. Pregnancy registry (XL): 1-844-405-6185.",
+   "lactation": "Present in milk; infant dose about 2% of the mother's weight-adjusted dose. Infant seizures have been reported after birth exposure; the link is unclear.",
+   "renal": "Consider a lower dose or less frequent dosing if GFR is under 90 mL/min; levels may accumulate.",
+   "hepatic": "**Moderate to severe impairment: sharply reduced dosing** (see dose notes). Contraindicated in severe cirrhosis in UK Zyban.",
+   "elderly": "About 275 patients were 65 or older and 47 were 75 or older in trials; no overall differences, but greater sensitivity cannot be excluded.",
+   "pediatric": "Not established for any product. **Boxed suicidality warning.** Zyban not recommended under 18 (UK)."
+  },
+  "effects": {
+   "common": [
+    "SR in depression (300 mg a day / 400 mg a day / placebo): headache 26 / 25 / 23%; dry mouth 17 / 24 / 7%; nausea 13 / 18 / 8%; insomnia 11 / 16 / 6%; dizziness 7 / 11 / 5%; constipation 10 / 5 / 7%; tremor 6 / 3 / 1%",
+    "XL in seasonal depression (drug vs placebo): headache 34 vs 26%; dry mouth 26 vs 15%; insomnia 20 vs 13%; nausea 13 vs 8%; tremor 3 vs under 1%",
+    "Weight loss of 5 lb or more: 23% vs 11% (XL, seasonal depression)",
+    "Stopped for adverse effects: SR 9% at 300 mg, 11% at 400 mg, 4% on placebo; XL 9% vs 5%"
+   ],
+   "serious": [
+    "**Seizure**, dose-related (see dose notes). Stop and never restart after a seizure",
+    "Raised blood pressure (2% vs 0% in seasonal depression trials)",
+    "Mania or hypomania; psychosis and other neuropsychiatric reactions; neuropsychiatric events in smoking cessation",
+    "Angle-closure glaucoma",
+    "Hypersensitivity including Stevens-Johnson syndrome and anaphylaxis"
+   ]
+  },
+  "profile": {
+   "sedation": "N",
+   "weight": "N",
+   "sexual": "N",
+   "ach": "L",
+   "ortho": "N",
+   "qtc": "N",
+   "overdose": "M",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Blood pressure before starting and periodically",
+   "Screen for bipolar disorder before starting",
+   "Suicidality early and after dose changes",
+   "**Seizure risk factors**: head trauma, prior seizure, CNS tumour, severe cirrhosis, drugs that lower the threshold, alcohol or sedative use, stimulants, and diabetes treated with insulin or oral agents",
+   "No levels, ECG or REMS required",
+   "**Contraindicated**: seizure disorder; current or past bulimia or anorexia nervosa; abrupt stop of alcohol, benzodiazepines, barbiturates or antiepileptics; MAOIs within 14 days; other bupropion products. UK Zyban adds CNS tumour, severe cirrhosis and bipolar disorder"
+  ],
+  "interactions": [
+   "**MAOIs**: leave at least 14 days in each direction. Do not start with linezolid or IV methylene blue; if urgent, stop bupropion, monitor for 2 weeks or until 24 hours after the last dose, and resume 24 hours after.",
+   "**Bupropion inhibits CYP2D6**: desipramine AUC rises about 5-fold. Substrates (venlafaxine, nortriptyline, paroxetine, fluoxetine, sertraline, haloperidol, risperidone, metoprolol, flecainide) may need lower doses.",
+   "CYP2B6 inducers (ritonavir, lopinavir, efavirenz, carbamazepine, phenobarbital, phenytoin) can lower levels (ritonavir 600 mg twice daily -66%; efavirenz 600 mg -55%); do not exceed the maximum. CYP2B6 inhibitors raise levels (ticlopidine +85%, clopidogrel +60%).",
+   "Drugs that lower the seizure threshold: caution. Levodopa and amantadine: CNS toxicity. Minimise alcohol. May cause false-positive urine amphetamine screens."
+  ],
+  "pk": {
+   "half": "About 21 hours (bupropion); hydroxybupropion about 20 hours (Aplenzin 24 hours)",
+   "notes": [
+    "XL: peak about 5 hours; food does not change peak or AUC; steady state within 8 days; protein binding 84%. Hydroxybupropion AUC is about 13 times the parent.",
+    "SR: peak usually within 3 hours. Aplenzin: peak about 5 hours; food raises AUC 19%.",
+    "Excretion 87% urine, 10% faeces, 0.5% unchanged. Linear from 300 to 450 mg a day (XL)."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Wellbutrin XL FDA label, revised 11/2025",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021515s049lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Bupropion XL generic (Lupin) label, revised 07/2026",
+    "url": "https://www.lupin.com/US/cms/uploads/PI_Bupropion_HCL_XL_ER_Tabs_7_2026_8c593ffe10.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Wellbutrin SR FDA label, revised 11/2025",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020358s070lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Aplenzin FDA label, revised 3/2024",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/022108s023lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zyban US label text (drugs.com, revised 7/2019)",
+    "url": "https://www.drugs.com/pro/zyban.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zyban UK SmPC (emc, updated 10 Sep 2026)",
+    "url": "https://www.medicines.org.uk/emc/medicine/2948/spc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Olagunju and Ghoddusi, ADHD in adults, Am Fam Physician 2024",
+    "url": "https://www.aafp.org/pubs/afp/issues/2024/0800/attention-deficit-hyperactivity-disorder-adults.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT 2023 depression guideline update (Can J Psychiatry 2024)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Wellbutrin XL prescribing information, revised 11/2025 (Drugs.com copy; sections 2.2 and 5.3 checked)",
+    "url": "https://www.drugs.com/pro/wellbutrin-xl.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "citalopram",
+  "name": "Citalopram",
+  "cls": "antidepressants",
+  "group": "ssri",
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
+  "brands": {
+   "us": [
+    "Celexa"
+   ],
+   "ph": []
+  },
+  "summary": "SSRI for adult depression with a hard dose ceiling because of dose-related QT prolongation: 40 mg a day, and 20 mg in people over 60.",
+  "mechanism": "Selective serotonin reuptake inhibitor. Metabolised by **CYP2C19 and CYP3A4** to metabolites at least 8 times less potent. Half-life about 35 hours, so steady state takes about a week.",
+  "ind": [
+   "mdd",
+   "ad-agitation"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder, adults only. Not established in children."
+   ],
+   "other": [
+    "Agitation in Alzheimer dementia: the CitAD trial (JAMA 2014) found benefit at 30 mg a day, but that dose is above the 20 mg label limit for people over 60 and prolonged QTc.",
+    "Depression: first-line in CANMAT 2023, where the QTc risk is viewed as clinically low."
+   ]
+  },
+  "boxed": [
+   "Suicidal thoughts and behaviour in children and young adults. Extra cases per 1,000 treated vs placebo: under 18 +14; ages 18 to 24 +5; ages 25 to 64 -1 (fewer); age 65 and over -6 (fewer)."
+  ],
+  "forms": "Tablets 10, 20, 40 mg",
+  "dose": {
+   "start": "20 mg once a day",
+   "titration": "Increase only at intervals of at least 1 week",
+   "range": "20 to 40 mg once a day",
+   "max": "**40 mg a day**; higher doses are not recommended because of QT risk. **20 mg a day** if over 60, with liver impairment, in CYP2C19 poor metabolisers, or with a CYP2C19 inhibitor such as omeprazole or cimetidine",
+   "notes": [
+    "**Never exceed 40 mg a day.** The cap drops to 20 mg a day in the four groups above.",
+    "Wait at least 14 days after stopping an MAOI before starting, and at least 14 days after stopping citalopram before an MAOI.",
+    "Taper gradually when stopping. The label gives no blood-level targets.",
+    "Screen for bipolar disorder before starting."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Late-pregnancy SSRI exposure may raise the risk of persistent pulmonary hypertension of the newborn (baseline 1 to 2 per 1,000 births). Postpartum haemorrhage risk is under 2-fold. Pregnancy registry: 1-844-405-6185.",
+   "lactation": "Relative infant dose 0.7 to 9.4%. Watch the infant for irritability, sedation, poor feeding and weight loss.",
+   "renal": "Mild to moderate impairment lowers clearance 17%; no adjustment. No data below creatinine clearance 20 mL/min.",
+   "hepatic": "**Maximum 20 mg a day.** Clearance is 37% lower and half-life doubles.",
+   "elderly": "**Maximum 20 mg a day over age 60.** Exposure is 23 to 30% higher and half-life 30 to 50% longer. Higher risk of low sodium.",
+   "pediatric": "Not established; two trials in 407 patients were insufficient."
+  },
+  "effects": {
+   "common": [
+    "Nausea (21% vs 14% placebo)",
+    "Dry mouth (20% vs 14%)",
+    "Somnolence (18% vs 10%)",
+    "Insomnia (15% vs 14%); increased sweating (11% vs 9%)",
+    "Tremor 8% vs 6%; diarrhoea 8% vs 5%",
+    "Ejaculation disorder in men 6% vs 1%; decreased libido 2% vs under 1%",
+    "Stopped for adverse effects: 16% vs 8%"
+   ],
+   "serious": [
+    "**QT prolongation**, torsades de pointes, ventricular tachycardia, sudden death",
+    "Serotonin syndrome (0.1%); mania or hypomania (0.1%)",
+    "Bleeding; hyponatraemia; seizures (0.3%)",
+    "Angle-closure glaucoma"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "L",
+   "sexual": "M",
+   "ach": "L",
+   "ortho": "N",
+   "qtc": "M",
+   "overdose": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Suicidality, especially early and after dose changes",
+   "In at-risk patients, check potassium and magnesium before starting, correct them, and recheck periodically",
+   "**ECG** where use is not generally recommended and with other QT-prolonging drugs. **Stop if QTc stays above 500 ms.** Evaluate dizziness, palpitations or syncope",
+   "INR when given with warfarin",
+   "Sodium in older patients"
+  ],
+  "interactions": [
+   "**Contraindicated**: MAOIs (including linezolid and IV methylene blue) within 14 days, and pimozide.",
+   "Avoid other QT-prolonging drugs. Avoid in congenital long QT, bradycardia, low potassium or magnesium, recent heart attack or uncompensated heart failure unless benefit clearly outweighs risk.",
+   "Cimetidine raises citalopram AUC 43%; CYP2C19 inhibitors such as omeprazole call for the 20 mg cap.",
+   "Citalopram raises desipramine about 50% (with imipramine) and roughly doubles metoprolol levels (no clinical BP or heart-rate change).",
+   "Antiplatelets and anticoagulants raise bleeding risk; serotonergic drugs raise serotonin-syndrome risk. No significant effect on digoxin, lithium, theophylline or triazolam."
+  ],
+  "pk": {
+   "half": "About 35 hours",
+   "notes": [
+    "Peak about 4 hours; bioavailability about 80%; food has no effect. Steady state in about 1 week; protein binding about 80%.",
+    "CYP2C19 poor metabolisers: peak +68%, AUC +107%.",
+    "About 20% of clearance is renal."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Warnings 5.3 and 5.4 updated",
+    "text": "The label was revised in October 2023 with changes to warnings sections 5.3 and 5.4 (August 2023). The content of the change was not read.",
+    "source": "https://www.rxabbvie.com/pdf/celexa_pi.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Celexa full prescribing information (AbbVie), revised 10/2023",
+    "url": "https://www.rxabbvie.com/pdf/celexa_pi.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "CitAD trial, Porsteinsson et al., JAMA 2014, summarised in Psychiatrist.com",
+    "url": "https://www.psychiatrist.com/pcc/targeted-treatment-agitation-alzheimers-dementia/",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT 2023 depression guideline update (Can J Psychiatry 2024)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "clomipramine",
+  "name": "Clomipramine",
+  "cls": "antidepressants",
+  "group": "tca",
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
+  "brands": {
+   "us": [
+    "Anafranil"
+   ],
+   "ph": []
+  },
+  "summary": "Tricyclic approved in the US only for OCD (including ages 10 and up): effective but very anticholinergic, lowers the seizure threshold and is dangerous in overdose.",
+  "mechanism": "Tricyclic antidepressant. The label used does not detail receptor actions. Its active metabolite, desmethylclomipramine, has a longer half-life than the parent. **Cleared through CYP2D6** (inhibitors raise levels; fluvoxamine also inhibits CYP1A2). Levels are lower in smokers and in children under 15.",
+  "ind": [
+   "ocd",
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Obsessions and compulsions in obsessive-compulsive disorder: adults and children and adolescents 10 to 17. Not established under 10. Not approved for depression in the US label."
+   ],
+   "other": [
+    "Depression with comorbid OCD: tricyclics are a second-line choice in CANMAT 2023."
+   ]
+  },
+  "boxed": [
+   "Suicidal thoughts and behaviour with antidepressants. Extra cases per 1,000 treated vs placebo: under 18 +14; ages 18 to 24 +5; ages 25 to 64 -1 (fewer); age 65 and over -6 (fewer). Not approved in children except for OCD."
+  ],
+  "forms": "Capsules 25, 50, 75 mg. Oral only",
+  "dose": {
+   "start": "25 mg a day (adults and children)",
+   "titration": "Adults: increase to about 100 mg a day over the first 2 weeks, then gradually. Children and adolescents: up to 3 mg/kg or 100 mg a day (whichever is smaller) over 2 weeks. Wait 2 to 3 weeks between later adjustments",
+   "range": "Adults up to 250 mg a day; children and adolescents up to 3 mg/kg or 200 mg a day (whichever is smaller)",
+   "max": "**Adults 250 mg a day.** Children and adolescents 3 mg/kg or 200 mg a day, whichever is smaller",
+   "notes": [
+    "Give in divided doses with meals while titrating, then the whole daily dose once at bedtime.",
+    "Maintenance: lowest effective dose; responders were continued up to 1 year in a double-blind study. Efficacy beyond 10 weeks was not tested in placebo-controlled trials.",
+    "**Taper gradually** when stopping.",
+    "No separate renal or hepatic dosing rule; start low in the elderly."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate studies in pregnant women. Newborns have shown withdrawal signs (jitteriness, tremor, seizures). No malformations in animals at doses up to 100 mg/kg.",
+   "lactation": "Passes into breast milk. Decide whether to stop nursing or the drug.",
+   "renal": "Effect on disposition not determined; use caution in significant impairment.",
+   "hepatic": "Not determined. Check liver enzymes periodically in patients with known liver disease.",
+   "elderly": "Start at the low end of the range. Higher risk of low sodium.",
+   "pediatric": "Approved for OCD from age 10. Controlled data are 46 outpatients aged 10 to 17 for up to 8 weeks; no long-term growth data. **Boxed suicidality warning.**"
+  },
+  "effects": {
+   "common": [
+    "Dry mouth 84% (vs 17% placebo)",
+    "Somnolence 54% (vs 16%); tremor 54% (vs 2%); dizziness 54% (vs 14%)",
+    "Headache 52% (vs 41%); constipation 47% (vs 11%); fatigue 39% (vs 18%); nausea 33% (vs 14%)",
+    "Increased sweating 29% (vs 3%); libido change 21% (vs 3%); micturition disorder 14% (vs 2%)",
+    "**Sexual**: ejaculatory failure in men 42% (vs 2%); impotence 20% (vs 3%)",
+    "Weight gain 18% (vs 1%); gain of 7% or more of body weight 28% (vs 4%)",
+    "About 20% of 3,616 patients stopped for adverse effects"
+   ],
+   "serious": [
+    "**Seizures**: 0.64% at 90 days, 1.12% at 180 days and 1.45% at 365 days at doses up to 300 mg a day. Keep to the dose ceiling",
+    "Orthostatic hypotension and tachycardia (each about 20%); ECG abnormalities",
+    "Serotonin syndrome; neuroleptic malignant syndrome",
+    "Angle-closure glaucoma; DRESS; hyponatraemia and SIADH",
+    "Raised liver enzymes (over 3 times the upper limit in about 1 to 3%)"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "weight": "H",
+   "sexual": "H",
+   "ach": "H",
+   "ortho": "H",
+   "qtc": "M",
+   "overdose": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Suicidality, especially early and after dose changes",
+   "The label sets no routine ECG schedule; titrate gradually and take care in heart disease",
+   "Liver enzymes periodically if liver disease is known",
+   "Blood counts if fever and sore throat develop",
+   "Watch for serotonin syndrome; TCA blood levels are advised with CYP2D6 inhibitors",
+   "**Overdose**: ECG and cardiac monitoring for at least 6 hours; bicarbonate to keep pH at 7.45 to 7.55. Lowest fatal dose reported outside the US was 750 mg"
+  ],
+  "interactions": [
+   "**Contraindicated during the acute recovery period after a heart attack.**",
+   "**MAOIs are contraindicated** within 14 days in either direction. Do not start with linezolid or IV methylene blue; if urgent, stop clomipramine first, monitor 2 weeks or until 24 hours after the last dose, and resume 24 hours later.",
+   "CYP2D6 inhibitors (quinidine, cimetidine, SSRIs, phenothiazines) raise levels; allow at least 5 weeks after stopping fluoxetine. Fluvoxamine also raises levels through CYP1A2.",
+   "Haloperidol raises clomipramine levels; phenytoin and barbiturates may lower them. Clomipramine raises phenobarbital.",
+   "May displace warfarin and digoxin. Blocks the effect of guanethidine and clonidine. ECT adds risk.",
+   "Serotonergic drugs raise the risk of serotonin syndrome."
+  ],
+  "pk": {
+   "half": "Clomipramine 19 to 37 hours (mean 32); active metabolite desmethylclomipramine 54 to 77 hours (mean 69)",
+   "notes": [
+    "Peak 2 to 6 hours (mean 4.7) after 50 mg. Steady state in 7 to 14 days. Protein binding about 97%. Food has no effect.",
+    "Levels rise more than proportionally above 150 mg a day. At 150 mg a day, steady-state clomipramine is 94 to 339 ng/mL and desmethylclomipramine 134 to 532 ng/mL."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Anafranil (clomipramine) capsules, Mallinckrodt, FDA label revised 03/2019 (may not be latest)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/019906s043lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT 2023 depression guideline update (Can J Psychiatry 2024)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "desvenlafaxine",
+  "name": "Desvenlafaxine",
+  "cls": "antidepressants",
+  "group": "snri",
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
+  "brands": {
+   "us": [
+    "Pristiq"
+   ],
+   "ph": []
+  },
+  "summary": "SNRI for adult depression: one fixed 50 mg dose works, higher doses add side effects not benefit, and it avoids CYP2D6. Raises blood pressure.",
+  "mechanism": "Serotonin-noradrenaline reuptake inhibitor, the active metabolite of venlafaxine. Cleared mainly by **glucuronidation**, with minor CYP3A4 and **no CYP2D6 route**, so no genotype dosing.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder, adults. Not approved for bipolar depression. Not effective in children (587 patients aged 7 to 17)."
+   ],
+   "other": [
+    "Depression: first-line in CANMAT 2023, with fewer sexual side effects and a moderate risk of discontinuation symptoms."
+   ]
+  },
+  "boxed": [
+   "Suicidal thoughts and behaviour in children, adolescents and young adults. No increase after age 24; risk is reduced at age 65 and over."
+  ],
+  "forms": "Extended-release tablets 25, 50, 100 mg (as desvenlafaxine succinate 38, 76, 152 mg)",
+  "dose": {
+   "start": "50 mg once a day, with or without food (this is also the therapeutic dose)",
+   "titration": "Usually none. Doses of 50 to 400 mg a day were effective, but higher doses gave no added benefit and more adverse reactions",
+   "range": "50 mg a day",
+   "max": "Label does not state a ceiling; 50 mg is the recommended dose. Renal and hepatic limits below",
+   "notes": [
+    "**50 mg a day is the dose.** Doses above it add adverse reactions without added benefit.",
+    "**Renal**: moderate (creatinine clearance 30 to 50) maximum 50 mg a day. Severe (15 to 29) or end-stage (under 15): 25 mg a day or 50 mg every other day. No extra dose after dialysis.",
+    "**Hepatic**: moderate to severe (Child-Pugh 7 to 15): 50 mg a day; do not go above 100 mg a day.",
+    "**Taper gradually**; 25 mg a day is used for tapering, and it may take several months.",
+    "MAOIs: wait at least 14 days after stopping an MAOI before starting, and at least 7 days after stopping desvenlafaxine before an MAOI."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Mid-to-late exposure may raise preeclampsia risk; postpartum haemorrhage risk under 2-fold with exposure in the month before delivery. Monitor newborns exposed in the third trimester. Registry 1-866-961-2388. Fetal toxicity in rats at 4.5 times human exposure.",
+   "lactation": "Relative infant dose averaged 6.8% (5.5 to 8.1%) in 10 women; no infant reactions reported.",
+   "renal": "Lower dose limits from creatinine clearance below 50 mL/min (see notes).",
+   "hepatic": "Moderate or severe impairment: 50 mg a day, not above 100 mg.",
+   "elderly": "Only 6% of 4,158 pre-marketing patients were 65 or older. Systolic orthostatic hypotension in 8% vs 0.9% of those under 65. Consider reduced renal clearance.",
+   "pediatric": "Not approved; efficacy was not shown in patients aged 7 to 17."
+  },
+  "effects": {
+   "common": [
+    "Nausea (22% vs 10% placebo)",
+    "Dizziness (13% vs 5%)",
+    "Hyperhidrosis (10% vs 4%)",
+    "Insomnia (9% vs 6%); constipation (9% vs 4%)",
+    "Decreased appetite (5% vs 2%)",
+    "Men: erectile dysfunction 3% vs 1%; decreased libido 4% vs 1%",
+    "Stopped for adverse effects: 12% across 50 to 400 mg vs 3% placebo (4.1% at 50 mg; 8.7% at 100 mg)"
+   ],
+   "serious": [
+    "**Raised blood pressure**; sustained diastolic hypertension 1.3% at 50 mg, 0.7% at 100 mg, 2.3% at 400 mg vs 0.5% placebo",
+    "Serotonin syndrome; bleeding; angle-closure glaucoma",
+    "Mania or hypomania; seizures",
+    "Hyponatraemia (sodium below 110 in some cases)",
+    "Discontinuation syndrome",
+    "Interstitial lung disease and eosinophilic pneumonia"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "N",
+   "sexual": "M",
+   "ach": "L",
+   "ortho": "L",
+   "qtc": "N",
+   "overdose": "L",
+   "interact": "L"
+  },
+  "monitoring": [
+   "**Blood pressure regularly**, and control hypertension before starting",
+   "Cholesterol: total cholesterol of 261 mg/dL or more with a rise of 50 or more in 2% on placebo, 3% on 50 mg and 4% on 100 mg. The label gives no schedule",
+   "Suicidality, serotonin syndrome, bleeding and sodium"
+  ],
+  "interactions": [
+   "**Contraindicated**: MAOIs (with or within 7 days of stopping desvenlafaxine; desvenlafaxine within 14 days of stopping an MAOI) and starting linezolid or IV methylene blue.",
+   "CYP2D6 substrates (desipramine, atomoxetine, metoprolol): no change with desvenlafaxine up to 100 mg; reduce the substrate by up to half with 400 mg.",
+   "No adjustment for CYP3A4 substrates such as midazolam. No significant interaction expected with tamoxifen or aripiprazole.",
+   "Serotonergic drugs raise serotonin-syndrome risk; antiplatelets and anticoagulants raise bleeding risk. Avoid alcohol."
+  ],
+  "pk": {
+   "half": "About 11 hours (from the superseded 10/2012 Pristiq label)",
+   "notes": [
+    "Bioavailability about 80%. A high-fat meal raises peak 16% with no change in total exposure. Steady state in 4 to 5 days.",
+    "Dose-proportional from 50 to 600 mg. Protein binding 30%; volume of distribution 3.4 L/kg.",
+    "About 45% is excreted unchanged in urine at 72 hours, 19% as glucuronide and under 5% as an oxidative metabolite."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Pristiq FDA label, revised 8/2023",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021992s051lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pristiq labeling (Pfizer), revised 6/2025",
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=497",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pristiq, DailyMed (revised 6/2025, updated 28 Apr 2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT 2023 depression guideline update (Can J Psychiatry 2024)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pristiq label, DailyMed, revised 10/2012 (superseded; used for the half-life)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32d632f6-e7cc-455e-bd9a-3dcfc99a794f",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "duloxetine",
+  "name": "Duloxetine",
+  "cls": "antidepressants",
+  "group": "snri",
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
+  "brands": {
+   "us": [
+    "Cymbalta"
+   ],
+   "ph": []
+  },
+  "summary": "SNRI taken once daily for depression, generalised anxiety and chronic pain (diabetic neuropathy, fibromyalgia, musculoskeletal). Avoid in severe renal impairment or chronic liver disease.",
+  "mechanism": "Serotonin and noradrenaline reuptake inhibitor. Cleared by **CYP1A2 and CYP2D6**, and itself a moderate CYP2D6 inhibitor. Half-life about 12 hours; steady state in about 3 days.",
+  "ind": [
+   "mdd",
+   "gad",
+   "pain",
+   "fibro"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder, adults",
+    "Generalised anxiety disorder, adults and children 7 and older",
+    "Diabetic peripheral neuropathic pain, adults",
+    "Fibromyalgia, adults and children 13 and older",
+    "Chronic musculoskeletal pain, adults",
+    "Not established for depression, neuropathic pain or musculoskeletal pain in children"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Suicidal thoughts and behaviour in children, adolescents and young adults. Monitor every patient who starts treatment."
+  ],
+  "forms": "Delayed-release capsules 20, 30, 60 mg. Swallow whole",
+  "dose": {
+   "start": "Depression, adults: 40 to 60 mg a day (may begin at 30 mg for 1 week). Anxiety, adults under 65: 60 mg a day (may begin at 30 mg). Pain and fibromyalgia, adults: 30 mg for 1 week, then 60 mg",
+   "titration": "Anxiety: increase in 30 mg steps. Older adults with anxiety: 30 mg for 2 weeks, then 60 mg. Children 7 to 17 with anxiety: 30 mg for 2 weeks, then 60 mg. Fibromyalgia ages 13 to 17: start 30 mg, may increase to 60 mg",
+   "range": "Depression 40 to 60 mg a day; anxiety 60 mg (children 30 to 60 mg); pain and fibromyalgia 60 mg",
+   "max": "**120 mg a day** for depression and anxiety, but no added benefit shown above 60 mg in depression. **60 mg a day** for neuropathic pain, fibromyalgia and musculoskeletal pain",
+   "notes": [
+    "Once a day, with or without food.",
+    "**Avoid** in chronic liver disease or cirrhosis, and in severe renal impairment (GFR under 30 mL/min).",
+    "Taper gradually when possible; discontinuation symptoms are a labelled warning.",
+    "Wait at least 14 days after stopping an MAOI before starting, and at least 5 days after stopping duloxetine before an MAOI.",
+    "Do not start with linezolid or IV methylene blue. If urgent, stop duloxetine and monitor for serotonin syndrome for 5 days or until 24 hours after the last dose of the other drug, whichever comes first.",
+    "The label gives no therapeutic blood levels."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Use in the month before delivery is linked to postpartum haemorrhage (adjusted relative risk 1.53, 95% CI 1.08 to 2.18). No clear rise in major birth defects (2,532 first-trimester exposures). Late-third-trimester SNRI or SSRI exposure can cause neonatal complications. Pregnancy registry: 1-866-961-2388.",
+   "lactation": "In 6 women on 40 mg twice a day, milk held about 7 mcg a day; estimated infant dose about 2 mcg/kg a day, under 1% of the maternal dose. Watch the infant for sedation, poor feeding and poor weight gain.",
+   "renal": "**Avoid if GFR is under 30 mL/min.** In end-stage disease on dialysis, exposure doubles and metabolite exposure rises 7 to 9 times. No significant effect at CrCl 30 to 80 mL/min. A lower starting dose may be considered for neuropathic pain.",
+   "hepatic": "**Avoid in chronic liver disease or cirrhosis.** In Child-Pugh B (6 patients), clearance was about 15% of controls, AUC about 5 times higher and half-life about 3 times longer.",
+   "elderly": "No overall efficacy or safety difference, but higher risk of low sodium and falls. Older women: AUC about 25% higher, half-life about 4 hours longer. No age-based dose change.",
+   "pediatric": "Efficacy shown for anxiety at 7 to 17 and fibromyalgia at 13 to 17 only. Weight change over 10 weeks -0.1 kg vs +0.9 kg on placebo; weight loss of 3.5% or more in 16% vs 6%. **Monitor height and weight.** Steady-state levels about 30% lower than in adults."
+  },
+  "effects": {
+   "common": [
+    "Nausea (23% vs 8% placebo)",
+    "Dry mouth (13% vs 5%)",
+    "Somnolence, constipation, decreased appetite, increased sweating (each at least 5% and twice placebo)",
+    "Children: decreased weight 14% vs 6%, headache 18% vs 13%, vomiting 9% vs 4%, somnolence 11% vs 6%"
+   ],
+   "serious": [
+    "Liver injury (ALT above 3 times normal in 1.25% vs 0.45%)",
+    "Orthostatic hypotension, falls, syncope",
+    "Serotonin syndrome; abnormal bleeding",
+    "Severe skin reactions",
+    "Discontinuation syndrome",
+    "Mania or hypomania (0.1% vs 0.04%); seizures (0.02% vs 0.01%)",
+    "Angle-closure glaucoma; low sodium (below 110 mmol/L reported)",
+    "Raised blood pressure (mean +0.5 systolic, +0.8 diastolic); urinary hesitation or retention; sexual dysfunction"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "N",
+   "sexual": "M",
+   "ach": "L",
+   "ortho": "L",
+   "qtc": "N",
+   "overdose": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Suicidality at start and after dose changes; screen for bipolar disorder before starting",
+   "Blood pressure before treatment and periodically",
+   "Liver tests; sodium in patients at risk",
+   "Glucose and HbA1c in diabetes (HbA1c rose 0.5% in an extension study)",
+   "Height and weight in children",
+   "INR when given with warfarin",
+   "Signs of serotonin syndrome and bleeding"
+  ],
+  "interactions": [
+   "**Contraindicated**: MAOIs given together or within 5 days of stopping duloxetine; duloxetine started within 14 days of stopping an MAOI; starting linezolid or IV methylene blue.",
+   "**Avoid potent CYP1A2 inhibitors.** Fluvoxamine 100 mg raised duloxetine AUC about 6 times and half-life about 3 times. Paroxetine 20 mg raised AUC about 60%.",
+   "Duloxetine is a moderate CYP2D6 inhibitor: desipramine AUC rose about 3 times. Do not combine with thioridazine; monitor or reduce doses of tricyclics.",
+   "Warfarin: INR change was not significant, but monitor when starting or stopping. Theophylline AUC rose 7 to 20%."
+  ],
+  "pk": {
+   "half": "About 12 hours (range 8 to 17)",
+   "notes": [
+    "Peak about 6 hours; food delays this to about 10 hours and lowers AUC about 10%. Evening dosing delays absorption about 3 hours.",
+    "Over 90% protein bound. Extensively metabolised; about 70% leaves in urine as metabolites, about 20% in faeces, under 1% unchanged.",
+    "Smoking lowers AUC by about one third; no dose change needed.",
+    "No QT prolongation at 160 to 200 mg twice a day."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Cymbalta prescribing information (Lilly), revised 8/2023",
+    "url": "https://uspl.lilly.com/cymbalta/cymbalta.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "escitalopram",
+  "name": "Escitalopram",
+  "cls": "antidepressants",
+  "group": "ssri",
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
+  "brands": {
+   "us": [
+    "Lexapro"
+   ],
+   "ph": []
+  },
+  "summary": "SSRI for depression and generalised anxiety with a simple once-daily 10 to 20 mg dose; 10 mg is the cap in older adults and liver impairment.",
+  "mechanism": "Selective serotonin reuptake inhibitor, the active S-enantiomer of citalopram. Cleared mainly by **CYP2C19 and CYP3A4**. Half-life 27 to 32 hours; steady state in about a week.",
+  "ind": [
+   "mdd",
+   "gad",
+   "social",
+   "panic"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder: adults and children 12 and older",
+    "Generalised anxiety disorder: adults and children 7 and older",
+    "Not approved under age 7"
+   ],
+   "other": [
+    "Social anxiety disorder: NICE CG159 recommends escitalopram or sertraline as first-line drug treatment.",
+    "Panic disorder: not in the US label, but licensed in the UK and covered in NICE CG113."
+   ]
+  },
+  "boxed": [
+   "Suicidal thoughts and behaviour in children and young adults. Extra cases per 1,000 treated vs placebo: under 18 +14; ages 18 to 24 +5; ages 25 to 64 -1 (fewer); age 65 and over -6 (fewer)."
+  ],
+  "forms": "Tablets 5, 10, 20 mg. Oral solution 1 mg/mL (the label says it is not currently marketed)",
+  "dose": {
+   "start": "10 mg once a day (depression and anxiety, adults and children)",
+   "titration": "Adults: increase to 20 mg after at least 1 week. Depression at 12 to 17: at least 3 weeks between increases. Anxiety at 7 to 17: at least 2 weeks",
+   "range": "10 to 20 mg a day",
+   "max": "**20 mg a day**. **10 mg a day** in older adults and in hepatic impairment",
+   "notes": [
+    "Once a day, morning or evening, with or without food.",
+    "In depression, 20 mg showed no greater benefit than 10 mg.",
+    "**CYP2C19 poor metabolisers:** the US label gives no dose rule. The UK label starts at 5 mg a day for the first 2 weeks, then up to 10 mg a day by response. CPIC (2023) advises considering a drug not mainly cleared by CYP2C19; if escitalopram is used, consider a lower start, slower steps and half the usual maintenance dose.",
+    "Taper gradually; if symptoms are intolerable, go back to the previous dose and taper more slowly.",
+    "Wait at least 14 days between an MAOI and escitalopram in either direction.",
+    "No therapeutic blood level is given."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Late-pregnancy SSRI exposure may raise the risk of persistent pulmonary hypertension of the newborn (baseline 1 to 2 per 1,000). Postpartum haemorrhage risk is under 2-fold.",
+   "lactation": "Infant receives about 3.9% of the weight-adjusted maternal dose (8 mothers).",
+   "renal": "No adjustment for mild or moderate impairment. Not studied below creatinine clearance 20 mL/min.",
+   "hepatic": "**10 mg a day.**",
+   "elderly": "**10 mg a day.** Half-life about 50% longer at 65 and over.",
+   "pediatric": "Depression from age 12; anxiety from age 7. Not approved younger."
+  },
+  "effects": {
+   "common": [
+    "Nausea (15% vs 7% in depression; 18% vs 8% in anxiety)",
+    "Ejaculation disorder (9% vs under 1% in depression; 14% vs 2% in anxiety)",
+    "Insomnia (9% vs 4% in depression)",
+    "Increased sweating, fatigue, somnolence, decreased libido, anorgasmia",
+    "Stopped for adverse effects: 6% vs 2% (depression), 8% vs 4% (anxiety)"
+   ],
+   "serious": [
+    "Serotonin syndrome; discontinuation syndrome",
+    "Mania or hypomania (0.1%)",
+    "Seizures; abnormal bleeding",
+    "Low sodium (below 110 mmol/L reported)",
+    "Angle-closure glaucoma",
+    "Dose-related QTc rise: 4.5 ms at 10 mg, 10.7 ms at 30 mg",
+    "Cognitive and motor impairment; sexual dysfunction"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "L",
+   "sexual": "M",
+   "ach": "N",
+   "ortho": "N",
+   "qtc": "L",
+   "overdose": "L",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Suicidality, especially early and after dose changes",
+   "INR when given with warfarin",
+   "Sodium in older patients",
+   "Screen for bipolar disorder before starting",
+   "The label names no routine laboratory tests"
+  ],
+  "interactions": [
+   "**Contraindicated**: MAOIs (including within 14 days), linezolid or IV methylene blue started, pimozide.",
+   "Other serotonergic drugs raise serotonin-syndrome risk; combining with other SSRIs or SNRIs is not recommended.",
+   "NSAIDs, aspirin and warfarin raise bleeding risk; monitor INR.",
+   "Carbamazepine may raise escitalopram clearance.",
+   "Escitalopram 20 mg raised desipramine peak about 40% and AUC about 100% (CYP2D6 substrate)."
+  ],
+  "pk": {
+   "half": "27 to 32 hours",
+   "notes": [
+    "Peak about 5 hours; protein binding about 56%. Steady state in about 1 week with 2.2 to 2.5 times accumulation.",
+    "Oral clearance 600 mL/min, about 7% renal. Main metabolite S-DCT reaches about one third of parent level.",
+    "Exposure at 30 mg is similar to that of CYP2C19 poor metabolisers on 20 mg."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Lexapro prescribing information (FDA label PDF), revised 10/2023",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/021365s041lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE CG159: social anxiety disorder recommendations",
+    "url": "https://www.nice.org.uk/guidance/cg159/chapter/Recommendations",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE CG113: generalised anxiety disorder and panic disorder guidance",
+    "url": "https://www.nice.org.uk/guidance/cg113/chapter/1-Guidance",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cipralex (escitalopram) SmPC, emc (Lundbeck, text of 05/2025)",
+    "url": "https://www.medicines.org.uk/emc/product/4307/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "CPIC 2023 guideline: CYP2D6, CYP2C19 and serotonin reuptake inhibitors",
+    "url": "https://files.cpicpgx.org/data/guideline/publication/serotonin_reuptake_inhibitor_antidepressants/2023/37032427.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "esketamine",
+  "name": "Esketamine",
+  "cls": "antidepressants",
+  "group": "rapid",
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
+  "brands": {
+   "us": [
+    "Spravato"
+   ],
+   "ph": [
+    "Spravato"
+   ]
+  },
+  "summary": "Nasal spray for treatment-resistant depression and depression with acute suicidal thoughts. Given only in a certified setting with at least 2 hours of observation after each dose (REMS).",
+  "mechanism": "S-enantiomer of ketamine, an NMDA receptor antagonist that acts as a rapid-acting antidepressant. Converted to noresketamine mainly by **CYP2B6 and CYP3A4** (minor CYP2C9 and CYP2C19).",
+  "ind": [
+   "trd",
+   "suicidal"
+  ],
+  "indications": {
+   "approved": [
+    "Treatment-resistant depression, adults: alone or with an oral antidepressant (monotherapy approved January 2025)",
+    "Depression with acute suicidal ideation or behaviour, adults: with an oral antidepressant"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Sedation, dissociation and respiratory depression after each dose; monitor for at least 2 hours.",
+   "Abuse and misuse risk (Schedule III).",
+   "Suicidal thoughts and behaviour in patients 24 and younger.",
+   "**Available only through the Spravato REMS programme.**"
+  ],
+  "forms": "Single-use nasal spray device delivering 28 mg esketamine in two sprays (one per nostril); the Philippine label lists 32.3 mg esketamine hydrochloride. 56 mg = 2 devices, 84 mg = 3 devices",
+  "dose": {
+   "start": "Treatment-resistant depression: 56 mg or 84 mg twice a week in weeks 1 to 4. Suicidal ideation: 84 mg twice a week for 4 weeks",
+   "titration": "Treatment-resistant depression: weeks 5 to 8 once a week; week 9 onward every 2 weeks or once a week. Suicidal ideation: may lower to 56 mg for tolerability; use beyond 4 weeks was not systematically studied",
+   "range": "56 to 84 mg per session",
+   "max": "84 mg per session",
+   "notes": [
+    "**Check blood pressure before each dose**, again about 40 minutes after, and observe for **at least 2 hours** with pulse oximetry. Discharge only when clinically stable and blood pressure is falling.",
+    "If baseline pressure is raised (for example above 140 systolic or 90 diastolic), weigh the risk of a further rise.",
+    "No food for 2 hours before and no liquids for 30 minutes before. Nasal corticosteroid or decongestant at least 1 hour before. Do not prime the device; rest 5 minutes between devices.",
+    "Patient needs a driver home and must not drive until the next day after restful sleep.",
+    "UK label: start at 28 mg on day 1 in patients 65 and older, then raise in 28 mg steps.",
+    "In the 4-week monotherapy study, the MADRS difference from placebo at day 28 was -5.1 at 56 mg and -6.8 at 84 mg."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Not recommended; may cause fetal harm. A pregnancy registry exists.",
+   "lactation": "Breastfeeding is not recommended.",
+   "renal": "No data in dialysis patients.",
+   "hepatic": "Moderate impairment raises AUC and half-life. **Not recommended in severe impairment (Child-Pugh C).**",
+   "elderly": "12% of short-term trial patients were 65 or older; peak and AUC are higher.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "Dissociation (41% vs 9% in treatment-resistant depression; 48% vs 13% with suicidal ideation)",
+    "Dizziness (29% vs 8%; 45% vs 15%)",
+    "Nausea (28% vs 9%; 27% vs 14%)",
+    "Vertigo (23% vs 3%)",
+    "Stopped for adverse effects: 4.6% vs 1.4% (resistant depression, under 65); 6.2% vs 3.6% (suicidal ideation)"
+   ],
+   "serious": [
+    "**Sedation, dissociation, respiratory depression**",
+    "Abuse and misuse",
+    "Blood pressure rise",
+    "Cognitive impairment; impaired driving",
+    "Ulcerative or interstitial cystitis",
+    "Embryo-fetal toxicity",
+    "Suicidal thoughts in adolescents and young adults"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "weight": "N",
+   "sexual": "N",
+   "ach": "N",
+   "ortho": "N",
+   "qtc": "N",
+   "overdose": "L",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Blood pressure before the dose, at about 40 minutes and through the observation period",
+   "Sedation, dissociation and respiratory status for at least 2 hours, with pulse oximetry",
+   "Screen for abuse and misuse risk before and during treatment",
+   "Suicidality",
+   "Bladder symptoms (cystitis)"
+  ],
+  "interactions": [
+   "**CNS depressants** (benzodiazepines, opioids, alcohol): additive sedation.",
+   "**Psychostimulants and MAOIs** may raise blood pressure.",
+   "No CYP-based dose adjustments were identified.",
+   "**Contraindicated** in aneurysmal vascular disease, arteriovenous malformation, history of intracerebral haemorrhage, or hypersensitivity to esketamine or ketamine."
+  ],
+  "pk": {
+   "half": "7 to 12 hours (esketamine); about 8 hours (noresketamine)",
+   "notes": [
+    "Bioavailability about 48%; peak 20 to 40 minutes after the last spray.",
+    "Protein binding 43 to 45%; volume of distribution 709 L; under 1% unchanged in urine.",
+    "No accumulation with twice-weekly dosing. No clinically relevant QT prolongation in a thorough QT study (60 subjects).",
+    "Body weight (39 to 170 kg) and sex made no significant difference."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Monotherapy approved for treatment-resistant depression",
+    "text": "In January 2025 the FDA approved Spravato as a single treatment for adults with major depression who have not responded to at least 2 oral antidepressants. In the 4-week study, remission (MADRS 12 or below) at week 4 was 22.5% vs 7.6% on placebo.",
+    "source": "https://www.jnj.com/innovativemedicine/us/news-center/neuroscience/spravato-esketamine-approved-in-the-u-s-as-the-first-and-only-monotherapy-for-adults-with-treatment-resistant-depression"
+   },
+   {
+    "year": "2026",
+    "title": "REMS administrative updates",
+    "text": "In April 2026 Spanish translations of REMS materials were added, and in June 2026 the REMS website workflows were updated. The 2-hour monitoring requirement is unchanged.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211243Orig1s029ltr.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Spravato prescribing information (Janssen), revised 3/2026, via Drugs.com",
+    "url": "https://www.drugs.com/pro/spravato.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Spravato Medication Guide (FDA label PDF), revised 09/2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211243s026lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval letter S-028 (REMS), 13 April 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211243Orig1s028ltr.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval letter S-029 (REMS), 24 June 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211243Orig1s029ltr.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Janssen press release, 21 January 2025: Spravato approved as monotherapy",
+    "url": "https://www.jnj.com/innovativemedicine/us/news-center/neuroscience/spravato-esketamine-approved-in-the-u-s-as-the-first-and-only-monotherapy-for-adults-with-treatment-resistant-depression",
+    "date": "2026-12"
+   },
+   {
+    "label": "Spravato SmPC (UK, Janssen-Cilag), revised 18 July 2025",
+    "url": "https://www.medicines.org.uk/emc/medicine/37360/spc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Spravato Philippine FDA prescribing information, DR-XY47611, revision 02 Aug 2022",
+    "url": "https://verification.fda.gov.ph/files/DR-XY47611_PI_01.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "fluoxetine",
+  "name": "Fluoxetine",
+  "cls": "antidepressants",
+  "group": "ssri",
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
+  "brands": {
+   "us": [
+    "Prozac",
+    "Symbyax (with olanzapine)"
+   ],
+   "ph": []
+  },
+  "summary": "SSRI with a very long half-life that self-tapers on stopping, and a strong CYP2D6 inhibitor. Approved for depression, OCD, bulimia and panic; also used with olanzapine for bipolar depression.",
+  "mechanism": "Selective serotonin reuptake inhibitor. A CYP2D6 substrate and **strong CYP2D6 inhibitor**. The active metabolite norfluoxetine lasts days, so levels change slowly after any dose change.",
+  "ind": [
+   "mdd",
+   "ocd",
+   "bulimia",
+   "panic",
+   "trd"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder: adults and children 8 to 18",
+    "Obsessive-compulsive disorder: adults and children 7 to 17",
+    "Bulimia nervosa, moderate to severe: adults",
+    "Panic disorder with or without agoraphobia: adults",
+    "With olanzapine: depressive episodes of bipolar I disorder (adults and ages 10 to 17)",
+    "With olanzapine: treatment-resistant depression (adults)",
+    "Not established under 8 for depression or under 7 for OCD"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Suicidal thoughts and behaviour in children, adolescents and young adults; no increase after age 24, and a reduction at 65 and over.",
+   "With olanzapine (Symbyax): increased mortality in elderly patients with dementia-related psychosis."
+  ],
+  "forms": "Capsules (Pulvules) 10, 20, 40 mg. Generic tablet 60 mg only. Prozac Weekly 90 mg delayed-release capsule (discontinued in the US). Symbyax capsules olanzapine/fluoxetine 3/25, 6/25, 6/50, 12/50 mg",
+  "dose": {
+   "start": "Depression, adults: 20 mg each morning. OCD, adults: 20 mg. Panic: 10 mg. Bulimia: 60 mg each morning. Children with depression: 10 or 20 mg",
+   "titration": "Panic: raise to 20 mg after 1 week. Depression in children: after 1 week at 10 mg, raise to 20 mg. OCD in adolescents and heavier children: 10 mg, then 20 mg after 2 weeks",
+   "range": "Depression 20 to 80 mg; OCD 20 to 60 mg (lower-weight children 20 to 30 mg); bulimia 60 mg",
+   "max": "**80 mg a day** for depression and OCD. Doses above 60 mg a day were not studied for bulimia or evaluated for panic",
+   "notes": [
+    "Full effect in depression may take at least 4 weeks; in OCD up to 5 weeks.",
+    "**Use a lower or less frequent dose** in older adults, hepatic impairment, or with concurrent illness or many drugs. No routine renal reduction.",
+    "The 60 mg tablet cannot give 10 or 20 mg doses; use another product for those.",
+    "With olanzapine, adult bipolar depression: olanzapine 5 mg with fluoxetine 20 mg in the evening (fluoxetine range 20 to 50 mg). Treatment-resistant depression: fluoxetine 20 to 50 mg, olanzapine 5 to 20 mg. Symbyax starts at 6/25 in the evening, maximum 12/50.",
+    "Stopping: reduce gradually; the long half-life gives some self-taper.",
+    "**MAOI gap**: at least 14 days after an MAOI before fluoxetine, and **at least 5 weeks** after stopping fluoxetine before an MAOI.",
+    "Linezolid or IV methylene blue: monitor for 5 weeks or until 24 hours after the last dose of the other drug, whichever comes first.",
+    "Levels on 40 mg a day for 30 days: fluoxetine 91 to 302 ng/mL, norfluoxetine 72 to 258 ng/mL. No therapeutic range is stated."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Late-pregnancy SSRI exposure may raise the risk of persistent pulmonary hypertension of the newborn. Use in the month before delivery may raise the risk of postpartum haemorrhage (less than 2-fold).",
+   "lactation": "Fluoxetine was found in 30% and norfluoxetine in 85% of nursing infants' blood samples.",
+   "renal": "No routine reduction. In 12 dialysis patients on 20 mg for 2 months, levels were comparable to those with normal function.",
+   "hepatic": "**Lower or less frequent dosing.** In cirrhosis, fluoxetine half-life was 7.6 days (vs 2 to 3) and norfluoxetine 12 days (vs 7 to 9).",
+   "elderly": "Use lower or less frequent doses. Risk of low sodium. In 260 older patients on 20 mg for 6 weeks, combined fluoxetine and norfluoxetine averaged 209 ng/mL.",
+   "pediatric": "Depression from 8 and OCD from 7. **Monitor height and weight.** At 20 mg a day, steady-state fluoxetine was 171 ng/mL in children and 86 ng/mL in adolescents; steady state takes 3 to 4 weeks."
+  },
+  "effects": {
+   "common": [
+    "Nausea (21% vs 9% in depression)",
+    "Other reactions at least 5% and twice placebo in one or more indications; see the label tables",
+    "Anxiety or insomnia early on",
+    "Altered appetite and weight; sexual dysfunction"
+   ],
+   "serious": [
+    "Serotonin syndrome",
+    "Allergic reactions and rash",
+    "Mania or hypomania; seizures",
+    "**Abnormal bleeding**, from bruising and nosebleeds to life-threatening haemorrhage; higher with NSAIDs, aspirin or anticoagulants",
+    "Angle-closure glaucoma",
+    "Low sodium",
+    "QT prolongation",
+    "Discontinuation symptoms (milder than with short half-life SSRIs because of the long half-life)"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "L",
+   "sexual": "M",
+   "ach": "N",
+   "ortho": "N",
+   "qtc": "L",
+   "overdose": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Suicidality, especially early and after dose changes",
+   "Screen for bipolar disorder before starting",
+   "Weight and appetite; height and weight in children",
+   "Sodium in older patients",
+   "QT risk factors (the label warns of QT prolongation)",
+   "With olanzapine: follow the olanzapine metabolic monitoring",
+   "Bleeding with NSAIDs, aspirin or anticoagulants; INR with warfarin when starting or stopping fluoxetine"
+  ],
+  "interactions": [
+   "**Contraindicated**: MAOIs (within 5 weeks of stopping fluoxetine, or fluoxetine within 14 days of an MAOI), linezolid or IV methylene blue started, **pimozide**, **thioridazine**.",
+   "**NSAIDs, aspirin, warfarin and other anticoagulants:** higher bleeding risk, especially upper GI. On warfarin, monitor closely when fluoxetine is started or stopped.",
+   "**Strong CYP2D6 inhibitor**: tricyclic levels (imipramine, desipramine) rise 2 to 10 times and stay raised for 3 weeks or more after stopping. For narrow-margin CYP2D6 drugs, start at the low end if fluoxetine is current or was taken in the past 5 weeks.",
+   "**Tamoxifen:** strong CYP2D6 inhibitors such as fluoxetine and paroxetine lower endoxifen, an active metabolite of tamoxifen (in CYP2D6 normal metabolisers, about 9 against 31 ng/mL on the tamoxifen label, which calls the clinical importance not well established). The fluoxetine label does not mention tamoxifen. In a study of 2,430 women, more breast cancer deaths were seen with paroxetine and not with fluoxetine (only 253 took fluoxetine), but its authors say this is not evidence that fluoxetine is safe with tamoxifen.",
+   "Raises haloperidol, clozapine, phenytoin and carbamazepine levels. Olanzapine peak rose about 16%.",
+   "CYP2D6 inhibitors raise fluoxetine levels."
+  ],
+  "pk": {
+   "half": "Fluoxetine 1 to 3 days (acute), 4 to 6 days (chronic); norfluoxetine 4 to 16 days",
+   "notes": [
+    "Peak 6 to 8 hours; protein binding about 94.5%.",
+    "Dose changes take several weeks to show in blood levels.",
+    "About 7% of people are CYP2D6 poor metabolisers."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Prozac label revised",
+    "text": "The Prozac label was revised in August 2023, with changes to warnings 5.2 (serotonin syndrome) and 5.7 (bleeding). A generic 60 mg tablet label followed in February 2024.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Fluoxetine tablets 60 mg label, DailyMed, revised 2/2024",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7ba9184-7dad-4f82-a947-bb2cc6b760ce",
+    "date": "2026-12"
+   },
+   {
+    "label": "Prozac Weekly prescribing information, Drugs.com, revised 3/2017",
+    "url": "https://www.drugs.com/pro/prozac-weekly.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Symbyax prescribing information (FDA label PDF), revised 9/2021",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/021520s054lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Soltamox (tamoxifen) label, DailyMed, revised 11/2021",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02&type=pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Kelly 2010: SSRIs and breast cancer death in women on tamoxifen (BMJ)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817754",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "fluvoxamine",
+  "name": "Fluvoxamine",
+  "cls": "antidepressants",
+  "group": "ssri",
+  "status": "reviewed",
+  "reviewed": "2026-12-23",
+  "brands": {
+   "us": [
+    "Generic tablets and extended-release capsules (Luvox CR discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "SSRI approved only for OCD in the US, and the most interaction-heavy SSRI: it blocks several CYP enzymes, so tizanidine, thioridazine, alosetron, pimozide and ramelteon are off-limits.",
+  "mechanism": "Selective serotonin reuptake inhibitor, cleared by hepatic oxidation (partly CYP2D6). It **inhibits CYP1A2, CYP2C9, CYP3A4 and CYP2C19** and weakly CYP2D6, which drives its many interactions.",
+  "ind": [
+   "ocd",
+   "social"
+  ],
+  "indications": {
+   "approved": [
+    "Obsessive-compulsive disorder, tablets: adults and children 8 to 17",
+    "Obsessive-compulsive disorder, extended-release capsules: adults (not studied in children)"
+   ],
+   "other": [
+    "Social anxiety disorder: NICE CG159 offers fluvoxamine if escitalopram or sertraline fail; it lacked UK marketing authorisation at the time.",
+    "OCD in children under 8: off-label use in the UK, covered in NICE CG31."
+   ]
+  },
+  "boxed": [
+   "Suicidal thoughts and behaviour in children, adolescents and young adults. The tablets are not approved in children except for OCD."
+  ],
+  "forms": "Tablets 25, 50, 100 mg. Extended-release capsules 100, 150 mg (do not crush or chew)",
+  "dose": {
+   "start": "Adults: 50 mg at bedtime (tablets) or 100 mg at bedtime (extended-release). Children 8 to 17: 25 mg at bedtime",
+   "titration": "Tablets, adults: add 50 mg every 4 to 7 days. Children: add 25 mg every 4 to 7 days. Extended-release: add 50 mg weekly",
+   "range": "Adults 100 to 300 mg a day; children 50 to 200 mg a day",
+   "max": "**300 mg a day** in adults and adolescents; **200 mg a day** in children up to age 11 (tablets)",
+   "notes": [
+    "Tablet doses above 100 mg in adults (above 50 mg in children) are split, with the larger dose at bedtime. Girls may respond to lower doses.",
+    "Older adults and hepatic impairment: lower start and slower titration.",
+    "Taper gradually; if symptoms are intolerable, resume the previous dose and taper more slowly.",
+    "Wait at least 14 days between an MAOI and fluvoxamine in either direction.",
+    "Linezolid or IV methylene blue: monitor for 2 weeks or until 24 hours after the last dose of the other drug, whichever comes first.",
+    "Reassess the need for treatment periodically."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Late-pregnancy exposure may raise the risk of persistent pulmonary hypertension of the newborn (baseline 1 to 2 per 1,000). Registry: 1-844-405-6185.",
+   "lactation": "Milk levels reached 425 ng/mL at 25 to 300 mg a day. Monitor the infant.",
+   "renal": "No accumulation at creatinine clearance 5 to 45 mL/min.",
+   "hepatic": "Clearance about 30% lower (cross-study comparison). Use a lower start and slower titration.",
+   "elderly": "Clearance about 50% lower; risk of low sodium. Start low.",
+   "pediatric": "OCD from age 8 (tablets). **Monitor growth.** Levels in children 6 to 11 are 2 to 3 times those in adolescents. Female ER exposure is about 60% higher than male."
+  },
+  "effects": {
+   "common": [
+    "Nausea (40% vs 14% placebo)",
+    "Somnolence (22% vs 8%); insomnia (21% vs 10%)",
+    "Asthenia 14% vs 6%; nervousness 12% vs 5%; dyspepsia 10% vs 5%",
+    "Abnormal ejaculation (8% vs 1%); sweating 7% vs 3%",
+    "Anorexia, tremor, vomiting",
+    "22% of 1,087 patients stopped tablets for adverse effects; 19% on extended-release in the OCD trial"
+   ],
+   "serious": [
+    "Serotonin syndrome",
+    "Angle-closure glaucoma",
+    "Discontinuation syndrome",
+    "Abnormal bleeding; mania; seizures",
+    "Low sodium",
+    "Sexual dysfunction"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "weight": "N",
+   "sexual": "M",
+   "ach": "N",
+   "ortho": "N",
+   "qtc": "N",
+   "overdose": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Suicidality, especially early and after dose changes",
+   "Sodium, particularly in older patients",
+   "Growth in children",
+   "INR or prothrombin time with warfarin",
+   "Heart rate with beta-blockers or diltiazem (bradycardia)",
+   "No routine laboratory tests identified in the label"
+  ],
+  "interactions": [
+   "**Contraindicated (tablets)**: tizanidine (peak about 12 times, AUC about 33 times), thioridazine, alosetron (AUC about 6 times), pimozide; MAOIs in either direction; linezolid or IV methylene blue started.",
+   "**Ramelteon: contraindicated (ER label) / should not be used (tablet label).** Ramelteon AUC rose about 190 times and peak about 70 times.",
+   "Alprazolam exposure doubles: start at half the usual dose or less. Diazepam clearance falls 65%: not advisable. Theophylline clearance falls to a third: use one-third of the usual dose.",
+   "Warfarin levels rose 98% with longer prothrombin time. Propranolol trough levels rose about 5 times. Tacrine peak rose 5 times.",
+   "Tricyclics, carbamazepine, clozapine, lithium and methadone are also affected. No effect on digoxin or atenolol.",
+   "Smokers clear fluvoxamine about 25% faster."
+  ],
+  "pk": {
+   "half": "About 15.6 hours at steady state on 100 mg (longer in older adults)",
+   "notes": [
+    "Tablets: peak 3 to 8 hours; bioavailability 53%; protein binding about 80%. Not linear: peak 88, 283 and 546 ng/mL at 100, 200 and 300 mg a day.",
+    "About 2% unchanged in urine; about 94% of a radiolabelled dose recovered in urine by 71 hours.",
+    "Extended-release: peak 38% lower than tablets, relative bioavailability 84%."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Luvox CR discontinued; generic ER capsules",
+    "text": "Luvox CR 100 and 150 mg is marked discontinued, and a generic fluvoxamine extended-release capsule is on the market (label 2026).",
+    "source": "https://www.drugs.com/availability/generic-luvox-cr.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fluvoxamine maleate tablets prescribing information (FDA label PDF), revised 8/2023",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021519s026lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Fluvoxamine extended-release capsules prescribing information, Drugs.com, revised 2026",
+    "url": "https://www.drugs.com/pro/fluvoxamine-er-capsules.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Luvox CR availability, Drugs.com",
+    "url": "https://www.drugs.com/availability/generic-luvox-cr.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE CG159: social anxiety disorder recommendations",
+    "url": "https://www.nice.org.uk/guidance/cg159/chapter/Recommendations",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE CG31: OCD and body dysmorphic disorder recommendations",
+    "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+    "date": "2026-12"
+   }
+  ]
+ }
 ]
