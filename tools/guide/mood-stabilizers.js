@@ -253,7 +253,8 @@ parts:[
    ['[[^zonisamide]]','Moderate','A **sulfonamide**: contraindicated in sulfonamide allergy'],
    ['[[^levetiracetam]], [[valproate]], [[eslicarbazepine]], [[gabapentin]]','Low','DRESS is still on their warnings']],'',true),
   p('**When?** Usually in the first weeks. With carbamazepine, CPIC gives about 4 to 28 days for SJS and TEN, and usually within 3 months.'),
-  p('**Genes.** **HLA-B*1502** predicts SJS and TEN from carbamazepine and oxcarbazepine, and less strongly from phenytoin. The US carbamazepine label says to test people of at-risk ancestry **before the first dose**: more than 15% carry it in Hong Kong, Thailand, Malaysia and **parts of the Philippines**. **HLA-A*3101**, seen in European, Japanese and Korean people among others, goes with DRESS and other carbamazepine reactions.'),
+  p('**Genes.** **HLA-B*1502** predicts SJS and TEN from carbamazepine and oxcarbazepine, and less strongly from phenytoin. The US carbamazepine label says to test people of at-risk ancestry **before the first dose**: more than 15% carry it in Hong Kong, Thailand, Malaysia and **parts of the Philippines**.'),
+  p('**HLA-A*3101**, seen in European, Japanese and Korean people among others, goes with DRESS and other carbamazepine reactions.'),
   li(['A negative test does not make rash impossible. Keep watching.','HLA-B*1502 does not predict DRESS or a simple rash.','After a severe reaction to one aromatic anticonvulsant (the carbamazepine family, phenytoin and lamotrigine are examples), CPIC advises avoiding the others.','More than 3 months of steady, unbroken carbamazepine with no skin reaction: the risk is very low, though not zero, whatever the gene says.'],'Four traps'),
   call('exam','Filipino patient, carbamazepine planned: **test HLA-B*1502 first. Positive means do not start it**, unless the benefit clearly outweighs the risk.')],['mscpic','msscar','msmedscar','mslamlabel'],['carbamazepine','lamotrigine','phenytoin','oxcarbazepine','zonisamide','levetiracetam','valproate','eslicarbazepine','gabapentin']),
  S('lam-dose','Lamotrigine: the titration and what changes it',[
@@ -469,7 +470,7 @@ parts:[
    ['Schizophrenia','Not a treatment. Low-quality evidence only, as an add-on'],
    ['Weight and binge eating','[[^topiramate]] and [[zonisamide]] can lower weight. Off-label, with a cost in thinking and mood'],
    ['Pain','[[^gabapentin]] and [[pregabalin]] for nerve pain, [[carbamazepine]] for trigeminal neuralgia'],
-   ['Migraine','[[^topiramate]] and [[valproate]] (divalproex) for prevention. **Neither for migraine in pregnancy.** Valproate is also contraindicated without effective contraception; in the UK topiramate needs a pregnancy prevention programme']],'',true),
+   ['Migraine','[[^topiramate]] and [[valproate]] for prevention. **Neither for migraine in pregnancy.** Valproate is also contraindicated without effective contraception; in the UK topiramate needs a pregnancy prevention programme']],'',true),
   call('key','Off-label use needs a reason, a goal and a stop date. Write all three in the notes.')],['msng222','msagg','mslisch','msvpsch','msmhratop'],['lithium','lamotrigine','valproate','carbamazepine','oxcarbazepine','phenytoin','gabapentin','topiramate','pregabalin','tiagabine','zonisamide']),
  S('stopping','Stopping',[
   p('Two different dangers follow a sudden stop. The **illness** can come back, and the **brain** can react to the missing drug. Stopping an anticonvulsant can bring seizures, and this has happened in people treated for bipolar disorder.'),
