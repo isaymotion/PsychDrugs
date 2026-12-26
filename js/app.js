@@ -194,6 +194,15 @@
   setTopVar();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(setTopVar);
 
+  /* ===== Section list on the study guides: beside the text, or a drop-down (Aa panel) ===== */
+  function applySecNav() { if (store.get('secNav', 'side') === 'bar') document.documentElement.setAttribute('data-secnav', 'bar'); else document.documentElement.removeAttribute('data-secnav'); }
+  function secNavSeg() {
+    if (!window.PDGuide || !PDGuide.list().length || !window.matchMedia || !window.matchMedia(PDGuide.wide).matches) return '';
+    var v = store.get('secNav', 'side');
+    return '<p class="text-size-panel__title">' + esc(t('secnav.title')) + '</p><div class="seg">' + ['side', 'bar'].map(function (k) { return '<label><input type="radio" name="secNav" value="' + k + '"' + (v === k ? ' checked' : '') + '><span>' + esc(t('secnav.' + k)) + '</span></label>'; }).join('') + '</div>';
+  }
+  applySecNav();
+
   /* ===== Text size (Aa panel) ===== */
   var TEXT_SIZES = [['90', 'textsize.smaller'], ['100', 'textsize.default'], ['112.5', 'textsize.larger'], ['125', 'textsize.largest']];   // [value, strings key]
   function syncSizeRadios(v) {   // the text-size segment on the About page
@@ -222,7 +231,7 @@
       }).join('') + '</div>' +
         '<p class="text-size-panel__title">' + esc(t('theme.title')) + '</p><div class="seg">' + ['auto', 'light', 'dark'].map(function (m) {
         return '<label><input type="radio" name="panelTheme" value="' + m + '"' + (th === m ? ' checked' : '') + '><span>' + esc(t('theme.' + m)) + '</span></label>';
-      }).join('') + '</div>' + (window.Skins ? Skins.pickerHTML(t('skin.title')) : '');
+      }).join('') + '</div>' + secNavSeg() + (window.Skins ? Skins.pickerHTML(t('skin.title')) : '');
     }
     function open() { build(); panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); var f = panel.querySelector('input:checked'); if (f) f.focus(); }
     function close() { if (panel.hidden) return; panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
@@ -232,6 +241,7 @@
     panel.addEventListener('change', function (e) {
       if (e.target.name === 'skin' && window.Skins) Skins.set(e.target.value);
       if (e.target.name === 'panelTheme') setTheme(e.target.value);
+      if (e.target.name === 'secNav') { if (e.target.value === 'bar') store.set('secNav', 'bar'); else store.del('secNav'); applySecNav(); }
       if (e.target.name === 'textSize') { store.set('textSize', e.target.value); applyTextSize(e.target.value); syncSizeRadios(e.target.value); }
     });
     document.addEventListener('click', function (e) { if (!panel.hidden && !panel.contains(e.target) && e.target !== btn && !btn.contains(e.target)) close(); });

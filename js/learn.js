@@ -214,6 +214,7 @@
       var tk = Object.keys(topics);
       if (tk.length) h += '<div>' + label('My weak spots') + '<div class="lrchips">' + tk.slice(0, 8).map(function (t) { return '<button type="button" class="filter" data-act="weak" data-topic="' + esc(t) + '">' + esc(t) + (topics[t] > 1 ? ' <small>' + topics[t] + '</small>' : '') + '</button>'; }).join('') + '</div></div>';
     }
+    if (GU) { var gl = GU.list().filter(function (id) { return CLS[id]; }); if (gl.length) h += label('Study guides') + gl.map(guideRow).join(''); }
     h += label('By class') + cl.map(function (id) { var e = essState(id); return '<a class="lrprog" href="#/learn/class/' + esc(id) + '"><span class="lrrow__t">' + esc(CLS[id].label) + draftTag(L.classes[id]) + '</span><span class="lrrow__s">' + esc(e.text) + '</span>' + bar(e.pct) + '</a>'; }).join('');
     var restC = []; D.classes.forEach(function (c) {
       if (L.classes[c.id]) return;
@@ -250,12 +251,14 @@
     return (src.depots || []).filter(function (x) { return BY[x.drug]; }).length + ' depots';
   }
   function hasTool(cls, k) { var s = L.classes[cls]; return k === 'family' || k === 'grid' || (k === 'receptors' && (s.receptors || []).length) || (k === 'depots' && (s.depots || []).length) || k === 'names' || k === 'exam' || k === 'notes' || (k === 'sheet' && window.PDLib) || (['monitoring', 'interactions', 'cases', 'mnemonics'].indexOf(k) >= 0 && s[k]); }
+  var GU = window.PDGuide;
+  function guideRow(cls) { return '<a class="lrprog" href="#/learn/class/' + esc(cls) + '/guide"><span class="lrrow__t">' + esc(GU.label(cls)) + ' study guide' + (GU.draft(cls) ? ' <span class="lrtag lrtag--draft">Draft</span>' : '') + '</span><span class="lrrow__s">' + esc(GU.sub(cls)) + '</span>' + bar(GU.pct(cls)) + '</a>'; }
   function viewClass(cls) {
     var src = L.classes[cls], e = essState(cls), base = '#/learn/class/' + esc(cls);
     return '<div class="wrap page lr">' + head(CLS[cls].label, '', '#/learn', 'Learn', src) +
       '<section class="lrcard lrcard--start"><div class="lrsplit"><h2>Essentials</h2><span class="lrrow__s">' + (e.step > 5 ? 'Done' : 'Step ' + e.step + ' of 5') + '</span></div><p>' + esc(e.text) + '</p>' + bar(e.pct) +
       '<a class="btn btn--solid" href="' + base + '/essentials">' + esc(e.go) + '</a></section>' +
-      label('Study this class') + '<div class="lrtiles">' + TOOLS.filter(function (t) { return hasTool(cls, t[0]); }).map(function (t) {
+      (GU && GU.has(cls) ? label('Read it') + guideRow(cls) : '') + label('Study this class') + '<div class="lrtiles">' + TOOLS.filter(function (t) { return hasTool(cls, t[0]); }).map(function (t) {
         return '<a class="lrtile" href="' + (t[0] === 'notes' ? '#/learn/notes/cls:' + esc(cls) : t[0] === 'sheet' ? '#/library/cheat/' + esc(baseId(cls)) : base + '/' + t[0]) + '">' + tico(t[2]) + '<span class="lrrow__b"><span class="lrtile__t">' + t[1] + (src[t[0]] && src[t[0]].status ? draftTag(src[t[0]]) : '') + '</span><span class="lrtile__s">' + esc(toolSub(cls, t[0])) + '</span></span></a>';
       }).join('') + SOON.map(function (t) { return '<div class="lrtile lrtile--soon">' + tico('clock') + '<span class="lrrow__b"><span class="lrtile__t">' + t + '</span><span class="lrtile__s">Coming</span></span></div>'; }).join('') + '</div>' +
       '<p class="dnote"><a href="#/drugs/deck/cls-' + esc(baseId(cls)) + '">Drug deck for ' + (CLS[cls].base ? 'all ' + esc(among(cls)) : 'this class') + '</a></p></div>';
@@ -655,6 +658,7 @@
       if (!L.classes[a[1]] || !CLS[a[1]]) return missing();
       var t = a[2] || '';
       if (!t) return viewClass(a[1]);
+      if (t === 'guide') { if (!GU || !GU.has(a[1])) return missing(); var gh = GU.html(a[1]); T = GU.title(); return gh; }
       if (t === 'essentials') return viewEss(a[1], a[3], a[4]);
       if (t === 'grid') return viewGrid(a[1], a[3]);
       if (!hasTool(a[1], t)) return missing();
@@ -741,6 +745,7 @@
   }
   function after(a, again) {
     rerender = again || rerender;
+    if (a[0] === 'class' && a[2] === 'guide') { if (GU) GU.after(a[1], a[3]); return; }
     var root = document.querySelector('.lr'); if (!root) return;
     root.addEventListener('click', function (e) { act(e, a); });
     root.addEventListener('change', function (e) { act(e, a); });
@@ -755,6 +760,7 @@
       var out = [{ title: 'Learn', text: 'learn lessons class essentials side effects pre-test post-test quiz drill emergencies', href: '#/learn', kind: 'Page' }];
       Object.keys(L.classes).forEach(function (id) { if (CLS[id]) out.push({ title: CLS[id].label + ' essentials', text: (CLS[id].baseLabel ? CLS[id].baseLabel.toLowerCase() + ' ' : '') + 'lesson class comparison grid family map receptor depots must-know boxed warnings monitoring timeline interactions name drill mnemonics exam mode notes special groups kidney liver pregnancy ' + CLS[id].label, href: '#/learn/class/' + id, kind: 'Lesson' }); });
       Object.keys(L.effects).forEach(function (id) { out.push({ title: L.effects[id].title, text: 'side effect lesson ' + (L.effects[id].lead || ''), href: '#/learn/effect/' + id, kind: 'Lesson' }); });
+      if (GU) out = out.concat(GU.index());
       out.push({ title: 'My notes', text: 'my notes own cards mnemonic', href: '#/learn/notes', kind: 'Page' });
       return out;
     }

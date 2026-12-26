@@ -12,6 +12,7 @@
   function nm(id) { var d = D.drugs.filter(function (x) { return x.id === id; })[0]; return d ? d.name : id; }
   function link(id, low) { var n = nm(id); if (low) n = n.charAt(0).toLowerCase() + n.slice(1); return BY[id] ? '<a href="#/drugs/d/' + esc(id) + '">' + esc(n) + '</a>' : esc(n); }
   function fmt(s) { return V.fmt(s).replace(/\[\[(\^?)([a-z0-9-]+)\]\]/g, function (m, up, id) { return link(id, !up); }); }   // [[id]] = linked name, [[^id]] = with a capital
+  var fmt0 = fmt; fmt = function (s) { return fmt0(s).replace(/\[([^\[\]]+)\]\((#\/[^)\s]+)\)/g, '<a href="$2">$1</a>'); };
   function plain(s) { return String(s || '').replace(/\*\*?/g, '').replace(/\[\[\^?([a-z0-9-]+)\]\]/g, function (m, id) { return nm(id); }); }
   function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
   function save(o) { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} }

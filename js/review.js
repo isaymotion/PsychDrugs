@@ -75,6 +75,7 @@
       return { id: m.id, t: m.title + ': ' + m.phrase, raw: m, h: ul(m.letters.map(function (l) { return '<b>' + esc(l[0]) + '</b> ' + fmt(l[1]); })) + (m.note ? '<p>' + fmt(m.note) + '</p>' : '') + srcs(m.sources) + evidence(m.from, MN[m.id] || ['boxed', 'mechanism']) };
     }));
   });
+  if (window.PDGuide && PDGuide.review) PDGuide.review().forEach(function (g) { part(g.cls + '-guide', 'Study guides', g.label + ' study guide', g.status, '#/learn/class/' + g.cls + '/guide', 'Only the newly written text is shown. Tables and drug profiles taken from reviewed parts are left out. Is each section correct, and is anything important missing?', g.items); });
   var S = LB.status || {}, G = 'Library';
   part('monitoring', G, 'Monitoring checklists', S.monitoring, '#/library/monitoring', 'Start here in the Library: these are the numbers people may act on.', (LB.monitoring || []).map(function (m) {
     return { id: 'chk-' + m.id, t: m.name, raw: m, h: '<p>' + fmt(m.intro) + '</p>' + m.rows.map(function (r) { return '<h3>' + esc(r.p) + '</h3>' + dl([['Before starting', fmt(r.b || '')], ['Early', fmt(r.e || '')], ['Ongoing', fmt(r.o || '')], ['Act on', fmt(r.a || '')]]); }).join('') + (m.note ? '<p>' + fmt(m.note) + '</p>' : '') + evidence(m.from, ['monitoring', 'boxed']) };

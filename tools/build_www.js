@@ -27,6 +27,14 @@ if (release) {
     fs.writeFileSync(path.join(out, 'data', 'learn.js'), 'window.PD_LEARN = ' + JSON.stringify(L) + ';\n');
     console.log('Learn lessons shipped: ' + Object.keys(L.classes || {}).concat(Object.keys(L.effects || {})).join(', ') || 'none');
   }
+  // Study guides: only reviewed ones
+  var gp = path.join(root, 'data', 'guide.js');
+  if (fs.existsSync(gp)) {
+    require(gp); var GD = window.PD_GUIDE; Object.keys(GD.classes).forEach(function (k) { if (GD.classes[k].status !== 'reviewed') delete GD.classes[k]; });
+    if (!Object.keys(GD.classes).length) GD.src = {};
+    fs.writeFileSync(path.join(out, 'data', 'guide.js'), 'window.PD_GUIDE = ' + JSON.stringify(GD) + ';\n');
+    console.log('Study guides shipped: ' + (Object.keys(GD.classes).join(', ') || 'none yet'));
+  }
   // Library: parts still in draft are left out; the menu, search and pages follow what is there
   var bp = path.join(root, 'data', 'library.js');
   if (fs.existsSync(bp)) {
