@@ -1,0 +1,546 @@
+[
+ {
+  "id": "dextromethadone",
+  "name": "Dextromethadone (esmethadone)",
+  "kind": "trial",
+  "cls": "antidepressants",
+  "group": "rapid",
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "NMDA channel blocker, the mirror-image form of the opioid in methadone, studied for major depression. **Its phase 3 trials did not meet their main goal, and the first developer, Relmada, dropped it in 2025.**",
+  "mechanism": "Uncompetitive **NMDA receptor** blocker: it sits in the open channel, somewhat as ketamine does. It is the S-enantiomer of methadone and binds the mu-opioid receptor about 27 to 40 times more weakly than levomethadone.",
+  "ind": [],
+  "indications": {
+   "approved": [],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": []
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "",
+   "lactation": "",
+   "renal": "",
+   "hepatic": "",
+   "elderly": "",
+   "pediatric": ""
+  },
+  "effects": {
+   "common": [],
+   "serious": []
+  },
+  "profile": {},
+  "monitoring": [],
+  "interactions": [
+   "**CYP2D6 substrates:** it is a moderate inhibitor; dextromethorphan exposure rose 2.71-fold in a healthy-volunteer study",
+   "Strong CYP3A4 inhibition (tested with cobicistat) did not change its levels in a clinically important way"
+  ],
+  "pk": {
+   "half": "About 36 to 43 hours in healthy adults",
+   "notes": []
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Relmada ends the programme",
+    "text": "Relmada gave notice on 7 July 2025 that it was ending its licence. Rights went back to the two co-inventors, who licensed the drug to Levomecor on 22 July 2025 (Levomecor's account).",
+    "source": "Relmada SEC filing; Levomecor news"
+   },
+   {
+    "year": "2026",
+    "title": "New owner, no filing yet",
+    "text": "Levomecor says it is preparing for a US new drug application. No filing or new running trial was found.",
+    "source": "Levomecor news"
+   }
+  ],
+  "sources": [
+   {
+    "label": "RELIANCE I trial, J Clin Psychiatry (2024)",
+    "url": "https://psychiatrist.com/jcp/rct-esmethadone-in-major-depressive-disorder-with-inadequate-antidepressant-response",
+    "date": "2026-12"
+   },
+   {
+    "label": "12-month open-label study, J Clin Psychiatry (2025)",
+    "url": "https://psychiatrist.com/jcp/long-term-safety-efficacy-esmethadone-major-depressive-disorder-12-month-open-label-study",
+    "date": "2026-12"
+   },
+   {
+    "label": "Phase 2a trial, American Journal of Psychiatry (2022)",
+    "url": "https://psychiatryonline.org/doi/10.1176/appi.ajp.2021.21020197",
+    "date": "2026-12"
+   },
+   {
+    "label": "Abuse potential studies, Translational Psychiatry (2023), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10247777/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drug interaction studies of esmethadone",
+    "url": "https://d-nb.info/1319374441/34",
+    "date": "2026-12"
+   },
+   {
+    "label": "Esmethadone in kidney or liver impairment",
+    "url": "https://air.unimi.it/retrieve/db1f8956-2412-4e59-bbd3-87ae3c7a33ab/Pharmacokinetics,%20Tolerability,%20and%20Safety%20of%20Esmethadone%20in%20Subjects%20with%20Chronic%20Kidney%20Disease%20or%20Hepatic%20Impairment.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of esmethadone (company-sponsored)",
+    "url": "https://d-nb.info/1308970498/34",
+    "date": "2026-12"
+   },
+   {
+    "label": "RELIANCE III results, Relmada press release (2022)",
+    "url": "https://d1io3yog0oux5.cloudfront.net/_680d842bad9151998736361c59412a1f/relmada/news/2022-10-13_Relmada_Therapeutics_Announces_Top_line_Results_269.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "RELIANCE II and Relight stopped, Relmada (9 December 2024)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1553643/000121390024106646/ea022402601ex99-1_relmada.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "Data monitoring committee finding, Fierce Biotech (2024)",
+    "url": "https://www.fiercebiotech.com/biotech/relmada-halts-two-phase-3-trials-depression-drug-seeks-strategic-move-maximize-shareholder",
+    "date": "2026-12"
+   },
+   {
+    "label": "Licence termination, Relmada quarterly report (2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001553643/000121390026118916/ea0308305-10q_relmada.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "Levomecor news",
+    "url": "https://www.levomecor.com/news",
+    "date": "2026-12"
+   },
+   {
+    "label": "Withdrawn phase 3 study NCT06735079, trial listing",
+    "url": "https://ctv.veeva.com/study/a-study-to-evaluate-the-efficacy-and-safety-of-rel-1017-as-adjunctive-treatment-of-major-depressive",
+    "date": "2026-12"
+   }
+  ],
+  "also": [
+   "esmethadone",
+   "REL-1017",
+   "d-methadone"
+  ],
+  "trial": {
+   "stage": "Phase 3; no trial running",
+   "target": "Major depressive disorder",
+   "maker": "Levomecor (previously Relmada Therapeutics)",
+   "asof": "26 December 2026",
+   "studies": [
+    {
+     "name": "RELIANCE III, monotherapy (2022)",
+     "result": "missed",
+     "who": "232 people with MDD, 28 days",
+     "text": "MADRS fell 14.8 points vs 13.9 on placebo (company-reported)."
+    },
+    {
+     "name": "RELIANCE I, add-on (2022; published 2024)",
+     "result": "missed",
+     "who": "227 adults with inadequate antidepressant response, 28 days",
+     "text": "MADRS change 15.1 vs 12.9 on placebo; difference 2.3, **p=0.154**. Response 39.8% vs 27.2% was a secondary result."
+    },
+    {
+     "name": "RELIANCE II and Relight, add-on (stopped 2024)",
+     "result": "missed",
+     "who": "Adults with MDD and inadequate antidepressant response, 28 days; both stopped early",
+     "text": "A monitoring committee judged RELIANCE II unlikely to meet its main goal, and Relight was stopped with it. The current owner reports that both missed at day 28."
+    }
+   ],
+   "safety": [
+    "In RELIANCE I, side effects were similar to placebo and there were no treatment-related serious events. Over 12 months (open label), the commonest side effects judged treatment-related were headache (4.6%), nausea (4.2%) and dizziness (2.6%)",
+    "**No opioid-like, withdrawal or dissociative signal** was reported in the 28-day phase 3 trials",
+    "Abuse potential in recreational drug users: liked less than oxycodone and ketamine, and every dose tested was statistically equivalent to placebo",
+    "**QT:** QTcF rose with dose in early studies, not judged clinically significant; in RELIANCE I no one exceeded 480 ms"
+   ],
+   "why": [
+    "Mirror-image molecules differ: this enantiomer has much weaker opioid binding than levomethadone",
+    "A 7-day phase 2a trial in 62 inpatients looked strong, but the larger phase 3 trials did not confirm it at 28 days",
+    "Sites with a **high placebo response** were blamed; analyses that drop them or pick subgroups after the fact do not replace a missed primary endpoint"
+   ]
+  }
+ },
+ {
+  "id": "roluperidone",
+  "name": "Roluperidone",
+  "kind": "trial",
+  "cls": "antipsychotics",
+  "group": "new",
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Studied for the **negative symptoms of schizophrenia**, with no direct dopamine blockade. **It is not approved: the FDA declined to approve it in February 2024 (complete response letter)**, and a new confirmatory phase 3 trial is running.",
+  "mechanism": "Antagonist at **5-HT2A** and **sigma-2** receptors, and at α1A-adrenergic receptors (weaker at α1B). The published trial report describes no affinity for dopamine, cholinergic or histamine receptors.",
+  "ind": [],
+  "indications": {
+   "approved": [],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": []
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "",
+   "lactation": "",
+   "renal": "",
+   "hepatic": "",
+   "elderly": "",
+   "pediatric": ""
+  },
+  "effects": {
+   "common": [],
+   "serious": []
+  },
+  "profile": {},
+  "monitoring": [],
+  "interactions": [],
+  "pk": {
+   "half": "About 6 to 8 hours",
+   "notes": [
+    "A poor CYP2D6 metaboliser had higher exposure; raised levels of the metabolite BFB-520 are linked to QT prolongation",
+    "Company-reported interaction study: little or no effect of a strong CYP3A4 inhibitor; a moderate CYP2D6 inhibitor raised exposure less than 1.6-fold"
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "FDA requires another trial",
+    "text": "In August 2025 Minerva reported that the FDA still required a confirmatory trial before resubmission. In October 2025 the company announced financing of up to $200 million to run it.",
+    "source": "Minerva press releases, August and October 2025"
+   },
+   {
+    "year": "2026",
+    "title": "Confirmatory phase 3 started",
+    "text": "The first patient was screened in March 2026. First results are expected in the second half of 2027.",
+    "source": "Minerva press releases, March and November 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Phase 2b trial, Davidson et al., Am J Psychiatry (2017)",
+    "url": "https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2017.17010122",
+    "date": "2026-12"
+   },
+   {
+    "label": "Phase 3 trial, Davidson et al., Schizophr Bull (2022), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9077422",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of new schizophrenia treatments, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616977/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Phase 3 trial protocol, ClinicalTrials.gov (NCT03397134)",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/34/NCT03397134/Prot_000.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Minerva annual report for 2025, SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1598646/000119312526101117/nerv-20251231.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA complete response letter, Pharmaceutical Executive (2024)",
+    "url": "https://pharmexec.com/view/fda-rejects-minerva-s-new-drug-application-for-schizophrenia-treatment",
+    "date": "2026-12"
+   },
+   {
+    "label": "Minerva: FDA requires a confirmatory trial (August 2025)",
+    "url": "https://www.biospace.com/press-releases/minerva-neurosciences-provides-business-updates-and-second-quarter-financial-results",
+    "date": "2026-12"
+   },
+   {
+    "label": "Minerva financing announcement (October 2025)",
+    "url": "https://minervaneurosciences.com/press_releases/minerva-neurosciences-announces-financing-of-up-to-200-million-to-advance-roluperidone-for-the-treatment-of-negative-symptoms-in-patients-with-schizophrenia-through-a-phase-3-confirmatory-trial-and-r/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Minerva: first patient screened (March 2026)",
+    "url": "https://minervaneurosciences.com/press_releases/minerva-neurosciences-announces-first-patient-screened-in-global-phase-3-confirmatory-trial-of-roluperidone-for-the-treatment-of-negative-symptoms-of-schizophrenia/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Minerva third quarter 2026 update (November 2026)",
+    "url": "https://minervaneurosciences.com/press_releases/minerva-neurosciences-provides-third-quarter-2026-financial-results-and-business-updates/",
+    "date": "2026-12"
+   }
+  ],
+  "also": [
+   "MIN-101"
+  ],
+  "trial": {
+   "stage": "Phase 3, confirmatory trial running",
+   "target": "Negative symptoms of schizophrenia",
+   "maker": "Minerva Neurosciences (licensed from Tanabe Pharma)",
+   "asof": "26 December 2026",
+   "studies": [
+    {
+     "name": "Phase 2b, MIN-101C03 (published 2017)",
+     "result": "met",
+     "who": "244 stable adults with negative symptoms, off antipsychotics, 12 weeks",
+     "text": "PANSS negative factor improved more than on placebo on both doses (p=0.024, effect size 0.45; p=0.004, effect size 0.57)."
+    },
+    {
+     "name": "Phase 3, MIN-101C07, NCT03397134 (published 2022)",
+     "result": "missed",
+     "who": "515 randomised stable adults, off antipsychotics, 12 weeks",
+     "text": "Marder negative factor on the higher dose: **p=0.064**. It reached p=0.044 only after leaving out 17 patients from one flagged site. Lower dose not significant."
+    },
+    {
+     "name": "Confirmatory phase 3, MIN-101C19, NCT07565428 (started 2026)",
+     "result": "running",
+     "who": "Planned 380 adults aged 18 to 55; 12 weeks, then a longer relapse phase",
+     "text": "One dose vs placebo on the Marder negative factor; the later phase compares it with risperidone, aripiprazole or olanzapine."
+    }
+   ],
+   "safety": [
+    "**QT prolongation:** increases rose with dose and with metabolite levels, mostly mild and brief; in the phase 2b trial two patients had QTcF above 500 ms with a rise over 60 ms, and one of them fainted with a slow heart rate. In phase 3, three patients on the higher dose stopped for QT prolongation, none on placebo",
+    "Poor CYP2D6 metabolisers were kept out of the main trials, so QT safety in them is untested",
+    "Phase 3, any side effect: 33% on placebo, 42% and 37% on the lower and higher dose; commonest were insomnia, worsening schizophrenia, headache, anxiety and agitation",
+    "Phase 3, serious adverse events: 3% on placebo, 6% on the drug; two deaths on the lower dose (suicide, gut bleeding) were judged unrelated",
+    "No major effect on prolactin or movement side effects compared with placebo"
+   ],
+   "why": [
+    "Targets **negative symptoms**, a different aim from D2-blocking antipsychotics",
+    "Trial lesson: a positive result in a re-defined group (modified intention-to-treat) does not replace a missed main analysis",
+    "Regulator lesson: the FDA wanted a second positive trial, data with antipsychotics, proof the change matters to patients, and longer safety data"
+   ]
+  }
+ },
+ {
+  "id": "ulotaront",
+  "name": "Ulotaront",
+  "kind": "trial",
+  "cls": "antipsychotics",
+  "group": "new",
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "TAAR1 and 5-HT1A agonist, from Sumitomo Pharma and now Otsuka, that does not rely on D2 blockade. **All three acute phase 3 schizophrenia trials missed their primary goal (2023 and December 2026)**, while phase 3 trials in generalized anxiety disorder are running.",
+  "mechanism": "Full agonist at **trace amine-associated receptor 1 (TAAR1)**, with agonist action at 5-HT1A receptors. No appreciable binding or activity at D2 or 5-HT2A receptors.",
+  "ind": [],
+  "indications": {
+   "approved": [],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": []
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "",
+   "lactation": "",
+   "renal": "",
+   "hepatic": "",
+   "elderly": "",
+   "pediatric": ""
+  },
+  "effects": {
+   "common": [],
+   "serious": []
+  },
+  "profile": {},
+  "monitoring": [],
+  "interactions": [],
+  "pk": {
+   "half": "About 7 hours (effective)",
+   "notes": [
+    "Peak level at about 2.8 hours.",
+    "Over 92% leaves in urine, mostly as metabolites; the one major metabolite is inactive.",
+    "No clinically meaningful CYP or transporter interactions identified."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Third schizophrenia trial missed",
+    "text": "Otsuka reported on 10 December 2026 that another 6-week phase 3 trial missed its primary and key secondary endpoints. It said it will reassess its schizophrenia plans.",
+    "source": "Otsuka release, 10 December 2026"
+   },
+   {
+    "year": "2026",
+    "title": "Anxiety moved to phase 3",
+    "text": "Phase 3 trials in generalized anxiety disorder began in 2026.",
+    "source": "Otsuka nine-month report, 2026; trial registry listing"
+   },
+   {
+    "year": "2026",
+    "title": "Depression programme dropped",
+    "text": "The add-on trial in major depressive disorder did not reach its target, and Otsuka later listed US development as discontinued for strategic reasons.",
+    "source": "Otsuka earnings call, February 2026; nine-month report, 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Third phase 3 schizophrenia trial, Otsuka release (10 December 2026)",
+    "url": "https://www.otsuka-us.com/news/otsuka-provides-update-phase-3-trial-ulotaront-adults-schizophrenia",
+    "date": "2026-12"
+   },
+   {
+    "label": "DIAMOND 1 and 2 topline results, Sumitomo Pharma and Otsuka (31 July 2023)",
+    "url": "https://otsuka-us.com/news/sumitomo-pharma-and-otsuka-announce-topline-results-phase-3-diamond-1-and-diamond-2-clinical",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of ulotaront efficacy and safety in schizophrenia, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10465394/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Six-month open-label extension, NPJ Schizophrenia 2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8660889/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Phase 2 results summary, with the reported death (MDedge)",
+    "url": "https://community.the-hospitalist.org/content/first-class-schizophrenia-drug-safe-effective-durable",
+    "date": "2026-12"
+   },
+   {
+    "label": "Gastric emptying study, Diabetes Obes Metab 2024 (abstract)",
+    "url": "https://pesquisa.bvsalud.org/ses/resource/pt/mdl-38533552",
+    "date": "2026-12"
+   },
+   {
+    "label": "Generalized anxiety disorder trial, ASCP 2026 abstract",
+    "url": "https://cnspulse.com/abstracts/294-t11-efficacy-and-safety-of-ulotaront-in-adults-with-generali/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Major depressive disorder trial record summary, NCT05593029 (CenterWatch)",
+    "url": "https://www.centerwatch.com/clinical-trials/listings/NCT05593029/a-trial-of-the-safety-and-efficacy-of-sep-363856-in-the-treatment-of-adults-with-major-depressive-disorder",
+    "date": "2026-12"
+   },
+   {
+    "label": "Otsuka Q4 2025 earnings call transcript",
+    "url": "https://stockanalysis.com/quote/tyo/4578/transcripts/406289-q4-2025/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Otsuka nine-month financial report to 30 September 2026",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261030/20261029559148.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ulotaront trial list (clinicaltrials.gg)",
+    "url": "https://clinicaltrials.gg/programs/ulotaront",
+    "date": "2026-12"
+   },
+   {
+    "label": "Trial history and regulatory summary (Insights4, Japan)",
+    "url": "https://pharma.insights4.jp/otsuka-ulotaront-schizophrenia-phase-three/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Otsuka and Sumitomo revise license agreement (15 March 2024)",
+    "url": "https://www.otsuka-us.com/news/otsuka-and-sumitomo-revise-license-agreement",
+    "date": "2026-12"
+   },
+   {
+    "label": "Phase 2 schizophrenia results announcement, Sunovion (15 April 2020)",
+    "url": "https://businesswire.com/news/home/20200415005744/en",
+    "date": "2026-12"
+   }
+  ],
+  "also": [
+   "SEP-363856",
+   "SEP-856"
+  ],
+  "trial": {
+   "stage": "Phase 3",
+   "target": "Generalized anxiety disorder; schizophrenia trials missed",
+   "maker": "Otsuka",
+   "asof": "26 December 2026",
+   "studies": [
+    {
+     "name": "Phase 2, schizophrenia (2020)",
+     "result": "met",
+     "who": "245 hospitalised adults with acute schizophrenia, 4 weeks",
+     "text": "PANSS total change −17.2 vs −9.7 on placebo (effect size 0.45, p=0.001)."
+    },
+    {
+     "name": "DIAMOND 1 (2023)",
+     "result": "missed",
+     "who": "435 adults with acute psychosis, 6 weeks",
+     "text": "Company-reported: PANSS change −16.9 and −19.6 on the two doses, **−19.3 on placebo**."
+    },
+    {
+     "name": "DIAMOND 2 (2023)",
+     "result": "missed",
+     "who": "464 adults with acute psychosis, 6 weeks",
+     "text": "Company-reported: PANSS change −16.4 and −18.1 on the two doses, −14.3 on placebo; not significant."
+    },
+    {
+     "name": "Third phase 3, schizophrenia (2026)",
+     "result": "missed",
+     "who": "538 adults with acute worsening, US and Japan, 6 weeks",
+     "text": "Company-reported: did not significantly beat placebo on PANSS total or CGI-S; numbers not released."
+    },
+    {
+     "name": "Phase 2, major depressive disorder (2026)",
+     "result": "missed",
+     "who": "928 adults with inadequate antidepressant response; add-on treatment",
+     "text": "Company-reported: the trial did not reach its initial target; no numbers released."
+    },
+    {
+     "name": "Phase 2/3, generalized anxiety disorder (2026)",
+     "result": "met",
+     "who": "451 adults, 8 weeks",
+     "text": "Company study, meeting abstract: HAM-A change −12.9 vs −10.9 on placebo (p<0.05); response 54.3% vs 41.7%."
+    },
+    {
+     "name": "Phase 3, generalized anxiety disorder (started 2026)",
+     "result": "running",
+     "who": "Two placebo-controlled US trials and an open-label extension",
+     "text": "Recruiting; the placebo-controlled trials are due to finish in 2028."
+    }
+   ],
+   "safety": [
+    "4-week schizophrenia trial: somnolence 6.7% vs 4.8% on placebo, nausea 5.0% vs 3.2%; movement side effects 3.3% vs 3.2%.",
+    "One woman on ulotaront died in that trial; autopsy found coronary artery disease and pulmonary embolism.",
+    "Over 26 weeks of open-label use: little weight change (−0.3 kg), no clinically meaningful change in prolactin; commonest events were worsening schizophrenia, headache, insomnia and anxiety.",
+    "Anxiety trial: dizziness, nausea, headache, somnolence and vomiting among the commoner effects; 8.4% stopped for side effects vs 2.3% on placebo.",
+    "A single-dose study found **slower stomach emptying** of solid food than on the previous antipsychotic."
+   ],
+   "why": [
+    "A positive phase 2 trial **may not be repeated** in phase 3; high placebo response was the company's suggested reason in 2023.",
+    "It tests whether psychosis can be treated through TAAR1 without D2 blockade; so far phase 3 has not shown that for this drug."
+   ]
+  }
+ }
+]

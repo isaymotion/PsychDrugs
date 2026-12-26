@@ -4,6 +4,15 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.14',
+    date: '2026-12-26',
+    title: 'Three drugs still in trials; haloperidol EPS figure corrected',
+    items: [
+      { type: 'content', text: "New pages for three drugs that are not approved anywhere: dextromethadone (esmethadone), roluperidone and ulotaront. Each shows where its trials stand as of 26 December 2026.", href: '#/drugs' },
+      { type: 'correction', text: 'Haloperidol side effects: "about half of patients vs 16% on placebo" now reads as the rate of any extrapyramidal effect; dystonia alone was 6.7% vs 0.4% (Haldol label).', href: '#/drugs/d/haloperidol' }
+    ]
+  },
+  {
     version: '0.12.13',
     date: '2026-12-26',
     title: 'Substances of use reviewed',
