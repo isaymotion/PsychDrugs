@@ -96,6 +96,7 @@
     grid: '<path d="M12 3v18M4 7h5v10H4zM15 7h5v10h-5z"/>',
     check: '<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>',
     list: '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
+    learn: '<path d="M3 9l9-4 9 4-9 4z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/>',
     users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/>',
     calendar: '<rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/>',
     clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
@@ -112,6 +113,7 @@
      tkey:'nav.x' (label comes from data/strings.js). The "Other apps" group is added after these from window.APP_LINKS. ===== */
   var NAV = [
     { label: 'Home', tkey: 'nav.home', href: '#/', icon: 'home', group: 'Start', tile: false },
+    { label: 'Learn', href: '#/learn', icon: 'learn', group: 'Screens', meta: function () { return window.PDLearn ? PDLearn.meta() : ''; } },
     { label: 'All drugs', href: '#/drugs', icon: 'list', group: 'Screens', meta: function () { return window.PDView ? PDView.count + ' drugs' : ''; } },
     { label: 'Drug deck', href: '#/drugs/deck', icon: 'star', group: 'Screens', meta: function () { var n = window.PDView ? PDView.due() : 0; return n ? n + ' due today' : 'Spaced repetition'; } },
     { label: 'Compare', href: '#/drugs/compare', icon: 'grid', group: 'Screens', meta: '2 to 4 drugs side by side' },
@@ -128,7 +130,7 @@
 
   /* ===== Search index: fill with {title, text, href, kind}. Rebuild it from your own data if you like.
      The shell's own entries (What's new, About) are added by shellIndex() so they follow the language. ===== */
-  var SEARCH_INDEX = (window.PDView ? PDView.index() : []).concat(window.PDPH ? PDPH.index() : []);
+  var SEARCH_INDEX = (window.PDView ? PDView.index() : []).concat(window.PDPH ? PDPH.index() : []).concat(window.PDLearn ? PDLearn.index() : []);
   function shellIndex() {
     return [
       { title: t('nav.whatsNew'), text: t('search.newsText'), href: '#/whats-new', kind: t('nav.app') },
@@ -439,7 +441,7 @@
       return !me || slug !== me;
     });
   }
-  function currentKey() { var p = parts(); if (p[0] === 'drugs' && (p[1] === 'deck' || p[1] === 'compare')) return p[1]; return p.length ? p[0] : 'home'; }
+  function currentKey() { var p = parts(); if (p[0] === 'drugs' && p[1] === 'deck') return p[1]; return p.length ? p[0] : 'home'; }
   function buildNav() {
     var cur = location.hash || '#/';
     if (cur === '#') cur = '#/';
@@ -613,6 +615,7 @@
     return '<div class="wrap home2">' +
       '<div class="home2__head"><p class="home2__eyebrow">' + esc(META.tagline || '') + '</p><h1 class="home2__h">Every psychiatric drug you will be asked about: doses, side effects, monitoring, and drills to remember them.</h1></div>' +
       '<button type="button" class="home2__search" data-open-search><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>' + esc(t('search.placeholder')) + '</span></button>' +
+      (window.PDLearn ? PDLearn.homeCards() : '') +
       (resume ? '<a class="resume" href="' + esc(resume.href) + '"><span class="resume__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span><span class="resume__body"><span class="resume__k">' + esc(t('home.resume')) + '</span><span class="resume__t">' + esc(resume.title) + '</span>' + (resume.meta ? '<span class="resume__m">' + esc(resume.meta) + '</span>' : '') + '</span>' + icon('chevron', 'resume__go') + '</a>' : '') +
       (tiles.length
         ? '<div class="hubs">' + tiles.map(function (n) {
@@ -625,6 +628,7 @@
   AFTER.home = function () {
     var b = document.querySelector('[data-open-search]');
     if (b) b.addEventListener('click', function () { if (window.openSearch) window.openSearch(); });
+    if (window.PDLearn) PDLearn.after([], function () { route({ keepScroll: true }); });
   };
 
   VIEWS['whats-new'] = function () {
@@ -704,6 +708,14 @@
     if (!window.PDView) return;
     PDView.after([].slice.call(arguments), function () { route({ keepScroll: true }); });
     document.title = PDView.title() + ' — ' + APP_NAME;
+  };
+  /* ===== Learn (js/learn.js, data/learn.js) ===== */
+  TITLES.learn = 'Learn';
+  VIEWS.learn = function () { return window.PDLearn ? PDLearn.html([].slice.call(arguments)) : missingView(); };
+  AFTER.learn = function () {
+    if (!window.PDLearn) return;
+    PDLearn.after([].slice.call(arguments), function () { route({ keepScroll: true }); });
+    document.title = PDLearn.title() + ' — ' + APP_NAME;
   };
   /* ===== Philippine Formulary (js/ph.js) ===== */
   TITLES.ph = 'Philippine Formulary';

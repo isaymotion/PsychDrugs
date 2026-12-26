@@ -16,6 +16,14 @@ if (release) {
   if (!keep.length) { console.error('Release build refused: no drug is reviewed yet.'); process.exit(1); }
   D.drugs = keep;
   fs.writeFileSync(path.join(out, 'data', 'drugs.js'), 'window.PD = ' + JSON.stringify(D) + ';\n');
+  // Learn content: store builds ship only lessons Isay has marked reviewed (classes and side effects alike)
+  var lp = path.join(root, 'data', 'learn.js');
+  if (fs.existsSync(lp)) {
+    require(lp); var L = window.PD_LEARN || {};
+    ['classes', 'effects'].forEach(function (k) { Object.keys(L[k] || {}).forEach(function (id) { if (L[k][id].status !== 'reviewed') delete L[k][id]; }); });
+    fs.writeFileSync(path.join(out, 'data', 'learn.js'), 'window.PD_LEARN = ' + JSON.stringify(L) + ';\n');
+    console.log('Learn lessons shipped: ' + Object.keys(L.classes || {}).concat(Object.keys(L.effects || {})).join(', ') || 'none');
+  }
   cp.execFileSync(process.execPath, [path.join(root, 'tools', 'check_release.js'), path.join(out, 'data', 'drugs.js')], { stdio: 'inherit' });
   console.log('Release www/ built with ' + keep.length + ' reviewed drugs.');
 } else console.log('Development www/ built (all drugs, including unreviewed).');

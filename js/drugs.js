@@ -366,6 +366,11 @@
       var r = a[0] || '';
       if (!r) afterList(); else if (r === 'd') afterDrug(); else if (r === 'compare') afterCompare();
       else if (r === 'deck') afterDeck(); else if (r === 'monitor') afterMonitor();
-    }
+    },
+    /* hooks for js/learn.js (Learn section): level bars, text formatting, and the due deck cards for Mixed 10 */
+    pips: pips, fmt: fmt,
+    dueCards: function (n) { var S0 = srs(), td = today(); return shuffle(allCards().filter(function (c) { return S0[c.id] && S0[c.id].d <= td; })).slice(0, n); },
+    rate: function (id, g) { var all = srs(); all[id] = srsNext(all[id], g); store.set('drugSRS', all); },
+    nextLabel: function (id, g) { return ivLabel(srsNext(srs()[id], g).i); }
   };
 })();
