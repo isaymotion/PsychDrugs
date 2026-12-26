@@ -1,0 +1,14 @@
+# The 53 PsychStudy-only entries: page layouts and grouping (PROPOSED 2026-12-26, awaiting Isay)
+Isay chose path B on 2026-12-26. Code: branch `layout-53` (js/drugs.js, css/drugs.css; not on main). Sample data: `layout-53/make_samples.js <copy>/data/drugs.js` (cocaine, ulotaront; samples only, never merge as they are).
+Keys: `kind:"substance"` + `sub{danger,care,body,mind,wd{pattern,time,care},psych,treat,test,legal{ph,us,medical}}`; `kind:"trial"` + `trial{stage,target,maker,asof,studies[{name,result met|missed|running,who,text}],safety,why}`. All usual keys stay, empty. No amounts or ways of use on substance pages.
+## Groups (US status of the first four groups is from general knowledge: confirm each while drafting)
+- Usual page, US drugs (23): cannabidiol, cyclobenzaprine, dantrolene, doxylamine, dronabinol, eslicarbazepine, lidocaine, morphine, fentanyl, nabilone, nicotine, ondansetron, quinidine, rasagiline, riluzole, safinamide, tetrabenazine, thyroid hormones, dextromethorphan, caffeine, reserpine, **centanafadine** (Simtriyo, FDA 24 Jul 2026), **oveporexton** (Orzeyful, FDA 5 Aug 2026; Schedule IV rule 12 Nov 2026)
+- Usual page + "Not sold in the US" tag (13): blonanserin, cyamemazine, dothiepin, lofepramine, mianserin, nabiximols, perospirone, reboxetine, sertindole, sulpiride, tianeptine, zopiclone, zotepine
+- Historical layout (4): aducanumab, iproniazid, mazindol, pipothiazine
+- Substance page (9): alcohol, cannabis, cocaine, LSD, MDMA, MDPV, mescaline, phencyclidine, psilocybin (COMP360 NDA accepted 23 Dec 2026, date 4 Jul 2027; LSD form DT120 had positive phase 3 results in 2026: recheck both)
+- In-trials page (3): dextromethadone, roluperidone, ulotaront
+- Leave out (1): allopregnanolone = brexanolone, already in the app; make it a search word there
+## Questions put to Isay
+1. Both layouts OK? 2. Leave allopregnanolone out? 3. Substances as their own class? Proposed yes to all.
+## Order once approved
+Batch 23: centanafadine, oveporexton and 8 other US drugs; then the rest of the usual pages; substances and trials last.
