@@ -4,8 +4,8 @@
   "name": "Thiothixene",
   "cls": "antipsychotics",
   "group": "fga-high",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Navane (discontinued)"
@@ -129,8 +129,8 @@
   "name": "Molindone",
   "cls": "antipsychotics",
   "group": "fga-mid",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Moban (discontinued)"
@@ -254,8 +254,8 @@
   "name": "Clorazepate",
   "cls": "anxiolytics",
   "group": "bzd",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Tranxene T-Tab (discontinued)"
@@ -380,8 +380,8 @@
   "name": "Estazolam",
   "cls": "anxiolytics",
   "group": "bzd-hyp",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "ProSom (discontinued)"
@@ -495,8 +495,8 @@
   "name": "Flurazepam",
   "cls": "anxiolytics",
   "group": "bzd-hyp",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Dalmane (discontinued)"
@@ -613,8 +613,8 @@
   "name": "Quazepam",
   "cls": "anxiolytics",
   "group": "bzd-hyp",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Doral"
@@ -733,8 +733,8 @@
   "name": "Meprobamate",
   "cls": "anxiolytics",
   "group": "oldsed",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Miltown (discontinued)",
@@ -863,8 +863,8 @@
   "name": "Methamphetamine",
   "cls": "stimulants",
   "group": "amph",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Desoxyn"
@@ -988,8 +988,8 @@
   "name": "Phentermine",
   "cls": "stimulants",
   "group": "anorectic",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Adipex-P",
@@ -1124,8 +1124,8 @@
   "name": "Phentermine–topiramate ER",
   "cls": "sideeffect",
   "group": "wt",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Qsymia"
