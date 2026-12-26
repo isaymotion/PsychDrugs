@@ -13,6 +13,14 @@ window.APP_CHANGELOG = [
     ]
   },
   {
+    version: '0.10.2',
+    date: '2026-12-26',
+    title: 'Ten new drug drafts',
+    items: [
+      { type: 'content', text: 'Ten more drugs, all drafts awaiting review: centanafadine and oveporexton (both new in 2026), nicotine replacement, tetrabenazine, dantrolene, ondansetron, dronabinol, nabilone, cannabidiol and eslicarbazepine.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.10.1',
     date: '2026-12-26',
     title: 'Library expansion reviewed',

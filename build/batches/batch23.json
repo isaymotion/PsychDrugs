@@ -1,0 +1,1352 @@
+[
+ {
+  "id": "centanafadine",
+  "name": "Centanafadine",
+  "cls": "stimulants",
+  "group": "nonstim",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Simtriyo"
+   ],
+   "ph": []
+  },
+  "summary": "Once-daily capsule for **ADHD from age 6** (at least 20 kg). Blocks reuptake of noradrenaline, dopamine and serotonin. **Schedule III**, with boxed warnings for **suicidal thoughts in children and misuse**. FDA approved July 2026; on sale since December 2026.",
+  "mechanism": "**Noradrenaline, dopamine and serotonin reuptake inhibitor**. How this helps ADHD is not known.",
+  "ind": [
+   "adhd"
+  ],
+  "indications": {
+   "approved": [
+    "ADHD in adults and in children aged 6 and older weighing at least 20 kg"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Suicidal thoughts and behaviour:** more frequent than with placebo in children aged 6 to 12 in a 6-week study.",
+   "**Abuse, misuse and addiction**, which can lead to overdose and death."
+  ],
+  "forms": "ER capsules 140, 210, 280 mg",
+  "dose": {
+   "start": "Adults **210 mg in the morning**. Ages 13 to 17: 280 mg. Ages 6 to 12 by weight: 20 to under 35 kg 140 mg; 35 to 50 kg 210 mg; over 50 kg 280 mg",
+   "titration": "Adults may increase to 280 mg. The child and adolescent doses are fixed",
+   "range": "140 to 280 mg once daily",
+   "max": "**280 mg a day**",
+   "notes": [
+    "Before starting: assess **misuse risk, heart disease, pulse, blood pressure, mania risk** and family history of tics or Tourette syndrome.",
+    "With or without food. Swallow whole, or open and put all of it on 1 tablespoon (15 mL) of applesauce or yogurt, or in orange juice. Take at once; do not chew the granules.",
+    "**No alcohol with the dose or for at least 2 hours after:** it can release the drug too fast.",
+    "Missed dose: take within 4 hours of the usual time, otherwise skip. One dose a day only.",
+    "Wait **14 days after an MAOI** before starting."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Human data insufficient; some fetal skeletal changes in rats. A pregnancy registry exists (1-866-961-2388).",
+   "lactation": "No data on levels in milk or effects on the infant.",
+   "renal": "Severe impairment (eGFR below 30, not on dialysis): exposure slightly lower (AUC down 20%).",
+   "hepatic": "**Not recommended in severe impairment.** In moderate impairment exposure was similar or somewhat lower.",
+   "elderly": "Not studied at 65 or older.",
+   "pediatric": "**Not for children under 6** or under 20 kg: at ages 4 to 5, weight and BMI fell in more children than with placebo."
+  },
+  "effects": {
+   "common": [
+    "Ages 6 to 12 (vs placebo): **rash 9% vs 0%**, decreased appetite 8% vs 3%, fatigue 4% vs 0%",
+    "Ages 13 to 17: **decreased appetite 15% vs 2%**, nausea 10% vs 3%, rash 8% vs 1%",
+    "Adults, at the higher dose (trials used a different formulation): headache 8% vs 7%, decreased appetite, insomnia and nausea each 7% (placebo 2% to 4%), dry mouth 6%"
+   ],
+   "serious": [
+    "**Suicidality:** suicide attempt 0.7% vs 0% at ages 6 to 12",
+    "**Sudden death** has been reported with CNS stimulants: avoid with structural heart disease, cardiomyopathy, serious arrhythmia or coronary artery disease",
+    "Raised blood pressure and heart rate",
+    "**New psychosis or mania**",
+    "Angioedema and anaphylaxis",
+    "Slowed growth in children",
+    "Raynaud phenomenon and other peripheral vasculopathy",
+    "**Serotonin syndrome**",
+    "New or worse tics"
+   ]
+  },
+  "profile": {
+   "abuse": "M",
+   "appetite": "M",
+   "insomnia": "L",
+   "cardio": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Suicidal thoughts**, mood and behaviour, especially in children",
+   "Blood pressure and pulse: at baseline, after dose increases, then periodically",
+   "Children: height, weight and BMI; consider a break if growth lags",
+   "Misuse or diversion",
+   "Psychotic or manic symptoms, tics",
+   "Fingers and toes for colour change or wounds"
+  ],
+  "interactions": [
+   "**MAOIs, including linezolid and IV methylene blue: contraindicated**, and for 14 days after stopping them.",
+   "Also contraindicated with a history of **pheochromocytoma** or hypersensitivity.",
+   "**Moderate CYP1A2 inhibitor:** can raise CYP1A2 substrates such as **clozapine**, olanzapine or theophylline; monitor and consider lowering their dose. Caffeine exposure doubled.",
+   "Other stimulants: added rise in blood pressure and pulse.",
+   "**Serotonergic drugs** (SSRIs and others): watch for serotonin syndrome.",
+   "**Alcohol:** avoid around the dose."
+  ],
+  "pk": {
+   "half": "About 5 hours",
+   "notes": [
+    "Peak about 5 hours after the ER capsule.",
+    "Metabolised mainly by **MAO-A**; the main metabolite is inactive; mostly excreted in urine.",
+    "Ciprofloxacin, quinidine and smoking did not meaningfully change its levels.",
+    "210 mg capsules contain **tartrazine** (Yellow No. 5): possible allergy, including asthma.",
+    "Stopping suddenly caused no more withdrawal than placebo in adult trials.",
+    "**Overdose:** vomiting, fast breathing and heart rate, raised blood pressure; watch for posterior reversible encephalopathy (headache, confusion, seizures, visual loss). Supportive care; poison centre."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "New FDA approval and launch",
+    "text": "Approved 24 July 2026 and on sale from 7 December 2026, at first not in California, Illinois or Ohio. Now Schedule III.",
+    "source": "https://www.otsuka-us.com/news/otsukas-first-class-simtriyor-centanafadine-now-available-united-states-treatment-attention"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Simtriyo prescribing information, Otsuka (revised 10/2026)",
+    "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed: Simtriyo label (revised 7/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ecfa41cc-c8c8-419b-8da3-ee5b819398c2",
+    "date": "2026-12"
+   },
+   {
+    "label": "Otsuka: Simtriyo now available in the US (7 December 2026)",
+    "url": "https://www.otsuka-us.com/news/otsukas-first-class-simtriyor-centanafadine-now-available-united-states-treatment-attention",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com: Simtriyo approval history",
+    "url": "https://www.drugs.com/history/simtriyo.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Australian Prescriber: CYP1A2 substrates (clozapine, olanzapine)",
+    "url": "https://australianprescriber.tg.org.au/articles/smoking-and-drug-interactions.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "oveporexton",
+  "name": "Oveporexton",
+  "cls": "stimulants",
+  "group": "wake",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Orzeyful"
+   ],
+   "ph": []
+  },
+  "summary": "First **orexin receptor 2 agonist**, for **narcolepsy type 1 (with cataplexy) in adults**. Two daytime doses. **Insomnia and urinary frequency affect more than half.** Contraindicated with **strong CYP3A inhibitors**. Schedule IV; US launch November 2026.",
+  "mechanism": "**Orexin receptor 2 (OX2R) agonist**: acts in place of the orexin signal that is lost in narcolepsy type 1.",
+  "ind": [
+   "narcolepsy",
+   "cataplexy"
+  ],
+  "indications": {
+   "approved": [
+    "Narcolepsy type 1 (narcolepsy with cataplexy) in adults"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 0.5, 1, 2 mg",
+  "dose": {
+   "start": "**1 mg on waking and 1 mg 3 to 5 hours later**, or 2 mg at both times",
+   "titration": "The label gives no titration: choose 1 mg or 2 mg twice a day",
+   "range": "2 to 4 mg a day in two doses",
+   "max": "**4 mg a day**",
+   "notes": [
+    "**Moderate CYP3A inhibitor:** 0.5 mg on waking and 0.5 mg 3 to 5 hours later (1 mg a day).",
+    "Swallow whole, with or without food, at about the same times each day.",
+    "Missed dose: take the next one at its usual time. **Never two together.**"
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Human data insufficient; no embryo-fetal harm in animals. A pregnancy registry exists (1-877-371-0309).",
+   "lactation": "No human data; present in rat milk.",
+   "renal": "**Avoid in dialysis patients** (eGFR below 15). No change otherwise.",
+   "hepatic": "**Avoid in severe impairment** (Child-Pugh C). No change in mild or moderate.",
+   "elderly": "Barely studied at 65 or older.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Insomnia 55 to 60%** (placebo 1%)",
+    "**Urinary frequency 53 to 58%** (placebo 5%); urgency 15 to 16% (placebo 1%)",
+    "Excess saliva 7 to 8% (placebo 0%)",
+    "Abdominal pain, sore throat, tingling, rash: each a few per cent",
+    "Few stopped for side effects: 2.6% vs 1.3% with placebo"
+   ],
+   "serious": [
+    "**Creatine kinase above 5 times normal:** 11% vs 5% with placebo; two patients stopped with marked rises in creatine kinase and liver enzymes",
+    "**Blood pressure and pulse rise on day 1:** systolic up more than 20 mmHg in 22% vs 13%, pulse up more than 15 in 30% vs 22%. By week 12 the average differences were small",
+    "**LDL cholesterol rise:** above 160 mg/dL in 32% vs 20% with placebo (mean change +17.6 vs +4.4 mg/dL)",
+    "Abuse and misuse potential"
+   ]
+  },
+  "profile": {
+   "abuse": "L",
+   "appetite": "N",
+   "insomnia": "H",
+   "cardio": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Sleep:** if insomnia lasts over 7 days and impairs daytime life, lower the dose or stop",
+   "Screen for urinary symptoms before starting; watch overactive bladder",
+   "Ask about **muscle pain, weakness or dark urine**, especially with hard exercise or muscle-toxic drugs",
+   "Blood pressure and pulse, particularly at the start",
+   "Every new medicine for CYP3A effects; misuse"
+  ],
+  "interactions": [
+   "**Strong CYP3A inhibitors (clarithromycin, itraconazole): contraindicated.** Itraconazole raised exposure 7.4-fold.",
+   "**Moderate CYP3A inhibitors** (erythromycin, fluconazole, verapamil): reduce to 1 mg a day.",
+   "**Strong or moderate CYP3A inducers, including carbamazepine**, phenytoin and rifampin: avoid. Phenytoin cut exposure by 81%."
+  ],
+  "pk": {
+   "half": "About 23 hours",
+   "notes": [
+    "Peak about 1.5 hours; food has no meaningful effect.",
+    "Cleared mainly by **CYP3A4**, mostly into faeces.",
+    "No clinically relevant QT effect.",
+    "In trials, sleep latency on wakefulness testing rose 14 to 20 minutes more than with placebo and the weekly cataplexy rate was 0.25 to 0.38 times that with placebo.",
+    "**Overdose:** no antidote; symptomatic and supportive care; poison centre."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "New FDA approval, scheduling and launch",
+    "text": "Approved 5 August 2026. Placed in Schedule IV and launched on 12 November 2026, dispensed through a specialty pharmacy (Accredo).",
+    "source": "https://www.takeda.com/newsroom/newsreleases/2026/orzeyful-narcolepsy-type-1-us/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Orzeyful prescribing information, Takeda (revised 11/2026)",
+    "url": "https://content.takeda.com/?contenttype=PI&product=ORZ&language=ENG&country=USA&documentnumber=1",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed: Orzeyful label (revised 11/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=136fdf62-c925-4b1f-b625-efb71b4bff16&type=display",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA: Orzeyful approval label (2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220860Orig1s000lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "DEA interim final rule: oveporexton in Schedule IV (12 November 2026)",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-12/html/2026-23075.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "Takeda: Orzeyful now available in the US (12 November 2026)",
+    "url": "https://www.takeda.com/newsroom/newsreleases/2026/orzeyful-narcolepsy-type-1-us/",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA table of CYP substrates, inhibitors and inducers",
+    "url": "https://www.fda.gov/drugs/drug-interactions-labeling/drug-development-and-drug-interactions-table-substrates-inhibitors-and-inducers",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "nicotine",
+  "name": "Nicotine replacement",
+  "cls": "substance",
+  "group": "smoking",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "NicoDerm CQ",
+    "Nicorette",
+    "Nicotrol NS"
+   ],
+   "ph": []
+  },
+  "summary": "First-line aid to **stopping smoking**: patch, gum, lozenge or nasal spray. **A patch plus a fast-acting form works better than one form.** Important: **tobacco smoke, not nicotine, lowers clozapine and olanzapine levels**, so these rise after quitting even with replacement.",
+  "mechanism": "Supplies **nicotine** without tobacco smoke, to ease withdrawal and craving.",
+  "ind": [
+   "smoking"
+  ],
+  "indications": {
+   "approved": [
+    "Aid to stopping smoking, with relief of nicotine withdrawal (under 18: only on medical advice)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Patch 7, 14, 21 mg/24 h; gum 2, 4 mg; lozenge 2, 4 mg (all over the counter); nasal spray 0.5 mg per spray (prescription)",
+  "dose": {
+   "start": "**Patch:** over 10 cigarettes a day, 21 mg/24 h; 10 or fewer, 14 mg. **Gum or lozenge:** 4 mg if the first cigarette is **within 30 minutes of waking**, otherwise 2 mg. Start on the quit day",
+   "titration": "Patch over 10 a day: 21 mg weeks 1 to 6, 14 mg weeks 7 to 8, 7 mg weeks 9 to 10. Lighter smokers: 14 mg for 6 weeks, then 7 mg for 2 weeks. Gum or lozenge: every 1 to 2 hours (weeks 1 to 6), 2 to 4 hours (weeks 7 to 9), 4 to 8 hours (weeks 10 to 12)",
+   "range": "Gum or lozenge: at least 9 a day in the first 6 weeks",
+   "max": "**Gum 24 a day; lozenge 20 a day** (5 in 6 hours); spray 5 doses an hour and 40 a day; one patch at a time",
+   "notes": [
+    "**Combine a patch with gum, lozenge or spray** for cravings.",
+    "**Patch:** clean, hairless skin; rotate sites; do not cut. Wear 24 hours if cravings are strong on waking; take off at bedtime if dreams or sleep are a problem.",
+    "**Gum:** chew until it tingles, rest it against the cheek, repeat for about 30 minutes. **Lozenge:** let it dissolve over 20 to 30 minutes; do not chew or swallow. No food or drink for 15 minutes before or during either.",
+    "**Spray:** one dose is one spray in each nostril (1 mg); 1 to 2 doses an hour, at least 8 a day for 6 to 8 weeks, then taper over 4 to 6 weeks. Use beyond 6 months is not recommended."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Medical advice first: the spray label presumes nicotine can harm the fetus. US guidance is to try counselling without medicine first.",
+   "lactation": "Use only on medical advice.",
+   "renal": "No specific dose advice.",
+   "hepatic": "No specific dose advice.",
+   "elderly": "Check for heart disease and the other conditions listed under monitoring.",
+   "pediatric": "Under 18: only on medical advice."
+  },
+  "effects": {
+   "common": [
+    "Dizziness, nausea, hiccups, mouth or throat irritation",
+    "**Patch:** skin reactions, sleep disturbance and vivid dreams",
+    "**Spray:** nasal irritation in most users (94% early on), sneezing, cough, watery eyes"
+   ],
+   "serious": [
+    "Irregular heartbeat or palpitations: stop and get advice",
+    "Allergic reactions. Do not use the spray with known allergy to nicotine or its ingredients; mint lozenge: not with soy allergy",
+    "**Spray:** bronchospasm in asthma (avoid in severe reactive airway disease); dependence (32% felt dependent vs 13% on placebo)",
+    "**Poisoning of children or pets** from used patches, gum, lozenges or spray bottles"
+   ]
+  },
+  "profile": {
+   "abuse": "L",
+   "resp": "N",
+   "sedation": "N",
+   "liver": "N",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Cigarettes used, withdrawal, craving and technique; add a fast-acting form if craving persists",
+   "**Clozapine:** levels and side effects in the first week after quitting, and again if smoking restarts",
+   "Olanzapine and other affected medicines: watch for new sedation or side effects",
+   "Heart disease, recent heart attack, arrhythmia, angina, high blood pressure, ulcer, diabetes, seizure history, overactive thyroid, pheochromocytoma: get medical advice before use",
+   "Mood and suicidal thoughts while quitting"
+  ],
+  "interactions": [
+   "**Smoking, not nicotine, induces CYP1A2** (polycyclic hydrocarbons in smoke). **Nicotine replacement does not keep levels down.**",
+   "**Clozapine:** after stopping smoking, levels rose a mean of 72%. One review advises lowering the dose by about 10% a day until day 4, guided by levels; the new steady state takes about a week.",
+   "**Olanzapine** levels also rise. Theophylline, caffeine, imipramine and fluvoxamine can be affected too.",
+   "After quitting, benzodiazepines may sedate more; recheck **INR** on warfarin and doses of insulin, propranolol or methadone.",
+   "A hospital smoking ban has the same effect as quitting: **ask about smoking on admission and discharge**.",
+   "**Medicines for depression or asthma:** the product labels say to ask a doctor or pharmacist first, since doses may need adjusting."
+  ],
+  "pk": {
+   "half": "About 1 to 2 hours (cotinine 15 to 20 hours)",
+   "notes": [
+    "The nasal spray peaks fastest, within about 4 to 15 minutes; the patch gives a steady level.",
+    "**Evidence:** patch plus a fast-acting form beat one form (risk ratio 1.27, high certainty). 4 mg gum beats 2 mg.",
+    "In the EAGLES trial the patch roughly doubled the odds of abstinence versus placebo; **varenicline did better than the patch**. In people with psychiatric illness, moderate or severe neuropsychiatric events were similar with patch and placebo (5.2% vs 4.9%).",
+    "**Overdose:** pallor, cold sweat, nausea, vomiting, dizziness, confusion, weakness; severe cases, breathing failure. Remove the source, give supportive care, call a poison centre."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Nicotine oral inhaler discontinued",
+    "text": "Pfizer stopped the Nicotrol Inhaler in the US in 2023 because a part for the mouthpiece was unavailable.",
+    "source": "https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=1002&amp=&loginreturnUrl=SSOCheckOnly"
+   }
+  ],
+  "sources": [
+   {
+    "label": "NicoDerm CQ patch Drug Facts (updated 7/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93b2d1b9-83c1-40b5-b6af-90c38c8d6cef",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nicorette gum Drug Facts",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4aec3330-411e-415f-a505-3ab7fa7295bb",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nicorette lozenge Drug Facts",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=991704ed-781a-489b-8b56-0b558e8fc385",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nicotrol NS label (updated 5/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acb7d02d-249b-4645-ac1b-8ff9a56dd244",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nicotrol NS label, FDA (2024)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020385s012lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "ASHP: nicotine inhaler discontinuation",
+    "url": "https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=1002&amp=&loginreturnUrl=SSOCheckOnly",
+    "date": "2026-12"
+   },
+   {
+    "label": "UCSF Smoking Cessation Leadership Center product guide (2024)",
+    "url": "https://smokingcessationleadership.ucsf.edu/sites/smokingcessationleadership.ucsf.edu/files/2026-01/SCLC%20AtE_Meds%20for%20Tobacco%20Cessation_04.10.24_accessible.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane review of nicotine replacement (2023)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10278922",
+    "date": "2026-12"
+   },
+   {
+    "label": "EAGLES trial, Lancet 2016",
+    "url": "https://www.lung.org/getmedia/83ebc0f3-a762-463a-9c7d-e5502c02e5aa/EAGLES2016.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Australian Prescriber: smoking and drug interactions",
+    "url": "https://australianprescriber.tg.org.au/articles/smoking-and-drug-interactions.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "tetrabenazine",
+  "name": "Tetrabenazine",
+  "cls": "sideeffect",
+  "group": "vmat2",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Xenazine"
+   ],
+   "ph": []
+  },
+  "summary": "Older VMAT2 inhibitor, labelled only for **Huntington chorea**; use in tardive dyskinesia is off-label, and valbenazine or deutetrabenazine are generally preferred. **Can cause depression and suicidality.** Brand and generics in the US.",
+  "mechanism": "**Reversible VMAT2 inhibitor**: depletes presynaptic dopamine and other monoamines.",
+  "ind": [
+   "td"
+  ],
+  "indications": {
+   "approved": [
+    "Chorea associated with Huntington disease"
+   ],
+   "other": [
+    "Tardive dyskinesia (off-label): the APA 2020 guideline generally prefers deutetrabenazine or valbenazine, which have more evidence. Evidence for tetrabenazine is weak (level C) and there is no labelled TD dose"
+   ]
+  },
+  "boxed": [
+   "**Depression and suicidal thoughts and behaviour in Huntington disease.** Contraindicated if actively suicidal or if depression is untreated or inadequately treated. Monitor closely, and ask family and caregivers to report changes."
+  ],
+  "forms": "Tablets 12.5 mg (not scored), 25 mg (scored)",
+  "dose": {
+   "start": "Huntington chorea: 12.5 mg once daily in the morning",
+   "titration": "After 1 week, 12.5 mg twice daily; then raise by 12.5 mg/day at weekly intervals. From 37.5 to 50 mg/day give in three doses",
+   "range": "The tolerated dose that reduces chorea; no more than 25 mg per dose up to 50 mg/day",
+   "max": "**Above 50 mg/day, genotype CYP2D6 first.** Poor metabolisers: 50 mg/day (25 mg per dose). Extensive or intermediate: 100 mg/day (37.5 mg per dose)",
+   "notes": [
+    "**Strong CYP2D6 inhibitor** (fluoxetine, paroxetine, quinidine): max 50 mg/day, 25 mg per dose.",
+    "With or without food.",
+    "Serious adverse effect: stop titrating, lower the dose, and consider withdrawal.",
+    "Can be stopped without taper, but chorea may return within 12 to 18 hours. Off for more than 5 days: re-titrate. Less than 5 days: resume the previous dose."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data; more stillbirths and pup deaths in rats.",
+   "lactation": "No data.",
+   "renal": "The label gives no renal dosing.",
+   "hepatic": "**Contraindicated** in hepatic impairment (drug levels rise many-fold).",
+   "elderly": "Pharmacokinetics not formally studied.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "Huntington trial (vs placebo): **sedation or somnolence 31% vs 3%**, insomnia 22% vs 0%, fatigue 22% vs 13%",
+    "**Depression 19% vs 0%, akathisia 19% vs 0%**, anxiety 15% vs 3%",
+    "Nausea 13% vs 7%; irritability, balance difficulty, parkinsonism"
+   ],
+   "serious": [
+    "**Depression and suicidality**",
+    "Worsening of mood, cognition, rigidity or daily function in Huntington disease",
+    "Neuroleptic malignant syndrome",
+    "Parkinsonism, akathisia, restlessness, agitation",
+    "QTc prolongation (mean about 8 ms)",
+    "Low or orthostatic blood pressure; raised prolactin",
+    "Binds to melanin-containing tissue (including the eye)"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "L",
+   "sedation": "H",
+   "cardiac": "M",
+   "psych": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Mood and suicidal thoughts** at every visit",
+   "Sedation (no driving until effects are known), akathisia, parkinsonism, falls",
+   "**CYP2D6 genotype before going above 50 mg/day**",
+   "QT risk factors and other QT drugs; blood pressure if dizzy"
+  ],
+  "interactions": [
+   "**Contraindicated:** MAOIs (including 14 days after stopping); reserpine (wait 20 days after stopping it); deutetrabenazine or valbenazine.",
+   "**Contraindicated:** active suicidality, untreated or inadequately treated depression, hepatic impairment.",
+   "**Strong CYP2D6 inhibitors** (fluoxetine, paroxetine, quinidine) raise the active metabolites about 3-fold and 9-fold: cap at 50 mg/day.",
+   "**Antipsychotics** and other dopamine blockers: more parkinsonism, akathisia and NMS.",
+   "Avoid other QT-prolonging drugs, and avoid tetrabenazine in **congenital long QT syndrome** or a history of arrhythmia.",
+   "Alcohol and sedatives: added sleepiness."
+  ],
+  "pk": {
+   "half": "Active metabolites: about 5 to 12 hours",
+   "notes": [
+    "Well absorbed (at least 75%); the parent drug is usually undetectable. Metabolites peak at about 1 to 2 hours.",
+    "Active metabolites are cleared mainly by CYP2D6.",
+    "**Overdose:** acute dystonia, oculogyric crisis, sedation, confusion, hallucinations, low blood pressure, vomiting, sweating, tremor. Supportive care; monitor heart rhythm and vital signs."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Xenazine label, reproduced by Drugs.com (revised 8/2026)",
+    "url": "https://drugs.com/pro/xenazine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Xenazine label, Lundbeck, DailyMed PDF (revised 11/2019)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=ac768bab-8afa-4446-bc7f-caeeffec0cda&type=pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "APA 2020 schizophrenia guideline: tardive dyskinesia recommendations (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154/table/T4",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of tardive dyskinesia treatment, citing the 2013 AAN guideline (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3899488",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "dantrolene",
+  "name": "Dantrolene",
+  "cls": "sideeffect",
+  "group": "nms",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Dantrium",
+    "Revonto",
+    "Ryanodex"
+   ],
+   "ph": []
+  },
+  "summary": "Muscle relaxant labelled for **malignant hyperthermia** (IV and capsules) and chronic spasticity (capsules). Use in **neuroleptic malignant syndrome is off-label** and weakly supported. **Capsules carry a boxed warning for fatal liver injury.**",
+  "mechanism": "Acts directly on skeletal muscle, reducing calcium release through the **ryanodine receptor**, which lowers contraction and heat production.",
+  "ind": [
+   "prl"
+  ],
+  "indications": {
+   "approved": [
+    "**IV (Revonto, Ryanodex):** malignant hyperthermia, treatment with supportive care, and prevention in susceptible patients",
+    "**Capsules:** chronic spasticity from upper motor neuron disorders (spinal cord injury, stroke, cerebral palsy, multiple sclerosis); prevention of malignant hyperthermia before surgery and of recurrence after a crisis"
+   ],
+   "other": [
+    "Neuroleptic malignant syndrome (off-label), mainly in severe cases, on top of stopping the antipsychotic and giving supportive care. Evidence is case reports only; a 2007 analysis of 271 reports did not support it as first choice, and dantrolene alone was linked to higher mortality (partly because those patients were sicker)"
+   ]
+  },
+  "boxed": [
+   "**Capsules: liver injury, including fatal hepatitis.** Risk is much higher at 800 mg/day or more than at up to 400 mg/day, and in women, people over 35 and those on other medicines. Monitor liver tests; in spasticity, stop if there is no benefit after 45 days."
+  ],
+  "forms": "Capsules 25, 50, 100 mg. IV: Revonto 20 mg vial; Ryanodex 250 mg vial (injectable suspension)",
+  "dose": {
+   "start": "**NMS (off-label, IV):** 1 to 2.5 mg/kg bolus",
+   "titration": "NMS: then 1 mg/kg every 6 hours; usually stopped once symptoms start to resolve, because of liver risk",
+   "range": "NMS: oral 50 to 200 mg/day for milder cases or as step-down from IV",
+   "max": "NMS: **10 mg/kg/day** IV",
+   "notes": [
+    "**Malignant hyperthermia (labelled), adults and children:** IV push of at least 1 mg/kg, repeated as needed up to a cumulative 10 mg/kg. Stop the triggering anaesthetic.",
+    "Before surgery in susceptible patients: 2.5 mg/kg IV about 75 minutes ahead (Revonto infused over about 1 hour; Ryanodex over at least 1 minute).",
+    "Oral MH dosing: 4 to 8 mg/kg/day in divided doses, 1 to 2 days before surgery or 1 to 3 days after a crisis.",
+    "Spasticity, adults: 25 mg once daily, stepped up every 7 days (25 mg, 50 mg, then 100 mg three times daily); no more than 100 mg four times daily.",
+    "**Capsules are also contraindicated** when the patient relies on spasticity to stay upright, balance while walking, or keep function.",
+    "**Vials differ:** Revonto 20 mg needs 60 mL sterile water; Ryanodex 250 mg needs 5 mL. No dextrose or saline. Use within 6 hours."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Crosses the placenta. Do not withhold IV treatment of malignant hyperthermia; capsules only if clearly needed.",
+   "lactation": "Do not breastfeed on capsules; after IV Ryanodex, wait 3 days after the last dose.",
+   "renal": "The labels give no renal dose change. Revonto contains much mannitol (3 g per vial).",
+   "hepatic": "**Capsules contraindicated in active liver disease** (hepatitis, cirrhosis).",
+   "elderly": "Little data; liver risk rises over age 35.",
+   "pediatric": "IV malignant hyperthermia dose is the same as in adults. Capsules for spasticity are dosed by weight."
+  },
+  "effects": {
+   "common": [
+    "**Drowsiness, dizziness, weakness**, fatigue, diarrhoea (capsules)",
+    "Flushing with IV Ryanodex (27% vs 3% in volunteers)"
+   ],
+   "serious": [
+    "**Hepatotoxicity**",
+    "**Muscle weakness including breathing muscles, and swallowing difficulty**",
+    "Tissue necrosis if IV drug leaks out of the vein",
+    "Pulmonary oedema, thrombophlebitis, anaphylaxis (IV, post-marketing)",
+    "Pleural effusion with eosinophilia (capsules)"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "M",
+   "cardiac": "L",
+   "psych": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Liver tests (AST, ALT, alkaline phosphatase, bilirubin)** before capsules and periodically",
+   "In NMS: temperature, rigidity, vital signs, CK, kidney function (usual practice)",
+   "Breathing, swallowing and sedation (after Ryanodex, no driving for 48 hours); IV site",
+   "Care with lung disease or severe heart disease"
+  ],
+  "interactions": [
+   "**Verapamil and other calcium channel blockers:** cardiovascular collapse with marked high potassium with IV dantrolene. Do not give them together in malignant hyperthermia.",
+   "**Benzodiazepines, antipsychotics, sedatives:** added drowsiness and muscle weakness.",
+   "Vecuronium: stronger neuromuscular block.",
+   "Oestrogens: liver injury reported more often in women over 35 taking them."
+  ],
+  "pk": {
+   "half": "About 8.7 hours oral; IV about 4 to 8 hours (Revonto) or 8.5 to 11 hours (Ryanodex)",
+   "notes": [
+    "Oral absorption is slow and incomplete.",
+    "Metabolised in the liver."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Dantrolene sodium capsules label, Amneal, DailyMed (revised 3/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3c45b27-f786-456e-95d6-2e38ef36190a",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ryanodex label, reproduced by Drugs.com (revised 4/2024)",
+    "url": "https://drugs.com/pro/ryanodex.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Revonto label, reproduced by Drugs.com (revised 4/2024)",
+    "url": "https://www.drugs.com/pro/revonto-injection.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "AHFS dantrolene monograph, Drugs.com (reviewed 10/2026)",
+    "url": "https://www.drugs.com/monograph/dantrolene.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Berman 2011, Neuroleptic malignant syndrome review (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Reulbach 2007, dantrolene in NMS: reanalysis of case reports (Critical Care)",
+    "url": "https://link.springer.com/doi/10.1186/cc5148",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "ondansetron",
+  "name": "Ondansetron",
+  "cls": "sideeffect",
+  "group": "nausea",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Zofran"
+   ],
+   "ph": []
+  },
+  "summary": "5-HT3 antagonist antiemetic for chemotherapy, radiotherapy and postoperative nausea. In psychiatric patients watch for **QT prolongation**, **serotonin syndrome** and **constipation or hidden ileus**. Never with apomorphine. Generics available.",
+  "mechanism": "**Selective serotonin 5-HT3 receptor antagonist.**",
+  "ind": [
+   "nausea"
+  ],
+  "indications": {
+   "approved": [
+    "Chemotherapy-induced nausea and vomiting: IV from 6 months; oral for moderately emetogenic chemotherapy from 4 years, for highly emetogenic chemotherapy in adults",
+    "Postoperative nausea and vomiting: IV or IM from 1 month; oral in adults",
+    "Radiotherapy-induced nausea and vomiting (oral)"
+   ],
+   "other": [
+    "OCD, added to an SSRI (off-label): small trials of fair quality favoured ondansetron",
+    "Schizophrenia, added to antipsychotics (off-label): a meta-analysis of 8 trials found a modest gain in negative symptoms, none in positive symptoms",
+    "Alcohol use disorder (off-label): **mixed**; a 2000 trial found benefit only in early-onset drinkers (using weight-based microgram doses), and a later small trial found none"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets and orally disintegrating tablets 4, 8 mg; oral solution 4 mg/5 mL; injection 2 mg/mL",
+  "dose": {
+   "start": "Postoperative, adults: **4 mg IV or IM** before induction, or 16 mg orally 1 hour before",
+   "titration": "No titration",
+   "range": "Moderately emetogenic chemotherapy, age 12 and over: 8 mg orally 30 minutes before, 8 mg after 8 hours, then 8 mg every 12 hours for 1 to 2 days",
+   "max": "**Single IV dose no more than 16 mg.** Severe hepatic impairment: **8 mg a day**",
+   "notes": [
+    "Highly emetogenic chemotherapy, adults: 24 mg orally once, 30 minutes before.",
+    "IV for chemotherapy (6 months and older): 0.15 mg/kg (max 16 mg) over 15 minutes, 30 minutes before, then at 4 and 8 hours.",
+    "Age 4 to 11, moderately emetogenic chemotherapy: 4 mg orally 30 minutes before, at 4 and 8 hours, then three times daily for 1 to 2 days.",
+    "Radiotherapy: 8 mg 1 to 2 hours before; then every 8 hours depending on the regimen.",
+    "Postoperative, children 1 month to 12 years: 0.1 mg/kg IV up to 40 kg; 4 mg above 40 kg.",
+    "Give the 4 mg IV push over at least 30 seconds, preferably 2 to 5 minutes.",
+    "Orally disintegrating tablets contain phenylalanine (matters in phenylketonuria)."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Data conflict on a possible small risk of oral clefts and heart septal defects with first-trimester use.",
+   "lactation": "Low levels in milk after IV dosing; no adverse effects reported.",
+   "renal": "No dose change.",
+   "hepatic": "**Severe (Child-Pugh 10 or more): max 8 mg a day.** No change for mild or moderate.",
+   "elderly": "No dose change; clearance is slower over age 75.",
+   "pediatric": "Approved ages differ by route and use. Monitor closely under 4 months."
+  },
+  "effects": {
+   "common": [
+    "Chemotherapy, oral (vs placebo): **headache 24% vs 13%**, fatigue or malaise 13% vs 2%, **constipation 9% vs under 1%**, diarrhoea 6% vs 4%",
+    "Postoperative: headache, dizziness, drowsiness"
+   ],
+   "serious": [
+    "**QT prolongation (dose dependent) and torsade de pointes**",
+    "**Serotonin syndrome**, sometimes fatal, mostly with other serotonergic drugs",
+    "Myocardial ischaemia, mostly with IV use",
+    "**Can mask ileus** or gastric distension",
+    "Anaphylaxis, bronchospasm, severe skin reactions",
+    "Rarely extrapyramidal reactions, oculogyric crisis, seizure, transient blindness"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "L",
+   "cardiac": "M",
+   "psych": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**ECG** with low potassium or magnesium, heart failure, bradyarrhythmia or other QT drugs (including several antipsychotics)",
+   "**Bowel function**, especially on clozapine, anticholinergics or opioids",
+   "Serotonin syndrome signs with serotonergic drugs"
+  ],
+  "interactions": [
+   "**Contraindicated with apomorphine:** profound low blood pressure and loss of consciousness. Also contraindicated after a hypersensitivity reaction to ondansetron.",
+   "**Serotonergic drugs** (SSRIs, SNRIs, MAOIs, mirtazapine, lithium, tramadol, fentanyl, methylene blue): serotonin syndrome.",
+   "**QT-prolonging drugs** add risk; avoid in congenital long QT.",
+   "**Clozapine:** ondansetron can cause constipation and hide ileus, and clozapine itself can cause fatal bowel obstruction. Ask about bowels.",
+   "Carbamazepine, phenytoin, rifampicin lower ondansetron levels; no dose change advised.",
+   "Tramadol: more tramadol may be needed."
+  ],
+  "pk": {
+   "half": "About 3 to 6 hours; about 20 hours in severe liver impairment",
+   "notes": [
+    "Oral bioavailability about 56%.",
+    "Metabolised by CYP3A4, CYP2D6 and CYP1A2.",
+    "**Overdose:** transient blindness, severe constipation, low blood pressure, fainting, heart block; serotonin syndrome-like illness in young children. Supportive care; no antidote."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Zofran tablets, ODT and oral solution label, FDA (revised 2/2025)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020103s039%2C020605s023%2C020781s023lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zofran injection label, FDA (revised 2/2025)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020007s050lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA safety communication: clozapine and constipation (2020)",
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meta-analysis of ondansetron in OCD augmentation (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10682036/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meta-analysis of ondansetron in schizophrenia, 2025 (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12241883/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Johnson et al., ondansetron in alcoholism, JAMA 2000",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/vol/284/pg/963",
+    "date": "2026-12"
+   },
+   {
+    "label": "Negative phase 2 trial of ondansetron in alcohol use disorder (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9901168",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "dronabinol",
+  "name": "Dronabinol",
+  "cls": "sideeffect",
+  "group": "nausea",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Marinol",
+    "Syndros"
+   ],
+   "ph": []
+  },
+  "summary": "Synthetic **THC** for chemotherapy nausea and AIDS anorexia in adults. The **capsule (CIII)** and the **alcohol-containing oral solution (CII)** have different doses: do not swap milligram for milligram.",
+  "mechanism": "Synthetic delta-9-THC, the main psychoactive cannabinoid of cannabis; acts on the body's cannabinoid receptors.",
+  "ind": [
+   "nausea"
+  ],
+  "indications": {
+   "approved": [
+    "Adults: nausea and vomiting from cancer chemotherapy after conventional antiemetics have not worked well enough",
+    "Adults: anorexia with weight loss in AIDS"
+   ],
+   "other": [
+    "Agitation in Alzheimer disease: **mixed** result in one small 3-week trial (n=75; one of two main measures improved); not established",
+    "Obstructive sleep apnoea: the American Academy of Sleep Medicine advises **against** it"
+   ]
+  },
+  "boxed": [],
+  "forms": "Capsules (in sesame oil) 2.5, 5, 10 mg; oral solution 5 mg/mL (50% w/w alcohol)",
+  "dose": {
+   "start": "**Capsule.** AIDS anorexia: 2.5 mg twice daily, 1 hour before lunch and supper (elderly or intolerant: 2.5 mg once daily before supper or at bedtime). Chemotherapy: 5 mg/m², 1 to 3 hours before chemotherapy, then every 2 to 4 hours, 4 to 6 doses a day",
+   "titration": "AIDS: raise to 2.5 mg at lunch plus 5 mg at supper, or 5 mg twice daily. Chemotherapy: steps of 2.5 mg/m²",
+   "range": "AIDS: 2.5 mg once daily up to 10 mg twice daily",
+   "max": "Capsule: AIDS **10 mg twice daily**; chemotherapy **15 mg/m² per dose** (psychiatric effects rise sharply at this dose)",
+   "notes": [
+    "**Oral solution (different numbers):** AIDS 2.1 mg twice daily, maximum 8.4 mg twice daily; chemotherapy 4.2 mg/m², steps of 2.1 mg/m², maximum 12.6 mg/m² per dose.",
+    "4.2 mg of solution gives about the same exposure as a 5 mg capsule (fasting).",
+    "Chemotherapy: take the first dose on an empty stomach, at least 30 minutes before food.",
+    "Severe or lasting CNS effects in AIDS anorexia: cut to 2.5 mg in the evening or at bedtime.",
+    "Capsules: keep cool (8 to 15°C) or refrigerate, do not freeze. Solution: refrigerate; an opened bottle kept at room temperature is discarded after 42 days."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Avoid**: may harm the fetus.",
+   "lactation": "Mothers with HIV should not breastfeed. In cancer patients data are limited: if breastfed, monitor the infant's weight.",
+   "renal": "No specific dose adjustment established.",
+   "hepatic": "No specific dose adjustment established.",
+   "elderly": "More sensitive to psychiatric effects and postural hypotension: start low. Chemotherapy: consider 2.5 mg/m² once daily.",
+   "pediatric": "Not established; children may be more sensitive to the psychoactive effects."
+  },
+  "effects": {
+   "common": [
+    "Dizziness, somnolence, **euphoria**, paranoid reaction, abnormal thinking (each 3% to 10%)",
+    "Nausea, vomiting, abdominal pain",
+    "Feeling “high”: 24% in antiemetic trials, 8% in appetite trials"
+   ],
+   "serious": [
+    "**Worsening of mania, depression or schizophrenia: avoid with a psychiatric history**; if it cannot be avoided, monitor closely",
+    "Cognitive impairment and altered mental state; impaired driving",
+    "Low or high blood pressure, fast pulse, fainting",
+    "Seizures and seizure-like activity",
+    "Misuse and dependence",
+    "**Paradoxical vomiting and abdominal pain** (like cannabinoid hyperemesis), sometimes with dehydration"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "M",
+   "cardiac": "M",
+   "psych": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Psychiatric history and substance use** (including alcohol and cannabis) before prescribing",
+   "Mood, psychosis, cognition and sedation",
+   "Blood pressure, pulse and fainting after starting or raising the dose",
+   "Ask directly about worsening nausea, vomiting or abdominal pain",
+   "Signs of misuse"
+  ],
+  "interactions": [
+   "**Contraindicated** after hypersensitivity to dronabinol, to **sesame oil** (capsule) or to alcohol (solution).",
+   "**Oral solution contraindicated with disulfiram or metronidazole** (alcohol reaction): stop them at least 14 days before, and do not give them until 7 days after the last dose.",
+   "CNS depressants: additive dizziness, confusion and sedation.",
+   "Drugs with cardiac effects: additive effects on pulse and blood pressure.",
+   "Avoid drugs with similar psychiatric side effects in vulnerable patients.",
+   "**CYP2C9 inhibitors** (amiodarone, fluconazole) and **CYP3A4 inhibitors** (ketoconazole, itraconazole, clarithromycin, ritonavir, erythromycin, grapefruit juice) may raise levels; inducers may lower them.",
+   "Highly protein bound: monitor warfarin, cyclosporine and amphotericin B."
+  ],
+  "pk": {
+   "half": "Terminal 25 to 36 hours",
+   "notes": [
+    "Onset 0.5 to 1 hour, peak effect at 2 to 4 hours, psychoactive effect 4 to 6 hours; appetite effect 24 hours or more.",
+    "Only 10% to 20% of a dose reaches the circulation. A high-fat meal raises exposure about 2.9-fold and delays the peak.",
+    "Active metabolite 11-hydroxy-THC. **Reduced-function CYP2C9:** exposure may be 2 to 3 times higher.",
+    "**Stopping after very high doses** (210 mg a day for 12 to 16 days): irritability, insomnia, restlessness, sweating, loose stools, settling in about 48 hours; sleep disturbed for weeks.",
+    "**Overdose:** drowsiness, euphoria, tachycardia, memory impairment, postural hypotension; seizures in people with a seizure disorder. Supportive care."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Syndros brand due to end",
+    "text": "A current listing gives 30 April 2027 as the scheduled marketing end date for Syndros. Generic oral solution is also listed.",
+    "source": "https://drugs.com/pro/syndros.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Marinol label (revised 3/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/018651s036lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Syndros label (revised 5/2024)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/205525Orig1s013lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com: Syndros marketing status",
+    "url": "https://drugs.com/pro/syndros.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed: generic dronabinol oral solution",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=495aabae-3597-49dc-a5af-e328bcd937b7&type=display",
+    "date": "2026-12"
+   },
+   {
+    "label": "PubMed: dronabinol for Alzheimer agitation (THC-AD)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41350162/",
+    "date": "2026-12"
+   },
+   {
+    "label": "AASM position: medical cannabis and sleep apnoea",
+    "url": "https://aasm.org/advocacy/position-statements/medical-cannabis-obstructive-sleep-apnea/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "nabilone",
+  "name": "Nabilone",
+  "cls": "sideeffect",
+  "group": "nausea",
+  "status": "draft",
+  "reviewed": null,
+  "historical": {
+   "since": "2026",
+   "reason": "The only US product, Cesamet, is listed as discontinued with a marketing end date of 28 September 2026, and no US generic is listed. No reason was found."
+  },
+  "brands": {
+   "us": [
+    "Cesamet (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "**No longer marketed in the US (listing ended September 2026)**: synthetic cannabinoid (Schedule II) for chemotherapy nausea, with marked **sedation, dizziness and psychiatric effects**.",
+  "mechanism": "Synthetic cannabinoid related to THC; acts on the body's cannabinoid receptors.",
+  "ind": [
+   "nausea"
+  ],
+  "indications": {
+   "approved": [
+    "Former US label, adults: chemotherapy nausea and vomiting that had not responded well enough to conventional antiemetics"
+   ],
+   "other": [
+    "PTSD nightmares: only one very small crossover trial (10 military men) was positive. The 2023 VA/DoD guideline recommends **against** cannabis or its derivatives for PTSD"
+   ]
+  },
+  "boxed": [],
+  "forms": "Capsule 1 mg",
+  "dose": {
+   "start": "Former label: 1 or 2 mg twice daily, starting at the lower dose; first dose 1 to 3 hours before chemotherapy",
+   "titration": "Former label: raise as needed; a dose the night before chemotherapy could help",
+   "range": "Former label: 1 to 2 mg two or three times daily through each chemotherapy cycle, and up to 48 hours after the last dose if needed",
+   "max": "Former label: **6 mg a day** in three divided doses",
+   "notes": [
+    "Prescriptions were to cover only one chemotherapy cycle (a few days).",
+    "A responsible adult should supervise the patient, especially at the start and with dose changes."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human studies; developmental toxicity in animals. Only if benefit justifies the risk.",
+   "lactation": "Not recommended.",
+   "renal": "Not studied.",
+   "hepatic": "Not studied.",
+   "elderly": "Start at the low end; more sensitive.",
+   "pediatric": "Not established under 18."
+  },
+  "effects": {
+   "common": [
+    "Vs placebo: **vertigo 52% vs 3%, drowsiness 52% vs 5%**, dry mouth 36% vs 2%",
+    "Ataxia 14% vs 0%, **euphoria 11%** vs 1%, sleep disturbance 11% vs 1%, dysphoria 9% vs 0%",
+    "Vs prochlorperazine: difficulty concentrating 12% vs 1%, low blood pressure 8% vs 1%"
+   ],
+   "serious": [
+    "**Hallucinations, psychosis**, anxiety, depression, disorientation; can persist **48 to 72 hours** after stopping",
+    "Unmasking of depression, bipolar disorder or schizophrenia: **caution with any current or past psychiatric disorder**",
+    "Fast pulse and orthostatic hypotension",
+    "Misuse: caution with a history of substance abuse"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "L",
+   "sedation": "H",
+   "cardiac": "M",
+   "psych": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Psychiatric history and substance use (including alcohol and cannabis)",
+   "Mental state, for days after the last dose",
+   "Pulse and lying and standing blood pressure",
+   "No driving or hazardous tasks"
+  ],
+  "interactions": [
+   "**Contraindicated** with known hypersensitivity to any cannabinoid.",
+   "**Alcohol, benzodiazepines**, barbiturates, opioids, **lithium**, buspirone and other CNS depressants: additive drowsiness.",
+   "**Tricyclics** and anticholinergics: additive fast pulse and drowsiness (tricyclics also raise blood pressure).",
+   "Sympathomimetics, amphetamines, cocaine: additive fast pulse and high blood pressure.",
+   "Naltrexone may strengthen THC-type effects.",
+   "Weak CYP inhibitor; clinically important enzyme interactions are thought unlikely.",
+   "Hypomania was reported with fluoxetine or disulfiram in people who smoked cannabis."
+  ],
+  "pk": {
+   "half": "About 2 hours (nabilone); about 35 hours including metabolites",
+   "notes": [
+    "Peak at about 2 hours. Metabolites may accumulate with repeated doses.",
+    "Extensively metabolised by several P450 enzymes; mainly leaves in faeces.",
+    "No withdrawal was seen in trials of up to 5 days; dependence potential is unknown.",
+    "**Overdose:** psychotic episodes, anxiety, respiratory depression, coma. Supportive care; activated charcoal may help."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Cesamet marketing ended",
+    "text": "The US listing for Cesamet gave a marketing end date of 28 September 2026.",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83c7ac15-ece9-47de-b83c-d575544fa449&audience=consumer"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Cesamet label, Bausch (revised 2/2021), Drugs.com copy",
+    "url": "https://www.drugs.com/pro/cesamet.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed: Cesamet (revised 1/2021; end date 28 Sep 2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83c7ac15-ece9-47de-b83c-d575544fa449&audience=consumer",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com: generic Cesamet availability",
+    "url": "https://www.drugs.com/availability/generic-cesamet.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "VA/DoD PTSD guideline 2023, quick reference",
+    "url": "https://www.healthquality.va.gov/guidelines/MH/ptsd/VA-DoD-CPG-PTSD-Quick-Reference-Guide.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review: cannabinoids in mood, anxiety and PTSD (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8857699/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "cannabidiol",
+  "name": "Cannabidiol",
+  "cls": "mood-stabilizers",
+  "group": "otherac",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Epidiolex"
+   ],
+   "ph": []
+  },
+  "summary": "Prescription cannabidiol for seizures in three childhood-onset epilepsy syndromes. **Liver injury** and sedation are the main risks, especially with valproate or clobazam. **Shop CBD is not the same medicine.**",
+  "mechanism": "Anticonvulsant action not fully understood; it does not work through cannabinoid receptors.",
+  "ind": [
+   "epilepsy"
+  ],
+  "indications": {
+   "approved": [
+    "Seizures of Lennox-Gastaut syndrome, Dravet syndrome or tuberous sclerosis complex, age 1 year and older"
+   ],
+   "other": [
+    "Psychosis: **not shown to work** (8 small trials, 288 people); experimental",
+    "Anxiety: small, mostly single-dose trials with mixed results; a 2026 review of cannabinoids as a group found no evidence of benefit"
+   ]
+  },
+  "boxed": [],
+  "forms": "Oral solution 100 mg/mL (contains 7.9% w/v alcohol and sesame oil)",
+  "dose": {
+   "start": "**2.5 mg/kg twice daily**. Check ALT, AST and bilirubin first",
+   "titration": "Lennox-Gastaut and Dravet: after 1 week 5 mg/kg twice daily, then weekly steps of 2.5 mg/kg twice daily if needed. Tuberous sclerosis: weekly steps of 2.5 mg/kg twice daily. Faster steps no more often than every other day",
+   "range": "Lennox-Gastaut and Dravet: 5 to 10 mg/kg twice daily. Tuberous sclerosis: 12.5 mg/kg twice daily",
+   "max": "Lennox-Gastaut and Dravet **10 mg/kg twice daily** (20 mg/kg a day); tuberous sclerosis **12.5 mg/kg twice daily** (25 mg/kg a day)",
+   "notes": [
+    "**Moderate hepatic impairment:** start 1.25 mg/kg twice daily; maintain 2.5 to 5 mg/kg (Lennox-Gastaut, Dravet) or 6.25 mg/kg (tuberous sclerosis), twice daily.",
+    "**Severe hepatic impairment:** start 0.5 mg/kg twice daily; maintain 1 to 2 mg/kg or 2.5 mg/kg (tuberous sclerosis), twice daily.",
+    "Give the same way each time in relation to meals; use the supplied oral syringe, not a spoon.",
+    "**Taper** to stop, to avoid more seizures and status epilepticus.",
+    "Discard 12 weeks after first opening."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data; fetal harm in animals. Enrol in the antiepileptic pregnancy registry.",
+   "lactation": "No data on levels in human milk.",
+   "renal": "No dose adjustment established.",
+   "hepatic": "Mild: no change. **Moderate and severe: lower doses** (see dose notes).",
+   "elderly": "Too few patients over 55 studied; start at the low end.",
+   "pediatric": "Approved from age 1 year; not established under 1."
+  },
+  "effects": {
+   "common": [
+    "At 10 to 20 mg/kg a day vs placebo: **somnolence** 23% to 25% vs 8%, decreased appetite 16% to 22% vs 5%, diarrhea 9% to 20% vs 9%",
+    "Fatigue, insomnia, rash, irritability or agitation",
+    "Weight loss of 5% or more: 16% (Lennox-Gastaut, Dravet) to 31% (tuberous sclerosis) vs 8%"
+   ],
+   "serious": [
+    "**Liver injury:** ALT over 3 times the upper limit in 13% vs 1% on placebo (Lennox-Gastaut, Dravet); 30% with valproate plus clobazam, 3% with neither",
+    "Raised ammonia, mostly with valproate or clobazam",
+    "**Sedation**, much more with clobazam (46% vs 16%)",
+    "**Suicidal thoughts and behaviour** (antiepileptic class warning)",
+    "Hypersensitivity including angioedema: stop and do not restart",
+    "Anaemia; pneumonia (more with clobazam); creatinine rises about 10% without loss of kidney filtration"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "H",
+   "cognitive": "L",
+   "rash": "N",
+   "blood": "L",
+   "liver": "H",
+   "renal": "N",
+   "teratogen": "M",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**ALT, AST, bilirubin** before starting, at 1, 3 and 6 months, then periodically, and within 1 month of a dose change or a new liver-affecting drug; more often with valproate or raised baseline enzymes",
+   "**Stop** if ALT or AST is over 3 times the upper limit with bilirubin over 2 times, or stays over 5 times",
+   "Check liver tests promptly for nausea, vomiting, right upper abdominal pain, fatigue, poor appetite, jaundice or dark urine",
+   "Somnolence; no driving until effects are known",
+   "Mood and suicidal thoughts",
+   "Weight, appetite, blood count"
+  ],
+  "interactions": [
+   "**Contraindicated** after hypersensitivity to cannabidiol or any ingredient, including **sesame oil**.",
+   "**Valproate:** more liver enzyme rises; consider reducing one or both.",
+   "**Clobazam:** its active metabolite rises about 3-fold; consider reducing clobazam if side effects appear.",
+   "**CNS depressants and alcohol:** more sedation.",
+   "Strong CYP3A4/2C19 inducers (rifampin) lower levels: consider up to double the dose.",
+   "May raise everolimus (about 2.5-fold), tacrolimus, sirolimus, digoxin, stiripentol.",
+   "Moderate CYP2C19 inhibitor; also consider lower doses of sensitive CYP1A2 (theophylline, tizanidine), CYP2B6, CYP2C8 and UGT1A9 substrates. Clopidogrel may work less well."
+  ],
+  "pk": {
+   "half": "56 to 61 hours",
+   "notes": [
+    "Peak at 2.5 to 5 hours. A high-fat meal raises peak about 5-fold and total exposure about 4-fold.",
+    "Metabolised by CYP2C19, CYP3A4 and glucuronidation; active metabolite 7-OH-cannabidiol.",
+    "**Not a controlled substance**; studies showed no meaningful abuse signal."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Epidiolex label (revised 5/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210365s024s029s030lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA: what to know about CBD products",
+    "url": "https://www.fda.gov/consumers/consumer-updates/what-you-need-know-and-what-were-working-find-out-about-products-containing-cannabis-or-cannabis",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meta-analysis: cannabidiol in psychotic disorders (2026)",
+    "url": "https://iris.unimore.it/retrieve/2e06ac3e-3dad-4b97-b89e-39f0fc100330/marchi-et-al-2026-cannabidiol-for-psychotic-disorders-a-meta-analysis-of-randomized-controlled-trials.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Systematic review: cannabidiol in anxiety (2024)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11595441/",
+    "date": "2026-12"
+   },
+   {
+    "label": "University of Sydney: Lancet Psychiatry cannabinoid review (2026)",
+    "url": "https://www.sydney.edu.au/news-opinion/news/2026/03/17/no-evidence-to-suggest-medicinal-cannabis-is-effective-for-depre.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drug Topics: Epidiolex descheduled (2020)",
+    "url": "https://www.drugtopics.com/view/dea-deschedules-antiepileptic-cbd-oral-solution-epidiolex",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "eslicarbazepine",
+  "name": "Eslicarbazepine",
+  "cls": "mood-stabilizers",
+  "group": "otherac",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Aptiom"
+   ],
+   "ph": []
+  },
+  "summary": "Once-daily antiseizure drug related to oxcarbazepine and carbamazepine, for focal (partial-onset) seizures from age 4. Watch **sodium**, serious rash and **contraceptive failure**. Not proven in bipolar disorder. Brand and generics in the US.",
+  "mechanism": "A prodrug of eslicarbazepine; thought to work mainly by blocking voltage-gated sodium channels.",
+  "ind": [
+   "epilepsy"
+  ],
+  "indications": {
+   "approved": [
+    "Partial-onset (focal) seizures, age 4 years and older"
+   ],
+   "other": [
+    "Bipolar mania: **not proven**; a 3-week trial was not significantly better than placebo on its main mania score, and a second stopped early. No controlled data in bipolar depression"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 200, 400, 600, 800 mg",
+  "dose": {
+   "start": "Adults: 400 mg once daily (800 mg for some)",
+   "titration": "Weekly steps of 400 to 600 mg",
+   "range": "Adults 800 to 1600 mg once daily",
+   "max": "Adults 1600 mg a day; **halve all doses if CrCl is under 50 mL/min**",
+   "notes": [
+    "Ages 4 to 17 by weight (start and weekly step; maintenance, mg a day): 11 to 21 kg: 200; 400 to 600. 22 to 31 kg: 300; 500 to 800. 32 to 38 kg: 300; 600 to 900. Over 38 kg: 400; 800 to 1200.",
+    "Whole or crushed, with or without food.",
+    "**Taper** to stop, to avoid more seizures and status epilepticus.",
+    "The US label gives no HLA-B*1502 testing advice."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Developmental toxicity in animals; human data insufficient. Enrol in the antiepileptic pregnancy registry.",
+   "lactation": "Passes into breast milk.",
+   "renal": "**CrCl under 50 mL/min: reduce start, steps and maintenance by 50%.**",
+   "hepatic": "No change if mild or moderate; **not recommended if severe**.",
+   "elderly": "Dose according to kidney function.",
+   "pediatric": "Approved from age 4; not established under 4."
+  },
+  "effects": {
+   "common": [
+    "Placebo, 800 mg, 1200 mg: **dizziness** 9%, 20%, 28%; somnolence 8%, 11%, 18%",
+    "Nausea 5%, 10%, 16%; vomiting 3%, 6%, 10%; headache 9%, 13%, 15%",
+    "**Double vision** 2%, 9%, 11%; blurred vision, ataxia, tremor"
+   ],
+   "serious": [
+    "**Hyponatraemia:** sodium under 125 mEq/L in 1.0% to 1.5% vs 0% on placebo",
+    "**SJS/TEN**, DRESS, anaphylaxis, angioedema. **Ask about past reactions:** ordinarily avoid after a skin reaction to carbamazepine, oxcarbazepine or eslicarbazepine, and do not use after DRESS or anaphylaxis with oxcarbazepine or eslicarbazepine",
+    "**Suicidal thoughts and behaviour** (antiepileptic class warning)",
+    "Dose-related dizziness, poor coordination, sleepiness and cognitive problems",
+    "Liver injury",
+    "Low blood counts (pancytopenia, agranulocytosis, leukopenia)",
+    "Lower T3 and T4"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "M",
+   "cognitive": "M",
+   "rash": "L",
+   "blood": "L",
+   "liver": "L",
+   "renal": "M",
+   "teratogen": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Sodium**, particularly if symptoms of low sodium appear or seizures increase",
+   "Rash, fever, swollen glands",
+   "Mood and suicidal thoughts",
+   "Kidney function (sets the dose); liver tests if symptoms",
+   "Contraception plan"
+  ],
+  "interactions": [
+   "**Contraindicated** after hypersensitivity to eslicarbazepine or **oxcarbazepine**.",
+   "**Do not combine with oxcarbazepine.**",
+   "**Hormonal contraceptives are weakened:** add or switch to non-hormonal contraception.",
+   "**Carbamazepine:** more dizziness; one or both doses may need changing.",
+   "Phenytoin, phenobarbital, primidone lower levels (may need a higher dose); phenytoin levels may rise.",
+   "Induces CYP3A4 (simvastatin, lovastatin may work less).",
+   "Inhibits CYP2C19: may raise **clobazam** and omeprazole."
+  ],
+  "pk": {
+   "half": "13 to 20 hours in adults; 10 to 16 hours in children",
+   "notes": [
+    "Steady state in 4 to 5 days; leaves mainly through the kidneys.",
+    "**Overdose:** exaggerated side effects, sometimes severe hyponatraemia. No antidote; supportive care; haemodialysis removes some."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Generic tablets",
+    "text": "Generic eslicarbazepine tablets (200 to 800 mg) were launched in the US in May 2025.",
+    "source": "https://www.lupin.com/lupin-launches-eslicarbazepine-acetate-tablets-in-the-united-states"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Aptiom label (revised 3/2019), Drugs.com copy",
+    "url": "https://drugs.com/pro/aptiom.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed: Aptiom (labeling revised 11/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?name=3d0c9554-eaeb-4694-8089-00133fcadce3&setid=3d0c9554-eaeb-4694-8089-00133fcadce3",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lupin: US generic launch (May 2025)",
+    "url": "https://www.lupin.com/lupin-launches-eslicarbazepine-acetate-tablets-in-the-united-states",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review: carbamazepine derivatives in bipolar disorder (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146840/",
+    "date": "2026-12"
+   }
+  ]
+ }
+]

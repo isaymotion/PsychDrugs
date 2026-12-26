@@ -71,7 +71,7 @@ window.PH_FORMULARY = {
     { name: 'Naloxone', id: 'naloxone', section: 'Substance use and smoking cessation', forms: ['400 mcg/mL, 1 mL ampul (IM, IV, SC)'], note: 'Specialist use; limited indications (PNF notes 1, 2).', pnf: true, mapmh: false, src: [0] },
     { name: 'Clonidine', id: 'clonidine', section: 'Substance use and smoking cessation', forms: ['75 and 150 mcg tablet', '150 mcg/mL, 1 mL ampul (IV)'], note: 'Listed for general use.', pnf: true, mapmh: false, src: [0] },
     { name: 'Thiamine', id: 'thiamine', section: 'Substance use and smoking cessation', forms: ['100 and 300 mg tablet', '100 mg/mL, 1 mL and 10 mL ampul or vial (IM, IV)'], note: '', pnf: true, mapmh: false, src: [0] },
-    { name: 'Nicotine', id: null, section: 'Substance use and smoking cessation', forms: ['1 and 2 mg pastille', '1 and 2 mg gum', '7, 14 and 21 mg patch'], note: '', pnf: true, mapmh: false, src: [0] },
+    { name: 'Nicotine', id: 'nicotine', section: 'Substance use and smoking cessation', forms: ['1 and 2 mg pastille', '1 and 2 mg gum', '7, 14 and 21 mg patch'], note: '', pnf: true, mapmh: false, src: [0] },
     { name: 'Varenicline', id: 'varenicline', section: 'Substance use and smoking cessation', forms: ['0.5 and 1 mg tablet'], note: '', pnf: true, mapmh: false, src: [0] }
   ]
 };
@@ -88,5 +88,7 @@ window.PH_FORMULARY.general = {
   'carbidopa-levodopa': { forms: ['levodopa 100 mg + carbidopa 25 mg tablet', 'levodopa 250 mg + carbidopa 25 mg tablet', 'levodopa 200 mg + carbidopa 50 mg ER tablet'] },
   tramadol: { forms: ['50 mg capsule', '50 mg dispersible tablet', '100 mg, 150 mg and 200 mg MR tablet', '50 mg/mL, 1 mL and 2 mL ampul (IM, IV, SC)'], note: 'Specialist use (PNF note 1).' },
   'n-acetylcysteine': { forms: ['600 mg effervescent tablet', '100 mg and 200 mg sachet', '100 mg/5 mL granules for suspension', '200 mg/mL, 10 mL ampul and 25 mL bottle (IV infusion)', '100 mg/mL, 3 mL ampul (inhalation)'], note: 'The 10 mL ampul is for specialist use, limited indications (PNF notes 1, 2).' },
-  phenylephrine: { forms: ['2.5% eye drops, 5 mL'], note: 'Eye drops only; no injection for priapism is listed.' }
+  phenylephrine: { forms: ['2.5% eye drops, 5 mL'], note: 'Eye drops only; no injection for priapism is listed.' },
+  dantrolene: { forms: ['25 mg and 50 mg capsule', '20 mg vial with mannitol 3 g, for reconstitution with 60 mL sterile water (IV)'], note: 'Specialist use (PNF note 1); the vial also has limited indications (PNF note 2).' },
+  ondansetron: { forms: ['8 mg tablet', '2 mg/mL, 2 mL and 4 mL ampul (IM, IV)'], note: 'Specialist use; limited indications (PNF notes 1, 2).' }
 };
