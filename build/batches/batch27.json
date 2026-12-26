@@ -5,8 +5,8 @@
   "kind": "substance",
   "cls": "substances",
   "group": "alc",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -247,8 +247,8 @@
   "kind": "substance",
   "cls": "substances",
   "group": "can",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -442,8 +442,8 @@
   "kind": "substance",
   "cls": "substances",
   "group": "stim",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -646,8 +646,8 @@
   "kind": "substance",
   "cls": "substances",
   "group": "stim",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -805,8 +805,8 @@
   "kind": "substance",
   "cls": "substances",
   "group": "hal",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -1014,8 +1014,8 @@
   "kind": "substance",
   "cls": "substances",
   "group": "hal",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -1248,8 +1248,8 @@
   "kind": "substance",
   "cls": "substances",
   "group": "hal",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -1431,8 +1431,8 @@
   "kind": "substance",
   "cls": "substances",
   "group": "hal",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -1652,8 +1652,8 @@
   "kind": "substance",
   "cls": "substances",
   "group": "diss",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
