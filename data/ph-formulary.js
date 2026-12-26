@@ -87,5 +87,6 @@ window.PH_FORMULARY.general = {
   nimodipine: { forms: ['30 mg tablet'] },
   'carbidopa-levodopa': { forms: ['levodopa 100 mg + carbidopa 25 mg tablet', 'levodopa 250 mg + carbidopa 25 mg tablet', 'levodopa 200 mg + carbidopa 50 mg ER tablet'] },
   tramadol: { forms: ['50 mg capsule', '50 mg dispersible tablet', '100 mg, 150 mg and 200 mg MR tablet', '50 mg/mL, 1 mL and 2 mL ampul (IM, IV, SC)'], note: 'Specialist use (PNF note 1).' },
+  'n-acetylcysteine': { forms: ['600 mg effervescent tablet', '100 mg and 200 mg sachet', '100 mg/5 mL granules for suspension', '200 mg/mL, 10 mL ampul and 25 mL bottle (IV infusion)', '100 mg/mL, 3 mL ampul (inhalation)'], note: 'The 10 mL ampul is for specialist use, limited indications (PNF notes 1, 2).' },
   phenylephrine: { forms: ['2.5% eye drops, 5 mL'], note: 'Eye drops only; no injection for priapism is listed.' }
 };

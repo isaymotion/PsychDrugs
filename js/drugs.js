@@ -157,7 +157,7 @@
       ['dm', 'Mechanism', d.mechanism ? '<p>' + fmt(d.mechanism) + '</p>' : ''],
       ['du', 'Uses', d.indications ? (d.indications.approved.length ? block(d.historical ? 'Former approved uses' : 'Approved', list(d.indications.approved)) : '') + (d.indications.other.length ? block('Other uses', list(d.indications.other)) : '') : ''],
       ['dd', d.historical ? 'Former dosing' : 'Dosing', block('Forms', d.forms ? '<p>' + fmt(d.forms) + '</p>' : '') +
-        block('Dose', dl([['Start', d.dose.start], ['Titration', d.dose.titration], ['Usual range', d.dose.range], ['Maximum', d.dose.max]]) + list(d.dose.notes)) +
+        block('Dose', dl([['Start', d.dose.start], ['Titration', d.dose.titration], [d.cls === 'supplement' ? 'Studied dose' : 'Usual range', d.dose.range], ['Maximum', d.dose.max]]) + list(d.dose.notes)) +
         block('Long-acting injection', d.lai ? dl([['Product', d.lai.product], ['Start', d.lai.start], ['Maintenance', d.lai.maintenance], ['Oral overlap', d.lai.overlap], ['Missed dose', d.lai.missed]]) : '')],
       ['dsp', 'Special populations', dl(POP.map(function (x) { return [x[1], d.special && d.special[x[0]]]; }))],
       ['dx', 'Side effects', (fx.length ? '<div class="table-wrap"><table class="dtab"><thead><tr><th scope="col">Effect</th><th scope="col">Level</th></tr></thead><tbody>' + fx.map(function (p) { return '<tr><th scope="row">' + esc(p[1]) + '</th><td>' + lvl(d.profile[p[0]]) + '</td></tr>'; }).join('') + '</tbody></table></div>' : '') +
@@ -228,7 +228,7 @@
   function cardsFor(d) {
     var c = [], n = d.name;
     if (d.mechanism) c.push({ id: d.id + ':mech', q: 'Mechanism of **' + n + '**?', a: d.mechanism });
-    if (d.dose.range && !d.historical) c.push({ id: d.id + ':dose', q: 'Usual dose range of **' + n + '**?', a: d.dose.range + (d.dose.max ? '\nMaximum: ' + d.dose.max : '') });
+    if (d.dose.range && !d.historical) c.push({ id: d.id + ':dose', q: (d.cls === 'supplement' ? 'Studied dose of **' : 'Usual dose range of **') + n + '**?', a: d.dose.range + (d.dose.max ? '\nMaximum: ' + d.dose.max : '') });
     if (d.effects.serious.length) c.push({ id: d.id + ':se', q: 'Serious side effects of **' + n + '**?', a: d.effects.serious.slice(0, 4).join('\n') });
     if (d.monitoring.length && !d.historical) c.push({ id: d.id + ':mon', q: 'What do you monitor on **' + n + '**?', a: d.monitoring.slice(0, 4).join('\n') });
     if (d.summary) c.push({ id: d.id + ':which', q: 'Which drug? ' + firstSentence(d.summary).replace(new RegExp(n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), '___'), a: '**' + n + '**' });
