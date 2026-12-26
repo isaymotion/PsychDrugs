@@ -1,0 +1,12 @@
+# Batch 19 rules (read BRIEF-v2.md, ENTRY-BRIEF.md, BATCH-18-NOTES.md first; this file wins if they differ)
+- Paths: fact sheets /home/claude/facts/<id>.md; entries /home/claude/b19/<id>.js. Keep id, name, cls, group exactly as in the seed.
+- US status first. If the drug has NO marketed US product as of late 2026 (brand and all generics gone), write a full entry like `maprotiline` in build/batches/batch18.json, with the `historical` key and past-tense "Former label" doses. If only the brand is gone and a generic is marketed, it is a normal entry: say "generic only" and list the old brand as discontinued in the summary or forms. If the evidence conflicts, write a normal entry and report the conflict.
+- Seed `ind` keys are suggestions only. Drop any without a label or a positive source; report what you dropped.
+- Benzodiazepines: the current (2020 class update onward) boxed warning has three parts (opioids; abuse, misuse, addiction; dependence and withdrawal). Give the exact label maximum, elderly/debilitated dose, maximum duration, CYP3A4 (or 2D6/2C) contraindications or warnings, active metabolites with half-lives, and the label's CURRENT pregnancy wording (older labels said contraindicated; check whether that is still so).
+- Benzodiazepine hypnotics: complex sleep behaviours, re-evaluation interval, next-day impairment.
+- Stimulants and anorectics: current boxed warning wording (2023 class update), age limits, MAOI washout, growth, pulmonary hypertension/valvular disease, DEA schedule.
+- Phentermine-topiramate: titration AND discontinuation schedule, REMS status as of late 2026 (check whether changed), pregnancy testing, renal/hepatic dose caps, adolescent dosing.
+- Antipsychotics: dementia boxed warning, TD, NMS, and the label's actual maximum dose; state plainly if the label gives no pregnancy category or renal/hepatic dose.
+- Interactions that matter in psychiatry (clozapine, opioids, SSRIs/serotonergic drugs, lithium) only when sourced.
+- Run build_batch.js check to /tmp/check-<yourletter>.json and `node ../pd-dev/tools/numcheck.js <entry.js> <facts.md>` on each entry, both from /home/claude/PsychDrugs. Read-only otherwise: do not edit anything in PsychDrugs or pd-dev.
+- Final reply: per drug, US status in one line with URL, `ind` keys dropped and why, anything [UNVERIFIED], judgement calls.
