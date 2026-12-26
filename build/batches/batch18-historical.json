@@ -1,0 +1,554 @@
+[
+ {
+  "id": "mesoridazine",
+  "name": "Mesoridazine",
+  "cls": "antipsychotics",
+  "group": "fga-low",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Serentil"
+   ],
+   "ph": []
+  },
+  "summary": "No longer marketed in the US (off the market since 2004): a low-potency phenothiazine, a metabolite of thioridazine, with **dose-related QT prolongation**.",
+  "historical": {
+   "since": "2004",
+   "reason": "Sales stopped in 2004; QT prolongation is the reason usually given. FDA withdrew the approval in 2018 at the maker’s request, and stated in 2021 that the tablets had not been withdrawn from sale for safety or effectiveness reasons.",
+   "replaced": ""
+  },
+  "mechanism": "Low-potency phenothiazine antipsychotic (**dopamine antagonist**); an active metabolite of thioridazine.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia not responding adequately to other antipsychotics (former US label)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Former boxed warning: **dose-related QTc prolongation** with risk of torsades de pointes and sudden death; reserved for patients who had not responded to or could not tolerate other antipsychotics."
+  ],
+  "forms": "Former US tablets 10, 25, 50, 100 mg (no longer marketed)",
+  "dose": {
+   "start": "Former label: 50 mg by mouth three times a day",
+   "titration": "",
+   "range": "Former label: 100 to 400 mg a day by mouth in divided doses; 25 to 200 mg a day IM",
+   "max": "Former label: 400 mg a day by mouth; 200 mg a day IM",
+   "notes": [
+    "Approval was formally withdrawn effective **March 26, 2018**, at the maker's request."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "",
+   "lactation": "",
+   "renal": "",
+   "hepatic": "",
+   "elderly": "",
+   "pediatric": ""
+  },
+  "effects": {
+   "common": [],
+   "serious": [
+    "**QT prolongation**, torsades de pointes, sudden death",
+    "Tardive dyskinesia",
+    "Neuroleptic malignant syndrome"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "H",
+   "eps": "L",
+   "prolactin": "M",
+   "qtc": "H",
+   "ach": "H",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "Former rule: do not start if QTc was above **450 ms**; stop if above 500 ms."
+  ],
+  "interactions": [
+   "Former label contraindications: **other QT-prolonging drugs**, congenital long QT, history of arrhythmia, severe CNS depression or coma."
+  ],
+  "pk": {
+   "half": "",
+   "notes": [
+    "Published half-life values disagree, so none is given."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Federal Register 2021-06722: Serentil not withdrawn for safety or effectiveness reasons (April 1, 2021)",
+    "url": "https://www.federalregister.gov/documents/2021/04/01/2021-06722/determination-that-serentil-mesoridazine-besylate-tablets-10-milligrams-25-milligrams-50-milligrams",
+    "date": "2026-12"
+   },
+   {
+    "label": "Worst Pills (Public Citizen): mesoridazine boxed warning and QTc limits",
+    "url": "https://www.worstpills.org/monographs/view/91",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com: mesoridazine dosage (discontinued product)",
+    "url": "https://www.drugs.com/dosage/mesoridazine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mesoridazine (Serentil) profile, MedWorks (year and reported reason)",
+    "url": "https://medworksmedia.com/resources/psychotropics-a-z/mesoridazine-serentil/",
+    "date": "2026-12"
+   },
+   {
+    "label": "MedlinePlus: mesoridazine, no longer available in the US",
+    "url": "https://medlineplus.gov/druginfo/meds/a682306.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "chlorprothixene",
+  "name": "Chlorprothixene",
+  "cls": "antipsychotics",
+  "group": "fga-low",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Taractan"
+   ],
+   "ph": []
+  },
+  "summary": "No longer marketed in the US (approval of Taractan tablets withdrawn 1997): a sedating low-potency thioxanthene, **still sold in Europe** as Truxal.",
+  "historical": {
+   "since": "1997 or earlier",
+   "reason": "The maker reported it was no longer marketed and asked FDA to withdraw approval; no safety reason was stated.",
+   "replaced": ""
+  },
+  "mechanism": "Low-potency thioxanthene antipsychotic. **Blocks dopamine** and serotonin 5-HT2 receptors, plus histamine H1, muscarinic and alpha-1 receptors.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia (former US use)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Former US tablets 10, 25, 50, 100 mg (discontinued). Truxal tablets 15, 25, 50 mg in Europe",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "Finnish Truxal label: 50 to 500 mg a day for psychoses",
+   "max": "Finnish Truxal label: 1,200 mg a day",
+   "notes": [
+    "The Swedish Truxal label gives a usual maintenance of 100 to 200 mg a day, with lower, slower dosing in the elderly."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "",
+   "lactation": "",
+   "renal": "",
+   "hepatic": "",
+   "elderly": "European labels: start low; in dementia, higher stroke and death risk.",
+   "pediatric": "European (Finnish) label: not recommended under 18."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness, dizziness",
+    "**Orthostatic hypotension**, tachycardia",
+    "Dry mouth, increased salivation",
+    "Weight gain, EPS"
+   ],
+   "serious": [
+    "QT prolongation",
+    "Neuroleptic malignant syndrome",
+    "Agranulocytosis"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "H",
+   "eps": "L",
+   "prolactin": "M",
+   "qtc": "M",
+   "ach": "H",
+   "ortho": "H"
+  },
+  "monitoring": [
+   "European label: ECG before starting and electrolytes during treatment; stop if QT exceeds **500 ms**."
+  ],
+  "interactions": [
+   "European labels, **contraindicated:** QT-prolonging drugs, congenital long QT, QTc above 450 ms (men) or 470 ms (women), low potassium or magnesium, significant bradycardia, recent heart attack, decompensated heart failure, circulatory collapse, reduced consciousness."
+  ],
+  "pk": {
+   "half": "About 15 hours (range 3 to 29)",
+   "notes": []
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Federal Register, January 9, 1997: withdrawal of approval of Taractan tablets (NDA 12-486)",
+    "url": "https://www.govinfo.gov/content/pkg/FR-1997-01-09/html/97-524.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "Orange Book listing for Taractan (Assyro mirror): discontinued",
+    "url": "https://www.assyro.com/tools/fda-orange-book/product/taractan",
+    "date": "2026-12"
+   },
+   {
+    "label": "Truxal SmPC, Finland (Lundbeck)",
+    "url": "https://spc.fimea.fi/indox/english/html/nam/humspc/1/24057351.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Truxal SmPC, Sweden (revised 2020-11-05)",
+    "url": "https://docetp.mpa.se/LMF/Truxal%20film-coated%20tablet%20SmPC_09001bee807a84fc.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "AACAP table of FDA-approved antipsychotics (former US use)",
+    "url": "https://www.aacap.org/App_Themes/AACAP/docs/medical_students_and_residents/residents_and_fellows/FDA_I_Antipsychotic_Agents_Dopamine_Inhibitors20140618.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "tacrine",
+  "name": "Tacrine",
+  "cls": "cognitive",
+  "group": "chei",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Cognex"
+   ],
+   "ph": []
+  },
+  "summary": "No longer marketed in the US (discontinued 2013): the early cholinesterase inhibitor for Alzheimer disease, limited by **liver injury** and four-times-daily dosing.",
+  "historical": {
+   "since": "2013",
+   "reason": "Ongoing safety concerns (liver enzyme rises) and safer, simpler alternatives.",
+   "replaced": "Other cholinesterase inhibitors, dosed once or twice a day without ALT monitoring."
+  },
+  "mechanism": "**Reversible cholinesterase inhibitor**: raises acetylcholine by slowing its breakdown. Metabolised by CYP1A2.",
+  "ind": [
+   "mild"
+  ],
+  "indications": {
+   "approved": [
+    "Mild to moderate dementia of the Alzheimer type (former US label)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Former capsules 10, 20, 30, 40 mg (no longer marketed)",
+  "dose": {
+   "start": "Former label: 10 mg four times a day for at least 4 weeks",
+   "titration": "Former label: raised to 80, 120, then 160 mg a day at 4-week intervals if ALT and tolerance allowed",
+   "range": "Former label: 40 to 160 mg a day in four divided doses",
+   "max": "Former label: 160 mg a day",
+   "notes": [
+    "Taken between meals when possible; food lowered levels by 30 to 40%."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "",
+   "lactation": "",
+   "renal": "",
+   "hepatic": "**Liver injury was the key problem.** Former contraindication: earlier tacrine jaundice or bilirubin above 3 mg/dL.",
+   "elderly": "",
+   "pediatric": ""
+  },
+  "effects": {
+   "common": [
+    "Raised transaminases (29% vs 2% placebo)",
+    "Nausea or vomiting (28% vs 9%)",
+    "Diarrhoea (16% vs 5%)",
+    "Dizziness, anorexia, myalgia, rash"
+   ],
+   "serious": [
+    "**Hepatotoxicity**: ALT above 3 times normal in about 25%, above 10 times in about 7%",
+    "Bradycardia or heart block",
+    "Peptic ulcer, seizures"
+   ]
+  },
+  "profile": {
+   "gi": "H",
+   "cardiac": "M",
+   "liver": "H",
+   "interact": "H",
+   "burden": "H"
+  },
+  "monitoring": [
+   "Former label: ALT every other week from week 4 to week 16, then possibly every 3 months.",
+   "Former label: ALT above 3 to 5 times normal, cut the dose by 40 mg a day and test weekly; **above 5 times, stop**; jaundice with bilirubin above 3 mg/dL, stop for good."
+  ],
+  "interactions": [
+   "**Fluvoxamine** raised tacrine exposure about 8-fold.",
+   "Tacrine doubled **theophylline** levels.",
+   "Cimetidine raised tacrine levels; smoking lowered them.",
+   "Opposes anticholinergics; exaggerates succinylcholine-type relaxation."
+  ],
+  "pk": {
+   "half": "About 2 to 4 hours",
+   "notes": []
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Cognex prescribing information, Rev. 08/08 (Drugs.com copy)",
+    "url": "https://www.drugs.com/pro/cognex.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "LiverTox: Tacrine (NIH, NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK547868/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Orange Book listing for Cognex (Assyro mirror): discontinued",
+    "url": "https://www.assyro.com/tools/fda-orange-book/product/cognex",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "chloral-hydrate",
+  "name": "Chloral hydrate",
+  "cls": "anxiolytics",
+  "group": "oldsed",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Aquachloral",
+    "Somnote"
+   ],
+   "ph": []
+  },
+  "summary": "No longer sold commercially in the US (2012) and **never FDA-approved**: an old sedative-hypnotic with a narrow safety margin. Still licensed in the UK and compounded in some US pharmacies.",
+  "historical": {
+   "since": "2012",
+   "reason": "The last commercial oral solution and capsules were withdrawn for business reasons.",
+   "replaced": "For paediatric procedural sedation, midazolam is cited as a more predictable choice."
+  },
+  "mechanism": "Converted mainly to **trichloroethanol**, which enhances GABA-A receptor activity.",
+  "ind": [
+   "insomnia"
+  ],
+  "indications": {
+   "approved": [
+    "None: never FDA-approved; formerly sold in the US as an unapproved drug"
+   ],
+   "other": [
+    "UK: severe insomnia, maximum 2 weeks, when other treatments have failed (not a US label)"
+   ]
+  },
+  "boxed": [],
+  "forms": "Former US capsules, oral solution and suppositories (no commercial product now). UK oral solution 500 mg/5 mL",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "UK oral solution, adults: 430 to 860 mg before bed",
+   "max": "UK label: 2 g per dose, for no more than 2 weeks",
+   "notes": [
+    "UK: in children and adolescents, only with a suspected or definite neurodevelopmental disorder; taper after prolonged use."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "",
+   "lactation": "",
+   "renal": "UK label: contraindicated in severe impairment.",
+   "hepatic": "UK label: contraindicated in severe impairment.",
+   "elderly": "UK label: a lower dose may be appropriate.",
+   "pediatric": "UK label: ages 2 to 11, 30 to 50 mg/kg, at most 1 g, specialist use only; not under 2. **Compounded sedation can cause delayed or repeat sedation**, even after discharge."
+  },
+  "effects": {
+   "common": [
+    "Sedation",
+    "Gastric irritation, vomiting"
+   ],
+   "serious": [
+    "**Overdose**: serious problems from 4 g; 10 g can be fatal",
+    "Respiratory depression, ventricular arrhythmias, hypotension, coma",
+    "Carcinogenic in animals; human long-term risk not excluded"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "H",
+   "overdose": "H",
+   "cognitive": "M",
+   "onset": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Procedural sedation: watch for resedation; there is no reversal agent."
+  ],
+  "interactions": [
+   "UK label, **contraindicated:** severe heart, liver or kidney disease, gastritis or peptic ulcer, acute porphyria.",
+   "**Alcohol and other CNS depressants**: added sedation.",
+   "QT-prolonging drugs: arrhythmia risk.",
+   "Anticoagulants: monitor prothrombin time.",
+   "IV furosemide afterwards: flushing, sweating, unstable blood pressure."
+  ],
+  "pk": {
+   "half": "Trichloroethanol about 4 to 12 hours in adults",
+   "notes": [
+    "Longer in young children: up to 66 hours in neonates, 28 to 40 hours in infants."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "PMC6679948: chloral hydrate in the US (discontinued 2012, compounding)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6679948",
+    "date": "2026-12"
+   },
+   {
+    "label": "MHRA Drug Safety Update, October 6, 2021: chloral hydrate restriction",
+    "url": "https://www.gov.uk/drug-safety-update/chloral-hydrate-cloral-betaine-welldorm-restriction-of-paediatric-indication",
+    "date": "2026-12"
+   },
+   {
+    "label": "MedlinePlus: Chloral hydrate",
+    "url": "https://medlineplus.gov/druginfo/meds/a682201.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "P&T 2019: Chloral hydrate, is it still being used?",
+    "url": "https://www.ptcommunity.com/journal/article/full/2019/8/444/chloral-hydrate-it-still-being-used-are-there-safer-alternatives",
+    "date": "2026-12"
+   },
+   {
+    "label": "Chloral hydrate 500 mg/5 mL oral solution SmPC, UK (revised 8/2026)",
+    "url": "https://www.medicines.org.uk/emc/product/13223/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Welldorm Elixir SmPC, UK (revised 10/2025)",
+    "url": "https://www.medicines.org.uk/emc/product/4687/smpc",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "brexanolone",
+  "name": "Brexanolone",
+  "cls": "antidepressants",
+  "group": "rapid",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Zulresso"
+   ],
+   "ph": []
+  },
+  "summary": "No longer marketed in the US (sold until December 31, 2024): a 60-hour IV allopregnanolone infusion for postpartum depression, with **sudden loss of consciousness** as the main risk.",
+  "historical": {
+   "since": "2024",
+   "reason": "The maker stopped it for business reasons, to focus on oral zuranolone; FDA approval was withdrawn April 14, 2025.",
+   "replaced": "Oral zuranolone (Zurzuvae), the maker's newer drug for postpartum depression."
+  },
+  "mechanism": "**Allopregnanolone**, a neurosteroid positive modulator of GABA-A receptors.",
+  "ind": [
+   "ppd"
+  ],
+  "indications": {
+   "approved": [
+    "Postpartum depression, ages 15 and older (former US label)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Former boxed warning: **excessive sedation and sudden loss of consciousness**; continuous pulse oximetry, someone with the patient when with her child, restricted REMS program."
+  ],
+  "forms": "Former IV vial 100 mg/20 mL (no longer marketed)",
+  "dose": {
+   "start": "Former label: 30 mcg/kg/hour IV for hours 0 to 4",
+   "titration": "Former label: 60 (hours 4 to 24), 90 or 60 (hours 24 to 52), 60 (hours 52 to 56), then 30 mcg/kg/hour (hours 56 to 60)",
+   "range": "Former label: 30 to 90 mcg/kg/hour over 60 hours",
+   "max": "Former label: 90 mcg/kg/hour",
+   "notes": [
+    "Former label: stop at once for excessive sedation (could resume at the same or lower dose); **do not resume after hypoxia**."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Former label: may cause fetal harm.",
+   "lactation": "Passes into breast milk (relative infant dose 1 to 2%).",
+   "renal": "Former label: avoid if eGFR below 15.",
+   "hepatic": "Former label: no adjustment.",
+   "elderly": "",
+   "pediatric": "Former label covered ages 15 and older."
+  },
+  "effects": {
+   "common": [
+    "Sedation or somnolence (13% vs 6% placebo at the 90 target)",
+    "Dizziness, presyncope or vertigo (12% vs 7%)",
+    "Dry mouth, flushing"
+   ],
+   "serious": [
+    "**Loss of consciousness** (3% vs 0% placebo)",
+    "Hypoxia",
+    "Suicidal thoughts and behaviours"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "weight": "N",
+   "sexual": "N",
+   "ach": "N",
+   "ortho": "M",
+   "qtc": "N",
+   "overdose": "L",
+   "interact": "N"
+  },
+  "monitoring": [
+   "Former label: continuous pulse oximetry with alarm, and watching for sedation throughout the infusion."
+  ],
+  "interactions": [
+   "**Opioids, benzodiazepines** and other CNS depressants: more sedation.",
+   "Antidepressants: sedation reported more often."
+  ],
+  "pk": {
+   "half": "About 9 hours",
+   "notes": []
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Approval withdrawn",
+    "text": "Sold until **December 31, 2024**; FDA withdrew approval as of April 14, 2025 at the maker's request.",
+    "source": "Federal Register 2025-04101, March 14, 2025"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Zulresso prescribing information, revised 6/2022 (FDA)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/211371s007lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Federal Register 2025-04101: withdrawal of approval of Zulresso (March 14, 2025)",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2025-03-14/html/2025-04101.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sage Therapeutics third-quarter 2024 results (SEC filing)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1597553/000119312524246535/d856425dex991.htm",
+    "date": "2026-12"
+   }
+  ]
+ }
+]

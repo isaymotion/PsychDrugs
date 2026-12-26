@@ -2,7 +2,8 @@
    Usage: node tools/merge_batch.js build/batches/batch01.json [data/drugs.js]
    The batch file is a JSON array of full drug entries (schema in README / HANDOFF). An entry replaces the drug with the
    same id, or is added. Each entry is checked: status draft|reviewed, sources with URLs, no textbook names, all keys
-   present. Nothing is written if any entry fails. */
+   present. Nothing is written if any entry fails.
+   Optional key: historical {since, reason, replaced} for drugs no longer marketed in the US (tag, callout, former dosing). */
 var fs = require('fs'), path = require('path');
 var batch = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')), file = path.resolve(process.argv[3] || 'data/drugs.js');
 global.window = {}; require(file);

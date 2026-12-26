@@ -184,3 +184,7 @@ input.dinput{flex:1 1 220px}
   .phtab__m .dtag{margin-left:6px}
   .phtab__out{display:inline;margin-left:6px}
 }
+.dtag--hist{background:var(--tint);color:var(--ink-2);border:1px solid var(--ink-3)}
+.dhead__meta .dtag{margin-left:0}
+.dhist{--c:var(--ink-3);margin:12px 0}
+.dhist p:not(.callout__title){margin:0 0 6px}

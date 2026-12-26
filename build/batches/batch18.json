@@ -1,0 +1,1305 @@
+[
+ {
+  "id": "amoxapine",
+  "name": "Amoxapine",
+  "cls": "antidepressants",
+  "group": "tca",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Asendin (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "Tricyclic-type antidepressant with **antipsychotic-like dopamine blockade**, so it can cause EPS, tardive dyskinesia and NMS. **Overdose brings frequent grand mal seizures.** Only generics are sold in the US.",
+  "mechanism": "Blocks noradrenaline and serotonin reuptake and also blocks dopamine receptors. It is a breakdown product of the antipsychotic loxapine; its metabolite **7-hydroxyamoxapine has marked dopamine-blocking activity, similar to haloperidol**.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Depression in adults: reactive, endogenous or psychotic",
+    "Depression with anxiety or agitation in adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Antidepressants increase suicidal thoughts and behaviour in children, adolescents and young adults; monitor closely. Not approved for children."
+  ],
+  "forms": "Tablets 25, 50, 100, 150 mg",
+  "dose": {
+   "start": "50 mg two or three times a day. Elderly: 25 mg two or three times a day",
+   "titration": "Adults may reach 100 mg two or three times a day by the end of week 1. Elderly may reach 50 mg two or three times a day by then, if tolerated",
+   "range": "Adults 200 to 300 mg a day",
+   "max": "Outpatients 400 mg a day. **Inpatients up to 600 mg a day in divided doses**, only if refractory and with no history of seizures. Elderly 300 mg a day",
+   "notes": [
+    "Go above 300 mg only after 300 mg has failed for at least 2 weeks.",
+    "A single bedtime dose must not exceed 300 mg.",
+    "For maintenance, use the lowest dose that keeps remission."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human studies; harmful to the fetus in animals. Use only if benefit justifies risk.",
+   "lactation": "Passes into milk (mainly as a metabolite); infant effects unknown. Another antidepressant may be preferred, especially for a newborn or preterm infant.",
+   "renal": "No specific dose in the label; consider kidney function, especially in the elderly.",
+   "hepatic": "No specific dose in the label; take liver impairment into account, especially in the elderly.",
+   "elderly": "Start at 25 mg two or three times a day, up to 300 mg a day with care. **Tardive dyskinesia risk appears highest in older women.** Watch sedation.",
+   "pediatric": "Not approved; safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness (14%), dry mouth (14%)",
+    "Constipation (12%), blurred vision (7%)",
+    "Anxiety, insomnia, tremor, confusion",
+    "Dizziness, headache, fatigue, nausea",
+    "Oedema, rash, raised prolactin"
+   ],
+   "serious": [
+    "**Tardive dyskinesia** (may be irreversible)",
+    "**Neuroleptic malignant syndrome**",
+    "**Seizures**",
+    "Arrhythmia, conduction changes, heart attack, stroke",
+    "Suicidality",
+    "Angle-closure glaucoma",
+    "Low white cells, agranulocytosis",
+    "Galactorrhoea (case reports)"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "weight": "L",
+   "sexual": "M",
+   "ach": "M",
+   "ortho": "L",
+   "qtc": "M",
+   "overdose": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Abnormal movements (tardive dyskinesia) and EPS**; stop if possible when signs appear",
+   "Fever, rigidity, confusion, unstable vital signs (NMS)",
+   "Suicide risk",
+   "Heart rhythm and blood pressure; baseline ECG if at cardiac risk",
+   "Seizure history: **extreme caution** with any convulsive disorder, and check again before raising the dose",
+   "Drug levels when a CYP2D6 inhibitor is used",
+   "Screen for bipolar disorder; psychosis can worsen and mania can appear"
+  ],
+  "interactions": [
+   "**Contraindicated:** MAOIs (allow at least 14 days after stopping one); prior hypersensitivity to dibenzoxazepines. Not recommended in the acute recovery phase after a heart attack.",
+   "**CYP2D6:** 7 to 10% of Caucasians are poor metabolisers, with up to 8-fold higher exposure to tricyclics. Inhibitors can cause sudden toxicity; check levels and adjust when one is added or stopped.",
+   "SSRIs inhibit CYP2D6: use caution. **Wait at least 5 weeks after fluoxetine** before starting.",
+   "Alcohol, barbiturates and other CNS depressants add sedation. Anticholinergics raise the risk of paralytic ileus.",
+   "Cimetidine may raise levels. Take care with electroconvulsive therapy.",
+   "Caution with a history of urinary retention or angle-closure glaucoma."
+  ],
+  "pk": {
+   "half": "About 8 hours; active metabolite 8-hydroxyamoxapine about 30 hours",
+   "notes": [
+    "Peak level about 90 minutes; about 90% protein bound; extensively metabolised.",
+    "**Overdose differs from other tricyclics:** serious heart effects are uncommon, but **grand mal seizures are frequent**, usually within 12 hours. Kidney failure can follow 2 to 5 days later.",
+    "A narrow QRS does not mean the overdose is mild."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Amoxapine tablets label, Actavis, DailyMed (revised 10/2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a16297df-3158-48db-85e5-5cd506885556",
+    "date": "2026-12"
+   },
+   {
+    "label": "Amoxapine AHFS monograph (Drugs.com)",
+    "url": "https://www.drugs.com/monograph/amoxapine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "LactMed: amoxapine",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK501183/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Amoxapine topic overview, ScienceDirect (7-hydroxyamoxapine)",
+    "url": "https://www.sciencedirect.com/topics/neuroscience/amoxapine",
+    "date": "2026-12"
+   },
+   {
+    "label": "Loxapine review: amoxapine as its metabolite (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4391595",
+    "date": "2026-12"
+   },
+   {
+    "label": "Asendin brand status, GoodRx",
+    "url": "https://www.goodrx.com/asendin/what-is",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "maprotiline",
+  "name": "Maprotiline",
+  "cls": "antidepressants",
+  "group": "tca",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Ludiomil (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "**No longer marketed in the US (discontinued 2021)**: tetracyclic antidepressant known for **dose-related seizure risk**. Still sold as Ludiomil in Japan.",
+  "mechanism": "Tetracyclic antidepressant thought to work by **blocking norepinephrine reuptake**. Grouped here with the tricyclics; it shares their anticholinergic, cardiac and overdose risks.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Depression in adults (dysthymic disorder and major depressive disorder, including the depressed phase of manic-depressive illness) (former US label)",
+    "Anxiety associated with depression (former US label)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Former US label: antidepressants increase suicidal thoughts and behaviour in children, adolescents and young adults."
+  ],
+  "forms": "No US product now. Former US tablets 25, 50, 75 mg",
+  "dose": {
+   "start": "Former label: outpatients 75 mg a day (25 mg for some, especially the elderly); inpatients 100 to 150 mg a day",
+   "titration": "Former label: the first dose was held for 2 weeks, then raised in 25 mg steps",
+   "range": "Former label: maintenance usually 75 to 150 mg a day",
+   "max": "Former label: usually 150 mg a day for outpatients, up to **225 mg a day** only in the most severe cases and inpatients; never above 225 mg",
+   "notes": [
+    "Former label: **over age 60**, 50 to 75 mg a day was usually enough for maintenance in those who could not tolerate more.",
+    "The slow start and low maintenance dose were meant to limit seizures."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Former label: use only if clearly needed.",
+   "lactation": "Former label: passes into breast milk; caution.",
+   "renal": "",
+   "hepatic": "",
+   "elderly": "Former label advised lower doses over age 60.",
+   "pediatric": "Never approved under 18."
+  },
+  "effects": {
+   "common": [
+    "Dry mouth (22%), drowsiness (16%)",
+    "Dizziness (8%), constipation (6%), nervousness (6%)",
+    "Headache, fatigue, blurred vision (4% each)"
+   ],
+   "serious": [
+    "**Seizures**, including in people with no seizure history",
+    "Arrhythmia, heart block, heart attack, stroke",
+    "Suicidality",
+    "Angle-closure glaucoma",
+    "Agranulocytosis (isolated reports); hypomania or mania"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "weight": "L",
+   "sexual": "L",
+   "ach": "M",
+   "ortho": "L",
+   "qtc": "M",
+   "overdose": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "If a patient has it from abroad: **seizure history and dose**, ECG and blood pressure, suicide risk"
+  ],
+  "interactions": [
+   "Former label contraindications: **seizure disorder**, MAOIs (at least 14 days after stopping one), hypersensitivity. Not recommended in the acute phase of a heart attack.",
+   "**Seizure risk rises** with phenothiazines, rapid benzodiazepine tapering, fast dose increases and high doses.",
+   "Cimetidine and fluoxetine may raise levels; barbiturates and phenytoin may lower them.",
+   "Former label: heart toxicity with **thyroid disease or thyroid medicines**; added effects with anticholinergics and sympathomimetics; blocks guanethidine-like drugs; avoid with electroconvulsive therapy; extreme caution after a past heart attack."
+  ],
+  "pk": {
+   "half": "Average 51 hours",
+   "notes": [
+    "Peak level about 12 hours.",
+    "**Overdose** can kill through arrhythmia, hypotension, seizures and coma; monitor the ECG for at least 6 hours. QRS of 0.10 seconds or more may signal severity."
+   ]
+  },
+  "notes": [],
+  "historical": {
+   "since": "2021",
+   "reason": "Mylan, the only US supplier, discontinued the tablets in June 2021; no reason was stated."
+  },
+  "sources": [
+   {
+    "label": "Maprotiline tablets label, Mylan (revised 5/2014, archived copy)",
+    "url": "https://origin.healthyplace.com/sites/default/files/2019-10/MAPROTILINE-HYDROCHLORIDE-prescribing-information.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "ASHP drug shortage detail: maprotiline tablets (updated 9/2021)",
+    "url": "https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=677&amp=&loginreturnUrl=SSOCheckOnly",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ludiomil package insert, Japan (revised 7/2024, KEGG MEDICUS)",
+    "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060288",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "protriptyline",
+  "name": "Protriptyline",
+  "cls": "antidepressants",
+  "group": "tca",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Vivactil (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "**Activating, non-sedating** tricyclic with a very long half-life. Watch for **tachycardia and postural hypotension**; dangerous in overdose. Only generics are sold in the US.",
+  "mechanism": "Tricyclic antidepressant; the label states that its antidepressant mechanism is not known. It is not an MAOI and, unlike many tricyclics, has no sedative or tranquillising action.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Depression in adults under close medical supervision; suited to withdrawn, low-energy patients"
+   ],
+   "other": [
+    "Narcolepsy-cataplexy and hypersomnia: weak evidence (5 case reports, 10 to 20 mg at bedtime)"
+   ]
+  },
+  "boxed": [
+   "Antidepressants increase suicidal thoughts and behaviour in children, adolescents and young adults; monitor closely. Not approved for children."
+  ],
+  "forms": "Tablets 5, 10 mg",
+  "dose": {
+   "start": "Adults 15 to 40 mg a day in 3 or 4 divided doses. Elderly and adolescents: 5 mg three times a day",
+   "titration": "Make increases in the **morning dose**",
+   "range": "Adults 15 to 40 mg a day",
+   "max": "**60 mg a day**; higher doses not recommended. In the elderly, monitor the heart closely above 20 mg a day",
+   "notes": [
+    "Effect may begin within a week.",
+    "Stopping suddenly after long use can cause nausea, headache and malaise; taper."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safety not established.",
+   "lactation": "Safety not established.",
+   "renal": "No specific dose in the label.",
+   "hepatic": "No specific dose in the label.",
+   "elderly": "Start at 5 mg three times a day; **monitor the cardiovascular system closely above 20 mg a day**. Watch for confusion and falls.",
+   "pediatric": "Not established in children. Adolescents: start low (5 mg three times a day); note the boxed warning."
+  },
+  "effects": {
+   "common": [
+    "**Tachycardia, palpitations, postural hypotension**",
+    "Insomnia, agitation, nightmares",
+    "Dry mouth, constipation, blurred vision, urinary retention",
+    "Tremor, dizziness, headache",
+    "**Photosensitivity**: avoid excessive sun",
+    "Weight and sexual changes, rash"
+   ],
+   "serious": [
+    "Arrhythmia, heart block, heart attack, stroke",
+    "Seizures",
+    "Suicidality",
+    "Hypomania, hallucinations, confusion",
+    "Angle-closure glaucoma",
+    "Paralytic ileus",
+    "Agranulocytosis, low platelets, jaundice"
+   ]
+  },
+  "profile": {
+   "sedation": "N",
+   "weight": "L",
+   "sexual": "M",
+   "ach": "M",
+   "ortho": "M",
+   "qtc": "H",
+   "overdose": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Pulse, blood pressure (lying and standing), ECG**, especially in the elderly or cardiac disease",
+   "Suicide risk, agitation, mood switch",
+   "Sleep",
+   "Drug levels when a CYP2D6 inhibitor is added",
+   "Screen for bipolar disorder; psychosis can worsen"
+  ],
+  "interactions": [
+   "**Contraindicated:** MAOIs (at least 14 days after stopping one), **cisapride** (QT prolongation and arrhythmia), hypersensitivity, acute recovery phase after a heart attack.",
+   "**CYP2D6:** 7 to 10% of Caucasians are poor metabolisers, with up to 8-fold higher exposure. Inhibitors (quinidine, SSRIs, phenothiazines, flecainide, propafenone) raise levels; **wait at least 5 weeks after fluoxetine**.",
+   "Cimetidine raises levels. Tramadol adds seizure risk.",
+   "Anticholinergics or antipsychotics: high fever reported, especially in hot weather.",
+   "Sympathomimetics, including adrenaline with local anaesthetics: close supervision. Blocks guanethidine-like drugs.",
+   "Alcohol, barbiturates and other CNS depressants: effects enhanced.",
+   "Use caution with seizure history and with hyperthyroidism or thyroid hormone.",
+   "Caution with a tendency to urinary retention or raised eye pressure. Stop several days before elective surgery if possible; electroconvulsive therapy may add risk. Blood sugar can rise or fall."
+  ],
+  "pk": {
+   "half": "Very long: about 74 hours; 80 to 200 hours reported with long-term use",
+   "notes": [
+    "Peak level 8 to 12 hours; slow excretion (about half in urine over 16 days).",
+    "Steady state can take up to a month.",
+    "**Overdose:** arrhythmia, severe hypotension, seizures, coma. ECG and monitoring for at least 6 hours; QRS of 0.10 seconds or more signals severity."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Protriptyline tablets label, Sigmapharm (Drugs.com, updated 1/2026)",
+    "url": "https://www.drugs.com/pro/protriptyline.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vivactil prescribing information, FDA (issued 5/2014)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/073645s028%2C073644s023lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Protriptyline generic availability, Drugs.com",
+    "url": "https://www.drugs.com/availability/generic-vivactil.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Protriptyline, StatPearls (half-life)",
+    "url": "https://statpearls.com/sp/sr/68/27900/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Protriptyline in narcolepsy-cataplexy, Am J Psychiatry 1977 (abstract)",
+    "url": "https://ajp.psychiatryonline.org/doi/10.1176/ajp.134.2.183",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "trimipramine",
+  "name": "Trimipramine",
+  "cls": "antidepressants",
+  "group": "tca",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Surmontil (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "**Sedating** tertiary-amine tricyclic. **Dangerous in overdose** and in heart disease; never with MAOIs. Only generics are sold in the US.",
+  "mechanism": "Tricyclic antidepressant with a sedating, anxiety-reducing component; the label states that its antidepressant mechanism is not known. It is not an MAOI.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Depression in adults (endogenous depression responds more often). Not approved for bipolar depression"
+   ],
+   "other": [
+    "Insomnia with depression (listed as off-label; tricyclics are usually a poor choice as hypnotics)",
+    "Primary insomnia: one 4-week trial improved sleep efficiency but **not total sleep time, its main outcome**"
+   ]
+  },
+  "boxed": [
+   "Antidepressants increase suicidal thoughts and behaviour in children, adolescents and young adults; monitor closely. Not approved for children."
+  ],
+  "forms": "Capsules 25, 50, 100 mg",
+  "dose": {
+   "start": "Outpatients 75 mg a day in divided doses; inpatients 100 mg a day. **Elderly and adolescents 50 mg a day**",
+   "titration": "Outpatients increase to 150 mg a day. Inpatients increase to 200 mg a day over a few days",
+   "range": "Maintenance 50 to 150 mg a day",
+   "max": "Outpatients 200 mg a day. Inpatients 250 to 300 mg a day if no improvement after 2 to 3 weeks. **Elderly and adolescents 100 mg a day**",
+   "notes": [
+    "The maintenance dose can be given once at bedtime.",
+    "Response takes 10 days to 4 weeks; raising the dose does not shorten this.",
+    "After remission, continue the lowest effective dose for about 3 months.",
+    "ECG monitoring if above 2.5 mg/kg a day in resistant depression.",
+    "Taper: stopping suddenly after long use can cause nausea, headache and malaise."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human studies; harmful to the fetus in animals. Use only if benefit justifies risk.",
+   "lactation": "Not established.",
+   "renal": "No specific dose in the label; largely excreted by the kidney, so take care in impairment.",
+   "hepatic": "**Use with caution** in impaired liver function; no specific dose in the label. Extensively metabolised by the liver.",
+   "elderly": "Start 50 mg a day, maximum 100 mg. Watch for confusion, sedation, falls and urinary retention.",
+   "pediatric": "Not approved for children. The label gives an adolescent dose of 50 mg a day up to 100 mg; note the boxed warning."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness",
+    "Dry mouth, constipation, blurred vision, urinary retention",
+    "Fast heart rate, blood pressure changes",
+    "Tremor, confusion (especially elderly)",
+    "Weight and sexual changes, photosensitivity"
+   ],
+   "serious": [
+    "**Arrhythmia, heart block, heart attack, stroke**",
+    "Seizures (lowers threshold)",
+    "Serotonin syndrome",
+    "Suicidality, mania, worsened psychosis",
+    "Angle-closure glaucoma, paralytic ileus",
+    "Agranulocytosis, low platelets",
+    "SIADH, jaundice"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "weight": "M",
+   "sexual": "M",
+   "ach": "H",
+   "ortho": "M",
+   "qtc": "H",
+   "overdose": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Suicide risk; screen for bipolar disorder before starting",
+   "**ECG** in cardiac disease, older patients and high doses",
+   "Blood pressure, pulse",
+   "Signs of serotonin syndrome",
+   "Drug levels when a CYP2D6 inhibitor is used"
+  ],
+  "interactions": [
+   "**Contraindicated:** MAOIs, including 14 days either side; starting it in a patient on linezolid or IV methylene blue; acute recovery after a heart attack. Possible cross-sensitivity with other dibenzazepines.",
+   "If linezolid or IV methylene blue is urgently needed, stop trimipramine first; monitor for 2 weeks or until 24 hours after the last dose of that drug, whichever comes first.",
+   "Other serotonergic drugs (triptans, tricyclics, fentanyl, lithium, tramadol, buspirone, tryptophan, St John's wort): serotonin syndrome.",
+   "**CYP2D6:** 7 to 10% of Caucasians are poor metabolisers; exposure can rise up to 8-fold. Inhibitors such as SSRIs raise levels; wait at least 5 weeks after fluoxetine.",
+   "Cimetidine raises levels (dose may need lowering). Alcohol adds to effects.",
+   "Sympathomimetics, adrenaline-containing local anaesthetics and anticholinergics: effects increased. Blocks guanethidine-like drugs.",
+   "Caution with seizures, heart disease, thyroid disease or thyroid hormone, and electroconvulsive therapy.",
+   "Caution with a history of urinary retention. Stop several days before elective surgery if possible. Blood sugar can rise or fall."
+  ],
+  "pk": {
+   "half": "14 to 46 hours",
+   "notes": [
+    "Liver metabolism (CYP2D6, 3A4, 2C19, 2C9); active metabolite desmethyltrimipramine.",
+    "**Overdose:** arrhythmia, hypotension, seizures, coma. QRS of 0.10 s or more signals seizure risk, 0.16 s or more ventricular arrhythmia; treat with sodium bicarbonate. Dialysis does not help."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Trimipramine capsules label, DailyMed (updated 6/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=326ef804-8d3a-425e-8513-8c9811856aa0",
+    "date": "2026-12"
+   },
+   {
+    "label": "Surmontil prescribing information, Teva (issued 4/2018, Drugs.com)",
+    "url": "https://www.drugs.com/pro/surmontil.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Trimipramine AHFS monograph (Drugs.com)",
+    "url": "https://drugs.com/monograph/trimipramine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Trimipramine generic availability, Drugs.com",
+    "url": "https://www.drugs.com/availability/generic-surmontil.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Trimipramine in primary insomnia, Riemann 2002 (abstract)",
+    "url": "https://research.uni-luebeck.de/en/publications/trimipramine-in-primary-insomnia-results-of-a-polysomnographic-do/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "nefazodone",
+  "name": "Nefazodone",
+  "cls": "antidepressants",
+  "group": "atypical",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Serzone (brand discontinued 2004)"
+   ],
+   "ph": []
+  },
+  "summary": "Sedating antidepressant with little weight gain, available in the US as a generic only; **can cause liver failure** and strongly interacts through CYP3A4. Usually not a first choice.",
+  "mechanism": "Exact action unknown. In preclinical work it **blocks 5-HT2 receptors** and inhibits serotonin and norepinephrine reuptake; alpha-1 block can lower standing blood pressure. It also **inhibits CYP3A4**.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Depression, adults (other drugs are usually tried first because of the liver risk)"
+   ],
+   "other": [
+    "PTSD: **insufficient evidence for or against** (VA/DoD 2023). One 12-week placebo-controlled trial in 41 mostly male veterans was positive, but later reviews read it differently"
+   ]
+  },
+  "boxed": [
+   "**Life-threatening liver failure**: about 1 death or transplant per 250,000 to 300,000 patient-years. Do not start with active liver disease or raised baseline transaminases.",
+   "Suicidal thoughts and behaviour in children, adolescents and young adults; not approved for children."
+  ],
+  "forms": "Tablets 50, 100, 150, 200, 250 mg",
+  "dose": {
+   "start": "100 mg twice a day. Older or debilitated adults: 50 mg twice a day",
+   "titration": "Raise by 100 to 200 mg a day, in two doses, at intervals of at least 1 week",
+   "range": "300 to 600 mg a day",
+   "max": "600 mg a day (top of the studied range; no separate maximum stated)",
+   "notes": [
+    "May be taken with or without food; same time each day.",
+    "Full effect can take several weeks. Acute episodes are usually treated for 6 months or longer.",
+    "Missed dose: skip it; never take two at once.",
+    "Do not stop without talking to the prescriber."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate studies; use only if benefit justifies the risk.",
+   "lactation": "Not known if it passes into milk; use caution.",
+   "renal": "No change in levels with creatinine clearance 7 to 60 mL/min.",
+   "hepatic": "**Do not start with active liver disease** or raised transaminases. Levels about 25% higher in cirrhosis.",
+   "elderly": "Start at half the usual dose (50 mg twice a day); then titrate over the same range as needed.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Sleepiness (25% vs 14% on placebo), dry mouth (25%), nausea (22%), dizziness (17%), constipation (14%)",
+    "Weakness, lightheadedness, confusion, blurred vision",
+    "**Visual trails or blind spots** (7% vs 1%)",
+    "Postural hypotension (4%); slow heart rate (1.5%)",
+    "Weight change and low libido about the same as placebo"
+   ],
+   "serious": [
+    "**Liver failure** (label: usually 2 weeks to 6 months after starting)",
+    "Suicidal thoughts; switch to mania or hypomania",
+    "Priapism (rare): stop at once; urologist if it lasts over 24 hours",
+    "Low sodium; angle-closure glaucoma; seizures (rare)"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "weight": "N",
+   "sexual": "L",
+   "ach": "L",
+   "ortho": "L",
+   "qtc": "N",
+   "overdose": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Liver:** baseline transaminases; teach warning signs of liver injury. Periodic tests may be considered but are not proven to prevent serious injury.",
+   "**Stop if AST or ALT reaches 3 times the upper limit of normal** or liver failure is suspected; do not restart.",
+   "Screen for bipolar disorder; watch mood and suicidality.",
+   "Standing blood pressure."
+  ],
+  "interactions": [
+   "**Contraindicated:** carbamazepine, pimozide, cisapride, terfenadine, astemizole; previous liver injury on nefazodone; allergy to phenylpiperazine antidepressants.",
+   "**MAOIs:** wait 14 days after an MAOI before starting; wait at least 7 days after nefazodone before an MAOI.",
+   "**Triazolam:** avoid in most patients, including the elderly; if used, cut the starting triazolam dose by **75%**.",
+   "**Alprazolam:** cut the starting dose by **50%**.",
+   "Raises buspirone (use a low dose), **simvastatin** (about 20-fold), lovastatin and atorvastatin (muscle injury), ciclosporin and tacrolimus (monitor levels).",
+   "Digoxin: monitor levels. Haloperidol: dose may need lowering.",
+   "Stop before elective surgery for as long as clinically feasible.",
+   "Alcohol is not advised. Caution in heart or cerebrovascular disease, recent heart attack, and anything that predisposes to low blood pressure."
+  ],
+  "pk": {
+   "half": "2 to 4 hours (active metabolites about 1.5 to 18 hours)",
+   "notes": [
+    "Bioavailability about 20%; peak at about 1 hour; over 99% protein bound.",
+    "Levels rise more than in proportion to dose; steady state in 4 to 5 days."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Nefazodone (Teva) prescribing information, DailyMed copy (revised 7/2025)",
+    "url": "https://fda.report/DailyMed/51ff7db5-aaf9-4c3c-86e6-958ebf16b60f",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nefazodone (Teva) label, DailyMed (updated 7/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51ff7db5-aaf9-4c3c-86e6-958ebf16b60f",
+    "date": "2026-12"
+   },
+   {
+    "label": "LiverTox: Nefazodone",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK548179/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Teva US generics catalogue: nefazodone tablets",
+    "url": "https://www.tevausa.com/our-products/tevagenerics/teva-generics-catalog/vision-product-page/nefazodonehydrochloridetabletsusp",
+    "date": "2026-12"
+   },
+   {
+    "label": "Federal Register, October 26, 2004: Serzone sales ended June 14, 2004; not for safety or effectiveness reasons",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2004-10-26/pdf/04-23857.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "VA/DoD PTSD guideline 2023, provider summary",
+    "url": "https://www.healthquality.va.gov/guidelines/MH/ptsd/VA-DoD-CPG-PTSD-Provider-Summary.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "APA guideline watch: nefazodone trial in PTSD (Davis 2004)",
+    "url": "https://www.carelonbehavioralhealth.com/content/dam/digital/carelon/cbh-assets/documents/historical/apa-acute-stress-disorder-ptsd-guideline-watch.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of PTSD drug trials, including nefazodone (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6993948/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "isocarboxazid",
+  "name": "Isocarboxazid",
+  "cls": "antidepressants",
+  "group": "maoi",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Marplan"
+   ],
+   "ph": []
+  },
+  "summary": "Irreversible MAOI for depression, not a first choice. **Strict diet and drug rules** to avoid hypertensive crisis and serious reactions. US supply has been limited since 2026.",
+  "mechanism": "**Irreversible monoamine oxidase inhibitor**: less breakdown of serotonin, norepinephrine and dopamine. MAO stays blocked after the drug is stopped, so washouts matter.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Depression (not first choice for newly diagnosed patients; not approved for bipolar depression)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Suicidal thoughts and behaviour in children, adolescents and young adults; not approved for children."
+  ],
+  "forms": "Tablets 10 mg (scored)",
+  "dose": {
+   "start": "10 mg twice a day",
+   "titration": "Add 10 mg every 2 to 4 days to 40 mg a day by the end of week 1, then up to 20 mg a week if needed and tolerated",
+   "range": "Up to 60 mg a day in 2 to 4 doses",
+   "max": "**60 mg a day**; use caution above 40 mg",
+   "notes": [
+    "Response may take 3 to 6 weeks; if none by then, it is unlikely to help.",
+    "After the best response, taper slowly over several weeks.",
+    "Switching from another MAOI or a tricyclic: the label says at least 1 week, then half the usual starting dose for the first week. **Current practice is longer between MAOIs: at least 14 days.**"
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Use only if clearly needed. Pregnancy registry available.",
+   "lactation": "Not known if it passes into milk; use only if clearly needed.",
+   "renal": "**Contraindicated in severe impairment**; otherwise watch for build-up.",
+   "hepatic": "**Contraindicated** with a history of liver disease or abnormal liver tests.",
+   "elderly": "No specific dosing guidance. Watch for postural hypotension.",
+   "pediatric": "Not recommended under 16 years; not approved for children."
+  },
+  "effects": {
+   "common": [
+    "**Dizziness** (29% vs 14% on placebo, below 50 mg a day)",
+    "Headache, dry mouth, constipation, nausea",
+    "Orthostatic hypotension",
+    "Sleep disturbance, insomnia or drowsiness",
+    "Impotence and other sexual problems; urinary hesitancy or frequency"
+   ],
+   "serious": [
+    "**Hypertensive crisis:** occipital headache, palpitations, stiff neck, sweating, vomiting, light sensitivity; brain bleeding can be fatal",
+    "Serious reactions with serotonergic drugs (fever, rigidity, myoclonus, unstable vital signs, confusion)",
+    "Liver dysfunction or jaundice",
+    "Low blood sugar with diabetes drugs; lower seizure threshold",
+    "Suicidal thoughts; dependence reported at doses well above the therapeutic range"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "L",
+   "sexual": "L",
+   "ach": "L",
+   "ortho": "M",
+   "qtc": "N",
+   "overdose": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Blood pressure** closely, including standing; stop if palpitations or frequent headaches occur.",
+   "Liver tests periodically; stop at the first sign of liver dysfunction or jaundice.",
+   "Mood and suicidality; screen for bipolar disorder.",
+   "Check adherence to the diet and all new medicines, including over-the-counter ones."
+  ],
+  "interactions": [
+   "**Contraindicated drugs:** other MAOIs, tricyclic-type drugs, SSRIs, bupropion, buspirone, dextromethorphan, amphetamines and other sympathomimetics, narcotics, alcohol, antihypertensives, diuretics, antihistamines, sedatives, anaesthetics. **Avoid meperidine.**",
+   "**Contraindicated conditions:** cerebrovascular or cardiovascular disease, hypertension, history of headache, pheochromocytoma.",
+   "**Food:** avoid aged cheese, sour cream, yoghurt, cured or dry sausage, liver, tenderised meat, meat and yeast extracts, pickled herring, anchovies, caviar, soy sauce, sauerkraut, broad bean pods, overripe banana or avocado, raisins, canned figs, chocolate, beer (even alcohol-free), Chianti, sherry, liqueurs, and excess caffeine.",
+   "Also avoid: cocaine, local anaesthetics with vasoconstrictors, methylphenidate, levodopa, methyldopa, reserpine, guanethidine, carbamazepine, cyclobenzaprine, tryptophan, tyrosine, phenylalanine, and **over-the-counter cold, hay fever and weight-loss products**. Caution with disulfiram.",
+   "**Before starting:** wait 5 weeks after fluoxetine, 2 weeks after sertraline or paroxetine, 1 week after another MAOI or a tricyclic.",
+   "**After stopping:** wait 14 days before an SSRI (the label also cites 10; use the longer) or bupropion, 10 days before buspirone. The label allows 1 week before another MAOI or a tricyclic, but **NHS advice is at least 14 days** (21 days before clomipramine or imipramine).",
+   "Stop at least 10 days before elective surgery; stop 48 hours before myelography and resume no sooner than 24 hours after.",
+   "**Crisis:** stop the drug and lower blood pressure at once (label: phentolamine 5 mg IV slowly); cool fever externally; no parenteral reserpine."
+  ],
+  "pk": {
+   "half": "Not established",
+   "notes": [
+    "The label has no pharmacokinetic data. Enzyme inhibition outlasts the drug.",
+    "**Overdose:** deaths reported. Signs may last 8 to 14 days; care is supportive, pressor drugs can have exaggerated effects, and liver tests are repeated 4 to 6 weeks later."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Limited US supply",
+    "text": "Marplan moved from Validus to Lifsa Drugs. FDA lists **limited availability** (August 2026, recovery date not set), and it is supplied through selected pharmacies. Check supply before starting.",
+    "source": "FDA drug shortage list; ASHP, updated 26 October 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Marplan (Lifsa) label, DailyMed (updated 4/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=95fde749-44ad-4668-86c4-0ff17bca0074&type=display",
+    "date": "2026-12"
+   },
+   {
+    "label": "Marplan (Validus) label, DailyMed (revised 7/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=ac387aa0-3f04-4865-a913-db6ed6f4fdc5&type=pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Marplan full prescribing information, marplan.com (10/2020)",
+    "url": "https://marplan.com/full-prescribing-information",
+    "date": "2026-12"
+   },
+   {
+    "label": "NHS Specialist Pharmacy Service: switching from an MAOI",
+    "url": "https://sps.nhs.uk/articles/maoi-to-other-antidepressants-switching-in-adults/",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA drug shortage list",
+    "url": "https://www.accessdata.fda.gov/scripts/drugshortages/Drugshortages.cfm",
+    "date": "2026-12"
+   },
+   {
+    "label": "ASHP drug shortage detail: isocarboxazid",
+    "url": "https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=1194&loginreturnUrl=SSOCheckOnly",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "gepirone",
+  "name": "Gepirone ER",
+  "cls": "antidepressants",
+  "group": "newad",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Exxua"
+   ],
+   "ph": []
+  },
+  "summary": "5-HT1A agonist for major depression in adults, on the US market since December 2025. **Needs ECG monitoring** for QT prolongation; dizziness and nausea are very common.",
+  "mechanism": "Thought to act as a **selective serotonin 5-HT1A receptor agonist**. Cleared mainly by **CYP3A4**.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive disorder, adults"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "Suicidal thoughts and behaviour in children and young adults; not approved for children."
+  ],
+  "forms": "Extended-release tablets 18.2, 36.3, 54.5, 72.6 mg",
+  "dose": {
+   "start": "18.2 mg once daily with food",
+   "titration": "36.3 mg on day 4; 54.5 mg after day 7; 72.6 mg after one more week",
+   "range": "18.2 to 72.6 mg once daily",
+   "max": "**72.6 mg a day**; **36.3 mg** if 65 or older, CrCl below 50 mL/min or moderate hepatic impairment",
+   "notes": [
+    "**Do not start if QTc is above 450 msec**; do not increase the dose if QTcF is above 450 msec.",
+    "Correct electrolyte problems before starting.",
+    "Take with food at about the same time each day; swallow whole.",
+    "Moderate CYP3A4 inhibitor: cut the dose by 50%."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Weigh risk against benefit. Third-trimester use may raise the risk of persistent pulmonary hypertension and other problems in the newborn. A pregnancy registry exists.",
+   "lactation": "No human data; present in rat milk. Monitor the infant.",
+   "renal": "CrCl below 50 mL/min: start 18.2 mg, maximum 36.3 mg after day 7. No change at 50 or above.",
+   "hepatic": "Mild: no change. Moderate (Child-Pugh B): maximum 36.3 mg. **Severe (Child-Pugh C): contraindicated.**",
+   "elderly": "65 and older: start 18.2 mg; maximum 36.3 mg after day 7 (exposure is higher).",
+   "pediatric": "Not established; trials in ages 7 to 17 did not show efficacy."
+  },
+  "effects": {
+   "common": [
+    "**Dizziness** (49% vs 10% on placebo)",
+    "**Nausea** (35% vs 13%)",
+    "Headache (31% vs 20%), insomnia (14% vs 5%)",
+    "Abdominal pain (7%), dyspepsia (6%)"
+   ],
+   "serious": [
+    "**QT prolongation**",
+    "Serotonin syndrome, mainly with other serotonergic drugs",
+    "Switch to mania or hypomania",
+    "Suicidal thoughts"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "N",
+   "sexual": "N",
+   "ach": "N",
+   "ortho": "L",
+   "qtc": "M",
+   "overdose": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**ECG** before starting, during titration and periodically. More often if QTc reaches 450 msec, with other QT-prolonging drugs, or with torsades risk (recent heart attack, heart failure, bradyarrhythmia, high-degree AV block, uncontrolled hypertension or hypothyroidism).",
+   "Electrolytes, corrected before starting.",
+   "Screen for personal or family history of bipolar disorder; watch mood and suicidality."
+  ],
+  "interactions": [
+   "**Contraindicated:** strong CYP3A4 inhibitors (exposure about 5-fold); baseline QTc above 450 msec; congenital long QT; severe hepatic impairment; hypersensitivity.",
+   "**MAOIs** (including linezolid and IV methylene blue): contraindicated; 14 days washout in both directions.",
+   "Moderate CYP3A4 inhibitors: halve the dose.",
+   "**Strong CYP3A4 inducers: avoid** (exposure falls about 20 to 29-fold).",
+   "SSRIs, tricyclics and other serotonergic drugs: watch for serotonin syndrome."
+  ],
+  "pk": {
+   "half": "About 5 hours",
+   "notes": [
+    "Bioavailability 14 to 17%; a high-fat meal raises exposure.",
+    "Metabolised by CYP3A4; metabolites circulate at higher levels than gepirone."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "FDA approval",
+    "text": "Approved for major depressive disorder in adults.",
+    "source": "Exxua prescribing information and Medication Guide (issued 9/2023)"
+   },
+   {
+    "year": "2025",
+    "title": "US launch",
+    "text": "Aytu began selling Exxua in **December 2025**.",
+    "source": "Aytu BioPharma Form 10-Q, quarter ended 30 September 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Exxua full prescribing information (revised 7/2025)",
+    "url": "https://exxuahcp.com/pdf/exxua-full-prescribing-information.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Exxua label, DailyMed (updated 7/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c78edd8-6acb-433c-9d34-2527da8d64e1",
+    "date": "2026-12"
+   },
+   {
+    "label": "Aytu BioPharma Form 10-Q (quarter ended 30 September 2026), SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385818/000143774926037188/aytu20260930_10q.htm",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "milnacipran",
+  "name": "Milnacipran",
+  "cls": "antidepressants",
+  "group": "snri",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Savella"
+   ],
+   "ph": []
+  },
+  "summary": "SNRI that the US approves for **fibromyalgia only**; used for depression in some other countries. Raises heart rate and blood pressure; cleared mainly by the kidneys.",
+  "mechanism": "**Serotonin and norepinephrine reuptake inhibitor**. About 55% of a dose leaves unchanged in urine, so kidney function matters more than CYP interactions.",
+  "ind": [
+   "fibro",
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Fibromyalgia, adults (US)"
+   ],
+   "other": [
+    "Major depression: off-label in the US; approved elsewhere (for example France, 1997, and Japan)"
+   ]
+  },
+  "boxed": [
+   "Suicidal thoughts and behaviours: antidepressants raise the risk in children, adolescents and young adults. Monitor patients of all ages. Not approved for children."
+  ],
+  "forms": "Film-coated immediate-release tablets 12.5, 25, 50, 100 mg",
+  "dose": {
+   "start": "12.5 mg once on day 1",
+   "titration": "12.5 mg twice a day on days 2 to 3; 25 mg twice a day on days 4 to 7; then 50 mg twice a day",
+   "range": "50 mg twice a day (100 mg a day); up to 100 mg twice a day by response",
+   "max": "200 mg a day",
+   "notes": [
+    "**Severe renal impairment (CrCl 5 to 29 mL/min):** 25 mg twice a day; may increase to 50 mg twice a day. Not recommended in end-stage renal disease.",
+    "**Taper**; do not stop abruptly after extended use.",
+    "**MAOIs:** wait 14 days after a psychiatric MAOI before starting; wait 5 days after stopping milnacipran before starting one.",
+    "Do not start during linezolid or IV methylene blue treatment. If one is urgently needed, stop milnacipran and watch for serotonin syndrome for 5 days or until 24 hours after its last dose, whichever comes first; resume 24 hours after that last dose."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Human data are not enough to judge birth-defect risk; rats had embryofetal deaths. Late third-trimester SNRI exposure can cause neonatal complications; use near delivery may raise postpartum bleeding.",
+   "lactation": "Passes into milk (infant dose up to about 5% of the maternal weight-adjusted dose). Watch the infant for agitation, irritability, poor feeding and poor weight gain.",
+   "renal": "Mild: no change. Moderate (CrCl 30 to 49): caution. **Severe (CrCl 5 to 29): halve to 50 mg a day**, at most 100 mg a day. End-stage: not recommended.",
+   "hepatic": "No dose change; caution in severe impairment. Avoid in substantial alcohol use or chronic liver disease.",
+   "elderly": "No overall difference in safety or efficacy. Check renal function; higher risk of hyponatraemia.",
+   "pediatric": "Not established under 18; use not recommended."
+  },
+  "effects": {
+   "common": [
+    "Nausea (37% vs 20% on placebo)",
+    "Headache (18% vs 14%), constipation (16% vs 4%)",
+    "Hot flush (12%), insomnia (12%), dizziness (10%), sweating (9%)",
+    "Palpitations, vomiting (7% each); faster heart rate (6%); hypertension, dry mouth (5% each)",
+    "Men: **urinary hesitation** and other genitourinary complaints"
+   ],
+   "serious": [
+    "**Heart rate rise** (about 7 to 8 beats a minute in trials; 13 on 24-hour monitoring) and **blood pressure rise** (5 to 6 mmHg on 24-hour monitoring)",
+    "Serotonin syndrome",
+    "Liver injury",
+    "Seizures; hyponatraemia; bleeding; mania; angle-closure glaucoma",
+    "Dysuria and urinary retention (caution with prostatic hypertrophy or obstruction)",
+    "Discontinuation symptoms; sexual dysfunction"
+   ]
+  },
+  "profile": {
+   "sedation": "N",
+   "weight": "N",
+   "sexual": "M",
+   "ach": "L",
+   "ortho": "N",
+   "qtc": "L",
+   "overdose": "M",
+   "interact": "N"
+  },
+  "monitoring": [
+   "**Blood pressure and heart rate** before starting and periodically",
+   "Suicidal thoughts, especially early and at dose changes",
+   "Renal function",
+   "Liver tests if jaundice or other signs; sodium if symptoms"
+  ],
+  "interactions": [
+   "**Contraindicated:** MAOIs used for psychiatric disorders; starting during linezolid or IV methylene blue.",
+   "Other serotonergic drugs (triptans, tramadol, fentanyl, lithium, St John's wort): serotonin syndrome.",
+   "Epinephrine or norepinephrine: sudden hypertension. Clonidine: its blood-pressure effect may be blunted. Avoid IV digoxin.",
+   "NSAIDs, aspirin, anticoagulants: more bleeding.",
+   "Switching from clomipramine: euphoria and postural hypotension reported.",
+   "No important pharmacokinetic interaction with carbamazepine, fluoxetine, lithium, pregabalin or warfarin."
+  ],
+  "pk": {
+   "half": "About 6 to 8 hours",
+   "notes": [
+    "Peak 2 to 4 hours; food has no effect; steady state in 36 to 48 hours.",
+    "Protein binding 13%; about 55% excreted unchanged in urine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Savella prescribing information, DailyMed (revised 9/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16a4a314-f97e-4e91-95e9-576a3773d284",
+    "date": "2026-12"
+   },
+   {
+    "label": "Savella prescribing information, FDA (revised 12/2022)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/022256Orig1s024lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "The Pharma Letter: milnacipran approved in France for major depression (1997)",
+    "url": "https://thepharmaletter.com/milnacipran-approved-in-france",
+    "date": "2026-12"
+   },
+   {
+    "label": "Higuchi and Briley: Japanese experience with milnacipran (2007)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2654524",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "pitolisant",
+  "name": "Pitolisant",
+  "cls": "stimulants",
+  "group": "wake",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Wakix"
+   ],
+   "ph": []
+  },
+  "summary": "**Non-controlled** wake-promoting drug for sleepiness or cataplexy in narcolepsy from age 6. Watch **QT** and **hormonal contraception**.",
+  "mechanism": "**Histamine H3 receptor antagonist/inverse agonist**: boosts the brain's histamine wake signal. Cleared mainly by CYP2D6, less by CYP3A4; metabolites are inactive.",
+  "ind": [
+   "narcolepsy",
+   "cataplexy",
+   "osa"
+  ],
+  "indications": {
+   "approved": [
+    "Excessive daytime sleepiness in narcolepsy, age 6 and older (US)",
+    "Cataplexy in narcolepsy, age 6 and older (US; children added 2/2026)"
+   ],
+   "other": [
+    "Excessive sleepiness in obstructive sleep apnoea, adults: off-label in the US; approved in the EU (Ozawade)"
+   ]
+  },
+  "boxed": [],
+  "forms": "Film-coated tablets 4.45, 17.8 mg",
+  "dose": {
+   "start": "Adults: 8.9 mg each morning on waking. Children 6 and older: 4.45 mg each morning",
+   "titration": "Adults: week 1 8.9 mg, week 2 17.8 mg, week 3 may go to 35.6 mg. Children: week 1 4.45 mg, week 2 8.9 mg, week 3 17.8 mg, week 4 35.6 mg only if 40 kg or more",
+   "range": "Adults 17.8 to 35.6 mg once daily",
+   "max": "35.6 mg a day (adults; children 40 kg or more); 17.8 mg a day (children under 40 kg)",
+   "notes": [
+    "**Lower maximum** for CYP2D6 poor metabolisers, strong CYP2D6 inhibitors or eGFR below 60. Adults: 8.9 mg, then after 7 days at most 17.8 mg.",
+    "Same situations, children under 40 kg: 4.45 mg, after 7 days at most 8.9 mg. Children 40 kg or more: 4.45 mg, 8.9 mg after 7 days, at most 17.8 mg after another 7 days.",
+    "**Moderate hepatic impairment:** same maximum doses, but each step takes 14 days.",
+    "Already stable and starting a strong CYP2D6 inhibitor: **halve the dose**.",
+    "Strong CYP3A4 inducer: check effect; from 8.9 or 17.8 mg, double the dose over 7 days; halve it again when the inducer stops.",
+    "CYP2D6 genotyping can be considered before starting. Full response may take up to 8 weeks. Missed dose: take the next one the following morning."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Case reports have not shown a drug-related risk, but data are limited; animal toxicity occurred above human exposure. Pregnancy registry: 1-800-833-7460.",
+   "lactation": "Very little passes into milk (about 0.56% of the maternal dose). Effects on the infant are unknown.",
+   "renal": "eGFR below 60: reduced maximum (see dose notes). **eGFR under 15 or end-stage: not recommended.**",
+   "hepatic": "**Severe (Child-Pugh C): contraindicated.** Moderate (Child-Pugh B): slower steps and lower maximum.",
+   "elderly": "Few studied; no overall difference. Start at the low end.",
+   "pediatric": "Approved from age 6, dosed by weight band (40 kg). Not established under 6."
+  },
+  "effects": {
+   "common": [
+    "Adults: headache (18% vs 15% on placebo), insomnia (6%), nausea (6%), anxiety (5%)",
+    "Children: headache (19%), insomnia (7%)"
+   ],
+   "serious": [
+    "**QT prolongation** (about 4 ms at 35.6 mg; more with high blood levels)",
+    "Hypersensitivity, including anaphylaxis",
+    "Postmarketing reports: depression, suicidal ideation, suicide attempt, abnormal behaviour, epilepsy"
+   ]
+  },
+  "profile": {
+   "abuse": "N",
+   "appetite": "N",
+   "insomnia": "L",
+   "cardio": "N",
+   "interact": "H"
+  },
+  "monitoring": [
+   "QT history, potassium and magnesium before starting; QTc in hepatic or renal impairment",
+   "Sleepiness and cataplexy response (allow up to 8 weeks)",
+   "Mood and suicidal thoughts",
+   "Contraceptive method in patients who can become pregnant"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to pitolisant; severe hepatic impairment.",
+   "**Hormonal contraceptives may fail** (weak CYP3A4 induction): use a non-hormonal method during treatment and for **at least 21 days** after stopping.",
+   "Other sensitive CYP3A4 substrates may also lose effect.",
+   "Strong CYP2D6 inhibitors raise exposure about 2.2-fold.",
+   "Strong CYP3A4 inducers halve exposure.",
+   "**Avoid QT-prolonging drugs**, and avoid use in congenital long QT, arrhythmia or symptomatic bradycardia.",
+   "Avoid centrally acting H1 antihistamines: they may block the effect."
+  ],
+  "pk": {
+   "half": "About 20 hours",
+   "notes": [
+    "Peak about 3.5 hours; protein binding 91 to 96%.",
+    "CYP2D6 poor metabolisers: exposure about 2.4 times higher."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Paediatric cataplexy approved",
+    "text": "In February 2026 the US label added cataplexy in children 6 and older with narcolepsy.",
+    "source": "Wakix prescribing information, 2/2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wakix prescribing information, FDA (revised 2/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211150s006lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Wakix label, DailyMed (revised 2/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8daa5562-824e-476c-9652-26ceef3d4b0e",
+    "date": "2026-12"
+   },
+   {
+    "label": "AASM: Wakix expanded approval and non-controlled status (2020)",
+    "url": "https://aasm.org/fda-approves-expanded-use-of-wakix-for-narcolepsy/",
+    "date": "2026-12"
+   },
+   {
+    "label": "EMA: Ozawade (pitolisant) EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ozawade",
+    "date": "2026-12"
+   },
+   {
+    "label": "Harmony Biosciences 8-K (August 2026), market status",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001802665/000110465926090086/hrmy-20260804xex99d1.htm",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "tasimelteon",
+  "name": "Tasimelteon",
+  "cls": "hypnotics",
+  "group": "mel",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Hetlioz",
+    "Hetlioz LQ"
+   ],
+   "ph": []
+  },
+  "summary": "Melatonin-receptor agonist for **non-24-hour sleep-wake disorder** in adults and sleep disturbance in **Smith-Magenis syndrome**. Not controlled.",
+  "mechanism": "**MT1 and MT2 melatonin receptor agonist**, with more affinity for MT2. Cleared mainly by CYP1A2 and CYP3A4.",
+  "ind": [
+   "circadian"
+  ],
+  "indications": {
+   "approved": [
+    "Non-24-hour sleep-wake disorder, adults (capsules)",
+    "Nighttime sleep disturbances in Smith-Magenis syndrome: age 16 and older (capsules); ages 3 to 15 (oral suspension)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Capsules 20 mg; oral suspension 4 mg/mL (48 or 158 mL bottles). **Not interchangeable**",
+  "dose": {
+   "start": "Age 16 and older: 20 mg capsule 1 hour before bedtime. Ages 3 to 15 (Smith-Magenis, suspension): 28 kg or less, 0.7 mg/kg; over 28 kg, 20 mg",
+   "titration": "No titration",
+   "range": "20 mg once nightly (0.7 mg/kg in children 28 kg or less)",
+   "max": "20 mg a night",
+   "notes": [
+    "**Do not swap capsules and suspension.**",
+    "Take **without food** (a high-fat meal lowers the peak by 44% and delays it), at the same time every night.",
+    "If it cannot be taken at about the usual time, skip that night.",
+    "In non-24-hour disorder, benefit may take weeks or months.",
+    "Suspension: shake at least 30 seconds, refrigerate, discard 5 weeks (48 mL) or 8 weeks (158 mL) after opening."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Human data are not enough. Rabbits showed embryo death and fetal toxicity at the highest dose; rats showed none.",
+   "lactation": "No data on milk levels or infant effects.",
+   "renal": "No dose change, including severe impairment and haemodialysis.",
+   "hepatic": "Mild or moderate: no change. **Severe (Child-Pugh C): not recommended** (not studied).",
+   "elderly": "Blood levels about 2 times higher; more adverse effects are possible.",
+   "pediatric": "Smith-Magenis syndrome from age 3 (suspension up to 15, capsules from 16). Not established for non-24-hour disorder."
+  },
+  "effects": {
+   "common": [
+    "Headache (17% vs 7% on placebo)",
+    "Raised ALT (10% vs 5%)",
+    "Nightmares or abnormal dreams (10% vs 0%)",
+    "Upper respiratory or urinary tract infection (7% each)"
+   ],
+   "serious": [
+    "**Somnolence:** after the dose, do nothing but get ready for bed"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "dependence": "N",
+   "complex": "N",
+   "onset": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Sleep diary or other record of sleep timing over weeks to months",
+   "Next-day sleepiness",
+   "Smoking status and interacting drugs"
+  ],
+  "interactions": [
+   "**Avoid fluvoxamine** and other strong CYP1A2 inhibitors (fluvoxamine raised exposure about 7-fold).",
+   "**Avoid rifampin** and other CYP3A4 inducers (rifampin lowered exposure about 90%).",
+   "Ketoconazole raised exposure about 50%.",
+   "Night-time beta-blockers may reduce the effect.",
+   "Smoking lowers exposure by about 40% and may reduce efficacy."
+  ],
+  "pk": {
+   "half": "About 1.3 hours",
+   "notes": [
+    "Fasting peak: capsules 0.5 to 3 hours; suspension 15 to 30 minutes.",
+    "About 90% protein bound; CYP1A2 and CYP3A4."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "Insomnia not approved",
+    "text": "In March 2024 FDA issued a complete response letter for an insomnia application.",
+    "source": "Vanda annual report (10-K) for 2025"
+   },
+   {
+    "year": "2026",
+    "title": "Jet lag not approved",
+    "text": "In January 2026 FDA found the jet lag application not approvable in its current form. A formal hearing was granted in March 2026; jet lag is not a labelled use.",
+    "source": "Vanda announcements, January and March 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Hetlioz and Hetlioz LQ prescribing information, FDA (revised 1/2024)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/205677Orig1s013lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Hetlioz label, DailyMed (revised 1/2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ca4a9b63-708e-49e9-8f9b-010625443b90",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vanda 10-K for 2025: generics and insomnia application",
+    "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026007460/vnda-20251231.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vanda announcement: FDA jet lag decision (January 2026)",
+    "url": "https://vandapharmaceuticalsinc.gcs-web.com/node/16691/pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vanda announcement: jet lag hearing granted (March 2026)",
+    "url": "https://vandapharmaceuticalsinc.gcs-web.com/node/16831/pdf",
+    "date": "2026-12"
+   }
+  ]
+ }
+]

@@ -4,6 +4,15 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.5.0',
+    date: '2026-12-26',
+    title: 'Fifteen more drugs, and historical entries',
+    items: [
+      { type: 'content', text: 'Rewritten entries with linked sources, awaiting review: amoxapine, maprotiline, protriptyline, trimipramine, nefazodone, isocarboxazid, gepirone ER, milnacipran, pitolisant and tasimelteon. Short historical entries: mesoridazine, chlorprothixene, tacrine, chloral hydrate and brexanolone.', href: '#/drugs' },
+      { type: 'feature', text: 'Drugs no longer marketed in the US now carry a Historical tag, with the year and the reason. Their doses are labelled as former doses, and Hide historical on the Drugs page leaves them out.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.4.1',
     date: '2026-12-26',
     title: 'Ten more drugs reviewed',
