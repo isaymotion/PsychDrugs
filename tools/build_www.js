@@ -20,7 +20,7 @@ if (release) {
   var lp = path.join(root, 'data', 'learn.js');
   if (fs.existsSync(lp)) {
     require(lp); var L = window.PD_LEARN || {};
-    ['classes', 'effects'].forEach(function (k) { Object.keys(L[k] || {}).forEach(function (id) { if (L[k][id].status !== 'reviewed') delete L[k][id]; }); });
+    ['classes', 'effects'].forEach(function (k) { Object.keys(L[k] || {}).forEach(function (id) { if (L[k][id].status !== 'reviewed') delete L[k][id]; else Object.keys(L[k][id]).forEach(function (part) { var x = L[k][id][part]; if (x && x.status && x.status !== 'reviewed') delete L[k][id][part]; }); }); });
     fs.writeFileSync(path.join(out, 'data', 'learn.js'), 'window.PD_LEARN = ' + JSON.stringify(L) + ';\n');
     console.log('Learn lessons shipped: ' + Object.keys(L.classes || {}).concat(Object.keys(L.effects || {})).join(', ') || 'none');
   }

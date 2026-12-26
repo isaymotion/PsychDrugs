@@ -25,6 +25,9 @@ window.HOWTO = {
       body: [
         { steps: ['Tap **Learn** and choose a class.', 'Under **Essentials**, take the pre-test, read the must-know points, look at the grid, then take the post-test.', 'Come back after 3 days for the re-test. A score of 4 or 5 marks the class as done.'] },
         'On each question, pick an answer, say **Sure** or **Guess**, then tap **Check answer**. Missed questions and guesses come back in **Mixed 10**, on Home and at the top of Learn.',
+        'Each class page also has a monitoring timeline, key interactions, short cases, a name drill and mnemonics. **Compared** has columns for kidney, liver, older adults, under 18 and pregnancy.',
+        '**Exam mode** gives 20 questions in 20 minutes. Answers and reasons come at the end.',
+        '**My notes** keeps your own words for a class, drug or side effect. Add a card there and it comes back in Mixed 10. Do not write patient details in notes.',
         'The side effect lessons show the numbers to know, which drugs cause the problem, who is at risk and what to monitor.',
         { note: 'The levels in a grid compare drugs of the same class only. High sedation in one class is not the same as high sedation in another.' }
       ],
@@ -32,6 +35,8 @@ window.HOWTO = {
         { quick: true, home: true, target: ['.tabbar a[href="#/learn"]', { sel: '#sidenav a[href="#/learn"]', text: 'Short lessons for each drug class and side effect. They test you first, then teach.' }], title: 'Learn a class', text: 'Short lessons for each drug class and side effect. They test you first, then teach.' },
         { at: '#/learn/class/antipsychotics', target: 'main .lrcard--start', title: 'Start with Essentials', text: 'Five steps, about 10 minutes: pre-test, must-know points, grid, post-test, and a re-test 3 days later.' },
         { at: '#/learn/class/antipsychotics/grid/weight', target: 'main .lrchips', title: 'Compare the whole class', text: 'Choose a side effect to sort the class from high to low.' },
+        { at: '#/learn/class/antipsychotics/exam', target: 'main .lrcard', title: 'Try an exam', text: '20 questions in 20 minutes. Your score by topic and the reasons come at the end.' },
+        { at: '#/learn/notes/cls:antipsychotics', target: '#lr-note', title: 'Write your own notes', text: 'Notes stay on this device and are in your backup. Leave out patient details.' },
         { at: '#/learn/effect/qt', target: 'main h1', title: 'One page per side effect', text: 'Numbers to know, which drugs, who is at risk and what to monitor, then five questions.' }
       ]
     },

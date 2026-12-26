@@ -1,8 +1,10 @@
 /* PsychDrugs Learn: class essentials, comparison grid, side-effect pages and one question engine.
    Routes: #/learn, #/learn/class/<cls>[/essentials|grid/<dim>|family|receptors|depots], #/learn/effect/<id>,
-   #/learn/emergencies, #/learn/run (the session in progress), #/learn/results.
+   #/learn/emergencies, #/learn/run (the session in progress), #/learn/results, #/learn/notes[/<key>].
+   Class parts with their own review status: monitoring, interactions, special (grid columns), cases, mnemonics.
    Content comes from data/learn.js (window.PD_LEARN) and the reviewed, non-historical drugs in data/drugs.js.
-   Storage (all under pd:v1:, so the backup covers it): learn (progress), learnSRS (question spacing), learnWeak (weak spots).
+   Storage (all under pd:v1:, so the backup covers it): learn (progress), learnSRS (question spacing), learnWeak (weak spots),
+   learnNotes ({cls:<id>|drug:<id>|eff:<id>: {t,d}}), learnCards (the user's own cards), learnMine (the user's own mnemonics).
    Plain ES5, no dependencies. A lesson that names a drug id missing from the data still works (release builds). */
 (function () {
   'use strict';
@@ -43,16 +45,19 @@
     var e = s.e, i, r = s.r, l = s.l || 0;
     if (g === 1) { e = Math.max(1.3, e - 0.2); i = 0; r = 0; l++; }
     else if (g === 2) { e = Math.max(1.3, e - 0.15); i = r === 0 ? 1 : Math.max(s.i + 1, Math.round(s.i * 1.2)); r++; }
-    else { i = r === 0 ? 2 : r === 1 ? 5 : Math.max(s.i + 1, Math.round(s.i * e)); r++; }
+    else if (g === 3) { i = r === 0 ? 2 : r === 1 ? 5 : Math.max(s.i + 1, Math.round(s.i * e)); r++; }
+    else { e = e + 0.15; i = r === 0 ? 4 : Math.max(s.i + 2, Math.round(s.i * e * 1.3)); r++; }
     return { i: i, e: Math.round(e * 100) / 100, r: r, l: l, d: today() + i };
   }
 
   /* ---------- questions ---------- */
   function valid(q) { return q && q.options && q.options.length >= 2 && q.options[q.answer] && q.options.every(function (o) { return !o.drug || BY[o.drug]; }); }
+  var PARTS = ['monitoring', 'interactions', 'cases'];
+  function classQs(id) { var c = L.classes[id], a = c.questions || []; PARTS.forEach(function (k) { if (c[k]) a = a.concat(c[k].questions || []); }); return a; }
   var REG = null;
   function reg() {
     if (REG) return REG; REG = {};
-    Object.keys(L.classes).forEach(function (id) { (L.classes[id].questions || []).forEach(function (q) { if (valid(q)) REG[q.id] = q; }); });
+    Object.keys(L.classes).forEach(function (id) { classQs(id).forEach(function (q) { if (valid(q)) REG[q.id] = q; }); });
     Object.keys(L.effects).forEach(function (id) { (L.effects[id].questions || []).forEach(function (q) { if (valid(q)) REG[q.id] = q; }); });
     return REG;
   }
@@ -90,10 +95,10 @@
 
   /* ---------- session engine ---------- */
   var S = null, R = null, T = 'Learn', rerender = function () {};
-  function start(cfg) {
+  function start(cfg, exam) {
     cfg.items = (cfg.items || []).filter(Boolean);
     if (!cfg.items.length) { alert('No questions are ready for this yet.'); return; }
-    S = { cfg: cfg, i: 0, pick: null, sure: null, shown: false, flip: false, log: [] };
+    S = { cfg: cfg, i: 0, pick: null, sure: null, shown: false, flip: false, log: [], exam: exam || null };
     if (location.hash === '#/learn/run') rerender(); else location.hash = '#/learn/run';
   }
   function check() {
@@ -122,15 +127,18 @@
     save(p); S = null;
     location.hash = '#/learn/results';
   }
+  function ownNext(id, g) { var i = srsNext(store.get('learnSRS', {})[id], g).i; return i === 0 ? 'Today' : i === 1 ? '1 day' : i + ' days'; }
+  function ownDue() { var srs = store.get('learnSRS', {}), td = today(); return store.get('learnCards', []).filter(function (c) { return !srs[c.id] || srs[c.id].d <= td; }); }
   function mixed() {
     var r = reg(), srs = store.get('learnSRS', {}), weak = store.get('learnWeak', {}), td = today(), ids = {};
     Object.keys(weak).forEach(function (id) { if (r[id]) ids[id] = 1; });
     Object.keys(srs).forEach(function (id) { if (r[id] && srs[id].d <= td) ids[id] = 1; });
-    var qs = Object.keys(ids), deck = V.due();
-    return { q: qs, deck: deck, total: Math.min(10, qs.length + deck) };
+    var qs = Object.keys(ids), deck = V.due(), own = ownDue().length;
+    return { q: qs, deck: deck, own: own, total: Math.min(10, qs.length + deck + own) };
   }
   function startMixed() {
-    var m = mixed(), r = reg(), qs = shuffle(m.q).slice(0, 10).map(function (id) { return { q: r[id] }; });
+    var m = mixed(), r = reg(), own = shuffle(ownDue()).slice(0, 4).map(function (c) { return { card: { own: true, id: c.id, q: c.q, a: c.a, k: c.k } }; }), qs = shuffle(m.q).slice(0, 10 - own.length).map(function (id) { return { q: r[id] }; });
+    qs = qs.concat(own);
     var cards = V.dueCards(10 - qs.length).map(function (c) { return { card: c }; });
     start({ kind: 'mixed', title: 'Mixed 10', items: shuffle(qs.concat(cards)), back: '#/learn' });
   }
@@ -150,11 +158,16 @@
     a = (a || []).filter(function (s) { return s && s.url; });
     return a.length ? '<details class="lrsrc"><summary>Sources: ' + a.length + '</summary><ul>' + a.map(function (s) { return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label || s.url) + '</a></li>'; }).join('') + '</ul></details>' : '';
   }
+  function fromSrc(ids) {   // the reviewed entries behind a line, with the sources those entries list
+    var u = []; (ids || []).forEach(function (id) { if (BY[id] && u.indexOf(id) < 0) u.push(id); });
+    if (!u.length) return '';
+    return '<details class="lrsrc"><summary>From ' + u.length + ' drug entr' + (u.length === 1 ? 'y' : 'ies') + '</summary><ul>' + u.map(function (id) { return '<li>' + dlink(id, true) + ': ' + (BY[id].sources || []).filter(function (x) { return x.url; }).map(function (x) { return '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.label || x.url) + '</a>'; }).join('; ') + '</li>'; }).join('') + '</ul></details>';
+  }
   function emergRow(sub) { return '<a class="lremerg" href="#/learn/emergencies"><span class="lrrow__b"><span class="lremerg__t">Emergencies</span><span class="lrrow__s">' + esc(sub) + '</span></span><span class="lremerg__go">Open</span></a>'; }
   function todayCard() {
     var m = mixed();
     if (!m.total) return '';
-    var parts = []; if (m.deck) parts.push('your ' + m.deck + ' due Deck card' + (m.deck === 1 ? '' : 's')); if (m.q.length) parts.push(m.q.length + ' weak spot' + (m.q.length === 1 ? '' : 's') + ' and missed question' + (m.q.length === 1 ? '' : 's'));
+    var parts = []; if (m.own) parts.push(m.own + (m.own === 1 ? ' card of your own' : ' cards of your own')); if (m.deck) parts.push('your ' + m.deck + ' due Deck card' + (m.deck === 1 ? '' : 's')); if (m.q.length) parts.push(m.q.length + ' weak spot' + (m.q.length === 1 ? '' : 's') + ' and missed question' + (m.q.length === 1 ? '' : 's'));
     return '<button type="button" class="lrtoday" data-act="mixed"><span class="lrtoday__n">' + m.total + '</span><span class="lrrow__b"><span class="lrtoday__k">Today, one queue</span><span class="lrtoday__t">Mixed ' + m.total + '</span><span class="lrrow__s">' + esc(parts.join(' plus ').replace(/^y/, 'Y')) + '</span></span><span class="lrtoday__go">Start</span></button>';
   }
   var EMERG = [['qt', 'QT prolongation and torsades', 'Fainting or palpitations on a QT-prolonging drug'], ['nms', 'Neuroleptic malignant syndrome', 'Taught side by side with serotonin syndrome'], ['serotonin', 'Serotonin syndrome', 'Taught side by side with NMS'], ['clozapine-fever', 'Clozapine and fever', 'Fever on clozapine: infection and the neutrophil count'], ['lithium', 'Lithium toxicity', 'Signs, causes and what to check']];
@@ -178,7 +191,7 @@
 
   /* ---------- views ---------- */
   function viewHub() {
-    var p = P(), cl = Object.keys(L.classes).filter(function (id) { return CLS[id]; }), ef = Object.keys(L.effects), started = Object.keys(p.c).length || Object.keys(p.e).length;
+    var p = P(), cl = Object.keys(L.classes).filter(function (id) { return CLS[id]; }), ef = Object.keys(L.effects), started = Object.keys(p.c).length || Object.keys(p.e).length || mixed().total;
     T = 'Learn';
     var h = '<div class="wrap page lr"><header class="page__head"><h1>Learn</h1><p>Short lessons that test you first, then teach.</p></header>';
     if (!started && cl.length) {
@@ -197,30 +210,37 @@
     h += label('By side effect') + ef.map(function (id) { var e = L.effects[id], s = p.e[id]; return '<a class="lrprog" href="#/learn/effect/' + esc(id) + '"><span class="lrrow__t">' + esc(e.title) + draftTag(e) + '</span><span class="lrrow__s">' + (s ? s.s + ' of ' + s.n + ' correct' : 'Not started') + '</span>' + bar(s ? pct(s.s, s.n) : 0) + '</a>'; }).join('');
     var restE = EFFECTS.filter(function (e) { return !L.effects[e[0]]; });
     if (restE.length) h += '<details class="lrmore"><summary>Show all ' + EFFECTS.length + ' side effects</summary>' + restE.map(function (e) { return soonRow(e[1], 'Coming'); }).join('') + '</details>';
-    h += emergRow('The ones you must not miss');
+    h += emergRow('The ones you must not miss') + rowLink('#/learn/notes', 'My notes', 'Your own notes and cards');
     if (PH) h += '<label class="lrtoggle"><input type="checkbox" data-act="pnf"' + (pnfFirst() ? ' checked' : '') + '><span><span class="lrrow__t">Philippine formulary first</span><span class="lrrow__s">Drills and grids use PNF drugs before the rest</span></span></label>';
     return h + '<p class="dnote">' + (/lrtag--draft/.test(h) ? 'Lessons marked Draft are waiting for review. ' : '') + 'A study aid, not a prescribing tool.</p></div>';
   }
 
-  var TOOLS = [['family', 'Family map', 'tree'], ['receptors', 'Receptor to effect', 'link'], ['grid', 'Compared', 'cmp'], ['depots', 'Depots and forms', 'inj']];
-  var SOON = ['Monitoring timeline', 'Interactions that matter', 'Which profile fits?', 'Name drill', 'Mnemonics', 'Exam mode', 'My notes', 'One-page sheet'];
-  var TICO = { tree: '<path d="M12 4v6M6 14v-4h12v4M6 14v4M12 10v8M18 14v4"/>', link: '<path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/>', cmp: '<path d="M12 3v18M4 7h5v10H4zM15 7h5v10h-5z"/>', inj: '<path d="M18 3l3 3M19.5 4.5L16 8M14 6l4 4-8 8H6v-4zM6 18l-3 3M10 10l2 2"/>', clock: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>' };
+  var TOOLS = [['family', 'Family map', 'tree'], ['receptors', 'Receptor to effect', 'link'], ['grid', 'Compared', 'cmp'], ['depots', 'Depots and forms', 'inj'], ['monitoring', 'Monitoring timeline', 'clock'], ['interactions', 'Interactions that matter', 'swap'], ['cases', 'Which profile fits?', 'user'], ['names', 'Name drill', 'tag'], ['mnemonics', 'Mnemonics', 'bulb'], ['exam', 'Exam mode', 'exam'], ['notes', 'My notes', 'pen']];
+  var SOON = ['One-page sheet'];
+  var TICO = { tree: '<path d="M12 4v6M6 14v-4h12v4M6 14v4M12 10v8M18 14v4"/>', link: '<path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/>', cmp: '<path d="M12 3v18M4 7h5v10H4zM15 7h5v10h-5z"/>', inj: '<path d="M18 3l3 3M19.5 4.5L16 8M14 6l4 4-8 8H6v-4zM6 18l-3 3M10 10l2 2"/>', clock: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>', swap: '<path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/>', user: '<circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/>', tag: '<path d="M4 12V4h8l8 8-8 8z"/><path d="M8 8h.01"/>', bulb: '<path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 2H9s0-1-1-2z"/>', exam: '<path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h3"/>', pen: '<path d="M4 20l1-4L16 5l3 3L8 19z"/>' };
   function tico(k) { return '<span class="lrtile__i"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + TICO[k] + '</svg></span>'; }
   function toolSub(cls, k) {
     var src = L.classes[cls], c = CLS[cls];
     if (k === 'family') return c.groups.length + ' groups, ' + clsDrugs(cls).length + ' drugs';
     if (k === 'receptors') return 'Why the grid looks so';
     if (k === 'grid') return c.profile.length + ' side effects';
+    if (k === 'monitoring') return src.monitoring.tracks.length + ' schedules';
+    if (k === 'interactions') return src.interactions.pairs.length + ' pairs';
+    if (k === 'cases') return src.cases.questions.filter(valid).length + ' short cases';
+    if (k === 'names') return 'Brand, generic, group';
+    if (k === 'mnemonics') { var mine = (store.get('learnMine', {})[cls] || []).length; return src.mnemonics.items.length + (mine ? ' and ' + mine + ' of yours' : ' to learn'); }
+    if (k === 'exam') return EXAM_N + ' questions, timed';
+    if (k === 'notes') return store.get('learnNotes', {})['cls:' + cls] ? 'Saved' : 'Add your own';
     return (src.depots || []).filter(function (x) { return BY[x.drug]; }).length + ' depots';
   }
-  function hasTool(cls, k) { var s = L.classes[cls]; return k === 'family' || k === 'grid' || (k === 'receptors' && (s.receptors || []).length) || (k === 'depots' && (s.depots || []).length); }
+  function hasTool(cls, k) { var s = L.classes[cls]; return k === 'family' || k === 'grid' || (k === 'receptors' && (s.receptors || []).length) || (k === 'depots' && (s.depots || []).length) || k === 'names' || k === 'exam' || k === 'notes' || (['monitoring', 'interactions', 'cases', 'mnemonics'].indexOf(k) >= 0 && s[k]); }
   function viewClass(cls) {
     var src = L.classes[cls], e = essState(cls), base = '#/learn/class/' + esc(cls);
     return '<div class="wrap page lr">' + head(CLS[cls].label, '', '#/learn', 'Learn', src) +
       '<section class="lrcard lrcard--start"><div class="lrsplit"><h2>Essentials</h2><span class="lrrow__s">' + (e.step > 5 ? 'Done' : 'Step ' + e.step + ' of 5') + '</span></div><p>' + esc(e.text) + '</p>' + bar(e.pct) +
       '<a class="btn btn--solid" href="' + base + '/essentials">' + esc(e.go) + '</a></section>' +
       label('Study this class') + '<div class="lrtiles">' + TOOLS.filter(function (t) { return hasTool(cls, t[0]); }).map(function (t) {
-        return '<a class="lrtile" href="' + base + '/' + t[0] + '">' + tico(t[2]) + '<span class="lrrow__b"><span class="lrtile__t">' + t[1] + '</span><span class="lrtile__s">' + esc(toolSub(cls, t[0])) + '</span></span></a>';
+        return '<a class="lrtile" href="' + (t[0] === 'notes' ? '#/learn/notes/cls:' + esc(cls) : base + '/' + t[0]) + '">' + tico(t[2]) + '<span class="lrrow__b"><span class="lrtile__t">' + t[1] + (src[t[0]] && src[t[0]].status ? draftTag(src[t[0]]) : '') + '</span><span class="lrtile__s">' + esc(toolSub(cls, t[0])) + '</span></span></a>';
       }).join('') + SOON.map(function (t) { return '<div class="lrtile lrtile--soon">' + tico('clock') + '<span class="lrrow__b"><span class="lrtile__t">' + t + '</span><span class="lrtile__s">Coming</span></span></div>'; }).join('') + '</div>' +
       '<p class="dnote"><a href="#/drugs/deck/cls-' + esc(cls) + '">Drug deck for this class</a></p></div>';
   }
@@ -289,12 +309,22 @@
   }
   function viewGrid(cls, dim) {
     var c = CLS[cls], src = L.classes[cls], base = '#/learn/class/' + esc(cls);
-    if (!dim || !c.profile.some(function (p) { return p[0] === dim; })) dim = c.profile[0][0];
+    var sp = src.special, col = null;
+    if (sp && dim) sp.cols.forEach(function (x) { if ('sp-' + x.id === dim) col = x; });
+    if (!col && (!dim || !c.profile.some(function (p) { return p[0] === dim; }))) dim = c.profile[0][0];
     var all = clsDrugs(cls), f = all.filter(function (d) { return inPNF(d.id); }), only = pnfFirst() && f.length >= 4, ds = only ? f : all;
     var h = '<div class="wrap page lr">' + head(c.label + ' compared', '', base, c.label, src) +
       '<nav class="lrchips" aria-label="Side effect">' + c.profile.map(function (p) { return '<a class="filter" href="' + base + '/grid/' + p[0] + '"' + (p[0] === dim ? ' aria-current="page"' : '') + '>' + esc(dimLabel(cls, p[0])) + '</a>'; }).join('') + '</nav>' +
+      (sp ? '<p class="lrk">Special groups' + draftTag(sp) + '</p><nav class="lrchips" aria-label="Special groups">' + sp.cols.map(function (x) { return '<a class="filter" href="' + base + '/grid/sp-' + esc(x.id) + '"' + (x === col ? ' aria-current="page"' : '') + '>' + esc(x.label) + '</a>'; }).join('') + '</nav>' : '') +
       '<div class="lrsplit">' + (PH && f.length >= 4 ? '<label class="dchk"><input type="checkbox" data-act="pnf"' + (only ? ' checked' : '') + '> PNF only (' + f.length + ' of ' + all.length + ')</label>' : '<span></span>') +
-      '<button type="button" class="btn btn--solid" data-act="drill" data-dim="' + esc(dim) + '">Drill this column</button></div>';
+      (col ? '' : '<button type="button" class="btn btn--solid" data-act="drill" data-dim="' + esc(dim) + '">Drill this column</button>') + '</div>';
+    if (col) {
+      var ok = {}; ds.forEach(function (d) { ok[d.id] = 1; });
+      return h + (col.shared ? '<p class="lrshared">' + fmt(col.shared) + '</p>' : '') + col.cats.map(function (k) {
+        var ids = Object.keys(k.drugs).filter(function (id) { return ok[id]; }).sort(function (a, b) { return nm(a) < nm(b) ? -1 : 1; });
+        return ids.length ? '<h2 class="lrlvl">' + esc(k.label) + ' <small>' + ids.length + '</small></h2><div class="lrlist">' + ids.map(function (id) { return '<a class="lrdrug lrdrug--note" href="#/drugs/d/' + esc(id) + '"><span class="lrdrug__n">' + esc(nm(id)) + '</span>' + (k.drugs[id] ? '<span class="lrrow__s">' + esc(k.drugs[id]) + '</span>' : '') + '</a>'; }).join('') + '</div>' : '';
+      }).join('') + '<p class="dnote">A short form of each drug entry. Open the drug for the full dose advice and its sources.</p></div>';
+    }
     LEVELS.forEach(function (lv) {
       var rows = ds.filter(function (d) { return d.profile && d.profile[dim] === lv; }).sort(function (a, b) { return a.name < b.name ? -1 : 1; });
       if (!rows.length) return;
@@ -368,7 +398,7 @@
       (nums.length ? '<section class="lrcard lrcard--table" id="lr-num"><h2>Numbers to know</h2>' + nums.map(function (x) { return '<div class="lrrx"><span class="lrrx__a">' + esc(x.label) + '</span><span class="lrrx__b">' + fmt(x.text) + '</span></div>'; }).join('') + '</section>' : '') +
       effDrugs(id) +
       SECS.map(function (x) { var a = s[x[0]] || []; return a.length ? '<section class="lrcard' + (x[0] === 'emergency' ? ' lrcard--red' : '') + '" id="lr-' + x[0] + '"><h2>' + x[1] + '</h2><ul class="dlist">' + a.map(function (t) { return '<li>' + fmt(t) + '</li>'; }).join('') + '</ul></section>' : ''; }).join('') +
-      '<div class="lracts"><button type="button" class="btn btn--solid" data-act="start-eff" data-eff="' + esc(id) + '">Test yourself: 5 questions</button></div>' + srcList(srcs) +
+      '<div class="lracts"><button type="button" class="btn btn--solid" data-act="start-eff" data-eff="' + esc(id) + '">Test yourself: 5 questions</button><a class="btn" href="#/learn/notes/eff:' + esc(id) + '">My notes</a></div>' + srcList(srcs) +
       '<p class="dnote">Follow your hospital’s protocol. A study aid, not a prescribing tool.</p></div>';
   }
   function viewEmerg() {
@@ -379,15 +409,172 @@
       '<div class="lracts"><button type="button" class="btn btn--solid" data-act="drill-red">Drill the red set</button></div><p class="dnote">More will be added. A study aid, not a prescribing tool.</p></div>';
   }
 
+  /* ---------- pass 2: timeline, interactions, cases, names, mnemonics, exam, notes ---------- */
+  function partHead(cls, k, title, sub) { return head(title, sub, '#/learn/class/' + esc(cls), CLS[cls].label, k ? L.classes[cls][k] : null); }
+  function viewMonitoring(cls, tab) {
+    var m = L.classes[cls].monitoring, tr = m.tracks[0];
+    m.tracks.forEach(function (t) { if (t.id === tab) tr = t; });
+    return '<div class="wrap page lr lr--narrow">' + partHead(cls, 'monitoring', 'Monitoring timeline') +
+      '<nav class="lrchips" aria-label="Schedule">' + m.tracks.map(function (t) { return '<a class="filter" href="#/learn/class/' + esc(cls) + '/monitoring/' + esc(t.id) + '"' + (t === tr ? ' aria-current="page"' : '') + '>' + esc(t.label) + '</a>'; }).join('') + '</nav>' +
+      '<section class="lrcard"><h2>' + esc(tr.title) + '</h2><ol class="lrtime">' + tr.steps.map(function (x) { return '<li><b>' + esc(x.when) + '</b><span>' + fmt(x.what) + '</span></li>'; }).join('') + '</ol>' + (tr.note ? '<p class="lrshared">' + fmt(tr.note) + '</p>' : '') + fromSrc(tr.from) + '</section>' +
+      '<div class="lracts"><button type="button" class="btn btn--solid" data-act="drill-part" data-part="monitoring">Drill: when is it due?</button><a class="btn" href="#/drugs/monitor">Printable monitoring sheet</a></div><p class="dnote">Local schedules differ. Follow your hospital’s protocol.</p></div>';
+  }
+  var DIR = { up: ['Level rises', 'M'], down: ['Level falls', 'M'], risk: ['Added risk', 'H'], no: ['Do not combine', 'H'] };
+  function viewInteractions(cls) {
+    var x = L.classes[cls].interactions, ids = [];
+    return '<div class="wrap page lr lr--narrow">' + partHead(cls, 'interactions', 'Interactions that matter', esc(x.lead)) +
+      x.pairs.map(function (p) { var d = DIR[p.dir]; ids = ids.concat(p.from || []); return '<section class="lrcard lrcard--tight"><h2>' + esc(p.a) + ' <span class="lrplus">+</span> ' + esc(p.b) + '</h2><p><span class="lrdir lv--' + d[1] + '">' + d[0] + '</span></p><p>' + fmt(p.text) + '</p></section>'; }).join('') +
+      '<div class="lracts"><button type="button" class="btn btn--solid" data-act="drill-part" data-part="interactions">Drill the pairs</button></div>' + fromSrc(ids) + '</div>';
+  }
+  function viewCases(cls) {
+    var x = L.classes[cls].cases, n = x.questions.filter(valid).length;
+    return '<div class="wrap page lr lr--narrow">' + partHead(cls, 'cases', 'Which profile fits?', n + ' short cases. Each asks about one side effect only.') +
+      '<section class="lrcard"><p>Read the case, then choose the drug whose profile answers the question. The levels come from the comparison grid.</p><p class="dnote">' + esc(x.note) + '</p><div class="lracts"><button type="button" class="btn btn--solid" data-act="drill-part" data-part="cases" data-n="6">Start 6 cases</button><button type="button" class="btn" data-act="drill-part" data-part="cases" data-n="99">All ' + n + '</button></div></section></div>';
+  }
+  function brandList(cls) {   // brands that name one drug: no "(generic)" lines, no combination products, no brand that repeats the generic name
+    var out = [];
+    clsDrugs(cls).forEach(function (d) { ['ph', 'us'].forEach(function (k) { ((d.brands && d.brands[k]) || []).forEach(function (b) {
+      if (/generic|\bwith\b|discontinued|former/i.test(b) || b.toLowerCase().indexOf(d.name.toLowerCase()) >= 0) return;
+      var t = b.replace(/\s*\(.*?\)/g, '').trim();
+      if (!out.some(function (x) { return x.b === t; })) out.push({ d: d, b: t, ph: k === 'ph' });
+    }); }); });
+    return out;
+  }
+  function genNames(cls, mode, max) {
+    var c = CLS[cls], topic = 'Names: ' + c.label.toLowerCase();
+    if (mode === 'group') return genFrom(gridPool(cls).map(function (d) { return { d: d, why: '' }; }), function (x) { return 'Which group does **' + x.d.name + '** belong to?'; }, function (x) { return x.d.group; }, function (g) { return groupName(c, g); }, topic, max);
+    var bl = brandList(cls), a = shuffle(bl.filter(function (x) { return x.ph; })).concat(shuffle(bl.filter(function (x) { return !x.ph; })));
+    if (!PH) a = shuffle(a);
+    return a.slice(0, max).map(function (x, n) {
+      var used = {}, others = []; used[x.d.id] = 1;
+      shuffle(bl).forEach(function (y) { if (others.length < 3 && !used[y.d.id]) { used[y.d.id] = 1; others.push(y); } });
+      if (others.length < 3) return null;
+      var o = shuffle([x].concat(others)), toG = mode === 'generic';
+      return { id: 'g:name:' + mode + ':' + n, gen: true, topic: topic, stem: toG ? '**' + x.b + '** (brand sold in ' + (x.ph ? 'the Philippines' : 'the US') + '). Which drug is this?' : 'Which of these is a brand of **' + x.d.name + '**?',
+        options: o.map(function (y) { return toG ? { t: y.d.name, drug: y.d.id } : { t: y.b }; }), answer: o.indexOf(x), why: '**' + x.b + '** is ' + x.d.name + '.', whyNot: o.map(function (y) { return y === x ? '' : toG ? 'Brand: ' + y.b + '.' : 'This is ' + y.d.name + '.'; }) };
+    }).filter(Boolean);
+  }
+  function groupName(c, g) { for (var i = 0; i < c.groups.length; i++) if (c.groups[i].id === g) return c.groups[i].short || c.groups[i].label; return g; }
+  function viewNames(cls) {
+    var bl = brandList(cls), ph = bl.filter(function (x) { return x.ph; }).length;
+    function b(m, t, sub) { return '<button type="button" class="lrrow lrrow--btn" data-act="names" data-mode="' + m + '"><span class="lrrow__b"><span class="lrrow__t">' + t + '</span><span class="lrrow__s">' + sub + '</span></span><span class="lrrow__go" aria-hidden="true">&rsaquo;</span></button>'; }
+    return '<div class="wrap page lr lr--narrow">' + partHead(cls, '', 'Name drill', 'Up to 15 questions, a new set each time.') +
+      b('generic', 'Brand to generic', bl.length + ' brands' + (ph ? ', the ' + ph + ' Philippine ones first' : '')) + b('brand', 'Generic to brand', 'Pick the brand that belongs to the drug') + b('group', 'Generic to group', 'High potency, second-generation and so on') +
+      '<p class="dnote">Philippine brands are only those confirmed in the drug entries. The rest are US brands.</p></div>';
+  }
+  function viewMnemonics(cls, f) {
+    var m = L.classes[cls].mnemonics, mine = store.get('learnMine', {})[cls] || [], base = '#/learn/class/' + esc(cls) + '/mnemonics';
+    f = ['app', 'published', 'mine'].indexOf(f) >= 0 ? f : '';
+    var its = m.items.filter(function (x) { return (!f || x.kind === f) && (!x.from || x.from.every(function (id) { return BY[id]; })); });
+    return '<div class="wrap page lr lr--narrow">' + partHead(cls, 'mnemonics', 'Mnemonics') +
+      '<nav class="lrchips" aria-label="Show">' + [['', 'All (' + (m.items.length + mine.length) + ')'], ['app', 'Written for this app'], ['published', 'Published, cited'], ['mine', 'Mine']].map(function (x) { return '<a class="filter" href="' + base + (x[0] ? '/' + x[0] : '') + '"' + (x[0] === f ? ' aria-current="page"' : '') + '>' + x[1] + '</a>'; }).join('') + '</nav>' +
+      (f === 'mine' ? '' : its.map(function (x) {
+        return '<section class="lrcard"><div class="lrsplit"><h2>' + esc(x.title) + '</h2><span class="lrtag">' + (x.kind === 'app' ? 'This app' : 'Published') + '</span></div><p class="lrphrase">' + esc(x.phrase) + '</p><ul class="lrletters">' + x.letters.map(function (l) { return '<li><b>' + esc(l[0]) + '</b>' + hideWords('{{' + l[1] + '}}') + '</li>'; }).join('') + '</ul>' + (x.note ? '<p class="lrrow__s">' + esc(x.note) + '</p>' : '') +
+          '<div class="lracts"><button type="button" class="btn btn--small" data-act="reveal-all">Show all</button></div>' + srcList(x.sources) + fromSrc(x.from) + '</section>';
+      }).join('')) +
+      (!f || f === 'mine' ? mine.map(function (x, i) { return '<section class="lrcard"><div class="lrsplit"><h2>' + esc(x.t) + '</h2><span class="lrtag">Mine</span></div><p class="lrown">' + esc(x.x) + '</p><div class="lracts"><button type="button" class="btn btn--small" data-act="mine-del" data-i="' + i + '">Delete</button></div></section>'; }).join('') +
+        '<section class="lrcard"><h2>Add my own</h2><label class="lrfield">What it is for<input type="text" id="lr-mt" maxlength="80"></label><label class="lrfield">The mnemonic<textarea id="lr-mx" rows="3" maxlength="600"></textarea></label><div class="lracts"><button type="button" class="btn btn--solid" data-act="mine-add">Save</button></div></section>' : '') +
+      '<p class="dnote">Tap a blank to check yourself. None are copied from textbooks, and published ones name their source.</p></div>';
+  }
+
+  /* My notes: one note per class, drug or side effect, and the user's own cards, which join Mixed 10 */
+  function noteName(key) { var p = String(key).split(':'), id = p[1]; if (p[0] === 'cls' && CLS[id]) return CLS[id].label; if (p[0] === 'drug') { var hit = D.drugs.filter(function (d) { return d.id === id; })[0]; return hit ? hit.name : ''; } if (p[0] === 'eff' && L.effects[id]) return L.effects[id].title; return ''; }
+  function noteHref(key) { var p = key.split(':'); return p[0] === 'drug' ? '#/drugs/d/' + p[1] : '#/learn/' + (p[0] === 'cls' ? 'class/' : 'effect/') + p[1]; }
+  function ownCards(key) { return store.get('learnCards', []).filter(function (c) { return !key || c.k === key; }); }
+  function viewNotes(key) {
+    var all = store.get('learnNotes', {}), name = key ? noteName(key) : '';
+    if (key && !name) return missing();
+    var h = '<div class="wrap page lr lr--narrow">' + (key ? head('My notes: ' + name, '', esc(noteHref(key)), name) : head('My notes', '', '#/learn', 'Learn'));
+    h += '<p class="lrshared">Your own words stick best. Notes stay on this device and are included in your backup. Do not write patient details here.</p>';
+    if (key) {
+      var n = all[key], cs = ownCards(key);
+      h += '<section class="lrcard"><label class="lrfield">Note<textarea id="lr-note" rows="7" maxlength="4000">' + esc(n ? n.t : '') + '</textarea></label><div class="lracts"><button type="button" class="btn btn--solid" data-act="note-save" data-key="' + esc(key) + '">Save note</button></div><p class="dnote" role="status" id="lr-saved">' + (n ? 'Saved.' : '') + '</p></section>' +
+        '<section class="lrcard"><h2>Make it a card</h2><p>Your card comes back in Mixed 10, starting today.</p><label class="lrfield">Question<input type="text" id="lr-cq" maxlength="200"></label><label class="lrfield">Answer<textarea id="lr-ca" rows="3" maxlength="1000"></textarea></label><div class="lracts"><button type="button" class="btn btn--solid" data-act="card-add" data-key="' + esc(key) + '">Add card</button></div></section>' +
+        (cs.length ? label('My cards here') + cs.map(function (c) { return '<section class="lrcard lrcard--tight"><h2>' + esc(c.q) + '</h2><p class="lrown">' + esc(c.a) + '</p><div class="lracts"><button type="button" class="btn btn--small" data-act="card-del" data-id="' + esc(c.id) + '">Delete</button></div></section>'; }).join('') : '') +
+        '<p class="dnote"><a href="#/learn/notes">All my notes</a></p>';
+    } else {
+      var keys = Object.keys(all); ownCards().forEach(function (c) { if (keys.indexOf(c.k) < 0) keys.push(c.k); });
+      keys = keys.filter(noteName);
+      h += keys.length ? keys.map(function (k) { var c = ownCards(k).length; return rowLink('#/learn/notes/' + esc(k), esc(noteName(k)), (all[k] ? all[k].t.replace(/\s+/g, ' ').slice(0, 70) : 'No note') + (c ? ' · ' + c + ' card' + (c === 1 ? '' : 's') : '')); }).join('') : '<div class="empty"><h2>No notes yet</h2><p>Open a class, a drug or a side effect and choose My notes.</p></div>';
+    }
+    return h + '</div>';
+  }
+
+  /* Exam mode: 20 questions, 20 minutes, no feedback until the end. Re-test questions are left out so the re-test stays new. */
+  var EXAM_N = 20, EXAM_MIN = 20, clock = null;
+  function examItems(cls) {
+    var src = L.classes[cls], main = shuffle(pool(src, 'pre').concat(pool(src, 'post'))).slice(0, 9), seen = {}, out;
+    function part(ks, n) { var a = []; ks.forEach(function (k) { if (src[k]) a = a.concat(pool(src[k])); }); return shuffle(a).slice(0, n); }
+    out = main.concat(part(['cases'], 3), part(['monitoring', 'interactions'], 4));
+    shuffle(CLS[cls].profile).forEach(function (p) { if (out.length < EXAM_N) out = out.concat(genGrid(cls, p[0], 1)); });
+    if (out.length < EXAM_N) out = out.concat(genNames(cls, 'group', EXAM_N - out.length));
+    return shuffle(out.filter(function (q) { if (seen[q.stem]) return false; seen[q.stem] = 1; return true; })).slice(0, EXAM_N);
+  }
+  function viewExam(cls) {
+    var on = S && S.exam && S.cfg.cls === cls, last = (P().c[cls] || {}).exam;
+    return '<div class="wrap page lr lr--narrow">' + partHead(cls, '', 'Exam mode', EXAM_N + ' questions in ' + EXAM_MIN + ' minutes.') +
+      '<section class="lrcard"><p>No feedback during the exam. You can go back, change an answer and flag a question. Answers, reasons and your score by topic come at the end.</p>' + (last ? '<p class="lrk">Last time: ' + last.s + ' of ' + last.n + '</p>' : '') +
+      '<div class="lracts">' + (on ? '<a class="btn btn--solid" href="#/learn/run">Go back to the exam</a>' : '<button type="button" class="btn btn--solid" data-act="exam">Start the exam</button>') + '</div></section><p class="dnote">Closing the app ends the exam without a score.</p></div>';
+  }
+  function left() { return Math.max(0, Math.ceil((S.exam.end - Date.now()) / 1000)); }
+  function mmss(n) { return Math.floor(n / 60) + ':' + ('0' + n % 60).slice(-2); }
+  function tick() {
+    clearInterval(clock);
+    clock = setInterval(function () {
+      if (!S || !S.exam) return clearInterval(clock);
+      var el = document.getElementById('lr-clock'); if (!el) return;
+      el.textContent = mmss(left());
+      if (!left()) { clearInterval(clock); finishExam(); }
+    }, 500);
+  }
+  function viewExamRun() {
+    var c = S.cfg, x = S.exam, q = c.items[S.i].q, n = c.items.length, done = x.pick.filter(function (p) { return p != null; }).length, fl = x.flag.filter(Boolean).length;
+    T = c.title;
+    var top = '<div class="wrap page lr lr--narrow lrrun"><div class="lrsplit lrrun__top"><span>' + esc(c.title) + '</span><span id="lr-clock" class="lrclock" role="timer" aria-label="Time left">' + mmss(left()) + '</span></div>' + bar(Math.round(100 * done / n));
+    if (x.review) {
+      return top + '<h1 class="lrstem">Ready to hand it in?</h1><p>' + done + ' of ' + n + ' answered' + (fl ? ', ' + fl + ' flagged' : '') + '.</p><div class="lrqs">' + c.items.map(function (_, i) { return '<button type="button" class="lrqn' + (x.pick[i] != null ? ' is-done' : '') + (x.flag[i] ? ' is-flag' : '') + '" data-act="ex-go" data-i="' + i + '" aria-label="Question ' + (i + 1) + (x.pick[i] != null ? ', answered' : ', not answered') + (x.flag[i] ? ', flagged' : '') + '">' + (i + 1) + '</button>'; }).join('') + '</div><p class="dnote">Filled = answered. Thick border = flagged.</p>' +
+        '<div class="lracts"><button type="button" class="btn btn--solid lrwide" data-act="ex-end">Hand in and see results</button></div></div>';
+    }
+    return top + '<p class="lrk">Question ' + (S.i + 1) + ' of ' + n + ' · ' + done + ' answered' + (fl ? ', ' + fl + ' flagged' : '') + '</p><p class="lrstem">' + fmt(q.stem) + '</p><div class="lropts" role="group" aria-label="Answers">' +
+      q.options.map(function (o, i) { var on = x.pick[S.i] === i; return '<button type="button" class="lropt' + (on ? ' is-pick' : '') + '" data-act="ex-pick" data-i="' + i + '" aria-pressed="' + on + '"><span>' + esc(o.t) + '</span>' + (on ? '<small>Your answer</small>' : '') + '</button>'; }).join('') + '</div>' +
+      '<div class="lracts"><button type="button" class="btn" data-act="ex-flag" aria-pressed="' + !!x.flag[S.i] + '">' + (x.flag[S.i] ? 'Flagged. Remove flag' : 'Flag for review') + '</button></div>' +
+      '<div class="lracts lracts--2"><button type="button" class="btn" data-act="ex-go" data-i="' + (S.i - 1) + '"' + (S.i ? '' : ' disabled') + '>Previous</button>' + (S.i + 1 < n ? '<button type="button" class="btn btn--solid" data-act="ex-go" data-i="' + (S.i + 1) + '">Next</button>' : '<button type="button" class="btn btn--solid" data-act="ex-review">Review</button>') + '</div>' +
+      '<p class="dnote lrend"><button type="button" class="link-btn" data-act="ex-review">See all questions</button></p></div>';
+  }
+  function finishExam() {
+    var c = S.cfg, x = S.exam, srs = store.get('learnSRS', {}), weak = store.get('learnWeak', {}), p = P(), s = 0;
+    var rows = c.items.map(function (it, i) {
+      var q = it.q, ok = x.pick[i] === q.answer; if (ok) s++;
+      if (!q.gen) { srs[q.id] = srsNext(srs[q.id], ok ? 3 : 1); if (!ok) weak[q.id] = { t: q.topic || c.title, d: today() }; }
+      return { q: q, pick: x.pick[i], ok: ok };
+    });
+    store.set('learnSRS', srs); store.set('learnWeak', weak);
+    cp(p, c.cls).exam = { s: s, n: rows.length, day: today() }; save(p);
+    R = { kind: 'exam', title: c.title, cls: c.cls, back: c.back, s: s, n: rows.length, rows: rows, late: !left(), log: [] }; S = null; clearInterval(clock);
+    location.hash = '#/learn/results';
+  }
+  function viewExamResults() {
+    var t = {}, order = [];
+    R.rows.forEach(function (r) { var k = String(r.q.topic || 'Other').replace(/: .*/, ''); if (!t[k]) { t[k] = [0, 0]; order.push(k); } t[k][1]++; if (r.ok) t[k][0]++; });
+    order.sort(function (a, b) { return t[a][0] / t[a][1] - t[b][0] / t[b][1]; });
+    var added = R.rows.filter(function (r) { return !r.ok && !r.q.gen; }).length;
+    return '<div class="wrap page lr lr--narrow"><p class="crumb"><a href="' + R.back + '">' + ICO_BACK + 'Back</a></p><header class="page__head"><h1>' + esc(R.title) + ': results</h1></header>' +
+      '<section class="lrcard lrscore"><div class="lrscore__row"><div><b>' + pct(R.s, R.n) + '%</b><span>' + R.s + ' of ' + R.n + '</span></div></div>' + (R.late ? '<p class="lrgain lrgain--wait">Time ran out</p>' : '') + (added ? '<p>' + added + ' missed question' + (added === 1 ? '' : 's') + ' will come back in Mixed 10.</p>' : '') + '</section>' +
+      '<section class="lrcard"><p class="lrk">By topic, weakest first</p>' + order.map(function (k) { return '<div class="lrtopic"><span>' + esc(k) + '</span><b>' + t[k][0] + ' of ' + t[k][1] + '</b>' + bar(pct(t[k][0], t[k][1])) + '</div>'; }).join('') + '</section>' + label('Answers and reasons') +
+      R.rows.map(function (r, i) { return '<details class="lrcard lrans"' + (r.ok ? '' : ' open') + '><summary><b class="' + (r.ok ? 'is-ok' : 'is-bad') + '">' + (r.ok ? 'Right' : r.pick == null ? 'Blank' : 'Wrong') + '</b> ' + (i + 1) + '. ' + fmt(r.q.stem) + '</summary>' + (r.ok || r.pick == null ? '' : '<p>You chose: ' + esc(r.q.options[r.pick].t) + '</p>') + '<p>Answer: <strong>' + esc(r.q.options[r.q.answer].t) + '</strong></p><p>' + fmt(r.q.why || '') + '</p>' + srcList(r.q.sources) + fromSrc(r.q.from) + '</details>'; }).join('') +
+      '<div class="lracts"><a class="btn btn--solid lrwide" href="' + R.back + '">Continue</a></div></div>';
+  }
+
   function viewRun() {
     T = 'Learn';
     if (!S) return '<div class="wrap page lr lr--narrow"><p class="crumb"><a href="#/learn">' + ICO_BACK + 'Learn</a></p><div class="empty"><h2>No session in progress</h2><p>Start a lesson or a drill from the Learn page.</p></div></div>';
+    if (S.exam) { if (!left()) { setTimeout(finishExam, 0); } return viewExamRun(); }
     var c = S.cfg, it = c.items[S.i], total = c.items.length; T = c.title;
     var h = '<div class="wrap page lr lr--narrow lrrun"><div class="lrsplit lrrun__top"><span>' + esc(c.title) + '</span><span>' + (S.i + 1) + ' of ' + total + '</span></div>' + bar(Math.round(100 * S.i / total));
     if (it.card) {
       var cd = it.card;
-      h += '<p class="lrk">Drug deck card</p><p class="lrstem">' + fmt(cd.q).replace(/\n/g, '<br>') + '</p>' + (S.flip
-        ? '<section class="lrcard"><p>' + fmt(cd.a).replace(/\n/g, '<br>') + '</p><p class="lrlinks"><a href="#/drugs/d/' + esc(cd.drug) + '">' + esc(nm(cd.drug)) + ' page</a></p></section><div class="drate" role="group" aria-label="How well did you know it?">' + [[1, 'Again'], [2, 'Hard'], [3, 'Good'], [4, 'Easy']].map(function (g) { return '<button type="button" class="btn drate__b drate__b--' + g[0] + '" data-act="rate" data-g="' + g[0] + '">' + g[1] + '<small>' + V.nextLabel(cd.id, g[0]) + '</small></button>'; }).join('') + '</div>'
+      h += '<p class="lrk">' + (cd.own ? 'My card' : 'Drug deck card') + '</p><p class="lrstem">' + fmt(cd.q).replace(/\n/g, '<br>') + '</p>' + (S.flip
+        ? '<section class="lrcard"><p>' + fmt(cd.a).replace(/\n/g, '<br>') + '</p><p class="lrlinks">' + (cd.own ? '<a href="#/learn/notes/' + esc(cd.k) + '">My notes: ' + esc(noteName(cd.k)) + '</a>' : '<a href="#/drugs/d/' + esc(cd.drug) + '">' + esc(nm(cd.drug)) + ' page</a>') + '</p></section><div class="drate" role="group" aria-label="How well did you know it?">' + [[1, 'Again'], [2, 'Hard'], [3, 'Good'], [4, 'Easy']].map(function (g) { return '<button type="button" class="btn drate__b drate__b--' + g[0] + '" data-act="rate" data-g="' + g[0] + '">' + g[1] + '<small>' + (cd.own ? ownNext(cd.id, g[0]) : V.nextLabel(cd.id, g[0])) + '</small></button>'; }).join('') + '</div>'
         : '<div class="lracts"><button type="button" class="btn btn--solid" data-act="flip">Show answer</button></div>');
     } else {
       var q = it.q;
@@ -404,7 +591,7 @@
         h += '<p class="lrverdict ' + (right ? 'is-ok' : 'is-bad') + '" role="status">' + (right ? 'Correct.' : 'Not this time.') + ' You said <strong>' + (last.sure ? 'Sure' : 'Guess') + '</strong>.' + (q.gen ? '' : right && last.sure ? '' : ' Added to your weak spots.') + '</p>' +
           '<section class="lrcard lrwhy"><p class="lrk">Why</p><p>' + fmt(q.why || '') + '</p>' +
           ((q.whyNot || []).some(Boolean) ? '<p class="lrk">Why not the others</p>' + q.options.map(function (o, i) { return i !== q.answer && q.whyNot[i] ? '<p class="lrnot">' + (q.whyNot[i].toLowerCase().indexOf(o.t.toLowerCase()) === 0 ? '' : '<strong>' + esc(o.t) + ':</strong> ') + fmt(q.whyNot[i]) + '</p>' : ''; }).join('') : '') +
-          '<p class="lrlinks">' + (ad && BY[ad] ? '<a href="#/drugs/d/' + esc(ad) + '">' + esc(nm(ad)) + ' page</a>' : '') + '</p>' + srcList(q.sources) + '</section>' +
+          '<p class="lrlinks">' + (ad && BY[ad] ? '<a href="#/drugs/d/' + esc(ad) + '">' + esc(nm(ad)) + ' page</a>' : '') + '</p>' + srcList(q.sources) + fromSrc(q.from) + '</section>' +
           '<div class="lracts"><button type="button" class="btn btn--solid lrwide" data-act="next">' + (S.i + 1 < total ? 'Next question' : 'See results') + '</button></div>';
       }
     }
@@ -413,6 +600,7 @@
 
   function viewResults() {
     T = 'Results';
+    if (R && R.kind === 'exam') { T = R.title + ' results'; return viewExamResults(); }
     if (!R) return '<div class="wrap page lr lr--narrow"><p class="crumb"><a href="#/learn">' + ICO_BACK + 'Learn</a></p><div class="empty"><h2>No results to show</h2><p>Results appear here after a test or drill.</p></div></div>';
     var back = R.back || '#/learn', st = R.st, p = pct(R.s, R.n), miss = R.log.filter(function (x) { return !x.ok; }), lucky = R.log.filter(function (x) { return x.ok && !x.sure && !x.gen; }).length, added = miss.filter(function (x) { return !x.gen; }).length;
     var h = '<div class="wrap page lr lr--narrow"><p class="crumb"><a href="' + back + '">' + ICO_BACK + 'Back</a></p><header class="page__head"><h1>' + esc(R.title) + ': results</h1></header>';
@@ -434,7 +622,7 @@
       if (R.kind === 'post') nx += '<p><strong>Re-test in 3 days:</strong> 5 new questions. The class counts as done only after that.</p>';
       if (nx) h += '<section class="lrcard"><p class="lrk">What happens next</p>' + nx + '</section>';
     }
-    if (R.cards) h += '<section class="lrcard"><p>' + R.cards + ' Drug deck card' + (R.cards === 1 ? '' : 's') + ' reviewed.</p></section>';
+    if (R.cards) h += '<section class="lrcard"><p>' + R.cards + ' card' + (R.cards === 1 ? '' : 's') + ' reviewed.</p></section>';
     return h + '<div class="lracts"><a class="btn btn--solid lrwide" href="' + back + '">' + (R.kind === 'pre' ? 'Go to the must-know points' : 'Continue') + '</a></div></div>';
   }
 
@@ -452,10 +640,17 @@
       if (t === 'family') return viewFamily(a[1]);
       if (t === 'receptors') return viewReceptors(a[1]);
       if (t === 'depots') return viewDepots(a[1]);
+      if (t === 'monitoring') return viewMonitoring(a[1], a[3]);
+      if (t === 'interactions') return viewInteractions(a[1]);
+      if (t === 'cases') return viewCases(a[1]);
+      if (t === 'names') return viewNames(a[1]);
+      if (t === 'mnemonics') return viewMnemonics(a[1], a[3]);
+      if (t === 'exam') return viewExam(a[1]);
       return missing();
     }
     if (r === 'effect') return L.effects[a[1]] ? viewEffect(a[1]) : missing();
     if (r === 'emergencies') return viewEmerg();
+    if (r === 'notes') return viewNotes(a[1] ? decodeURIComponent(a[1]) : '');
     if (r === 'run') return viewRun();
     if (r === 'results') return viewResults();
     return missing();
@@ -488,15 +683,36 @@
     if (k === 'drill-depot') { var dp = (L.classes[cls].depots || []).filter(function (x) { return BY[x.drug]; }); return start({ kind: 'drill', title: 'Depot intervals', back: '#/learn/class/' + cls + '/depots', items: items(genFrom(dp.map(function (x) { return { x: x, why: x.cover || '' }; }), function (y) { return 'How often is the **' + nm(y.x.drug) + '** depot usually given?'; }, function (y) { return y.x.every; }, null, 'Depots: ' + CLS[cls].label.toLowerCase(), 6)) }); }
     if (k === 'start-eff') { var ef = b.getAttribute('data-eff'); return start({ kind: 'effect', eff: ef, title: L.effects[ef].title, items: items(shuffle(pool(L.effects[ef])).slice(0, 5)), back: '#/learn/effect/' + ef }); }
     if (k === 'drill-red') { var qs = []; EMERG.forEach(function (x) { if (L.effects[x[0]]) qs = qs.concat(pool(L.effects[x[0]])); }); return start({ kind: 'drill', title: 'The red set', items: items(shuffle(qs).slice(0, 8)), back: '#/learn/emergencies' }); }
+    if (k === 'reveal-all') { var card = b.closest('.lrcard'); [].forEach.call(card.querySelectorAll('.lrhide'), function (x) { x.classList.add('is-open'); x.setAttribute('aria-label', x.textContent); }); return; }
+    if (k === 'drill-part') { var pk = b.getAttribute('data-part'), pt = { monitoring: 'When is it due?', interactions: 'Interactions drill', cases: 'Which profile fits?' }[pk]; return start({ kind: 'drill', title: pt, items: items(shuffle(pool(L.classes[cls][pk])).slice(0, +(b.getAttribute('data-n') || 8))), back: '#/learn/class/' + cls + '/' + pk }); }
+    if (k === 'names') { var md = b.getAttribute('data-mode'); return start({ kind: 'drill', title: 'Name drill', items: items(genNames(cls, md, 15)), back: '#/learn/class/' + cls + '/names' }); }
+    if (k === 'exam') { var ex = items(examItems(cls)); start({ kind: 'exam', cls: cls, title: 'Exam: ' + CLS[cls].label.toLowerCase(), items: ex, back: '#/learn/class/' + cls + '/exam' }, { end: Date.now() + EXAM_MIN * 60000, pick: ex.map(function () { return null; }), flag: [], review: false }); return tick(); }
+    if (k === 'mine-add') { var mt = val('lr-mt'), mx = val('lr-mx'); if (!mt || !mx) return say('Fill in both boxes first.'); var mm = store.get('learnMine', {}); (mm[cls] = mm[cls] || []).push({ t: mt, x: mx }); store.set('learnMine', mm); return rerender(); }
+    if (k === 'mine-del') { if (!confirm('Delete this mnemonic?')) return; var md2 = store.get('learnMine', {}); (md2[cls] || []).splice(+b.getAttribute('data-i'), 1); store.set('learnMine', md2); return rerender(); }
+    if (k === 'note-save') { var nk = b.getAttribute('data-key'), ns = store.get('learnNotes', {}), nt = val('lr-note'); if (nt) ns[nk] = { t: nt, d: today() }; else delete ns[nk]; store.set('learnNotes', ns); document.getElementById('lr-saved').textContent = nt ? 'Saved.' : 'Note removed.'; return; }
+    if (k === 'card-add') { var cq = val('lr-cq'), ca = val('lr-ca'); if (!cq || !ca) return say('Write a question and an answer first.'); keepNote(b.getAttribute('data-key')); var cc = store.get('learnCards', []); cc.push({ id: 'own:' + Date.now().toString(36), k: b.getAttribute('data-key'), q: cq, a: ca }); store.set('learnCards', cc); return rerender(); }
+    if (k === 'card-del') { if (!confirm('Delete this card?')) return; var di = b.getAttribute('data-id'), sr = store.get('learnSRS', {}); store.set('learnCards', store.get('learnCards', []).filter(function (c) { return c.id !== di; })); delete sr[di]; store.set('learnSRS', sr); return rerender(); }
     if (!S) return;
+    if (S.exam) {
+      var bi = +b.getAttribute('data-i');
+      if (k === 'ex-pick') { S.exam.pick[S.i] = bi; rerender(); var pk2 = document.querySelectorAll('.lropt')[bi]; if (pk2) pk2.focus({ preventScroll: true }); return; }
+      if (k === 'ex-flag') { S.exam.flag[S.i] = !S.exam.flag[S.i]; rerender(); return focusAct('ex-flag'); }
+      if (k === 'ex-go') { S.i = bi; S.exam.review = false; rerender(); window.scrollTo(0, 0); return; }
+      if (k === 'ex-review') { S.exam.review = true; rerender(); window.scrollTo(0, 0); return; }
+      if (k === 'ex-end') return finishExam();
+      return;
+    }
     if (k === 'pick') { S.pick = +b.getAttribute('data-i'); rerender(); focusAct('sure'); return; }
     if (k === 'sure') { S.sure = b.getAttribute('data-v') === '1'; rerender(); focusAct('check'); return; }
     if (k === 'check') { if (S.pick == null || S.sure == null) return; check(); rerender(); focusAct('next'); return; }
     if (k === 'flip') { S.flip = true; rerender(); return; }
-    if (k === 'rate') { V.rate(S.cfg.items[S.i].card.id, +b.getAttribute('data-g')); return next(); }
+    if (k === 'rate') { var rc = S.cfg.items[S.i].card, rg = +b.getAttribute('data-g'); if (rc.own) { var rs = store.get('learnSRS', {}); rs[rc.id] = srsNext(rs[rc.id], rg); store.set('learnSRS', rs); } else V.rate(rc.id, rg); return next(); }
     if (k === 'next') return next();
     if (k === 'end') { if (S.log.length || S.i) finish(); else { var bk = S.cfg.back || '#/learn'; S = null; location.hash = bk; } }
   }
+  function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
+  function say(t) { alert(t); }
+  function keepNote(key) { var ns = store.get('learnNotes', {}), nt = val('lr-note'); if (nt) { ns[key] = { t: nt, d: today() }; store.set('learnNotes', ns); } }
   function focusAct(k) { var el = document.querySelector('.lr [data-act="' + k + '"]:not([disabled])'); if (el) el.focus({ preventScroll: true }); }
   function next() {
     if (S.i + 1 >= S.cfg.items.length) return finish();
@@ -516,8 +732,9 @@
     homeCards: function () { return Object.keys(L.classes).length || Object.keys(L.effects).length ? '<div class="lr lr--home">' + todayCard() + emergRow(EMERG.slice(0, 4).map(function (x) { return x[1].replace(' and torsades', '').replace('Neuroleptic malignant syndrome', 'NMS').replace('QT prolongation', 'QT'); }).join(', ')) + '</div>' : ''; },
     index: function () {
       var out = [{ title: 'Learn', text: 'learn lessons class essentials side effects pre-test post-test quiz drill emergencies', href: '#/learn', kind: 'Page' }];
-      Object.keys(L.classes).forEach(function (id) { if (CLS[id]) out.push({ title: CLS[id].label + ' essentials', text: 'lesson class comparison grid family map receptor depots must-know boxed warnings ' + CLS[id].label, href: '#/learn/class/' + id, kind: 'Lesson' }); });
+      Object.keys(L.classes).forEach(function (id) { if (CLS[id]) out.push({ title: CLS[id].label + ' essentials', text: 'lesson class comparison grid family map receptor depots must-know boxed warnings monitoring timeline interactions name drill mnemonics exam mode notes special groups kidney liver pregnancy ' + CLS[id].label, href: '#/learn/class/' + id, kind: 'Lesson' }); });
       Object.keys(L.effects).forEach(function (id) { out.push({ title: L.effects[id].title, text: 'side effect lesson ' + (L.effects[id].lead || ''), href: '#/learn/effect/' + id, kind: 'Lesson' }); });
+      out.push({ title: 'My notes', text: 'my notes own cards mnemonic', href: '#/learn/notes', kind: 'Page' });
       return out;
     }
   };

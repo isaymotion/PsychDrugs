@@ -148,6 +148,7 @@
     var nDeck = deckCards('drug-' + d.id).length;
     var acts = '<p class="dacts">' + (nDeck ? '<a class="btn btn--solid btn--small" href="#/drugs/deck/drug-' + esc(d.id) + '">Drill ' + nDeck + ' card' + (nDeck === 1 ? '' : 's') + '</a>' : '') +
       '<a class="btn btn--small" href="#/drugs/compare/' + esc(d.id) + '">Compare with…</a>' +
+      (window.PDLearn ? '<a class="btn btn--small" href="#/learn/notes/drug:' + esc(d.id) + '">My notes</a>' : '') +
       (window.PDNative && (PDNative.isNative || navigator.share) ? '<button type="button" class="btn btn--small" data-share>Share</button>' : '') +
       (d.historical ? '' : '<button type="button" class="btn btn--small" data-mon-add="' + esc(d.id) + '">' + (monSel().indexOf(d.id) >= 0 ? 'On monitoring sheet' : 'Add to monitoring sheet') + '</button>') + '</p>';
     var warn = d.status !== 'reviewed' ? '<div class="callout dcall"><p class="callout__title">' + esc(STATUS[d.status]) + '</p>This entry has not yet been checked against current prescribing information. Do not rely on it.</div>' : '';

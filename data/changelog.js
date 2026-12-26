@@ -4,6 +4,17 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.7.0',
+    date: '2026-12-26',
+    title: 'Learn: exam mode, notes, mnemonics and more',
+    items: [
+      { type: 'feature', text: 'Exam mode: 20 questions in 20 minutes, with your score by topic and the reasons at the end.', href: '#/learn/class/antipsychotics/exam' },
+      { type: 'feature', text: 'My notes: write your own notes for a class, a drug or a side effect, and turn them into cards that come back in Mixed 10.', href: '#/learn/notes' },
+      { type: 'feature', text: 'Name drill: brand to generic, generic to brand, and generic to group. Philippine brands come first.', href: '#/learn/class/antipsychotics/names' },
+      { type: 'content', text: 'New for antipsychotics, marked Draft until reviewed: a monitoring timeline, interactions that matter, 12 short cases, mnemonics, and grid columns for kidney, liver, older adults, under 18 and pregnancy.', href: '#/learn/class/antipsychotics' }
+    ]
+  },
+  {
     version: '0.6.0',
     date: '2026-12-26',
     title: 'Learn: short lessons that test you first',

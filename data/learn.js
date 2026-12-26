@@ -1707,7 +1707,1733 @@ window.PD_LEARN = {
      ],
      "also": "ap-mk-10"
     }
-   ]
+   ],
+   "monitoring": {
+    "status": "draft",
+    "reviewed": null,
+    "tracks": [
+     {
+      "id": "metabolic",
+      "label": "Metabolic",
+      "title": "Weight and metabolic checks",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "Weight and BMI, fasting glucose or HbA1c, lipids"
+       },
+       {
+        "when": "Months 1 to 3",
+        "what": "Olanzapine: weight every month. Others: weigh often"
+       },
+       {
+        "when": "At 12 weeks",
+        "what": "Glucose or HbA1c, and lipids"
+       },
+       {
+        "when": "After that",
+        "what": "Glucose and lipids every year, sooner if weight is rising. Olanzapine: weight every 3 months"
+       }
+      ],
+      "note": "The 12-week and yearly checks are the schedule in the olanzapine, quetiapine, risperidone, paliperidone and aripiprazole entries. Others say baseline, then periodically.",
+      "from": [
+       "olanzapine",
+       "quetiapine",
+       "risperidone",
+       "paliperidone",
+       "aripiprazole"
+      ]
+     },
+     {
+      "id": "clozapine",
+      "label": "Clozapine",
+      "title": "Clozapine: ANC and more",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**ANC** at least 1,500/µL, or 1,000/µL in benign ethnic neutropenia (BEN). Baseline ECG and electrolytes. Bowel habit"
+       },
+       {
+        "when": "First 6 months",
+        "what": "ANC **every week**"
+       },
+       {
+        "when": "First 2 months",
+        "what": "Myocarditis watch: chest pain, fast pulse, fever, breathlessness, flu-like illness"
+       },
+       {
+        "when": "Months 7 to 12",
+        "what": "ANC **every 2 weeks**"
+       },
+       {
+        "when": "After 12 months",
+        "what": "ANC **every month**"
+       },
+       {
+        "when": "Every visit",
+        "what": "Ask about constipation and smoking"
+       }
+      ],
+      "note": "Fever of 38.5 °C or more: hold clozapine and check the ANC. ANC below 500: stop. After a break of 30 days or more, go back to weekly.",
+      "from": [
+       "clozapine"
+      ]
+     },
+     {
+      "id": "heart",
+      "label": "Heart",
+      "title": "ECG and electrolytes",
+      "steps": [
+       {
+        "when": "Thioridazine",
+        "what": "ECG and potassium at baseline, then periodically, especially when the dose changes. **Do not start if QTc is over 450 ms; stop if over 500 ms**"
+       },
+       {
+        "when": "Pimozide",
+        "what": "ECG at baseline, during titration and periodically. Potassium and magnesium"
+       },
+       {
+        "when": "Droperidol",
+        "what": "12-lead ECG before each dose and for 2 to 3 hours afterwards"
+       },
+       {
+        "when": "Ziprasidone",
+        "what": "Baseline potassium and magnesium in anyone at risk, corrected before starting. Stop if QTc stays over 500 ms"
+       },
+       {
+        "when": "Iloperidone",
+        "what": "Potassium and magnesium if at risk. ECG for palpitations, dizziness or fainting. Stop if QTc stays over 500 ms"
+       },
+       {
+        "when": "Haloperidol",
+        "what": "ECG with IV use, high doses, heart disease or other QT-prolonging drugs"
+       }
+      ],
+      "note": "This track goes by drug, not by date.",
+      "from": [
+       "thioridazine",
+       "pimozide",
+       "droperidol",
+       "ziprasidone",
+       "iloperidone",
+       "haloperidol"
+      ]
+     },
+     {
+      "id": "movement",
+      "label": "Movement",
+      "title": "EPS, akathisia and tardive dyskinesia",
+      "steps": [
+       {
+        "when": "Early, and after each dose rise",
+        "what": "Ask about akathisia. For cariprazine keep watching for several weeks after every change"
+       },
+       {
+        "when": "Every visit",
+        "what": "Look for EPS, above all with haloperidol and fluphenazine"
+       },
+       {
+        "when": "Long-term treatment",
+        "what": "AIMS for tardive dyskinesia"
+       }
+      ],
+      "from": [
+       "aripiprazole",
+       "cariprazine",
+       "haloperidol",
+       "fluphenazine"
+      ]
+     },
+     {
+      "id": "prolactin",
+      "label": "Prolactin",
+      "title": "Prolactin",
+      "steps": [
+       {
+        "when": "During treatment",
+        "what": "Ask about symptoms of raised prolactin, such as missed periods, galactorrhoea and sexual problems"
+       },
+       {
+        "when": "If there are symptoms",
+        "what": "Check a prolactin level"
+       },
+       {
+        "when": "If very high or symptomatic on amisulpride",
+        "what": "Consider pituitary imaging"
+       }
+      ],
+      "from": [
+       "risperidone",
+       "paliperidone",
+       "amisulpride"
+      ]
+     },
+     {
+      "id": "blood",
+      "label": "Blood count",
+      "title": "Blood count on the other drugs",
+      "steps": [
+       {
+        "when": "First months",
+        "what": "Check often if the white count was low before, or a drug has caused leukopenia before"
+       },
+       {
+        "when": "With fever or sore throat",
+        "what": "Chlorpromazine: check a blood count"
+       },
+       {
+        "when": "Stop point",
+        "what": "Many labels say stop if the ANC falls below **1,000/mm³**"
+       }
+      ],
+      "note": "Clozapine has its own schedule. See the Clozapine tab.",
+      "from": [
+       "haloperidol",
+       "risperidone",
+       "fluphenazine",
+       "chlorpromazine"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "ap-mon-01",
+      "pool": "part",
+      "topic": "Monitoring: antipsychotics",
+      "kind": "case",
+      "stem": "A patient has taken clozapine without a break for 3 months and the counts are normal. How often is the ANC due?",
+      "options": [
+       {
+        "t": "Every 2 weeks"
+       },
+       {
+        "t": "Every week"
+       },
+       {
+        "t": "Every month"
+       },
+       {
+        "t": "Every 3 months"
+       }
+      ],
+      "answer": 1,
+      "why": "ANC is weekly for the first 6 months.",
+      "whyNot": [],
+      "from": [
+       "clozapine"
+      ]
+     },
+     {
+      "id": "ap-mon-02",
+      "pool": "part",
+      "topic": "Monitoring: antipsychotics",
+      "kind": "case",
+      "stem": "A patient is in month 9 of clozapine with normal counts. How often is the ANC due?",
+      "options": [
+       {
+        "t": "Every week"
+       },
+       {
+        "t": "Every month"
+       },
+       {
+        "t": "Every 2 weeks"
+       },
+       {
+        "t": "Only with a fever"
+       }
+      ],
+      "answer": 2,
+      "why": "ANC is every 2 weeks for months 7 to 12, then monthly.",
+      "whyNot": [],
+      "from": [
+       "clozapine"
+      ]
+     },
+     {
+      "id": "ap-mon-03",
+      "pool": "part",
+      "topic": "Monitoring: antipsychotics",
+      "kind": "case",
+      "stem": "Clozapine was stopped for 5 weeks and is being restarted. What happens to the ANC schedule?",
+      "options": [
+       {
+        "t": "It carries on where it stopped"
+       },
+       {
+        "t": "It becomes monthly"
+       },
+       {
+        "t": "It is no longer needed"
+       },
+       {
+        "t": "It goes back to weekly"
+       }
+      ],
+      "answer": 3,
+      "why": "After a break of 30 days or more, the weekly schedule starts again.",
+      "whyNot": [],
+      "from": [
+       "clozapine"
+      ]
+     },
+     {
+      "id": "ap-mon-04",
+      "pool": "part",
+      "topic": "Monitoring: antipsychotics",
+      "kind": "case",
+      "stem": "A patient on clozapine has a temperature of 38.7 °C. What does the entry say to do?",
+      "options": [
+       {
+        "t": "Hold clozapine and check the ANC"
+       },
+       {
+        "t": "Carry on and give paracetamol only"
+       },
+       {
+        "t": "Halve the dose and wait for the next weekly ANC"
+       },
+       {
+        "t": "Check a prolactin level"
+       }
+      ],
+      "answer": 0,
+      "why": "For a fever of 38.5 °C or more, clozapine is held and the ANC checked.",
+      "whyNot": [],
+      "from": [
+       "clozapine"
+      ]
+     },
+     {
+      "id": "ap-mon-05",
+      "pool": "part",
+      "topic": "Monitoring: antipsychotics",
+      "kind": "case",
+      "stem": "Olanzapine was started today, with baseline glucose and lipids taken. When are they next due if weight is stable?",
+      "options": [
+       {
+        "t": "At 1 week"
+       },
+       {
+        "t": "At 12 weeks"
+       },
+       {
+        "t": "At 6 months"
+       },
+       {
+        "t": "At 2 years"
+       }
+      ],
+      "answer": 1,
+      "why": "Glucose or HbA1c and lipids are checked at baseline, 12 weeks, then yearly, and sooner if weight is rising.",
+      "whyNot": [],
+      "from": [
+       "olanzapine"
+      ]
+     },
+     {
+      "id": "ap-mon-06",
+      "pool": "part",
+      "topic": "Monitoring: antipsychotics",
+      "kind": "fact",
+      "stem": "Thioridazine should not be started if the QTc is above which value?",
+      "options": [
+       {
+        "t": "400 ms"
+       },
+       {
+        "t": "480 ms"
+       },
+       {
+        "t": "450 ms"
+       },
+       {
+        "t": "500 ms"
+       }
+      ],
+      "answer": 2,
+      "why": "Do not start above 450 ms. Stop if it goes above 500 ms.",
+      "whyNot": [],
+      "from": [
+       "thioridazine"
+      ]
+     },
+     {
+      "id": "ap-mon-07",
+      "pool": "part",
+      "topic": "Monitoring: antipsychotics",
+      "kind": "fact",
+      "stem": "Which antipsychotic needs a 12-lead ECG before each dose and for 2 to 3 hours afterwards?",
+      "options": [
+       {
+        "t": "Aripiprazole"
+       },
+       {
+        "t": "Quetiapine"
+       },
+       {
+        "t": "Lurasidone"
+       },
+       {
+        "t": "Droperidol"
+       }
+      ],
+      "answer": 3,
+      "why": "Droperidol is given with an ECG before each dose and for 2 to 3 hours after it.",
+      "whyNot": [],
+      "from": [
+       "droperidol"
+      ]
+     },
+     {
+      "id": "ap-mon-08",
+      "pool": "part",
+      "topic": "Monitoring: antipsychotics",
+      "kind": "fact",
+      "stem": "How often is weight checked in the first 3 months of olanzapine?",
+      "options": [
+       {
+        "t": "Every month"
+       },
+       {
+        "t": "Every day"
+       },
+       {
+        "t": "Only at 12 weeks"
+       },
+       {
+        "t": "Every year"
+       }
+      ],
+      "answer": 0,
+      "why": "Weight and BMI are checked monthly for 3 months, then every 3 months.",
+      "whyNot": [],
+      "from": [
+       "olanzapine"
+      ]
+     }
+    ]
+   },
+   "interactions": {
+    "status": "draft",
+    "reviewed": null,
+    "lead": "The pairs worth knowing by heart. Every drug page has the full list.",
+    "pairs": [
+     {
+      "a": "Clozapine",
+      "b": "stopping smoking",
+      "text": "Levels rise a lot. Reduce the dose and check a level.",
+      "dir": "up",
+      "from": [
+       "clozapine"
+      ]
+     },
+     {
+      "a": "Clozapine",
+      "b": "fluvoxamine or ciprofloxacin",
+      "text": "Fluvoxamine can triple levels. Give **one third** of the clozapine dose.",
+      "dir": "up",
+      "from": [
+       "clozapine"
+      ]
+     },
+     {
+      "a": "Clozapine",
+      "b": "carbamazepine",
+      "text": "Not recommended: it lowers levels and adds bone-marrow risk.",
+      "dir": "down",
+      "from": [
+       "clozapine"
+      ]
+     },
+     {
+      "a": "Clozapine",
+      "b": "injected benzodiazepine",
+      "text": "Collapse and respiratory arrest reported during titration.",
+      "dir": "risk",
+      "from": [
+       "clozapine"
+      ]
+     },
+     {
+      "a": "Olanzapine",
+      "b": "stopping smoking",
+      "text": "Smoking speeds clearance by about 40%, so levels rise on a smoke-free ward.",
+      "dir": "up",
+      "from": [
+       "olanzapine"
+      ]
+     },
+     {
+      "a": "Olanzapine IM",
+      "b": "injected benzodiazepine",
+      "text": "Excess sedation and cardiorespiratory depression.",
+      "dir": "risk",
+      "from": [
+       "olanzapine"
+      ]
+     },
+     {
+      "a": "Quetiapine",
+      "b": "strong CYP3A4 inhibitor",
+      "text": "Ketoconazole raises exposure about sixfold. Cut to **one sixth** of the dose, and restore it when the inhibitor stops.",
+      "dir": "up",
+      "from": [
+       "quetiapine"
+      ]
+     },
+     {
+      "a": "Lurasidone",
+      "b": "strong CYP3A4 inhibitor or inducer",
+      "text": "**Contraindicated** both ways, for example clarithromycin or carbamazepine.",
+      "dir": "no",
+      "from": [
+       "lurasidone"
+      ]
+     },
+     {
+      "a": "Haloperidol",
+      "b": "carbamazepine or phenytoin",
+      "text": "Inducers can cut levels by about two-thirds. Re-adjust when they start or stop.",
+      "dir": "down",
+      "from": [
+       "haloperidol"
+      ]
+     },
+     {
+      "a": "Haloperidol or a phenothiazine",
+      "b": "epinephrine for low blood pressure",
+      "text": "**Do not use it**: pressure can fall further. Norepinephrine or phenylephrine is used instead.",
+      "dir": "no",
+      "from": [
+       "haloperidol",
+       "chlorpromazine",
+       "prochlorperazine"
+      ]
+     },
+     {
+      "a": "Two QT-prolonging drugs",
+      "b": "each other",
+      "text": "The risk adds up. Ziprasidone, pimozide and thioridazine are contraindicated with other QT-prolonging drugs.",
+      "dir": "risk",
+      "from": [
+       "ziprasidone",
+       "pimozide",
+       "thioridazine"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "ap-ix-01",
+      "pool": "part",
+      "topic": "Interactions: antipsychotics",
+      "kind": "case",
+      "stem": "A patient stable on clozapine stops smoking on admission. What happens to the clozapine level?",
+      "options": [
+       {
+        "t": "It falls"
+       },
+       {
+        "t": "It rises"
+       },
+       {
+        "t": "It does not change"
+       },
+       {
+        "t": "It falls, then the drug stops working"
+       }
+      ],
+      "answer": 1,
+      "why": "Smoking induces CYP1A2. When it stops, clozapine is cleared more slowly and the level rises.",
+      "whyNot": [],
+      "from": [
+       "clozapine"
+      ]
+     },
+     {
+      "id": "ap-ix-02",
+      "pool": "part",
+      "topic": "Interactions: antipsychotics",
+      "kind": "case",
+      "stem": "Ciprofloxacin is started in a patient on clozapine. What dose of clozapine does the entry give for this?",
+      "options": [
+       {
+        "t": "The same dose"
+       },
+       {
+        "t": "Double the dose"
+       },
+       {
+        "t": "One third of the dose"
+       },
+       {
+        "t": "One sixth of the dose"
+       }
+      ],
+      "answer": 2,
+      "why": "Ciprofloxacin is a strong CYP1A2 inhibitor. The advice is one third of the clozapine dose.",
+      "whyNot": [],
+      "from": [
+       "clozapine"
+      ]
+     },
+     {
+      "id": "ap-ix-03",
+      "pool": "part",
+      "topic": "Interactions: antipsychotics",
+      "kind": "fact",
+      "stem": "Which mood stabiliser is not recommended with clozapine, because it lowers levels and adds bone-marrow risk?",
+      "options": [
+       {
+        "t": "Lithium"
+       },
+       {
+        "t": "Lamotrigine"
+       },
+       {
+        "t": "Valproate"
+       },
+       {
+        "t": "Carbamazepine"
+       }
+      ],
+      "answer": 3,
+      "why": "Carbamazepine is a strong inducer and has its own bone-marrow risk.",
+      "whyNot": [],
+      "from": [
+       "clozapine"
+      ]
+     },
+     {
+      "id": "ap-ix-04",
+      "pool": "part",
+      "topic": "Interactions: antipsychotics",
+      "kind": "case",
+      "stem": "A patient on chlorpromazine has severe low blood pressure. Which drug should not be used to treat it?",
+      "options": [
+       {
+        "t": "Epinephrine"
+       },
+       {
+        "t": "Norepinephrine"
+       },
+       {
+        "t": "Phenylephrine"
+       },
+       {
+        "t": "Intravenous fluids"
+       }
+      ],
+      "answer": 0,
+      "why": "With chlorpromazine on board, epinephrine can lower the pressure further. Norepinephrine or phenylephrine is used.",
+      "whyNot": [],
+      "from": [
+       "chlorpromazine"
+      ]
+     },
+     {
+      "id": "ap-ix-05",
+      "pool": "part",
+      "topic": "Interactions: antipsychotics",
+      "kind": "case",
+      "stem": "Ketoconazole must be added to quetiapine. What does the entry say to do with the quetiapine dose?",
+      "options": [
+       {
+        "t": "Leave it unchanged"
+       },
+       {
+        "t": "Cut it to one sixth"
+       },
+       {
+        "t": "Raise it fivefold"
+       },
+       {
+        "t": "Cut it by a tenth"
+       }
+      ],
+      "answer": 1,
+      "why": "Ketoconazole raises quetiapine exposure about sixfold. The dose goes back up when the inhibitor stops.",
+      "whyNot": [],
+      "from": [
+       "quetiapine"
+      ]
+     },
+     {
+      "id": "ap-ix-06",
+      "pool": "part",
+      "topic": "Interactions: antipsychotics",
+      "kind": "fact",
+      "stem": "Which antipsychotic is contraindicated with both clarithromycin and carbamazepine?",
+      "options": [
+       {
+        "t": "Olanzapine"
+       },
+       {
+        "t": "Haloperidol"
+       },
+       {
+        "t": "Lurasidone"
+       },
+       {
+        "t": "Amisulpride"
+       }
+      ],
+      "answer": 2,
+      "why": "Lurasidone is contraindicated with strong CYP3A4 inhibitors and with strong inducers.",
+      "whyNot": [],
+      "from": [
+       "lurasidone"
+      ]
+     },
+     {
+      "id": "ap-ix-07",
+      "pool": "part",
+      "topic": "Interactions: antipsychotics",
+      "kind": "case",
+      "stem": "Carbamazepine is added to haloperidol. What happens to the haloperidol level?",
+      "options": [
+       {
+        "t": "It rises"
+       },
+       {
+        "t": "It does not change"
+       },
+       {
+        "t": "It doubles, then settles"
+       },
+       {
+        "t": "It falls"
+       }
+      ],
+      "answer": 3,
+      "why": "Inducers such as carbamazepine can cut haloperidol levels by about two-thirds.",
+      "whyNot": [],
+      "from": [
+       "haloperidol"
+      ]
+     },
+     {
+      "id": "ap-ix-08",
+      "pool": "part",
+      "topic": "Interactions: antipsychotics",
+      "kind": "fact",
+      "stem": "Why is IM olanzapine with an injected benzodiazepine a concern?",
+      "options": [
+       {
+        "t": "Excess sedation and cardiorespiratory depression"
+       },
+       {
+        "t": "The benzodiazepine stops working"
+       },
+       {
+        "t": "Severe neutropenia"
+       },
+       {
+        "t": "Raised prolactin"
+       }
+      ],
+      "answer": 0,
+      "why": "The combination has caused excess sedation and cardiorespiratory depression.",
+      "whyNot": [],
+      "from": [
+       "olanzapine"
+      ]
+     }
+    ]
+   },
+   "special": {
+    "status": "draft",
+    "reviewed": null,
+    "cols": [
+     {
+      "id": "kidney",
+      "label": "Kidney",
+      "cats": [
+       {
+        "label": "Not recommended below a limit",
+        "drugs": {
+         "cariprazine": "CrCl below 30 mL/min",
+         "xanomeline-trospium": "eGFR below 60",
+         "olanzapine-samidorphan": "End-stage disease (eGFR below 15). No change before that"
+        }
+       },
+       {
+        "label": "Lower dose",
+        "drugs": {
+         "amisulpride": "By creatinine clearance",
+         "brexpiprazole": "Lower maximum if CrCl is under 60",
+         "clozapine": "In significant impairment",
+         "lurasidone": "Lower maximum if CrCl is under 50",
+         "paliperidone": "By CrCl. Injections not recommended under 50",
+         "risperidone": "Start 0.5 mg twice a day in moderate to severe",
+         "zuclopenthixol": "Halve in renal failure"
+        }
+       },
+       {
+        "label": "No dose change",
+        "drugs": {
+         "aripiprazole": "",
+         "asenapine": "Studied down to GFR 15",
+         "iloperidone": "No adjustment given",
+         "lumateperone": "",
+         "olanzapine": "",
+         "pimavanserin": "Caution in severe impairment",
+         "quetiapine": "",
+         "ziprasidone": "Oral only. IM: caution"
+        }
+       },
+       {
+        "label": "Caution, or no dose advice",
+        "drugs": {
+         "chlorpromazine": "Caution",
+         "droperidol": "Caution",
+         "flupenthixol": "Caution, not studied",
+         "fluphenazine": "Caution. Check BUN",
+         "haloperidol": "No label advice",
+         "levomepromazine": "Can accumulate in severe failure",
+         "loxapine": "No label advice",
+         "molindone": "No label advice",
+         "perphenazine": "Caution. Stop if BUN becomes abnormal",
+         "pimozide": "Caution",
+         "prochlorperazine": "No label advice",
+         "thioridazine": "No label advice",
+         "thiothixene": "No label advice",
+         "trifluoperazine": "No label advice"
+        }
+       }
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "cats": [
+       {
+        "label": "Contraindicated",
+        "drugs": {
+         "asenapine": "Severe (Child-Pugh C)",
+         "xanomeline-trospium": "Moderate or severe. Not recommended in mild",
+         "fluphenazine": "Liver damage",
+         "perphenazine": "Liver damage",
+         "trifluoperazine": "Existing liver damage"
+        }
+       },
+       {
+        "label": "Not recommended if severe",
+        "drugs": {
+         "cariprazine": "Child-Pugh 10 to 15",
+         "iloperidone": "Moderate: lower dose if needed"
+        }
+       },
+       {
+        "label": "Lower dose or slower start",
+        "drugs": {
+         "brexpiprazole": "Lower maximum from Child-Pugh 7",
+         "clozapine": "In significant impairment",
+         "flupenthixol": "Low oral doses first",
+         "haloperidol": "Lower doses, not studied",
+         "lumateperone": "21 mg in moderate or severe",
+         "lurasidone": "Lower maximum in moderate and severe",
+         "quetiapine": "Start low, go slowly",
+         "risperidone": "Same cautious start as in the kidney",
+         "zuclopenthixol": "Half the usual dose"
+        }
+       },
+       {
+        "label": "No set dose change",
+        "drugs": {
+         "amisulpride": "",
+         "aripiprazole": "Oral, any Child-Pugh class",
+         "olanzapine": "Caution. Check liver tests",
+         "olanzapine-samidorphan": "Moderate. Severe not studied",
+         "paliperidone": "Mild or moderate. Severe not studied",
+         "pimavanserin": "",
+         "ziprasidone": "Mild to moderate raises exposure a little"
+        }
+       },
+       {
+        "label": "Caution, or no dose advice",
+        "drugs": {
+         "chlorpromazine": "Cholestatic jaundice can occur",
+         "droperidol": "Caution",
+         "levomepromazine": "Can accumulate in severe failure",
+         "loxapine": "No label advice",
+         "molindone": "No label advice",
+         "pimozide": "Caution",
+         "prochlorperazine": "Stop if liver tests are abnormal",
+         "thioridazine": "No dose advice. Jaundice reported",
+         "thiothixene": "No label advice"
+        }
+       }
+      ]
+     },
+     {
+      "id": "older",
+      "label": "Older adults",
+      "shared": "Most carry the boxed warning on higher mortality in dementia-related psychosis. This column is about dose.",
+      "cats": [
+       {
+        "label": "Lower dose or slower start",
+        "drugs": {
+         "brexpiprazole": "Start low",
+         "cariprazine": "Low end",
+         "chlorpromazine": "Lower doses",
+         "droperidol": "Lower first dose. Over 65 raises QT risk",
+         "flupenthixol": "Quarter to half the usual start",
+         "fluphenazine": "1 to 2.5 mg a day",
+         "haloperidol": "0.5 to 2 mg, two or three times a day",
+         "molindone": "Start lower",
+         "olanzapine": "5 mg",
+         "olanzapine-samidorphan": "Consider less olanzapine",
+         "perphenazine": "Start lower",
+         "prochlorperazine": "Lower doses",
+         "quetiapine": "50 mg a day",
+         "risperidone": "0.5 mg twice a day",
+         "trifluoperazine": "Lower doses",
+         "xanomeline-trospium": "Lower maximum. Not studied over 65",
+         "ziprasidone": "Lower start. IM not studied over 65",
+         "zuclopenthixol": "Quarter to half the usual dose"
+        }
+       },
+       {
+        "label": "Goes by kidney function",
+        "drugs": {
+         "amisulpride": "Limited data. Low blood pressure, sedation",
+         "paliperidone": "More falls and orthostasis"
+        }
+       },
+       {
+        "label": "No change for age alone",
+        "drugs": {
+         "aripiprazole": "Oral. Injections: lower end",
+         "asenapine": "Exposure 30 to 40% higher",
+         "lurasidone": "",
+         "pimavanserin": ""
+        }
+       },
+       {
+        "label": "Few data, or no set dose",
+        "drugs": {
+         "clozapine": "More orthostasis and anticholinergic effects",
+         "iloperidone": "Too few studied",
+         "levomepromazine": "Low blood pressure",
+         "loxapine": "Inhaled: none over 65 studied",
+         "lumateperone": "Few studied",
+         "pimozide": "Tardive dyskinesia risk",
+         "thioridazine": "Lower tolerance",
+         "thiothixene": "Tardive dyskinesia risk"
+        }
+       }
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "shared": "Ages are the youngest given in each entry. The use matters: see the drug page.",
+      "cats": [
+       {
+        "label": "Has a labelled use",
+        "drugs": {
+         "aripiprazole": "From 6 (autism, Tourette), 10 (mania), 13 (schizophrenia)",
+         "asenapine": "From 10 (mania)",
+         "brexpiprazole": "From 13 (schizophrenia)",
+         "cariprazine": "From 10 (mania), 13 (schizophrenia)",
+         "chlorpromazine": "From 6 months (severe behaviour problems, nausea)",
+         "droperidol": "From 2 years",
+         "haloperidol": "Oral from 3",
+         "lurasidone": "From 10 (bipolar depression), 13 (schizophrenia)",
+         "olanzapine": "Oral from 13. From 10 with fluoxetine",
+         "paliperidone": "Oral from 12 (schizophrenia)",
+         "pimozide": "By weight. Few data under 12",
+         "prochlorperazine": "Not under 2 years or 20 lb",
+         "quetiapine": "From 10 (mania), 13 (schizophrenia)",
+         "risperidone": "Oral from 5 (autism), 10 (mania), 13 (schizophrenia)",
+         "thioridazine": "By weight, only after other drugs fail",
+         "trifluoperazine": "From 6, close supervision"
+        }
+       },
+       {
+        "label": "Not under 12",
+        "drugs": {
+         "molindone": "",
+         "perphenazine": "",
+         "thiothixene": ""
+        }
+       },
+       {
+        "label": "Not established",
+        "drugs": {
+         "clozapine": "",
+         "fluphenazine": "Decanoate contraindicated under 12",
+         "iloperidone": "",
+         "levomepromazine": "Limited experience",
+         "loxapine": "",
+         "lumateperone": "",
+         "olanzapine-samidorphan": "",
+         "pimavanserin": "",
+         "xanomeline-trospium": "",
+         "ziprasidone": ""
+        }
+       },
+       {
+        "label": "Contraindicated or not recommended",
+        "drugs": {
+         "amisulpride": "Contraindicated before puberty",
+         "flupenthixol": "",
+         "zuclopenthixol": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "shared": "Shared by nearly all: use in the third trimester can cause **EPS or withdrawal signs in the newborn**. The rows show what each entry adds.",
+      "cats": [
+       {
+        "label": "Some human data",
+        "drugs": {
+         "clozapine": "No clear rise in major malformations. Gestational diabetes, constipation",
+         "paliperidone": "No overall rise in a large US cohort",
+         "quetiapine": "No clear link to major malformations",
+         "risperidone": "Small rise in one large cohort (relative risk about 1.26)"
+        }
+       },
+       {
+        "label": "No or too few human data",
+        "drugs": {
+         "asenapine": "",
+         "brexpiprazole": "",
+         "cariprazine": "Animal data suggest possible harm",
+         "haloperidol": "Only if benefit outweighs risk",
+         "iloperidone": "",
+         "loxapine": "",
+         "molindone": "",
+         "olanzapine-samidorphan": "",
+         "pimavanserin": "",
+         "xanomeline-trospium": "Toxic in animals at high doses"
+        }
+       },
+       {
+        "label": "Avoid, or only if benefit outweighs risk",
+        "drugs": {
+         "amisulpride": "",
+         "chlorpromazine": "Only if clearly needed",
+         "droperidol": "Not recommended in labour and delivery",
+         "flupenthixol": "",
+         "fluphenazine": "Safety not established",
+         "levomepromazine": "",
+         "perphenazine": "",
+         "pimozide": "",
+         "prochlorperazine": "Only severe nausea and vomiting",
+         "thioridazine": "",
+         "thiothixene": "",
+         "trifluoperazine": "Only if essential",
+         "zuclopenthixol": ""
+        }
+       },
+       {
+        "label": "Other points",
+        "drugs": {
+         "aripiprazole": "Pregnancy registry",
+         "lumateperone": "Pregnancy registry",
+         "lurasidone": "Pregnancy registry",
+         "olanzapine": "Screen for gestational diabetes",
+         "ziprasidone": "Teratogenic in rabbits at 3 times the human dose"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "cases": {
+    "status": "draft",
+    "reviewed": null,
+    "note": "A study question about drug profiles. It is not a treatment recommendation.",
+    "questions": [
+     {
+      "id": "ap-case-01",
+      "pool": "part",
+      "topic": "Profiles: antipsychotics",
+      "kind": "case",
+      "stem": "A 45-year-old man with schizophrenia has type 2 diabetes and a BMI of 33. His team is reviewing his options. Looking only at weight and metabolic effects, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Olanzapine",
+        "drug": "olanzapine"
+       },
+       {
+        "t": "Clozapine",
+        "drug": "clozapine"
+       },
+       {
+        "t": "Chlorpromazine",
+        "drug": "chlorpromazine"
+       },
+       {
+        "t": "Aripiprazole",
+        "drug": "aripiprazole"
+       }
+      ],
+      "answer": 3,
+      "why": "**Aripiprazole** is rated low for weight and metabolic effects.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "Rated high.",
+       ""
+      ],
+      "cmp": "weight",
+      "from": [
+       "olanzapine",
+       "clozapine",
+       "chlorpromazine",
+       "aripiprazole"
+      ]
+     },
+     {
+      "id": "ap-case-02",
+      "pool": "part",
+      "topic": "Profiles: antipsychotics",
+      "kind": "case",
+      "stem": "A 28-year-old woman on risperidone has missed three periods and has breast discharge. Looking only at prolactin, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Paliperidone",
+        "drug": "paliperidone"
+       },
+       {
+        "t": "Haloperidol",
+        "drug": "haloperidol"
+       },
+       {
+        "t": "Quetiapine",
+        "drug": "quetiapine"
+       },
+       {
+        "t": "Amisulpride",
+        "drug": "amisulpride"
+       }
+      ],
+      "answer": 2,
+      "why": "**Quetiapine** is rated none or minimal for prolactin.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "",
+       "Rated high."
+      ],
+      "cmp": "prolactin",
+      "from": [
+       "paliperidone",
+       "haloperidol",
+       "quetiapine",
+       "amisulpride"
+      ]
+     },
+     {
+      "id": "ap-case-03",
+      "pool": "part",
+      "topic": "Profiles: antipsychotics",
+      "kind": "case",
+      "stem": "A 22-year-old man had a painful neck spasm hours after his first dose of haloperidol. Looking only at EPS, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Fluphenazine",
+        "drug": "fluphenazine"
+       },
+       {
+        "t": "Olanzapine",
+        "drug": "olanzapine"
+       },
+       {
+        "t": "Trifluoperazine",
+        "drug": "trifluoperazine"
+       },
+       {
+        "t": "Thiothixene",
+        "drug": "thiothixene"
+       }
+      ],
+      "answer": 1,
+      "why": "**Olanzapine** is rated low for EPS.",
+      "whyNot": [
+       "Rated high.",
+       "",
+       "Rated high.",
+       "Rated high."
+      ],
+      "cmp": "eps",
+      "from": [
+       "fluphenazine",
+       "olanzapine",
+       "trifluoperazine",
+       "thiothixene"
+      ]
+     },
+     {
+      "id": "ap-case-04",
+      "pool": "part",
+      "topic": "Profiles: antipsychotics",
+      "kind": "case",
+      "stem": "A 70-year-old woman has Parkinson disease, and her family fears that any drug will make her stiffer. Looking only at EPS, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Quetiapine",
+        "drug": "quetiapine"
+       },
+       {
+        "t": "Risperidone",
+        "drug": "risperidone"
+       },
+       {
+        "t": "Haloperidol",
+        "drug": "haloperidol"
+       },
+       {
+        "t": "Flupenthixol",
+        "drug": "flupenthixol"
+       }
+      ],
+      "answer": 0,
+      "why": "**Quetiapine** is rated none or minimal for EPS.",
+      "whyNot": [
+       "",
+       "Rated moderate.",
+       "Rated high.",
+       "Rated high."
+      ],
+      "cmp": "eps",
+      "from": [
+       "quetiapine",
+       "risperidone",
+       "haloperidol",
+       "flupenthixol"
+      ]
+     },
+     {
+      "id": "ap-case-05",
+      "pool": "part",
+      "topic": "Profiles: antipsychotics",
+      "kind": "case",
+      "stem": "The ECG of a 60-year-old woman shows a QTc at the upper limit of normal. Looking only at QTc, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Ziprasidone",
+        "drug": "ziprasidone"
+       },
+       {
+        "t": "Pimozide",
+        "drug": "pimozide"
+       },
+       {
+        "t": "Thioridazine",
+        "drug": "thioridazine"
+       },
+       {
+        "t": "Lurasidone",
+        "drug": "lurasidone"
+       }
+      ],
+      "answer": 3,
+      "why": "**Lurasidone** is rated none or minimal for QTc.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "Rated high.",
+       ""
+      ],
+      "cmp": "qtc",
+      "from": [
+       "ziprasidone",
+       "pimozide",
+       "thioridazine",
+       "lurasidone"
+      ]
+     },
+     {
+      "id": "ap-case-06",
+      "pool": "part",
+      "topic": "Profiles: antipsychotics",
+      "kind": "case",
+      "stem": "A 66-year-old man on two blood pressure drugs has fallen twice after getting out of bed. Looking only at low blood pressure on standing, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Clozapine",
+        "drug": "clozapine"
+       },
+       {
+        "t": "Chlorpromazine",
+        "drug": "chlorpromazine"
+       },
+       {
+        "t": "Haloperidol",
+        "drug": "haloperidol"
+       },
+       {
+        "t": "Iloperidone",
+        "drug": "iloperidone"
+       }
+      ],
+      "answer": 2,
+      "why": "**Haloperidol** is rated low for low blood pressure on standing.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "",
+       "Rated high."
+      ],
+      "cmp": "ortho",
+      "from": [
+       "clozapine",
+       "chlorpromazine",
+       "haloperidol",
+       "iloperidone"
+      ]
+     },
+     {
+      "id": "ap-case-07",
+      "pool": "part",
+      "topic": "Profiles: antipsychotics",
+      "kind": "case",
+      "stem": "A 63-year-old man has an enlarged prostate and trouble passing urine. Looking only at anticholinergic effects, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Clozapine",
+        "drug": "clozapine"
+       },
+       {
+        "t": "Risperidone",
+        "drug": "risperidone"
+       },
+       {
+        "t": "Chlorpromazine",
+        "drug": "chlorpromazine"
+       },
+       {
+        "t": "Thioridazine",
+        "drug": "thioridazine"
+       }
+      ],
+      "answer": 1,
+      "why": "**Risperidone** is rated none or minimal for anticholinergic effects.",
+      "whyNot": [
+       "Rated high.",
+       "",
+       "Rated high.",
+       "Rated high."
+      ],
+      "cmp": "ach",
+      "from": [
+       "clozapine",
+       "risperidone",
+       "chlorpromazine",
+       "thioridazine"
+      ]
+     },
+     {
+      "id": "ap-case-08",
+      "pool": "part",
+      "topic": "Profiles: antipsychotics",
+      "kind": "case",
+      "stem": "A 35-year-old jeepney driver starts work at 4 a.m. and worries about daytime sleepiness. Looking only at sedation, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Cariprazine",
+        "drug": "cariprazine"
+       },
+       {
+        "t": "Olanzapine",
+        "drug": "olanzapine"
+       },
+       {
+        "t": "Clozapine",
+        "drug": "clozapine"
+       },
+       {
+        "t": "Levomepromazine",
+        "drug": "levomepromazine"
+       }
+      ],
+      "answer": 0,
+      "why": "**Cariprazine** is rated low for sedation.",
+      "whyNot": [
+       "",
+       "Rated high.",
+       "Rated high.",
+       "Rated high."
+      ],
+      "cmp": "sedation",
+      "from": [
+       "cariprazine",
+       "olanzapine",
+       "clozapine",
+       "levomepromazine"
+      ]
+     },
+     {
+      "id": "ap-case-09",
+      "pool": "part",
+      "topic": "Profiles: antipsychotics",
+      "kind": "case",
+      "stem": "A 50-year-old woman fainted on standing, two days after her dose was raised. Looking only at low blood pressure on standing, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Haloperidol",
+        "drug": "haloperidol"
+       },
+       {
+        "t": "Aripiprazole",
+        "drug": "aripiprazole"
+       },
+       {
+        "t": "Amisulpride",
+        "drug": "amisulpride"
+       },
+       {
+        "t": "Iloperidone",
+        "drug": "iloperidone"
+       }
+      ],
+      "answer": 3,
+      "why": "**Iloperidone** is rated high for low blood pressure on standing.",
+      "whyNot": [
+       "Rated low.",
+       "Rated low.",
+       "Rated low.",
+       ""
+      ],
+      "cmp": "ortho",
+      "from": [
+       "haloperidol",
+       "aripiprazole",
+       "amisulpride",
+       "iloperidone"
+      ]
+     },
+     {
+      "id": "ap-case-10",
+      "pool": "part",
+      "topic": "Profiles: antipsychotics",
+      "kind": "case",
+      "stem": "A 19-year-old man has a stiff neck and his eyes are fixed upwards, one day after starting treatment. Looking only at EPS, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Olanzapine",
+        "drug": "olanzapine"
+       },
+       {
+        "t": "Quetiapine",
+        "drug": "quetiapine"
+       },
+       {
+        "t": "Haloperidol",
+        "drug": "haloperidol"
+       },
+       {
+        "t": "Clozapine",
+        "drug": "clozapine"
+       }
+      ],
+      "answer": 2,
+      "why": "**Haloperidol** is rated high for EPS.",
+      "whyNot": [
+       "Rated low.",
+       "Rated none or minimal.",
+       "",
+       "Rated none or minimal."
+      ],
+      "cmp": "eps",
+      "from": [
+       "olanzapine",
+       "quetiapine",
+       "haloperidol",
+       "clozapine"
+      ]
+     },
+     {
+      "id": "ap-case-11",
+      "pool": "part",
+      "topic": "Profiles: antipsychotics",
+      "kind": "case",
+      "stem": "A 40-year-old woman sleeps 14 hours a day since her antipsychotic was changed. Looking only at sedation, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Aripiprazole",
+        "drug": "aripiprazole"
+       },
+       {
+        "t": "Chlorpromazine",
+        "drug": "chlorpromazine"
+       },
+       {
+        "t": "Amisulpride",
+        "drug": "amisulpride"
+       },
+       {
+        "t": "Paliperidone",
+        "drug": "paliperidone"
+       }
+      ],
+      "answer": 1,
+      "why": "**Chlorpromazine** is rated high for sedation.",
+      "whyNot": [
+       "Rated low.",
+       "",
+       "Rated low.",
+       "Rated low."
+      ],
+      "cmp": "sedation",
+      "from": [
+       "aripiprazole",
+       "chlorpromazine",
+       "amisulpride",
+       "paliperidone"
+      ]
+     },
+     {
+      "id": "ap-case-12",
+      "pool": "part",
+      "topic": "Profiles: antipsychotics",
+      "kind": "case",
+      "stem": "A 25-year-old man has gained 8 kg in the 3 months since he started treatment. Looking only at weight and metabolic effects, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Olanzapine",
+        "drug": "olanzapine"
+       },
+       {
+        "t": "Lurasidone",
+        "drug": "lurasidone"
+       },
+       {
+        "t": "Ziprasidone",
+        "drug": "ziprasidone"
+       },
+       {
+        "t": "Haloperidol",
+        "drug": "haloperidol"
+       }
+      ],
+      "answer": 0,
+      "why": "**Olanzapine** is rated high for weight and metabolic effects.",
+      "whyNot": [
+       "",
+       "Rated low.",
+       "Rated low.",
+       "Rated low."
+      ],
+      "cmp": "weight",
+      "from": [
+       "olanzapine",
+       "lurasidone",
+       "ziprasidone",
+       "haloperidol"
+      ]
+     }
+    ]
+   },
+   "mnemonics": {
+    "status": "draft",
+    "reviewed": null,
+    "items": [
+     {
+      "id": "ap-mn-1",
+      "kind": "app",
+      "title": "Clozapine: the five boxed warnings",
+      "phrase": "So Many Needles, One Drug",
+      "letters": [
+       [
+        "S",
+        "Seizures"
+       ],
+       [
+        "M",
+        "Myocarditis and cardiomyopathy"
+       ],
+       [
+        "N",
+        "Neutropenia, severe"
+       ],
+       [
+        "O",
+        "Orthostatic hypotension, bradycardia, syncope"
+       ],
+       [
+        "D",
+        "Dementia-related psychosis: higher mortality"
+       ]
+      ],
+      "from": [
+       "clozapine"
+      ]
+     },
+     {
+      "id": "ap-mn-2",
+      "kind": "app",
+      "title": "The three partial agonists",
+      "phrase": "A, B, C",
+      "letters": [
+       [
+        "A",
+        "Aripiprazole"
+       ],
+       [
+        "B",
+        "Brexpiprazole"
+       ],
+       [
+        "C",
+        "Cariprazine"
+       ]
+      ],
+      "from": [
+       "aripiprazole",
+       "brexpiprazole",
+       "cariprazine"
+      ]
+     },
+     {
+      "id": "ap-mn-3",
+      "kind": "app",
+      "title": "The four rated high for QTc",
+      "phrase": "The Pulse Drops to Zero",
+      "letters": [
+       [
+        "T",
+        "Thioridazine"
+       ],
+       [
+        "P",
+        "Pimozide"
+       ],
+       [
+        "D",
+        "Droperidol"
+       ],
+       [
+        "Z",
+        "Ziprasidone"
+       ]
+      ],
+      "from": [
+       "thioridazine",
+       "pimozide",
+       "droperidol",
+       "ziprasidone"
+      ]
+     },
+     {
+      "id": "ap-mn-4",
+      "kind": "app",
+      "title": "Four to remember for high prolactin",
+      "phrase": "HARP",
+      "letters": [
+       [
+        "H",
+        "Haloperidol"
+       ],
+       [
+        "A",
+        "Amisulpride"
+       ],
+       [
+        "R",
+        "Risperidone"
+       ],
+       [
+        "P",
+        "Paliperidone"
+       ]
+      ],
+      "note": "Not the full list. Several other first-generation drugs are rated high too.",
+      "from": [
+       "haloperidol",
+       "amisulpride",
+       "risperidone",
+       "paliperidone"
+      ]
+     },
+     {
+      "id": "ap-mn-5",
+      "kind": "app",
+      "title": "Levels rise when smoking stops",
+      "phrase": "Cigarettes Out",
+      "letters": [
+       [
+        "C",
+        "Clozapine"
+       ],
+       [
+        "O",
+        "Olanzapine"
+       ]
+      ],
+      "from": [
+       "clozapine",
+       "olanzapine"
+      ]
+     },
+     {
+      "id": "ap-mn-6",
+      "kind": "app",
+      "title": "Take with food",
+      "phrase": "Lunch, then Zzz",
+      "letters": [
+       [
+        "L",
+        "Lurasidone: at least 350 calories"
+       ],
+       [
+        "Z",
+        "Ziprasidone: food raises absorption up to two-fold"
+       ]
+      ],
+      "from": [
+       "lurasidone",
+       "ziprasidone"
+      ]
+     },
+     {
+      "id": "ap-mn-7",
+      "kind": "published",
+      "title": "Neuroleptic malignant syndrome",
+      "phrase": "FEVER",
+      "letters": [
+       [
+        "F",
+        "Fever"
+       ],
+       [
+        "E",
+        "Encephalopathy"
+       ],
+       [
+        "V",
+        "Vital signs unstable"
+       ],
+       [
+        "E",
+        "Enzymes raised (CPK)"
+       ],
+       [
+        "R",
+        "Rigidity"
+       ]
+      ],
+      "note": "Fever can come late. Do not wait for it if the rest fits.",
+      "sources": [
+       {
+        "label": "Identify neuroleptic malignant syndrome with FEVER. Current Psychiatry, July 2005",
+        "url": "https://mdedge.com/psychiatry/article/60368/identify-neuroleptic-malignant-syndrome-fever"
+       },
+       {
+        "label": "UMEM Educational Pearls: Neuroleptic Malignant Syndrome (University of Maryland)",
+        "url": "https://umem.org/educational_pearls/932"
+       }
+      ]
+     }
+    ]
+   }
   }
  },
  "effects": {
