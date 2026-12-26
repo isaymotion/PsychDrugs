@@ -24,6 +24,7 @@
   D.classes.forEach(function (c) { CLS[c.id] = c; });
   function clsOf(d) { return d.cls ? CLS[d.cls] : null; }
   function grpOf(d) { var c = clsOf(d); if (!c) return null; for (var i = 0; i < c.groups.length; i++) if (c.groups[i].id === d.group) return c.groups[i]; return null; }
+  /* d.also (optional): other names that find the drug in search, e.g. allopregnanolone for brexanolone */
   function brands(d) { var b = (d.brands && d.brands.us) || []; return b.concat((d.brands && d.brands.ph) || []); }
   function drugLink(d) { return '<a href="#/drugs/d/' + esc(d.id) + '">' + esc(d.name) + '</a>'; }
   var ICO_BACK = '<svg class="crumb__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -115,7 +116,7 @@
   }
   function rowHTML(d) {
     var br = brands(d).join(', ');
-    return '<li data-q="' + esc((d.name + ' ' + br).toLowerCase()) + '"><a class="drow" href="#/drugs/d/' + esc(d.id) + '"><span class="drow__t">' + esc(d.name) + histTag(d) + kindTag(d) + (PH ? PH.badge(d.id) : '') + '</span>' + statusChip(d) +
+    return '<li data-q="' + esc((d.name + ' ' + br + ' ' + (d.also || []).join(' ')).toLowerCase()) + '"><a class="drow" href="#/drugs/d/' + esc(d.id) + '"><span class="drow__t">' + esc(d.name) + histTag(d) + kindTag(d) + (PH ? PH.badge(d.id) : '') + '</span>' + statusChip(d) +
       (br ? '<span class="drow__b">' + esc(br) + '</span>' : '') + (d.summary ? '<span class="drow__s">' + fmt(d.summary) + '</span>' : '') + miniBars(d) + '</a></li>';
   }
   function viewList() {
@@ -129,10 +130,11 @@
       var inner = gl.map(function (g) {
         var gd = ds.filter(function (d) { return g.id ? d.group === g.id : !c.groups.some(function (x) { return x.id === d.group; }); });
         if (!gd.length) return '';
+        var cmp = gd.filter(function (d) { return !d.kind; });
         var scope = g.id ? 'grp-' + c.id + ':' + g.id : 'cls-' + (c.id || 'other');
         return '<div class="dsub">' + (g.label ? '<div class="dsub__h"><h3>' + esc(g.label) + ' <small>(' + gd.length + ')</small></h3><div class="dsub__a">' +
           '<a class="btn btn--small" href="#/drugs/deck/' + esc(scope) + '">Drill</a>' +
-          (gd.length > 1 ? '<a class="btn btn--small" href="#/drugs/compare/' + gd.slice(0, 4).map(function (d) { return esc(d.id); }).join(',') + '">Compare</a>' : '') + '</div></div>' : '') +
+          (cmp.length > 1 ? '<a class="btn btn--small" href="#/drugs/compare/' + cmp.slice(0, 4).map(function (d) { return esc(d.id); }).join(',') + '">Compare</a>' : '') + '</div></div>' : '') +
           '<ul class="drows">' + gd.map(rowHTML).join('') + '</ul></div>';
       }).join('');
       return '<section class="dgrp"><h2>' + esc(c.label) + ' <small>' + ds.length + '</small></h2>' + inner + '</section>';
@@ -222,7 +224,7 @@
   /* ---------- compare ---------- */
   function viewCompare(arg) {
     var ids = String(arg || '').split(',').filter(function (x) { return BY[x]; }).slice(0, 4);
-    var opts = D.drugs.map(function (d) { return '<option value="' + esc(d.id) + '">' + esc(d.name) + '</option>'; }).join('');
+    var opts = D.drugs.filter(function (d) { return !d.kind; }).map(function (d) { return '<option value="' + esc(d.id) + '">' + esc(d.name) + '</option>'; }).join('');
     var picker = '<div class="dpick">' + [0, 1, 2, 3].map(function (i) {
       return '<label><span class="sr-only">Drug ' + (i + 1) + '</span><select class="dinput" data-cmp="' + i + '"><option value="">' + (i < 2 ? 'Choose a drug' : 'Add a drug (optional)') + '</option>' + opts.replace('value="' + (ids[i] || '#') + '"', 'value="' + (ids[i] || '#') + '" selected') + '</select></label>';
     }).join('') + '</div>', body;
@@ -356,7 +358,7 @@
   function monSel() { return store.get('drugMonSheet', []).filter(function (x) { return BY[x]; }); }
   function viewMonitor() {
     var sel = monSel();
-    var opts = D.drugs.filter(function (d) { return sel.indexOf(d.id) < 0 && d.monitoring.length && !d.historical; }).map(function (d) { return '<option value="' + esc(d.id) + '">' + esc(d.name) + '</option>'; }).join('');
+    var opts = D.drugs.filter(function (d) { return sel.indexOf(d.id) < 0 && d.monitoring.length && !d.historical && !d.kind; }).map(function (d) { return '<option value="' + esc(d.id) + '">' + esc(d.name) + '</option>'; }).join('');
     T = 'Monitoring sheet';
     return '<div class="wrap page dpage dmonpage"><div class="dnoprint">' + head('Monitoring sheet', 'Pick the drugs a patient is on and print one checklist.', '#/drugs', 'Drugs') + tools('monitor') +
       '<div class="dbar"><label class="dscope"><span>Add a drug</span><select class="dinput" id="dmon-add"><option value="">Choose…</option>' + opts + '</select></label>' +
@@ -385,7 +387,7 @@
     due: dueCount,
     title: function () { return T; },
     index: function () {
-      return D.drugs.map(function (d) { return { title: d.name, text: 'drug ' + d.name + ' ' + brands(d).join(' ') + ' ' + plain(d.summary), href: '#/drugs/d/' + d.id, kind: 'Drug' }; });
+      return D.drugs.map(function (d) { return { title: d.name, text: 'drug ' + d.name + ' ' + brands(d).join(' ') + ' ' + (d.also || []).join(' ') + ' ' + plain(d.summary), href: '#/drugs/d/' + d.id, kind: 'Drug' }; });
     },
     html: function (a) {
       var r = a[0] || '';
