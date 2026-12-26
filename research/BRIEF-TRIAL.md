@@ -1,0 +1,13 @@
+# Task: fact sheet + entry for ONE in-trials page (PsychDrugs)
+Audience: psychiatry residents and nurses (Philippines first). Read BATCH-28-NOTES.md in this folder first: its page rules are absolute. Today is 26 December 2026.
+## Step 1: fact sheet /home/claude/facts/<id>.md
+Use WebSearch, then WebFetch ONLY URLs returned by your own WebSearch (never self-built or edited URLs; if a page shows a bot check or fails, move on). Terse bullets, each with its source URL. Save the file as soon as it has content, then extend it.
+Sources wanted: the developer's press releases and pipeline page, ClinicalTrials.gov records, peer-reviewed trial papers and reviews (PubMed/PMC, journal pages), FDA letters or statements, SEC filings. At least 5 sources, at least 2 peer-reviewed. Search specifically for news from 2025 and 2026 (new trials, results, NDA, complete response letter, licensing, discontinuation, company changes) so the status is current.
+Collect: mechanism and receptor targets; developer and any change of owner; indication(s) studied; every phase 2b and phase 3 trial: name, NCT number, year, n, population, length, primary endpoint, result with numbers and p value, whether peer-reviewed or company-reported; regulator actions with dates; safety findings; half-life if published; current stage as of December 2026.
+## Step 2: entry /home/claude/b28/<id>.js  (`module.exports = {…}`)
+Keys, all required: id,name,kind:"trial",cls,group,status:"draft",reviewed:null,brands,summary,mechanism,ind,indications,boxed,forms,dose,lai,special{pregnancy,lactation,renal,hepatic,elderly,pediatric},effects,profile,monitoring,interactions,pk,notes,sources[{label,url,date}],also[],
+trial:{stage,target,maker,asof:"26 December 2026",studies:[{name,result,who,text}],safety:[],why:[]}
+Model for depth and tone: the ulotaront sample in /home/claude/pd-dev/research/layout-53/make_samples.js (layout approved by the owner; its facts are NOT verified, do your own research). `summary` two sentences at most, with the single most important fact in `**bold**`. `stage` a few words (e.g. "Phase 3", "Phase 3 finished; not filed", "Development stopped"). Own words, plain English, exact numbers, short lines. No meta text ("not captured", "not verified", "sources reviewed"). No em dashes.
+Every number in the entry must be in your fact sheet.
+Check: from /home/claude/psychdrugs run `node ../pd-dev/tools/build_batch.js /home/claude/b28 /tmp/check-<id>.json <id>` and `node ../pd-dev/tools/numcheck.js /home/claude/b28/<id>.js /home/claude/facts/<id>.md`; fix errors. Do NOT merge, commit or edit anything inside /home/claude/psychdrugs or /home/claude/pd-dev.
+Reply briefly: files written, current status in one line, weak points, anything left out.

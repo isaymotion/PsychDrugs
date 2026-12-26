@@ -22,3 +22,5 @@ Batch 25 (0.12.5): the 13 not sold in the US, with the tag (entry key `nonus {wh
 Batch 26 (0.12.7): aducanumab and iproniazid (historical), mazindol (nonus, Japan) and pipothiazine (nonus, France). Next: 9 substances, then 3 in trials.
 
 Batch 27 (0.12.11): the 9 substances, class `substances` (groups alc, can, stim, hal, diss). Rules BATCH-27-NOTES.md, brief BRIEF-SUBSTANCE.md. Next: 3 in trials (dextromethadone, roluperidone, ulotaront).
+
+Batch 28 (0.12.14): the 3 in trials, added as reviewed. dextromethadone = antidepressants › rapid; roluperidone and ulotaront = antipsychotics › new (Isay, 2026-12-26). Rules BATCH-28-NOTES.md, brief BRIEF-TRIAL.md. **The 53 are finished.**

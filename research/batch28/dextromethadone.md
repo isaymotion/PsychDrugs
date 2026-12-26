@@ -1,0 +1,29 @@
+# dextromethadone fact sheet (checked 26 December 2026)
+## Mechanism
+- Esmethadone = dextromethadone = d-methadone = REL-1017; S-enantiomer of methadone; uncompetitive NMDA receptor antagonist (channel blocker), low affinity, preference NR1-2D, ketamine-like trapping. https://d-nb.info/1308970498/34
+- mu-opioid binding IC50 about 410-610 nM vs about 14.6 nM levomethadone (27 to 40 fold lower); no detectable conversion to levomethadone; main metabolite EDDP inactive at NMDA. https://d-nb.info/1308970498/34
+## Developer
+- Relmada Therapeutics; licence from Dr Inturrisi and Dr Manfredi (Jan 2018). Relmada gave notice 7 July 2025; obligations ended 5 October 2025. https://www.sec.gov/Archives/edgar/data/0001553643/000121390026118916/ea0308305-10q_relmada.htm
+## Trials
+- Phase 2a (Fava 2022, Am J Psychiatry), NCT03051256: 62 inpatients MDD, 7 days, 57 completed; MADRS LS mean diff day 7: -8.7 (p=0.0122), -7.2 (p=0.0308); day 14: -9.4 (p=0.0103), -10.4 (p=0.0039); not powered for efficacy. No SAEs, no dissociative/opioid/withdrawal signal, no clinically meaningful QTc. https://psychiatryonline.org/doi/10.1176/appi.ajp.2021.21020197
+- RELIANCE III (Oct 2022, company-reported), monotherapy, 232 subjects, 28 days; primary not met: MADRS -14.8 vs -13.9 placebo; post hoc site exclusion >4.9 points; no QTcF AEs. https://d1io3yog0oux5.cloudfront.net/_680d842bad9151998736361c59412a1f/relmada/news/2022-10-13_Relmada_Therapeutics_Announces_Top_line_Results_269.pdf
+- RELIANCE I (NCT04688164; Fava 2024, J Clin Psychiatry, peer-reviewed): adjunctive, adults 18-65, 43 US centres, Dec 2020-Dec 2022, ITT 227 (113/114), 28 days; MADRS change 15.1 vs 12.9, diff 2.3, p=0.154; per protocol (198) diff 3.1 P=.051; response 39.8% vs 27.2% (P=.044); remission 22.1% vs 13.2% (P=.076); post hoc baseline MADRS>=35 diff 6.9. TEAEs comparable, no treatment-related SAEs, 7 discontinued for AEs; no abuse/withdrawal/dissociation signal; QTcF mean change 0.24 ms vs -3.1 ms; no increase >=60 ms, none >480 ms. https://psychiatrist.com/jcp/rct-esmethadone-in-major-depressive-disorder-with-inadequate-antidepressant-response
+- Company blamed implausible placebo response at a few high-enrolling sites. https://www.sec.gov/Archives/edgar/data/1553643/000121390022078255/ea169812ex99-1_relmada.htm
+- RELIANCE II (adjunctive phase 3) and Relight (add-on phase 3), each estimated 340: DMC said Reliance II unlikely to meet primary endpoint (4 Dec 2024); both discontinued 9 Dec 2024. https://www.fiercebiotech.com/biotech/relmada-halts-two-phase-3-trials-depression-drug-seeks-strategic-move-maximize-shareholder https://www.sec.gov/Archives/edgar/data/1553643/000121390024106646/ea022402601ex99-1_relmada.htm
+- RELIANCE-OLS long-term open-label, no placebo. (same Fierce)
+## Safety
+- Phase 1: single-dose limit set by nausea and vomiting; QTcF increased with dose, not clinically significant. Common AEs phase 2a: headache, constipation, nausea, somnolence. https://d-nb.info/1308970498/34
+## Company now
+- Pipeline: NDV-01 (bladder cancer), sepranolone (Prader-Willi); psilocybin REL-P11 terminated May 2025. https://www.sec.gov/Archives/edgar/data/0001553643/000121390026118916/ea0308305-10q_relmada.htm
+## Added
+- JCP states 20 to 40 fold lower mu affinity than levomethadone. https://psychiatrist.com/jcp/rct-esmethadone-in-major-depressive-disorder-with-inadequate-antidepressant-response
+- Abuse potential study vs oxycodone (n=50, 47 completed): liking lower than oxycodone at all doses p<0.001; two lower doses equivalent to placebo; highest (150) differed by 7.0 points p=0.036. Vs IV ketamine (n=54, 51 completed): lower than ketamine, equivalent to placebo at all doses. No deaths/SAEs. Peer-reviewed (Transl Psychiatry 2023). https://pmc.ncbi.nlm.nih.gov/articles/PMC10247777/
+- DDI (peer-reviewed): moderate CYP2D6 inhibitor, dextromethorphan AUC 2.71-fold; strong CYP3A4 inhibitor cobicistat no significant change (AUC 134%); metabolism relies more on CYP2B6; half-life 36.3 h alone, 43.4 h with cobicistat. https://d-nb.info/1319374441/34
+- Kidney/liver study: half-life about 33-43.6 h kidney groups; healthy 43.2 h; severe kidney impairment exposure 138-177% of healthy. https://air.unimi.it/retrieve/db1f8956-2412-4e59-bbd3-87ae3c7a33ab/Pharmacokinetics,%20Tolerability,%20and%20Safety%20of%20Esmethadone%20in%20Subjects%20with%20Chronic%20Kidney%20Disease%20or%20Hepatic%20Impairment.pdf
+- RELIANCE-OLS (NCT04855760; Fava 2025 J Clin Psychiatry 86(1):24m15438), open label up to 12 months, safety population 624; common related AEs headache 4.6%, nausea 4.2%, dizziness 2.6%; no signals of meaningful neurological, cardiovascular, metabolic, sexual AEs; no suicide or attempts. https://psychiatrist.com/jcp/long-term-safety-efficacy-esmethadone-major-depressive-disorder-12-month-open-label-study
+- Company release (Sep 2023): about 3% stopped for AEs; no significant signal for dissociation, withdrawal or abuse. https://d1io3yog0oux5.cloudfront.net/_33431d73a93b405a23def2e98823227b/relmada/news/2023-09-20_Relmada_Therapeutics_Announces_Efficacy_and_285.pdf
+## Since 2025
+- BioSpace 14 Jul 2025: Relmada stopped developing esmethadone. https://www.biospace.com/drug-development/after-three-strikes-relmada-abandons-depression-drug-esmethadone
+- Levomecor (own account): inventors got rights 7 Jul 2025; Levomecor exclusive worldwide licence 22 Jul 2025; agreement with MGGM (CRO) Aug 2025; Oct 2025 poster: Reliance II (302) and Relight (304) both missed Day 28 primary, pooled Day 7 effect significant (post hoc/company); May 2026 aimed to set next steps to NDA by end 2026. https://www.levomecor.com/news
+- NCT06735079 (phase 3 adjunctive, sponsor MGGM LLC): status Withdrawn, 0 participants. https://ctv.veeva.com/study/a-study-to-evaluate-the-efficacy-and-safety-of-rel-1017-as-adjunctive-treatment-of-major-depressive
+- Not approved by any regulator (Levomecor). No NDA filing found. https://www.levomecor.com/
