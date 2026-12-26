@@ -1,7 +1,7 @@
 # Flashcard drafting brief (PsychDrugs study guides)
 
 You write study flashcards for psychiatry residents. Each card belongs to ONE guide section and may use
-ONLY facts stated in that section's text file `/tmp/secs/<sec>.txt` (already your own-words study guide; do not
+ONLY facts stated in that section's text file `/tmp/secs-<lesson id>/<sec>.txt` (already your own-words study guide; do not
 add outside knowledge, do not name any textbook). British-style plain wording, as in the section text.
 
 Style examples: `/home/claude/pd-dev/tools/cards/antipsychotics.json` (185 approved cards). Read the first 40 and match them.
@@ -12,7 +12,7 @@ One JSON file: `{"cls":"<lesson id>","cards":[ ... ]}` at the path given in your
 - Recall card: `{"id","sec","kind":"recall","q","a"}`. `a` may use **bold** for key words. Short, one idea.
 - Choice card: `{"id","sec","kind":"choice","stem","options":[4],"answer":0-3,"why","whyNot":[4]}`.
   `whyNot[answer]` is `""`. Every other `whyNot` line (>= 15 characters) says what that wrong option IS true of
-  (a true statement from the same section, or from another section file in /tmp/secs if needed), not just "wrong".
+  (a true statement from the same section, or from another section file in that folder if needed), not just "wrong".
 
 ## How many
 Up to 5 cards per section (usually 2 recall + 3 choice). FEWER, or ZERO, if the section is thin: never pad.

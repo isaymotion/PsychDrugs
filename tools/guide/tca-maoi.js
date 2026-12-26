@@ -259,7 +259,7 @@ parts:[
    ['Pressor','**Indirect** ones: ephedrine, metaraminol','**Direct** ones in small steps: noradrenaline, phenylephrine'],
    ['Others','Cocaine, ketamine, methylene blue, pancuronium','Local anaesthetic with adrenaline: sources differ']]),
   {type:'monitoring',tracks:['surgery']},
-  p('**Stop or continue?** For phenelzine, tranylcypromine and isocarboxazid the labels say stop at least 10 days before. The clomipramine label asks to stop before a general anaesthetic for as long as is clinically feasible. With any TCA, tell the anaesthetist. Newer anaesthetic and psychiatric reviews doubt that this is needed, and warn of withdrawal and relapse. A UK handbook asks for a joint decision, a slow taper if the drug is stopped, and moclobemide last taken about 24 hours before.'),
+  p('**Stop or continue?** For phenelzine, tranylcypromine and isocarboxazid the labels say stop at least 10 days before. Newer anaesthetic and psychiatric reviews doubt that stopping is needed, and warn of withdrawal and relapse. If the drug is stopped, it is tapered, not cut off. The clomipramine label asks to stop before a general anaesthetic for as long as is clinically feasible. With any TCA, tell the anaesthetist. A UK handbook asks for a joint decision, a slow taper if the drug is stopped, and moclobemide last taken about 24 hours before.'),
   call('key','Never stop an MAOI suddenly because surgery is booked. Phone the psychiatrist and the anaesthetist early.')],['tmukp','tmukm','tmoa','tmpres'],MAOI.concat(['amitriptyline','desipramine','imipramine','nortriptyline'])),
  S('special','Special groups, and ECT',[
   p('Tap a group. Each line is a short form of the drug entry.'),{type:'special'},

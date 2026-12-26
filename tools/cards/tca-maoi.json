@@ -1,0 +1,2187 @@
+{
+ "cls": "tca-maoi",
+ "note": "Cards for the TCAs and MAOIs study guide",
+ "cards": [
+  {
+   "id": "tm-c-uses-1",
+   "sec": "uses",
+   "kind": "recall",
+   "q": "Which tricyclic has a US label for OCD, from what age, and is it labelled for depression in the US?",
+   "a": "**Clomipramine**, from **age 10**; the US label does **not** include depression"
+  },
+  {
+   "id": "tm-c-uses-3",
+   "sec": "uses",
+   "kind": "choice",
+   "stem": "Which tricyclic is labelled as a temporary add-on for bedwetting in children aged 6 and over?",
+   "options": [
+    "Amitriptyline",
+    "Clomipramine",
+    "Imipramine",
+    "Nortriptyline"
+   ],
+   "answer": 2,
+   "why": "Imipramine tablets are labelled as a temporary add-on for childhood bedwetting from age 6.",
+   "whyNot": [
+    "Amitriptyline is labelled for depression in adults and is used unlabelled for neuropathic pain.",
+    "Clomipramine is the OCD drug, labelled in the US from age 10.",
+    "",
+    "Nortriptyline is labelled in the US for depression in adults."
+   ]
+  },
+  {
+   "id": "tm-c-uses-4",
+   "sec": "uses",
+   "kind": "choice",
+   "stem": "A patient has insomnia with trouble staying asleep. Which of these is labelled for this use?",
+   "options": [
+    "Doxepin tablets, 3 or 6 mg",
+    "Trimipramine capsules",
+    "Amitriptyline tablets",
+    "Imipramine tablets, 25 mg"
+   ],
+   "answer": 0,
+   "why": "The low-dose doxepin tablets of 3 or 6 mg carry the insomnia label.",
+   "whyNot": [
+    "",
+    "Trimipramine is very sedating but its label is for depression in adults.",
+    "Amitriptyline is labelled for depression and is rated high for sedation.",
+    "Imipramine 25 mg before bedtime is the starting dose for childhood bedwetting."
+   ]
+  },
+  {
+   "id": "tm-c-uses-5",
+   "sec": "uses",
+   "kind": "choice",
+   "stem": "For which condition is moclobemide licensed in the UK (one brand), in addition to depression?",
+   "options": [
+    "Obsessive-compulsive disorder",
+    "Social anxiety disorder",
+    "Narcolepsy with cataplexy",
+    "Insomnia in older adults"
+   ],
+   "answer": 1,
+   "why": "One UK brand of moclobemide is licensed for social anxiety disorder.",
+   "whyNot": [
+    "OCD is the labelled use of clomipramine.",
+    "",
+    "Clomipramine is licensed for this in adults in the UK, as an add-on.",
+    "Low-dose doxepin tablets carry the insomnia label."
+   ]
+  },
+  {
+   "id": "tm-c-tca-how-1",
+   "sec": "tca-how",
+   "kind": "recall",
+   "q": "Name the four unwanted blocks of tricyclic antidepressants.",
+   "a": "**Muscarinic**, **histamine H1**, **alpha-1** and cardiac **sodium channel** block"
+  },
+  {
+   "id": "tm-c-tca-how-2",
+   "sec": "tca-how",
+   "kind": "recall",
+   "q": "What is the wanted action of tricyclics, and how well is its link to mood improvement understood?",
+   "a": "They block **reuptake of serotonin and noradrenaline**; how this improves mood weeks later is **not fully known**"
+  },
+  {
+   "id": "tm-c-tca-how-3",
+   "sec": "tca-how",
+   "kind": "choice",
+   "stem": "A patient on a tricyclic feels dizzy and falls when getting out of bed. Which block best explains this?",
+   "options": [
+    "Muscarinic receptor block",
+    "Histamine H1 receptor block",
+    "Cardiac sodium channel block",
+    "Alpha-1 receptor block"
+   ],
+   "answer": 3,
+   "why": "Alpha-1 block lets blood pressure fall on standing, so dizziness and falls follow.",
+   "whyNot": [
+    "Muscarinic block gives dry mouth, constipation, urinary retention and confusion.",
+    "H1 block gives sleepiness, more appetite and weight gain.",
+    "Sodium channel block slows cardiac conduction and widens the QRS in overdose.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-tca-how-4",
+   "sec": "tca-how",
+   "kind": "choice",
+   "stem": "After a tricyclic overdose the ECG shows a wide QRS. Which action of the drug is responsible?",
+   "options": [
+    "Muscarinic receptor block",
+    "Sodium channel block",
+    "Alpha-1 receptor block",
+    "Dopamine receptor block"
+   ],
+   "answer": 1,
+   "why": "Block of cardiac sodium channels widens the QRS, which is why sodium bicarbonate is used.",
+   "whyNot": [
+    "Muscarinic block gives effects such as a fast pulse, dry mouth and confusion.",
+    "",
+    "Alpha-1 block lowers blood pressure on standing.",
+    "Dopamine block gives EPS, tardive dyskinesia and raised prolactin, marked with amoxapine."
+   ]
+  },
+  {
+   "id": "tm-c-tca-how-5",
+   "sec": "tca-how",
+   "kind": "choice",
+   "stem": "A patient on a tricyclic is sleepy, hungrier and gaining weight. Which block best explains this?",
+   "options": [
+    "Muscarinic receptor block",
+    "Histamine H1 receptor block",
+    "Alpha-1 receptor block",
+    "Cardiac sodium channel block"
+   ],
+   "answer": 1,
+   "why": "H1 block gives sleepiness, more appetite and weight gain.",
+   "whyNot": [
+    "Muscarinic block gives dry mouth, constipation, urinary retention and confusion.",
+    "",
+    "Alpha-1 block lowers blood pressure on standing.",
+    "Sodium channel block slows cardiac conduction."
+   ]
+  },
+  {
+   "id": "tm-c-amines-1",
+   "sec": "amines",
+   "kind": "recall",
+   "q": "How is a tertiary amine TCA turned into a secondary amine, and which enzyme mostly does it?",
+   "a": "The liver **removes a methyl group**, mostly with **CYP2C19**"
+  },
+  {
+   "id": "tm-c-amines-2",
+   "sec": "amines",
+   "kind": "recall",
+   "q": "Which active products come from amitriptyline, imipramine and clomipramine?",
+   "a": "**Nortriptyline**, **desipramine** and **desmethylclomipramine**"
+  },
+  {
+   "id": "tm-c-amines-3",
+   "sec": "amines",
+   "kind": "choice",
+   "stem": "Compared with secondary amines, which transmitter do tertiary amine TCAs lean towards?",
+   "options": [
+    "Serotonin",
+    "Noradrenaline",
+    "Dopamine",
+    "Histamine"
+   ],
+   "answer": 0,
+   "why": "Tertiary amines lean towards serotonin and secondary amines towards noradrenaline, as a tendency rather than a law.",
+   "whyNot": [
+    "",
+    "Leaning towards noradrenaline is the tendency of the secondary amines.",
+    "Marked dopamine blockade is a feature of amoxapine, not a tertiary amine leaning.",
+    "H1 block causes sleepiness and weight gain; it is not the reuptake leaning described."
+   ]
+  },
+  {
+   "id": "tm-c-amines-4",
+   "sec": "amines",
+   "kind": "choice",
+   "stem": "Which tricyclic is structurally a tertiary amine but is grouped with the secondary amines?",
+   "options": [
+    "Dosulepin",
+    "Trimipramine",
+    "Doxepin",
+    "Lofepramine"
+   ],
+   "answer": 3,
+   "why": "Much of lofepramine becomes desipramine, so it does not follow the tertiary pattern.",
+   "whyNot": [
+    "Dosulepin is a tertiary amine and behaves like one, close to amitriptyline.",
+    "Trimipramine is a sedating tertiary amine and is grouped as one.",
+    "Doxepin is grouped with the tertiary amines; its active product is nordoxepin.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-amines-5",
+   "sec": "amines",
+   "kind": "choice",
+   "stem": "For fewer anticholinergic effects together with less low blood pressure, which tricyclic does CANMAT name?",
+   "options": [
+    "Imipramine",
+    "Amitriptyline",
+    "Nortriptyline",
+    "Clomipramine"
+   ],
+   "answer": 2,
+   "why": "CANMAT names nortriptyline when both problems matter.",
+   "whyNot": [
+    "Imipramine is a tertiary amine with a high anticholinergic level.",
+    "Amitriptyline is rated high for anticholinergic effects and low blood pressure on standing.",
+    "",
+    "Clomipramine is a very anticholinergic tertiary amine."
+   ]
+  },
+  {
+   "id": "tm-c-mao-1",
+   "sec": "mao",
+   "kind": "recall",
+   "q": "Which monoamines does MAO-A prefer, and which does MAO-B prefer?",
+   "a": "**MAO-A:** serotonin and noradrenaline; **MAO-B:** phenylethylamine (both also handle dopamine and tyramine)"
+  },
+  {
+   "id": "tm-c-mao-2",
+   "sec": "mao",
+   "kind": "recall",
+   "q": "Why does blocking MAO-A in the gut and liver matter for a patient on an MAOI?",
+   "a": "MAO-A normally destroys **tyramine** from food; when blocked, tyramine **reaches the circulation**"
+  },
+  {
+   "id": "tm-c-mao-3",
+   "sec": "mao",
+   "kind": "choice",
+   "stem": "Where is MAO-A found?",
+   "options": [
+    "Brain and platelets",
+    "Brain, gut and liver",
+    "Platelets and kidney",
+    "Liver and platelets"
+   ],
+   "answer": 1,
+   "why": "MAO-A is in the brain, gut and liver, which explains both benefit and dietary danger.",
+   "whyNot": [
+    "Brain and platelets is where MAO-B is found.",
+    "",
+    "Platelets carry MAO-B; MAO-A is found in the brain, gut and liver.",
+    "Platelets carry MAO-B; MAO-A sits in brain, gut and liver."
+   ]
+  },
+  {
+   "id": "tm-c-mao-4",
+   "sec": "mao",
+   "kind": "choice",
+   "stem": "What happens to the selectivity of a drug that prefers one MAO form when it is given at a high dose?",
+   "options": [
+    "It becomes a reversible inhibitor",
+    "It stays on the preferred form",
+    "It switches to the other form",
+    "It comes to block both forms"
+   ],
+   "answer": 3,
+   "why": "The split between the forms is not complete, so high doses block both.",
+   "whyNot": [
+    "Reversibility is a property of the drug, such as moclobemide, not of a high dose.",
+    "The split is not complete, so selectivity is lost at high doses.",
+    "The preferred form stays blocked; the other is blocked as well.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-maoi-types-1",
+   "sec": "maoi-types",
+   "kind": "recall",
+   "q": "How does an irreversible MAOI differ from a reversible one in how its effect ends?",
+   "a": "Irreversible: lasts until the body **builds new enzyme**. Reversible: the drug **lets go**, and tyramine itself can push it off"
+  },
+  {
+   "id": "tm-c-maoi-types-2",
+   "sec": "maoi-types",
+   "kind": "choice",
+   "stem": "At which selegiline patch dose does the label begin to require dietary restriction?",
+   "options": [
+    "3 mg/24 h",
+    "6 mg/24 h",
+    "9 mg/24 h",
+    "15 mg/24 h"
+   ],
+   "answer": 2,
+   "why": "The diet applies from 9 mg/24 h; the 6 mg/24 h patch needs none.",
+   "whyNot": [
+    "The patch doses described start at 6 mg/24 h; 3 mg is a doxepin insomnia tablet strength.",
+    "At 6 mg/24 h the label asks for no special diet.",
+    "",
+    "The maximum patch dose is 12 mg/24 h."
+   ]
+  },
+  {
+   "id": "tm-c-maoi-types-3",
+   "sec": "maoi-types",
+   "kind": "choice",
+   "stem": "Which of these is a reversible inhibitor of MAO-A only?",
+   "options": [
+    "Moclobemide",
+    "Phenelzine",
+    "Isocarboxazid",
+    "Tranylcypromine"
+   ],
+   "answer": 0,
+   "why": "Moclobemide is reversible and selective for MAO-A, with lighter food rules.",
+   "whyNot": [
+    "",
+    "Phenelzine is an irreversible hydrazine that blocks both A and B.",
+    "Isocarboxazid is an irreversible hydrazine that blocks both A and B.",
+    "Tranylcypromine is irreversible and blocks both A and B."
+   ]
+  },
+  {
+   "id": "tm-c-maoi-types-4",
+   "sec": "maoi-types",
+   "kind": "choice",
+   "stem": "A patient stopped phenelzine a few days ago and asks if the diet can end because the tablet has left the body. What is the best reply?",
+   "options": [
+    "Stop the diet after five half-lives of the drug",
+    "Keep it for at least 2 weeks after the last dose",
+    "Stop the diet from the day after the last dose",
+    "The diet was never needed with this medicine"
+   ],
+   "answer": 1,
+   "why": "Enzyme block outlasts the drug, so the rules are treated as lasting at least 2 weeks after the last dose.",
+   "whyNot": [
+    "For an irreversible MAOI the half-life is not the guide; count time since the last dose.",
+    "",
+    "Phenelzine is irreversible, so its block outlasts the tablet. A next-day switch is what generally applies after moclobemide.",
+    "Phenelzine is irreversible and carries full diet and drug rules."
+   ]
+  },
+  {
+   "id": "tm-c-maoi-types-5",
+   "sec": "maoi-types",
+   "kind": "recall",
+   "q": "Why does the transdermal route let low-dose selegiline be used without a special diet?",
+   "a": "The drug is absorbed through the skin and **skips the first pass through gut and liver**"
+  },
+  {
+   "id": "tm-c-families-1",
+   "sec": "families",
+   "kind": "choice",
+   "stem": "In the network meta-analysis of 21 antidepressants, which drug had the best odds of response against placebo?",
+   "options": [
+    "Clomipramine",
+    "Phenelzine",
+    "Nortriptyline",
+    "Amitriptyline"
+   ],
+   "answer": 3,
+   "why": "Amitriptyline had the best odds of response (odds ratio 2.13), though confidence in most comparisons was low or very low.",
+   "whyNot": [
+    "Clomipramine was the drug people dropped out of more often than placebo.",
+    "No MAOI was studied in that analysis.",
+    "Only two tricyclics were studied, amitriptyline and clomipramine.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-families-2",
+   "sec": "families",
+   "kind": "recall",
+   "q": "Give the main limits of the network meta-analysis result favouring amitriptyline.",
+   "a": "Only two TCAs and **no MAOI**; most trials about **8 weeks**; **psychotic and treatment-resistant** depression excluded; confidence for amitriptyline mostly **low or very low**"
+  },
+  {
+   "id": "tm-c-tca-tertiary-1",
+   "sec": "tca-tertiary",
+   "kind": "recall",
+   "q": "Why is doxepin described as two products in one name?",
+   "a": "Antidepressant capsules or liquid, and **3 or 6 mg insomnia tablets** using doses **10 to 100 times lower**"
+  },
+  {
+   "id": "tm-c-tca-tertiary-2",
+   "sec": "tca-tertiary",
+   "kind": "choice",
+   "stem": "What is the UK advice on dosulepin (dothiepin) for new patients?",
+   "options": [
+    "Use first-line when anxiolytic effect is wanted",
+    "Avoid unless a specialist finds no suitable alternative",
+    "Start freely but keep the dose under 75 mg daily",
+    "Reserve for inpatients with a recent overdose"
+   ],
+   "answer": 1,
+   "why": "Dosulepin is very dangerous in overdose, so it should not be started unless a specialist finds no suitable alternative.",
+   "whyNot": [
+    "An anxiolytic effect may favour it only after other antidepressants have failed or are not tolerated.",
+    "",
+    "75 mg a day is the UK adult starting dose, not a limit that removes the restriction.",
+    "It is very dangerous in overdose, so a recent overdose is no reason to choose it."
+   ]
+  },
+  {
+   "id": "tm-c-tca-tertiary-3",
+   "sec": "tca-tertiary",
+   "kind": "choice",
+   "stem": "Which tertiary tricyclic is linked with the most sexual side effects of the group and dose-related seizures?",
+   "options": [
+    "Imipramine",
+    "Trimipramine",
+    "Clomipramine",
+    "Amitriptyline"
+   ],
+   "answer": 2,
+   "why": "Clomipramine stands out for sexual side effects and a seizure risk that rises with dose.",
+   "whyNot": [
+    "Imipramine is the bedwetting drug and is rated high for heart rhythm effects.",
+    "Trimipramine is remembered for marked sedation and the label advice on ECG.",
+    "",
+    "Amitriptyline is rated high for sedation, weight and anticholinergic effects."
+   ]
+  },
+  {
+   "id": "tm-c-tca-tertiary-4",
+   "sec": "tca-tertiary",
+   "kind": "recall",
+   "q": "In which three situations does the trimipramine label ask for an ECG?",
+   "a": "**Heart disease**, **older people** and **high doses**"
+  },
+  {
+   "id": "tm-c-tca-tertiary-5",
+   "sec": "tca-tertiary",
+   "kind": "recall",
+   "q": "Which adverse effects should you expect from the tertiary amine TCAs as a group?",
+   "a": "**Sedation, dry mouth, constipation and low blood pressure**"
+  },
+  {
+   "id": "tm-c-tca-secondary-1",
+   "sec": "tca-secondary",
+   "kind": "recall",
+   "q": "What family history should you ask about before desipramine?",
+   "a": "**Sudden death** in the family"
+  },
+  {
+   "id": "tm-c-tca-secondary-2",
+   "sec": "tca-secondary",
+   "kind": "choice",
+   "stem": "A withdrawn, low-energy patient is on a tricyclic that is activating rather than sedating, with a half-life of about 74 hours or more. Which is it?",
+   "options": [
+    "Desipramine",
+    "Lofepramine",
+    "Nortriptyline",
+    "Protriptyline"
+   ],
+   "answer": 3,
+   "why": "Protriptyline is activating, has a very long half-life, and any increase goes in the morning dose.",
+   "whyNot": [
+    "Desipramine is the least anticholinergic, with a higher death rate in overdose.",
+    "Lofepramine has a half-life of about 5 hours and needs liver vigilance.",
+    "Nortriptyline is the one with a labelled plasma level window.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-tca-secondary-3",
+   "sec": "tca-secondary",
+   "kind": "choice",
+   "stem": "Which secondary amine TCA is the least anticholinergic, yet has a label reporting a higher death rate in overdose than other TCAs?",
+   "options": [
+    "Desipramine",
+    "Lofepramine",
+    "Nortriptyline",
+    "Protriptyline"
+   ],
+   "answer": 0,
+   "why": "Desipramine combines low anticholinergic effects with a higher overdose death rate.",
+   "whyNot": [
+    "",
+    "Lofepramine is rated safer in overdose than other TCAs.",
+    "Nortriptyline has a moderate anticholinergic level and a labelled plasma window.",
+    "Protriptyline is the activating one with a very long half-life."
+   ]
+  },
+  {
+   "id": "tm-c-tca-secondary-4",
+   "sec": "tca-secondary",
+   "kind": "recall",
+   "q": "What should you monitor with lofepramine, especially early on, and how does its overdose safety compare with other TCAs?",
+   "a": "The **liver**, above all in the **first 3 months**; it is **rated safer in overdose** than other TCAs"
+  },
+  {
+   "id": "tm-c-tca-secondary-5",
+   "sec": "tca-secondary",
+   "kind": "recall",
+   "q": "What sets amoxapine apart from other tricyclics, both in usual use and in overdose?",
+   "a": "It **blocks dopamine** (EPS, tardive dyskinesia, NMS); in overdose it causes **seizures more than heart trouble**"
+  },
+  {
+   "id": "tm-c-maoi-1",
+   "sec": "maoi",
+   "kind": "choice",
+   "stem": "Compared with tranylcypromine, what is phenelzine more likely to cause?",
+   "options": [
+    "Insomnia and stimulation",
+    "Delirium on sudden stopping",
+    "Weight gain and drowsiness",
+    "Skin reactions at the site"
+   ],
+   "answer": 2,
+   "why": "Phenelzine gives more weight gain, sexual side effects and drowsiness.",
+   "whyNot": [
+    "Tranylcypromine is the more stimulant-like drug, with insomnia.",
+    "Delirium after sudden stopping is noted for tranylcypromine.",
+    "",
+    "Application-site reactions are the commonest complaint with the selegiline patch."
+   ]
+  },
+  {
+   "id": "tm-c-maoi-2",
+   "sec": "maoi",
+   "kind": "recall",
+   "q": "What can happen if tranylcypromine is stopped suddenly?",
+   "a": "**Delirium**; it should be **tapered**"
+  },
+  {
+   "id": "tm-c-maoi-3",
+   "sec": "maoi",
+   "kind": "choice",
+   "stem": "Which MAOI has a label with a very long list of contraindications, including high blood pressure and a history of headache?",
+   "options": [
+    "Phenelzine",
+    "Moclobemide",
+    "Tranylcypromine",
+    "Isocarboxazid"
+   ],
+   "answer": 3,
+   "why": "The isocarboxazid label carries the very long contraindication list.",
+   "whyNot": [
+    "Phenelzine is remembered for weight gain, sexual effects and drowsiness.",
+    "Moclobemide is the reversible drug with lighter food rules.",
+    "Tranylcypromine is remembered for stimulation, insomnia and its crisis warning.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-maoi-4",
+   "sec": "maoi",
+   "kind": "choice",
+   "stem": "What practical warning applies to the selegiline skin patch?",
+   "options": [
+    "Take it off before any meal",
+    "Do not cut it or heat it",
+    "Change it once each week",
+    "Start at 12 mg in the elderly"
+   ],
+   "answer": 1,
+   "why": "The patch should not be cut or heated.",
+   "whyNot": [
+    "The patch is not tied to meals; taking after meals applies to moclobemide.",
+    "",
+    "It is used as one patch daily.",
+    "From age 65 the maximum is 6 mg/24 h."
+   ]
+  },
+  {
+   "id": "tm-c-maoi-5",
+   "sec": "maoi",
+   "kind": "recall",
+   "q": "When is moclobemide taken in relation to food, and is it sold in the US?",
+   "a": "**After meals**; it is **not sold in the US**"
+  },
+  {
+   "id": "tm-c-levels-1",
+   "sec": "levels",
+   "kind": "choice",
+   "stem": "What is the US label plasma level range for nortriptyline, in ng/mL?",
+   "options": [
+    "70 to 170",
+    "80 to 200",
+    "50 to 150",
+    "100 to 300"
+   ],
+   "answer": 2,
+   "why": "The US label gives 50 to 150 ng/mL.",
+   "whyNot": [
+    "This is the AGNP 2017 range for nortriptyline, not the US label.",
+    "This is the AGNP range for amitriptyline plus nortriptyline.",
+    "",
+    "This is the AGNP range for desipramine."
+   ]
+  },
+  {
+   "id": "tm-c-levels-2",
+   "sec": "levels",
+   "kind": "recall",
+   "q": "When should the blood sample for a TCA level be taken?",
+   "a": "**Just before the next dose**, once the dose has been steady for **4 to 6 half-lives**"
+  },
+  {
+   "id": "tm-c-levels-3",
+   "sec": "levels",
+   "kind": "choice",
+   "stem": "What does CPIC advise for a known CYP2D6 poor metaboliser who might be given a TCA?",
+   "options": [
+    "Avoid if possible, or halve the start dose and check levels",
+    "Use the normal start dose and check the ECG once a year",
+    "Double the starting dose and check levels after one week",
+    "Add a CYP2D6 inhibitor to keep the levels steady"
+   ],
+   "answer": 0,
+   "why": "CPIC advises avoiding TCAs in poor metabolisers where possible, or using half the starting dose with level checks.",
+   "whyNot": [
+    "",
+    "Exposure can be up to about 8 times higher, so the normal dose is not advised.",
+    "Doubling suits neither a poor metaboliser nor the advice, which is to reduce.",
+    "A CYP2D6 inhibitor raises TCA levels further."
+   ]
+  },
+  {
+   "id": "tm-c-levels-4",
+   "sec": "levels",
+   "kind": "choice",
+   "stem": "A patient stable on nortriptyline 100 mg a day is started on fluoxetine, then becomes confused with a fast pulse. What is the first response?",
+   "options": [
+    "Raise the nortriptyline dose and review in a week",
+    "Continue both drugs and add a sleeping tablet",
+    "Wait 4 to 6 half-lives, then measure a level",
+    "Hold the next dose, get an ECG and level, call a senior"
+   ],
+   "answer": 3,
+   "why": "Treat it as urgent: hold the next dose, get an ECG and a level, and call a senior.",
+   "whyNot": [
+    "Fluoxetine blocks CYP2D6, so the level may already be toxic.",
+    "Confusion with a fast pulse suggests toxicity and needs urgent action.",
+    "Treat this as urgent: the ECG and level are needed now.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-levels-5",
+   "sec": "levels",
+   "kind": "recall",
+   "q": "Do TCA blood levels guide the treatment of an overdose?",
+   "a": "**No**, they do not guide overdose treatment"
+  },
+  {
+   "id": "tm-c-boxed-1",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "On which doxepin product does the boxed warning on suicidal thoughts appear?",
+   "options": [
+    "The insomnia tablets",
+    "The capsules and oral liquid",
+    "Neither doxepin product",
+    "Both doxepin products"
+   ],
+   "answer": 1,
+   "why": "The box is on the capsules and oral liquid, which are the antidepressant doses.",
+   "whyNot": [
+    "The box is on the antidepressant doses, not the insomnia tablets.",
+    "",
+    "The capsules and oral liquid carry the box.",
+    "The box is on the capsules and oral liquid, not on both products."
+   ]
+  },
+  {
+   "id": "tm-c-boxed-2",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "For which MAOI does the boxed warning state a contraindication under age 12 because of hypertensive crisis?",
+   "options": [
+    "Oral tranylcypromine",
+    "Oral phenelzine",
+    "Transdermal selegiline",
+    "Oral isocarboxazid"
+   ],
+   "answer": 2,
+   "why": "The selegiline patch box says it is contraindicated under age 12.",
+   "whyNot": [
+    "Its box covers suicidality and hypertensive crisis, and it is not approved for children.",
+    "Phenelzine is not approved for children; its box concerns suicidality.",
+    "",
+    "Isocarboxazid is not approved for children; its box concerns suicidality."
+   ]
+  },
+  {
+   "id": "tm-c-boxed-3",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which of these antidepressants has no boxed warning listed?",
+   "options": [
+    "Moclobemide",
+    "Nortriptyline",
+    "Phenelzine",
+    "Doxepin capsules"
+   ],
+   "answer": 0,
+   "why": "Moclobemide has no boxed warning listed. It still needs watching: suicidal thoughts are listed, especially early in treatment.",
+   "whyNot": [
+    "",
+    "Nortriptyline carries the shared suicidality box.",
+    "Phenelzine carries the shared suicidality box.",
+    "Doxepin capsules and oral liquid, the antidepressant doses, carry the box."
+   ]
+  },
+  {
+   "id": "tm-c-boxed-4",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "Dosulepin and lofepramine have no US box. What does their UK product information still warn about?",
+   "a": "**Suicidal thoughts**, above all **early in treatment** and **under age 25**"
+  },
+  {
+   "id": "tm-c-anticholinergic-1",
+   "sec": "anticholinergic",
+   "kind": "recall",
+   "q": "Which anticholinergic effects of a TCA hit the **eye** and the **bladder**, and who is at risk of each?",
+   "a": "**Eye:** blurred vision and angle-closure glaucoma, with narrow angles or known glaucoma. **Bladder:** slow stream and retention, in men with prostate symptoms."
+  },
+  {
+   "id": "tm-c-anticholinergic-2",
+   "sec": "anticholinergic",
+   "kind": "recall",
+   "q": "A patient on a TCA also takes an antihistamine or a bladder drug. Why does this matter?",
+   "a": "The **anticholinergic load adds up**. High fever has been reported with such mixes."
+  },
+  {
+   "id": "tm-c-anticholinergic-3",
+   "sec": "anticholinergic",
+   "kind": "choice",
+   "stem": "Which problem do the **doxepin** labels list as a contraindication?",
+   "options": [
+    "Urinary retention",
+    "Constipation",
+    "Sinus tachycardia",
+    "Dry mouth"
+   ],
+   "answer": 0,
+   "why": "The doxepin labels list urinary retention as a contraindication.",
+   "whyNot": [
+    "",
+    "Constipation is a common anticholinergic effect on the mouth and gut.",
+    "A fast pulse is an anticholinergic effect that matters in heart disease.",
+    "Dry mouth is a very common complaint, seen in 84% on clomipramine in label trials."
+   ]
+  },
+  {
+   "id": "tm-c-anticholinergic-4",
+   "sec": "anticholinergic",
+   "kind": "choice",
+   "stem": "The 2023 Beers Criteria name doxepin as strongly anticholinergic in older adults above what daily dose?",
+   "options": [
+    "25 mg",
+    "75 mg",
+    "6 mg",
+    "150 mg"
+   ],
+   "answer": 2,
+   "why": "The list names doxepin above 6 mg a day.",
+   "whyNot": [
+    "The list sets the doxepin line much lower than 25 mg a day.",
+    "The list sets the doxepin line much lower than 75 mg a day.",
+    "",
+    "The list sets the doxepin line much lower than 150 mg a day."
+   ]
+  },
+  {
+   "id": "tm-c-heart-1",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "How do tricyclics affect cardiac conduction, the ECG intervals and the pulse?",
+   "a": "They slow the **fast sodium current**: **PR, QRS and QT** lengthen and the pulse goes up."
+  },
+  {
+   "id": "tm-c-heart-2",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "Do MAOIs share the TCA sodium channel effect on the heart? Where does their main heart risk lie?",
+   "a": "**No.** Their main heart risk runs through **blood pressure**, although moclobemide can lengthen the QT interval."
+  },
+  {
+   "id": "tm-c-heart-3",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "For which tricyclic is a family history of sudden death a specific question before starting, with **extreme caution** advised?",
+   "options": [
+    "Amitriptyline",
+    "Desipramine",
+    "Imipramine",
+    "Trimipramine"
+   ],
+   "answer": 1,
+   "why": "A family history of sudden death or conduction disorder calls for extreme caution with desipramine.",
+   "whyNot": [
+    "The amitriptyline label says it is not recommended in the recovery phase after a heart attack.",
+    "",
+    "Imipramine needs an ECG before larger-than-usual doses and at intervals until steady state.",
+    "Trimipramine needs an ECG in heart disease, older people and high doses."
+   ]
+  },
+  {
+   "id": "tm-c-heart-4",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "A patient with **Brugada syndrome** needs an antidepressant. Which tricyclic label specifically says to avoid it in this condition?",
+   "options": [
+    "Protriptyline",
+    "Lofepramine",
+    "Amoxapine",
+    "Nortriptyline"
+   ],
+   "answer": 3,
+   "why": "The nortriptyline label says avoid it; treat the other TCAs with the same caution and ask cardiology.",
+   "whyNot": [
+    "Protriptyline needs pulse, standing blood pressure and ECG checks, with close watch in older adults.",
+    "Lofepramine is among the drugs contraindicated in the recovery phase after a heart attack.",
+    "The amoxapine label says it is not recommended in the recovery phase after a heart attack.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-heart-5",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "According to the guide, when does NICE want an ECG before starting **clomipramine**?",
+   "options": [
+    "Every adult, and children with a known murmur",
+    "Adults from age 50, but no one who is younger",
+    "Every child, and adults at significant heart risk",
+    "No one, since the labels set no routine schedule"
+   ],
+   "answer": 2,
+   "why": "NICE wants an ECG in every child or young person, and in adults at significant heart risk.",
+   "whyNot": [
+    "It is children and young people who all need one; adults need it if at significant heart risk.",
+    "The age 50 threshold comes from one teaching reference, not from NICE.",
+    "",
+    "The labels set no routine schedule, but NICE does ask for an ECG in some groups."
+   ]
+  },
+  {
+   "id": "tm-c-ortho-1",
+   "sec": "ortho",
+   "kind": "recall",
+   "q": "Besides hypertensive crisis, what can MAOIs do to **standing** blood pressure, and which two are rated high for this?",
+   "a": "They **lower** it. **Phenelzine and tranylcypromine** are rated high."
+  },
+  {
+   "id": "tm-c-ortho-2",
+   "sec": "ortho",
+   "kind": "choice",
+   "stem": "Which receptor block causes low blood pressure on standing with tricyclics?",
+   "options": [
+    "Alpha-1",
+    "Dopamine D2",
+    "Muscarinic",
+    "Sodium channel"
+   ],
+   "answer": 0,
+   "why": "With TCAs the cause is alpha-1 block.",
+   "whyNot": [
+    "",
+    "Dopamine blockade by amoxapine causes extrapyramidal effects, tardive dyskinesia and NMS.",
+    "Anticholinergic effects give dry mouth, constipation, retention and a fast pulse.",
+    "Sodium channel block slows cardiac conduction and widens the ECG intervals."
+   ]
+  },
+  {
+   "id": "tm-c-ortho-3",
+   "sec": "ortho",
+   "kind": "choice",
+   "stem": "After a dose increase of an MAOI, when does the standing blood pressure drop tend to be greatest?",
+   "options": [
+    "Within 24 hours",
+    "At 3 to 4 days",
+    "At 6 to 8 weeks",
+    "At 10 to 14 days"
+   ],
+   "answer": 3,
+   "why": "The drop tends to be greatest 10 to 14 days after an increase and eases over 3 to 4 weeks.",
+   "whyNot": [
+    "Within 24 hours is when serotonin syndrome usually appears after a change.",
+    "The drop peaks later than this, well into the second week.",
+    "By then the drop has usually eased, which takes about 3 to 4 weeks.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-ortho-4",
+   "sec": "ortho",
+   "kind": "recall",
+   "q": "What should you look for alongside an antidepressant when a patient has dizziness or falls on standing?",
+   "a": "**Diuretics, other blood pressure tablets, alcohol and dehydration**."
+  },
+  {
+   "id": "tm-c-sedation-weight-1",
+   "sec": "sedation-weight",
+   "kind": "recall",
+   "q": "For which tricyclic does a dose increase go into the **morning** dose rather than to bedtime?",
+   "a": "**Protriptyline**: it is given in divided doses, and any increase goes into the **morning** dose."
+  },
+  {
+   "id": "tm-c-sedation-weight-2",
+   "sec": "sedation-weight",
+   "kind": "choice",
+   "stem": "Which MAOI is rated **high** for both weight gain and sexual side effects?",
+   "options": [
+    "Tranylcypromine",
+    "Phenelzine",
+    "Isocarboxazid",
+    "Moclobemide"
+   ],
+   "answer": 1,
+   "why": "Phenelzine is rated high for weight gain and for sexual side effects.",
+   "whyNot": [
+    "Tranylcypromine is rated low for both weight gain and sexual side effects.",
+    "",
+    "Isocarboxazid is rated low for sedation, weight gain and sexual side effects.",
+    "Moclobemide is rated low for sedation, weight gain and sexual side effects."
+   ]
+  },
+  {
+   "id": "tm-c-sedation-weight-3",
+   "sec": "sedation-weight",
+   "kind": "choice",
+   "stem": "A patient needs a tricyclic that is rated high for sedation. Which of these fits?",
+   "options": [
+    "Trimipramine",
+    "Protriptyline",
+    "Desipramine",
+    "Lofepramine"
+   ],
+   "answer": 0,
+   "why": "Trimipramine is rated high for sedation.",
+   "whyNot": [
+    "",
+    "Protriptyline is rated low for sedation and is given in divided doses.",
+    "Desipramine is rated low for sedation and for weight gain.",
+    "Lofepramine is rated low for sedation and for weight gain."
+   ]
+  },
+  {
+   "id": "tm-c-sedation-weight-4",
+   "sec": "sedation-weight",
+   "kind": "recall",
+   "q": "Which tricyclic had ejaculatory failure in 42% of men in its label trials, against 2% on placebo?",
+   "a": "**Clomipramine**. In the same trials 28% of patients gained 7% or more of body weight, against 4%."
+  },
+  {
+   "id": "tm-c-seizures-1",
+   "sec": "seizures",
+   "kind": "choice",
+   "stem": "Which antidepressant can cause tardive dyskinesia and raise prolactin because it blocks dopamine receptors?",
+   "options": [
+    "Lofepramine",
+    "Clomipramine",
+    "Amoxapine",
+    "Trimipramine"
+   ],
+   "answer": 2,
+   "why": "Amoxapine blocks dopamine receptors, so it can cause EPS, tardive dyskinesia and NMS.",
+   "whyNot": [
+    "Lofepramine can raise liver enzymes, usually in the first 3 months.",
+    "Clomipramine carries label figures for seizure risk that limit the adult dose.",
+    "",
+    "Trimipramine is rated high for sedation and for anticholinergic effects."
+   ]
+  },
+  {
+   "id": "tm-c-seizures-2",
+   "sec": "seizures",
+   "kind": "choice",
+   "stem": "Because of seizure risk, adults on clomipramine stay at or below which daily dose?",
+   "options": [
+    "150 mg",
+    "250 mg",
+    "300 mg",
+    "400 mg"
+   ],
+   "answer": 1,
+   "why": "Seizure risk rises with exposure, so adults stay at or below 250 mg a day.",
+   "whyNot": [
+    "The adult ceiling for clomipramine is higher than 150 mg a day.",
+    "",
+    "The label seizure figures cover doses up to 300 mg, but the adult limit is lower.",
+    "This is well above the doses covered by the label seizure figures."
+   ]
+  },
+  {
+   "id": "tm-c-seizures-3",
+   "sec": "seizures",
+   "kind": "recall",
+   "q": "An older patient on a tricyclic becomes newly confused. Which electrolyte problem should you think of?",
+   "a": "**Hyponatraemia / SIADH**, which is on many of the labels."
+  },
+  {
+   "id": "tm-c-seizures-4",
+   "sec": "seizures",
+   "kind": "recall",
+   "q": "A patient on a tricyclic has a fever and sore throat. What should you order, and why?",
+   "a": "A **white cell count**, to look for **agranulocytosis**, which is rare."
+  },
+  {
+   "id": "tm-c-seizures-5",
+   "sec": "seizures",
+   "kind": "recall",
+   "q": "What should be screened for before starting a tricyclic, because of the risk of a mood switch?",
+   "a": "**Bipolar disorder**, since mania or hypomania can appear."
+  },
+  {
+   "id": "tm-c-tca-overdose-1",
+   "sec": "tca-overdose",
+   "kind": "choice",
+   "stem": "After a tricyclic overdose, what is the standard treatment for a wide QRS or arrhythmia?",
+   "options": [
+    "Amiodarone infusion",
+    "A beta-blocker",
+    "A class 1c drug",
+    "Sodium bicarbonate"
+   ],
+   "answer": 3,
+   "why": "Sodium bicarbonate is the standard treatment for a wide QRS or arrhythmia.",
+   "whyNot": [
+    "Amiodarone is on the list of drugs to avoid in tricyclic overdose.",
+    "Beta-blockers are on the list of drugs to avoid in tricyclic overdose.",
+    "Class 1a and 1c antiarrhythmics are to be avoided in tricyclic overdose.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-tca-overdose-2",
+   "sec": "tca-overdose",
+   "kind": "choice",
+   "stem": "In tricyclic overdose, a QRS over which duration warns of **ventricular arrhythmia** in the original study?",
+   "options": [
+    "100 ms",
+    "120 ms",
+    "160 ms",
+    "200 ms"
+   ],
+   "answer": 2,
+   "why": "Ventricular arrhythmia was seen in 50% of patients with a QRS over 160 ms.",
+   "whyNot": [
+    "A QRS over 100 ms warned of seizures, seen in 33% of such patients.",
+    "120 ms is the seizure cut-off used by one Australian guideline.",
+    "",
+    "The ventricular arrhythmia threshold given is lower than 200 ms."
+   ]
+  },
+  {
+   "id": "tm-c-tca-overdose-3",
+   "sec": "tca-overdose",
+   "kind": "recall",
+   "q": "Which finding in lead **aVR** points to sodium channel block in tricyclic overdose?",
+   "a": "A tall **terminal R wave, over 3 mm**."
+  },
+  {
+   "id": "tm-c-tca-overdose-4",
+   "sec": "tca-overdose",
+   "kind": "choice",
+   "stem": "A patient seems well after a tricyclic overdose. What is the minimum period of heart monitoring?",
+   "options": [
+    "6 hours",
+    "2 hours",
+    "12 hours",
+    "24 hours"
+   ],
+   "answer": 0,
+   "why": "Observe with heart monitoring for at least 6 hours even when well, longer with any sign.",
+   "whyNot": [
+    "",
+    "Toxicity often starts within 1 to 2 hours, but monitoring must run longer.",
+    "This is longer than the stated minimum for a well patient.",
+    "At least 24 hours applies to an irreversible MAOI or a mixed overdose."
+   ]
+  },
+  {
+   "id": "tm-c-tca-overdose-5",
+   "sec": "tca-overdose",
+   "kind": "recall",
+   "q": "Which drug treats seizures in tricyclic overdose, and what is the order of treatment for low blood pressure?",
+   "a": "**Seizures:** a benzodiazepine. **Low blood pressure:** IV fluid first, then a vasopressor."
+  },
+  {
+   "id": "tm-c-maoi-overdose-1",
+   "sec": "maoi-overdose",
+   "kind": "recall",
+   "q": "How does the timing of toxicity differ between TCA and MAOI overdose?",
+   "a": "**TCA** overdose usually shows itself **early**; **MAOI** overdose **late**. Neither is cleared by looking well on arrival."
+  },
+  {
+   "id": "tm-c-maoi-overdose-2",
+   "sec": "maoi-overdose",
+   "kind": "choice",
+   "stem": "Signs of an MAOI overdose usually begin how long after the tablets are taken?",
+   "options": [
+    "1 to 2 hours",
+    "2 to 4 hours",
+    "24 to 48 hours",
+    "6 to 12 hours"
+   ],
+   "answer": 3,
+   "why": "Signs usually begin 6 to 12 hours after ingestion and can take up to 24 hours.",
+   "whyNot": [
+    "Toxicity within 1 to 2 hours is the usual pattern of a tricyclic overdose.",
+    "The delay with MAOIs is longer than this, which is what makes it a trap.",
+    "24 to 48 hours is when the selegiline patch effects peak.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-maoi-overdose-3",
+   "sec": "maoi-overdose",
+   "kind": "choice",
+   "stem": "A well-looking patient has taken an overdose of an **irreversible** MAOI. What observation is needed?",
+   "options": [
+    "At least 6 hours of heart monitoring",
+    "At least 24 hours in a monitored bed",
+    "Discharge after 12 hours without signs",
+    "Review in clinic within the next week"
+   ],
+   "answer": 1,
+   "why": "Observe at least 24 hours in a monitored bed, even if well, and longer with any sign.",
+   "whyNot": [
+    "At least 6 hours of heart monitoring is the minimum after a tricyclic overdose.",
+    "",
+    "Signs can take up to 24 hours to appear, so 12 hours is too short.",
+    "Delayed, sudden worsening means monitored observation is needed at once."
+   ]
+  },
+  {
+   "id": "tm-c-maoi-overdose-4",
+   "sec": "maoi-overdose",
+   "kind": "recall",
+   "q": "In severe MAOI overdose, what can happen to blood pressure after the high readings, and how is it first treated?",
+   "a": "It can **fall** instead of rising. Give **fluids first**; only if that fails, noradrenaline, started cautiously because pressor effects can be exaggerated."
+  },
+  {
+   "id": "tm-c-maoi-overdose-5",
+   "sec": "maoi-overdose",
+   "kind": "recall",
+   "q": "In MAOI overdose with high blood pressure, what kind of drug is preferred, and which class does one toxicology guideline **rule out**?",
+   "a": "**Short-acting** drugs are preferred; **beta-blockers** are ruled out."
+  },
+  {
+   "id": "tm-c-tyramine-1",
+   "sec": "tyramine",
+   "kind": "recall",
+   "q": "Why can a tyramine-rich meal raise blood pressure sharply in a patient on an MAOI?",
+   "a": "Gut and liver **MAO-A** normally removes tyramine. With it blocked, tyramine enters nerve endings through the noradrenaline transporter and **pushes out stored noradrenaline**."
+  },
+  {
+   "id": "tm-c-tyramine-2",
+   "sec": "tyramine",
+   "kind": "choice",
+   "stem": "A patient on phenelzine has a sudden severe headache at the back of the head. What is the first action?",
+   "options": [
+    "Give nifedipine under the tongue",
+    "Offer paracetamol and review later",
+    "Measure the blood pressure",
+    "Start cyproheptadine by mouth"
+   ],
+   "answer": 2,
+   "why": "Measure the blood pressure at once, then stop the MAOI, call for senior help and follow the protocol.",
+   "whyNot": [
+    "Expert guides advise against this because a sudden fall in pressure can do harm.",
+    "This headache can signal a hypertensive crisis, which cannot wait.",
+    "",
+    "Cyproheptadine is an option in hospital for serotonin syndrome."
+   ]
+  },
+  {
+   "id": "tm-c-tyramine-3",
+   "sec": "tyramine",
+   "kind": "choice",
+   "stem": "About how much tyramine can raise blood pressure in a **sensitive** person on an MAOI?",
+   "options": [
+    "1 mg",
+    "10 mg",
+    "100 mg",
+    "1,000 mg"
+   ],
+   "answer": 1,
+   "why": "About 10 mg can raise pressure in a sensitive person; an average patient may need 20 mg or more.",
+   "whyNot": [
+    "The amount quoted for a sensitive person is about ten times this.",
+    "",
+    "The amount quoted for a sensitive person is far lower than 100 mg.",
+    "1,000 mg/kg is the rare level found in some long-aged cheese, not a reaction dose."
+   ]
+  },
+  {
+   "id": "tm-c-tyramine-4",
+   "sec": "tyramine",
+   "kind": "recall",
+   "q": "Why is sublingual nifedipine no longer advised for a tyramine reaction?",
+   "a": "The reaction is **short**, and a **sudden fall in pressure** can do harm."
+  },
+  {
+   "id": "tm-c-tyramine-5",
+   "sec": "tyramine",
+   "kind": "choice",
+   "stem": "Which MAOI can raise blood pressure for a few hours after a dose even without tyramine?",
+   "options": [
+    "Phenelzine",
+    "Moclobemide",
+    "Isocarboxazid",
+    "Tranylcypromine"
+   ],
+   "answer": 3,
+   "why": "Tranylcypromine can raise blood pressure for a few hours after a dose without tyramine.",
+   "whyNot": [
+    "Phenelzine is linked to weight gain, sexual side effects and standing hypotension.",
+    "Moclobemide needs only lighter food rules and can lengthen the QT interval.",
+    "Isocarboxazid is rated low for sedation, weight gain and sexual side effects.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-diet-1",
+   "sec": "diet",
+   "kind": "choice",
+   "stem": "Which cheese can a patient on a classic MAOI still eat?",
+   "options": [
+    "Aged cheddar",
+    "Long-aged gouda",
+    "Ricotta",
+    "Aged parmesan"
+   ],
+   "answer": 2,
+   "why": "Cottage, cream and ricotta cheese are allowed; aged cheese is avoided.",
+   "whyNot": [
+    "Aged cheese is to be avoided, since some is high and you cannot tell by looking.",
+    "Some long-aged cheese is very high in tyramine, so it is avoided.",
+    "",
+    "Aged cheese is on the avoid list for patients on a classic MAOI."
+   ]
+  },
+  {
+   "id": "tm-c-diet-2",
+   "sec": "diet",
+   "kind": "choice",
+   "stem": "At which dose of **selegiline transdermal** is no MAOI diet needed?",
+   "options": [
+    "6 mg/24 h",
+    "9 mg/24 h",
+    "12 mg/24 h",
+    "Any patch dose"
+   ],
+   "answer": 0,
+   "why": "No diet is needed at 6 mg/24 h; it applies at 9 and 12 mg/24 h.",
+   "whyNot": [
+    "",
+    "The diet applies at 9 mg/24 h and for 2 weeks after going down or stopping.",
+    "The diet applies at 12 mg/24 h and for 2 weeks after going down or stopping.",
+    "The patch is diet-free only at its lowest strength."
+   ]
+  },
+  {
+   "id": "tm-c-diet-3",
+   "sec": "diet",
+   "kind": "recall",
+   "q": "For how long must the diet continue after stopping phenelzine or tranylcypromine, and why does it not end with the last tablet?",
+   "a": "**2 weeks**: the enzyme stays blocked after the last dose."
+  },
+  {
+   "id": "tm-c-diet-4",
+   "sec": "diet",
+   "kind": "choice",
+   "stem": "A patient on an MAOI asks about beer. Which kind is singled out as potentially high in tyramine?",
+   "options": [
+    "Bottled pasteurised beer",
+    "Canned commercial beer",
+    "Commercial alcohol-free beer",
+    "Tap or unpasteurised beer"
+   ],
+   "answer": 3,
+   "why": "Tap or unpasteurised beer can be high; some labels ban all beer.",
+   "whyNot": [
+    "Bottled beer is described as low, though some labels still ban all beer.",
+    "Canned beer is described as low, though some labels still ban all beer.",
+    "Reviews do not single it out, although the phenelzine and isocarboxazid labels ban it.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-diet-5",
+   "sec": "diet",
+   "kind": "recall",
+   "q": "A review is more relaxed about a food than the MAOI label. Which should the patient follow?",
+   "a": "**The label and the local diet sheet** decide."
+  },
+  {
+   "id": "tm-c-maoi-drugs-1",
+   "sec": "maoi-drugs",
+   "kind": "choice",
+   "stem": "Which of these drugs carries a risk of **serotonin syndrome**, rather than hypertensive crisis, with an MAOI?",
+   "options": [
+    "Levodopa",
+    "Tramadol",
+    "Bupropion",
+    "Ephedrine"
+   ],
+   "answer": 1,
+   "why": "Tramadol also raises serotonin, so it is kept away from MAOIs.",
+   "whyNot": [
+    "Levodopa raises dopamine and noradrenaline, so the risk is hypertensive crisis.",
+    "",
+    "Bupropion is contraindicated on MAOI labels, with a risk of hypertensive crisis.",
+    "Ephedrine is on the hypertensive crisis list."
+   ]
+  },
+  {
+   "id": "tm-c-maoi-drugs-2",
+   "sec": "maoi-drugs",
+   "kind": "choice",
+   "stem": "A patient on an MAOI wants a cold remedy. Which ingredient risks a **hypertensive crisis**?",
+   "options": [
+    "Pseudoephedrine",
+    "Dextromethorphan",
+    "St John's wort",
+    "Tryptophan"
+   ],
+   "answer": 0,
+   "why": "Pseudoephedrine, ephedrine and phenylephrine can cause a hypertensive crisis.",
+   "whyNot": [
+    "",
+    "Dextromethorphan in cough products carries a serotonin syndrome risk.",
+    "St John's wort is on the serotonin syndrome list.",
+    "Tryptophan is on the serotonin syndrome list."
+   ]
+  },
+  {
+   "id": "tm-c-maoi-drugs-3",
+   "sec": "maoi-drugs",
+   "kind": "recall",
+   "q": "Which two non-psychiatric drugs can cause serotonin syndrome with an MAOI because they **block MAO themselves**?",
+   "a": "**Linezolid** and **IV methylene blue**."
+  },
+  {
+   "id": "tm-c-maoi-drugs-4",
+   "sec": "maoi-drugs",
+   "kind": "recall",
+   "q": "What happens to blood sugar when insulin or diabetes tablets are combined with an MAOI?",
+   "a": "**Low blood sugar**: needs for these drugs may fall."
+  },
+  {
+   "id": "tm-c-maoi-drugs-5",
+   "sec": "maoi-drugs",
+   "kind": "choice",
+   "stem": "Which drug is contraindicated with several MAOIs and also **doubles selegiline exposure**?",
+   "options": [
+    "Bupropion",
+    "Linezolid",
+    "Carbamazepine",
+    "Levodopa"
+   ],
+   "answer": 2,
+   "why": "Carbamazepine is contraindicated with several MAOIs and doubles selegiline exposure.",
+   "whyNot": [
+    "Bupropion is contraindicated on MAOI labels, with a risk of hypertensive crisis.",
+    "Linezolid blocks MAO itself, so it carries a serotonin syndrome risk.",
+    "",
+    "Levodopa raises dopamine and noradrenaline, risking hypertensive crisis."
+   ]
+  },
+  {
+   "id": "tm-c-serotonin-syndrome-1",
+   "sec": "serotonin-syndrome",
+   "kind": "choice",
+   "stem": "Which two tricyclics are the ones to fear for serotonin syndrome with an MAOI?",
+   "options": [
+    "Amitriptyline and doxepin",
+    "Clomipramine and imipramine",
+    "Desipramine and nortriptyline",
+    "Trimipramine and protriptyline"
+   ],
+   "answer": 1,
+   "why": "Among tricyclics, clomipramine and imipramine are the ones to fear. Several MAOI labels still contraindicate the other TCAs too, so do not combine them without specialist advice.",
+   "whyNot": [
+    "These are rated high for sedation and anticholinergic effects.",
+    "",
+    "Desipramine is low in anticholinergic effects; nortriptyline carries a Brugada warning.",
+    "These are rated high for QTc; they differ sharply in sedation."
+   ]
+  },
+  {
+   "id": "tm-c-serotonin-syndrome-2",
+   "sec": "serotonin-syndrome",
+   "kind": "choice",
+   "stem": "A patient on a serotonergic drug has one finding. Which one meets the Hunter criteria **on its own**?",
+   "options": [
+    "Inducible clonus",
+    "Brisk reflexes",
+    "Ocular clonus",
+    "Spontaneous clonus"
+   ],
+   "answer": 3,
+   "why": "Clonus that comes by itself is enough with a serotonergic drug.",
+   "whyNot": [
+    "Inducible clonus counts when agitation or sweating is also present.",
+    "Brisk reflexes count when they come with tremor.",
+    "Rolling eye clonus counts when agitation or sweating is also present.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-serotonin-syndrome-3",
+   "sec": "serotonin-syndrome",
+   "kind": "recall",
+   "q": "Which features separate serotonin syndrome from NMS?",
+   "a": "**Serotonin syndrome:** clonus and brisk reflexes, fast onset. **NMS:** slow onset with lead-pipe rigidity on a dopamine blocker."
+  },
+  {
+   "id": "tm-c-serotonin-syndrome-4",
+   "sec": "serotonin-syndrome",
+   "kind": "recall",
+   "q": "Is fever medicine useful in serotonin syndrome? How is the temperature managed, and what calms the patient?",
+   "a": "**No.** Use **active cooling**, and calm with a **benzodiazepine**."
+  },
+  {
+   "id": "tm-c-serotonin-syndrome-5",
+   "sec": "serotonin-syndrome",
+   "kind": "choice",
+   "stem": "After which drugs can serotonin syndrome last **days or longer**?",
+   "options": [
+    "Moclobemide or another reversible MAOI",
+    "Dextromethorphan in a cough syrup",
+    "An irreversible MAOI or fluoxetine",
+    "Tryptophan or another food supplement"
+   ],
+   "answer": 2,
+   "why": "Mild cases often clear in a day, but after an irreversible MAOI or fluoxetine it can last days or longer.",
+   "whyNot": [
+    "Moclobemide can cause it, but the long course is tied to irreversible block and fluoxetine.",
+    "It is a serotonergic risk, but it is not named as causing a long course.",
+    "",
+    "Tryptophan is a serotonergic risk, but is not named as causing a long course."
+   ]
+  },
+  {
+   "id": "tm-c-maoi-ae-1",
+   "sec": "maoi-ae",
+   "kind": "recall",
+   "q": "A patient on phenelzine reports tingling, numb feet. What should you think of, and why this drug?",
+   "a": "**Low vitamin B6**: phenelzine is a **hydrazine**, and levels fell in a small study. Check B6 before blaming anxiety."
+  },
+  {
+   "id": "tm-c-maoi-ae-2",
+   "sec": "maoi-ae",
+   "kind": "recall",
+   "q": "How do liver checks differ between phenelzine, isocarboxazid and tranylcypromine?",
+   "a": "Isocarboxazid and tranylcypromine: **test from time to time**. Phenelzine: **test if symptoms appear**."
+  },
+  {
+   "id": "tm-c-maoi-ae-3",
+   "sec": "maoi-ae",
+   "kind": "choice",
+   "stem": "Which MAOI is most linked with insomnia and activation because it behaves partly like a stimulant?",
+   "options": [
+    "Phenelzine",
+    "Isocarboxazid",
+    "Tranylcypromine",
+    "Moclobemide"
+   ],
+   "answer": 2,
+   "why": "Tranylcypromine behaves partly like a stimulant; an earlier last dose may help.",
+   "whyNot": [
+    "Phenelzine is the one most linked with daytime drowsiness and weight gain.",
+    "Isocarboxazid is a hydrazine for which oedema has been reported.",
+    "",
+    "Moclobemide looks weight neutral and has very low rates of sexual side effects."
+   ]
+  },
+  {
+   "id": "tm-c-maoi-ae-4",
+   "sec": "maoi-ae",
+   "kind": "choice",
+   "stem": "Which MAOI is most associated with weight gain, sexual side effects and oedema?",
+   "options": [
+    "Moclobemide",
+    "Phenelzine",
+    "Tranylcypromine",
+    "Selegiline patch"
+   ],
+   "answer": 1,
+   "why": "Phenelzine heads the list for weight gain, sexual side effects and oedema.",
+   "whyNot": [
+    "Moclobemide looks weight neutral and has very low rates of sexual side effects.",
+    "",
+    "Tranylcypromine is the one most linked with insomnia and activation.",
+    "The selegiline patch is the one noted for skin reactions at the site."
+   ]
+  },
+  {
+   "id": "tm-c-place-1",
+   "sec": "place",
+   "kind": "recall",
+   "q": "Where does CANMAT 2023 place TCAs and irreversible MAOIs, and why were they moved down?",
+   "a": "TCAs **second line**, irreversible MAOIs **third line**: side effects, safety and, for MAOIs, food and drug rules. Both work."
+  },
+  {
+   "id": "tm-c-place-2",
+   "sec": "place",
+   "kind": "recall",
+   "q": "What does an international MAOI expert group advise about when to use an MAOI?",
+   "a": "Earlier: **after two failed antidepressants and before ECT**."
+  },
+  {
+   "id": "tm-c-place-3",
+   "sec": "place",
+   "kind": "choice",
+   "stem": "In outpatient trials of atypical depression, which drug group did better than TCAs?",
+   "options": [
+    "SSRIs, led by fluoxetine",
+    "SNRIs, led by duloxetine",
+    "Lithium, given on its own",
+    "MAOIs, led by phenelzine"
+   ],
+   "answer": 3,
+   "why": "MAOIs, led by phenelzine, did better than TCAs in outpatient trials of atypical depression.",
+   "whyNot": [
+    "The trial finding for atypical depression names MAOIs, not SSRIs, as doing better than TCAs.",
+    "The trial finding for atypical depression names MAOIs, not SNRIs, as doing better than TCAs.",
+    "The trial finding for atypical depression names MAOIs, not lithium, as doing better than TCAs.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-place-4",
+   "sec": "place",
+   "kind": "choice",
+   "stem": "In a 1995 meta-analysis of depressed inpatients, how did phenelzine and isocarboxazid compare with TCAs?",
+   "options": [
+    "They did worse than TCAs",
+    "They did better than TCAs",
+    "They did the same as TCAs",
+    "They worked faster than TCAs"
+   ],
+   "answer": 0,
+   "why": "In inpatients, phenelzine and isocarboxazid did worse than TCAs.",
+   "whyNot": [
+    "",
+    "MAOIs did better than TCAs in outpatient trials of atypical depression.",
+    "Both groups work, but the inpatient meta-analysis did not find them equal.",
+    "Some MAOIs can in fact be slow, with phenelzine needing weeks at a full dose."
+   ]
+  },
+  {
+   "id": "tm-c-before-1",
+   "sec": "before",
+   "kind": "recall",
+   "q": "When should you get an ECG before starting a TCA?",
+   "a": "**From age 50**, or earlier if the heart or the drug calls for it."
+  },
+  {
+   "id": "tm-c-before-2",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Which condition is listed as a contraindication to an MAOI?",
+   "options": [
+    "Thyroid disease",
+    "Prostate symptoms",
+    "Phaeochromocytoma",
+    "Previous seizures"
+   ],
+   "answer": 2,
+   "why": "Phaeochromocytoma is a contraindication to an MAOI.",
+   "whyNot": [
+    "Thyroid disease is something to ask about before starting, not the named contraindication.",
+    "Prostate symptoms are asked about with the eyes and bladder questions.",
+    "",
+    "Seizures are part of the history to take before starting these drugs."
+   ]
+  },
+  {
+   "id": "tm-c-before-3",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Which set of bedside measurements does the guide list before the first dose?",
+   "options": [
+    "Temperature, plus oxygen saturation",
+    "Pulse, plus lying and standing pressure",
+    "Weight, plus waist circumference",
+    "Seated pressure, plus blood glucose"
+   ],
+   "answer": 1,
+   "why": "Measure pulse and blood pressure lying and standing, with an ECG before a TCA where indicated.",
+   "whyNot": [
+    "These are not the measurements listed; the concern is pulse and postural pressure.",
+    "",
+    "Weight gain is a side effect of phenelzine, but these are not the listed measures.",
+    "Pressure is taken lying and standing, not just sitting."
+   ]
+  },
+  {
+   "id": "tm-c-before-4",
+   "sec": "before",
+   "kind": "recall",
+   "q": "What should you ask about previous antidepressants before starting a TCA or MAOI?",
+   "a": "**What was stopped and when**, especially an MAOI, an SSRI or **fluoxetine**."
+  },
+  {
+   "id": "tm-c-start-tca-1",
+   "sec": "start-tca",
+   "kind": "recall",
+   "q": "Which changes on a TCA raise the question of too high a dose?",
+   "a": "A **longer PR, QRS or QT**, new drowsiness, or a **drop in pressure on standing**."
+  },
+  {
+   "id": "tm-c-start-tca-2",
+   "sec": "start-tca",
+   "kind": "recall",
+   "q": "When is a TCA blood level worth checking?",
+   "a": "When the **dose is high**, the response is poor, or a **CYP2D6 inhibitor** is on board."
+  },
+  {
+   "id": "tm-c-start-tca-3",
+   "sec": "start-tca",
+   "kind": "choice",
+   "stem": "There is no early improvement on a tricyclic by 4 weeks. What does the guide say to do next?",
+   "options": [
+    "Add an irreversible MAOI at once",
+    "Stop the tricyclic the same day",
+    "Continue unchanged for 6 months",
+    "Check adherence, dose and level"
+   ],
+   "answer": 3,
+   "why": "With no early improvement by 4 weeks, check adherence, dose and level, and review the plan.",
+   "whyNot": [
+    "A TCA with an MAOI is contraindicated.",
+    "After long use a TCA is tapered, since a sudden stop causes withdrawal.",
+    "CANMAT looks for early improvement by 2 to 4 weeks, so waiting is not advised.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-start-tca-4",
+   "sec": "start-tca",
+   "kind": "choice",
+   "stem": "What early change does CANMAT look for by 2 to 4 weeks of treatment?",
+   "options": [
+    "At least 20% improvement",
+    "At least 50% improvement",
+    "Full remission of symptoms",
+    "Better sleep and sedation"
+   ],
+   "answer": 0,
+   "why": "CANMAT looks for an early improvement of at least 20% by 2 to 4 weeks.",
+   "whyNot": [
+    "",
+    "The early marker is a smaller change than this; remission is the final goal.",
+    "Remission is the goal of treatment, not the early marker at 2 to 4 weeks.",
+    "Sedation can come before any benefit, so it is not the marker."
+   ]
+  },
+  {
+   "id": "tm-c-start-tca-5",
+   "sec": "start-tca",
+   "kind": "choice",
+   "stem": "For which patients does NICE want a review after 1 week?",
+   "options": [
+    "Ages over 65, or kidney disease",
+    "Anyone on a CYP2D6 inhibitor",
+    "Ages 18 to 25, or higher risk",
+    "Anyone taking protriptyline"
+   ],
+   "answer": 2,
+   "why": "NICE wants a review after 1 week for people aged 18 to 25 or at higher risk.",
+   "whyNot": [
+    "In older people the advice here is to start lower still.",
+    "A CYP2D6 inhibitor is a reason to check a TCA level.",
+    "",
+    "Protriptyline is noted for being given in divided doses."
+   ]
+  },
+  {
+   "id": "tm-c-other-uses-1",
+   "sec": "other-uses",
+   "kind": "choice",
+   "stem": "For which pain condition is amitriptyline NOT a NICE first choice, despite being one for neuropathic pain?",
+   "options": [
+    "Painful diabetic neuropathy",
+    "Trigeminal neuralgia",
+    "Postherpetic neuralgia",
+    "Phantom limb pain"
+   ],
+   "answer": 1,
+   "why": "NICE lists amitriptyline as a first choice for neuropathic pain, but not for trigeminal neuralgia.",
+   "whyNot": [
+    "This is a neuropathic pain, and the named exception is a different condition.",
+    "",
+    "This is a neuropathic pain, and the named exception is a different condition.",
+    "This is a neuropathic pain, and the named exception is a different condition."
+   ]
+  },
+  {
+   "id": "tm-c-other-uses-2",
+   "sec": "other-uses",
+   "kind": "choice",
+   "stem": "Under NICE guidance, when is clomipramine used for OCD in adults?",
+   "options": [
+    "As the first drug before any SSRI",
+    "After two SSRIs and ECT have failed",
+    "Just for those under 18 years old",
+    "After at least one SSRI has failed"
+   ],
+   "answer": 3,
+   "why": "Clomipramine follows at least one SSRI that failed or was not tolerated.",
+   "whyNot": [
+    "An SSRI comes first for adults with OCD.",
+    "The bar is lower: a single failed or poorly tolerated SSRI is enough.",
+    "The guidance quoted here is for adults.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-other-uses-3",
+   "sec": "other-uses",
+   "kind": "choice",
+   "stem": "What is the place of a tricyclic for bedwetting under NICE guidance?",
+   "options": [
+    "Imipramine, once other options fail",
+    "Amitriptyline, as the first choice",
+    "Clomipramine, after one SSRI fails",
+    "Doxepin, in a low dose at bedtime"
+   ],
+   "answer": 0,
+   "why": "A tricyclic is never first line; imipramine is used only after all other treatments have failed and after specialist assessment.",
+   "whyNot": [
+    "",
+    "Amitriptyline is a first choice for neuropathic pain, not bedwetting.",
+    "That is the NICE route for clomipramine in adults with OCD.",
+    "Low-dose doxepin has a weak suggestion for trouble staying asleep."
+   ]
+  },
+  {
+   "id": "tm-c-other-uses-4",
+   "sec": "other-uses",
+   "kind": "recall",
+   "q": "Which TCA and dose does the American sleep medicine guideline weakly suggest, and for which kind of insomnia?",
+   "a": "**Doxepin 3 or 6 mg**, for trouble **staying asleep**."
+  },
+  {
+   "id": "tm-c-washouts-1",
+   "sec": "washouts",
+   "kind": "recall",
+   "q": "How long a gap is needed from fluoxetine to a TCA or an irreversible MAOI?",
+   "a": "At least **5 weeks** by the cautious label figure, because fluoxetine and its metabolite last for weeks."
+  },
+  {
+   "id": "tm-c-washouts-2",
+   "sec": "washouts",
+   "kind": "choice",
+   "stem": "By NHS advice, what gap is needed between an irreversible MAOI and clomipramine or imipramine?",
+   "options": [
+    "7 days",
+    "21 days",
+    "14 days",
+    "5 weeks"
+   ],
+   "answer": 1,
+   "why": "NHS advice is 21 days for clomipramine or imipramine, longer than the usual 14.",
+   "whyNot": [
+    "Seven days is the NHS gap from a TCA to moclobemide.",
+    "",
+    "This is the usual TCA gap, but these two drugs are the exception.",
+    "Five weeks is the minimum gap after fluoxetine."
+   ]
+  },
+  {
+   "id": "tm-c-washouts-3",
+   "sec": "washouts",
+   "kind": "choice",
+   "stem": "A patient stops moclobemide to start a TCA. When can the TCA generally begin?",
+   "options": [
+    "After 7 days",
+    "After 14 days",
+    "The next day",
+    "After 5 weeks"
+   ],
+   "answer": 2,
+   "why": "Moclobemide is reversible, so a TCA or another antidepressant can generally start the next day.",
+   "whyNot": [
+    "Seven days is the NHS gap in the other direction, from a TCA to moclobemide.",
+    "Fourteen days applies after an irreversible MAOI.",
+    "",
+    "Five weeks applies after fluoxetine before a TCA or irreversible MAOI."
+   ]
+  },
+  {
+   "id": "tm-c-washouts-4",
+   "sec": "washouts",
+   "kind": "choice",
+   "stem": "A label and local NHS advice give different washout gaps. What does the guide advise?",
+   "options": [
+    "Use the longer gap",
+    "Use the shorter gap",
+    "Follow the label gap",
+    "Take the middle value"
+   ],
+   "answer": 0,
+   "why": "When a label and local advice differ, use the longer gap.",
+   "whyNot": [
+    "",
+    "Some MAOI labels print short figures that should not be relied on.",
+    "Some labels print less than NHS advice, so the label is not enough alone.",
+    "The advice is not to average the two figures."
+   ]
+  },
+  {
+   "id": "tm-c-washouts-5",
+   "sec": "washouts",
+   "kind": "recall",
+   "q": "Is cross-tapering into or out of an MAOI acceptable?",
+   "a": "**No.** NHS advice makes one exception: moving from an MAOI to **agomelatine**."
+  },
+  {
+   "id": "tm-c-interactions-1",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "Which painkiller must not be combined with any MAOI because of serotonin syndrome?",
+   "options": [
+    "Morphine",
+    "Paracetamol",
+    "Ibuprofen",
+    "Pethidine"
+   ],
+   "answer": 3,
+   "why": "Pethidine (meperidine) with any MAOI risks serotonin syndrome.",
+   "whyNot": [
+    "Morphine is usually preferred with care, at a reduced starting dose.",
+    "Paracetamol is not one of the opioids to avoid on an MAOI.",
+    "Ibuprofen is not one of the opioids to avoid on an MAOI.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-interactions-2",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "Why is TCA plus fluoxetine or paroxetine a double problem?",
+   "a": "The **TCA level rises** (CYP2D6 inhibition), and **serotonin effects add up**."
+  },
+  {
+   "id": "tm-c-interactions-3",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "Fluvoxamine raises clomipramine levels. Through which enzyme?",
+   "options": [
+    "CYP2D6",
+    "CYP1A2",
+    "CYP2E1",
+    "CYP2C9"
+   ],
+   "answer": 1,
+   "why": "Fluvoxamine raises clomipramine levels through CYP1A2.",
+   "whyNot": [
+    "CYP2D6 is the route for fluoxetine, paroxetine and quinidine raising TCA levels.",
+    "",
+    "The interaction of fluvoxamine with clomipramine is through CYP1A2, not CYP2E1.",
+    "The interaction of fluvoxamine with clomipramine is through CYP1A2, not CYP2C9."
+   ]
+  },
+  {
+   "id": "tm-c-interactions-4",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "Which drug is contraindicated with the selegiline patch because it doubles selegiline exposure?",
+   "options": [
+    "Cimetidine",
+    "Quinidine",
+    "Carbamazepine",
+    "Clonidine"
+   ],
+   "answer": 2,
+   "why": "The selegiline patch with carbamazepine is contraindicated, as selegiline exposure doubles.",
+   "whyNot": [
+    "Cimetidine roughly doubles doxepin exposure and slows moclobemide clearance.",
+    "Quinidine is a CYP2D6 inhibitor that raises TCA levels.",
+    "",
+    "Clomipramine or imipramine block the blood pressure effect of clonidine."
+   ]
+  },
+  {
+   "id": "tm-c-interactions-5",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "Which metabolic risk arises when phenelzine, tranylcypromine or isocarboxazid is given with insulin or diabetes tablets?",
+   "a": "**Low blood sugar**; diabetes doses may need to come down."
+  },
+  {
+   "id": "tm-c-surgery-1",
+   "sec": "surgery",
+   "kind": "choice",
+   "stem": "A patient on an MAOI is hypotensive in theatre. Which pressor approach is usually preferred?",
+   "options": [
+    "Direct agents, in small steps",
+    "Indirect agents, such as ephedrine",
+    "Indirect agents, like metaraminol",
+    "Withholding pressor drugs entirely"
+   ],
+   "answer": 0,
+   "why": "Direct pressors such as noradrenaline or phenylephrine, in small steps, are preferred.",
+   "whyNot": [
+    "",
+    "Ephedrine is an indirect pressor, which is to be avoided.",
+    "Metaraminol is listed with the indirect pressors to avoid.",
+    "Pressors can be used with care if the right type is chosen."
+   ]
+  },
+  {
+   "id": "tm-c-surgery-2",
+   "sec": "surgery",
+   "kind": "choice",
+   "stem": "Which opioid is usually preferred, at a reduced starting dose, for a patient on an MAOI?",
+   "options": [
+    "Tramadol",
+    "Methadone",
+    "Tapentadol",
+    "Morphine"
+   ],
+   "answer": 3,
+   "why": "Morphine at a reduced starting dose is usually preferred, with care.",
+   "whyNot": [
+    "Tramadol is on the list of opioids to avoid.",
+    "Methadone is on the list of opioids to avoid.",
+    "Tapentadol is on the list of opioids to avoid.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-surgery-3",
+   "sec": "surgery",
+   "kind": "choice",
+   "stem": "On an MAOI, which of these is on the anaesthetist's list of drugs to avoid?",
+   "options": [
+    "Morphine",
+    "Ketamine",
+    "Phenylephrine",
+    "Noradrenaline"
+   ],
+   "answer": 1,
+   "why": "Ketamine is listed to avoid, along with cocaine, methylene blue and pancuronium.",
+   "whyNot": [
+    "Morphine is usually preferred with care, at a reduced starting dose.",
+    "",
+    "Phenylephrine is a direct pressor, usually preferred in small steps.",
+    "Noradrenaline is a direct pressor, usually preferred in small steps."
+   ]
+  },
+  {
+   "id": "tm-c-surgery-4",
+   "sec": "surgery",
+   "kind": "recall",
+   "q": "What does the anaesthetist need to know about a patient's MAOI?",
+   "a": "The **drug, dose and time of last dose**, including any irreversible MAOI taken in the **past 2 weeks**."
+  },
+  {
+   "id": "tm-c-special-1",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Which pair of MAOIs is contraindicated with past liver disease or abnormal liver tests?",
+   "options": [
+    "Tranylcypromine and moclobemide",
+    "Moclobemide and selegiline patch",
+    "Phenelzine and isocarboxazid",
+    "Tranylcypromine and selegiline"
+   ],
+   "answer": 2,
+   "why": "Both hydrazines, phenelzine and isocarboxazid, are contraindicated in liver disease.",
+   "whyNot": [
+    "Tranylcypromine needs watching and moclobemide a lower dose in severe disease.",
+    "Severe disease lowers the moclobemide dose; the patch needs no change if mild or moderate.",
+    "",
+    "Tranylcypromine carries caution, with watching for liver injury."
+   ]
+  },
+  {
+   "id": "tm-c-special-2",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Which TCA does the Beers Criteria accept in older adults at up to 6 mg a day?",
+   "options": [
+    "Doxepin",
+    "Imipramine",
+    "Amitriptyline",
+    "Trimipramine"
+   ],
+   "answer": 0,
+   "why": "The Beers Criteria say avoid for most TCAs but accept doxepin up to 6 mg a day.",
+   "whyNot": [
+    "",
+    "Imipramine in older adults is started at 30 to 40 mg, and most TCAs are to be avoided.",
+    "Amitriptyline falls among the TCAs the criteria say to avoid.",
+    "Trimipramine falls among the TCAs the criteria say to avoid."
+   ]
+  },
+  {
+   "id": "tm-c-special-3",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Which TCAs does the NHS specialist service prefer in breastfeeding a healthy, full-term baby?",
+   "options": [
+    "Doxepin or clomipramine",
+    "Imipramine or nortriptyline",
+    "Amoxapine or trimipramine",
+    "Lofepramine or dosulepin"
+   ],
+   "answer": 1,
+   "why": "Imipramine or nortriptyline are preferred, watching the baby for drowsiness and poor feeding.",
+   "whyNot": [
+    "The doxepin capsule label advises against breastfeeding.",
+    "",
+    "Both are noted as harmful in animals in the pregnancy data.",
+    "In pregnancy both are for compelling reasons only."
+   ]
+  },
+  {
+   "id": "tm-c-special-4",
+   "sec": "special",
+   "kind": "recall",
+   "q": "Which TCA has reports of sudden death in children, and what does its label say?",
+   "a": "**Desipramine**; its label does **not recommend it in children**."
+  },
+  {
+   "id": "tm-c-special-5",
+   "sec": "special",
+   "kind": "recall",
+   "q": "What should you weigh before giving a TCA alongside ECT?",
+   "a": "It may **lower the seizure threshold** and add **heart risk**, so it is best avoided with ECT in **older people and heart disease**."
+  },
+  {
+   "id": "tm-c-stopping-1",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "What causes withdrawal symptoms when a TCA is stopped suddenly after months of use?",
+   "a": "**Cholinergic rebound**: after long muscarinic block the body is over-responsive to acetylcholine."
+  },
+  {
+   "id": "tm-c-stopping-2",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "How can you tell antidepressant withdrawal from relapse?",
+   "a": "Withdrawal **starts early**, is **mostly bodily** (dizziness, nausea, odd sensations) and **passes**."
+  },
+  {
+   "id": "tm-c-stopping-3",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "Which MAOI can cause delirium within 1 to 3 days of a sudden stop, even after low doses?",
+   "options": [
+    "Phenelzine",
+    "Moclobemide",
+    "Isocarboxazid",
+    "Tranylcypromine"
+   ],
+   "answer": 3,
+   "why": "Stopping tranylcypromine suddenly can cause delirium in 1 to 3 days, sometimes lasting weeks.",
+   "whyNot": [
+    "Phenelzine withdrawal brings nightmares and agitation, rarely psychosis or seizures.",
+    "The delirium warning on sudden stopping belongs to tranylcypromine, not moclobemide.",
+    "The delirium warning on sudden stopping belongs to tranylcypromine, not isocarboxazid.",
+    ""
+   ]
+  },
+  {
+   "id": "tm-c-stopping-4",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "Withdrawal symptoms become severe during a TCA taper. What usually settles them?",
+   "options": [
+    "Stop the drug at once",
+    "Return to the last dose",
+    "Start an MAOI instead",
+    "Halve the dose again"
+   ],
+   "answer": 1,
+   "why": "Going back to the last dose usually settles severe symptoms; then taper more slowly.",
+   "whyNot": [
+    "A sudden stop is what brings on cholinergic rebound.",
+    "",
+    "An MAOI with a TCA is contraindicated, and a washout is needed.",
+    "Smaller cuts, not bigger ones, are advised as the dose gets low."
+   ]
+  },
+  {
+   "id": "tm-c-stopping-5",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "How long after remission does CANMAT advise continuing treatment when recurrence risk is not high?",
+   "options": [
+    "1 to 3 months",
+    "2 years or more",
+    "6 to 12 months",
+    "Lifelong treatment"
+   ],
+   "answer": 2,
+   "why": "CANMAT advises 6 to 12 months after remission, and 2 years or more with high risk.",
+   "whyNot": [
+    "This is shorter than both the CANMAT and NICE minimums.",
+    "Two years or more is for a high risk of recurrence.",
+    "",
+    "Length depends on risk; lifelong treatment is not the standard advice here."
+   ]
+  },
+  {
+   "id": "tm-c-cases-1",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A drowsy woman has taken amitriptyline and has a QRS of 130 ms. Which drug treatment fits the wide QRS?",
+   "options": [
+    "Sodium bicarbonate",
+    "A class 1c antiarrhythmic",
+    "A beta-blocker by vein",
+    "Amiodarone by infusion"
+   ],
+   "answer": 0,
+   "why": "Sodium bicarbonate is the standard treatment for a wide QRS or arrhythmia in tricyclic overdose, by protocol and with senior help.",
+   "whyNot": [
+    "",
+    "Class 1a and 1c antiarrhythmics are to be avoided in tricyclic overdose.",
+    "Beta-blockers are to be avoided in tricyclic overdose.",
+    "Amiodarone is to be avoided in tricyclic overdose."
+   ]
+  },
+  {
+   "id": "tm-c-cases-2",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A man took all his tranylcypromine 3 hours ago and looks well. What is the right plan?",
+   "options": [
+    "Send him home if vital signs hold",
+    "Monitor him and call poison centre",
+    "Watch for one hour, then discharge",
+    "Book a clinic review for next week"
+   ],
+   "answer": 1,
+   "why": "MAOI overdose is delayed, often 6 to 12 hours and up to 24, so he needs monitored observation.",
+   "whyNot": [
+    "Normal vital signs early on do not exclude a serious MAOI overdose.",
+    "",
+    "Toxicity can be delayed up to 24 hours.",
+    "He needs monitored observation now, however well he looks."
+   ]
+  },
+  {
+   "id": "tm-c-cases-3",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A woman on phenelzine has an occipital headache an hour after cheese and wine. What should happen?",
+   "options": [
+    "Give her own nifedipine capsule now",
+    "Offer paracetamol and review tomorrow",
+    "Check pressure and get emergency care",
+    "Continue phenelzine and recheck later"
+   ],
+   "answer": 2,
+   "why": "This is a tyramine reaction: measure blood pressure, send for emergency care, stop phenelzine and avoid nifedipine.",
+   "whyNot": [
+    "The case says she must not take the old nifedipine.",
+    "A pounding headache after tyramine may be a hypertensive crisis.",
+    "",
+    "The case says to stop the phenelzine."
+   ]
+  },
+  {
+   "id": "tm-c-cases-4",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A woman on a selegiline 6 mg/24 h patch wants a cough syrup with dextromethorphan. What is correct?",
+   "options": [
+    "Yes, since this dose needs no diet",
+    "Yes, if she follows the diet too",
+    "Yes, if the patch stays at 6 mg",
+    "No, it is contraindicated"
+   ],
+   "answer": 3,
+   "why": "The diet and drug rules are separate: no diet at 6 mg/24 h, but dextromethorphan is still contraindicated.",
+   "whyNot": [
+    "The low dose removes the diet, not the drug rules.",
+    "A diet does nothing to prevent a drug interaction.",
+    "The combination is not allowed at any dose given here.",
+    ""
+   ]
+  }
+ ]
+}

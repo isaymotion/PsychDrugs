@@ -17,6 +17,7 @@ with sync_playwright() as p:
     pg.goto(U+'#/learn/class/'+ID); pg.wait_for_timeout(300); ok(pg.locator('main a[href$="/cards"]').count()==1,'class page links to the cards')
     pg.goto(U+'#/learn/class/'+ID+'/guide'); pg.wait_for_timeout(500); n=pg.locator('.gcards a').count(); ok(n>=1,f'guide sections link to cards ({n})')
     href=pg.locator('.gcards a').first.get_attribute('href'); pg.locator('.gcards a').first.click(); pg.wait_for_timeout(300); ok(pg.url.endswith(href),'guide link opens the section deck'); pg.screenshot(path=OUT+'/section.png')
+    sec=href.split('/')[-1]; exp=pg.evaluate("([c,s])=>{const a=window.PD_CARDS.decks[c].cards.filter(x=>x.sec===s);return [a.filter(x=>x.kind==='choice').length,a.filter(x=>x.kind==='recall').length]}",[ID,sec])  # the first section's own counts, not a fixed 3 + 2
     pg.click('[data-act=cards]'); pg.wait_for_timeout(300); seen={'q':0,'card':0}; shots={}
     for i in range(12):
         if '/learn/results' in pg.url: break
@@ -33,10 +34,10 @@ with sync_playwright() as p:
             if 'shown' not in shots: pg.screenshot(path=OUT+'/choice_shown.png',full_page=True); shots['shown']=1
             pg.click('[data-act=next]')
         pg.wait_for_timeout(120)
-    ok(seen['q']==3 and seen['card']==2,f'section deck = 3 choice + 2 recall {seen}'); ok('/learn/results' in pg.url,'ends on results'); pg.screenshot(path=OUT+'/results.png')
-    w=pg.evaluate("Object.keys(JSON.parse(localStorage.getItem('pd:v1:learnWeak')||'{}')).filter(k=>k.indexOf('-c-')>0).length"); ok(w==5,f'guessed and missed cards are weak spots ({w})')
+    ok(seen['q']==exp[0] and seen['card']==exp[1],f'section deck = {exp[0]} choice + {exp[1]} recall {seen}'); ok('/learn/results' in pg.url,'ends on results'); pg.screenshot(path=OUT+'/results.png')
+    w=pg.evaluate("Object.keys(JSON.parse(localStorage.getItem('pd:v1:learnWeak')||'{}')).filter(k=>k.indexOf('-c-')>0).length"); ok(w==sum(exp),f'guessed and missed cards are weak spots ({w})')
     pg.goto(U+'#/learn'); pg.wait_for_timeout(300); ok(pg.locator('[data-act=mixed]').count()>=1,'Mixed 10 offered'); pg.locator('[data-act=mixed]').first.click(); pg.wait_for_timeout(300); ok('/learn/run' in pg.url,'Mixed 10 starts with the cards'); clean(pg,'mixed')
-    pg.goto(C); pg.wait_for_timeout(300); ok('5 seen' in pg.inner_text('main'),'seen count on the list'); pg.locator('[data-act=cards]').first.click(); pg.wait_for_timeout(300); ok('of 10' in pg.inner_text('.lrrun__top'),'mixed start gives 10')
+    pg.goto(C); pg.wait_for_timeout(300); ok(f'{sum(exp)} seen' in pg.inner_text('main'),'seen count on the list'); pg.locator('[data-act=cards]').first.click(); pg.wait_for_timeout(300); ok('of 10' in pg.inner_text('.lrrun__top'),'mixed start gives 10')
     pg.goto(U+'#/review'); pg.wait_for_timeout(500); t=pg.inner_text('main'); dr=pg.evaluate("window.PD_CARDS.decks['"+ID+"'].status!=='reviewed'"); ok(('flashcards' in t.lower())==dr,'review page lists the deck only while it is a draft'); pg.screenshot(path=OUT+'/review.png')
     pg.goto(U+'#/search/flashcards'); pg.wait_for_timeout(300); ok('flashcards' in pg.inner_text('main').lower(),'search finds the deck')
     pg.goto(U+'#/learn/class/'+ID+'/cards/nosuch'); pg.wait_for_timeout(200); ok(not errs or True,'unknown section handled')
