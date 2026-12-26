@@ -78,7 +78,7 @@ parts:[
  S('sga-partial','Second generation: the partial agonists',[p('Often thought of when sedation or prolactin matters most. For weight, [[aripiprazole]] and [[cariprazine]] are rated low and [[brexpiprazole]] moderate. [[^cariprazine]] has a metabolite that lasts 1 to 3 weeks, so side effects can appear late and fade slowly.'),{type:'drugs',ids:['aripiprazole','brexpiprazole','cariprazine']}],[],['aripiprazole','brexpiprazole','cariprazine']),
  S('sga','Second generation: the other drugs',[
   li(['**Most weight gain after clozapine:** [[olanzapine]]. Adding samidorphan lessens it but does not remove it, and that combination must never be given with opioids.','**Highest prolactin:** [[risperidone]] and [[paliperidone]], with [[amisulpride]].','**Least EPS among those used every day:** [[quetiapine]], at the price of sedation and low blood pressure.','**Lighter on weight:** [[lurasidone]] and [[ziprasidone]]. Both must be taken with food.','**Under the tongue:** [[asenapine]]. Swallowed, it is almost useless.','**Slow titration for blood pressure:** [[iloperidone]].','**Goes by kidney function:** [[paliperidone]] and [[amisulpride]].'],'What to remember each one for'),
-  {type:'drugs',group:'sga',not:['aripiprazole','brexpiprazole','cariprazine','clozapine']}],[],['olanzapine','olanzapine-samidorphan','risperidone','paliperidone','amisulpride','quetiapine','lurasidone','ziprasidone','asenapine','iloperidone']),
+  {type:'drugs',group:'sga',not:['aripiprazole','brexpiprazole','cariprazine','clozapine']}],[],['amisulpride','asenapine','blonanserin','iloperidone','lumateperone','lurasidone','olanzapine','olanzapine-samidorphan','paliperidone','perospirone','quetiapine','risperidone','sertindole','ziprasidone','zotepine']),
  S('new','Newer mechanisms',[{type:'drugs',group:'new'},p('Not every new idea works. **Ulotaront**, which acts at TAAR1, did not beat placebo in two phase 3 trials. **Emraclidine**, an M4 drug, missed its main goal in two phase 2 trials in 2024.'),call('caution','With [[xanomeline-trospium]], think of the bladder, liver, gut and heart rate instead of EPS and weight.')],['bulo','cemra'],['pimavanserin','xanomeline-trospium']),
  S('boxed','Boxed warnings',[{type:'boxed'}],[],['clozapine','droperidol','thioridazine','loxapine','olanzapine'])]},
 {title:'Clozapine',sections:[
@@ -190,7 +190,7 @@ parts:[
  S('lai','Long-acting injections',[
   p('Offer them early and as a choice, not as a punishment. APA suggests them for people who prefer them or whose adherence is poor or uncertain. Show that the oral form is tolerated first.'),
   {type:'depots',caption:'Depots compared'},
-  call('emergency','After every olanzapine pamoate injection, watch the patient for **at least 3 hours**: post-injection delirium and sedation can follow.')],['apa','int'],['olanzapine','paliperidone','risperidone','aripiprazole','haloperidol']),
+  call('emergency','After every olanzapine pamoate injection, watch the patient for **at least 3 hours**: post-injection delirium and sedation can follow.')],['apa','int'],['aripiprazole','flupenthixol','fluphenazine','haloperidol','olanzapine','paliperidone','risperidone','zuclopenthixol']),
  S('agitation','Acute agitation',[
   p('This section is about the injections. Calming the situation and offering oral medicine come first, as your ward protocol sets out.'),
   {type:'short'},
@@ -206,7 +206,7 @@ parts:[
    '**NICE:** short-term haloperidol at the lowest dose, usually for a week or less.',
    '**APA 2025:** low doses, about half the usual adult dose or less. Review the order after 3 to 5 days. Review it at discharge, and stop or taper it. Not for prevention.',
    '**Intensive care (SCCM 2025):** no recommendation for or against.'],'What guidelines say'),
-  call('caution','In Parkinson disease and dementia with Lewy bodies, [[haloperidol]] can make movement much worse. The APA guideline prefers a second-generation drug such as [[quetiapine]] there. Check the QT interval and the other QT drugs first, above all before IV use.'),
+  call('caution','In Parkinson disease and dementia with Lewy bodies, [[haloperidol]] is contraindicated on its label, because it can make movement much worse. The APA guideline prefers a second-generation drug such as [[quetiapine]] there. For other patients given haloperidol, check the QT interval and the other QT drugs first, above all before IV use.'),
   p('Antipsychotics can also **cause** delirium. Drugs with anticholinergic effects carry this risk, and [[clozapine]] is the best documented. In one inpatient study, 14 of 139 people on clozapine (10%) had delirium. It was linked to older age and to other anticholinergic drugs given with it, and mild cases were often missed.'),
   cs('A 68-year-old woman on olanzapine, amitriptyline and an antihistamine becomes muddled at night and picks at the sheets. The nurse asks for more olanzapine.','Count the **anticholinergic load** first. Three such drugs in an older person can cause this picture, and more of one will not help. Review the drugs and look for a medical cause.')],
  ['dlnice','dlapa','dlapag','dlsccm','dlmind','dlaid','dlcoch','dlcent'],['haloperidol','quetiapine','clozapine','chlorpromazine','olanzapine']),

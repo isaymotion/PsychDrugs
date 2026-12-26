@@ -160,7 +160,7 @@ parts:[
    ['Spoiled or badly stored protein food','Levels climb with time','**Avoid.** When in doubt, throw it out'],
    ['Chocolate, avocado, banana, raspberries, Chianti','Little or no tyramine in one review','Some labels still limit or ban them']],
    'Where a review is more relaxed than the label, the label and the local diet sheet decide.',true),
-  li(['**[[^phenelzine]] and [[tranylcypromine]]:** diet during treatment and for 2 weeks after.','**[[^isocarboxazid]]:** keep the diet for at least 2 weeks after the last tablet. That figure is from an expert guide: our label summary gives no number.','**[[^selegiline-td]]:** no diet at 6 mg/24 h. Diet at 9 and 12 mg/24 h, and for 2 weeks after going down or stopping.','**[[^moclobemide]]:** avoid only large amounts.'],'For how long'),
+  li(['**[[^phenelzine]] and [[tranylcypromine]]:** diet during treatment and for 2 weeks after.','**[[^isocarboxazid]]:** keep the diet for at least 2 weeks after the last tablet. That figure is from an expert guide: the label gives no number.','**[[^selegiline-td]]:** no diet at 6 mg/24 h. Diet at 9 and 12 mg/24 h, and for 2 weeks after going down or stopping.','**[[^moclobemide]]:** avoid only large amounts.'],'For how long'),
   p('Some hospital sheets ask for 3 to 4 weeks after stopping. That is longer than the US labels.'),
   {type:'monitoring',tracks:['bp']}],['tmaapx','tmflock','tmedin','tmpres','tmwsh'],MAOI),
  S('maoi-drugs','Drugs to keep away from an MAOI',[

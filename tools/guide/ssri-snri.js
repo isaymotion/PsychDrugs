@@ -91,7 +91,7 @@ parts:[
    ['[[^paroxetine]]','About 21 hours','It blocks its own breakdown, so levels rise **faster than the dose**'],
    ['[[^fluvoxamine]]','About 15.6 hours','Also non-linear. Adult tablet doses above 100 mg a day are given in two parts, the larger at bedtime'],
    ['[[^duloxetine]] and [[levomilnacipran]]','About 12 hours each','Once a day all the same'],
-   ['[[^desvenlafaxine]]','About 11 hours, from a review. Our label summary gives no figure','Once a day'],
+   ['[[^desvenlafaxine]]','About 11 hours','Once a day'],
    ['[[^milnacipran]]','About 6 to 8 hours','Twice a day'],
    ['[[^venlafaxine]]','About 5 hours, active metabolite about 11','A missed dose is soon felt']]),
   tb('Which enzymes they block',['Enzyme','Blocked by'],[

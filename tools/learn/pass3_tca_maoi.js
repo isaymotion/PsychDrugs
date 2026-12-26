@@ -1,5 +1,5 @@
 // Learn pass 3 content: TCAs and MAOIs, one lesson inside the antidepressants class.
-// Run from PsychDrugs/: node ../pd-dev/tools/learn/pass3_tca_maoi.js [--force]
+// Run from PsychDrugs/: node ../pd-dev/tools/learn/pass3_tca_maoi.js [--force [--keep]]   (--keep: keep the statuses and dates found, for corrections Isay approved)
 // Writes classes['tca-maoi'] into data/learn.js as draft. Every line comes from the reviewed entries named in `from`
 // (receptor rows: the reviewed Library targets). Refuses to overwrite a lesson or part Isay has marked reviewed unless --force.
 const fs=require('fs'),path=require('path');global.window={};const root=process.cwd();
@@ -23,22 +23,23 @@ function Q(id,pool,topic,stem,right,w,why,from,x){
 const NBK={label:'StatPearls: Tricyclic Antidepressant Toxicity',url:'https://www.ncbi.nlm.nih.gov/books/NBK430931/'},RCH={label:'Royal Children\u2019s Hospital Melbourne: Tricyclic antidepressant poisoning',url:'https://www.rch.org.au/clinicalguide/guideline_index/tricyclic_antidepressant_(tca)_poisoning/'};
 const IRR=['isocarboxazid','phenelzine','tranylcypromine'];
 
-const boxed={shared:'All except moclobemide carry the boxed warning on **suicidal thoughts and behaviour in children, adolescents and young adults**. Watch everyone who starts one, above all early and when the dose changes.',
+const boxed={shared:'Every one sold in the US carries the boxed warning on **suicidal thoughts and behaviour in children, adolescents and young adults**. Dosulepin, lofepramine and moclobemide are not sold in the US, so they have no boxed warning, but their pages still list suicidal thoughts and behaviour early in treatment. Watch everyone who starts one, above all early and when the dose changes.',
  exceptions:[{drugs:['tranylcypromine'],text:'Also boxed for **hypertensive crisis** with high-tyramine food or drink, or certain drugs.'},
   {drugs:['selegiline-td'],text:'The box also says **contraindicated under age 12**, because of the risk of hypertensive crisis.'},
-  {drugs:['doxepin'],text:'The box is on the **capsules and oral liquid**, the antidepressant doses.'}],none:['moclobemide'],sources:src(['amitriptyline','tranylcypromine','selegiline-td','doxepin'])};
+  {drugs:['doxepin'],text:'The box is on the **capsules and oral liquid**, the antidepressant doses.'}],none:['dothiepin','lofepramine','moclobemide'],sources:src(['amitriptyline','tranylcypromine','selegiline-td','doxepin','dothiepin','lofepramine','moclobemide'])};
 
-const M=(n,title,text,drugs)=>({id:'tm-mk-'+String(n).padStart(2,'0'),title,text,drugs,sources:src(drugs)});
+const VDE={label:'Van den Eynde 2022: the prescriber\u2019s guide to the MAOI diet',url:'https://pmc.ncbi.nlm.nih.gov/articles/PMC9172554/'},WSH={label:'West Suffolk NHS: MAOIs and diet, patient sheet (2020)',url:'https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/NutritionandDieteticService/MAOI-Monoamine-Oxidase-Inhibitors-Diet-Sheet.pdf'};
+const M=(n,title,text,drugs,more)=>({id:'tm-mk-'+String(n).padStart(2,'0'),title,text,drugs,sources:src(drugs).concat(more||[])});
 const mustKnow=[
- M(1,'Boxed warnings','All except moclobemide are boxed for {{suicidal thoughts and behaviour}} in children, adolescents and young adults. {{Tranylcypromine}} is also boxed for {{hypertensive crisis}}.',['amitriptyline','phenelzine','tranylcypromine','moclobemide']),
- M(2,'TCA overdose','Every TCA here is rated high for danger in overdose. The ECG sign to look for is a {{QRS}} of {{0.10 seconds}} or more. Monitor the heart for at least {{6 hours}}. Several labels name {{sodium bicarbonate}}. {{Amoxapine}} differs: seizures are frequent, and a narrow QRS does not mean the overdose is mild.',['amitriptyline','clomipramine','desipramine','imipramine','trimipramine','amoxapine']),
- M(3,'TCAs and the heart','Imipramine, nortriptyline, desipramine, protriptyline and trimipramine are contraindicated in the recovery phase after a {{heart attack}}. Before desipramine, ask about a family history of {{sudden death}}, arrhythmia or conduction disorder.',['imipramine','nortriptyline','desipramine','protriptyline','trimipramine']),
+ M(1,'Boxed warnings','Every one sold in the US is boxed for {{suicidal thoughts and behaviour}} in children, adolescents and young adults. {{Tranylcypromine}} is also boxed for {{hypertensive crisis}}. Dosulepin, lofepramine and moclobemide are not sold in the US and have {{no boxed warning}}.',['amitriptyline','phenelzine','tranylcypromine','dothiepin','lofepramine','moclobemide']),
+ M(2,'TCA overdose','Every TCA here is rated high for danger in overdose except {{lofepramine}}, which is rated moderate and still needs hospital assessment. The ECG sign to look for is a {{QRS}} of {{0.10 seconds}} or more. Monitor the heart for at least {{6 hours}}. Several labels name {{sodium bicarbonate}}. {{Amoxapine}} differs: seizures are frequent, and a narrow QRS does not mean the overdose is mild.',['amitriptyline','clomipramine','desipramine','imipramine','trimipramine','amoxapine','lofepramine','dothiepin']),
+ M(3,'TCAs and the heart','Eight TCAs are contraindicated in the recovery phase after a {{heart attack}}: clomipramine, desipramine, dosulepin, imipramine, lofepramine, nortriptyline, protriptyline and trimipramine. Amitriptyline and amoxapine are {{not recommended}} in that phase. Before desipramine, ask about a family history of {{sudden death}}, arrhythmia or conduction disorder.',['imipramine','nortriptyline','desipramine','protriptyline','trimipramine','clomipramine','dothiepin','lofepramine','amitriptyline','amoxapine']),
  M(4,'CYP2D6 sets the level','TCAs are cleared through {{CYP2D6}}. Poor metabolisers can have up to about {{8 times}} the usual exposure, and inhibitors such as some SSRIs raise levels too. After stopping fluoxetine, wait at least {{5 weeks}} before a TCA.',['amitriptyline','nortriptyline','protriptyline','imipramine']),
- M(5,'Sedating or not','{{Amitriptyline}}, {{clomipramine}}, {{doxepin}} and {{trimipramine}} are rated high for both sedation and anticholinergic effects. {{Desipramine}} is rated low for both. {{Protriptyline}} is activating, not sedating.',['amitriptyline','clomipramine','doxepin','trimipramine','desipramine','protriptyline']),
+ M(5,'Sedating or not','{{Amitriptyline}}, {{clomipramine}}, {{dosulepin}}, {{doxepin}} and {{trimipramine}} are rated high for both sedation and anticholinergic effects. {{Desipramine}} is rated low for both. {{Protriptyline}} is activating, not sedating.',['amitriptyline','clomipramine','dothiepin','doxepin','trimipramine','desipramine','protriptyline']),
  M(6,'Nortriptyline has a level window','The labelled plasma range is {{50 to 150 ng/mL}}. Check the level when the dose goes above {{100 mg}} a day. Doses above {{150 mg}} a day are not recommended.',['nortriptyline']),
  M(7,'Two TCAs with a feature of their own','{{Amoxapine}} also blocks dopamine receptors, so it can cause EPS, {{tardive dyskinesia}} and NMS. {{Clomipramine}} is the one whose US label is for {{OCD}}, from age 10. Adults never go above 250 mg a day, because of {{seizures}}. Ages 10 to 17: 3 mg/kg or 200 mg, whichever is smaller.',['amoxapine','clomipramine']),
  M(8,'Hypertensive crisis','On an MAOI, a sudden {{headache at the back of the head}} with a stiff neck, palpitations, sweating or vomiting is a {{hypertensive crisis}} until proven otherwise. {{Stop the MAOI}} and lower the blood pressure at once.',['phenelzine','tranylcypromine','isocarboxazid','selegiline-td']),
- M(9,'Who needs the diet','Phenelzine, tranylcypromine and isocarboxazid need a strict low-{{tyramine}} diet. For phenelzine and tranylcypromine it goes on for {{2 weeks}} after the last dose. The selegiline patch needs it only from {{9 mg/24 h}}, and for 2 weeks after going back to 6 mg or stopping. With {{moclobemide}}, only large amounts are avoided.',['phenelzine','tranylcypromine','isocarboxazid','selegiline-td','moclobemide']),
+ M(9,'Who needs the diet','Phenelzine, tranylcypromine and isocarboxazid need a strict low-{{tyramine}} diet. For phenelzine and tranylcypromine it goes on for {{2 weeks}} after the last dose. The isocarboxazid label gives no figure. A 2022 prescriber\u2019s guide says 2 weeks after stopping an irreversible MAOI. The selegiline patch needs it only from {{9 mg/24 h}}, and for 2 weeks after going back to 6 mg or stopping. With {{moclobemide}}, only large amounts are avoided.',['phenelzine','tranylcypromine','isocarboxazid','selegiline-td','moclobemide'],[VDE]),
  M(10,'Gaps when switching','The TCA labels ask for at least {{14 days}} after an MAOI. After {{moclobemide}} stops, a TCA or other antidepressant can generally start the {{next day}}. Before phenelzine, tranylcypromine, isocarboxazid or the selegiline patch, wait {{5 weeks}} after fluoxetine.',['amitriptyline','nortriptyline','moclobemide','phenelzine','tranylcypromine','isocarboxazid','selegiline-td'])];
 
 const mk=n=>'tm-mk-'+String(n).padStart(2,'0');
@@ -51,7 +52,7 @@ const questions=[
 
  Q('tm-q-06','post','Boxed warnings','Which MAOI is also boxed for hypertensive crisis?','Tranylcypromine',[['Phenelzine','It can cause one, but its box is about suicidality.'],['Isocarboxazid','It can cause one, but its box is about suicidality.'],['Moclobemide','No boxed warning is listed for it.']],'Its box names high-tyramine food or drink, and certain drugs.',['tranylcypromine','phenelzine','isocarboxazid','moclobemide'],{mk:mk(1)}),
  Q('tm-q-07','post','TCA overdose','A woman has taken a large amount of amitriptyline. She is awake and her first ECG is normal. What do the labels ask for?','Heart monitoring for at least 6 hours',[['Discharge now, because the ECG is normal','Too early: the labels ask for at least 6 hours.'],['Another ECG in a week','Far too late.'],['A plasma level to decide the treatment','TCA levels do not guide overdose treatment.']],'A TCA overdose can worsen after a calm start. Follow your hospital protocol.',['amitriptyline','clomipramine','imipramine','nortriptyline'],{mk:mk(2),kind:'case'}),
- Q('tm-q-08','post','Heart','A man had a heart attack 10 days ago and is still in the acute recovery phase. What do the labels say about starting nortriptyline?','Contraindicated',[['Safe at the usual dose','It is contraindicated in this phase.'],['Safe if given at bedtime','Timing does not remove the risk.'],['Safe with a weekly ECG','The label does not offer this option.']],'The same rule is on imipramine, desipramine, protriptyline and trimipramine.',['nortriptyline','imipramine'],{mk:mk(3),kind:'case'}),
+ Q('tm-q-08','post','Heart','A man had a heart attack 10 days ago and is still in the acute recovery phase. What do the labels say about starting nortriptyline?','Contraindicated',[['Safe at the usual dose','It is contraindicated in this phase.'],['Safe if given at bedtime','Timing does not remove the risk.'],['Safe with a weekly ECG','The label does not offer this option.']],'The same rule is on clomipramine, desipramine, dosulepin, imipramine, lofepramine, protriptyline and trimipramine.',['nortriptyline','imipramine'],{mk:mk(3),kind:'case'}),
  Q('tm-q-09','post','CYP interactions','A woman stopped fluoxetine last week and needs amitriptyline. How long after stopping should she wait in total?','At least 5 weeks',[['At least 3 days','Far too short.'],['At least 1 week','Too short: fluoxetine leaves slowly.'],['At least 2 weeks','This is the gap after an MAOI.']],'Fluoxetine and its metabolite leave slowly and block CYP2D6, so TCA levels would rise.',['amitriptyline'],{mk:mk(4),kind:'case'}),
  Q('tm-q-10','post','Anticholinergic effects','Which of these four is rated lowest for anticholinergic effects?','Desipramine',[['Amitriptyline','Rated high.'],['Clomipramine','Rated high.'],['Imipramine','Rated high.']],'Desipramine mainly blocks norepinephrine reuptake and is rated low.',['desipramine','amitriptyline','clomipramine','imipramine'],{mk:mk(5),cmp:'ach'}),
  Q('tm-q-11','post','Plasma levels','Which TCA here has a labelled plasma range of 50 to 150 ng/mL?','Nortriptyline',[['Desipramine','No best range is established for it.'],['Imipramine','Its label gives no range.'],['Doxepin','No range is given.']],'Check the level when the dose goes above 100 mg a day.',['nortriptyline','desipramine','imipramine','doxepin'],{mk:mk(6)}),
@@ -70,7 +71,7 @@ const questions=[
  Q('tm-q-23','retest','Hypertensive crisis','A woman on tranylcypromine has a cold. Which kind of product must she not take?','A decongestant with pseudoephedrine',[['Plain saline nose drops','No sympathomimetic in it.'],['Honey and warm water','No interaction listed.'],['Steam inhalation','No drug in it.']],'Sympathomimetics can set off a hypertensive crisis with an MAOI.',['tranylcypromine'],{mk:mk(8),kind:'case'})];
 
 const receptors=[
- {target:'Muscarinic receptors',effect:'Dry mouth, constipation, blurred vision and urinary retention',dim:'ach',note:'Strongest with amitriptyline, clomipramine, doxepin, imipramine and trimipramine.',sources:[lib('ach'),NBK]},
+ {target:'Muscarinic receptors',effect:'Dry mouth, constipation, blurred vision and urinary retention',dim:'ach',note:'Strongest with amitriptyline, clomipramine, dosulepin, doxepin, imipramine and trimipramine.',sources:[lib('ach'),NBK]},
  {target:'Histamine H1 receptors',effect:'Sleepiness',dim:'sedation',note:'Doxepin blocks H1 strongly enough to be used for insomnia at 3 to 6 mg.',sources:[NBK].concat(src(['doxepin']))},
  {target:'Alpha-1 receptors',effect:'Blood pressure drop on standing (TCAs)',dim:'ortho',note:'MAOIs can also drop the blood pressure on standing.',sources:[lib('fadr'),NBK]},
  {target:'Cardiac sodium channels',effect:'Wide QRS and arrhythmia in overdose',dim:'overdose',note:'TCAs only. This is why sodium bicarbonate is used.',sources:[RCH].concat(src(['desipramine']))},
@@ -88,22 +89,25 @@ const monitoring=draft({tracks:[
    {when:'Imipramine',what:'**ECG** before larger-than-usual doses and at intervals until steady state'},
    {when:'Desipramine',what:'ECG often at doses up to 300 mg: QRS, QT and PR'},
    {when:'Trimipramine',what:'ECG in heart disease, older people and high doses (above 2.5 mg/kg a day)'},
-   {when:'Protriptyline',what:'Pulse, blood pressure lying and standing, and ECG. Close watch above 20 mg a day in older adults'}],
-  note:'The amitriptyline, clomipramine and nortriptyline entries say their labels set no routine ECG schedule.',from:['imipramine','desipramine','trimipramine','protriptyline','amitriptyline','clomipramine','nortriptyline']},
+   {when:'Protriptyline',what:'Pulse, blood pressure lying and standing, and ECG. Close watch above 20 mg a day in older adults'},
+   {when:'Dosulepin',what:'Pulse, blood pressure and **ECG**, particularly in older people and in heart disease'},
+   {when:'Lofepramine',what:'Blood pressure before starting. Pulse, and an ECG when there is heart or QT risk'}],
+  note:'The amitriptyline, clomipramine and nortriptyline entries say their labels set no routine ECG schedule.',from:['imipramine','desipramine','trimipramine','protriptyline','dothiepin','lofepramine','amitriptyline','clomipramine','nortriptyline']},
  {id:'blood',label:'Blood tests',title:'Levels, blood count and liver',steps:[
    {when:'Nortriptyline above 100 mg a day',what:'**Plasma level**: 50 to 150 ng/mL'},
    {when:'A CYP2D6 inhibitor is added',what:'TCA level'},
    {when:'Fever and sore throat on a TCA',what:'**White cell count**'},
+   {when:'Lofepramine',what:'**Liver tests**, above all in the first 3 months. Blood count if there is fever, sore throat or another sign of infection, and consider periodic counts'},
    {when:'Isocarboxazid',what:'Liver tests from time to time. Stop at the first sign of liver trouble'},
    {when:'Tranylcypromine',what:'Liver enzymes. Glucose in people on insulin or other glucose-lowering drugs'},
    {when:'Phenelzine',what:'Liver tests if symptoms suggest liver injury. Glucose in diabetes'}],
-  note:'TCA levels do not guide the treatment of an overdose.',from:['nortriptyline','amoxapine','desipramine','clomipramine','imipramine','isocarboxazid','tranylcypromine','phenelzine']},
+  note:'TCA levels do not guide the treatment of an overdose.',from:['nortriptyline','amoxapine','desipramine','clomipramine','imipramine','lofepramine','isocarboxazid','tranylcypromine','phenelzine']},
  {id:'bp',label:'Blood pressure',title:'MAOIs: blood pressure and diet',steps:[
    {when:'Before starting',what:'**Blood pressure**. Not for anyone with pheochromocytoma'},
    {when:'During treatment',what:'Blood pressure **lying and standing**. Diet and every new medicine, including cold remedies'},
    {when:'Sudden headache or palpitations',what:'Treat as a possible **hypertensive crisis**'},
    {when:'After stopping',what:'Diet for **2 more weeks** with phenelzine, tranylcypromine and the selegiline patch at 9 or 12 mg'}],
-  note:'The isocarboxazid entry gives no number of days for the diet after stopping, but the enzyme stays blocked, so it does not end with the last tablet. Moclobemide needs lighter food rules, but blood pressure is still watched in hypertension.',from:['tranylcypromine','phenelzine','isocarboxazid','selegiline-td','moclobemide']},
+  note:'The isocarboxazid label gives no number of days for the diet after stopping, though it says the enzyme block may last a substantial time. A 2022 prescriber\u2019s guide says 2 weeks after stopping an irreversible MAOI, and one UK hospital diet sheet (2020) asks for 3 to 4 weeks: both are among the sources on the isocarboxazid page. Moclobemide needs lighter food rules, but blood pressure is still watched in hypertension.',from:['tranylcypromine','phenelzine','isocarboxazid','selegiline-td','moclobemide']},
  {id:'movement',label:'Amoxapine',title:'Amoxapine: movements and seizures',steps:[
    {when:'Before starting and before raising the dose',what:'**Seizure history**'},
    {when:'During treatment',what:'**Abnormal movements** and EPS. Stop if possible when signs appear'},
@@ -112,7 +116,9 @@ const monitoring=draft({tracks:[
    {when:'Phenelzine, tranylcypromine, isocarboxazid',what:'Stop **at least 10 days** before'},
    {when:'Amitriptyline, nortriptyline, protriptyline, trimipramine',what:'Stop **several days** before, if possible'},
    {when:'Imipramine and desipramine',what:'Stop before surgery. Desipramine as early as possible'},
-   {when:'Moclobemide and the selegiline patch',what:'No set interval. **Tell the anaesthetist** early'}],from:['phenelzine','tranylcypromine','isocarboxazid','amitriptyline','nortriptyline','protriptyline','trimipramine','desipramine','imipramine','moclobemide','selegiline-td']}],
+   {when:'Dosulepin',what:'The entry gives no stop interval. **Tell the anaesthetist**: adrenaline and noradrenaline, also in some local anaesthetics, act more strongly'},
+   {when:'Moclobemide and the selegiline patch',what:'No set interval. **Tell the anaesthetist** early'}],
+  note:'The lofepramine entry gives no advice about surgery.',from:['phenelzine','tranylcypromine','isocarboxazid','amitriptyline','nortriptyline','protriptyline','trimipramine','desipramine','imipramine','dothiepin','moclobemide','selegiline-td']}],
  questions:[
  Q('tm-mon-01','part','Monitoring','A man on imipramine has a fever and a sore throat. Which test is needed?','White cell count',[['Thyroid function'],['Serum calcium'],['Lipids']],'TCAs can rarely cause agranulocytosis.',['imipramine'],{kind:'case'}),
  Q('tm-mon-02','part','Monitoring','How long before elective surgery is phenelzine stopped?','At least 10 days',[['At least 1 day'],['At least 2 days'],['At least 5 days']],'Tranylcypromine and isocarboxazid have the same rule.',['phenelzine','tranylcypromine','isocarboxazid']),
@@ -150,28 +156,28 @@ const interactions=draft({lead:'The pairs worth knowing by heart. Every drug pag
 
 const special=draft({cols:[
  {id:'kidney',label:'Kidney',cats:[
-  ['Contraindicated in severe impairment',{isocarboxazid:'Otherwise watch for build-up',phenelzine:'Severe impairment or kidney disease'}],
-  ['Caution, no dose figure',{amoxapine:'Take kidney function into account, above all in older adults',clomipramine:'Significant impairment',desipramine:'Checking kidney function may help in older adults',imipramine:'Significant impairment',trimipramine:'Largely cleared by the kidney'}],
+  ['Contraindicated in severe impairment',{isocarboxazid:'Otherwise watch for build-up',lofepramine:'Caution in milder disease',phenelzine:'Severe impairment or kidney disease'}],
+  ['Caution, no dose figure',{amoxapine:'Take kidney function into account, above all in older adults',clomipramine:'Significant impairment',desipramine:'Checking kidney function may help in older adults',dothiepin:'Severe kidney disease: toxic levels can build up',imipramine:'Significant impairment',trimipramine:'Largely cleared by the kidney'}],
   ['No dose change',{moclobemide:'','selegiline-td':'Not studied in end-stage disease or dialysis'}],
   ['No guidance in the label',{amitriptyline:'',doxepin:'Not studied',nortriptyline:'',protriptyline:'',tranylcypromine:''}]]},
  {id:'liver',label:'Liver',cats:[
-  ['Contraindicated',{isocarboxazid:'Past liver disease or abnormal liver tests',phenelzine:'Past liver disease or abnormal liver tests'}],
+  ['Contraindicated',{dothiepin:'Severe liver disease. Caution in milder impairment',isocarboxazid:'Past liver disease or abnormal liver tests',lofepramine:'Severe impairment. Caution in milder disease: it can raise liver enzymes itself',phenelzine:'Past liver disease or abnormal liver tests'}],
   ['Lower dose',{doxepin:'Silenor: start 3 mg. Capsules: not studied, levels may be higher',moclobemide:'Severe: a half to a third of the daily dose'}],
   ['Caution, no dose figure',{amitriptyline:'',amoxapine:'Take liver function into account',clomipramine:'Known liver disease: check enzymes periodically',imipramine:'Significant impairment',tranylcypromine:'Watch for liver injury. In cirrhosis, for excess drowsiness',trimipramine:''}],
   ['No dose change',{'selegiline-td':'Mild or moderate. Not studied in severe'}],
   ['No dosing guidance',{desipramine:'Cleared by the liver',nortriptyline:'Rare jaundice and enzyme rises. Isolated deaths from cholestasis',protriptyline:''}]]},
  {id:'older',label:'Older adults',shared:'Shared by most: **drops in blood pressure on standing**, and so falls. TCAs can also cause **confusion**. The rows are about dose.',cats:[
-  ['Lower dose given in the entry',{amitriptyline:'For example 10 mg three times a day plus 20 mg at bedtime',amoxapine:'Start 25 mg two or three times a day, max 300 mg. Tardive dyskinesia risk highest in older women',desipramine:'25 to 100 mg, max 150 mg',doxepin:'Silenor: start 3 mg. Capsules: start lower',imipramine:'Start 30 to 40 mg, generally not above 100 mg',nortriptyline:'30 to 50 mg a day',protriptyline:'Start 5 mg three times a day. Watch the heart above 20 mg','selegiline-td':'6 mg/24 h from age 65',trimipramine:'Start 50 mg, max 100 mg'}],
-  ['Start low, no figure',{clomipramine:'Higher risk of low sodium',phenelzine:'Low end of the range',tranylcypromine:'Raise gradually. More serious reactions'}],
+  ['Lower dose given in the entry',{amitriptyline:'For example 10 mg three times a day plus 20 mg at bedtime',amoxapine:'Start 25 mg two or three times a day, max 300 mg. Tardive dyskinesia risk highest in older women',desipramine:'25 to 100 mg, max 150 mg',dothiepin:'Start 50 to 75 mg a day, or avoid. More heart toxicity and confusion',doxepin:'Silenor: start 3 mg. Capsules: start lower',imipramine:'Start 30 to 40 mg, generally not above 100 mg',nortriptyline:'30 to 50 mg a day',protriptyline:'Start 5 mg three times a day. Watch the heart above 20 mg','selegiline-td':'6 mg/24 h from age 65',trimipramine:'Start 50 mg, max 100 mg'}],
+  ['Lower dose, no figure',{clomipramine:'Higher risk of low sodium',lofepramine:'Lower doses may be enough. Watch for constipation and ileus',phenelzine:'Low end of the range',tranylcypromine:'Raise gradually. More serious reactions'}],
   ['No dose change',{moclobemide:''}],
   ['No dosing guidance',{isocarboxazid:'Watch blood pressure on standing'}]]},
- {id:'children',label:'Under 18',shared:'All except moclobemide carry the boxed warning on suicidal thoughts in young people.',cats:[
+ {id:'children',label:'Under 18',shared:'Those sold in the US carry the boxed warning on suicidal thoughts in young people. Dosulepin, lofepramine and moclobemide are not sold there and have none.',cats:[
   ['Has a labelled use',{clomipramine:'OCD from 10. Max 3 mg/kg or 200 mg a day, whichever is smaller',imipramine:'Bedwetting from 6, tablets only. Not for depression'}],
   ['Contraindicated',{moclobemide:'Children. Not recommended under 18','selegiline-td':'Under 12: hypertensive crisis. Not shown to work at 12 to 17'}],
   ['Adolescent dose given, but not for children',{amitriptyline:'Not recommended under 12',desipramine:'Sudden deaths reported in children',nortriptyline:'Not recommended under 18, although a dose is printed',protriptyline:'5 mg three times a day to start',trimipramine:'50 to 100 mg a day'}],
-  ['No labelled use',{amoxapine:'',doxepin:'',isocarboxazid:'Not recommended under 16',phenelzine:'',tranylcypromine:''}]]},
+  ['No labelled use',{amoxapine:'',dothiepin:'Not recommended for children. Australia: not under 18',doxepin:'',isocarboxazid:'Not recommended under 16',lofepramine:'Not recommended under 18',phenelzine:'',tranylcypromine:''}]]},
  {id:'pregnancy',label:'Pregnancy',shared:'None has good human safety data. The rows show what each entry adds.',cats:[
-  ['Problems reported in babies',{clomipramine:'Newborn withdrawal: jitteriness, tremor, seizures',doxepin:'Third trimester: poor newborn adaptation',imipramine:'Birth defects reported, cause not established. Only if the need justifies the risk',tranylcypromine:'Limited reports of placental infarction and birth defects'}],
+  ['Problems reported in babies',{clomipramine:'Newborn withdrawal: jitteriness, tremor, seizures',dothiepin:'Late pregnancy: newborn symptoms. Avoid unless there is a compelling reason',doxepin:'Third trimester: poor newborn adaptation',imipramine:'Birth defects reported, cause not established. Only if the need justifies the risk',lofepramine:'Late pregnancy: newborn withdrawal, breathing depression, agitation. Only for compelling reasons',tranylcypromine:'Limited reports of placental infarction and birth defects'}],
   ['Only if benefit outweighs risk',{amitriptyline:'No harm in animals, but crosses the placenta',amoxapine:'Harmful in animals',isocarboxazid:'Only if clearly needed',trimipramine:'Harmful in animals'}],
   ['No or too few human data',{desipramine:'Safety not established',moclobemide:'No fetal risk in animals',nortriptyline:'Safety not established',phenelzine:'Safety not established',protriptyline:'Safety not established','selegiline-td':'Slight defects in animals. Weigh the hypertensive crisis risk'}]]}]});
 special.cols.forEach(c=>{const seen={};c.cats=c.cats.map(([label,drugs])=>{Object.keys(drugs).forEach(id=>{if(!BY[id])err.push('special '+c.id+' unknown '+id);if(seen[id])err.push('special '+c.id+' twice '+id);seen[id]=1;});return{label,drugs};});ALL.forEach(id=>{if(!seen[id])err.push('special '+c.id+' missing '+id);});});
@@ -194,13 +200,13 @@ const cases=draft({note:'A study question about drug profiles. It is not a treat
 
 const mnemonics=draft({items:[
  {id:'tm-mn-1',kind:'app',title:'TCA overdose: what the labels ask for',phrase:'QRS',letters:[['Q','QRS width: 0.10 seconds or more is a danger sign'],['R','Rhythm: monitor the heart for at least 6 hours'],['S','Sodium bicarbonate, to a pH of 7.45 to 7.55']],note:'A memory aid, not a protocol. With amoxapine a narrow QRS does not rule out a severe overdose.',from:['amitriptyline','clomipramine','trimipramine','amoxapine']},
- {id:'tm-mn-2',kind:'app',title:'The four TCAs rated high for sedation',phrase:'All Cats Doze Together',letters:[['A','Amitriptyline'],['C','Clomipramine'],['D','Doxepin'],['T','Trimipramine']],from:['amitriptyline','clomipramine','doxepin','trimipramine']},
+ {id:'tm-mn-2',kind:'app',title:'The five TCAs rated high for sedation',phrase:'All Cats Do Doze Together',letters:[['A','Amitriptyline'],['C','Clomipramine'],['D','Dosulepin (dothiepin)'],['D','Doxepin'],['T','Trimipramine']],from:['amitriptyline','clomipramine','dothiepin','doxepin','trimipramine']},
  {id:'tm-mn-3',kind:'app',title:'The five MAOIs',phrase:'Please Try It Sans Marmite',letters:[['P','Phenelzine'],['T','Tranylcypromine'],['I','Isocarboxazid'],['S','Selegiline patch'],['M','Moclobemide']],note:'Marmite is a yeast extract, and yeast extract is on the tyramine list.',from:MAOI.slice()},
  {id:'tm-mn-4',kind:'app',title:'Signs of a hypertensive crisis',phrase:'Stinky Parmesan Hurts Very Suddenly',letters:[['S','Stiff neck'],['P','Palpitations'],['H','Headache at the back of the head'],['V','Vomiting'],['S','Sweating']],from:IRR.slice()},
  {id:'tm-mn-5',kind:'app',title:'Amoxapine: what its dopamine block can cause',phrase:'TEN',letters:[['T','Tardive dyskinesia'],['E','EPS'],['N','NMS']],from:['amoxapine']}]});
 mnemonics.items.forEach(m=>{const caps=m.phrase.split(' ').filter(w=>/^[A-Z]/.test(w)),init=caps.length===1?caps[0]:caps.map(w=>w[0]).join('');if(init!==m.letters.map(l=>l[0]).join(''))err.push('letters '+m.id);m.letters.forEach(l=>{if(l[1][0]!==l[0])err.push('letter '+m.id+' '+l);});});
-[['sedation',['amitriptyline','clomipramine','doxepin','trimipramine']],['ach',['amitriptyline','clomipramine','doxepin','imipramine','trimipramine']]].forEach(([d,w])=>{const h=ALL.filter(i=>BY[i].profile[d]==='H').sort().join();if(h!==w.join())err.push('high '+d+': '+h);});
-TCA.forEach(i=>{if(BY[i].profile.overdose!=='H')err.push('overdose '+i);});
+[['sedation',['amitriptyline','clomipramine','dothiepin','doxepin','trimipramine']],['ach',['amitriptyline','clomipramine','dothiepin','doxepin','imipramine','trimipramine']]].forEach(([d,w])=>{const h=ALL.filter(i=>BY[i].profile[d]==='H').sort().join();if(h!==w.join())err.push('high '+d+': '+h);});
+TCA.forEach(i=>{if(BY[i].profile.overdose!==(i==='lofepramine'?'M':'H'))err.push('overdose '+i);});
 
 const lesson=draft({cls:'antidepressants',groups:GROUPS,label:TP,drillAlso:['ssri','snri'],boxed,mustKnow,
  tags:[{label:'Also blocks dopamine receptors',drugs:['amoxapine']},{label:'US label is for OCD',drugs:['clomipramine']},{label:'Activating',drugs:['protriptyline']},{label:'Irreversible',drugs:['isocarboxazid','phenelzine','tranylcypromine','selegiline-td']},{label:'Reversible, MAO-A only',drugs:['moclobemide']},{label:'Skin patch',drugs:['selegiline-td']}],
@@ -218,6 +224,8 @@ JSON.stringify(lesson,(k,v)=>{if((k==='from'||k==='drugs')&&Array.isArray(v))v.f
 if(/kaplan|sadock|stahl|—/i.test(JSON.stringify(lesson)))err.push('banned text');
 const old=L.classes[ID];if(old&&!process.argv.includes('--force')&&[old].concat(Object.values(old)).some(x=>x&&x.status==='reviewed'))err.push('reviewed content; use --force');
 if(err.length){console.error(err.join('\n'));process.exit(1);}
+// --keep (with --force): a correction Isay has approved keeps the status and review date already in data/learn.js
+if(old&&process.argv.includes('--keep'))[[lesson,old]].concat(['monitoring','interactions','special','cases','mnemonics'].map(k=>[lesson[k],old[k]||{}])).forEach(([n,o])=>{if(o.status){n.status=o.status;n.reviewed=o.reviewed;}});
 L.classes[ID]=lesson;
 const f=path.join(root,'data/learn.js'),head=fs.readFileSync(f,'utf8').split('window.PD_LEARN')[0];
 fs.writeFileSync(f,head+'window.PD_LEARN = '+JSON.stringify(L,null,1)+';\n');console.log('ok',ALL.length,'drugs,',qs.length,'questions');
