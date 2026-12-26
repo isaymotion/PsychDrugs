@@ -1,0 +1,1774 @@
+[
+ {
+  "id": "sulpiride",
+  "name": "Sulpiride",
+  "cls": "antipsychotics",
+  "group": "fga-low",
+  "also": [
+   "Dolmatil"
+  ],
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Older benzamide antipsychotic (Dolmatil, Dogmatil), **not approved in the US**. Sold in the UK, France, Japan and elsewhere for schizophrenia. Raises prolactin and can prolong QT.",
+  "mechanism": "A substituted benzamide that **blocks dopamine receptors** and has some antidepressant properties. In the UK label, lower doses are used for negative symptoms and higher doses for positive symptoms.",
+  "ind": [
+   "schizophrenia",
+   "tourette"
+  ],
+  "indications": {
+   "approved": [
+    "Acute and chronic schizophrenia (UK)",
+    "Acute and chronic psychotic states in adults (France, Dogmatil 200 mg)"
+   ],
+   "other": [
+    "Added to clozapine for schizophrenia that has not responded well enough: weak evidence that it may help: four short trials with 221 participants, and the short-term overall result was not statistically significant",
+    "Tic disorders and Tourette syndrome: a European guideline lists it as a reasonable choice when other treatments fail; evidence is limited"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 200 mg and 400 mg; oral solution 200 mg/5 mL (UK). Foreign brands include Dolmatil and Dogmatil",
+  "dose": {
+   "start": "UK: **400 to 800 mg a day**, split into two doses (morning and early evening)",
+   "titration": "UK: adjust by whether positive or negative symptoms lead",
+   "range": "UK: positive symptoms, at least 400 mg twice daily; mixed, 400 to 600 mg twice daily; negative symptoms, below 800 mg a day. France: 200 to 1,000 mg a day",
+   "max": "UK: **1,200 mg twice daily** (2,400 mg a day)",
+   "notes": [
+    "Negative symptoms: the UK label suggests starting at 400 mg twice daily; lowering towards 200 mg twice daily usually gives a more alerting effect.",
+    "**Renal impairment**: reduce the dose and titrate in small steps; UK labels give no clearance-based table. The oral solution label contraindicates severe renal disease.",
+    "Antacids and sucralfate lower absorption: give sulpiride 2 hours before them.",
+    "Taper; do not stop suddenly (withdrawal symptoms, relapse, movement disorders)."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Crosses the placenta; limited data. Not recommended unless benefit justifies risk. Third-trimester exposure can cause neonatal EPS or withdrawal; monitor the newborn.",
+   "lactation": "Large amounts pass into breast milk and infant levels are not studied: stop breastfeeding or stop the drug.",
+   "renal": "Reduce the dose; titrate slowly. Severe renal disease is a contraindication in the oral solution label.",
+   "hepatic": "Caution in jaundice or hepatic impairment; contraindicated in severe hepatic disease (oral solution label). Liver injury reported.",
+   "elderly": "More postural hypotension, sedation and EPS; reduce if renal function is low. Higher mortality with antipsychotics in dementia; not licensed for dementia behaviour problems.",
+   "pediatric": "Safety and efficacy not established; not enough data to dose under age 14."
+  },
+  "effects": {
+   "common": [
+    "**Prolactin**: raised level, galactorrhoea, breast pain",
+    "**EPS**: akathisia, tremor, parkinsonism",
+    "Insomnia, sedation",
+    "Constipation",
+    "Weight gain",
+    "Raised liver enzymes, rash"
+   ],
+   "serious": [
+    "**QT prolongation**, torsades de pointes, ventricular arrhythmia, sudden death",
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "Seizures",
+    "Venous thromboembolism",
+    "Leukopenia, neutropenia, agranulocytosis: check blood urgently for unexplained fever or infection",
+    "Hyponatraemia or SIADH; hyperglycaemia",
+    "Agitation with high doses; low doses may worsen agitated or excited states. Care in hypomania",
+    "Overdose: restlessness, clouded consciousness, agitation, confusion, EPS, low blood pressure, coma. Supportive care and cardiac monitoring; no specific antidote"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "L",
+   "eps": "M",
+   "prolactin": "H",
+   "qtc": "M",
+   "ach": "L",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "ECG and electrolytes, especially with heart disease, pulse below 55, low potassium or QT-prolonging drugs",
+   "Kidney function before and during treatment",
+   "**Blood pressure**, especially in older people with hypertension (risk of hypertensive crisis)",
+   "EPS and abnormal movements",
+   "Glucose in diabetes or at risk; weight",
+   "Clot risk factors",
+   "Prolactin symptoms; close follow-up with a personal or family history of breast cancer"
+  ],
+  "interactions": [
+   "**Contraindicated:** levodopa and antiparkinsonian dopamine agonists (including ropinirole); phaeochromocytoma; acute porphyria; prolactin-dependent tumours (prolactinoma, breast cancer); bone marrow suppression; CNS depression including alcohol intoxication.",
+   "**Also contraindicated in France** (not listed in the UK label): citalopram, escitalopram, hydroxyzine, domperidone, piperaquine, cabergoline, quinagolide.",
+   "**Avoid:** alcohol; drugs that prolong QT, slow the heart or lower potassium (for example haloperidol, pimozide, methadone, imipramine, verapamil, diuretics).",
+   "**Lithium:** avoid if possible (QT, EPS); stop both if neurotoxicity appears.",
+   "Fluoxetine: EPS possible. Tricyclics: arrhythmia risk. Antiepileptics: seizure threshold may fall.",
+   "Opioids, anaesthetics, sedatives and antihypertensives: more sedation or hypotension.",
+   "Caution in Parkinson disease (France: avoid except in exceptional cases), glaucoma, ileus, urinary retention and stroke risk."
+  ],
+  "pk": {
+   "half": "About 8 hours",
+   "notes": [
+    "Peak level 3 to 6 hours after a dose.",
+    "Partly removed by haemodialysis."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Sulpiride 200 mg tablets SmPC (Wockhardt, UK, revised 10/2019)",
+    "url": "https://www.medicines.org.uk/emc/product/2430/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sulpiride 400 mg tablets SmPC (Wockhardt, UK, revised 10/2019)",
+    "url": "https://www.medicines.org.uk/emc/product/2431/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sulpiride 200 mg/5 mL oral solution SmPC (UK, revised 06/2025)",
+    "url": "https://www.medicines.org.uk/emc/product/13116/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "French public medicines database, Dogmatil 200 mg (2026)",
+    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67208161/extrait",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane: sulpiride versus placebo for schizophrenia",
+    "url": "https://www.cochrane.org/evidence/CD007811_sulpiride-versus-placebo-schizophrenia",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane: sulpiride augmentation for schizophrenia (2010)",
+    "url": "https://www.cochrane.org/evidence/CD008125_efficacy-sulpiride-augmentation-schizophrenia",
+    "date": "2026-12"
+   },
+   {
+    "label": "European clinical guideline for Tourette syndrome, drug treatment",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8940878",
+    "date": "2026-12"
+   }
+  ],
+  "nonus": {
+   "where": "UK, France, Japan and many other countries in Europe, Asia and Latin America",
+   "label": "UK product information (France noted where used)"
+  }
+ },
+ {
+  "id": "sertindole",
+  "name": "Sertindole",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "also": [
+   "Serdolect"
+  ],
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Second-generation antipsychotic (Serdolect), **never FDA-approved**, licensed in several EU countries. **Second-line only** because of QT prolongation: it needs a strict ECG schedule.",
+  "mechanism": "Antagonist at **dopamine D2, serotonin 5-HT2 and alpha-1 adrenergic receptors**, with no action at muscarinic or H1 receptors, so it causes little sedation or anticholinergic effect.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia, **only in patients who could not tolerate at least one other antipsychotic** (EU). Not for emergencies or rapid control of acute disturbance"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Film-coated tablets 4, 12, 16 and 20 mg (Serdolect)",
+  "dose": {
+   "start": "EU: **4 mg once daily**, with or without food",
+   "titration": "EU: add 4 mg every 4 to 5 days. Starting at 8 mg or rising quickly increases postural hypotension",
+   "range": "EU: maintenance 12 to 20 mg a day",
+   "max": "EU: 20 mg a day; 24 mg only in exceptional cases",
+   "notes": [
+    "**ECG**: before starting; at about 3 weeks or on reaching 16 mg; at 3 months; then every 3 months, and before and after each dose increase.",
+    "**Stop if QTc exceeds 500 ms.** Do not start if QTc is over 450 ms (men) or 470 ms (women).",
+    "Missed for less than a week: resume the maintenance dose. Longer: take an ECG and titrate again from the start.",
+    "Switching from oral antipsychotics: titrate as they are stopped. From a depot: start in place of the next injection.",
+    "Taper when stopping (withdrawal symptoms, relapse)."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Should not be used. Third-trimester antipsychotic exposure can cause neonatal EPS or withdrawal.",
+   "lactation": "Expected to pass into milk; consider stopping breastfeeding.",
+   "renal": "Usual dosing; haemodialysis does not change levels.",
+   "hepatic": "Mild to moderate: slower titration, lower maintenance dose. **Severe: contraindicated.**",
+   "elderly": "Little data over 65: full cardiovascular assessment first; titrate slowly and use less. Higher mortality with antipsychotics in dementia.",
+   "pediatric": "Not recommended in children or adolescents."
+  },
+  "effects": {
+   "common": [
+    "**Nasal congestion or rhinitis** (very common)",
+    "**Reduced or absent ejaculation**; erectile dysfunction",
+    "Postural hypotension, dizziness",
+    "Weight gain",
+    "Dry mouth, peripheral oedema, breathlessness, paraesthesia",
+    "Prolonged QT"
+   ],
+   "serious": [
+    "**QT prolongation, torsades de pointes, sudden death** (most QT effect at 20 to 24 mg)",
+    "In the post-marketing SCoP study versus risperidone, all-cause mortality was similar but **cardiac deaths were higher** with sertindole",
+    "Syncope, seizures",
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "Hyperglycaemia; venous thromboembolism",
+    "Overdose (can be fatal): sleepiness, slurred speech, fast pulse, low blood pressure, long QT. Protect airway, consider activated charcoal, monitor ECG until QTc normal; no antidote, not dialysable; care with adrenaline or dopamine"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "N",
+   "eps": "L",
+   "prolactin": "L",
+   "qtc": "H",
+   "ach": "N",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "**ECG on the fixed schedule** (see dosing), and after adding or changing an interacting drug; preferably in the morning",
+   "**Palpitations, fainting or seizures: urgent ECG**",
+   "**Potassium and magnesium** before starting; recheck with vomiting, diarrhoea or diuretics",
+   "Pulse and blood pressure, especially during titration",
+   "Weight and glucose",
+   "Abnormal movements"
+  ],
+  "interactions": [
+   "**Contraindicated with QT-prolonging drugs**: class Ia and III antiarrhythmics, some antipsychotics, some macrolides, quinolones and antihistamines, cisapride and **lithium**.",
+   "**Contraindicated with strong CYP3A inhibitors**: azole antifungals, some macrolides, HIV protease inhibitors, diltiazem, verapamil, cimetidine.",
+   "**Fluoxetine and paroxetine** (CYP2D6 inhibitors) raise levels 2 to 3 fold: extreme caution, ECG, possibly a lower dose.",
+   "Carbamazepine, phenytoin, phenobarbital and rifampicin lower levels 2 to 3 fold: a higher dose may be needed.",
+   "Also contraindicated: significant heart disease, heart failure or cardiac hypertrophy, arrhythmia, pulse under 50, congenital or family long QT, uncorrected low potassium or magnesium.",
+   "Caution in Parkinson disease and with stroke risk factors."
+  ],
+  "pk": {
+   "half": "About 3 days",
+   "notes": [
+    "Peak at about 10 hours; 99.5% protein bound; liver metabolism by CYP2D6 and CYP3A, mainly faecal excretion.",
+    "CYP2D6 poor metabolisers (up to 10% of people) have 2 to 3 times higher levels."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Serdolect SmPC, Netherlands (Lundbeck, amended 04/2021)",
+    "url": "https://www.geneesmiddeleninformatiebank.nl/smpc/h20610_smpc.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Serdolect SmPC, Spain (CIMA, revised 04/2021)",
+    "url": "https://cima.aemps.es/cima/dochtml/ft/61585/FT_61585.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Serdolect 4 mg SmPC, Ireland (2015, licence since withdrawn)",
+    "url": "https://assets.hpra.ie/products/Human/21511/LicenseSPC_PA0805-001-001_22102015115122.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "HPRA withdrawn medicines: Serdolect (2014)",
+    "url": "https://www.hpra.ie/find-a-medicine/for-human-use/withdrawn-medicines/details/21511",
+    "date": "2026-12"
+   },
+   {
+    "label": "EMA list of nationally authorised sertindole products (2023)",
+    "url": "https://www.ema.europa.eu/documents/psusa/sertindole-list-nationally-authorised-medicinal-products-psusa/00002695/202301_en.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sertindole Cohort Prospective study (SCoP), principal results",
+    "url": "https://eprints.ncl.ac.uk/164276",
+    "date": "2026-12"
+   }
+  ],
+  "nonus": {
+   "where": "Several EU countries, including the Netherlands and Spain (stock varies)",
+   "label": "EU (Netherlands and Spain) product information"
+  }
+ },
+ {
+  "id": "blonanserin",
+  "name": "Blonanserin",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "also": [
+   "Lonasen"
+  ],
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Second-generation antipsychotic (Lonasen) from Japan, also sold in South Korea; **not marketed in the US**. Tablets taken after meals, or a daily skin patch. EPS and akathisia are common.",
+  "mechanism": "**Antagonist at dopamine D2 and D3 and serotonin 5-HT2A receptors**, with much weaker alpha-1 adrenergic blockade.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia (Japan), in principle from age 12; the patch doses below are for adults"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 2, 4 and 8 mg; powder 2%; transdermal patch 20, 30 and 40 mg (Lonasen Tape)",
+  "dose": {
+   "start": "Japan: adults **4 mg twice daily after meals**; adolescents 2 mg twice daily after meals",
+   "titration": "Adjust to response; in adolescents raise at least 1 week apart",
+   "range": "Japan: tablets 8 to 16 mg a day. Patch (adults) 40 mg once daily, up to 80 mg",
+   "max": "Japan: tablets **24 mg a day** in adults, 16 mg a day in adolescents; patch 80 mg a day",
+   "notes": [
+    "**Take with food, consistently**: a meal raises exposure about 2.7-fold.",
+    "Patch: chest, abdomen or back; replace every 24 hours; remove the old one; change site; do not cut.",
+    "**Keep the patch site out of sunlight** while worn and for 1 to 2 weeks after removal.",
+    "Tablets to patch: apply at the time of the next tablet dose. Patch to tablets: restart at 4 mg twice daily and increase. Never use both together."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Use only if benefit clearly outweighs risk. Late-pregnancy exposure can cause neonatal EPS or withdrawal.",
+   "lactation": "Weigh treatment against breastfeeding; passes into milk in rats.",
+   "renal": "No specific advice in the Japanese label.",
+   "hepatic": "Levels may rise in liver impairment: use caution.",
+   "elderly": "Levels may rise and EPS are more likely: monitor closely.",
+   "pediatric": "Japan: generally from age 12, start 2 mg twice daily, maximum 16 mg a day. Under 12 not studied. The patch has been studied in adults only."
+  },
+  "effects": {
+   "common": [
+    "**Parkinsonism (33.5%)** and **akathisia (24.7%)**",
+    "Raised prolactin (21.3%)",
+    "Insomnia (19.6%)",
+    "Dyskinesia (12.9%)",
+    "Sleepiness (12.4%)",
+    "Patch: redness, itching or dermatitis at the site (skin reactions in 41.5% over a year, none serious)"
+   ],
+   "serious": [
+    "Neuroleptic malignant syndrome (more likely with dehydration or poor nutrition); tardive dyskinesia",
+    "**Hyperglycaemia, diabetic ketoacidosis** or coma",
+    "Paralytic ileus, rhabdomyolysis, SIADH",
+    "Agranulocytosis, leukopenia",
+    "Pulmonary embolism, deep vein thrombosis",
+    "Liver dysfunction",
+    "May worsen agitation, grandiosity or hostility (change treatment) and suicidal thoughts in those with a history; lowers seizure threshold"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "L",
+   "eps": "H",
+   "prolactin": "M",
+   "qtc": "L",
+   "ach": "L",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "EPS, akathisia and abnormal movements",
+   "**Glucose** (thirst, frequent urination), especially with diabetes risk; weight",
+   "Suicidal thoughts and worsening agitation",
+   "Blood pressure in cardiovascular disease",
+   "Patch site skin"
+  ],
+  "interactions": [
+   "**Contraindicated strong CYP3A4 inhibitors**: itraconazole, voriconazole, miconazole, fluconazole, fosfluconazole, posaconazole, ritonavir products, darunavir, atazanavir, fosamprenavir, ensitrelvir, cobicistat products, lonafarnib, ceritinib.",
+   "**Adrenaline contraindicated** (severe hypotension), except for anaphylaxis or dental local anaesthesia (still with caution).",
+   "Also contraindicated: coma; strong CNS depression (for example barbiturates).",
+   "Erythromycin (exposure 2.7-fold), grapefruit juice (1.8-fold), clarithromycin, ciclosporin, diltiazem raise levels.",
+   "Carbamazepine, phenytoin, barbiturates, rifampicin lower levels.",
+   "Alcohol and sedatives add depression; antihypertensives add hypotension; levodopa and bromocriptine and blonanserin weaken each other.",
+   "Parkinson disease or Lewy body dementia: EPS may worsen. No driving while drowsy."
+  ],
+  "pk": {
+   "half": "About 11 to 16 hours (single fasting tablet doses of 4 to 12 mg)",
+   "notes": [
+    "Peak about 1.5 hours fasting; more than 99% protein bound; mainly CYP3A4."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Lonasen tablets and powder package insert, Japan (PMDA, revised 08/2026)",
+    "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400093_1179048B1025_1_32",
+    "date": "2026-12"
+   },
+   {
+    "label": "Blonanserin DSPB package insert, Japan (PMDA, revised 08/2026)",
+    "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/370242_1179048B1033_1_15",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lonasen Tape (patch) package insert, Japan (PMDA)",
+    "url": "https://www.pmda.go.jp/PmdaSearch/bookSearch/01/04987116567312",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lonasen Tape patient guide (Sumitomo Pharma, 06/2026)",
+    "url": "https://sumitomo-pharma.jp/hubfs/instruction/lonasentape/pdf/LOT_P-42511v10.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "52-week study of the blonanserin patch",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6982629",
+    "date": "2026-12"
+   }
+  ],
+  "nonus": {
+   "where": "Japan and South Korea",
+   "label": "Japanese product information"
+  }
+ },
+ {
+  "id": "perospirone",
+  "name": "Perospirone",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "also": [
+   "Lullan"
+  ],
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Second-generation antipsychotic (Lullan) used in **Japan**, not marketed in the US. Short-acting: taken **three times daily after meals**. EPS and akathisia are common.",
+  "mechanism": "A serotonin-dopamine antagonist type antipsychotic that binds several receptors with high affinity, mostly as an antagonist, including histamine H1.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia in adults (Japan)"
+   ],
+   "other": [
+    "Delirium: only an open-label study of 38 patients; controlled trials are lacking"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 4, 8 and 16 mg (Lullan)",
+  "dose": {
+   "start": "Japan: **4 mg three times daily**",
+   "titration": "Increase gradually according to age and symptoms",
+   "range": "Japan: maintenance 12 to 48 mg a day in three doses after meals",
+   "max": "Japan: **48 mg a day**",
+   "notes": [
+    "**Take after meals**: food raises exposure about 2.4-fold.",
+    "Older people: start at 4 mg per dose and watch closely for EPS."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Use only if benefit outweighs risk. Late-pregnancy exposure can cause neonatal EPS or withdrawal.",
+   "lactation": "Weigh treatment against breastfeeding; passes into milk in rats.",
+   "renal": "No specific dose adjustment given; use caution.",
+   "hepatic": "No specific dose adjustment given; use caution.",
+   "elderly": "Start with 4 mg per dose; monitor for EPS.",
+   "pediatric": "Not studied in children."
+  },
+  "effects": {
+   "common": [
+    "**Parkinsonism (25.6%)** and **akathisia (25.4%)**",
+    "Insomnia (22.8%)",
+    "Sleepiness (14.5%)",
+    "Dyskinesia (13.1%)",
+    "Constipation, nausea, vomiting, reduced appetite, dry mouth, fatigue, palpitations",
+    "Raised CK and liver enzymes"
+   ],
+   "serious": [
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "**Hyperglycaemia, diabetic ketoacidosis** or coma",
+    "Paralytic ileus, rhabdomyolysis, SIADH",
+    "Convulsions",
+    "Agranulocytosis, leukopenia",
+    "Pulmonary embolism, deep vein thrombosis",
+    "Suicidal thoughts may worsen in people with past attempts or current ideation; agitation and hostility may also worsen (change treatment)"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "L",
+   "eps": "H",
+   "prolactin": "M",
+   "qtc": "L",
+   "ach": "L",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "**Suicidal thoughts**, agitation",
+   "EPS, akathisia and abnormal movements",
+   "Glucose, especially with diabetes risk; weight",
+   "Blood counts, CK and liver tests if symptoms suggest a problem"
+  ],
+  "interactions": [
+   "**Adrenaline contraindicated** (blood pressure drop), except for anaphylaxis or dental local anaesthesia.",
+   "Also contraindicated: coma; strong CNS depression (for example barbiturates).",
+   "**CYP3A4 inhibitors** (for example macrolides) raise levels; care with CYP3A4 substrates such as triazolam and cisapride.",
+   "Alcohol and CNS depressants add sedation; antihypertensives add hypotension.",
+   "Levodopa and bromocriptine: effects oppose each other. Care with domperidone and metoclopramide.",
+   "Caution with past seizures, heart disease or low blood pressure, Parkinson disease or Lewy body dementia, and dehydration. No driving while drowsy."
+  ],
+  "pk": {
+   "half": "About 5 to 8 hours (terminal phase)",
+   "notes": [
+    "Peak 1.4 to 2.3 hours.",
+    "Mainly metabolised by CYP3A4; main metabolite 1-hydroxy-perospirone."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Lullan tablets package insert, Japan (PMDA, revised 08/2026)",
+    "url": "https://www.pmda.go.jp/PmdaSearch/bookSearch/01/04987116563505",
+    "date": "2026-12"
+   },
+   {
+    "label": "Open trial of perospirone in delirium",
+    "url": "https://www.scilit.com/publications/a2a05ccf43f55adeda9c80a47318d7bc",
+    "date": "2026-12"
+   }
+  ],
+  "nonus": {
+   "where": "Japan",
+   "label": "Japanese product information"
+  }
+ },
+ {
+  "id": "zotepine",
+  "name": "Zotepine",
+  "cls": "antipsychotics",
+  "group": "sga",
+  "also": [
+   "Lodopin"
+  ],
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Second-generation antipsychotic (Lodopin, Zoleptil), **not FDA-approved**, used in Japan and a few other countries; no longer sold in the UK. **Dose-related seizures**, sedation and low uric acid.",
+  "mechanism": "Antagonist at **dopamine (D1, D2) and serotonin (5-HT2A, 2C, 6, 7) receptors**. Its active metabolite norzotepine blocks noradrenaline reuptake.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia (Japan)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 25, 50 and 100 mg; fine granules 10% and 50% (Japan)",
+  "dose": {
+   "start": "Japan: **75 to 150 mg a day** in divided doses",
+   "titration": "Increase gradually by age and symptoms",
+   "range": "Japan: usually 75 to 150 mg a day",
+   "max": "Japan: **450 mg a day**",
+   "notes": [
+    "**Seizure risk rises with dose.** A published review advises going no higher than 300 mg a day except in severely ill inpatients (up to 450 mg).",
+    "The same review recommends EEG monitoring above 300 mg a day with other antipsychotics. Avoid combinations where possible."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Avoid in women who are or may be pregnant. Late-pregnancy exposure can cause neonatal EPS or withdrawal.",
+   "lactation": "Passes into milk: avoid breastfeeding.",
+   "renal": "",
+   "hepatic": "Can worsen liver function in liver impairment: use caution.",
+   "elderly": "Use with caution; EPS more likely.",
+   "pediatric": "No efficacy or safety trials."
+  },
+  "effects": {
+   "common": [
+    "**Sleepiness**",
+    "Parkinsonism: tremor, drooling, rigidity, slowness, gait change",
+    "Abnormal EEG",
+    "**Low serum uric acid**",
+    "Constipation, dry mouth"
+   ],
+   "serious": [
+    "**Seizures**, dose related (17.1% of 129 inpatients in one 1992 review of records); more with phenothiazine combinations or past head injury",
+    "ECG abnormalities and QT prolongation; unexplained sudden death",
+    "Neuroleptic malignant syndrome; tardive dyskinesia",
+    "Paralytic ileus",
+    "Agranulocytosis, leukopenia",
+    "Pulmonary embolism, deep vein thrombosis",
+    "SIADH",
+    "Its antiemetic effect can hide vomiting from bowel obstruction, brain tumour or poisoning"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "H",
+   "eps": "M",
+   "prolactin": "M",
+   "qtc": "M",
+   "ach": "M",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "**Ask about seizures and head injury** before starting; EEG at higher doses or with other antipsychotics",
+   "ECG and blood pressure",
+   "Blood counts if infection or fever",
+   "Liver tests; serum uric acid",
+   "Bowel function; EPS and abnormal movements; weight"
+  ],
+  "interactions": [
+   "**Adrenaline contraindicated** (severe hypotension), except for anaphylaxis or dental local anaesthesia.",
+   "Also contraindicated: coma, circulatory collapse, strong CNS depression (barbiturates, anaesthetics), hypersensitivity to phenothiazine compounds.",
+   "**Suspected subcortical brain damage** (encephalitis, brain tumour, after head injury): do not give unless unavoidable (risk of high fever).",
+   "Care with epilepsy, past seizures, previous lobotomy or ECT.",
+   "Alcohol, CNS depressants, antihypertensives and anticholinergics add to effects.",
+   "Metoclopramide and domperidone increase EPS and hormonal effects; levodopa and dopamine agonists oppose it.",
+   "Metabolised by CYP3A4.",
+   "Caution with heart disease, phaeochromocytoma, severe asthma or emphysema, and dehydration. No driving while drowsy."
+  ],
+  "pk": {
+   "half": "About 8 hours",
+   "notes": [
+    "Peak 1 to 4 hours; about 97% bound to albumin; mainly CYP3A4."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Lodopin package insert, Japan (KEGG, revised 10/2026)",
+    "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004407",
+    "date": "2026-12"
+   },
+   {
+    "label": "EMA list of nationally authorised zotepine products (2025)",
+    "url": "https://www.ema.europa.eu/en/documents/psusa/zotepine-list-nationally-authorised-medicinal-products-psusa-00003154-202505_en.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "NHS dictionary of medicines: Zoleptil, discontinued",
+    "url": "https://dmd-browser.nhsbsa.nhs.uk/amp/view/12329",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zotepine drug review (CNS Drugs, 1998)",
+    "url": "https://link.springer.com/article/10.2165/00023210-199809020-00006",
+    "date": "2026-12"
+   },
+   {
+    "label": "Seizures with zotepine, record review of 129 inpatients (1992)",
+    "url": "https://www.curehunter.com/public/pubmed1353125.do",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane: zotepine for schizophrenia",
+    "url": "https://www.cochrane.org/evidence/CD001948_zotepine-schizophrenia",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zotepine for schizophrenia, Cochrane review full text",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7017977",
+    "date": "2026-12"
+   }
+  ],
+  "nonus": {
+   "where": "Japan; also authorised in Portugal and Slovakia",
+   "label": "Japanese product information"
+  }
+ },
+ {
+  "id": "cyamemazine",
+  "name": "Cyamemazine",
+  "cls": "antipsychotics",
+  "group": "fga-low",
+  "status": "draft",
+  "reviewed": null,
+  "also": [
+   "Tercian"
+  ],
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Sedating low-potency phenothiazine (Tercian) used in **France and Portugal**, not sold in the US: psychosis, short-term anxiety and add-on in severe depression. **QT risk; contraindicated with citalopram, escitalopram, hydroxyzine and domperidone.**",
+  "mechanism": "Phenothiazine antagonist at dopamine D2 and serotonin 5-HT2A, 5-HT2C and 5-HT3 receptors; the serotonin blockade is thought to relate to its anxiety-relieving effect.",
+  "ind": [
+   "schizophrenia",
+   "agitation",
+   "mdd-adj"
+  ],
+  "indications": {
+   "approved": [
+    "Adults: acute and chronic psychotic states, including schizophrenia and delusional disorders (France)",
+    "Adults: short-term treatment of anxiety when usual treatments have failed",
+    "Adults: add-on to an antidepressant in certain severe major depressive episodes, first 4 to 6 weeks only",
+    "Severe behaviour disorders with agitation and aggression: tablets over age 6, oral drops over age 3",
+    "Injection (adults): short-term agitation and aggression in psychosis"
+   ],
+   "other": [
+    "Benzodiazepine withdrawal has been studied; not a licensed use, and published support is limited"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 25 and 100 mg; oral drops 40 mg/mL (1 drop = 1 mg, contains alcohol); IM injection 50 mg/5 mL",
+  "dose": {
+   "start": "Start low and increase in steps; give in 2 or 3 doses a day",
+   "titration": "Adjust to response",
+   "range": "Psychosis or depression add-on: 50 to 300 mg a day. Anxiety: 25 to 100 mg a day (**4 weeks at most**)",
+   "max": "600 mg a day, only in exceptional cases. Elderly: preferably no more than 100 mg a day",
+   "notes": [
+    "Children: 1 to 4 mg/kg a day, preferably as oral solution.",
+    "**IM (adults):** 25 to 200 mg a day, usually 100 mg a day for 3 to 4 days, then oral at double the dose. Not recommended in the elderly.",
+    "Taper when stopping."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Not recommended. Third-trimester exposure can cause neonatal EPS and withdrawal.",
+   "lactation": "Breastfeeding is discouraged.",
+   "renal": "Use with caution.",
+   "hepatic": "Use with caution.",
+   "elderly": "Lower dose (no more than 100 mg a day). **Higher mortality in dementia**; stroke, hypotension and sedation risk. Injection not recommended.",
+   "pediatric": "Behaviour disorders only: drops from over age 3, tablets from over age 6 (not under 6: choking). Check learning and thinking every year."
+  },
+  "effects": {
+   "common": [
+    "**Sedation**",
+    "Orthostatic hypotension, tachycardia",
+    "Dry mouth, constipation, urinary retention",
+    "EPS",
+    "Weight gain, raised prolactin, raised glucose"
+   ],
+   "serious": [
+    "**QT prolongation and torsades de pointes** (dose related)",
+    "Neuroleptic malignant syndrome: stop for unexplained fever",
+    "Tardive dyskinesia, seizures",
+    "Ileus, rarely necrotising enterocolitis",
+    "Agranulocytosis, venous thromboembolism",
+    "Liver injury, DRESS, angioedema, priapism, photosensitivity, eye pigment deposits",
+    "**Overdose:** severe parkinsonism, coma, ventricular arrhythmia; supportive care with breathing and cardiac monitoring"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "H",
+   "eps": "L",
+   "prolactin": "M",
+   "qtc": "M",
+   "ach": "M",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "**ECG before starting** (unless urgent); potassium; heart rate",
+   "Glucose and weight",
+   "Fever or muscle rigidity; constipation and urinary retention",
+   "Blood count if fever or infection; abnormal movements"
+  ],
+  "interactions": [
+   "**Contraindicated:** citalopram, escitalopram, hydroxyzine, domperidone, cabergoline, quinagolide.",
+   "**Contraindicated conditions:** angle-closure glaucoma risk, urinary retention from prostate or urethral disease, past agranulocytosis, wheat allergy (tablets).",
+   "**Parkinson disease:** avoid except in exceptional cases.",
+   "Avoid: alcohol, levodopa and other dopaminergic antiparkinsonian drugs, methadone, other antipsychotics, other QT-prolonging drugs, sodium oxybate.",
+   "Caution: **lithium**, ondansetron, macrolides and quinolones (QT), sedatives, antihypertensives, drugs that slow the heart or lower potassium, beta-blockers in heart failure.",
+   "Antacids and adsorbents: separate by more than 2 hours."
+  ],
+  "pk": {
+   "half": "About 10 hours",
+   "notes": [
+    "Main metabolites are demethylated and sulfoxide forms, excreted in urine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Tercian 25 mg tablets, French public medicines database (ANSM text July 2025)",
+    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63400513/extrait",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tercian 100 mg tablets, French public medicines database",
+    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60271248/extrait",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tercian 40 mg/mL oral drops, French public medicines database",
+    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/66615713/extrait",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tercian 50 mg/5 mL injection, French public medicines database",
+    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64506829/extrait",
+    "date": "2026-12"
+   },
+   {
+    "label": "EMA list of nationally authorised cyamemazine products (2025)",
+    "url": "https://www.ema.europa.eu/en/documents/psusa/cyamemazine-list-nationally-authorised-medicinal-products-psusa-00000886-202503_en.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Bourin et al., review of cyamemazine pharmacology (CNS Drug Reviews)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741725",
+    "date": "2026-12"
+   }
+  ],
+  "nonus": {
+   "where": "France and Portugal",
+   "label": "French product information"
+  }
+ },
+ {
+  "id": "dothiepin",
+  "name": "Dosulepin (dothiepin)",
+  "cls": "antidepressants",
+  "group": "tca",
+  "status": "draft",
+  "reviewed": null,
+  "also": [
+   "dosulepin",
+   "Prothiaden"
+  ],
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Older sedating tricyclic (Prothiaden, Dothep), not sold in the US. **Very dangerous in overdose. UK advice is to avoid it: do not start it in new patients** unless a specialist decides there is no suitable alternative.",
+  "mechanism": "**Tricyclic** related to amitriptyline. Blocks reuptake of noradrenaline, serotonin and dopamine, with anticholinergic and antihistamine effects and **cardiac conduction toxicity**.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Depression in adults, especially if an anxiolytic effect is wanted, **only when other antidepressants are not tolerated or have failed**; first-time starting is limited to specialists (UK licence)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "UK: tablets 75 mg, capsules 25 mg. Australia (Dothep and generic): capsules 25 mg, tablets 75 mg. Supply varies by country",
+  "dose": {
+   "start": "UK adults: **75 mg a day**, in divided doses or once at night. Older adults: 50 to 75 mg a day",
+   "titration": "Increase to 150 mg a day. If 150 mg is taken as one night dose, use less for the first few days. Older adults: increase cautiously; half the adult dose may be enough",
+   "range": "UK: 75 to 150 mg a day",
+   "max": "UK: up to 225 mg a day has been used **in hospital only**. Australia: 200 mg a day",
+   "notes": [
+    "**Limit supply.** With higher suicide risk, consider no more than 2 weeks of 75 mg a day at the start, at dose changes and until improved.",
+    "Australian product information: 25 mg 3 times daily for 1 to 2 weeks, then add 25 to 50 mg a day every 1 to 2 weeks. The 75 mg tablet is for maintenance only, not for acutely ill people at risk of suicide.",
+    "Improvement in mood may take 2 to 4 weeks.",
+    "**Stopping:** do not stop suddenly unless there is a serious adverse effect. NHS guidance: reduce by 25 to 50 mg steps over 3 to 4 weeks or longer.",
+    "**Switching (NHS guidance):** at least halve the dose before starting the new antidepressant, and watch for added adverse effects and serotonin syndrome."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Avoid unless there is a compelling reason. Newborn symptoms can follow use late in pregnancy.",
+   "lactation": "Passes into milk in small amounts. UK labelling considers problems unlikely; Australian labelling asks for careful weighing.",
+   "renal": "Caution in severe kidney disease: toxic levels can build up.",
+   "hepatic": "**Contraindicated in severe liver disease**; caution in milder impairment.",
+   "elderly": "More agitation, confusion, postural hypotension and **cardiac toxicity**. Start at 50 to 75 mg a day, or avoid.",
+   "pediatric": "Not recommended for children; Australia: not under 18."
+  },
+  "effects": {
+   "common": [
+    "Dry mouth, constipation, blurred vision, urinary hesitancy",
+    "Drowsiness, dizziness, tremor",
+    "Sweating, weight change",
+    "Tachycardia, postural hypotension",
+    "Sexual dysfunction"
+   ],
+   "serious": [
+    "**Fatal toxicity in overdose**",
+    "**Arrhythmias and conduction block**, severe hypotension",
+    "Suicidal thoughts or behaviour, especially early and under 25",
+    "Mania; worsening psychosis; confusion",
+    "Seizures",
+    "Agranulocytosis and other marrow suppression, hepatitis, alveolitis (can be fatal)",
+    "Hyponatraemia; bone fractures (mainly over 50)",
+    "Withdrawal on abrupt stopping: insomnia, irritability, headache, panic-like anxiety, restlessness, sweating",
+    "**Overdose:** drowsiness, coma, seizures, dilated pupils, urinary retention, delirium, acidosis, arrhythmias that can appear after apparent recovery; toxicity can start within 4 to 6 hours. Emergency admission, airway support, sodium bicarbonate, activated charcoal if early, cardiac monitoring, benzodiazepine for seizures; poisons advice"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "weight": "M",
+   "sexual": "M",
+   "ach": "H",
+   "ortho": "M",
+   "qtc": "H",
+   "overdose": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Suicide risk** at every contact; quantity dispensed and safe storage",
+   "Pulse, blood pressure and ECG, particularly with older age or heart disease",
+   "Mood switch, psychosis, confusion",
+   "Sodium if drowsy, confused or convulsing; glucose in diabetes",
+   "Existing users: review regularly whether it can be switched"
+  ],
+  "interactions": [
+   "**MAOIs: do not combine**, and leave 14 days after stopping one. **Contraindicated:** recent heart attack; heart block or arrhythmia; mania; severe liver disease.",
+   "**Avoid SSRIs:** some raise tricyclic levels.",
+   "**Avoid QT-prolonging drugs** (for example pimozide, sotalol, quinidine).",
+   "Alcohol and other CNS depressants add sedation; anticholinergic drugs add anticholinergic effects.",
+   "Raise levels: cimetidine, methylphenidate, antipsychotics, diltiazem, verapamil. Lower levels: rifampicin, barbiturates, some antiepileptics.",
+   "Adrenaline and noradrenaline (including in some local anaesthetics) have stronger effects; tell the anaesthetist before surgery.",
+   "Can work against antiepileptics and some antihypertensives; diuretics add postural hypotension. Use caution with epilepsy (contraindicated in Australia), glaucoma, prostate symptoms, hyperthyroidism and ECT."
+  ],
+  "pk": {
+   "half": "About 50 hours including metabolites",
+   "notes": [
+    "Peak at about 2 hours; extensively metabolised in the liver, including to northiaden.",
+    "About 84% protein bound; excreted in urine and faeces."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Still marketed, but to be avoided",
+    "text": "UK labelling revised in 2026 still restricts it to people who cannot use alternatives, with specialist initiation. UK regulator advice since 2007 is to avoid it, and NHS services are asked to review and switch existing users where possible.",
+    "source": "UK SmPC; NHS guidance"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Dosulepin 75 mg tablets SmPC, emc (Sovereign Medical, revised October 2026)",
+    "url": "https://www.medicines.org.uk/emc/product/101606/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Dothep product information, Australia (February 2022)",
+    "url": "https://medsinfo.com.au/api/searchapi/Dothep_PI?format=pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Dosulepin 25 mg listing, PBS Australia",
+    "url": "https://www.pbs.gov.au/medicine/item/1357k",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tees, Esk and Wear Valleys NHS dosulepin guidance (2021)",
+    "url": "https://www.tewv.nhs.uk/content/uploads/2021/12/Dosulepin-guidance.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "NHS Dorset medicines page on dosulepin review (April 2026)",
+    "url": "https://nhsdorset.nhs.uk/medicines/?p=3173",
+    "date": "2026-12"
+   },
+   {
+    "label": "TEWV NHS dosulepin deprescribing guidance (November 2025)",
+    "url": "https://www.tewv.nhs.uk/wp-content/uploads/2021/11/Dosulepin-deprescribing-guidance.pdf",
+    "date": "2026-12"
+   }
+  ],
+  "nonus": {
+   "where": "United Kingdom, Australia and some other countries",
+   "label": "UK product information (Australian figures marked)"
+  }
+ },
+ {
+  "id": "lofepramine",
+  "name": "Lofepramine",
+  "cls": "antidepressants",
+  "group": "tca",
+  "status": "draft",
+  "reviewed": null,
+  "also": [
+   "Gamanil"
+  ],
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Tricyclic sold in the UK, not in the US. Less sedating and **relatively safer in overdose than other tricyclics**, but it still carries cardiac, anticholinergic, liver and blood risks.",
+  "mechanism": "**Tricyclic** that mainly blocks noradrenaline reuptake (serotonin may also play a part), with anticholinergic effects. The liver turns much of it into **desipramine**, which is active.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Depression in adults and older people (UK licence)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 70 mg; oral suspension 70 mg per 5 mL (UK). UK brands have included Gamanil and Lomont",
+  "dose": {
+   "start": "UK adults: **70 mg twice a day** (140 mg a day)",
+   "titration": "Increase to 70 mg 3 times a day according to response",
+   "range": "140 to 210 mg a day",
+   "max": "210 mg a day",
+   "notes": [
+    "Older people may respond to lower doses.",
+    "Do not stop suddenly: insomnia, irritability and sweating can follow.",
+    "**NICE:** with significant suicide risk, do not routinely start a tricyclic; lofepramine is the exception because it has the best safety profile of the group."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Only for compelling reasons; crosses the placenta. Late exposure: newborn withdrawal, breathing depression, agitation.",
+   "lactation": "Passes into breast milk; use only for compelling reasons.",
+   "renal": "**Contraindicated in severe impairment**; caution in milder disease.",
+   "hepatic": "**Contraindicated in severe impairment**; caution in milder disease. Can itself raise liver enzymes.",
+   "elderly": "Lower doses may be enough; watch for constipation and ileus.",
+   "pediatric": "Not recommended under 18."
+  },
+  "effects": {
+   "common": [
+    "Dizziness, headache, tremor, paraesthesia",
+    "Dry mouth, constipation, nausea, vomiting, diarrhoea",
+    "Blurred vision, urinary retention",
+    "Sleep disturbance, agitation",
+    "Tachycardia, low blood pressure",
+    "Sexual dysfunction, rash"
+   ],
+   "serious": [
+    "**QT prolongation, torsades de pointes**, conduction disorders, arrhythmias",
+    "**Liver injury:** raised enzymes, usually in the first 3 months, sometimes hepatitis or jaundice",
+    "**Blood disorders** (rare): agranulocytosis, low platelets, pancytopenia",
+    "Suicidal thoughts or behaviour, especially under 25",
+    "Mania, psychosis, hallucinations, confusion, delirium",
+    "Seizures; paralytic ileus; hyponatraemia; fractures",
+    "**Overdose:** usually less dangerous than other tricyclics but still needs hospital assessment; supportive care and close cardiac monitoring"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "L",
+   "sexual": "M",
+   "ach": "M",
+   "ortho": "L",
+   "qtc": "M",
+   "overdose": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Suicide risk, especially early and after dose changes",
+   "Blood pressure before starting; pulse, and ECG with cardiac or QT risk",
+   "**Liver tests**, especially in the first 3 months",
+   "Blood count if fever, sore throat or other signs of infection; consider periodic counts",
+   "Constipation, urinary retention, mood switch; extra care with hyperthyroidism, porphyria or past blood disorder"
+  ],
+  "interactions": [
+   "**Contraindicated:** MAOIs, including within 2 weeks of stopping one; mania; heart block or arrhythmia; recovery after heart attack; severe liver or kidney impairment; untreated narrow-angle glaucoma; prostate enlargement with retention; risk of ileus; acute delirium; acute poisoning with alcohol, hypnotics, analgesics or psychotropics.",
+   "**Avoid amiodarone and terfenadine** (ventricular arrhythmia).",
+   "**Buprenorphine**, alone or with naloxone: serotonin syndrome risk.",
+   "**CYP2D6 inhibitors** raise levels: SSRIs such as fluoxetine (fluvoxamine also raises them), phenothiazines, quinidine, cimetidine. Ritonavir, diltiazem and verapamil can also raise them; rifampicin lowers them.",
+   "Caution with QT-prolonging and antiarrhythmic drugs, sympathomimetics, antipsychotics, anticholinergics, alcohol and other sedatives.",
+   "Disulfiram or alprazolam may mean the dose has to be lowered.",
+   "Also: anticoagulants (check prothrombin), digitalis, diuretics, thyroid hormones; hormonal contraceptives may reduce the effect.",
+   "Lowers seizure threshold: care in epilepsy, alcohol or drug withdrawal and with ECT."
+  ],
+  "pk": {
+   "half": "About 5 hours; the active metabolite desipramine reaches higher levels than the parent",
+   "notes": [
+    "Peak in about 1 hour; heavy first-pass metabolism.",
+    "About 99% protein bound."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Lofepramine 70 mg tablets SmPC, emc (Zentiva, April 2022)",
+    "url": "https://medicines.org.uk/emc/product/13706/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lofepramine 70 mg/5 mL oral suspension SmPC, emc (Essential Pharma, September 2024)",
+    "url": "https://www.medicines.org.uk/emc/product/13878/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE NG222 depression in adults, full guideline",
+    "url": "https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909",
+    "date": "2026-12"
+   }
+  ],
+  "nonus": {
+   "where": "United Kingdom and some other countries",
+   "label": "UK product information"
+  }
+ },
+ {
+  "id": "mianserin",
+  "name": "Mianserin",
+  "cls": "antidepressants",
+  "group": "atypical",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Sedating tetracyclic antidepressant sold in the UK, Australia and elsewhere, not in the US. Little anticholinergic effect, but **can suppress the bone marrow: watch blood counts and any sign of infection**.",
+  "mechanism": "**Blocks presynaptic alpha-adrenoceptors**, increasing noradrenaline turnover; strongly antihistaminic (sedating) with little anticholinergic activity.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Depressive illness in adults (UK and Australian licences)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Film-coated tablets: 30 mg (UK); 10 and 20 mg (Australia, e.g. Lumin). Tolvon is a brand used in other countries",
+  "dose": {
+   "start": "UK adults: **30 to 40 mg a day**, often as one night dose. Older people: **no more than 30 mg a day**",
+   "titration": "Increase as needed (Australia: adjust weekly)",
+   "range": "30 to 90 mg a day",
+   "max": "Australia: 120 mg a day. UK labelling reports divided doses up to 200 mg a day as tolerated",
+   "notes": [
+    "A single night dose can help sleep.",
+    "Swallow tablets whole.",
+    "Improvement may take 2 to 4 weeks.",
+    "UK: over 65, use only if other antidepressants have not worked, or with glaucoma or an enlarged prostate."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Avoid unless there are compelling reasons; safety in humans not established.",
+   "lactation": "**UK: contraindicated in breastfeeding**; stop breastfeeding if the drug is essential.",
+   "renal": "Use normal precautions and monitor.",
+   "hepatic": "**Contraindicated in severe liver disease**; caution in milder disease.",
+   "elderly": "Start at no more than 30 mg a day. Less confusion and hypotension than with tricyclics, but still a risk; hyponatraemia and blood problems matter.",
+   "pediatric": "Should not be used under 18."
+  },
+  "effects": {
+   "common": [
+    "**Drowsiness** (the most frequent, especially in the first days)",
+    "Dizziness, tremor",
+    "Postural hypotension",
+    "Sweating, rash, joint pain, oedema"
+   ],
+   "serious": [
+    "**Bone marrow suppression**: granulocytopenia, agranulocytosis, aplastic anaemia; most often after 4 to 6 weeks, usually reversible on stopping",
+    "**QT prolongation and torsades de pointes** have been reported (Australian label)",
+    "Suicidal thoughts or behaviour, especially under 25",
+    "Mania or hypomania (withdraw the drug); psychosis",
+    "Seizures",
+    "Liver disturbance, jaundice",
+    "Hyponatraemia, mainly in older people",
+    "Breast effects such as gynaecomastia",
+    "**Overdose:** drowsiness, vomiting, seizures, coma, arrhythmias, serotonin toxicity. No antidote; observe at least 6 hours (24 if symptomatic) with ECG, electrolytes and glucose; supportive care, atropine for slow heart rate, benzodiazepine for seizures; no flumazenil in mixed overdose"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "weight": "M",
+   "sexual": "L",
+   "ach": "L",
+   "ortho": "M",
+   "qtc": "M",
+   "overdose": "L",
+   "interact": "L"
+  },
+  "monitoring": [
+   "**Full blood count every 4 weeks for the first 3 months** (UK)",
+   "**Stop and check a blood count** at once for fever, sore throat, mouth ulcers or other infection; tell patients to report these",
+   "ECG with heart disease or other QT-prolonging drugs; Australia: lower the dose if QTc is over 500 ms or rises by more than 60 ms",
+   "Suicide risk, mood switch",
+   "Blood pressure (especially with antihypertensives); sodium in older people with confusion or drowsiness",
+   "Liver function if jaundice or symptoms"
+  ],
+  "interactions": [
+   "**Contraindicated:** mania, severe liver disease; MAO inhibitors (stated in Australia; UK: wait 2 weeks after an MAOI before mianserin).",
+   "Before an MAOI: wait 1 to 2 weeks after stopping (moclobemide: 1 week).",
+   "Take care with other QT-prolonging drugs.",
+   "Adds sedation with alcohol, anxiolytics, hypnotics and antipsychotics.",
+   "**Carbamazepine, phenobarbital** lower levels; monitor phenytoin levels. Lowers seizure threshold (works against antiepileptics; more seizure risk with atomoxetine); avoid or use extreme care in epilepsy.",
+   "Monitor blood pressure with antihypertensives and more closely with warfarin and other coumarins.",
+   "Avoid with apraclonidine, brimonidine, sibutramine and artemether with lumefantrine.",
+   "Antihistamines and antimuscarinics may add anticholinergic effects; sublingual nitrates may work less well.",
+   "Caution after recent heart attack, heart block or arrhythmia, and with diabetes, narrow-angle glaucoma, prostate symptoms or phaeochromocytoma; tell the anaesthetist before surgery."
+  ],
+  "pk": {
+   "half": "6 to 39 hours",
+   "notes": [
+    "Bioavailability about 70% (first-pass); highly protein bound.",
+    "Metabolised in the liver; mainly excreted in urine as metabolites."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Mianserin 30 mg tablets SmPC, emc (Viatris, revised September 2026)",
+    "url": "https://www.medicines.org.uk/emc/product/2741/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lumin product information, Australia (March 2024)",
+    "url": "https://medsinfo.com.au/api/searchapi/Lumin_PI?format=pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lumin 10 mg listing, PBS Australia",
+    "url": "https://www.pbs.gov.au/medicine/item/14366D",
+    "date": "2026-12"
+   }
+  ],
+  "nonus": {
+   "where": "United Kingdom, Australia and other countries, mainly in Europe",
+   "label": "UK product information (Australian figures marked)"
+  }
+ },
+ {
+  "id": "reboxetine",
+  "name": "Reboxetine",
+  "cls": "antidepressants",
+  "group": "atypical",
+  "status": "draft",
+  "reviewed": null,
+  "also": [
+   "Edronax"
+  ],
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Selective noradrenaline reuptake inhibitor (Edronax), sold in the UK and Australia, **not approved in the US**. **Its efficacy is disputed**: a 2010 analysis including unpublished trials found no clear benefit over placebo.",
+  "mechanism": "**Selective noradrenaline reuptake inhibitor**; weak on serotonin, none on dopamine, and no significant adrenergic or muscarinic receptor binding.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Major depression in adults: acute treatment, and maintenance in those who responded (UK licence)",
+    "Not approved in the US (FDA sent a not-approvable letter in 2001)"
+   ],
+   "other": [
+    "ADHD has been studied (off-label): mostly uncontrolled, very few controlled trials, so no firm conclusion"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 4 mg (Edronax)",
+  "dose": {
+   "start": "Adults: **4 mg twice a day** (8 mg a day); the full dose can be given from the start. **Kidney or liver impairment: 2 mg twice a day**",
+   "titration": "If response is incomplete after 3 to 4 weeks, increase to 10 mg a day. With impairment, increase according to tolerance",
+   "range": "8 to 10 mg a day",
+   "max": "12 mg a day",
+   "notes": [
+    "The minimum effective dose is not established.",
+    "**Evidence (BMJ 2010):** 13 trials, 4,098 patients, 74% unpublished. Remission was not significantly better than placebo, results were worse than with SSRIs, and harms exceeded placebo.",
+    "The UK regulator reviewed this in 2011 and kept the licence: benefit greater in inpatients and severe depression. The product information says benefit was clearly shown only in severe depression."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Limited data; use only if the benefit outweighs the risk.",
+   "lactation": "Very low levels expected in milk; infant risk cannot be excluded.",
+   "renal": "**Start 2 mg twice a day**; exposure and half-life about double.",
+   "hepatic": "**Start 2 mg twice a day**; exposure and half-life about double.",
+   "elderly": "Not recommended: not properly studied against placebo and exposure is much higher. Potassium can fall with long-term use.",
+   "pediatric": "Should not be used under 18."
+  },
+  "effects": {
+   "common": [
+    "**Very common:** insomnia, dry mouth, constipation, nausea, sweating, dizziness",
+    "**Urinary hesitancy or retention**, painful urination (much more in men)",
+    "Erectile dysfunction, painful or delayed ejaculation",
+    "Tachycardia, palpitations, blood pressure up or down",
+    "Agitation, anxiety, akathisia, headache, decreased appetite"
+   ],
+   "serious": [
+    "Suicidal thoughts or behaviour, especially under 25",
+    "Mania or hypomania",
+    "Seizures (stop if they occur)",
+    "Serotonin syndrome",
+    "Hallucinations, aggression",
+    "Raised eye pressure, glaucoma (rare)",
+    "Hyponatraemia; low potassium in older people on long-term treatment",
+    "**Overdose:** postural hypotension, anxiety, hypertension; monitor heart and vital signs, especially if other drugs were taken"
+   ]
+  },
+  "profile": {
+   "sedation": "N",
+   "weight": "N",
+   "sexual": "M",
+   "ach": "M",
+   "ortho": "L",
+   "qtc": "L",
+   "overdose": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Response at 3 to 4 weeks; stop if not helping",
+   "Suicide risk and mood switch",
+   "Pulse and blood pressure",
+   "Urinary symptoms, especially in men and with prostate disease",
+   "Potassium with older age, long-term use or potassium-losing diuretics"
+  ],
+  "interactions": [
+   "**CYP3A4 substrate:** do not combine with azole antifungals, macrolides such as erythromycin or **fluvoxamine** (levels rise; also care with nefazodone).",
+   "**Carbamazepine**, phenytoin, phenobarbital, rifampicin and St John's wort can lower levels.",
+   "**Avoid MAOIs**, including linezolid and methylene blue (serotonin syndrome); stop an MAOI at least 2 weeks before starting.",
+   "Combination with tricyclics, SSRIs or lithium has not been studied in trials; watch for serotonin syndrome with serotonergic drugs.",
+   "Ergot derivatives may raise blood pressure; care with blood-pressure-lowering drugs; potassium-losing diuretics add to low potassium.",
+   "Close supervision with urinary retention, enlarged prostate, glaucoma, heart disease or a history of seizures."
+  ],
+  "pk": {
+   "half": "About 13 hours",
+   "notes": [
+    "Peak at about 2 hours; bioavailability at least 60%; food only delays absorption.",
+    "About 97% protein bound; mainly CYP3A4; steady state within 5 days."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Edronax 4 mg tablets SmPC, emc (Pfizer, April 2025)",
+    "url": "https://www.medicines.org.uk/emc/product/1578/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "MHRA Drug Safety Update: reboxetine benefit-risk reviewed (2011)",
+    "url": "https://www.gov.uk/drug-safety-update/reboxetine-benefit-risk-balance-reviewed",
+    "date": "2026-12"
+   },
+   {
+    "label": "Eyding et al, BMJ 2010: reboxetine meta-analysis including unpublished data",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20940209/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Edronax listing, PBS Australia",
+    "url": "https://www.pbs.gov.au/medicine/item/14474T",
+    "date": "2026-12"
+   },
+   {
+    "label": "Systematic review of reboxetine for ADHD",
+    "url": "https://read.qxmd.com/read/25415763/a-systematic-review-of-reboxetine-for-treating-patients-with-attention-deficit-hyperactivity-disorder",
+    "date": "2026-12"
+   },
+   {
+    "label": "The Pharma Letter: FDA not-approvable letter for reboxetine (Vestra)",
+    "url": "https://www.thepharmaletter.com/pharmacia-s-vestra-not-approvable",
+    "date": "2026-12"
+   }
+  ],
+  "nonus": {
+   "where": "United Kingdom, Australia and other countries",
+   "label": "UK product information"
+  }
+ },
+ {
+  "id": "tianeptine",
+  "name": "Tianeptine",
+  "cls": "antidepressants",
+  "group": "atypical",
+  "status": "draft",
+  "reviewed": null,
+  "also": [
+   "Stablon",
+   "Coaxil"
+  ],
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Antidepressant licensed in France (Stablon) and some other countries, **never FDA-approved**. It is also a **mu-opioid agonist**: high doses cause opioid-like dependence, and illegal US \"gas station\" products have caused seizures and deaths.",
+  "mechanism": "Structurally related to the tricyclics. Tianeptine and its active metabolite (MC5) act as **mu-opioid receptor agonists**; at high doses this gives opioid-like effects, including respiratory depression.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive episodes in adults (French product information)",
+    "Never FDA-approved; no lawful US medicine or supplement contains it"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Coated tablet 12.5 mg (Stablon, Servier)",
+  "dose": {
+   "start": "12.5 mg three times a day at the start of the main meals (France)",
+   "titration": "No titration",
+   "range": "37.5 mg a day in 3 doses",
+   "max": "37.5 mg a day; **never exceed it**",
+   "notes": [
+    "**Frail elderly under 55 kg, creatinine clearance below 19 mL/min, or Child-Pugh C cirrhosis: at most 25 mg a day** (France).",
+    "Singapore formulary: at most 25 mg a day if over 70 or with renal impairment.",
+    "Stop gradually over 7 to 14 days.",
+    "France: secure (controlled-drug style) prescription, 28 days at most."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Avoid: human data are limited.",
+   "lactation": "Breastfeeding is discouraged.",
+   "renal": "Creatinine clearance below 19 mL/min: at most 25 mg a day (the active metabolite accumulates).",
+   "hepatic": "Child-Pugh C cirrhosis: at most 25 mg a day. Mild or moderate cirrhosis: no change.",
+   "elderly": "No change for age alone; frail and under 55 kg: at most 25 mg a day. Watch sodium.",
+   "pediatric": "Contraindicated under 15; not recommended from 15 to under 18."
+  },
+  "effects": {
+   "common": [
+    "Nausea, constipation, abdominal pain, dry mouth",
+    "Drowsiness, dizziness, headache",
+    "Insomnia, nightmares",
+    "Palpitations, breathlessness, muscle pain, weakness, poor appetite"
+   ],
+   "serious": [
+    "**Abuse and dependence** (uncommon at label doses, mainly under age 50)",
+    "Suicidal thoughts or behaviour, especially early, at dose changes and under 25",
+    "Withdrawal on abrupt stopping: anxiety, muscle and joint pain, abdominal pain, insomnia",
+    "Hyponatraemia (SIADH), mainly in older people",
+    "Hepatitis (rarely severe), confusion, hallucinations",
+    "**Overdose:** reduced consciousness to coma, more so with other drugs; support airway and breathing. No antidote in the French label, but **naloxone** has reversed opioid-like toxicity in case reports"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "N",
+   "sexual": "N",
+   "ach": "L",
+   "ortho": "N",
+   "qtc": "N",
+   "overdose": "M",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Suicidality, especially early and after dose changes",
+   "**Misuse:** history of drug or alcohol problems, early refill requests, rising dose, several prescribers",
+   "Sodium in older people with symptoms; liver enzymes if symptoms suggest liver injury"
+  ],
+  "interactions": [
+   "**Irreversible MAOIs** (e.g. iproniazid): do not combine (collapse, severe hypertension, hyperthermia, seizures, death). Wait **2 weeks** after an MAOI before tianeptine, and **24 hours** after tianeptine before an MAOI (France).",
+   "Avoid alcohol.",
+   "Not metabolised by CYP450, so CYP inhibitors and inducers are not expected to matter much.",
+   "Tell the anaesthetist; stop 24 to 48 hours before planned general anaesthesia."
+  ],
+  "pk": {
+   "half": "About 3 hours; the active metabolite (MC5) lasts longer",
+   "notes": [
+    "Rapid, complete oral absorption; about 94% protein bound.",
+    "Broken down in the liver by beta-oxidation."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "FDA warning: \"gas station heroin\"",
+    "text": "FDA warns against any tianeptine product (for example **Neptune's Fix, Zaza, Tianaa, Pegasus, TD Red**) sold in shops or online; reports include seizures, loss of consciousness and death (first warnings in 2018, page dated May 2025). Ask about these in unexplained opioid-like toxicity or withdrawal. Withdrawal looks like opioid withdrawal; buprenorphine use is supported only by case reports.",
+    "source": "FDA consumer warning; DEA proposed rule; PMC review"
+   },
+   {
+    "year": "2026",
+    "title": "DEA proposes Schedule I",
+    "text": "On 8 July 2026 the DEA **proposed** Schedule I; this is a proposal, not a final rule. Several US states already ban or control tianeptine.",
+    "source": "Federal Register, 8 July 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Stablon 12.5 mg product information, French public medicines database (text updated July 2019)",
+    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65411280/extrait",
+    "date": "2026-12"
+   },
+   {
+    "label": "Stablon 12.5 mg, Singapore National Drug Formulary",
+    "url": "https://www.ndf.gov.sg/about-drugs/product-information/sin11182p/",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA: do not purchase or use any tianeptine product (May 2025)",
+    "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-consumers-not-purchase-or-use-any-tianeptine-product-due-serious-risks",
+    "date": "2026-12"
+   },
+   {
+    "label": "DEA proposed rule: tianeptine in Schedule I (Federal Register, 8 July 2026)",
+    "url": "https://www.federalregister.gov/documents/2026/07/08/2026-13821/schedules-of-controlled-substances-placement-of-tianeptine-in-schedule-i",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of tianeptine toxicity and dependence (PubMed Central)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10359047/",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA: first tianeptine warning letters (November 2018)",
+    "url": "https://www.fda.gov/Food/NewsEvents/ConstituentUpdates/ucm626153.htm",
+    "date": "2026-12"
+   }
+  ],
+  "nonus": {
+   "where": "France and some other European, Asian and Latin American countries, including Singapore",
+   "label": "French product information"
+  }
+ },
+ {
+  "id": "zopiclone",
+  "name": "Zopiclone",
+  "cls": "hypnotics",
+  "group": "z",
+  "status": "draft",
+  "reviewed": null,
+  "also": [
+   "Imovane",
+   "Zimovane"
+  ],
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Z-drug sleeping tablet used in the UK, Canada and elsewhere, **not sold in the US** (the US has its active isomer, eszopiclone). **Short-term only (up to 4 weeks)**; risk of dependence, complex sleep behaviours and next-day impairment.",
+  "mechanism": "Non-benzodiazepine Z-drug hypnotic with sedative effects. Racemic zopiclone contains eszopiclone, its active S-isomer.",
+  "ind": [
+   "onset",
+   "maint"
+  ],
+  "indications": {
+   "approved": [
+    "Short-term treatment of insomnia in adults (UK product information)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 3.75 and 7.5 mg (generics; brands include Imovane, Zimovane)",
+  "dose": {
+   "start": "UK: 7.5 mg just before bed; **3.75 mg** if elderly, renal impairment, chronic respiratory insufficiency or mild to moderate hepatic impairment. **Canada: 3.75 mg for all adults**",
+   "titration": "Use the lowest effective dose; do not take a second dose the same night",
+   "range": "3.75 to 7.5 mg at bedtime",
+   "max": "7.5 mg a night. Canada: **5 mg** for the elderly, hepatic or renal impairment, or with strong CYP3A4 inhibitors",
+   "notes": [
+    "**No driving or hazardous tasks for 12 hours after a dose**, and not at all if still drowsy.",
+    "**No longer than 4 weeks, including the taper.** Agree the stop plan before starting. Canada: usually no more than 7 to 10 days; reassess fully if beyond 2 to 3 weeks.",
+    "Take only when 7 to 8 hours of uninterrupted sleep are possible.",
+    "For long-term insomnia, CBT for insomnia is the first treatment (NICE). NICE also says not to try a second Z-drug if the first did not work."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Not recommended; late use can affect the newborn.",
+   "lactation": "Avoid.",
+   "renal": "Start at 3.75 mg.",
+   "hepatic": "Mild to moderate: start at 3.75 mg. **Severe: contraindicated.**",
+   "elderly": "Start at 3.75 mg (Canada: max 5 mg). More paradoxical reactions, falls and next-day impairment.",
+   "pediatric": "Not for under 18."
+  },
+  "effects": {
+   "common": [
+    "**Bitter or metallic taste**, dry mouth",
+    "Next-day sleepiness",
+    "Less often: nightmares, agitation, dizziness, headache, nausea, fatigue"
+   ],
+   "serious": [
+    "**Complex sleep behaviours** (sleepwalking and others), possible from the first dose: stop",
+    "**Dependence**, rebound insomnia and withdrawal (anxiety, tremor, delirium, hallucinations; rarely seizures)",
+    "Anterograde amnesia",
+    "Paradoxical reactions: aggression, delusions, hallucinations, delirium (stop)",
+    "Falls, especially in older people",
+    "**Respiratory depression** with opioids or other depressants",
+    "**Overdose:** supportive care; activated charcoal if early; flumazenil may be considered for severe CNS depression"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "dependence": "M",
+   "complex": "H",
+   "onset": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Review well before 4 weeks; reassess the cause if insomnia persists",
+   "**Depression and suicide risk**: use caution and supply small quantities",
+   "Misuse and dependence, especially with a psychiatric or substance-use history",
+   "Daytime drowsiness, falls, sleep behaviours"
+  ],
+  "interactions": [
+   "**Contraindicated conditions:** myasthenia gravis, respiratory failure, severe sleep apnoea, severe hepatic insufficiency, previous complex sleep behaviour.",
+   "**Alcohol: avoid.** Other CNS depressants add sedation and raise the risk of complex sleep behaviours.",
+   "**Opioids:** sedation, respiratory depression, coma, death.",
+   "CYP3A4 inhibitors (erythromycin, clarithromycin, ketoconazole, ritonavir) raise levels.",
+   "CYP3A4 inducers (**carbamazepine**, rifampicin, St John's wort) lower levels."
+  ],
+  "pk": {
+   "half": "About 5 hours (about 7 hours in the elderly)",
+   "notes": [
+    "Peak 1.5 to 2 hours; about 45% protein bound.",
+    "About 80% is excreted in urine and 16% in faeces."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Legal status",
+    "text": "UK: Class C controlled drug (since 2014). US: not marketed, though zopiclone and its isomers are Schedule IV.",
+    "source": "UK statutory memorandum; DEA final rule 2005"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Zopiclone 7.5 mg tablets SmPC, emc (Milpharm, revised April 2026)",
+    "url": "https://www.medicines.org.uk/emc/product/10590/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Health Canada and Sanofi letter on Imovane dosing and next-day impairment (November 2014)",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/imovane-zopiclone-new-dosage-recommendations-minimize-risk-next-day-impairment-health",
+    "date": "2026-12"
+   },
+   {
+    "label": "Imovane 7.5 mg, Singapore National Drug Formulary",
+    "url": "https://www.ndf.gov.sg/about-drugs/product-information/sin05047p/",
+    "date": "2026-12"
+   },
+   {
+    "label": "DEA final rule placing zopiclone in Schedule IV (April 2005)",
+    "url": "https://regulations.justia.com/regulations/fedreg/2005/04/04/05-6703.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "UK explanatory memorandum: zopiclone made Class C (2014)",
+    "url": "https://legislation.gov.uk/uksi/2014/1274/pdfs/uksiem_20141274_en.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE TA922 daridorexant recommendations (CBT for insomnia first)",
+    "url": "https://www.nice.org.uk/guidance/TA922/chapter/1-Recommendations",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE TA77: zolpidem and zopiclone for insomnia, recommendations",
+    "url": "https://www.nice.org.uk/guidance/ta77/chapter/1-Recommendations",
+    "date": "2026-12"
+   }
+  ],
+  "nonus": {
+   "where": "UK, Canada, Singapore and other countries",
+   "label": "UK product information (Canadian advice where stated)"
+  }
+ },
+ {
+  "id": "nabiximols",
+  "name": "Nabiximols",
+  "cls": "othermed",
+  "group": "neuro",
+  "status": "draft",
+  "reviewed": null,
+  "also": [
+   "Sativex",
+   "THC:CBD"
+  ],
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "THC and CBD mouth spray (Sativex) for **multiple sclerosis spasticity** in the UK, Europe and elsewhere, **not FDA-approved**. It can cause psychiatric effects and is **contraindicated with a personal or family history of psychosis**.",
+  "mechanism": "Cannabis extract giving a roughly equal mix of THC and cannabidiol (CBD), absorbed through the lining of the mouth.",
+  "ind": [
+   "spasticity"
+  ],
+  "indications": {
+   "approved": [
+    "Moderate to severe multiple sclerosis spasticity in adults not adequately helped by other anti-spasticity drugs, who show a clinically significant improvement in a first trial (UK)",
+    "Not approved in the US: a Phase 3 US spasticity trial missed its main endpoint (2022)"
+   ],
+   "other": [
+    "Cannabis use disorder (off-label, mixed evidence): one 12-week trial found fewer days of illicit use but no clear gain in abstinence; a 2025 Cochrane review found THC products no better than placebo for abstinence"
+   ]
+  },
+  "boxed": [],
+  "forms": "Oromucosal spray: each spray 2.7 mg THC and 2.5 mg CBD (with ethanol)",
+  "dose": {
+   "start": "Day 1: one spray in the evening",
+   "titration": "Increase over about 14 days, by no more than 1 spray a day, at least 15 minutes between sprays (day 14 of the schedule: 5 morning, 7 evening)",
+   "range": "Individual; median 8 sprays a day in trials",
+   "max": "12 sprays a day",
+   "notes": [
+    "**Review after 4 weeks: continue only if spasticity improves by at least 20%** on a 0 to 10 patient rating; otherwise stop.",
+    "Started and supervised by an MS spasticity specialist (NICE)."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Only if benefit outweighs fetal risk. Men and women need reliable contraception during use and for 3 months after; hormonal methods may be less effective, so add a barrier.",
+   "lactation": "**Contraindicated.**",
+   "renal": "Moderate or severe: lower doses may be needed; review often.",
+   "hepatic": "Mild: no change. Moderate or severe: not advised.",
+   "elderly": "May have more central nervous system effects.",
+   "pediatric": "Not recommended under 18."
+  },
+  "effects": {
+   "common": [
+    "**Dizziness and fatigue** (very common)",
+    "Sleepiness, poor attention and memory, balance problems",
+    "Low or euphoric mood, dissociation, disorientation",
+    "Nausea, dry mouth, bad taste, mouth pain or ulcers, diarrhoea, constipation",
+    "Falls, fainting, raised blood pressure"
+   ],
+   "serious": [
+    "**Hallucinations, paranoia, delusions, transient psychosis: stop**",
+    "Suicidal thoughts (a causal link could not be ruled out)",
+    "**Seizures:** use with caution in epilepsy or recurrent seizures",
+    "Falls when less spasticity unmasks weakness",
+    "**Overdose:** dizziness, hallucinations, delusions, paranoia, transient psychosis, heart rate and blood pressure changes; supportive care",
+    "Fainting, pulse and blood pressure changes; avoid in serious heart disease"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "psych": "M",
+   "cardiac": "L",
+   "abuse": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Personal and family psychiatric history before starting",
+   "Mood, psychotic symptoms and suicidality",
+   "4-week response rating; mouth lining",
+   "Misuse, especially with a substance use history",
+   "Driving: not until effects are known, and not if drowsy or otherwise affected"
+  ],
+  "interactions": [
+   "**Contraindicated conditions:** personal or family history of schizophrenia or other psychosis; severe personality disorder or other significant psychiatric disorder (other than depression due to the underlying illness); breastfeeding.",
+   "Alcohol (avoid), hypnotics and sedatives add sedation.",
+   "CYP3A4 inhibitors (ketoconazole) and CYP2C9 inhibitors (fluconazole) raise THC levels; starting or stopping one may need re-titration.",
+   "Strong inducers (**carbamazepine**, phenytoin, phenobarbital, rifampicin, St John's wort) lower levels: avoid if possible.",
+   "Test-tube data: may inhibit CYP1A2, 2B6, 2C9, 2C19 and UGT1A9 and 2B7; caution with propofol. It may also speed up CYP1A2 and 2B6."
+  ],
+  "pk": {
+   "half": "After 2 to 8 sprays: THC about 2 to 5 hours, CBD about 5 to 9 hours",
+   "notes": [
+    "In blood within 15 minutes; THC about 97% protein bound.",
+    "Food raises THC exposure about 2.8-fold and CBD about 5-fold."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Sativex oromucosal spray SmPC, emc (revised April 2026)",
+    "url": "https://www.medicines.org.uk/emc/product/602/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sativex data sheet, Medsafe New Zealand (revised March 2025)",
+    "url": "https://www.medsafe.govt.nz/profs/datasheet/s/sativexspray.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sativex licence and product information, HPRA Ireland (April 2026)",
+    "url": "https://assets.hpra.ie/products/Human/24011/Licence_PA25377-001-001_29042026125307.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE NG144 cannabis-based medicinal products, recommendations",
+    "url": "https://nice.org.uk/guidance/ng144/chapter/Recommendations",
+    "date": "2026-12"
+   },
+   {
+    "label": "Jazz Phase 3 RELEASE MSS1 topline result (June 2022)",
+    "url": "https://www.drugs.com/clinical_trials/jazz-pharmaceuticals-announces-top-line-results-phase-3-trial-evaluating-nabiximols-oromucosal-20244.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lintzeris et al., nabiximols for cannabis dependence, JAMA Internal Medicine 2019",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6632121",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane review: medicines for cannabis use disorder (September 2025)",
+    "url": "https://www.cochrane.org/evidence/CD008940_medicines-treatment-cannabis-use-disorder",
+    "date": "2026-12"
+   }
+  ],
+  "nonus": {
+   "where": "UK, Ireland, New Zealand and other countries",
+   "label": "UK product information"
+  }
+ }
+]

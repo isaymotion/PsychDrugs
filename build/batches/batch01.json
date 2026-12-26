@@ -404,7 +404,11 @@
     "url": "https://verification.fda.gov.ph/ALL_DrugProductslist.php?start=4081",
     "date": "2026-12"
    }
-  ]
+  ],
+  "nonus": {
+   "where": "UK; Fluanxol Depot in the Philippines",
+   "label": "UK product information"
+  }
  },
  {
   "id": "zuclopenthixol",
@@ -525,7 +529,11 @@
     "url": "https://www.medicines.org.uk/emc/product/993/smpc",
     "date": "2026-04"
    }
-  ]
+  ],
+  "nonus": {
+   "where": "UK",
+   "label": "UK product information"
+  }
  },
  {
   "id": "risperidone",

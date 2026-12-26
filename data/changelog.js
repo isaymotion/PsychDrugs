@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.5',
+    date: '2026-12-26',
+    title: 'Drugs not sold in the US',
+    items: [
+      { type: 'content', text: 'Thirteen more drugs, all drafts awaiting review: sulpiride, sertindole, blonanserin, perospirone, zotepine, cyamemazine, dosulepin, lofepramine, mianserin, reboxetine, tianeptine, zopiclone and nabiximols. A new Not sold in the US tag shows where a drug is used and which country its doses come from. Six older pages, such as amisulpride and moclobemide, have it too.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.4',
     date: '2026-12-26',
     title: 'Simpler Learn page, five new study guide sections',

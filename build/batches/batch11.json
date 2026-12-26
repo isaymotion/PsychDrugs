@@ -890,7 +890,11 @@
     "url": "https://www.medicines.org.uk/emc/product/6661/smpc",
     "date": "2026-12"
    }
-  ]
+  ],
+  "nonus": {
+   "where": "UK",
+   "label": "UK product information"
+  }
  },
  {
   "id": "vilazodone",

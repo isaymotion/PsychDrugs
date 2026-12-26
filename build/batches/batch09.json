@@ -480,7 +480,11 @@
     "url": "https://www.palliativecareguidelines.scot.nhs.uk/scottish-palliative-care-guidelines/medicines/medicines-information/levomepromazine/",
     "date": "2026-12"
    }
-  ]
+  ],
+  "nonus": {
+   "where": "UK",
+   "label": "UK product information"
+  }
  },
  {
   "id": "thiamine",
