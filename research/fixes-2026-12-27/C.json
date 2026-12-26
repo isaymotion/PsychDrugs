@@ -1,0 +1,351 @@
+[
+ {
+  "id": "topiramate",
+  "path": "indications.other",
+  "op": "append",
+  "new": "Bipolar mania: **not shown to work**. A Cochrane review (6 trials, 1,638 people, 5 of them in manic or mixed episodes) found topiramate no more or less effective than placebo, alone or as add-on; lithium worked better than topiramate. CANMAT/ISBD 2018 lists it as **not recommended** for acute mania, and NICE says **do not offer** it for bipolar disorder",
+  "why": "class is mood stabilizers but entry says nothing on bipolar",
+  "evidence": [
+   {
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD003384.pub3",
+    "says": "6 RCTs, 1,638 participants, 5 manic/mixed, 1 depressive. Monotherapy 'no more or less efficacious than placebo' (3 weeks, 3 studies, 664, moderate quality); add-on the same (12 weeks, 1 study, 287, low quality); lithium more effective (2 studies, 449)."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "says": "Table 13, acute mania not recommended: Topiramate, Level 1 negative"
+   },
+   {
+    "url": "https://www.nice.org.uk/guidance/cg185/chapter/1-Guidance",
+    "says": "\"Do not offer gabapentin or topiramate to treat bipolar disorder. [2014]\""
+   }
+  ]
+ },
+ {
+  "id": "topiramate",
+  "path": "notes",
+  "op": "append",
+  "new": {
+   "year": "2024",
+   "title": "UK pregnancy prevention programme",
+   "text": "In June 2024 the MHRA made topiramate **contraindicated** in pregnancy for migraine, in pregnancy for epilepsy unless no other treatment is suitable, and in anyone able to become pregnant unless a **Pregnancy Prevention Programme** is met: negative pregnancy test, highly effective contraception until at least 4 weeks after the last dose, and a risk form at start and each year. Major malformations: about 4 to 9 per 100 exposed babies vs 1 to 3 in the general population. Intellectual disability, autism and ADHD may be about 2 to 3 times as likely as with untreated maternal epilepsy.",
+   "source": "https://www.gov.uk/drug-safety-update/topiramate-topamax-introduction-of-new-safety-measures-including-a-pregnancy-prevention-programme"
+  },
+  "why": "major safety change",
+  "evidence": [
+   {
+    "url": "https://www.gov.uk/drug-safety-update/topiramate-topamax-introduction-of-new-safety-measures-including-a-pregnancy-prevention-programme",
+    "says": "Published 20 June 2024: contraindications and PPP conditions as stated; malformations about 4-9 per 100 vs 1-3; ID, ASD, ADHD may be about 2-3 times higher vs children of mothers with epilepsy not on antiseizure medication."
+   }
+  ]
+ },
+ {
+  "id": "topiramate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Cochrane review CD003384: topiramate for acute affective episodes in bipolar disorder",
+   "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD003384.pub3",
+   "date": "2026-12"
+  },
+  "why": "source for the new text",
+  "evidence": [
+   {
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD003384.pub3",
+    "says": "page opened in this session"
+   }
+  ]
+ },
+ {
+  "id": "topiramate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "CANMAT/ISBD bipolar disorder guideline (2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+   "date": "2026-12"
+  },
+  "why": "source for the new text",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "says": "page opened in this session"
+   }
+  ]
+ },
+ {
+  "id": "topiramate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "NICE CG185: bipolar disorder",
+   "url": "https://www.nice.org.uk/guidance/cg185/chapter/1-Guidance",
+   "date": "2026-12"
+  },
+  "why": "source for the new text",
+  "evidence": [
+   {
+    "url": "https://www.nice.org.uk/guidance/cg185/chapter/1-Guidance",
+    "says": "page opened in this session"
+   }
+  ]
+ },
+ {
+  "id": "topiramate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA Drug Safety Update: topiramate pregnancy prevention programme (June 2024)",
+   "url": "https://www.gov.uk/drug-safety-update/topiramate-topamax-introduction-of-new-safety-measures-including-a-pregnancy-prevention-programme",
+   "date": "2026-12"
+  },
+  "why": "source for the new text",
+  "evidence": [
+   {
+    "url": "https://www.gov.uk/drug-safety-update/topiramate-topamax-introduction-of-new-safety-measures-including-a-pregnancy-prevention-programme",
+    "says": "page opened in this session"
+   }
+  ]
+ },
+ {
+  "id": "gabapentin",
+  "path": "indications.other",
+  "op": "append",
+  "new": "Bipolar disorder (off-label): **not shown to work in mania**. In a placebo-controlled add-on trial (117 outpatients), mania scores improved less with gabapentin than with placebo; a 2021 review also found it probably not effective for bipolar depression. CANMAT/ISBD 2018 lists it as **not recommended** for acute mania (but keeps it as a third-line add-on for maintenance, weak evidence); NICE says **do not offer** it",
+  "why": "class is mood stabilizers but entry says nothing on bipolar",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8469561",
+    "says": "Probably ineffective for acute mania (RCTs); probably not effective for depressive state; Pande 2000, 117 outpatients (58 vs 59), 10 weeks: YMRS fall -6 gabapentin vs -9 placebo."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "says": "Table 13 acute mania: Gabapentin Level 2 negative; maintenance: gabapentin adjunct third-line, Level 4"
+   },
+   {
+    "url": "https://www.nice.org.uk/guidance/cg185/chapter/1-Guidance",
+    "says": "\"Do not offer gabapentin or topiramate to treat bipolar disorder. [2014]\""
+   }
+  ]
+ },
+ {
+  "id": "gabapentin",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Ng et al., gabapentin and pregabalin in bipolar disorder, Pharmaceuticals (2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8469561",
+   "date": "2026-12"
+  },
+  "why": "source for the new text",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8469561",
+    "says": "page opened in this session"
+   }
+  ]
+ },
+ {
+  "id": "gabapentin",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "CANMAT/ISBD bipolar disorder guideline (2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+   "date": "2026-12"
+  },
+  "why": "source for the new text",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "says": "page opened in this session"
+   }
+  ]
+ },
+ {
+  "id": "gabapentin",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "NICE CG185: bipolar disorder",
+   "url": "https://www.nice.org.uk/guidance/cg185/chapter/1-Guidance",
+   "date": "2026-12"
+  },
+  "why": "source for the new text",
+  "evidence": [
+   {
+    "url": "https://www.nice.org.uk/guidance/cg185/chapter/1-Guidance",
+    "says": "page opened in this session"
+   }
+  ]
+ },
+ {
+  "id": "pregabalin",
+  "path": "indications.other",
+  "op": "append",
+  "new": "Bipolar disorder (off-label): **no good evidence**. A 2021 review found only one open-label add-on study of pregabalin (58 outpatients); it judged gabapentin and pregabalin, as a pair and mostly from gabapentin data, probably ineffective for acute mania and probably not effective for bipolar depression, and not for use alone as maintenance",
+  "why": "class is mood stabilizers but entry says nothing on bipolar",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8469561",
+    "says": "19 studies, mostly gabapentin; pregabalin only Schaffer 2013 open-label add-on, 58 outpatients; class 'probably ineffective for acute mania', 'probably not effective for depressive state'; not to be used as monotherapy short or long term."
+   }
+  ]
+ },
+ {
+  "id": "pregabalin",
+  "path": "summary",
+  "op": "replace",
+  "old": "Renally cleared gabapentinoid for neuropathic pain, fibromyalgia and focal seizures; licensed for generalised anxiety in the UK but not the US. Schedule V: taper and watch for misuse.",
+  "new": "Renally cleared gabapentinoid for neuropathic pain, fibromyalgia and focal seizures; licensed for generalised anxiety in the EU and UK but not the US. Schedule V: taper and watch for misuse.",
+  "why": "licence is also EU-wide",
+  "evidence": [
+   {
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrica",
+    "says": "\"Lyrica is indicated for the treatment of generalised anxiety disorder (GAD) in adults.\""
+   }
+  ]
+ },
+ {
+  "id": "pregabalin",
+  "path": "indications.other",
+  "op": "replace",
+  "old": "**Generalised anxiety disorder**: off-label in the US; **licensed for adults in the UK** (150 to 600 mg/day)",
+  "new": "**Generalised anxiety disorder**: off-label in the US; **licensed for adults in the EU and UK** (150 to 600 mg/day)",
+  "why": "licence is also EU-wide",
+  "evidence": [
+   {
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrica",
+    "says": "\"Lyrica is indicated for the treatment of generalised anxiety disorder (GAD) in adults.\""
+   }
+  ]
+ },
+ {
+  "id": "pregabalin",
+  "path": "special.hepatic",
+  "op": "replace",
+  "old": "Excreted unchanged, about 90% in urine.",
+  "new": "**No dose adjustment** needed (UK label): metabolism is negligible and about 90% leaves unchanged in urine.",
+  "why": "entry gave no dosing advice for liver disease",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/10303/smpc",
+    "says": "4.2: 'No dose adjustment is required for patients with hepatic impairment'; 5.2: 'negligible metabolism in humans' (revised 02/2026)"
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021446s047lbl.pdf",
+    "says": "US label: 'undergoes negligible metabolism in humans'; no hepatic dosing seen in the part read"
+   }
+  ]
+ },
+ {
+  "id": "pregabalin",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Ng et al., gabapentin and pregabalin in bipolar disorder, Pharmaceuticals (2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8469561",
+   "date": "2026-12"
+  },
+  "why": "source for the new text",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8469561",
+    "says": "page opened in this session"
+   }
+  ]
+ },
+ {
+  "id": "pregabalin",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "EMA: Lyrica product page",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrica",
+   "date": "2026-12"
+  },
+  "why": "source for the new text",
+  "evidence": [
+   {
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrica",
+    "says": "page opened in this session"
+   }
+  ]
+ },
+ {
+  "id": "pregabalin",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Lyrica 100 mg capsules SmPC, emc (revised 02/2026)",
+   "url": "https://www.medicines.org.uk/emc/product/10303/smpc",
+   "date": "2026-12"
+  },
+  "why": "source for the new text",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/10303/smpc",
+    "says": "page opened in this session"
+   }
+  ]
+ },
+ {
+  "id": "tiagabine",
+  "path": "indications.other",
+  "op": "append",
+  "new": "Bipolar disorder: **no evidence it works**. A Cochrane review (searched to October 2012) found no randomised trials in acute mood episodes, and noted reports of fainting or seizure-like episodes",
+  "why": "class is mood stabilizers but entry says nothing on bipolar",
+  "evidence": [
+   {
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004694.pub3/pdf/CDSR/CD004694/CD004694_abstract.pdf",
+    "says": "'We found no randomised controlled trials of tiagabine in the treatment of acute episodes of bipolar disorder'; reports of syncope or seizure-like episodes; searches to October 2012."
+   }
+  ]
+ },
+ {
+  "id": "tiagabine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Cochrane review CD004694: tiagabine for acute affective episodes in bipolar disorder (2012)",
+   "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004694.pub3/pdf/CDSR/CD004694/CD004694_abstract.pdf",
+   "date": "2026-12"
+  },
+  "why": "source for the new text",
+  "evidence": [
+   {
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004694.pub3/pdf/CDSR/CD004694/CD004694_abstract.pdf",
+    "says": "page opened in this session"
+   }
+  ]
+ },
+ {
+  "id": "cannabidiol",
+  "path": "indications.other",
+  "op": "append",
+  "new": "Bipolar depression: **not shown to work**. One pilot placebo-controlled add-on trial (35 people, 150 to 300 mg a day, ended early) found no significant difference in depression scores at week 8",
+  "why": "class is mood stabilizers but entry says nothing on bipolar",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10924581",
+    "says": "Randomised double-blind pilot, 35 randomised (19 vs 16), 150 to 300 mg/day, ended early for COVID-19; MADRS change week 8 difference -0.82 (95% CI -7.81 to 6.17)."
+   }
+  ]
+ },
+ {
+  "id": "cannabidiol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Pilot trial: add-on cannabidiol in bipolar depression, Can J Psychiatry (2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10924581",
+   "date": "2026-12"
+  },
+  "why": "source for the new text",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10924581",
+    "says": "page opened in this session"
+   }
+  ]
+ }
+]

@@ -103,7 +103,7 @@ parts:[
   p('These four are the US tablets of the atypical group. Bupropion wakes people up, while mirtazapine and trazodone make them sleepy. Nefazodone stands apart because of the liver.'),
   li(['[[^bupropion]]: activating, no weight gain, few sexual side effects. **Think seizures.**','[[^mirtazapine]]: sleep and appetite go up. **Think weight, and fever with a sore throat.**','[[^trazodone]]: often used off-label for sleep. **Think priapism and falls.**','[[^nefazodone]]: weight and libido close to placebo. **Think liver**, then CYP3A4.'],'One hook for each'),
   {type:'drugs',ids:['bupropion','mirtazapine','trazodone','nefazodone']},
-  call('caution','The nefazodone profile repeats its label on priapism: see a urologist if it lasts over 24 hours. **Do not wait that long.** An erection over 4 hours is an emergency: see the priapism section.')],[],['bupropion','mirtazapine','trazodone','nefazodone']),
+  call('caution','The nefazodone label says to see a urologist if priapism lasts over 24 hours. **Do not wait that long.** An erection over 4 hours is an emergency: see the priapism section.')],[],['bupropion','mirtazapine','trazodone','nefazodone']),
  S('d-nonus','Mianserin, reboxetine, tianeptine',[
   p('None of these three is sold as a medicine in the US. You may still meet them in exams, in papers and in patients who come from abroad.'),
   li(['[[^mianserin]]: sedating, with an alpha-2 action like mirtazapine. **Blood counts** are the price.','[[^reboxetine]]: the FDA sent a not-approvable letter in 2001. The UK keeps the licence, with benefit shown clearly only in severe depression.','[[^tianeptine]]: a regulated antidepressant in France, an illegal "gas station" product in the US.'],'One hook for each'),
@@ -126,7 +126,7 @@ parts:[
   p('Three recent US drugs for three different patients.'),
   li(['[[^dextromethorphan-bupropion]]: a tablet that carries **all the bupropion rules**, seizures and eating disorders included, plus those of a serotonergic drug.','[[^gepirone]]: approved in 2023 and on the US market since December 2025. **No ECG, no gepirone.**','[[^zuranolone]]: 14 evening doses with fatty food, then stop. **No driving for 12 hours after each one.**'],'One hook for each'),
   {type:'drugs',ids:['dextromethorphan-bupropion','gepirone','zuranolone']},
-  p('The FDA extended zuranolone to patients from **age 15** on 13 November 2026. Its drug page here still describes the adult label.')],['oaz15'],NEW),
+  p('The FDA extended zuranolone to patients from **age 15** on 13 November 2026.')],['oaz15'],NEW),
  S('d-thyroid','Liothyronine and levothyroxine',[
   p('Two hormones with one shared box: **not for weight loss**. What they do in psychiatry differs.'),
   tb('T3 and T4 in psychiatry',['','Liothyronine (T3)','Levothyroxine (T4)'],[

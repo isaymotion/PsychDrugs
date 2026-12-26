@@ -1,0 +1,243 @@
+[
+ {
+  "id": "zuranolone",
+  "path": "summary",
+  "op": "replace",
+  "old": "Oral 14-day course for postpartum depression in adults. Sedating: **no driving for 12 hours after each dose**. Schedule IV.",
+  "new": "Oral 14-day course for postpartum depression from **age 15**. Sedating: **no driving for 12 hours after each dose**. Schedule IV.",
+  "why": "Label now covers age 15 and older",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29",
+    "says": "Revised 11/2026 (effective 19 November 2026); recent major changes include section 1. 'ZURZUVAE is indicated for the treatment of postpartum depression (PPD) in patients 15 years of age and older'."
+   }
+  ]
+ },
+ {
+  "id": "zuranolone",
+  "path": "indications.approved",
+  "op": "replace",
+  "old": "Postpartum depression, adults",
+  "new": "Postpartum depression, **age 15 and older**",
+  "why": "Label indication widened",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29",
+    "says": "Revised 11/2026 (effective 19 November 2026); recent major changes include section 1. 'ZURZUVAE is indicated for the treatment of postpartum depression (PPD) in patients 15 years of age and older'."
+   }
+  ]
+ },
+ {
+  "id": "zuranolone",
+  "path": "special.pediatric",
+  "op": "replace",
+  "old": "Safety and effectiveness not established.",
+  "new": "**Approved from age 15** for postpartum depression; not established under 15. Adolescent support is pharmacokinetic and safety data alongside the adult trials. CNS depressant effects and dose cuts were more frequent in adolescents than in adults.",
+  "why": "Paediatric use now established from 15",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29",
+    "says": "Revised 11/2026 (effective 19 November 2026); recent major changes include section 1. 'ZURZUVAE is indicated for the treatment of postpartum depression (PPD) in patients 15 years of age and older'."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29",
+    "says": "8.4: safety and effectiveness for PPD established in patients 15 and older, not established under 15; support from adult trials, adult PK, adolescent PK and safety data; CNS depressant effects and dose reductions numerically higher in adolescents than adults."
+   }
+  ]
+ },
+ {
+  "id": "zuranolone",
+  "path": "notes",
+  "op": "append",
+  "new": {
+   "year": "2026",
+   "title": "Approval extended to age 15",
+   "text": "The US label revised in November 2026 covers postpartum depression in patients **15 years and older**; it was previously for adults.",
+   "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29"
+  },
+  "why": "Dated note for the label change",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29",
+    "says": "Revised 11/2026 (effective 19 November 2026); recent major changes include section 1. 'ZURZUVAE is indicated for the treatment of postpartum depression (PPD) in patients 15 years of age and older'."
+   }
+  ]
+ },
+ {
+  "id": "zuranolone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Zurzuvae prescribing information, DailyMed (revised 11/2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29",
+   "date": "2026-12"
+  },
+  "why": "New label version relied on",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29",
+    "says": "Revised 11/2026 (effective 19 November 2026); recent major changes include section 1. 'ZURZUVAE is indicated for the treatment of postpartum depression (PPD) in patients 15 years of age and older'."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29",
+    "says": "8.4: safety and effectiveness for PPD established in patients 15 and older, not established under 15; support from adult trials, adult PK, adolescent PK and safety data; CNS depressant effects and dose reductions numerically higher in adolescents than adults."
+   }
+  ]
+ },
+ {
+  "id": "nefazodone",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Priapism (rare): stop at once; urologist if it lasts over 24 hours",
+  "new": "Priapism (rare): stop at once. **An erection over 4 hours needs emergency care** (ischaemic priapism is an emergency). The nefazodone label itself only says to see a urologist if it lasts over 24 hours",
+  "why": "Add the 4-hour emergency rule; keep the label statement",
+  "evidence": [
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/priapism",
+    "says": "'Acute ischaemic priapism is a medical emergency. Urgent intervention is mandatory'; ischaemic priapism lasting beyond four hours is similar to a compartment syndrome."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=007f38e0-653b-43e4-a1c1-b59997b2762a",
+    "says": "Trazodone label 5.6 (revised 7/2026): men with an erection lasting greater than 4 hours, painful or not, should immediately stop the drug and seek emergency medical attention."
+   }
+  ]
+ },
+ {
+  "id": "nefazodone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "EAU Guidelines on Sexual and Reproductive Health: priapism chapter",
+   "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/priapism",
+   "date": "2026-12"
+  },
+  "why": "Source for the emergency rule",
+  "evidence": [
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/priapism",
+    "says": "'Acute ischaemic priapism is a medical emergency. Urgent intervention is mandatory'; ischaemic priapism lasting beyond four hours is similar to a compartment syndrome."
+   }
+  ]
+ },
+ {
+  "id": "nefazodone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Trazodone label, DailyMed (revised 7/2026): 4-hour priapism rule",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=007f38e0-653b-43e4-a1c1-b59997b2762a",
+   "date": "2026-12"
+  },
+  "why": "Source for the 4-hour wording",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=007f38e0-653b-43e4-a1c1-b59997b2762a",
+    "says": "Trazodone label 5.6 (revised 7/2026): men with an erection lasting greater than 4 hours, painful or not, should immediately stop the drug and seek emergency medical attention."
+   }
+  ]
+ },
+ {
+  "id": "esketamine",
+  "path": "brands.us",
+  "op": "append",
+  "new": "esketamine nasal spray (generic)",
+  "why": "First generic approved",
+  "evidence": [
+   {
+    "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare",
+    "says": "21 December 2026: FDA approved Hikma's application, the first generic of Spravato (esketamine nasal spray); adults, treatment-resistant depression with an oral antidepressant, and depressive symptoms with acute suicidal ideation or behaviour; REMS, given under direct health care provider supervision with at least 2 hours of monitoring."
+   }
+  ]
+ },
+ {
+  "id": "esketamine",
+  "path": "notes",
+  "op": "append",
+  "new": {
+   "year": "2026",
+   "title": "First generic approved",
+   "text": "On 21 December 2026 the FDA approved the **first generic** esketamine nasal spray (Hikma), for adults: with an oral antidepressant in treatment-resistant depression, and for depressive symptoms with acute suicidal thoughts or behaviour. The **same kind of REMS** limits apply: given under direct supervision, with at least 2 hours of monitoring.",
+   "source": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare"
+  },
+  "why": "Dated note",
+  "evidence": [
+   {
+    "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare",
+    "says": "21 December 2026: FDA approved Hikma's application, the first generic of Spravato (esketamine nasal spray); adults, treatment-resistant depression with an oral antidepressant, and depressive symptoms with acute suicidal ideation or behaviour; REMS, given under direct health care provider supervision with at least 2 hours of monitoring."
+   }
+  ]
+ },
+ {
+  "id": "esketamine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "FDA: first generic esketamine nasal spray approved, 21 December 2026",
+   "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare",
+   "date": "2026-12"
+  },
+  "why": "New source",
+  "evidence": [
+   {
+    "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare",
+    "says": "21 December 2026: FDA approved Hikma's application, the first generic of Spravato (esketamine nasal spray); adults, treatment-resistant depression with an oral antidepressant, and depressive symptoms with acute suicidal ideation or behaviour; REMS, given under direct health care provider supervision with at least 2 hours of monitoring."
+   }
+  ]
+ },
+ {
+  "id": "liothyronine",
+  "path": "indications.other",
+  "op": "replace",
+  "old": "**Augmenting an antidepressant in major depression (OFF-LABEL)**: CANMAT 2023 keeps it second-line. The supporting trials are old, small and added it to tricyclics only.",
+  "new": "**Augmenting an antidepressant in major depression (OFF-LABEL)**: CANMAT 2023 keeps it second-line. The supporting trials are old, small and **mostly with tricyclics**. The few SSRI trials, which started T3 together with the SSRI, disagree: one with sertraline was positive, others showed no added benefit.",
+  "why": "'Tricyclics only' was wrong: there are SSRI trials with mixed results",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451035",
+    "says": "Touma 2017 review: 15 studies with TCAs (6 open, 9 randomised) and 6 with SSRIs (3 open, 3 randomised). Of the three randomised SSRI enhancement trials, one (sertraline) was positive and two found no significant difference; add-on studies after SSRIs were open-label."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760770",
+    "says": "Garlow et al. trial: T3 added at the start to sertraline did not beat sertraline alone; a paroxetine trial found no benefit and more adverse events; a pooled analysis of four trials starting T3 with an SSRI found no added benefit for response or remission."
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17548749/",
+    "says": "2007 randomised trial: sertraline plus T3 response 70% vs 50% with placebo; remission 58% vs 38%."
+   }
+  ]
+ },
+ {
+  "id": "liothyronine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Touma et al., liothyronine for depression: review, Innov Clin Neurosci 2017",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451035",
+   "date": "2026-12"
+  },
+  "why": "Supports the reworded line",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451035",
+    "says": "Touma 2017 review: 15 studies with TCAs (6 open, 9 randomised) and 6 with SSRIs (3 open, 3 randomised). Of the three randomised SSRI enhancement trials, one (sertraline) was positive and two found no significant difference; add-on studies after SSRIs were open-label."
+   }
+  ]
+ },
+ {
+  "id": "liothyronine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Garlow et al., T3 with sertraline vs sertraline alone: randomised trial, J Psychiatr Res 2012 (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760770",
+   "date": "2026-12"
+  },
+  "why": "Negative SSRI trial and pooled analysis",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760770",
+    "says": "Garlow et al. trial: T3 added at the start to sertraline did not beat sertraline alone; a paroxetine trial found no benefit and more adverse events; a pooled analysis of four trials starting T3 with an SSRI found no added benefit for response or remission."
+   }
+  ]
+ }
+]

@@ -1,0 +1,326 @@
+[
+ {
+  "id": "lithium",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "**Lithium toxicity** at levels from 1.5 mEq/L; may progress to seizures, coma and irreversible brain damage above 3 mEq/L. No antidote; haemodialysis is preferred for severe toxicity",
+  "new": "**Lithium toxicity** (toxic from 1.5 mEq/L; sensitive patients can have signs at therapeutic levels). **Early signs: diarrhoea, vomiting, drowsiness, muscle weakness, poor coordination**; also fine tremor and lightheadedness. Further signs: giddiness, apathy, ataxia, muscle twitching, hyperreflexia, blurred vision, tinnitus, slurred speech, large output of dilute urine. Severe: clonus, confusion, seizures, coma, death; irreversible brain damage possible above 3 mEq/L. ECG changes, including long QT. Onset can be delayed up to 24 hours. No antidote; haemodialysis is preferred for severe toxicity",
+  "why": "Entry had no early signs of toxicity",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d276da3c-9952-4674-a54d-b1258df71b8a",
+    "says": "Older-format ER label: diarrhoea, vomiting, drowsiness, muscular weakness and lack of coordination may be early signs of intoxication, can occur below 2 mEq/L; at higher levels ataxia, giddiness, tinnitus, blurred vision, large output of dilute urine."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b",
+    "says": "Toxic concentrations 1.5 mEq/L or more; some patients show toxicity at therapeutic levels; onset may be delayed up to 24 hours; mild: fine tremor, lightheadedness, lack of coordination, weakness; moderate: giddiness, apathy, drowsiness, hyperreflexia, muscle twitching, ataxia; severe: clonus, confusion, seizure, coma, death; QT prolongation; above 3 mEq/L irreversible brain damage possible."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=203386e3-718f-7c84-e063-6394a90aed34",
+    "says": "Same section 5.1 list, also blurred vision, tinnitus, slurred speech among moderate signs."
+   }
+  ]
+ },
+ {
+  "id": "lithium",
+  "path": "monitoring",
+  "op": "append",
+  "new": "**Watch for toxicity:** diarrhoea, vomiting, tremor, poor coordination, drowsiness, muscle weakness, abnormal heart rhythm. Patients should stop lithium and contact their prescriber if these appear (label)",
+  "why": "Short line on what to watch for",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b",
+    "says": "Patient counselling: stop lithium and contact the provider if signs such as diarrhoea, vomiting, tremor, lack of muscle coordination, drowsiness, abnormal heart rhythm or muscular weakness appear."
+   }
+  ]
+ },
+ {
+  "id": "lithium",
+  "path": "indications.other",
+  "op": "replace",
+  "old": "Bipolar I depression and bipolar maintenance: the CANMAT/ISBD 2018 guideline lists lithium as first-line (abstract-level source only)",
+  "new": "Bipolar I depression and bipolar maintenance: the CANMAT/ISBD 2018 guideline lists lithium as first-line for acute mania, bipolar I depression and maintenance",
+  "why": "Full guideline checked; remove abstract-only bracket",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "says": "First-line acute mania: lithium, divalproex among others; lamotrigine not recommended for mania (Table 13, level 1 negative). Bipolar I depression first-line: quetiapine, lithium, lamotrigine, lurasidone; divalproex monotherapy second-line (section 4.4.4). Maintenance first-line: lithium, divalproex, lamotrigine (abstract)."
+   }
+  ]
+ },
+ {
+  "id": "lithium",
+  "path": "sources",
+  "op": "replace",
+  "old": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), abstract",
+  "new": {
+   "label": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), full text",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+   "date": "2026-12"
+  },
+  "why": "Source label said abstract; full text now read",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "says": "First-line acute mania: lithium, divalproex among others; lamotrigine not recommended for mania (Table 13, level 1 negative). Bipolar I depression first-line: quetiapine, lithium, lamotrigine, lurasidone; divalproex monotherapy second-line (section 4.4.4). Maintenance first-line: lithium, divalproex, lamotrigine (abstract)."
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "indications.other",
+  "op": "replace",
+  "old": "Bipolar maintenance: the CANMAT/ISBD 2018 guideline lists divalproex as first-line for acute mania and for maintenance (abstract-level source only)",
+  "new": "Bipolar maintenance: the CANMAT/ISBD 2018 guideline lists divalproex as first-line for acute mania and maintenance, and second-line for bipolar I depression",
+  "why": "Full guideline checked; remove abstract-only bracket",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "says": "First-line acute mania: lithium, divalproex among others; lamotrigine not recommended for mania (Table 13, level 1 negative). Bipolar I depression first-line: quetiapine, lithium, lamotrigine, lurasidone; divalproex monotherapy second-line (section 4.4.4). Maintenance first-line: lithium, divalproex, lamotrigine (abstract)."
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "sources",
+  "op": "replace",
+  "old": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), abstract",
+  "new": {
+   "label": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), full text",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+   "date": "2026-12"
+  },
+  "why": "Source label said abstract; full text now read",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "says": "First-line acute mania: lithium, divalproex among others; lamotrigine not recommended for mania (Table 13, level 1 negative). Bipolar I depression first-line: quetiapine, lithium, lamotrigine, lurasidone; divalproex monotherapy second-line (section 4.4.4). Maintenance first-line: lithium, divalproex, lamotrigine (abstract)."
+   }
+  ]
+ },
+ {
+  "id": "lamotrigine",
+  "path": "indications.other",
+  "op": "replace",
+  "old": "Bipolar I depression (monotherapy and adjunct): the CANMAT/ISBD 2018 guideline lists lamotrigine as first-line for bipolar I depression and for maintenance (abstract-level source only)",
+  "new": "Bipolar I depression (monotherapy and adjunct): the CANMAT/ISBD 2018 guideline lists lamotrigine as first-line for bipolar I depression and for maintenance; not recommended for mania",
+  "why": "Full guideline checked; remove abstract-only bracket",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "says": "First-line acute mania: lithium, divalproex among others; lamotrigine not recommended for mania (Table 13, level 1 negative). Bipolar I depression first-line: quetiapine, lithium, lamotrigine, lurasidone; divalproex monotherapy second-line (section 4.4.4). Maintenance first-line: lithium, divalproex, lamotrigine (abstract)."
+   }
+  ]
+ },
+ {
+  "id": "lamotrigine",
+  "path": "sources",
+  "op": "replace",
+  "old": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), abstract",
+  "new": {
+   "label": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), full text",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+   "date": "2026-12"
+  },
+  "why": "Source label said abstract; full text now read",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "says": "First-line acute mania: lithium, divalproex among others; lamotrigine not recommended for mania (Table 13, level 1 negative). Bipolar I depression first-line: quetiapine, lithium, lamotrigine, lurasidone; divalproex monotherapy second-line (section 4.4.4). Maintenance first-line: lithium, divalproex, lamotrigine (abstract)."
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "special.pregnancy",
+  "op": "replace",
+  "old": "**Congenital malformation rate about 4 times other antiseizure monotherapies.** Spina bifida about 1 to 2% vs 0.06 to 0.07% in the general population. North American registry: major malformations 9 to 11% at a mean of about 1,000 mg/day. Mean IQ at age 6: 97 with valproate vs 108 lamotrigine, 105 carbamazepine, 108 phenytoin. Contraindicated for migraine prophylaxis in pregnancy or in women of childbearing potential not using effective contraception. For other indications in such women, use only if other drugs have failed, with effective contraception. Folic acid may reduce risk.",
+  "new": "**Congenital malformation rate about 4 times other antiseizure monotherapies.** Spina bifida about 1 to 2% vs 0.06 to 0.07% in the general population. North American registry: major malformations 9 to 11% at a mean of about 1,000 mg/day. Mean IQ at age 6: 97 with valproate vs 108 lamotrigine, 105 carbamazepine, 108 phenytoin. Contraindicated for migraine prophylaxis in pregnancy or in women of childbearing potential not using effective contraception. For other indications in such women, use only if other drugs have failed, with effective contraception. Folic acid supplements are recommended before conception and in pregnancy, but it is **not known** whether they lower the risk of neural tube defects or lower IQ with valproate.",
+  "why": "Current label does not claim folic acid reduces the valproate risk",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f",
+    "says": "Sections 5.4 and 8.1: folic acid supplementation before conception and in pregnancy should be routinely recommended; not known whether it reduces the risk of neural tube defects or decreased IQ in offspring of women on valproate."
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "brands.us",
+  "op": "replace",
+  "old": "Stavzor (valproic acid)",
+  "new": "Stavzor (valproic acid; discontinued)",
+  "why": "Brand listed as discontinued",
+  "evidence": [
+   {
+    "url": "https://drugs.com/history/stavzor.html",
+    "says": "Marketing status: Discontinued."
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "forms",
+  "op": "replace",
+  "old": "Depakote delayed-release tablets 125, 250, 500 mg. Depakote ER tablets 250, 500 mg. Depakote Sprinkle capsules 125 mg. Stavzor delayed-release capsules 125, 250, 500 mg. Tablets swallowed whole. Valproic acid capsules, oral solution and injection not verified",
+  "new": "Depakote delayed-release tablets 125, 250, 500 mg. Depakote ER tablets 250, 500 mg. Depakote Sprinkle capsules 125 mg. Stavzor delayed-release capsules 125, 250, 500 mg (brand discontinued). Tablets swallowed whole. Valproic acid capsules, oral solution and injection not verified",
+  "why": "Brand listed as discontinued",
+  "evidence": [
+   {
+    "url": "https://drugs.com/history/stavzor.html",
+    "says": "Marketing status: Discontinued."
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "Polycystic ovary disease (reported after marketing)",
+  "why": "Label adverse reaction not in entry",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f",
+    "says": "Postmarketing endocrine reactions include polycystic ovary disease."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/018723s065lbl.pdf",
+    "says": "Section 6.4 Postmarketing, Endocrine: polycystic ovary disease."
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "monitoring",
+  "op": "append",
+  "new": "Urine ketone test can be falsely positive or misread (keto-metabolite in urine)",
+  "why": "Label lab interference not in entry",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f",
+    "says": "Section 5.18: valproate is partly eliminated in urine as a keto-metabolite which may lead to a false interpretation of the urine ketone test."
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "notes",
+  "op": "append",
+  "new": {
+   "year": "2025",
+   "title": "UK (MHRA) valproate restrictions",
+   "text": "**Under 55:** not started unless two specialists agree that other treatments have not worked and the benefits outweigh the risks (men already taking it are exempt from the two-specialist review). Women and girls who can have children need the **Pregnancy Prevention Programme**. **Men:** as a precaution, effective contraception (patient and partner) during treatment and for 3 months after stopping. In one study, neurodevelopmental disorders in children of treated fathers were 4.0 to 5.6% with valproate vs 2.3 to 3.2% with lamotrigine or levetiracetam (adjusted HR 1.50, 95% CI 1.09 to 2.07); a causal link is not confirmed.",
+   "source": "https://gov.uk/guidance/valproate-reproductive-risks"
+  },
+  "why": "Major UK rule missing",
+  "evidence": [
+   {
+    "url": "https://gov.uk/guidance/valproate-reproductive-risks",
+    "says": "Under 55: only when two specialists agree other treatments have not worked and benefits outweigh risks; PPP for women and girls who can have children; male contraception precaution (Sept 2024); updated 23 Sept 2025."
+   },
+   {
+    "url": "https://www.gov.uk/government/collections/valproate-safety-measures",
+    "says": "Two-specialist review not needed for males already taking valproate."
+   },
+   {
+    "url": "https://www.gov.uk/drug-safety-update/valproate-use-in-men-as-a-precaution-men-and-their-partners-should-use-effective-contraception",
+    "says": "Contraception throughout treatment and 3 months after stopping; cumulative NDD risk 4.0 to 5.6% valproate vs 2.3 to 3.2% lamotrigine/levetiracetam; pooled adjusted HR 1.50 (1.09 to 2.07); causality not confirmed."
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA: valproate reproductive risks (updated 23 Sept 2025)",
+   "url": "https://gov.uk/guidance/valproate-reproductive-risks",
+   "date": "2026-12"
+  },
+  "why": "New page relied on",
+  "evidence": [
+   {
+    "url": "https://gov.uk/guidance/valproate-reproductive-risks",
+    "says": "See the evidence in the related valproate patch."
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA Drug Safety Update: valproate use in men, contraception precaution (Sept 2024)",
+   "url": "https://www.gov.uk/drug-safety-update/valproate-use-in-men-as-a-precaution-men-and-their-partners-should-use-effective-contraception",
+   "date": "2026-12"
+  },
+  "why": "New page relied on",
+  "evidence": [
+   {
+    "url": "https://www.gov.uk/drug-safety-update/valproate-use-in-men-as-a-precaution-men-and-their-partners-should-use-effective-contraception",
+    "says": "See the evidence in the related valproate patch."
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA: valproate safety measures collection",
+   "url": "https://www.gov.uk/government/collections/valproate-safety-measures",
+   "date": "2026-12"
+  },
+  "why": "New page relied on",
+  "evidence": [
+   {
+    "url": "https://www.gov.uk/government/collections/valproate-safety-measures",
+    "says": "See the evidence in the related valproate patch."
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Drugs.com: Stavzor approval history (marketing status discontinued)",
+   "url": "https://drugs.com/history/stavzor.html",
+   "date": "2026-12"
+  },
+  "why": "New page relied on",
+  "evidence": [
+   {
+    "url": "https://drugs.com/history/stavzor.html",
+    "says": "See the evidence in the related valproate patch."
+   }
+  ]
+ },
+ {
+  "id": "carbamazepine",
+  "path": "effects.common",
+  "op": "append",
+  "new": "Transient or persistent **fall in white cells or platelets** is not uncommon (incidence not known); most leukopenia does not progress to aplastic anaemia or agranulocytosis",
+  "why": "Common mild leukopenia missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf",
+    "says": "Boxed warning: transient or persistent decreased platelet or white blood cell counts are not uncommon; data not available to estimate incidence or outcome; vast majority of leukopenia cases have not progressed to the more serious conditions."
+   }
+  ]
+ },
+ {
+  "id": "oxcarbazepine",
+  "path": "interactions",
+  "op": "replace",
+  "old": "Inducers lower MHD: carbamazepine 40%, phenytoin 30%, phenobarbital 25%, valproate 18%; verapamil 20%.",
+  "new": "Enzyme inducers lower MHD: carbamazepine 40%, phenytoin 30%, phenobarbital 25%. Valproate (18%) and verapamil (20%) also lower MHD.",
+  "why": "Valproate and verapamil were wrongly listed as inducers",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021014s049%2C021285s041lbl.pdf",
+    "says": "12.3: MHD decrease carbamazepine 40%, phenytoin 30%, phenobarbital 25%, valproic acid 18%, verapamil 20%. 7.2 names carbamazepine, phenytoin, phenobarbital (and rifampin) as strong CYP and/or UGT inducers; valproate and verapamil are not called inducers."
+   }
+  ]
+ }
+]
