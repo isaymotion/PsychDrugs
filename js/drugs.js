@@ -48,6 +48,14 @@
       (h.replaced ? '<p><strong>Used instead:</strong> ' + fmt(h.replaced) + '</p>' : '') + '<p>Kept for study and exams. Any doses shown come from a former or foreign label, not current US advice.</p></div>';
   }
 
+  /* Drugs never approved or sold in the US but in use elsewhere. d.nonus = {where, label}: where it is licensed, and which
+     country's product information the doses come from. An ordinary page otherwise (dose cards, monitoring sheet, compare). */
+  function nonusTag(d) { return d.nonus ? '<span class="dtag dtag--nonus" title="Not FDA-approved and not sold in the US">Not sold in the US</span>' : ''; }
+  function nonusBox(d) {
+    var n = d.nonus; if (!n) return '';
+    return '<div class="callout dhist"><p class="callout__title">Not sold in the US</p><p><strong>Used in:</strong> ' + fmt(n.where) + '</p><p><strong>Doses here come from:</strong> ' + fmt(n.label) + '. Check the product information where you work.</p></div>';
+  }
+
   /* Page kinds other than an ordinary drug (d.kind). 'substance': drug of abuse, d.sub holds the clinical picture; no
      dose of any kind. 'trial': not approved anywhere, d.trial holds stage, date checked, studies. Both keep the usual keys. */
   var KIND = { substance: 'Substance', trial: 'In trials' };
@@ -116,7 +124,7 @@
   }
   function rowHTML(d) {
     var br = brands(d).join(', ');
-    return '<li data-q="' + esc((d.name + ' ' + br + ' ' + (d.also || []).join(' ')).toLowerCase()) + '"><a class="drow" href="#/drugs/d/' + esc(d.id) + '"><span class="drow__t">' + esc(d.name) + histTag(d) + kindTag(d) + (PH ? PH.badge(d.id) : '') + '</span>' + statusChip(d) +
+    return '<li data-q="' + esc((d.name + ' ' + br + ' ' + (d.also || []).join(' ')).toLowerCase()) + '"><a class="drow" href="#/drugs/d/' + esc(d.id) + '"><span class="drow__t">' + esc(d.name) + histTag(d) + nonusTag(d) + kindTag(d) + (PH ? PH.badge(d.id) : '') + '</span>' + statusChip(d) +
       (br ? '<span class="drow__b">' + esc(br) + '</span>' : '') + (d.summary ? '<span class="drow__s">' + fmt(d.summary) + '</span>' : '') + miniBars(d) + '</a></li>';
   }
   function viewList() {
@@ -172,7 +180,7 @@
   function viewDrug(id) {
     var d = BY[id]; if (!d) return missing();
     var c = clsOf(d), g = grpOf(d), us = (d.brands && d.brands.us) || [], ph = (d.brands && d.brands.ph) || [];
-    var top = '<header class="page__head dhead"><h1>' + esc(d.name) + '</h1><p class="dhead__meta">' + statusChip(d) + histTag(d) + kindTag(d) +
+    var top = '<header class="page__head dhead"><h1>' + esc(d.name) + '</h1><p class="dhead__meta">' + statusChip(d) + histTag(d) + nonusTag(d) + kindTag(d) +
       (us.length ? '<span>US: ' + esc(us.join(', ')) + '</span>' : '') + (ph.length ? '<span>Philippines: ' + esc(ph.join(', ')) + '</span>' : '') + '</p>' +
       (c ? '<p class="bkd__tools"><a class="chip" href="#/drugs" data-cls="' + esc(c.id) + '">' + esc(c.label) + (g ? ' · ' + esc(g.short || g.label) : '') + '</a></p>' : '') +
       (d.summary ? '<p class="dlead">' + fmt(d.summary) + '</p>' : '') + (PH && !d.kind ? PH.drugLine(d.id) : '') + '</header>';
@@ -202,7 +210,7 @@
         '<p class="dnote">' + (d.reviewed ? 'Last reviewed ' + esc(d.reviewed) + '. ' : '') + (d.kind === 'substance' ? 'For study and clinical care. No amounts or ways of use are given.' : d.kind === 'trial' ? 'For study only. Status can change: check a trial registry or the regulator.' : 'For study and review. Check current prescribing information and your hospital’s protocols before prescribing.') + '</p>']
     ]).filter(function (x) { return x[2]; });
     T = d.name;
-    return '<div class="wrap page dpage"><p class="crumb"><a href="#/drugs">' + ICO_BACK + 'Drugs</a></p>' + top + histBox(d) + trialBox(d) + acts + warn + boxed +
+    return '<div class="wrap page dpage"><p class="crumb"><a href="#/drugs">' + ICO_BACK + 'Drugs</a></p>' + top + histBox(d) + nonusBox(d) + trialBox(d) + acts + warn + boxed +
       '<nav class="dtoc" aria-label="On this page">' + sections.map(function (x) { return '<a href="#/drugs/d/' + esc(d.id) + '" data-jump="' + x[0] + '">' + x[1] + '</a>'; }).join('') + '</nav>' +
       sections.map(function (x) { return sec(x[0], x[1], x[2]); }).join('') + (fx.length ? KEY : '') + '</div>';
   }
@@ -232,7 +240,7 @@
       var ds = ids.map(function (x) { return BY[x]; }), dd = [], seen = {};
       ds.forEach(function (d) { dims(d).forEach(function (p) { if (!seen[p[0]]) { seen[p[0]] = 1; dd.push(p); } }); });
       var row = function (label, fn) { var cells = ds.map(fn); if (!cells.some(Boolean)) return ''; return '<tr><th scope="row">' + esc(label) + '</th>' + cells.map(function (c) { return '<td>' + (c || '<span class="dnone">—</span>') + '</td>'; }).join('') + '</tr>'; };
-      body = '<div class="table-wrap"><table class="dtab dtab--cmp"><thead><tr><th scope="col"><span class="sr-only">Field</span></th>' + ds.map(function (d) { return '<th scope="col">' + drugLink(d) + histTag(d) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+      body = '<div class="table-wrap"><table class="dtab dtab--cmp"><thead><tr><th scope="col"><span class="sr-only">Field</span></th>' + ds.map(function (d) { return '<th scope="col">' + drugLink(d) + histTag(d) + nonusTag(d) + '</th>'; }).join('') + '</tr></thead><tbody>' +
         row('Class', function (d) { var c = clsOf(d), g = grpOf(d); return c ? esc(c.label) + (g ? '<br><span class="dnone">' + esc(g.short || g.label) + '</span>' : '') : ''; }) +
         row('Mechanism', function (d) { return fmt(d.mechanism); }) +
         dd.map(function (p) { return row(p[1], function (d) { var l = d.profile && d.profile[p[0]]; return l ? lvl(l) : ''; }); }).join('') +

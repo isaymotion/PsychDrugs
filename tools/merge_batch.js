@@ -4,6 +4,7 @@
    same id, or is added. Each entry is checked: status draft|reviewed, sources with URLs, no textbook names, all keys
    present. Nothing is written if any entry fails.
    Optional key: historical {since, reason, replaced} for drugs no longer marketed in the US (tag, callout, former dosing).
+   Optional key: nonus {where, label} for drugs in use elsewhere but not sold in the US (tag and box).
    Optional key: also ["other name"] = extra search words. Optional key: kind "substance" (+ sub) or "trial" (+ trial), see js/drugs.js. */
 var fs = require('fs'), path = require('path');
 var batch = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')), file = path.resolve(process.argv[3] || 'data/drugs.js');
@@ -18,6 +19,8 @@ batch.forEach(function (d) {
   if (!(d.sources || []).some(function (s) { return s.url; })) e.push('no source URL');
   if (/Kaplan|Stahl|Sadock|Synopsis|the book/i.test(JSON.stringify(d))) e.push('textbook name in text');
   if (d.cls && !D.classes.some(function (c) { return c.id === d.cls; })) e.push('unknown class ' + d.cls);
+  if (d.nonus && (!d.nonus.where || !d.nonus.label)) e.push('nonus needs where and label');
+  if (d.nonus && d.historical) e.push('nonus and historical cannot both be set');
   if (d.kind && ['substance', 'trial'].indexOf(d.kind) < 0) e.push('unknown kind ' + d.kind);
   if (d.kind === 'substance') {
     var u = d.sub || {}; ['danger', 'care', 'body', 'mind', 'psych', 'treat', 'test'].forEach(function (k) { if (!Array.isArray(u[k]) || !u[k].length) e.push('sub.' + k + ' empty'); });

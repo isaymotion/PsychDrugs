@@ -1165,6 +1165,10 @@
     "url": "https://www.medicines.org.uk/emc/product/6564/smpc",
     "date": "2026-12"
    }
-  ]
+  ],
+  "nonus": {
+   "where": "UK and other European countries",
+   "label": "UK product information"
+  }
  }
 ]
