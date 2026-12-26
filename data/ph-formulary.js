@@ -90,5 +90,10 @@ window.PH_FORMULARY.general = {
   'n-acetylcysteine': { forms: ['600 mg effervescent tablet', '100 mg and 200 mg sachet', '100 mg/5 mL granules for suspension', '200 mg/mL, 10 mL ampul and 25 mL bottle (IV infusion)', '100 mg/mL, 3 mL ampul (inhalation)'], note: 'The 10 mL ampul is for specialist use, limited indications (PNF notes 1, 2).' },
   phenylephrine: { forms: ['2.5% eye drops, 5 mL'], note: 'Eye drops only; no injection for priapism is listed.' },
   dantrolene: { forms: ['25 mg and 50 mg capsule', '20 mg vial with mannitol 3 g, for reconstitution with 60 mL sterile water (IV)'], note: 'Specialist use (PNF note 1); the vial also has limited indications (PNF note 2).' },
-  ondansetron: { forms: ['8 mg tablet', '2 mg/mL, 2 mL and 4 mL ampul (IM, IV)'], note: 'Specialist use; limited indications (PNF notes 1, 2).' }
+  ondansetron: { forms: ['8 mg tablet', '2 mg/mL, 2 mL and 4 mL ampul (IM, IV)'], note: 'Specialist use; limited indications (PNF notes 1, 2).' },
+  morphine: { forms: ['10, 20 and 30 mg tablet/capsule', '10, 30 and 60 mg MR tablet', '10 mg/mL, 1 mL ampul (IM, IV, SC)', '16 mg/mL, 1 mL ampul (IM, IV)'], note: 'Dangerous drug: DOH yellow prescription form (PNF note A1).' },
+  fentanyl: { forms: ['100, 200, 300 and 400 mcg sublingual tablet', '50 mcg/mL, 2 mL and 10 mL ampul (IV)'], note: 'Dangerous drug: DOH yellow prescription form (PNF note A1). No patch is listed.' },
+  levothyroxine: { forms: ['50, 100 and 150 mcg tablet'] },
+  lidocaine: { forms: ['1%, 20 mL ampul', '2% (20 mg/mL), 2, 5, 20 and 50 mL ampul/vial (IM, IV)', '2%, 5 mL and 50 mL vial (epidural, local infiltration)', '2%, 1.8 mL carpule with epinephrine', '10% spray, 50 mL'], note: 'Specialist use; limited indications (PNF notes 1, 2). No patch is listed.' },
+  dextromethorphan: { forms: ['10 mg tablet'], note: 'Limited indications (PNF note 2).' }
 };

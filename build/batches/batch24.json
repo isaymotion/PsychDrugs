@@ -1,0 +1,1880 @@
+[
+ {
+  "id": "morphine",
+  "name": "Morphine",
+  "cls": "substance",
+  "group": "agonist",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "MS Contin",
+    "Duramorph"
+   ],
+   "ph": []
+  },
+  "summary": "Schedule II full opioid agonist for pain. **Respiratory depression, addiction and dosing errors** are the main dangers. In the US it is not a treatment for opioid use disorder.",
+  "mechanism": "**Full agonist**, mainly at the mu-opioid receptor. The liver converts it to glucuronides: **M6G** adds pain relief, M3G does not. Both can build up in kidney impairment.",
+  "ind": [
+   "pain"
+  ],
+  "indications": {
+   "approved": [
+    "**Immediate-release tablets:** acute pain in adults and children weighing at least 50 kg, and chronic pain in adults, when an opioid is needed and alternatives are inadequate",
+    "**Extended-release tablets:** severe, persistent pain not controlled by alternatives, including immediate-release opioids; never as needed",
+    "**Concentrated oral solution (100 mg per 5 mL):** opioid-tolerant adults only",
+    "**Intravenous injection:** adults with pain that needs an opioid when alternatives are inadequate",
+    "**Oral solution 2 mg/mL:** acute pain from age 2; chronic pain in adults"
+   ],
+   "other": [
+    "**Opioid use disorder (OFF-LABEL, not a US use):** the 2024 Canadian guideline offers slow-release oral morphine second-line, with daily witnessed doses and experienced prescribers. Low-certainty data suggest similar retention to methadone or buprenorphine but higher mortality."
+   ]
+  },
+  "boxed": [
+   "**Addiction, abuse and misuse**, which can cause overdose and death.",
+   "**Life-threatening respiratory depression**, especially at the start or after a dose increase.",
+   "**Benzodiazepines, alcohol and other CNS depressants:** profound sedation, respiratory depression, coma, death.",
+   "**Accidental ingestion**, especially by a child, can be fatal.",
+   "**Neonatal opioid withdrawal syndrome** with prolonged use in pregnancy.",
+   "**Extended release:** swallow whole; crushing, chewing or dissolving can release a fatal dose.",
+   "**Oral solution:** mixing up **mg and mL**, or one concentration with another, can cause fatal overdose.",
+   "**Epidural or intrathecal use:** delayed respiratory depression; observe for at least 24 hours.",
+   "Opioid analgesic REMS."
+  ],
+  "forms": "Tablets 15, 30 mg; extended-release tablets 15, 30, 60, 100, 200 mg; oral solution (several concentrations, including 100 mg per 5 mL); IV injection 2, 4, 8, 10, 15 mg/mL; preservative-free ampuls 0.5 and 1 mg/mL (IV, epidural, intrathecal). Other forms exist; products are not interchangeable.",
+  "dose": {
+   "start": "**Tablets:** adults 15 to 30 mg every 4 hours as needed. **Extended release (not opioid-tolerant):** 15 mg every 8 to 12 hours. **IV:** adults 0.1 to 0.2 mg/kg every 4 hours as needed, given slowly.",
+   "titration": "Titrate to pain relief and side effects. Extended release: adjust every 1 to 2 days.",
+   "range": "Individual. Use the lowest effective dose for the shortest time, and reassess regularly.",
+   "max": "No single adult maximum. Extended-release **100 and 200 mg tablets, single doses over 60 mg, or over 120 mg a day are for opioid-tolerant patients only**.",
+   "notes": [
+    "**Opioid-tolerant** means at least 60 mg oral morphine a day (or equivalent) for at least a week.",
+    "**Children at least 50 kg (tablets):** 15 mg every 4 hours as needed; first dose no more than 30 mg.",
+    "**Concentrated solution (opioid-tolerant adults):** 10 to 20 mg every 4 hours as needed. Write and check the dose in both mg and mL.",
+    "**Preservative-free ampuls (Duramorph):** IV 2 to 10 mg per 70 kg; epidural 5 mg, no more than 10 mg in 24 hours; intrathecal a single 0.2 to 1 mg dose. The intrathecal dose is far smaller than the others.",
+    "Changing route, product or opioid needs a specialist conversion from the label; do not swap mg for mg.",
+    "**Do not stop suddenly.** Taper by about 10% to 25% of the daily dose every 2 to 4 weeks.",
+    "**Offer naloxone (or nalmefene)** and teach family how to use it."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "May harm the fetus; prolonged use causes **neonatal opioid withdrawal syndrome**. Tablets are not advised during labour.",
+   "lactation": "Passes into milk. Breastfeeding is not recommended with extended release; if exposed, watch the infant for sleepiness and breathing problems.",
+   "renal": "Start lower and titrate slowly: **active metabolite accumulates**.",
+   "hepatic": "Start lower and titrate slowly (cirrhosis lowers clearance).",
+   "elderly": "Start at the low end. More sensitive to respiratory depression; check kidney function.",
+   "pediatric": "Oral solution 2 mg/mL: acute pain from age 2, 0.15 to 0.3 mg/kg every 4 hours as needed, first dose no more than 20 mg. Tablets: acute pain at 50 kg or more. Not established for chronic pain under 18. IV product: not established under 18. Extended release: swallowed doses by a child can kill."
+  },
+  "effects": {
+   "common": [
+    "Constipation, nausea, vomiting",
+    "Sleepiness, sedation, dizziness, lightheadedness",
+    "Sweating, dysphoria or euphoria"
+   ],
+   "serious": [
+    "**Respiratory depression**, apnoea, shock, cardiac arrest",
+    "**Addiction** and withdrawal",
+    "**Serotonin syndrome** with serotonergic drugs",
+    "Opioid-induced hyperalgesia (more pain despite more opioid)",
+    "Adrenal insufficiency (more likely after a month), severe hypotension",
+    "Raised intracranial pressure with head injury; seizures in seizure disorders",
+    "Paralytic ileus, biliary spasm, oesophageal dysfunction"
+   ]
+  },
+  "profile": {
+   "abuse": "H",
+   "resp": "H",
+   "sedation": "H",
+   "liver": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Addiction and overdose risk** before and during treatment, including substance use history, mental illness and suicide risk",
+   "**Breathing and sedation**, especially in the first days and after each increase",
+   "Pain, function and whether the opioid is still needed",
+   "Bowel function, blood pressure",
+   "Misuse warning signs: early refill requests, lost prescriptions, several prescribers, intoxication"
+  ],
+  "interactions": [
+   "**MAOIs: contraindicated**, now or within 14 days.",
+   "**Also contraindicated:** significant respiratory depression; severe asthma without monitoring; bowel obstruction or ileus; morphine hypersensitivity.",
+   "**Benzodiazepines, alcohol, antipsychotics and other sedatives, gabapentinoids:** additive sedation and respiratory depression; combine only if there is no adequate alternative, at the lowest doses.",
+   "**SSRIs, SNRIs, TCAs, tramadol and other serotonergic drugs:** serotonin syndrome; stop morphine if suspected.",
+   "**Buprenorphine, nalbuphine, butorphanol, pentazocine:** avoid; can reduce relief or trigger withdrawal.",
+   "**Anticholinergics (and other constipating drugs):** urinary retention, severe constipation, ileus.",
+   "**P-gp inhibitors (quinidine, verapamil):** can about double morphine exposure.",
+   "Muscle relaxants and cimetidine add to its effects; diuretics may work less well.",
+   "**Clopidogrel, prasugrel, ticagrelor (by mouth):** morphine slows their absorption and effect."
+  ],
+  "pk": {
+   "half": "About 2 to 4 hours (longer terminal phase of about 15 hours in some studies)",
+   "notes": [
+    "Oral bioavailability under 40% and very variable.",
+    "Mainly glucuronidation (not CYP dependent): M3G about 50%, **M6G (active)** about 15%. Protein binding 20% to 35%.",
+    "**Overdose:** slow or stopped breathing, stupor or coma, pinpoint pupils (may dilate with hypoxia), cold clammy skin, low blood pressure. Secure the airway, ventilate, give naloxone or nalmefene; **it may wear off before morphine does**, so keep observing.",
+    "Toxic leukoencephalopathy can appear days to weeks after an overdose."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Opioid class label changes",
+    "text": "In July 2025 FDA required clearer warnings on long-term and higher-dose risks, no abrupt tapering, overdose reversal agents, gabapentinoid interaction, oesophageal dysfunction and toxic leukoencephalopathy.",
+    "source": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-opioid-pain-medicine-manufacturers-update-prescribing-information-regarding-long-term"
+   },
+   {
+    "year": "2025",
+    "title": "REMS mail-back envelopes",
+    "text": "The opioid analgesic REMS now lets pharmacies order prepaid mail-back envelopes for unused opioids (from March 2025). Prescriber education is offered but not mandatory under the REMS.",
+    "source": "https://www.fda.gov/drugs/risk-evaluation-and-mitigation-strategies-rems/opioid-analgesic-risk-evaluation-and-mitigation-strategy-rems"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Morphine sulfate tablets label, DailyMed (revised 12/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c847554-3b4b-4d24-a145-2ef7e9b83699",
+    "date": "2026-12"
+   },
+   {
+    "label": "Morphine extended-release tablets label, DailyMed (revised 8/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a",
+    "date": "2026-12"
+   },
+   {
+    "label": "Morphine oral solution 100 mg per 5 mL label, DailyMed (updated 7/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=242c2512-1d49-486b-a9c3-6905f667799e",
+    "date": "2026-12"
+   },
+   {
+    "label": "Morphine injection (Hospira) label, DailyMed (revised 12/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809",
+    "date": "2026-12"
+   },
+   {
+    "label": "Duramorph prescribing information, Drugs.com (revised 12/2025)",
+    "url": "https://www.drugs.com/pro/duramorph.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Drug Safety Communication, opioid labels (7/2025)",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-opioid-pain-medicine-manufacturers-update-prescribing-information-regarding-long-term",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Opioid Analgesic REMS page",
+    "url": "https://www.fda.gov/drugs/risk-evaluation-and-mitigation-strategies-rems/opioid-analgesic-risk-evaluation-and-mitigation-strategy-rems",
+    "date": "2026-12"
+   },
+   {
+    "label": "Canadian opioid use disorder guideline, 2024 update (CMAJ)",
+    "url": "https://www.drugsandalcohol.ie/42254/2/CMAJ_guideline_update_2024.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Morphine oral solution 2 mg/mL label, DailyMed (revised 1/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6654b91e-3b3f-4062-ac65-a2a70f942da4",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "fentanyl",
+  "name": "Fentanyl",
+  "cls": "substance",
+  "group": "agonist",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Duragesic (discontinued brand)"
+   ],
+   "ph": []
+  },
+  "summary": "Schedule II, very potent opioid dosed in **micrograms**. Patches are for **opioid-tolerant patients only**. Illicit fentanyl is a major overdose risk: ask about it and test for it specifically.",
+  "mechanism": "**Mu-opioid receptor agonist**. Very fat soluble. Metabolised mainly by CYP3A4; a patch leaves a skin depot that keeps releasing drug after removal.",
+  "ind": [
+   "pain"
+  ],
+  "indications": {
+   "approved": [
+    "**Transdermal patch:** severe, persistent pain in opioid-tolerant patients when alternatives, including immediate-release opioids, are inadequate; never as needed",
+    "**Injection:** analgesia in anaesthesia (premedication, induction, maintenance) and just after surgery; adjunct to general or regional anaesthesia; anaesthetic with oxygen in selected high-risk surgery"
+   ],
+   "other": [
+    "No psychiatric use. **It is not a treatment for opioid use disorder.**"
+   ]
+  },
+  "boxed": [
+   "**Addiction, abuse and misuse**, which can cause overdose and death.",
+   "**Life-threatening respiratory depression**, especially at the start or after a dose increase.",
+   "**Benzodiazepines, alcohol and other CNS depressants:** profound sedation, respiratory depression, coma, death.",
+   "**CYP3A4:** adding an inhibitor, or stopping an inducer, can cause fatal overdose.",
+   "**Patch:** accidental exposure can kill, especially a child; **external heat** raises the amount absorbed; neonatal opioid withdrawal syndrome; REMS."
+  ],
+  "forms": "Transdermal patch 12 (delivers 12.5), 25, 37.5, 50, 62.5, 75, 87.5, 100 micrograms per hour; injection 50 micrograms/mL. Forms are **not interchangeable**.",
+  "dose": {
+   "start": "**Patch:** only if opioid-tolerant; strength chosen from the label conversion table, erring low if unsure. **Injection:** for anaesthesia-trained staff with monitoring; adult premedication or postoperative 50 to 100 **micrograms** IM.",
+   "titration": "**Patch:** first increase no sooner than 3 days, then no more often than every 6 days.",
+   "range": "**Patch:** replace every 72 hours (a few patients need 48 hours). **Injection (adult maintenance):** 25 to 100 micrograms as needed.",
+   "max": "No single maximum; individualise. General anaesthetic technique uses much larger per-kg doses under anaesthetist control only.",
+   "notes": [
+    "**Opioid-tolerant** means at least a week of 60 mg oral morphine a day, a 25 micrograms per hour fentanyl patch, or an equivalent opioid dose.",
+    "**Apply** to intact skin on chest, back, flank or upper arm (upper back for young or cognitively impaired patients). Clip hair, do not shave; clean with water only. Do not cut; press 30 seconds; rotate sites.",
+    "**No heating pads, electric blankets, saunas, hot baths or sunbathing**; watch and reduce the dose in fever.",
+    "Fold used patches sticky sides together and flush. Count patches.",
+    "Half the usual patch dose in mild or moderate liver or kidney impairment; avoid in severe.",
+    "**Do not stop suddenly**: withdrawal, uncontrolled pain and suicide have followed. Taper gradually with the patient.",
+    "**Offer naloxone (or nalmefene).**",
+    "Lozenge, buccal, nasal and sublingual breakthrough-cancer-pain products (Actiq, Fentora, Lazanda, Onsolis, Subsys and generics) stopped being made in September 2024."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Prolonged use causes **neonatal opioid withdrawal syndrome**. Patch not recommended during or just before labour.",
+   "lactation": "Passes into milk; patch not recommended while breastfeeding. Watch an exposed infant for sedation and breathing problems.",
+   "renal": "Patch: half dose if mild or moderate; avoid if severe.",
+   "hepatic": "Patch: half dose if mild or moderate; avoid if severe.",
+   "elderly": "Start low; respiratory depression is the main risk.",
+   "pediatric": "Not established under 2 years. A used or unused patch stuck to or mouthed by a child can kill."
+  },
+  "effects": {
+   "common": [
+    "Patch trial (drug vs placebo): nausea 41% vs 17%, vomiting 26% vs 3%, sleepiness 19% vs 3%",
+    "Dizziness 10% vs 4%, insomnia 10% vs 7%, constipation 9% vs 1%"
+   ],
+   "serious": [
+    "**Respiratory depression**, overdose and death",
+    "**Addiction** and withdrawal",
+    "**Muscle rigidity, including breathing muscles** (injection; related to dose and speed; may need a neuromuscular blocker)",
+    "**Serotonin syndrome**",
+    "Paralytic ileus",
+    "Central sleep apnoea (dose related), slow heart rate, severe low blood pressure",
+    "Adrenal insufficiency; more pain despite more opioid (hyperalgesia)",
+    "Raised intracranial pressure: avoid the patch in impaired consciousness or coma"
+   ]
+  },
+  "profile": {
+   "abuse": "H",
+   "resp": "H",
+   "sedation": "H",
+   "liver": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Addiction, overdose and suicide risk** before and during treatment",
+   "Breathing and sedation, especially in the first 72 hours and after increases",
+   "Patch adherence: skin site, patch count, heat exposure, fever",
+   "**Urine testing:** ordinary opiate screens **miss fentanyl**; order a fentanyl-specific test (even this misses some analogues)",
+   "Neuroleptics with the injection: ECG monitoring"
+  ],
+  "interactions": [
+   "**MAOIs:** not recommended during or within 14 days of stopping (serotonin syndrome or opioid toxicity).",
+   "**Contraindications (patch):** not opioid-tolerant; acute, intermittent, postoperative or mild pain; significant respiratory depression; severe asthma without monitoring; bowel obstruction or ileus; hypersensitivity (the only one listed for the injection).",
+   "**CYP3A4 inhibitors** (erythromycin, ketoconazole, ritonavir, grapefruit juice): higher levels.",
+   "**Carbamazepine, phenytoin, rifampicin (inducers):** lower levels and possible withdrawal; **stopping them raises levels**.",
+   "**Benzodiazepines, alcohol, gabapentinoids and other sedatives:** sedation and respiratory depression.",
+   "**SSRIs, SNRIs, tramadol and other serotonergic drugs:** serotonin syndrome.",
+   "**Buprenorphine, nalbuphine, butorphanol, pentazocine:** avoid with prescribed fentanyl; can trigger withdrawal.",
+   "**Anticholinergics:** urinary retention, constipation, ileus. Muscle relaxants add respiratory depression."
+  ],
+  "pk": {
+   "half": "IV about 3.7 to 7 hours; after patch removal levels take about 20 to 27 hours to halve",
+   "notes": [
+    "Patch levels peak 20 to 72 hours after application.",
+    "**Overdose:** pinpoint pupils, slow or no breathing, unresponsiveness. Call emergency services, ventilate, give naloxone; **repeat doses may be needed**. Remove all patches. Stay with the person until help arrives.",
+    "After a patch overdose, **monitor for at least 72 to 96 hours**.",
+    "**Starting buprenorphine after illicit fentanyl:** precipitated withdrawal is a concern. Usual starts wait for clear withdrawal; low-dose (overlap) methods are an alternative. One emergency-department study saw precipitation in under 1% with first doses of 8 mg or more."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "Transmucosal fentanyl discontinued",
+    "text": "Makers stopped producing all transmucosal immediate-release fentanyl products on 30 September 2024; the REMS stopped new enrolments.",
+    "source": "https://www.fda.gov/drugs/risk-evaluation-and-mitigation-strategies-rems/transmucosal-immediate-release-fentanyl-tirf-medicines"
+   },
+   {
+    "year": "2025",
+    "title": "Opioid class label changes",
+    "text": "In July 2025 FDA required clearer long-term and high-dose risks, no abrupt tapering, overdose reversal agents, gabapentinoid interaction, oesophageal dysfunction and toxic leukoencephalopathy.",
+    "source": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-opioid-pain-medicine-manufacturers-update-prescribing-information-regarding-long-term"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fentanyl transdermal system label, DailyMed (revised 10/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73897c38-e4ec-40bc-9f41-3359ee23a5a8",
+    "date": "2026-12"
+   },
+   {
+    "label": "Fentanyl citrate injection label, Pfizer (revised 4/2026)",
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4446",
+    "date": "2026-12"
+   },
+   {
+    "label": "Duragesic prescribing information and brand status, Drugs.com (revised 4/2022)",
+    "url": "https://www.drugs.com/pro/duragesic.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA, transmucosal immediate-release fentanyl medicines (2024)",
+    "url": "https://www.fda.gov/drugs/risk-evaluation-and-mitigation-strategies-rems/transmucosal-immediate-release-fentanyl-tirf-medicines",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Drug Safety Communication, opioid labels (7/2025)",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-opioid-pain-medicine-manufacturers-update-prescribing-information-regarding-long-term",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Opioid Analgesic REMS page",
+    "url": "https://www.fda.gov/drugs/risk-evaluation-and-mitigation-strategies-rems/opioid-analgesic-risk-evaluation-and-mitigation-strategy-rems",
+    "date": "2026-12"
+   },
+   {
+    "label": "CDC, lifesaving naloxone",
+    "url": "https://cdc.gov/stop-overdose/caring/naloxone.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "ASAM clinical considerations, buprenorphine and high-potency synthetic opioids (2023)",
+    "url": "https://downloads.asam.org/sitefinity-production-blobs/docs/default-source/advocacy/letters-and-comments/asam_clinical_considerations__buprenorphine.212-(1).pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "ACMT position statement, urine opiate and opioid tests",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8938527",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "caffeine",
+  "name": "Caffeine",
+  "cls": "stimulants",
+  "group": "wake",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Vivarin",
+    "NoDoz",
+    "Cafcit"
+   ],
+   "ph": []
+  },
+  "summary": "The most familiar stimulant: an OTC alertness aid, and as **caffeine citrate** a treatment for apnoea of prematurity. In psychiatry it matters for **anxiety, insomnia and interactions with clozapine and lithium**. Always ask about intake.",
+  "mechanism": "**Adenosine receptor antagonist** (also a weak phosphodiesterase inhibitor). Regular use upregulates adenosine receptors, so stopping causes headache, fatigue and low mood.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "**OTC tablets:** restores alertness or wakefulness in fatigue or drowsiness, age 12 and over",
+    "**Caffeine citrate (prescription):** apnoea of prematurity (trial infants 28 to under 33 weeks gestation)"
+   ],
+   "other": [
+    "**Before ECT, to lengthen seizures (off-label):** a retrospective study of 69 patients found seizures about 22 seconds longer with IV caffeine citrate. Weak evidence.",
+    "Not a treatment for any psychiatric disorder."
+   ]
+  },
+  "boxed": [],
+  "forms": "OTC tablets (e.g. 200 mg); in many drinks, energy products and combination medicines. Caffeine citrate injection/oral solution 20 mg/mL (**equals 10 mg/mL caffeine base**).",
+  "dose": {
+   "start": "**OTC, age 12 and over:** 200 mg.",
+   "titration": "None. Repeat no more often than every 3 to 4 hours; occasional use only.",
+   "range": "Healthy adults: up to **400 mg a day from all sources** is generally considered safe (FDA, EFSA); EFSA also advises no more than 200 mg at once.",
+   "max": "**Pregnancy and breastfeeding: EFSA advises no more than 200 mg a day**; FDA advises asking the clinician.",
+   "notes": [
+    "**Apnoea of prematurity (specialist; caffeine citrate, not base):** load 20 mg/kg IV over 30 minutes; then 5 mg/kg every 24 hours, IV or oral, starting 24 hours after the load.",
+    "Children and adolescents: EFSA suggests up to 3 mg/kg a day.",
+    "**Cut down gradually** to limit withdrawal."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Limit to 200 mg a day (EFSA); it is cleared differently in pregnancy.",
+   "lactation": "EFSA: up to 200 mg a day raises no concern; ask a clinician.",
+   "renal": "Caffeine citrate: use with caution and adjust in impairment.",
+   "hepatic": "Caffeine citrate: use with caution and adjust in impairment.",
+   "elderly": "No specific label guidance; sleep and palpitations deserve attention.",
+   "pediatric": "OTC tablets not under 12. Citrate for premature infants only under specialist care."
+  },
+  "effects": {
+   "common": [
+    "Nervousness, anxiety, jitters, irritability",
+    "**Insomnia** (even 100 mg near bedtime may disturb sleep)",
+    "Palpitations, fast heart rate, raised blood pressure",
+    "Stomach upset, nausea, headache"
+   ],
+   "serious": [
+    "**Caffeine intoxication (DSM-5):** usually well over 250 mg, with 5 or more signs such as restlessness, insomnia, muscle twitching, rapid or irregular heartbeat, causing distress or impairment",
+    "**Withdrawal (DSM-5):** within 24 hours of stopping or cutting daily use, 3 or more of headache, fatigue, low or irritable mood, poor concentration, flu-like symptoms",
+    "Worsening anxiety; **psychosis** has been described in case reports only",
+    "Pure or highly concentrated caffeine powders and liquids: **seizures and death**",
+    "Premature infants: necrotising enterocolitis (seen in the trial)"
+   ]
+  },
+  "profile": {
+   "abuse": "L",
+   "appetite": "L",
+   "insomnia": "H",
+   "cardio": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Daily intake** from coffee, tea, cola, energy drinks and medicines, especially with clozapine, lithium, anxiety, insomnia or new psychosis",
+   "Sleep, anxiety, pulse and blood pressure",
+   "Clozapine or lithium **levels after any big change in intake**",
+   "Neonates: serum caffeine and glucose as needed; watch for necrotising enterocolitis"
+  ],
+  "interactions": [
+   "**Clozapine (CYP1A2):** caffeine raises levels; in 7 patients stopping it for 5 days **lowered clozapine levels by 47%**, and restarting restored them.",
+   "**Lithium:** cutting caffeine sharply can **raise lithium levels** (case reports; one reached toxic range). Starting heavy use can lower them.",
+   "**Fluvoxamine (strong CYP1A2 inhibitor):** caffeine half-life rose from about 5 to 56 hours in healthy volunteers; caffeine can accumulate.",
+   "**Cimetidine, ketoconazole:** may lower caffeine dose needs. **Phenobarbital, phenytoin:** may raise them.",
+   "**Theophylline:** not recommended with caffeine citrate.",
+   "Other stimulants: additive nervousness, insomnia and heart effects."
+  ],
+  "pk": {
+   "half": "About 5 hours in adults (1.5 to 9.5); 3 to 4 days in neonates",
+   "notes": [
+    "Metabolised mainly by CYP1A2; half-life changes with pregnancy, oral contraceptives, smoking and obesity.",
+    "Withdrawal starts 12 to 24 hours after stopping, peaks at about 20 to 51 hours and ends within 2 to 9 days.",
+    "**Overdose:** agitation, vomiting, fast or irregular heartbeat, low blood pressure, **low potassium**, ventricular arrhythmia, seizures. Emergency care and a poison centre: ECG and potassium, **benzodiazepines for seizures** (not phenytoin), a short-acting beta-blocker such as esmolol for tachyarrhythmia, charcoal if recent, haemodialysis if severe."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Vivarin (caffeine) OTC label, DailyMed (updated 5/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4537a56b-e875-4961-9fff-3f778746f126",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cafcit (caffeine citrate) label, FDA (revised 12/2019)",
+    "url": "https://www.accessdata.fda.gov/Drugsatfda_Docs/Label/2020/020793s019lbl.Pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Caffeine citrate prescribing information, Drugs.com (revised 12/2022)",
+    "url": "https://www.drugs.com/pro/caffeine-citrate.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA, how much caffeine is too much (2024)",
+    "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+    "date": "2026-12"
+   },
+   {
+    "label": "EFSA explains caffeine safety (2015)",
+    "url": "https://www.efsa.europa.eu/sites/default/files/corporate_publications/files/efsaexplainscaffeine150527.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls, caffeine withdrawal (updated 12/2025)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK430790/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meredith et al., caffeine use disorder review (2013)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3777290",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pharmacy Times, caffeine and clozapine (2013)",
+    "url": "https://www.pharmacytimes.com/view/caffeine-and-clozapine",
+    "date": "2026-12"
+   },
+   {
+    "label": "Culm-Merdek et al., fluvoxamine and caffeine clearance (2005)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1884944/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Case report, caffeine reduction and lithium level (2024)",
+    "url": "https://www.psychiatrist.com/pcc/sudden-reduction-in-caffeine-intake-increases-serum-lithium-concentration-to-supratherapeutic-level-a-case-report",
+    "date": "2026-12"
+   },
+   {
+    "label": "Case report, caffeine-associated psychosis (2024)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11376648/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ridder et al., IV caffeine in ECT (2025)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12605645",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls, caffeine toxicity",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK532910/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "levothyroxine",
+  "name": "Levothyroxine",
+  "cls": "antidepressants",
+  "group": "augment",
+  "status": "draft",
+  "reviewed": null,
+  "also": [
+   "thyroid hormones",
+   "T4"
+  ],
+  "brands": {
+   "us": [
+    "Synthroid",
+    "Tirosint"
+   ],
+   "ph": []
+  },
+  "summary": "Synthetic thyroid hormone (T4). Main psychiatric use: **treating hypothyroidism, including lithium-induced**. High-dose use for bipolar depression is off-label and weakly supported. Not a standard augmenter for major depression.",
+  "mechanism": "Synthetic **thyroxine (T4)**, converted in the body to the active hormone T3. How high doses might help mood is not established.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "Hypothyroidism (primary, secondary or tertiary; congenital or acquired), all ages including newborns",
+    "Thyroid cancer: TSH suppression with surgery and radioiodine",
+    "Intravenous product: myxoedema coma"
+   ],
+   "other": [
+    "**Bipolar depression, adjunct (OFF-LABEL):** CANMAT/ISBD 2018 places it third-line for bipolar I. A placebo-controlled trial (62 patients, 300 mcg/day) was **negative at its 6-week endpoint**, although better at week 4; a secondary analysis suggested benefit in women.",
+    "**Rapid cycling (OFF-LABEL, very weak):** very small studies of high doses. First find and treat hypothyroidism.",
+    "**Major depression:** CANMAT 2023 names T3 (not T4) as the second-line thyroid adjunct."
+   ]
+  },
+  "boxed": [
+   "**Not for obesity or weight loss.** Larger doses can cause serious or life-threatening toxicity, especially with sympathomimetic amines."
+  ],
+  "forms": "Tablets 25 to 300 mcg (25, 50, 75, 88, 100, 112, 125, 137, 150, 175, 200, 300); capsules (Tirosint) and oral solution (Tirosint-SOL) also exist; injection vials 100, 200, 500 mcg",
+  "dose": {
+   "start": "**Healthy adult with hypothyroidism:** full replacement about 1.6 mcg/kg once daily. **Elderly, heart disease or atrial fibrillation risk: start lower.**",
+   "titration": "Adjust by 12.5 to 25 mcg every 4 to 6 weeks (every 6 to 8 weeks in cardiac patients).",
+   "range": "Guided by TSH (free T4 in pituitary or hypothalamic disease).",
+   "max": "No fixed maximum; dose to target. The bipolar trial dose of 300 mcg/day is supraphysiological and needs specialist monitoring.",
+   "notes": [
+    "**Take on an empty stomach, 30 to 60 minutes before breakfast**, same way each day.",
+    "Keep at least **4 hours** apart from iron, calcium, antacids, phosphate binders and bile acid sequestrants.",
+    "**Children (mcg/kg/day):** 0 to 3 months 10 to 15; 3 to 6 months 8 to 10; 6 to 12 months 6 to 8; 1 to 5 years 5 to 6; 6 to 12 years 4 to 5; over 12, still growing, 2 to 3; growth complete 1.6.",
+    "**TSH** 6 to 8 weeks after any dose change, then every 6 to 12 months when stable.",
+    "Stop biotin at least 2 days before thyroid tests.",
+    "**Myxoedema coma (IV):** 300 to 500 mcg load, then 50 to 100 mcg daily."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Needs often rise: check TSH and free T4 at confirmation and each trimester; return to the earlier dose after delivery.",
+   "lactation": "Present in milk; no adverse effects in infants reported.",
+   "renal": "No specific label dose adjustment.",
+   "hepatic": "No specific label dose adjustment.",
+   "elderly": "Start low, go slowly: **atrial fibrillation** and angina risk.",
+   "pediatric": "Weight-based by age; check TSH and T4 often while growing."
+  },
+  "effects": {
+   "common": [
+    "Mostly signs of too much hormone: nervousness, anxiety, irritability, **insomnia**, mood lability",
+    "Tremor, palpitations, sweating, heat intolerance, weight loss, diarrhoea, headache, hair loss"
+   ],
+   "serious": [
+    "Arrhythmias, angina, heart failure, myocardial infarction",
+    "Adrenal crisis if adrenal insufficiency is not treated first",
+    "Lower bone density with over-replacement",
+    "Worse glucose control in diabetes",
+    "Children: pseudotumor cerebri, slipped capital femoral epiphysis"
+   ]
+  },
+  "profile": {
+   "sedation": "N",
+   "weight": "N",
+   "sexual": "N",
+   "ach": "N",
+   "ortho": "N",
+   "qtc": "L",
+   "overdose": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**TSH** (and free T4) as above",
+   "**On lithium:** thyroid function at baseline, about 6 months, then at least yearly",
+   "Pulse, rhythm and cardiac symptoms; with high doses also mood switch, sleep and bone health",
+   "Glucose in diabetes"
+  ],
+  "interactions": [
+   "**Contraindicated:** uncorrected adrenal insufficiency.",
+   "**Lithium** causes hypothyroidism: levothyroxine is usually added and lithium continued if it is working (psychiatric decision).",
+   "**Carbamazepine, phenytoin:** lower total and free T4 by 20% to 40%, though most patients stay euthyroid. **Phenobarbital, rifampicin:** raise requirements.",
+   "**Sertraline** may raise the dose needed. So may **oestrogens, including combined oral contraceptives**.",
+   "**Tricyclics and tetracyclics:** effects and arrhythmia risk increase.",
+   "**Ketamine:** marked hypertension and tachycardia. **Sympathomimetics:** more coronary risk in heart disease.",
+   "**Warfarin and other oral anticoagulants:** stronger effect. Insulin and antidiabetics: needs may rise. Digitalis: effect may fall.",
+   "**Absorption reduced:** iron, calcium, antacids, PPIs, sucralfate, binders, orlistat, soy, walnuts, fibre.",
+   "Propranolol above 160 mg/day, dexamethasone above 4 mg/day and amiodarone reduce conversion to T3."
+  ],
+  "pk": {
+   "half": "6 to 7 days (3 to 4 in hyperthyroidism, 9 to 10 in hypothyroidism)",
+   "notes": [
+    "Absorption 40% to 80%, higher fasting. Protein binding over 99%.",
+    "**Overdose:** hyperthyroid signs, confusion, disorientation; seizures, shock, coma, stroke from embolism. Signs may appear **days later**: reduce or stop, supportive care, observe."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Lot recall for low potency",
+    "text": "Some Major Pharmaceuticals and Cardinal Health levothyroxine tablet lots were recalled (Class II) for possible low potency. Check lot numbers and TSH if symptoms return.",
+    "source": "https://www.aarp.org/health/conditions-treatments/evothyroxine-thyroid-medication-recall-july-2026/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Synthroid label, DailyMed (revised 2/2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Synthroid prescribing information, Drugs.com",
+    "url": "https://drugs.com/pro/synthroid.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Levothyroxine injection label, DailyMed (revised 5/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3361138a-6e6f-e8df-e063-6294a90af2de",
+    "date": "2026-12"
+   },
+   {
+    "label": "Levothyroxine for injection (Fresenius Kabi) label, FDA (revised 7/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/202231Orig1s011lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tirosint-SOL prescribing information, Drugs.com (revised 7/2024)",
+    "url": "https://www.drugs.com/pro/tirosint-sol.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT 2023 update on major depressive disorder",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT and ISBD bipolar disorder guideline (2018)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Stamm et al., high-dose levothyroxine in bipolar depression (J Clin Psychiatry, 2014)",
+    "url": "https://psychiatrist.com/jcp/supraphysiologic-doses-levothyroxine-adjunctive-therapy",
+    "date": "2026-12"
+   },
+   {
+    "label": "Thyroid hormone use in mood disorders, J Clin Psychiatry review",
+    "url": "https://www.psychiatrist.com/jcp/depression/thyroid-hormone-use-in-mood-disorders/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of lithium-induced thyroid abnormalities",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3568739/",
+    "date": "2026-12"
+   },
+   {
+    "label": "AARP report of 2026 levothyroxine recall",
+    "url": "https://www.aarp.org/health/conditions-treatments/evothyroxine-thyroid-medication-recall-july-2026/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "rasagiline",
+  "name": "Rasagiline",
+  "cls": "sideeffect",
+  "group": "da",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Azilect"
+   ],
+   "ph": [
+    "Azilect"
+   ]
+  },
+  "summary": "Selective MAO-B inhibitor for **Parkinson disease** only. The psychiatric points: **serotonergic drug interactions**, no dextromethorphan or certain opioids, and it can **worsen psychosis**.",
+  "mechanism": "**Irreversible MAO-B inhibitor**: slows dopamine breakdown in the brain.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "Parkinson disease in adults"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 0.5 mg, 1 mg (brand and generics)",
+  "dose": {
+   "start": "Alone, or add-on without levodopa: **1 mg once daily**. Add-on to levodopa: **0.5 mg once daily**",
+   "titration": "With levodopa: may increase to 1 mg once daily if response is not enough",
+   "range": "0.5 to 1 mg once daily",
+   "max": "**1 mg a day**; **0.5 mg** with ciprofloxacin or other CYP1A2 inhibitors, or mild hepatic impairment",
+   "notes": [
+    "Before starting, check for **contraindicated drugs, antidepressants, liver disease and psychosis**.",
+    "Levodopa dose may need lowering if dyskinesia appears.",
+    "Avoid rapid dose reduction or sudden withdrawal where possible: an NMS-like state has been reported with dopaminergic changes."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data. In rats, pup survival and weight fell.",
+   "lactation": "No data in human milk. It may lower prolactin (rat data).",
+   "renal": "No adjustment in mild or moderate impairment. Severe impairment not studied.",
+   "hepatic": "Mild: **max 0.5 mg**. **Do not use in moderate or severe impairment.**",
+   "elderly": "No important differences in trials.",
+   "pediatric": "Not established under 18."
+  },
+  "effects": {
+   "common": [
+    "Alone (vs placebo): headache 14% vs 12%, joint pain 7% vs 4%, dyspepsia 7% vs 4%, **depression 5% vs 2%**, falls 5% vs 3%",
+    "With levodopa (1 mg): **dyskinesia 18% vs 10%**, nausea 12% vs 8%, falls 11% vs 8%, weight loss 9% vs 3%, postural hypotension 9% vs 3%"
+   ],
+   "serious": [
+    "**Serotonin syndrome**, which can be fatal",
+    "**Hallucinations and psychotic-like behaviour**",
+    "**Impulse control problems** (gambling, sex, spending, binge eating)",
+    "**Falling asleep during daily activities**",
+    "High blood pressure, including hypertensive crisis with sympathomimetics",
+    "Orthostatic hypotension",
+    "NMS-like fever and confusion on withdrawal or rapid dose change"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "L",
+   "cardiac": "L",
+   "psych": "M",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Psychosis, mood and behaviour",
+   "**Ask directly** about gambling, sexual, spending and eating urges",
+   "Daytime sleepiness and sudden sleep; no driving until effects are known",
+   "Blood pressure, lying and standing",
+   "Serotonin syndrome signs if any serotonergic drug is present"
+  ],
+  "interactions": [
+   "**Contraindicated:** pethidine (meperidine), tramadol, methadone, propoxyphene, **other MAOIs** (including other MAO-B inhibitors), **St John's wort, cyclobenzaprine, dextromethorphan** (brief psychosis or bizarre behaviour). Wait **14 days** after rasagiline before those opioids or another MAOI; the same gap is prudent for the others.",
+   "**SSRIs, SNRIs, tricyclics, tetracyclics, trazodone-type antidepressants: not recommended.** Wait **14 days** after rasagiline before starting them.",
+   "**After fluoxetine, wait at least 5 weeks** before starting rasagiline.",
+   "**CYP1A2 inhibitors** (ciprofloxacin; **fluvoxamine** is a strong one) raise levels: max 0.5 mg. Fluvoxamine is also an SSRI, so it is not recommended.",
+   "**Antipsychotics** and metoclopramide may reduce the benefit. A **major psychotic disorder** should ordinarily not be treated with rasagiline.",
+   "**Sympathomimetics** (decongestants, cold remedies): use caution.",
+   "**Tyramine:** no diet restriction at these doses, but avoid very high-tyramine foods (150 mg or more).",
+   "Alcohol, benzodiazepines and other sedatives: added sleepiness."
+  ],
+  "pk": {
+   "half": "About 3 hours; MAO-B inhibition lasts longer because it is irreversible",
+   "notes": [
+    "Peak about 1 hour; bioavailability about 36%.",
+    "Metabolised mainly by **CYP1A2**.",
+    "**Overdose** (as for MAOIs): agitation, headache, hallucinations, seizures, coma, blood pressure swings, high fever, slow breathing. Signs can be delayed up to 12 hours: observe for at least 2 days; supportive care, poison centre."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Azilect label, DailyMed (revised 6/2020)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60",
+    "date": "2026-12"
+   },
+   {
+    "label": "Azilect label, reproduced by Drugs.com (revised 6/2020)",
+    "url": "https://drugs.com/pro/azilect.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com: generic rasagiline availability",
+    "url": "https://www.drugs.com:443/availability/generic-azilect.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA: examples of CYP enzyme interacting drugs (2026)",
+    "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+    "date": "2026-12"
+   },
+   {
+    "label": "Philippine FDA verification portal: Azilect 1 mg product information (DRP-10074)",
+    "url": "https://verification.fda.gov.ph/files/DRP-10074_PI_01.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "safinamide",
+  "name": "Safinamide",
+  "cls": "sideeffect",
+  "group": "da",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Xadago"
+   ],
+   "ph": []
+  },
+  "summary": "MAO-B inhibitor added to levodopa for **Parkinson 'off' episodes**. Many psychiatric drugs are **contraindicated** with it, including **SNRIs, tricyclics, stimulants and dextromethorphan**.",
+  "mechanism": "**Selective MAO-B inhibitor**: slows dopamine breakdown. Selectivity falls above recommended doses.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "Add-on to levodopa/carbidopa for 'off' episodes in adults with Parkinson disease (not effective alone)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 50 mg, 100 mg",
+  "dose": {
+   "start": "**50 mg once daily**, same time each day",
+   "titration": "After 2 weeks may increase to **100 mg once daily**",
+   "range": "50 to 100 mg once daily",
+   "max": "**100 mg a day**; **50 mg** in moderate hepatic impairment",
+   "notes": [
+    "With or without food.",
+    "**Stopping from 100 mg:** take 50 mg for 1 week first.",
+    "Missed dose: take the next dose at the usual time the next day.",
+    "Above 100 mg there is no extra benefit and more adverse effects."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data; **fetal abnormalities in animals** at all doses tested.",
+   "lactation": "No data in human milk; rat pups had skin discoloration.",
+   "renal": "No effect on levels in moderate or severe impairment.",
+   "hepatic": "Moderate (Child-Pugh B): max 50 mg. **Severe (Child-Pugh C): contraindicated**; stop if it develops.",
+   "elderly": "No overall difference in trials; some may be more sensitive.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Dyskinesia 17% vs 9%** (100 mg vs placebo)",
+    "Falls 6% vs 4%, nausea 6% vs 4%, **insomnia 4% vs 2%**",
+    "Anxiety and orthostatic hypotension 2% vs 1%"
+   ],
+   "serious": [
+    "**Serotonin syndrome**",
+    "**Hallucinations and psychosis**",
+    "**Impulse control problems** (gambling, sex, spending, binge eating)",
+    "**Falling asleep during daily activities**",
+    "New or worse high blood pressure",
+    "NMS-like fever and confusion on rapid dose reduction or withdrawal",
+    "Retinal degeneration in animals (human relevance unknown)",
+    "Hypersensitivity, including tongue or mouth swelling and breathlessness"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "L",
+   "cardiac": "L",
+   "psych": "M",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Psychosis, mood and behaviour",
+   "**Ask directly** about gambling, sexual, spending and eating urges",
+   "Sleepiness and sleep attacks; if present, stop or advise no driving",
+   "Blood pressure",
+   "Serotonin syndrome signs, especially with an SSRI",
+   "Vision if there is retinal or macular disease, uveitis, albinism, retinitis pigmentosa or diabetic retinopathy"
+  ],
+  "interactions": [
+   "**Contraindicated:** other MAOIs including **linezolid**; pethidine (meperidine) and related opioids, **methadone, tramadol**, propoxyphene; **SNRIs; tricyclic, tetracyclic and trazodone-type antidepressants**; cyclobenzaprine; St John's wort; **dextromethorphan** (psychosis or bizarre behaviour).",
+   "**Contraindicated: methylphenidate, amphetamine** and their derivatives.",
+   "Leave **14 days** between safinamide and MAOIs, those opioids or the contraindicated serotonergic drugs.",
+   "**SSRIs are not contraindicated:** use the **lowest effective dose** and watch for serotonin syndrome.",
+   "**Antipsychotics** and metoclopramide may reduce the benefit and worsen Parkinson disease. Generally avoid safinamide in a **major psychotic disorder**.",
+   "Decongestants and cold remedies, and **isoniazid**: monitor blood pressure.",
+   "**Tyramine:** no diet restriction at these doses, but avoid foods with more than 150 mg."
+  ],
+  "pk": {
+   "half": "About 20 to 26 hours",
+   "notes": [
+    "Peak 2 to 3 hours; bioavailability about 95%.",
+    "Metabolised mainly by amidases and MAO-A; CYP3A4 is minor. No important interaction with ketoconazole.",
+    "**Overdose:** no human experience and no antidote; supportive care, poison centre, tyramine restriction for several weeks."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Xadago prescribing information, Supernus (revised 8/2021)",
+    "url": "https://www.supernus.com/xadago-prescribing-information.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Xadago label, reproduced by Drugs.com (revised 8/2021)",
+    "url": "https://www.drugs.com/pro/xadago.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "reserpine",
+  "name": "Reserpine",
+  "cls": "sideeffect",
+  "group": "vmat2",
+  "status": "draft",
+  "reviewed": null,
+  "historical": {
+   "since": "2021 or earlier",
+   "reason": "Listed as discontinued and no longer available in the US (MedlinePlus, revised 2024)."
+  },
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "**No longer marketed in the US**: old drug that depletes monoamines, once used for hypertension and psychosis. Known for **depression and suicide warnings**; not a recommended treatment for tardive dyskinesia.",
+  "mechanism": "**Depletes monoamines** (dopamine, noradrenaline, serotonin) by blocking their storage in vesicles (VMAT). Its effects far outlast its presence at peak levels.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "Former US label: mild essential hypertension, and add-on for more severe hypertension",
+    "Former US label: relief of symptoms in agitated psychotic states such as schizophrenia, mainly if phenothiazines were not tolerated or blood pressure also needed treatment"
+   ],
+   "other": [
+    "Tardive dyskinesia: **not recommended**. Only small early trials; the 2013 AAN guideline found the evidence insufficient, and the APA 2020 recommendation names tetrabenazine, deutetrabenazine and valbenazine, not reserpine"
+   ]
+  },
+  "boxed": [],
+  "forms": "No US product now. Former tablets 0.1 mg, 0.25 mg",
+  "dose": {
+   "start": "Former label: hypertension 0.5 mg daily for 1 to 2 weeks; psychiatric use 0.5 mg daily",
+   "titration": "Former label: adjust to response",
+   "range": "Former label: hypertension 0.1 to 0.25 mg daily; psychiatric use 0.1 to 1 mg daily",
+   "max": "Former label: **1 mg a day** (psychiatric use)",
+   "notes": [
+    "Former label: **stop at the first sign of depression**, such as despondency or early-morning insomnia. It may be hidden behind physical complaints."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Former label: harmful in animals; newborns of treated mothers may have stuffy nose, airway secretions, cyanosis and poor feeding.",
+   "lactation": "Former label: passes into breast milk and can affect the infant.",
+   "renal": "Former label: people with kidney impairment tolerate the blood pressure fall poorly.",
+   "hepatic": "",
+   "elderly": "",
+   "pediatric": "Former label: not established and not usually recommended."
+  },
+  "effects": {
+   "common": [
+    "**Drowsiness, depression, nightmares**, dizziness, headache, paradoxical anxiety",
+    "**Parkinsonism**",
+    "Stuffy nose, dry mouth, nausea, diarrhoea",
+    "Slow heart rate, weight gain, sexual dysfunction, breast changes"
+   ],
+   "serious": [
+    "**Depression with suicide risk**, which can last months after stopping",
+    "Arrhythmia, syncope, low blood pressure (including under anaesthesia)",
+    "**Is the depression link proven?** A 2022 systematic review (35 studies) found the evidence **inconsistent and mostly low quality**: some showed depression, others no effect or even improvement. The label warnings still applied"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "M",
+   "cardiac": "M",
+   "psych": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "If a patient has it from abroad: **mood, sleep and suicide risk**",
+   "Blood pressure and pulse; movement signs"
+  ],
+  "interactions": [
+   "Former label contraindications: **current or past depression** (especially with suicidal tendencies), **electroconvulsive therapy**, active peptic ulcer, ulcerative colitis, hypersensitivity.",
+   "**MAOIs:** avoid, or use with extreme caution.",
+   "**Tetrabenazine:** contraindicated together; wait **20 days** after stopping reserpine.",
+   "Tricyclics may reduce its blood pressure effect.",
+   "Sympathomimetics: direct-acting ones may act longer, indirect-acting ones are blocked.",
+   "Digitalis and quinidine: arrhythmia risk. Other antihypertensives add to the pressure fall."
+  ],
+  "pk": {
+   "half": "Terminal about 200 hours",
+   "notes": [
+    "Peak about 2.5 hours; bioavailability about 50%; about 95% protein bound. Can still be measured 14 days after one dose.",
+    "**Overdose:** drowsiness to coma, flushing, small pupils, low blood pressure and temperature, slow pulse and breathing. No antidote: supportive care, poison centre, observe at least 72 hours."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Reserpine tablets label (Sandoz), reproduced by Drugs.com",
+    "url": "https://www.drugs.com/pro/reserpine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "MedlinePlus: reserpine (revised 6/2024)",
+    "url": "https://medlineplus.gov/druginfo/meds/a601107.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "GoodRx: reserpine discontinuation (reviewed 11/2021)",
+    "url": "https://www.goodrx.com/reserpine/what-is",
+    "date": "2026-12"
+   },
+   {
+    "label": "Strawbridge et al. 2022: reserpine and depression, systematic review (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10076328",
+    "date": "2026-12"
+   },
+   {
+    "label": "APA 2020 schizophrenia guideline: tardive dyskinesia recommendations (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154/table/T4",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of tardive dyskinesia treatment, citing the 2013 AAN guideline (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3899488",
+    "date": "2026-12"
+   },
+   {
+    "label": "Xenazine (tetrabenazine) label, reproduced by Drugs.com",
+    "url": "https://drugs.com/pro/xenazine.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "doxylamine",
+  "name": "Doxylamine",
+  "cls": "sideeffect",
+  "group": "ah",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Unisom SleepTabs",
+    "Diclegis (with pyridoxine)",
+    "Bonjesta (with pyridoxine)"
+   ],
+   "ph": []
+  },
+  "summary": "Sedating, **strongly anticholinergic** first-generation antihistamine. Sold over the counter as a **short-term sleep aid**, and by prescription **with pyridoxine for nausea of pregnancy**. Keep the two products apart.",
+  "mechanism": "**Histamine H1 blocker** (ethanolamine class) with anticholinergic effects.",
+  "ind": [
+   "sleep",
+   "nausea"
+  ],
+  "indications": {
+   "approved": [
+    "OTC: help with difficulty falling asleep, age 12 and over",
+    "Doxylamine–pyridoxine (Diclegis, Bonjesta): nausea and vomiting of pregnancy not helped by conservative measures (under 18 not established; not studied in hyperemesis gravidarum)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "OTC tablet 25 mg. Doxylamine/pyridoxine: Diclegis delayed-release 10/10 mg; Bonjesta extended-release 20/20 mg",
+  "dose": {
+   "start": "Sleep (OTC): **25 mg 30 minutes before bed**. Pregnancy nausea: Diclegis 2 tablets at bedtime, or Bonjesta 1 tablet at bedtime",
+   "titration": "Diclegis: if symptoms persist on day 2, 3 tablets from day 3 (1 morning, 2 bedtime); if still uncontrolled, 4 from day 4 (1 morning, 1 mid-afternoon, 2 bedtime). Bonjesta: add 1 morning tablet from day 2 if needed",
+   "range": "Sleep: 25 mg at night. Diclegis 2 to 4 tablets a day; Bonjesta 1 to 2",
+   "max": "Sleep: **25 mg a night**. Diclegis **4 tablets** (40 mg doxylamine); Bonjesta **2 tablets** (40 mg doxylamine)",
+   "notes": [
+    "**Sleep aid:** see a doctor if sleeplessness lasts **more than 2 weeks**. Take only with time for a full night's sleep.",
+    "**Pregnancy products:** take daily (not as needed), on an empty stomach, swallow whole.",
+    "Do not combine two doxylamine products."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Doxylamine–pyridoxine is made for pregnancy**; studies show no increased risk of malformations. NICE notes the benefit evidence is low quality. OTC sleep aid: ask a clinician first.",
+   "lactation": "Passes into milk; infants may be irritable, excitable or sedated. The pregnancy-nausea label advises **not to breastfeed** while taking it.",
+   "renal": "",
+   "hepatic": "",
+   "elderly": "**Avoid** (AGS Beers 2023): strongly anticholinergic; confusion, constipation, falls, delirium.",
+   "pediatric": "OTC: **not under 12**. Fatal overdoses have been reported in children."
+  },
+  "effects": {
+   "common": [
+    "**Sleepiness**, including next day (pregnancy trial: 14.3% vs 11.7% placebo)",
+    "Dry mouth, constipation and other anticholinergic effects",
+    "Dizziness, headache"
+   ],
+   "serious": [
+    "Falls and accidents, especially with alcohol or sedatives",
+    "Confusion or delirium, mainly in older adults",
+    "**Overdose:** can cause seizures, **rhabdomyolysis** with kidney failure, and death"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "H",
+   "sedation": "H",
+   "cardiac": "L",
+   "psych": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "How long and how often the sleep aid is used; look for the cause of the insomnia",
+   "Daytime sleepiness, driving, falls",
+   "Anticholinergic load: bowels, urine, confusion"
+  ],
+  "interactions": [
+   "**MAOIs: contraindicated** with doxylamine–pyridoxine.",
+   "**Alcohol, benzodiazepines, hypnotics** and other sedatives: more drowsiness and falls; not recommended.",
+   "**Clozapine, tricyclics** and other anticholinergics: added anticholinergic load (constipation, retention, confusion).",
+   "Caution in **glaucoma, enlarged prostate or bladder-neck obstruction**, stenosing peptic ulcer, and chronic lung disease.",
+   "**Urine drug screens** can be falsely positive for methadone, opiates and PCP: confirm with GC-MS."
+  ],
+  "pk": {
+   "half": "About 12.6 hours (Diclegis data)",
+   "notes": [
+    "Delayed-release Diclegis peaks about 7.2 to 7.8 hours after a dose; food delays it further.",
+    "**Sleep guideline:** AASM 2017 advises against diphenhydramine for insomnia (weak recommendation); the same anticholinergic concerns reasonably extend to doxylamine, a related drug.",
+    "**Overdose:** restlessness, dry mouth, large pupils, sleepiness, confusion, fast pulse, seizures; signs may be delayed with modified-release tablets. Check CK and kidney function; supportive care, activated charcoal where appropriate, poison centre."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Unisom SleepTabs Drug Facts, DailyMed (updated 3/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ae32d74-76a0-47e2-9e5c-812426413c4e",
+    "date": "2026-12"
+   },
+   {
+    "label": "Diclegis prescribing information, FDA (revised 3/2022)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/021876s016lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Bonjesta label, reproduced by Drugs.com (revised 10/2022)",
+    "url": "https://drugs.com/pro/bonjesta.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS Beers Criteria 2023, pocket card",
+    "url": "https://gwep.usc.edu/wp-content/uploads/2023/11/AGS-2023-BEERS-Pocket-PRINTABLE.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE NG201: drugs for nausea and vomiting in pregnancy (table)",
+    "url": "https://nice.org.uk/guidance/ng201/resources/table-1-advantages-and-disadvantages-of-different-pharmacological-treatments-for-nausea-and-vomiting-in-pregnancy-pdf-9204302125",
+    "date": "2026-12"
+   },
+   {
+    "label": "AASM 2017 insomnia pharmacotherapy guideline (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Doxylamine overdose with rhabdomyolysis: case and review (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10423311",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "riluzole",
+  "name": "Riluzole",
+  "cls": "othermed",
+  "group": "neuro",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Rilutek",
+    "Tiglutik"
+   ],
+   "ph": []
+  },
+  "summary": "Drug for **amyotrophic lateral sclerosis (ALS)** that acts on glutamate. Needs **liver test monitoring**. Studied in psychiatry, but **not proven for OCD or depression**.",
+  "mechanism": "Thought to **reduce glutamate signalling**; the exact way it helps in ALS is not known.",
+  "ind": [
+   "als"
+  ],
+  "indications": {
+   "approved": [
+    "Amyotrophic lateral sclerosis (ALS) in adults"
+   ],
+   "other": [
+    "**OCD: not proven.** A 12-week augmentation pilot in 38 adults with SSRI-refractory OCD was **negative on its main outcome** (some positive secondary results in outpatients); a paediatric trial found no benefit. The related prodrug **troriluzole failed** a phase 3 OCD trial (2025) and that programme ended",
+    "**Bipolar depression:** a small placebo-controlled monotherapy pilot was negative"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 50 mg; oral suspension 50 mg per 10 mL (Tiglutik)",
+  "dose": {
+   "start": "**50 mg every 12 hours**",
+   "titration": "None",
+   "range": "50 mg twice daily",
+   "max": "**100 mg a day**",
+   "notes": [
+    "**Empty stomach:** at least 1 hour before or 2 hours after a meal.",
+    "Suspension: shake for at least 30 seconds; can be given by mouth or PEG tube.",
+    "**Liver tests before starting.** Do not use if transaminases are above 5 times the upper limit of normal."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No human studies; animal data suggest possible fetal harm.",
+   "lactation": "No human data; found in rat milk.",
+   "renal": "",
+   "hepatic": "Levels about 1.7 times higher in mild and 3 times higher in moderate impairment; severe not studied.",
+   "elderly": "No overall differences in trials.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Weakness 19% vs 12%, nausea 16% vs 11%** (vs placebo)",
+    "Dizziness, vomiting, abdominal pain, insomnia, fast pulse, sleepiness (each 5% or less)",
+    "Numbness around the mouth; mouth numbness is commoner with the suspension than with tablets"
+   ],
+   "serious": [
+    "**Liver injury**, sometimes fatal",
+    "**Severe neutropenia**, reported in the first 2 months",
+    "**Interstitial lung disease**, including hypersensitivity pneumonitis",
+    "**Pancreatitis**, including fatal necrotising cases",
+    "Anaphylaxis"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "psych": "N",
+   "cardiac": "L",
+   "abuse": "N",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Liver tests:** before, monthly for 3 months, then periodically. **Stop** for signs of liver dysfunction such as raised bilirubin",
+   "Fever: check the neutrophil count",
+   "New cough or breathlessness: look for interstitial lung disease; **stop at once** if it develops",
+   "Abdominal pain, nausea or vomiting: check for pancreatitis; stop if suspected"
+  ],
+  "interactions": [
+   "**CYP1A2 inhibitors** (**fluvoxamine**, ciprofloxacin, oral contraceptives) may raise levels and adverse effects.",
+   "CYP1A2 inducers may reduce benefit; smokers clear it about 20% faster.",
+   "Other **liver-toxic drugs**: added risk of liver injury.",
+   "**Contraindicated** after severe hypersensitivity to riluzole."
+  ],
+  "pk": {
+   "half": "About 12 hours",
+   "notes": [
+    "Bioavailability about 60%; a high-fat meal lowers the peak by about 45% with tablets and 55% with the suspension.",
+    "Levels tend to be higher in women and in Japanese patients.",
+    "**Overdose:** toxic encephalopathy, drowsiness, memory loss, coma, **methaemoglobinaemia**. No antidote: supportive care, poison centre."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Pancreatitis warning added",
+    "text": "The label added acute pancreatitis, including fatal cases, to its warnings in September 2025. Stop riluzole if it is suspected.",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857"
+   },
+   {
+    "year": "2024",
+    "title": "Exservan oral film discontinued",
+    "text": "Its maker ended supply from 30 September 2024 as a business decision; other riluzole products remain.",
+    "source": "https://us.tanabe-pharma.com/news-and-media/press-releases/2024/mitsubishi-tanabe-pharma-america-to-discontinue-exservan-riluzole"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Tiglutik label, DailyMed (revised 7/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857",
+    "date": "2026-12"
+   },
+   {
+    "label": "Rilutek label, FDA (revised 3/2020)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020599s019lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tanabe: Exservan discontinuation (2024)",
+    "url": "https://us.tanabe-pharma.com/news-and-media/press-releases/2024/mitsubishi-tanabe-pharma-america-to-discontinue-exservan-riluzole",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pittenger et al. 2015: riluzole augmentation in OCD (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4560666",
+    "date": "2026-12"
+   },
+   {
+    "label": "Fierce Biotech: troriluzole OCD phase 3 failure (August 2025)",
+    "url": "https://www.fiercebiotech.com/biotech/biohaven-trashes-troriluzole-ocd-after-asset-bungles-phase-3-trial",
+    "date": "2026-12"
+   },
+   {
+    "label": "Park et al. 2017: riluzole in bipolar depression (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5392145",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "dextromethorphan-quinidine",
+  "name": "Dextromethorphan–quinidine",
+  "cls": "othermed",
+  "group": "neuro",
+  "status": "draft",
+  "reviewed": null,
+  "also": [
+   "quinidine"
+  ],
+  "brands": {
+   "us": [
+    "Nuedexta"
+   ],
+   "ph": []
+  },
+  "summary": "Capsule for **pseudobulbar affect (PBA)**: sudden laughing or crying out of proportion to how the person feels. The small quinidine dose blocks CYP2D6 so dextromethorphan stays in the blood. **Check QT, heart history and the full drug list before the first dose.** Generics are sold in the US.",
+  "mechanism": "Dextromethorphan is the active part; how it helps PBA is not fully known. **Quinidine** blocks **CYP2D6** and raises dextromethorphan exposure about **20-fold**.",
+  "ind": [
+   "pba"
+  ],
+  "indications": {
+   "approved": [
+    "Pseudobulbar affect (adults)"
+   ],
+   "other": [
+    "Agitation in Alzheimer dementia (not FDA approved): one 10-week phase 2 trial of 220 people was positive, with more falls; a phase 3 trial of a related deuterated product (AVP-786) **missed its primary endpoint** in 2024. A different combination, dextromethorphan with bupropion (Auvelity), is FDA approved for this use."
+   ]
+  },
+  "boxed": [],
+  "forms": "Capsule: dextromethorphan hydrobromide 20 mg with quinidine sulfate 10 mg",
+  "dose": {
+   "start": "**1 capsule once daily for 7 days**",
+   "titration": "From day 8, 1 capsule every 12 hours",
+   "range": "1 capsule every 12 hours",
+   "max": "**2 capsules in 24 hours**",
+   "notes": [
+    "**Rule out the heart contraindications first** (listed under Interactions).",
+    "Reassess the need from time to time: PBA can improve on its own.",
+    "**ECG** at baseline and 3 to 4 hours after the first dose if there is a risk of QT prolongation.",
+    "Correct low potassium and magnesium before starting.",
+    "**14 days** between this drug and an MAOI, in either direction."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data. Animal studies showed developmental harm.",
+   "lactation": "Quinidine passes into breast milk; not known for dextromethorphan.",
+   "renal": "No dose change in mild or moderate impairment. Severe impairment not studied; higher levels are likely.",
+   "hepatic": "No dose change in mild or moderate impairment. Severe impairment not studied; higher levels are likely.",
+   "elderly": "Few people over 75 were studied. Start low and watch for dizziness and falls.",
+   "pediatric": "Not established under 18."
+  },
+  "effects": {
+   "common": [
+    "Diarrhoea 13% (placebo 6%), **dizziness 10%** (5%)",
+    "Cough, vomiting, weakness and ankle swelling, each 5% (placebo 1% to 2%)",
+    "Urinary tract infection and influenza 4%; raised GGT and flatulence 3%"
+   ],
+   "serious": [
+    "**QT prolongation** (dose related) and torsades de pointes: stop for fainting or palpitations",
+    "**Thrombocytopenia** and other immune reactions, including a lupus-like syndrome: stop and do not give again",
+    "Hepatitis, usually in the first weeks",
+    "**Serotonin syndrome** with SSRIs or tricyclics",
+    "Dizziness leading to falls",
+    "Worsening of myasthenia gravis"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "psych": "L",
+   "cardiac": "M",
+   "abuse": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**ECG** in people at risk of QT prolongation, including left ventricular hypertrophy or dysfunction; repeat if risks or interacting drugs change",
+   "Potassium and magnesium, before and during treatment",
+   "Platelets and liver tests if symptoms suggest a problem (bruising, jaundice, fever)",
+   "Dizziness and falls",
+   "Whether PBA still needs treatment"
+  ],
+  "interactions": [
+   "**Contraindicated: MAOIs** (and within 14 days of one).",
+   "**Contraindicated heart conditions:** prolonged QT, congenital long QT, history suggesting torsades de pointes, **heart failure**, complete AV block without a pacemaker or high risk of it.",
+   "**Contraindicated: quinidine, quinine or mefloquine** taken together, or a past low platelet count, hepatitis, bone marrow depression or lupus-like reaction to any of them; dextromethorphan hypersensitivity.",
+   "**Contraindicated: drugs that prolong QT and are cleared by CYP2D6**, such as **thioridazine** and **pimozide**.",
+   "**QT-prolonging drugs** (many antipsychotics) and **moderate or strong CYP3A4 inhibitors:** do an ECG before and 3 to 4 hours after the first dose.",
+   "**Strong CYP2D6 inhibition** raises levels of drugs cleared by this enzyme.",
+   "Desipramine: levels rose about 8-fold in a study with a higher-dose combination. Start much lower; no more than 40 mg a day.",
+   "**Paroxetine:** exposure to it rose about 1.7 to 2.3-fold in studies. Consider a lower start; no more than 35 mg a day.",
+   "**Aripiprazole:** its label advises **half the usual dose** with a strong CYP2D6 inhibitor such as quinidine (not needed when aripiprazole is an add-on for major depression).",
+   "**SSRIs and tricyclics:** watch for serotonin syndrome.",
+   "Codeine and hydrocodone may work less well (not converted to the active form).",
+   "Digoxin levels may double. Memantine raises quinidine levels by 20% to 30%.",
+   "Alcohol and other CNS drugs: use caution."
+  ],
+  "pk": {
+   "half": "Dextromethorphan about 13 hours; quinidine about 7 hours",
+   "notes": [
+    "Peak: dextromethorphan 3 to 4 hours, quinidine 1 to 2 hours. Food does not matter much.",
+    "About 7% to 10% of white and 3% to 8% of African American people are CYP2D6 poor metabolisers; consider genotyping if quinidine toxicity is a concern.",
+    "**Quinidine on its own** is a class Ia antiarrhythmic and antimalarial. In the US it is sold as generic tablets; the IV form has been discontinued.",
+    "**Overdose:** ventricular arrhythmias and low blood pressure (quinidine); vomiting, stupor, coma, slow breathing, seizures, serotonin syndrome (dextromethorphan). ECG monitoring, correct potassium and magnesium, avoid class I and III antiarrhythmics; dialysis does not remove quinidine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Nuedexta prescribing information, Otsuka (revised 12/2022)",
+    "url": "https://www.otsuka-us.com/media/static/NUEDEXTA-PI.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed: dextromethorphan and quinidine capsules, Teva (revised 4/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ef0fcf1-d0b3-45ae-bd11-479aa7ea8896",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com: generic Nuedexta availability (December 2026)",
+    "url": "https://drugs.com/availability/generic-nuedexta.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed: Abilify (aripiprazole) label",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6875b848-8b13-45f8-ada5-69ef8aece6b6",
+    "date": "2026-12"
+   },
+   {
+    "label": "Alzforum: phase 2 trial of dextromethorphan-quinidine for agitation (JAMA 2015)",
+    "url": "https://alzforum.org/node/485006",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review with trial results, including falls (PMC7203083)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7203083",
+    "date": "2026-12"
+   },
+   {
+    "label": "Otsuka: phase 3 topline results for AVP-786 (February 2024)",
+    "url": "https://otsuka-us.com/news/otsuka-announces-phase-3-topline-results-avp-786-treatment-agitation-associated-dementia-due",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed: Auvelity label (revised 8/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcefda7c-9a68-278e-e053-2995a90aec79",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls: quinidine",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK542193/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "dextromethorphan",
+  "name": "Dextromethorphan",
+  "cls": "othermed",
+  "group": "cough",
+  "status": "draft",
+  "reviewed": null,
+  "also": [
+   "DXM"
+  ],
+  "brands": {
+   "us": [
+    "Delsym",
+    "Robitussin"
+   ],
+   "ph": []
+  },
+  "summary": "Over-the-counter **cough suppressant**, alone or mixed into cold products. Psychiatry matters: **never with or within 14 days of an MAOI**, serotonin syndrome with serotonergic drugs, and **misuse that can look like psychosis**.",
+  "mechanism": "Suppresses cough. It also blocks **NMDA receptors** and stimulates sigma-1 receptors, with minimal opioid-receptor action. **CYP2D6** turns it into dextrorphan.",
+  "ind": [
+   "cough"
+  ],
+  "indications": {
+   "approved": [
+    "Temporary relief of cough (over the counter; age limits differ by product)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Capsules 15 or 30 mg; syrups, including a 12-hour (polistirex) suspension 30 mg per 5 mL; lozenges and oral strips; many combination cold products",
+  "dose": {
+   "start": "**12-hour suspension (30 mg per 5 mL), age 12 and up:** 10 mL every 12 hours. **15 mg capsules, age 12 and up:** 30 mg every 6 to 8 hours",
+   "titration": "None",
+   "range": "Ages 12 and up: up to 120 mg a day",
+   "max": "**Ages 12 and up: 120 mg in 24 hours** (20 mL of the 12-hour suspension, or 8 of the 15 mg capsules)",
+   "notes": [
+    "12-hour suspension, ages 6 to under 12: 5 mL every 12 hours, no more than 10 mL a day.",
+    "12-hour suspension, ages 4 to under 6: 2.5 mL every 12 hours, no more than 5 mL a day.",
+    "**Under 4: do not use.** The 15 mg capsules are not for under 12.",
+    "Ask a doctor first for a long-term cough (smoking, asthma, emphysema) or one with much phlegm. See a doctor if cough lasts more than 7 days, comes back, or comes with fever, rash or persistent headache.",
+    "Check the label of every cold product so the same ingredient is not taken twice."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "The label says to ask a health professional first.",
+   "lactation": "The label says to ask a health professional first.",
+   "renal": "No label dose adjustment.",
+   "hepatic": "No label dose adjustment.",
+   "elderly": "No separate label dose. Check for serotonergic and sedating drugs.",
+   "pediatric": "Age limits depend on the product. Never under 4 for the 12-hour suspension."
+  },
+  "effects": {
+   "common": [
+    "Nausea and stomach upset",
+    "Drowsiness, dizziness"
+   ],
+   "serious": [
+    "**Serotonin syndrome** with MAOIs or other serotonergic drugs",
+    "With misuse: euphoria, **hallucinations, delusions, agitation**",
+    "Dangerous with alcohol or other CNS depressants; deaths reported"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "psych": "L",
+   "cardiac": "L",
+   "abuse": "M",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Full medicine list, including **MAOIs, antidepressants** and other cold products",
+   "In unexplained psychosis or dissociation, ask about cough medicines",
+   "Signs of serotonin syndrome"
+  ],
+  "interactions": [
+   "**All MAOIs, psychiatric or for Parkinson disease (including selegiline, rasagiline, safinamide): do not use**, or within 2 weeks of stopping one.",
+   "**Fluoxetine and paroxetine** (CYP2D6 inhibitors) raise levels, and as SSRIs add serotonin syndrome risk.",
+   "**Bupropion** also raises levels through CYP2D6; the combination is used on purpose in Auvelity.",
+   "**Other serotonergic drugs:** watch for serotonin syndrome.",
+   "**Alcohol, benzodiazepines, opioids:** added CNS depression.",
+   "**Urine drug screen:** can cause a **false-positive phencyclidine (PCP)** result; confirm."
+  ],
+  "pk": {
+   "half": "About 2 to 3 hours in most people; about 15 to 20 hours in CYP2D6 poor metabolisers",
+   "notes": [
+    "Roughly 8% to 10% of some populations are poor metabolisers, with higher exposure.",
+    "**Misuse signs:** altered sense of time, visual hallucinations, excitement or lethargy, unsteady gait, slurred speech, sweating, raised blood pressure, nystagmus; effects can resemble PCP or ketamine. It is not a controlled drug in the US, and several states ban sales to under-18s.",
+    "**Combination products** add their own harm: paracetamol (delayed liver injury), pseudoephedrine (raised blood pressure).",
+    "**Overdose:** supportive care and a poison centre. Benzodiazepines for agitation or serotonin syndrome (cyproheptadine if needed), cooling and fluids; **avoid antipsychotics**. Naloxone if breathing is depressed and opioids may be involved; check paracetamol and give acetylcysteine if needed."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "DailyMed: Robitussin 12 Hour Cough Relief label (updated April 2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d12a1b8-f1fb-41ca-9a4f-0595a585cbb5",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed: Robitussin Long-Acting CoughGels label (updated July 2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472c5c1f-eb5a-444b-a17e-f0d71007fb15",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls: dextromethorphan",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538216/",
+    "date": "2026-12"
+   },
+   {
+    "label": "DEA Diversion: dextromethorphan (October 2026)",
+    "url": "https://www.deadiversion.usdoj.gov/drug_chem_info/dextro_m.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "PubMed: false-positive phencyclidine urine screens with common medicines",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23697457/",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed: Auvelity label (revised 8/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcefda7c-9a68-278e-e053-2995a90aec79",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "cyclobenzaprine",
+  "name": "Cyclobenzaprine",
+  "cls": "othermed",
+  "group": "pain",
+  "status": "draft",
+  "reviewed": null,
+  "also": [
+   "Flexeril"
+  ],
+  "brands": {
+   "us": [
+    "Amrix",
+    "Tonmya"
+   ],
+   "ph": []
+  },
+  "summary": "Muscle relaxant **closely related to the tricyclic antidepressants**: short-term for acute muscle spasm, and as a bedtime under-the-tongue tablet (Tonmya) for fibromyalgia. **No MAOI within 14 days**; watch for serotonin syndrome, sedation and anticholinergic effects.",
+  "mechanism": "Centrally acting muscle relaxant with a tricyclic-like structure, anticholinergic and sedating. It does not treat spasticity from brain or spinal cord disease.",
+  "ind": [
+   "spasm",
+   "fibro"
+  ],
+  "indications": {
+   "approved": [
+    "Tablets and ER capsules: muscle spasm from acute painful musculoskeletal conditions, with rest and physical therapy, **for up to 2 to 3 weeks**",
+    "Tonmya sublingual tablets: fibromyalgia in adults"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 5, 7.5, 10 mg; ER capsules 15, 30 mg (Amrix and generics); sublingual tablets 2.8 mg (Tonmya). The products have different doses and hepatic rules",
+  "dose": {
+   "start": "**Tablets:** 5 mg three times daily. **ER capsule:** 15 mg once daily. **Tonmya:** 2.8 mg under the tongue at bedtime",
+   "titration": "Tablets: may rise to 10 mg three times daily. ER: some need 30 mg once daily. Tonmya: from day 15, 5.6 mg (2 tablets) at bedtime",
+   "range": "Tablets 15 to 30 mg a day; ER 15 to 30 mg a day; Tonmya 2.8 to 5.6 mg at bedtime",
+   "max": "**Tablets and ER capsules: 30 mg a day. Tonmya: 5.6 mg a day**",
+   "notes": [
+    "Spasm: short courses only.",
+    "Tonmya: brush teeth, moisten the mouth, let it dissolve under the tongue; do not swallow, cut, crush or chew. No food or drink for 15 minutes and no talking for 5 minutes.",
+    "Tonmya missed dose: take the next dose the following evening, not during the day.",
+    "Tonmya: pregnancy test advised before starting."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Tonmya warns of possible neural tube defects** (animal data) if taken from 2 weeks before conception through the first trimester: use contraception during treatment and for 2 weeks after. The older tablet label reports no harm in animals but has no adequate human studies.",
+   "lactation": "Low amounts pass into milk (Tonmya label). Use caution.",
+   "renal": "No label dose adjustment.",
+   "hepatic": "**Tablets:** mild impairment, start 5 mg and dose less often; not recommended if moderate or severe. **ER capsule:** not recommended at any degree. **Tonmya:** 2.8 mg if mild; not recommended if moderate or severe.",
+   "elderly": "**Beers Criteria: generally avoid.** Levels are higher. Tablets: start 5 mg and go slowly. ER capsule: not recommended. Tonmya: stay at 2.8 mg.",
+   "pediatric": "Tablets not established under 15. Tonmya not established in children."
+  },
+  "effects": {
+   "common": [
+    "Tablets 5 mg and 10 mg: **drowsiness 29% and 38%** (placebo 10%), **dry mouth 21% and 32%** (7%), fatigue 6%",
+    "ER 15 mg and 30 mg: dry mouth 6% and 14%, dizziness 3% and 6%, constipation 1% and 3%",
+    "Tonmya: **numb mouth 23%**, mouth discomfort and odd taste 9%, sleepiness 6% (placebo 2%)"
+   ],
+   "serious": [
+    "**Serotonin syndrome**",
+    "**Arrhythmias and conduction delay** (tricyclic-like), heart attack, stroke, seizures",
+    "CNS reactions; consider stopping if marked",
+    "Anticholinergic effects: caution with past urinary retention, angle-closure glaucoma or raised eye pressure",
+    "CNS depression: care with driving",
+    "Tonmya: mouth reactions in 43% (placebo 8%), severe in 0.7%"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "psych": "L",
+   "cardiac": "M",
+   "abuse": "L",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Heart history before starting; **ECG** if any rhythm or conduction concern",
+   "Serotonin syndrome signs with serotonergic drugs",
+   "Sedation, falls, confusion, urinary retention, constipation",
+   "Whether it is still needed (spasm: stop by 2 to 3 weeks)",
+   "Tonmya: mouth and gums"
+  ],
+  "interactions": [
+   "**MAOIs: contraindicated**, and for 14 days after stopping one.",
+   "**SSRIs, SNRIs, tricyclics, tramadol, bupropion, pethidine (meperidine), verapamil:** serotonin syndrome risk.",
+   "**Tramadol:** may also raise seizure risk.",
+   "**Alcohol, benzodiazepines, barbiturates and other CNS depressants:** more sedation.",
+   "**Anticholinergic drugs:** added effects.",
+   "Guanethidine: may block its blood pressure lowering effect.",
+   "**Urine drug screen:** can give a **false-positive tricyclic** result."
+  ],
+  "pk": {
+   "half": "Tablets about 18 hours (8 to 37); ER about 32 hours; Tonmya about 36 hours",
+   "notes": [
+    "Metabolised by CYP3A4, 1A2 and less by 2D6; leaves mainly in urine as glucuronides.",
+    "Also contraindicated: recovery after a heart attack, arrhythmias, heart block or conduction disturbance, heart failure, **hyperthyroidism**, hypersensitivity.",
+    "**Misuse:** not a controlled drug, but non-medical use for euphoria or relaxation is reported; watch for early requests, sedation and fast heart rate.",
+    "**Overdose:** drowsiness and fast heart rate; arrhythmias, seizures, low blood pressure. ECG and cardiac monitoring, protect the airway, sodium bicarbonate for a wide QRS, benzodiazepines for seizures; call a poison centre (and before any physostigmine)."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Sublingual tablet for fibromyalgia",
+    "text": "Tonmya (2.8 mg sublingual) was approved in August 2025 for fibromyalgia in adults.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219428s000lbl.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Tonmya prescribing information (FDA, August 2025)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219428s000lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed: cyclobenzaprine tablets label (revised December 2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43ce2c79-ec4a-5120-e063-6394a90af6e1",
+    "date": "2026-12"
+   },
+   {
+    "label": "Amrix prescribing information (FDA, April 2019)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/021777s017lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "University of Maryland emergency medicine pearl: muscle relaxants and the Beers Criteria",
+    "url": "https://www.medschool.umaryland.edu/em/cme/umem-educational-pearls/?id=4901",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of urine drug screen false positives (PMC6170116)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170116",
+    "date": "2026-12"
+   },
+   {
+    "label": "DEA Diversion: cyclobenzaprine (November 2026)",
+    "url": "https://www.deadiversion.usdoj.gov/drug_chem_info/cyclobenzaprine.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls: cyclobenzaprine",
+    "url": "https://ncbi.nlm.nih.gov/books/NBK513362",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "lidocaine",
+  "name": "Lidocaine",
+  "cls": "othermed",
+  "group": "pain",
+  "status": "draft",
+  "reviewed": null,
+  "also": [
+   "lignocaine"
+  ],
+  "brands": {
+   "us": [
+    "Lidoderm",
+    "ZTlido"
+   ],
+   "ph": []
+  },
+  "summary": "Local anaesthetic. In pain care, a **skin patch for post-herpetic neuralgia**, 12 hours on at most. The same drug is an injected local anaesthetic and an IV antiarrhythmic, with very different doses. **Too much lidocaine can cause confusion, psychosis and seizures.**",
+  "mechanism": "Amide local anaesthetic (blocks sodium channels, so nerves conduct less). The patch acts where it is applied, with very little reaching the blood.",
+  "ind": [
+   "pain"
+  ],
+  "indications": {
+   "approved": [
+    "5% patch and 1.8% topical system: pain of post-herpetic neuralgia",
+    "Other forms: local anaesthesia (injection, topical); IV for life-threatening ventricular arrhythmias"
+   ],
+   "other": [
+    "Other localised neuropathic pain: lidocaine patches are a **second-line** choice in the 2025 NeuPSIG recommendations."
+   ]
+  },
+  "boxed": [],
+  "forms": "Patch 5%; topical system 1.8% (ZTlido); creams, gels and solutions; injection for local anaesthesia; IV solution for arrhythmia",
+  "dose": {
+   "start": "**Patch (5% or 1.8%):** up to **3 patches** on intact skin over the most painful area",
+   "titration": "None. Patches may be cut to size",
+   "range": "1 to 3 patches, **up to 12 hours in any 24 hours**",
+   "max": "**3 patches for 12 hours in 24 hours**",
+   "notes": [
+    "**1.8% and 5% are not compared milligram for milligram:** one ZTlido 1.8% system gives exposure equal to one Lidoderm 5% patch.",
+    "Debilitated people or poor drug clearance: use a smaller area.",
+    "No heating pads or other heat over the patch.",
+    "**Used patches still hold a lot of drug:** fold away from children and pets.",
+    "**IV use is separate (monitored setting only):** adults with life-threatening ventricular arrhythmia, bolus 1 to 1.5 mg/kg, repeats of 0.5 to 0.75 mg/kg every 5 to 10 minutes, no more than 3 mg/kg or 300 mg in one hour, then an infusion."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human studies; use only if clearly needed.",
+   "lactation": "Passes into breast milk. Use caution.",
+   "renal": "No patch dose change listed. IV: clears more slowly in severe impairment, and active metabolites can build up and cause CNS toxicity.",
+   "hepatic": "**Severe liver disease raises the risk of toxic levels.** IV half-life is about 2.5-fold longer in Child-Pugh B and 3.5-fold in C than in Child-Pugh A.",
+   "elderly": "If debilitated, use a smaller patch area.",
+   "pediatric": "Patches are labelled for adults' post-herpetic neuralgia. **Never use lidocaine solution for teething**: deaths reported."
+  },
+  "effects": {
+   "common": [
+    "Patch: **skin reactions where applied** (redness, itching, burning, blisters), usually mild and short-lived"
+   ],
+   "serious": [
+    "**CNS toxicity** (high levels): agitation, anxiety, confusion, euphoria, **hallucinations, psychosis**, drowsiness or twitching, then seizures, coma, breathing arrest",
+    "Low blood pressure, slow heart rate, heart block (mainly IV)",
+    "**Methaemoglobinaemia** (blue or grey skin)",
+    "Allergic reactions",
+    "Malignant hyperthermia (listed for the IV product)"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "psych": "L",
+   "cardiac": "L",
+   "abuse": "N",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Patch: skin, number of patches and hours worn",
+   "New confusion, agitation or drowsiness: check all lidocaine sources",
+   "Cyanosis or breathlessness (methaemoglobin)",
+   "IV: continuous ECG, blood pressure and mental state"
+  ],
+  "interactions": [
+   "**Class I antiarrhythmics** (mexiletine, tocainide): added toxicity.",
+   "**Other local anaesthetics:** add up the total lidocaine-type exposure.",
+   "**Fluvoxamine** and other strong CYP1A2 inhibitors raise levels (fluvoxamine cut IV lidocaine clearance by about 41%).",
+   "**Propranolol** and other beta-blockers raise levels (propranolol cut clearance by 41% to 47%).",
+   "Nitrates, sulfonamides and other oxidising drugs: more methaemoglobinaemia.",
+   "Interaction effects matter much more with IV lidocaine than with the patch."
+  ],
+  "pk": {
+   "half": "About 1.5 to 2 hours (IV)",
+   "notes": [
+    "Patch: about 3% (give or take 2%) of the applied dose is absorbed.",
+    "Metabolised in the liver by **CYP1A2 and CYP3A4**; slower with heart failure, liver disease or shock.",
+    "Contraindicated with hypersensitivity to amide local anaesthetics.",
+    "Methaemoglobinaemia risk is higher with G6PD deficiency, heart or lung disease and in infants under 6 months.",
+    "**Toxicity:** stop or remove lidocaine, support airway and oxygen, control seizures, ECG monitoring; **IV lipid emulsion is the main treatment** for severe toxicity after local anaesthetic use; treat methaemoglobinaemia; call a poison centre."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "FDA warning on strong numbing creams",
+    "text": "Avoid over-the-counter skin pain products with more than 4% lidocaine; do not apply heavily over large or broken skin or wrap it. Arrhythmia, seizures and breathing difficulty can follow.",
+    "source": "https://www.hcplive.com/view/fda-issues-warning-topical-analgesics-high-levels-lidocaine"
+   }
+  ],
+  "sources": [
+   {
+    "label": "DailyMed: lidocaine patch 5% label, Actavis (updated August 2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c18799cd-9e11-4196-9ab1-0a2a84585e56",
+    "date": "2026-12"
+   },
+   {
+    "label": "ZTlido (lidocaine 1.8%) prescribing information (revised 4/2021)",
+    "url": "https://drugs.com/pro/ztlido.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lidocaine injection label, IV antiarrhythmic (FDA, revised 8/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017584s044lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "IASP: overview of NeuPSIG neuropathic pain recommendations",
+    "url": "https://www.iasp-pain.org/resources/fact-sheets/an-overview-of-iasps-neuropathic-pain-special-interest-group-neupsig-treatment-recommendations/",
+    "date": "2026-12"
+   },
+   {
+    "label": "HCPLive: FDA warning on high-strength lidocaine products (March 2024)",
+    "url": "https://www.hcplive.com/view/fda-issues-warning-topical-analgesics-high-levels-lidocaine",
+    "date": "2026-12"
+   },
+   {
+    "label": "RAPS: FDA advice against viscous lidocaine for teething (June 2014)",
+    "url": "https://www.raps.org/resource/fda-recommends-against-use-of-painkillers-for-teet.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review: local anaesthetic systemic toxicity in the emergency department (PMC, 2024)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11237253",
+    "date": "2026-12"
+   }
+  ]
+ }
+]
