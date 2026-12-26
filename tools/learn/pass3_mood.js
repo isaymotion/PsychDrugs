@@ -37,7 +37,7 @@ const boxed={shared:'**Suicidal thoughts and behaviour** are listed for every an
 
 const M=(n,title,text,drugs,more)=>({id:'ms-mk-'+String(n).padStart(2,'0'),title,text,drugs,sources:src(drugs).concat(more||[])});
 const mustKnow=[
- M(1,'Lithium levels','Sample the level {{12 hours}} after the last dose, first {{3 days}} after starting. Current labels aim for {{0.8 to 1.2 mEq/L}} in the acute phase and {{0.8 to 1.0 mEq/L}} in maintenance. NICE gives a lower target of {{0.6 to 0.8 mmol/L}}. Local practice decides which to follow.',['lithium'],[sx('lithium',/NICE/)]),
+ M(1,'Lithium levels','Sample the level {{12 hours}} after the last dose. Take the first one {{3 days}} after starting (US label; NHS guidance says 1 week). Current labels aim for {{0.8 to 1.2 mEq/L}} in the acute phase and {{0.8 to 1.0 mEq/L}} in maintenance. NICE gives a lower target of {{0.6 to 0.8 mmol/L}}. Local practice decides which to follow.',['lithium'],[sx('lithium',/NICE/)]),
  M(2,'Lithium toxicity','The margin is narrow: toxicity can occur {{close to the therapeutic level}}, with levels from {{1.5 mEq/L}}. Above 3 mEq/L it may progress to {{seizures, coma and irreversible brain damage}}. It can occur at a {{normal level}}, so take symptoms seriously and get urgent medical review. There is no antidote; {{haemodialysis}} is preferred for severe toxicity.',['lithium'],[sx('lithium',/Specialist Pharmacy/)]),
  M(3,'What moves a lithium level','These raise it: {{diuretics}}, {{NSAIDs}}, {{ACE inhibitors and ARBs}}, and nitroimidazoles such as metronidazole. These lower it: {{acetazolamide}}, xanthines, urea and sodium bicarbonate. Re-check the level when an interacting drug changes or during illness.',['lithium']),
  M(4,'Kidney, thyroid and calcium','Lithium can cause {{nephrogenic diabetes insipidus}} and chronic kidney disease, thyroid abnormalities, and {{hypercalcaemia}} with hyperparathyroidism. The label asks for thyroid tests before starting, at {{3 months}}, then every 6 to 12 months, plus calcium, kidney function and sodium. Avoid it if CrCl is under {{30 mL/min}}.',['lithium']),
@@ -78,9 +78,9 @@ const questions=[
 
 const AC=ids=>src(ids);
 const receptors=[
- {target:'Voltage-gated sodium channels',effect:'Steadier neuronal membranes and less glutamate release',dim:null,note:'Named for carbamazepine, lamotrigine, phenytoin, eslicarbazepine and, with T-type calcium channels, zonisamide. How this relates to mood is not established.',sources:AC(['carbamazepine','lamotrigine','phenytoin','eslicarbazepine','zonisamide'])},
+ {target:'Voltage-gated sodium channels',effect:'Steadier neuronal membranes and less glutamate release',dim:null,note:'Described for carbamazepine, lamotrigine, phenytoin, eslicarbazepine and, with T-type calcium channels, zonisamide. How this relates to mood is not established.',sources:AC(['carbamazepine','lamotrigine','phenytoin','eslicarbazepine','zonisamide'])},
  {target:'Alpha-2-delta calcium channel subunit',effect:'Relief of nerve pain after shingles',dim:null,note:'Gabapentin and pregabalin bind this subunit. They do not block a transmitter receptor.',sources:AC(['gabapentin','pregabalin'])},
- {target:'L-type calcium channels',effect:'Lower blood pressure',dim:null,note:'The nimodipine and isradipine entries name the L-type channel. Verapamil and amlodipine are calcium channel blockers too. Verapamil also slows the heart.',sources:AC(['verapamil','amlodipine','nimodipine','isradipine']).concat([lib('ccav')])},
+ {target:'L-type calcium channels',effect:'Lower blood pressure',dim:null,note:'Nimodipine and isradipine block the L-type channel. Verapamil and amlodipine are calcium channel blockers too. Verapamil also slows the heart.',sources:AC(['verapamil','amlodipine','nimodipine','isradipine']).concat([lib('ccav')])},
  {target:'GABA transporter 1 (GAT-1)',effect:'More GABA stays in the synapse',dim:null,note:'Tiagabine.',sources:AC(['tiagabine']).concat([lib('gaba')])},
  {target:'Carbonic anhydrase',effect:'Metabolic acidosis and kidney stones',dim:null,note:'Topiramate and zonisamide. Combining them adds to the risk.',sources:AC(['topiramate','zonisamide'])}];
 
@@ -106,7 +106,7 @@ const monitoring=draft({tracks:[
    {when:'Oxcarbazepine',what:'**Serum sodium** in maintenance, especially in older adults, with symptoms or other sodium-lowering drugs. Consider HLA-B*1502 testing in at-risk ancestry'},
    {when:'Eslicarbazepine',what:'**Sodium** with symptoms or more seizures; kidney function (sets the dose); liver tests if symptoms'},
    {when:'Any of the three',what:'Review **contraception**'}],
-  note:'The carbamazepine therapeutic range on the Tegretol label is 4 to 12 mcg/mL, with no clear dose relationship.',from:['carbamazepine','oxcarbazepine','eslicarbazepine']},
+  note:'The Tegretol label gives a usual carbamazepine range of 4 to 12 mcg/mL. The dose predicts the level poorly.',from:['carbamazepine','oxcarbazepine','eslicarbazepine']},
  {id:'lamotrigine',label:'Lamotrigine',title:'Lamotrigine: rash watch',steps:[
    {when:'Every titration step',what:'**Check for rash**. Report rash, fever or mouth sores at once'},
    {when:'First sign of rash',what:'**Stop**, unless clearly not drug-related'},
