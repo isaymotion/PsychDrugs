@@ -4,8 +4,8 @@
   "name": "Morphine",
   "cls": "substance",
   "group": "agonist",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "MS Contin",
@@ -183,8 +183,8 @@
   "name": "Fentanyl",
   "cls": "substance",
   "group": "agonist",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Duragesic (discontinued brand)"
@@ -354,8 +354,8 @@
   "name": "Caffeine",
   "cls": "stimulants",
   "group": "wake",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Vivarin",
@@ -517,8 +517,8 @@
   "name": "Levothyroxine",
   "cls": "antidepressants",
   "group": "augment",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "also": [
    "thyroid hormones",
    "T4"
@@ -690,8 +690,8 @@
   "name": "Rasagiline",
   "cls": "sideeffect",
   "group": "da",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Azilect"
@@ -812,8 +812,8 @@
   "name": "Safinamide",
   "cls": "sideeffect",
   "group": "da",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Xadago"
@@ -920,8 +920,8 @@
   "name": "Reserpine",
   "cls": "sideeffect",
   "group": "vmat2",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "historical": {
    "since": "2021 or earlier",
    "reason": "Listed as discontinued and no longer available in the US (MedlinePlus, revised 2024)."
@@ -1045,8 +1045,8 @@
   "name": "Doxylamine",
   "cls": "sideeffect",
   "group": "ah",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Unisom SleepTabs",
@@ -1173,8 +1173,8 @@
   "name": "Riluzole",
   "cls": "othermed",
   "group": "neuro",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Rilutek",
@@ -1311,8 +1311,8 @@
   "name": "Dextromethorphan–quinidine",
   "cls": "othermed",
   "group": "neuro",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "also": [
    "quinidine"
   ],
@@ -1466,8 +1466,8 @@
   "name": "Dextromethorphan",
   "cls": "othermed",
   "group": "cough",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "also": [
    "DXM"
   ],
@@ -1592,8 +1592,8 @@
   "name": "Cyclobenzaprine",
   "cls": "othermed",
   "group": "pain",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "also": [
    "Flexeril"
   ],
@@ -1738,8 +1738,8 @@
   "name": "Lidocaine",
   "cls": "othermed",
   "group": "pain",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "also": [
    "lignocaine"
   ],

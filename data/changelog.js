@@ -4,11 +4,19 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
-    version: '0.12.3',
+    version: '0.12.4',
     date: '2026-12-26',
     title: 'Simpler Learn page, five new study guide sections',
     items: [
       { type: 'content', text: 'The Learn page now shows one list at a time under four tabs: Classes, Guides, Side effects and My study. Each lesson is one row; its study guide, comparison table and exam are on the class page. The antipsychotics study guide is reviewed, and has five new draft sections: dose equivalents, restarting clozapine after severe neutropenia, overdose, delirium, and laboratory tests that antipsychotics can confuse.', href: '#/learn' }
+    ]
+  },
+  {
+    version: '0.12.3',
+    date: '2026-12-26',
+    title: 'Thirteen more drugs reviewed',
+    items: [
+      { type: 'content', text: 'Now reviewed: rasagiline, safinamide, reserpine (historical), doxylamine, morphine, fentanyl, caffeine, levothyroxine, lidocaine, cyclobenzaprine, riluzole, dextromethorphan–quinidine and dextromethorphan.', href: '#/drugs' }
     ]
   },
   {
