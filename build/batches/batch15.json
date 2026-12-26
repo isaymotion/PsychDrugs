@@ -934,7 +934,7 @@
     "Diagnostic agent in thyroid suppression tests"
    ],
    "other": [
-    "**Augmenting an antidepressant in major depression (OFF-LABEL)**: CANMAT 2023 keeps it second-line. The supporting trials are old, small and added it to tricyclics only.",
+    "**Augmenting an antidepressant in major depression (OFF-LABEL)**: CANMAT 2023 keeps it second-line. The supporting trials are old, small and **mostly with tricyclics**. Studies adding T3 after an SSRI failed were small and open-label. The randomised SSRI trials started T3 together with the SSRI and disagree: one with sertraline was positive, others showed no added benefit.",
     "STAR*D, after two failed treatments: remission 24.7% with T3 and 15.9% with lithium (difference not significant). Fewer stopped T3 for side effects (9.6% vs 23.2%)."
    ]
   },
@@ -1030,6 +1030,16 @@
    {
     "label": "Nierenberg et al., lithium vs T3 augmentation (STAR*D), Am J Psychiatry 2006",
     "url": "https://ajp.psychiatryonline.org/doi/10.1176/ajp.2006.163.9.1519",
+    "date": "2026-12"
+   },
+   {
+    "label": "Touma et al., liothyronine for depression: review, Innov Clin Neurosci 2017",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451035",
+    "date": "2026-12"
+   },
+   {
+    "label": "Garlow et al., T3 with sertraline vs sertraline alone: randomised trial, J Psychiatr Res 2012 (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760770",
     "date": "2026-12"
    }
   ]

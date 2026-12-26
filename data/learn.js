@@ -12406,7 +12406,7 @@ window.PD_LEARN = {
     {
      "id": "ms-mk-02",
      "title": "Lithium toxicity",
-     "text": "The margin is narrow: toxicity can occur {{close to the therapeutic level}}, with levels from {{1.5 mEq/L}}. Above 3 mEq/L it may progress to {{seizures, coma and irreversible brain damage}}. It can occur at a {{normal level}}, so take symptoms seriously and get urgent medical review. There is no antidote; {{haemodialysis}} is preferred for severe toxicity.",
+     "text": "The margin is narrow: toxicity can occur {{close to the therapeutic level}}, with levels from {{1.5 mEq/L}}. Above 3 mEq/L it may progress to {{seizures, coma and irreversible brain damage}}. Early signs are {{diarrhoea, vomiting, drowsiness, muscle weakness and poor coordination}}, and a {{coarse tremor}} points to toxicity. It can occur at a {{normal level}}, so take symptoms seriously: stop lithium, check a level and treat it as urgent. There is no antidote; {{haemodialysis}} is preferred for severe toxicity.",
      "drugs": [
       "lithium"
      ],

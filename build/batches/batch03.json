@@ -926,7 +926,8 @@
   "reviewed": "2026-12-23",
   "brands": {
    "us": [
-    "Spravato"
+    "Spravato",
+    "esketamine nasal spray (generic)"
    ],
    "ph": [
     "Spravato"
@@ -1037,6 +1038,12 @@
     "title": "REMS administrative updates",
     "text": "In April 2026 Spanish translations of REMS materials were added, and in June 2026 the REMS website workflows were updated. The 2-hour monitoring requirement is unchanged.",
     "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211243Orig1s029ltr.pdf"
+   },
+   {
+    "year": "2026",
+    "title": "First generic approved",
+    "text": "On 21 December 2026 the FDA approved the **first generic** esketamine nasal spray (Hikma), for adults and **only with an oral antidepressant**: for treatment-resistant depression, and for depressive symptoms in major depression with acute suicidal thoughts or behaviour. Unlike Spravato, it is **not** approved for use alone. A REMS applies: given under direct supervision, with at least 2 hours of monitoring.",
+    "source": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare"
    }
   ],
   "sources": [
@@ -1073,6 +1080,11 @@
    {
     "label": "Spravato Philippine FDA prescribing information, DR-XY47611, revision 02 Aug 2022",
     "url": "https://verification.fda.gov.ph/files/DR-XY47611_PI_01.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA: first generic esketamine nasal spray approved, 21 December 2026",
+    "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare",
     "date": "2026-12"
    }
   ]

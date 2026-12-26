@@ -576,7 +576,7 @@
    "serious": [
     "**Liver failure** (label: usually 2 weeks to 6 months after starting)",
     "Suicidal thoughts; switch to mania or hypomania",
-    "Priapism (rare): stop at once; urologist if it lasts over 24 hours",
+    "Priapism (rare): stop at once. **An erection over 4 hours is an emergency: get urgent care, do not wait.** The nefazodone label's own advice (a urologist if it lasts over 24 hours) is later than current emergency practice",
     "Low sodium; angle-closure glaucoma; seizures (rare)"
    ]
   },
@@ -653,6 +653,16 @@
    {
     "label": "Review of PTSD drug trials, including nefazodone (PMC)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6993948/",
+    "date": "2026-12"
+   },
+   {
+    "label": "EAU Guidelines on Sexual and Reproductive Health: priapism chapter",
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/priapism",
+    "date": "2026-12"
+   },
+   {
+    "label": "Trazodone label, DailyMed (revised 7/2026): 4-hour priapism rule",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=007f38e0-653b-43e4-a1c1-b59997b2762a",
     "date": "2026-12"
    }
   ]

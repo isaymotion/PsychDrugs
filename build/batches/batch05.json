@@ -27,7 +27,7 @@
     "No depression or antidepressant-augmentation indication on any label"
    ],
    "other": [
-    "Bipolar I depression and bipolar maintenance: the CANMAT/ISBD 2018 guideline lists lithium as first-line (abstract-level source only)"
+    "Bipolar I depression (off-label): the CANMAT/ISBD 2018 guideline lists lithium as first-line; it is also first-line there for acute mania and maintenance"
    ]
   },
   "boxed": [
@@ -64,7 +64,7 @@
     "Paediatric 8-week trial, lithium vs placebo: nausea or vomiting 57% vs 29%; polyuria 38% vs 14%; tremor 32% vs 7%; thirst 28% vs 11%; fatigue 26% vs 4%; raised TSH 25% vs 0%; dizziness 23% vs 7%; ataxia 13% vs 0%; rash 13% vs 0%"
    ],
    "serious": [
-    "**Lithium toxicity** at levels from 1.5 mEq/L; may progress to seizures, coma and irreversible brain damage above 3 mEq/L. No antidote; haemodialysis is preferred for severe toxicity",
+    "**Lithium toxicity** (toxic from 1.5 mEq/L; sensitive patients can have signs at therapeutic levels). **Early signs: diarrhoea, vomiting, drowsiness, muscle weakness, poor coordination**; also lightheadedness and tremor (**coarse tremor** points to toxicity; a fine tremor is also a common side effect). Further signs: giddiness, apathy, ataxia, muscle twitching, hyperreflexia, blurred vision, tinnitus, slurred speech, large output of dilute urine. Severe: clonus, confusion, seizures, coma, death; irreversible brain damage possible above 3 mEq/L. ECG changes, including long QT. Onset can be delayed up to 24 hours. **Stop lithium, check a level and treat as urgent.** No antidote; haemodialysis is preferred for severe toxicity",
     "Polyuria and nephrogenic diabetes insipidus (amiloride may be considered); chronic kidney disease",
     "Hyponatraemia; correct sodium no faster than 10 to 12 mEq/L per 24 hours",
     "Encephalopathic syndrome (risk with antipsychotics); serotonin syndrome",
@@ -90,7 +90,8 @@
    "NHS Specialist Pharmacy Service (Dec 2024): before starting check BMI, eGFR, FBC, calcium, thyroid, U&E, pregnancy, and ECG if cardiovascular risk. Level 1 week after starting or a dose change, then weekly until stable, then every 3 months for the first year. Once stable, weight, eGFR, calcium, thyroid, U&E and level every 3 to 6 months",
    "NHS SPS: check at least every 3 months if age 65 or over, on interacting drugs, kidney or thyroid risk, raised calcium, sodium or fluid changes, poor control or adherence, last level 0.8 or above, or pregnancy",
    "Label: thyroid tests before starting, at 3 months, then every 6 to 12 months; serum calcium; kidney function; sodium",
-   "Toxicity can occur at a normal level; treat symptoms seriously (NHS SPS: toxicity about 1.5 mmol/L and above)"
+   "Toxicity can occur at a normal level; treat symptoms seriously (NHS SPS: toxicity about 1.5 mmol/L and above)",
+   "**Watch for toxicity:** diarrhoea, vomiting, coarse or worsening tremor, poor coordination, drowsiness, muscle weakness or twitching, slurred speech, confusion, abnormal heart rhythm. If these appear, **stop lithium and get urgent medical care** with a serum level"
   ],
   "interactions": [
    "**Raise lithium levels:** diuretics, NSAIDs, ACE inhibitors and ARBs, nitroimidazoles such as metronidazole. Older ER label: celecoxib raised lithium about 17%; indomethacin and piroxicam named.",
@@ -147,8 +148,18 @@
     "date": "2026-12"
    },
    {
-    "label": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), abstract",
+    "label": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), full text",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "date": "2026-12"
+   },
+   {
+    "label": "NHS: side effects of lithium (signs of toxicity)",
+    "url": "https://www.nhs.uk/medicines/lithium/side-effects-of-lithium",
+    "date": "2026-12"
+   },
+   {
+    "label": "NHS Greater Glasgow and Clyde: early identification and management of lithium toxicity",
+    "url": "https://www.rightdecisions.scot.nhs.uk/mypsych-app/working-in-greater-glasgow-clyde/medicines-companion/antidepressants-mood-stabilisers/early-identification-and-management-of-lithium-toxicity/",
     "date": "2026-12"
    }
   ]
@@ -165,7 +176,7 @@
     "Depakote",
     "Depakote ER",
     "Depakote Sprinkle",
-    "Stavzor (valproic acid)"
+    "Stavzor (valproic acid; brand reported discontinued)"
    ],
    "ph": []
   },
@@ -186,7 +197,7 @@
     "No paediatric bipolar approval stated"
    ],
    "other": [
-    "Bipolar maintenance: the CANMAT/ISBD 2018 guideline lists divalproex as first-line for acute mania and for maintenance (abstract-level source only)"
+    "Bipolar maintenance: the CANMAT/ISBD 2018 guideline lists divalproex as first-line for acute mania and maintenance, and second-line for bipolar I depression"
    ]
   },
   "boxed": [
@@ -194,7 +205,7 @@
    "**Fetal risk**: neural tube defects, other major malformations and decreased IQ.",
    "**Pancreatitis**, including fatal haemorrhagic cases."
   ],
-  "forms": "Depakote delayed-release tablets 125, 250, 500 mg. Depakote ER tablets 250, 500 mg. Depakote Sprinkle capsules 125 mg. Stavzor delayed-release capsules 125, 250, 500 mg. Tablets swallowed whole. Valproic acid capsules, oral solution and injection not verified",
+  "forms": "Depakote delayed-release tablets 125, 250, 500 mg. Depakote ER tablets 250, 500 mg. Depakote Sprinkle capsules 125 mg. Stavzor delayed-release capsules 125, 250, 500 mg (brand reported discontinued in the US). Tablets swallowed whole. Valproic acid capsules, oral solution and injection not verified",
   "dose": {
    "start": "Mania, delayed release: 750 mg/day in divided doses. Mania, extended release: 25 mg/kg/day once daily. Epilepsy, complex partial: 10 to 15 mg/kg/day. Absence: 15 mg/kg/day",
    "titration": "Mania: increase as rapidly as possible to the lowest effective dose. Complex partial seizures: increase by 5 to 10 mg/kg per week. Absence: increase by 5 to 10 mg/kg/day weekly",
@@ -212,7 +223,7 @@
   },
   "lai": null,
   "special": {
-   "pregnancy": "**Congenital malformation rate about 4 times other antiseizure monotherapies.** Spina bifida about 1 to 2% vs 0.06 to 0.07% in the general population. North American registry: major malformations 9 to 11% at a mean of about 1,000 mg/day. Mean IQ at age 6: 97 with valproate vs 108 lamotrigine, 105 carbamazepine, 108 phenytoin. Contraindicated for migraine prophylaxis in pregnancy or in women of childbearing potential not using effective contraception. For other indications in such women, use only if other drugs have failed, with effective contraception. Folic acid may reduce risk.",
+   "pregnancy": "**Congenital malformation rate about 4 times other antiseizure monotherapies.** Spina bifida about 1 to 2% vs 0.06 to 0.07% in the general population. North American registry: major malformations 9 to 11% at a mean of about 1,000 mg/day. Mean IQ at age 6: 97 with valproate vs 108 lamotrigine, 105 carbamazepine, 108 phenytoin. Contraindicated for migraine prophylaxis in pregnancy or in women of childbearing potential not using effective contraception. For other indications in such women, use only if other drugs have failed, with effective contraception. Folic acid supplements are recommended before conception and in pregnancy, but it is **not known** whether they reduce valproate's risk of neural tube defects or of reduced IQ.",
    "lactation": "Milk level 0.4 to 3.9 mcg/mL (about 1 to 10% of maternal serum). Infant serum 0.7 to 4 mcg/mL.",
    "renal": "CrCl under 10 mL/min: unbound clearance down 27%. Haemodialysis lowers concentrations about 20%. No dose adjustment figures are stated.",
    "hepatic": "**Contraindicated in hepatic disease or significant hepatic dysfunction.** Cirrhosis: free clearance down 50% (small study).",
@@ -231,7 +242,8 @@
     "Hyperammonaemia, including with topiramate; hypothermia (under 35 C)",
     "DRESS, serious skin reactions, angioedema",
     "Suicidality (relative risk 1.8, about 1 extra case per 530 patients)",
-    "Urea cycle disorders (contraindicated); somnolence in elderly dementia patients"
+    "Urea cycle disorders (contraindicated); somnolence in elderly dementia patients",
+    "Polycystic ovary disease (reported after marketing)"
    ]
   },
   "profile": {
@@ -251,7 +263,8 @@
    "Ammonia if lethargy, vomiting or mental status change",
    "Watch for pancreatitis symptoms (abdominal pain, nausea, vomiting)",
    "Plasma valproate levels as needed; free fraction rises at higher concentrations",
-   "Suicidality and mood; pregnancy status and contraception in women of childbearing potential"
+   "Suicidality and mood; pregnancy status and contraception in women of childbearing potential",
+   "Urine ketone test can be falsely positive or misread (keto-metabolite in urine)"
   ],
   "interactions": [
    "**Contraindicated in:** hepatic disease or significant liver dysfunction; known POLG mitochondrial disorders (and suspected ones in children under 2); urea cycle disorders; hypersensitivity; migraine prevention in pregnancy.",
@@ -276,6 +289,12 @@
     "title": "Depakote family labels revised 3/2026",
     "text": "Depakote, Depakote Sprinkle and Stavzor labels all carry 3/2026 revisions. The specific changes were not itemised in the label. The Depakote ER label (2/2023) may not be the latest.",
     "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+   },
+   {
+    "year": "2025",
+    "title": "UK (MHRA) valproate restrictions",
+    "text": "**Pregnancy:** **never** for bipolar disorder; for epilepsy only if there is no suitable alternative. Women and girls who can have children must not take it unless the **Pregnancy Prevention Programme** is met. **Under 55:** not started unless two specialists agree that other treatments have not worked and the benefits outweigh the risks (men already taking it are exempt from the two-specialist review). **Men:** as a precaution, effective contraception (patient and partner) during treatment and for 3 months after stopping. In one study, neurodevelopmental disorders in children of treated fathers were 4.0 to 5.6% with valproate vs 2.3 to 3.2% with lamotrigine or levetiracetam (adjusted HR 1.50, 95% CI 1.09 to 2.07); a causal link is not confirmed.",
+    "source": "https://gov.uk/guidance/valproate-reproductive-risks"
    }
   ],
   "sources": [
@@ -300,8 +319,33 @@
     "date": "2026-12"
    },
    {
-    "label": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), abstract",
+    "label": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), full text",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "date": "2026-12"
+   },
+   {
+    "label": "MHRA: valproate reproductive risks (updated 23 Sept 2025)",
+    "url": "https://gov.uk/guidance/valproate-reproductive-risks",
+    "date": "2026-12"
+   },
+   {
+    "label": "MHRA Drug Safety Update: valproate use in men, contraception precaution (Sept 2024)",
+    "url": "https://www.gov.uk/drug-safety-update/valproate-use-in-men-as-a-precaution-men-and-their-partners-should-use-effective-contraception",
+    "date": "2026-12"
+   },
+   {
+    "label": "MHRA: valproate safety measures collection",
+    "url": "https://www.gov.uk/government/collections/valproate-safety-measures",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com: Stavzor approval history (marketing status discontinued)",
+    "url": "https://drugs.com/history/stavzor.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "MHRA Drug Safety Update (2018): valproate contraindicated in women and girls of childbearing potential unless the Pregnancy Prevention Programme is met",
+    "url": "https://www.gov.uk/drug-safety-update/valproate-medicines-epilim-depakote-contraindicated-in-women-and-girls-of-childbearing-potential-unless-conditions-of-pregnancy-prevention-programme-are-met",
     "date": "2026-12"
    }
   ]
@@ -368,7 +412,8 @@
   "effects": {
    "common": [
     "Bipolar trials, Equetro vs placebo: dizziness 44% vs 12%; somnolence 32% vs 13%; nausea 29% vs 10%; vomiting 18% vs 3%; ataxia 15% vs 0.4%",
-    "Tegretol label gives no percentages; most common are dizziness, drowsiness, unsteadiness, nausea and vomiting"
+    "Tegretol label gives no percentages; most common are dizziness, drowsiness, unsteadiness, nausea and vomiting",
+    "Transient or persistent **fall in white cells or platelets** is not uncommon (incidence not known); most leukopenia does not progress to aplastic anaemia or agranulocytosis"
    ],
    "serious": [
     "**SJS/TEN** (HLA-B*1502 association); DRESS and multiorgan hypersensitivity",
@@ -463,7 +508,7 @@
     "Lamictal XR: epilepsy only (not bipolar)"
    ],
    "other": [
-    "Bipolar I depression (monotherapy and adjunct): the CANMAT/ISBD 2018 guideline lists lamotrigine as first-line for bipolar I depression and for maintenance (abstract-level source only)"
+    "Bipolar I depression (monotherapy and adjunct): the CANMAT/ISBD 2018 guideline lists lamotrigine as first-line for bipolar I depression and for maintenance; not recommended for mania"
    ]
   },
   "boxed": [
@@ -560,7 +605,7 @@
     "date": "2026-12"
    },
    {
-    "label": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), abstract",
+    "label": "CANMAT/ISBD 2018 bipolar guideline (Yatham et al, Bipolar Disord 20:97), full text",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
     "date": "2026-12"
    }
@@ -653,7 +698,7 @@
   "interactions": [
    "**Oral contraceptives**: ethinylestradiol AUC falls 48 to 52%, levonorgestrel 32 to 52%. Use non-hormonal contraception.",
    "**Phenytoin** levels rise up to 40% at oxcarbazepine doses above 1200 mg/day.",
-   "Inducers lower MHD: carbamazepine 40%, phenytoin 30%, phenobarbital 25%, valproate 18%; verapamil 20%.",
+   "Enzyme inducers lower MHD: carbamazepine 40%, phenytoin 30%, phenobarbital 25%. Valproate (18%) and verapamil (20%) also lower MHD.",
    "Felodipine AUC falls 28%. No effect from lamotrigine, cimetidine, erythromycin or warfarin."
   ],
   "pk": {
@@ -719,7 +764,8 @@
    ],
    "other": [
     "Alcohol use disorder: APA guideline suggests topiramate or gabapentin (grade 2C) for moderate to severe AUD when the patient wants to cut down or stop, prefers them, or failed naltrexone or acamprosate",
-    "Antipsychotic-induced weight gain: network meta-analysis (27 RCTs, 1,349 participants, mostly 6 months or less) found weight lower by 3.07 kg (95% CI -5.57 to -0.48) and BMI lower by 1.59 kg/m2 versus placebo"
+    "Antipsychotic-induced weight gain: network meta-analysis (27 RCTs, 1,349 participants, mostly 6 months or less) found weight lower by 3.07 kg (95% CI -5.57 to -0.48) and BMI lower by 1.59 kg/m2 versus placebo",
+    "Bipolar mania: **not shown to work**. A Cochrane review (6 trials, 1,638 people, 5 of them in manic or mixed episodes) found topiramate no more or less effective than placebo, alone or as add-on; lithium worked better than topiramate. CANMAT/ISBD 2018 lists it as **not recommended** for acute mania, and NICE says **do not offer** it for bipolar disorder"
    ]
   },
   "boxed": [],
@@ -791,7 +837,14 @@
     "Protein binding 15 to 41%; about 70% excreted unchanged in urine; no metabolite over 5%; clearance 20 to 30 mL/min."
    ]
   },
-  "notes": [],
+  "notes": [
+   {
+    "year": "2024",
+    "title": "UK pregnancy prevention programme",
+    "text": "In June 2024 the MHRA made topiramate **contraindicated** in pregnancy for migraine, in pregnancy for epilepsy unless no other treatment is suitable, and in anyone able to become pregnant unless a **Pregnancy Prevention Programme** is met: negative pregnancy test, highly effective contraception until at least 4 weeks after the last dose, and a risk form at start and each year. Major malformations: about 4 to 9 per 100 exposed babies vs 1 to 3 in the general population. Intellectual disability, autism and ADHD may be about 2 to 3 times as likely as with untreated maternal epilepsy.",
+    "source": "https://www.gov.uk/drug-safety-update/topiramate-topamax-introduction-of-new-safety-measures-including-a-pregnancy-prevention-programme"
+   }
+  ],
   "sources": [
    {
     "label": "Topamax (Janssen) label, FDA PDF, rev. 5/2023",
@@ -806,6 +859,26 @@
    {
     "label": "Zhuo et al., Front Pharmacol 2018;9:1393 (network meta-analysis, weight gain)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6280187",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane review CD003384: topiramate for acute affective episodes in bipolar disorder",
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD003384.pub3",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT/ISBD bipolar disorder guideline (2018)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE CG185: bipolar disorder",
+    "url": "https://www.nice.org.uk/guidance/cg185/chapter/1-Guidance",
+    "date": "2026-12"
+   },
+   {
+    "label": "MHRA Drug Safety Update: topiramate pregnancy prevention programme (June 2024)",
+    "url": "https://www.gov.uk/drug-safety-update/topiramate-topamax-introduction-of-new-safety-measures-including-a-pregnancy-prevention-programme",
     "date": "2026-12"
    }
   ]

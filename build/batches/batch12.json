@@ -139,14 +139,14 @@
    ],
    "ph": []
   },
-  "summary": "Oral 14-day course for postpartum depression in adults. Sedating: **no driving for 12 hours after each dose**. Schedule IV.",
+  "summary": "Oral 14-day course for postpartum depression from **age 15**. Sedating: **no driving for 12 hours after each dose**. Schedule IV.",
   "mechanism": "Neuroactive steroid that acts as a **positive modulator of GABA-A receptors**. Cleared mainly by CYP3A4.",
   "ind": [
    "ppd"
   ],
   "indications": {
    "approved": [
-    "Postpartum depression, adults"
+    "Postpartum depression, **age 15 and older**"
    ],
    "other": []
   },
@@ -173,7 +173,7 @@
    "renal": "eGFR under 60: 30 mg. eGFR 60 to 89: no change.",
    "hepatic": "Severe (Child-Pugh C): 30 mg. Mild or moderate: no change.",
    "elderly": "No experience in older adults.",
-   "pediatric": "Safety and effectiveness not established."
+   "pediatric": "**Approved from age 15** for postpartum depression; not established under 15. Adolescent support is pharmacokinetic and safety data alongside the adult trials. CNS depressant effects and dose changes (reduction, interruption or stopping) were numerically higher in adolescents than in adults."
   },
   "effects": {
    "common": [
@@ -227,6 +227,12 @@
     "title": "First oral drug for postpartum depression",
     "text": "FDA approved zuranolone on August 4, 2023.",
     "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-treatment-postpartum-depression"
+   },
+   {
+    "year": "2026",
+    "title": "Approval extended to age 15",
+    "text": "The US label revised in November 2026 (FDA approval of 13 November 2026) covers postpartum depression in patients **15 years and older**; it was previously for adults.",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29"
    }
   ],
   "sources": [
@@ -238,6 +244,11 @@
    {
     "label": "FDA press release: Zurzuvae approval (2023)",
     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-treatment-postpartum-depression",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zurzuvae prescribing information, DailyMed (revised 11/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f18e53b0-d0bb-422d-8de7-ab64b7292b29",
     "date": "2026-12"
    }
   ]

@@ -1107,7 +1107,8 @@
    ],
    "other": [
     "Psychosis: **not shown to work** (8 small trials, 288 people); experimental",
-    "Anxiety: small, mostly single-dose trials with mixed results; a 2026 review of cannabinoids as a group found no evidence of benefit"
+    "Anxiety: small, mostly single-dose trials with mixed results; a 2026 review of cannabinoids as a group found no evidence of benefit",
+    "Bipolar depression: **not shown to work**. One pilot placebo-controlled add-on trial (35 people, 150 to 300 mg a day, ended early) found no significant difference in depression scores at week 8"
    ]
   },
   "boxed": [],
@@ -1215,6 +1216,11 @@
    {
     "label": "Drug Topics: Epidiolex descheduled (2020)",
     "url": "https://www.drugtopics.com/view/dea-deschedules-antiepileptic-cbd-oral-solution-epidiolex",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pilot trial: add-on cannabidiol in bipolar depression, Can J Psychiatry (2023)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10924581",
     "date": "2026-12"
    }
   ]

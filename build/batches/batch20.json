@@ -962,7 +962,9 @@
    "approved": [
     "Add-on therapy for partial seizures, ages 12 and older. Not established under 12"
    ],
-   "other": []
+   "other": [
+    "Bipolar disorder: **no randomised evidence that it works**. A Cochrane review (searched to October 2012) found no randomised trials in acute mood episodes, and noted reports of fainting or seizure-like episodes"
+   ]
   },
   "boxed": [],
   "forms": "Tablets 2, 4, 12, 16 mg (generic; check which strengths of brand Gabitril are stocked)",
@@ -1068,6 +1070,11 @@
    {
     "label": "Review of GAD pharmacotherapy (PMC6340395)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6340395/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane review CD004694: tiagabine for acute affective episodes in bipolar disorder (2012)",
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004694.pub3/pdf/CDSR/CD004694/CD004694_abstract.pdf",
     "date": "2026-12"
    }
   ]

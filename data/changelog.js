@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.21',
+    date: '2026-12-27',
+    title: 'Drug page corrections',
+    items: [
+      { type: 'content', text: 'Corrected on drug pages: zuranolone (US label from age 15), nefazodone (an erection over 4 hours is an emergency), esketamine (first generic, December 2026), liothyronine (which trials support it), lithium (early signs of toxicity), valproate (folic acid wording, UK rules, two label points), carbamazepine (falls in white cells), oxcarbazepine (interaction wording). Added what the evidence says in bipolar disorder for topiramate, gabapentin, pregabalin, tiagabine and cannabidiol.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.20',
     date: '2026-12-27',
     title: 'Mood stabilizers: lesson, study guide and flashcards',

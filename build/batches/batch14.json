@@ -757,7 +757,8 @@
    ],
    "other": [
     "**Alcohol use disorder (off-label)**: APA suggests it for moderate to severe cases aiming to cut down or abstain, when preferred or when naltrexone and acamprosate fail or are not tolerated",
-    "Anxiety (off-label): weak direct evidence. A 2021 review found moderate evidence for gabapentinoids as a group; gabapentin's clearest result was before surgery"
+    "Anxiety (off-label): weak direct evidence. A 2021 review found moderate evidence for gabapentinoids as a group; gabapentin's clearest result was before surgery",
+    "Bipolar disorder (off-label): **not shown to work in mania**. In a placebo-controlled add-on trial (117 outpatients), mania scores improved less with gabapentin than with placebo; a 2021 review also found it probably not effective for bipolar depression. CANMAT/ISBD 2018 lists it as **not recommended** for acute mania (but keeps it as a third-line add-on for maintenance, weak evidence); NICE says **do not offer** it"
    ]
   },
   "boxed": [],
@@ -848,6 +849,21 @@
     "label": "Hong et al., gabapentinoids review, Mol Psychiatry (2021)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9095464",
     "date": "2026-12"
+   },
+   {
+    "label": "Ng et al., gabapentin and pregabalin in bipolar disorder, Pharmaceuticals (2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8469561",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT/ISBD bipolar disorder guideline (2018)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE CG185: bipolar disorder",
+    "url": "https://www.nice.org.uk/guidance/cg185/chapter/1-Guidance",
+    "date": "2026-12"
    }
   ]
  },
@@ -865,7 +881,7 @@
    ],
    "ph": []
   },
-  "summary": "Renally cleared gabapentinoid for neuropathic pain, fibromyalgia and focal seizures; licensed for generalised anxiety in the UK but not the US. Schedule V: taper and watch for misuse.",
+  "summary": "Renally cleared gabapentinoid for neuropathic pain, fibromyalgia and focal seizures; licensed for generalised anxiety in the EU and UK but not the US. Schedule V: taper and watch for misuse.",
   "mechanism": "Gabapentinoid: binds the **alpha-2-delta subunit of voltage-gated calcium channels**. Absorbed well and excreted unchanged.",
   "ind": [
    "pain",
@@ -881,7 +897,8 @@
     "Neuropathic pain of spinal cord injury, adults"
    ],
    "other": [
-    "**Generalised anxiety disorder**: off-label in the US; **licensed for adults in the UK** (150 to 600 mg/day)"
+    "**Generalised anxiety disorder**: off-label in the US; **licensed for adults in the EU and UK** (150 to 600 mg/day)",
+    "Bipolar disorder (off-label): **no good evidence**. A 2021 review found only one open-label add-on study of pregabalin (58 outpatients); it judged gabapentin and pregabalin, as a pair and mostly from gabapentin data, probably ineffective for acute mania and probably not effective for bipolar depression, and not for use alone as maintenance"
    ]
   },
   "boxed": [],
@@ -908,7 +925,7 @@
    "pregnancy": "Possible small rise in major birth defects (Nordic study 5.9% vs 4.1%; not significant after adjustment); harm in animals. UK: avoid unless clearly needed and use contraception. Neonatal withdrawal with opioids. Registry: 1-888-233-2334.",
    "lactation": "**Breastfeeding not recommended.**",
    "renal": "**Dose by CrCl** (see dosing).",
-   "hepatic": "Excreted unchanged, about 90% in urine.",
+   "hepatic": "**No dose adjustment** needed (UK label): metabolism is negligible and about 90% leaves unchanged in urine.",
    "elderly": "Adjust for renal function; more dizziness, blurred vision and balance problems in fibromyalgia trials.",
    "pediatric": "Seizures from 1 month. Neuralgia and spinal cord pain not established; fibromyalgia trial not significant."
   },
@@ -990,6 +1007,21 @@
    {
     "label": "Lyrica CR prescribing information, FDA (revised 12/2023)",
     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/022488s18lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ng et al., gabapentin and pregabalin in bipolar disorder, Pharmaceuticals (2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8469561",
+    "date": "2026-12"
+   },
+   {
+    "label": "EMA: Lyrica product page",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrica",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lyrica 100 mg capsules SmPC, emc (revised 02/2026)",
+    "url": "https://www.medicines.org.uk/emc/product/10303/smpc",
     "date": "2026-12"
    }
   ]
