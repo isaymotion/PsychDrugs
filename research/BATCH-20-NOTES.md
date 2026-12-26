@@ -1,0 +1,14 @@
+# Batch 20 rules (read BRIEF-v2.md, ENTRY-BRIEF.md, BATCH-18-NOTES.md, BATCH-19-NOTES.md first; this file wins if they differ)
+- Paths: fact sheets /home/claude/facts/<id>.md; entries /home/claude/b20/<id>.js. Keep id, name, cls, group exactly as in the seed. Models: build/batches/batch19.json and batch18.json.
+- US status first, with a URL. NO marketed US product as of late 2026 (brand and all generics gone) = full entry like `maprotiline` in batch18.json with the `historical` key and "Former label" doses. Brand gone but generic marketed = normal entry, "generic only". Conflicting evidence = normal entry, report the conflict. Look hard at amobarbital, isradipine, pindolol and tiagabine.
+- Seed `ind` keys are suggestions only. Keep one only with a label or a positive source; report drops.
+- Barbiturates: label warning on abuse/dependence and withdrawal, porphyria, IV rate limits, enzyme induction (oral contraceptives, anticoagulants), pregnancy wording, DEA schedule, "effectiveness for sleep lost after 2 weeks". Do NOT include toxic or lethal amounts; give overdose signs and management only.
+- Methohexital: boxed warning on setting/monitoring; ECT is off-label use: dose only from a sourced anaesthesia/ECT paper; compare seizure effect with propofol only if sourced.
+- Beta-blockers: abrupt-stop warning (say if boxed or not on the current label), asthma, renal intervals (nadolol exact CrCl table), pindolol ISA and the antidepressant-augmentation trials (state honestly if mixed or negative). Akathisia/aggression only with a source.
+- Isradipine/nimodipine: labelled use is not psychiatric; say plainly how thin the mood evidence is. Nimodipine boxed warning (never give capsule contents IV), 21-day course, hepatic dose, strong CYP3A4 inhibitor contraindication, oral solution product.
+- Tiagabine: new-onset seizures in people without epilepsy, dose with vs without enzyme inducers, age limits, GAD trials' result (negative = text, not `ind`).
+- Serdexmethylphenidate–dexmethylphenidate: strengths as paired mg, no mg-for-mg substitution, age limits, current boxed warning, any 2025 change on children under 6 and weight loss, MAOI washout.
+- Sodium oxybate entry covers Xyrem and generics, Xywav (mixed salts, also idiopathic hypersomnia), Lumryz (once nightly): keep products apart in approved uses, ages, doses, sodium content; boxed warning, REMS, sodium load, hepatic halving, valproate (divalproex) dose cut, contraindications. No toxic amounts.
+- Interactions that matter in psychiatry (clozapine, opioids, lithium, SSRIs/fluvoxamine, valproate, carbamazepine) only when sourced.
+- Check: from /home/claude/PsychDrugs run build_batch.js to /tmp/check-<yourletter>.json and `node ../pd-dev/tools/numcheck.js <entry.js> <facts.md>` on each entry. Otherwise read-only there.
+- Final reply: per drug, US status in one line with URL, `ind` keys dropped and why, anything [UNVERIFIED], judgement calls.
