@@ -1,4 +1,4 @@
-# Batch 22 rules: the 12 supplements (PROPOSED 2026-12-26, waiting for Isay's OK; do not draft before it)
+# Batch 22 rules: the 12 supplements (APPROVED by Isay 2026-12-26: all rules, and yes to the 3 questions in section 8)
 Read BRIEF-v2.md, ENTRY-BRIEF.md and BATCH-18 to 21-NOTES.md first; this file wins if they differ.
 Drugs: hydroxytryptophan, ginkgo, ginseng, huperzine-a, kava, kratom, l-methylfolate, n-acetylcysteine, omega-3, s-adenosylmethionine, st-johns-wort, valerian. All in class `supplement`; keep id, name, cls, group from the seed. Seed wording is book-derived: never reuse it, and treat its facts as unverified.
 
@@ -46,7 +46,15 @@ Serotonin syndrome; mania or switch; bleeding and surgery; liver (LiverTox score
 ## 7. Workflow
 Three Sonnet writers, 4 drugs each: (A) st-johns-wort, kava, kratom, valerian; (B) hydroxytryptophan, s-adenosylmethionine, l-methylfolate, n-acetylcysteine; (C) omega-3, ginkgo, ginseng, huperzine-a. Claude reviews; two checkers compare every entry with its cited pages, not labels. Claude personally checks kratom, kava and the St John's wort interactions. Then merge as drafts (0.5.8) for Isay's review.
 
-## 8. Isay decides
+## 8. Isay decided (yes to all three, 2026-12-26)
 1. Kratom: no dose, no use filter, stays in the app as a safety entry (proposed: yes).
 2. Kava: studied range shown only inside the liver warning (proposed: yes; the alternative is no dose at all).
 3. NAC and methylfolate: add a class filter "Negative symptoms (schizophrenia)" if the full guideline confirms ++ (proposed: yes).
+
+## 9. Working notes for writers and checkers
+- Paths under /home/claude: fact sheets `facts/<id>.md`, entries `b22/<id>.js`, checker reports `checks/<id>.md`. The app folder PsychDrugs/ is read-only for agents.
+- The filter key `neg` ("Negative symptoms (schizophrenia)") now exists in class `supplement`; use it only as section 3 allows.
+- `dose.range` is shown under the heading "Studied dose" for this class, so do not repeat those words in the text. `start`, `titration` and `max` as "" hide the row (kratom: all four "", with one line in dose.notes saying no dose is given and why).
+- WebFetch only URLs that your own WebSearch returned, that a fetched page links to, or that this file gives. Never edit or build a URL; if refused or redirected, move on. Save each drug as soon as it is done.
+- No meta text in entries ("not captured", "could not verify", "UNVERIFIED", "taskforce abstract"). Put gaps in the fact sheet and the final reply.
+- Text is for residents and nurses: short clauses, no marketing words, no textbook names, never quote more than a few words of a source.
