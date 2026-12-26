@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.20',
+    date: '2026-12-27',
+    title: 'Mood stabilizers: lesson, study guide and flashcards',
+    items: [
+      { type: 'content', text: 'New in Learn: the mood stabilizers lesson (18 drugs, 43 questions), a study guide in 46 sections (lithium levels and toxicity, valproate and pregnancy, lamotrigine titration and rash, carbamazepine and HLA-B*1502, low sodium, what works and what does not in bipolar disorder) and 205 flashcards. Fixed: gene names such as HLA-B*1502 no longer lose their asterisk on drug pages.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.19',
     date: '2026-12-27',
     title: 'Other antidepressants: lesson, study guide and flashcards',

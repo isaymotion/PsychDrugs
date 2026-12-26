@@ -322,7 +322,7 @@
     var b = L.classes[cls].boxed; if (!b) return '';
     var ex = (b.exceptions || []).map(function (x) { var ds = (x.drugs || []).filter(function (id) { return BY[id]; }); return ds.length ? '<p><strong>' + ds.map(function (id) { return dlink(id); }).join(', ') + ':</strong> ' + fmt(x.text) + '</p>' : ''; }).join('');
     var none = (b.none || []).filter(function (id) { return BY[id]; });
-    return '<section class="lrcard"><h2>Boxed warnings: shared and exceptions</h2><p class="lrshared"><strong>Shared by most:</strong> ' + fmt(b.shared) + '</p>' + (ex ? '<p class="lrk">Exceptions to remember</p>' + ex : '') +
+    return '<section class="lrcard"><h2>Boxed warnings: shared and exceptions</h2><p class="lrshared"><strong>' + esc(b.sharedLabel || 'Shared by most') + ':</strong> ' + fmt(b.shared) + '</p>' + (ex ? '<p class="lrk">Exceptions to remember</p>' + ex : '') +
       (none.length ? '<p class="lrk">No boxed warning listed</p><p>' + none.map(function (id) { return dlink(id); }).join(', ') + '</p>' : '') + srcList(b.sources) + '</section>';
   }
   function viewEss(cls, arg, nArg) {
@@ -427,7 +427,7 @@
         (r.note ? '<span class="lrrow__s">' + fmt(r.note) + '</span>' : '') + (ex.length ? '<span class="lrrow__s">High: ' + ex.map(function (d) { return dlink(d.id); }).join(', ') + '</span>' : '') + '</span></div>';
     }).join('');
     return '<div class="wrap page lr">' + head('Receptor to effect', 'Each column of the grid has a cause. Learn the cause and the grid stops being a list to memorise.', base, c.label, src) +
-      '<section class="lrcard lrcard--table"><div class="lrrx lrrx--h"><span class="lrrx__a">What is blocked</span><span class="lrrx__b">What you see</span></div>' + rows + '</section>' +
+      '<section class="lrcard lrcard--table"><div class="lrrx lrrx--h"><span class="lrrx__a">' + (src.rxActs ? 'Where it acts' : 'What is blocked') + '</span><span class="lrrx__b">What you see</span></div>' + rows + '</section>' +
       '<div class="lracts"><button type="button" class="btn btn--solid" data-act="drill-rx">Drill: effect to cause</button></div>' + srcList(srcs) + '</div>';
   }
 
@@ -763,7 +763,7 @@
     if (k === 'griddone') { p = P(); cp(p, cls).grid = 1; save(p); location.hash = '#/learn/class/' + cls + '/essentials'; return rerender(); }
     if (k === 'drill') { var dim = b.getAttribute('data-dim'); return start({ kind: 'drill', cls: null, title: dimLabel(cls, dim) + ' drill', items: items(genGrid(cls, dim, 6)), back: '#/learn/class/' + cls + '/grid/' + dim }); }
     if (k === 'drill-family') return start({ kind: 'drill', title: 'Which group?', back: '#/learn/class/' + cls + '/family', items: items(genGroups(cls, 'Groups: ' + low(cls), 8)) });
-    if (k === 'drill-rx') { var rx = L.classes[cls].receptors || []; return start({ kind: 'drill', title: 'Effect to cause', back: '#/learn/class/' + cls + '/receptors', items: items(genFrom(rx.map(function (r) { return { r: r, why: r.note || '' }; }), function (x) { return 'Blocking which target explains **' + lc(x.r.effect) + '**?'; }, function (x) { return x.r.target; }, null, 'Receptors: ' + low(cls), 6)) }); }
+    if (k === 'drill-rx') { var rx = L.classes[cls].receptors || []; return start({ kind: 'drill', title: 'Effect to cause', back: '#/learn/class/' + cls + '/receptors', items: items(genFrom(rx.map(function (r) { return { r: r, why: r.note || '' }; }), function (x) { return (L.classes[cls].rxActs ? 'Action on which target explains **' : 'Blocking which target explains **') + lc(x.r.effect) + '**?'; }, function (x) { return x.r.target; }, null, 'Receptors: ' + low(cls), 6)) }); }
     if (k === 'drill-depot') { var dp = (L.classes[cls].depots || []).filter(function (x) { return BY[x.drug]; }); return start({ kind: 'drill', title: 'Depot intervals', back: '#/learn/class/' + cls + '/depots', items: items(genFrom(dp.map(function (x) { return { x: x, why: x.cover || '' }; }), function (y) { return 'How often is the **' + nm(y.x.drug) + '** depot usually given?'; }, function (y) { return y.x.every; }, null, 'Depots: ' + low(cls), 6)) }); }
     if (k === 'start-eff') { var ef = b.getAttribute('data-eff'); return start({ kind: 'effect', eff: ef, title: L.effects[ef].title, items: items(shuffle(pool(L.effects[ef])).slice(0, 5)), back: '#/learn/effect/' + ef }); }
     if (k === 'drill-red') { var qs = []; EMERG.forEach(function (x) { if (L.effects[x[0]]) qs = qs.concat(pool(L.effects[x[0]])); }); return start({ kind: 'drill', title: 'The red set', items: items(shuffle(qs).slice(0, 8)), back: '#/learn/emergencies' }); }
