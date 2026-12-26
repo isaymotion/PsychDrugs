@@ -1,0 +1,549 @@
+[
+ {
+  "id": "aducanumab",
+  "name": "Aducanumab",
+  "cls": "cognitive",
+  "group": "amyloid",
+  "also": [
+   "Aduhelm"
+  ],
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Aduhelm (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "No longer marketed in the US (approval ended November 1, 2024): the first anti-amyloid antibody for early Alzheimer disease, approved on plaque lowering, not proven benefit. **ARIA** (brain swelling and microbleeds) was the main risk.",
+  "historical": {
+   "since": "2024",
+   "reason": "The maker stopped it in January 2024 to move resources to other Alzheimer drugs, and said safety and efficacy were not the reason. FDA lists the accelerated approval as withdrawn on November 1, 2024. The trial meant to confirm benefit was ended early.",
+   "replaced": "Lecanemab and donanemab are the anti-amyloid antibodies in use."
+  },
+  "mechanism": "**Monoclonal antibody against amyloid beta** that lowers amyloid plaque in the brain.",
+  "ind": [
+   "early"
+  ],
+  "indications": {
+   "approved": [
+    "Alzheimer disease, started at the stage of mild cognitive impairment or mild dementia; accelerated approval, June 2021 (former US label)"
+   ],
+   "other": [
+    "**Benefit was never confirmed.** Both phase 3 trials (EMERGE and ENGAGE) were stopped in March 2019 after an analysis predicted failure, and later results conflicted. The EU regulator advised refusal in December 2021, and the application was withdrawn in April 2022"
+   ]
+  },
+  "boxed": [
+   "Former label: amyloid-related imaging abnormalities (ARIA), usually early and without symptoms but rarely serious or life-threatening; serious and fatal brain haemorrhages have occurred with this class. Risk is higher in ApoE ε4 homozygotes, so testing was advised before starting."
+  ],
+  "forms": "Former single-dose vials for IV infusion: 170 mg/1.7 mL and 300 mg/3 mL (100 mg/mL)",
+  "dose": {
+   "start": "Former label: 1 mg/kg IV over about 1 hour every 4 weeks for infusions 1 and 2",
+   "titration": "Former label: 3 mg/kg for infusions 3 and 4, then 6 mg/kg for infusions 5 and 6",
+   "range": "Former label: 10 mg/kg every 4 weeks from infusion 7",
+   "max": "",
+   "notes": [
+    "Former label: amyloid had to be confirmed first. After a missed dose, the same dose was resumed as soon as possible, at least 21 days apart.",
+    "Former label: as a rule only mild ARIA without symptoms was dosed through; otherwise doses were suspended until oedema resolved or bleeding stabilised, and symptoms had gone."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "",
+   "lactation": "",
+   "renal": "",
+   "hepatic": "",
+   "elderly": "Trial patients had a mean age of 70; no notable difference in side effects by age.",
+   "pediatric": ""
+  },
+  "effects": {
+   "common": [
+    "**ARIA of any kind: 41% vs 10% placebo**",
+    "ARIA-E (oedema): 35% vs 3%",
+    "ARIA-H: microhaemorrhage 19% vs 7%, superficial siderosis 15% vs 2%",
+    "Headache (21% vs 16%), falls (15% vs 12%), diarrhoea (9% vs 7%)",
+    "Confusion or altered mental state (8% vs 4%)"
+   ],
+   "serious": [
+    "**Symptomatic ARIA: 10%** (ApoE ε4 homozygotes 16%, heterozygotes 11%, noncarriers 5%)",
+    "Brain haemorrhage over 1 cm: 0.5% vs 0.4%",
+    "Seizures, including with ARIA",
+    "Angioedema and urticaria during infusion"
+   ]
+  },
+  "profile": {
+   "gi": "L",
+   "cardiac": "N",
+   "liver": "N",
+   "interact": "M",
+   "burden": "H"
+  },
+  "monitoring": [
+   "Former label: brain MRI within 1 year before starting, then before infusions **5, 7, 9 and 12**",
+   "Former label: extra evaluation, with MRI if needed, for headache, confusion, visual change or other possible ARIA symptoms"
+  ],
+  "interactions": [
+   "**Anticoagulants and thrombolytics:** the former label advised extra caution (brain haemorrhage); trial data were few. Aspirin up to 325 mg a day was allowed in the trials."
+  ],
+  "pk": {
+   "half": "24.8 days",
+   "notes": [
+    "Broken down like other antibodies; kidney or liver clearance is not expected."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "Withdrawn from use",
+    "text": "The maker announced the end of sales and of the confirmatory ENVISION trial on January 31, 2024. FDA lists the approval as withdrawn on November 1, 2024.",
+    "source": "Biogen press release; FDA accelerated approval list"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Aduhelm prescribing information, revised 8/2023, reproduced by Drugs.com",
+    "url": "https://drugs.com/pro/aduhelm.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA list of withdrawn accelerated approvals (neurological and other)",
+    "url": "https://www.fda.gov/drugs/accelerated-approval-program/withdrawn-non-malignant-hematological-neurological-and-other-disorder-indications-accelerated",
+    "date": "2026-12"
+   },
+   {
+    "label": "Biogen press release on ending Aduhelm (January 2024)",
+    "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-realign-resources-alzheimers-disease-franchise",
+    "date": "2026-12"
+   },
+   {
+    "label": "Aduhelm FDA approval history, Drugs.com",
+    "url": "https://www.drugs.com/history/aduhelm.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "EMA: Aduhelm application withdrawn (April 2022)",
+    "url": "https://www.ema.europa.eu/en/medicines/human/withdrawn-applications/aduhelm",
+    "date": "2026-12"
+   },
+   {
+    "label": "Biogen annual report 2021 (SEC): phase 3 trials stopped March 2019",
+    "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504522000007/Financial_Report.xlsx",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "iproniazid",
+  "name": "Iproniazid",
+  "cls": "antidepressants",
+  "group": "maoi",
+  "also": [
+   "Marsilid"
+  ],
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Marsilid (withdrawn)"
+   ],
+   "ph": []
+  },
+  "summary": "No longer marketed in the US (withdrawn 1961): the first MAOI antidepressant, first tried as a tuberculosis drug and withdrawn for **hepatitis**. Still licensed in France, but listed as out of stock.",
+  "historical": {
+   "since": "1961",
+   "reason": "Withdrawn because of an unacceptable rate of **hepatitis**. France still licenses it, but supply has failed repeatedly: it ran out at the end of 2014, and the regulator listed it as out of stock again in November 2024 with no return date.",
+   "replaced": "Other MAOIs. When French supply stopped, the regulator pointed patients to phenelzine."
+  },
+  "mechanism": "**Irreversible, non-selective MAO inhibitor** of the hydrazine type: slows the breakdown of serotonin, noradrenaline and dopamine. Enzyme inhibition can last 2 to 3 weeks after stopping.",
+  "ind": [
+   "mdd"
+  ],
+  "indications": {
+   "approved": [
+    "Major depressive episodes in adults, not usually first choice (French label)"
+   ],
+   "other": [
+    "Tuberculosis: its original use, long abandoned"
+   ]
+  },
+  "boxed": [],
+  "forms": "French scored tablets 50 mg (Marsilid)",
+  "dose": {
+   "start": "French label: start gradually",
+   "titration": "French label: build up to 50 to 100 mg a day; full effect takes 1 to 3 weeks",
+   "range": "French label: 50 to 100 mg a day, then 50 mg a day or less for maintenance (as little as 25 mg every other day)",
+   "max": "No maximum stated; the French label goes up to 150 mg a day in the starting phase",
+   "notes": [
+    "French label: if there was no improvement after 3 to 4 weeks, it was tapered off."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "French label: advised against at any stage.",
+   "lactation": "French label: contraindicated.",
+   "renal": "French label: monitor kidney function and adjust the dose.",
+   "hepatic": "**Contraindicated in hepatic insufficiency**; liver injury is why it was withdrawn.",
+   "elderly": "French label: higher risk in elderly or frail patients.",
+   "pediatric": "No data."
+  },
+  "effects": {
+   "common": [
+    "Orthostatic hypotension",
+    "Dry mouth, constipation, urinary retention, sweating",
+    "Insomnia or agitation, or drowsiness",
+    "Headache"
+   ],
+   "serious": [
+    "**Hepatitis with liver cell damage**, sometimes severe",
+    "**Hypertensive crisis** with tyramine foods or interacting drugs: severe headache or palpitations mean stop at once",
+    "**Serotonin syndrome** with serotonergic drugs",
+    "Seizures; nerve damage that responds to pyridoxine",
+    "Mood switch, delirium, suicide attempts early in treatment"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "weight": "L",
+   "sexual": "L",
+   "ach": "M",
+   "ortho": "H",
+   "qtc": "N",
+   "overdose": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "French label: regular blood pressure, liver function and kidney function"
+  ],
+  "interactions": [
+   "**Contraindicated (French label):** SSRIs, venlafaxine, milnacipran, clomipramine, imipramine, amitriptyline, 5-HTP, bupropion, tramadol, pethidine, dextromethorphan, methylphenidate, ephedrine, phenylephrine, midodrine, reserpine, tetrabenazine, entacapone, guanethidine, and the triptans almotriptan, rizatriptan, sumatriptan and zolmitriptan.",
+   "**Contraindicated conditions:** hepatic insufficiency, phaeochromocytoma, breastfeeding, allergy. Avoid in decompensated heart failure.",
+   "**Tyramine foods:** fermented cheese, some beers and Chianti, chicken liver, yeast extracts, game. Tryptophan-rich foods and excess coffee were also barred; avoid alcohol.",
+   "**Gaps in the French label:** 2 weeks after stopping iproniazid before a serotonergic antidepressant; at least 1 week after stopping an SSRI before iproniazid, **5 weeks for fluoxetine**.",
+   "General anaesthesia: stop 15 days before."
+  ],
+  "pk": {
+   "half": "",
+   "notes": [
+    "Rapidly absorbed; excreted mainly in urine as inactive acetylated metabolites.",
+    "**Overdose:** agitation, ataxia, stupor, sweating, fever, muscle twitching, seizures; low or sometimes high blood pressure. Supportive care and poison centre; vasopressor effects are exaggerated."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Iproniazid chapter abstract (Springer): withdrawn 1961 for hepatitis",
+    "url": "https://link.springer.com/chapter/10.1007/978-1-4612-0469-5_11",
+    "date": "2026-12"
+   },
+   {
+    "label": "Marsilid 50 mg tablets, French public medicines database (ANSM text August 2019)",
+    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61561635/extrait",
+    "date": "2026-12"
+   },
+   {
+    "label": "ANSM notice on the Marsilid shortage (December 2014)",
+    "url": "https://archiveansm.integra.fr/S-informer/Points-d-information-Points-d-information/Rupture-de-stock-a-venir-de-la-specialite-Marsilid-iproniazide-Point-d-Information",
+    "date": "2026-12"
+   },
+   {
+    "label": "ANSM availability notice: Marsilid out of stock (November 2024)",
+    "url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments/marsilid-50-mg-comprime-secable-iproniazide",
+    "date": "2026-12"
+   },
+   {
+    "label": "NCATS Inxight Drugs: iproniazid",
+    "url": "https://drugs.ncats.io/drug/iproniazid",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "mazindol",
+  "name": "Mazindol",
+  "cls": "stimulants",
+  "group": "anorectic",
+  "also": [
+   "Sanorex",
+   "Mazanor"
+  ],
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Sanorex (discontinued 1999)"
+   ],
+   "ph": []
+  },
+  "nonus": {
+   "where": "Japan (Sanorex 0.5 mg). US sale stopped in 1999; FDA found this was not for safety or effectiveness",
+   "label": "Japanese product information (August 2024); the former Canadian label (2015) where stated"
+  },
+  "summary": "Appetite suppressant still sold in Japan for **severe obesity, 3 months at most**; not sold in the US since 1999. **Contraindicated in depression, schizophrenia, anxiety and other psychiatric disorders**, past drug or alcohol misuse, and with MAOIs.",
+  "mechanism": "**Blocks reuptake of noradrenaline, dopamine and serotonin**; suppresses the appetite centre in the hypothalamus. Its actions resemble those of the amphetamines.",
+  "ind": [
+   "obesity"
+  ],
+  "indications": {
+   "approved": [
+    "Severe obesity (BMI 35 or higher, or at least 70% above standard weight), added to diet and exercise when these are not enough (Japan)"
+   ],
+   "other": [
+    "Narcolepsy: an extended-release form met its phase 2 endpoints according to its maker. The phase 3 trial was still listed as not yet recruiting in September 2026, and it is not approved"
+   ]
+  },
+  "boxed": [],
+  "forms": "Tablets 0.5 mg (Japan, Sanorex). Former US and Canadian tablets 1 mg and 2 mg",
+  "dose": {
+   "start": "Japan: 0.5 mg once a day before lunch",
+   "titration": "Japan: raise only if needed, using the lowest dose that works",
+   "range": "Japan: 0.5 to 1.5 mg a day; above 0.5 mg, split into 2 or 3 doses before meals",
+   "max": "Japan: **1.5 mg a day, for no longer than 3 months**",
+   "notes": [
+    "**Stop if there is no effect within 1 month.**",
+    "Avoid evening doses (insomnia).",
+    "Caution with a history of epilepsy or seizures.",
+    "Japan limits each prescription to 14 days.",
+    "The former Canadian label used higher doses (1 mg once a day, up to 1 mg three times a day) with 1 mg tablets: **do not mix the two schedules**."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Contraindicated**, including possible pregnancy.",
+   "lactation": "Avoid breastfeeding.",
+   "renal": "**Contraindicated in severe impairment.**",
+   "hepatic": "**Contraindicated in severe impairment.**",
+   "elderly": "More adverse reactions than in younger adults.",
+   "pediatric": "Contraindicated in children."
+  },
+  "effects": {
+   "common": [
+    "**Dry mouth, constipation** (5% or more)",
+    "Insomnia, headache, dizziness, fatigue, irritability, drowsiness",
+    "Palpitations, nausea, abdominal discomfort",
+    "Sweating, difficulty passing urine, raised liver enzymes"
+   ],
+   "serious": [
+    "**Dependence** and tolerance: the Japanese label opens with this warning (amphetamine-like drug)",
+    "**Pulmonary hypertension**: breathlessness on effort, chest pain or fainting means stop",
+    "**Psychiatric:** depression, agitation, anxiety, hallucinations",
+    "Stroke, angina, heart attack, arrhythmia, heart failure, seizures (frequency unknown)",
+    "**Overdose:** vomiting, fast heart rate, arrhythmia, agitation, seizures, coma; supportive care, with a benzodiazepine for agitation or seizures"
+   ]
+  },
+  "profile": {
+   "abuse": "M",
+   "appetite": "H",
+   "insomnia": "M",
+   "cardio": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Psychiatric and substance use history before starting**",
+   "Blood pressure and pulse before starting, then at least every 2 weeks for the first 3 months (former Canadian label)",
+   "New breathlessness, chest pain or fainting",
+   "Weight response at 1 month",
+   "Glucose in diabetes: drug needs may change"
+  ],
+  "interactions": [
+   "**Contraindicated conditions:** angle-closure glaucoma, severe heart, pancreatic, kidney or liver disease, severe hypertension, cerebrovascular disease, psychiatric disorders, past drug or alcohol misuse.",
+   "**MAOIs: contraindicated**, including selegiline, rasagiline and safinamide, and for 2 weeks after stopping one (hypertensive crisis).",
+   "**Antidepressants and other centrally acting psychiatric drugs:** the former Canadian label barred them, with a 14-day gap (**5 weeks after fluoxetine**). It named SSRIs, SNRIs, lithium and tryptophan for serotonin syndrome, and also barred St John's wort and other appetite suppressants.",
+   "Adrenaline and noradrenaline: stronger pressor effect.",
+   "Clonidine, methyldopa, guanethidine and reserpine: weaker blood pressure lowering.",
+   "Other stimulants, amantadine, thyroid hormone: more CNS stimulation. Alcohol: more dizziness and drowsiness.",
+   "Halothane and similar anaesthetics: arrhythmia."
+  ],
+  "pk": {
+   "half": "About 9 hours",
+   "notes": [
+    "Peak about 2 hours (2 mg dose). Little is excreted unchanged in urine (about 4.5%)."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Sanorex 0.5 mg, Japanese product information (KEGG MEDICUS, revised August 2024)",
+    "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00007131",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sanorex 0.5 mg, Nikkei Medical drug directory (checked December 2026)",
+    "url": "https://medical.nikkeibp.co.jp/inc/all/drugdic/prd/11/1190008F1020.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sanorex product monograph, Health Canada (July 2015)",
+    "url": "https://pdf.hres.ca/dpd_pm/00031211.PDF",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA determination on Sanorex, Federal Register (July 2008)",
+    "url": "https://www.federalregister.gov/documents/2008/07/15/E8-15998/determination-that-sanorex-mazindol-tablets-1-and-2-milligrams-were-not-withdrawn-from-sale-for",
+    "date": "2026-12"
+   },
+   {
+    "label": "ClinicalTrials.gov: mazindol ER in narcolepsy type 1 (NCT05914194)",
+    "url": "https://clinicaltrials.gov/study/NCT05914194",
+    "date": "2026-12"
+   },
+   {
+    "label": "Synapse pipeline listing: trial not yet recruiting (September 2026)",
+    "url": "https://synapse.patsnap.com/organization/ab26121071ed10b8ca243ee580e73f3d",
+    "date": "2026-12"
+   },
+   {
+    "label": "NLS Pharmaceutics phase 3 announcement (reports the phase 2 result)",
+    "url": "https://www.streetinsider.com/Corporate+News/NLS+Pharmaceutics+(NLSP)+Cleared+by+FDA+to+Proceed+with+Phase+3+Clinical+Program+for+Quilience/21594518.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "pipothiazine",
+  "name": "Pipotiazine (pipothiazine)",
+  "cls": "antipsychotics",
+  "group": "fga-high",
+  "also": [
+   "pipotiazine",
+   "Piportil",
+   "Piportil L4"
+  ],
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Older phenothiazine known for its **monthly depot** (Piportil, Piportil L4). Never sold in the US; withdrawn in the UK in March 2015 when its active ingredient ran out. **Only the 25 mg/mL depot is still sold, in France.** High rate of **extrapyramidal effects**.",
+  "nonus": {
+   "where": "France (Piportil L4 25 mg/mL depot only)",
+   "label": "French product information; the former Canadian (2011) and Irish (2006) labels where stated"
+  },
+  "mechanism": "**Dopamine-blocking piperidine phenothiazine** with weak sedative action. The palmitate ester is slowly released from the muscle.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Long-term treatment of chronic psychosis in adults, including schizophrenia and chronic delusional disorders (France)",
+    "Maintenance treatment of chronic schizophrenia, not agitated (former Canadian label)"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "France: depot (palmitate) 25 mg/mL ampoules, IM. Discontinued there: oral drops (December 2019), 10 mg tablets (May 2024), 100 mg/4 mL depot (August 2025)",
+  "dose": {
+   "start": "Depot only. France: low dose, begun in hospital",
+   "titration": "Adjust to response",
+   "range": "France: **25 to 200 mg IM every 2 to 4 weeks** (mean about 75 mg)",
+   "max": "France: 200 mg per injection",
+   "notes": [
+    "**Deep IM only, never IV.** The French label asks for a glass syringe.",
+    "No tablets are left, so an oral trial of the same drug is no longer possible."
+   ]
+  },
+  "lai": {
+   "product": "Pipotiazine palmitate (Piportil, Piportil L4)",
+   "start": "France: low dose, begun in hospital. Former labels: Ireland 25 mg; Canada 50 to 100 mg, lower over age 50",
+   "maintenance": "**France: 25 to 200 mg (mean about 75 mg) every 2 to 4 weeks.** Former labels: Ireland 50 to 100 mg every 4 weeks, up to 200 mg; Canada 75 to 150 mg every 4 weeks, a few up to 250 mg",
+   "overlap": "Canada: ideally given after the earlier antipsychotic was stopped",
+   "missed": "No missed-dose rule in the labels."
+  },
+  "special": {
+   "pregnancy": "Third-trimester exposure can cause extrapyramidal or withdrawal signs in the newborn.",
+   "lactation": "French label: breastfeeding discouraged.",
+   "renal": "France: caution in severe impairment. The former Canadian and Irish labels contraindicated it.",
+   "hepatic": "France: caution in severe impairment. The former Canadian and Irish labels contraindicated it.",
+   "elderly": "France: reduce the dose. Former Irish label: start at 5 to 10 mg. **Not for dementia-related psychosis** (higher mortality).",
+   "pediatric": "Not for children."
+  },
+  "effects": {
+   "common": [
+    "**Extrapyramidal effects** (most common), usually in the first few days after an injection",
+    "Drowsiness, fatigue, insomnia, low mood",
+    "Orthostatic hypotension; anticholinergic effects",
+    "Weight gain, raised prolactin, raised glucose"
+   ],
+   "serious": [
+    "Tardive dyskinesia",
+    "Neuroleptic malignant syndrome",
+    "QT prolongation and torsades de pointes",
+    "Agranulocytosis and other blood dyscrasias; cholestatic jaundice",
+    "Venous thromboembolism, priapism"
+   ]
+  },
+  "profile": {
+   "weight": "M",
+   "sedation": "L",
+   "eps": "H",
+   "prolactin": "H",
+   "qtc": "M",
+   "ach": "M",
+   "ortho": "M"
+  },
+  "monitoring": [
+   "**ECG before starting** (unless urgent) and potassium",
+   "Extrapyramidal signs, especially in the days after an injection; abnormal movements",
+   "Blood pressure, glucose and weight",
+   "Blood count and liver tests, especially in the first 2 to 3 months"
+  ],
+  "interactions": [
+   "**Contraindicated (France):** allergy to it or its excipients (oily injection), angle-closure glaucoma risk, urinary retention from prostate or urethral disease, past agranulocytosis; with cabergoline, quinagolide, dronedarone or mequitazine.",
+   "**Also contraindicated on the former Canadian and Irish labels:** coma or CNS depressant intoxication, circulatory collapse, severe depression, blood dyscrasia, liver disease, renal insufficiency, phaeochromocytoma, severe cardiovascular disease, marked cerebral atherosclerosis, subcortical brain damage.",
+   "Avoid other QT-prolonging drugs, including **citalopram, escitalopram and methadone**.",
+   "Levodopa and other dopaminergic drugs: avoid; each opposes the other.",
+   "**Lithium:** monitor. Alcohol and other CNS depressants add to sedation.",
+   "**Low blood pressure:** do not use adrenaline; noradrenaline or phenylephrine were advised."
+  ],
+  "pk": {
+   "half": "About 15 days (depot)",
+   "notes": [
+    "Depot effect starts in 2 to 3 days and lasts 3 to 6 weeks. Blood levels peak between days 5 and 11.",
+    "**Overdose:** severe parkinsonism, low blood pressure, coma. Supportive care with heart and breathing monitoring."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Piportil L4 product monograph, Health Canada (October 2011)",
+    "url": "https://pdf.hres.ca/dpd_pm/00014620.PDF",
+    "date": "2026-12"
+   },
+   {
+    "label": "Piportil L4 25 mg/mL, French public medicines database (ANSM text November 2015)",
+    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/62000861/extrait",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pipotiazine palmitate 50 mg/mL product characteristics, Ireland (HPRA, 2006)",
+    "url": "https://assets.hpra.ie/products/Human/13849/LicenseSPC_PA0040-063-001_24102006121743.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sheldon et al. 2022: outcomes after the UK Piportil withdrawal (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8808037/",
+    "date": "2026-12"
+   },
+   {
+    "label": "VIDAL: Piportil L4 25 mg/mL, listed as marketed (September 2026)",
+    "url": "https://www.vidal.fr/medicaments/piportil-l4-25-mg-ml-sol-inj-en-ampoule-im-13246.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "VIDAL: Piportil 10 mg tablets discontinued (May 2024)",
+    "url": "https://www.vidal.fr/medicaments/piportil-10-mg-cp-pellic-s-233-c-13244.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "VIDAL: Piportil oral drops stopped December 2019",
+    "url": "https://www.vidal.fr/actualites/23881-piportil-arret-de-commercialisation-de-la-forme-buvable-au-1er-decembre-2019.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "VIDAL: Piportil L4 100 mg/4 mL discontinued August 2025",
+    "url": "https://www.vidal.fr/medicaments/piportil-l4-100-mg-4-ml-sol-inj-en-ampoule-im-13245.html",
+    "date": "2026-12"
+   }
+  ]
+ }
+]

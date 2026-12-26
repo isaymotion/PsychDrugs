@@ -48,9 +48,9 @@
       (h.replaced ? '<p><strong>Used instead:</strong> ' + fmt(h.replaced) + '</p>' : '') + '<p>Kept for study and exams. Any doses shown come from a former or foreign label, not current US advice.</p></div>';
   }
 
-  /* Drugs never approved or sold in the US but in use elsewhere. d.nonus = {where, label}: where it is licensed, and which
+  /* Drugs not sold in the US (most never approved there; mazindol was, until 1999) but in use elsewhere. d.nonus = {where, label}: where it is licensed, and which
      country's product information the doses come from. An ordinary page otherwise (dose cards, monitoring sheet, compare). */
-  function nonusTag(d) { return d.nonus ? '<span class="dtag dtag--nonus" title="Not FDA-approved and not sold in the US">Not sold in the US</span>' : ''; }
+  function nonusTag(d) { return d.nonus ? '<span class="dtag dtag--nonus" title="Not sold in the US">Not sold in the US</span>' : ''; }
   function nonusBox(d) {
     var n = d.nonus; if (!n) return '';
     return '<div class="callout dhist"><p class="callout__title">Not sold in the US</p><p><strong>Used in:</strong> ' + fmt(n.where) + '</p><p><strong>Doses here come from:</strong> ' + fmt(n.label) + '. Check the product information where you work.</p></div>';
