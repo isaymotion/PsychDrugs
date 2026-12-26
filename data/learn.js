@@ -9224,6 +9224,2757 @@ window.PD_LEARN = {
      }
     ]
    }
+  },
+  "mood-stabilizers": {
+   "status": "reviewed",
+   "reviewed": "2026-12-26",
+   "boxed": {
+    "shared": "**Suicidal thoughts and behaviour** are listed for every anticonvulsant here, as a serious risk and not as a boxed warning. There is **no single class-wide box**: six drugs have their own.",
+    "exceptions": [
+     {
+      "drugs": [
+       "lithium"
+      ],
+      "text": "**Toxicity** is closely related to the serum level and can occur close to the therapeutic level."
+     },
+     {
+      "drugs": [
+       "valproate"
+      ],
+      "text": "**Liver failure**, **fetal harm** and **pancreatitis**."
+     },
+     {
+      "drugs": [
+       "carbamazepine"
+      ],
+      "text": "**Serious skin reactions** linked to HLA-B*1502, and **aplastic anaemia and agranulocytosis**."
+     },
+     {
+      "drugs": [
+       "lamotrigine"
+      ],
+      "text": "**Serious skin rashes**, including Stevens-Johnson syndrome."
+     },
+     {
+      "drugs": [
+       "phenytoin"
+      ],
+      "text": "**Injection only**: cardiovascular risk with rapid IV infusion."
+     },
+     {
+      "drugs": [
+       "nimodipine"
+      ],
+      "text": "**Capsules**: never give the contents IV or by any other parenteral route. The oral solution label has no box."
+     }
+    ],
+    "none": [
+     "amlodipine",
+     "cannabidiol",
+     "eslicarbazepine",
+     "gabapentin",
+     "isradipine",
+     "levetiracetam",
+     "oxcarbazepine",
+     "pregabalin",
+     "tiagabine",
+     "topiramate",
+     "verapamil",
+     "zonisamide"
+    ],
+    "sources": [
+     {
+      "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+     },
+     {
+      "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+     },
+     {
+      "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+     },
+     {
+      "label": "Nymalize label, DailyMed (revised 8/2024)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e660fa26-b5c4-4d6d-8887-9e22b6666a10"
+     },
+     {
+      "label": "Dilantin capsules prescribing information, DailyMed (revised 10/2025)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83"
+     },
+     {
+      "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+     }
+    ]
+   },
+   "mustKnow": [
+    {
+     "id": "ms-mk-01",
+     "title": "Lithium levels",
+     "text": "Sample the level {{12 hours}} after the last dose. Take the first one {{3 days}} after starting (US label; NHS guidance says 1 week). Current labels aim for {{0.8 to 1.2 mEq/L}} in the acute phase and {{0.8 to 1.0 mEq/L}} in maintenance. NICE gives a lower target of {{0.6 to 0.8 mmol/L}}. Local practice decides which to follow.",
+     "drugs": [
+      "lithium"
+     ],
+     "sources": [
+      {
+       "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+      },
+      {
+       "label": "NICE QS95 quality statement 5: maintaining plasma lithium levels (from CG185)",
+       "url": "https://www.nice.org.uk/guidance/qs95/chapter/Quality-statement-5-Maintaining-plasma-lithium-levels"
+      }
+     ]
+    },
+    {
+     "id": "ms-mk-02",
+     "title": "Lithium toxicity",
+     "text": "The margin is narrow: toxicity can occur {{close to the therapeutic level}}, with levels from {{1.5 mEq/L}}. Above 3 mEq/L it may progress to {{seizures, coma and irreversible brain damage}}. It can occur at a {{normal level}}, so take symptoms seriously and get urgent medical review. There is no antidote; {{haemodialysis}} is preferred for severe toxicity.",
+     "drugs": [
+      "lithium"
+     ],
+     "sources": [
+      {
+       "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+      },
+      {
+       "label": "NHS Specialist Pharmacy Service: lithium monitoring, Dec 2024",
+       "url": "https://www.sps.nhs.uk/monitorings/lithium-monitoring/"
+      }
+     ]
+    },
+    {
+     "id": "ms-mk-03",
+     "title": "What moves a lithium level",
+     "text": "These raise it: {{diuretics}}, {{NSAIDs}}, {{ACE inhibitors and ARBs}}, and nitroimidazoles such as metronidazole. These lower it: {{acetazolamide}}, xanthines, urea and sodium bicarbonate. Re-check the level when an interacting drug changes or during illness.",
+     "drugs": [
+      "lithium"
+     ],
+     "sources": [
+      {
+       "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+      }
+     ]
+    },
+    {
+     "id": "ms-mk-04",
+     "title": "Kidney, thyroid and calcium",
+     "text": "Lithium can cause {{nephrogenic diabetes insipidus}} and chronic kidney disease, thyroid abnormalities, and {{hypercalcaemia}} with hyperparathyroidism. The label asks for thyroid tests before starting, at {{3 months}}, then every 6 to 12 months, plus calcium, kidney function and sodium. Avoid it if CrCl is under {{30 mL/min}}.",
+     "drugs": [
+      "lithium"
+     ],
+     "sources": [
+      {
+       "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+      }
+     ]
+    },
+    {
+     "id": "ms-mk-05",
+     "title": "Valproate: three boxes and pregnancy",
+     "text": "Boxed for {{liver failure}}, {{fetal harm}} and {{pancreatitis}}. Malformations are about {{4 times}} as frequent as with other antiseizure monotherapies, and IQ is lower. For migraine it is {{contraindicated}} in pregnancy, and in women who could become pregnant and are not using effective contraception. For other uses in such women, only if {{other drugs have failed}}, with effective contraception. Also contraindicated in {{liver disease}}, known POLG mitochondrial disorders (or suspected ones under age 2) and {{urea cycle disorders}}.",
+     "drugs": [
+      "valproate"
+     ],
+     "sources": [
+      {
+       "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+      }
+     ]
+    },
+    {
+     "id": "ms-mk-06",
+     "title": "Lamotrigine: go slowly",
+     "text": "Its US label is for {{maintenance}} in adults with bipolar I, not for acute mood episodes. One guideline (CANMAT/ISBD 2018) also lists it first-line for bipolar I depression. The boxed rash risk rises with {{valproate}}, too high a starting dose and too fast a titration. Valproate raises lamotrigine about {{2-fold}}, so in adults with bipolar I, weeks 1 to 2 are {{25 mg every other day}} with it. {{Stop at the first sign of rash}} unless clearly not drug-related. After more than {{5 half-lives}} off the drug, titrate again from the start.",
+     "drugs": [
+      "lamotrigine",
+      "valproate"
+     ],
+     "sources": [
+      {
+       "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+      },
+      {
+       "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+      }
+     ]
+    },
+    {
+     "id": "ms-mk-07",
+     "title": "Carbamazepine",
+     "text": "Boxed for {{serious skin reactions}} (SJS and TEN): test {{HLA-B*1502}} before starting in at-risk ancestry (the label names parts of the {{Philippines}}), and do not use it if positive unless the benefit clearly outweighs the risk. Also boxed for {{aplastic anaemia and agranulocytosis}}, so get a blood count first. Only the Equetro capsule is labelled for bipolar mania. It induces its own metabolism over {{3 to 5 weeks}} and makes {{hormonal contraceptives}} and DOACs less effective.",
+     "drugs": [
+      "carbamazepine"
+     ],
+     "sources": [
+      {
+       "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "ms-mk-08",
+     "title": "Carbamazepine relatives: watch the sodium",
+     "text": "{{Hyponatraemia}} is the signature problem of {{oxcarbazepine}}, mostly in the first 3 months. {{Carbamazepine}} and {{eslicarbazepine}} cause it too. All three can also weaken {{hormonal contraception}}. Oxcarbazepine has no bipolar label and its evidence in mania is {{inadequate}}. It has {{25 to 30%}} cross-hypersensitivity with carbamazepine, and it is not combined with eslicarbazepine.",
+     "drugs": [
+      "oxcarbazepine",
+      "carbamazepine",
+      "eslicarbazepine"
+     ],
+     "sources": [
+      {
+       "label": "Trileptal (Novartis) label, FDA PDF, rev. 9/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021014s049%2C021285s041lbl.pdf"
+      },
+      {
+       "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+      },
+      {
+       "label": "Aptiom label (revised 3/2019), Drugs.com copy",
+       "url": "https://drugs.com/pro/aptiom.html"
+      }
+     ]
+    },
+    {
+     "id": "ms-mk-09",
+     "title": "The other anticonvulsants",
+     "text": "None of the nine has a {{US-labelled psychiatric use}}. Mood evidence is {{negative or very limited}} for eslicarbazepine, zonisamide and levetiracetam. Know the risks: topiramate {{cognitive slowing}}, kidney stones and fetal harm; gabapentinoids {{breathing depression}} and misuse; levetiracetam {{behaviour and mood}} reactions; tiagabine {{seizures in people without epilepsy}}; cannabidiol {{liver injury}}; phenytoin {{saturable metabolism}}, so a small dose rise can raise the level out of proportion.",
+     "drugs": [
+      "eslicarbazepine",
+      "zonisamide",
+      "levetiracetam",
+      "topiramate",
+      "gabapentin",
+      "pregabalin",
+      "tiagabine",
+      "cannabidiol",
+      "phenytoin"
+     ],
+     "sources": [
+      {
+       "label": "Aptiom label (revised 3/2019), Drugs.com copy",
+       "url": "https://drugs.com/pro/aptiom.html"
+      },
+      {
+       "label": "Zonegran capsules label, DailyMed (revised 11/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d12de43e-3ac3-4335-bc85-70d7366a91eb"
+      },
+      {
+       "label": "Keppra prescribing information, FDA label (effective 1/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/3ca9df05-a506-4ec8-a4fe-320f1219ab21/spl-doc"
+      },
+      {
+       "label": "Topamax (Janssen) label, FDA PDF, rev. 5/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/020505s065,020844s056lbl.pdf"
+      },
+      {
+       "label": "Neurontin prescribing information, FDA (revised 4/2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020235s079,020882s060,021129s059lbl.pdf"
+      },
+      {
+       "label": "Lyrica prescribing information, FDA (revised 11/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021446s047lbl.pdf"
+      },
+      {
+       "label": "Tiagabine tablets label (Teva, revised 9/2021), DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=953ef3cc-e3cb-480f-b9ea-256520fd62b8"
+      },
+      {
+       "label": "Epidiolex label (revised 5/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210365s024s029s030lbl.pdf"
+      },
+      {
+       "label": "Dilantin capsules prescribing information, DailyMed (revised 10/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83"
+      }
+     ]
+    },
+    {
+     "id": "ms-mk-10",
+     "title": "Calcium channel blockers",
+     "text": "They are {{not proven mood stabilisers}}. For {{verapamil}}, controlled trials do not show that it works in mania. {{Nimodipine}} and isradipine have very thin evidence, and amlodipine has no adequate evidence. Verapamil with {{lithium}} can cause neurotoxicity, and it can raise {{carbamazepine}} levels. Never give nimodipine capsule contents {{IV}}.",
+     "drugs": [
+      "verapamil",
+      "nimodipine",
+      "isradipine",
+      "amlodipine"
+     ],
+     "sources": [
+      {
+       "label": "Calan label, DailyMed (revised 11/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setid=55d5f933-42ff-4c80-a102-0ccb7f76b082"
+      },
+      {
+       "label": "Nymalize label, DailyMed (revised 8/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e660fa26-b5c4-4d6d-8887-9e22b6666a10"
+      },
+      {
+       "label": "Isradipine capsules label, AvKARE, FDA label service (effective 1/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/fdb4c50e-6e6f-a43d-e053-6294a90aa24f/spl-doc"
+      },
+      {
+       "label": "Norvasc label, Pfizer (revised 1/2019)",
+       "url": "https://labeling.pfizer.com/showlabeling.aspx?id=562"
+      },
+      {
+       "label": "Janicak 1998: verapamil in acute mania, Am J Psychiatry",
+       "url": "https://ajp.psychiatryonline.org/doi/10.1176/ajp.155.7.972"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "label": "Relatives of carbamazepine",
+     "drugs": [
+      "oxcarbazepine",
+      "eslicarbazepine"
+     ]
+    },
+    {
+     "label": "Can weaken hormonal contraceptives",
+     "drugs": [
+      "carbamazepine",
+      "oxcarbazepine",
+      "eslicarbazepine",
+      "phenytoin",
+      "topiramate"
+     ]
+    },
+    {
+     "label": "Gabapentinoids",
+     "drugs": [
+      "gabapentin",
+      "pregabalin"
+     ]
+    },
+    {
+     "label": "Carbonic anhydrase inhibitors",
+     "drugs": [
+      "topiramate",
+      "zonisamide"
+     ]
+    },
+    {
+     "label": "US label for bipolar mania",
+     "drugs": [
+      "lithium",
+      "valproate",
+      "carbamazepine"
+     ]
+    },
+    {
+     "label": "US label for bipolar maintenance",
+     "drugs": [
+      "lithium",
+      "lamotrigine"
+     ]
+    },
+    {
+     "label": "Cardiovascular drugs",
+     "drugs": [
+      "verapamil",
+      "amlodipine",
+      "isradipine",
+      "nimodipine"
+     ]
+    }
+   ],
+   "familyRule": "**Lithium** is not metabolised and leaves through the kidneys, so kidneys, fluids and interacting drugs decide its level. The **anticonvulsants** differ a lot: check rash, blood, liver, sodium, interactions and pregnancy drug by drug. The **calcium channel blockers** are cardiovascular drugs without proven mood effects. Four drugs have a US bipolar label: lithium (mania and maintenance, from age 7), valproate (mania, shown in 3-week trials), carbamazepine as the Equetro capsule (manic or mixed episodes in adults) and lamotrigine (maintenance in adults).",
+   "receptors": [
+    {
+     "target": "Voltage-gated sodium channels",
+     "effect": "Steadier neuronal membranes and less glutamate release",
+     "dim": null,
+     "note": "Described for carbamazepine, lamotrigine, phenytoin, eslicarbazepine and, with T-type calcium channels, zonisamide. How this relates to mood is not established.",
+     "sources": [
+      {
+       "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+      },
+      {
+       "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+      },
+      {
+       "label": "Dilantin capsules prescribing information, DailyMed (revised 10/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83"
+      },
+      {
+       "label": "Aptiom label (revised 3/2019), Drugs.com copy",
+       "url": "https://drugs.com/pro/aptiom.html"
+      },
+      {
+       "label": "Zonegran capsules label, DailyMed (revised 11/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d12de43e-3ac3-4335-bc85-70d7366a91eb"
+      }
+     ]
+    },
+    {
+     "target": "Alpha-2-delta calcium channel subunit",
+     "effect": "Relief of nerve pain after shingles",
+     "dim": null,
+     "note": "Gabapentin and pregabalin bind this subunit. They do not block a transmitter receptor.",
+     "sources": [
+      {
+       "label": "Neurontin prescribing information, FDA (revised 4/2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020235s079,020882s060,021129s059lbl.pdf"
+      },
+      {
+       "label": "Lyrica prescribing information, FDA (revised 11/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021446s047lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "L-type calcium channels",
+     "effect": "Lower blood pressure",
+     "dim": null,
+     "note": "Nimodipine and isradipine block the L-type channel. Verapamil and amlodipine are calcium channel blockers too. Verapamil also slows the heart.",
+     "sources": [
+      {
+       "label": "Calan label, DailyMed (revised 11/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setid=55d5f933-42ff-4c80-a102-0ccb7f76b082"
+      },
+      {
+       "label": "Norvasc label, Pfizer (revised 1/2019)",
+       "url": "https://labeling.pfizer.com/showlabeling.aspx?id=562"
+      },
+      {
+       "label": "Nymalize label, DailyMed (revised 8/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e660fa26-b5c4-4d6d-8887-9e22b6666a10"
+      },
+      {
+       "label": "Isradipine capsules label, AvKARE, FDA label service (effective 1/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/fdb4c50e-6e6f-a43d-e053-6294a90aa24f/spl-doc"
+      },
+      {
+       "label": "PMC review: voltage-gated calcium channels",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4658333"
+      }
+     ]
+    },
+    {
+     "target": "GABA transporter 1 (GAT-1)",
+     "effect": "More GABA stays in the synapse",
+     "dim": null,
+     "note": "Tiagabine.",
+     "sources": [
+      {
+       "label": "Tiagabine tablets label (Teva, revised 9/2021), DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=953ef3cc-e3cb-480f-b9ea-256520fd62b8"
+      },
+      {
+       "label": "StatPearls: Biochemistry, Gamma Aminobutyric Acid",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK551683/"
+      }
+     ]
+    },
+    {
+     "target": "Carbonic anhydrase",
+     "effect": "Metabolic acidosis and kidney stones",
+     "dim": null,
+     "note": "Topiramate and zonisamide. Combining them adds to the risk.",
+     "sources": [
+      {
+       "label": "Topamax (Janssen) label, FDA PDF, rev. 5/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/020505s065,020844s056lbl.pdf"
+      },
+      {
+       "label": "Zonegran capsules label, DailyMed (revised 11/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d12de43e-3ac3-4335-bc85-70d7366a91eb"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "ms-q-01",
+     "pool": "pre",
+     "topic": "Lithium levels: Mood stabilizers",
+     "kind": "fact",
+     "stem": "When is a routine serum lithium level sampled?",
+     "options": [
+      {
+       "t": "1 hour after the last dose"
+      },
+      {
+       "t": "12 hours after the last dose"
+      },
+      {
+       "t": "4 hours after the last dose"
+      },
+      {
+       "t": "At any time of day"
+      }
+     ],
+     "answer": 1,
+     "why": "The label targets assume a sample taken 12 hours after the last dose.",
+     "whyNot": [
+      "This is near the peak. Levels are read at 12 hours.",
+      "",
+      "Too early: the targets assume 12 hours.",
+      "The timing matters, because the targets assume 12 hours."
+     ],
+     "from": [
+      "lithium"
+     ],
+     "mk": "ms-mk-01"
+    },
+    {
+     "id": "ms-q-02",
+     "pool": "pre",
+     "topic": "Interactions: Mood stabilizers",
+     "kind": "fact",
+     "stem": "Which of these raises lamotrigine levels about 2-fold?",
+     "options": [
+      {
+       "t": "Carbamazepine",
+       "drug": "carbamazepine"
+      },
+      {
+       "t": "Phenytoin",
+       "drug": "phenytoin"
+      },
+      {
+       "t": "Valproate (divalproex)",
+       "drug": "valproate"
+      },
+      {
+       "t": "Phenobarbital"
+      }
+     ],
+     "answer": 2,
+     "why": "This is why the titration table has a separate valproate column.",
+     "whyNot": [
+      "It lowers lamotrigine by about 40%.",
+      "It lowers lamotrigine by about 40%.",
+      "",
+      "It lowers lamotrigine by about 40%."
+     ],
+     "from": [
+      "lamotrigine",
+      "valproate",
+      "carbamazepine",
+      "phenytoin"
+     ],
+     "mk": "ms-mk-06"
+    },
+    {
+     "id": "ms-q-03",
+     "pool": "pre",
+     "topic": "Pregnancy: Mood stabilizers",
+     "kind": "fact",
+     "stem": "Which of these four is rated highest for teratogenicity?",
+     "options": [
+      {
+       "t": "Lamotrigine",
+       "drug": "lamotrigine"
+      },
+      {
+       "t": "Oxcarbazepine",
+       "drug": "oxcarbazepine"
+      },
+      {
+       "t": "Levetiracetam",
+       "drug": "levetiracetam"
+      },
+      {
+       "t": "Valproate (divalproex)",
+       "drug": "valproate"
+      }
+     ],
+     "answer": 3,
+     "why": "Valproate is boxed for fetal harm.",
+     "whyNot": [
+      "Rated low.",
+      "Rated low.",
+      "Rated low.",
+      ""
+     ],
+     "from": [
+      "valproate",
+      "lamotrigine",
+      "oxcarbazepine",
+      "levetiracetam"
+     ],
+     "mk": "ms-mk-05",
+     "cmp": "teratogen"
+    },
+    {
+     "id": "ms-q-04",
+     "pool": "pre",
+     "topic": "Lithium interactions: Mood stabilizers",
+     "kind": "case",
+     "stem": "A man on a steady dose of lithium starts taking a regular NSAID. What is expected?",
+     "options": [
+      {
+       "t": "His lithium level rises"
+      },
+      {
+       "t": "His lithium level falls"
+      },
+      {
+       "t": "His lithium level is unchanged"
+      },
+      {
+       "t": "His lithium level falls, then rises"
+      }
+     ],
+     "answer": 0,
+     "why": "NSAIDs, diuretics, ACE inhibitors and ARBs raise lithium levels.",
+     "whyNot": [
+      "",
+      "NSAIDs raise the level.",
+      "NSAIDs are a named interaction.",
+      "NSAIDs raise the level."
+     ],
+     "from": [
+      "lithium"
+     ],
+     "mk": "ms-mk-03"
+    },
+    {
+     "id": "ms-q-05",
+     "pool": "pre",
+     "topic": "Genetic testing: Mood stabilizers",
+     "kind": "fact",
+     "stem": "Which genetic test comes before carbamazepine in people of at-risk ancestry?",
+     "options": [
+      {
+       "t": "CYP2D6 genotype"
+      },
+      {
+       "t": "HLA-B*1502"
+      },
+      {
+       "t": "POLG mutation testing"
+      },
+      {
+       "t": "HLA-B27 typing"
+      }
+     ],
+     "answer": 1,
+     "why": "HLA-B*1502 is linked to Stevens-Johnson syndrome and toxic epidermal necrolysis.",
+     "whyNot": [
+      "This concerns drug metabolism, not the skin reaction risk here.",
+      "",
+      "POLG disease matters for valproate.",
+      "Not a test named for this drug."
+     ],
+     "from": [
+      "carbamazepine",
+      "valproate"
+     ],
+     "mk": "ms-mk-07"
+    },
+    {
+     "id": "ms-q-06",
+     "pool": "post",
+     "topic": "Lithium levels: Mood stabilizers",
+     "kind": "fact",
+     "stem": "What maintenance range do the current lithium labels give?",
+     "options": [
+      {
+       "t": "0.2 to 0.4 mEq/L"
+      },
+      {
+       "t": "1.5 to 2.0 mEq/L"
+      },
+      {
+       "t": "0.8 to 1.0 mEq/L"
+      },
+      {
+       "t": "2.0 to 2.5 mEq/L"
+      }
+     ],
+     "answer": 2,
+     "why": "Current labels give 0.8 to 1.0 mEq/L for maintenance. NICE gives a lower target of 0.6 to 0.8 mmol/L. Local practice decides.",
+     "whyNot": [
+      "Below both the label and the NICE targets.",
+      "Toxicity begins at 1.5 mEq/L.",
+      "",
+      "This is in the toxic range."
+     ],
+     "from": [
+      "lithium"
+     ],
+     "mk": "ms-mk-01"
+    },
+    {
+     "id": "ms-q-07",
+     "pool": "post",
+     "topic": "Lithium toxicity: Mood stabilizers",
+     "kind": "case",
+     "stem": "A woman on lithium has new vomiting and unsteadiness, but her level is within the usual range. What is the best reading?",
+     "options": [
+      {
+       "t": "Toxicity is excluded by a level in range"
+      },
+      {
+       "t": "Recheck only at the next routine visit"
+      },
+      {
+       "t": "The dose can be raised, as the level allows"
+      },
+      {
+       "t": "Toxicity is still possible, so assess her now"
+      }
+     ],
+     "answer": 3,
+     "why": "Toxicity can occur at a normal level. Do not rely on levels alone.",
+     "whyNot": [
+      "Toxicity can occur at a normal level.",
+      "Symptoms need attention now.",
+      "A dose rise could worsen toxicity.",
+      ""
+     ],
+     "from": [
+      "lithium"
+     ],
+     "mk": "ms-mk-02"
+    },
+    {
+     "id": "ms-q-08",
+     "pool": "post",
+     "topic": "Lithium interactions: Mood stabilizers",
+     "kind": "fact",
+     "stem": "Which of these lowers lithium levels?",
+     "options": [
+      {
+       "t": "Acetazolamide"
+      },
+      {
+       "t": "A thiazide diuretic"
+      },
+      {
+       "t": "An ACE inhibitor"
+      },
+      {
+       "t": "Metronidazole"
+      }
+     ],
+     "answer": 0,
+     "why": "Acetazolamide, urea, xanthines and sodium bicarbonate lower levels.",
+     "whyNot": [
+      "",
+      "Thiazides and most other diuretics raise lithium levels.",
+      "It raises lithium levels.",
+      "It raises lithium levels."
+     ],
+     "from": [
+      "lithium"
+     ],
+     "mk": "ms-mk-03"
+    },
+    {
+     "id": "ms-q-09",
+     "pool": "post",
+     "topic": "Lithium monitoring: Mood stabilizers",
+     "kind": "case",
+     "stem": "A man on lithium passes large amounts of urine and is always thirsty. Which lithium problem must be considered?",
+     "options": [
+      {
+       "t": "Acute angle-closure glaucoma"
+      },
+      {
+       "t": "Nephrogenic diabetes insipidus"
+      },
+      {
+       "t": "Aplastic anaemia"
+      },
+      {
+       "t": "Acute pancreatitis"
+      }
+     ],
+     "answer": 1,
+     "why": "Lithium can cause nephrogenic diabetes insipidus, which shows as passing a lot of urine and thirst. Kidney function and sodium are followed.",
+     "whyNot": [
+      "This is a topiramate and zonisamide warning.",
+      "",
+      "This is boxed for carbamazepine.",
+      "This is boxed for valproate."
+     ],
+     "from": [
+      "lithium"
+     ],
+     "mk": "ms-mk-04"
+    },
+    {
+     "id": "ms-q-10",
+     "pool": "post",
+     "topic": "Pregnancy: Mood stabilizers",
+     "kind": "case",
+     "stem": "For a woman who could become pregnant, when is valproate used for bipolar mania?",
+     "options": [
+      {
+       "t": "As first choice, as long as she takes folic acid every day"
+      },
+      {
+       "t": "Whenever the trough level is kept within the target range"
+      },
+      {
+       "t": "Only if other drugs failed, with effective contraception"
+      },
+      {
+       "t": "Freely, as long as a pregnancy test is negative at the start"
+      }
+     ],
+     "answer": 2,
+     "why": "Valproate is boxed for neural tube defects, other malformations and lower IQ.",
+     "whyNot": [
+      "Folic acid may reduce risk but does not remove it.",
+      "A level in range does not remove fetal risk.",
+      "",
+      "Contraception and failure of other drugs are both required."
+     ],
+     "from": [
+      "valproate"
+     ],
+     "mk": "ms-mk-05"
+    },
+    {
+     "id": "ms-q-11",
+     "pool": "post",
+     "topic": "Lamotrigine titration: Mood stabilizers",
+     "kind": "case",
+     "stem": "A woman with bipolar I disorder takes valproate. What is her lamotrigine dose in weeks 1 to 2?",
+     "options": [
+      {
+       "t": "25 mg every day"
+      },
+      {
+       "t": "50 mg every day"
+      },
+      {
+       "t": "50 mg every other day"
+      },
+      {
+       "t": "25 mg every other day"
+      }
+     ],
+     "answer": 3,
+     "why": "Valproate raises lamotrigine slightly more than 2-fold.",
+     "whyNot": [
+      "This is for neither valproate nor inducers.",
+      "This is for inducers without valproate.",
+      "No group in the table starts with this.",
+      ""
+     ],
+     "from": [
+      "lamotrigine"
+     ],
+     "mk": "ms-mk-06"
+    },
+    {
+     "id": "ms-q-12",
+     "pool": "post",
+     "topic": "Enzyme induction: Mood stabilizers",
+     "kind": "case",
+     "stem": "A woman on an oestrogen-containing contraceptive starts carbamazepine. What is the main concern?",
+     "options": [
+      {
+       "t": "The contraceptive may fail"
+      },
+      {
+       "t": "The contraceptive level rises"
+      },
+      {
+       "t": "Carbamazepine stops working"
+      },
+      {
+       "t": "Nothing changes for either one"
+      }
+     ],
+     "answer": 0,
+     "why": "Carbamazepine lowers many drugs, hormonal contraceptives among them.",
+     "whyNot": [
+      "",
+      "Carbamazepine is an inducer, so it lowers it.",
+      "The named problem is the contraceptive.",
+      "This is a named interaction."
+     ],
+     "from": [
+      "carbamazepine"
+     ],
+     "mk": "ms-mk-07"
+    },
+    {
+     "id": "ms-q-13",
+     "pool": "post",
+     "topic": "Sodium: Mood stabilizers",
+     "kind": "case",
+     "stem": "An older man on oxcarbazepine becomes confused. Which blood test matters most here?",
+     "options": [
+      {
+       "t": "Serum calcium"
+      },
+      {
+       "t": "Serum sodium"
+      },
+      {
+       "t": "Liver enzymes"
+      },
+      {
+       "t": "Serum bicarbonate"
+      }
+     ],
+     "answer": 1,
+     "why": "Hyponatraemia is the signature problem of oxcarbazepine, and older people need it watched.",
+     "whyNot": [
+      "Calcium is followed with lithium.",
+      "",
+      "Liver injury is not the signature problem of oxcarbazepine.",
+      "This is followed with topiramate and zonisamide."
+     ],
+     "from": [
+      "oxcarbazepine"
+     ],
+     "mk": "ms-mk-08"
+    },
+    {
+     "id": "ms-q-14",
+     "pool": "post",
+     "topic": "Special features: Mood stabilizers",
+     "kind": "fact",
+     "stem": "Which of these carries a warning for new seizures in people without epilepsy while they are taking it?",
+     "options": [
+      {
+       "t": "Gabapentin",
+       "drug": "gabapentin"
+      },
+      {
+       "t": "Zonisamide",
+       "drug": "zonisamide"
+      },
+      {
+       "t": "Tiagabine",
+       "drug": "tiagabine"
+      },
+      {
+       "t": "Levetiracetam",
+       "drug": "levetiracetam"
+      }
+     ],
+     "answer": 2,
+     "why": "It has happened at doses as low as 4 mg a day, often with drugs that lower the seizure threshold.",
+     "whyNot": [
+      "With gabapentin, seizures are a risk of stopping abruptly.",
+      "With zonisamide, seizures are a risk if it is stopped suddenly.",
+      "",
+      "It can worsen existing seizures."
+     ],
+     "from": [
+      "tiagabine",
+      "gabapentin",
+      "zonisamide",
+      "levetiracetam"
+     ],
+     "mk": "ms-mk-09"
+    },
+    {
+     "id": "ms-q-15",
+     "pool": "post",
+     "topic": "Evidence: Mood stabilizers",
+     "kind": "fact",
+     "stem": "What do controlled trials say about verapamil for acute mania?",
+     "options": [
+      {
+       "t": "As good as lithium"
+      },
+      {
+       "t": "Better than valproate"
+      },
+      {
+       "t": "Proven for maintenance"
+      },
+      {
+       "t": "Not shown to work"
+      }
+     ],
+     "answer": 3,
+     "why": "Pooled small trials were no better than placebo.",
+     "whyNot": [
+      "Pooled trials did not even beat placebo.",
+      "No advantage has been shown; pooled trials did not beat placebo.",
+      "There are no controlled maintenance data.",
+      ""
+     ],
+     "from": [
+      "verapamil"
+     ],
+     "mk": "ms-mk-10"
+    },
+    {
+     "id": "ms-q-16",
+     "pool": "retest",
+     "topic": "Lithium toxicity: Mood stabilizers",
+     "kind": "fact",
+     "stem": "Which treatment is preferred for severe lithium toxicity?",
+     "options": [
+      {
+       "t": "Haemodialysis"
+      },
+      {
+       "t": "A specific antidote"
+      },
+      {
+       "t": "Activated charcoal alone"
+      },
+      {
+       "t": "Waiting for the next level"
+      }
+     ],
+     "answer": 0,
+     "why": "There is no antidote. Haemodialysis is preferred for severe toxicity. Call for senior help and follow your hospital protocol.",
+     "whyNot": [
+      "",
+      "There is no antidote.",
+      "Haemodialysis is the preferred option for severe toxicity.",
+      "Severe toxicity needs urgent care."
+     ],
+     "from": [
+      "lithium"
+     ],
+     "mk": "ms-mk-02"
+    },
+    {
+     "id": "ms-q-17",
+     "pool": "retest",
+     "topic": "Lithium dosing: Mood stabilizers",
+     "kind": "fact",
+     "stem": "At what level of kidney function does the US label say to avoid lithium?",
+     "options": [
+      {
+       "t": "CrCl under 90 mL/min"
+      },
+      {
+       "t": "CrCl under 30 mL/min"
+      },
+      {
+       "t": "CrCl under 70 mL/min"
+      },
+      {
+       "t": "CrCl under 50 mL/min"
+      }
+     ],
+     "answer": 1,
+     "why": "Lithium is cleared by the kidneys.",
+     "whyNot": [
+      "From 30 to 89 the label says start lower and go slowly.",
+      "",
+      "This is the halving point for topiramate.",
+      "This is the halving point for eslicarbazepine."
+     ],
+     "from": [
+      "lithium",
+      "topiramate",
+      "eslicarbazepine"
+     ],
+     "mk": "ms-mk-04"
+    },
+    {
+     "id": "ms-q-18",
+     "pool": "retest",
+     "topic": "Cognition: Mood stabilizers",
+     "kind": "fact",
+     "stem": "Which of these four is rated highest for cognitive effects?",
+     "options": [
+      {
+       "t": "Lamotrigine",
+       "drug": "lamotrigine"
+      },
+      {
+       "t": "Lithium",
+       "drug": "lithium"
+      },
+      {
+       "t": "Topiramate",
+       "drug": "topiramate"
+      },
+      {
+       "t": "Levetiracetam",
+       "drug": "levetiracetam"
+      }
+     ],
+     "answer": 2,
+     "why": "Topiramate is linked to cognitive slowing.",
+     "whyNot": [
+      "Rated low.",
+      "Rated low.",
+      "",
+      "Rated low."
+     ],
+     "from": [
+      "topiramate",
+      "lamotrigine",
+      "lithium",
+      "levetiracetam"
+     ],
+     "mk": "ms-mk-09",
+     "cmp": "cognitive"
+    },
+    {
+     "id": "ms-q-19",
+     "pool": "retest",
+     "topic": "Lamotrigine: Mood stabilizers",
+     "kind": "case",
+     "stem": "A man stopped lamotrigine several weeks ago, more than 5 half-lives. How is it restarted?",
+     "options": [
+      {
+       "t": "Resume the old full dose"
+      },
+      {
+       "t": "Resume at half the old dose"
+      },
+      {
+       "t": "Double the old dose once"
+      },
+      {
+       "t": "Titrate again from the start"
+      }
+     ],
+     "answer": 3,
+     "why": "A rash-related stop is different: do not restart unless the benefit clearly outweighs the risk.",
+     "whyNot": [
+      "Rash risk rises when the escalation is skipped.",
+      "The rule is to start the titration again.",
+      "This would be dangerous.",
+      ""
+     ],
+     "from": [
+      "lamotrigine"
+     ],
+     "mk": "ms-mk-06"
+    },
+    {
+     "id": "ms-q-20",
+     "pool": "retest",
+     "topic": "Valproate: Mood stabilizers",
+     "kind": "case",
+     "stem": "A woman on valproate has abdominal pain, nausea and vomiting. Which boxed risk must be considered?",
+     "options": [
+      {
+       "t": "Pancreatitis"
+      },
+      {
+       "t": "Agranulocytosis"
+      },
+      {
+       "t": "Skin necrolysis"
+      },
+      {
+       "t": "Kidney stones"
+      }
+     ],
+     "answer": 0,
+     "why": "Pancreatitis on valproate can be fatal and haemorrhagic.",
+     "whyNot": [
+      "",
+      "Boxed for carbamazepine, not valproate.",
+      "Boxed for carbamazepine and lamotrigine.",
+      "A topiramate and zonisamide risk, not a box."
+     ],
+     "from": [
+      "valproate"
+     ],
+     "mk": "ms-mk-05"
+    },
+    {
+     "id": "ms-q-21",
+     "pool": "retest",
+     "topic": "Gabapentinoids: Mood stabilizers",
+     "kind": "case",
+     "stem": "A man on pregabalin is also given an opioid. What is the most serious concern?",
+     "options": [
+      {
+       "t": "Hypertensive crisis"
+      },
+      {
+       "t": "Respiratory depression"
+      },
+      {
+       "t": "Lithium toxicity"
+      },
+      {
+       "t": "Low blood sodium"
+      }
+     ],
+     "answer": 1,
+     "why": "The risk also applies with other sedatives and lung disease.",
+     "whyNot": [
+      "Not a listed effect of this pair.",
+      "",
+      "Nothing says he takes lithium.",
+      "The named concern is breathing."
+     ],
+     "from": [
+      "pregabalin",
+      "gabapentin"
+     ],
+     "mk": "ms-mk-09"
+    },
+    {
+     "id": "ms-q-22",
+     "pool": "retest",
+     "topic": "Carbamazepine: Mood stabilizers",
+     "kind": "fact",
+     "stem": "Why can carbamazepine levels fall in the first weeks on an unchanged dose?",
+     "options": [
+      {
+       "t": "It is cleared only by the kidneys"
+      },
+      {
+       "t": "It stops being absorbed in the gut"
+      },
+      {
+       "t": "It induces its own metabolism"
+      },
+      {
+       "t": "It binds more tightly to protein"
+      }
+     ],
+     "answer": 2,
+     "why": "Autoinduction is complete in 3 to 5 weeks.",
+     "whyNot": [
+      "It is metabolised by CYP3A4.",
+      "This is not described.",
+      "",
+      "This is not the reason given."
+     ],
+     "from": [
+      "carbamazepine"
+     ],
+     "mk": "ms-mk-07"
+    },
+    {
+     "id": "ms-q-23",
+     "pool": "retest",
+     "topic": "Safety: Mood stabilizers",
+     "kind": "fact",
+     "stem": "What is the boxed warning on nimodipine capsules?",
+     "options": [
+      {
+       "t": "Never take them near a meal"
+      },
+      {
+       "t": "Screen for HLA-B*1502 first"
+      },
+      {
+       "t": "Check lithium levels weekly"
+      },
+      {
+       "t": "Never give the contents IV"
+      }
+     ],
+     "answer": 3,
+     "why": "Deaths have followed parenteral use. The capsules are for the mouth or gut only.",
+     "whyNot": [
+      "They are taken away from meals, but that is not the box.",
+      "That is the carbamazepine advice.",
+      "Not a nimodipine warning.",
+      ""
+     ],
+     "from": [
+      "nimodipine"
+     ],
+     "mk": "ms-mk-10"
+    }
+   ],
+   "monitoring": {
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
+    "tracks": [
+     {
+      "id": "lithium",
+      "label": "Lithium",
+      "title": "Lithium: levels and organs",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Kidney function**, **thyroid**, **calcium**, pregnancy; ECG if cardiovascular risk (NHS SPS also lists BMI, blood count and electrolytes)"
+       },
+       {
+        "when": "After starting or a dose change",
+        "what": "**Level**, 12 hours after the last dose. Label: 3 days after starting, then until stable. NHS SPS: 1 week after, then weekly until stable"
+       },
+       {
+        "when": "First year once stable",
+        "what": "NHS SPS: level every **3 months**"
+       },
+       {
+        "when": "Later",
+        "what": "NHS SPS: level, kidney function, calcium, thyroid, electrolytes and weight every **3 to 6 months**"
+       },
+       {
+        "when": "Thyroid (label)",
+        "what": "Before starting, at **3 months**, then every 6 to 12 months"
+       },
+       {
+        "when": "Interacting drug, illness or change in activity",
+        "what": "**Re-check the level**"
+       }
+      ],
+      "note": "NHS SPS asks for checks at least every 3 months in some groups, such as age 65 or over, interacting drugs, or a last level of 0.8 mmol/L or above. Avoid lithium if Brugada syndrome is present or suspected. Toxicity can occur at a normal level.",
+      "from": [
+       "lithium"
+      ]
+     },
+     {
+      "id": "valproate",
+      "label": "Valproate",
+      "title": "Valproate: liver, blood and pancreas",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Liver tests**, blood count with **platelets**, coagulation tests, pregnancy status and contraception"
+       },
+       {
+        "when": "First 6 months",
+        "what": "**Liver tests frequently**"
+       },
+       {
+        "when": "Periodically",
+        "what": "Blood count, coagulation and liver tests"
+       },
+       {
+        "when": "Lethargy, vomiting or mental change",
+        "what": "**Ammonia**"
+       },
+       {
+        "when": "Abdominal pain, nausea or vomiting",
+        "what": "Think of **pancreatitis**"
+       },
+       {
+        "when": "Levels, as needed",
+        "what": "Mania trough 50 to 125 mcg/mL (delayed release). The risk of low platelets rises significantly at troughs of 110 mcg/mL or more in women, 135 or more in men"
+       }
+      ],
+      "from": [
+       "valproate"
+      ]
+     },
+     {
+      "id": "cbz",
+      "label": "Carbamazepine and relatives",
+      "title": "Carbamazepine, oxcarbazepine and eslicarbazepine",
+      "steps": [
+       {
+        "when": "Before carbamazepine",
+        "what": "**HLA-B*1502** in at-risk ancestry; blood count with platelets; liver tests, urinalysis, BUN, **sodium**, cholesterol, thyroid, eye examination"
+       },
+       {
+        "when": "During carbamazepine",
+        "what": "Blood count and the same tests periodically; watch for rash, fever, bruising, sore throat"
+       },
+       {
+        "when": "Oxcarbazepine",
+        "what": "**Serum sodium** in maintenance, especially in older adults, with symptoms or other sodium-lowering drugs. Consider HLA-B*1502 testing in at-risk ancestry"
+       },
+       {
+        "when": "Eslicarbazepine",
+        "what": "**Sodium** with symptoms or more seizures; kidney function (sets the dose); liver tests if symptoms"
+       },
+       {
+        "when": "Any of the three",
+        "what": "Review **contraception**"
+       }
+      ],
+      "note": "The Tegretol label gives a usual carbamazepine range of 4 to 12 mcg/mL. The dose predicts the level poorly.",
+      "from": [
+       "carbamazepine",
+       "oxcarbazepine",
+       "eslicarbazepine"
+      ]
+     },
+     {
+      "id": "lamotrigine",
+      "label": "Lamotrigine",
+      "title": "Lamotrigine: rash watch",
+      "steps": [
+       {
+        "when": "Every titration step",
+        "what": "**Check for rash**. Report rash, fever or mouth sores at once"
+       },
+       {
+        "when": "First sign of rash",
+        "what": "**Stop**, unless clearly not drug-related"
+       },
+       {
+        "when": "Oestrogen contraceptive started or stopped, or pregnancy",
+        "what": "**Reassess the dose**"
+       },
+       {
+        "when": "During treatment",
+        "what": "Mood and suicidal thoughts; heart rhythm in heart disease; fever with rash and organ signs (haemophagocytic lymphohistiocytosis)"
+       }
+      ],
+      "note": "No routine laboratory tests or levels are required.",
+      "from": [
+       "lamotrigine"
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy potential",
+      "title": "Pregnancy and contraception",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Pregnancy status and contraception**, above all with valproate"
+       },
+       {
+        "when": "Carbamazepine, oxcarbazepine, eslicarbazepine, phenytoin, topiramate",
+        "what": "Hormonal contraception may be **weakened** (topiramate: more likely above 200 mg a day)"
+       },
+       {
+        "when": "Lamotrigine and oxcarbazepine in pregnancy",
+        "what": "Levels may **fall**; monitor, also after birth"
+       },
+       {
+        "when": "Levetiracetam in pregnancy",
+        "what": "Levels can fall, especially in the third trimester"
+       },
+       {
+        "when": "Lithium in pregnancy",
+        "what": "Monitor levels. Consider **fetal echocardiography** at 16 to 20 weeks after first-trimester exposure. Decrease or stop 2 to 3 days before delivery. Breastfeeding is not recommended"
+       }
+      ],
+      "note": "These are study points. Pregnancy decisions need the full entry and specialist advice.",
+      "from": [
+       "valproate",
+       "carbamazepine",
+       "oxcarbazepine",
+       "eslicarbazepine",
+       "phenytoin",
+       "topiramate",
+       "lamotrigine",
+       "levetiracetam",
+       "lithium"
+      ]
+     },
+     {
+      "id": "others",
+      "label": "Other drugs",
+      "title": "Other anticonvulsants and verapamil",
+      "steps": [
+       {
+        "when": "Topiramate and zonisamide",
+        "what": "**Serum bicarbonate** at baseline and periodically; sudden blurred vision or eye pain is urgent"
+       },
+       {
+        "when": "Cannabidiol",
+        "what": "**ALT, AST, bilirubin** before starting, at 1, 3 and 6 months, then periodically"
+       },
+       {
+        "when": "Gabapentin and pregabalin",
+        "what": "Kidney function for dosing; **sedation and breathing**; signs of misuse"
+       },
+       {
+        "when": "Levetiracetam",
+        "what": "**Irritability, aggression, psychosis** and suicidal thoughts; ask family"
+       },
+       {
+        "when": "Phenytoin",
+        "what": "**Levels** (total 10 to 20 mcg/mL); unbound level if albumin is low. Toxicity guide: nystagmus near 20, ataxia near 30, slurred speech and lethargy above 40 mcg/mL"
+       },
+       {
+        "when": "Verapamil",
+        "what": "Blood pressure, heart rate and **ECG (PR interval)**; signs of heart failure"
+       }
+      ],
+      "from": [
+       "topiramate",
+       "zonisamide",
+       "cannabidiol",
+       "gabapentin",
+       "pregabalin",
+       "levetiracetam",
+       "phenytoin",
+       "verapamil"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "ms-mon-1",
+      "pool": "part",
+      "topic": "Monitoring: Mood stabilizers",
+      "kind": "fact",
+      "stem": "How often does the lithium label ask for thyroid tests after the 3-month check?",
+      "options": [
+       {
+        "t": "Every 2 weeks"
+       },
+       {
+        "t": "Every 6 to 12 months"
+       },
+       {
+        "t": "Every 5 years"
+       },
+       {
+        "t": "Only with symptoms"
+       }
+      ],
+      "answer": 1,
+      "why": "Thyroid tests are done before starting, at 3 months, then every 6 to 12 months.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "lithium"
+      ]
+     },
+     {
+      "id": "ms-mon-2",
+      "pool": "part",
+      "topic": "Monitoring: Mood stabilizers",
+      "kind": "fact",
+      "stem": "In which period are frequent liver tests most important on valproate?",
+      "options": [
+       {
+        "t": "The second year"
+       },
+       {
+        "t": "After 5 years"
+       },
+       {
+        "t": "The first 6 months"
+       },
+       {
+        "t": "Only after stopping"
+       }
+      ],
+      "answer": 2,
+      "why": "Liver failure is mostly in the first 6 months.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "valproate"
+      ]
+     },
+     {
+      "id": "ms-mon-3",
+      "pool": "part",
+      "topic": "Monitoring: Mood stabilizers",
+      "kind": "case",
+      "stem": "A woman on valproate becomes lethargic and starts vomiting. Which test should be checked?",
+      "options": [
+       {
+        "t": "Serum calcium"
+       },
+       {
+        "t": "HLA-B*1502"
+       },
+       {
+        "t": "Bicarbonate"
+       },
+       {
+        "t": "Ammonia"
+       }
+      ],
+      "answer": 3,
+      "why": "Hyperammonaemia can occur. Liver and pancreas problems also need thought.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "valproate"
+      ]
+     },
+     {
+      "id": "ms-mon-4",
+      "pool": "part",
+      "topic": "Monitoring: Mood stabilizers",
+      "kind": "fact",
+      "stem": "Which blood test is done before starting carbamazepine because of its boxed warning?",
+      "options": [
+       {
+        "t": "A complete blood count"
+       },
+       {
+        "t": "A serum calcium level"
+       },
+       {
+        "t": "A serum prolactin level"
+       },
+       {
+        "t": "A fasting insulin level"
+       }
+      ],
+      "answer": 0,
+      "why": "Carbamazepine is boxed for aplastic anaemia and agranulocytosis.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "carbamazepine"
+      ]
+     },
+     {
+      "id": "ms-mon-5",
+      "pool": "part",
+      "topic": "Monitoring: Mood stabilizers",
+      "kind": "fact",
+      "stem": "What routine laboratory tests does lamotrigine require?",
+      "options": [
+       {
+        "t": "Weekly blood counts"
+       },
+       {
+        "t": "None"
+       },
+       {
+        "t": "Monthly drug levels"
+       },
+       {
+        "t": "Yearly thyroid tests"
+       }
+      ],
+      "answer": 1,
+      "why": "Watch the skin instead, at every titration step.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "lamotrigine"
+      ]
+     },
+     {
+      "id": "ms-mon-6",
+      "pool": "part",
+      "topic": "Monitoring: Mood stabilizers",
+      "kind": "fact",
+      "stem": "Which test is followed with both topiramate and zonisamide?",
+      "options": [
+       {
+        "t": "Serum lithium"
+       },
+       {
+        "t": "Serum prolactin"
+       },
+       {
+        "t": "Serum bicarbonate"
+       },
+       {
+        "t": "Serum ferritin"
+       }
+      ],
+      "answer": 2,
+      "why": "Both inhibit carbonic anhydrase and can cause metabolic acidosis.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "topiramate",
+       "zonisamide"
+      ]
+     }
+    ]
+   },
+   "interactions": {
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
+    "lead": "The pairs worth knowing by heart. Every drug page has the full list.",
+    "pairs": [
+     {
+      "a": "Lithium",
+      "b": "NSAIDs, diuretics, ACE inhibitors, ARBs or metronidazole",
+      "text": "Lithium levels **rise**, which can cause toxicity. Re-check the level.",
+      "dir": "up",
+      "from": [
+       "lithium"
+      ]
+     },
+     {
+      "a": "Lithium",
+      "b": "acetazolamide, xanthines, urea or sodium bicarbonate",
+      "text": "Lithium levels **fall**. SGLT2 inhibitors may lower them too.",
+      "dir": "down",
+      "from": [
+       "lithium"
+      ]
+     },
+     {
+      "a": "Lithium",
+      "b": "antipsychotics or serotonergic drugs",
+      "text": "**Neurotoxicity** and neuroleptic malignant syndrome with antipsychotics; **serotonin syndrome** with serotonergic drugs.",
+      "dir": "risk",
+      "from": [
+       "lithium"
+      ]
+     },
+     {
+      "a": "Lithium",
+      "b": "verapamil or carbamazepine",
+      "text": "**Neurotoxicity**. With verapamil the level may rise, fall or stay the same, so a level alone does not reassure.",
+      "dir": "risk",
+      "from": [
+       "lithium",
+       "verapamil",
+       "carbamazepine"
+      ]
+     },
+     {
+      "a": "Lamotrigine",
+      "b": "valproate",
+      "text": "Lamotrigine rises slightly more than **2-fold**, and rash risk rises. Use the valproate column of the titration table.",
+      "dir": "up",
+      "from": [
+       "lamotrigine",
+       "valproate"
+      ]
+     },
+     {
+      "a": "Lamotrigine",
+      "b": "oestrogen-containing contraceptives",
+      "text": "Lamotrigine falls by about **50%**. It may roughly double in the pill-free week.",
+      "dir": "down",
+      "from": [
+       "lamotrigine"
+      ]
+     },
+     {
+      "a": "Lamotrigine",
+      "b": "carbamazepine, phenytoin, phenobarbital or primidone",
+      "text": "Lamotrigine falls by about **40%**. The titration table has its own inducer column.",
+      "dir": "down",
+      "from": [
+       "lamotrigine"
+      ]
+     },
+     {
+      "a": "Carbamazepine, oxcarbazepine or eslicarbazepine",
+      "b": "hormonal contraceptives",
+      "text": "All three **weaken** hormonal contraceptives, carbamazepine included, so do not rely on them alone. The oxcarbazepine and eslicarbazepine labels advise non-hormonal contraception.",
+      "dir": "down",
+      "from": [
+       "carbamazepine",
+       "oxcarbazepine",
+       "eslicarbazepine"
+      ]
+     },
+     {
+      "a": "Carbamazepine",
+      "b": "aripiprazole or clozapine",
+      "text": "Carbamazepine lowers them. **Double the aripiprazole dose** when carbamazepine is added (label advice). Clozapine levels may fall.",
+      "dir": "down",
+      "from": [
+       "carbamazepine"
+      ]
+     },
+     {
+      "a": "Carbamazepine",
+      "b": "macrolides, azoles, verapamil, diltiazem or grapefruit juice",
+      "text": "CYP3A4 inhibitors **raise** carbamazepine.",
+      "dir": "up",
+      "from": [
+       "carbamazepine",
+       "verapamil"
+      ]
+     },
+     {
+      "a": "Carbamazepine",
+      "b": "an MAOI",
+      "text": "**Contraindicated**, also within 14 days of an MAOI.",
+      "dir": "no",
+      "from": [
+       "carbamazepine"
+      ]
+     },
+     {
+      "a": "Valproate",
+      "b": "carbapenem antibiotics",
+      "text": "Valproate falls to **subtherapeutic** levels.",
+      "dir": "down",
+      "from": [
+       "valproate"
+      ]
+     },
+     {
+      "a": "Valproate",
+      "b": "topiramate",
+      "text": "**Hyperammonaemia** and encephalopathy.",
+      "dir": "risk",
+      "from": [
+       "valproate",
+       "topiramate"
+      ]
+     },
+     {
+      "a": "Gabapentin or pregabalin",
+      "b": "opioids and other sedatives",
+      "text": "**Respiratory depression**, which can be fatal.",
+      "dir": "risk",
+      "from": [
+       "gabapentin",
+       "pregabalin"
+      ]
+     },
+     {
+      "a": "Verapamil",
+      "b": "beta-blockers",
+      "text": "Added **slow pulse, heart block** and weaker contraction.",
+      "dir": "risk",
+      "from": [
+       "verapamil"
+      ]
+     },
+     {
+      "a": "Cannabidiol",
+      "b": "valproate or clobazam",
+      "text": "More **liver enzyme rises** with valproate. The active metabolite of clobazam rises about **3-fold**.",
+      "dir": "risk",
+      "from": [
+       "cannabidiol"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "ms-int-1",
+      "pool": "part",
+      "topic": "Interactions: Mood stabilizers",
+      "kind": "case",
+      "stem": "A man on lithium is started on a diuretic. What happens to the lithium level?",
+      "options": [
+       {
+        "t": "It falls"
+       },
+       {
+        "t": "It rises"
+       },
+       {
+        "t": "It does not change"
+       },
+       {
+        "t": "It becomes unmeasurable"
+       }
+      ],
+      "answer": 1,
+      "why": "Diuretics are listed as raising lithium levels.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "lithium"
+      ]
+     },
+     {
+      "id": "ms-int-2",
+      "pool": "part",
+      "topic": "Interactions: Mood stabilizers",
+      "kind": "fact",
+      "stem": "What does a carbapenem antibiotic do to valproate levels?",
+      "options": [
+       {
+        "t": "Raises them sharply"
+       },
+       {
+        "t": "Leaves them unchanged"
+       },
+       {
+        "t": "Drops them sharply"
+       },
+       {
+        "t": "Doubles the free level"
+       }
+      ],
+      "answer": 2,
+      "why": "Levels can fall below the therapeutic range.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "valproate"
+      ]
+     },
+     {
+      "id": "ms-int-3",
+      "pool": "part",
+      "topic": "Interactions: Mood stabilizers",
+      "kind": "case",
+      "stem": "A woman on lamotrigine stops her oestrogen-containing pill. What can happen to the lamotrigine level?",
+      "options": [
+       {
+        "t": "It falls"
+       },
+       {
+        "t": "It stays the same"
+       },
+       {
+        "t": "It drops to zero"
+       },
+       {
+        "t": "It rises"
+       }
+      ],
+      "answer": 3,
+      "why": "The pill lowers lamotrigine by about half, so stopping it lets the level rise. The maintenance dose may need to fall.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "lamotrigine"
+      ]
+     },
+     {
+      "id": "ms-int-4",
+      "pool": "part",
+      "topic": "Interactions: Mood stabilizers",
+      "kind": "fact",
+      "stem": "Carbamazepine is added to an antipsychotic. For which one does the label advice say to double the dose?",
+      "options": [
+       {
+        "t": "Aripiprazole"
+       },
+       {
+        "t": "Haloperidol"
+       },
+       {
+        "t": "Clozapine"
+       },
+       {
+        "t": "Quetiapine"
+       }
+      ],
+      "answer": 0,
+      "why": "Carbamazepine is a strong inducer. No clozapine figure is given.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "carbamazepine"
+      ]
+     },
+     {
+      "id": "ms-int-5",
+      "pool": "part",
+      "topic": "Interactions: Mood stabilizers",
+      "kind": "fact",
+      "stem": "Which pair adds a risk of high ammonia?",
+      "options": [
+       {
+        "t": "Lithium and ibuprofen"
+       },
+       {
+        "t": "Valproate and topiramate"
+       },
+       {
+        "t": "Lamotrigine and the pill"
+       },
+       {
+        "t": "Gabapentin and antacids"
+       }
+      ],
+      "answer": 1,
+      "why": "The pair can cause hyperammonaemia and encephalopathy.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "valproate",
+       "topiramate"
+      ]
+     },
+     {
+      "id": "ms-int-6",
+      "pool": "part",
+      "topic": "Interactions: Mood stabilizers",
+      "kind": "case",
+      "stem": "A man on carbamazepine is given clarithromycin, a macrolide. What is the risk?",
+      "options": [
+       {
+        "t": "Loss of seizure control"
+       },
+       {
+        "t": "Lithium-like tremor only"
+       },
+       {
+        "t": "Carbamazepine toxicity"
+       },
+       {
+        "t": "No interaction at all"
+       }
+      ],
+      "answer": 2,
+      "why": "Macrolides inhibit CYP3A4 and raise carbamazepine.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "carbamazepine"
+      ]
+     }
+    ]
+   },
+   "special": {
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
+    "cols": [
+     {
+      "id": "kidney",
+      "label": "Kidney",
+      "cats": [
+       {
+        "label": "Avoid when function is low",
+        "drugs": {
+         "lithium": "Avoid if CrCl is under 30. From 30 to 89, start lower",
+         "zonisamide": "Avoid if eGFR is below 50"
+        }
+       },
+       {
+        "label": "Dose by kidney function",
+        "drugs": {
+         "oxcarbazepine": "CrCl under 30: half the starting dose",
+         "eslicarbazepine": "CrCl under 50: halve all doses",
+         "gabapentin": "Dose by CrCl",
+         "pregabalin": "Dose by CrCl",
+         "levetiracetam": "Dose by CrCl",
+         "topiramate": "Halve if CrCl is under 70"
+        }
+       },
+       {
+        "label": "Caution, no dose figure",
+        "drugs": {
+         "lamotrigine": "Caution in severe impairment; lower maintenance doses may work",
+         "phenytoin": "Monitor unbound levels",
+         "verapamil": "Use with caution and monitor",
+         "isradipine": "Exposure higher in mild to moderate impairment"
+        }
+       },
+       {
+        "label": "No dose change",
+        "drugs": {
+         "tiagabine": "Similar levels, even on haemodialysis",
+         "amlodipine": "Usual dose"
+        }
+       },
+       {
+        "label": "No dosing guidance",
+        "drugs": {
+         "valproate": "No dose figures stated",
+         "carbamazepine": "Monitor urinalysis and BUN",
+         "cannabidiol": "No adjustment established",
+         "nimodipine": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "cats": [
+       {
+        "label": "Contraindicated",
+        "drugs": {
+         "valproate": "Hepatic disease or significant dysfunction"
+        }
+       },
+       {
+        "label": "Lower dose given or suggested",
+        "drugs": {
+         "lamotrigine": "Moderate to severe: about 25% lower; about 50% with severe ascites",
+         "cannabidiol": "Moderate and severe",
+         "nimodipine": "Cirrhosis: halve the dose",
+         "verapamil": "Severe: about 30% of the usual dose",
+         "amlodipine": "Start 2.5 mg",
+         "carbamazepine": "Equetro: consider lower. Stop if dysfunction develops",
+         "tiagabine": "Moderate: lower doses or longer intervals may be needed"
+        }
+       },
+       {
+        "label": "Not recommended if severe",
+        "drugs": {
+         "eslicarbazepine": "No change if mild or moderate"
+        }
+       },
+       {
+        "label": "Caution, no dose figure",
+        "drugs": {
+         "phenytoin": "Toxicity may appear early; monitor unbound levels. Never restart after phenytoin liver injury",
+         "topiramate": "Clearance falls in moderate to severe impairment",
+         "zonisamide": "Not studied",
+         "isradipine": "Exposure about 52% higher; start 2.5 mg twice daily, the usual start"
+        }
+       },
+       {
+        "label": "No change needed or expected",
+        "drugs": {
+         "lithium": "Not metabolised",
+         "gabapentin": "Not metabolised",
+         "levetiracetam": "Does not depend on liver CYP",
+         "oxcarbazepine": "Mild to moderate. XR not recommended if severe"
+        }
+       },
+       {
+        "label": "No dosing guidance",
+        "drugs": {
+         "pregabalin": "Excreted unchanged"
+        }
+       }
+      ]
+     },
+     {
+      "id": "older",
+      "label": "Older adults",
+      "shared": "The rows show what each entry says about older adults.",
+      "cats": [
+       {
+        "label": "Start lower or go carefully",
+        "drugs": {
+         "lithium": "Low end of the range",
+         "valproate": "Lower start; watch somnolence",
+         "lamotrigine": "Low end of the range",
+         "oxcarbazepine": "Consider 300 or 450 mg a day; monitor sodium",
+         "zonisamide": "Low end of the range",
+         "cannabidiol": "Low end of the range",
+         "phenytoin": "Lower or less frequent doses may be needed",
+         "amlodipine": "Start 2.5 mg",
+         "nimodipine": "Levels about 2-fold higher",
+         "verapamil": "Start low"
+        }
+       },
+       {
+        "label": "Dose by kidney function",
+        "drugs": {
+         "eslicarbazepine": "",
+         "gabapentin": "More caution",
+         "pregabalin": "More dizziness and balance problems in fibromyalgia trials",
+         "levetiracetam": ""
+        }
+       },
+       {
+        "label": "No lower start given",
+        "drugs": {
+         "isradipine": "Exposure about 40% higher; 2.5 mg twice daily"
+        }
+       },
+       {
+        "label": "No dosing guidance",
+        "drugs": {
+         "carbamazepine": "Greater risk of hyponatraemia, confusion and agitation",
+         "topiramate": "Few studied; clearance lower",
+         "tiagabine": "Very few studied"
+        }
+       }
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "shared": "A labelled use in children for seizures is not approval for a psychiatric use.",
+      "cats": [
+       {
+        "label": "Labelled for bipolar disorder",
+        "drugs": {
+         "lithium": "Age 7 and over; not established under 7"
+        }
+       },
+       {
+        "label": "Labelled for another use only",
+        "drugs": {
+         "valproate": "Epilepsy. Higher liver risk under 2",
+         "carbamazepine": "Epilepsy. Bipolar use not established",
+         "lamotrigine": "Epilepsy from 2. Rash more common",
+         "oxcarbazepine": "Seizures: monotherapy from 4, adjunct from 2",
+         "eslicarbazepine": "Seizures from 4",
+         "gabapentin": "Seizures from 3",
+         "pregabalin": "Seizures from 1 month",
+         "levetiracetam": "Seizures from 1 month. More behaviour effects",
+         "topiramate": "Seizures from 2; migraine from 12",
+         "tiagabine": "Seizures from 12",
+         "zonisamide": "Oral suspension from 16; not established under 16",
+         "cannabidiol": "Named epilepsy syndromes from 1",
+         "phenytoin": "Weight-based seizure dosing",
+         "amlodipine": "Hypertension from 6"
+        }
+       },
+       {
+        "label": "Not established",
+        "drugs": {
+         "isradipine": "",
+         "nimodipine": "",
+         "verapamil": "Oral use. IV has caused severe effects in infants"
+        }
+       }
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "shared": "Read the full entry before drawing any conclusion. The rows group what each one says.",
+      "cats": [
+       {
+        "label": "Fetal harm reported in people",
+        "drugs": {
+         "valproate": "Neural tube defects and lower IQ; boxed",
+         "carbamazepine": "Spina bifida and other malformations",
+         "phenytoin": "Clefts, heart defects, hydantoin syndrome",
+         "topiramate": "Oral clefts and small babies",
+         "lithium": "Cardiac risk probably small; fetal echocardiography to consider"
+        }
+       },
+       {
+        "label": "Only if benefit outweighs risk, or clearly needed",
+        "drugs": {
+         "isradipine": "No adequate human studies",
+         "tiagabine": "Harm in animals",
+         "verapamil": "Crosses the placenta",
+         "pregabalin": "UK: avoid unless clearly needed. Possible small rise in defects"
+        }
+       },
+       {
+        "label": "Human registry or cohort data",
+        "drugs": {
+         "lamotrigine": "Major malformations 2.2% in one registry. Levels may fall",
+         "oxcarbazepine": "No increase in major malformations",
+         "levetiracetam": "No link with major defects. Levels can fall",
+         "gabapentin": "No clear rise in major malformations"
+        }
+       },
+       {
+        "label": "No or too few human data",
+        "drugs": {
+         "eslicarbazepine": "Harm in animals",
+         "zonisamide": "Harm in animals; contraception advised",
+         "cannabidiol": "Harm in animals",
+         "amlodipine": "Limited data",
+         "nimodipine": "Harm in animals"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "cases": {
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
+    "note": "A study question about drug profiles. It is not a treatment recommendation.",
+    "questions": [
+     {
+      "id": "ms-case-01",
+      "pool": "part",
+      "topic": "Profiles: Mood stabilizers",
+      "kind": "case",
+      "stem": "A 29-year-old man is worried about gaining weight. Looking only at weight gain, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Lithium",
+        "drug": "lithium"
+       },
+       {
+        "t": "Pregabalin",
+        "drug": "pregabalin"
+       },
+       {
+        "t": "Valproate (divalproex)",
+        "drug": "valproate"
+       },
+       {
+        "t": "Lamotrigine",
+        "drug": "lamotrigine"
+       }
+      ],
+      "answer": 3,
+      "why": "**Lamotrigine** is rated none or minimal for weight gain. Its labelled bipolar use is maintenance, not acute episodes.",
+      "whyNot": [
+       "Rated moderate.",
+       "Rated moderate.",
+       "Rated moderate.",
+       ""
+      ],
+      "cmp": "weight",
+      "from": [
+       "lithium",
+       "pregabalin",
+       "valproate",
+       "lamotrigine"
+      ]
+     },
+     {
+      "id": "ms-case-02",
+      "pool": "part",
+      "topic": "Profiles: Mood stabilizers",
+      "kind": "case",
+      "stem": "A 35-year-old man once had a severe drug rash. Looking only at serious rash, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Carbamazepine",
+        "drug": "carbamazepine"
+       },
+       {
+        "t": "Lamotrigine",
+        "drug": "lamotrigine"
+       },
+       {
+        "t": "Valproate (divalproex)",
+        "drug": "valproate"
+       },
+       {
+        "t": "Phenytoin",
+        "drug": "phenytoin"
+       }
+      ],
+      "answer": 2,
+      "why": "**Valproate (divalproex)** is rated low for serious rash. It has its own boxed warnings, and serious skin reactions are still listed.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "",
+       "Rated high."
+      ],
+      "cmp": "rash",
+      "from": [
+       "carbamazepine",
+       "lamotrigine",
+       "valproate",
+       "phenytoin"
+      ]
+     },
+     {
+      "id": "ms-case-03",
+      "pool": "part",
+      "topic": "Profiles: Mood stabilizers",
+      "kind": "case",
+      "stem": "A 58-year-old man already has reduced kidney function. Looking only at renal or electrolyte effects, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Valproate (divalproex)",
+        "drug": "valproate"
+       },
+       {
+        "t": "Lithium",
+        "drug": "lithium"
+       },
+       {
+        "t": "Lamotrigine",
+        "drug": "lamotrigine"
+       },
+       {
+        "t": "Gabapentin",
+        "drug": "gabapentin"
+       }
+      ],
+      "answer": 1,
+      "why": "**Lithium** is rated high for renal or electrolyte effects.",
+      "whyNot": [
+       "Rated none or minimal.",
+       "",
+       "Rated none or minimal.",
+       "Rated none or minimal."
+      ],
+      "cmp": "renal",
+      "from": [
+       "valproate",
+       "lithium",
+       "lamotrigine",
+       "gabapentin"
+      ]
+     },
+     {
+      "id": "ms-case-04",
+      "pool": "part",
+      "topic": "Profiles: Mood stabilizers",
+      "kind": "case",
+      "stem": "A team is reviewing four drugs for a woman with abnormal liver tests. Looking only at liver toxicity, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Valproate (divalproex)",
+        "drug": "valproate"
+       },
+       {
+        "t": "Lithium",
+        "drug": "lithium"
+       },
+       {
+        "t": "Gabapentin",
+        "drug": "gabapentin"
+       },
+       {
+        "t": "Lamotrigine",
+        "drug": "lamotrigine"
+       }
+      ],
+      "answer": 0,
+      "why": "**Valproate (divalproex)** is rated high for liver toxicity.",
+      "whyNot": [
+       "",
+       "Rated none or minimal.",
+       "Rated none or minimal.",
+       "Rated low."
+      ],
+      "cmp": "liver",
+      "from": [
+       "valproate",
+       "lithium",
+       "gabapentin",
+       "lamotrigine"
+      ]
+     },
+     {
+      "id": "ms-case-05",
+      "pool": "part",
+      "topic": "Profiles: Mood stabilizers",
+      "kind": "case",
+      "stem": "A 66-year-old man takes many other medicines. Looking only at drug interactions, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Lithium",
+        "drug": "lithium"
+       },
+       {
+        "t": "Carbamazepine",
+        "drug": "carbamazepine"
+       },
+       {
+        "t": "Valproate (divalproex)",
+        "drug": "valproate"
+       },
+       {
+        "t": "Levetiracetam",
+        "drug": "levetiracetam"
+       }
+      ],
+      "answer": 3,
+      "why": "**Levetiracetam** is rated none or minimal for drug interactions. Its mood evidence is very limited, and behaviour reactions need watching.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "Rated high.",
+       ""
+      ],
+      "cmp": "interact",
+      "from": [
+       "lithium",
+       "carbamazepine",
+       "valproate",
+       "levetiracetam"
+      ]
+     },
+     {
+      "id": "ms-case-06",
+      "pool": "part",
+      "topic": "Profiles: Mood stabilizers",
+      "kind": "case",
+      "stem": "A team is comparing pregnancy risk for a 27-year-old woman. Looking only at teratogenicity, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Valproate (divalproex)",
+        "drug": "valproate"
+       },
+       {
+        "t": "Carbamazepine",
+        "drug": "carbamazepine"
+       },
+       {
+        "t": "Lamotrigine",
+        "drug": "lamotrigine"
+       },
+       {
+        "t": "Topiramate",
+        "drug": "topiramate"
+       }
+      ],
+      "answer": 2,
+      "why": "**Lamotrigine** is rated low for teratogenicity. Low is not the same as none.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "",
+       "Rated high."
+      ],
+      "cmp": "teratogen",
+      "from": [
+       "valproate",
+       "carbamazepine",
+       "lamotrigine",
+       "topiramate"
+      ]
+     },
+     {
+      "id": "ms-case-07",
+      "pool": "part",
+      "topic": "Profiles: Mood stabilizers",
+      "kind": "case",
+      "stem": "A 44-year-old woman has had a low white cell count before. Looking only at blood dyscrasias, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Lithium",
+        "drug": "lithium"
+       },
+       {
+        "t": "Carbamazepine",
+        "drug": "carbamazepine"
+       },
+       {
+        "t": "Lamotrigine",
+        "drug": "lamotrigine"
+       },
+       {
+        "t": "Topiramate",
+        "drug": "topiramate"
+       }
+      ],
+      "answer": 1,
+      "why": "**Carbamazepine** is rated high for blood dyscrasias.",
+      "whyNot": [
+       "Rated none or minimal.",
+       "",
+       "Rated low.",
+       "Rated none or minimal."
+      ],
+      "cmp": "blood",
+      "from": [
+       "lithium",
+       "carbamazepine",
+       "lamotrigine",
+       "topiramate"
+      ]
+     },
+     {
+      "id": "ms-case-08",
+      "pool": "part",
+      "topic": "Profiles: Mood stabilizers",
+      "kind": "case",
+      "stem": "A team is comparing how sleepy four drugs tend to make people. Looking only at sedation, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Cannabidiol",
+        "drug": "cannabidiol"
+       },
+       {
+        "t": "Lithium",
+        "drug": "lithium"
+       },
+       {
+        "t": "Lamotrigine",
+        "drug": "lamotrigine"
+       },
+       {
+        "t": "Verapamil",
+        "drug": "verapamil"
+       }
+      ],
+      "answer": 0,
+      "why": "**Cannabidiol** is rated high for sedation. Sedation is much more marked when it is combined with clobazam.",
+      "whyNot": [
+       "",
+       "Rated low.",
+       "Rated low.",
+       "Rated low."
+      ],
+      "cmp": "sedation",
+      "from": [
+       "cannabidiol",
+       "lithium",
+       "lamotrigine",
+       "verapamil"
+      ]
+     }
+    ]
+   },
+   "mnemonics": {
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
+    "items": [
+     {
+      "id": "ms-mn-1",
+      "kind": "app",
+      "title": "Common drugs that raise lithium",
+      "phrase": "NADA",
+      "letters": [
+       [
+        "N",
+        "NSAIDs"
+       ],
+       [
+        "A",
+        "ACE inhibitors"
+       ],
+       [
+        "D",
+        "Diuretics"
+       ],
+       [
+        "A",
+        "ARBs"
+       ]
+      ],
+      "note": "Nitroimidazoles such as metronidazole raise it too.",
+      "from": [
+       "lithium"
+      ]
+     },
+     {
+      "id": "ms-mn-2",
+      "kind": "app",
+      "title": "Lithium: three organ checks besides the level",
+      "phrase": "Keep Testing Carefully",
+      "letters": [
+       [
+        "K",
+        "Kidney function"
+       ],
+       [
+        "T",
+        "Thyroid"
+       ],
+       [
+        "C",
+        "Calcium"
+       ]
+      ],
+      "from": [
+       "lithium"
+      ]
+     },
+     {
+      "id": "ms-mn-3",
+      "kind": "app",
+      "title": "The three valproate boxes",
+      "phrase": "Look For Pancreas",
+      "letters": [
+       [
+        "L",
+        "Liver failure"
+       ],
+       [
+        "F",
+        "Fetal harm"
+       ],
+       [
+        "P",
+        "Pancreatitis"
+       ]
+      ],
+      "from": [
+       "valproate"
+      ]
+     },
+     {
+      "id": "ms-mn-4",
+      "kind": "app",
+      "title": "Carbamazepine family: watch the sodium",
+      "phrase": "Check Our Electrolytes",
+      "letters": [
+       [
+        "C",
+        "Carbamazepine"
+       ],
+       [
+        "O",
+        "Oxcarbazepine"
+       ],
+       [
+        "E",
+        "Eslicarbazepine"
+       ]
+      ],
+      "from": [
+       "carbamazepine",
+       "oxcarbazepine",
+       "eslicarbazepine"
+      ]
+     },
+     {
+      "id": "ms-mn-5",
+      "kind": "app",
+      "title": "What raises the lamotrigine rash risk",
+      "phrase": "Very Fast Start",
+      "letters": [
+       [
+        "V",
+        "Valproate taken with it"
+       ],
+       [
+        "F",
+        "Fast titration, beyond the recommended steps"
+       ],
+       [
+        "S",
+        "Starting dose higher than recommended"
+       ]
+      ],
+      "note": "A serious rash can still occur without any of these.",
+      "from": [
+       "lamotrigine"
+      ]
+     },
+     {
+      "id": "ms-mn-6",
+      "kind": "app",
+      "title": "The three rated high for serious rash",
+      "phrase": "Check Little Pimples",
+      "letters": [
+       [
+        "C",
+        "Carbamazepine"
+       ],
+       [
+        "L",
+        "Lamotrigine"
+       ],
+       [
+        "P",
+        "Phenytoin"
+       ]
+      ],
+      "from": [
+       "carbamazepine",
+       "lamotrigine",
+       "phenytoin"
+      ]
+     }
+    ]
+   }
   }
  },
  "effects": {
