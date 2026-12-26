@@ -24,6 +24,14 @@ if (release) {
     fs.writeFileSync(path.join(out, 'data', 'learn.js'), 'window.PD_LEARN = ' + JSON.stringify(L) + ';\n');
     console.log('Learn lessons shipped: ' + Object.keys(L.classes || {}).concat(Object.keys(L.effects || {})).join(', ') || 'none');
   }
+  // Library: parts still in draft are left out; the menu, search and pages follow what is there
+  var bp = path.join(root, 'data', 'library.js');
+  if (fs.existsSync(bp)) {
+    require(bp); var B = window.PD_LIB || {}, S = B.status || {};
+    Object.keys(S).forEach(function (k) { if (S[k] !== 'reviewed') { delete B[k]; if (k === 'targets') delete B.effects; } });
+    fs.writeFileSync(path.join(out, 'data', 'library.js'), 'window.PD_LIB = ' + JSON.stringify(B) + ';\n');
+    console.log('Library parts shipped: ' + (Object.keys(S).filter(function (k) { return S[k] === 'reviewed'; }).join(', ') || 'cheat sheets only'));
+  }
   cp.execFileSync(process.execPath, [path.join(root, 'tools', 'check_release.js'), path.join(out, 'data', 'drugs.js')], { stdio: 'inherit' });
   console.log('Release www/ built with ' + keep.length + ' reviewed drugs.');
 } else console.log('Development www/ built (all drugs, including unreviewed).');

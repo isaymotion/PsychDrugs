@@ -118,6 +118,7 @@
     { label: 'Drug deck', href: '#/drugs/deck', icon: 'star', group: 'Screens', meta: function () { var n = window.PDView ? PDView.due() : 0; return n ? n + ' due today' : 'Spaced repetition'; } },
     { label: 'Compare', href: '#/drugs/compare', icon: 'grid', group: 'Screens', meta: '2 to 4 drugs side by side' },
     { label: 'Monitoring sheet', href: '#/drugs/monitor', icon: 'check', group: 'Screens', meta: 'Printable checklist' },
+    { label: 'Library', href: '#/library', icon: 'book', group: 'Screens', meta: 'Receptors, circuits, cheat sheets' },
     { label: 'Philippine Formulary', href: '#/ph', icon: 'book', group: 'Screens', meta: function () { return window.PH_FORMULARY ? 'PNF and MAP-MH medicines' : ''; } },
     { label: 'Sources and safety', href: '#/sources', icon: 'info', group: 'App', tile: false },
     /* ===== add your screens' NAV entries here, e.g. { label: 'Birthdays', href: '#/birthdays', icon: 'calendar', group: 'Screens' }, ===== */
@@ -125,12 +126,13 @@
     { label: 'What’s new', tkey: 'nav.whatsNew', href: '#/whats-new', icon: 'news', group: 'App', tile: false, badge: 'news' },
     { label: 'About', tkey: 'nav.about', href: '#/about', icon: 'info', group: 'App', tile: false }
   ];
+  if (window.PDLib) NAV = NAV.filter(function (n) { return n.group !== 'App'; }).concat(PDLib.nav(), NAV.filter(function (n) { return n.group === 'App'; }));
   var NAV_GROUPS = { Start: 'nav.start', Screens: 'nav.screens', App: 'nav.app' };   // group name -> strings key
   function navLabel(n) { return n.tkey ? t(n.tkey) : n.label; }
 
   /* ===== Search index: fill with {title, text, href, kind}. Rebuild it from your own data if you like.
      The shell's own entries (What's new, About) are added by shellIndex() so they follow the language. ===== */
-  var SEARCH_INDEX = (window.PDView ? PDView.index() : []).concat(window.PDPH ? PDPH.index() : []).concat(window.PDLearn ? PDLearn.index() : []);
+  var SEARCH_INDEX = (window.PDView ? PDView.index() : []).concat(window.PDPH ? PDPH.index() : []).concat(window.PDLearn ? PDLearn.index() : []).concat(window.PDLib ? PDLib.index() : []);
   function shellIndex() {
     return [
       { title: t('nav.whatsNew'), text: t('search.newsText'), href: '#/whats-new', kind: t('nav.app') },
@@ -717,6 +719,10 @@
     PDLearn.after([].slice.call(arguments), function () { route({ keepScroll: true }); });
     document.title = PDLearn.title() + ' — ' + APP_NAME;
   };
+  /* ===== Library (js/library.js, js/diagrams.js, data/library.js) ===== */
+  TITLES.library = 'Library';
+  VIEWS.library = function () { return window.PDLib ? PDLib.html([].slice.call(arguments)) : missingView(); };
+  AFTER.library = function () { if (!window.PDLib) return; PDLib.after(); document.title = PDLib.title() + ' — ' + APP_NAME; };
   /* ===== Philippine Formulary (js/ph.js) ===== */
   TITLES.ph = 'Philippine Formulary';
   VIEWS.ph = function () { return window.PDPH ? PDPH.view(function (id) { return window.PDView && PDView.has(id); }) : missingView(); };

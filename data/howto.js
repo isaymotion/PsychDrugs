@@ -41,6 +41,21 @@ window.HOWTO = {
       ]
     },
     {
+      id: 'library', title: 'Look up the science', summary: 'Receptors, circuits, cheat sheets, drawings',
+      body: [
+        { steps: ['Open **Library** from the menu or from Home.', 'Choose a part, such as **Receptors and targets** or **Symptoms and circuits**.', 'Tap a target, transmitter or drug to follow the links between them.'] },
+        'In **Receptors and targets**, the side-effect mapper starts from a side effect and shows the target behind it.',
+        '**Cheat sheets** has one sheet for each class. Tap **Print or save as PDF** to keep a copy.',
+        { note: 'Pages marked Draft are waiting for review. The drawings are schematic and are not for choosing doses.' }
+      ],
+      tour: [
+        { at: '#/library', target: 'main .lrrow', title: 'Seven parts', text: 'Transmitters, targets, cheat sheets, diagrams, circuits, NbN names and monitoring checklists.' },
+        { at: '#/library/targets', target: 'main .libmap', title: 'Side-effect mapper', text: 'Start from a side effect and see which receptor or transporter explains it.' },
+        { at: '#/library/diagrams/ring', target: 'main .dia__ctl', title: 'Compare two drugs', text: 'Choose a class and two drugs to see their side-effect levels next to each other.' },
+        { at: '#/library/cheat/antipsychotics', target: 'main [data-lib="print"]', title: 'Print a cheat sheet', text: 'Key points or everything, on paper or as a PDF.' }
+      ]
+    },
+    {
       id: 'deck', title: 'Memorize with the drug deck', summary: 'Spaced cards on dose, mechanism and more',
       body: [
         { steps: ['Tap **Deck**. Choose one class under **Cards from**, or keep all drugs.', 'Answer in your head, then tap **Show answer**.', 'Rate yourself **Again**, **Hard**, **Good** or **Easy**.'] },

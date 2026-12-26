@@ -4,6 +4,17 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.8.0',
+    date: '2026-12-26',
+    title: 'Library: receptors, circuits, cheat sheets and drawings',
+    items: [
+      { type: 'feature', text: 'Library is new, in the menu and on Home: neurotransmitters, receptors and targets, symptoms and circuits, drug names by mechanism (NbN) and monitoring checklists. Every page links to the drugs. These parts are marked Draft until reviewed.', href: '#/library' },
+      { type: 'feature', text: 'Side-effect mapper: start from a side effect and see which receptor or transporter explains it.', href: '#/library/targets' },
+      { type: 'feature', text: 'Cheat sheets for every drug class, made from the reviewed entries. Print them or save them as a PDF.', href: '#/library/cheat' },
+      { type: 'feature', text: 'Four interactive drawings: agonist slider, occupancy meter, dopamine pathways and a side-effect ring that compares two drugs.', href: '#/library/diagrams' }
+    ]
+  },
+  {
     version: '0.7.0',
     date: '2026-12-26',
     title: 'Learn: exam mode, notes, mnemonics and more',

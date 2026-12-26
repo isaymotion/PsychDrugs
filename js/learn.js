@@ -215,8 +215,8 @@
     return h + '<p class="dnote">' + (/lrtag--draft/.test(h) ? 'Lessons marked Draft are waiting for review. ' : '') + 'A study aid, not a prescribing tool.</p></div>';
   }
 
-  var TOOLS = [['family', 'Family map', 'tree'], ['receptors', 'Receptor to effect', 'link'], ['grid', 'Compared', 'cmp'], ['depots', 'Depots and forms', 'inj'], ['monitoring', 'Monitoring timeline', 'clock'], ['interactions', 'Interactions that matter', 'swap'], ['cases', 'Which profile fits?', 'user'], ['names', 'Name drill', 'tag'], ['mnemonics', 'Mnemonics', 'bulb'], ['exam', 'Exam mode', 'exam'], ['notes', 'My notes', 'pen']];
-  var SOON = ['One-page sheet'];
+  var TOOLS = [['family', 'Family map', 'tree'], ['receptors', 'Receptor to effect', 'link'], ['grid', 'Compared', 'cmp'], ['depots', 'Depots and forms', 'inj'], ['monitoring', 'Monitoring timeline', 'clock'], ['interactions', 'Interactions that matter', 'swap'], ['cases', 'Which profile fits?', 'user'], ['names', 'Name drill', 'tag'], ['mnemonics', 'Mnemonics', 'bulb'], ['exam', 'Exam mode', 'exam'], ['notes', 'My notes', 'pen'], ['sheet', 'Printable sheet', 'exam']];
+  var SOON = [];
   var TICO = { tree: '<path d="M12 4v6M6 14v-4h12v4M6 14v4M12 10v8M18 14v4"/>', link: '<path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/>', cmp: '<path d="M12 3v18M4 7h5v10H4zM15 7h5v10h-5z"/>', inj: '<path d="M18 3l3 3M19.5 4.5L16 8M14 6l4 4-8 8H6v-4zM6 18l-3 3M10 10l2 2"/>', clock: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>', swap: '<path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/>', user: '<circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/>', tag: '<path d="M4 12V4h8l8 8-8 8z"/><path d="M8 8h.01"/>', bulb: '<path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 2H9s0-1-1-2z"/>', exam: '<path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h3"/>', pen: '<path d="M4 20l1-4L16 5l3 3L8 19z"/>' };
   function tico(k) { return '<span class="lrtile__i"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + TICO[k] + '</svg></span>'; }
   function toolSub(cls, k) {
@@ -229,18 +229,19 @@
     if (k === 'cases') return src.cases.questions.filter(valid).length + ' short cases';
     if (k === 'names') return 'Brand, generic, group';
     if (k === 'mnemonics') { var mine = (store.get('learnMine', {})[cls] || []).length; return src.mnemonics.items.length + (mine ? ' and ' + mine + ' of yours' : ' to learn'); }
+    if (k === 'sheet') return 'Print or save as PDF';
     if (k === 'exam') return EXAM_N + ' questions, timed';
     if (k === 'notes') return store.get('learnNotes', {})['cls:' + cls] ? 'Saved' : 'Add your own';
     return (src.depots || []).filter(function (x) { return BY[x.drug]; }).length + ' depots';
   }
-  function hasTool(cls, k) { var s = L.classes[cls]; return k === 'family' || k === 'grid' || (k === 'receptors' && (s.receptors || []).length) || (k === 'depots' && (s.depots || []).length) || k === 'names' || k === 'exam' || k === 'notes' || (['monitoring', 'interactions', 'cases', 'mnemonics'].indexOf(k) >= 0 && s[k]); }
+  function hasTool(cls, k) { var s = L.classes[cls]; return k === 'family' || k === 'grid' || (k === 'receptors' && (s.receptors || []).length) || (k === 'depots' && (s.depots || []).length) || k === 'names' || k === 'exam' || k === 'notes' || (k === 'sheet' && window.PDLib) || (['monitoring', 'interactions', 'cases', 'mnemonics'].indexOf(k) >= 0 && s[k]); }
   function viewClass(cls) {
     var src = L.classes[cls], e = essState(cls), base = '#/learn/class/' + esc(cls);
     return '<div class="wrap page lr">' + head(CLS[cls].label, '', '#/learn', 'Learn', src) +
       '<section class="lrcard lrcard--start"><div class="lrsplit"><h2>Essentials</h2><span class="lrrow__s">' + (e.step > 5 ? 'Done' : 'Step ' + e.step + ' of 5') + '</span></div><p>' + esc(e.text) + '</p>' + bar(e.pct) +
       '<a class="btn btn--solid" href="' + base + '/essentials">' + esc(e.go) + '</a></section>' +
       label('Study this class') + '<div class="lrtiles">' + TOOLS.filter(function (t) { return hasTool(cls, t[0]); }).map(function (t) {
-        return '<a class="lrtile" href="' + (t[0] === 'notes' ? '#/learn/notes/cls:' + esc(cls) : base + '/' + t[0]) + '">' + tico(t[2]) + '<span class="lrrow__b"><span class="lrtile__t">' + t[1] + (src[t[0]] && src[t[0]].status ? draftTag(src[t[0]]) : '') + '</span><span class="lrtile__s">' + esc(toolSub(cls, t[0])) + '</span></span></a>';
+        return '<a class="lrtile" href="' + (t[0] === 'notes' ? '#/learn/notes/cls:' + esc(cls) : t[0] === 'sheet' ? '#/library/cheat/' + esc(cls) : base + '/' + t[0]) + '">' + tico(t[2]) + '<span class="lrrow__b"><span class="lrtile__t">' + t[1] + (src[t[0]] && src[t[0]].status ? draftTag(src[t[0]]) : '') + '</span><span class="lrtile__s">' + esc(toolSub(cls, t[0])) + '</span></span></a>';
       }).join('') + SOON.map(function (t) { return '<div class="lrtile lrtile--soon">' + tico('clock') + '<span class="lrrow__b"><span class="lrtile__t">' + t + '</span><span class="lrtile__s">Coming</span></span></div>'; }).join('') + '</div>' +
       '<p class="dnote"><a href="#/drugs/deck/cls-' + esc(cls) + '">Drug deck for this class</a></p></div>';
   }
