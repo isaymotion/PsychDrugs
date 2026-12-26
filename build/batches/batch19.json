@@ -1,0 +1,1263 @@
+[
+ {
+  "id": "thiothixene",
+  "name": "Thiothixene",
+  "cls": "antipsychotics",
+  "group": "fga-high",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Navane (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "High-potency first-generation antipsychotic (thioxanthene) for schizophrenia. **US supply is generic capsules only**; the Navane brand, including its liquid and injection, is discontinued.",
+  "mechanism": "Thought to work mainly by **blocking dopamine D2 receptors**, like other high-potency first-generation antipsychotics.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia (not recommended under age 12)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Higher death rate in elderly people with dementia-related psychosis** (about 4.5% vs 2.6% on placebo over about 10 weeks). Not approved for this use."
+  ],
+  "forms": "Generic capsules 1, 2, 5, 10 mg",
+  "dose": {
+   "start": "Milder illness: 2 mg three times a day. More severe illness: 5 mg twice a day",
+   "titration": "Start low and raise gradually according to response and tolerability",
+   "range": "Usually 20 to 30 mg a day; milder illness often responds at up to about 15 mg a day",
+   "max": "**60 mg a day**; going higher rarely helps",
+   "notes": [
+    "Some patients can be maintained on a once-daily dose."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safety not established; use only if benefit outweighs risk. Babies exposed in the third trimester may have **extrapyramidal or withdrawal symptoms**.",
+   "lactation": "The US label gives no breastfeeding guidance.",
+   "renal": "No dose adjustment given in the label.",
+   "hepatic": "No dose adjustment given in the label. Transient liver enzyme rises can occur.",
+   "elderly": "Boxed warning in dementia-related psychosis. Tardive dyskinesia is most common in elderly women.",
+   "pediatric": "Not recommended under 12."
+  },
+  "effects": {
+   "common": [
+    "**Extrapyramidal symptoms**, including dystonia (more in males and younger patients)",
+    "Drowsiness, restlessness, insomnia",
+    "Dry mouth, blurred vision, constipation",
+    "Raised prolactin: menstrual changes, amenorrhoea, lactation",
+    "Fast heart rate, low blood pressure, lightheadedness; weight gain",
+    "Sun sensitivity: avoid undue exposure"
+   ],
+   "serious": [
+    "**Tardive dyskinesia**",
+    "**Neuroleptic malignant syndrome**",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Seizures (infrequent)",
+    "Pigmentary retinopathy and lens pigmentation",
+    "Syncope; rare anaphylaxis"
+   ]
+  },
+  "profile": {
+   "weight": "L",
+   "sedation": "L",
+   "eps": "H",
+   "prolactin": "H",
+   "qtc": "L",
+   "ach": "L",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "Abnormal movements; reassess the need for treatment periodically",
+   "**CBC often in the first few months** if there was a low white count or drug-induced leukopenia before; stop if ANC is below 1000/mm³",
+   "Eyes, for retinal or lens pigment changes",
+   "Blood pressure and pulse"
+  ],
+  "interactions": [
+   "Contraindicated in **circulatory collapse, coma, CNS depression from any cause, blood dyscrasias** and hypersensitivity.",
+   "**Carbamazepine** and other enzyme inducers clear it much faster.",
+   "**Do not use epinephrine** for low blood pressure: it can lower pressure further.",
+   "Adjust doses carefully with alcohol and other CNS depressants; watch for added hypotension with blood pressure drugs.",
+   "Caution with atropine-like drugs and in extreme heat.",
+   "Extreme caution with a seizure history or alcohol withdrawal; do not reduce anticonvulsant doses.",
+   "**Smoking** (CYP1A2 induction) may lower levels; smokers may need more.",
+   "Its antiemetic effect may hide drug overdose or bowel obstruction."
+  ],
+  "pk": {
+   "half": "About 34 hours (secondary reference; the US label gives none)",
+   "notes": [
+    "Mainly metabolised by CYP1A2.",
+    "Overdose: drowsiness, twitching, rigidity, low blood pressure, coma. Supportive care; dialysis is of little help."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Thiothixene capsules US label, Amneal (revised 11/2024, FDALabel)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/81c40311-7dc4-4332-8920-a39a8466aea6/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com: Navane availability",
+    "url": "https://www.drugs.com/availability/generic-navane.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "HelloPharmacist: thiothixene marketing and shortage status (checked 12/2026)",
+    "url": "https://hellopharmacist.com/drugs/thiothixene",
+    "date": "2026-12"
+   },
+   {
+    "label": "Carlat Report: thiothixene fact sheet",
+    "url": "https://thecarlatreport.com/ext/resources/factsheets/MFB7e/THIOTHIXENE-(Navane)-Fact-Sheet-[G].pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Thiothixene prescribing information, Drugs.com",
+    "url": "https://drugs.com/pro/thiothixene.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "molindone",
+  "name": "Molindone",
+  "cls": "antipsychotics",
+  "group": "fga-mid",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Moban (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "First-generation antipsychotic for schizophrenia. In the US the Moban brand was discontinued in 2010; **generic tablets only**, with supply worth confirming before you prescribe.",
+  "mechanism": "First-generation antipsychotic thought to work by **blocking dopamine D2 receptors**.",
+  "ind": [
+   "schizophrenia"
+  ],
+  "indications": {
+   "approved": [
+    "Schizophrenia (not recommended under age 12)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Higher death rate in elderly people with dementia-related psychosis** (about 4.5% vs 2.6% on placebo over about 10 weeks). Not approved for this use."
+  ],
+  "forms": "Generic tablets 5, 10, 25 mg",
+  "dose": {
+   "start": "50 to 75 mg a day; lower in elderly or debilitated people",
+   "titration": "Raise to 100 mg a day in 3 or 4 days, then adjust to response",
+   "range": "Maintenance: mild illness 5 to 15 mg, moderate 10 to 25 mg, each **three or four times a day**",
+   "max": "Severe illness may need up to **225 mg a day**",
+   "notes": [
+    "Secondary reference, not the label: when stopping, taper over weeks to months (for example about 10% a month) and watch for relapse, unless a serious adverse effect calls for stopping at once."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No human studies; use only if benefit justifies the risk. Babies exposed in the third trimester may have **extrapyramidal or withdrawal symptoms**.",
+   "lactation": "No data on whether it passes into milk.",
+   "renal": "No dose adjustment given in the label.",
+   "hepatic": "No dose adjustment given in the label.",
+   "elderly": "Start lower. Boxed warning in dementia-related psychosis; higher tardive dyskinesia risk.",
+   "pediatric": "Not recommended under 12."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness at the start, usually fading",
+    "**Akathisia** (early), parkinsonism, acute dystonia (more in males, younger patients and at higher doses)",
+    "Dry mouth, blurred vision, constipation, urinary retention, fast heart rate, nausea",
+    "Raised prolactin: amenorrhoea, galactorrhoea, gynaecomastia",
+    "Depression, hyperactivity or euphoria (less often)",
+    "Weight may go up or down, towards normal; **excessive weight gain has not been seen** (label)"
+   ],
+   "serious": [
+    "**Tardive dyskinesia**",
+    "**Neuroleptic malignant syndrome**",
+    "**Falls** from sleepiness, postural low blood pressure and unsteadiness",
+    "Leukopenia, neutropenia, agranulocytosis",
+    "Seizures (a few reports); priapism (one case needing surgery)"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "M",
+   "eps": "M",
+   "prolactin": "M",
+   "qtc": "L",
+   "ach": "L",
+   "ortho": "L"
+  },
+  "monitoring": [
+   "**Fall risk** at the start and periodically",
+   "Abnormal movements (tardive dyskinesia)",
+   "CBC if there was a low white count before; stop if ANC is below 1000/mm³"
+  ],
+  "interactions": [
+   "Contraindicated in **severe CNS depression** (for example from alcohol, barbiturates or opioids) or coma, and hypersensitivity.",
+   "The tablets contain calcium sulfate, which may reduce absorption of **phenytoin and tetracyclines**.",
+   "**Lithium** (secondary reference, not the label): antipsychotics given with it may add neurotoxicity; monitor.",
+   "Its antiemetic effect may hide bowel obstruction or a brain tumour."
+  ],
+  "pk": {
+   "half": "About 1.5 to 2 hours (secondary references; the US label gives none), yet a single dose acts for 24 to 36 hours",
+   "notes": [
+    "Peak level about 1.5 hours; extensively metabolised by the liver, with under 3% excreted unchanged.",
+    "About 76% protein bound.",
+    "Overdose: supportive care; forced diuresis and dialysis are not expected to help."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Molindone tablets US label, Epic Pharma (DailyMed, updated 12/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1275e92f-9573-4d0c-8e77-1c9ac47696d2",
+    "date": "2026-12"
+   },
+   {
+    "label": "Molindone full prescribing information, Epic Pharma (revised 11/2024, Drugs.com)",
+    "url": "https://www.drugs.com/pro/molindone.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs@FDA: ANDA 090453 marketing status",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?ApplNo=090453&event=overview.process",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com professional monograph: molindone",
+    "url": "https://drugs.com/ppa/molindone.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Psychiatric News: Moban production stopped (2010)",
+    "url": "https://psychiatryonline.org/doi/10.1176/pn.45.5.psychnews_45_5_024",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com monograph: molindone (half-life, US status)",
+    "url": "https://www.drugs.com/monograph/Molindone.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "clorazepate",
+  "name": "Clorazepate",
+  "cls": "anxiolytics",
+  "group": "bzd",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Tranxene T-Tab (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "Long-acting benzodiazepine prodrug for anxiety, alcohol withdrawal and partial seizures. **US: generic only**; the Tranxene brand stopped in 2023.",
+  "mechanism": "**Benzodiazepine:** enhances GABA-A receptor inhibition. A **prodrug**: quickly converted to **nordiazepam**, the main active metabolite, which lasts about 2 days.",
+  "ind": [
+   "anxiety",
+   "alcohol",
+   "seizure"
+  ],
+  "indications": {
+   "approved": [
+    "Anxiety disorders and short-term relief of anxiety symptoms (not assessed beyond 4 months)",
+    "Symptomatic relief of acute alcohol withdrawal",
+    "Partial seizures, as add-on therapy (age 9 and over)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Opioids together:** profound sedation, respiratory depression, coma and death. Reserve for patients with no adequate alternative; limit dose and duration.",
+   "**Abuse, misuse and addiction**, which can lead to overdose or death. Assess risk before and during treatment.",
+   "**Dependence and withdrawal:** stopping suddenly or cutting fast can cause life-threatening reactions. Taper gradually."
+  ],
+  "forms": "Tablets 3.75, 7.5, 15 mg",
+  "dose": {
+   "start": "Anxiety: usually 30 mg/day in divided doses, or 15 mg at bedtime to start. **Elderly or debilitated: 7.5 to 15 mg/day**",
+   "titration": "Anxiety: adjust within the range to response. Seizures: raise by no more than 7.5 mg per week",
+   "range": "Anxiety: 15 to 60 mg/day",
+   "max": "**90 mg/day** (alcohol withdrawal; seizures over age 12). Seizures age 9 to 12: 60 mg/day",
+   "notes": [
+    "**Alcohol withdrawal:** day 1, 30 mg, then 30 to 60 mg in divided doses. Day 2, 45 to 90 mg. Day 3, 22.5 to 45 mg. Day 4, 15 to 30 mg. Then 7.5 to 15 mg/day and stop when stable.",
+    "**Seizures, over 12:** start no higher than 7.5 mg three times a day.",
+    "**Seizures, 9 to 12 years:** start no higher than 7.5 mg twice a day.",
+    "**Taper** to stop or reduce. If withdrawal appears, pause or go back to the last dose, then go more slowly."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Not listed as contraindicated. **Late use** can cause neonatal sedation, hypotonia, breathing depression and withdrawal. Observational data show no clear link to major birth defects.",
+   "lactation": "Passes into breast milk. **Breastfeeding is not recommended.**",
+   "renal": "No specific dose given.",
+   "hepatic": "No specific dose given. Metabolised in the liver; check liver tests with long use.",
+   "elderly": "**Start low** (7.5 to 15 mg/day for anxiety), raise slowly and watch closely.",
+   "pediatric": "Not recommended under age 9."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness (the most frequent)",
+    "Dizziness",
+    "Stomach upset",
+    "Blurred vision, dry mouth",
+    "Confusion, ataxia, slurred speech",
+    "The label gives no percentages"
+   ],
+   "serious": [
+    "**Respiratory depression** with opioids, alcohol or other sedatives",
+    "Withdrawal, including seizures; protracted symptoms can last weeks to over 12 months",
+    "Suicidal thoughts and behaviour (antiseizure-drug warning)",
+    "Impaired psychomotor performance",
+    "Abnormal liver or kidney tests, lower haematocrit, lower blood pressure"
+   ]
+  },
+  "profile": {
+   "sedation": "M",
+   "dependence": "H",
+   "overdose": "L",
+   "cognitive": "M",
+   "onset": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Abuse and dependence risk before and during treatment",
+   "Sedation and breathing, especially with opioids or alcohol",
+   "Mood and suicidal thinking",
+   "Blood counts and liver tests periodically with long use",
+   "Withdrawal signs during dose reduction"
+  ],
+  "interactions": [
+   "**Contraindicated:** acute narrow-angle glaucoma; allergy to the drug.",
+   "Label advises **against use in depressive neuroses or psychotic reactions**.",
+   "**Opioids:** boxed warning; monitor breathing and sedation.",
+   "Alcohol, hypnotics and other CNS depressants add sedation.",
+   "Barbiturates, narcotics, phenothiazines, **MAOIs** and other antidepressants may strengthen its effect.",
+   "Antacids do not meaningfully change absorption."
+  ],
+  "pk": {
+   "half": "Nordiazepam about 40 to 50 hours",
+   "notes": [
+    "Essentially no parent drug reaches the circulation.",
+    "Nordiazepam is 97 to 98% protein bound, builds up with repeat dosing and leaves mainly in urine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Clorazepate dipotassium tablets (Taro; Coupler), DailyMed label, revised 9/2024",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40074ed8-0799-e3e0-e063-6394a90ad200",
+    "date": "2026-12"
+   },
+   {
+    "label": "Clorazepate dipotassium tablets (Taro; Clinical Solutions), DailyMed, updated 7/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11b72861-64c9-4cdc-9289-c7fa9ea23bf6",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tranxene T-Tab label, FDA, revised 2/2021",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/017105s084lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Tranxene T-Tab NDC record (discontinued 2023), NDCList",
+    "url": "https://ndclist.com/ndc/55292-304",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "estazolam",
+  "name": "Estazolam",
+  "cls": "anxiolytics",
+  "group": "bzd-hyp",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "ProSom (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "Intermediate-acting benzodiazepine hypnotic for short-term insomnia. **US: generic only**; the ProSom brand was dropped in 2007 for business reasons.",
+  "mechanism": "**Benzodiazepine** hypnotic: enhances GABA-A receptor inhibition. The parent drug does most of the work; its metabolites are weak.",
+  "ind": [
+   "insomnia"
+  ],
+  "indications": {
+   "approved": [
+    "Short-term management of insomnia in adults: trouble falling asleep, frequent waking or early waking"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Opioids together:** profound sedation, respiratory depression, coma and death.",
+   "**Abuse, misuse and addiction**, which can lead to overdose or death.",
+   "**Dependence and withdrawal:** stopping suddenly or cutting fast can cause life-threatening reactions; taper gradually."
+  ],
+  "forms": "Tablets 1, 2 mg (scored)",
+  "dose": {
+   "start": "1 mg at bedtime. **Small or debilitated older patients: consider 0.5 mg**",
+   "titration": "Some adults need 2 mg. In healthy elderly patients, start at 1 mg and raise carefully",
+   "range": "1 to 2 mg at bedtime",
+   "max": "Highest labelled dose: 2 mg at bedtime",
+   "notes": [
+    "Short-term use only; long use is generally not needed or advised.",
+    "If insomnia does not clear after **7 to 10 days**, look for a psychiatric or medical cause.",
+    "**Taper** to stop or reduce. If withdrawal appears, pause or go back to the last dose, then go more slowly."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Not listed as contraindicated. **Late use** can cause neonatal sedation, hypotonia, breathing depression and withdrawal. Observational data show no clear link to major birth defects. Registry: 1-866-961-2388.",
+   "lactation": "**Breastfeeding is not recommended** (long half-life, accumulation, infant sedation and withdrawal).",
+   "renal": "No specific dose given; the label asks for caution.",
+   "hepatic": "No specific dose given; the label asks for caution.",
+   "elderly": "1 mg to start if healthy; **0.5 mg** if small or debilitated.",
+   "pediatric": "Safety and effectiveness under 18 not established."
+  },
+  "effects": {
+   "common": [
+    "Somnolence 42% (placebo 27%)",
+    "Asthenia 11% (placebo 8%)",
+    "Hypokinesia 8% (placebo 4%)",
+    "Dizziness 7% (placebo 3%)",
+    "Abnormal coordination 4% (placebo 1%)"
+   ],
+   "serious": [
+    "**Complex sleep behaviours** such as sleep-driving",
+    "**Next-day impairment:** care with driving and hazardous tasks",
+    "Angioedema (rare; tongue, glottis or larynx): never give again",
+    "Dose-related respiratory depression, important if breathing is already compromised",
+    "Withdrawal reactions",
+    "Worsening depression and suicidal tendencies"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "H",
+   "overdose": "L",
+   "cognitive": "M",
+   "onset": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Abuse and dependence risk before and during treatment",
+   "Sleep behaviours: strongly consider stopping after a sleep-driving episode",
+   "Sleep response at 7 to 10 days",
+   "Mood and suicidal thinking",
+   "Breathing in lung disease; falls in the elderly"
+  ],
+  "interactions": [
+   "**Contraindicated: ketoconazole and itraconazole** (strong CYP3A block). Do not give after an allergy to any benzodiazepine.",
+   "Nefazodone, **fluvoxamine**, cimetidine, diltiazem, isoniazid and some macrolides: use with caution and consider a lower dose.",
+   "Carbamazepine, phenytoin, rifampicin and barbiturates are expected to lower levels.",
+   "**Opioids:** boxed warning. Alcohol and other CNS depressants add sedation and raise the risk of complex sleep behaviours.",
+   "Fluoxetine did not significantly change levels. Smokers clear it faster."
+  ],
+  "pk": {
+   "half": "10 to 24 hours (mean 18.4 in older subjects)",
+   "notes": [
+    "Peak usually within 2 hours (range 0.5 to 6).",
+    "Cleared by CYP3A; 93% protein bound."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Estazolam tablets prescribing information, Rev. 08/2023, Drugs.com",
+    "url": "https://www.drugs.com/pro/estazolam.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Estazolam tablets (Actavis), DailyMed label, revised 6/2024",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a1e3b4bf-22e9-430a-a768-4d86ae886c9e&type=display",
+    "date": "2026-12"
+   },
+   {
+    "label": "Abbott to discontinue ProSom, BioSpace, May 2007",
+    "url": "https://www.biospace.com/b-abbott-b-to-discontinue-prosom-estazolam",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "flurazepam",
+  "name": "Flurazepam",
+  "cls": "anxiolytics",
+  "group": "bzd-hyp",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Dalmane (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "**Very long-acting** benzodiazepine hypnotic: its active metabolite lasts days, so it accumulates and impairs the next day. **US: generic only**; the Dalmane brand is discontinued.",
+  "mechanism": "**Benzodiazepine** hypnotic: enhances GABA-A receptor inhibition. The parent drug is short-lived; the active metabolite **desalkylflurazepam** carries the long effect.",
+  "ind": [
+   "insomnia"
+  ],
+  "indications": {
+   "approved": [
+    "Insomnia in adults: trouble falling asleep, frequent waking or early waking (short-term use usually enough)"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Opioids together:** profound sedation, respiratory depression, coma and death.",
+   "**Abuse, misuse and addiction**, which can lead to overdose or death.",
+   "**Dependence and withdrawal:** stopping suddenly or cutting fast can cause life-threatening reactions; taper gradually."
+  ],
+  "forms": "Capsules 15, 30 mg",
+  "dose": {
+   "start": "At bedtime. **Women: 15 mg.** Men: 15 or 30 mg. **Elderly or debilitated: 15 mg only**",
+   "titration": "15 mg can be raised to 30 mg if needed",
+   "range": "15 to 30 mg at bedtime",
+   "max": "30 mg at bedtime; **15 mg** in elderly or debilitated patients",
+   "notes": [
+    "Use the lowest dose that works. Long-term use is usually not indicated.",
+    "Sleep-lab studies showed benefit for at least 28 nights in a row.",
+    "**Taper** to stop or reduce. If withdrawal appears, pause or go back to the last dose, then go more slowly."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Not listed as contraindicated. **Late use** can cause neonatal sedation, hypotonia, breathing depression and withdrawal. Registry: 1-866-961-2388.",
+   "lactation": "**Breastfeeding is not recommended** (long half-life, accumulation, infant sedation and poor feeding).",
+   "renal": "No specific dose given. Watch for excess sedation.",
+   "hepatic": "No specific dose given. Watch for excess sedation.",
+   "elderly": "**Limit to 15 mg.** The metabolite lasts far longer in older men (mean 160 vs 74 hours).",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness, dizziness, light-headedness",
+    "Staggering, ataxia, **falls**",
+    "Headache, nausea, nervousness",
+    "The label gives no percentages"
+   ],
+   "serious": [
+    "**Next-day impairment**, even at prescribed doses and without the patient noticing",
+    "**Complex sleep behaviours:** stop if sleep-driving occurs",
+    "Angioedema and anaphylaxis: never give again",
+    "Worsening depression and suicidality; paradoxical agitation or stimulation",
+    "Withdrawal, which can be protracted (weeks to over 12 months)",
+    "Rare low white counts and raised liver tests"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "H",
+   "overdose": "L",
+   "cognitive": "H",
+   "onset": "H",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Next-day alertness, driving and falls",
+   "Sleep behaviours",
+   "Abuse and dependence risk before and during treatment",
+   "Mood and suicidal thinking; limit the quantity dispensed in depression"
+  ],
+  "interactions": [
+   "**Contraindicated:** allergy to flurazepam or another benzodiazepine.",
+   "**Opioids:** limit dose and duration; monitor breathing.",
+   "Alcohol, antihistamines, anticonvulsants and psychotropics add sedation; a lower dose of either drug may be needed.",
+   "Other sedative-hypnotics are not recommended."
+  ],
+  "pk": {
+   "half": "Parent about 2.3 hours; **desalkylflurazepam 47 to 100 hours**",
+   "notes": [
+    "Parent peaks at 30 to 60 minutes.",
+    "Older men: metabolite half-life averages 160 hours (74 in younger men).",
+    "Excreted mainly in urine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Flurazepam capsules (Chartwell), DailyMed label, revised 12/2023",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8f476891-1346-4e8c-ac1b-f8cbdc64f5a1",
+    "date": "2026-12"
+   },
+   {
+    "label": "Flurazepam prescribing information, Rev. 12/2023, Drugs.com",
+    "url": "https://drugs.com/pro/flurazepam.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Flurazepam capsule supply record, Drugs.com, 11/2023",
+    "url": "https://www.drugs.com/drug-shortages/flurazepam-capsules-1005",
+    "date": "2026-12"
+   },
+   {
+    "label": "Dalmane brand status, GoodRx",
+    "url": "https://www.goodrx.com/dalmane/what-is",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "quazepam",
+  "name": "Quazepam",
+  "cls": "anxiolytics",
+  "group": "bzd-hyp",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Doral"
+   ],
+   "ph": []
+  },
+  "summary": "**Long-acting** benzodiazepine hypnotic with long-lived active metabolites. **Contraindicated in sleep apnoea** and pulmonary insufficiency.",
+  "mechanism": "**Benzodiazepine** hypnotic: enhances GABA-A receptor inhibition. Parent drug and two main metabolites all last more than a day.",
+  "ind": [
+   "insomnia"
+  ],
+  "indications": {
+   "approved": [
+    "Insomnia in adults: trouble falling asleep, frequent waking or early waking"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Opioids together:** profound sedation, respiratory depression, coma and death.",
+   "**Abuse, misuse and addiction**, which can lead to overdose or death.",
+   "**Dependence and withdrawal:** stopping suddenly or cutting fast can cause life-threatening reactions; taper gradually."
+  ],
+  "forms": "Tablet 15 mg, scored (split for 7.5 mg)",
+  "dose": {
+   "start": "**7.5 mg** at bedtime (half a tablet)",
+   "titration": "Raise to 15 mg only if needed",
+   "range": "7.5 to 15 mg at bedtime",
+   "max": "Highest labelled dose: 15 mg at bedtime",
+   "notes": [
+    "Use the lowest dose that works; adverse effects are dose related.",
+    "If insomnia does not clear after **7 to 10 days**, look for another cause.",
+    "**Taper** to stop or reduce."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Not listed as contraindicated. **Late use** can cause neonatal sedation and withdrawal. Observational studies show no clear link to major birth defects. Registry: 1-866-961-2388.",
+   "lactation": "Passes into breast milk. Weigh benefit against need; watch the infant for sedation, poor feeding and poor weight gain.",
+   "renal": "No specific dose given.",
+   "hepatic": "No specific dose given; extensively metabolised in the liver.",
+   "elderly": "More sensitive: start low and watch closely. The longest-lasting metabolite stays about **twice as long**.",
+   "pediatric": "Safety and effectiveness not established."
+  },
+  "effects": {
+   "common": [
+    "Daytime drowsiness 12% (placebo 3%)",
+    "Headache 5% (placebo 2%)",
+    "Fatigue 2% (placebo 0%)",
+    "Dizziness 2%, dry mouth 2%",
+    "Dyspepsia 1%"
+   ],
+   "serious": [
+    "**Next-day impairment** and falls, especially in the elderly",
+    "**Complex sleep behaviours:** stop if sleep-driving occurs",
+    "Angioedema and anaphylaxis: never give again",
+    "Worsening depression or suicidal thoughts",
+    "Paradoxical agitation, stimulation or increased spasticity",
+    "Withdrawal reactions"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "H",
+   "overdose": "L",
+   "cognitive": "H",
+   "onset": "M",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Screen for sleep apnoea and lung disease before prescribing",
+   "Next-day alertness, driving and falls",
+   "Sleep behaviours",
+   "Abuse and dependence risk before and during treatment",
+   "Mood and suicidal thinking"
+  ],
+  "interactions": [
+   "**Contraindicated:** sleep apnoea (known or suspected), pulmonary insufficiency, allergy to quazepam or another benzodiazepine.",
+   "**Opioids:** boxed warning; monitor breathing.",
+   "Alcohol, antihistamines and other CNS depressants add sedation; doses may need lowering.",
+   "Bupropion levels were not significantly changed."
+  ],
+  "pk": {
+   "half": "Quazepam and 2-oxoquazepam about 39 hours; N-desalkyl-2-oxoquazepam about **73 hours**",
+   "notes": [
+    "Peak about 2 hours.",
+    "Steady state by the 7th daily dose (parent and 2-oxo) and the 13th (desalkyl metabolite).",
+    "Over 95% protein bound."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "DORAL (quazepam) prescribing information, Galt, revised 1/2023",
+    "url": "https://doralrx.com/docs/Doral_PI.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Quazepam tablets (Atland authorized generic), DailyMed label, updated 12/2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7d63f3f-5303-48ab-bce2-35fd62c45799",
+    "date": "2026-12"
+   },
+   {
+    "label": "Quazepam prescribing information, Rev. 1/2023, Drugs.com",
+    "url": "https://drugs.com/pro/quazepam.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Doral product site (availability), Galt Pharmaceuticals",
+    "url": "https://doralrx.com/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "meprobamate",
+  "name": "Meprobamate",
+  "cls": "anxiolytics",
+  "group": "oldsed",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Miltown (discontinued)",
+    "Equanil (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "Old carbamate anxiolytic with a high risk of **dependence and fatal overdose**. In the US only **generic tablets** remain (Schedule IV); the EU regulator recommended suspending it in 2012 because risks outweigh benefits.",
+  "mechanism": "A carbamate that depresses the central nervous system; animal work points to actions at several sites, including the thalamus and limbic system.",
+  "ind": [
+   "anxiety"
+  ],
+  "indications": {
+   "approved": [
+    "Anxiety disorders, or short-term relief of anxiety symptoms (age 6 and over). Not usually for everyday stress; benefit beyond a few months has not been studied."
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Generic tablets 200, 400 mg",
+  "dose": {
+   "start": "Use the lowest effective dose; adults usually take 1200 to 1600 mg a day in 3 or 4 divided doses",
+   "titration": "Adjust to response; reassess the need regularly",
+   "range": "Adults 1200 to 1600 mg a day. Children 6 to 12: 200 to 600 mg a day in 2 or 3 divided doses",
+   "max": "Adults: not above **2400 mg a day**",
+   "notes": [
+    "Elderly or debilitated: start at the low end.",
+    "**Do not stop suddenly** after prolonged heavy use: taper over 1 to 2 weeks.",
+    "Dispense the smallest practical quantity."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Possible higher risk of birth defects in the first trimester: **should almost always be avoided** then. Crosses the placenta.",
+   "lactation": "Milk levels are **2 to 4 times** maternal plasma levels; weigh this carefully.",
+   "renal": "Excreted by the kidneys: caution, as it can accumulate. No specific doses.",
+   "hepatic": "Metabolised by the liver: caution, as it can accumulate. No specific doses.",
+   "elderly": "Lowest effective dose. Listed as a drug to **avoid** in older adults (Beers criteria).",
+   "pediatric": "Not for children under 6."
+  },
+  "effects": {
+   "common": [
+    "Drowsiness, **ataxia**, dizziness, slurred speech, headache",
+    "Stomach upset"
+   ],
+   "serious": [
+    "**Dependence, abuse and withdrawal**, including seizures",
+    "Fast heart rate, arrhythmia, fainting, hypotensive crisis (one death reported)",
+    "Severe allergy: Stevens-Johnson syndrome, rarely anaphylaxis",
+    "Agranulocytosis, aplastic anaemia, thrombocytopenic purpura",
+    "Worsening of porphyria; seizures in some people with epilepsy"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "H",
+   "overdose": "H",
+   "cognitive": "M",
+   "onset": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Suicide risk** and the quantity dispensed",
+   "Signs of misuse or dose escalation; supervise dosing",
+   "Regular review of whether it is still needed"
+  ],
+  "interactions": [
+   "Contraindicated in **acute intermittent porphyria** and in allergy to meprobamate or related drugs (carisoprodol, mebutamate, tybamate, carbromal).",
+   "**Alcohol, other CNS depressants** and psychotropics: additive sedation.",
+   "**Carisoprodol** is converted to meprobamate, so taking both adds exposure.",
+   "May impair driving and use of machinery."
+  ],
+  "pk": {
+   "half": "About 10 hours",
+   "notes": [
+    "Metabolised in the liver and excreted by the kidneys.",
+    "**Overdose** causes stupor, coma, shock and respiratory collapse; death has been reported after as little as 12 g. Care is supportive; diuresis or dialysis may be used."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Meprobamate tablets US label, Cipla (DailyMed, revised 7/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17d814e2-b277-4dce-8615-e7fd7cab773f",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meprobamate tablets US label, Alembic (revised 9/2021, NDCList copy)",
+    "url": "https://ndclist.com/ndc/62332-019/label",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meprobamate US generic label: dosing and warnings (DrugCentral copy, revised 5/2009)",
+    "url": "https://drugcentral.org/label/d6fa7f20-5125-ff79-4e8d-00542a13472a/view",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meprobamate US generic label: special populations and overdose (DrugCentral copy)",
+    "url": "https://drugcentral.org/label/4a9ad4f6-6826-4cb8-a097-2d2ea2c91d8b/view",
+    "date": "2026-12"
+   },
+   {
+    "label": "HelloPharmacist: meprobamate US marketing status (checked 12/2026)",
+    "url": "https://hellopharmacist.com/drugs/meprobamate",
+    "date": "2026-12"
+   },
+   {
+    "label": "EMA press release: suspension of meprobamate medicines (1/2012)",
+    "url": "https://www.ema.europa.eu/en/documents/press-release/european-medicines-agency-recommends-suspension-marketing-authorisations-meprobamate-containing-medicines-european-union_en.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls: carisoprodol (meprobamate half-life)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK553077/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Medicine.com: meprobamate professional information (Beers criteria)",
+    "url": "https://www.medicine.com/drug/meprobamate/hcp",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "methamphetamine",
+  "name": "Methamphetamine",
+  "cls": "stimulants",
+  "group": "amph",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Desoxyn"
+   ],
+   "ph": []
+  },
+  "summary": "Schedule II stimulant for **ADHD from age 6**. One form only, 5 mg tablets (Desoxyn and generics). **Boxed warning: abuse, misuse and addiction.**",
+  "mechanism": "**CNS stimulant** of the amphetamine family. How it helps in ADHD is not fully known.",
+  "ind": [
+   "adhd"
+  ],
+  "indications": {
+   "approved": [
+    "ADHD, ages 6 and older (current generic label). Not established under 6"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Abuse, misuse and addiction:** high potential for abuse and misuse, which can lead to substance use disorder, including addiction. Misuse can cause **overdose and death**, more so at higher doses or if snorted or injected. Assess risk before prescribing, teach patient and family safe storage and disposal, and keep reassessing."
+  ],
+  "forms": "Tablets 5 mg",
+  "dose": {
+   "start": "5 mg once or twice a day",
+   "titration": "Add 5 mg a day at weekly intervals, by response",
+   "range": "20 to 25 mg a day, once daily or in two divided doses",
+   "max": "No separate maximum stated; the recommended range tops out at **25 mg a day**",
+   "notes": [
+    "Before starting: **cardiac history**, family history of sudden death or ventricular arrhythmia, and a physical exam. Check for tics or Tourette's, including family history.",
+    "Avoid late-evening doses (insomnia).",
+    "Interrupt treatment now and then to see whether symptoms return (Desoxyn label)."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Published studies have not shown a raised risk of major birth defects or miscarriage, but **premature birth, low birth weight and neonatal withdrawal** can occur. Pregnancy registry: 1-866-961-2388.",
+   "lactation": "**Breastfeeding is not recommended.**",
+   "renal": "No dose guidance in the label.",
+   "hepatic": "No dose guidance in the label.",
+   "elderly": "Too few people aged 65 and over were studied to judge differences.",
+   "pediatric": "Approved from age 6. Monitor height and weight; interrupt if growth is inadequate."
+  },
+  "effects": {
+   "common": [
+    "Insomnia, headache, dizziness, tremor",
+    "Raised BP, fast heart rate, palpitations",
+    "Stomach and bowel upset",
+    "Hives, hair loss",
+    "Decreased appetite, weight loss"
+   ],
+   "serious": [
+    "**Abuse, addiction and overdose** (boxed warning)",
+    "**Sudden death** with structural heart abnormality or serious heart disease; heart attack, cardiomyopathy",
+    "New or worse psychosis or mania (new symptoms 0.1% on stimulants vs 0% on placebo)",
+    "Seizures (stop the drug); **serotonin syndrome**",
+    "Tics and worsening of Tourette's; growth suppression; Raynaud and other peripheral vasculopathy",
+    "Anaphylaxis, angioedema, Stevens-Johnson syndrome or toxic epidermal necrolysis, rhabdomyolysis",
+    "Overdose: hyperthermia (above 104°F, about 40°C) and rhabdomyolysis; the label notes d-amphetamine is not dialysable",
+    "Intestinal ischaemia"
+   ]
+  },
+  "profile": {
+   "abuse": "H",
+   "appetite": "H",
+   "insomnia": "H",
+   "cardio": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Blood pressure and pulse at baseline and during treatment (average rise 2 to 4 mm Hg and 3 to 6 bpm; some much more)",
+   "Cardiac symptoms",
+   "Psychosis, mania, tics",
+   "Children: height and weight",
+   "Fingers and toes for colour change or ulcers",
+   "Abuse, misuse and diversion; safe storage and disposal"
+  ],
+  "interactions": [
+   "**Contraindicated:** allergy to amphetamines, and MAOIs (below). The Desoxyn label and some generic labels add **glaucoma, advanced arteriosclerosis, symptomatic heart disease, moderate to severe hypertension, hyperthyroidism, agitated states and past drug abuse**.",
+   "**MAOIs: contraindicated**, also within 14 days of one, including linezolid and IV methylene blue (hypertensive crisis).",
+   "**Serotonergic drugs**: serotonin syndrome risk; start with a lower dose.",
+   "**CYP2D6 inhibitors**: may raise methamphetamine levels and serotonin syndrome risk.",
+   "Urine alkalinisers (e.g. sodium bicarbonate) raise levels: avoid. Acidifiers (e.g. ascorbic acid) lower levels: adjust by response.",
+   "Tricyclic antidepressants may increase its effects; monitor.",
+   "Drugs that change stomach pH can bring the peak sooner.",
+   "May blunt the BP-lowering effect of guanethidine; insulin needs may change.",
+   "Can interfere with urinary steroid tests."
+  ],
+  "pk": {
+   "half": "About 4 to 5 hours (longer with alkaline urine)",
+   "notes": [
+    "Liver metabolism; about 62% of a dose is in the urine within 24 hours, about a third of that unchanged."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Desoxyn label updated after FDA class safety notice",
+    "text": "In October 2023 FDA approved Desoxyn label changes covering **diversion, tics and Tourette's**, following a May 2023 notice for amphetamine products. Labels still differ: the Desoxyn text on DailyMed and some generics keep a longer contraindication list, while the Hikma generic (9/2024) lists only hypersensitivity and MAOIs.",
+    "source": "FDA approval letter, NDA 005378/S-038, 13 October 2023; DailyMed and FDALabel labels"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Methamphetamine hydrochloride tablets label (Hikma, revised 9/2024), FDALabel",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Desoxyn label, DailyMed (Key Therapeutics, text revised 7/2022)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81bfc45f-c345-47d0-9fc9-77abe553b541",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA supplement approval letter, Desoxyn NDA 005378/S-038 (13 October 2023)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/005378Orig1s038ltr.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "phentermine",
+  "name": "Phentermine",
+  "cls": "stimulants",
+  "group": "anorectic",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Adipex-P",
+    "Lomaira"
+   ],
+   "ph": []
+  },
+  "summary": "Appetite suppressant (Schedule IV) for **short-term (a few weeks) weight loss** in obesity. **Not with heart disease, MAOIs, pregnancy, breastfeeding or past drug abuse.**",
+  "mechanism": "**Sympathomimetic amine** related to the amphetamines; reduces appetite.",
+  "ind": [
+   "obesity"
+  ],
+  "indications": {
+   "approved": [
+    "Exogenous obesity, short term, added to diet, exercise and behaviour change: BMI 30 or higher, or 27 or higher with risk factors (controlled hypertension, diabetes, hyperlipidaemia). Not recommended at 16 or younger"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 37.5 mg (Adipex-P) and 8 mg (Lomaira); capsules 15 mg and 30 mg",
+  "dose": {
+   "start": "Adipex-P: 37.5 mg once a day before breakfast or 1 to 2 hours after (18.75 mg may be enough). Lomaira: 8 mg three times a day, 30 minutes before meals. Capsules: 15 to 30 mg about 2 hours after breakfast",
+   "titration": "No titration; use the lowest dose that works",
+   "range": "Lomaira tablets can be halved for patients who do not need the full dose",
+   "max": "No separate maximum stated: Adipex-P 37.5 mg once a day, Lomaira 8 mg three times a day; **do not exceed the recommended dose**. Severe renal impairment (eGFR 15 to 29): 15 mg a day; avoid below 15 or on dialysis",
+   "notes": [
+    "Avoid late-evening doses (insomnia).",
+    "**Tolerance develops within a few weeks: stop the drug; do not raise the dose.**",
+    "The 15 mg renal cap is in the Adipex-P and capsule labels; the Lomaira label gives no number and advises caution."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Contraindicated**: weight loss gives no benefit in pregnancy and may harm the fetus.",
+   "lactation": "**Contraindicated while nursing**; other amphetamines pass into milk.",
+   "renal": "eGFR 15 to 29: maximum 15 mg a day. eGFR below 15 or dialysis: avoid.",
+   "hepatic": "No dose guidance in the label.",
+   "elderly": "Start low; kidneys clear much of the drug, so consider checking renal function.",
+   "pediatric": "Not recommended at 16 or younger."
+  },
+  "effects": {
+   "common": [
+    "**Insomnia**, restlessness, overstimulation",
+    "Palpitations, fast heart rate, raised BP",
+    "Dry mouth, unpleasant taste, constipation or diarrhoea",
+    "Dizziness, headache, tremor",
+    "Euphoria or dysphoria; impotence, libido change"
+   ],
+   "serious": [
+    "**Primary pulmonary hypertension** (rare, often fatal)",
+    "Valvular heart disease (mainly reported with fenfluramine or dexfenfluramine; rare with phentermine alone)",
+    "Ischaemic events",
+    "**Psychosis**",
+    "Misuse and dependence; extreme fatigue and depression after abrupt stopping of prolonged high doses",
+    "Overdose: arrhythmia, convulsions, coma"
+   ]
+  },
+  "profile": {
+   "abuse": "M",
+   "appetite": "H",
+   "insomnia": "M",
+   "cardio": "M",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Cardiac history before starting; blood pressure and pulse (caution even with mild hypertension)",
+   "Stop and investigate new breathlessness, chest pain, fainting or leg swelling",
+   "Pregnancy status",
+   "Mood, anxiety, bipolar symptoms and sleep",
+   "Renal function, especially in older adults",
+   "Blood glucose in diabetes (doses may need lowering)",
+   "Signs of misuse; prescribe the smallest practical quantity",
+   "Driving and machinery: may impair alertness"
+  ],
+  "interactions": [
+   "**Contraindicated:** cardiovascular disease (coronary disease, stroke, arrhythmia, heart failure, uncontrolled hypertension), hyperthyroidism, **glaucoma**, agitated states, past drug abuse, pregnancy, nursing, and allergy to sympathomimetic amines.",
+   "**MAOIs: contraindicated**, also within 14 days (hypertensive crisis).",
+   "**SSRIs** (e.g. fluoxetine, sertraline, fluvoxamine, paroxetine) and other weight-loss drugs, including over-the-counter and herbal: the label advises against combining (safety not established).",
+   "Alcohol: may cause an adverse reaction.",
+   "Insulin and oral diabetes drugs: requirements may change.",
+   "May weaken the BP-lowering effect of adrenergic neuron blocking drugs.",
+   "**Topiramate** raises phentermine exposure (AUC about 42%)."
+  ],
+  "pk": {
+   "half": "Not stated in the phentermine label; about 20 hours in the phentermine-topiramate label",
+   "notes": [
+    "Peak 3 to 4.4 hours. 62 to 85% excreted in urine; acidic urine speeds excretion.",
+    "Exposure rises up to 91% in severe, 45% in moderate and 22% in mild renal impairment."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Adipex-P label (Teva, PD-Rx repackager; Rev. 3/2024), FDALabel",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/cf6e2aa5-e8e1-4478-93b9-47632a924482/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Adipex-P label, DailyMed (PD-Rx, revised 3/2022)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f0e5a0c-9ae1-45ad-8e9f-47170a037c68",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lomaira label (effective 21 May 2026), FDALabel",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/0718f0f3-77f2-45d7-be12-1ed718c8b806/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Phentermine capsules label, DailyMed (Martek repackager, revised 1/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1149f69d-65df-6a98-e063-6394a90aeaa4",
+    "date": "2026-12"
+   },
+   {
+    "label": "Qsymia prescribing information, FDA (revised 3/2026), for phentermine half-life",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022580s032lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Bays et al., phentermine roundtable, Obesity Pillars 2022",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10661986/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Adipex-P prescribing information, Drugs.com",
+    "url": "https://drugs.com/pro/adipex-p.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "phentermine-topiramate",
+  "name": "Phentermine–topiramate ER",
+  "cls": "sideeffect",
+  "group": "wt",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Qsymia"
+   ],
+   "ph": []
+  },
+  "summary": "Once-daily weight-loss capsule (Schedule IV), age 12+. **Contraindicated in pregnancy (oral clefts); REMS; pregnancy test before starting and monthly.** Watch mood, suicidality and bicarbonate.",
+  "mechanism": "**Phentermine** (sympathomimetic appetite suppressant) plus **topiramate** (antiseizure drug that also inhibits carbonic anhydrase) in an extended-release capsule.",
+  "ind": [
+   "weight"
+  ],
+  "indications": {
+   "approved": [
+    "With reduced-calorie diet and more activity: obesity in adults and children 12 and older",
+    "Overweight adults with at least one weight-related condition",
+    "Effect on cardiovascular illness or death is not established"
+   ],
+   "other": [
+    "Antipsychotic or mood-stabiliser weight gain (off-label unless a labelled weight criterion is met): **limited evidence**. A 2025 narrative review reports that phentermine combinations gave the largest average weight loss in people with mental illness, but that side effects may limit use in severe mental illness"
+   ]
+  },
+  "boxed": [],
+  "forms": "ER capsules (phentermine/topiramate mg): 3.75/23, 7.5/46, 11.25/69, 15/92",
+  "dose": {
+   "start": "3.75/23 mg each morning for 14 days",
+   "titration": "Then 7.5/46 mg. After 12 weeks, if weight loss is under 3% (children: BMI reduction under 3%): 11.25/69 mg for 14 days, then 15/92 mg",
+   "range": "7.5/46 to 15/92 mg once daily",
+   "max": "15/92 mg; **7.5/46 mg if CrCl is below 50 or hepatic impairment is moderate**",
+   "notes": [
+    "**Stop if, after 12 weeks on 15/92 mg, weight loss is under 5%** (children: BMI reduction under 5%).",
+    "**Stopping 15/92 mg: take every other day for at least 1 week first** (seizure risk).",
+    "Morning dosing, with or without food; evening doses cause insomnia.",
+    "Children 12 and older: consider a lower dose if weight loss exceeds 0.9 kg (2 lb) a week."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Contraindicated.** Registry data for topiramate: oral clefts 1.4% vs 0.3% with a comparison antiseizure drug and 0.11% unexposed; small for gestational age 19.7% vs 7.9% and 5.4%. Negative test before starting and monthly; effective contraception.",
+   "lactation": "**Breastfeeding not recommended** (both drugs pass into milk).",
+   "renal": "CrCl 50 to under 80: no change. Below 50: maximum 7.5/46 mg. Avoid on dialysis.",
+   "hepatic": "Mild (Child-Pugh 5 to 6): no change. Moderate (7 to 9): maximum 7.5/46 mg. Severe (10 to 15): avoid.",
+   "elderly": "Few aged 65 and over and none 70 or over were studied; start low.",
+   "pediatric": "Approved from age 12 for obesity. Growth in height slowed (about 1.3 to 1.4 cm a year less than placebo)."
+  },
+  "effects": {
+   "common": [
+    "Paraesthesia (14% at 7.5/46, 20% at 15/92, vs 2% placebo)",
+    "Dry mouth (14% and 19%), constipation (15% and 16%)",
+    "Dysgeusia (7% and 9%), insomnia (6% and 9%), dizziness (7% and 9%)",
+    "Depression (3% and 4%, vs 2%)",
+    "Heart rate about 3.6 bpm higher than placebo on 24-hour monitoring"
+   ],
+   "serious": [
+    "**Fetal harm** (oral clefts)",
+    "**Suicidal thoughts and behaviour**; mood, sleep and cognitive problems",
+    "**Acute myopia and angle-closure glaucoma**, usually within 1 month; visual field defects",
+    "Metabolic acidosis, kidney stones (drink more fluid), raised creatinine, low potassium",
+    "Seizures on abrupt withdrawal",
+    "Reduced sweating and overheating",
+    "DRESS, serious skin reactions, anaphylaxis, angioedema",
+    "Slowed linear growth and smaller gains in bone density in adolescents"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "L",
+   "cardiac": "M",
+   "psych": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Pregnancy test before starting and monthly",
+   "Bicarbonate, creatinine and potassium at baseline and periodically",
+   "Glucose in type 2 diabetes on glucose-lowering drugs",
+   "**Depression and suicidal thoughts**; stop if they appear. Avoid with past suicide attempt or active ideation",
+   "Heart rate",
+   "Eye pain or vision change (urgent)",
+   "Weight or BMI at 12-week checkpoints; height in adolescents",
+   "REMS: dispensed only by certified pharmacies"
+  ],
+  "interactions": [
+   "**Contraindicated:** pregnancy, **glaucoma**, hyperthyroidism, and allergy to either drug or to sympathomimetic amines.",
+   "**MAOIs: contraindicated**, also within 14 days.",
+   "**Valproate**: hyperammonaemia and hypothermia reported.",
+   "**Lithium**: unchanged at topiramate 200 mg a day; exposure rose about 26% at doses up to 600 mg a day (far above this product).",
+   "Alcohol and other CNS depressants: added depression of the CNS; limit alcohol.",
+   "Other carbonic anhydrase inhibitors: avoid (acidosis, stones).",
+   "Non-potassium-sparing diuretics: more potassium loss; check potassium.",
+   "Phenytoin and carbamazepine lower topiramate levels (48% and 40%).",
+   "Combined oral contraceptives: irregular bleeding; do not stop the pill.",
+   "Amitriptyline: some people have large level rises; adjust by response. Pioglitazone levels fall."
+  ],
+  "pk": {
+   "half": "Phentermine about 20 hours; topiramate about 65 hours",
+   "notes": [
+    "Peak: phentermine about 6 hours, topiramate about 9 hours."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Label and REMS updates",
+    "text": "The March 2026 label revised contraindications and the DRESS and anaphylaxis warnings. In June 2026 FDA approved matching updates to the REMS materials. **The REMS remains in force.** Information: QSYMIAREMS.com or 1-888-998-4887.",
+    "source": "Qsymia label revised 3/2026; FDA approval letter S-032, 29 June 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Qsymia prescribing information, FDA (revised 3/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022580s032lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Qsymia label, DailyMed (revised 4/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40dd5602-53da-45ac-bb4b-15789aba40f9",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval letter, Qsymia REMS modification S-032 (29 June 2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/022580Orig1s032ltr.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Generic phentermine-topiramate ER label, DailyMed (Dr. Reddy's, revised 3/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=260c3f90-163d-0bdd-1099-55d18a900e68",
+    "date": "2026-12"
+   },
+   {
+    "label": "Seiter et al., weight gain under antipsychotic and mood-stabilising treatment, Int J Bipolar Disord 2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12647513/",
+    "date": "2026-12"
+   }
+  ]
+ }
+]
