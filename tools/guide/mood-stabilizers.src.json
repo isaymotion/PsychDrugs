@@ -4,8 +4,8 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6066982"
  ],
  "mscanmat": [
-  "CANMAT/ISBD 2018: bipolar disorder guideline (accepted manuscript)",
-  "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/142934/bdi12609_am.pdf?sequence=2"
+  "CANMAT/ISBD 2018: guidelines for the management of patients with bipolar disorder",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/"
  ],
  "msnice": [
   "NICE CG185: bipolar disorder, recommendations",
@@ -274,5 +274,9 @@
  "msng222": [
   "NICE NG222: further-line treatment of depression (PDF)",
   "https://nice.org.uk/guidance/ng222/resources/furtherline-treatment-pdf-11131007009"
+ ],
+ "mscanmat23": [
+  "CANMAT/ISBD 2023: summary of the guidelines and update of evidence",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11058959/"
  ]
 }

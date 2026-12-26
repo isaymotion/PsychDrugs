@@ -62,7 +62,7 @@ parts:[
    ['[[^lamotrigine]]','**No**','Modest','**Yes**, mainly against depression'],
    ['[[^oxcarbazepine]]','Not shown: too few good trials','No good data','No good data'],
    ['[[^eslicarbazepine]]','**No**: missed its main measure in one trial, and a second stopped early','No controlled data','Not shown'],
-   ['[[^gabapentin]]','**No**: did worse than placebo in one trial','No rigorous evidence','Unresolved as an add-on'],
+   ['[[^gabapentin]]','**No**: did worse than placebo in one trial','No rigorous evidence','Third-line add-on only in CANMAT. NICE: do not offer'],
    ['[[^pregabalin]]','No rigorous evidence','No rigorous evidence','Unresolved'],
    ['[[^topiramate]]','**No**: Cochrane found no difference from placebo, and lithium did better','Not shown','Not shown'],
    ['[[^zonisamide]]','**No**: add-on trial negative','Not shown','Not shown'],
@@ -73,7 +73,7 @@ parts:[
    ['[[^tiagabine]], [[cannabidiol]], [[amlodipine]]','No proven use','No proven use','No proven use']],
    'CANMAT 2018 lists eslicarbazepine, gabapentin, lamotrigine, topiramate and zonisamide as not recommended for mania. NICE says do not offer gabapentin or topiramate for bipolar disorder.',true),
   p('**And schizophrenia?** Lithium and valproate calm mania, but neither is a treatment for schizophrenia. Cochrane found no trial evidence that lithium alone works, and only low-quality, inconclusive evidence for adding it. Adding valproate seemed to help until the open-label trials were taken out.'),
-  call('exam','Which common "mood stabilizer" has no effect on acute mania? **Lamotrigine.**')],['msnma','mscanmat','msnice','mstop','msgaba','mslisch','msvpsch','mslama','msdef'],ALL)]},
+  call('exam','Which common "mood stabilizer" has no effect on acute mania? **Lamotrigine.**')],['msnma','mscanmat','mscanmat23','msnice','mstop','msgaba','mslisch','msvpsch','mslama','msdef'],ALL)]},
 {title:'The drugs',sections:[
  S('families','The four groups',[
   p('Lithium stands alone. The first anticonvulsant group holds the drugs you will meet most often in bipolar disorder, plus oxcarbazepine as a relative. The second holds drugs that psychiatrists meet mostly for other reasons. The calcium channel blockers are heart and blood pressure drugs.'),
@@ -158,7 +158,8 @@ parts:[
   p('**Older adults need less.** CANMAT gives 0.4 to 0.8 mEq/L for acute treatment. Most of the 2019 task force favoured 0.40 to 0.60 mmol/L from age 65, with a cautious ceiling, but they did not reach formal agreement.'),
   {type:'monitoring',tracks:['lithium']},
   p('NICE wants a level **every 3 months for the first year, then every 6 months**. It stays at every 3 months for older people, for those on interacting drugs, for kidney, thyroid or calcium risk, for poor control or poor adherence, and when the last level was 0.8 mmol/L or more.'),
-  call('key','Three questions for every level: how many hours after the dose, what changed since the last one, and how is the patient?')],['msnice','mscanmat','msisbd'],['lithium']),
+  p('**CANMAT** asks for a trough level, 12 hours after the dose, taken about **5 days** after a start or a dose change. It checks thyroid, kidney function and calcium at the start, at 6 months, and then at least once a year.'),
+  call('key','Three questions for every level: how many hours after the dose, what changed since the last one, and how is the patient?')],['msnice','mscanmat','mscanmat23','msisbd'],['lithium']),
  S('li-toxicity','Lithium toxicity: recognising it',[
   call('emergency','**Confusion, slurred speech, unsteady walking or a coarse tremor in someone on lithium is toxicity until proved otherwise**, whatever the last level was. Hold the lithium, call for senior help, get an urgent level and kidney function, and follow the hospital protocol or poison centre.'),
   p('Early signs are easy to miss: nausea, **diarrhoea or vomiting**, sleepiness, weakness, a tremor that has become worse, and trouble finding balance. Ask the family too.'),
@@ -286,10 +287,10 @@ parts:[
    ['Hair','Thinning in 6 to 7%, against 1%'],
    ['Hormones','In one US study 10.5% of women developed irregular periods with signs of high male hormones, against 1.4% on lithium or another anticonvulsant. Half did so within 3 months'],
    ['Older people','Sleepiness, less eating and drinking. Start low']],'',true),
-  p('**Levels.** The US label gives a trough of **50 to 125 mcg/mL** for mania with the delayed-release form, and 85 to 125 in the extended-release trial. CANMAT uses 50 to 100. NICE says do **not** measure routinely, only when it is not working, tablets may be missed, or toxicity is suspected.'),
+  p('**Levels.** The US label gives a trough of **50 to 125 mcg/mL** for mania with the delayed-release form, and 85 to 125 in the extended-release trial. CANMAT uses 50 to 100, and asks for menstrual history, a blood count and liver tests every 3 to 6 months in the first year, then yearly. NICE says do **not** measure routinely, only when it is not working, tablets may be missed, or toxicity is suspected.'),
   p('**Free drug.** As the level rises, protein binding fills up. The free part goes from about 10% at 40 mcg/mL to 18.5% at 130. So a normal total level can hide a high free level, above all in older people.'),
   p('**Laboratory traps:** valproate leaves partly as a ketone, so a **urine ketone test can be falsely positive**. Thyroid tests can look abnormal too, and what that means is unclear.'),
-  call('pearl','Bruising or a planned tooth extraction on valproate: look at the **platelets**.')],['msvpal','msnice','mscanmat','kpcos'],['valproate']),
+  call('pearl','Bruising or a planned tooth extraction on valproate: look at the **platelets**.')],['msvpal','msnice','mscanmat','mscanmat23','kpcos'],['valproate']),
  S('pregnancy','Pregnancy, and people who could become pregnant',[
   p('Raise this **before** the first prescription, with every person who could become pregnant. The greatest risk is in the first trimester, often before a person knows. Study framing only: the decisions belong to specialists and the person.'),
   h('Valproate'),
@@ -299,7 +300,7 @@ parts:[
    ['Rule','Bipolar disorder and epilepsy: only if other drugs have failed or are not acceptable, with effective contraception','Two specialists must independently agree that nothing else works or is tolerated, or that the reproductive risk does not apply'],
    ['Migraine','**Contraindicated** in pregnancy and in women who could become pregnant without effective contraception','See the UK product information'],
    ['Extra','Folic acid is recommended, but it is not known whether it lowers the risk with valproate','Pregnancy Prevention Programme, with a risk form signed every year'],
-   ['Men','Not covered in our US entry','About 5 in 100 children of treated fathers had a neurodevelopmental disorder, against 3 in 100 with lamotrigine or levetiracetam. Cause not proven. Contraception during treatment and for **3 months** after']],'Since February 2025 men already taking valproate in the UK no longer need the two-specialist review.',true),
+   ['Men','Not covered in our US entry','About 5 in 100 children of treated fathers had a neurodevelopmental disorder, against 3 in 100 with lamotrigine or levetiracetam. Cause not proven. Contraception during treatment and for **3 months** after']],'Since February 2025 men already taking valproate in the UK no longer need the two-specialist review. Canada: the CANMAT 2023 update quotes a Health Canada warning against valproate in girls, in women who could become pregnant and in pregnancy, unless other drugs do not work or are not tolerated.',true),
   h('The others'),
   tb('What the sources say',['Drug','Birth defects','Also'],[
    ['[[^lamotrigine]]','No clear rise at usual doses (over 12,000 pregnancies)','Levels fall: check before, during and after'],
@@ -311,7 +312,7 @@ parts:[
    ['[[^pregabalin]]','Possible small rise','UK label: avoid unless clearly needed']],'UK safety review 2021, a US lithium cohort of 1.3 million pregnancies, and our entries.',true),
   li(['**Folic acid:** the MHRA asks for 5 mg a day, started before any chance of pregnancy, for women on antiepileptic drugs.','**Lithium in pregnancy (NICE):** level every 4 weeks, then weekly from week 36. Birth in hospital. Relapse is a real danger too: 60% within 9 months in one report of women who stopped.','**Positive test:** phone the specialist the same day. Some drugs are tapered. Others are stopped: UK advice says this for valproate used for a mental health problem and for topiramate used for migraine. With epilepsy, nothing is stopped without the specialist.','**Breastfeeding:** the lithium label does not recommend it (milk holds 40 to 45% of the mother\'s level). Lamotrigine can reach up to 50% of the mother\'s level in the baby: watch for rash, sleepiness and poor feeding. Valproate levels in milk are low, but NICE does not offer valproate to someone who plans to breastfeed. It also does not encourage breastfeeding on carbamazepine or lithium.'],'Four more points'),
   {type:'monitoring',tracks:['pregnancy']},
-  call('key','For a person who could become pregnant, valproate is the **last** choice, not the quick one.')],['msmhrav','msmhram','msmhraf','msmhran','msmhraaed','msmhratop','mspat','msnicep','msnice','msvpal','msstop'],['valproate','lamotrigine','carbamazepine','topiramate','phenytoin','lithium','levetiracetam','pregabalin']),
+  call('key','For a person who could become pregnant, valproate is the **last** choice, not the quick one.')],['msmhrav','msmhram','msmhraf','msmhran','msmhraaed','msmhratop','mspat','msnicep','msnice','msvpal','msstop','mscanmat23'],['valproate','lamotrigine','carbamazepine','topiramate','phenytoin','lithium','levetiracetam','pregabalin']),
  S('blood','Blood counts',[
   tb('Three drugs, three directions',['Drug','Change','Meaning'],[
    ['[[^carbamazepine]]','White cells often dip a little. Rarely the marrow fails (**aplastic anaemia, agranulocytosis: boxed**)','A mild dip is usually harmless and early. The rare one can kill'],
@@ -380,23 +381,25 @@ parts:[
    ['First choices','Alone: [[lithium]], [[valproate]], [[quetiapine]], [[asenapine]], [[aripiprazole]], [[paliperidone]], [[risperidone]], [[cariprazine]]','[[^haloperidol]], [[olanzapine]], [[quetiapine]] or [[risperidone]]'],
    ['Together','Quetiapine, aripiprazole, risperidone or asenapine **with** lithium or valproate','Add lithium if a second antipsychotic is not enough. Valproate if lithium does not work or does not fit'],
    ['Second line','Olanzapine, [[carbamazepine]], ziprasidone, haloperidol, lithium plus valproate, ECT','ECT for severe or long mania when other treatments fail'],
-   ['Do not use for mania','**Lamotrigine, gabapentin, topiramate**, zonisamide, eslicarbazepine','**Lamotrigine**, gabapentin, topiramate']],'The antipsychotics are taught in [the antipsychotics guide](#/learn/class/antipsychotics/guide).',true),
+   ['Do not use for mania','**Lamotrigine, gabapentin, topiramate**, zonisamide, eslicarbazepine','**Lamotrigine**, gabapentin, topiramate']],'The 2023 CANMAT summary gives the same mania lists. The antipsychotics are taught in [the antipsychotics guide](#/learn/class/antipsychotics/guide).',true),
   flow('Thinking it through',[['Stop what feeds it','CANMAT: stop the antidepressant. NICE: consider stopping it. Look for stimulants and other drugs.'],['Check what is on board','Already on lithium or valproate? Get a level and ask about missed doses before adding anything.'],['Calm','Lithium was **slower than an antipsychotic** in early trials, so an antipsychotic is often part of the start.'],['Choose the long-term drug early','The drug that ends this episode is often the one the patient stays on.'],['Review','Within 4 weeks of settling, talk about what continues.']]),
-  li(['**Lithium:** classic euphoric mania, few earlier episodes, family history, full recovery in between.','**Valproate:** many earlier episodes, irritable or mixed mood, substance use, head injury. Not in someone who could become pregnant if anything else will do.','**Carbamazepine:** in CANMAT\'s view, people with less typical illness respond more often. Rarely first, because of its interactions.'],'CANMAT hints for choosing')],['mscanmat','msnice','mslicht'],['lithium','valproate','carbamazepine','lamotrigine','quetiapine','olanzapine','risperidone','haloperidol','aripiprazole','asenapine','cariprazine','paliperidone','ziprasidone']),
+  li(['**Lithium:** classic euphoric mania, few earlier episodes, family history, full recovery in between.','**Valproate:** many earlier episodes, irritable or mixed mood, substance use, head injury. Not in someone who could become pregnant if anything else will do.','**Carbamazepine:** in CANMAT\'s view, people with less typical illness respond more often. Rarely first, because of its interactions.'],'CANMAT hints for choosing')],['mscanmat','mscanmat23','msnice','mslicht'],['lithium','valproate','carbamazepine','lamotrigine','quetiapine','olanzapine','risperidone','haloperidol','aripiprazole','asenapine','cariprazine','paliperidone','ziprasidone']),
  S('bp-dep','Bipolar depression and mixed features',[
   p('Bipolar depression looks like any depression until you ask about past highs. Ask everyone, and ask the family. A first depression **before age 25** should raise the question.'),
   p('**Why not just an antidepressant?** Because it may not help and can push the mood up. CANMAT says antidepressants should **not be used alone** in bipolar I depression. An international task force advises giving them in bipolar I only together with a mood stabilizer, and finds that SSRIs and bupropion carry less switch risk than tricyclics and SNRIs.'),
   tb('What the sources list',['','Drugs'],[
    ['CANMAT 2018, first line','[[^quetiapine]], [[lithium]], [[lamotrigine]], [[lurasidone]]. Lurasidone or lamotrigine also as an add-on'],
    ['CANMAT 2018, second line','[[^valproate]], [[cariprazine]], [[olanzapine]] with [[fluoxetine]], an SSRI or bupropion **added** to a mood stabilizer or antipsychotic, ECT'],
+   ['CANMAT 2023 update','[[^cariprazine]] moves up to **first line**, after three placebo-controlled trials. [[^lumateperone]] joins as **second line**, alone or added to lithium or valproate. The rest of the first and second lines stay'],
    ['NICE','Olanzapine with fluoxetine, or quetiapine alone. Then lamotrigine. Psychological treatment too'],
    ['US label for bipolar I depression','Quetiapine, lurasidone, cariprazine, [[lumateperone]] (bipolar I and II), olanzapine with fluoxetine'],
-   ['Not recommended (CANMAT)','Aripiprazole alone, ziprasidone, an antidepressant alone']],'Lumateperone is not on this 2018 list, but it has a US label for bipolar depression.'),
+   ['Not recommended (CANMAT)','Aripiprazole alone, ziprasidone, an antidepressant alone']],'The 2023 update is a summary of the 2018 guideline with the trials published since. It still lists an antidepressant alone, and aripiprazole alone, as not recommended.'),
   p('**Lithium** in depression: CANMAT asks for a level of 0.8 to 1.2 mEq/L. **Lamotrigine** takes weeks to reach its dose, so it needs patience and often a partner.'),
   p('**Mixed features** means symptoms of both poles at once: racing and miserable together. It is a dangerous state, with a **higher suicide risk**. CANMAT leans to atypical antipsychotics and valproate, often combined, and says avoid antidepressants. NICE treats a mixed episode as mania.'),
-  call('caution','Depression that gets agitated, sleepless and faster on an antidepressant: think **mixed state or switch** before you raise the dose.')],['mscanmat','msnice','msisad'],['quetiapine','lurasidone','cariprazine','lumateperone','olanzapine','fluoxetine','lithium','lamotrigine','valproate','aripiprazole','ziprasidone']),
+  call('caution','Depression that gets agitated, sleepless and faster on an antidepressant: think **mixed state or switch** before you raise the dose.')],['mscanmat','mscanmat23','msnice','msisad'],['quetiapine','lurasidone','cariprazine','lumateperone','olanzapine','fluoxetine','lithium','lamotrigine','valproate','aripiprazole','ziprasidone']),
  S('maintenance','Maintenance, rapid cycling and suicide',[
   p('Most of the work in bipolar disorder is done when the person is well. NICE offers **lithium first**. If it does not work or does not suit, it suggests an antipsychotic, then valproate with an antipsychotic or with lithium.'),
+  p('**CANMAT** (2018, and again in the 2023 summary) has a longer first line: lithium, quetiapine, valproate, lamotrigine, asenapine and aripiprazole, alone or in some combinations, including quetiapine or aripiprazole with lithium or valproate. Carbamazepine and olanzapine are second line. The update adds a 2021 meta-analysis: an atypical antipsychotic added to a mood stabilizer gave fewer recurrences over the first year than the mood stabilizer with placebo.'),
   tb('Prevention, drug by drug',['Drug','Best at preventing','Comment'],[
    ['[[^lithium]]','**Both poles**, mania more than depression','The reference drug'],
    ['[[^lamotrigine]]','**Depression**','Not enough alone for frequent mania'],
@@ -412,9 +415,9 @@ parts:[
    ['Meta-analysis 2022 (7 trials, 1,138 people)','Fewer, but **not statistically certain**: odds ratio 0.30, range 0.09 to 1.02'],
    ['US veterans trial (519 people, stopped early)','**No difference** in suicidal events: 25.5% on lithium, 23.5% on placebo']],'In the veterans trial most people had major depression, only 17% took most of their tablets, and levels were low.'),
   p('An honest summary: lithium is **linked** to fewer suicides, and guidelines still value this, but newer trials have not proved it. Suicides are rare in trials, so certainty is hard to reach.'),
-  call('caution','Lithium is also dangerous in overdose. Protection and risk come in the same box, so ask about suicidal thoughts and limit the supply when risk is high.')],['msnice','mscanmat','msbal','msbap','msrib','mskatz','mslamm'],['lithium','lamotrigine','valproate','carbamazepine','quetiapine']),
+  call('caution','Lithium is also dangerous in overdose. Protection and risk come in the same box, so ask about suicidal thoughts and limit the supply when risk is high.')],['msnice','mscanmat','mscanmat23','msbal','msbap','msrib','mskatz','mslamm'],['lithium','lamotrigine','valproate','carbamazepine','quetiapine']),
  S('combos','Combinations are usual',[
-  p('One drug is the aim, but often not enough. In CANMAT\'s reading, about **20% more** people with mania respond to an antipsychotic plus lithium or valproate than to lithium or valproate alone. More side effects come with it.'),
+  p('One drug is the aim, but often not enough. In CANMAT\'s reading, about **20% more** people with mania respond to an antipsychotic plus lithium or valproate than to lithium or valproate alone. The 2018 text warns of more side effects. A 2022 meta-analysis quoted in the 2023 update again found the combination better at weeks 3 and 6, and found no significant difference in tolerability.'),
   tb('When one drug is not enough',['Problem','Common next step'],[
    ['Mania on lithium or valproate','Check the level and the tablets taken. Then add an antipsychotic'],
    ['Relapse on valproate','Lithium, alone or added. In **BALANCE** (330 people, up to 2 years, open-label) a new episode needed treatment in 54% on both drugs, 59% on lithium, 69% on valproate'],
@@ -429,7 +432,7 @@ parts:[
    ['Lithium + carbamazepine','Neurotoxicity, even at normal levels'],
    ['Lithium + an antipsychotic','Useful and common, but the label warns of a rare encephalopathy and of NMS'],
    ['Lithium + [[verapamil]]','Neurotoxicity, and the level is unpredictable']]),
-  call('key','Before adding a second drug, prove that the first one was taken and that its level was right.')],['mscanmat','msnice','msbal'],['lithium','valproate','lamotrigine','carbamazepine','topiramate','clozapine','quetiapine','aripiprazole','lurasidone','verapamil','olanzapine','fluoxetine']),
+  call('key','Before adding a second drug, prove that the first one was taken and that its level was right.')],['mscanmat','mscanmat23','msnice','msbal'],['lithium','valproate','lamotrigine','carbamazepine','topiramate','clozapine','quetiapine','aripiprazole','lurasidone','verapamil','olanzapine','fluoxetine']),
  S('before','Before the first dose',[
   p('Ten minutes now can prevent most of the harms in this chapter. Start with the same questions for everyone, then add the list for the drug.'),
   li(['Could this person become pregnant, or father a child soon?','Every medicine, including painkillers, the pill and herbal products.','Kidney, liver, thyroid, heart and blood disease. Kidney stones and glaucoma.','A past drug rash, and to which drug.','Suicide risk, alcohol and drug use.','Can the person come for blood tests?'],'Ask everyone'),
