@@ -1709,8 +1709,8 @@ window.PD_LEARN = {
     }
    ],
    "monitoring": {
-    "status": "draft",
-    "reviewed": null,
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
     "tracks": [
      {
       "id": "metabolic",
@@ -2114,8 +2114,8 @@ window.PD_LEARN = {
     ]
    },
    "interactions": {
-    "status": "draft",
-    "reviewed": null,
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
     "lead": "The pairs worth knowing by heart. Every drug page has the full list.",
     "pairs": [
      {
@@ -2442,8 +2442,8 @@ window.PD_LEARN = {
     ]
    },
    "special": {
-    "status": "draft",
-    "reviewed": null,
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
     "cols": [
      {
       "id": "kidney",
@@ -2615,7 +2615,7 @@ window.PD_LEARN = {
         "drugs": {
          "clozapine": "More orthostasis and anticholinergic effects",
          "iloperidone": "Too few studied",
-         "levomepromazine": "Low blood pressure",
+         "levomepromazine": "Over 50, ambulant: assess hypotension risk first",
          "loxapine": "Inhaled: none over 65 studied",
          "lumateperone": "Few studied",
          "pimozide": "Tardive dyskinesia risk",
@@ -2704,10 +2704,9 @@ window.PD_LEARN = {
          "asenapine": "",
          "brexpiprazole": "",
          "cariprazine": "Animal data suggest possible harm",
-         "haloperidol": "Only if benefit outweighs risk",
+         "fluphenazine": "Safety not established",
          "iloperidone": "",
          "loxapine": "",
-         "molindone": "",
          "olanzapine-samidorphan": "",
          "pimavanserin": "",
          "xanomeline-trospium": "Toxic in animals at high doses"
@@ -2720,8 +2719,9 @@ window.PD_LEARN = {
          "chlorpromazine": "Only if clearly needed",
          "droperidol": "Not recommended in labour and delivery",
          "flupenthixol": "",
-         "fluphenazine": "Safety not established",
+         "haloperidol": "Limited human data",
          "levomepromazine": "",
+         "molindone": "No human studies",
          "perphenazine": "",
          "pimozide": "",
          "prochlorperazine": "Only severe nausea and vomiting",
@@ -2746,8 +2746,8 @@ window.PD_LEARN = {
     ]
    },
    "cases": {
-    "status": "draft",
-    "reviewed": null,
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
     "note": "A study question about drug profiles. It is not a treatment recommendation.",
     "questions": [
      {
@@ -3233,8 +3233,8 @@ window.PD_LEARN = {
     ]
    },
    "mnemonics": {
-    "status": "draft",
-    "reviewed": null,
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
     "items": [
      {
       "id": "ap-mn-1",

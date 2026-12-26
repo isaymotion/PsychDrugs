@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.8.2',
+    date: '2026-12-26',
+    title: 'Learn and Library parts reviewed',
+    items: [
+      { type: 'content', text: 'Reviewed by Dr. Navarro: monitoring timeline, interactions, special-group columns, cases and mnemonics for antipsychotics, and the whole Library. Four special-group entries were moved or reworded: levomepromazine, haloperidol, molindone and fluphenazine.', href: '#/library' }
+    ]
+  },
+  {
     version: '0.8.1',
     date: '2026-12-26',
     title: 'Draft review page',
