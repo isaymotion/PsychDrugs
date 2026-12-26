@@ -1,0 +1,507 @@
+{
+ "sources": {
+  "lhan": [
+   "Han 2021, brain imaging in depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8490908/"
+  ],
+  "lc23": [
+   "CANMAT 2023, major depression guideline",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/"
+  ],
+  "lbau": [
+   "Baune 2018, antidepressants and cognition",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5793828"
+  ],
+  "lfel": [
+   "Felger 2017, inflammation, dopamine and motivation",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5143486"
+  ],
+  "ltar": [
+   "Targum 2011, residual fatigue",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3225130/"
+  ],
+  "lmod": [
+   "Pae 2007, modafinil for residual fatigue",
+   "https://pubmed.ncbi.nlm.nih.gov/17519297/"
+  ],
+  "lslp": [
+   "Thase 2006, sleep and depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181772/"
+  ],
+  "lapp": [
+   "Simmons 2016, appetite changes in depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4818200"
+  ],
+  "lgre": [
+   "Green 2013, self-blame in depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3783899"
+  ],
+  "lblu": [
+   "Ma 2021, emotional blunting",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8712545"
+  ],
+  "lmix": [
+   "CANMAT/ISBD 2021, mixed presentations",
+   "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/171126/bdi13135.pdf?sequence=1"
+  ],
+  "lc18": [
+   "CANMAT/ISBD 2018, bipolar disorder guideline",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/"
+  ],
+  "lfmr": [
+   "Wu 2024, fMRI and bipolar mood states",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10826570"
+  ],
+  "lnus": [
+   "Nusslock 2014, reward hypersensitivity",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6727647"
+  ],
+  "lcir": [
+   "Tonon 2024, sleep and body clock in bipolar disorder",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11804932"
+  ],
+  "lcar": [
+   "FDA label 2025, cariprazine",
+   "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204370s014s015s016s017lbl.pdf"
+  ],
+  "llum": [
+   "FDA label 2026, lumateperone",
+   "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209500s017lbl.pdf"
+  ],
+  "lmiu": [
+   "Miura 2020, antipsychotics and depression in schizophrenia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7968624"
+  ],
+  "lcoc": [
+   "Cochrane review, antidepressants in schizophrenia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6669259"
+  ],
+  "lanx": [
+   "Achim 2011, anxiety in schizophrenia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3122284"
+  ],
+  "laka": [
+   "Thippaiah 2021, akathisia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8374932"
+  ],
+  "lmil": [
+   "Miller 2007, antipsychotic sedation",
+   "https://www.mdedge.com/psychiatry/article/62794/sedation-antipsychotics-manage-dont-accept-adverse-calming-effect/page/0/1"
+  ],
+  "laga": [
+   "Agarwal 2024, clozapine daytime sedation",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11572314"
+  ],
+  "lval": [
+   "Valencia Carlo 2023, antipsychotics and sleep",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10333591"
+  ]
+ },
+ "items": [
+  {
+   "kind": "circuit",
+   "id": "mde-mood",
+   "group": "Depression",
+   "sym": "Low mood",
+   "cir": "Frontolimbic circuit: amygdala, ventromedial and dorsolateral prefrontal cortex",
+   "idea": "Imaging suggests an overactive emotion response (amygdala) with weaker prefrontal control. These are group findings, not a test for one patient.",
+   "aim": "Treat the whole episode. Antidepressants, mostly acting on monoamines, can be combined with psychotherapy.",
+   "nts": [
+    "serotonin",
+    "norepinephrine",
+    "dopamine"
+   ],
+   "targets": [
+    "sert",
+    "net"
+   ],
+   "s": [
+    "lhan",
+    "lc23"
+   ],
+   "ev": "Han: low mood tied to amygdala/vmPFC overactivity, low DLPFC, weak connectivity. CANMAT: monoaminergic antidepressants; supports combining with psychotherapy."
+  },
+  {
+   "kind": "circuit",
+   "id": "mde-concentration",
+   "group": "Depression",
+   "sym": "Poor concentration",
+   "cir": "Cognitive control network: dorsolateral prefrontal, anterior cingulate and parietal cortex",
+   "idea": "Weaker working memory and selective attention are linked to poor function of this network.",
+   "aim": "**Vortioxetine**, bupropion and SNRIs may help thinking more than SSRIs. On one speed and attention test, only vortioxetine clearly beat placebo (industry-funded analysis).",
+   "nts": [
+    "serotonin",
+    "norepinephrine",
+    "dopamine",
+    "glutamate"
+   ],
+   "targets": [
+    "sert",
+    "5ht3",
+    "net"
+   ],
+   "s": [
+    "lhan",
+    "lc23",
+    "lbau"
+   ],
+   "ev": "Han: control network impairments. CANMAT: vortioxetine, bupropion, SNRIs may be better than SSRIs for cognition. Baune NMA: DSST, Lundbeck funded. 5-HT3 mechanism preclinical."
+  },
+  {
+   "kind": "circuit",
+   "id": "mde-fatigue",
+   "group": "Depression",
+   "sym": "Fatigue and tiredness",
+   "cir": "Dopamine circuits linking the basal ganglia and cortex (proposed)",
+   "idea": "Low dopamine signalling may sap drive and slow movement. Inflammation is one proposed cause in a subgroup of patients.",
+   "aim": "SNRIs may improve energy more than SSRIs, and bupropion left less fatigue than SSRIs in a pooled analysis. Check side effects and medical causes.",
+   "nts": [
+    "dopamine",
+    "norepinephrine"
+   ],
+   "targets": [
+    "dat",
+    "net"
+   ],
+   "s": [
+    "lfel",
+    "lc23",
+    "ltar"
+   ],
+   "ev": "Felger: reduced corticostriatal dopamine, inflammation in 20-40%. CANMAT: SNRIs vs SSRIs for energy. Targum: pooled bupropion, side effects vs residual, medical comorbidity."
+  },
+  {
+   "kind": "circuit",
+   "id": "mde-sleep",
+   "group": "Depression",
+   "sym": "Sleep and appetite change",
+   "cir": "Sleep: night-time hyperarousal. Appetite: reward areas and insula",
+   "idea": "Insomnia or oversleeping is common. Appetite gain is linked to stronger reward-area responses to food, and appetite loss to a weaker insula response.",
+   "aim": "Restore sleep: CBT for insomnia, or a more sedating antidepressant such as mirtazapine. SSRIs and SNRIs can worsen sleep early on.",
+   "nts": [
+    "serotonin",
+    "histamine",
+    "norepinephrine",
+    "acetylcholine"
+   ],
+   "targets": [
+    "5ht2a",
+    "h1"
+   ],
+   "s": [
+    "lslp",
+    "lapp"
+   ],
+   "ev": "Thase: hypersomnia/insomnia, nocturnal hyperarousal, mirtazapine, SSRI/SNRI early worsening, CBT-I. Simmons: food-cue fMRI by appetite direction."
+  },
+  {
+   "kind": "circuit",
+   "id": "mde-guilt",
+   "group": "Depression",
+   "sym": "Guilt and worthlessness",
+   "cir": "Anterior temporal lobe links with prefrontal and septal areas",
+   "idea": "People prone to depression may stretch one mistake into blame of the whole self. A study in remitted depression linked this to weaker coupling between these areas.",
+   "aim": "No drug is established for guilt itself. Treat the depressive episode; medicine can be combined with psychotherapy.",
+   "nts": [],
+   "targets": [],
+   "s": [
+    "lgre",
+    "lc23"
+   ],
+   "ev": "Green 2013: overgeneralised self-blame and ATL coupling with DLPFC/septal region in remitted MDD. CANMAT supports combined treatment; no symptom-specific drug."
+  },
+  {
+   "kind": "circuit",
+   "id": "mixed-depression",
+   "group": "Depression",
+   "sym": "Depression with manic features",
+   "cir": "Not clearly mapped",
+   "idea": "A full depressive episode comes with at least three manic or hypomanic signs, such as racing thoughts, grandiosity or extra energy.",
+   "aim": "In bipolar disorder, **lurasidone** or **cariprazine** are second choices, on limited evidence; avoid antidepressants. In major depression, lurasidone has trial support.",
+   "nts": [],
+   "targets": [
+    "d2",
+    "5ht2a"
+   ],
+   "s": [
+    "lmix",
+    "lc23"
+   ],
+   "ev": "CANMAT/ISBD 2021: definition, second line cariprazine and lurasidone (post-hoc), antidepressants not recommended. CANMAT 2023: lurasidone second-line for MDD mixed, RCT."
+  },
+  {
+   "kind": "circuit",
+   "id": "bp-depression",
+   "group": "Depression",
+   "sym": "Bipolar depression",
+   "cir": "Amygdala and prefrontal cortex",
+   "idea": "Imaging suggests weaker links between the amygdala and prefrontal cortex, and less prefrontal activity during memory tasks. Findings are mixed.",
+   "aim": "Options: **quetiapine**, **lurasidone**, lithium, lamotrigine; then **cariprazine** or **olanzapine-fluoxetine**. **Lumateperone** is FDA approved. Do not give an antidepressant alone.",
+   "nts": [
+    "dopamine",
+    "serotonin",
+    "norepinephrine",
+    "glutamate"
+   ],
+   "targets": [
+    "d2",
+    "5ht2a",
+    "5ht1a"
+   ],
+   "s": [
+    "lfmr",
+    "lc18",
+    "lcar",
+    "llum"
+   ],
+   "ev": "Wu: amygdala-PFC coupling weaker, DLPFC lower. CANMAT 2018 first/second line; antidepressant monotherapy should not be used. FDA labels cariprazine (BP-I), lumateperone (BP-I and II)."
+  },
+  {
+   "kind": "circuit",
+   "id": "mania-thought",
+   "group": "Mania",
+   "sym": "Racing thoughts, grandiosity and distractibility",
+   "cir": "Default mode network and reward circuit (ventral striatum, orbitofrontal cortex)",
+   "idea": "Racing thoughts and distractibility are linked to weaker default mode connectivity. An oversensitive reward system may feed inflated confidence.",
+   "aim": "Treat the manic episode with lithium, divalproex or certain antipsychotics. Stop antidepressants.",
+   "nts": [
+    "dopamine",
+    "glutamate"
+   ],
+   "targets": [
+    "d2"
+   ],
+   "s": [
+    "lfmr",
+    "lnus",
+    "lc18"
+   ],
+   "ev": "Wu: reduced DMN connectivity and racing thoughts/distractibility. Nusslock: high confidence, reward circuit. CANMAT first-line antimanics, stop antidepressants."
+  },
+  {
+   "kind": "circuit",
+   "id": "mania-goal",
+   "group": "Mania",
+   "sym": "Overactivity and risky goal chasing",
+   "cir": "Dopamine reward circuit: VTA, ventral striatum, prefrontal cortex",
+   "idea": "A highly reactive reward system is proposed to drive goal seeking with little weighing of risk.",
+   "aim": "Antimanic drugs include lithium, divalproex and dopamine-blocking antipsychotics. Drugs that boost dopamine, such as amphetamine, can trigger hypomania.",
+   "nts": [
+    "dopamine"
+   ],
+   "targets": [
+    "d2"
+   ],
+   "s": [
+    "lnus",
+    "lfmr",
+    "lc18"
+   ],
+   "ev": "Nusslock: reward hypersensitivity, risk, levodopa/amphetamine trigger, haloperidol helps. Wu: VTA projections, heightened vlPFC/OFC on anticipation. CANMAT list."
+  },
+  {
+   "kind": "circuit",
+   "id": "mania-mood",
+   "group": "Mania",
+   "sym": "Elated or irritable mood",
+   "cir": "Amygdala, ventrolateral prefrontal and orbitofrontal cortex",
+   "idea": "The amygdala reacts more strongly while prefrontal areas that normally restrain it are less active.",
+   "aim": "First choices include lithium, divalproex, quetiapine, asenapine, aripiprazole, risperidone, paliperidone and cariprazine. Check for risk of violence and suicide.",
+   "nts": [
+    "dopamine",
+    "glutamate"
+   ],
+   "targets": [
+    "d2"
+   ],
+   "s": [
+    "lfmr",
+    "lc18"
+   ],
+   "ev": "Wu: amygdala hyperactivation, reduced vlPFC/lOFC, blunted coupling. CANMAT 2018 first-line and risk assessment."
+  },
+  {
+   "kind": "circuit",
+   "id": "mania-sleep",
+   "group": "Mania",
+   "sym": "Little need for sleep",
+   "cir": "Body clock (suprachiasmatic nucleus) and daily sleep-wake rhythm",
+   "idea": "Sleep change is often an early warning of mania, and sleep loss may trigger it. A faulty body clock is one theory.",
+   "aim": "Treat the mania and stop stimulants and caffeine. Protect regular sleep and daily routines; social rhythm therapy is mainly studied for depression and maintenance.",
+   "nts": [
+    "melatonin",
+    "dopamine"
+   ],
+   "targets": [
+    "mt"
+   ],
+   "s": [
+    "lcir",
+    "lc18"
+   ],
+   "ev": "Tonon: SCN, clock genes (mouse), most common prodrome, sleep deprivation switches. CANMAT: stop stimulants/caffeine; IPSRT third-line for depression and maintenance."
+  },
+  {
+   "kind": "circuit",
+   "id": "res-insomnia",
+   "group": "Left over after SSRI or SNRI treatment",
+   "sym": "Insomnia that remains",
+   "cir": "Night-time hyperarousal",
+   "idea": "Ongoing insomnia may be leftover depression or an effect of the SSRI or SNRI. It raises the risk of relapse.",
+   "aim": "Check for sleep apnea. Use CBT for insomnia and sleep habits. Trazodone or mirtazapine are add-on options; benefit from hypnotic sedatives may fade.",
+   "nts": [
+    "serotonin",
+    "histamine",
+    "gaba"
+   ],
+   "targets": [
+    "5ht2a",
+    "h1",
+    "gabaa"
+   ],
+   "s": [
+    "lslp",
+    "lc23"
+   ],
+   "ev": "Thase: residual insomnia and relapse, SSRI/SNRI worsen sleep, trazodone, mirtazapine, clonazepam faded, hyperarousal. CANMAT: CBT-I, sleep hygiene, apnea."
+  },
+  {
+   "kind": "circuit",
+   "id": "res-fatigue",
+   "group": "Left over after SSRI or SNRI treatment",
+   "sym": "Tiredness that remains",
+   "cir": "Dopamine circuits for drive and motivation (proposed)",
+   "idea": "It may be leftover depression, a drug side effect or another illness. SSRIs often relieve fatigue poorly.",
+   "aim": "Check medical causes, including sleep apnea. Bupropion is an option. **Modafinil** helped in open studies but not in controlled trials.",
+   "nts": [
+    "dopamine",
+    "norepinephrine"
+   ],
+   "targets": [
+    "dat",
+    "net"
+   ],
+   "s": [
+    "lfel",
+    "ltar",
+    "lc23",
+    "lmod"
+   ],
+   "ev": "Felger: fatigue responds poorly to SSRIs, dopamine. Targum: side effect vs residual, bupropion. CANMAT: apnea. Pae review: modafinil RCTs negative."
+  },
+  {
+   "kind": "circuit",
+   "id": "res-cognition",
+   "group": "Left over after SSRI or SNRI treatment",
+   "sym": "Thinking problems that remain",
+   "cir": "Cognitive control network: prefrontal, anterior cingulate and parietal cortex",
+   "idea": "Trouble with focus, memory and planning can persist as part of depression.",
+   "aim": "**Vortioxetine**, bupropion or an SNRI may help more than an SSRI. Evidence for vortioxetine comes partly from company-funded analyses.",
+   "nts": [
+    "serotonin",
+    "norepinephrine",
+    "dopamine"
+   ],
+   "targets": [
+    "sert",
+    "5ht3",
+    "net"
+   ],
+   "s": [
+    "lhan",
+    "lc23",
+    "lbau"
+   ],
+   "ev": "Han: control network. CANMAT: cognition and comparative drugs; residual symptoms common. Baune: Lundbeck funding."
+  },
+  {
+   "kind": "circuit",
+   "id": "res-positive",
+   "group": "Left over after SSRI or SNRI treatment",
+   "sym": "Emotional blunting and loss of joy",
+   "cir": "Frontal lobe and dopamine pathways (proposed)",
+   "idea": "Both pleasant and painful feelings feel muted. Serotonin drugs may cause this, but leftover depression can too.",
+   "aim": "Lower the dose or switch. Vortioxetine and agomelatine were linked to less blunting; adding bupropion has very weak support.",
+   "nts": [
+    "serotonin",
+    "dopamine"
+   ],
+   "targets": [
+    "sert"
+   ],
+   "s": [
+    "lblu"
+   ],
+   "ev": "Ma 2021: definition, mechanisms theories, depression vs drug, management; bupropion one case report."
+  },
+  {
+   "kind": "circuit",
+   "id": "scz-affective",
+   "group": "Schizophrenia",
+   "sym": "Depressed or anxious mood in schizophrenia",
+   "cir": "No specific circuit is established",
+   "idea": "Low mood may be part of psychosis, follow it, or reflect drug side effects or life stress. Anxiety disorders are also common. Depression raises suicide risk.",
+   "aim": "Screen for suicide risk, akathisia and EPS. Several second-generation antipsychotics ease depressive symptoms modestly. Evidence for adding an antidepressant is weak.",
+   "nts": [
+    "serotonin",
+    "dopamine"
+   ],
+   "targets": [
+    "d2",
+    "5ht2a",
+    "sert"
+   ],
+   "s": [
+    "lmiu",
+    "lcoc",
+    "lanx"
+   ],
+   "ev": "Miura: revealed, akinetic, post-psychotic depression, losses; SGAs except ziprasidone small-medium effect; suicide. Cochrane: weak evidence, EPS mimic. Achim: anxiety rates."
+  },
+  {
+   "kind": "circuit",
+   "id": "akathisia",
+   "group": "Effects of D2-blocking drugs",
+   "sym": "Inner restlessness and unable to sit still",
+   "cir": "Not clearly mapped",
+   "idea": "One theory: blocking dopamine leads to compensating noradrenaline overactivity. Untreated, it can reduce adherence and may raise suicide risk.",
+   "aim": "Lower the dose or switch. **Propranolol** is a usual first add-on; **mirtazapine** is an alternative. Benzodiazepines are for short-term use.",
+   "nts": [
+    "dopamine",
+    "norepinephrine",
+    "serotonin"
+   ],
+   "targets": [
+    "d2",
+    "beta",
+    "5ht2a",
+    "alpha2"
+   ],
+   "s": [
+    "laka"
+   ],
+   "ev": "Thippaiah: hypodopaminergic with noradrenergic compensation, risks, management ladder, mirtazapine alpha-2/5-HT2A."
+  },
+  {
+   "kind": "circuit",
+   "id": "sedation",
+   "group": "Effects of D2-blocking drugs",
+   "sym": "Sleepiness",
+   "cir": "Histamine wake system",
+   "idea": "Blocking H1 receptors is the main explanation; D2 blockade tracks sedation poorly. Some tolerance develops, but sleepiness can persist.",
+   "aim": "Clozapine sedates most; chlorpromazine, olanzapine and quetiapine moderately. Give more at night, lower the dose or switch; review other sedatives.",
+   "nts": [
+    "histamine"
+   ],
+   "targets": [
+    "h1"
+   ],
+   "s": [
+    "lmil",
+    "laga",
+    "lval"
+   ],
+   "ev": "Miller: H1 affinity, D2 poor correlation, ranking table. Agarwal: partial tolerance, bedtime dosing, avoid other sedatives. Valencia: night dosing, reduce or switch."
+  }
+ ]
+}

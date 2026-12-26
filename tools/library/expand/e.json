@@ -1,0 +1,1080 @@
+{
+ "sources": {
+  "e5ht": [
+   "Lu and Liu, serotonin in the frontal cortex",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5531193/"
+  ],
+  "erec": [
+   "Villas-Boas 2021, serotonin receptors in anxiety and depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7918669"
+  ],
+  "e5da": [
+   "Di Giovanni 2010, serotonin and central dopamine",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6493878"
+  ],
+  "edat": [
+   "Liu, Goel and Kaeser 2021, dopamine transmission",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8220193"
+  ],
+  "ethal": [
+   "Sanchez-Gonzalez 2005, dopamine in the primate thalamus",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6725054"
+  ],
+  "etida": [
+   "Faron-Gorecka 2023, prolactin and dopamine neurons",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9959798"
+  ],
+  "ebg": [
+   "Kreitzer and Malenka 2008, basal ganglia circuits",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2724179"
+  ],
+  "enet": [
+   "Moron 2002, dopamine uptake by the norepinephrine transporter",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6758674"
+  ],
+  "elc": [
+   "Chandler 2015, locus coeruleus",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4879003"
+  ],
+  "eadr": [
+   "Ramos and Arnsten 2006, adrenergic pharmacology and cognition",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2151919"
+  ],
+  "eachn": [
+   "Picciotto 2012, acetylcholine as a neuromodulator",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3466476"
+  ],
+  "echat": [
+   "Marinova and Trifonov, choline acetyltransferases",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13163293/"
+  ],
+  "egaba": [
+   "Bolneo 2022, GABA synthesis and transport",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9318753"
+  ],
+  "egabb": [
+   "Xie 2025, GABA-B receptor",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12000685/"
+  ],
+  "evig": [
+   "Vigabatrin label, DrugCentral",
+   "https://drugcentral.org/label/8dc7bd15-2636-4d58-b651-dd117ca43dbd/view"
+  ],
+  "eglu": [
+   "Zhou and Danbolt 2014, glutamate as a neurotransmitter",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4133642"
+  ],
+  "eglur": [
+   "Review of glutamate receptors and their drugs",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3253893"
+  ],
+  "ehist": [
+   "Scammell 2018, histamine circuits and medicines",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6335869"
+  ],
+  "eorx": [
+   "Tsujino and Sakurai 2013, orexin",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3629303/"
+  ],
+  "emel": [
+   "Tordjman 2017, melatonin",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5405617/"
+  ],
+  "eopp": [
+   "Fricker 2020, opioid peptides",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7330675"
+  ],
+  "eoprev": [
+   "Margolis 2022, opioid peptides and alcohol use disorder",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10548835"
+  ],
+  "eoprec": [
+   "Reeves 2022, opioid receptors and neurotransmission",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9242007"
+  ]
+ },
+ "items": [
+  {
+   "kind": "more",
+   "of": "nt",
+   "id": "serotonin",
+   "paths": [
+    {
+     "n": "Dorsal and median raphe to forebrain",
+     "r": "Supply most of the cortex; the frontal lobe is especially rich in endings and receptors",
+     "s": [
+      "e5ht"
+     ]
+    },
+    {
+     "n": "Caudal raphe outflow",
+     "r": "Projects away from the forebrain, toward the peripheral nervous system",
+     "s": [
+      "e5ht"
+     ]
+    }
+   ],
+   "receptors": [
+    {
+     "n": "5-HT1",
+     "r": "Gi/o, lowers cAMP. 5-HT1A and 5-HT1B also act as brakes on serotonin release",
+     "s": [
+      "erec"
+     ]
+    },
+    {
+     "n": "5-HT2",
+     "r": "Gq, activates phospholipase C. Mood, anxiety and synaptic plasticity",
+     "s": [
+      "erec"
+     ]
+    },
+    {
+     "n": "5-HT3",
+     "r": "Ion channel. Also on gut enterochromaffin cells",
+     "s": [
+      "erec",
+      "e5ht"
+     ]
+    },
+    {
+     "n": "5-HT4",
+     "r": "Gs, raises cAMP. Speeds gut movement and secretion; studied in mood",
+     "s": [
+      "erec"
+     ]
+    },
+    {
+     "n": "5-HT5",
+     "r": "Gi/o. The least understood family",
+     "s": [
+      "erec"
+     ]
+    },
+    {
+     "n": "5-HT6",
+     "r": "Gs. Studied as a target in depression and anxiety",
+     "s": [
+      "erec"
+     ]
+    },
+    {
+     "n": "5-HT7",
+     "r": "Gs. Its blockers are studied in depression and anxiety",
+     "s": [
+      "erec"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "Tryptophan hydroxylase sets the pace of serotonin production; MAO-A later turns serotonin into 5-HIAA.",
+     "s": [
+      "e5ht"
+     ],
+     "ev": "TPH rate-limiting; MAOA degrades to 5-HIAA"
+    },
+    {
+     "t": "Serotonin neurons brake themselves: 5-HT1A opens potassium channels, and 5-HT1B on endings reduces the calcium entry needed for release.",
+     "s": [
+      "erec"
+     ],
+     "ev": "5-HT1A GIRK; 5-HT1B lowers Ca influx"
+    },
+    {
+     "t": "In animal work, stimulating 5-HT2C holds back dopamine release, while blocking it raises dopamine in the frontal cortex.",
+     "s": [
+      "e5da"
+     ],
+     "ev": "2C inhibitory; antagonists raise frontal DA"
+    },
+    {
+     "t": "Adding a selective 5-HT2A blocker to haloperidol raised prefrontal dopamine in animal studies.",
+     "s": [
+      "e5da"
+     ],
+     "ev": "M100907 plus haloperidol raised mPFC DA"
+    },
+    {
+     "t": "5-HT1A agonists such as buspirone increased dopamine in the medial prefrontal cortex of animals.",
+     "s": [
+      "e5da"
+     ],
+     "ev": "buspirone, ipsapirone raised mPFC DA"
+    }
+   ],
+   "s": [
+    "e5ht",
+    "erec",
+    "e5da"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "nt",
+   "id": "dopamine",
+   "paths": [
+    {
+     "n": "Nigrostriatal",
+     "r": "Substantia nigra to striatum; movement",
+     "s": [
+      "edat"
+     ]
+    },
+    {
+     "n": "Mesocorticolimbic",
+     "r": "VTA to limbic areas and cortex; reward and learning",
+     "s": [
+      "edat"
+     ]
+    },
+    {
+     "n": "Tuberoinfundibular",
+     "r": "Arcuate nucleus to pituitary blood; holds prolactin down",
+     "s": [
+      "etida"
+     ]
+    },
+    {
+     "n": "Thalamic (fifth system, described in primates)",
+     "r": "From several cell groups in hypothalamus and brainstem to thalamus, mostly midline, mediodorsal and lateral nuclei",
+     "s": [
+      "ethal"
+     ]
+    }
+   ],
+   "receptors": [
+    {
+     "n": "D1-like (D1, D5)",
+     "r": "Gs/olf, raise cAMP and excitability; D1 helps drive the direct movement pathway",
+     "s": [
+      "edat",
+      "ebg"
+     ]
+    },
+    {
+     "n": "D2-like (D2, D3, D4)",
+     "r": "Gi/o, lower cAMP; D2 damps the indirect movement pathway and also acts as a self-brake",
+     "s": [
+      "edat",
+      "ebg"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "Dopamine neurons fire in a slow steady mode and in bursts; bursts across many cells give wider rises in dopamine.",
+     "s": [
+      "edat"
+     ],
+     "ev": "tonic 0.2-10 Hz sparse; phasic bursts broader"
+    },
+    {
+     "t": "Because the frontal cortex has few dopamine transporters that matter, the norepinephrine transporter does much of its dopamine uptake.",
+     "s": [
+      "enet"
+     ],
+     "ev": "NET knockout cut uptake; DAT knockout did not (mice)"
+    },
+    {
+     "t": "In the striatum, D1 supports the \"go\" (direct) pathway and D2 restrains the \"no-go\" (indirect) pathway, so both favour movement.",
+     "s": [
+      "ebg"
+     ],
+     "ev": "D1 facilitates direct, D2 inhibits indirect"
+    },
+    {
+     "t": "The thalamic dopamine supply is far larger in primates than rodents and arises largely apart from the substantia nigra compacta.",
+     "s": [
+      "ethal"
+     ],
+     "ev": "primate innervation much larger; A9 little contribution"
+    },
+    {
+     "t": "A role for thalamic dopamine in schizophrenia or Parkinson disease has been suggested but remains a hypothesis.",
+     "s": [
+      "ethal"
+     ],
+     "ev": "authors propose links, need study"
+    }
+   ],
+   "s": [
+    "edat",
+    "etida",
+    "ethal",
+    "ebg",
+    "enet"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "nt",
+   "id": "norepinephrine",
+   "paths": [
+    {
+     "n": "Locus coeruleus projections",
+     "r": "Main norepinephrine supply to the neocortex; fibres reach nearly every level of the CNS",
+     "s": [
+      "elc"
+     ]
+    },
+    {
+     "n": "Other brainstem cell groups",
+     "r": "Sub-coeruleus, A1 and A2 also supply parts of the cortex such as the insula",
+     "s": [
+      "elc"
+     ]
+    },
+    {
+     "n": "Loop with prefrontal cortex",
+     "r": "The prefrontal cortex gets norepinephrine and signals back to the locus coeruleus",
+     "s": [
+      "eadr"
+     ]
+    }
+   ],
+   "receptors": [
+    {
+     "n": "Alpha-1",
+     "r": "Gq; engaged by high stress levels and can weaken prefrontal function",
+     "s": [
+      "eadr"
+     ]
+    },
+    {
+     "n": "Alpha-2",
+     "r": "Gi; alpha-2A after the synapse supports working memory and attention",
+     "s": [
+      "eadr"
+     ]
+    },
+    {
+     "n": "Beta",
+     "r": "Gs; helps consolidate emotional and other memories in amygdala and hippocampus",
+     "s": [
+      "eadr"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "Moderate norepinephrine helps the prefrontal cortex work, but the high levels of stress impair it.",
+     "s": [
+      "eadr",
+      "elc"
+     ],
+     "ev": "moderate via alpha-2A good; high alpha-1/beta1 bad"
+    },
+    {
+     "t": "Guanfacine, an alpha-2A agonist, improves prefrontal working memory and is used for ADHD.",
+     "s": [
+      "eadr"
+     ],
+     "ev": "stated"
+    },
+    {
+     "t": "Prazosin, an alpha-1 blocker, reduced PTSD symptoms in several studies.",
+     "s": [
+      "eadr"
+     ],
+     "ev": "review says several studies"
+    },
+    {
+     "t": "Besides its own transmitter, the norepinephrine transporter clears dopamine in the frontal cortex, so blocking it affects both.",
+     "s": [
+      "enet"
+     ],
+     "ev": "mouse knockout evidence"
+    }
+   ],
+   "s": [
+    "elc",
+    "eadr",
+    "enet"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "nt",
+   "id": "acetylcholine",
+   "paths": [
+    {
+     "n": "Basal forebrain (including medial septum)",
+     "r": "Wide projections; a major cholinergic supply to the forebrain",
+     "s": [
+      "eachn"
+     ]
+    },
+    {
+     "n": "Brainstem (pedunculopontine and laterodorsal tegmental)",
+     "r": "Can drive bursts of VTA dopamine firing when a cue matters",
+     "s": [
+      "eachn"
+     ]
+    },
+    {
+     "n": "Medial habenula",
+     "r": "A further source; its nicotinic receptors influence nicotine intake",
+     "s": [
+      "eachn"
+     ]
+    },
+    {
+     "n": "Striatal interneurons",
+     "r": "Local, steadily firing cells that shape dopamine release",
+     "s": [
+      "eachn"
+     ]
+    }
+   ],
+   "receptors": [
+    {
+     "n": "M1",
+     "r": "Gq; excites cortical pyramidal neurons",
+     "s": [
+      "eachn"
+     ]
+    },
+    {
+     "n": "M2",
+     "r": "Gi/o; a self-brake on release, mainly in cortex and hippocampus",
+     "s": [
+      "eachn"
+     ]
+    },
+    {
+     "n": "M3",
+     "r": "Gq; activates phospholipase C",
+     "s": [
+      "eachn"
+     ]
+    },
+    {
+     "n": "M4",
+     "r": "Gi/o; a self-brake on release, mainly in striatum",
+     "s": [
+      "eachn"
+     ]
+    },
+    {
+     "n": "M5",
+     "r": "Gq; increases excitability of VTA dopamine neurons",
+     "s": [
+      "eachn"
+     ]
+    },
+    {
+     "n": "Nicotinic alpha7",
+     "r": "Ion channel; can increase glutamate release",
+     "s": [
+      "eachn"
+     ]
+    },
+    {
+     "n": "Nicotinic alpha4beta2",
+     "r": "Ion channel; linked to GABA release",
+     "s": [
+      "eachn"
+     ]
+    },
+    {
+     "n": "Nicotinic alpha4/alpha6 with beta2",
+     "r": "Ion channel; linked to dopamine release",
+     "s": [
+      "eachn"
+     ]
+    },
+    {
+     "n": "Nicotinic alpha3beta4",
+     "r": "Ion channel; linked to acetylcholine release",
+     "s": [
+      "eachn"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "A sodium-dependent transporter brings choline into the nerve ending, and this step limits how fast acetylcholine can be made.",
+     "s": [
+      "echat"
+     ],
+     "ev": "CHT rate-limiting"
+    },
+    {
+     "t": "The vesicular acetylcholine transporter loads acetylcholine into vesicles by exchanging it for protons.",
+     "s": [
+      "echat"
+     ],
+     "ev": "VAChT stated"
+    },
+    {
+     "t": "In the brain acetylcholine acts largely as a modulator, adjusting release of other transmitters and sometimes spreading beyond the synapse.",
+     "s": [
+      "eachn"
+     ],
+     "ev": "neuromodulator, volume transmission"
+    },
+    {
+     "t": "Cholinergic signalling is implicated in drug craving and relapse, and nicotinic receptors are central to smoking.",
+     "s": [
+      "eachn"
+     ],
+     "ev": "craving and relapse; nicotine self-administration"
+    },
+    {
+     "t": "Cholinesterase inhibition worsened depressive symptoms in human studies, one clue that acetylcholine takes part in mood.",
+     "s": [
+      "eachn"
+     ],
+     "ev": "physostigmine increased depressive symptoms"
+    }
+   ],
+   "s": [
+    "eachn",
+    "echat"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "nt",
+   "id": "gaba",
+   "paths": [
+    {
+     "n": "Local interneurons",
+     "r": "Restrain nearby cells; parvalbumin cells are a major group",
+     "s": [
+      "egaba"
+     ]
+    },
+    {
+     "n": "Basal ganglia projections",
+     "r": "Striatum and pallidum use GABA in the direct and indirect pathways that shape movement",
+     "s": [
+      "ebg"
+     ]
+    }
+   ],
+   "receptors": [
+    {
+     "n": "GABA-A",
+     "r": "Chloride channel; target of benzodiazepines, barbiturates, anaesthetics, neurosteroids and alcohol",
+     "s": [
+      "egaba"
+     ]
+    },
+    {
+     "n": "GABA-B (before the synapse)",
+     "r": "Closes calcium channels, so less transmitter is released",
+     "s": [
+      "egabb"
+     ]
+    },
+    {
+     "n": "GABA-B (after the synapse)",
+     "r": "Opens potassium channels for slow, long inhibition",
+     "s": [
+      "egabb"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "Two forms of glutamate decarboxylase make GABA: GAD67 supplies most of it, while GAD65 sits at nerve endings.",
+     "s": [
+      "egaba"
+     ],
+     "ev": "GAD67 over 90 percent basal; GAD65 terminals"
+    },
+    {
+     "t": "A vesicular transporter shared with glycine (VGAT) loads GABA into vesicles.",
+     "s": [
+      "egaba"
+     ],
+     "ev": "VGAT packages GABA and glycine"
+    },
+    {
+     "t": "GABA transaminase breaks GABA down; vigabatrin is believed to work by irreversibly blocking it.",
+     "s": [
+      "evig"
+     ],
+     "ev": "label"
+    },
+    {
+     "t": "Early in development GABA excites neurons, and it turns inhibitory around birth as chloride levels shift.",
+     "s": [
+      "egaba"
+     ],
+     "ev": "KCC2 driven shift"
+    },
+    {
+     "t": "Baclofen is a GABA-B agonist used for spasticity.",
+     "s": [
+      "egabb"
+     ],
+     "ev": "stated"
+    }
+   ],
+   "s": [
+    "egaba",
+    "ebg",
+    "egabb",
+    "evig"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "nt",
+   "id": "glutamate",
+   "paths": [
+    {
+     "n": "Cortex and thalamus to striatum",
+     "r": "Excite both the direct and indirect movement pathways",
+     "s": [
+      "ebg"
+     ]
+    },
+    {
+     "n": "Thalamus to cortex",
+     "r": "Closes the cortex, basal ganglia and thalamus loop",
+     "s": [
+      "ebg"
+     ]
+    },
+    {
+     "n": "Subthalamic nucleus to basal ganglia outputs",
+     "r": "Excites the output nuclei that hold movement back",
+     "s": [
+      "ebg"
+     ]
+    }
+   ],
+   "receptors": [
+    {
+     "n": "NMDA",
+     "r": "Ion channel needing glutamate plus glycine; magnesium plugs it until the cell is depolarised",
+     "s": [
+      "eglur"
+     ]
+    },
+    {
+     "n": "AMPA",
+     "r": "Ion channel for fast excitation; movement of these receptors into synapses aids plasticity",
+     "s": [
+      "eglur"
+     ]
+    },
+    {
+     "n": "Kainate",
+     "r": "A further family of ion channels; some subunits mainly modulate",
+     "s": [
+      "eglur"
+     ]
+    },
+    {
+     "n": "Group I metabotropic (mGlu1, mGlu5)",
+     "r": "Raise intracellular calcium and activate protein kinase C",
+     "s": [
+      "eglur"
+     ]
+    },
+    {
+     "n": "Group II metabotropic (mGlu2, mGlu3)",
+     "r": "Gi, lower cAMP; can reduce glutamate and GABA release",
+     "s": [
+      "eglur"
+     ]
+    },
+    {
+     "n": "Group III metabotropic (mGlu4, 6, 7, 8)",
+     "r": "Gi, lower cAMP; can reduce glutamate and GABA release",
+     "s": [
+      "eglur"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "Vesicular glutamate transporters (VGLUT1 to 3) fill the vesicles that release glutamate.",
+     "s": [
+      "eglu"
+     ],
+     "ev": "stated"
+    },
+    {
+     "t": "Five transporters (EAAT1 to 5) end the signal; EAAT2, mostly on astrocytes, does most uptake in the forebrain.",
+     "s": [
+      "eglu"
+     ],
+     "ev": "EAAT2 ~95 percent"
+    },
+    {
+     "t": "Astrocytes turn glutamate into glutamine for reuse, though how much this cycle feeds nerve endings is still debated.",
+     "s": [
+      "eglu"
+     ],
+     "ev": "glutamine cycle debated"
+    },
+    {
+     "t": "Ketamine and memantine block the NMDA channel in a voltage-dependent way.",
+     "s": [
+      "eglur"
+     ],
+     "ev": "noncompetitive, voltage-dependent"
+    },
+    {
+     "t": "Drugs acting on metabotropic receptors have been studied for several psychiatric illnesses, mostly as investigational agents.",
+     "s": [
+      "eglur"
+     ],
+     "ev": "under development"
+    }
+   ],
+   "s": [
+    "ebg",
+    "eglur",
+    "eglu"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "nt",
+   "id": "histamine",
+   "paths": [
+    {
+     "n": "Tuberomammillary nucleus projections",
+     "r": "The only neuronal source; fibres run widely from cortex to brainstem and mostly excite",
+     "s": [
+      "ehist"
+     ]
+    }
+   ],
+   "receptors": [
+    {
+     "n": "H1",
+     "r": "Excites neurons; central to the wake effect",
+     "s": [
+      "ehist"
+     ]
+    },
+    {
+     "n": "H2",
+     "r": "Much less discussed in brain; one mouse study links it to aggression",
+     "s": [
+      "ehist"
+     ]
+    },
+    {
+     "n": "H3",
+     "r": "Brake on histamine neurons and on release of other transmitters",
+     "s": [
+      "ehist"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "Histidine decarboxylase makes histamine, and VMAT2, the monoamine vesicle pump, stores it.",
+     "s": [
+      "ehist"
+     ],
+     "ev": "stated"
+    },
+    {
+     "t": "With no dedicated high-affinity reuptake, the signal ends mainly when histamine N-methyltransferase breaks histamine down.",
+     "s": [
+      "ehist"
+     ],
+     "ev": "HNMT"
+    },
+    {
+     "t": "Histamine neurons fire fastest during active waking, little in non-REM sleep and are almost silent in REM sleep.",
+     "s": [
+      "ehist"
+     ],
+     "ev": "stated"
+    },
+    {
+     "t": "H3 receptors also sit on dopamine, serotonin, norepinephrine, acetylcholine, GABA and glutamate neurons, so H3 blockers may raise several transmitters.",
+     "s": [
+      "ehist"
+     ],
+     "ev": "heteroreceptor"
+    },
+    {
+     "t": "Pitolisant, an H3 inverse agonist, reduced sleepiness and cataplexy in narcolepsy trials.",
+     "s": [
+      "ehist"
+     ],
+     "ev": "stated"
+    }
+   ],
+   "s": [
+    "ehist"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "nt",
+   "id": "orexin",
+   "paths": [
+    {
+     "n": "Hypothalamus to wake centres",
+     "r": "Reaches locus coeruleus, raphe and tuberomammillary nucleus",
+     "s": [
+      "eorx"
+     ]
+    },
+    {
+     "n": "Hypothalamus to reward system",
+     "r": "Acts on VTA dopamine neurons",
+     "s": [
+      "eorx"
+     ]
+    },
+    {
+     "n": "Hypothalamus to feeding centre",
+     "r": "Reaches the arcuate nucleus",
+     "s": [
+      "eorx"
+     ]
+    }
+   ],
+   "receptors": [
+    {
+     "n": "OX1",
+     "r": "Gq; prefers orexin A; studied in drug reward",
+     "s": [
+      "eorx"
+     ]
+    },
+    {
+     "n": "OX2",
+     "r": "Gq and or Gi/o; binds orexin A and B",
+     "s": [
+      "eorx"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "Orexin neurons also carry glutamate and dynorphin, so they release more than orexin alone.",
+     "s": [
+      "eorx"
+     ],
+     "ev": "colocalisation"
+    },
+    {
+     "t": "Norepinephrine, serotonin, GABA and leptin restrain orexin neurons, while glutamate and ghrelin excite them.",
+     "s": [
+      "eorx"
+     ],
+     "ev": "inputs"
+    },
+    {
+     "t": "Stress activates orexin neurons, partly through corticotropin-releasing factor.",
+     "s": [
+      "eorx"
+     ],
+     "ev": "CRF-R1"
+    },
+    {
+     "t": "In narcolepsy most orexin neurons are lost, and low CSF orexin A supports the diagnosis.",
+     "s": [
+      "eorx"
+     ],
+     "ev": "80-100 percent loss; diagnostic criterion"
+    },
+    {
+     "t": "In rats, blocking OX1 reduced self-administration of several drugs, a lead for addiction that is still experimental.",
+     "s": [
+      "eorx"
+     ],
+     "ev": "SB-334867"
+    }
+   ],
+   "s": [
+    "eorx"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "nt",
+   "id": "melatonin",
+   "paths": [
+    {
+     "n": "Retina to suprachiasmatic nucleus to pineal",
+     "r": "Carries the light signal that shuts melatonin production off",
+     "s": [
+      "emel"
+     ]
+    },
+    {
+     "n": "Pineal to bloodstream",
+     "r": "Released as it is made, reaching the body clock and other tissues",
+     "s": [
+      "emel"
+     ]
+    }
+   ],
+   "receptors": [
+    {
+     "n": "MT1",
+     "r": "G-protein-coupled; lowers adenylate cyclase activity. Sleep, rhythm and temperature",
+     "s": [
+      "emel"
+     ]
+    },
+    {
+     "n": "MT2",
+     "r": "Shares rhythm and sleep roles; also acts in fat tissue and gut",
+     "s": [
+      "emel"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "The pineal turns tryptophan into serotonin, then melatonin; the enzyme AA-NAT limits the speed of the process.",
+     "s": [
+      "emel"
+     ],
+     "ev": "AA-NAT rate-limiting"
+    },
+    {
+     "t": "Norepinephrine boosts the pineal enzymes, while light suppresses synthesis and darkness raises it.",
+     "s": [
+      "emel"
+     ],
+     "ev": "stated"
+    },
+    {
+     "t": "CYP1A2 in the liver starts its breakdown, and the urine metabolite 6-sulfatoxymelatonin tracks blood levels.",
+     "s": [
+      "emel"
+     ],
+     "ev": "stated"
+    },
+    {
+     "t": "Swallowed melatonin is short-lived, and how much reaches the blood varies widely.",
+     "s": [
+      "emel"
+     ],
+     "ev": "half-life under an hour; bioavailability 10-56 percent"
+    },
+    {
+     "t": "It can shift the timing of the body clock; delayed melatonin peaks are reported in depression and bipolar disorder.",
+     "s": [
+      "emel"
+     ],
+     "ev": "chronobiotic; delayed peaks"
+    }
+   ],
+   "s": [
+    "emel"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "nt",
+   "id": "opioid",
+   "paths": [
+    {
+     "n": "VTA reward circuit",
+     "r": "Mu quiets local GABA cells, which frees dopamine neurons to fire",
+     "s": [
+      "eoprec"
+     ]
+    },
+    {
+     "n": "Pain control from brainstem",
+     "r": "Acts in periaqueductal gray and rostral ventromedial medulla to damp pain",
+     "s": [
+      "eoprec"
+     ]
+    },
+    {
+     "n": "Basal ganglia enkephalins",
+     "r": "Enkephalin precursor is richest here; linked to food reward",
+     "s": [
+      "eopp"
+     ]
+    }
+   ],
+   "receptors": [
+    {
+     "n": "Mu",
+     "r": "Gi/o; pain relief and reward",
+     "s": [
+      "eoprec"
+     ]
+    },
+    {
+     "n": "Delta",
+     "r": "Gi/o; lowers transmitter release, shares roles in pain, mood and reward circuits",
+     "s": [
+      "eoprec"
+     ]
+    },
+    {
+     "n": "Kappa",
+     "r": "Gi/o; directly inhibits some dopamine neurons and often opposes mu",
+     "s": [
+      "eoprec",
+      "eopp"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "t": "Four precursors yield these peptides: proenkephalin, prodynorphin, proopiomelanocortin (beta-endorphin) and pronociceptin, which gives nociceptin.",
+     "s": [
+      "eoprev"
+     ],
+     "ev": "stated"
+    },
+    {
+     "t": "Peptides are stored in dense-core vesicles and broken down quickly by enzymes on cell membranes, which limits their spread.",
+     "s": [
+      "eoprev"
+     ],
+     "ev": "stated"
+    },
+    {
+     "t": "Each natural opioid peptide can act at mu, delta and kappa, though with different strengths; dynorphins favour kappa.",
+     "s": [
+      "eopp"
+     ],
+     "ev": "promiscuity"
+    },
+    {
+     "t": "All three receptors usually reduce transmitter release by closing calcium channels and opening potassium channels.",
+     "s": [
+      "eoprec"
+     ],
+     "ev": "stated"
+    },
+    {
+     "t": "In animals, kappa activation in the VTA lowers prefrontal dopamine; kappa signalling is linked to aversion and stress.",
+     "s": [
+      "eoprec",
+      "eopp"
+     ],
+     "ev": "kappa VTA infusion; dysphoria link"
+    },
+    {
+     "t": "Naltrexone, an opioid antagonist, is approved for alcohol use disorder.",
+     "s": [
+      "eoprev",
+      "eopp"
+     ],
+     "ev": "stated"
+    }
+   ],
+   "s": [
+    "eoprec",
+    "eopp",
+    "eoprev"
+   ]
+  }
+ ]
+}

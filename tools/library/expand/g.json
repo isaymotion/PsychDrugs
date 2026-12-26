@@ -1,0 +1,847 @@
+{
+ "sources": {
+  "grob": [
+   "Robison 2019, cognition and reward circuits in schizophrenia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6946864"
+  ],
+  "gbri": [
+   "Brisch 2014, dopamine in schizophrenia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4032934"
+  ],
+  "gmcc": [
+   "McCutcheon 2019, dopamine and the striatum",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6401206"
+  ],
+  "gcor": [
+   "Correll 2020, negative symptoms",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7041437/"
+  ],
+  "gmao": [
+   "Mao 2015, antidepressant add-on in schizophrenia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4370910"
+  ],
+  "gcho": [
+   "Cho 2019, aggression in schizophrenia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6852683"
+  ],
+  "ghop": [
+   "Hoptman 2011, imaging of aggression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415152"
+  ],
+  "ghei": [
+   "Heim 2023, Parkinson disease psychosis",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10239266"
+  ],
+  "gagu": [
+   "Aguera-Ortiz 2022, psychosis in dementia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9484097"
+  ],
+  "gmor": [
+   "Moreno 2013, models of antipsychotic action",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4836391"
+  ],
+  "gfio": [
+   "Fiorentini 2021, substance-induced psychoses",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8732862"
+  ],
+  "gfei": [
+   "Feinstein 2020, secondary chorea",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7394219"
+  ],
+  "geps": [
+   "StatPearls, extrapyramidal side effects",
+   "https://www.ncbi.nlm.nih.gov/books/NBK534115/"
+  ],
+  "gaps": [
+   "StatPearls, antipsychotic medications",
+   "https://www.ncbi.nlm.nih.gov/books/NBK519503/"
+  ],
+  "gsin": [
+   "Singh 2014, neuroscience of depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4253641"
+  ],
+  "gnet": [
+   "Review, depression from a brain network view",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10476530"
+  ],
+  "gkel": [
+   "Kelly 2008, antidepressant side effects and residual symptoms",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181894/"
+  ],
+  "gnus": [
+   "Nusslock 2014, reward activation in bipolar disorder",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6727647"
+  ]
+ },
+ "items": [
+  {
+   "kind": "circuit",
+   "id": "scz-positive",
+   "group": "Schizophrenia",
+   "sym": "Hallucinations and delusions",
+   "cir": "Midbrain (VTA) to ventral striatum; also dorsal (associative) striatum",
+   "idea": "Excess dopamine signalling is thought to make unimportant things feel meaningful. One model says a hippocampal signal drives it, and newer work stresses the dorsal striatum.",
+   "nts": [
+    "dopamine",
+    "glutamate"
+   ],
+   "aim": "Antipsychotics reduce D2 signalling. Some people still do not respond.",
+   "targets": [
+    "d2"
+   ],
+   "s": [
+    "grob",
+    "gmcc",
+    "gbri"
+   ],
+   "ev": "Robison: salience, hippocampal drive, dorsal striatum; McCutcheon: dorsal striatum focus; Brisch: D2 blockers, possible treatment failure."
+  },
+  {
+   "kind": "circuit",
+   "id": "scz-negative",
+   "group": "Schizophrenia",
+   "sym": "Low drive, little pleasure, little speech",
+   "cir": "Midbrain to prefrontal cortex and prefrontal to striatum loops",
+   "idea": "Weak cortical dopamine and poor reward processing are proposed. Reduced D1 activation may play a part.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "Primary negative symptoms usually respond poorly to D2 drugs, and none is FDA approved for them. Cariprazine and low-dose amisulpride have some evidence.",
+   "targets": [
+    "d1",
+    "d3"
+   ],
+   "s": [
+    "grob",
+    "gbri",
+    "gcor"
+   ],
+   "ev": "Robison: mesocortical and prefrontal-striatal; Brisch: D1, D3; Correll: treatment evidence."
+  },
+  {
+   "kind": "circuit",
+   "id": "scz-cognitive",
+   "group": "Schizophrenia",
+   "sym": "Poor working memory, planning and recall",
+   "cir": "Dorsolateral prefrontal cortex, striatum and hippocampus",
+   "idea": "Low NMDA receptor function and low prefrontal D1 signalling are proposed causes.",
+   "nts": [
+    "dopamine",
+    "glutamate",
+    "acetylcholine"
+   ],
+   "aim": "Drugs aim to support D1 or glutamate signalling. Glutamate drug evidence is equivocal, with modest effects at best.",
+   "targets": [
+    "d1",
+    "nmda"
+   ],
+   "s": [
+    "grob",
+    "gbri"
+   ],
+   "ev": "Robison: frontal-striatal and frontal-hippocampal, NMDA, weak evidence; Brisch: D1, DLPFC, hippocampus, acetylcholine."
+  },
+  {
+   "kind": "circuit",
+   "id": "scz-affective",
+   "group": "Schizophrenia",
+   "sym": "Depressed or anxious mood in schizophrenia",
+   "cir": "No specific circuit is established",
+   "idea": "Low mood may be part of the illness or a drug effect, since dopamine blockade can cause dysphoria and EPS. The source says little about anxiety.",
+   "nts": [
+    "dopamine",
+    "serotonin"
+   ],
+   "aim": "First steps include lowering the dose, switching, or treating EPS. Antidepressant add-on evidence is mixed; SSRIs are usually preferred.",
+   "targets": [
+    "d2",
+    "sert"
+   ],
+   "s": [
+    "gmao"
+   ],
+   "ev": "Mao: cause unclear, dopamine blockade, management steps, about 7 of 18 trials positive."
+  },
+  {
+   "kind": "circuit",
+   "id": "scz-aggressive",
+   "group": "Schizophrenia",
+   "sym": "Hostility and violence",
+   "cir": "Frontal cortex and its links with the amygdala and hippocampus",
+   "idea": "Weak frontal control over limbic areas is proposed. Serotonin and catecholamines may be involved.",
+   "nts": [
+    "serotonin",
+    "dopamine",
+    "norepinephrine"
+   ],
+   "aim": "Antipsychotics lower aggression overall. Clozapine has the best support, though how it does this is unknown.",
+   "targets": [],
+   "s": [
+    "gcho",
+    "ghop"
+   ],
+   "ev": "Cho: fronto-limbic, serotonin and catecholamines, clozapine; Hoptman: amygdala to ventral prefrontal connectivity."
+  },
+  {
+   "kind": "circuit",
+   "id": "pdp",
+   "group": "Other psychosis",
+   "sym": "Hallucinations and delusions in Parkinson disease",
+   "cir": "Mesolimbic and mesocortical dopamine paths, striatum, nucleus basalis of Meynert",
+   "idea": "Several factors are proposed: oversensitive dopamine receptors, a serotonin and dopamine imbalance, and loss of acetylcholine cells.",
+   "nts": [
+    "dopamine",
+    "serotonin",
+    "acetylcholine"
+   ],
+   "aim": "Pimavanserin (5-HT2A) is FDA approved for it. Low-dose clozapine works but needs blood counts. Quetiapine is widely used with unproven efficacy.",
+   "targets": [
+    "5ht2a"
+   ],
+   "s": [
+    "ghei"
+   ],
+   "ev": "Heim: proposed mechanisms, approval status, clozapine and quetiapine."
+  },
+  {
+   "kind": "circuit",
+   "id": "drp",
+   "group": "Other psychosis",
+   "sym": "Hallucinations and delusions in dementia",
+   "cir": "Frontal and temporal lobes and insula; occipital loss with visual hallucinations",
+   "idea": "Damage from dementia pathology in these areas is linked to psychosis. Striatal D2/D3 changes are reported in Alzheimer disease.",
+   "nts": [
+    "dopamine",
+    "serotonin"
+   ],
+   "aim": "Antipsychotic trials are mixed. Atypicals and haloperidol carry an FDA boxed warning for higher death risk in dementia. Try non-drug care too, though its evidence is limited.",
+   "targets": [
+    "d2",
+    "5ht2a"
+   ],
+   "s": [
+    "gagu"
+   ],
+   "ev": "Aguera-Ortiz: imaging regions, PET D2/D3, mixed trials, boxed warning, non-drug evidence."
+  },
+  {
+   "kind": "circuit",
+   "id": "hallucinogen",
+   "group": "Other psychosis",
+   "sym": "Altered perception from LSD or psilocybin",
+   "cir": "5-HT2A receptors on cortex cells, including medial prefrontal cortex",
+   "idea": "These drugs are thought to work by activating 5-HT2A receptors, which changes cortical and thalamic signalling.",
+   "nts": [
+    "serotonin",
+    "glutamate"
+   ],
+   "aim": "5-HT2A blockers such as ketanserin block the effects in studies. This is not an established treatment plan.",
+   "targets": [
+    "5ht2a"
+   ],
+   "s": [
+    "gfio",
+    "gmor"
+   ],
+   "ev": "Fiorentini: 5-HT2A agonism, ketanserin, circuit; Moreno: cortical 5-HT2A."
+  },
+  {
+   "kind": "circuit",
+   "id": "ketamine-psychosis",
+   "group": "Other psychosis",
+   "sym": "Psychosis-like state from ketamine or PCP",
+   "cir": "Prefrontal cortex GABA interneurons and glutamate cells",
+   "idea": "Blocking NMDA receptors is thought to quiet inhibitory cells, so glutamate release rises. Negative and thinking symptoms can appear.",
+   "nts": [
+    "glutamate",
+    "gaba"
+   ],
+   "aim": "No reliable specific drug is established. Blockers of these effects in animals are research findings only.",
+   "targets": [
+    "nmda"
+   ],
+   "s": [
+    "gfio",
+    "gmor"
+   ],
+   "ev": "Fiorentini: interneuron mechanism, little treatment data; Moreno: ketamine gives negative and cognitive symptoms; rodent-only blockers."
+  },
+  {
+   "kind": "circuit",
+   "id": "stimulant-psychosis",
+   "group": "Other psychosis",
+   "sym": "Psychosis from cocaine or amphetamines",
+   "cir": "Striatum, with cortex and thalamus",
+   "idea": "Stimulants raise striatal dopamine. Downstream glutamate excess may then disturb cortical and thalamic signalling.",
+   "nts": [
+    "dopamine",
+    "glutamate"
+   ],
+   "aim": "Dopamine excess is the logical target, but the source found very little treatment evidence.",
+   "targets": [
+    "dat",
+    "vmat2"
+   ],
+   "s": [
+    "gfio"
+   ],
+   "ev": "Fiorentini: DAT/VMAT2 effects, proposed glutamate cascade, paucity of treatment data."
+  },
+  {
+   "kind": "circuit",
+   "id": "dp-hyperkinetic",
+   "group": "Movement",
+   "sym": "Chorea and levodopa dyskinesia (tics not covered)",
+   "cir": "Basal ganglia direct and indirect pathways",
+   "idea": "Too little braking from the basal ganglia is thought to let the thalamus overdrive the cortex, producing extra movements.",
+   "nts": [
+    "dopamine",
+    "glutamate"
+   ],
+   "aim": "Treat the cause first. Dopamine blockers may help severe chorea. Amantadine reduces levodopa dyskinesia.",
+   "targets": [
+    "d2",
+    "vmat2",
+    "nmda"
+   ],
+   "s": [
+    "gfei"
+   ],
+   "ev": "Feinstein: pathway model, treatments; tics not discussed."
+  },
+  {
+   "kind": "circuit",
+   "id": "d2-antipsychotic",
+   "group": "Effects of D2-blocking drugs",
+   "sym": "Relief of hallucinations and delusions",
+   "cir": "Dopamine signalling in the striatum",
+   "idea": "Blocking D2 receptors is thought to dampen excess striatal dopamine signals.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "Benefit needs substantial D2 occupancy, often put near 70 to 80 percent. Clozapine can work with less.",
+   "targets": [
+    "d2"
+   ],
+   "s": [
+    "gbri",
+    "gmcc",
+    "gaps"
+   ],
+   "ev": "Brisch: about 80 percent, clozapine below; StatPearls: about 72 percent; McCutcheon: striatum."
+  },
+  {
+   "kind": "circuit",
+   "id": "secondary-negative",
+   "group": "Effects of D2-blocking drugs",
+   "sym": "Flatness and apathy caused by medicine",
+   "cir": "Dopamine motivation pathways (not well mapped)",
+   "idea": "D2 blockade may cause dysphoria and slowed movement that look like negative symptoms.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "Check for side effects first. Then adjust or switch the drug, and treat EPS or depression.",
+   "targets": [
+    "d2"
+   ],
+   "s": [
+    "gcor",
+    "gmao"
+   ],
+   "ev": "Correll: adverse effects as cause, adjust or switch; Mao: dopamine blockade, akinesia."
+  },
+  {
+   "kind": "circuit",
+   "id": "hyperprolactinemia",
+   "group": "Effects of D2-blocking drugs",
+   "sym": "Raised prolactin: milk discharge, missed periods, sexual problems",
+   "cir": "Tuberoinfundibular path to the pituitary",
+   "idea": "Dopamine normally holds prolactin down, so D2 blockade here lets it rise.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "The cited review names no specific remedy. The cause to address is D2 blockade.",
+   "targets": [
+    "d2"
+   ],
+   "s": [
+    "gaps"
+   ],
+   "ev": "StatPearls: D2 blockade in this tract raises prolactin, symptoms listed."
+  },
+  {
+   "kind": "circuit",
+   "id": "dip",
+   "group": "Effects of D2-blocking drugs",
+   "sym": "Drug-induced slowness, stiffness and tremor",
+   "cir": "Striatum, indirect pathway",
+   "idea": "D2 blockade is thought to leave acetylcholine relatively overactive, driving M1 receptors in the motor circuit.",
+   "nts": [
+    "dopamine",
+    "acetylcholine"
+   ],
+   "aim": "Lower or switch the drug. Anticholinergics or amantadine are options.",
+   "targets": [
+    "d2",
+    "m1"
+   ],
+   "s": [
+    "gmcc",
+    "geps"
+   ],
+   "ev": "McCutcheon: cholinergic interneuron and M1 model; StatPearls: management."
+  },
+  {
+   "kind": "circuit",
+   "id": "dystonia",
+   "group": "Effects of D2-blocking drugs",
+   "sym": "Sudden painful muscle spasm",
+   "cir": "Basal ganglia",
+   "idea": "D2 blockade in basal ganglia is believed to trigger it.",
+   "nts": [
+    "dopamine",
+    "acetylcholine"
+   ],
+   "aim": "Stop the cause and give an anticholinergic such as benztropine. Throat spasm is an airway emergency.",
+   "targets": [
+    "d2",
+    "musc"
+   ],
+   "s": [
+    "geps"
+   ],
+   "ev": "StatPearls: D2 blockade, basal ganglia, benztropine, laryngeal airway."
+  },
+  {
+   "kind": "circuit",
+   "id": "akathisia",
+   "group": "Effects of D2-blocking drugs",
+   "sym": "Inner restlessness and unable to sit still",
+   "cir": "Not clearly mapped; dopamine blockade is the trigger",
+   "idea": "It is counted among the movement side effects of D2 blockers. Its exact circuit is unclear.",
+   "nts": [
+    "dopamine",
+    "serotonin",
+    "norepinephrine"
+   ],
+   "aim": "Lower or switch the drug. Propranolol or 5-HT2A blocking drugs such as mirtazapine are options.",
+   "targets": [
+    "d2",
+    "beta",
+    "5ht2a"
+   ],
+   "s": [
+    "geps"
+   ],
+   "ev": "StatPearls: EPS from D2 blockade, akathisia management."
+  },
+  {
+   "kind": "circuit",
+   "id": "d2-td",
+   "group": "Effects of D2-blocking drugs",
+   "sym": "Late involuntary movements of face, tongue or limbs",
+   "cir": "Basal ganglia movement pathways",
+   "idea": "It follows long-term dopamine blockade and is treated as a form of chorea.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "VMAT2 inhibitors (valbenazine, deutetrabenazine) are FDA approved. Anticholinergics may make it worse.",
+   "targets": [
+    "vmat2",
+    "d2"
+   ],
+   "s": [
+    "geps",
+    "gfei"
+   ],
+   "ev": "StatPearls: approvals, anticholinergics; Feinstein: chorea, VMAT2 lowers release."
+  },
+  {
+   "kind": "circuit",
+   "id": "sedation",
+   "group": "Effects of D2-blocking drugs",
+   "sym": "Sleepiness",
+   "cir": "Histamine wake system",
+   "idea": "Blocking H1 receptors is the main explanation given for sedation.",
+   "nts": [
+    "histamine"
+   ],
+   "aim": "Drugs differ: chlorpromazine sedates more than haloperidol or fluphenazine.",
+   "targets": [
+    "h1"
+   ],
+   "s": [
+    "gaps"
+   ],
+   "ev": "StatPearls: H1 blockade, ranking of sedation."
+  },
+  {
+   "kind": "circuit",
+   "id": "weight-metabolic",
+   "group": "Effects of D2-blocking drugs",
+   "sym": "Weight gain and raised sugar and lipids",
+   "cir": "Not defined by the cited source",
+   "idea": "These effects are mainly tied to second-generation antipsychotics. The source names no receptor for them.",
+   "nts": [],
+   "aim": "Monitor weight, waist, blood pressure, glucose and lipids. Olanzapine carries the most weight gain.",
+   "targets": [],
+   "s": [
+    "gaps"
+   ],
+   "ev": "StatPearls: SGA metabolic effects, olanzapine, monitoring."
+  },
+  {
+   "kind": "circuit",
+   "id": "mde-mood",
+   "group": "Depression",
+   "sym": "Low mood",
+   "cir": "Frontoparietal control and salience networks (prefrontal cortex, insula, ventral striatum)",
+   "idea": "Altered connections between these networks are linked to low mood. These are imaging associations, not proof of cause.",
+   "nts": [
+    "serotonin",
+    "norepinephrine",
+    "dopamine",
+    "glutamate"
+   ],
+   "aim": "Antidepressants act on serotonin, noradrenaline, dopamine or glutamate. How this changes the networks is still being studied.",
+   "targets": [],
+   "s": [
+    "gnet"
+   ],
+   "ev": "Network review: depressed mood and FPN/SAN connectivity; transmitters as treatment mechanisms."
+  },
+  {
+   "kind": "circuit",
+   "id": "mde-interest",
+   "group": "Depression",
+   "sym": "Loss of interest and pleasure",
+   "cir": "Reward circuit: ventral striatum, caudate, anterior cingulate, prefrontal cortex",
+   "idea": "A weak or altered dopamine reward response is proposed.",
+   "nts": [
+    "dopamine",
+    "serotonin"
+   ],
+   "aim": "SSRIs have normalised ventral striatal activity in a study. Brain stimulation targeting is also being studied.",
+   "targets": [
+    "sert"
+   ],
+   "s": [
+    "gsin",
+    "gnet"
+   ],
+   "ev": "Singh: reward findings, escitalopram; network review: TMS targeting."
+  },
+  {
+   "kind": "circuit",
+   "id": "mesolimbic-deficit",
+   "group": "Depression",
+   "sym": "Apathy and low energy",
+   "cir": "Midbrain (VTA) to ventral striatum reward path",
+   "idea": "Low dopamine drive is proposed. Serotonergic drugs may also damp dopamine and cause apathy.",
+   "nts": [
+    "dopamine",
+    "serotonin"
+   ],
+   "aim": "Options include less serotonergic drugs, bupropion or stimulant-type add-ons. Evidence is limited.",
+   "targets": [
+    "dat",
+    "d2"
+   ],
+   "s": [
+    "gnus",
+    "gkel"
+   ],
+   "ev": "Nusslock: dopamine deficit, VTA-striatum; Kelly: apathy mechanism unclear, add-ons."
+  },
+  {
+   "kind": "circuit",
+   "id": "mde-concentration",
+   "group": "Depression",
+   "sym": "Poor concentration",
+   "cir": "Dorsolateral prefrontal cortex and hippocampus",
+   "idea": "Activity in these areas differs during memory and control tasks in depression.",
+   "nts": [
+    "serotonin"
+   ],
+   "aim": "SSRIs may help some people with weaker cognitive control. No drug is proven reliable for this symptom here.",
+   "targets": [
+    "sert"
+   ],
+   "s": [
+    "gsin"
+   ],
+   "ev": "Singh: DLPFC and hippocampus, SSRI finding."
+  },
+  {
+   "kind": "circuit",
+   "id": "mde-fatigue",
+   "group": "Depression",
+   "sym": "Fatigue and tiredness",
+   "cir": "No specific circuit is established by the cited source",
+   "idea": "Fatigue is a core depressive symptom and also a common antidepressant side effect, so check both.",
+   "nts": [
+    "dopamine",
+    "norepinephrine"
+   ],
+   "aim": "Options mentioned include bupropion, modafinil, stimulants and graded exercise. Evidence is limited.",
+   "targets": [
+    "dat",
+    "net"
+   ],
+   "s": [
+    "gkel"
+   ],
+   "ev": "Kelly: overlap and add-on list."
+  },
+  {
+   "kind": "circuit",
+   "id": "mde-guilt",
+   "group": "Depression",
+   "sym": "Guilt and worthlessness",
+   "cir": "Rostral anterior cingulate and medial prefrontal cortex",
+   "idea": "Altered processing of information about oneself in these areas is linked to a harsh self-view.",
+   "nts": [],
+   "aim": "No drug is shown to target this symptom specifically. Treat the depressive episode as a whole.",
+   "targets": [],
+   "s": [
+    "gsin"
+   ],
+   "ev": "Singh: rACC/mPFC self-reference, no drug data."
+  },
+  {
+   "kind": "circuit",
+   "id": "mde-sleep",
+   "group": "Depression",
+   "sym": "Sleep and appetite change",
+   "cir": "Not mapped by the cited source",
+   "idea": "Both are core depressive symptoms, and antidepressants can also change them.",
+   "nts": [
+    "serotonin",
+    "histamine",
+    "melatonin"
+   ],
+   "aim": "For insomnia, sleep hygiene, timing changes or a sedating add-on are options. Review side effects when appetite changes.",
+   "targets": [
+    "h1",
+    "mt"
+   ],
+   "s": [
+    "gkel"
+   ],
+   "ev": "Kelly: core features, side-effect overlap, insomnia options include mirtazapine, melatonin."
+  },
+  {
+   "kind": "circuit",
+   "id": "affect-negative",
+   "group": "Depression",
+   "sym": "Strong negative feelings",
+   "cir": "Amygdala and anterior cingulate, with prefrontal cortex and striatum",
+   "idea": "Overactive amygdala and cingulate with underactive prefrontal cortex and striatum are reported.",
+   "nts": [
+    "serotonin"
+   ],
+   "aim": "SSRIs can reduce the pull of sad cues and shift amygdala responses.",
+   "targets": [
+    "sert"
+   ],
+   "s": [
+    "gsin"
+   ],
+   "ev": "Singh: hyper amygdala/ACC, hypo DLPFC/striatum, SSRI effects."
+  },
+  {
+   "kind": "circuit",
+   "id": "mixed-depression",
+   "group": "Depression",
+   "sym": "Depression with manic features",
+   "cir": "Reward circuit and cortex-amygdala threat circuit",
+   "idea": "One untested idea is that both circuits are active at the same time.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "The cited source gives no drug for mixed states. It warns that antidepressants may trigger mania in bipolar disorder.",
+   "targets": [],
+   "s": [
+    "gnus"
+   ],
+   "ev": "Nusslock: co-activation proposal, switching risk."
+  },
+  {
+   "kind": "circuit",
+   "id": "bp-depression",
+   "group": "Depression",
+   "sym": "Bipolar depression",
+   "cir": "Reward circuit: ventral striatum, orbitofrontal and anterior cingulate cortex",
+   "idea": "Anterior cingulate activity falls and dopamine drive may be low, while lateral orbitofrontal activity stays high.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "Bupropion is mentioned as helpful. Watch for a switch to mania with antidepressants.",
+   "targets": [
+    "dat"
+   ],
+   "s": [
+    "gnus"
+   ],
+   "ev": "Nusslock: depression findings, dopamine deficit, bupropion, switching."
+  },
+  {
+   "kind": "circuit",
+   "id": "mania-thought",
+   "group": "Mania",
+   "sym": "Grandiosity (racing thoughts not covered by source)",
+   "cir": "Reward circuit: ventral striatum, orbitofrontal and medial prefrontal cortex",
+   "idea": "An oversensitive reward system is proposed to feed inflated confidence.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "Dopamine-blocking drugs are used to calm mania. Dopamine-raising drugs can trigger it.",
+   "targets": [
+    "d2"
+   ],
+   "s": [
+    "gnus"
+   ],
+   "ev": "Nusslock: reward hyperactivation, extreme self-confidence, drugs; racing thoughts not discussed."
+  },
+  {
+   "kind": "circuit",
+   "id": "mania-goal",
+   "group": "Mania",
+   "sym": "Overactivity and risky goal chasing",
+   "cir": "VTA, ventral striatum and orbitofrontal cortex",
+   "idea": "Excess dopamine-linked reward drive is thought to push goal seeking despite risk.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "Antipsychotics reduce dopamine signalling. Stimulants and dopamine agonists can provoke mania.",
+   "targets": [
+    "d2"
+   ],
+   "s": [
+    "gnus"
+   ],
+   "ev": "Nusslock: wanting, dopamine, mania features and triggers."
+  },
+  {
+   "kind": "circuit",
+   "id": "mania-mood",
+   "group": "Mania",
+   "sym": "Elated or irritable mood",
+   "cir": "Reward circuit, especially orbitofrontal cortex",
+   "idea": "Heightened reward activation linked to more dopamine signalling is proposed.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "Antipsychotics such as haloperidol or olanzapine block dopamine. Lithium may lower dopamine turnover.",
+   "targets": [
+    "d2"
+   ],
+   "s": [
+    "gnus"
+   ],
+   "ev": "Nusslock: elevated or irritable mood, haloperidol, olanzapine, lithium metabolite study."
+  },
+  {
+   "kind": "circuit",
+   "id": "mania-sleep",
+   "group": "Mania",
+   "sym": "Little need for sleep",
+   "cir": "Reward drive acting on daily social and body rhythms",
+   "idea": "Intense goal pursuit may disrupt daily rhythms, which may help trigger or sustain an episode. This is a theory.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "Social rhythm therapy (IPSRT) aims to keep daily routines steady. The source names no sleep drug.",
+   "targets": [],
+   "s": [
+    "gnus"
+   ],
+   "ev": "Nusslock: reduced need for sleep, rhythm disruption, IPSRT."
+  },
+  {
+   "kind": "circuit",
+   "id": "res-insomnia",
+   "group": "Left over after SSRI or SNRI treatment",
+   "sym": "Insomnia that remains",
+   "cir": "No specific circuit is established by the cited source",
+   "idea": "Poor sleep may be leftover depression or a side effect of the antidepressant.",
+   "nts": [
+    "serotonin",
+    "histamine",
+    "melatonin",
+    "gaba"
+   ],
+   "aim": "Check timing and sleep habits first. Add-ons include mirtazapine, trazodone, melatonin or a Z-drug.",
+   "targets": [
+    "h1",
+    "mt",
+    "gabaa"
+   ],
+   "s": [
+    "gkel"
+   ],
+   "ev": "Kelly: insomnia persistence and options."
+  },
+  {
+   "kind": "circuit",
+   "id": "res-fatigue",
+   "group": "Left over after SSRI or SNRI treatment",
+   "sym": "Tiredness that remains",
+   "cir": "No specific circuit is established by the cited source",
+   "idea": "Leftover fatigue can be depression, drug side effect, or both.",
+   "nts": [
+    "dopamine",
+    "norepinephrine"
+   ],
+   "aim": "Add-ons include bupropion, modafinil or a stimulant, plus graded exercise. Evidence is limited.",
+   "targets": [
+    "dat",
+    "net"
+   ],
+   "s": [
+    "gkel"
+   ],
+   "ev": "Kelly: overlap, fatigue options."
+  },
+  {
+   "kind": "circuit",
+   "id": "res-cognition",
+   "group": "Left over after SSRI or SNRI treatment",
+   "sym": "Thinking problems that remain",
+   "cir": "Dorsolateral prefrontal cortex and hippocampus",
+   "idea": "These may be leftover depression or an effect of treatment.",
+   "nts": [
+    "serotonin"
+   ],
+   "aim": "No reliable drug is established in these sources. Review side effects first.",
+   "targets": [],
+   "s": [
+    "gkel",
+    "gsin"
+   ],
+   "ev": "Kelly: cognitive impairment core and treatment-caused; Singh: regions."
+  },
+  {
+   "kind": "circuit",
+   "id": "res-positive",
+   "group": "Left over after SSRI or SNRI treatment",
+   "sym": "Emotional blunting and loss of joy",
+   "cir": "Dopamine reward pathways (proposed)",
+   "idea": "Serotonergic drugs may damp dopamine signalling and cause apathy, though the mechanism is unclear. It can look like leftover anhedonia.",
+   "nts": [
+    "serotonin",
+    "dopamine"
+   ],
+   "aim": "Try a lower dose or a less serotonergic drug. Add-ons such as bupropion have limited evidence.",
+   "targets": [
+    "sert",
+    "dat"
+   ],
+   "s": [
+    "gkel"
+   ],
+   "ev": "Kelly: apathy, mechanism unclear, dose reduction, switch, add-ons."
+  }
+ ]
+}

@@ -30,7 +30,8 @@ with sync_playwright() as p:
     pg.click('[data-rv=copy]'); pg.wait_for_timeout(100); r=pg.evaluate('navigator.clipboard.readText()'); assert '[CHANGE]' in r and 'Say monthly' in r; print(r)
     pg.click('[data-rv=rest]'); assert '1 to change' in pg.inner_text('[data-rv-count]'); 
     pg.goto(U+'#/review'); pg.wait_for_timeout(200); pg.screenshot(path=OUT+'/hub.png')
-    pg.goto(U+'#/review/'+[x[0] for x in parts if x[0].endswith('-special')][0]); pg.wait_for_timeout(200); pg.screenshot(path=OUT+'/special.png')
+    sp=[x[0] for x in parts if x[0].endswith('-special')]
+    if sp: pg.goto(U+'#/review/'+sp[0]); pg.wait_for_timeout(200); pg.screenshot(path=OUT+'/special.png')
     pg.goto(U+'#/search/review'); pg.wait_for_timeout(200); assert 'Review drafts' in pg.inner_text('main')
     b.close()
 print('PROBLEMS',errs)

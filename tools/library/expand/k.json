@@ -1,0 +1,265 @@
+{
+ "sources": {
+  "kmem": [
+   "PMC review: Alzheimer's memory circuits and drugs",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2655107"
+  ],
+  "kchei": [
+   "PMC review: cholinergic deficit and dementia drugs",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6493875"
+  ],
+  "kpba": [
+   "PMC review: pseudobulbar affect",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6065587"
+  ],
+  "kcomp": [
+   "Fineberg 2017: compulsivity",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5795357"
+  ],
+  "kocd": [
+   "PubMed: OCD neurobiology and treatment review",
+   "https://pubmed.ncbi.nlm.nih.gov/33384007/"
+  ],
+  "kocdvs": [
+   "PMC review: ventral striatum in OCD",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4681810"
+  ],
+  "kbed": [
+   "PMC review: reward and control in binge eating disorder",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579074/"
+  ],
+  "kldx": [
+   "PMC review: lisdexamfetamine",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4841437"
+  ],
+  "krew": [
+   "Feltenstein 2021: neurobiology of addiction",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7923743"
+  ],
+  "ksud": [
+   "PMC review: medications for substance use disorders",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11926739"
+  ],
+  "kow": [
+   "PMC review: opioid withdrawal treatment",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7377538"
+  ],
+  "karn": [
+   "Arnsten 2009: prefrontal cortex and ADHD",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2894421/"
+  ],
+  "kemo": [
+   "PMC review: emotion dysregulation in ADHD",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4282137"
+  ],
+  "kodd": [
+   "2015 systematic review: ADHD drugs and oppositional behavior",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4344946"
+  ]
+ },
+ "items": [
+  {
+   "kind": "circuit",
+   "id": "dem-memory",
+   "group": "Dementia",
+   "sym": "Forgetting new events and information",
+   "cir": "Hippocampus and entorhinal cortex; cholinergic input from the basal forebrain",
+   "idea": "In Alzheimer disease, memory areas are damaged and cholinergic neurons are lost. Excess glutamate signaling is also proposed to harm neurons.",
+   "nts": [
+    "acetylcholine",
+    "glutamate"
+   ],
+   "aim": "Cholinesterase inhibitors raise acetylcholine; memantine blocks NMDA receptors. Benefit is modest, varies by person, and neuron loss continues.",
+   "targets": [
+    "ache",
+    "nmda"
+   ],
+   "s": [
+    "kmem",
+    "kchei"
+   ],
+   "ev": "Hippocampus/entorhinal damage, basal forebrain cholinergic loss, excitotoxicity (unproven), limited benefit."
+  },
+  {
+   "kind": "circuit",
+   "id": "dem-pba",
+   "group": "Dementia",
+   "sym": "Sudden laughing or crying that does not match feelings (pseudobulbar affect)",
+   "cir": "Network linking cortex, limbic areas, brainstem and cerebellum",
+   "idea": "Damage is thought to weaken the brakes on the motor programs for laughing and crying. Low serotonin and excess glutamate are proposed.",
+   "nts": [
+    "serotonin",
+    "glutamate"
+   ],
+   "aim": "Dextromethorphan-quinidine is FDA approved (quinidine blocks CYP2D6 to keep dextromethorphan levels up); its exact action is unclear. SSRIs are used off-label.",
+   "targets": [
+    "nmda",
+    "sigma",
+    "sert",
+    "cyp2d6"
+   ],
+   "s": [
+    "kpba"
+   ],
+   "ev": "Release hypothesis, serotonin/glutamate, DM NMDA antagonist + sigma-1 agonist, SSRIs off-label."
+  },
+  {
+   "kind": "circuit",
+   "id": "ic-compulsivity",
+   "group": "Impulsive and compulsive",
+   "sym": "Repeating an act even when it no longer helps",
+   "cir": "Loops from prefrontal cortex to caudate and putamen, then thalamus and back",
+   "idea": "One model: control shifts from goal-directed action (caudate) to automatic habit (putamen).",
+   "nts": [
+    "serotonin",
+    "dopamine",
+    "glutamate"
+   ],
+   "aim": "Drugs aim to loosen repetitive behavior, but response differs by disorder and many trials are small. Behavior therapy matters.",
+   "targets": [
+    "sert",
+    "d2"
+   ],
+   "s": [
+    "kcomp"
+   ],
+   "ev": "Habit vs goal-directed theory, circuits, dopamine/glutamate/serotonin agents differ by disorder, small trials."
+  },
+  {
+   "kind": "circuit",
+   "id": "ocd-compulsions",
+   "group": "Impulsive and compulsive",
+   "sym": "Obsessions with repeated checking or cleaning",
+   "cir": "Cortico-striato-thalamo-cortical loop, including orbitofrontal cortex and striatum",
+   "idea": "Imaging shows this loop is overactive. Glutamate problems are suspected. SSRIs helping does not prove that serotonin is abnormal.",
+   "nts": [
+    "serotonin",
+    "glutamate",
+    "dopamine"
+   ],
+   "aim": "First line: exposure and response prevention, and serotonin reuptake inhibitors. Antipsychotic add-on has the most support when these fall short; few reach full remission.",
+   "targets": [
+    "sert",
+    "d2"
+   ],
+   "s": [
+    "kocd",
+    "kocdvs"
+   ],
+   "ev": "CSTC hyperactivity, glutamate, SRI/ERP, antipsychotic augmentation; dopamine theory from VS review."
+  },
+  {
+   "kind": "circuit",
+   "id": "bed-binge",
+   "group": "Impulsive and compulsive",
+   "sym": "Repeated binge episodes with loss of control",
+   "cir": "Reward areas (VTA, nucleus accumbens, orbitofrontal) and prefrontal control areas",
+   "idea": "One model: an oversensitive reward system outweighs weak prefrontal control. Dopamine findings are mixed.",
+   "nts": [
+    "dopamine",
+    "norepinephrine"
+   ],
+   "aim": "Lisdexamfetamine, a prodrug of d-amphetamine, raises dopamine and noradrenaline and reduces binge days. FDA approved for adults with moderate to severe disorder; misuse risk.",
+   "targets": [
+    "dat",
+    "net"
+   ],
+   "s": [
+    "kbed",
+    "kldx"
+   ],
+   "ev": "Reward/inhibition imbalance; LDX mechanism, RCT binge-day reduction, approval, boxed warning."
+  },
+  {
+   "kind": "circuit",
+   "id": "add-reward",
+   "group": "Addiction",
+   "sym": "Craving and drug seeking, often set off by cues",
+   "cir": "Ventral tegmental area to nucleus accumbens, with prefrontal cortex, amygdala and dorsal striatum",
+   "idea": "Drugs cause large dopamine surges. Learning then links cues to drug use, and seeking is proposed to become habitual and compulsive.",
+   "nts": [
+    "dopamine",
+    "glutamate",
+    "opioid"
+   ],
+   "aim": "Approved drugs exist for alcohol, opioid and tobacco use disorders and differ by substance. None is FDA approved for stimulant use disorder.",
+   "targets": [
+    "mor",
+    "nic"
+   ],
+   "s": [
+    "krew",
+    "ksud"
+   ],
+   "ev": "Circuits, cue craving (much animal data), approved meds by disorder."
+  },
+  {
+   "kind": "circuit",
+   "id": "add-opioid-withdrawal",
+   "group": "Addiction",
+   "sym": "Anxiety, cramps, diarrhea and racing heart when opioids stop",
+   "cir": "Locus coeruleus, the brain's main source of noradrenaline",
+   "idea": "Opioids hold down locus coeruleus firing through mu receptors. When they stop, noradrenaline output rebounds.",
+   "nts": [
+    "norepinephrine",
+    "opioid"
+   ],
+   "aim": "Methadone (full agonist) or buprenorphine (partial agonist) replace the opioid effect. Lofexidine (FDA approved) or clonidine (off-label) calm the noradrenaline surge, only partly.",
+   "targets": [
+    "mor",
+    "alpha2"
+   ],
+   "s": [
+    "kow",
+    "ksud"
+   ],
+   "ev": "LC rebound mechanism, symptoms, agonists, alpha-2 agonists; lofexidine approved 2018."
+  },
+  {
+   "kind": "circuit",
+   "id": "adhd-selective",
+   "group": "ADHD",
+   "sym": "Easily distracted by things that do not matter",
+   "cir": "Prefrontal cortex top-down control over sensory areas",
+   "idea": "The prefrontal cortex may filter poorly. Noradrenaline at alpha-2A receptors is proposed to boost signal, and dopamine at D1 to cut noise.",
+   "nts": [
+    "norepinephrine",
+    "dopamine"
+   ],
+   "aim": "Stimulants, atomoxetine and guanfacine aim to strengthen catecholamine signaling in the prefrontal cortex.",
+   "targets": [
+    "net",
+    "dat",
+    "alpha2",
+    "d1"
+   ],
+   "s": [
+    "karn"
+   ],
+   "ev": "Arnsten: PFC gating, alpha-2A signal, D1 noise, drug mechanisms."
+  },
+  {
+   "kind": "circuit",
+   "id": "adhd-oppositional",
+   "group": "ADHD",
+   "sym": "Defiance, aggression, irritability or quick mood swings",
+   "cir": "Amygdala, ventral striatum and orbitofrontal cortex, regulated by prefrontal cortex",
+   "idea": "One model: emotional responses and reward signals are poorly regulated by the prefrontal cortex. Findings are mixed.",
+   "nts": [
+    "dopamine",
+    "norepinephrine"
+   ],
+   "aim": "Stimulants have the best evidence for oppositional behavior; atomoxetine and guanfacine effects are smaller. Mood symptoms are less studied, and stimulants can sometimes worsen irritability.",
+   "targets": [
+    "dat",
+    "net",
+    "alpha2"
+   ],
+   "s": [
+    "kemo",
+    "kodd"
+   ],
+   "ev": "Shaw review circuit; SMDs in 2015 review; irritability mixed."
+  }
+ ]
+}

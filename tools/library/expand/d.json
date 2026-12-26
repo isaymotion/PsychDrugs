@@ -1,0 +1,1297 @@
+{
+ "sources": {
+  "dcrf1": [
+   "Review 2017: CRF1 antagonist trials",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5420464"
+  ],
+  "dcrf2": [
+   "Review: CRH receptor signalling",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5551434"
+  ],
+  "dnk1": [
+   "Review 2022: neurokinin receptors",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9040085"
+  ],
+  "dnk2": [
+   "Review: NK3 and NK1/NK3 antagonists for hot flashes",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11900985"
+  ],
+  "dnk3": [
+   "Review abstract: NK1 antagonists in depression",
+   "https://pubmed.ncbi.nlm.nih.gov/28753469/"
+  ],
+  "dnp": [
+   "Review 2022: neuropeptides in anxiety and depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9405013"
+  ],
+  "dcgrp": [
+   "Review: CGRP and migraine drugs",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10494408/"
+  ],
+  "dv1b": [
+   "Chaki 2021: V1B antagonists as antidepressants",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8278797"
+  ],
+  "decb": [
+   "Review: endocannabinoid system",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10167744"
+  ],
+  "drim": [
+   "EMA 2008: rimonabant suspension",
+   "https://www.ema.europa.eu/en/documents/press-release/european-medicines-agency-recommends-suspension-marketing-authorisation-acomplia_en.pdf"
+  ],
+  "ddor": [
+   "Review: delta-opioid receptor and mood",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3775961"
+  ],
+  "dopi": [
+   "Review: opioid receptors in brain circuits",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9242007"
+  ],
+  "dkor": [
+   "Review 2016: kappa antagonists in depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4871611/"
+  ],
+  "dati": [
+   "Johnson & Johnson 2025: aticaprant VENTURA statement",
+   "https://www.jnj.com/media-center/press-releases/johnson-johnson-statement-on-ventura-program"
+  ],
+  "dnav": [
+   "Fierce Biotech 2026: navacaprant phase 3",
+   "https://www.fiercebiotech.com/biotech/neumora-lay-35-staff-after-navacaprant-goes-0-3-phase-3-depression-studies"
+  ],
+  "dgsk": [
+   "Review: lithium and GSK-3",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11113114"
+  ],
+  "d2b6": [
+   "Zanger 2013: CYP2B6 pharmacogenetics",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3588594"
+  ],
+  "dfda": [
+   "FDA: table of CYP substrates, inhibitors, inducers",
+   "https://fda.gov/drugs/drug-interactions-labeling/drug-development-and-drug-interactions-table-substrates-inhibitors-and-inducers"
+  ],
+  "d2c9": [
+   "Review: CYP2C9",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5872075"
+  ],
+  "dgr1": [
+   "Review: glucocorticoid receptor signalling",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6469829"
+  ],
+  "dgr2": [
+   "Gallagher & Young 2006: glucocorticoid antagonists in psychiatry",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2671735"
+  ],
+  "dmif": [
+   "Fierce Biotech 2014: mifepristone phase 3 failure",
+   "https://www.fiercebiotech.com/biotech/corcept-tanks-as-depression-drug-comes-up-short-phase-iii"
+  ],
+  "dkorl": [
+   "FDA label: mifepristone (Korlym)",
+   "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2012/202107Orig1s000Lbl.pdf"
+  ],
+  "dthr": [
+   "Schroeder & Privalsky 2014: thyroid hormone in brain",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3978256"
+  ],
+  "dt3": [
+   "Touma 2017: liothyronine in depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451035"
+  ],
+  "dbdnf": [
+   "Review: BDNF in antidepressant action",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7274898"
+  ],
+  "dntf": [
+   "Review: neurotrophins",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4243146"
+  ],
+  "dend": [
+   "Review: neurotrophin signalling endosomes",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2677075/"
+  ],
+  "dvegf": [
+   "Review 2011: VEGF and antidepressants",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3176958"
+  ],
+  "dgly": [
+   "Review: glycine transmission and transporters",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909939"
+  ],
+  "ddser": [
+   "Review: D-serine and NMDA receptors",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8517243"
+  ],
+  "dno": [
+   "Chachlaki & Prevot 2019: nitric oxide in brain",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7707094"
+  ],
+  "dnpb": [
+   "Basic Neurochemistry: the neuropeptides",
+   "https://www.ncbi.nlm.nih.gov/books/NBK28247/"
+  ]
+ },
+ "items": [
+  {
+   "kind": "target",
+   "id": "crf",
+   "name": "CRF receptors (CRF1, CRF2)",
+   "fam": "Receptors",
+   "nt": "neuropeptides",
+   "sum": "Receptors for corticotropin-releasing factor (CRF, also CRH), the lead signal of the stress hormone (HPA) axis.",
+   "loc": "CRF1 is the main brain type (amygdala, hippocampus, locus coeruleus, VTA) and sits on pituitary ACTH cells.",
+   "signal": "Mainly Gs (raises cAMP); can also couple to other G proteins.",
+   "stim": [
+    "ACTH release, then cortisol release"
+   ],
+   "block": [
+    "Less anxiety-like behaviour in many rodent studies"
+   ],
+   "facts": [
+    {
+     "t": "**CRF1 antagonists** have not become antidepressants or anxiolytics: several failed trials in major depression, generalised anxiety or PTSD.",
+     "s": [
+      "dcrf1"
+     ],
+     "ev": "table of failed trials: CP-316,311, verucerfont, pexacerfont etc"
+    },
+    {
+     "t": "Pexacerfont and verucerfont also did not reduce craving in alcohol dependence, despite encouraging animal work.",
+     "s": [
+      "dcrf1"
+     ],
+     "ev": "both failed in alcohol dependence"
+    },
+    {
+     "t": "Some early compounds, such as R121919, were dropped because liver enzymes rose.",
+     "s": [
+      "dcrf1"
+     ],
+     "ev": "R121919 and PF-00572778 withdrawn for liver enzymes"
+    },
+    {
+     "t": "Cortisol normally feeds back to damp the CRF system; this brake is lost in some people with depression.",
+     "s": [
+      "dcrf2"
+     ],
+     "ev": "negative feedback lost in some depressed patients"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "pexacerfont, verucerfont (CRF1 antagonists, investigational, failed trials)"
+   ],
+   "s": [
+    "dcrf2",
+    "dcrf1"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "nk",
+   "name": "Neurokinin receptors (NK1, NK2, NK3)",
+   "fam": "Receptors",
+   "nt": "neuropeptides",
+   "sum": "Receptors for the tachykinins. Substance P prefers NK1, neurokinin A prefers NK2 and neurokinin B prefers NK3.",
+   "loc": "NK1 and NK3 occur in the brain and body; NK1 is also on immune cells.",
+   "signal": "G protein-coupled; NK1 mainly Gq.",
+   "stim": [
+    "Pain signalling",
+    "Smooth muscle contraction and secretion"
+   ],
+   "block": [
+    "Fewer chemotherapy-related nausea and vomiting (NK1)",
+    "Fewer menopausal hot flashes (NK3)"
+   ],
+   "facts": [
+    {
+     "t": "**NK1 antagonists** are used against chemotherapy-induced nausea and vomiting.",
+     "s": [
+      "dnk1"
+     ],
+     "ev": "notable success in CINV; fosaprepitant approved"
+    },
+    {
+     "t": "Aprepitant failed phase 3 trials in major depression; some authors argue receptor blockade was not high enough.",
+     "s": [
+      "dnk3"
+     ],
+     "ev": "phase III no antidepressant effect; occupancy argument"
+    },
+    {
+     "t": "**Fezolinetant** (NK3 antagonist) is FDA approved for menopausal hot flashes and carries a warning about rare serious liver injury.",
+     "s": [
+      "dnk2"
+     ],
+     "ev": "approved 2023; 2024 liver warning"
+    },
+    {
+     "t": "**Elinzanetant** blocks NK1 and NK3 and also treats hot flashes; headache and sleepiness are common side effects.",
+     "s": [
+      "dnk2"
+     ],
+     "ev": "dual antagonist, OASIS trials, somnolence"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "aprepitant, fosaprepitant (block NK1)",
+    "fezolinetant (blocks NK3)",
+    "elinzanetant (blocks NK1 and NK3)"
+   ],
+   "s": [
+    "dnk1",
+    "dnk2"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "cgrp",
+   "name": "CGRP receptor",
+   "fam": "Receptors",
+   "nt": "neuropeptides",
+   "sum": "Receptor for calcitonin gene-related peptide, a key driver of migraine. It is built from CLR plus the helper protein RAMP1.",
+   "loc": "Trigeminal pain pathways and cranial blood vessels; also amygdala, hypothalamus, locus coeruleus and striatum.",
+   "signal": "Gs (raises cAMP).",
+   "stim": [
+    "Widening of dural and brain arteries",
+    "Pain transmission, migraine headache"
+   ],
+   "block": [
+    "Treats or prevents migraine"
+   ],
+   "facts": [
+    {
+     "t": "**Gepants** block this receptor: some treat migraine attacks and some prevent them.",
+     "s": [
+      "dcgrp"
+     ],
+     "ev": "ubrogepant, zavegepant, rimegepant acute; atogepant, rimegepant preventive"
+    },
+    {
+     "t": "Antibodies work against the receptor (erenumab) or against CGRP itself (fremanezumab, galcanezumab, eptinezumab) to prevent migraine.",
+     "s": [
+      "dcgrp"
+     ],
+     "ev": "mAb targets"
+    },
+    {
+     "t": "Because CGRP widens blood vessels, cardiovascular safety of blocking it is still being watched.",
+     "s": [
+      "dcgrp"
+     ],
+     "ev": "CV safety concern, more study needed"
+    },
+    {
+     "t": "Its role in mood is unsettled: in animals, blocking it reduced some depression-like behaviour, and findings with CGRP itself conflict.",
+     "s": [
+      "dnp"
+     ],
+     "ev": "antagonists helped in some animal studies; CGRP increased in others"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "ubrogepant, rimegepant, atogepant, zavegepant (block the receptor)",
+    "erenumab (receptor antibody)",
+    "fremanezumab, galcanezumab, eptinezumab (CGRP antibodies)"
+   ],
+   "s": [
+    "dcgrp"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "v1b",
+   "name": "Vasopressin V1B receptor",
+   "fam": "Receptors",
+   "nt": "neuropeptides",
+   "sum": "A vasopressin receptor that helps drive the stress hormone axis.",
+   "loc": "Mostly pituitary ACTH cells; also hypothalamus and limbic areas.",
+   "signal": "G protein-coupled, linked to phospholipase C.",
+   "stim": [
+    "Boosts CRF-driven ACTH release"
+   ],
+   "block": [
+    "Lower stress hormone measures (ABT-436)"
+   ],
+   "facts": [
+    {
+     "t": "**V1B antagonists** are investigational antidepressants; results so far are inconclusive and larger trials are needed.",
+     "s": [
+      "dv1b"
+     ],
+     "ev": "2021 review: promising but need adequately powered trials"
+    },
+    {
+     "t": "SSR149415 did not clearly work in depression trials and did not significantly help generalised anxiety.",
+     "s": [
+      "dv1b"
+     ],
+     "ev": "SSR149415 results"
+    },
+    {
+     "t": "TS-121 as add-on gave a non-significant benefit, with a hint of more effect in people with high baseline cortisol.",
+     "s": [
+      "dv1b"
+     ],
+     "ev": "TS-121 6 week trial"
+    },
+    {
+     "t": "ABT-436 showed a non-significant reduction in heavy drinking days in alcohol dependence.",
+     "s": [
+      "dv1b"
+     ],
+     "ev": "ABT-436 alcohol trial"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "SSR149415, ABT-436, TS-121 (block V1B, investigational)"
+   ],
+   "s": [
+    "dv1b"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "cb1",
+   "name": "Cannabinoid CB1 receptor",
+   "fam": "Receptors",
+   "nt": "endocannabinoids",
+   "sum": "The main brain receptor for endocannabinoids. It works mostly as a brake on transmitter release.",
+   "loc": "Widespread in the brain, densest on axon terminals; also on astrocytes.",
+   "signal": "Gi/o: inhibits adenylyl cyclase and calcium channels.",
+   "stim": [
+    "Less transmitter release",
+    "Effects on reward, anxiety and movement"
+   ],
+   "block": [
+    "Dysphoria, anxiety and depression (rimonabant)"
+   ],
+   "facts": [
+    {
+     "t": "**Rimonabant**, a CB1 blocker for obesity, was suspended in Europe in 2008 because of psychiatric side effects.",
+     "s": [
+      "drim"
+     ],
+     "ev": "CHMP recommended suspension Oct 2008"
+    },
+    {
+     "t": "Patients on rimonabant had about double the risk of psychiatric disorders compared with placebo.",
+     "s": [
+      "drim"
+     ],
+     "ev": "double risk"
+    },
+    {
+     "t": "Postsynaptic neurons release endocannabinoids that travel backwards to CB1 and reduce further release.",
+     "s": [
+      "decb"
+     ],
+     "ev": "retrograde signalling"
+    },
+    {
+     "t": "Drugs that raise the body's own endocannabinoids by blocking their breakdown are still being studied.",
+     "s": [
+      "decb"
+     ],
+     "ev": "FAAH and MAGL inhibitors in trials"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "rimonabant (blocks, withdrawn)"
+   ],
+   "s": [
+    "decb",
+    "drim"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "cb2",
+   "name": "Cannabinoid CB2 receptor",
+   "fam": "Receptors",
+   "nt": "endocannabinoids",
+   "sum": "The second cannabinoid receptor, linked mainly to immune function.",
+   "loc": "Very low in brain compared with spleen; in the brain mainly microglia. Presence on neurons is debated.",
+   "signal": "Gi/o.",
+   "stim": [
+    "Less inflammation"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "CB2 is far scarcer in brain than in spleen, about one hundredth of the level.",
+     "s": [
+      "decb"
+     ],
+     "ev": "about 1/100 of spleen"
+    },
+    {
+     "t": "Activating CB2 tends to reduce inflammation, so it is being studied as a target in brain disease; this is mostly preclinical.",
+     "s": [
+      "decb"
+     ],
+     "ev": "CB2 anti-inflammatory research"
+    },
+    {
+     "t": "CB2 activation may also lower dopamine neuron firing, based on experimental work.",
+     "s": [
+      "decb"
+     ],
+     "ev": "tends to reduce dopaminergic firing"
+    }
+   ],
+   "drugs": {},
+   "others": [],
+   "s": [
+    "decb"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "dor",
+   "name": "Delta-opioid receptor",
+   "fam": "Receptors",
+   "nt": "opioid",
+   "sum": "An opioid receptor that acts mainly with enkephalins. It is studied for mood, anxiety and chronic pain.",
+   "loc": "Cortex, amygdala, hippocampus, striatum and other areas.",
+   "signal": "Gi/o: reduces neuron firing and transmitter release.",
+   "stim": [
+    "Antidepressant-like and anxiolytic-like effects in rodents",
+    "Pain relief, especially persistent pain",
+    "Seizures with some early agonists"
+   ],
+   "block": [
+    "More anxiety-like behaviour in rodents (naltrindole)"
+   ],
+   "facts": [
+    {
+     "t": "**Delta agonists** are investigational for mood; the antidepressant and anxiety evidence is mainly from animals.",
+     "s": [
+      "ddor"
+     ],
+     "ev": "rodent data; trials only beginning"
+    },
+    {
+     "t": "Early agonists such as SNC80 caused seizures in animals; some newer compounds did not.",
+     "s": [
+      "ddor"
+     ],
+     "ev": "SNC80 convulsions; ADL5859 none"
+    },
+    {
+     "t": "AZD2327 reached phase 2 in anxious depression; it is not an approved treatment.",
+     "s": [
+      "ddor"
+     ],
+     "ev": "completed phase II"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "AZD2327 (agonist, investigational)",
+    "naltrindole (research blocker)"
+   ],
+   "s": [
+    "ddor",
+    "dopi"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "kor",
+   "name": "Kappa-opioid receptor",
+   "fam": "Receptors",
+   "nt": "opioid",
+   "sum": "The receptor for dynorphins, tied to stress and reward. Blocking it has been tested as an antidepressant strategy.",
+   "loc": "Amygdala, locus coeruleus, hypothalamus and other areas.",
+   "signal": "Gi/o.",
+   "stim": [
+    "Pain relief",
+    "Dysphoria and hallucinations"
+   ],
+   "block": [
+    "Antidepressant-like effects in rodents"
+   ],
+   "facts": [
+    {
+     "t": "**Kappa agonists** cause dysphoria and psychotic-like effects, which ended early drug trials.",
+     "s": [
+      "dkor"
+     ],
+     "ev": "spiradoline, enadoline stopped"
+    },
+    {
+     "t": "**Aticaprant** phase 3 add-on trials in major depression were stopped in March 2025 for insufficient efficacy; no new safety signals.",
+     "s": [
+      "dati"
+     ],
+     "ev": "VENTURA discontinued"
+    },
+    {
+     "t": "**Navacaprant** also failed in phase 3 depression trials, and in 2026 its developer dropped it.",
+     "s": [
+      "dnav"
+     ],
+     "ev": "KOASTAL 1-3 failed"
+    },
+    {
+     "t": "Buprenorphine blocks kappa receptors, one reason low doses have been explored, off label, for treatment-resistant depression.",
+     "s": [
+      "dkor"
+     ],
+     "ev": "buprenorphine KOR antagonist, off-label promise"
+    }
+   ],
+   "drugs": {
+    "buprenorphine": "Blocks",
+    "buprenorphine-naloxone": "Blocks",
+    "buprenorphine-er": "Blocks"
+   },
+   "others": [
+    "aticaprant, navacaprant (block; failed phase 3)"
+   ],
+   "s": [
+    "dopi",
+    "dkor"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "gsk3",
+   "name": "Glycogen synthase kinase-3 (GSK-3)",
+   "fam": "Enzymes",
+   "nt": null,
+   "sum": "A kinase at a crossroads of several cell signalling routes. **Lithium** inhibits it, which is one proposed part of how lithium works.",
+   "loc": "Inside cells; part of the Wnt pathway protein complex.",
+   "signal": "Adds phosphate to proteins; switched down by serine phosphorylation and by Wnt signalling.",
+   "stim": [],
+   "block": [
+    "Antidepressant and antimanic-like effects in animals"
+   ],
+   "facts": [
+    {
+     "t": "Lithium inhibits GSK-3 directly by competing with magnesium, and indirectly by increasing inhibitory phosphorylation of the enzyme.",
+     "s": [
+      "dgsk"
+     ],
+     "ev": "two modes"
+    },
+    {
+     "t": "It is not settled which downstream target explains lithium's psychiatric effects, so GSK-3 remains a theory.",
+     "s": [
+      "dgsk"
+     ],
+     "ev": "target needs clarifying"
+    },
+    {
+     "t": "Blocking GSK-3 produces mood-stabilising-like effects in animal models, and overexpressing it causes mania-like behaviour.",
+     "s": [
+      "dgsk"
+     ],
+     "ev": "animal data"
+    },
+    {
+     "t": "Dopamine D2 and other monoamine signals feed into the Akt and GSK-3 pathway.",
+     "s": [
+      "dgsk"
+     ],
+     "ev": "Akt/GSK3 axis"
+    }
+   ],
+   "drugs": {
+    "lithium": "Inhibits"
+   },
+   "others": [
+    "valproate is also described as a GSK-3 inhibitor in experimental work"
+   ],
+   "s": [
+    "dgsk"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "cyp2b6",
+   "name": "CYP2B6",
+   "fam": "Liver enzymes",
+   "nt": null,
+   "sum": "A liver enzyme that clears bupropion, methadone and efavirenz. Its activity varies greatly between people.",
+   "loc": "Mainly liver; much lower levels in gut, lung, skin, kidney and brain.",
+   "signal": "Oxidation (bupropion is hydroxylated).",
+   "stim": [
+    "Induction (rifampin, carbamazepine) speeds clearance"
+   ],
+   "block": [
+    "Inhibition (clopidogrel, ticlopidine) can raise substrate levels"
+   ],
+   "facts": [
+    {
+     "t": "**Bupropion**, **methadone** and ketamine are CYP2B6 substrates, as is the HIV drug efavirenz.",
+     "s": [
+      "d2b6"
+     ],
+     "ev": "substrate list"
+    },
+    {
+     "t": "**Carbamazepine** is a strong CYP2B6 inducer; rifampin is a moderate one.",
+     "s": [
+      "dfda"
+     ],
+     "ev": "FDA table footnote"
+    },
+    {
+     "t": "Carriers of the common CYP2B6*6 variant have higher methadone levels, with a risk of heart rhythm problems.",
+     "s": [
+      "d2b6"
+     ],
+     "ev": "*6 methadone arrhythmia"
+    },
+    {
+     "t": "CYP2B6*6 carriers also have higher efavirenz levels and more nervous system side effects.",
+     "s": [
+      "d2b6"
+     ],
+     "ev": "efavirenz CNS effects"
+    },
+    {
+     "t": "Clopidogrel and ticlopidine inhibit the enzyme; sertraline is an inhibitor in laboratory tests.",
+     "s": [
+      "dfda",
+      "d2b6"
+     ],
+     "ev": "in vitro inhibitors"
+    }
+   ],
+   "drugs": {
+    "bupropion": "Substrate",
+    "methadone": "Substrate",
+    "ketamine": "Substrate",
+    "carbamazepine": "Induces",
+    "phenobarbital": "Induces"
+   },
+   "others": [
+    "efavirenz (substrate)",
+    "rifampin (induces)",
+    "clopidogrel, ticlopidine (inhibit)"
+   ],
+   "s": [
+    "d2b6",
+    "dfda"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "cyp2c9",
+   "name": "CYP2C9",
+   "fam": "Liver enzymes",
+   "nt": null,
+   "sum": "A major liver enzyme for phenytoin, warfarin and many anti-inflammatory painkillers.",
+   "loc": "Liver (about a fifth of its P450 protein) and gut.",
+   "signal": "Oxidation.",
+   "stim": [
+    "Induction (rifampin) speeds clearance"
+   ],
+   "block": [
+    "Inhibition (fluconazole, amiodarone) raises substrate levels"
+   ],
+   "facts": [
+    {
+     "t": "**Phenytoin**, S-warfarin, tolbutamide, losartan and NSAIDs such as ibuprofen and diclofenac are CYP2C9 substrates.",
+     "s": [
+      "d2c9"
+     ],
+     "ev": "substrate list"
+    },
+    {
+     "t": "**Fluconazole** is a moderate CYP2C9 inhibitor; amiodarone and voriconazole also cause clinically relevant inhibition.",
+     "s": [
+      "dfda",
+      "d2c9"
+     ],
+     "ev": "inhibitors"
+    },
+    {
+     "t": "Rifampin is a moderate inducer and carbamazepine a weak one.",
+     "s": [
+      "dfda"
+     ],
+     "ev": "inducers"
+    },
+    {
+     "t": "The *2 and *3 variants reduce activity, *3 more so; how common they are differs by ancestry.",
+     "s": [
+      "d2c9"
+     ],
+     "ev": "PM variants"
+    }
+   ],
+   "drugs": {
+    "phenytoin": "Substrate",
+    "carbamazepine": "Induces"
+   },
+   "others": [
+    "warfarin (substrate)",
+    "fluconazole, amiodarone (inhibit)",
+    "rifampin (induces)"
+   ],
+   "s": [
+    "d2c9",
+    "dfda"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "gr",
+   "name": "Glucocorticoid receptor",
+   "fam": "Receptors",
+   "nt": null,
+   "sum": "The cortisol receptor that acts in the cell nucleus to change gene activity. It helps switch off the stress response.",
+   "loc": "Throughout the brain, in neurons and glia, and in the pituitary.",
+   "signal": "Nuclear receptor: binds cortisol, moves to the nucleus and regulates genes.",
+   "stim": [
+    "Negative feedback that lowers CRF and ACTH when cortisol is high"
+   ],
+   "block": [
+    "ACTH and cortisol rise because feedback is lost"
+   ],
+   "facts": [
+    {
+     "t": "**Mifepristone** blocked at this receptor showed early promise in psychotic depression, but a phase 3 trial failed and was stopped in 2014.",
+     "s": [
+      "dmif",
+      "dgr2"
+     ],
+     "ev": "small early trials positive; phase III futility"
+    },
+    {
+     "t": "Mifepristone is FDA approved for high blood sugar in certain patients with Cushing syndrome, not for any psychiatric illness.",
+     "s": [
+      "dkorl"
+     ],
+     "ev": "Korlym indication"
+    },
+    {
+     "t": "Mifepristone can end a pregnancy; pregnancy must be excluded before treatment and prevented during it.",
+     "s": [
+      "dkorl"
+     ],
+     "ev": "boxed warning"
+    },
+    {
+     "t": "It inhibits CYP3A, CYP2B6 and CYP2C8/9, so interactions are many, including with bupropion.",
+     "s": [
+      "dkorl"
+     ],
+     "ev": "label interactions"
+    },
+    {
+     "t": "Reduced glucocorticoid receptor expression has been reported in post-mortem brain in mood disorders and psychosis.",
+     "s": [
+      "dgr2"
+     ],
+     "ev": "reduced GR mRNA"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "mifepristone (blocks; also blocks progesterone receptor)",
+    "cortisol (activates)"
+   ],
+   "s": [
+    "dgr1",
+    "dgr2",
+    "dkorl"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "thr",
+   "name": "Thyroid hormone receptors (TR-alpha, TR-beta)",
+   "fam": "Receptors",
+   "nt": null,
+   "sum": "Nuclear receptors for the active thyroid hormone T3. They turn genes on or off.",
+   "loc": "TR-alpha1 is the main brain type and is in nearly all neurons. Astrocytes convert T4 to T3 for neurons.",
+   "signal": "Nuclear receptor, often paired with RXR; binds DNA and changes gene transcription.",
+   "stim": [],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Liothyronine** (T3) is used to augment antidepressants; the best support is with tricyclics, and results with SSRIs are mixed.",
+     "s": [
+      "dt3"
+     ],
+     "ev": "meta-analysis TCA; mixed SSRI RCTs"
+    },
+    {
+     "t": "In STAR*D, about a quarter of T3-augmented patients responded, and T3 was better tolerated than lithium.",
+     "s": [
+      "dt3"
+     ],
+     "ev": "about 23%"
+    },
+    {
+     "t": "Check thyroid tests before adding T3, and weigh heart rhythm and bone loss risks.",
+     "s": [
+      "dt3"
+     ],
+     "ev": "monitoring advice"
+    },
+    {
+     "t": "How T3 helps mood is unknown; proposed routes include changes in serotonin signalling and BDNF.",
+     "s": [
+      "dt3"
+     ],
+     "ev": "postulated mechanisms"
+    }
+   ],
+   "drugs": {
+    "liothyronine": "Agonist"
+   },
+   "others": [],
+   "s": [
+    "dthr"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "trkb",
+   "name": "BDNF and its receptor TrkB",
+   "fam": "Receptors",
+   "nt": "neurotrophins",
+   "sum": "TrkB is the receptor for brain-derived neurotrophic factor (BDNF), which supports synapse growth, plasticity and neuron survival.",
+   "loc": "Neurons; BDNF is stored and released at dendrites and axon terminals.",
+   "signal": "Receptor kinase acting through pathways such as ERK and Akt.",
+   "stim": [
+    "Synapse formation and plasticity",
+    "Neuron survival"
+   ],
+   "block": [
+    "Antidepressant drug effects are blocked in animals short of BDNF"
+   ],
+   "facts": [
+    {
+     "t": "Chronic stress lowers BDNF in hippocampus and prefrontal cortex, and lower signalling is reported in people with depression.",
+     "s": [
+      "dbdnf"
+     ],
+     "ev": "stress and human findings"
+    },
+    {
+     "t": "Antidepressants raise BDNF only with repeated dosing, roughly matching their delayed effect; this is one theory of how they work.",
+     "s": [
+      "dbdnf"
+     ],
+     "ev": "chronic not acute"
+    },
+    {
+     "t": "Ketamine quickly triggers BDNF release, and in animals blocking BDNF blocks its antidepressant-like effect.",
+     "s": [
+      "dbdnf"
+     ],
+     "ev": "ketamine BDNF"
+    },
+    {
+     "t": "The **Val66Met** gene variant reduces activity-dependent BDNF release; its link to ketamine response in people is unclear.",
+     "s": [
+      "dbdnf"
+     ],
+     "ev": "Met allele; mixed data"
+    }
+   ],
+   "drugs": {},
+   "others": [],
+   "s": [
+    "dbdnf",
+    "dntf"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "vegf",
+   "name": "Vascular endothelial growth factor (VEGF)",
+   "fam": "Signals and other targets",
+   "nt": null,
+   "sum": "A growth factor for blood vessels that also acts on neurons and their precursors.",
+   "loc": "In the brain, including hippocampus, where new neurons form beside blood vessels.",
+   "signal": "Binds receptor tyrosine kinases, mainly Flk-1 (VEGFR2) and Flt-1.",
+   "stim": [
+    "Blood vessel growth and permeability",
+    "Hippocampal neurogenesis"
+   ],
+   "block": [
+    "Antidepressant-like effects are blocked in rodents"
+   ],
+   "facts": [
+    {
+     "t": "In rodents, stress lowers hippocampal VEGF, while repeated antidepressant treatment and electroconvulsive seizures raise VEGF signalling.",
+     "s": [
+      "dvegf"
+     ],
+     "ev": "animal data"
+    },
+    {
+     "t": "Blocking the VEGF receptor Flk-1 stopped antidepressant effects in rodent tests; evidence in people is limited.",
+     "s": [
+      "dvegf"
+     ],
+     "ev": "SU5416; limited human"
+    },
+    {
+     "t": "Ketamine's rapid effect in animals also appears to need neuronal VEGF signalling, working together with BDNF.",
+     "s": [
+      "dbdnf"
+     ],
+     "ev": "VEGF-Flk-1 needed early"
+    }
+   ],
+   "drugs": {},
+   "others": [],
+   "s": [
+    "dvegf"
+   ]
+  },
+  {
+   "kind": "nt",
+   "id": "glycine",
+   "name": "Glycine",
+   "abbr": "Gly",
+   "sum": "An amino acid with two jobs: an inhibitory transmitter, and a helper signal (co-agonist) at NMDA glutamate receptors.",
+   "make": "Made mainly from serine by serine hydroxymethyltransferase in mitochondria; packed into vesicles by VIAAT (VGAT).",
+   "end": "Taken up by GlyT1 (mainly astrocytes) and GlyT2 (nerve terminals); excess is broken down by the glycine cleavage system.",
+   "rec": "Glycine receptor (chloride channel, blocked by strychnine); glycine site on NMDA receptors.",
+   "clinic": [
+    "Faulty glycine signalling genes can cause hyperekplexia (exaggerated startle).",
+    "GlyT1 inhibitors have been tried in schizophrenia, with disappointing clinical translation."
+   ],
+   "targets": [
+    "glyt",
+    "glyr",
+    "nmda"
+   ],
+   "paths": [],
+   "receptors": [],
+   "facts": [
+    {
+     "t": "Glycine receptors let chloride in and quieten the neuron, mostly in spinal cord, brainstem and retina.",
+     "s": [
+      "dgly"
+     ],
+     "ev": "GlyR hyperpolarisation, locations"
+    },
+    {
+     "t": "NMDA receptors need a co-agonist, glycine or D-serine, as well as glutamate.",
+     "s": [
+      "dgly",
+      "ddser"
+     ],
+     "ev": "required co-agonist"
+    },
+    {
+     "t": "GlyT2 refills the presynaptic terminal, while GlyT1 helps control glycine levels around NMDA receptors.",
+     "s": [
+      "dgly"
+     ],
+     "ev": "transporter roles"
+    },
+    {
+     "t": "The idea behind GlyT1 inhibitors is that NMDA receptors are underactive in schizophrenia; large placebo effects complicated trials.",
+     "s": [
+      "dgly"
+     ],
+     "ev": "NMDA hypofunction; placebo"
+    }
+   ],
+   "s": [
+    "dgly"
+   ]
+  },
+  {
+   "kind": "nt",
+   "id": "dserine",
+   "name": "D-serine",
+   "abbr": "D-Ser",
+   "sum": "A co-agonist that, with glutamate, activates NMDA receptors. It is the main co-agonist at synaptic NMDA receptors.",
+   "make": "Neurons make it from L-serine with serine racemase; astrocytes supply the L-serine.",
+   "end": "Broken down by D-amino acid oxidase (DAAO), mainly in astrocytes; transporters such as ASC-1 also shape its level.",
+   "rec": "Glycine site on the GluN1 part of the NMDA receptor.",
+   "clinic": [
+    "Trials as add-on in schizophrenia are mixed, with small average effects.",
+    "High doses raise safety concerns, including kidney toxicity."
+   ],
+   "targets": [
+    "srr",
+    "dao",
+    "nmda"
+   ],
+   "paths": [],
+   "receptors": [],
+   "facts": [
+    {
+     "t": "Blood and spinal fluid D-serine levels are reported to be lower in schizophrenia, which supports, but does not prove, NMDA underactivity.",
+     "s": [
+      "ddser"
+     ],
+     "ev": "lower serum and CSF"
+    },
+    {
+     "t": "A meta-analysis found only small benefits of D-serine on negative and positive symptoms.",
+     "s": [
+      "ddser"
+     ],
+     "ev": "SMD -0.32, -0.21"
+    },
+    {
+     "t": "DAAO inhibitors aim to raise D-serine by slowing its breakdown; they are investigational.",
+     "s": [
+      "ddser"
+     ],
+     "ev": "indirect modulators"
+    },
+    {
+     "t": "At synapses D-serine is the main co-agonist, while glycine dominates at receptors outside synapses.",
+     "s": [
+      "ddser"
+     ],
+     "ev": "synaptic vs extrasynaptic"
+    }
+   ],
+   "s": [
+    "ddser"
+   ]
+  },
+  {
+   "kind": "nt",
+   "id": "endocannabinoids",
+   "name": "Endocannabinoids",
+   "abbr": "eCB",
+   "sum": "The body's own cannabis-like lipids, mainly anandamide and 2-AG. They often signal backwards across the synapse to reduce transmitter release.",
+   "make": "Made from membrane lipids when needed: anandamide mainly by NAPE-PLD, 2-AG largely by DAG lipase-alpha.",
+   "end": "Anandamide is broken down mostly by FAAH, and 2-AG mostly by MAGL.",
+   "rec": "CB1 (mainly neurons) and CB2 (mainly immune cells), both Gi/o.",
+   "clinic": [
+    "Blocking CB1 with rimonabant caused psychiatric harm, and the drug was suspended in Europe in 2008.",
+    "FAAH and MAGL inhibitors are investigational."
+   ],
+   "targets": [
+    "cb1",
+    "cb2"
+   ],
+   "paths": [],
+   "receptors": [],
+   "facts": [
+    {
+     "t": "Calcium entry into the postsynaptic neuron triggers release, and the lipid then acts on presynaptic CB1.",
+     "s": [
+      "decb"
+     ],
+     "ev": "retrograde"
+    },
+    {
+     "t": "2-AG appears to be the main retrograde messenger.",
+     "s": [
+      "decb"
+     ],
+     "ev": "suggested main"
+    },
+    {
+     "t": "The system influences reward, anxiety, movement, inflammation and brain development.",
+     "s": [
+      "decb"
+     ],
+     "ev": "functions"
+    }
+   ],
+   "s": [
+    "decb",
+    "drim"
+   ]
+  },
+  {
+   "kind": "nt",
+   "id": "nitric-oxide",
+   "name": "Nitric oxide",
+   "abbr": "NO",
+   "sum": "A gas messenger that diffuses straight through membranes instead of being stored in vesicles and released like classic transmitters.",
+   "make": "Made from L-arginine and oxygen by nitric oxide synthase; in neurons, calcium entering through NMDA receptors switches nNOS on.",
+   "end": "Its main second messenger, cGMP, is broken down by phosphodiesterases.",
+   "rec": "No surface receptor: it binds soluble guanylate cyclase, raising cGMP. It also modifies proteins directly (S-nitrosylation).",
+   "clinic": [
+    "Links with depression, anxiety and schizophrenia are research findings, not a basis for treatment yet.",
+    "PDE5 inhibitors act downstream by slowing cGMP breakdown."
+   ],
+   "targets": [
+    "nos",
+    "pde5"
+   ],
+   "paths": [],
+   "receptors": [],
+   "facts": [
+    {
+     "t": "nNOS is physically tethered to the NMDA receptor through the scaffold protein PSD-95.",
+     "s": [
+      "dno"
+     ],
+     "ev": "tether"
+    },
+    {
+     "t": "There are three synthase forms: neuronal, endothelial and inducible; the inducible form appears mainly in microglia during inflammation.",
+     "s": [
+      "dno"
+     ],
+     "ev": "isoforms"
+    },
+    {
+     "t": "cGMP works through protein kinase G, phosphodiesterases and cGMP-gated channels.",
+     "s": [
+      "dno"
+     ],
+     "ev": "effectors"
+    },
+    {
+     "t": "A very small schizophrenia study reported improvement with the NO donor sodium nitroprusside; this is not established treatment.",
+     "s": [
+      "dno"
+     ],
+     "ev": "20 patients"
+    }
+   ],
+   "s": [
+    "dno"
+   ]
+  },
+  {
+   "kind": "nt",
+   "id": "neurotrophins",
+   "name": "Neurotrophins",
+   "abbr": "NTF",
+   "sum": "Growth factor proteins for neurons: BDNF, NGF, neurotrophin-3 and neurotrophin-4.",
+   "make": "Made as larger pro-forms, which are cut inside or outside the cell into the mature protein.",
+   "end": "The receptor complex is taken into the cell; it is then recycled or sent to lysosomes, and some keeps signalling on the way.",
+   "rec": "TrkA (NGF), TrkB (BDNF, NT-4), TrkC (NT-3); all also bind p75NTR, which pro-forms prefer.",
+   "clinic": [
+    "BDNF and TrkB are often reduced in depression, and antidepressants tend to raise them.",
+    "BDNF does not cross the blood-brain barrier, which limits its use as a drug."
+   ],
+   "targets": [
+    "trkb"
+   ],
+   "paths": [],
+   "receptors": [],
+   "facts": [
+    {
+     "t": "Mature neurotrophins supporting growth and survival act mainly through Trk receptors.",
+     "s": [
+      "dntf"
+     ],
+     "ev": "mature bind Trk"
+    },
+    {
+     "t": "Pro-BDNF acting on p75NTR can weaken synapses or cause cell death, roughly the opposite of mature BDNF.",
+     "s": [
+      "dntf",
+      "dbdnf"
+     ],
+     "ev": "yin-yang"
+    },
+    {
+     "t": "NGF signals can travel from the axon tip to the cell body inside signalling endosomes.",
+     "s": [
+      "dend"
+     ],
+     "ev": "retrograde endosomes"
+    },
+    {
+     "t": "Neurotrophins shape axons, dendrites and synapses, including long-term strengthening and weakening.",
+     "s": [
+      "dntf"
+     ],
+     "ev": "functions"
+    }
+   ],
+   "s": [
+    "dntf",
+    "dend",
+    "dbdnf"
+   ]
+  },
+  {
+   "kind": "nt",
+   "id": "neuropeptides",
+   "name": "Neuropeptides",
+   "abbr": "NP",
+   "sum": "Small protein messengers from neurons, such as CRF, vasopressin, oxytocin, substance P, CGRP, somatostatin and neuropeptide Y.",
+   "make": "Cut from large precursor proteins and packed into large dense core vesicles in the cell body, then carried to the terminal.",
+   "end": "No local recycling or remaking at the synapse; new peptide has to come from precursor made by the neuron.",
+   "rec": "Mostly G protein-coupled receptors.",
+   "clinic": [
+    "Gepants and CGRP antibodies treat migraine.",
+    "CRF1, V1B and NK1 blockers have not become approved antidepressants."
+   ],
+   "targets": [
+    "crf",
+    "v1b",
+    "nk",
+    "cgrp"
+   ],
+   "paths": [],
+   "receptors": [],
+   "facts": [
+    {
+     "t": "**CRF** leads the stress hormone axis, and **vasopressin** adds to its release of ACTH.",
+     "s": [
+      "dcrf2"
+     ],
+     "ev": "HPA, AVP co-release"
+    },
+    {
+     "t": "**Oxytocin** lowers anxiety-like behaviour in animals, but human findings are contradictory.",
+     "s": [
+      "dnp"
+     ],
+     "ev": "oxytocin paradox"
+    },
+    {
+     "t": "**Substance P** acts mainly at NK1 receptors; NK1 blockers gave mixed antidepressant results.",
+     "s": [
+      "dnp"
+     ],
+     "ev": "mixed"
+    },
+    {
+     "t": "**Neuropeptide Y** levels were low in suicidal depressed patients, and its receptors are being studied for mood.",
+     "s": [
+      "dnp"
+     ],
+     "ev": "low plasma NPY"
+    },
+    {
+     "t": "**Somatostatin** is made from a precursor as a 14-unit form in the hypothalamus and a 28-unit form in gut and pancreas.",
+     "s": [
+      "dnpb"
+     ],
+     "ev": "SS14 SS28"
+    },
+    {
+     "t": "Peptides are present in far smaller amounts than classic transmitters and are released from a different type of vesicle.",
+     "s": [
+      "dnpb"
+     ],
+     "ev": "differences"
+    }
+   ],
+   "s": [
+    "dnpb",
+    "dnp",
+    "dcgrp",
+    "dnk3",
+    "dv1b",
+    "dcrf1"
+   ]
+  }
+ ]
+}

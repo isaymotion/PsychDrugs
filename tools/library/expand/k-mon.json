@@ -1,0 +1,66 @@
+{
+ "sources": {
+  "kapa": [
+   "APA schizophrenia guideline monitoring table",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154/table/T1"
+  ],
+  "kor": [
+   "Oregon MHCAG 2025: antipsychotic monitoring",
+   "https://www.oregon.gov/oha/HPA/DSI-Pharmacy/MHCAGDocs/Monitoring_Schedule_Second-Generation_Antipsychotic_Medications_2025.pdf"
+  ],
+  "kpcos": [
+   "MGH Center for Women's Mental Health: valproate and PCOS",
+   "https://womensmentalhealth.org/posts/polycystic-ovarian-syndrome-in-women-taking-valproate/"
+  ]
+ },
+ "rows": [
+  {
+   "list": "antipsychotics",
+   "p": "Personal and family history of obesity, diabetes, high lipids, high blood pressure, heart disease",
+   "b": "Ask",
+   "e": "",
+   "o": "",
+   "a": "",
+   "s": [
+    "kor"
+   ],
+   "ev": "Grid lists history at baseline; family history items named. Repeat timing unreadable in extraction, left blank."
+  },
+  {
+   "list": "antipsychotics",
+   "p": "Waist circumference",
+   "b": "Measure",
+   "e": "",
+   "o": "",
+   "a": "",
+   "s": [
+    "kor"
+   ],
+   "ev": "Grid includes waist circumference; column timing unreadable, so early/ongoing left blank."
+  },
+  {
+   "list": "valproate",
+   "p": "PCOS signs in women: irregular periods, excess hair, hair loss, acne, weight change",
+   "b": "",
+   "e": "Watch closely in the first year",
+   "o": "",
+   "a": "Think of PCOS; review with the prescriber",
+   "s": [
+    "kpcos"
+   ],
+   "ev": "Page lists these signs, closest watch in first year."
+  },
+  {
+   "list": "clozapine",
+   "p": "Abnormal movements (tardive dyskinesia; AIMS)",
+   "b": "Check; use AIMS if movements present",
+   "e": "Check at each visit",
+   "o": "AIMS at least every 12 months (every 6 if high risk)",
+   "a": "New or worse movements: repeat the scale",
+   "s": [
+    "kapa"
+   ],
+   "ev": "APA table for all antipsychotics, not clozapine-specific."
+  }
+ ]
+}

@@ -1,0 +1,1120 @@
+{
+ "sources": {
+  "bdar": [
+   "Beaulieu review 2014 (PMC), dopamine receptors",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4280963"
+  ],
+  "bd1r": [
+   "PMC review 2023, D1/D5 receptors and agonists",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10366643"
+  ],
+  "bd4r": [
+   "PMC review 2010, D4 receptor",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11115718/"
+  ],
+  "bd4c": [
+   "PMC review 2022, D4 receptor clinical role",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9578002"
+  ],
+  "bicd": [
+   "PMC review, D3 and impulse control disorders",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3328150"
+  ],
+  "b5htr": [
+   "PMC review, serotonin receptor pharmacology table",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2884585"
+  ],
+  "bsuma": [
+   "DailyMed label, sumatriptan tablets",
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9485cc30-15e8-4b53-876d-db317145474b"
+  ],
+  "bvhd": [
+   "PMC study, 5-HT2B and drug valve disease",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2695569"
+  ],
+  "bpru": [
+   "FDA label 2020, prucalopride",
+   "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/210166s002lbl.pdf"
+  ],
+  "bht4": [
+   "PMC study 2023, prucalopride and memory networks",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10914664"
+  ],
+  "bht5": [
+   "Nelson 2004 (PubMed), 5-HT5 receptors",
+   "https://pubmed.ncbi.nlm.nih.gov/14965244/"
+  ],
+  "bht6": [
+   "PMC review, idalopirdine and intepirdine trials",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5833662"
+  ],
+  "bht7": [
+   "PMC review 2023, 5-HT7 receptor",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9916679"
+  ],
+  "bh2b": [
+   "PMC review, H2 receptors in brain and delirium",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6467166"
+  ],
+  "bh2s": [
+   "PMC review, H2 receptor signalling",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8720924"
+  ],
+  "bfam": [
+   "DailyMed label, famotidine tablets",
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c32f8e2-f54a-422d-9c25-68692ea09001"
+  ],
+  "badc": [
+   "PMC review, adenosine receptor heteromers",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6306650"
+  ],
+  "bads": [
+   "PMC review, adenosine, sleep and caffeine",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9541543"
+  ],
+  "bist": [
+   "Istradefylline (Nourianz) prescribing information, Drugs.com",
+   "https://drugs.com/pro/nourianz.html"
+  ],
+  "btaar": [
+   "Dedic 2021 (PMC), TAAR1 review",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8704992"
+  ],
+  "bulo": [
+   "Psychiatric Times 2023, ulotaront phase 3 results",
+   "https://www.psychiatrictimes.com/view/schizophrenia-treatment-fails-to-meet-primary-endpoint-in-phase-3-clinical-studies"
+  ],
+  "btma": [
+   "PMC meta-analysis, TAAR1 agonists in schizophrenia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11258611"
+  ],
+  "bsig": [
+   "PMC review, sigma-1 and sigma-2 receptors",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6748033"
+  ],
+  "bflv": [
+   "PMC case series, fluvoxamine and sigma-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2803775"
+  ],
+  "bimi": [
+   "Pharmacological Reviews 2020, imidazoline receptors",
+   "https://pharmrev.aspetjournals.org/content/72/1/50"
+  ],
+  "bghbr": [
+   "PMC review, GHB behavioural pharmacology",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2631377"
+  ],
+  "boxy": [
+   "DailyMed label, sodium oxybate",
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a9e9045-f04d-46eb-8396-2495c6090a31"
+  ],
+  "bgbb": [
+   "PMC review, GABA-B receptor",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9031223"
+  ],
+  "btrp": [
+   "PMC review 2024, TRPV1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10828990"
+  ],
+  "bamg": [
+   "Gavva 2008 (PubMed), TRPV1 antagonist hyperthermia",
+   "https://pubmed.ncbi.nlm.nih.gov/18337008/"
+  ],
+  "bcbd": [
+   "PMC review, cannabidiol and TRPV1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6340993"
+  ]
+ },
+ "items": [
+  {
+   "kind": "target",
+   "id": "d1",
+   "name": "Dopamine D1 receptor",
+   "fam": "Receptors",
+   "nt": "dopamine",
+   "sum": "An excitatory-type dopamine receptor that raises cAMP. It is linked to movement, reward and working memory.",
+   "loc": "Dense in striatum and nucleus accumbens; also cortex, hippocampus and hypothalamus. In striatum, mainly on direct pathway neurons.",
+   "signal": "Gs/Golf (raises cAMP)",
+   "stim": [
+    "Better motor scores in early Parkinson disease trials of a D1/D5 partial agonist"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Tavapadon**, a D1/D5 partial agonist, improved motor scores in a phase 2 trial of early Parkinson disease and moved to phase 3.",
+     "s": [
+      "bd1r"
+     ],
+     "ev": "Review: phase 2 MDS-UPDRS III benefit, in phase 3"
+    },
+    {
+     "t": "Several earlier D1-selective drugs, including dihydrexidine and PF-06412562, were dropped after early clinical studies.",
+     "s": [
+      "bd1r"
+     ],
+     "ev": "Lists ABT-431, dihydrexidine, PF-06412562 as discontinued"
+    },
+    {
+     "t": "D1 signalling is tied to working memory; disrupting its link with NMDA receptors impaired working memory in mice.",
+     "s": [
+      "bdar"
+     ],
+     "ev": "D1-NMDA complex disruption impaired working memory in mice"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "tavapadon (partial agonist, investigational in the source)"
+   ],
+   "s": [
+    "bdar",
+    "bd1r"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "d3",
+   "name": "Dopamine D3 receptor",
+   "fam": "Receptors",
+   "nt": "dopamine",
+   "sum": "A D2-like receptor concentrated in limbic reward areas. It is a target for some antipsychotics and dopamine agonists.",
+   "loc": "Mostly limbic system, especially ventral striatum",
+   "signal": "Gi/o (lowers cAMP)",
+   "stim": [
+    "Impulse control problems are linked to dopamine agonists with high D3 affinity"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Pramipexole** and **ropinirole** can cause gambling, hypersexuality, compulsive eating or shopping; high D3 affinity is a proposed reason.",
+     "s": [
+      "bicd"
+     ],
+     "ev": "Authors suggest D3 affinity underlies pathological behaviours"
+    },
+    {
+     "t": "In a large Parkinson study, 17.1% on a dopamine agonist had such behaviours, against 6.9% not recently taking one.",
+     "s": [
+      "bicd"
+     ],
+     "ev": "Cross-sectional figures 17.1 vs 6.9"
+    },
+    {
+     "t": "These behaviours usually improve when the dopamine agonist is reduced or stopped.",
+     "s": [
+      "bicd"
+     ],
+     "ev": "Improve after stop or reduction"
+    },
+    {
+     "t": "**Cariprazine** is a partial agonist that binds D3 about six to eight times more strongly than D2.",
+     "s": [
+      "bdar"
+     ],
+     "ev": "6 to 8 fold higher affinity"
+    },
+    {
+     "t": "D3 is proposed as a target for motivation problems in schizophrenia, which current antipsychotics do not improve.",
+     "s": [
+      "bdar"
+     ],
+     "ev": "Review suggests D3 target for motivational symptoms"
+    }
+   ],
+   "drugs": {
+    "cariprazine": "Partial agonist",
+    "pramipexole": "Agonist",
+    "ropinirole": "Agonist"
+   },
+   "others": [],
+   "s": [
+    "bdar",
+    "bd1r",
+    "bicd"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "d4",
+   "name": "Dopamine D4 receptor",
+   "fam": "Receptors",
+   "nt": "dopamine",
+   "sum": "A D2-like receptor found in prefrontal cortex and elsewhere. Clozapine binds it strongly, but its clinical role is still unclear.",
+   "loc": "Prefrontal cortex, striatum, amygdala, hippocampus, retina and pineal gland",
+   "signal": "Gi/o (lowers cAMP)",
+   "stim": [],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Clozapine** has relatively high affinity for D4; this alone does not show that D4 explains its effects.",
+     "s": [
+      "bd4r",
+      "bd4c"
+     ],
+     "ev": "Both reviews note high clozapine D4 affinity"
+    },
+    {
+     "t": "A gene variant of D4 (seven repeats) is associated with ADHD and substance use disorders.",
+     "s": [
+      "bd4c"
+     ],
+     "ev": "D4.7R most consistently associated"
+    },
+    {
+     "t": "A selective D4 blocker did not clearly beat placebo in a small trial in adults with ADHD.",
+     "s": [
+      "bd4c"
+     ],
+     "ev": "L-745,870/MK-0929 no significant benefit"
+    },
+    {
+     "t": "Links between D4 and novelty seeking, ADHD or schizophrenia have given mixed findings.",
+     "s": [
+      "bd4r"
+     ],
+     "ev": "Review says findings mixed"
+    }
+   ],
+   "drugs": {
+    "clozapine": "Blocks"
+   },
+   "others": [],
+   "s": [
+    "bd4r",
+    "bd4c"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "d5",
+   "name": "Dopamine D5 receptor",
+   "fam": "Receptors",
+   "nt": "dopamine",
+   "sum": "A D1-like dopamine receptor that raises cAMP. It is less common than D1 and much less understood.",
+   "loc": "Sparser than D1; cortex, hippocampus, thalamus, cerebellum and other areas",
+   "signal": "Gs/Golf (raises cAMP)",
+   "stim": [],
+   "block": [],
+   "facts": [
+    {
+     "t": "D5 belongs to the D1 family, so it raises cAMP, the opposite of D2, D3 and D4.",
+     "s": [
+      "bd1r"
+     ],
+     "ev": "D1-like Gs/olf, D2-like Gi/o"
+    },
+    {
+     "t": "**Tavapadon**, studied in Parkinson disease, partially activates both D1 and D5.",
+     "s": [
+      "bd1r"
+     ],
+     "ev": "Described as D1/D5 partial agonist"
+    },
+    {
+     "t": "In mice lacking D5, some D1-type drugs lost part of their signalling response, suggesting D5 has its own role.",
+     "s": [
+      "bdar"
+     ],
+     "ev": "D5 knockout lacked PLC response to some D1-class agonists"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "tavapadon (partial agonist at D1 and D5, investigational in the source)"
+   ],
+   "s": [
+    "bdar",
+    "bd1r"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "5ht1b1d",
+   "name": "Serotonin 5-HT1B and 5-HT1D receptors",
+   "fam": "Receptors",
+   "nt": "serotonin",
+   "sum": "Inhibitory serotonin receptors. Triptans for migraine act on them.",
+   "loc": "Include cranial blood vessels and trigeminal sensory nerves",
+   "signal": "Gi/o",
+   "stim": [
+    "Constricts cranial blood vessels",
+    "Reduces release of inflammatory peptides from trigeminal nerves"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Triptans** such as sumatriptan are 5-HT1B/1D agonists used for migraine.",
+     "s": [
+      "bsuma",
+      "b5htr"
+     ],
+     "ev": "Label MOA"
+    },
+    {
+     "t": "Sumatriptan is contraindicated with coronary artery disease, prior stroke or TIA, peripheral vascular disease and uncontrolled hypertension.",
+     "s": [
+      "bsuma"
+     ],
+     "ev": "Label contraindications"
+    },
+    {
+     "t": "Its label warns of **serotonin syndrome**, particularly with SSRIs, SNRIs, TCAs or MAO inhibitors.",
+     "s": [
+      "bsuma"
+     ],
+     "ev": "Warning 5.7"
+    },
+    {
+     "t": "Sumatriptan must not be used with, or within 2 weeks after, an MAO-A inhibitor.",
+     "s": [
+      "bsuma"
+     ],
+     "ev": "Label contraindication"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "sumatriptan (agonist)",
+    "eletriptan (agonist)"
+   ],
+   "s": [
+    "bsuma",
+    "b5htr"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "5ht2b",
+   "name": "Serotonin 5-HT2B receptor",
+   "fam": "Receptors",
+   "nt": "serotonin",
+   "sum": "A serotonin receptor on heart valve cells. Drugs that activate it can damage the valves.",
+   "loc": "Heart valve cells, among other tissues",
+   "signal": "Gq/11",
+   "stim": [
+    "Valve cell overgrowth and valve disease with sustained drug activation"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "Activating 5-HT2B on heart valve cells drives cell growth that can cause **valvular heart disease**.",
+     "s": [
+      "bvhd"
+     ],
+     "ev": "Mechanism: mitogenesis, valvulopathy"
+    },
+    {
+     "t": "Drugs linked to this include fenfluramine, pergolide, cabergoline, ergotamine and methysergide, directly or through metabolites.",
+     "s": [
+      "bvhd"
+     ],
+     "ev": "Listed drugs"
+    },
+    {
+     "t": "Fenfluramine and dexfenfluramine diet drugs were withdrawn in 1997 after valve disease appeared in some users.",
+     "s": [
+      "bvhd"
+     ],
+     "ev": "Withdrawn 1997"
+    },
+    {
+     "t": "Researchers advise that new drugs and their metabolites should not activate 5-HT2B.",
+     "s": [
+      "bvhd"
+     ],
+     "ev": "Authors conclusion"
+    },
+    {
+     "t": "5-HT2B activation might also contribute to pulmonary hypertension.",
+     "s": [
+      "bvhd"
+     ],
+     "ev": "Might contribute"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "fenfluramine (metabolite norfenfluramine activates it)",
+    "pergolide (agonist)",
+    "cabergoline (agonist)",
+    "MDMA (agonist)"
+   ],
+   "s": [
+    "bvhd",
+    "b5htr"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "5ht4",
+   "name": "Serotonin 5-HT4 receptor",
+   "fam": "Receptors",
+   "nt": "serotonin",
+   "sum": "A stimulating serotonin receptor used to move the bowel. It is being studied for memory and mood.",
+   "loc": "Gut; in brain, frontal cortex, basal ganglia and hippocampus",
+   "signal": "Gs",
+   "stim": [
+    "Increases colon contractions",
+    "Improved some memory tasks in small healthy volunteer studies"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Prucalopride**, a selective 5-HT4 agonist, is FDA approved for chronic idiopathic constipation in adults.",
+     "s": [
+      "bpru"
+     ],
+     "ev": "Label indication"
+    },
+    {
+     "t": "Its label warns of suicidal thoughts and new or worse depression; a causal link has not been established.",
+     "s": [
+      "bpru"
+     ],
+     "ev": "Warning 5.1"
+    },
+    {
+     "t": "In healthy volunteers, prucalopride improved some memory measures; this is early research, not an approved use.",
+     "s": [
+      "bht4"
+     ],
+     "ev": "Small healthy volunteer studies"
+    },
+    {
+     "t": "In a 6-day study of healthy people, prucalopride did not change mood or anxiety compared with placebo.",
+     "s": [
+      "bht4"
+     ],
+     "ev": "No mood/anxiety difference"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "prucalopride (agonist)"
+   ],
+   "s": [
+    "b5htr",
+    "bpru",
+    "bht4"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "5ht5",
+   "name": "Serotonin 5-HT5 receptors",
+   "fam": "Receptors",
+   "nt": "serotonin",
+   "sum": "One of the least studied serotonin receptor families. Only 5-HT5A works in humans.",
+   "loc": "Essentially only the central nervous system",
+   "signal": "Gi/o (mainly, 5-HT5A)",
+   "stim": [],
+   "block": [],
+   "facts": [
+    {
+     "t": "No established clinical role is known for 5-HT5 receptors; they are among the least studied serotonin receptors.",
+     "s": [
+      "bht5"
+     ],
+     "ev": "Review calls them least studied; no drugs mentioned"
+    },
+    {
+     "t": "Humans have a working 5-HT5A, but the 5-HT5B gene is interrupted by stop codons.",
+     "s": [
+      "bht5"
+     ],
+     "ev": "5B stop codons in humans"
+    },
+    {
+     "t": "LSD binds these receptors strongly and partially activates 5-HT5A; what this means for people is unclear.",
+     "s": [
+      "bht5"
+     ],
+     "ev": "LSD highest affinity, partial agonist"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "LSD (partial agonist at 5-HT5A)"
+   ],
+   "s": [
+    "bht5"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "5ht6",
+   "name": "Serotonin 5-HT6 receptor",
+   "fam": "Receptors",
+   "nt": "serotonin",
+   "sum": "A serotonin receptor involved in learning and memory. Blockers were tested for Alzheimer disease and failed in phase 3.",
+   "loc": null,
+   "signal": "Gs",
+   "stim": [],
+   "block": [
+    "Proposed to change cholinergic, glutamate and monoamine signalling"
+   ],
+   "facts": [
+    {
+     "t": "**Idalopirdine** added to cholinesterase inhibitors did not improve cognition in three phase 3 trials with 2,525 patients.",
+     "s": [
+      "bht6"
+     ],
+     "ev": "Three trials, no dose improved ADAS-Cog"
+    },
+    {
+     "t": "**Intepirdine** added to donepezil also failed on cognition and daily function in phase 3, despite earlier phase 2 promise.",
+     "s": [
+      "bht6"
+     ],
+     "ev": "MINDSET failed both"
+    },
+    {
+     "t": "The idalopirdine authors noted that 5-HT6 expression is about 40% lower in people with Alzheimer disease.",
+     "s": [
+      "bht6"
+     ],
+     "ev": "About 40% lower expression in AD"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "idalopirdine (blocker, failed)",
+    "intepirdine (blocker, failed)"
+   ],
+   "s": [
+    "bht6",
+    "b5htr"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "5ht7",
+   "name": "Serotonin 5-HT7 receptor",
+   "fam": "Receptors",
+   "nt": "serotonin",
+   "sum": "A stimulating serotonin receptor linked to mood, memory and body rhythms. Some antipsychotics and antidepressants block it.",
+   "loc": "Thalamus, hypothalamus, hippocampus, prefrontal cortex and dorsal raphe; also gut, kidney and blood vessel muscle",
+   "signal": "Gs (also G12)",
+   "stim": [],
+   "block": [
+    "Antidepressant-like effects in animals"
+   ],
+   "facts": [
+    {
+     "t": "**Lurasidone** binds 5-HT7 very strongly; whether this explains any mood or cognitive benefit is still uncertain.",
+     "s": [
+      "bht7"
+     ],
+     "ev": "Ki about 0.5 nM; may improve cognition"
+    },
+    {
+     "t": "**Vortioxetine** also suppresses 5-HT7 at treatment levels, as one of several actions.",
+     "s": [
+      "bht7"
+     ],
+     "ev": "Functionally suppresses at therapeutic concentrations"
+    },
+    {
+     "t": "Neither drug has shown the faster antidepressant onset hoped for from 5-HT7 blockade.",
+     "s": [
+      "bht7"
+     ],
+     "ev": "No rapid onset"
+    },
+    {
+     "t": "Links with mood, memory, cognition and circadian rhythm come mainly from preclinical work.",
+     "s": [
+      "bht7"
+     ],
+     "ev": "Preclinical"
+    }
+   ],
+   "drugs": {
+    "lurasidone": "Blocks",
+    "vortioxetine": "Blocks"
+   },
+   "others": [],
+   "s": [
+    "bht7",
+    "b5htr"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "h2",
+   "name": "Histamine H2 receptor",
+   "fam": "Receptors",
+   "nt": "histamine",
+   "sum": "A histamine receptor best known for driving stomach acid. It is also present in the brain.",
+   "loc": "Stomach, heart, immune cells; in brain, basal ganglia, hippocampus, amygdala and cortex",
+   "signal": "Gs (mainly)",
+   "stim": [
+    "Raises heart rate and contraction"
+   ],
+   "block": [
+    "Less stomach acid",
+    "Confusion or delirium in some people"
+   ],
+   "facts": [
+    {
+     "t": "H2 blockers such as **famotidine** can cause confusion, delirium or hallucinations, mainly in older people or with kidney impairment.",
+     "s": [
+      "bfam"
+     ],
+     "ev": "Label warning"
+    },
+    {
+     "t": "Famotidine is cleared largely by the kidneys, so its label advises dose reduction when creatinine clearance is below 60.",
+     "s": [
+      "bfam"
+     ],
+     "ev": "Reduce below CrCl 60"
+    },
+    {
+     "t": "In delirious patients, check for H2 blockers; stopping them has reduced delirium in reports.",
+     "s": [
+      "bh2b"
+     ],
+     "ev": "Stopping H2 blockers reduced delirium"
+    },
+    {
+     "t": "Cimetidine, which enters the brain, is often associated with delirium-like reactions.",
+     "s": [
+      "bh2b"
+     ],
+     "ev": "Frequently associated"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "famotidine (blocker)",
+    "cimetidine (blocker)"
+   ],
+   "s": [
+    "bfam",
+    "bh2b",
+    "bh2s"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "adenosine",
+   "name": "Adenosine A1 and A2A receptors",
+   "fam": "Receptors",
+   "nt": null,
+   "sum": "Receptors for adenosine, which promotes sleep. Caffeine blocks them.",
+   "loc": "Brain; A2A is abundant in striatum next to D2 receptors",
+   "signal": "A1: Gi. A2A: Gs (Golf in striatum)",
+   "stim": [
+    "Promotes sleep",
+    "A1 lowers glutamate release"
+   ],
+   "block": [
+    "Wakefulness (caffeine)",
+    "Less Parkinson \"off\" time (istradefylline)"
+   ],
+   "facts": [
+    {
+     "t": "**Caffeine** blocks A1 and A2A about equally; an evening dose delays sleep and reduces sleep efficiency and deep sleep.",
+     "s": [
+      "bads"
+     ],
+     "ev": "Acute evening caffeine effects"
+    },
+    {
+     "t": "Some ADORA2A gene variants may make ordinary caffeine intake more likely to cause anxiety.",
+     "s": [
+      "bads"
+     ],
+     "ev": "Variants, anxiety risk"
+    },
+    {
+     "t": "**Istradefylline**, an A2A blocker, is FDA-labelled as an add-on to levodopa for Parkinson \"off\" episodes.",
+     "s": [
+      "bist"
+     ],
+     "ev": "Indication"
+    },
+    {
+     "t": "Istradefylline can cause dyskinesia, hallucinations and impulse control problems; avoid it in major psychotic disorder.",
+     "s": [
+      "bist"
+     ],
+     "ev": "Warnings"
+    },
+    {
+     "t": "A2A and D2 receptors pair up on striatal neurons, where they influence movement and motivation.",
+     "s": [
+      "badc"
+     ],
+     "ev": "A2A-D2 heteromer in dorsal striatum and accumbens"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "caffeine (blocker at A1 and A2A)",
+    "istradefylline (A2A blocker)"
+   ],
+   "s": [
+    "bads",
+    "badc",
+    "bist"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "taar1",
+   "name": "Trace amine-associated receptor 1 (TAAR1)",
+   "fam": "Receptors",
+   "nt": null,
+   "sum": "A receptor for trace amines that helps regulate dopamine and serotonin neurons. It is a non-D2 antipsychotic target under study.",
+   "loc": "In rodents: VTA, substantia nigra, dorsal raphe, limbic areas and prefrontal cortex; human brain less mapped",
+   "signal": "Gs (also beta-arrestin)",
+   "stim": [
+    "Full agonists slow dopamine and serotonin neuron firing in animal studies"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Ulotaront** (TAAR1 and 5-HT1A agonist) did not beat placebo in two 6-week phase 3 schizophrenia trials, DIAMOND 1 and 2.",
+     "s": [
+      "bulo"
+     ],
+     "ev": "Both missed PANSS primary endpoint"
+    },
+    {
+     "t": "The companies suggested a high placebo response, possibly affected by COVID-19, may have hidden an effect; this is unproven.",
+     "s": [
+      "bulo"
+     ],
+     "ev": "Company explanation"
+    },
+    {
+     "t": "A meta-analysis found little difference between TAAR1 agonists and placebo in acute schizophrenia.",
+     "s": [
+      "btma"
+     ],
+     "ev": "SMD 0.15, CI crosses zero"
+    },
+    {
+     "t": "**Ralmitaront**, another TAAR1 agonist, was less effective than risperidone in one trial.",
+     "s": [
+      "btma"
+     ],
+     "ev": "SMD -0.53"
+    },
+    {
+     "t": "Natural ligands include trace amines such as phenylethylamine and tyramine; dopamine and serotonin can also activate it.",
+     "s": [
+      "btaar"
+     ],
+     "ev": "Listed ligands"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "ulotaront (agonist, investigational, failed phase 3 in schizophrenia)",
+    "ralmitaront (partial agonist, investigational)"
+   ],
+   "s": [
+    "btaar",
+    "bulo",
+    "btma"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "sigma",
+   "name": "Sigma-1 and sigma-2 receptors",
+   "fam": "Signals and other targets",
+   "nt": null,
+   "sum": "Two unrelated proteins inside cells, despite the shared name. Their clinical importance in psychiatry is not established.",
+   "loc": "Inside cells, mainly the endoplasmic reticulum (sigma-2 also in lysosomes)",
+   "signal": "Sigma-1 is thought to act as a chaperone that adjusts ion channels and receptors",
+   "stim": [],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Fluvoxamine** strongly activates sigma-1; its possible benefit in psychotic depression through this is a hypothesis.",
+     "s": [
+      "bflv"
+     ],
+     "ev": "Ki 36 nM; proposed role"
+    },
+    {
+     "t": "The evidence for that idea includes a five-patient case series, which cannot prove that sigma-1 is responsible.",
+     "s": [
+      "bflv"
+     ],
+     "ev": "Five cases, authors say not proof"
+    },
+    {
+     "t": "Sigma-2 is the protein TMEM97, is not genetically related to sigma-1, and its function is poorly understood.",
+     "s": [
+      "bsig"
+     ],
+     "ev": "TMEM97, unrelated, poorly understood"
+    },
+    {
+     "t": "Haloperidol also binds sigma-2; the clinical meaning is unclear.",
+     "s": [
+      "bsig"
+     ],
+     "ev": "Binds DTG and haloperidol"
+    },
+    {
+     "t": "Sigma ligands are investigational for conditions such as neuropathic pain, Alzheimer disease and stroke.",
+     "s": [
+      "bsig"
+     ],
+     "ev": "Trials listed"
+    }
+   ],
+   "drugs": {
+    "fluvoxamine": "Agonist"
+   },
+   "others": [
+    "MIN-101 (investigational sigma-2 ligand)",
+    "CT1812 (investigational sigma-2 ligand)"
+   ],
+   "s": [
+    "bsig",
+    "bflv"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "imidazoline",
+   "name": "Imidazoline receptors (I1, I2, I3)",
+   "fam": "Signals and other targets",
+   "nt": null,
+   "sum": "A group of binding sites distinct from adrenergic receptors. I1 lowers blood pressure; I2 and I3 are less well defined.",
+   "loc": "I1: brainstem (rostroventrolateral medulla), kidney and other organs. I2: mainly brain, on mitochondria",
+   "signal": null,
+   "stim": [
+    "I1: lower blood pressure and heart rate",
+    "I2: pain relief in animal studies"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Clonidine** acts partly at I1 sites as well as at alpha-2 receptors.",
+     "s": [
+      "bimi"
+     ],
+     "ev": "Clonidine acts partly here"
+    },
+    {
+     "t": "**Moxonidine** and **rilmenidine** prefer I1 and are used for high blood pressure with less sedation.",
+     "s": [
+      "bimi"
+     ],
+     "ev": "More I1 selective, fewer sedative effects"
+    },
+    {
+     "t": "I2 sites are a mixed group of proteins, studied for chronic pain and opioid tolerance and withdrawal.",
+     "s": [
+      "bimi"
+     ],
+     "ev": "Heterogeneous; analgesia, opioid signs"
+    },
+    {
+     "t": "Agmatine is the most favoured candidate for a natural ligand, but this is not settled.",
+     "s": [
+      "bimi"
+     ],
+     "ev": "Candidate only"
+    }
+   ],
+   "drugs": {
+    "clonidine": "Agonist"
+   },
+   "others": [
+    "moxonidine (I1 agonist)",
+    "rilmenidine (I1 agonist)",
+    "idazoxan (I2 antagonist, research)",
+    "agmatine (possible natural ligand)"
+   ],
+   "s": [
+    "bimi"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "ghb",
+   "name": "GHB receptor (and GHB action at GABA-B)",
+   "fam": "Receptors",
+   "nt": "gaba",
+   "sum": "GHB is a natural GABA breakdown product and a strong sedative. It has its own binding sites, but most acute effects involve GABA-B.",
+   "loc": "Binding sites vary by region, including cortex and thalamus",
+   "signal": "GHB receptor appears to be G-protein coupled; main drug effects are through GABA-B",
+   "stim": [
+    "Sedation and, at high exposure, coma and slowed breathing"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Sodium oxybate** (GHB) carries a boxed warning for CNS depression and for abuse and misuse; it requires a restricted REMS programme.",
+     "s": [
+      "boxy"
+     ],
+     "ev": "Boxed warning, REMS"
+    },
+    {
+     "t": "Illicit GHB use is linked to seizures, slowed breathing, coma and death.",
+     "s": [
+      "boxy"
+     ],
+     "ev": "Label"
+    },
+    {
+     "t": "Withdrawal after heavy illicit use can bring insomnia, anxiety, tremor, sweating and, when severe, delirium.",
+     "s": [
+      "boxy"
+     ],
+     "ev": "Case reports 18 to 250 g/day"
+    },
+    {
+     "t": "How sodium oxybate treats cataplexy and sleepiness is unknown; GABA-B action is the proposed route.",
+     "s": [
+      "boxy"
+     ],
+     "ev": "Label hypothesis"
+    },
+    {
+     "t": "The GHB receptor itself seems to play only a minor part in the drug effects studied in animals.",
+     "s": [
+      "bghbr"
+     ],
+     "ev": "Minor role in discriminative stimulus"
+    }
+   ],
+   "drugs": {
+    "sodium-oxybate": "Agonist"
+   },
+   "others": [
+    "GHB, GBL (illicit use)",
+    "NCS-382 (partial research blocker)"
+   ],
+   "s": [
+    "boxy",
+    "bghbr"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "gabab",
+   "name": "GABA-B receptor",
+   "fam": "Receptors",
+   "nt": "gaba",
+   "sum": "The slow, G-protein-coupled GABA receptor. It gives longer-lasting inhibition than GABA-A.",
+   "loc": "Widely in brain, before and after the synapse",
+   "signal": "Gi/o (less cAMP, fewer calcium currents, opens GIRK potassium channels)",
+   "stim": [
+    "Less neurotransmitter release",
+    "Slow, long inhibition",
+    "Muscle relaxation with baclofen"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Baclofen** is the FDA-approved GABA-B drug, used for spasticity; it can cause sedation, dizziness, weakness and sometimes memory problems.",
+     "s": [
+      "bgbb"
+     ],
+     "ev": "Only FDA-approved, side effects"
+    },
+    {
+     "t": "A working receptor needs two different subunits, GABAB1 to bind GABA and GABAB2 to signal.",
+     "s": [
+      "bgbb"
+     ],
+     "ev": "Obligatory heterodimer"
+    },
+    {
+     "t": "**Arbaclofen** had mixed results in autism and missed its main outcome in fragile X syndrome.",
+     "s": [
+      "bgbb"
+     ],
+     "ev": "Mixed; failed primary"
+    },
+    {
+     "t": "GABA-B is a possible but unproven target in depression, anxiety, substance use disorders and schizophrenia.",
+     "s": [
+      "bgbb"
+     ],
+     "ev": "Potential targets"
+    }
+   ],
+   "drugs": {
+    "sodium-oxybate": "Agonist"
+   },
+   "others": [
+    "baclofen (agonist)",
+    "arbaclofen (agonist, investigational for autism)"
+   ],
+   "s": [
+    "bgbb",
+    "bghbr",
+    "boxy"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "trpv1",
+   "name": "TRPV1 (capsaicin receptor)",
+   "fam": "Ion channels",
+   "nt": null,
+   "sum": "A heat-sensing ion channel that capsaicin from chilli activates. It matters mostly for pain and body temperature.",
+   "loc": "Sensory nerves, brain, gut, bladder, skin and other tissues",
+   "signal": "Cation channel letting in calcium",
+   "stim": [
+    "Burning pain, then long-lasting desensitisation"
+   ],
+   "block": [
+    "Raised body temperature"
+   ],
+   "facts": [
+    {
+     "t": "An **8% capsaicin patch** is FDA approved for some neuropathic pain, such as pain after shingles.",
+     "s": [
+      "btrp"
+     ],
+     "ev": "FDA-approved 8% patch, PHN"
+    },
+    {
+     "t": "After strong activation the channel stays unresponsive for a long time; how much this explains pain relief is unclear.",
+     "s": [
+      "btrp"
+     ],
+     "ev": "Defunctionalization"
+    },
+    {
+     "t": "A TRPV1 blocker, AMG 517, caused fever in early human trials, in some people above 40°C.",
+     "s": [
+      "bamg"
+     ],
+     "ev": "Phase I hyperthermia"
+    },
+    {
+     "t": "**Cannabidiol** activates and then desensitises TRPV1 in laboratory studies; its clinical importance is unknown.",
+     "s": [
+      "bcbd"
+     ],
+     "ev": "CBD agonist in cells"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "capsaicin (agonist)",
+    "cannabidiol (agonist in lab studies)",
+    "AMG 517 (blocker, investigational)"
+   ],
+   "s": [
+    "btrp",
+    "bamg",
+    "bcbd"
+   ]
+  }
+ ]
+}

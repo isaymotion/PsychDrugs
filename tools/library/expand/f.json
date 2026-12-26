@@ -1,0 +1,1092 @@
+{
+ "sources": {
+  "fsert": [
+   "PMC meta-analysis: 5-HTTLPR and antidepressants",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8707702"
+  ],
+  "fnet": [
+   "PMC study: NET and dopamine uptake in cortex",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6758674"
+  ],
+  "fdat": [
+   "PMC review: dopamine imaging, drug speed and ADHD",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2696819"
+  ],
+  "fvmat": [
+   "PMC review: VMAT2 inhibitors",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10697845/"
+  ],
+  "fgat": [
+   "PMC review: GAT-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7031676"
+  ],
+  "f1a": [
+   "PMC article: 5-HT1A autoreceptors and SSRIs",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7340170"
+  ],
+  "fcyp": [
+   "PMC article: CYP2D6 and CYP2C19 by ancestry",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7702196"
+  ],
+  "fd2": [
+   "PMC review: dopamine D2 receptor signalling",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4108583"
+  ],
+  "fadr": [
+   "StatPearls: alpha adrenergic receptors",
+   "https://www.ncbi.nlm.nih.gov/books/NBK539830/"
+  ],
+  "fase": [
+   "Sills and Rogawski 2020: antiseizure drug mechanisms",
+   "https://mr.ucdavis.edu/uploads/1/1/7/5/11757140/sills_rogawski-mechanisms-of-currently-used-antiseizure-drugs-neuropharmacology2020.pdf"
+  ],
+  "fmet": [
+   "PMC review: antipsychotic receptors and metabolism",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6187748"
+  ],
+  "fslp": [
+   "PMC review: sleep, orexin and hypnotics",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3058259"
+  ],
+  "faldh": [
+   "PMC review: ALDH2 variant",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4435945"
+  ],
+  "fmao": [
+   "Frontiers 2016 review: MAO and its inhibitors",
+   "https://www.frontiersin.org/articles/10.3389/fphar.2016.00340/full"
+  ],
+  "f12": [
+   "PMC review: CYP enzymes and drug interactions",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7764576"
+  ],
+  "fmor": [
+   "PMC review: mu-opioid receptor signalling and bias",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7611221"
+  ]
+ },
+ "items": [
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "sert",
+   "facts": [
+    {
+     "t": "The gene SLC6A4 has a promoter variant, **5-HTTLPR**, with long (L) and short (S) forms. L is linked to more transporter expression in lab studies.",
+     "s": [
+      "fsert"
+     ],
+     "ev": "describes insertion/deletion and in vitro expression"
+    },
+    {
+     "t": "In a meta-analysis of mostly European studies outside major depression, L carriers responded to antidepressants more often than people with two S copies.",
+     "s": [
+      "fsert"
+     ],
+     "ev": "OR about 2; six of seven studies European; OCD subset alone null"
+    },
+    {
+     "t": "On SSRIs, European L carriers reported fewer side effects. Studies from Japan showed no such link, so do not assume it applies to Asian patients.",
+     "s": [
+      "fsert"
+     ],
+     "ev": "European OR 0.58; Japanese studies null"
+    },
+    {
+     "t": "Testing 5-HTTLPR is not ready for routine prescribing. The studies differ a lot and prospective trials are still needed.",
+     "s": [
+      "fsert"
+     ],
+     "ev": "authors' conclusion and limitations"
+    }
+   ],
+   "s": [
+    "fsert"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "net",
+   "loc": "Norepinephrine nerve endings, including those in the frontal cortex.",
+   "facts": [
+    {
+     "t": "In the **frontal cortex**, NET does much of the job of clearing dopamine, because dopamine transporters are less important there.",
+     "s": [
+      "fnet"
+     ],
+     "ev": "uptake fell in NET knockout but not DAT knockout mouse frontal cortex"
+    },
+    {
+     "t": "In animal work, the NET blocker desipramine raised dopamine in the frontal cortex but not significantly in the caudate.",
+     "s": [
+      "fnet"
+     ],
+     "ev": "cited microdialysis findings"
+    },
+    {
+     "t": "So a NET blocker can change cortical dopamine differently from striatal dopamine. The evidence here comes mainly from mice and other animals.",
+     "s": [
+      "fnet"
+     ],
+     "ev": "regional difference; animal data"
+    }
+   ],
+   "s": [
+    "fnet"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "dat",
+   "loc": "Dopamine neurons; its role is largest in the striatum.",
+   "facts": [
+    {
+     "t": "In the caudate and nucleus accumbens, DAT does most of the dopamine clearing. In the frontal cortex it plays a much smaller part.",
+     "s": [
+      "fnet"
+     ],
+     "ev": "mouse synaptosome uptake data"
+    },
+    {
+     "t": "**Speed matters for misuse**: a fast dopamine rise, as with injecting or smoking a stimulant, is more reinforcing.",
+     "s": [
+      "fdat"
+     ],
+     "ev": "fast brain uptake linked to reinforcement"
+    },
+    {
+     "t": "Methylphenidate taken by mouth raises dopamine slowly and is not usually felt as rewarding, unlike the intravenous route.",
+     "s": [
+      "fdat"
+     ],
+     "ev": "oral vs IV comparison"
+    }
+   ],
+   "s": [
+    "fnet",
+    "fdat"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "vmat2",
+   "loc": "Mainly in the central nervous system; its relative VMAT1 is also found in peripheral nerves.",
+   "facts": [
+    {
+     "t": "**Reserpine** blocks vesicle transporters irreversibly and without selectivity. Tetrabenazine, and the newer drugs, block VMAT2 reversibly.",
+     "s": [
+      "fvmat"
+     ],
+     "ev": "irreversible nonselective vs reversible selective"
+    },
+    {
+     "t": "Deutetrabenazine is tetrabenazine with deuterium added. Its active metabolites do the VMAT2 blocking.",
+     "s": [
+      "fvmat"
+     ],
+     "ev": "deuterated; two active metabolites inhibit VMAT2"
+    },
+    {
+     "t": "Strong **CYP2D6 inhibitors** such as paroxetine, fluoxetine and bupropion can raise deutetrabenazine metabolite levels. Check the label before combining.",
+     "s": [
+      "fvmat"
+     ],
+     "ev": "interaction and dose cap"
+    },
+    {
+     "t": "Watch mood. A meta-analysis found more depression and sleepiness with tetrabenazine than with deutetrabenazine.",
+     "s": [
+      "fvmat"
+     ],
+     "ev": "indirect comparison in meta-analysis"
+    }
+   ],
+   "s": [
+    "fvmat"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "gat",
+   "loc": "Inhibitory nerve endings and glia in the brain.",
+   "signal": "Uptake driven by sodium and chloride.",
+   "facts": [
+    {
+     "t": "GAT-1 sits on inhibitory nerve endings and also on glia such as astrocytes.",
+     "s": [
+      "fgat"
+     ],
+     "ev": "EM axon terminals, astrocytes and other glia"
+    },
+    {
+     "t": "It moves GABA together with sodium and chloride ions.",
+     "s": [
+      "fgat"
+     ],
+     "ev": "Na and Cl dependent"
+    },
+    {
+     "t": "**Tiagabine** is selective for GAT-1, so it mostly acts where this transporter matters, such as neocortex, hippocampus and cerebellum.",
+     "s": [
+      "fgat"
+     ],
+     "ev": "selective uptake inhibitor, regional action"
+    },
+    {
+     "t": "Faults in its gene, SLC6A1, are linked to epilepsy and intellectual disability, probably through loss of transporter function.",
+     "s": [
+      "fgat"
+     ],
+     "ev": "variant cohort"
+    }
+   ],
+   "s": [
+    "fgat"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "d2",
+   "loc": "Striatum, nucleus accumbens, midbrain dopamine neurons and pituitary.",
+   "signal": "Gi/o: lowers cAMP, reduces calcium entry and opens potassium channels.",
+   "facts": [
+    {
+     "t": "D2 receptors are densest in the striatum and nucleus accumbens, with fewer in cortex, hippocampus, amygdala and hypothalamus.",
+     "s": [
+      "fd2"
+     ],
+     "ev": "distribution"
+    },
+    {
+     "t": "D2 also works as an **autoreceptor** on dopamine neurons, lowering their firing, dopamine synthesis and release.",
+     "s": [
+      "fd2"
+     ],
+     "ev": "autoreceptor functions"
+    },
+    {
+     "t": "Splicing gives two forms. The long form is thought to act mainly on receiving cells in the striatum, while both may act as autoreceptors.",
+     "s": [
+      "fd2"
+     ],
+     "ev": "D2S and D2L"
+    },
+    {
+     "t": "D2 blockade is thought to add to weight gain and insulin problems, but plays a supporting part rather than the main one.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "D2 called supportive mechanism"
+    }
+   ],
+   "s": [
+    "fd2",
+    "fmet"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "5ht1a",
+   "loc": "On serotonin neurons themselves and on neurons in the forebrain.",
+   "facts": [
+    {
+     "t": "Serotonin neurons carry many **5-HT1A autoreceptors**, which act as a brake on their own firing.",
+     "s": [
+      "f1a"
+     ],
+     "ev": "high autoreceptor expression, feedback inhibition"
+    },
+    {
+     "t": "With continued SSRI treatment these autoreceptors desensitise and firing recovers. This was proposed to explain the delay before SSRIs work.",
+     "s": [
+      "f1a"
+     ],
+     "ev": "desensitisation hypothesis"
+    },
+    {
+     "t": "That explanation is disputed: desensitisation is only partial and feedback inhibition can persist, so the timing match may be coincidence.",
+     "s": [
+      "f1a"
+     ],
+     "ev": "authors argue coincidental"
+    },
+    {
+     "t": "Forebrain 5-HT1A receptors can also feed back on serotonin neurons through longer circuits.",
+     "s": [
+      "f1a"
+     ],
+     "ev": "multisynaptic feedback"
+    }
+   ],
+   "s": [
+    "f1a"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "5ht2a",
+   "loc": "Neocortex and also tissues outside the brain.",
+   "facts": [
+    {
+     "t": "Besides lowering EPS risk, 5-HT2A blockade is linked to less prolactin rise during antipsychotic treatment.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "central antagonism reduces EPS and prolactin"
+    },
+    {
+     "t": "It is not metabolically neutral: blockade is linked to more food intake and weaker glucose uptake by muscle.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "central food intake, peripheral glucose uptake; largely experimental data"
+    },
+    {
+     "t": "In one finding, how strongly the cortex bound quetiapine at this receptor predicted weight gain in people new to the drug.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "neocortical binding predicts quetiapine weight gain"
+    }
+   ],
+   "s": [
+    "fmet"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "5ht2c",
+   "loc": "Satiety centres of the brain, among other places.",
+   "facts": [
+    {
+     "t": "5-HT2C receptors act in the brain's **satiety centres**, so blocking them can increase eating.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "location satiety centres; antagonism weight gain in rats"
+    },
+    {
+     "t": "Combined 5-HT2C, H1 and D2 blockade is proposed as a core route to antipsychotic weight gain and diabetes.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "proposed core mechanism"
+    },
+    {
+     "t": "The link with antipsychotic-related diabetes appears stronger when H1 is blocked too.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "association potentiated by H1 antagonism"
+    }
+   ],
+   "s": [
+    "fmet"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "h1",
+   "loc": "Hypothalamic satiety and arousal pathways, plus liver, fat and other tissues.",
+   "signal": "Gq-coupled.",
+   "facts": [
+    {
+     "t": "Blocking H1 in the brain raises food intake through hypothalamic pathways, including the energy sensor AMPK.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "central antagonism; AMPK; mostly experimental"
+    },
+    {
+     "t": "Outside the brain, H1 blockade is linked to reduced insulin sensitivity of the liver and more fat production.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "peripheral effects"
+    },
+    {
+     "t": "In experiments, stimulating H1 reversed some of olanzapine's metabolic effects, supporting H1 blockade as one cause.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "olanzapine effects reversed by H1 agonist"
+    }
+   ],
+   "s": [
+    "fmet"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "alpha1",
+   "loc": "Blood vessel and other smooth muscle, and the hypothalamus.",
+   "signal": "Gq: more IP3, DAG and calcium.",
+   "facts": [
+    {
+     "t": "Alpha-1 receptors are **Gq-coupled**: they raise calcium inside the cell, which makes vessel smooth muscle contract.",
+     "s": [
+      "fadr"
+     ],
+     "ev": "Gq, PLC, IP3, calcium"
+    },
+    {
+     "t": "**Prazosin**, an alpha-1 blocker, is used off label for nightmares in PTSD.",
+     "s": [
+      "fadr"
+     ],
+     "ev": "off-label use"
+    },
+    {
+     "t": "The first doses of alpha-1 blockers can cause a sharp standing blood pressure drop with a fast pulse.",
+     "s": [
+      "fadr"
+     ],
+     "ev": "first-dose effect"
+    },
+    {
+     "t": "Antipsychotics with high metabolic risk also tend to block alpha-1 strongly, though this is an association.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "potent alpha1 inhibitors"
+    }
+   ],
+   "others": [
+    "midodrine and phenylephrine (stimulate)",
+    "tamsulosin and doxazosin (block)"
+   ],
+   "s": [
+    "fadr",
+    "fmet"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "alpha2",
+   "loc": "Brainstem vasomotor centre and presynaptic sympathetic nerve endings.",
+   "signal": "Gi: lowers cAMP.",
+   "facts": [
+    {
+     "t": "Alpha-2 receptors are **Gi-coupled**: they lower cAMP and calcium, so the nerve ending releases less transmitter.",
+     "s": [
+      "fadr"
+     ],
+     "ev": "Gi, less release"
+    },
+    {
+     "t": "In the brainstem blood pressure centre, stimulating them turns down sympathetic output and raises vagal tone.",
+     "s": [
+      "fadr"
+     ],
+     "ev": "central vasomotor center"
+    },
+    {
+     "t": "Sedation and tiredness are the commonest side effects of alpha-2 agonists.",
+     "s": [
+      "fadr"
+     ],
+     "ev": "adverse effects"
+    },
+    {
+     "t": "Uses of alpha-2 agonists reach beyond psychiatry, including spasticity, intensive care sedation and, not first line, hypertension.",
+     "s": [
+      "fadr"
+     ],
+     "ev": "clinical uses"
+    }
+   ],
+   "others": [
+    "tizanidine (stimulates)",
+    "methyldopa (stimulates)",
+    "brimonidine (stimulates)"
+   ],
+   "s": [
+    "fadr"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "musc",
+   "loc": "Brain including hypothalamus and brainstem, pancreatic islets and other organs.",
+   "facts": [
+    {
+     "t": "M1 and M3 receptors signal through **Gq**.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "Gq for M1 and M3"
+    },
+    {
+     "t": "M3 receptors on pancreatic beta cells support insulin release, so blocking them may worsen glucose control.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "M3 stimulates insulin secretion"
+    },
+    {
+     "t": "Clozapine and olanzapine have complex M3 actions, described as partial or allosteric, while quetiapine and chlorpromazine block it.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "drug actions at M3"
+    },
+    {
+     "t": "M3 changes in the hypothalamus and brainstem with olanzapine have been linked in experiments to more eating and less insulin.",
+     "s": [
+      "fmet"
+     ],
+     "ev": "M3 density in hypothalamus and DVC"
+    }
+   ],
+   "s": [
+    "fmet"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "gabaa",
+   "loc": "Brain neurons, both at synapses and outside them.",
+   "signal": "Ligand-gated chloride channel.",
+   "facts": [
+    {
+     "t": "Each receptor is built from **five subunits**. The commonest synaptic type has two alpha-1, two beta-2 and one gamma-2.",
+     "s": [
+      "fase"
+     ],
+     "ev": "pentamer, common synaptic form"
+    },
+    {
+     "t": "Benzodiazepines bind between an alpha and the gamma-2 subunit, and need alpha-1, 2, 3 or 5 there.",
+     "s": [
+      "fase"
+     ],
+     "ev": "BZ site requirements"
+    },
+    {
+     "t": "Receptors with alpha-4, alpha-6 or delta subunits, many outside synapses, do not respond to benzodiazepines.",
+     "s": [
+      "fase"
+     ],
+     "ev": "insensitive receptors, tonic"
+    },
+    {
+     "t": "**Barbiturates** keep the channel open longer, and at high concentrations can activate it directly.",
+     "s": [
+      "fase"
+     ],
+     "ev": "duration and direct opening; safety link is the usual inference"
+    },
+    {
+     "t": "Zolpidem and zaleplon prefer receptors containing alpha-1.",
+     "s": [
+      "fslp"
+     ],
+     "ev": "preferential alpha1 binding"
+    }
+   ],
+   "others": [
+    "phenobarbital (lengthens channel opening)"
+   ],
+   "s": [
+    "fase",
+    "fslp"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "nmda",
+   "signal": "Ion channel for sodium and calcium, blocked by magnesium at rest.",
+   "facts": [
+    {
+     "t": "At resting voltage **magnesium plugs the channel**, so it opens mainly when the neuron is already strongly depolarised.",
+     "s": [
+      "fase"
+     ],
+     "ev": "Mg block, activation during depolarisation"
+    },
+    {
+     "t": "Once open, it lets both sodium and calcium into the neuron.",
+     "s": [
+      "fase"
+     ],
+     "ev": "permeability"
+    },
+    {
+     "t": "Receptors are assembled from a family of seven subunits (GluN1, GluN2A to 2D, GluN3A and 3B).",
+     "s": [
+      "fase"
+     ],
+     "ev": "seven subunits"
+    }
+   ],
+   "others": [
+    "felbamate (thought to block)"
+   ],
+   "s": [
+    "fase"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "nav",
+   "loc": "Neuron membranes, especially the axon initial segment.",
+   "signal": "Voltage-gated sodium channel.",
+   "facts": [
+    {
+     "t": "The channel cycles between resting, open and inactivated states. Many antiseizure drugs hold on to the **inactivated** state.",
+     "s": [
+      "fase"
+     ],
+     "ev": "state-dependent binding"
+    },
+    {
+     "t": "This gives **use-dependent** block: rapid repetitive firing is curbed while ordinary single impulses mostly get through.",
+     "s": [
+      "fase"
+     ],
+     "ev": "use dependence"
+    },
+    {
+     "t": "Brain neurons use several subtypes. NaV1.1 predominates in inhibitory interneurons, while NaV1.2 and 1.6 sit where excitatory neurons start impulses.",
+     "s": [
+      "fase"
+     ],
+     "ev": "isoform distribution"
+    }
+   ],
+   "others": [
+    "lacosamide (blocks, slow binding)",
+    "cenobamate (blocks persistent current)"
+   ],
+   "s": [
+    "fase"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "a2d",
+   "loc": "An auxiliary part of calcium channels, raised in the dorsal horn after nerve injury.",
+   "facts": [
+    {
+     "t": "Gabapentin and pregabalin bind the **alpha-2-delta-1** subunit and, despite their names, do not act on GABA signalling.",
+     "s": [
+      "fase"
+     ],
+     "ev": "bind a2d-1, lack GABAergic activity"
+    },
+    {
+     "t": "How binding then works is unsettled. A clear reduction of calcium current has not been reliably shown.",
+     "s": [
+      "fase"
+     ],
+     "ev": "mechanism not settled"
+    },
+    {
+     "t": "For neuropathic pain, one proposal is less excitatory input in the spinal dorsal horn, where alpha-2-delta-1 rises after nerve injury.",
+     "s": [
+      "fase"
+     ],
+     "ev": "proposed pain mechanism"
+    }
+   ],
+   "s": [
+    "fase"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "cav",
+   "loc": "Also on neuron cell bodies and dendrites.",
+   "signal": "High-voltage-activated calcium channel.",
+   "facts": [
+    {
+     "t": "In neurons, L-type channels (the CaV1 family) need a large voltage change to open.",
+     "s": [
+      "fase"
+     ],
+     "ev": "high-voltage-activated"
+    },
+    {
+     "t": "They mainly help process incoming signals on the cell body and dendrites.",
+     "s": [
+      "fase"
+     ],
+     "ev": "somatodendritic processing"
+    },
+    {
+     "t": "Some antiseizure drugs, such as phenobarbital and topiramate, block them only modestly, so this is not their main action.",
+     "s": [
+      "fase"
+     ],
+     "ev": "modest block at therapeutic levels"
+    }
+   ],
+   "s": [
+    "fase"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "orexin",
+   "signal": "OX1 mainly Gq; OX2 can use Gq or Gi/o.",
+   "facts": [
+    {
+     "t": "Both receptors are widespread, but the locus coeruleus shows **OX1** and the histamine wake centre shows **OX2**.",
+     "s": [
+      "fslp"
+     ],
+     "ev": "mRNA expression pattern"
+    },
+    {
+     "t": "Orexin A acts strongly on both receptors, while orexin B mainly acts on OX2.",
+     "s": [
+      "fslp"
+     ],
+     "ev": "selectivity"
+    },
+    {
+     "t": "Activation depolarises neurons and makes them fire more.",
+     "s": [
+      "fslp"
+     ],
+     "ev": "excitatory"
+    },
+    {
+     "t": "In full narcolepsy with cataplexy, roughly 90% of orexin-making neurons are lost.",
+     "s": [
+      "fslp"
+     ],
+     "ev": "about 90% loss"
+    }
+   ],
+   "s": [
+    "fslp"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "mt",
+   "facts": [
+    {
+     "t": "Melatonin and ramelteon have a **moderate** effect on falling asleep, with few side effects.",
+     "s": [
+      "fslp"
+     ],
+     "ev": "moderately effective for sleep onset"
+    },
+    {
+     "t": "Agomelatine depends on CYP1A2 for clearance, so fluvoxamine can raise its levels and smoking can lower them.",
+     "s": [
+      "f12"
+     ],
+     "ev": "1A2 substrate, fluvoxamine inhibitor, smoking induces"
+    }
+   ],
+   "s": [
+    "fslp",
+    "f12"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "mor",
+   "loc": "Widely on central and peripheral neurons.",
+   "signal": "Gi/o: lowers cAMP, opens potassium channels, limits calcium entry.",
+   "facts": [
+    {
+     "t": "Mu receptors couple to **Gi/o**: cells fire less and release less transmitter. Pain relief is credited mainly to this route.",
+     "s": [
+      "fmor"
+     ],
+     "ev": "G protein signalling and analgesia"
+    },
+    {
+     "t": "Beta-arrestin recruitment leads to desensitisation and pulls receptors into the cell.",
+     "s": [
+      "fmor"
+     ],
+     "ev": "arrestin functions"
+    },
+    {
+     "t": "The idea that arrestin alone causes breathing suppression is now doubted: mice lacking that signal still had respiratory depression.",
+     "s": [
+      "fmor"
+     ],
+     "ev": "knockin and knockout studies"
+    },
+    {
+     "t": "**Oliceridine**, a G protein-biased agonist approved in the US for acute pain, still raises safety concerns. Its milder profile may reflect partial agonism.",
+     "s": [
+      "fmor"
+     ],
+     "ev": "TRV130 approval, low efficacy explanation"
+    }
+   ],
+   "others": [
+    "oliceridine (biased, low-efficacy agonist)"
+   ],
+   "s": [
+    "fmor"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "mao",
+   "loc": "On mitochondria, with high levels in gut, liver and neurons.",
+   "signal": "Oxidises amines, giving an aldehyde and hydrogen peroxide.",
+   "facts": [
+    {
+     "t": "**MAO-A** prefers serotonin and norepinephrine. Both forms handle dopamine and tyramine.",
+     "s": [
+      "fmao"
+     ],
+     "ev": "substrates"
+    },
+    {
+     "t": "Brain MAO-B is mostly in glia, while MAO-A is found in neurons such as those of the locus coeruleus.",
+     "s": [
+      "fmao"
+     ],
+     "ev": "distribution"
+    },
+    {
+     "t": "The **tyramine pressor effect** comes with MAO-A inhibition rather than selective MAO-B inhibition.",
+     "s": [
+      "fmao"
+     ],
+     "ev": "cheese effect"
+    },
+    {
+     "t": "MAO-B selectivity is relative: at higher doses selegiline and rasagiline also inhibit MAO-A.",
+     "s": [
+      "fmao"
+     ],
+     "ev": "dose-dependent loss of selectivity"
+    },
+    {
+     "t": "Moclobemide blocks MAO-A reversibly and selectively.",
+     "s": [
+      "fmao"
+     ],
+     "ev": "reversible selective"
+    }
+   ],
+   "others": [
+    "rasagiline (inhibits MAO-B)",
+    "safinamide (reversibly inhibits MAO-B)",
+    "clorgyline (research MAO-A inhibitor)"
+   ],
+   "s": [
+    "fmao"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "aldh",
+   "loc": "Inside mitochondria, in liver and many other tissues including gut and lung.",
+   "signal": "Oxidises acetaldehyde.",
+   "facts": [
+    {
+     "t": "The **ALDH2*2** variant, found largely in East Asians, lets acetaldehyde build up and causes flushing and a fast pulse after drinking.",
+     "s": [
+      "faldh"
+     ],
+     "ev": "variant phenotype"
+    },
+    {
+     "t": "It is common in Chinese, Japanese, Korean and Vietnamese groups, but reported in only a small percentage of Filipinos and Thais.",
+     "s": [
+      "faldh"
+     ],
+     "ev": "frequencies"
+    },
+    {
+     "t": "Carriers are less likely to develop alcohol dependence.",
+     "s": [
+      "faldh"
+     ],
+     "ev": "alcoholism less common"
+    },
+    {
+     "t": "Carriers who still drink, especially if they smoke, have a much higher risk of esophageal cancer.",
+     "s": [
+      "faldh"
+     ],
+     "ev": "strong link with alcohol and smoking"
+    }
+   ],
+   "s": [
+    "faldh"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "cyp2d6",
+   "facts": [
+    {
+     "t": "**Poor metabolisers** are about 6% of Europeans but under 1% of East Asians.",
+     "s": [
+      "fcyp"
+     ],
+     "ev": "6.2 vs 0.7"
+    },
+    {
+     "t": "**Intermediate metabolisers** are very common in East Asians, about half, compared with under 5% of Europeans in the same estimates.",
+     "s": [
+      "fcyp"
+     ],
+     "ev": "48.6 vs 2.6"
+    },
+    {
+     "t": "Psychiatric drugs it helps clear include aripiprazole, haloperidol, risperidone, nortriptyline, paroxetine and venlafaxine.",
+     "s": [
+      "fcyp"
+     ],
+     "ev": "substrate list"
+    },
+    {
+     "t": "These ancestry figures are broad averages with variation inside regions, and the source gives no separate Filipino or Southeast Asian estimate.",
+     "s": [
+      "fcyp"
+     ],
+     "ev": "notable variation; no SEA category"
+    }
+   ],
+   "s": [
+    "fcyp"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "cyp2c19",
+   "facts": [
+    {
+     "t": "**Poor metabolisers** are far commoner in East Asians, about 14%, than in Europeans, about 3%.",
+     "s": [
+      "fcyp"
+     ],
+     "ev": "14.2 vs 3.3"
+    },
+    {
+     "t": "About 46% of East Asians are intermediate metabolisers, and very few (about 2%) are ultrarapid.",
+     "s": [
+      "fcyp"
+     ],
+     "ev": "45.8 IM, 1.8 UM"
+    },
+    {
+     "t": "Europeans differ sharply: in the same estimates about 32% are ultrarapid metabolisers.",
+     "s": [
+      "fcyp"
+     ],
+     "ev": "31.6 UM"
+    },
+    {
+     "t": "Besides escitalopram, it affects sertraline, with smaller effects reported for clozapine and fluoxetine.",
+     "s": [
+      "fcyp"
+     ],
+     "ev": "substrates"
+    }
+   ],
+   "s": [
+    "fcyp"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "cyp1a2",
+   "loc": "Mainly the liver, not the intestine.",
+   "facts": [
+    {
+     "t": "Smoking can cut exposure to CYP1A2 drugs by roughly 30 to 70%. The induction fades within days of quitting.",
+     "s": [
+      "f12"
+     ],
+     "ev": "30-70% lower, fades about three days"
+    },
+    {
+     "t": "Other inducers include carbamazepine, omeprazole and charcoal-grilled food.",
+     "s": [
+      "f12"
+     ],
+     "ev": "inducers"
+    },
+    {
+     "t": "Besides fluvoxamine, **ciprofloxacin** and estrogen-containing contraceptives can inhibit it.",
+     "s": [
+      "f12"
+     ],
+     "ev": "inhibitors"
+    },
+    {
+     "t": "Psychiatric substrates include clozapine, olanzapine, duloxetine, agomelatine and mirtazapine.",
+     "s": [
+      "f12"
+     ],
+     "ev": "substrates"
+    }
+   ],
+   "s": [
+    "f12"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "cyp3a4",
+   "loc": "Liver and intestinal wall.",
+   "facts": [
+    {
+     "t": "CYP3A4 is highly expressed in the **gut wall** as well as the liver, so the intestine is also a site for drug interactions.",
+     "s": [
+      "f12"
+     ],
+     "ev": "highly expressed intestine and liver; first-pass is the standard consequence"
+    },
+    {
+     "t": "Ketoconazole strongly inhibits both CYP3A4 and the P-glycoprotein efflux pump.",
+     "s": [
+      "f12"
+     ],
+     "ev": "potent inhibitor of both"
+    },
+    {
+     "t": "It is a secondary route for clozapine, mirtazapine and ramelteon.",
+     "s": [
+      "f12"
+     ],
+     "ev": "secondary contribution"
+    }
+   ],
+   "s": [
+    "f12"
+   ]
+  }
+ ]
+}

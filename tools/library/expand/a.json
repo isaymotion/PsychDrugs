@@ -1,0 +1,1300 @@
+{
+ "sources": {
+  "a1": [
+   "PMC: Eulenburg and Hulsmann 2022, GlyT1, GlyT2 and ASC-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909939"
+  ],
+  "a2": [
+   "Psychiatric Times 2025, iclepertin phase 3 results",
+   "https://www.psychiatrictimes.com/view/iclepertin-found-ineffective-in-treating-cognitive-impairment-associated-with-schizophrenia"
+  ],
+  "a3": [
+   "Dermatology Times 2026, bitopertin FDA resubmission",
+   "https://www.dermatologytimes.com/view/bitopertin-returns-to-fda-with-phase-3-data-in-epp-and-xlp"
+  ],
+  "a4": [
+   "PMC: Malik and Willnow 2019, glutamate transporters",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6888459"
+  ],
+  "a5": [
+   "PMC: 2016 review, SNAT3 and glutamine transporters",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5034772"
+  ],
+  "a6": [
+   "PMC: Foster 2016, D-serine transport by ASCT1 and ASCT2",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4896441"
+  ],
+  "a7": [
+   "PMC: review of Asc-1 and D-serine release",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039169"
+  ],
+  "a8": [
+   "PMC: Brandon 2004, choline transporter CHT1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6729318"
+  ],
+  "a9": [
+   "PMC: review table, choline transporter disorders",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612411/table/T2"
+  ],
+  "a10": [
+   "PMC: structure of VAChT and vesamicol",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11369146/"
+  ],
+  "a11": [
+   "PMC: Munster-Wandowski 2016, vesicular transporters",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4754932"
+  ],
+  "a12": [
+   "PMC: Feyissa 2019, brivaracetam, levetiracetam and SV2A",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6750854"
+  ],
+  "a13": [
+   "PMC: Howes 2022, synaptic imaging in schizophrenia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9700830"
+  ],
+  "a14": [
+   "PMC: review of tyrosine hydroxylase and dopamine synthesis",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8625014"
+  ],
+  "a15": [
+   "Frontiers 2026, catecholamine synthesis enzymes and deficiencies",
+   "https://www.frontiersin.org/journals/molecular-biosciences/articles/10.3389/fmolb.2026.1767655/full"
+  ],
+  "a16": [
+   "Drugs.com: metyrosine (Demser) prescribing information",
+   "https://drugs.com/pro/demser.html"
+  ],
+  "a17": [
+   "PMC: disulfiram, dopamine beta-hydroxylase and cocaine",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2861803"
+  ],
+  "a18": [
+   "PMC: review of COMT and dopamine in prefrontal cortex",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5028240"
+  ],
+  "a19": [
+   "NCBI LiverTox: entacapone",
+   "https://www.ncbi.nlm.nih.gov/books/NBK548152/"
+  ],
+  "a20": [
+   "PMC: review of tryptophan hydroxylase 1 and 2",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11803461/"
+  ],
+  "a21": [
+   "PMC: review of GAD65, GAD67 and GABA",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9318753"
+  ],
+  "a22": [
+   "MDPI CIMB 2025, GAD and GABA transaminase",
+   "https://www.mdpi.com/1467-3045/47/12/1032"
+  ],
+  "a23": [
+   "DailyMed: Sabril (vigabatrin) label",
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a88ac1b4-e2c9-45c0-b321-4785902172e3"
+  ],
+  "a24": [
+   "PMC: review of histidine decarboxylase and Tourette syndrome",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8933785"
+  ],
+  "a25": [
+   "PMC: Engel 2011, CHAT mutations and myasthenic syndrome",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3196808"
+  ],
+  "a26": [
+   "PMC: basal forebrain cholinergic neurons review",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8458251"
+  ],
+  "a27": [
+   "PMC: review of ammonia and the glutamine cycle",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7873464"
+  ],
+  "a28": [
+   "PMC: 2010 review, hyperammonemia and astrocytes",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2975543"
+  ],
+  "a29": [
+   "PMC: SHMT and serine metabolism genetics",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3296836"
+  ],
+  "a30": [
+   "PMC: SHMT2 deficiency syndrome",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7665968"
+  ],
+  "a31": [
+   "PMC: review of D-serine, serine racemase and DAAO",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5807334"
+  ],
+  "a32": [
+   "BioSpace 2024, luvadaxistat development halted",
+   "https://www.biospace.com/drug-development/neurocrine-scraps-schizophrenia-candidate-after-phase-ii-failure"
+  ],
+  "a33": [
+   "PMC: Wegener and Volke 2010, nitric oxide synthase inhibitors",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3991030"
+  ]
+ },
+ "items": [
+  {
+   "kind": "target",
+   "id": "glyt",
+   "name": "Glycine transporters (GlyT1, GlyT2)",
+   "fam": "Transporters",
+   "nt": "glycine",
+   "sum": "Carriers that take glycine back into cells. GlyT1 sets glycine levels around synapses, including at NMDA receptors. GlyT2 refills glycine neurons.",
+   "loc": "GlyT1: mainly astrocytes of brainstem and spinal cord, also some neurons. GlyT2: nerve endings of glycine neurons.",
+   "signal": "Uptake powered by sodium and chloride: 2 sodium per glycine for GlyT1, 3 for GlyT2.",
+   "stim": [],
+   "block": [
+    "GlyT1 block raises glycine outside cells",
+    "Partial GlyT2 block eases pain sensitivity in animals; full block can cause paralysis and breathing problems"
+   ],
+   "facts": [
+    {
+     "t": "**Iclepertin**, a GlyT1 inhibitor, did not improve cognition or functioning in schizophrenia in three pooled phase 3 trials (CONNEX).",
+     "s": [
+      "a2"
+     ],
+     "ev": "pooled CONNEX 1-3: no difference on primary or secondary endpoints"
+    },
+    {
+     "t": "**Bitopertin**, also a GlyT1 inhibitor, is investigational for protoporphyria; FDA declined it in February 2026 and it was resubmitted in December 2026.",
+     "s": [
+      "a3"
+     ],
+     "ev": "CRL Feb 2026; NDA resubmitted Dec 2026; not approved"
+    },
+    {
+     "t": "Variants that disable GlyT2 cause **hyperekplexia**, with stiffness and an exaggerated startle response.",
+     "s": [
+      "a1"
+     ],
+     "ev": "SLC6A5 mutations cause hyperekplexia with hypertonia and startle"
+    },
+    {
+     "t": "Loss of both copies of the GlyT1 gene causes a newborn encephalopathy with low muscle tone and breathing depression.",
+     "s": [
+      "a1"
+     ],
+     "ev": "SLC6A9 homozygous mutations: GlyT1 encephalopathy"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "iclepertin (GlyT1 inhibitor; failed phase 3 in schizophrenia)",
+    "bitopertin (GlyT1 inhibitor; investigational, not approved)"
+   ],
+   "s": [
+    "a1",
+    "a2",
+    "a3"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "eaat",
+   "name": "Excitatory amino acid transporters (EAAT1 to EAAT5)",
+   "fam": "Transporters",
+   "nt": "glutamate",
+   "sum": "Carriers that clear glutamate from outside cells. This limits signalling and protects neurons from overexcitation.",
+   "loc": "EAAT1 and EAAT2: mainly astrocytes. EAAT3: neurons. EAAT4: cerebellar Purkinje cells. EAAT5: retina.",
+   "signal": "Glutamate enters with 3 sodium and 1 hydrogen ion while 1 potassium leaves.",
+   "stim": [],
+   "block": [
+    "Loss or block raises outside glutamate and can injure neurons (experimental models)"
+   ],
+   "facts": [
+    {
+     "t": "**EAAT2**, on astrocytes, is central to bulk glutamate clearance; mice lacking it have seizures, brain cell loss and early death.",
+     "s": [
+      "a4"
+     ],
+     "ev": "EAAT2 key for bulk uptake; knockout: seizures, CA1 degeneration, death"
+    },
+    {
+     "t": "Altered EAAT function has been linked to epilepsy, stroke, ALS, Alzheimer disease and other brain disorders.",
+     "s": [
+      "a4"
+     ],
+     "ev": "disease table"
+    },
+    {
+     "t": "**Ceftriaxone** raises EAAT2 levels and helped in several animal models, but a phase 3 ALS trial found no clinical benefit.",
+     "s": [
+      "a4"
+     ],
+     "ev": "NF-kB induction of EAAT2; stage-3 ALS trial failed"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "ceftriaxone (raises EAAT2 levels; not a proven brain treatment)"
+   ],
+   "s": [
+    "a4"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "snat",
+   "name": "Neutral amino acid transporters (SNAT)",
+   "fam": "Transporters",
+   "nt": "glutamate",
+   "sum": "Carriers that move glutamine between astrocytes and neurons. Neurons use it to rebuild glutamate and GABA.",
+   "loc": "System N types (SNAT3, SNAT5) mainly on astrocytes; System A types (SNAT1, SNAT2) mainly on neurons.",
+   "signal": "Sodium-linked transport. System N also moves a hydrogen ion the other way and can run in both directions.",
+   "stim": [],
+   "block": [],
+   "facts": [
+    {
+     "t": "Astrocytes release glutamine mainly through SNAT3 and SNAT5, and neurons take it up through SNAT1 and SNAT2.",
+     "s": [
+      "a5"
+     ],
+     "ev": "System N efflux from astrocytes, System A uptake into neurons"
+    },
+    {
+     "t": "This shuttle is thought to be coupled to glutamate clearance by astrocytes.",
+     "s": [
+      "a5"
+     ],
+     "ev": "SNAT3/5 proposed to work with EAAT1/2"
+    },
+    {
+     "t": "Mice lacking SNAT3 develop low blood sugar, ataxia and raised urea.",
+     "s": [
+      "a5"
+     ],
+     "ev": "SNAT3 knockout phenotype"
+    },
+    {
+     "t": "**MeAIB**, a laboratory blocker, inhibits the System A types.",
+     "s": [
+      "a5"
+     ],
+     "ev": "MeAIB inhibits System A"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "MeAIB (laboratory blocker of System A)"
+   ],
+   "s": [
+    "a5"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "dsert",
+   "name": "D-serine transporters (Asc-1, ASCT1, ASCT2)",
+   "fam": "Transporters",
+   "nt": "dserine",
+   "sum": "Exchangers that move D-serine, a co-agonist at NMDA receptors, in and out of brain cells.",
+   "loc": "Asc-1: neurons. ASCT1 and ASCT2: shown to carry D-serine in cultured astrocytes.",
+   "signal": "Amino acid exchange in either direction. Asc-1 needs no sodium; ASCT1 and ASCT2 do.",
+   "stim": [],
+   "block": [
+    "Deleting Asc-1 in mice sharply lowers D-serine uptake"
+   ],
+   "facts": [
+    {
+     "t": "Neurons can both release and take up D-serine through **Asc-1**, which helps set NMDA receptor activity.",
+     "s": [
+      "a7"
+     ],
+     "ev": "asc-1 release and uptake; regulates NMDARs"
+    },
+    {
+     "t": "Mice without Asc-1 have tremor, seizures and early death, attributed to NMDA receptor overactivation.",
+     "s": [
+      "a7"
+     ],
+     "ev": "knockout phenotype and authors' explanation"
+    },
+    {
+     "t": "**ASCT1** and **ASCT2** can carry D-serine either into or out of cells, depending on the concentration gradients.",
+     "s": [
+      "a6"
+     ],
+     "ev": "heteroexchange, bidirectional"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "S-methyl-L-cysteine (experimental; limits Asc-1 linked D-serine release)",
+    "D-isoleucine (experimental; triggers release through Asc-1)"
+   ],
+   "s": [
+    "a6",
+    "a7"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "cht",
+   "name": "High-affinity choline transporter (CHT1)",
+   "fam": "Transporters",
+   "nt": "acetylcholine",
+   "sum": "Brings choline back into cholinergic nerve endings so they can make more acetylcholine.",
+   "loc": "Cholinergic neurons.",
+   "signal": "Sodium-dependent choline uptake.",
+   "stim": [],
+   "block": [
+    "Hemicholinium-3 blocks uptake, limiting the choline supply for acetylcholine"
+   ],
+   "facts": [
+    {
+     "t": "Choline supply, largely through CHT1, is the **rate-limiting** factor in making acetylcholine.",
+     "s": [
+      "a8"
+     ],
+     "ev": "CHT1 choline supply is rate limiting"
+    },
+    {
+     "t": "Neurons can quickly raise choline uptake when they are active, possibly by moving more transporters to the surface.",
+     "s": [
+      "a8"
+     ],
+     "ev": "activity-dependent increase"
+    },
+    {
+     "t": "Some CHT1 gene variants cause **congenital myasthenic syndrome**, an inherited weakness disorder.",
+     "s": [
+      "a9"
+     ],
+     "ev": "SLC5A7 variants: CMS"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "hemicholinium-3 (laboratory blocker)"
+   ],
+   "s": [
+    "a8",
+    "a9"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "vacht",
+   "name": "Vesicular acetylcholine transporter (VAChT)",
+   "fam": "Transporters",
+   "nt": "acetylcholine",
+   "sum": "Loads acetylcholine into synaptic vesicles so it can be released.",
+   "loc": "Vesicles of cholinergic nerve endings.",
+   "signal": "Swaps vesicle protons for acetylcholine.",
+   "stim": [],
+   "block": [
+    "Vesamicol blocks loading of acetylcholine into vesicles"
+   ],
+   "facts": [
+    {
+     "t": "Without enough VAChT, mice have impaired muscle and cognitive function.",
+     "s": [
+      "a10"
+     ],
+     "ev": "knockout/knockdown impairs neuromuscular and cognitive function"
+    },
+    {
+     "t": "Some VAChT gene variants cause **congenital myasthenic syndrome**.",
+     "s": [
+      "a10"
+     ],
+     "ev": "SLC18A3 variants cause CMS"
+    },
+    {
+     "t": "Radiolabelled versions of vesamicol, a VAChT blocker, are proposed for imaging early Alzheimer disease.",
+     "s": [
+      "a10"
+     ],
+     "ev": "analogs proposed for early AD diagnosis"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "vesamicol (laboratory blocker)"
+   ],
+   "s": [
+    "a10"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "viaat",
+   "name": "Vesicular GABA transporter (VIAAT/VGAT)",
+   "fam": "Transporters",
+   "nt": "gaba",
+   "sum": "Packs GABA and glycine into synaptic vesicles.",
+   "loc": "Nerve endings of GABA and glycine neurons.",
+   "signal": "Driven largely by the vesicle proton gradient; the exact coupling is still debated.",
+   "stim": [],
+   "block": [
+    "Deleting it in mice shows no other transporter can load GABA or glycine into vesicles"
+   ],
+   "facts": [
+    {
+     "t": "One transporter, VGAT, fills vesicles with **both** main inhibitory transmitters, GABA and glycine.",
+     "s": [
+      "a11"
+     ],
+     "ev": "VGAT only transporter for both"
+    },
+    {
+     "t": "The balance between glutamate and GABA vesicle transporters in the hippocampus may matter for overexcitation.",
+     "s": [
+      "a11"
+     ],
+     "ev": "VGLUT/VGAT balance in mossy fibres"
+    },
+    {
+     "t": "No routine psychiatric drug is described as acting on VGAT.",
+     "s": [
+      "a11"
+     ],
+     "ev": "review gives no clinical inhibitor"
+    }
+   ],
+   "drugs": {},
+   "others": [],
+   "s": [
+    "a11"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "vglut",
+   "name": "Vesicular glutamate transporters (VGLUT1 to VGLUT3)",
+   "fam": "Transporters",
+   "nt": "glutamate",
+   "sum": "Load glutamate into synaptic vesicles before release.",
+   "loc": "VGLUT1 and VGLUT2: separate sets of glutamate neurons. VGLUT3: mainly other neurons, such as serotonin and acetylcholine neurons.",
+   "signal": "Driven mainly by the electrical charge across the vesicle membrane.",
+   "stim": [],
+   "block": [
+    "Loss of VGLUT3 in mice causes anxiety-like behaviour, deafness and seizures"
+   ],
+   "facts": [
+    {
+     "t": "**VGLUT3** appears in serotonin and acetylcholine neurons, so some of these cells may also handle glutamate.",
+     "s": [
+      "a11"
+     ],
+     "ev": "VGLUT3 mainly non-glutamatergic neurons; co-existence"
+    },
+    {
+     "t": "VGLUT1 is raised in several animal models of epilepsy, and antiseizure drugs reduced that rise.",
+     "s": [
+      "a11"
+     ],
+     "ev": "overexpression reduced by AEDs"
+    },
+    {
+     "t": "Removing VGLUT2 from dopamine neurons in mice lowered striatal dopamine and blunted the movement response to cocaine.",
+     "s": [
+      "a11"
+     ],
+     "ev": "VGLUT2 deletion in DA neurons"
+    }
+   ],
+   "drugs": {},
+   "others": [],
+   "s": [
+    "a11"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "sv2a",
+   "name": "Synaptic vesicle protein 2A (SV2A)",
+   "fam": "Transporters",
+   "nt": null,
+   "sum": "A protein on synaptic vesicles that helps regulate transmitter release. It is the binding site of levetiracetam and brivaracetam.",
+   "loc": "Synaptic terminals throughout the brain, both excitatory and inhibitory.",
+   "signal": "Exact function unknown; may act as a transporter or affect vesicle release.",
+   "stim": [],
+   "block": [
+    "Mice lacking SV2A have severe seizures"
+   ],
+   "facts": [
+    {
+     "t": "**Brivaracetam** binds SV2A 15 to 30 times more strongly than levetiracetam and enters the brain faster.",
+     "s": [
+      "a12"
+     ],
+     "ev": "affinity and lipophilicity"
+    },
+    {
+     "t": "Behavioural side effects appear less common with brivaracetam than levetiracetam; switching has eased them in several studies.",
+     "s": [
+      "a12"
+     ],
+     "ev": "about 3% vs 10-15%; switching reduced effects"
+    },
+    {
+     "t": "PET scans of SV2A, used as a marker of synapse density, showed lower frontal uptake in chronic schizophrenia.",
+     "s": [
+      "a13"
+     ],
+     "ev": "two UCB-J studies"
+    },
+    {
+     "t": "The cited review advises against giving levetiracetam and brivaracetam together because of concern about severe behavioural disturbance.",
+     "s": [
+      "a12"
+     ],
+     "ev": "author advises against co-administration"
+    }
+   ],
+   "drugs": {
+    "levetiracetam": "Binds"
+   },
+   "others": [
+    "brivaracetam (binds SV2A)"
+   ],
+   "s": [
+    "a12",
+    "a13"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "th",
+   "name": "Tyrosine hydroxylase (TH)",
+   "fam": "Enzymes",
+   "nt": "dopamine",
+   "sum": "Turns tyrosine into L-DOPA. This is the slowest, rate-setting step in making dopamine and noradrenaline.",
+   "loc": "Dopamine neurons of the midbrain, noradrenaline neurons of the locus coeruleus, sympathetic nerves and adrenal medulla.",
+   "signal": "Tyrosine to L-DOPA, using iron, oxygen and the cofactor BH4.",
+   "stim": [
+    "More active when phosphorylated"
+   ],
+   "block": [
+    "Lower dopamine, noradrenaline and adrenaline production"
+   ],
+   "facts": [
+    {
+     "t": "**Metyrosine** blocks TH and is used to lower catecholamines in pheochromocytoma.",
+     "s": [
+      "a16"
+     ],
+     "ev": "label mechanism and indication"
+    },
+    {
+     "t": "Metyrosine very often causes sedation, and can cause tremor, parkinsonism, depression or hallucinations.",
+     "s": [
+      "a16"
+     ],
+     "ev": "adverse reactions"
+    },
+    {
+     "t": "Catecholamines feed back to slow TH, which helps limit their own production.",
+     "s": [
+      "a14"
+     ],
+     "ev": "feedback inhibition"
+    },
+    {
+     "t": "Inherited TH deficiency ranges from dopa-responsive dystonia to severe infant encephalopathy.",
+     "s": [
+      "a15"
+     ],
+     "ev": "clinical spectrum"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "metyrosine (inhibits)"
+   ],
+   "s": [
+    "a14",
+    "a15",
+    "a16"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "ddc",
+   "name": "DOPA decarboxylase (aromatic L-amino acid decarboxylase, AADC)",
+   "fam": "Enzymes",
+   "nt": "dopamine",
+   "sum": "Turns L-DOPA into dopamine. The same enzyme turns 5-HTP into serotonin.",
+   "loc": "Dopamine and serotonin neurons, glial cells, and tissues outside the brain.",
+   "signal": "Removes a carboxyl group; needs vitamin B6 (pyridoxal phosphate).",
+   "stim": [],
+   "block": [
+    "Blocking it outside the brain lets more L-DOPA reach the brain"
+   ],
+   "facts": [
+    {
+     "t": "**Carbidopa** blocks this enzyme outside the brain, so more levodopa reaches the brain to become dopamine.",
+     "s": [
+      "a14"
+     ],
+     "ev": "peripheral AADC inhibition"
+    },
+    {
+     "t": "Inherited AADC deficiency lowers dopamine, serotonin, noradrenaline and adrenaline, causing low tone, movement problems and autonomic symptoms.",
+     "s": [
+      "a15"
+     ],
+     "ev": "deficiency description"
+    },
+    {
+     "t": "The enzyme needs **vitamin B6** as its cofactor.",
+     "s": [
+      "a15"
+     ],
+     "ev": "PLP cofactor"
+    },
+    {
+     "t": "The same enzyme completes serotonin synthesis by converting 5-HTP.",
+     "s": [
+      "a20"
+     ],
+     "ev": "AADC decarboxylates 5-HTP"
+    }
+   ],
+   "drugs": {
+    "carbidopa-levodopa": "Inhibits"
+   },
+   "others": [
+    "eladocagene exuparvovec (gene therapy for AADC deficiency)"
+   ],
+   "s": [
+    "a14",
+    "a15",
+    "a20"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "dbh",
+   "name": "Dopamine beta-hydroxylase (DBH)",
+   "fam": "Enzymes",
+   "nt": "norepinephrine",
+   "sum": "Turns dopamine into noradrenaline.",
+   "loc": null,
+   "signal": "Adds a hydroxyl group to dopamine; needs copper and vitamin C.",
+   "stim": [],
+   "block": [
+    "Less noradrenaline and relatively more dopamine"
+   ],
+   "facts": [
+    {
+     "t": "**Disulfiram** inhibits DBH through a copper-binding metabolite; this is the likely reason it may reduce cocaine use.",
+     "s": [
+      "a17"
+     ],
+     "ev": "metabolite DDC inhibits DBH; authors' proposed mechanism"
+    },
+    {
+     "t": "In one analysis, disulfiram's effect on cocaine use was seen mainly in people carrying a low-activity DBH gene variant.",
+     "s": [
+      "a17"
+     ],
+     "ev": "pharmacogenetic finding"
+    },
+    {
+     "t": "DBH deficiency causes severe **orthostatic hypotension** and ptosis, with low noradrenaline and high dopamine.",
+     "s": [
+      "a15"
+     ],
+     "ev": "deficiency description"
+    },
+    {
+     "t": "**Droxidopa** bypasses the missing step to restore noradrenaline and improve orthostatic hypotension.",
+     "s": [
+      "a15"
+     ],
+     "ev": "droxidopa in DBH deficiency"
+    }
+   ],
+   "drugs": {
+    "disulfiram": "Inhibits"
+   },
+   "others": [
+    "droxidopa (converted to noradrenaline, bypassing DBH)"
+   ],
+   "s": [
+    "a15",
+    "a17"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "comt",
+   "name": "Catechol-O-methyltransferase (COMT)",
+   "fam": "Enzymes",
+   "nt": "dopamine",
+   "sum": "Breaks down catechols, including dopamine and levodopa. It matters most for dopamine in the prefrontal cortex.",
+   "loc": "Prefrontal cortex, where dopamine transporters are sparse, and tissues outside the brain.",
+   "signal": "Transfers a methyl group to inactivate the molecule.",
+   "stim": [],
+   "block": [
+    "More levodopa available and longer lasting",
+    "Brain-entering blockers can raise prefrontal dopamine"
+   ],
+   "facts": [
+    {
+     "t": "**Entacapone** (acts outside the brain) and **tolcapone** (also acts centrally) extend the effect of levodopa in Parkinson disease.",
+     "s": [
+      "a19"
+     ],
+     "ev": "peripheral vs central"
+    },
+    {
+     "t": "**Tolcapone** can cause severe, sometimes fatal liver failure and needs monitoring; entacapone rarely injures the liver.",
+     "s": [
+      "a19"
+     ],
+     "ev": "hepatotoxicity comparison"
+    },
+    {
+     "t": "The **Val158Met** variant matters: Met carriers break down cortical dopamine more slowly than Val carriers.",
+     "s": [
+      "a18"
+     ],
+     "ev": "met reduces activity 3-4 fold"
+    },
+    {
+     "t": "In small studies of healthy adults, tolcapone improved some thinking tasks mainly in Val/Val carriers; this is not routine treatment.",
+     "s": [
+      "a18"
+     ],
+     "ev": "placebo-controlled studies; hepatotoxicity limits use"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "entacapone (inhibits)",
+    "tolcapone (inhibits)",
+    "opicapone (inhibits)"
+   ],
+   "s": [
+    "a18",
+    "a19"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "tph",
+   "name": "Tryptophan hydroxylase (TPH1, TPH2)",
+   "fam": "Enzymes",
+   "nt": "serotonin",
+   "sum": "Turns tryptophan into 5-HTP, the rate-limiting step in making serotonin.",
+   "loc": "TPH2: raphe neurons and gut nerves. TPH1: gut enterochromaffin cells, pineal gland and other tissues.",
+   "signal": "Tryptophan to 5-HTP, which is then converted to serotonin.",
+   "stim": [],
+   "block": [
+    "Less serotonin made"
+   ],
+   "facts": [
+    {
+     "t": "The brain and most of the body use **different forms**: TPH2 in raphe neurons, TPH1 mainly in peripheral tissues.",
+     "s": [
+      "a20"
+     ],
+     "ev": "location of isoforms"
+    },
+    {
+     "t": "Gut enterochromaffin cells, using TPH1, make at least 90% of the serotonin outside the brain.",
+     "s": [
+      "a20"
+     ],
+     "ev": "EC cells 90% peripheral serotonin"
+    },
+    {
+     "t": "**Telotristat** inhibits TPH and is approved for diarrhoea from carcinoid syndrome.",
+     "s": [
+      "a20"
+     ],
+     "ev": "approved indication"
+    },
+    {
+     "t": "An older inhibitor, PCPA (fenclonine), was withdrawn because of side effects.",
+     "s": [
+      "a20"
+     ],
+     "ev": "withdrawn"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "telotristat (inhibits)",
+    "PCPA or fenclonine (inhibits; withdrawn)"
+   ],
+   "s": [
+    "a20"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "gad",
+   "name": "Glutamic acid decarboxylase (GAD65, GAD67)",
+   "fam": "Enzymes",
+   "nt": "gaba",
+   "sum": "Makes GABA from glutamate.",
+   "loc": "GAD65: mainly nerve endings. GAD67: throughout GABA neurons.",
+   "signal": "Glutamate to GABA; needs vitamin B6 (pyridoxal phosphate).",
+   "stim": [],
+   "block": [
+    "Less GABA made"
+   ],
+   "facts": [
+    {
+     "t": "Postmortem studies show reduced **GAD67** in cortex in schizophrenia; whether this is cause or effect is unknown.",
+     "s": [
+      "a21"
+     ],
+     "ev": "reduced GAD67; cannot establish causality"
+    },
+    {
+     "t": "The drop seems concentrated in a subset of parvalbumin interneurons.",
+     "s": [
+      "a21"
+     ],
+     "ev": "PV interneuron subset"
+    },
+    {
+     "t": "Making GABA depends on **vitamin B6**, the cofactor for GAD.",
+     "s": [
+      "a22"
+     ],
+     "ev": "PLP cofactor"
+    },
+    {
+     "t": "The two forms come from separate genes: GAD65 serves release at synapses, while GAD67 may supply general cell GABA.",
+     "s": [
+      "a21",
+      "a22"
+     ],
+     "ev": "separate genes; roles"
+    }
+   ],
+   "drugs": {},
+   "others": [],
+   "s": [
+    "a21",
+    "a22"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "hdc",
+   "name": "Histidine decarboxylase (HDC)",
+   "fam": "Enzymes",
+   "nt": "histamine",
+   "sum": "Makes histamine from the amino acid histidine.",
+   "loc": "In the brain, histamine neurons of the tuberomammillary nucleus in the posterior hypothalamus, which project widely.",
+   "signal": "Histidine to histamine; needs vitamin B6 (pyridoxal phosphate).",
+   "stim": [],
+   "block": [
+    "Less histamine made"
+   ],
+   "facts": [
+    {
+     "t": "A rare HDC mutation that lowers brain histamine was found in one family with **Tourette syndrome**.",
+     "s": [
+      "a24"
+     ],
+     "ev": "W317X two-generation pedigree"
+    },
+    {
+     "t": "Mice lacking HDC show more tic-like movements, which haloperidol reduces.",
+     "s": [
+      "a24"
+     ],
+     "ev": "knockout stereotypies reduced by haloperidol"
+    },
+    {
+     "t": "This rare family finding supports a theory linking low histamine to tics; it does not explain most Tourette syndrome.",
+     "s": [
+      "a24"
+     ],
+     "ev": "rare mutation; single pedigree"
+    }
+   ],
+   "drugs": {},
+   "others": [],
+   "s": [
+    "a24"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "chat",
+   "name": "Choline acetyltransferase (ChAT)",
+   "fam": "Enzymes",
+   "nt": "acetylcholine",
+   "sum": "Makes acetylcholine from choline and acetyl-CoA.",
+   "loc": "Cholinergic neurons.",
+   "signal": "Moves an acetyl group from acetyl-CoA onto choline.",
+   "stim": [],
+   "block": [
+    "Less acetylcholine made"
+   ],
+   "facts": [
+    {
+     "t": "In **Alzheimer disease** cortical ChAT activity can fall severely, and lower activity goes with worse dementia.",
+     "s": [
+      "a26"
+     ],
+     "ev": "up to 95% loss; correlates with severity"
+    },
+    {
+     "t": "Cortical ChAT is also reduced in Parkinson disease and diffuse Lewy body disease.",
+     "s": [
+      "a26"
+     ],
+     "ev": "reductions in PD, DLBD"
+    },
+    {
+     "t": "CHAT mutations cause a **congenital myasthenic syndrome** with episodes of stopped breathing that can be fatal.",
+     "s": [
+      "a25"
+     ],
+     "ev": "CMS with episodic apnea"
+    },
+    {
+     "t": "Many, though not all, such patients improve with the cholinesterase inhibitor pyridostigmine.",
+     "s": [
+      "a25"
+     ],
+     "ev": "6 of 10 responded"
+    }
+   ],
+   "drugs": {},
+   "others": [],
+   "s": [
+    "a25",
+    "a26"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "gabat",
+   "name": "GABA transaminase (GABA-T)",
+   "fam": "Enzymes",
+   "nt": "gaba",
+   "sum": "The main enzyme that breaks down GABA. Blocking it raises GABA.",
+   "loc": "Mitochondria.",
+   "signal": "GABA to succinic semialdehyde, passing nitrogen to alpha-ketoglutarate to form glutamate; needs vitamin B6.",
+   "stim": [],
+   "block": [
+    "More GABA available; basis of vigabatrin"
+   ],
+   "facts": [
+    {
+     "t": "**Vigabatrin** permanently disables GABA-T, so activity returns only when new enzyme is made.",
+     "s": [
+      "a22"
+     ],
+     "ev": "irreversible suicide inhibitor"
+    },
+    {
+     "t": "Vigabatrin can cause **permanent vision loss**, so it has a boxed warning and a restricted prescribing program.",
+     "s": [
+      "a23"
+     ],
+     "ev": "boxed warning and REMS"
+    },
+    {
+     "t": "Its labelled uses are hard-to-treat focal seizures (not first line) and infantile spasms.",
+     "s": [
+      "a23"
+     ],
+     "ev": "indications"
+    },
+    {
+     "t": "Vigabatrin can cause irritability, aggression or depression, and psychosis has been reported after marketing.",
+     "s": [
+      "a23"
+     ],
+     "ev": "adverse reaction tables and postmarketing"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "vigabatrin (irreversibly inhibits)"
+   ],
+   "s": [
+    "a22",
+    "a23"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "gs",
+   "name": "Glutamine synthetase (GS)",
+   "fam": "Enzymes",
+   "nt": "glutamate",
+   "sum": "Combines glutamate with ammonia to make glutamine. It recycles glutamate and detoxifies ammonia.",
+   "loc": "In the brain mainly astrocytes; also the liver.",
+   "signal": "Glutamate plus ammonia to glutamine.",
+   "stim": [],
+   "block": [
+    "Ammonia can build up when activity is low"
+   ],
+   "facts": [
+    {
+     "t": "Brain ammonia is cleared mainly by turning it into glutamine in **astrocytes**.",
+     "s": [
+      "a27",
+      "a28"
+     ],
+     "ev": "GS mostly astrocytic, combines ammonia and glutamate"
+    },
+    {
+     "t": "In high ammonia states, extra glutamine is proposed to draw water into astrocytes and swell them.",
+     "s": [
+      "a28"
+     ],
+     "ev": "osmotic gliopathy theory"
+    },
+    {
+     "t": "Too much ammonia can overwhelm the brain's ability to make glutamine.",
+     "s": [
+      "a27"
+     ],
+     "ev": "hyperammonemia exceeds capacity"
+    },
+    {
+     "t": "**Methionine sulfoximine**, a GS blocker, reduced brain swelling in ammonia-loaded rats; it is not a treatment.",
+     "s": [
+      "a28"
+     ],
+     "ev": "MSO reduced edema in rats; proposal only"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "methionine sulfoximine (experimental inhibitor)"
+   ],
+   "s": [
+    "a27",
+    "a28"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "gls",
+   "name": "Glutaminase (GLS)",
+   "fam": "Enzymes",
+   "nt": "glutamate",
+   "sum": "Turns glutamine back into glutamate and ammonia, completing the recycling loop.",
+   "loc": "Abundant in neurons, in mitochondria.",
+   "signal": "Glutamine to glutamate plus ammonia.",
+   "stim": [],
+   "block": [],
+   "facts": [
+    {
+     "t": "Astrocytes pass glutamine to neurons, where glutaminase rebuilds **glutamate**.",
+     "s": [
+      "a27"
+     ],
+     "ev": "neuronal GLS converts glutamine"
+    },
+    {
+     "t": "The reaction also releases ammonia.",
+     "s": [
+      "a27"
+     ],
+     "ev": "products include ammonia"
+    },
+    {
+     "t": "Astrocytes also carry glutaminase in mitochondria, and it is studied in ammonia toxicity.",
+     "s": [
+      "a28"
+     ],
+     "ev": "astrocyte glutaminase studies"
+    }
+   ],
+   "drugs": {},
+   "others": [],
+   "s": [
+    "a27",
+    "a28"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "shmt",
+   "name": "Serine hydroxymethyltransferase (SHMT)",
+   "fam": "Enzymes",
+   "nt": "glycine",
+   "sum": "Converts serine into glycine and passes a one-carbon unit to folate.",
+   "loc": "SHMT1 mainly in cell fluid; SHMT2 mainly in mitochondria.",
+   "signal": "Serine plus tetrahydrofolate to glycine plus methylene-tetrahydrofolate.",
+   "stim": [],
+   "block": [],
+   "facts": [
+    {
+     "t": "It links amino acid metabolism with the **folate** cycle.",
+     "s": [
+      "a30"
+     ],
+     "ev": "one-carbon transfer to THF"
+    },
+    {
+     "t": "Rare variants in SHMT2 cause a syndrome with intellectual disability, small head size and movement problems.",
+     "s": [
+      "a30"
+     ],
+     "ev": "biallelic SHMT2 variants"
+    },
+    {
+     "t": "Lower serine and glycine levels have been reported in schizophrenia, but no SHMT drug treatment follows from this.",
+     "s": [
+      "a29"
+     ],
+     "ev": "cited studies of low serine/glycine; no genetic link shown"
+    }
+   ],
+   "drugs": {},
+   "others": [],
+   "s": [
+    "a29",
+    "a30"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "srr",
+   "name": "Serine racemase (SRR)",
+   "fam": "Enzymes",
+   "nt": "dserine",
+   "sum": "Makes D-serine from L-serine. D-serine is a co-agonist at NMDA receptors.",
+   "loc": "Mainly neurons in the forebrain; once thought to be only in astrocytes.",
+   "signal": "Flips L-serine into its mirror form, D-serine.",
+   "stim": [],
+   "block": [
+    "Much less D-serine in the brain"
+   ],
+   "facts": [
+    {
+     "t": "It is the body's own **source** of D-serine.",
+     "s": [
+      "a31"
+     ],
+     "ev": "endogenous source via racemization"
+    },
+    {
+     "t": "Removing it in mice cuts brain D-serine to under 15% of normal.",
+     "s": [
+      "a6"
+     ],
+     "ev": "cited knockout result"
+    },
+    {
+     "t": "Such mice show memory and sensory gating problems that model parts of schizophrenia.",
+     "s": [
+      "a31"
+     ],
+     "ev": "SR knockout phenotype"
+    }
+   ],
+   "drugs": {},
+   "others": [],
+   "s": [
+    "a6",
+    "a31"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "dao",
+   "name": "D-amino acid oxidase (DAO or DAAO)",
+   "fam": "Enzymes",
+   "nt": "dserine",
+   "sum": "Breaks down D-serine. Blocking it is a way to try to raise D-serine and boost NMDA signalling.",
+   "loc": "Highest in the hindbrain; also cortex and hippocampus, in glia and neurons.",
+   "signal": "Oxidises D-serine, releasing hydrogen peroxide and ammonia.",
+   "stim": [],
+   "block": [
+    "D-serine rises"
+   ],
+   "facts": [
+    {
+     "t": "Some postmortem studies found **higher DAO activity** in schizophrenia, one theory for weak NMDA signalling.",
+     "s": [
+      "a31"
+     ],
+     "ev": "increased DAAO activity postmortem"
+    },
+    {
+     "t": "**Sodium benzoate**, a DAO inhibitor, improved symptoms and cognition in a trial of chronic schizophrenia; this needs replication.",
+     "s": [
+      "a31"
+     ],
+     "ev": "Lane trial; replication needed"
+    },
+    {
+     "t": "**Luvadaxistat** missed its main cognition goal in a phase 2 schizophrenia trial, and development was halted in 2024.",
+     "s": [
+      "a32"
+     ],
+     "ev": "ERUDITE failed; halted"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "sodium benzoate (inhibits; investigational in schizophrenia)",
+    "luvadaxistat (investigational; development halted)"
+   ],
+   "s": [
+    "a31",
+    "a32"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "nos",
+   "name": "Nitric oxide synthase (NOS)",
+   "fam": "Enzymes",
+   "nt": "nitric-oxide",
+   "sum": "Makes nitric oxide, a gas that signals between cells.",
+   "loc": "Three forms: neuronal (nNOS), endothelial (eNOS) and inducible (iNOS).",
+   "signal": "nNOS and eNOS switch on with calcium, including after NMDA receptor activation; iNOS does not depend on calcium rises.",
+   "stim": [],
+   "block": [
+    "Some nNOS blockers have antidepressant-like and anxiety-reducing effects in rodents"
+   ],
+   "facts": [
+    {
+     "t": "**NMDA receptor** activation raises calcium and triggers nitric oxide production.",
+     "s": [
+      "a33"
+     ],
+     "ev": "NMDA-induced NO"
+    },
+    {
+     "t": "Findings of altered NOS in depression are limited and do not yet support a treatment.",
+     "s": [
+      "a33"
+     ],
+     "ev": "clinical evidence limited"
+    },
+    {
+     "t": "In animals, the nNOS blocker 7-nitroindazole also impaired memory in several tasks.",
+     "s": [
+      "a33"
+     ],
+     "ev": "7-NI memory impairment"
+    },
+    {
+     "t": "Anxiety results with NOS blockers are contradictory across tests and drugs.",
+     "s": [
+      "a33"
+     ],
+     "ev": "contradictory findings"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "7-nitroindazole (experimental nNOS inhibitor)"
+   ],
+   "s": [
+    "a33"
+   ]
+  }
+ ]
+}

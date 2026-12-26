@@ -1,0 +1,506 @@
+{
+ "sources": {
+  "jpmr": [
+   "Buyukdura 2011/2013, psychomotor retardation review",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3830759/"
+  ],
+  "jrew": [
+   "PMC review: reward network and anhedonia in depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368373"
+  ],
+  "janh": [
+   "PMC living review: dopamine drugs and anhedonia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790147"
+  ],
+  "jcirc": [
+   "PMC review: circadian rhythms, melatonin and depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8060443"
+  ],
+  "jchron": [
+   "PMC review: chronotype and depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5972175"
+  ],
+  "jppd": [
+   "PMC review: allopregnanolone and postpartum depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9285576"
+  ],
+  "jfda": [
+   "FDA 2023, zuranolone approval",
+   "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-treatment-postpartum-depression"
+  ],
+  "jtic": [
+   "PMC review: Tourette syndrome drug treatment",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8940878"
+  ],
+  "jpain": [
+   "PMC article: physical symptoms in depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC486942"
+  ],
+  "jdlx": [
+   "Harada 2015, duloxetine and painful symptoms",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4751744"
+  ],
+  "jht3": [
+   "PMC review: 5-HT3 receptors",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8584345"
+  ],
+  "jh3": [
+   "Scammell 2018, histamine circuits and medicines",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6335869"
+  ],
+  "jaka": [
+   "StatPearls, extrapyramidal side effects",
+   "https://www.ncbi.nlm.nih.gov/books/NBK534115/"
+  ],
+  "janx1": [
+   "PMC: Steimer 2002, biology of fear and anxiety",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181681"
+  ],
+  "janx2": [
+   "StatPearls, anxiety",
+   "https://www.ncbi.nlm.nih.gov/books/NBK470361/"
+  ],
+  "jbb": [
+   "StatPearls abstract (PubMed), beta blockers",
+   "https://pubmed.ncbi.nlm.nih.gov/30422501/"
+  ],
+  "jn7": [
+   "PMC review 2015: alpha7 receptors in schizophrenia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5024727"
+  ],
+  "jnic": [
+   "PMC review: alpha4beta2 and alpha7 nicotinic receptors",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3023065"
+  ],
+  "jbche": [
+   "PMC review: butyrylcholinesterase in Alzheimer disease",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3733526"
+  ],
+  "jach": [
+   "Picciotto 2012, acetylcholine as a neuromodulator",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3466476"
+  ],
+  "jchat": [
+   "PMC: Engel 2011, CHAT mutations and myasthenic syndrome",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3196808"
+  ],
+  "jpde": [
+   "StatPearls, PDE5 inhibitors",
+   "https://www.ncbi.nlm.nih.gov/books/NBK549843/"
+  ]
+ },
+ "items": [
+  {
+   "kind": "circuit",
+   "id": "mde-psychomotor",
+   "group": "Depression",
+   "sym": "Slowed or agitated movement, speech and thinking",
+   "cir": "Basal ganglia and prefrontal cortex",
+   "idea": "Altered dopamine signalling in the basal ganglia and lower prefrontal blood flow are linked to slowing, though findings are mixed. Marked agitation appears with psychotic melancholic depression.",
+   "nts": [
+    "dopamine",
+    "norepinephrine"
+   ],
+   "aim": "No drug works reliably. Small studies report gains with some antidepressants, including nortriptyline and venlafaxine, and with ECT. Whether slowing predicts response is unsettled.",
+   "targets": [
+    "d2",
+    "net"
+   ],
+   "s": [
+    "jpmr"
+   ],
+   "ev": "Review: basal ganglia and PFC findings, mixed dopamine evidence, TCA/venlafaxine/ECT small studies, predictive value open; agitation in psychotic melancholia."
+  },
+  {
+   "kind": "circuit",
+   "id": "affect-positive",
+   "group": "Depression",
+   "sym": "Less joy, interest, drive and enthusiasm",
+   "cir": "Reward network: ventral tegmental area, ventral striatum and prefrontal cortex",
+   "idea": "Weak activity in this network, including its dopamine pathway, is proposed. Studies are small and do not all agree.",
+   "nts": [
+    "dopamine",
+    "norepinephrine"
+   ],
+   "aim": "Raise reward drive. Drugs acting on dopamine, mostly bupropion, gave only a small benefit. Some serotonin drugs and SNRIs also helped, and loss of pleasure can persist after SSRIs.",
+   "targets": [
+    "dat",
+    "net"
+   ],
+   "s": [
+    "jrew",
+    "janh"
+   ],
+   "ev": "PMC6368373: reward network, reduced activation, residual anhedonia after fluoxetine; PMC12790147: small effect of pro-dopaminergic drugs, SNRIs and some SSRIs positive."
+  },
+  {
+   "kind": "circuit",
+   "id": "depression-circadian",
+   "group": "Depression",
+   "sym": "Delayed body clock: late sleep and late waking",
+   "cir": "Suprachiasmatic nucleus (the master clock) and the melatonin rhythm",
+   "idea": "A clock out of step with daily life may add to depressive symptoms. Evening types with depression tend to be more unwell, but cause is not proven.",
+   "nts": [
+    "melatonin",
+    "serotonin"
+   ],
+   "aim": "Reset daily rhythms. Light therapy has positive results, and agomelatine works about as well as other antidepressants. Evidence for melatonin itself in depression is weak.",
+   "targets": [
+    "mt",
+    "5ht2c"
+   ],
+   "s": [
+    "jcirc",
+    "jchron"
+   ],
+   "ev": "PMC8060443: misalignment hypothesis, SCN animal data, agomelatine similar, melatonin mixed; PMC5972175: evening type severity, light therapy positive."
+  },
+  {
+   "kind": "circuit",
+   "id": "postpartum",
+   "group": "Depression",
+   "sym": "Depression in pregnancy or after giving birth",
+   "cir": "GABA-A receptors and the neurosteroid allopregnanolone",
+   "idea": "Allopregnanolone rises in pregnancy and falls steeply after delivery. GABA-A receptors that fail to readjust are proposed to contribute.",
+   "nts": [
+    "gaba"
+   ],
+   "aim": "Boost GABA-A signalling. FDA approved brexanolone (IV infusion, monitored for sudden loss of consciousness) and zuranolone (oral, boxed warning for impaired driving).",
+   "targets": [
+    "gabaa"
+   ],
+   "s": [
+    "jppd",
+    "jfda"
+   ],
+   "ev": "PMC9285576: ALLO levels, receptor theory, brexanolone approval and REMS; FDA: oral zuranolone 2023, boxed warning."
+  },
+  {
+   "kind": "circuit",
+   "id": "dp-tics",
+   "group": "Movement",
+   "sym": "Tics, as in Tourette syndrome",
+   "cir": "Striatum and its dopamine supply",
+   "idea": "Disturbed dopamine signalling is the main theory. Other transmitter systems are probably involved too.",
+   "nts": [
+    "dopamine",
+    "norepinephrine"
+   ],
+   "aim": "Behaviour therapy comes first where available. Aripiprazole, haloperidol and pimozide are FDA approved, with side effects and weak support for pimozide. Clonidine helps modestly, more with ADHD; guanfacine data are mixed.",
+   "targets": [
+    "d2",
+    "alpha2"
+   ],
+   "s": [
+    "jtic"
+   ],
+   "ev": "Review: dopamine hypotheses, behavioural therapy first line, approvals, pimozide meta-analysis negative, clonidine SMD larger with ADHD, guanfacine mixed."
+  },
+  {
+   "kind": "circuit",
+   "id": "res-pain",
+   "group": "Left over after SSRI or SNRI treatment",
+   "sym": "Aches and pains that remain",
+   "cir": "Pain-damping pathways in the brain and spinal cord that use serotonin and noradrenaline",
+   "idea": "Weak descending control of pain is proposed. Leftover symptoms, including pain, are linked to higher relapse risk.",
+   "nts": [
+    "serotonin",
+    "norepinephrine"
+   ],
+   "aim": "SNRIs such as duloxetine or venlafaxine are used to strengthen these pathways. Much of duloxetine's pain benefit tracked mood improvement, so direct evidence is limited.",
+   "targets": [
+    "sert",
+    "net"
+   ],
+   "s": [
+    "jpain",
+    "jdlx"
+   ],
+   "ev": "PMC486942: shared pathways, residual symptoms and relapse, dual agents; PMC4751744: descending modulation, about 77% of pain change via mood."
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "5ht3",
+   "loc": "Brainstem (including area postrema and nucleus tractus solitarius), hippocampus, striatum, gut nerves and vagal endings",
+   "signal": "Ligand-gated channel of five subunits that lets sodium, potassium and calcium pass",
+   "facts": [
+    {
+     "t": "**5-HT3 blockers** treat nausea and vomiting after chemotherapy or surgery; agonists cause vomiting and are not used as medicines.",
+     "s": [
+      "jht3"
+     ],
+     "ev": "antiemetic use; agonists emetogenic"
+    },
+    {
+     "t": "Gut enterochromaffin cells release serotonin that activates 5-HT3 receptors on vagal nerve endings.",
+     "s": [
+      "jht3"
+     ],
+     "ev": "vagal afferents"
+    },
+    {
+     "t": "Blocking the receptor can slow the bowel: it is used for diarrhoea-predominant irritable bowel syndrome and may cause constipation.",
+     "s": [
+      "jht3"
+     ],
+     "ev": "IBS-D and constipation"
+    },
+    {
+     "t": "Ondansetron has been studied as an add-on in schizophrenia and for alcohol use problems.",
+     "s": [
+      "jht3"
+     ],
+     "ev": "review names adjunct schizophrenia and alcohol dependence use"
+    }
+   ],
+   "others": [
+    "ondansetron (blocks)",
+    "granisetron (blocks)",
+    "palonosetron (blocks)",
+    "alosetron (blocks)"
+   ],
+   "s": [
+    "jht3"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "h3",
+   "loc": "Brain, including histamine neurons of the tuberomammillary nucleus",
+   "signal": "G protein-coupled; lowers firing of histamine neurons",
+   "facts": [
+    {
+     "t": "H3 sits on histamine neurons as an **autoreceptor**: histamine acting on it quietens those cells.",
+     "s": [
+      "jh3"
+     ],
+     "ev": "inhibitory autoreceptor on TMN"
+    },
+    {
+     "t": "It also sits on neurons releasing dopamine, serotonin, noradrenaline, acetylcholine, GABA and glutamate.",
+     "s": [
+      "jh3"
+     ],
+     "ev": "heteroreceptor"
+    },
+    {
+     "t": "H3 stays active even without histamine, so **inverse agonists** such as pitolisant can turn down this resting activity.",
+     "s": [
+      "jh3"
+     ],
+     "ev": "constitutive activity"
+    },
+    {
+     "t": "Pitolisant was approved in the European Union in 2016 for adult narcolepsy, with or without cataplexy.",
+     "s": [
+      "jh3"
+     ],
+     "ev": "EMA 2016"
+    },
+    {
+     "t": "H3 blockers are being explored for idiopathic hypersomnia, Parkinson disease and sleep apnoea; these uses are unproven.",
+     "s": [
+      "jh3"
+     ],
+     "ev": "may help, trials ongoing"
+    }
+   ],
+   "others": [
+    "ciproxifan (blocks; research only, mouse studies)"
+   ],
+   "s": [
+    "jh3"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "beta",
+   "loc": null,
+   "signal": null,
+   "facts": [
+    {
+     "t": "**Beta-blockers** can calm the physical symptoms of anxiety, mainly in phobias, but do not treat the worry itself.",
+     "s": [
+      "janx1",
+      "janx2"
+     ],
+     "ev": "same as app anxiety circuit sources"
+    },
+    {
+     "t": "Propranolol is one option for **akathisia** caused by dopamine blockers, alongside lowering or switching the drug.",
+     "s": [
+      "jaka"
+     ],
+     "ev": "EPS chapter"
+    },
+    {
+     "t": "FDA approved uses of the class include essential tremor, migraine prevention, hyperthyroidism and several heart and blood pressure conditions.",
+     "s": [
+      "jbb"
+     ],
+     "ev": "abstract list of approved indications"
+    }
+   ],
+   "others": [],
+   "s": [
+    "janx1",
+    "janx2",
+    "jaka",
+    "jbb"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "nic",
+   "loc": null,
+   "signal": null,
+   "facts": [
+    {
+     "t": "The two main nicotinic subtypes in the brain are **alpha4beta2** and **alpha7**, both ligand-gated ion channels.",
+     "s": [
+      "jn7",
+      "jnic"
+     ],
+     "ev": "main CNS subtypes"
+    },
+    {
+     "t": "Alpha4beta2 receptors make up most high-affinity nicotine binding sites in rat brain and are linked to the rewarding effects of nicotine.",
+     "s": [
+      "jnic"
+     ],
+     "ev": "over 90% of sites; reward"
+    },
+    {
+     "t": "Alpha7 receptors let in unusually large amounts of calcium and **desensitise** very quickly after an agonist binds.",
+     "s": [
+      "jnic"
+     ],
+     "ev": "Ca permeability and rapid desensitisation"
+    },
+    {
+     "t": "Several experimental **alpha7 agonists** were dropped after phase 1 trials because of adverse effects.",
+     "s": [
+      "jn7"
+     ],
+     "ev": "listed compounds discontinued"
+    },
+    {
+     "t": "The alpha7 booster JNJ-39393406 did not correct a sensory filtering deficit in a schizophrenia trial, which was discontinued.",
+     "s": [
+      "jn7"
+     ],
+     "ev": "PAM failed P50"
+    }
+   ],
+   "others": [
+    "mecamylamine (blocks)",
+    "DMXB-A (alpha7 partial agonist, alpha4beta2 antagonist; investigational)"
+   ],
+   "s": [
+    "jn7",
+    "jnic"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "ache",
+   "loc": null,
+   "signal": null,
+   "facts": [
+    {
+     "t": "In Alzheimer disease **acetylcholinesterase** activity falls, while the sister enzyme butyrylcholinesterase holds steady or rises.",
+     "s": [
+      "jbche"
+     ],
+     "ev": "AD ratio"
+    },
+    {
+     "t": "Rivastigmine blocks both enzymes, and some of its cognitive benefit may come from the butyrylcholinesterase effect.",
+     "s": [
+      "jbche"
+     ],
+     "ev": "dual inhibitor"
+    },
+    {
+     "t": "In human studies, cholinesterase inhibition worsened depressive symptoms, one clue that acetylcholine affects mood.",
+     "s": [
+      "jach"
+     ],
+     "ev": "physostigmine raised depressive symptoms"
+    },
+    {
+     "t": "Cholinesterase inhibitors reach beyond dementia: pyridostigmine helps many people with one inherited myasthenic syndrome.",
+     "s": [
+      "jchat"
+     ],
+     "ev": "CHAT myasthenic syndrome, 6 of 10 responded"
+    }
+   ],
+   "others": [
+    "pyridostigmine (inhibits)"
+   ],
+   "s": [
+    "jbche",
+    "jach",
+    "jchat"
+   ]
+  },
+  {
+   "kind": "more",
+   "of": "target",
+   "id": "pde5",
+   "loc": "Smooth muscle of blood vessels, including penile and lung vessels",
+   "signal": "Enzyme that breaks down cGMP",
+   "facts": [
+    {
+     "t": "PDE5 blockers must **never be combined with nitrates**, because blood pressure can fall dangerously.",
+     "s": [
+      "jpde"
+     ],
+     "ev": "absolute contraindication"
+    },
+    {
+     "t": "Sexual stimulation triggers nitric oxide release, which raises cGMP; blocking PDE5 lets cGMP build up and widen vessels.",
+     "s": [
+      "jpde"
+     ],
+     "ev": "NO-cGMP mechanism"
+    },
+    {
+     "t": "Rare but serious harms include sudden vision loss from optic nerve ischaemia (NAION), hearing loss and priapism.",
+     "s": [
+      "jpde"
+     ],
+     "ev": "NAION, SNHL warning, priapism"
+    },
+    {
+     "t": "Besides erectile dysfunction, uses include some pulmonary hypertension and, for tadalafil, urinary symptoms of an enlarged prostate.",
+     "s": [
+      "jpde"
+     ],
+     "ev": "indications list"
+    },
+    {
+     "t": "The liver clears these drugs mainly through CYP3A.",
+     "s": [
+      "jpde"
+     ],
+     "ev": "CYP3A pathway"
+    }
+   ],
+   "others": [
+    "udenafil (blocks; not FDA approved)",
+    "mirodenafil (blocks; not FDA approved)",
+    "lodenafil (blocks; not FDA approved)"
+   ],
+   "s": [
+    "jpde"
+   ]
+  }
+ ]
+}

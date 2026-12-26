@@ -1,0 +1,738 @@
+{
+ "sources": {
+  "hstei": [
+   "Steimer 2002, biology of fear and anxiety",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181681"
+  ],
+  "hsp": [
+   "StatPearls, anxiety",
+   "https://www.ncbi.nlm.nih.gov/books/NBK470361/"
+  ],
+  "hgad": [
+   "Fonzo and Etkin 2017, imaging in generalized anxiety",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5573561"
+  ],
+  "hbre": [
+   "Feinstein et al 2022, apnea model of anxiety and panic",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10227885"
+  ],
+  "hptsd": [
+   "Ressler et al 2022, PTSD neuroscience",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9682920"
+  ],
+  "hpraz": [
+   "Zhang et al 2019, prazosin meta-analysis",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6986268"
+  ],
+  "hspinal": [
+   "Boakye et al 2021, spinal mediators of neuropathic pain",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8915739"
+  ],
+  "hnmda": [
+   "Deng et al 2019, NMDA receptors in neuropathic pain",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6482077"
+  ],
+  "hcs": [
+   "Curatolo 2023, central sensitization",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10716881/"
+  ],
+  "hdep": [
+   "Jaracz et al 2016, painful symptoms in depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4839032"
+  ],
+  "hfm1": [
+   "Giorgi et al 2024, fibromyalgia drug treatment",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666752"
+  ],
+  "hfm2": [
+   "Jones et al 2024, fibromyalgia management",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11201510"
+  ],
+  "horx": [
+   "Mogavero et al 2023, orexin antagonists for insomnia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9879039/"
+  ],
+  "hnar": [
+   "Franceschini et al 2021, narcolepsy therapy",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8061157"
+  ],
+  "hcirc": [
+   "Sun and Chen 2022, circadian sleep-wake disorders",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9886819/"
+  ],
+  "hadhd": [
+   "Gallo and Posner 2016, ADHD neural mechanisms",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4893880"
+  ],
+  "hbpsd": [
+   "Kwon et al 2024, behavioural symptoms in Alzheimer disease",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11547068"
+  ],
+  "hbrex": [
+   "FDA 2023, brexpiprazole for agitation",
+   "https://fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-agitation-symptoms-associated-dementia-due-alzheimers-disease"
+  ]
+ },
+ "items": [
+  {
+   "kind": "circuit",
+   "id": "anx-fear",
+   "group": "Anxiety",
+   "sym": "Panic attacks and phobic fear",
+   "cir": "Amygdala and its links to prefrontal cortex and brainstem",
+   "idea": "The amygdala is thought to react too strongly to feared cues. The periaqueductal gray has also been linked to panic.",
+   "nts": [
+    "serotonin",
+    "norepinephrine",
+    "gaba"
+   ],
+   "aim": "SSRIs are first-line. Benzodiazepines act fast but carry dependence risk. Exposure-based therapy helps people face what they fear.",
+   "targets": [
+    "sert",
+    "gabaa"
+   ],
+   "s": [
+    "hsp",
+    "hstei"
+   ],
+   "ev": "StatPearls: heightened amygdala response, SSRIs first-line, benzodiazepines fast with dependence, exposure; Steimer: PAG implicated in panic."
+  },
+  {
+   "kind": "circuit",
+   "id": "anx-worry",
+   "group": "Anxiety",
+   "sym": "Constant worry that is hard to control",
+   "cir": "Prefrontal cortex and anterior cingulate, with amygdala and insula",
+   "idea": "One model says brain networks in generalized anxiety are stuck and respond little to what is happening outside. Imaging findings are mixed.",
+   "nts": [
+    "serotonin",
+    "norepinephrine",
+    "gaba"
+   ],
+   "aim": "SSRIs and SNRIs are first-line. Buspirone is another option that takes longer to work.",
+   "targets": [
+    "sert",
+    "net",
+    "5ht1a"
+   ],
+   "s": [
+    "hgad",
+    "hsp"
+   ],
+   "ev": "Fonzo: prefrontal findings more consistent, amygdala/insula mixed, inflexibility proposal; StatPearls: SSRI, SNRI, buspirone."
+  },
+  {
+   "kind": "circuit",
+   "id": "anx-affect",
+   "group": "Anxiety",
+   "sym": "The inner feeling of fear and dread",
+   "cir": "Amygdala and limbic areas with prefrontal cortex",
+   "idea": "The amygdala helps generate fear, and the prefrontal cortex helps regulate it. Poor balance between them is proposed in anxiety disorders.",
+   "nts": [
+    "serotonin",
+    "norepinephrine",
+    "gaba",
+    "glutamate"
+   ],
+   "aim": "Drugs and psychotherapy may shift prefrontal and limbic activity. SSRIs and SNRIs are the usual first choices.",
+   "targets": [
+    "sert",
+    "net"
+   ],
+   "s": [
+    "hsp",
+    "hstei"
+   ],
+   "ev": "StatPearls: amygdala and prefrontal-limbic activation, reversible by treatment; Steimer: prefrontal controls emotional responses."
+  },
+  {
+   "kind": "circuit",
+   "id": "anx-avoidance",
+   "group": "Anxiety",
+   "sym": "Avoidance, freezing, or fight or flight",
+   "cir": "Amygdala, hypothalamus and periaqueductal gray",
+   "idea": "Fight or flight is an active way of coping, and freezing occurs when escape seems impossible. Animal work places these in an amygdala to brainstem circuit.",
+   "nts": [
+    "norepinephrine",
+    "gaba",
+    "glutamate",
+    "serotonin"
+   ],
+   "aim": "No drug targets avoidance alone. Exposure therapy works directly on it, and drugs treat the underlying anxiety disorder.",
+   "targets": [],
+   "s": [
+    "hstei",
+    "hsp"
+   ],
+   "ev": "Steimer: active vs passive coping, amygdala-hypothalamus-central gray; StatPearls: exposure therapy. That no drug targets avoidance alone is a cautious summary."
+  },
+  {
+   "kind": "circuit",
+   "id": "anx-endocrine",
+   "group": "Anxiety",
+   "sym": "Stress hormone surge (cortisol)",
+   "cir": "Hypothalamus, pituitary and adrenal (HPA) axis, with amygdala and BNST",
+   "idea": "Stress hormones such as CRF and cortisol rise with fear. CRF in the amygdala and BNST promotes anxious behaviour, mostly shown in animals.",
+   "nts": [],
+   "aim": "No standard drug targets this axis. CRF blockers have not succeeded in PTSD trials.",
+   "targets": [
+    "crf"
+   ],
+   "s": [
+    "hstei",
+    "hptsd"
+   ],
+   "ev": "Steimer: CRF, ACTH, glucocorticoids rise, CRF in amygdala/BNST; Ressler: CRF antagonists failed."
+  },
+  {
+   "kind": "circuit",
+   "id": "anx-breathing",
+   "group": "Anxiety",
+   "sym": "Breathlessness and air hunger in panic",
+   "cir": "Amygdala, brainstem breathing centres and carbon dioxide sensors",
+   "idea": "One speculative model says amygdala activity can pause breathing without the person noticing. Carbon dioxide then builds up and may trigger a suffocation alarm.",
+   "nts": [
+    "gaba"
+   ],
+   "aim": "Treating the panic disorder is the aim. A breathing retraining method helped in one study cited by the model authors.",
+   "targets": [
+    "gabaa"
+   ],
+   "s": [
+    "hbre"
+   ],
+   "ev": "Feinstein: AiA model, CO2 build-up, central nucleus projections; capnometry training reduced panic in one study."
+  },
+  {
+   "kind": "circuit",
+   "id": "anx-autonomic",
+   "group": "Anxiety",
+   "sym": "Fast pulse, sweating and tremor",
+   "cir": "Locus coeruleus and the sympathetic nervous system",
+   "idea": "Threat switches on the noradrenaline arousal system. The sympathetic nervous system then produces most of the body symptoms.",
+   "nts": [
+    "norepinephrine"
+   ],
+   "aim": "Beta-blockers can calm physical symptoms, mainly in phobias. They do not treat the worry itself.",
+   "targets": [
+    "beta"
+   ],
+   "s": [
+    "hsp",
+    "hstei"
+   ],
+   "ev": "StatPearls: sympathetic system mediates symptoms, beta blockers for physical symptoms; Steimer: locus coeruleus responds to threat."
+  },
+  {
+   "kind": "circuit",
+   "id": "ptsd-reexperiencing",
+   "group": "PTSD",
+   "sym": "Flashbacks and intrusive memories",
+   "cir": "Amygdala, hippocampus and medial prefrontal cortex",
+   "idea": "The threat response in the amygdala is heightened, while hippocampus and prefrontal control are reduced. This is linked to memories returning as if happening now.",
+   "nts": [
+    "norepinephrine",
+    "serotonin",
+    "glutamate"
+   ],
+   "aim": "Trauma-focused psychotherapy works best. Sertraline and paroxetine are FDA approved but often leave symptoms behind.",
+   "targets": [
+    "sert"
+   ],
+   "s": [
+    "hptsd"
+   ],
+   "ev": "Ressler: amygdala up, hippocampus and subgenual PFC down; approved drugs and prolonged exposure."
+  },
+  {
+   "kind": "circuit",
+   "id": "ptsd-nightmares",
+   "group": "PTSD",
+   "sym": "Nightmares and being constantly on edge",
+   "cir": "Locus coeruleus, periaqueductal gray and amygdala",
+   "idea": "Overactive brainstem arousal and noradrenaline may disturb sleep and keep the person on guard.",
+   "nts": [
+    "norepinephrine"
+   ],
+   "aim": "Prazosin evidence is mixed: a 2019 meta-analysis found fewer nightmares, but a large veteran trial did not. Overall PTSD symptoms did not clearly improve.",
+   "targets": [
+    "alpha1"
+   ],
+   "s": [
+    "hptsd",
+    "hpraz"
+   ],
+   "ev": "Ressler: LC and PAG, negative 2018 RCT; Zhang: nightmares improved with high heterogeneity, no benefit on overall symptoms."
+  },
+  {
+   "kind": "circuit",
+   "id": "pain-segmental",
+   "group": "Pain",
+   "sym": "Touch hurts after nerve injury (allodynia)",
+   "cir": "Injured nerve, dorsal root ganglion and spinal dorsal horn",
+   "idea": "Injured nerves fire too easily and the dorsal horn becomes sensitised. Lost inhibition and overactive NMDA receptors may let light touch register as pain.",
+   "nts": [
+    "glutamate",
+    "gaba",
+    "glycine"
+   ],
+   "aim": "Tricyclics and SNRIs are first-line. Gabapentinoids act on alpha-2-delta. Many patients still get limited relief.",
+   "targets": [
+    "a2d",
+    "nav",
+    "nmda",
+    "net",
+    "sert"
+   ],
+   "s": [
+    "hspinal",
+    "hnmda"
+   ],
+   "ev": "Boakye: hyperexcitability, sodium channels, KCC2 loss, TCA and SNRI first line; Deng: gabapentinoids bind alpha2delta-1, unmet need."
+  },
+  {
+   "kind": "circuit",
+   "id": "pain-suprasegmental",
+   "group": "Pain",
+   "sym": "Widespread pain from an oversensitive nervous system",
+   "cir": "Spinal cord and brain pain areas, with descending control pathways",
+   "idea": "In central sensitisation, central pain neurons over-respond to mild input. Weak descending inhibition may add to this. No clinical test can confirm it.",
+   "nts": [
+    "glutamate",
+    "gaba",
+    "norepinephrine",
+    "serotonin",
+    "opioid"
+   ],
+   "aim": "Antidepressants and antiseizure drugs are used, with modest effects and mostly low-quality evidence. Opioids are not advised.",
+   "targets": [
+    "net",
+    "sert",
+    "a2d"
+   ],
+   "s": [
+    "hcs"
+   ],
+   "ev": "Curatolo: definition, descending inhibition, no validated diagnostic tool, modest low quality evidence, opioids inappropriate."
+  },
+  {
+   "kind": "circuit",
+   "id": "pain-somatic-depression",
+   "group": "Pain",
+   "sym": "Aches and pains that come with depression",
+   "cir": "Descending serotonin and noradrenaline pathways to the spinal cord",
+   "idea": "These pathways normally damp pain signals. Their malfunction in depression is proposed to allow painful body symptoms.",
+   "nts": [
+    "serotonin",
+    "norepinephrine"
+   ],
+   "aim": "Antidepressants aim to restore this damping. Duloxetine helped pain in trials, but SNRIs are not clearly better than SSRIs.",
+   "targets": [
+    "sert",
+    "net"
+   ],
+   "s": [
+    "hdep"
+   ],
+   "ev": "Jaracz: descending pathway theory, duloxetine evidence, insufficient evidence for SNRI superiority."
+  },
+  {
+   "kind": "circuit",
+   "id": "fibro-pain",
+   "group": "Fibromyalgia",
+   "sym": "Widespread aching and tenderness",
+   "cir": "Spinal dorsal horn, brain pain areas and descending inhibitory pathways",
+   "idea": "Pain processing is thought to be amplified (central sensitisation). Higher glutamate and substance P and weak descending inhibition are proposed contributors.",
+   "nts": [
+    "glutamate",
+    "norepinephrine",
+    "serotonin",
+    "neuropeptides"
+   ],
+   "aim": "Duloxetine, milnacipran and pregabalin are FDA approved. Amitriptyline is also used off label. NSAIDs help little.",
+   "targets": [
+    "a2d",
+    "net",
+    "sert"
+   ],
+   "s": [
+    "hfm1",
+    "hfm2"
+   ],
+   "ev": "Giorgi: nociplastic, approvals, NSAIDs ineffective; Jones: glutamate and substance P."
+  },
+  {
+   "kind": "circuit",
+   "id": "fibro-fog",
+   "group": "Fibromyalgia",
+   "sym": "Poor concentration and memory (fibro fog)",
+   "cir": "Central nervous system networks; no specific fog circuit is established",
+   "idea": "Cognitive problems are a core feature. They are proposed to arise from the same altered central processing as the pain, but this is unproven.",
+   "nts": [],
+   "aim": "No drug works reliably for fog. Methylphenidate was reported to help concentration, but better trials are needed.",
+   "targets": [],
+   "s": [
+    "hfm2"
+   ],
+   "ev": "Jones: cognitive dysfunction hallmark, central sensitization proposed, methylphenidate concentration report, more trials needed."
+  },
+  {
+   "kind": "circuit",
+   "id": "fibro-fatigue",
+   "group": "Fibromyalgia",
+   "sym": "Tiredness and low energy",
+   "cir": "Central pain, sleep and neuroendocrine systems; exact circuit unknown",
+   "idea": "Fatigue is common and probably has several causes, including neuroendocrine and autonomic factors.",
+   "nts": [
+    "serotonin",
+    "norepinephrine"
+   ],
+   "aim": "Aerobic exercise can reduce fatigue. Milnacipran, pregabalin or amitriptyline may help some people. Armodafinil did not show clear benefit.",
+   "targets": [
+    "net",
+    "sert",
+    "a2d"
+   ],
+   "s": [
+    "hfm1",
+    "hfm2"
+   ],
+   "ev": "Jones: contributors, exercise, armodafinil negative; Giorgi: milnacipran, pregabalin, amitriptyline help fatigue."
+  },
+  {
+   "kind": "circuit",
+   "id": "fibro-sleep",
+   "group": "Fibromyalgia",
+   "sym": "Unrefreshing and broken sleep",
+   "cir": "Sleep-regulating systems, interacting with central pain processing",
+   "idea": "Disturbed sleep is a common part of the illness. A specific brain cause is not established.",
+   "nts": [
+    "histamine",
+    "gaba",
+    "serotonin"
+   ],
+   "aim": "Amitriptyline, pregabalin or cyclobenzaprine may improve sleep. Milnacipran does not seem to.",
+   "targets": [
+    "h1",
+    "a2d",
+    "ghb"
+   ],
+   "s": [
+    "hfm1",
+    "hfm2"
+   ],
+   "ev": "Giorgi: drugs that improve sleep, milnacipran does not; Jones: sleep disturbance common."
+  },
+  {
+   "kind": "circuit",
+   "id": "fibro-mood",
+   "group": "Fibromyalgia",
+   "sym": "Low mood and anxiety",
+   "cir": "Shared pain and mood pathways using serotonin and noradrenaline",
+   "idea": "Depression and anxiety often travel with fibromyalgia. Shared neurotransmitter changes are a likely link, though not proven.",
+   "nts": [
+    "serotonin",
+    "norepinephrine"
+   ],
+   "aim": "Duloxetine is preferred when depression is present. CBT can also reduce depressive symptoms.",
+   "targets": [
+    "sert",
+    "net"
+   ],
+   "s": [
+    "hfm1",
+    "hfm2"
+   ],
+   "ev": "Jones: association and duloxetine, CBT; Giorgi: altered serotonin and noradrenaline, SNRIs favored."
+  },
+  {
+   "kind": "circuit",
+   "id": "sleep-insomnia-onset",
+   "group": "Sleep",
+   "sym": "Trouble falling asleep",
+   "cir": "Orexin neurons and wake centres versus the sleep-promoting VLPO",
+   "idea": "Wake signals may stay too strong at bedtime. Splitting insomnia into onset and maintenance types is still debated.",
+   "nts": [
+    "orexin",
+    "gaba",
+    "histamine",
+    "norepinephrine"
+   ],
+   "aim": "Orexin receptor antagonists (suvorexant, lemborexant, daridorexant) shorten the time to fall asleep.",
+   "targets": [
+    "orexin"
+   ],
+   "s": [
+    "horx"
+   ],
+   "ev": "Mogavero: orexin excites wake areas and suppresses VLPO, DORAs improve latency, subtype split debated."
+  },
+  {
+   "kind": "circuit",
+   "id": "sleep-insomnia-maintenance",
+   "group": "Sleep",
+   "sym": "Waking often or too early",
+   "cir": "Orexin, histamine and other wake centres versus the VLPO",
+   "idea": "Wake systems may break through during the night. This is a model, not a test that can be done in a patient.",
+   "nts": [
+    "orexin",
+    "gaba",
+    "histamine"
+   ],
+   "aim": "Orexin receptor antagonists also reduce time awake after sleep starts.",
+   "targets": [
+    "orexin"
+   ],
+   "s": [
+    "horx"
+   ],
+   "ev": "Mogavero: wake regions and VLPO, DORAs improve maintenance."
+  },
+  {
+   "kind": "circuit",
+   "id": "sleep-eds",
+   "group": "Sleep",
+   "sym": "Sleepy during the day (narcolepsy and related)",
+   "cir": "Orexin (hypocretin) neurons in the hypothalamus and their wake targets",
+   "idea": "In narcolepsy type 1, orexin neurons are lost, probably through autoimmune damage. Type 2 has normal orexin levels and a less clear cause.",
+   "nts": [
+    "orexin",
+    "dopamine",
+    "norepinephrine",
+    "histamine"
+   ],
+   "aim": "Wake-promoting drugs include modafinil, armodafinil, solriamfetol and pitolisant. Sodium oxybate also treats sleepiness.",
+   "targets": [
+    "dat",
+    "net",
+    "h3",
+    "ghb"
+   ],
+   "s": [
+    "hnar"
+   ],
+   "ev": "Franceschini: NT1 low orexin, autoimmune hypothesis, NT2 normal, approved drugs."
+  },
+  {
+   "kind": "circuit",
+   "id": "sleep-cataplexy",
+   "group": "Sleep",
+   "sym": "Sudden muscle weakness triggered by emotion",
+   "cir": "Hypothalamic orexin system and REM sleep control",
+   "idea": "Losing orexin is thought to let REM-like muscle paralysis intrude into wakefulness.",
+   "nts": [
+    "orexin",
+    "norepinephrine",
+    "serotonin",
+    "histamine"
+   ],
+   "aim": "Sodium oxybate and pitolisant are approved for it. Antidepressants such as venlafaxine are used off label in the US and EU.",
+   "targets": [
+    "ghb",
+    "h3",
+    "net",
+    "sert"
+   ],
+   "s": [
+    "hnar"
+   ],
+   "ev": "Franceschini: cataplexy atonia with emotion, REM sleep pressure, approvals; antidepressants not FDA or EMA approved."
+  },
+  {
+   "kind": "circuit",
+   "id": "sleep-delayed-phase",
+   "group": "Sleep",
+   "sym": "Cannot sleep or wake until very late",
+   "cir": "Suprachiasmatic nucleus (body clock) and its light and melatonin signals",
+   "idea": "The body clock runs late. Gene variants and too much evening light with too little morning light are thought to contribute.",
+   "nts": [
+    "melatonin"
+   ],
+   "aim": "Morning bright light and timed evening melatonin aim to move the clock earlier. Evidence is limited and symptoms can return.",
+   "targets": [
+    "mt"
+   ],
+   "s": [
+    "hcirc"
+   ],
+   "ev": "Sun and Chen: genes, light pattern, light and melatonin treatment, recurrence, small studies."
+  },
+  {
+   "kind": "circuit",
+   "id": "sleep-advanced-phase",
+   "group": "Sleep",
+   "sym": "Sleepy very early and awake before dawn",
+   "cir": "Suprachiasmatic nucleus (body clock)",
+   "idea": "The body clock runs early. Variants in clock genes are linked to some cases.",
+   "nts": [],
+   "aim": "Evening bright light aims to delay the clock. Evidence is thin and no drug is established.",
+   "targets": [],
+   "s": [
+    "hcirc"
+   ],
+   "ev": "Sun and Chen: PER2, CKI delta, CRY2; evening light; gaps in evidence; morning melatonin not recommended."
+  },
+  {
+   "kind": "circuit",
+   "id": "sleep-shiftwork",
+   "group": "Sleep",
+   "sym": "Poor sleep and sleepiness from shift work",
+   "cir": "Body clock in the suprachiasmatic nucleus, out of step with work hours",
+   "idea": "Night work forces sleep and wake at times the clock does not expect. It is classed as an externally caused rhythm disorder.",
+   "nts": [
+    "melatonin"
+   ],
+   "aim": "The aim is to realign the clock using timed light and sleep timing. Evidence for drug treatment was not covered by this source.",
+   "targets": [
+    "mt"
+   ],
+   "s": [
+    "hcirc"
+   ],
+   "ev": "Sun and Chen: night work as extrinsic CRSWD, SCN and light phase response."
+  },
+  {
+   "kind": "circuit",
+   "id": "adhd-sustained",
+   "group": "ADHD",
+   "sym": "Cannot keep attention on a task",
+   "cir": "Default mode and cognitive control networks (cingulate and dorsolateral prefrontal)",
+   "idea": "The daydreaming network may intrude on the control network, causing lapses in attention.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "Stimulants such as methylphenidate and amphetamine reduce uneven responding and boost weak frontostriatal activity.",
+   "targets": [
+    "dat"
+   ],
+   "s": [
+    "hadhd"
+   ],
+   "ev": "Gallo and Posner: DMN and CCN interaction lapses; stimulants normalise hypoactivity and reaction time variability."
+  },
+  {
+   "kind": "circuit",
+   "id": "adhd-impulsivity",
+   "group": "ADHD",
+   "sym": "Acting or speaking without stopping to think",
+   "cir": "Inferior frontal cortex, striatum and reward circuit",
+   "idea": "Weak activity in inhibitory control areas is a common finding. Altered reward signals in the ventral striatum may also play a part.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "Stimulants aim to strengthen frontostriatal control.",
+   "targets": [
+    "dat"
+   ],
+   "s": [
+    "hadhd"
+   ],
+   "ev": "Gallo and Posner: reduced frontostriatal inhibitory activity, ventral striatum, stimulant normalisation."
+  },
+  {
+   "kind": "circuit",
+   "id": "adhd-hyperactivity",
+   "group": "ADHD",
+   "sym": "Restless and always on the go",
+   "cir": "Frontostriatal circuits",
+   "idea": "Altered dopamine handling in the striatum is one theory, drawn largely from animal models.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "Stimulants act on dopamine signalling. The link between this circuit and hyperactivity is less proven than for attention.",
+   "targets": [
+    "dat"
+   ],
+   "s": [
+    "hadhd"
+   ],
+   "ev": "Gallo and Posner: hyperactivity discussed mainly via rodent models including DAT knockout; stimulants."
+  },
+  {
+   "kind": "circuit",
+   "id": "dem-psychosis",
+   "group": "Dementia",
+   "sym": "Delusions and hallucinations in dementia",
+   "cir": "No single circuit established; serotonin and dopamine signalling are the drug targets",
+   "idea": "Psychosis tends to appear later in Alzheimer disease. Its brain basis is not well understood.",
+   "nts": [
+    "serotonin",
+    "dopamine"
+   ],
+   "aim": "Antipsychotics give mixed results and carry serious risks, including higher death risk in older people. Pimavanserin showed only marginal benefit in Alzheimer trials.",
+   "targets": [
+    "d2",
+    "5ht2a"
+   ],
+   "s": [
+    "hbpsd",
+    "hbrex"
+   ],
+   "ev": "Kwon: timing, mixed antipsychotic results, pimavanserin marginal; FDA: boxed warning mortality."
+  },
+  {
+   "kind": "circuit",
+   "id": "dem-agitation",
+   "group": "Dementia",
+   "sym": "Restlessness, shouting or aggression in dementia",
+   "cir": "Brainstem serotonin (raphe) and noradrenaline (locus coeruleus) systems",
+   "idea": "Early tau damage to these brainstem centres may contribute. A relative excess of noradrenaline activity is one theory.",
+   "nts": [
+    "serotonin",
+    "norepinephrine",
+    "dopamine"
+   ],
+   "aim": "Brexpiprazole is FDA approved (2023) for agitation in Alzheimer dementia. Its boxed warning states higher death risk in elderly people with dementia-related psychosis.",
+   "targets": [
+    "d2",
+    "5ht1a",
+    "5ht2a"
+   ],
+   "s": [
+    "hbpsd",
+    "hbrex"
+   ],
+   "ev": "Kwon: tau in raphe and LC, noradrenaline theory; FDA: approval May 2023 and boxed warning."
+  },
+  {
+   "kind": "circuit",
+   "id": "dem-apathy",
+   "group": "Dementia",
+   "sym": "Loss of interest and drive in dementia",
+   "cir": "Exact circuit not established; dopamine and noradrenaline drugs are being used",
+   "idea": "Apathy is the most common behavioural symptom in Alzheimer disease. Its mechanism is not settled.",
+   "nts": [
+    "dopamine",
+    "norepinephrine"
+   ],
+   "aim": "Methylphenidate has some support, with low-quality evidence. Antidepressants have not helped and may worsen it.",
+   "targets": [
+    "dat",
+    "net"
+   ],
+   "s": [
+    "hbpsd"
+   ],
+   "ev": "Kwon: apathy most common, methylphenidate Cochrane support, antidepressants not effective, low quality."
+  },
+  {
+   "kind": "circuit",
+   "id": "ic-impulsivity",
+   "group": "Impulsive and compulsive",
+   "sym": "Acting on urges without thinking ahead",
+   "cir": "Frontal cortex and striatum, including the ventral striatum reward area",
+   "idea": "Weak frontal braking and altered reward processing are proposed. The evidence cited here comes mainly from ADHD research.",
+   "nts": [
+    "dopamine"
+   ],
+   "aim": "No drug treats impulsivity reliably across disorders. In ADHD, stimulants aim to strengthen frontal control.",
+   "targets": [
+    "dat"
+   ],
+   "s": [
+    "hadhd"
+   ],
+   "ev": "Gallo and Posner: inhibitory control and ventral striatum in ADHD, causality questioned; stimulants. The cross-disorder caveat is a cautious statement for checker."
+  }
+ ]
+}

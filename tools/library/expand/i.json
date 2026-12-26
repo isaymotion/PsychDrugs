@@ -1,0 +1,1093 @@
+{
+ "sources": {
+  "ibrex": [
+   "PMC article: Neuroscience-based Nomenclature, drug examples",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5510058"
+  ],
+  "inet": [
+   "PET: norepinephrine transporter occupancy by duloxetine",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5716070/"
+  ],
+  "idat": [
+   "Volkow et al 1998: DAT occupancy by oral methylphenidate",
+   "https://ajp.psychiatryonline.org/doi/abs/10.1176/ajp.155.10.1325"
+  ],
+  "ih1a": [
+   "PET: H1 occupancy, bepotastine and diphenhydramine",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2485223"
+  ],
+  "ih1b": [
+   "PET: H1 occupancy, d-chlorpheniramine and terfenadine",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1908925"
+  ],
+  "iorx": [
+   "Orexin antagonists: occupancy threshold for sleep (animal data)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3765993"
+  ],
+  "igaba": [
+   "PET: GABA-A receptor occupancy by selective modulators",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263201"
+  ],
+  "ivmat": [
+   "PET: VMAT2 occupancy and valbenazine doses",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12089418/"
+  ],
+  "ivpa": [
+   "NHS SPS: valproate monitoring",
+   "https://sps.nhs.uk/monitorings/valproic-acid-and-sodium-valproate-monitoring/"
+  ],
+  "icloz": [
+   "CNS Drugs 2022 review: clozapine titration and side effects",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9243911"
+  ],
+  "ithal": [
+   "Sanchez-Gonzalez et al: dopamine in the primate thalamus",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6725054"
+  ]
+ },
+ "nbn": [
+  {
+   "old": "Antipsychotic (second generation)",
+   "dom": "Dopamine, serotonin",
+   "mode": "Receptor partial agonist (D2 and 5-HT1A)",
+   "drugs": [
+    "brexpiprazole"
+   ],
+   "official": true,
+   "s": [
+    "ibrex"
+   ]
+  },
+  {
+   "old": "Antipsychotic (second generation)",
+   "dom": "Dopamine, serotonin",
+   "mode": "Receptor partial agonist (D2, D3 and 5-HT1A), antagonist (5-HT2A)",
+   "drugs": [
+    "cariprazine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antipsychotic (second generation)",
+   "dom": "Dopamine, serotonin",
+   "mode": "Receptor partial agonist (D2), antagonist (5-HT2A)",
+   "drugs": [
+    "lumateperone"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antipsychotic (second generation)",
+   "dom": "Serotonin",
+   "mode": "Receptor inverse agonist and antagonist (5-HT2A)",
+   "drugs": [
+    "pimavanserin"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antipsychotic (second generation)",
+   "dom": "Dopamine, serotonin, opioid",
+   "mode": "Multimodal: receptor antagonist (D2, 5-HT2 and opioid)",
+   "drugs": [
+    "olanzapine-samidorphan"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antipsychotic",
+   "dom": "Acetylcholine",
+   "mode": "Receptor agonist (M1 and M4), with a peripheral muscarinic antagonist",
+   "drugs": [
+    "xanomeline-trospium"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antipsychotic (first generation)",
+   "dom": "Dopamine",
+   "mode": "Receptor antagonist (D2)",
+   "drugs": [
+    "droperidol",
+    "molindone",
+    "thiothixene"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antipsychotic (first generation)",
+   "dom": "Dopamine",
+   "mode": "Receptor antagonist (D2)",
+   "drugs": [
+    "levomepromazine",
+    "mesoridazine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antipsychotic (first generation), antiemetic",
+   "dom": "Dopamine",
+   "mode": "Receptor antagonist (D2)",
+   "drugs": [
+    "prochlorperazine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antipsychotic (first generation)",
+   "dom": "Dopamine, serotonin",
+   "mode": "Receptor antagonist (D2 and 5-HT2)",
+   "drugs": [
+    "chlorprothixene"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidepressant",
+   "dom": "Norepinephrine, dopamine",
+   "mode": "Reuptake inhibitor (NET and DAT)",
+   "drugs": [
+    "bupropion"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidepressant",
+   "dom": "Glutamate, norepinephrine, dopamine",
+   "mode": "Multimodal: receptor antagonist (NMDA), agonist (sigma-1), reuptake inhibitor (NET and DAT)",
+   "drugs": [
+    "dextromethorphan-bupropion"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidepressant",
+   "dom": "Serotonin, norepinephrine",
+   "mode": "Multimodal: receptor antagonist (alpha-2, 5-HT2 and 5-HT3)",
+   "drugs": [
+    "mirtazapine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidepressant",
+   "dom": "Serotonin",
+   "mode": "Multimodal: reuptake inhibitor (SERT), receptor antagonist (5-HT2)",
+   "drugs": [
+    "trazodone",
+    "nefazodone"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidepressant",
+   "dom": "Serotonin",
+   "mode": "Multimodal: reuptake inhibitor (SERT), receptor partial agonist (5-HT1A)",
+   "drugs": [
+    "vilazodone"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidepressant",
+   "dom": "Serotonin",
+   "mode": "Multimodal: reuptake inhibitor (SERT), receptor agonist, partial agonist and antagonist",
+   "drugs": [
+    "vortioxetine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidepressant",
+   "dom": "Serotonin",
+   "mode": "Receptor agonist (5-HT1A)",
+   "drugs": [
+    "gepirone"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidepressant",
+   "dom": "Melatonin, serotonin",
+   "mode": "Receptor agonist (MT1 and MT2) and antagonist (5-HT2C)",
+   "drugs": [
+    "agomelatine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidepressant (SNRI)",
+   "dom": "Serotonin, norepinephrine",
+   "mode": "Reuptake inhibitor (SERT and NET)",
+   "drugs": [
+    "desvenlafaxine",
+    "levomilnacipran"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidepressant (tetracyclic)",
+   "dom": "Norepinephrine",
+   "mode": "Reuptake inhibitor (NET)",
+   "drugs": [
+    "maprotiline"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidepressant (rapid-acting), anaesthetic",
+   "dom": "Glutamate",
+   "mode": "Receptor antagonist (NMDA)",
+   "drugs": [
+    "esketamine",
+    "ketamine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidepressant (neuroactive steroid)",
+   "dom": "GABA",
+   "mode": "Positive allosteric modulator (GABA-A)",
+   "drugs": [
+    "brexanolone",
+    "zuranolone"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidepressant augmentation (thyroid hormone)",
+   "dom": "Not assigned",
+   "mode": "Hormone replacement or addition (T3)",
+   "drugs": [
+    "liothyronine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Anxiolytic, sedative",
+   "dom": "Histamine, acetylcholine",
+   "mode": "Receptor antagonist (H1 and muscarinic)",
+   "drugs": [
+    "diphenhydramine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antihistamine, sedative",
+   "dom": "Histamine, acetylcholine, dopamine",
+   "mode": "Receptor antagonist (H1, muscarinic and D2)",
+   "drugs": [
+    "promethazine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antihistamine",
+   "dom": "Histamine, serotonin",
+   "mode": "Receptor antagonist (H1 and 5-HT)",
+   "drugs": [
+    "cyproheptadine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Anxiolytic or sedative (barbiturate and related)",
+   "dom": "GABA",
+   "mode": "Positive allosteric modulator (GABA-A)",
+   "drugs": [
+    "amobarbital",
+    "pentobarbital",
+    "phenobarbital",
+    "methohexital",
+    "meprobamate",
+    "chloral-hydrate"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Hypnotic",
+   "dom": "GABA",
+   "mode": "Positive allosteric modulator (GABA-A, benzodiazepine site)",
+   "drugs": [
+    "flurazepam"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Benzodiazepine reversal agent",
+   "dom": "GABA",
+   "mode": "Receptor antagonist (GABA-A, benzodiazepine site)",
+   "drugs": [
+    "flumazenil"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Hypnotic",
+   "dom": "Orexin",
+   "mode": "Receptor antagonist (OX1 and OX2)",
+   "drugs": [
+    "daridorexant",
+    "lemborexant",
+    "suvorexant"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Hypnotic",
+   "dom": "Melatonin",
+   "mode": "Receptor agonist (MT1 and MT2)",
+   "drugs": [
+    "tasimelteon"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Sleep disorder drug (GHB)",
+   "dom": "GABA",
+   "mode": "Receptor agonist (GHB and GABA-B)",
+   "drugs": [
+    "sodium-oxybate"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antiseizure drug",
+   "dom": "GABA",
+   "mode": "Reuptake inhibitor (GAT-1)",
+   "drugs": [
+    "tiagabine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antiseizure drug",
+   "dom": "Glutamate",
+   "mode": "Voltage-gated sodium channel blocker",
+   "drugs": [
+    "phenytoin"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antiseizure drug",
+   "dom": "Glutamate",
+   "mode": "Voltage-gated sodium and calcium channel blocker",
+   "drugs": [
+    "zonisamide"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antiseizure drug",
+   "dom": "Glutamate, GABA",
+   "mode": "Multimodal: ion channel actions and enzyme inhibitor (carbonic anhydrase)",
+   "drugs": [
+    "topiramate"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antiseizure drug",
+   "dom": "Glutamate",
+   "mode": "Synaptic vesicle protein (SV2A) binding; mode not yet determined",
+   "drugs": [
+    "levetiracetam"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Stimulant",
+   "dom": "Dopamine, norepinephrine",
+   "mode": "Reuptake inhibitor and releaser",
+   "drugs": [
+    "methamphetamine",
+    "serdexmethylphenidate"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Wake-promoting or ADHD drug",
+   "dom": "Norepinephrine",
+   "mode": "Reuptake inhibitor (NET)",
+   "drugs": [
+    "atomoxetine",
+    "viloxazine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Wake-promoting or ADHD drug",
+   "dom": "Dopamine",
+   "mode": "Reuptake inhibitor (DAT)",
+   "drugs": [
+    "modafinil",
+    "armodafinil"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Wake-promoting or ADHD drug",
+   "dom": "Dopamine, norepinephrine",
+   "mode": "Reuptake inhibitor (DAT and NET)",
+   "drugs": [
+    "solriamfetol"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Wake-promoting or ADHD drug",
+   "dom": "Histamine",
+   "mode": "Receptor antagonist and inverse agonist (H3)",
+   "drugs": [
+    "pitolisant"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "ADHD, withdrawal or autonomic drug",
+   "dom": "Norepinephrine",
+   "mode": "Receptor agonist (alpha-2)",
+   "drugs": [
+    "clonidine",
+    "clonidine-er",
+    "guanfacine",
+    "guanfacine-er",
+    "lofexidine",
+    "dexmedetomidine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Adjunct for PTSD nightmares",
+   "dom": "Norepinephrine",
+   "mode": "Receptor antagonist (alpha-1)",
+   "drugs": [
+    "prazosin"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Adjunct for tremor or akathisia (beta blocker)",
+   "dom": "Norepinephrine",
+   "mode": "Receptor antagonist (beta-1 and beta-2)",
+   "drugs": [
+    "propranolol"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antiparkinson or anticholinergic",
+   "dom": "Acetylcholine",
+   "mode": "Receptor antagonist (muscarinic)",
+   "drugs": [
+    "benztropine",
+    "biperiden",
+    "trihexyphenidyl"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antiparkinson drug",
+   "dom": "Dopamine",
+   "mode": "Receptor agonist (D2 family)",
+   "drugs": [
+    "pramipexole",
+    "ropinirole",
+    "bromocriptine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antiparkinson drug",
+   "dom": "Dopamine",
+   "mode": "Precursor, with a peripheral enzyme inhibitor",
+   "drugs": [
+    "carbidopa-levodopa"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antiparkinson drug",
+   "dom": "Dopamine, glutamate",
+   "mode": "Multimodal: dopamine enhancer and receptor antagonist (NMDA)",
+   "drugs": [
+    "amantadine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Drug for tardive dyskinesia",
+   "dom": "Dopamine",
+   "mode": "Vesicular transporter inhibitor (VMAT2)",
+   "drugs": [
+    "valbenazine",
+    "deutetrabenazine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidementia drug",
+   "dom": "Acetylcholine",
+   "mode": "Enzyme inhibitor (cholinesterase)",
+   "drugs": [
+    "donepezil",
+    "galantamine",
+    "rivastigmine",
+    "tacrine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidote for anticholinergic toxicity",
+   "dom": "Acetylcholine",
+   "mode": "Enzyme inhibitor (cholinesterase)",
+   "drugs": [
+    "physostigmine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidementia drug",
+   "dom": "Glutamate",
+   "mode": "Receptor antagonist (NMDA)",
+   "drugs": [
+    "memantine"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Antidementia drug",
+   "dom": "Glutamate, acetylcholine",
+   "mode": "Multimodal: receptor antagonist (NMDA), enzyme inhibitor (cholinesterase)",
+   "drugs": [
+    "memantine-donepezil"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Anti-amyloid antibody",
+   "dom": "Not assigned",
+   "mode": "Antibody against amyloid beta",
+   "drugs": [
+    "donanemab",
+    "lecanemab"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Addiction treatment",
+   "dom": "Glutamate, GABA",
+   "mode": "Glutamate and GABA modulator; mode not fully understood",
+   "drugs": [
+    "acamprosate"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Addiction treatment",
+   "dom": "Not assigned",
+   "mode": "Enzyme inhibitor (aldehyde dehydrogenase)",
+   "drugs": [
+    "disulfiram"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Addiction treatment (opioid)",
+   "dom": "Opioid",
+   "mode": "Receptor partial agonist (mu)",
+   "drugs": [
+    "buprenorphine",
+    "buprenorphine-er"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Addiction treatment (opioid)",
+   "dom": "Opioid",
+   "mode": "Receptor partial agonist (mu), with an antagonist",
+   "drugs": [
+    "buprenorphine-naloxone"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Opioid analgesic, addiction treatment",
+   "dom": "Opioid",
+   "mode": "Receptor agonist (mu)",
+   "drugs": [
+    "methadone"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Opioid analgesic",
+   "dom": "Opioid, norepinephrine, serotonin",
+   "mode": "Multimodal: receptor agonist (mu), reuptake inhibitor (NET and SERT)",
+   "drugs": [
+    "tramadol"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Opioid antagonist",
+   "dom": "Opioid",
+   "mode": "Receptor antagonist",
+   "drugs": [
+    "naltrexone",
+    "naltrexone-er",
+    "naloxone",
+    "nalmefene"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Smoking cessation drug",
+   "dom": "Acetylcholine",
+   "mode": "Receptor partial agonist (nicotinic)",
+   "drugs": [
+    "varenicline"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Drug for low sexual desire",
+   "dom": "Serotonin",
+   "mode": "Receptor agonist (5-HT1A) and antagonist (5-HT2A)",
+   "drugs": [
+    "flibanserin"
+   ],
+   "official": false,
+   "s": []
+  },
+  {
+   "old": "Drug for low sexual desire",
+   "dom": "Melanocortin",
+   "mode": "Receptor agonist (melanocortin)",
+   "drugs": [
+    "bremelanotide"
+   ],
+   "official": false,
+   "s": []
+  }
+ ],
+ "occupancy": {
+  "net": {
+   "title": "Norepinephrine transporter occupancy",
+   "chip": "NET",
+   "what": "transporters",
+   "start": 35,
+   "src": [
+    "inet"
+   ],
+   "note": "PET study of single duloxetine doses (20 to 60 mg) in 8 healthy men. Occupancy was about 30 to 40%. Thresholds come from earlier studies it cites. Not a dosing tool.",
+   "bands": [
+    {
+     "from": 0,
+     "to": 25,
+     "label": "Below suggested levels",
+     "text": "Under the lowest level suggested for an antidepressant effect."
+    },
+    {
+     "from": 25,
+     "to": 50,
+     "label": "Partial block",
+     "text": "Duloxetine reached about **30 to 40%**. Over 25% of milnacipran occupancy was suggested as possibly effective."
+    },
+    {
+     "from": 50,
+     "to": 100,
+     "label": "Higher block",
+     "text": "Earlier work suggested nortriptyline needs **at least 50%** in depression."
+    }
+   ],
+   "marks": [
+    {
+     "at": 25,
+     "label": "25"
+    },
+    {
+     "at": 50,
+     "label": "50"
+    }
+   ],
+   "notes": [
+    "Thresholds differ between drugs and are not firmly established."
+   ]
+  },
+  "dat": {
+   "title": "Dopamine transporter occupancy",
+   "chip": "DAT",
+   "what": "transporters",
+   "start": 60,
+   "src": [
+    "idat"
+   ],
+   "note": "PET study of single oral methylphenidate doses (5 to 60 mg) in 7 healthy adults. Not a dosing tool.",
+   "bands": [
+    {
+     "from": 0,
+     "to": 50,
+     "label": "Lower block",
+     "text": "The smallest doses gave about 12 to 40%."
+    },
+    {
+     "from": 50,
+     "to": 75,
+     "label": "Likely therapeutic range",
+     "text": "Authors estimated that usual doses block **more than half** of the transporters."
+    },
+    {
+     "from": 75,
+     "to": 100,
+     "label": "Above what was measured",
+     "text": "The highest dose studied reached about 74%."
+    }
+   ],
+   "marks": [
+    {
+     "at": 50,
+     "label": "50"
+    }
+   ],
+   "notes": [
+    "The link to clinical response was inferred, not tested in patients."
+   ]
+  },
+  "h1": {
+   "title": "Histamine H1 receptor occupancy",
+   "chip": "H1",
+   "start": 56,
+   "src": [
+    "ih1a",
+    "ih1b"
+   ],
+   "note": "Small PET studies of single doses in healthy volunteers (8 people; 20 young men). Not a dosing tool.",
+   "bands": [
+    {
+     "from": 0,
+     "to": 20,
+     "label": "Less sedating drugs",
+     "text": "Terfenadine (about 17%) and bepotastine (about 15%, called mildly sedative)."
+    },
+    {
+     "from": 20,
+     "to": 45,
+     "label": "In between",
+     "text": "These studies give no clear example in this range."
+    },
+    {
+     "from": 45,
+     "to": 80,
+     "label": "Sedating drugs",
+     "text": "Diphenhydramine 30 mg about 56%; d-chlorpheniramine 2 mg about 50 to 77%."
+    },
+    {
+     "from": 80,
+     "to": 100,
+     "label": "Very high",
+     "text": "Intravenous d-chlorpheniramine reached about 98%."
+    }
+   ],
+   "marks": [
+    {
+     "at": 20,
+     "label": "20"
+    },
+    {
+     "at": 50,
+     "label": "50"
+    }
+   ],
+   "notes": [
+    "Band edges group the measured examples. They are not validated cut-offs."
+   ]
+  },
+  "orexin": {
+   "title": "Orexin receptor occupancy",
+   "chip": "Orexin",
+   "start": 70,
+   "src": [
+    "iorx"
+   ],
+   "note": "ANIMAL-BASED ESTIMATE, not measured in people. From rat and dog studies of orexin antagonists, focused on the OX2 receptor. Not a dosing tool.",
+   "bands": [
+    {
+     "from": 0,
+     "to": 65,
+     "label": "Weaker sleep effect",
+     "text": "In rats, a change at about 63% was small and not significant."
+    },
+    {
+     "from": 65,
+     "to": 80,
+     "label": "Estimated sleep threshold",
+     "text": "Sleep effects were estimated to need about **65 to 80%**."
+    },
+    {
+     "from": 80,
+     "to": 100,
+     "label": "Above the threshold",
+     "text": "In rats, 83% clearly reduced active waking."
+    }
+   ],
+   "marks": [
+    {
+     "at": 65,
+     "label": "65"
+    },
+    {
+     "at": 80,
+     "label": "80"
+    }
+   ],
+   "notes": [
+    "The authors propose that falling below the threshold by morning may limit next-day effects."
+   ]
+  },
+  "gabaa": {
+   "title": "GABA-A benzodiazepine site occupancy",
+   "chip": "GABA-A",
+   "start": 20,
+   "src": [
+    "igaba"
+   ],
+   "note": "Summary of human PET findings in a study of newer selective modulators (12 healthy men) and earlier work it cites. Not a dosing tool.",
+   "bands": [
+    {
+     "from": 0,
+     "to": 2,
+     "label": "Very low",
+     "text": "Below the range linked to drowsiness."
+    },
+    {
+     "from": 2,
+     "to": 30,
+     "label": "Drowsiness with usual benzodiazepines",
+     "text": "Non-selective drugs such as diazepam and lorazepam cause marked drowsiness at about **2 to 30%**."
+    },
+    {
+     "from": 30,
+     "to": 100,
+     "label": "Depends on the drug",
+     "text": "Some partial modulators passed 60 to 70% with no clear sedation."
+    }
+   ],
+   "marks": [
+    {
+     "at": 30,
+     "label": "30"
+    }
+   ],
+   "notes": [
+    "Occupancy alone does not predict sedation. How strongly the drug activates the receptor may matter."
+   ]
+  },
+  "vmat2": {
+   "title": "VMAT2 occupancy",
+   "chip": "VMAT2",
+   "what": "transporters",
+   "start": 85,
+   "src": [
+    "ivmat"
+   ],
+   "note": "ESTIMATED for valbenazine from monkey PET data plus human blood levels, not measured directly in patients. Not a dosing tool.",
+   "bands": [
+    {
+     "from": 0,
+     "to": 80,
+     "label": "Below proposed target",
+     "text": "Valbenazine 40 mg was estimated at about 79% on average (range about 73 to 82%)."
+    },
+    {
+     "from": 80,
+     "to": 90,
+     "label": "Proposed target",
+     "text": "The authors propose **80 to 90%**, held over time, for tardive dyskinesia. 80 mg was estimated at about 89%."
+    },
+    {
+     "from": 90,
+     "to": 100,
+     "label": "Above the target",
+     "text": "No added benefit has been established here."
+    }
+   ],
+   "marks": [
+    {
+     "at": 80,
+     "label": "80"
+    },
+    {
+     "at": 90,
+     "label": "90"
+    }
+   ],
+   "notes": [
+    "The authors call this a working benchmark, not a fixed cut-off."
+   ]
+  }
+ },
+ "monitoring": [
+  {
+   "list": "valproate",
+   "p": "Weight and BMI",
+   "b": "Yes",
+   "e": "",
+   "o": "At 6 months, then every year",
+   "a": "",
+   "s": [
+    "ivpa"
+   ],
+   "ev": "SPS: baseline, 6 months, annually"
+  },
+  {
+   "list": "clozapine",
+   "p": "Dizziness or fall in blood pressure on standing",
+   "b": "",
+   "e": "While the dose is rising",
+   "o": "",
+   "a": "Pause the dose increase",
+   "s": [
+    "icloz"
+   ],
+   "ev": "orthostasis is reason to pause titration; boxed warning"
+  },
+  {
+   "list": "clozapine",
+   "p": "Sedation",
+   "b": "",
+   "e": "While the dose is rising",
+   "o": "",
+   "a": "Pause the increase; give most of the dose at night",
+   "s": [
+    "icloz"
+   ],
+   "ev": "review: pause titration; bulk at night"
+  },
+  {
+   "list": "clozapine",
+   "p": "Seizures",
+   "b": "Ask about seizure history",
+   "e": "Watch",
+   "o": "Watch",
+   "a": "Risk rises with dose: check the level and review the dose",
+   "s": [
+    "icloz"
+   ],
+   "ev": "dose-dependent; measure levels, reduce dose"
+  },
+  {
+   "list": "clozapine",
+   "p": "Drooling",
+   "b": "",
+   "e": "Every visit",
+   "o": "Every visit",
+   "a": "A rating scale helps; consider dose reduction or treatment",
+   "s": [
+    "icloz"
+   ],
+   "ev": "monitor each visit; scales; dose reduction, anticholinergics"
+  },
+  {
+   "list": "clozapine",
+   "p": "Clozapine plasma level",
+   "b": "",
+   "e": "During titration",
+   "o": "If relapse, side effects, new interacting drugs or smoking change",
+   "a": "Trough about 350 ng/mL or more for response; above 600 more side effects and seizures",
+   "s": [
+    "icloz"
+   ],
+   "ev": "TDM thresholds 350 and 600"
+  }
+ ],
+ "thalamic": {
+  "n": "Thalamic dopamine pathway",
+  "from": "hypothalamus and midbrain cell groups",
+  "to": "thalamus",
+  "role": "May adjust how the thalamus relays signals. Described in monkeys and people.",
+  "facts": [
+   {
+    "t": "Primate thalamus has a dense dopamine supply from several cell groups, with little contribution from the substantia nigra to most nuclei.",
+    "s": [
+     "ithal"
+    ],
+    "ev": "macaque tracing; A8-A11, A13-A15, LPbN; SN minor except LP/VL"
+   },
+   {
+    "t": "This supply appears far denser in monkeys than earlier reports found in rats, and its role in disorders such as schizophrenia remains untested.",
+    "s": [
+     "ithal"
+    ],
+    "ev": "rodent sparse; schizophrenia relevance suggested, not tested"
+   }
+  ],
+  "s": [
+   "ithal"
+  ],
+  "text": "Dense in primates and sparse in rats. What schizophrenia or D2 drugs do to it is not known."
+ }
+}

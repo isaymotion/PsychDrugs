@@ -1,0 +1,1112 @@
+{
+ "sources": {
+  "cmus": [
+   "PMC review: muscarinic drugs in schizophrenia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11997306"
+  ],
+  "cemra": [
+   "Psychiatric Times 2024: emraclidine EMPOWER trials",
+   "https://www.psychiatrictimes.com/view/emraclidine-for-schizophrenia-fails-to-meet-primary-endpoints-in-phase-2-empower-trials"
+  ],
+  "cmago": [
+   "StatPearls: Muscarinic Agonists",
+   "https://www.ncbi.nlm.nih.gov/books/NBK553130/"
+  ],
+  "cacb": [
+   "StatPearls: Anticholinergic medications",
+   "https://ncbi.nlm.nih.gov/books/NBK555893"
+  ],
+  "cm3": [
+   "PMC review: M3 receptor, antipsychotics and diabetes",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6718373/"
+  ],
+  "cmglu": [
+   "PMC review: metabotropic glutamate receptors in schizophrenia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8038150"
+  ],
+  "cmglud": [
+   "PMC review: glutamate targets in depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5953810"
+  ],
+  "cfx": [
+   "MDedge 2016: mavoglurant in fragile X trials",
+   "https://mdedge.com/clinicalneurologynews/article/105785/pediatrics/mavoglurant-disappoints-fragile-x-trials"
+  ],
+  "cfoli": [
+   "PMC: foliglurax phase 2 in Parkinson disease",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9303267"
+  ],
+  "campa": [
+   "PMC review 2021: AMPA receptor positive modulators",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9585480"
+  ],
+  "cperl": [
+   "FDA label (DailyMed): perampanel",
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71cf3309-e182-473c-8b0b-280cabd0e122"
+  ],
+  "ckar": [
+   "PMC review: kainate and other glutamate receptor ligands",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9916396/"
+  ],
+  "crho": [
+   "PMC review: GABA-A rho (GABA-C) receptors",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5466530"
+  ],
+  "cgly": [
+   "PMC review 2011: glycine receptor modulation",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3174402"
+  ],
+  "ccav": [
+   "PMC review: voltage-gated calcium channels",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4658333"
+  ],
+  "czic": [
+   "FDA label (DailyMed): ziconotide",
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b025d8ed-937d-4597-9ad1-0b2f6e0ee5b1"
+  ],
+  "chcn": [
+   "PMC review 2017: HCN channels and depression",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5509632"
+  ],
+  "cbche": [
+   "PMC review: butyrylcholinesterase in Alzheimer disease",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3733526"
+  ],
+  "cpce": [
+   "MedlinePlus Genetics: pseudocholinesterase deficiency",
+   "https://medlineplus.gov/genetics/condition/pseudocholinesterase-deficiency"
+  ],
+  "csec": [
+   "PMC: verubecestat EPOCH trial safety",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6685277"
+  ],
+  "cab": [
+   "PMC review: anti-amyloid antibodies",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10789674"
+  ],
+  "cadu": [
+   "Psychiatric Times 2024: aducanumab discontinued",
+   "https://www.psychiatrictimes.com/view/biogen-discontinues-aducanumab-for-alzheimer-disease"
+  ],
+  "cpde10": [
+   "PMC: TAK-063 PDE10A phase 2 trial",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6489916"
+  ],
+  "cpde9": [
+   "PMC: BI 409306 PDE9 trial in schizophrenia",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6403090"
+  ],
+  "cpkc": [
+   "PMC review: PKC inhibitors in mania",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11079652"
+  ],
+  "cimp": [
+   "PMC: ebselen as a lithium mimetic (inositol pathway)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3605789"
+  ],
+  "cebs": [
+   "PMC: ebselen add-on trial in mania",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7683468"
+  ]
+ },
+ "items": [
+  {
+   "kind": "target",
+   "id": "m1",
+   "name": "Muscarinic M1 receptor",
+   "fam": "Receptors",
+   "nt": "acetylcholine",
+   "sum": "An acetylcholine receptor linked to learning and memory. It is a drug target in schizophrenia and Alzheimer disease.",
+   "loc": "Plentiful in cortex and hippocampus, including prefrontal cortex and associative and limbic striatum",
+   "signal": "Gq: activates phospholipase C and raises intracellular calcium",
+   "stim": [
+    "Supports synaptic plasticity and learning"
+   ],
+   "block": [
+    "Memory and learning problems"
+   ],
+   "facts": [
+    {
+     "t": "**Xanomeline-trospium** won FDA approval in September 2024 for adults with schizophrenia; xanomeline acts centrally on muscarinic receptors.",
+     "s": [
+      "cmus"
+     ],
+     "ev": "approved Sept 2024 for adult schizophrenia; xanomeline central action"
+    },
+    {
+     "t": "Trospium blocks muscarinic receptors outside the brain, which reduces side effects while leaving xanomeline free to work centrally.",
+     "s": [
+      "cmus"
+     ],
+     "ev": "trospium peripherally restricted antagonist"
+    },
+    {
+     "t": "Rodents with M1 blocked or deleted show marked deficits in learning and memory.",
+     "s": [
+      "cmus"
+     ],
+     "ev": "M1 blockade/deletion causes disturbances"
+    },
+    {
+     "t": "Strong anticholinergic drug effects can impair memory and cognition, and high doses can cause confusion, delirium and seizures.",
+     "s": [
+      "cacb"
+     ],
+     "ev": "central adverse effects of anticholinergics"
+    }
+   ],
+   "drugs": {
+    "xanomeline-trospium": "Agonist",
+    "benztropine": "Blocks",
+    "trihexyphenidyl": "Blocks"
+   },
+   "others": [
+    "scopolamine (blocks muscarinic receptors)"
+   ],
+   "s": [
+    "cmus",
+    "cmago",
+    "cacb"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "m4",
+   "name": "Muscarinic M4 receptor",
+   "fam": "Receptors",
+   "nt": "acetylcholine",
+   "sum": "An inhibitory acetylcholine receptor that can turn down dopamine release. It is a newer antipsychotic target.",
+   "loc": "Prefrontal cortex, limbic and associative striatum, hippocampus, and cholinergic nerve endings in midbrain circuits",
+   "signal": "Gi/o: lowers cAMP",
+   "stim": [
+    "Less dopamine release from the VTA",
+    "Less excitatory drive in hippocampus"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "Xanomeline, approved with trospium in 2024 for schizophrenia, acts through central muscarinic receptors rather than by blocking D2.",
+     "s": [
+      "cmus"
+     ],
+     "ev": "xanomeline-trospium approval, muscarinic mechanism"
+    },
+    {
+     "t": "**Emraclidine**, an investigational M4 positive allosteric modulator, missed its primary endpoint in both phase 2 EMPOWER schizophrenia trials (2024).",
+     "s": [
+      "cemra"
+     ],
+     "ev": "both EMPOWER trials missed PANSS change at week 6"
+    },
+    {
+     "t": "In those six-week trials emraclidine was well tolerated; headache, dry mouth and dyspepsia were common adverse events.",
+     "s": [
+      "cemra"
+     ],
+     "ev": "safety"
+    },
+    {
+     "t": "M4 receptors on cholinergic nerve endings can reduce dopamine release in the ventral tegmental area, one proposed antipsychotic route.",
+     "s": [
+      "cmus"
+     ],
+     "ev": "M4 on LDT terminals reduces VTA DA release"
+    }
+   ],
+   "drugs": {
+    "xanomeline-trospium": "Agonist"
+   },
+   "others": [
+    "emraclidine (positive allosteric modulator, investigational)"
+   ],
+   "s": [
+    "cmus",
+    "cmago",
+    "cemra"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "m2m3",
+   "name": "Muscarinic M2 and M3 receptors",
+   "fam": "Receptors",
+   "nt": "acetylcholine",
+   "sum": "Acetylcholine receptors that run much of the parasympathetic body response. They explain many anticholinergic side effects.",
+   "loc": "M2: heart pacemaker and AV node. M3: gut, bladder, airways, eye, exocrine glands and blood vessels",
+   "signal": "M2 is Gi (lowers cAMP, opens potassium current); M3 is Gq (raises calcium)",
+   "stim": [
+    "M2 slows the heart",
+    "M3 contracts smooth muscle",
+    "M3 widens vessels if the lining is intact"
+   ],
+   "block": [
+    "Fast heart rate",
+    "Constipation and urinary retention",
+    "Blurred vision",
+    "Reduced sweating and overheating"
+   ],
+   "facts": [
+    {
+     "t": "Anticholinergic drugs can cause constipation, urinary retention, blurred vision, fast heart rate, overheating and worsening of narrow-angle glaucoma.",
+     "s": [
+      "cacb"
+     ],
+     "ev": "peripheral adverse effects list"
+    },
+    {
+     "t": "Blocking M3 receptors makes pancreatic beta cells respond less well to glucose, one proposed contributor to antipsychotic-related diabetes.",
+     "s": [
+      "cm3"
+     ],
+     "ev": "M3 blockade reduces beta-cell responsiveness; linked to diabetes risk"
+    },
+    {
+     "t": "Among antipsychotics, clozapine and olanzapine have high M3 affinity; risperidone, aripiprazole and lurasidone have essentially none.",
+     "s": [
+      "cm3"
+     ],
+     "ev": "table of M3 affinity"
+    },
+    {
+     "t": "Stimulating M2 receptors in the heart's nodes lowers heart rate and atrial contraction strength.",
+     "s": [
+      "cmago"
+     ],
+     "ev": "M2 activation effects"
+    }
+   ],
+   "drugs": {
+    "olanzapine": "Blocks",
+    "clozapine": "Blocks",
+    "chlorpromazine": "Blocks",
+    "xanomeline-trospium": "Trospium blocks outside the brain"
+   },
+   "others": [
+    "bethanechol (agonist)",
+    "pilocarpine (agonist)",
+    "atropine (blocks)",
+    "oxybutynin (blocks)"
+   ],
+   "s": [
+    "cmago",
+    "cacb",
+    "cm3",
+    "cmus"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "mglu1",
+   "name": "Group I metabotropic glutamate receptors (mGlu1, mGlu5)",
+   "fam": "Receptors",
+   "nt": "glutamate",
+   "sum": "Slow glutamate receptors that tune how excitable neurons are, partly by boosting NMDA receptor effects.",
+   "loc": "Mainly postsynaptic: frontal cortex, thalamus, striatum, hippocampus and subthalamic nucleus",
+   "signal": "Gq: phospholipase C, IP3, DAG and calcium release",
+   "stim": [
+    "Can enhance NMDA receptor currents"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "The mGlu5 negative modulator **basimglurant**, added in antidepressant non-responders, did not significantly beat placebo on the primary depression scale.",
+     "s": [
+      "cmglud"
+     ],
+     "ev": "phase II basimglurant nonsignificant on MADRS"
+    },
+    {
+     "t": "**Mavoglurant**, an mGlu5 blocker, failed to improve behaviour in two phase 2b fragile X syndrome trials in adults and adolescents.",
+     "s": [
+      "cfx"
+     ],
+     "ev": "two phase IIb trials failed"
+    },
+    {
+     "t": "Another mGlu5 negative modulator, AZD2066, did not separate from placebo in major depression, though neither did the duloxetine comparator.",
+     "s": [
+      "cmglud"
+     ],
+     "ev": "AZD2066 and duloxetine both not different from placebo"
+    },
+    {
+     "t": "Positive modulators of mGlu1 or mGlu5 are a preclinical idea for schizophrenia, not an available treatment.",
+     "s": [
+      "cmglu"
+     ],
+     "ev": "only preclinical evidence for group I PAMs"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "basimglurant (negative modulator, investigational)",
+    "mavoglurant (negative modulator, failed trials)"
+   ],
+   "s": [
+    "cmglu",
+    "cmglud",
+    "cfx"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "mglu2",
+   "name": "Group II metabotropic glutamate receptors (mGlu2, mGlu3)",
+   "fam": "Receptors",
+   "nt": "glutamate",
+   "sum": "Glutamate receptors that mostly act as brakes on neurotransmitter release.",
+   "loc": "Pre- and postsynaptic; mGlu3 is widespread and also on glia",
+   "signal": "Gi/o: lowers cAMP and inhibits some calcium channels",
+   "stim": [
+    "Less neurotransmitter release"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Pomaglumetad**, an mGlu2/3 agonist for schizophrenia, looked positive in an early phase 2 trial, but a second trial matched placebo.",
+     "s": [
+      "cmglu"
+     ],
+     "ev": "early positive then negative trial"
+    },
+    {
+     "t": "Eli Lilly ended phase 3 development of pomaglumetad because primary endpoints were not met.",
+     "s": [
+      "cmglu"
+     ],
+     "ev": "phase III stopped"
+    },
+    {
+     "t": "AZD8529, another drug acting on this group, also showed no advantage over placebo in a phase 2 schizophrenia trial.",
+     "s": [
+      "cmglu"
+     ],
+     "ev": "AZD8529 no difference"
+    },
+    {
+     "t": "No group II drug has yet become a standard schizophrenia treatment; the idea of reducing excess glutamate release remains unproven.",
+     "s": [
+      "cmglu"
+     ],
+     "ev": "trials failed; mechanism is reducing release"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "pomaglumetad (agonist, failed)",
+    "AZD8529 (positive modulator, failed)",
+    "ADX71149 (positive modulator, investigational)"
+   ],
+   "s": [
+    "cmglu"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "mglu3",
+   "name": "Group III metabotropic glutamate receptors (mGlu4, 6, 7, 8)",
+   "fam": "Receptors",
+   "nt": "glutamate",
+   "sum": "Mostly presynaptic glutamate receptors that restrain transmitter release. No psychiatric drug uses them yet.",
+   "loc": "mGlu4: cerebellum, basal ganglia, thalamus, hippocampus. mGlu7: hippocampus, amygdala. mGlu8: striatum. mGlu6: retina",
+   "signal": "Gi/o: lowers cAMP",
+   "stim": [
+    "Less neurotransmitter release"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Foliglurax**, an mGlu4 positive modulator, did not reduce off time or dyskinesia in a phase 2 Parkinson disease trial.",
+     "s": [
+      "cfoli"
+     ],
+     "ev": "no significant effect in 157 patients"
+    },
+    {
+     "t": "In animals, mGlu4 activation reduced hyperactivity and hallucination-like behaviour, which keeps schizophrenia interest at the preclinical stage.",
+     "s": [
+      "cmglu"
+     ],
+     "ev": "preclinical mGluR4 agonists and PAMs"
+    },
+    {
+     "t": "An mGlu7 agonist, AMN082, appeared to promote psychosis-like effects in animals, so subtypes may behave differently.",
+     "s": [
+      "cmglu"
+     ],
+     "ev": "AMN082 pro-psychotic in animals"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "foliglurax (mGlu4 positive modulator, failed)",
+    "AMN082 (mGlu7 agonist, research tool)"
+   ],
+   "s": [
+    "cmglu",
+    "cfoli"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "ampa",
+   "name": "AMPA glutamate receptor",
+   "fam": "Ion channels",
+   "nt": "glutamate",
+   "sum": "A fast glutamate channel built from GluA1 to GluA4 subunits, central to synaptic plasticity.",
+   "loc": "Synapses in the brain, mainly on the postsynaptic side",
+   "signal": "Ion channel; receptors containing GluA2 let little calcium through",
+   "stim": [
+    "Fast excitation",
+    "Long-term potentiation, linked to learning and memory"
+   ],
+   "block": [
+    "Fewer seizures"
+   ],
+   "facts": [
+    {
+     "t": "**Perampanel**, an AMPA blocker for seizures, carries a boxed warning for serious psychiatric and behavioural reactions, including aggression and homicidal threats.",
+     "s": [
+      "cperl"
+     ],
+     "ev": "boxed warning"
+    },
+    {
+     "t": "Ketamine's antidepressant effect is thought to depend on AMPA receptor signalling, although ketamine itself blocks NMDA receptors.",
+     "s": [
+      "campa"
+     ],
+     "ev": "ketamine effects depend on AMPAR signalling"
+    },
+    {
+     "t": "AMPA boosters (ampakines and other positive modulators) have mostly disappointed in trials for depression, ADHD, schizophrenia and dementia.",
+     "s": [
+      "campa"
+     ],
+     "ev": "CX516, Org 26576, S47445, mibampator negative"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "perampanel (blocks, approved for seizures)",
+    "ampakines such as CX516 (boost, investigational)"
+   ],
+   "s": [
+    "campa",
+    "cperl",
+    "ckar"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "kainate",
+   "name": "Kainate glutamate receptor",
+   "fam": "Ion channels",
+   "nt": "glutamate",
+   "sum": "A glutamate receptor that both carries current and tunes the release of glutamate and GABA.",
+   "loc": "Before and after the synapse: hippocampus, cortex, cerebellum and sensory neurons",
+   "signal": "Ion channel (GluK1 to GluK5) that can also signal through Gi/o",
+   "stim": [
+    "Small, slow excitatory current",
+    "Raises or lowers GABA and glutamate release"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "**Topiramate** inhibits kainate receptors, one of several proposed ways it works in epilepsy and migraine prevention.",
+     "s": [
+      "ckar"
+     ],
+     "ev": "topiramate KAR inhibitor among mechanisms"
+    },
+    {
+     "t": "Variants and altered expression of kainate subunits have been linked to schizophrenia, bipolar disorder, depression, autism and OCD, without an established treatment.",
+     "s": [
+      "ckar"
+     ],
+     "ev": "genetic and expression links"
+    },
+    {
+     "t": "Perampanel, mainly known as an AMPA blocker, can also inhibit some kainate receptor combinations.",
+     "s": [
+      "ckar"
+     ],
+     "ev": "inhibits GluK1/5 and GluK2/5"
+    },
+    {
+     "t": "Kainate-blocking compounds such as tezampanel and selurampanel have been tried in migraine and epilepsy but remain unapproved research drugs.",
+     "s": [
+      "ckar"
+     ],
+     "ev": "phase II, listed as trial compounds"
+    }
+   ],
+   "drugs": {
+    "topiramate": "Inhibits"
+   },
+   "others": [
+    "perampanel (blocks some types)",
+    "tezampanel (blocks, investigational)",
+    "selurampanel (blocks, investigational)"
+   ],
+   "s": [
+    "ckar"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "gabac",
+   "name": "GABA-C receptor (GABA-A rho)",
+   "fam": "Ion channels",
+   "nt": "gaba",
+   "sum": "A GABA chloride channel made only of rho subunits, with pharmacology unlike typical GABA-A receptors.",
+   "loc": "Retina, hippocampus, cerebellum, pituitary, superior colliculus, spinal dorsal horn and gut",
+   "signal": "Chloride channel; IUPHAR classes it within GABA-A receptors",
+   "stim": [
+    "Inhibition; roles proposed in vision, sleep, memory and pain"
+   ],
+   "block": [],
+   "facts": [
+    {
+     "t": "Ordinary rho receptors do not respond to benzodiazepines, so these drugs are not expected to act here.",
+     "s": [
+      "crho"
+     ],
+     "ev": "wild type insensitive to benzodiazepines"
+    },
+    {
+     "t": "They also ignore baclofen and are generally insensitive to barbiturates such as pentobarbital.",
+     "s": [
+      "crho"
+     ],
+     "ev": "baclofen and pentobarbital insensitive"
+    },
+    {
+     "t": "GABA activates them at much lower concentrations than it needs for usual GABA-A receptors.",
+     "s": [
+      "crho"
+     ],
+     "ev": "GABA 10 to 100 times more potent"
+    },
+    {
+     "t": "No approved drug targets this receptor; blockers such as TPMPA have only been studied in animals, for eye conditions.",
+     "s": [
+      "crho"
+     ],
+     "ev": "TPMPA in rats and chicks; research leads"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "TPMPA (blocks, research tool)"
+   ],
+   "s": [
+    "crho"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "glyr",
+   "name": "Glycine receptor",
+   "fam": "Ion channels",
+   "nt": "glycine",
+   "sum": "An inhibitory chloride channel that calms neurons, especially in the spinal cord and brainstem.",
+   "loc": "Spinal cord, brainstem, cerebellum and retina; some outside synapses in forebrain",
+   "signal": "Chloride channel of five subunits (alpha and beta)",
+   "stim": [
+    "Inhibits motor, sensory and pain signalling"
+   ],
+   "block": [
+    "Strychnine: severe muscle cramps and altered sensation"
+   ],
+   "facts": [
+    {
+     "t": "**Strychnine** blocks glycine receptors, which explains the severe muscle spasms of poisoning.",
+     "s": [
+      "cgly"
+     ],
+     "ev": "strychnine block, cramps"
+    },
+    {
+     "t": "Gene mutations affecting glycine receptors are found in hyperekplexia, a disorder of exaggerated startle.",
+     "s": [
+      "cgly"
+     ],
+     "ev": "mutations in affected patients"
+    },
+    {
+     "t": "Alcohol at levels reached with moderate drinking enhances glycine receptor function.",
+     "s": [
+      "cgly"
+     ],
+     "ev": "ethanol potentiates"
+    },
+    {
+     "t": "Inflammation can weaken spinal glycine inhibition, a proposed contributor to inflammatory pain.",
+     "s": [
+      "cgly"
+     ],
+     "ev": "alpha3 phosphorylation and hyperalgesia"
+    },
+    {
+     "t": "Several inhaled anaesthetics, including isoflurane and sevoflurane, strengthen currents through glycine receptors.",
+     "s": [
+      "cgly"
+     ],
+     "ev": "volatile anaesthetics potentiate; review lists modulators only"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "strychnine (blocks)",
+    "ethanol (enhances)",
+    "isoflurane and sevoflurane (enhance)"
+   ],
+   "s": [
+    "cgly"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "cavn",
+   "name": "N-type and P/Q-type calcium channels",
+   "fam": "Ion channels",
+   "nt": null,
+   "sum": "Voltage-gated calcium channels at nerve endings that trigger neurotransmitter release.",
+   "loc": "P/Q (Cav2.1): throughout the brain, dense in cerebellum. N (Cav2.2): central and peripheral nerves, including pain pathways",
+   "signal": "Depolarisation opens the channel; calcium entry releases transmitter",
+   "stim": [
+    "Neurotransmitter release"
+   ],
+   "block": [
+    "Less release; N-type block relieves pain"
+   ],
+   "facts": [
+    {
+     "t": "**Ziconotide**, an intrathecal N-type blocker for severe chronic pain, has a boxed warning for severe psychiatric and neurological effects.",
+     "s": [
+      "czic"
+     ],
+     "ev": "boxed warning"
+    },
+    {
+     "t": "Ziconotide is contraindicated with a history of psychosis; monitor for hallucinations, cognitive impairment and changes in mood or consciousness.",
+     "s": [
+      "czic"
+     ],
+     "ev": "contraindication and monitoring"
+    },
+    {
+     "t": "P/Q channels are the main calcium trigger for transmitter release at most mature central synapses.",
+     "s": [
+      "ccav"
+     ],
+     "ev": "predominant channel"
+    },
+    {
+     "t": "Mutations in the P/Q channel gene CACNA1A can cause familial hemiplegic migraine type 1 or episodic ataxia type 2.",
+     "s": [
+      "ccav"
+     ],
+     "ev": "gain vs loss of function"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "ziconotide (blocks N-type)"
+   ],
+   "s": [
+    "ccav",
+    "czic"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "hcn",
+   "name": "HCN channels (the Ih current)",
+   "fam": "Ion channels",
+   "nt": null,
+   "sum": "Channels that open when a neuron is hyperpolarised and help set its resting state and firing rhythm.",
+   "loc": "HCN1: hippocampus, cortex, cerebellum. HCN2: midbrain, thalamus. HCN4: heart, thalamus, basal ganglia",
+   "signal": "Cation current (Ih), modulated by cAMP",
+   "stim": [],
+   "block": [
+    "Slow heart rate and visual brightness flashes with HCN blockers"
+   ],
+   "facts": [
+    {
+     "t": "**Ivabradine**, a heart-rate drug that blocks HCN channels, is described as not crossing the blood-brain barrier.",
+     "s": [
+      "chcn"
+     ],
+     "ev": "ivabradine does not cross BBB"
+    },
+    {
+     "t": "Mice lacking certain HCN channels show antidepressant-like behaviour, but human genetic studies are inconclusive.",
+     "s": [
+      "chcn"
+     ],
+     "ev": "knockout data; association not conclusive"
+    },
+    {
+     "t": "Lamotrigine and gabapentin increase the Ih current, while ketamine inhibits it through HCN1.",
+     "s": [
+      "chcn"
+     ],
+     "ev": "review table"
+    },
+    {
+     "t": "Guanfacine, through alpha-2A receptors, indirectly dampens cAMP signalling to HCN channels.",
+     "s": [
+      "chcn"
+     ],
+     "ev": "indirect inhibitor"
+    }
+   ],
+   "drugs": {
+    "lamotrigine": "Enhances Ih",
+    "gabapentin": "Enhances Ih",
+    "ketamine": "Inhibits HCN1",
+    "guanfacine": "Indirectly inhibits"
+   },
+   "others": [
+    "ivabradine (blocks)"
+   ],
+   "s": [
+    "chcn"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "buche",
+   "name": "Butyrylcholinesterase (BuChE)",
+   "fam": "Enzymes",
+   "nt": "acetylcholine",
+   "sum": "A second enzyme that breaks down acetylcholine, alongside acetylcholinesterase.",
+   "loc": "Liver and blood; also brain, including hippocampus and temporal cortex",
+   "signal": "Splits acetylcholine into choline and acetate",
+   "stim": [],
+   "block": [
+    "More acetylcholine; longer action of some anaesthetic drugs when the enzyme is lacking"
+   ],
+   "facts": [
+    {
+     "t": "People with **pseudocholinesterase deficiency** can stay paralysed and unable to breathe for hours after succinylcholine or mivacurium.",
+     "s": [
+      "cpce"
+     ],
+     "ev": "prolonged effect, ventilation needed; relevant before ECT anaesthesia"
+    },
+    {
+     "t": "The deficiency is usually silent until such a drug is given; inherited forms involve the BCHE gene and acquired forms also occur.",
+     "s": [
+      "cpce"
+     ],
+     "ev": "no other symptoms; acquired causes"
+    },
+    {
+     "t": "Rivastigmine inhibits both cholinesterases, and part of its cognitive benefit may come from blocking BuChE.",
+     "s": [
+      "cbche"
+     ],
+     "ev": "dual inhibitor"
+    },
+    {
+     "t": "In Alzheimer disease acetylcholinesterase activity falls while BuChE activity stays level or rises, so its relative role grows.",
+     "s": [
+      "cbche"
+     ],
+     "ev": "ratio rises"
+    }
+   ],
+   "drugs": {
+    "rivastigmine": "Inhibits",
+    "physostigmine": "Inhibits",
+    "tacrine": "Inhibits"
+   },
+   "others": [
+    "succinylcholine (broken down by it)",
+    "mivacurium (broken down by it)"
+   ],
+   "s": [
+    "cbche",
+    "cpce"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "secretase",
+   "name": "Beta- and gamma-secretase",
+   "fam": "Enzymes",
+   "nt": null,
+   "sum": "Two enzymes that cut amyloid precursor protein to release amyloid beta. Inhibitors have failed in Alzheimer disease.",
+   "loc": "Act on amyloid precursor protein; both enzymes also have other substrates",
+   "signal": "Beta-secretase (BACE1) cuts first, then gamma-secretase",
+   "stim": [
+    "Production of amyloid beta"
+   ],
+   "block": [
+    "Less amyloid beta, with off-target harms"
+   ],
+   "facts": [
+    {
+     "t": "Gamma-secretase inhibitors such as **semagacestat** were linked to worse cognition and daily function, not better.",
+     "s": [
+      "csec"
+     ],
+     "ev": "class linked to worsening"
+    },
+    {
+     "t": "The BACE inhibitor **verubecestat** lowered spinal fluid amyloid by 63 to 81% yet did not slow decline in mild-to-moderate Alzheimer disease.",
+     "s": [
+      "csec"
+     ],
+     "ev": "EPOCH futility"
+    },
+    {
+     "t": "Verubecestat caused more adverse events than placebo, including falls, suicidal ideation, sleep disturbance, rash and weight loss.",
+     "s": [
+      "csec"
+     ],
+     "ev": "adverse events"
+    },
+    {
+     "t": "Several other BACE1 programmes were discontinued because of liver toxicity or raised liver enzymes.",
+     "s": [
+      "csec"
+     ],
+     "ev": "discontinuations for liver toxicity; investigational drugs"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "semagacestat (gamma inhibitor, failed)",
+    "avagacestat (gamma inhibitor, failed)",
+    "verubecestat (BACE inhibitor, failed)"
+   ],
+   "s": [
+    "csec"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "abeta",
+   "name": "Amyloid beta (antibody target)",
+   "fam": "Signals and other targets",
+   "nt": null,
+   "sum": "A protein fragment that builds into plaques in Alzheimer disease. Antibodies can clear it and modestly slow decline.",
+   "loc": "Brain plaques, plus smaller soluble clumps",
+   "signal": "Antibodies bind particular forms of amyloid beta and lead to its removal",
+   "stim": [],
+   "block": [
+    "Less plaque; slower decline with some antibodies, with risk of ARIA"
+   ],
+   "facts": [
+    {
+     "t": "**ARIA** (brain swelling or bleeding on MRI) affects about 20 to 30% of treated patients, with about 5% symptomatic.",
+     "s": [
+      "cab"
+     ],
+     "ev": "ARIA frequency"
+    },
+    {
+     "t": "ARIA risk is higher in APOE4 carriers, especially those with two copies; repeated MRI is needed early in treatment.",
+     "s": [
+      "cab"
+     ],
+     "ev": "APOE4 and monitoring"
+    },
+    {
+     "t": "Successful antibodies slow decline by roughly 25 to 40%; this is slowing, not recovery.",
+     "s": [
+      "cab"
+     ],
+     "ev": "average benefit"
+    },
+    {
+     "t": "Biogen discontinued **aducanumab** in January 2024, ending sales and its confirmatory trial after funding problems and weak uptake.",
+     "s": [
+      "cadu"
+     ],
+     "ev": "company decision, financing and sales"
+    },
+    {
+     "t": "Gantenerumab, solanezumab and crenezumab did not show clinical benefit in their pivotal or later trials.",
+     "s": [
+      "cab"
+     ],
+     "ev": "failed antibodies"
+    }
+   ],
+   "drugs": {
+    "lecanemab": "Antibody against aggregated forms",
+    "donanemab": "Antibody against plaque form"
+   },
+   "others": [
+    "aducanumab (antibody, withdrawn by company)",
+    "gantenerumab (failed)",
+    "solanezumab (failed)",
+    "crenezumab (failed)"
+   ],
+   "s": [
+    "cab",
+    "cadu"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "pde910",
+   "name": "Phosphodiesterases 9 and 10A",
+   "fam": "Enzymes",
+   "nt": null,
+   "sum": "Enzymes that break down the messengers cGMP and cAMP. Inhibitors have been tested in schizophrenia without approval.",
+   "loc": "PDE9A: neocortex and hippocampus. PDE10A: striatal medium spiny neurons",
+   "signal": "PDE9 breaks down cGMP; PDE10A breaks down cAMP and cGMP",
+   "stim": [],
+   "block": [
+    "Higher cGMP (and cAMP with PDE10A block)"
+   ],
+   "facts": [
+    {
+     "t": "The PDE10A inhibitor **TAK-063** missed its primary endpoint (PANSS change at week 6) in a phase 2 trial of acute schizophrenia.",
+     "s": [
+      "cpde10"
+     ],
+     "ev": "primary not met"
+    },
+    {
+     "t": "Secondary results hinted at antipsychotic activity for TAK-063, which does not count as proof of efficacy.",
+     "s": [
+      "cpde10"
+     ],
+     "ev": "secondary effect size suggestive"
+    },
+    {
+     "t": "The PDE9 inhibitor **BI 409306** did not improve cognition over placebo in a schizophrenia trial, though it was well tolerated.",
+     "s": [
+      "cpde9"
+     ],
+     "ev": "no difference MCCB or SCoRS"
+    }
+   ],
+   "drugs": {},
+   "others": [
+    "TAK-063 (PDE10A inhibitor, investigational)",
+    "BI 409306 (PDE9 inhibitor, investigational)"
+   ],
+   "s": [
+    "cpde10",
+    "cpde9"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "pkc",
+   "name": "Protein kinase C (PKC)",
+   "fam": "Signals and other targets",
+   "nt": null,
+   "sum": "A family of signalling enzymes that shapes neuron excitability, transmitter release and gene expression. It is implicated in mania.",
+   "loc": "Widespread; high in prefrontal cortex, hippocampus and amygdala",
+   "signal": "Kinase: adds phosphate to other proteins",
+   "stim": [],
+   "block": [
+    "Antimanic effect is proposed"
+   ],
+   "facts": [
+    {
+     "t": "**Tamoxifen**, which inhibits PKC, beat placebo in small trials of mania, both alone and added to lithium.",
+     "s": [
+      "cpkc"
+     ],
+     "ev": "Yildiz, Amrollahi trials"
+    },
+    {
+     "t": "In a 21-day trial, **endoxifen** (a tamoxifen metabolite) performed similarly to valproate for mania.",
+     "s": [
+      "cpkc"
+     ],
+     "ev": "Ahmad 2016"
+    },
+    {
+     "t": "These mania trials are small and short, and long-term efficacy and safety are not established.",
+     "s": [
+      "cpkc"
+     ],
+     "ev": "limits"
+    },
+    {
+     "t": "Lithium and valproate both inhibit PKC signalling, which is one proposed part of their antimanic action.",
+     "s": [
+      "cpkc"
+     ],
+     "ev": "conjointly inhibit PKC"
+    }
+   ],
+   "drugs": {
+    "lithium": "Inhibits",
+    "valproate": "Inhibits"
+   },
+   "others": [
+    "tamoxifen (inhibits)",
+    "endoxifen (inhibits)"
+   ],
+   "s": [
+    "cpkc"
+   ]
+  },
+  {
+   "kind": "target",
+   "id": "impase",
+   "name": "Inositol monophosphatase (IMPase)",
+   "fam": "Enzymes",
+   "nt": null,
+   "sum": "An enzyme that recycles inositol for cell signalling. Lithium inhibits it.",
+   "loc": null,
+   "signal": "Frees inositol from inositol monophosphate, to rebuild the membrane lipid PIP2",
+   "stim": [],
+   "block": [
+    "Inositol runs low in theory, damping phospholipase C signalling"
+   ],
+   "facts": [
+    {
+     "t": "**Lithium** inhibits IMPase at therapeutic concentrations, but it also inhibits other targets such as GSK-3 beta.",
+     "s": [
+      "cimp"
+     ],
+     "ev": "two candidate targets"
+    },
+    {
+     "t": "The inositol depletion theory proposes that lithium calms overactive receptor signalling by starving neurons of recycled inositol.",
+     "s": [
+      "cimp"
+     ],
+     "ev": "Berridge hypothesis"
+    },
+    {
+     "t": "Evidence for this theory is mixed, so lithium's mechanism is still not settled.",
+     "s": [
+      "cimp"
+     ],
+     "ev": "evidence for and against"
+    },
+    {
+     "t": "**Ebselen**, an investigational IMPase inhibitor, did not significantly beat placebo on the primary mania score in a small add-on trial.",
+     "s": [
+      "cebs"
+     ],
+     "ev": "phase 2a YMRS not significant"
+    }
+   ],
+   "drugs": {
+    "lithium": "Inhibits"
+   },
+   "others": [
+    "ebselen (inhibits, investigational)"
+   ],
+   "s": [
+    "cimp",
+    "cebs"
+   ]
+  }
+ ]
+}
