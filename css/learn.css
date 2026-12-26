@@ -188,3 +188,25 @@
 .lrnote--soon{padding:10px 14px;border:1px dashed var(--rule);border-radius:14px;color:var(--ink-2)}
 @media print{.lrtabs{display:none}.lrpanel[hidden]{display:flex}}
 @media (max-width:359px){.lrtab{white-space:normal;font-size:.8rem}}
+
+/* ----- mnemonics page (#/learn/mnemonics), memory hooks on drug and Library pages ----- */
+.mn>h2{margin:2px 0 0}
+.mn[hidden]{display:none}
+.mnnote{margin:0;font-size:.86rem;line-height:1.45;color:var(--ink-2);padding:8px 10px;border-left:3px solid var(--mark);background:var(--tint);border-radius:0 8px 8px 0}
+.mnsearch{display:block}
+.mnsearch input{font:400 1rem/1.4 var(--sans);width:100%;box-sizing:border-box;min-height:46px;padding:10px 14px;border-radius:12px;border:1px solid var(--rule);background:var(--surface);color:var(--ink)}
+.mnsearch input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mnstar[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.lrletters--pts b{border-radius:50%;font-size:.8rem}
+.lrletters .lrhide{white-space:normal;overflow-wrap:anywhere}
+.lrphrase .lrhide{min-width:140px;min-height:38px;padding:4px 10px}
+.lrsrc>p{margin:8px 0 0;font-size:.88rem;line-height:1.5}
+#mn-browse,#mn-hits{display:flex;flex-direction:column;gap:12px}
+#mn-browse[hidden],#mn-hits[hidden]{display:none}
+.dhook{margin:12px 0;padding:10px 14px;border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:12px;background:var(--surface)}
+.dhook p{margin:4px 0;font-size:.92rem;line-height:1.45}
+.dhook span{color:var(--ink-2)}
+.dhook__k{font:700 .72rem/1.3 var(--sans)!important;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.dhook__m{font-size:.84rem!important}
+@media print{.dhook,.mnsearch,.mnstar{display:none}}
+#mn-n[hidden]{display:none}

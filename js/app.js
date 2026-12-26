@@ -98,6 +98,7 @@
     check: '<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>',
     list: '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
     learn: '<path d="M3 9l9-4 9 4-9 4z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/>',
+    bulb: '<path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 2H9s0-1-1-2z"/>',
     users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/>',
     calendar: '<rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/>',
     clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
@@ -115,6 +116,7 @@
   var NAV = [
     { label: 'Home', tkey: 'nav.home', href: '#/', icon: 'home', group: 'Start', tile: false },
     { label: 'Learn', href: '#/learn', icon: 'learn', group: 'Screens', meta: function () { return window.PDLearn ? PDLearn.meta() : ''; } },
+    { label: 'Mnemonics', href: '#/learn/mnemonics', icon: 'bulb', group: 'Screens', prefix: true, meta: function () { return window.PDLearn && PDLearn.mnCount ? PDLearn.mnCount() + ' memory hooks' : ''; } },
     { label: 'All drugs', href: '#/drugs', icon: 'list', group: 'Screens', meta: function () { return window.PDView ? PDView.count + ' drugs' : ''; } },
     { label: 'Drug deck', href: '#/drugs/deck', icon: 'star', group: 'Screens', meta: function () { var n = window.PDView ? PDView.due() : 0; return n ? n + ' due today' : 'Spaced repetition'; } },
     { label: 'Compare', href: '#/drugs/compare', icon: 'grid', group: 'Screens', meta: '2 to 4 drugs side by side' },

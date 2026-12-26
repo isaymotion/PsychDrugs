@@ -27,6 +27,7 @@ window.HOWTO = {
         'On each question, pick an answer, say **Sure** or **Guess**, then tap **Check answer**. Missed questions and guesses come back in **Mixed 10**, on Home and at the top of Learn.',
         'Each class page also has a monitoring timeline, key interactions, short cases, a name drill and mnemonics. **Compared** has columns for kidney, liver, older adults, under 18 and pregnancy.',
         '**Exam mode** gives 20 questions in 20 minutes. Answers and reasons come at the end.',
+        '**Mnemonics** has every memory hook in one place: tap **Mnemonics** at the top of Learn or in the menu. Look by class, by topic or by drug, or type in the search box. Tap a blank to check one part at a time. **Practise** tests you both ways, and the ones you miss come back in **Mixed 10**. Tap **Star** to keep one, and use **Add my own** under a class or a drug. Each one says if it was written for this app or is a classic with its source.',
         '**Flashcards** come from the study guide, section by section. Open them from the class page, or tap **Flashcards for this section** under a guide section. Some cards ask you to say the answer aloud, others give four choices with every wrong choice explained. Cards you miss come back in **Mixed 10**.',
         'The Learn page shows one list at a time. Tap **Classes**, **Guides**, **Side effects** or **My study** under the top card. Tap a class to open its page: the lesson, the study guide, **Compared**, **Exam mode** and the other tools are all there.',
         '**Study guides** are also in the menu: tap **More** on a phone, or use the menu on the left on a wide screen.',
@@ -39,6 +40,7 @@ window.HOWTO = {
         { at: '#/learn/class/antipsychotics', target: 'main .lrcard--start', title: 'Start with Essentials', text: 'Five steps, about 10 minutes: pre-test, must-know points, grid, post-test, and a re-test 3 days later.' },
         { at: '#/learn/class/antipsychotics/grid/weight', target: 'main .lrchips', title: 'Compare the whole class', text: 'Choose a side effect to sort the class from high to low.' },
         { at: '#/learn/class/antipsychotics/exam', target: 'main .lrcard', title: 'Try an exam', text: '20 questions in 20 minutes. Your score by topic and the reasons come at the end.' },
+        { at: '#/learn/mnemonics', target: 'main .mnsearch', title: 'Find a mnemonic', text: 'Every memory hook is here. Search by drug or topic, or practise them both ways.' },
         { at: '#/learn/notes/cls:antipsychotics', target: '#lr-note', title: 'Write your own notes', text: 'Notes stay on this device and are in your backup. Leave out patient details.' },
         { at: '#/learn/effect/qt', target: 'main h1', title: 'One page per side effect', text: 'Numbers to know, which drugs, who is at risk and what to monitor, then five questions.' }
       ]

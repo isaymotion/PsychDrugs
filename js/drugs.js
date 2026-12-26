@@ -188,6 +188,7 @@
     var acts = '<p class="dacts">' + (nDeck ? '<a class="btn btn--solid btn--small" href="#/drugs/deck/drug-' + esc(d.id) + '">Drill ' + nDeck + ' card' + (nDeck === 1 ? '' : 's') + '</a>' : '') +
       (d.kind ? '' : '<a class="btn btn--small" href="#/drugs/compare/' + esc(d.id) + '">Compare with…</a>') +
       (window.PDLearn ? '<a class="btn btn--small" href="#/learn/notes/drug:' + esc(d.id) + '">My notes</a>' : '') +
+      (window.PDLearn && PDLearn.mnCount && PDLearn.hasDrug(d.id) ? '<a class="btn btn--small" href="#/learn/mnemonics/drug/' + esc(d.id) + '">Mnemonics</a>' : '') +
       (window.PDNative && (PDNative.isNative || navigator.share) ? '<button type="button" class="btn btn--small" data-share>Share</button>' : '') +
       (d.historical || d.kind ? '' : '<button type="button" class="btn btn--small" data-mon-add="' + esc(d.id) + '">' + (monSel().indexOf(d.id) >= 0 ? 'On monitoring sheet' : 'Add to monitoring sheet') + '</button>') + '</p>';
     var warn = d.status !== 'reviewed' ? '<div class="callout dcall"><p class="callout__title">' + esc(STATUS[d.status]) + '</p>This entry has not yet been checked against current prescribing information. Do not rely on it.</div>' : '';
@@ -210,7 +211,7 @@
         '<p class="dnote">' + (d.reviewed ? 'Last reviewed ' + esc(d.reviewed) + '. ' : '') + (d.kind === 'substance' ? 'For study and clinical care. No amounts or ways of use are given.' : d.kind === 'trial' ? 'For study only. Status can change: check a trial registry or the regulator.' : 'For study and review. Check current prescribing information and your hospital’s protocols before prescribing.') + '</p>']
     ]).filter(function (x) { return x[2]; });
     T = d.name;
-    return '<div class="wrap page dpage"><p class="crumb"><a href="#/drugs">' + ICO_BACK + 'Drugs</a></p>' + top + histBox(d) + nonusBox(d) + trialBox(d) + acts + warn + boxed +
+    return '<div class="wrap page dpage"><p class="crumb"><a href="#/drugs">' + ICO_BACK + 'Drugs</a></p>' + top + histBox(d) + nonusBox(d) + trialBox(d) + acts + warn + boxed + (window.PDLearn && PDLearn.hook ? PDLearn.hook(d.id) : '') +
       '<nav class="dtoc" aria-label="On this page">' + sections.map(function (x) { return '<a href="#/drugs/d/' + esc(d.id) + '" data-jump="' + x[0] + '">' + x[1] + '</a>'; }).join('') + '</nav>' +
       sections.map(function (x) { return sec(x[0], x[1], x[2]); }).join('') + (fx.length ? KEY : '') + '</div>';
   }

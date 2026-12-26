@@ -60,7 +60,7 @@
       '<section class="lrcard"><h2>Why it matters</h2>' + ul(n.clinic) + '</section>' +
       parts2('Pathways' + dt(m), m.paths || n.paths) + parts2('Receptor types' + dt(m), m.receptors || n.receptors) + (m.facts || n.facts ? '<section class="lrcard"><h2>Worth knowing' + dt(m) + '</h2>' + facts(m.facts || n.facts) + '</section>' : '') +
       lab('Drug targets') + chips(L.targets ? uni(n.targets, L.targets.filter(function (t) { return t.nt === id; }).map(function (t) { return t.id; })).map(tl) : []) +
-      (cx.length ? lab('Symptoms and circuits') + (cx.length > 6 ? cr(cx.slice(0, 5)) + fold('More symptoms', cx.length - 5, cr(cx.slice(5))) : cr(cx)) : '') + sources(uni(n.src, uni(keysOf(n), keysOf(m))), n.from), ['#/library/nt', 'Neurotransmitters'], n);
+      (cx.length ? lab('Symptoms and circuits') + (cx.length > 6 ? cr(cx.slice(0, 5)) + fold('More symptoms', cx.length - 5, cr(cx.slice(5))) : cr(cx)) : '') + (window.PDLearn && PDLearn.libHook ? PDLearn.libHook('nt', id) : '') + sources(uni(n.src, uni(keysOf(n), keysOf(m))), n.from), ['#/library/nt', 'Neurotransmitters'], n);
   }
 
   function targets(id) {
@@ -76,7 +76,7 @@
     return page(t.name, esc(t.sum), 'targets', (m.loc || m.signal ? '<section class="lrcard"><h2>Where and how' + (t.more ? dt(m) : '') + '</h2><dl class="libdl">' + (m.loc ? '<dt>Found in</dt><dd>' + fmt(m.loc) + '</dd>' : '') + (m.signal ? '<dt>How it works</dt><dd>' + fmt(m.signal) + '</dd>' : '') + '</dl></section>' : '') + (t.stim && t.stim.length ? '<section class="lrcard"><h2>When it is stimulated</h2>' + ul(t.stim) + '</section>' : '') + (t.block && t.block.length ? '<section class="lrcard"><h2>When it is ' + (id === 'a2d' ? 'bound by a drug' : enz ? 'inhibited' : 'blocked') + '</h2>' + ul(t.block) + '</section>' : '') +
       (m.facts && m.facts.length ? '<section class="lrcard"><h2>Worth knowing' + (t.more ? dt(m) : '') + '</h2>' + facts(m.facts) + '</section>' : '') +
       (o.length || (m.others || []).length ? '<section class="lrcard"><h2>Drugs that act here</h2>' + o.map(function (a) { return '<p><strong>' + esc(a) + ':</strong> ' + dls(by[a]) + '</p>'; }).join('') + ((m.others || []).length ? '<p><strong>Not in this app:</strong> ' + esc(m.others.join('; ')) + '</p>' : '') + '<p class="dnote">Drug lists come from the reviewed entries and the sources below. They are not complete.</p></section>' : '') + dia +
-      (t.nt ? lab('Transmitter') + chips([nl(t.nt)]) : '') + sources(uni(t.src, keysOf(m)), Object.keys(t.drugs)), ['#/library/targets', 'Receptors and targets'], t);
+      (t.nt ? lab('Transmitter') + chips([nl(t.nt)]) : '') + (window.PDLearn && PDLearn.libHook ? PDLearn.libHook('target', id) : '') + sources(uni(t.src, keysOf(m)), Object.keys(t.drugs)), ['#/library/targets', 'Receptors and targets'], t);
   }
   function short(t) { var m = /\(([^),]+)\)$/.exec(t.name); return m && t.fam === 'Transporters' ? m[1] : /5-HT\S+|D2|H1|H3|Alpha-\d|Beta|NMDA|GABA-A|Mu-opioid/.exec(t.name) ? /5-HT\S+|D2|H1|H3|Alpha-\d|Beta|NMDA|GABA-A|Mu-opioid/.exec(t.name)[0].replace(/^(Alpha|Beta|Mu)/, function (x) { return x.toLowerCase(); }) : t.name.toLowerCase().replace('muscarinic acetylcholine', 'muscarinic'); }
 

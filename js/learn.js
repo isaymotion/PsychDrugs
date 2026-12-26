@@ -4,7 +4,7 @@
    Class parts with their own review status: monitoring, interactions, special (grid columns), cases, mnemonics.
    Content comes from data/learn.js (window.PD_LEARN) and the reviewed, non-historical drugs in data/drugs.js.
    Storage (all under pd:v1:, so the backup covers it): learn (progress), learnSRS (question spacing), learnWeak (weak spots),
-   learnNotes ({cls:<id>|drug:<id>|eff:<id>: {t,d}}), learnCards (the user's own cards), learnMine (the user's own mnemonics).
+   learnNotes ({cls:<id>|drug:<id>|eff:<id>: {t,d}}), learnCards (the user's own cards), learnMine (the user's own mnemonics), learnMnStar (starred mnemonics).
    Flashcards: #/learn/class/<cls>/cards[/<section>], from data/cards.js (window.PD_CARDS), one deck per study guide. Choice cards run
    as questions and recall cards as flip cards in the same engine; both use learnSRS and learnWeak, so missed ones return in Mixed 10.
    Plain ES5, no dependencies. A lesson that names a drug id missing from the data still works (release builds). */
@@ -75,6 +75,10 @@
       if (c.kind === 'choice') { var q = { id: c.id, topic: t, stem: c.stem, options: c.options.map(function (o) { return { t: o }; }), answer: c.answer, why: c.why, whyNot: c.whyNot, sec: c.sec, gcls: cls }; if (valid(q)) REG[c.id] = q; }
       else RC[c.id] = { rc: true, id: c.id, q: c.q, a: c.a, sec: c.sec, gcls: cls, topic: t };
     }); });
+    mnAll().forEach(function (x) { var ls = mnLines(x).join('\n'), part = x.letters ? 'each letter' : 'each point';
+      RC['mn:' + x.id + ':a'] = { rc: true, mn: x.id, dir: 'a', id: 'mn:' + x.id + ':a', q: '**' + x.title + '**\nWhat is the mnemonic, and what does ' + part + ' stand for?', a: '**' + x.phrase + '**\n' + ls, topic: 'Mnemonics' };
+      RC['mn:' + x.id + ':b'] = { rc: true, mn: x.id, dir: 'b', id: 'mn:' + x.id + ':b', q: 'Mnemonic: **' + x.phrase + '**\nWhat is it for, and what does ' + part + ' stand for?', a: '**' + x.title + '**\n' + ls, topic: 'Mnemonics' };
+    });
     return REG;
   }
   /* flashcards (data/cards.js): one deck per study guide; a card whose guide section is missing (store build) is left out */
@@ -86,7 +90,7 @@
     var s = gsec(cls, sec); if (!s) return '';
     return '<p class="lrlinks"><a href="#/learn/class/' + esc(cls) + '/guide/' + esc(sec) + '">Read the section: ' + esc(s.title) + '</a></p>' + srcList((s.src || []).map(function (k) { var x = (GDT.src || {})[k]; return x && { label: x[0], url: x[1] }; })) + fromSrc(s.from);
   }
-  function cardFoot(cd) { return cd.rc ? secLine(cd.gcls, cd.sec) : '<p class="lrlinks">' + (cd.own ? '<a href="#/learn/notes/' + esc(cd.k) + '">My notes: ' + esc(noteName(cd.k)) + '</a>' : '<a href="#/drugs/d/' + esc(cd.drug) + '">' + esc(nm(cd.drug)) + ' page</a>') + '</p>'; }
+  function cardFoot(cd) { return cd.mn ? '<p class="lrlinks"><a href="#/learn/mnemonics/one/' + esc(cd.mn) + '">Open this mnemonic</a></p>' : cd.rc ? secLine(cd.gcls, cd.sec) : '<p class="lrlinks">' + (cd.own ? '<a href="#/learn/notes/' + esc(cd.k) + '">My notes: ' + esc(noteName(cd.k)) + '</a>' : '<a href="#/drugs/d/' + esc(cd.drug) + '">' + esc(nm(cd.drug)) + ' page</a>') + '</p>'; }
   function cardSecs(cls) { var by = {}, order = []; deck(cls).forEach(function (c) { if (!by[c.sec]) { by[c.sec] = []; order.push(c.sec); } by[c.sec].push(c); }); return order.map(function (id) { return { id: id, s: gsec(cls, id), cards: by[id] }; }); }
   function cardStat(cards) { var srs = store.get('learnSRS', {}), td = today(), seen = 0, due = 0; cards.forEach(function (c) { var x = srs[c.id]; if (x) { seen++; if (x.d <= td) due++; } }); return { seen: seen, due: due }; }
   function startCards(cls, sec) {
@@ -236,6 +240,7 @@
     } else {
       h += todayCard();
     }
+    if (mnAll().length) h += rowLink('#/learn/mnemonics', 'Mnemonics' + draftTag(MN), mnAll().length + ' memory hooks, by class, topic or drug');
     var gl = GU ? GU.list().filter(function (id) { return CLS[id]; }) : [];
     /* One list at a time: four tabs (classes, study guides, side effects, my study). Each lesson is one row; its tools are on the class page. */
     var tabs = [['classes', 'Classes'], ['guides', 'Guides'], ['effects', 'Side effects'], ['mine', 'My study']].filter(function (t) { return t[0] !== 'guides' || gl.length; });
@@ -283,7 +288,7 @@
     if (k === 'interactions') return src.interactions.pairs.length + ' pairs';
     if (k === 'cases') return src.cases.questions.filter(valid).length + ' short cases';
     if (k === 'names') return 'Brand, generic, group';
-    if (k === 'mnemonics') { var mine = (store.get('learnMine', {})[cls] || []).length; return src.mnemonics.items.length + (mine ? ' and ' + mine + ' of yours' : ' to learn'); }
+    if (k === 'mnemonics') { var mine = (store.get('learnMine', {})[cls] || []).length; return mnOf(cls).length + (mine ? ' and ' + mine + ' of yours' : ' to learn'); }
     if (k === 'sheet') return CLS[cls].base ? 'All ' + among(cls) : 'Print or save as PDF';
     if (k === 'exam') return EXAM_N + ' questions, timed';
     if (k === 'notes') return store.get('learnNotes', {})['cls:' + cls] ? 'Saved' : 'Add your own';
@@ -536,19 +541,98 @@
       b('generic', 'Brand to generic', bl.length + ' brands' + (ph ? ', the ' + ph + ' Philippine ones first' : '')) + b('brand', 'Generic to brand', 'Pick the brand that belongs to the drug') + b('group', 'Generic to group', CLS[cls].groups.slice(0, 2).map(function (g) { return esc(g.short || g.label); }).join(', ') + (CLS[cls].groups.length > 2 ? ' and so on' : '')) +
       '<p class="dnote">' + (ph ? 'Philippine brands are only those confirmed in the drug entries. The rest are US brands.' : 'US brands. No Philippine brand is confirmed in these drug entries yet.') + '</p></div>';
   }
-  function viewMnemonics(cls, f) {
-    var m = L.classes[cls].mnemonics, mine = store.get('learnMine', {})[cls] || [], base = '#/learn/class/' + esc(cls) + '/mnemonics';
-    f = ['app', 'published', 'mine'].indexOf(f) >= 0 ? f : '';
-    var its = m.items.filter(function (x) { return (!f || x.kind === f) && (!x.from || x.from.every(function (id) { return BY[id]; })); });
-    return '<div class="wrap page lr lr--narrow">' + partHead(cls, 'mnemonics', 'Mnemonics') +
-      '<nav class="lrchips" aria-label="Show">' + [['', 'All (' + (m.items.length + mine.length) + ')'], ['app', 'Written for this app'], ['published', 'Published, cited'], ['mine', 'Mine']].filter(function (x) { return x[0] !== 'published' || m.items.some(function (i) { return i.kind === 'published'; }); }).map(function (x) { return '<a class="filter" href="' + base + (x[0] ? '/' + x[0] : '') + '"' + (x[0] === f ? ' aria-current="page"' : '') + '>' + x[1] + '</a>'; }).join('') + '</nav>' +
-      (f === 'mine' ? '' : its.map(function (x) {
-        return '<section class="lrcard"><div class="lrsplit"><h2>' + esc(x.title) + '</h2><span class="lrtag">' + (x.kind === 'app' ? 'This app' : 'Published') + '</span></div><p class="lrphrase">' + esc(x.phrase) + '</p><ul class="lrletters">' + x.letters.map(function (l) { return '<li><b>' + esc(l[0]) + '</b>' + hideWords('{{' + l[1] + '}}') + '</li>'; }).join('') + '</ul>' + (x.note ? '<p class="lrrow__s">' + esc(x.note) + '</p>' : '') +
-          '<div class="lracts"><button type="button" class="btn btn--small" data-act="reveal-all">Show all</button></div>' + srcList(x.sources) + fromSrc(x.from) + '</section>';
-      }).join('')) +
-      (!f || f === 'mine' ? mine.map(function (x, i) { return '<section class="lrcard"><div class="lrsplit"><h2>' + esc(x.t) + '</h2><span class="lrtag">Mine</span></div><p class="lrown">' + esc(x.x) + '</p><div class="lracts"><button type="button" class="btn btn--small" data-act="mine-del" data-i="' + i + '">Delete</button></div></section>'; }).join('') +
-        '<section class="lrcard"><h2>Add my own</h2><label class="lrfield">What it is for<input type="text" id="lr-mt" maxlength="80"></label><label class="lrfield">The mnemonic<textarea id="lr-mx" rows="3" maxlength="600"></textarea></label><div class="lracts"><button type="button" class="btn btn--solid" data-act="mine-add">Save</button></div></section>' : '') +
-      '<p class="dnote">Tap a blank to check yourself. None are copied from textbooks, and published ones name their source.</p></div>';
+  /* ---------- mnemonics: every one in the app on one page (#/learn/mnemonics), by class, topic or drug ----------
+     Sources: the lessons' own mnemonics (data/learn.js; topic and fact come from PD_MNEM.extra) and data/mnemonics.js.
+     Storage: learnMnStar {id:1}; learnMine {<lesson id> | drug:<id> | all: [{t,x}]}. Practice cards are RC entries
+     'mn:<id>:a' (topic to mnemonic) and 'mn:<id>:b' (mnemonic to meaning), so misses reach Mixed 10 and the weak spots. */
+  var MN = window.PD_MNEM || { status: 'reviewed', items: [], extra: {}, topics: [] }, MNALL = null, LIBD = window.PD_LIB || {};
+  function mnAll() {
+    if (MNALL) return MNALL; var a = [];
+    Object.keys(L.classes).forEach(function (cls) {
+      var m = L.classes[cls].mnemonics; if (!CLS[cls] || !m) return;
+      m.items.forEach(function (x) { var e = (MN.extra || {})[x.id] || {}; a.push({ id: x.id, kind: x.kind, cls: cls, topic: e.topic || 'sidefx', title: x.title, phrase: x.phrase, letters: x.letters, fact: e.fact || '', note: x.note || e.note || '', from: x.from, sources: x.sources, draft: m.status !== 'reviewed' }); });
+    });
+    (MN.items || []).forEach(function (x) { if (!x.cls || (CLS[x.cls] && L.classes[x.cls])) a.push(MN.status === 'reviewed' ? x : Object.assign({ draft: true }, x)); });
+    MNALL = a.filter(function (x) { return !x.from || x.from.every(function (id) { return BY[id]; }); });
+    return MNALL;
+  }
+  function mnOne(id) { return mnAll().filter(function (x) { return x.id === id; })[0]; }
+  function mnOf(cls) { return mnAll().filter(function (x) { return (x.cls || 'across') === cls; }); }
+  function mnLines(x) { return x.letters ? x.letters.map(function (l) { return l[0] + ': ' + l[1]; }) : (x.points || []); }
+  function mnStars() { return store.get('learnMnStar', {}); }
+  function mnMine(key) { return store.get('learnMine', {})[key] || []; }
+  function mnTopic(id) { var t = (MN.topics || []).filter(function (y) { return y[0] === id; })[0]; return t ? t[1] : 'Other'; }
+  function mnClsLabel(c) { return c === 'across' ? 'Across classes' : CLS[c] ? CLS[c].label : c; }
+  function mnScope(sc) {
+    var p = String(sc || 'all').split(':'), all = mnAll(), s = mnStars();
+    if (p[0] === 'class') return mnOf(p[1]);
+    if (p[0] === 'topic') return all.filter(function (x) { return x.topic === p[1]; });
+    if (p[0] === 'drug') return all.filter(function (x) { return (x.from || []).indexOf(p[1]) >= 0; });
+    if (p[0] === 'starred') return all.filter(function (x) { return s[x.id]; });
+    return all;
+  }
+  function libLink(k) { var p = String(k).split(':'), it = null; ((p[0] === 'nt' ? LIBD.nts : LIBD.targets) || []).forEach(function (y) { if (y.id === p[1]) it = y; }); return it && window.PDLib ? '<a href="#/library/' + (p[0] === 'nt' ? 'nt' : 'targets') + '/' + esc(p[1]) + '">' + esc(it.name) + '</a>' : ''; }
+  function mnRows(x, lead) {   // the letters or points, each one hidden until tapped; `lead` hides the letter too (topic-to-mnemonic practice)
+    return '<ul class="lrletters' + (x.letters ? '' : ' lrletters--pts') + '">' + (x.letters ? x.letters.map(function (l, i) { return '<li><b>' + (lead ? i + 1 : esc(l[0])) + '</b>' + hideWords('{{' + (lead ? l[0] + ': ' : '') + l[1] + '}}') + '</li>'; }) : (x.points || []).map(function (p, i) { return '<li><b>' + (i + 1) + '</b>' + hideWords('{{' + p + '}}') + '</li>'; })).join('') + '</ul>';
+  }
+  function mnCard(x) {
+    var on = !!mnStars()[x.id], drugs = (x.from || []).filter(function (id) { return BY[id]; }), libs = (x.lib || []).map(libLink).filter(Boolean), g = x.cls && GU && GU.has(x.cls) && gsec(x.cls, 'mnemonics');
+    var more = (x.fact ? '<p>' + fmt(x.fact) + '</p>' : '') + (x.origin ? '<p>' + esc(x.origin) + '</p>' : '') +
+      (drugs.length ? '<p><strong>Drug pages:</strong> ' + drugs.map(function (id) { return dlink(id); }).join(', ') + '</p>' : '') +
+      (libs.length ? '<p><strong>Library:</strong> ' + libs.join(', ') + '</p>' : '') +
+      (g ? '<p><a href="#/learn/class/' + esc(x.cls) + '/guide/mnemonics">Study guide: ' + esc(CLS[x.cls].label) + '</a></p>' : '') +
+      ((x.sources || []).length ? '<p><strong>' + (x.kind === 'published' ? 'Published in' : 'Sources') + ':</strong></p><ul>' + x.sources.map(function (s) { return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label || s.url) + '</a></li>'; }).join('') + '</ul>' : '<p class="lrrow__s">' + (drugs.length ? 'Written from the reviewed drug pages above. Each page lists its sources.' : 'Written from the Library pages above. Each page lists its sources.') + '</p>');
+    return '<section class="lrcard mn" data-q="' + esc((x.title + ' ' + x.phrase + ' ' + mnLines(x).join(' ') + ' ' + drugs.map(nm).join(' ') + ' ' + mnTopic(x.topic) + ' ' + mnClsLabel(x.cls || 'across')).toLowerCase()) + '">' +
+      '<p class="lrk">' + (x.kind === 'published' ? 'Classic' : 'Written for PsychDrugs') + ' &middot; ' + esc(mnTopic(x.topic)) + (x.draft ? draftTag({}) : '') + '</p><h2>' + esc(x.title) + '</h2><p class="lrphrase">' + esc(x.phrase) + '</p>' + mnRows(x) +
+      (x.note ? '<p class="mnnote"><strong>Note:</strong> ' + esc(x.note) + '</p>' : '') +
+      '<div class="lracts"><button type="button" class="btn btn--small" data-act="reveal-all">Show all</button><button type="button" class="btn btn--small mnstar" data-act="mn-star" data-id="' + esc(x.id) + '" aria-pressed="' + on + '">' + (on ? 'Starred' : 'Star') + '</button></div>' +
+      '<details class="lrsrc"><summary>Fact and sources</summary>' + more + '</details></section>';
+  }
+  function mnMineCards(key) { return mnMine(key).map(function (x, i) { return '<section class="lrcard mn"><p class="lrk">Mine</p><h2>' + esc(x.t) + '</h2><p class="lrown">' + esc(x.x) + '</p><div class="lracts"><button type="button" class="btn btn--small" data-act="mine-del" data-key="' + esc(key) + '" data-i="' + i + '">Delete</button></div></section>'; }).join(''); }
+  function mnAdd(key) { return '<section class="lrcard"><h2>Add my own</h2><label class="lrfield">What it is for<input type="text" id="lr-mt" maxlength="80"></label><label class="lrfield">The mnemonic<textarea id="lr-mx" rows="3" maxlength="600"></textarea></label><div class="lracts"><button type="button" class="btn btn--solid" data-act="mine-add" data-key="' + esc(key) + '">Save</button></div><p class="lrrow__s">Yours stay on this device and are in your backup.</p></section>'; }
+  function mnPractice(sc, n) { return n ? '<section class="lrcard"><h2>Practise</h2><p>Say it aloud, then check, one part at a time. The ones you miss come back in <strong>Mixed 10</strong>.</p><div class="lracts"><button type="button" class="btn btn--solid" data-act="mn-run" data-dir="a" data-scope="' + esc(sc) + '">Topic to mnemonic</button><button type="button" class="btn" data-act="mn-run" data-dir="b" data-scope="' + esc(sc) + '">Mnemonic to meaning</button></div></section>' : ''; }
+  var MN_FOOT = '<p class="dnote">Tap a blank to check yourself. None are copied from textbooks. Classics name where they were published. A study aid, not a prescribing tool.</p>';
+  function mnList(o) {   // one set of mnemonics: {title, sub, back, backLabel, scope, mine (storage key), tail}
+    var its = mnScope(o.scope);
+    return '<div class="wrap page lr lr--narrow">' + head(o.title, o.sub || '', o.back, o.backLabel, MN) + mnPractice(o.scope, its.length) + its.map(mnCard).join('') +
+      (!its.length && !o.mine ? '<div class="empty"><h2>Nothing here yet</h2><p>' + esc(o.empty || 'No mnemonics for this yet.') + '</p></div>' : '') +
+      (o.mine ? mnMineCards(o.mine) + mnAdd(o.mine) : '') + (o.tail || '') + MN_FOOT + '</div>';
+  }
+  function viewMnemonics(cls) {   // the class tile
+    return mnList({ title: 'Mnemonics', sub: esc(CLS[cls].label), back: '#/learn/class/' + esc(cls), backLabel: CLS[cls].label, scope: 'class:' + cls, mine: cls, tail: '<p class="lrlinks"><a href="#/learn/mnemonics">All mnemonics, by class, topic or drug</a></p>' });
+  }
+  function viewMn(v, id) {
+    var all = mnAll(), base = '#/learn/mnemonics', stars = mnStars(), nStar = all.filter(function (x) { return stars[x.id]; }).length, mineAll = store.get('learnMine', {}), nMine = 0;
+    Object.keys(mineAll).forEach(function (k) { nMine += (mineAll[k] || []).length; });
+    if (v === 'one') { var x = mnOne(id); if (!x) return missing(); return '<div class="wrap page lr lr--narrow">' + head(x.title, esc(mnClsLabel(x.cls || 'across')), base, 'Mnemonics', MN) + mnCard(x) + '<p class="lrlinks"><a href="' + base + '/class/' + esc(x.cls || 'across') + '">More for ' + esc(mnClsLabel(x.cls || 'across').toLowerCase() === 'across classes' ? 'all classes' : mnClsLabel(x.cls)) + '</a></p>' + MN_FOOT + '</div>'; }
+    if (v === 'class' && id) { if (id !== 'across' && !(CLS[id] && L.classes[id])) return missing(); return mnList({ title: mnClsLabel(id), sub: 'Mnemonics', back: base, backLabel: 'Mnemonics', scope: 'class:' + id, mine: id === 'across' ? null : id }); }
+    if (v === 'topic' && id) { if (!(MN.topics || []).some(function (t) { return t[0] === id; })) return missing(); return mnList({ title: mnTopic(id), sub: 'Mnemonics, all classes', back: base + '/topic', backLabel: 'By topic', scope: 'topic:' + id }); }
+    if (v === 'drug' && id) { if (!BY[id]) return missing(); return mnList({ title: nm(id), sub: 'Mnemonics that include this drug', back: base + '/drug', backLabel: 'By drug', scope: 'drug:' + id, mine: 'drug:' + id, tail: '<p class="lrlinks"><a href="#/drugs/d/' + esc(id) + '">' + esc(nm(id)) + ' page</a></p>' }); }
+    if (v === 'starred') return mnList({ title: 'Starred', sub: 'Mnemonics you marked', back: base, backLabel: 'Mnemonics', scope: 'starred', empty: 'Tap Star on a mnemonic to keep it here.' });
+    if (v === 'mine') return '<div class="wrap page lr lr--narrow">' + head('Mine', 'Your own mnemonics', base, 'Mnemonics') + Object.keys(mineAll).filter(function (k) { return (mineAll[k] || []).length; }).map(function (k) { var dn = k.indexOf('drug:') === 0 ? nm(k.slice(5)) : k === 'all' ? 'General' : mnClsLabel(k); return label(dn) + mnMineCards(k); }).join('') + mnAdd('all') + '<p class="dnote">To file one under a class or a drug, add it from that class or drug list. Leave out patient details.</p></div>';
+    v = v === 'topic' || v === 'drug' ? v : '';
+    var rows = '';
+    if (!v) rows = Object.keys(L.classes).filter(function (c) { return CLS[c] && mnOf(c).length; }).concat(mnOf('across').length ? ['across'] : []).map(function (c) { var n = mnOf(c).length; return rowLink(base + '/class/' + esc(c), esc(mnClsLabel(c)), n + ' mnemonic' + (n === 1 ? '' : 's')); }).join('');
+    if (v === 'topic') rows = (MN.topics || []).map(function (t) { var n = mnScope('topic:' + t[0]).length; return n ? rowLink(base + '/topic/' + esc(t[0]), esc(t[1]), n + ' mnemonic' + (n === 1 ? '' : 's')) : ''; }).join('');
+    if (v === 'drug') { var cnt = {}; all.forEach(function (y) { (y.from || []).forEach(function (d) { cnt[d] = (cnt[d] || 0) + 1; }); }); Object.keys(mineAll).forEach(function (k) { if (k.indexOf('drug:') === 0 && BY[k.slice(5)] && mineAll[k].length) cnt[k.slice(5)] = (cnt[k.slice(5)] || 0) + mineAll[k].length; });
+      rows = Object.keys(cnt).sort(function (p, q) { return nm(p).toLowerCase() < nm(q).toLowerCase() ? -1 : 1; }).map(function (d) { return rowLink(base + '/drug/' + esc(d), esc(nm(d)), cnt[d] + ' mnemonic' + (cnt[d] === 1 ? '' : 's')); }).join(''); }
+    return '<div class="wrap page lr lr--narrow">' + head('Mnemonics', all.length + ' memory hooks for the drugs in this app.', '#/learn', 'Learn', MN) +
+      '<label class="mnsearch"><span class="sr-only">Search the mnemonics</span><input type="search" id="mn-q" placeholder="Search by drug, topic or word" autocomplete="off" enterkeyhint="search"></label><p class="lrrow__s" id="mn-n" role="status" hidden></p>' +
+      '<div id="mn-browse">' + mnPractice('all', all.length) +
+      '<nav class="lrchips" aria-label="Show">' + [['', 'By class'], ['topic', 'By topic'], ['drug', 'By drug'], ['starred', 'Starred (' + nStar + ')'], ['mine', 'Mine (' + nMine + ')']].map(function (c) { return '<a class="filter" href="' + base + (c[0] ? '/' + c[0] : '') + '"' + (c[0] === v ? ' aria-current="page"' : '') + '>' + c[1] + '</a>'; }).join('') + '</nav>' + rows + '</div>' +
+      '<div id="mn-hits" hidden>' + all.map(mnCard).join('') + '</div>' + MN_FOOT + '</div>';
+  }
+  function mnFilter(e) {
+    if (!e.target || e.target.id !== 'mn-q') return;
+    var q = e.target.value.trim().toLowerCase().split(/\s+/).filter(Boolean), hits = document.getElementById('mn-hits'), n = 0, out = document.getElementById('mn-n');
+    document.getElementById('mn-browse').hidden = !!q.length; hits.hidden = !q.length; out.hidden = !q.length;
+    if (!q.length) return;
+    [].forEach.call(hits.querySelectorAll('.mn'), function (c) { var t = c.getAttribute('data-q'), ok = q.every(function (w) { return t.indexOf(w) >= 0; }); c.hidden = !ok; if (ok) n++; });
+    out.textContent = n ? n + ' found' : 'Nothing found. Try a drug name or a side effect.';
+  }
+  function mnBlanks(cd) {   // practice card front: each part is a blank to tap, one at a time
+    var x = mnOne(cd.mn); if (!x) return '';
+    return '<section class="lrcard mn"><p class="lrrow__s">Say each part, then tap its blank to check.</p>' + (cd.dir === 'a' ? '<p class="lrphrase">' + hideWords('{{' + x.phrase + '}}') + '</p>' + mnRows(x, true) : '<p>It is for: ' + hideWords('{{' + x.title + '}}') + '</p>' + mnRows(x)) + '</section>';
   }
 
   /* My notes: one note per class, drug or side effect, and the user's own cards, which join Mixed 10 */
@@ -648,9 +732,9 @@
     var h = '<div class="wrap page lr lr--narrow lrrun"><div class="lrsplit lrrun__top"><span>' + esc(c.title) + '</span><span>' + (S.i + 1) + ' of ' + total + '</span></div>' + bar(Math.round(100 * S.i / total));
     if (it.card) {
       var cd = it.card;
-      h += '<p class="lrk">' + (cd.own ? 'My card' : cd.rc ? 'Flashcard: say it, then check' : 'Drug deck card') + '</p><p class="lrstem">' + fmt(cd.q).replace(/\n/g, '<br>') + '</p>' + (S.flip
+      h += '<p class="lrk">' + (cd.own ? 'My card' : cd.mn ? 'Mnemonic: say it, then check' : cd.rc ? 'Flashcard: say it, then check' : 'Drug deck card') + '</p><p class="lrstem">' + fmt(cd.q).replace(/\n/g, '<br>') + '</p>' + (S.flip
         ? '<section class="lrcard"><p>' + fmt(cd.a).replace(/\n/g, '<br>') + '</p>' + cardFoot(cd) + '</section><div class="drate" role="group" aria-label="How well did you know it?">' + [[1, 'Again'], [2, 'Hard'], [3, 'Good'], [4, 'Easy']].map(function (g) { return '<button type="button" class="btn drate__b drate__b--' + g[0] + '" data-act="rate" data-g="' + g[0] + '">' + g[1] + '<small>' + (cd.own || cd.rc ? ownNext(cd.id, g[0]) : V.nextLabel(cd.id, g[0])) + '</small></button>'; }).join('') + '</div>'
-        : '<div class="lracts"><button type="button" class="btn btn--solid" data-act="flip">Show answer</button></div>');
+        : (cd.mn ? mnBlanks(cd) : '') + '<div class="lracts"><button type="button" class="btn btn--solid" data-act="flip">' + (cd.mn ? 'Show it all and rate' : 'Show answer') + '</button></div>');
     } else {
       var q = it.q;
       h += '<p class="lrstem">' + fmt(q.stem) + '</p><div class="lropts" role="group" aria-label="Answers">' + q.options.map(function (o, i) {
@@ -721,11 +805,12 @@
       if (t === 'interactions') return viewInteractions(a[1]);
       if (t === 'cases') return viewCases(a[1]);
       if (t === 'names') return viewNames(a[1]);
-      if (t === 'mnemonics') return viewMnemonics(a[1], a[3]);
+      if (t === 'mnemonics') return viewMnemonics(a[1]);
       if (t === 'exam') return viewExam(a[1]);
       return missing();
     }
     if (r === 'effect') return L.effects[a[1]] ? viewEffect(a[1]) : missing();
+    if (r === 'mnemonics') return viewMn(a[1] || '', a[2] ? decodeURIComponent(a[2]) : '');
     if (r === 'emergencies') return viewEmerg();
     if (r === 'notes') return viewNotes(a[1] ? decodeURIComponent(a[1]) : '');
     if (r === 'run') return viewRun();
@@ -771,8 +856,13 @@
     if (k === 'drill-part') { var pk = b.getAttribute('data-part'), pt = { monitoring: 'When is it due?', interactions: 'Interactions drill', cases: 'Which profile fits?' }[pk]; return start({ kind: 'drill', title: pt, items: items(shuffle(pool(L.classes[cls][pk])).slice(0, +(b.getAttribute('data-n') || 8))), back: '#/learn/class/' + cls + '/' + pk }); }
     if (k === 'names') { var md = b.getAttribute('data-mode'); return start({ kind: 'drill', title: 'Name drill', items: items(genNames(cls, md, 15)), back: '#/learn/class/' + cls + '/names' }); }
     if (k === 'exam') { var ex = items(examItems(cls)); start({ kind: 'exam', cls: cls, title: 'Exam: ' + low(cls), items: ex, back: '#/learn/class/' + cls + '/exam' }, { end: Date.now() + EXAM_MIN * 60000, pick: ex.map(function () { return null; }), flag: [], review: false }); return tick(); }
-    if (k === 'mine-add') { var mt = val('lr-mt'), mx = val('lr-mx'); if (!mt || !mx) return say('Fill in both boxes first.'); var mm = store.get('learnMine', {}); (mm[cls] = mm[cls] || []).push({ t: mt, x: mx }); store.set('learnMine', mm); return rerender(); }
-    if (k === 'mine-del') { if (!confirm('Delete this mnemonic?')) return; var md2 = store.get('learnMine', {}); (md2[cls] || []).splice(+b.getAttribute('data-i'), 1); store.set('learnMine', md2); return rerender(); }
+    if (k === 'mine-add') { var mt = val('lr-mt'), mx = val('lr-mx'), mk0 = b.getAttribute('data-key') || cls; if (!mt || !mx) return say('Fill in both boxes first.'); var mm = store.get('learnMine', {}); (mm[mk0] = mm[mk0] || []).push({ t: mt, x: mx }); store.set('learnMine', mm); return rerender(); }
+    if (k === 'mn-star') { var sid = b.getAttribute('data-id'), ss = mnStars(), son = !ss[sid]; if (son) ss[sid] = 1; else delete ss[sid]; store.set('learnMnStar', ss); [].forEach.call(document.querySelectorAll('.mnstar[data-id="' + sid + '"]'), function (x) { x.setAttribute('aria-pressed', son); x.textContent = son ? 'Starred' : 'Star'; }); return; }
+    if (k === 'mn-run') { reg(); var mdir = b.getAttribute('data-dir'), msrs = store.get('learnSRS', {}), mtd = today(), mids = shuffle(mnScope(b.getAttribute('data-scope')).map(function (x) { return 'mn:' + x.id + ':' + mdir; }));
+      function mrank(id) { var y = msrs[id]; return !y ? 0 : y.d <= mtd ? 1 : 2; }   // new ones first, then those due again
+      mids.sort(function (p1, p2) { return mrank(p1) - mrank(p2); });
+      return start({ kind: 'cards', title: 'Mnemonics: ' + (mdir === 'a' ? 'topic to mnemonic' : 'mnemonic to meaning'), items: shuffle(mids.slice(0, 10)).map(itemOf), back: location.hash }); }
+    if (k === 'mine-del') { if (!confirm('Delete this mnemonic?')) return; var md2 = store.get('learnMine', {}), mk2 = b.getAttribute('data-key') || cls; (md2[mk2] || []).splice(+b.getAttribute('data-i'), 1); store.set('learnMine', md2); return rerender(); }
     if (k === 'note-save') { var nk = b.getAttribute('data-key'), ns = store.get('learnNotes', {}), nt = val('lr-note'); if (nt) ns[nk] = { t: nt, d: today() }; else delete ns[nk]; store.set('learnNotes', ns); document.getElementById('lr-saved').textContent = nt ? 'Saved.' : 'Note removed.'; return; }
     if (k === 'card-add') { var cq = val('lr-cq'), ca = val('lr-ca'); if (!cq || !ca) return say('Write a question and an answer first.'); keepNote(b.getAttribute('data-key')); var cc = store.get('learnCards', []); cc.push({ id: 'own:' + Date.now().toString(36), k: b.getAttribute('data-key'), q: cq, a: ca }); store.set('learnCards', cc); return rerender(); }
     if (k === 'card-del') { if (!confirm('Delete this card?')) return; var di = b.getAttribute('data-id'), sr = store.get('learnSRS', {}); store.set('learnCards', store.get('learnCards', []).filter(function (c) { return c.id !== di; })); delete sr[di]; store.set('learnSRS', sr); return rerender(); }
@@ -808,12 +898,26 @@
     var root = document.querySelector('.lr'); if (!root) return;
     root.addEventListener('click', function (e) { act(e, a); });
     root.addEventListener('change', function (e) { act(e, a); });
+    root.addEventListener('input', mnFilter);
   }
 
   window.PDLearn = {
     html: html, after: after, hasClass: function (id) { return !!CLS[id]; },
     cards: function (cls, sec) { return deck(cls, sec).length; }, cardsDraft: function (cls) { return !!CD[cls] && CD[cls].status !== 'reviewed'; },
-    title: function () { return T; },
+    title: function () { return T; }, hasDrug: function (id) { return !!BY[id]; },
+    mnCount: function () { return mnAll().length; },
+    /* drug page: up to two mnemonics that include the drug (those about this drug alone first) */
+    hook: function (id) {
+      if (!BY[id]) return ''; var a = mnAll().filter(function (x) { return (x.from || []).indexOf(id) >= 0; }).sort(function (p, q) { return p.from.length - q.from.length; }), mine = mnMine('drug:' + id).length;
+      if (!a.length && !mine) return '';
+      return '<aside class="dhook"><p class="dhook__k">Memory hook</p>' + a.slice(0, 2).map(function (x) { return '<p><a href="#/learn/mnemonics/one/' + esc(x.id) + '"><strong>' + esc(x.phrase) + '</strong></a> <span>' + esc(x.title) + '</span></p>'; }).join('') +
+        '<p class="dhook__m"><a href="#/learn/mnemonics/drug/' + esc(id) + '">' + (a.length > 2 ? 'All ' + a.length + ' for this drug' : mine ? 'Yours for this drug' : 'Practise, or add your own') + '</a></p></aside>';
+    },
+    /* Library page of a transmitter ('nt') or target: the mnemonics written from that page */
+    libHook: function (kind, id) {
+      var a = mnAll().filter(function (x) { return (x.lib || []).indexOf(kind + ':' + id) >= 0; });
+      return a.length ? '<section class="lrcard"><h2>Memory hook' + (a.length === 1 ? '' : 's') + '</h2>' + a.map(function (x) { return '<p><a href="#/learn/mnemonics/one/' + esc(x.id) + '"><strong>' + esc(x.phrase) + '</strong></a><br><span class="lrrow__s">' + esc(x.title) + '</span></p>'; }).join('') + '</section>' : '';
+    },
     meta: function () { var m = mixed(); return m.total ? m.total + ' to review today' : 'Classes and side effects'; },
     homeCards: function () { return Object.keys(L.classes).length || Object.keys(L.effects).length ? '<div class="lr lr--home">' + todayCard() + emergRow(EMERG.slice(0, 4).map(function (x) { return x[1].replace(' and torsades', '').replace('Neuroleptic malignant syndrome', 'NMS').replace('QT prolongation', 'QT'); }).join(', ')) + '</div>' : ''; },
     index: function () {
@@ -823,6 +927,8 @@
       if (GU) out = out.concat(GU.index());
       Object.keys(CD).forEach(function (id) { if (deck(id).length) out.push({ title: CLS[id].label + ' flashcards', text: 'flashcards flash cards study guide recall choice quiz ' + cardSecs(id).map(function (x) { return x.s.title; }).join(' '), href: '#/learn/class/' + id + '/cards', kind: 'Lesson' }); });
       out.push({ title: 'My notes', text: 'my notes own cards mnemonic', href: '#/learn/notes', kind: 'Page' });
+      if (mnAll().length) out.push({ title: 'Mnemonics', text: 'mnemonics memory hooks aids acronyms by class topic drug starred mine practise', href: '#/learn/mnemonics', kind: 'Page' });
+      mnAll().forEach(function (x) { out.push({ title: x.title + ': ' + x.phrase, text: 'mnemonic memory hook ' + mnLines(x).join(' ') + ' ' + (x.from || []).map(nm).join(' ') + ' ' + mnClsLabel(x.cls || 'across'), href: '#/learn/mnemonics/one/' + x.id, kind: 'Mnemonic' }); });
       return out;
     }
   };

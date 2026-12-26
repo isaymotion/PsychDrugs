@@ -1,0 +1,2208 @@
+/* Mnemonics shown at #/learn/mnemonics. Built by tools/mnemonics/build_mnemonics.js (branch learn-tools): do not edit by hand.
+   Written new for this app from the reviewed entries, or published classics with a named source. */
+window.PD_MNEM = {
+ "status": "reviewed",
+ "reviewed": "2026-12-27",
+ "topics": [
+  [
+   "boxed",
+   "Boxed warnings"
+  ],
+  [
+   "emergency",
+   "Emergencies and toxicity"
+  ],
+  [
+   "sidefx",
+   "Side effects"
+  ],
+  [
+   "interactions",
+   "Interactions"
+  ],
+  [
+   "monitoring",
+   "Monitoring"
+  ],
+  [
+   "names",
+   "Names and families"
+  ],
+  [
+   "use",
+   "How it is used"
+  ],
+  [
+   "special",
+   "Special groups"
+  ],
+  [
+   "science",
+   "Targets and transmitters"
+  ],
+  [
+   "symptoms",
+   "Symptoms to recognise"
+  ]
+ ],
+ "extra": {
+  "ap-mn-1": {
+   "topic": "boxed",
+   "fact": "The US clozapine label carries five boxed warnings."
+  },
+  "ap-mn-2": {
+   "topic": "names",
+   "fact": "Three antipsychotics in this app are dopamine D2 partial agonists."
+  },
+  "ap-mn-3": {
+   "topic": "sidefx",
+   "fact": "Four antipsychotics are rated high for QT prolongation, compared with the rest of the class."
+  },
+  "ap-mn-4": {
+   "topic": "sidefx",
+   "fact": "These four are among the antipsychotics rated high for raised prolactin."
+  },
+  "ap-mn-5": {
+   "topic": "interactions",
+   "fact": "Tobacco smoke speeds up CYP1A2, so the levels of these two drugs rise when a patient stops smoking."
+  },
+  "ap-mn-6": {
+   "topic": "use",
+   "fact": "Two antipsychotics are absorbed properly only when taken with food."
+  },
+  "ap-mn-7": {
+   "topic": "emergency",
+   "fact": "The classic picture of neuroleptic malignant syndrome has five parts."
+  },
+  "ss-mn-1": {
+   "topic": "use",
+   "fact": "The US citalopram label limits four groups of patients to 20 mg a day because of QT risk."
+  },
+  "ss-mn-2": {
+   "topic": "interactions",
+   "fact": "Three drugs in this lesson are rated high for CYP interactions, compared with other antidepressants."
+  },
+  "ss-mn-3": {
+   "topic": "names",
+   "fact": "Five SNRIs are in this lesson."
+  },
+  "ss-mn-4": {
+   "topic": "sidefx",
+   "fact": "Three drugs in this lesson are rated high for sexual side effects, compared with other antidepressants."
+  },
+  "ss-mn-5": {
+   "topic": "emergency",
+   "fact": "Stopping an antidepressant suddenly can cause a group of symptoms that is often mistaken for relapse or a new illness."
+  },
+  "tm-mn-1": {
+   "topic": "emergency",
+   "fact": "Tricyclic labels name three things in the management of an overdose: the QRS width, heart monitoring and sodium bicarbonate."
+  },
+  "tm-mn-2": {
+   "topic": "sidefx",
+   "fact": "Five tricyclics are rated high for sedation, compared with other antidepressants."
+  },
+  "tm-mn-3": {
+   "topic": "names",
+   "fact": "Five MAOIs are in this lesson: three irreversible oral drugs, one patch and one reversible drug."
+  },
+  "tm-mn-4": {
+   "topic": "emergency",
+   "fact": "MAOI labels list the warning signs of a hypertensive crisis."
+  },
+  "tm-mn-5": {
+   "topic": "sidefx",
+   "fact": "Amoxapine blocks dopamine receptors, so it can cause the movement and emergency problems of an antipsychotic."
+  },
+  "oa-mn-1": {
+   "topic": "boxed",
+   "fact": "Four drugs or groups in this lesson carry a US boxed warning other than the antidepressant suicidality warning."
+  },
+  "oa-mn-2": {
+   "topic": "special",
+   "fact": "Bupropion labels list four contraindications linked to seizure risk or MAOI use."
+  },
+  "oa-mn-3": {
+   "topic": "sidefx",
+   "fact": "The trazodone entry names four effects to watch."
+  },
+  "oa-mn-4": {
+   "topic": "sidefx",
+   "fact": "Six drugs in this lesson are rated high for sedation, compared with other antidepressants."
+  },
+  "oa-mn-5": {
+   "topic": "monitoring",
+   "fact": "Each esketamine session follows the same four safety steps under the US programme."
+  },
+  "ms-mn-1": {
+   "topic": "interactions",
+   "fact": "Four common groups of medicines raise lithium levels."
+  },
+  "ms-mn-2": {
+   "topic": "monitoring",
+   "fact": "Besides the serum level, lithium needs three regular organ checks."
+  },
+  "ms-mn-3": {
+   "topic": "boxed",
+   "fact": "The US valproate label carries three boxed warnings."
+  },
+  "ms-mn-4": {
+   "topic": "monitoring",
+   "fact": "Three related anticonvulsants can lower the blood sodium."
+  },
+  "ms-mn-5": {
+   "topic": "sidefx",
+   "fact": "Three things raise the risk of a serious rash with lamotrigine."
+  },
+  "ms-mn-6": {
+   "topic": "sidefx",
+   "fact": "Three drugs in this class are rated high for serious rash."
+  }
+ },
+ "items": [
+  {
+   "id": "mnx-1",
+   "kind": "app",
+   "cls": null,
+   "topic": "emergency",
+   "form": "rule",
+   "title": "Serotonin reaction or NMS: two emergencies that overlap",
+   "phrase": "Same alarm signs: read the whole drug list; jerks lean to serotonin",
+   "points": [
+    "Either one: fever, rigidity, confusion, unstable vital signs",
+    "Myoclonus leans to a serotonin reaction, but its absence does not rule one out",
+    "Serotonergic drugs, above all with an MAOI: serotonin reaction",
+    "Dopamine blockers: NMS. With amoxapine or a mixed drug list, both stay in mind"
+   ],
+   "fact": "Serotonin syndrome and neuroleptic malignant syndrome share fever, rigidity, confusion and unstable vital signs, so the drugs taken are the main clue.",
+   "note": "Both are medical emergencies, urgent even before it is clear which one it is. Jerks also occur with lithium toxicity or an MAOI alone.",
+   "from": [
+    "isocarboxazid",
+    "amoxapine",
+    "haloperidol",
+    "lithium",
+    "phenelzine",
+    "clomipramine"
+   ]
+  },
+  {
+   "id": "mnx-2",
+   "kind": "app",
+   "cls": null,
+   "topic": "interactions",
+   "form": "sentence",
+   "title": "Serotonin syndrome risk beyond SSRIs and SNRIs",
+   "phrase": "Serotonin Tank Tipping Toward Big Flood Looming",
+   "letters": [
+    [
+     "S",
+     "St John's wort"
+    ],
+    [
+     "T",
+     "Tramadol"
+    ],
+    [
+     "T",
+     "Triptans"
+    ],
+    [
+     "T",
+     "Tryptophan"
+    ],
+    [
+     "B",
+     "Buspirone"
+    ],
+    [
+     "F",
+     "Fentanyl"
+    ],
+    [
+     "L",
+     "Lithium"
+    ]
+   ],
+   "fact": "St John's wort, tramadol, triptans, tryptophan, buspirone, fentanyl and lithium can add to serotonin syndrome risk.",
+   "note": "Not the full list. Antidepressants and MAOIs, including linezolid and IV methylene blue, matter too. So do dextromethorphan and pethidine.",
+   "from": [
+    "amitriptyline"
+   ]
+  },
+  {
+   "id": "mnx-4",
+   "kind": "app",
+   "cls": null,
+   "topic": "monitoring",
+   "form": "sentence",
+   "title": "Watch the blood count: four to remember",
+   "phrase": "Check Counts, Mind Marrow",
+   "letters": [
+    [
+     "C",
+     "Clozapine: severe neutropenia (boxed)"
+    ],
+    [
+     "C",
+     "Carbamazepine: aplastic anaemia, agranulocytosis (boxed)"
+    ],
+    [
+     "M",
+     "Mianserin: blood count every 4 weeks for the first 3 months (UK)"
+    ],
+    [
+     "M",
+     "Mirtazapine: white count if fever or sore throat"
+    ]
+   ],
+   "fact": "Clozapine, carbamazepine, mianserin and mirtazapine carry notable warnings about low blood counts.",
+   "note": "Not the full list. Valproate also needs routine counts, and many other entries list low blood counts. Mianserin is not sold in the US.",
+   "from": [
+    "clozapine",
+    "carbamazepine",
+    "mianserin",
+    "mirtazapine"
+   ]
+  },
+  {
+   "id": "mnx-5",
+   "kind": "app",
+   "cls": null,
+   "topic": "interactions",
+   "form": "sentence",
+   "title": "Strong CYP2D6 blockers",
+   "phrase": "Bolt, Fasten, Padlock, Latch",
+   "letters": [
+    [
+     "B",
+     "Bupropion"
+    ],
+    [
+     "F",
+     "Fluoxetine"
+    ],
+    [
+     "P",
+     "Paroxetine"
+    ],
+    [
+     "L",
+     "Levomepromazine"
+    ]
+   ],
+   "fact": "Bupropion, fluoxetine, paroxetine and levomepromazine are described as strong CYP2D6 inhibitors.",
+   "note": "Not the full list: quinidine is also strong. Dextromethorphan-bupropion contains bupropion. Levomepromazine is not sold in the US.",
+   "from": [
+    "bupropion",
+    "fluoxetine",
+    "paroxetine",
+    "levomepromazine"
+   ]
+  },
+  {
+   "id": "mnx-6",
+   "kind": "app",
+   "cls": null,
+   "topic": "interactions",
+   "form": "sentence",
+   "title": "Strong enzyme inducers that drop drug levels",
+   "phrase": "Speedy Cleaners Rinse Pills Promptly",
+   "letters": [
+    [
+     "S",
+     "St John's wort"
+    ],
+    [
+     "C",
+     "Carbamazepine"
+    ],
+    [
+     "R",
+     "Rifampicin (rifampin)"
+    ],
+    [
+     "P",
+     "Phenytoin"
+    ],
+    [
+     "P",
+     "Phenobarbital"
+    ]
+   ],
+   "fact": "St John's wort, carbamazepine, rifampicin, phenytoin and phenobarbital are inducers that can sharply lower levels of other drugs.",
+   "note": "Not the full list. How much a level falls depends on the drug affected.",
+   "from": [
+    "haloperidol",
+    "nimodipine",
+    "clozapine"
+   ]
+  },
+  {
+   "id": "mnx-7",
+   "kind": "app",
+   "cls": null,
+   "topic": "monitoring",
+   "form": "sentence",
+   "title": "Entries that ask for an ECG before starting",
+   "phrase": "Get The Paper Chart Done",
+   "letters": [
+    [
+     "G",
+     "Gepirone"
+    ],
+    [
+     "T",
+     "Thioridazine"
+    ],
+    [
+     "P",
+     "Pimozide"
+    ],
+    [
+     "C",
+     "Clozapine"
+    ],
+    [
+     "D",
+     "Droperidol"
+    ]
+   ],
+   "fact": "Gepirone, thioridazine, pimozide, clozapine and droperidol call for an ECG before treatment starts.",
+   "note": "Not the full list. Many other drugs need an ECG when there is heart risk, high doses or another QT-prolonging drug. Some not sold in the US, such as sertindole, need one before starting. Droperidol needs one before every dose.",
+   "from": [
+    "gepirone",
+    "thioridazine",
+    "pimozide",
+    "clozapine",
+    "droperidol"
+   ]
+  },
+  {
+   "id": "mnx-8",
+   "kind": "app",
+   "cls": null,
+   "topic": "special",
+   "form": "rule",
+   "title": "Kidney cut-offs: when to avoid the drug",
+   "phrase": "Kidney ladder: sixty, fifty, thirty",
+   "points": [
+    "Below 60: xanomeline-trospium not recommended",
+    "Below 50: avoid zonisamide",
+    "Below 30: avoid lithium",
+    "Below 30: avoid duloxetine"
+   ],
+   "fact": "Entries advise against xanomeline-trospium below 60, zonisamide below 50, and lithium or duloxetine below 30.",
+   "note": "Not the full list. Also below 30: cariprazine and dextromethorphan-bupropion are not recommended. Below 50: paliperidone injections are not recommended. Lithium needs a lower start well before 30. Numbers are in mL/min; labels differ in using eGFR, GFR or creatinine clearance.",
+   "from": [
+    "xanomeline-trospium",
+    "zonisamide",
+    "lithium",
+    "duloxetine"
+   ]
+  },
+  {
+   "id": "mnap-1",
+   "kind": "app",
+   "cls": "antipsychotics",
+   "topic": "sidefx",
+   "form": "sentence",
+   "title": "Extrapyramidal effects: four kinds and when to look",
+   "phrase": "Dancers Always Perfect Timing",
+   "letters": [
+    [
+     "D",
+     "Dystonia: mostly in the first days, more in males and younger patients"
+    ],
+    [
+     "A",
+     "Akathisia: watch early in treatment and after dose rises"
+    ],
+    [
+     "P",
+     "Parkinsonism: tremor, rigidity and slowness, dose-related; looked for at every visit"
+    ],
+    [
+     "T",
+     "Tardive dyskinesia: watch for it on long-term treatment"
+    ]
+   ],
+   "fact": "Extrapyramidal effects include dystonia, akathisia, parkinsonism and tardive dyskinesia.",
+   "note": "The order is a rough guide, not a fixed timeline, and the details are not the same for every drug.",
+   "from": [
+    "lumateperone",
+    "aripiprazole",
+    "risperidone",
+    "haloperidol"
+   ]
+  },
+  {
+   "id": "mnap-2",
+   "kind": "app",
+   "cls": "antipsychotics",
+   "topic": "sidefx",
+   "form": "sentence",
+   "title": "Rated high for weight gain",
+   "phrase": "Check Charts, Observe Ounces",
+   "letters": [
+    [
+     "C",
+     "Chlorpromazine"
+    ],
+    [
+     "C",
+     "Clozapine"
+    ],
+    [
+     "O",
+     "Olanzapine"
+    ],
+    [
+     "O",
+     "Olanzapine with samidorphan"
+    ]
+   ],
+   "fact": "Chlorpromazine, clozapine, olanzapine and olanzapine with samidorphan are the antipsychotics rated high for weight gain.",
+   "note": "Ratings compare antipsychotics with each other. Samidorphan is added to lessen olanzapine's weight gain, but weight gain can still occur.",
+   "from": [
+    "chlorpromazine",
+    "clozapine",
+    "olanzapine",
+    "olanzapine-samidorphan"
+   ]
+  },
+  {
+   "id": "mnap-3",
+   "kind": "app",
+   "cls": "antipsychotics",
+   "topic": "sidefx",
+   "form": "sentence",
+   "title": "Five to know with high sedation",
+   "phrase": "Cozy Comforter On, Quiet Time",
+   "letters": [
+    [
+     "C",
+     "Chlorpromazine"
+    ],
+    [
+     "C",
+     "Clozapine"
+    ],
+    [
+     "O",
+     "Olanzapine"
+    ],
+    [
+     "Q",
+     "Quetiapine"
+    ],
+    [
+     "T",
+     "Thioridazine"
+    ]
+   ],
+   "fact": "Chlorpromazine, clozapine, olanzapine, quetiapine and thioridazine are rated high for sedation.",
+   "note": "Not the full list. Cyamemazine, levomepromazine, zotepine and zuclopenthixol (none sold in the US) are also rated high.",
+   "from": [
+    "chlorpromazine",
+    "clozapine",
+    "olanzapine",
+    "quetiapine",
+    "thioridazine"
+   ]
+  },
+  {
+   "id": "mnap-4",
+   "kind": "app",
+   "cls": "antipsychotics",
+   "topic": "sidefx",
+   "form": "sentence",
+   "title": "Rated high for anticholinergic effects",
+   "phrase": "Can't Chew Toast",
+   "letters": [
+    [
+     "C",
+     "Chlorpromazine"
+    ],
+    [
+     "C",
+     "Clozapine"
+    ],
+    [
+     "T",
+     "Thioridazine"
+    ]
+   ],
+   "fact": "Chlorpromazine, clozapine and thioridazine are the antipsychotics rated high for anticholinergic effects.",
+   "note": "Ratings compare antipsychotics with each other. Clozapine more often causes excess saliva than a dry mouth, and its constipation can progress to fatal bowel obstruction.",
+   "from": [
+    "chlorpromazine",
+    "clozapine",
+    "thioridazine"
+   ]
+  },
+  {
+   "id": "mnap-5",
+   "kind": "app",
+   "cls": "antipsychotics",
+   "topic": "sidefx",
+   "form": "sentence",
+   "title": "Rated high for orthostatic hypotension",
+   "phrase": "Check Carefully If Legs Quiver Today",
+   "letters": [
+    [
+     "C",
+     "Chlorpromazine"
+    ],
+    [
+     "C",
+     "Clozapine"
+    ],
+    [
+     "I",
+     "Iloperidone"
+    ],
+    [
+     "L",
+     "Levomepromazine"
+    ],
+    [
+     "Q",
+     "Quetiapine"
+    ],
+    [
+     "T",
+     "Thioridazine"
+    ]
+   ],
+   "fact": "Chlorpromazine, clozapine, iloperidone, levomepromazine, quetiapine and thioridazine are rated high for orthostatic hypotension.",
+   "note": "Levomepromazine is not sold in the US.",
+   "from": [
+    "chlorpromazine",
+    "clozapine",
+    "iloperidone",
+    "levomepromazine",
+    "quetiapine",
+    "thioridazine"
+   ]
+  },
+  {
+   "id": "mnap-6",
+   "kind": "app",
+   "cls": "antipsychotics",
+   "topic": "monitoring",
+   "form": "acronym",
+   "title": "Clozapine checks beyond the blood count",
+   "phrase": "BEST",
+   "letters": [
+    [
+     "B",
+     "Bowel habit before starting and at every visit"
+    ],
+    [
+     "E",
+     "ECG and electrolytes at baseline"
+    ],
+    [
+     "S",
+     "Smoking status: levels rise when a patient stops"
+    ],
+    [
+     "T",
+     "Temperature: fever of 38.5 °C or more means holding clozapine and checking the ANC, at any stage; myocarditis watch (chest pain, fast pulse, fever) in the first 2 months"
+    ]
+   ],
+   "fact": "Besides the ANC, clozapine needs checks of bowel habit, ECG and electrolytes, smoking status, and fever and cardiac symptoms.",
+   "note": "Not every check: weight, glucose and lipids are followed too.",
+   "from": [
+    "clozapine"
+   ]
+  },
+  {
+   "id": "mnap-7",
+   "kind": "app",
+   "cls": "antipsychotics",
+   "topic": "use",
+   "form": "sentence",
+   "title": "Second-generation drugs with a long-acting injection",
+   "phrase": "Poke Once, Rest Awhile",
+   "letters": [
+    [
+     "P",
+     "Paliperidone"
+    ],
+    [
+     "O",
+     "Olanzapine"
+    ],
+    [
+     "R",
+     "Risperidone"
+    ],
+    [
+     "A",
+     "Aripiprazole"
+    ]
+   ],
+   "fact": "Among second-generation antipsychotics, paliperidone, olanzapine, risperidone and aripiprazole have long-acting injections.",
+   "note": "First-generation depots also exist: flupenthixol, fluphenazine, haloperidol, pipotiazine and zuclopenthixol. Availability differs by country.",
+   "from": [
+    "paliperidone",
+    "olanzapine",
+    "risperidone",
+    "aripiprazole"
+   ]
+  },
+  {
+   "id": "mnap-8",
+   "kind": "app",
+   "cls": "antipsychotics",
+   "topic": "monitoring",
+   "form": "acronym",
+   "title": "After every olanzapine pamoate injection",
+   "phrase": "WAIT",
+   "letters": [
+    [
+     "W",
+     "Watch continuously for at least 3 hours"
+    ],
+    [
+     "A",
+     "Alert: confirm the patient is alert before release"
+    ],
+    [
+     "I",
+     "In a registered facility with emergency access"
+    ],
+    [
+     "T",
+     "Taken home accompanied, with no driving that day"
+    ]
+   ],
+   "fact": "The olanzapine pamoate label asks for at least 3 hours of observation after each injection because of post-injection delirium/sedation syndrome.",
+   "note": "These are the US label rules; local requirements may differ. The label says cases have also started after the 3 hours.",
+   "from": [
+    "olanzapine"
+   ],
+   "sources": [
+    {
+     "label": "Zyprexa Relprevv prescribing information, revised 05/2026 (FDA)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022173s043lbl022173s040lbl.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mnap-9",
+   "kind": "app",
+   "cls": "antipsychotics",
+   "topic": "monitoring",
+   "form": "rule",
+   "title": "Metabolic checks: when to do them",
+   "phrase": "Sugar and fats: start, week twelve, then yearly",
+   "points": [
+    "Before starting: weight, glucose or HbA1c, and lipids",
+    "Olanzapine: weight every month for 3 months, then every 3 months",
+    "At 12 weeks: glucose or HbA1c, and lipids",
+    "Then every year; more often if gaining weight (stated for olanzapine)"
+   ],
+   "fact": "For olanzapine, quetiapine, risperidone, paliperidone and aripiprazole, weight, glucose and lipids are checked at baseline, 12 weeks and then yearly; with olanzapine, weight is also checked monthly for 3 months, then every 3 months.",
+   "note": "This schedule is in the olanzapine, quetiapine, risperidone, paliperidone and aripiprazole entries. Some other entries say baseline, then periodically.",
+   "from": [
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "paliperidone",
+    "aripiprazole"
+   ]
+  },
+  {
+   "id": "mncl-2",
+   "kind": "published",
+   "cls": null,
+   "topic": "emergency",
+   "form": "rule",
+   "title": "Anticholinergic toxicity: the classic sayings",
+   "phrase": "Hot, blind, dry, red and mad",
+   "points": [
+    "Hot as a hare: fever",
+    "Blind as a bat: dilated pupils",
+    "Dry as a bone: dry mouth, dry eyes, less sweating",
+    "Red as a beet: flushed skin",
+    "Mad as a hatter: delirium"
+   ],
+   "fact": "Anticholinergic toxicity can cause fever, dilated pupils, dryness, flushing and delirium.",
+   "note": "Both sources also give full as a flask: urinary retention. A fast heart rate is common and is not one of these five. Not every sign need be present.",
+   "sources": [
+    {
+     "label": "Anticholinergic syndrome, Clinical Practice Guideline (The Royal Children's Hospital Melbourne)",
+     "url": "https://www.rch.org.au/clinicalguide/guideline_index/Anticholinergic_syndrome/"
+    },
+    {
+     "label": "Anticholinergic agents (anticholinergic toxidrome), CHEMM (US Department of Health and Human Services)",
+     "url": "https://chemm.hhs.gov/anticholinergic.htm"
+    }
+   ]
+  },
+  {
+   "id": "mncl-3",
+   "kind": "published",
+   "cls": null,
+   "topic": "special",
+   "form": "acronym",
+   "title": "Benzodiazepines less affected by liver disease",
+   "phrase": "LOT",
+   "letters": [
+    [
+     "L",
+     "Lorazepam"
+    ],
+    [
+     "O",
+     "Oxazepam"
+    ],
+    [
+     "T",
+     "Temazepam"
+    ]
+   ],
+   "fact": "Lorazepam, oxazepam and temazepam are cleared by conjugation and have no active metabolites.",
+   "note": "They are still handled by the liver. Their half-lives change little in liver disease, but they can still oversedate and can worsen hepatic encephalopathy.",
+   "from": [
+    "lorazepam",
+    "oxazepam",
+    "temazepam"
+   ],
+   "sources": [
+    {
+     "label": "Hayes BD. All benzodiazepines are metabolized by the liver (University of Maryland Emergency Medicine Educational Pearls, 2013)",
+     "url": "https://www.medschool.umaryland.edu/em/cme/umem-educational-pearls/?id=2245"
+    }
+   ]
+  },
+  {
+   "id": "mncl-4",
+   "kind": "published",
+   "cls": null,
+   "topic": "symptoms",
+   "form": "acronym",
+   "title": "Symptoms of major depression",
+   "phrase": "SIG E CAPS",
+   "letters": [
+    [
+     "S",
+     "Suicidal thoughts"
+    ],
+    [
+     "I",
+     "Interests decreased"
+    ],
+    [
+     "G",
+     "Guilt"
+    ],
+    [
+     "E",
+     "Energy decreased"
+    ],
+    [
+     "C",
+     "Concentration decreased"
+    ],
+    [
+     "A",
+     "Appetite disturbance (up or down)"
+    ],
+    [
+     "P",
+     "Psychomotor changes (agitation or slowing)"
+    ],
+    [
+     "S",
+     "Sleep disturbance (more or less)"
+    ]
+   ],
+   "fact": "The letters stand for eight symptoms checked when assessing for major depression.",
+   "note": "Depressed mood itself is not a letter. This is a symptom prompt, not the full diagnostic criteria.",
+   "sources": [
+    {
+     "label": "Caplan JP, Stern TA. Mnemonics in a mnutshell: 32 aids to psychiatric diagnosis (Current Psychiatry, 2008)",
+     "url": "https://cdn.mdedge.com/files/s3fs-public/Document/September-2017/0710CP_Article2.pdf"
+    }
+   ],
+   "origin": "Created by Carey Gross, MD, as credited in Caplan and Stern (2008)."
+  },
+  {
+   "id": "mncl-5",
+   "kind": "published",
+   "cls": null,
+   "topic": "symptoms",
+   "form": "acronym",
+   "title": "Symptoms of mania",
+   "phrase": "DIG FAST",
+   "letters": [
+    [
+     "D",
+     "Distractibility"
+    ],
+    [
+     "I",
+     "Indiscretion"
+    ],
+    [
+     "G",
+     "Grandiosity"
+    ],
+    [
+     "F",
+     "Flight of ideas"
+    ],
+    [
+     "A",
+     "Activity increase"
+    ],
+    [
+     "S",
+     "Sleep deficit"
+    ],
+    [
+     "T",
+     "Talkativeness"
+    ]
+   ],
+   "fact": "The letters stand for seven symptoms checked when assessing for mania.",
+   "note": "Elevated or irritable mood is not a letter. This is a symptom prompt, not the full diagnostic criteria.",
+   "sources": [
+    {
+     "label": "Caplan JP, Stern TA. Mnemonics in a mnutshell: 32 aids to psychiatric diagnosis (Current Psychiatry, 2008)",
+     "url": "https://cdn.mdedge.com/files/s3fs-public/Document/September-2017/0710CP_Article2.pdf"
+    }
+   ],
+   "origin": "Created by Massachusetts General Hospital faculty or trainees, according to Caplan and Stern (2008); no person is named."
+  },
+  {
+   "id": "mncl-6",
+   "kind": "published",
+   "cls": null,
+   "topic": "symptoms",
+   "form": "acronym",
+   "title": "Four screening questions for alcohol problems",
+   "phrase": "CAGE",
+   "letters": [
+    [
+     "C",
+     "Cut down: felt you should cut down on drinking?"
+    ],
+    [
+     "A",
+     "Annoyed: have people annoyed you by criticizing it?"
+    ],
+    [
+     "G",
+     "Guilty: ever felt bad or guilty about it?"
+    ],
+    [
+     "E",
+     "Eye-opener: a morning drink to steady nerves or get rid of a hangover?"
+    ]
+   ],
+   "fact": "CAGE is a four-question screen for alcohol problems.",
+   "note": "A screening tool only. It does not diagnose alcohol use disorder.",
+   "sources": [
+    {
+     "label": "The basics of alcohol screening, brief intervention and referral to treatment in the emergency department (West J Emerg Med, 2007)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2672213/table/t1-0080088"
+    },
+    {
+     "label": "Caplan JP, Stern TA. Mnemonics in a mnutshell: 32 aids to psychiatric diagnosis (Current Psychiatry, 2008)",
+     "url": "https://cdn.mdedge.com/files/s3fs-public/Document/September-2017/0710CP_Article2.pdf"
+    }
+   ],
+   "origin": "Ewing JA, JAMA 1984, as cited by both sources."
+  },
+  {
+   "id": "mncl-7",
+   "kind": "published",
+   "cls": "tca-maoi",
+   "topic": "emergency",
+   "form": "rule",
+   "title": "Tricyclic overdose: key dangers",
+   "phrase": "Three Cs + A",
+   "points": [
+    "Convulsions",
+    "Coma",
+    "Cardiac conduction changes",
+    "Anticholinergic effects"
+   ],
+   "fact": "Tricyclic overdose can cause convulsions, coma, cardiac conduction problems and anticholinergic effects.",
+   "note": "It is not the full picture. A wide QRS, arrhythmias and low blood pressure can be life threatening; low blood pressure is not one of the four.",
+   "sources": [
+    {
+     "label": "Poison Alert: Tricyclic antidepressants, still toxic after all these years (Missouri Poison Center, 2022)",
+     "url": "https://missouripoisoncenter.org/poison-alert-tricyclic-antidepressants-still-toxic-after-all-these-years/"
+    }
+   ]
+  },
+  {
+   "id": "mncl-8",
+   "kind": "published",
+   "cls": null,
+   "topic": "emergency",
+   "form": "acronym",
+   "title": "Serotonin syndrome: signs",
+   "phrase": "SHIVERS",
+   "letters": [
+    [
+     "S",
+     "Shivering"
+    ],
+    [
+     "H",
+     "Hyperreflexia and myoclonus"
+    ],
+    [
+     "I",
+     "Increased temperature"
+    ],
+    [
+     "V",
+     "Vital sign instability"
+    ],
+    [
+     "E",
+     "Encephalopathy"
+    ],
+    [
+     "R",
+     "Restlessness and incoordination"
+    ],
+    [
+     "S",
+     "Sweating"
+    ]
+   ],
+   "fact": "Serotonin syndrome shows neuromuscular, autonomic and mental status signs.",
+   "note": "Not diagnostic criteria. A high temperature is usually seen only in severe cases.",
+   "sources": [
+    {
+     "label": "Christensen RC. Get serotonin syndrome down cold with SHIVERS (Current Psychiatry, 2006)",
+     "url": "https://mdedge.com/psychiatry/article/62032/get-serotonin-syndrome-down-cold-shivers"
+    }
+   ],
+   "origin": "Richard C. Christensen, MD, MA, Current Psychiatry, 2006."
+  },
+  {
+   "id": "mnms-1",
+   "kind": "app",
+   "cls": "mood-stabilizers",
+   "topic": "emergency",
+   "form": "sentence",
+   "title": "Early signs of lithium toxicity",
+   "phrase": "Clumsy, Drowsy, Weak? Very Dangerous",
+   "letters": [
+    [
+     "C",
+     "Clumsiness (poor coordination)"
+    ],
+    [
+     "D",
+     "Drowsiness"
+    ],
+    [
+     "W",
+     "Weakness of the muscles"
+    ],
+    [
+     "V",
+     "Vomiting"
+    ],
+    [
+     "D",
+     "Diarrhoea"
+    ]
+   ],
+   "fact": "Early signs of lithium toxicity are poor coordination, drowsiness, muscle weakness, vomiting and diarrhoea.",
+   "note": "Not the full list: lightheadedness and tremor (a coarse tremor points to toxicity) also count. These signs are urgent: lithium is stopped and a level checked. Toxicity can occur at a normal level.",
+   "from": [
+    "lithium"
+   ]
+  },
+  {
+   "id": "mnms-2",
+   "kind": "app",
+   "cls": "mood-stabilizers",
+   "topic": "sidefx",
+   "form": "sentence",
+   "title": "Lithium: common early side effects in adults",
+   "phrase": "Thirsty People Tremble Nightly",
+   "letters": [
+    [
+     "T",
+     "Thirst"
+    ],
+    [
+     "P",
+     "Polyuria"
+    ],
+    [
+     "T",
+     "Tremor (fine)"
+    ],
+    [
+     "N",
+     "Nausea"
+    ]
+   ],
+   "fact": "Thirst, polyuria, fine tremor and nausea are common early in adults on lithium.",
+   "note": "A coarse or worsening tremor is different: it can signal toxicity.",
+   "from": [
+    "lithium"
+   ]
+  },
+  {
+   "id": "mnms-3",
+   "kind": "app",
+   "cls": "mood-stabilizers",
+   "topic": "sidefx",
+   "form": "sentence",
+   "title": "Valproate: common side effects",
+   "phrase": "Some Hair Will Not Thrive",
+   "letters": [
+    [
+     "S",
+     "Somnolence"
+    ],
+    [
+     "H",
+     "Hair loss (alopecia)"
+    ],
+    [
+     "W",
+     "Weight gain"
+    ],
+    [
+     "N",
+     "Nausea"
+    ],
+    [
+     "T",
+     "Tremor"
+    ]
+   ],
+   "fact": "Valproate commonly causes somnolence, hair loss, nausea and tremor, and can cause weight gain.",
+   "note": "Not the full list. Dizziness, vomiting and weakness are also common. New or marked nausea, vomiting or drowsiness can also signal pancreatitis or high ammonia.",
+   "from": [
+    "valproate"
+   ]
+  },
+  {
+   "id": "mnms-4",
+   "kind": "app",
+   "cls": "mood-stabilizers",
+   "topic": "boxed",
+   "form": "rule",
+   "title": "Carbamazepine: two boxed warnings, two checks first",
+   "phrase": "Gene for the skin, count for the blood",
+   "points": [
+    "Skin box: SJS and TEN, linked to HLA-B*1502",
+    "Test the gene first in at-risk ancestry, including parts of the Philippines",
+    "Blood box: aplastic anaemia and agranulocytosis",
+    "Get a complete blood count before starting"
+   ],
+   "fact": "Carbamazepine is boxed for serious skin reactions linked to HLA-B*1502 and for aplastic anaemia and agranulocytosis.",
+   "note": "The gene and ancestry wording is from the US label. A negative test does not end the watch for rash: it does not predict DRESS or milder rashes.",
+   "from": [
+    "carbamazepine"
+   ]
+  },
+  {
+   "id": "mnms-5",
+   "kind": "app",
+   "cls": "mood-stabilizers",
+   "topic": "interactions",
+   "form": "sentence",
+   "title": "Carbamazepine lowers or weakens these",
+   "phrase": "Can Also Hamper Drugs",
+   "letters": [
+    [
+     "C",
+     "Clozapine"
+    ],
+    [
+     "A",
+     "Aripiprazole"
+    ],
+    [
+     "H",
+     "Hormonal contraceptives"
+    ],
+    [
+     "D",
+     "DOACs (direct oral anticoagulants)"
+    ]
+   ],
+   "fact": "Carbamazepine can lower clozapine and aripiprazole levels and makes hormonal contraceptives and DOACs less effective.",
+   "note": "Not the full list. With clozapine the pair is not recommended, as it also adds bone marrow risk. Carbamazepine also induces its own metabolism over 3 to 5 weeks.",
+   "from": [
+    "carbamazepine"
+   ]
+  },
+  {
+   "id": "mnms-6",
+   "kind": "app",
+   "cls": "mood-stabilizers",
+   "topic": "use",
+   "form": "rule",
+   "title": "Lamotrigine titration depends on the partner drug",
+   "phrase": "Valproate: half the dose. Inducers: double the dose",
+   "points": [
+    "Weeks 1 to 2: 25 mg every other day with valproate, 25 mg daily with neither, 50 mg daily with inducers",
+    "Usual targets: 100, 200 and 400 mg a day in the same order",
+    "Inducers include carbamazepine, phenytoin, phenobarbital, primidone, rifampin and lopinavir/ritonavir",
+    "Inducer column applies when valproate is not also taken"
+   ],
+   "fact": "In the US label table for adults with bipolar I, lamotrigine doses are lower with valproate and higher with enzyme inducers.",
+   "note": "A simplification of the US label: not every weekly step is exactly half or double (week 6 is one exception).",
+   "from": [
+    "lamotrigine"
+   ]
+  },
+  {
+   "id": "mnms-7",
+   "kind": "app",
+   "cls": "mood-stabilizers",
+   "topic": "special",
+   "form": "sentence",
+   "title": "The four rated high for teratogenic risk",
+   "phrase": "Very Careful Pregnancy Talk",
+   "letters": [
+    [
+     "V",
+     "Valproate"
+    ],
+    [
+     "C",
+     "Carbamazepine"
+    ],
+    [
+     "P",
+     "Phenytoin"
+    ],
+    [
+     "T",
+     "Topiramate"
+    ]
+   ],
+   "fact": "In this lesson, valproate, carbamazepine, phenytoin and topiramate are rated high for teratogenic risk.",
+   "note": "Levels compare drugs within this class only. A lower rating, such as for lithium, does not mean no risk.",
+   "from": [
+    "valproate",
+    "carbamazepine",
+    "phenytoin",
+    "topiramate"
+   ]
+  },
+  {
+   "id": "mnms-8",
+   "kind": "app",
+   "cls": "mood-stabilizers",
+   "topic": "sidefx",
+   "form": "acronym",
+   "title": "Topiramate: its particular problems",
+   "phrase": "STONES",
+   "letters": [
+    [
+     "S",
+     "Slowed thinking"
+    ],
+    [
+     "T",
+     "Tingling (paraesthesia)"
+    ],
+    [
+     "O",
+     "Overheating from reduced sweating, especially in children"
+    ],
+    [
+     "N",
+     "Nearsightedness of sudden onset, with angle-closure glaucoma"
+    ],
+    [
+     "E",
+     "Excess acid (metabolic acidosis)"
+    ],
+    [
+     "S",
+     "Shedding weight (weight loss)"
+    ]
+   ],
+   "fact": "Topiramate can cause cognitive slowing, tingling, reduced sweating, acute myopia with glaucoma, metabolic acidosis, weight loss and kidney stones.",
+   "note": "Not the full list: fetal harm, including oral clefts, also matters. Sudden blurred vision or eye pain needs urgent assessment. The word STONES itself recalls kidney stones.",
+   "from": [
+    "topiramate"
+   ]
+  },
+  {
+   "id": "mnms-9",
+   "kind": "app",
+   "cls": "mood-stabilizers",
+   "topic": "special",
+   "form": "rule",
+   "title": "Gabapentin and pregabalin: think kidneys",
+   "phrase": "Out by the kidney, not the liver",
+   "points": [
+    "Both are dosed by creatinine clearance",
+    "Liver metabolism is absent or negligible",
+    "Both can depress breathing with opioids, other sedatives or lung disease"
+   ],
+   "fact": "Gabapentin and pregabalin are excreted mainly unchanged in urine, so dosing goes by creatinine clearance.",
+   "from": [
+    "gabapentin",
+    "pregabalin"
+   ]
+  },
+  {
+   "id": "mnoa-1",
+   "kind": "app",
+   "cls": "other-ad",
+   "topic": "sidefx",
+   "form": "acronym",
+   "title": "Mirtazapine: main traits",
+   "phrase": "SNACK",
+   "letters": [
+    [
+     "S",
+     "Sleepiness, rated high"
+    ],
+    [
+     "N",
+     "Neutrophils can fall: rare agranulocytosis"
+    ],
+    [
+     "A",
+     "Appetite and weight go up"
+    ],
+    [
+     "C",
+     "Cholesterol and triglycerides can rise"
+    ],
+    [
+     "K",
+     "Kind to sexual function: little dysfunction"
+    ]
+   ],
+   "fact": "Mirtazapine causes sleepiness, weight gain and raised lipids, has little sexual dysfunction, and rarely causes agranulocytosis.",
+   "note": "Not every warning: it also has the suicidality box. Fever or sore throat calls for a white cell count.",
+   "from": [
+    "mirtazapine"
+   ]
+  },
+  {
+   "id": "mnoa-2",
+   "kind": "app",
+   "cls": "other-ad",
+   "topic": "monitoring",
+   "form": "rule",
+   "title": "Nefazodone and the liver",
+   "phrase": "Check before, stop at three, never again",
+   "points": [
+    "Before: do not start with active liver disease or raised baseline transaminases",
+    "Three: stop if AST or ALT reaches 3 times the upper limit, or failure is suspected",
+    "Never again: do not restart"
+   ],
+   "fact": "Nefazodone has a boxed warning for liver failure. Transaminases are checked at baseline, and it is stopped for good at 3 times the upper limit of normal or if failure is suspected.",
+   "note": "Warning signs of liver injury are taught and watched for. Periodic liver tests may be considered but are not proven to prevent serious injury.",
+   "from": [
+    "nefazodone"
+   ]
+  },
+  {
+   "id": "mnoa-3",
+   "kind": "app",
+   "cls": "other-ad",
+   "topic": "monitoring",
+   "form": "acronym",
+   "title": "Ketamine infusion: what is watched",
+   "phrase": "BOAT",
+   "letters": [
+    [
+     "B",
+     "Blood pressure and heart rate"
+    ],
+    [
+     "O",
+     "Oxygen saturation"
+    ],
+    [
+     "A",
+     "Awareness: consciousness and dissociation"
+    ],
+    [
+     "T",
+     "Thoughts of suicide, checked before discharge"
+    ]
+   ],
+   "fact": "Blood pressure, heart rate, oxygen saturation and consciousness are watched before, during and for at least 1 hour after a ketamine infusion.",
+   "note": "Not the full list. Depression scores are followed, and repeated dosing also needs liver tests (including ALP and GGT), urinary symptom checks and misuse checks. Use for depression is off-label.",
+   "from": [
+    "ketamine"
+   ]
+  },
+  {
+   "id": "mnoa-4",
+   "kind": "app",
+   "cls": "other-ad",
+   "topic": "use",
+   "form": "rule",
+   "title": "Zuranolone: how it is taken, and driving",
+   "phrase": "Fourteen fatty suppers, twelve hours off the road",
+   "points": [
+    "A 14-day course for postpartum depression, age 15 and older",
+    "Each dose in the evening with fat-containing food",
+    "No driving or hazardous tasks for at least 12 hours after each dose",
+    "Patients may not be able to judge their own impairment"
+   ],
+   "fact": "Zuranolone is a 14-day evening course taken with fatty food, with no driving for at least 12 hours after each dose.",
+   "note": "US label. The limit covers other hazardous tasks too, for the whole 14-day course.",
+   "from": [
+    "zuranolone"
+   ]
+  },
+  {
+   "id": "mnoa-5",
+   "kind": "app",
+   "cls": "other-ad",
+   "topic": "interactions",
+   "form": "acronym",
+   "title": "Gepirone: checks before the first dose",
+   "phrase": "MEAL",
+   "letters": [
+    [
+     "M",
+     "MAOIs: contraindicated, with 14 days washout each way"
+    ],
+    [
+     "E",
+     "ECG: do not start if QTc is above 450 msec"
+    ],
+    [
+     "A",
+     "Azoles and other strong CYP3A4 inhibitors: contraindicated"
+    ],
+    [
+     "L",
+     "Liver impairment that is severe: contraindicated"
+    ]
+   ],
+   "fact": "Gepirone, which is taken with food, is contraindicated with MAOIs, strong CYP3A4 inhibitors, a baseline QTc above 450 msec and severe liver impairment.",
+   "note": "Not the full list. Congenital long QT and hypersensitivity are also contraindications. Electrolytes are corrected and bipolar history is screened before starting.",
+   "from": [
+    "gepirone"
+   ]
+  },
+  {
+   "id": "mnoa-6",
+   "kind": "app",
+   "cls": "other-ad",
+   "topic": "interactions",
+   "form": "acronym",
+   "title": "Dextromethorphan-bupropion: four cautions",
+   "phrase": "PAIR",
+   "letters": [
+    [
+     "P",
+     "Poor CYP2D6 metaboliser: once a day only"
+    ],
+    [
+     "A",
+     "Amphetamine urine screen can be falsely positive"
+    ],
+    [
+     "I",
+     "Inhibitors of CYP2D6, if strong: once a day only"
+    ],
+    [
+     "R",
+     "Raised blood pressure: checked before and during"
+    ]
+   ],
+   "fact": "The pair needs a reduced dose with low CYP2D6 activity, can raise blood pressure and can give a false-positive amphetamine screen.",
+   "note": "Not the full list. It is contraindicated with a seizure disorder, bulimia or anorexia, abrupt withdrawal of alcohol or sedatives, and MAOIs within 14 days. Moderate kidney impairment also calls for once a day; in severe impairment it is not recommended.",
+   "from": [
+    "dextromethorphan-bupropion"
+   ]
+  },
+  {
+   "id": "mnoa-7",
+   "kind": "app",
+   "cls": "other-ad",
+   "topic": "emergency",
+   "form": "acronym",
+   "title": "Tianeptine: the opioid side",
+   "phrase": "HOOK",
+   "letters": [
+    [
+     "H",
+     "High doses cause opioid-like dependence"
+    ],
+    [
+     "O",
+     "Overdose can bring coma: airway and breathing"
+    ],
+    [
+     "O",
+     "Online and shop products: FDA warns against all"
+    ],
+    [
+     "K",
+     "Kept to 37.5 mg a day at most in France"
+    ]
+   ],
+   "fact": "Tianeptine acts on mu-opioid receptors, so high doses can cause dependence and opioid-like toxicity.",
+   "note": "Never FDA-approved. The French limit is lower, 25 mg a day, in some patients. Stopping can bring withdrawal that looks like opioid withdrawal.",
+   "from": [
+    "tianeptine"
+   ]
+  },
+  {
+   "id": "mnoa-8",
+   "kind": "app",
+   "cls": "other-ad",
+   "topic": "monitoring",
+   "form": "acronym",
+   "title": "Thyroid hormone add-on: what is checked",
+   "phrase": "GLAND",
+   "letters": [
+    [
+     "G",
+     "Glucose, in diabetes"
+    ],
+    [
+     "L",
+     "Levels: TSH and thyroid hormones"
+    ],
+    [
+     "A",
+     "Adrenal insufficiency, uncorrected: contraindicated"
+    ],
+    [
+     "N",
+     "Nervousness, tremor, insomnia: signs of too much"
+    ],
+    [
+     "D",
+     "Dysrhythmia: watch pulse, rhythm and heart symptoms"
+    ]
+   ],
+   "fact": "With liothyronine or levothyroxine, thyroid levels, the heart and glucose are watched, and uncorrected adrenal insufficiency is a contraindication.",
+   "note": "Not the full list. Bone health is watched with long-term over-replacement. Both add-on uses here are off-label; levothyroxine is not a standard add-on for major depression.",
+   "from": [
+    "liothyronine",
+    "levothyroxine"
+   ]
+  },
+  {
+   "id": "mnsc-1",
+   "kind": "app",
+   "cls": null,
+   "topic": "science",
+   "form": "acronym",
+   "title": "Blocking H1: what follows",
+   "phrase": "NAP",
+   "letters": [
+    [
+     "N",
+     "Nodding off: sleepiness"
+    ],
+    [
+     "A",
+     "Appetite goes up"
+    ],
+    [
+     "P",
+     "Pounds are gained: weight gain"
+    ]
+   ],
+   "fact": "Blocking the histamine H1 receptor causes sleepiness, appetite gain and weight gain.",
+   "lib": [
+    "target:h1",
+    "nt:histamine"
+   ]
+  },
+  {
+   "id": "mnsc-2",
+   "kind": "app",
+   "cls": null,
+   "topic": "science",
+   "form": "sentence",
+   "title": "Blocking muscarinic receptors",
+   "phrase": "Dusty Camels Usually Blink, Confused",
+   "letters": [
+    [
+     "D",
+     "Dry mouth"
+    ],
+    [
+     "C",
+     "Constipation"
+    ],
+    [
+     "U",
+     "Urinary retention"
+    ],
+    [
+     "B",
+     "Blurred vision"
+    ],
+    [
+     "C",
+     "Confusion"
+    ]
+   ],
+   "fact": "Blocking muscarinic receptors causes dry mouth, constipation, urinary retention, blurred vision and confusion.",
+   "lib": [
+    "target:musc",
+    "nt:acetylcholine"
+   ]
+  },
+  {
+   "id": "mnsc-3",
+   "kind": "app",
+   "cls": null,
+   "topic": "science",
+   "form": "acronym",
+   "title": "Blocking D2: four unwanted effects",
+   "phrase": "TAPE",
+   "letters": [
+    [
+     "T",
+     "Tardive dyskinesia"
+    ],
+    [
+     "A",
+     "Akathisia"
+    ],
+    [
+     "P",
+     "Prolactin raised"
+    ],
+    [
+     "E",
+     "EPS (extrapyramidal symptoms)"
+    ]
+   ],
+   "fact": "Blocking D2 eases positive symptoms of psychosis and nausea, but can cause EPS, akathisia, tardive dyskinesia and raised prolactin.",
+   "note": "Not the full list: neuroleptic malignant syndrome is not included. Akathisia and tardive dyskinesia are often counted among the EPS.",
+   "lib": [
+    "target:d2",
+    "nt:dopamine"
+   ]
+  },
+  {
+   "id": "mnsc-4",
+   "kind": "app",
+   "cls": null,
+   "topic": "science",
+   "form": "rule",
+   "title": "5-HT2A or 5-HT2C?",
+   "phrase": "A for antipsychotics, C for calories",
+   "points": [
+    "5-HT2A: most second-generation antipsychotics block it, along with D2",
+    "2A blockade goes with less EPS than D2 blockade alone",
+    "5-HT2C: blocking it adds to weight gain, with H1 blockade",
+    "Agomelatine blocks 2C as part of its antidepressant action"
+   ],
+   "fact": "5-HT2A blockade goes with less EPS, while 5-HT2C blockade adds to weight gain.",
+   "note": "A memory aid only: these are not the only actions of either receptor.",
+   "lib": [
+    "target:5ht2a",
+    "target:5ht2c"
+   ]
+  },
+  {
+   "id": "mnsc-5",
+   "kind": "app",
+   "cls": null,
+   "topic": "science",
+   "form": "rule",
+   "title": "GABA-A or GABA-B?",
+   "phrase": "A acts at once, B bides its time",
+   "points": [
+    "GABA-A: a chloride channel, fast",
+    "GABA-B: G-protein-coupled, slow",
+    "Benzodiazepines make the GABA-A channel open more often"
+   ],
+   "fact": "GABA-A is a fast chloride channel; GABA-B is a slow G-protein-coupled receptor.",
+   "lib": [
+    "nt:gaba",
+    "target:gabaa"
+   ]
+  },
+  {
+   "id": "mnsc-6",
+   "kind": "app",
+   "cls": null,
+   "topic": "science",
+   "form": "acronym",
+   "title": "Blocking DAT: the downsides",
+   "phrase": "AIM",
+   "letters": [
+    [
+     "A",
+     "Appetite loss"
+    ],
+    [
+     "I",
+     "Insomnia"
+    ],
+    [
+     "M",
+     "Misuse risk"
+    ]
+   ],
+   "fact": "Blocking the dopamine transporter improves attention and wakefulness, with a risk of misuse, appetite loss and insomnia.",
+   "lib": [
+    "target:dat"
+   ]
+  },
+  {
+   "id": "mnsc-7",
+   "kind": "app",
+   "cls": null,
+   "topic": "science",
+   "form": "rule",
+   "title": "Blocking SERT: three unwanted effects",
+   "phrase": "Stomach, sex, salt",
+   "points": [
+    "Stomach: early nausea",
+    "Sex: sexual side effects",
+    "Salt: low sodium in older people"
+   ],
+   "fact": "Blocking the serotonin transporter can cause early nausea, sexual side effects, and low sodium in older people.",
+   "note": "Not the full list: bleeding risk and serotonin syndrome are not included.",
+   "lib": [
+    "target:sert"
+   ]
+  },
+  {
+   "id": "mnsc-8",
+   "kind": "app",
+   "cls": null,
+   "topic": "science",
+   "form": "sentence",
+   "title": "CYP3A4: what raises and lowers levels",
+   "phrase": "Grapefruit Cake Keeps, Cars Rush off",
+   "letters": [
+    [
+     "G",
+     "Grapefruit: levels rise"
+    ],
+    [
+     "C",
+     "Clarithromycin: levels rise"
+    ],
+    [
+     "K",
+     "Ketoconazole: levels rise"
+    ],
+    [
+     "C",
+     "Carbamazepine: levels fall"
+    ],
+    [
+     "R",
+     "Rifampicin: levels fall"
+    ]
+   ],
+   "fact": "Levels of CYP3A4-cleared drugs rise with clarithromycin, ketoconazole and grapefruit, and fall with carbamazepine and rifampicin.",
+   "note": "These are examples, not every CYP3A4 inhibitor or inducer. The first three words keep levels up; the cars take them away.",
+   "lib": [
+    "target:cyp3a4"
+   ]
+  },
+  {
+   "id": "mnss-1",
+   "kind": "app",
+   "cls": "ssri-snri",
+   "topic": "use",
+   "form": "rule",
+   "title": "Gap from each drug to an MAOI",
+   "phrase": "Five, three, two, one weeks, then five days",
+   "points": [
+    "5 weeks: fluoxetine",
+    "3 weeks: vortioxetine",
+    "2 weeks: the other SSRIs, including vilazodone",
+    "1 week: venlafaxine, desvenlafaxine, levomilnacipran",
+    "5 days: duloxetine, milnacipran"
+   ],
+   "fact": "The wait after stopping one of these before an MAOI runs from 5 weeks down to 5 days, depending on the drug.",
+   "note": "These are minimum gaps before starting an MAOI; MAOI labels can ask for longer. After an irreversible MAOI the wait is at least 14 days for every drug here. After moclobemide, another antidepressant can generally start the next day.",
+   "from": [
+    "citalopram",
+    "desvenlafaxine",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "levomilnacipran",
+    "milnacipran",
+    "paroxetine",
+    "sertraline",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine"
+   ]
+  },
+  {
+   "id": "mnss-2",
+   "kind": "app",
+   "cls": "ssri-snri",
+   "topic": "use",
+   "form": "acronym",
+   "title": "Fluoxetine: what the long half-life does",
+   "phrase": "SLOW",
+   "letters": [
+    [
+     "S",
+     "Self-tapers partly when stopped"
+    ],
+    [
+     "L",
+     "Long gap: 5 weeks before an MAOI"
+    ],
+    [
+     "O",
+     "Ongoing high tricyclic levels for 3 weeks or more after stopping"
+    ],
+    [
+     "W",
+     "Weeks before a dose change shows in blood levels"
+    ]
+   ],
+   "fact": "Fluoxetine and its active metabolite leave slowly, so its effects on levels and interactions last for weeks.",
+   "note": "The 3 weeks is how long levels can stay raised, not the wait: at least 5 weeks are allowed after fluoxetine before a tricyclic is started.",
+   "from": [
+    "fluoxetine",
+    "amitriptyline"
+   ]
+  },
+  {
+   "id": "mnss-3",
+   "kind": "app",
+   "cls": "ssri-snri",
+   "topic": "special",
+   "form": "acronym",
+   "title": "Paroxetine: cautions that set it apart",
+   "phrase": "TAPER",
+   "letters": [
+    [
+     "T",
+     "Tamoxifen may work less well (CYP2D6 block)"
+    ],
+    [
+     "A",
+     "Anticholinergic effects rated moderate, higher than the others here"
+    ],
+    [
+     "P",
+     "Pregnancy: small rise in heart defects with first-trimester use"
+    ],
+    [
+     "E",
+     "Elderly: start 10 mg, maximum 40 mg a day (immediate-release)"
+    ],
+    [
+     "R",
+     "Rough discontinuation: lower the dose week by week"
+    ]
+   ],
+   "fact": "Paroxetine carries extra cautions for tamoxifen, anticholinergic effects, pregnancy, older adults and stopping.",
+   "note": "The older-adult doses are from the US label for immediate-release tablets. Controlled-release has its own figures.",
+   "from": [
+    "paroxetine"
+   ]
+  },
+  {
+   "id": "mnss-4",
+   "kind": "app",
+   "cls": "ssri-snri",
+   "topic": "interactions",
+   "form": "acronym",
+   "title": "Fluvoxamine: five drugs that are off-limits",
+   "phrase": "TRAPT",
+   "letters": [
+    [
+     "T",
+     "Tizanidine"
+    ],
+    [
+     "R",
+     "Ramelteon"
+    ],
+    [
+     "A",
+     "Alosetron"
+    ],
+    [
+     "P",
+     "Pimozide"
+    ],
+    [
+     "T",
+     "Thioridazine"
+    ]
+   ],
+   "fact": "Fluvoxamine blocks several CYP enzymes, so these five drugs are ruled out with it.",
+   "note": "Not the full list. MAOIs, linezolid and IV methylene blue are also ruled out. These are US label rules: ramelteon is contraindicated on the extended-release label and 'should not be used' on the tablet label.",
+   "from": [
+    "fluvoxamine"
+   ]
+  },
+  {
+   "id": "mnss-5",
+   "kind": "app",
+   "cls": "ssri-snri",
+   "topic": "sidefx",
+   "form": "acronym",
+   "title": "Low sodium: who is at higher risk",
+   "phrase": "OLD",
+   "letters": [
+    [
+     "O",
+     "Older adults"
+    ],
+    [
+     "L",
+     "Low fluid volume (volume depletion)"
+    ],
+    [
+     "D",
+     "Diuretics"
+    ]
+   ],
+   "fact": "Low sodium from an SSRI or SNRI is more likely in older adults, with fluid loss and with diuretics.",
+   "from": [
+    "sertraline",
+    "paroxetine",
+    "venlafaxine",
+    "duloxetine"
+   ]
+  },
+  {
+   "id": "mnss-6",
+   "kind": "app",
+   "cls": "ssri-snri",
+   "topic": "monitoring",
+   "form": "rule",
+   "title": "SNRIs: which vital signs to watch",
+   "phrase": "Every SNRI gets a cuff; nacipran, a pulse",
+   "points": [
+    "All five SNRIs: blood pressure before and during treatment",
+    "Venlafaxine: the rise goes up with the dose",
+    "Levomilnacipran and milnacipran: check heart rate too"
+   ],
+   "fact": "Blood pressure is checked with every SNRI, and the two drugs ending in nacipran also raise the heart rate.",
+   "from": [
+    "venlafaxine",
+    "desvenlafaxine",
+    "duloxetine",
+    "levomilnacipran",
+    "milnacipran"
+   ]
+  },
+  {
+   "id": "mnss-7",
+   "kind": "app",
+   "cls": "ssri-snri",
+   "topic": "use",
+   "form": "acronym",
+   "title": "Vilazodone: three things to remember",
+   "phrase": "FED",
+   "letters": [
+    [
+     "F",
+     "Food: taken with food; fasting about halves exposure"
+    ],
+    [
+     "E",
+     "Enzyme CYP3A4: strong blockers cap it at 20 mg a day"
+    ],
+    [
+     "D",
+     "Diarrhoea and nausea are common"
+    ]
+   ],
+   "fact": "Vilazodone is taken with food, depends on CYP3A4 and often upsets the gut.",
+   "from": [
+    "vilazodone"
+   ]
+  },
+  {
+   "id": "mnss-8",
+   "kind": "app",
+   "cls": "ssri-snri",
+   "topic": "use",
+   "form": "acronym",
+   "title": "Vortioxetine: how it differs",
+   "phrase": "HALT",
+   "letters": [
+    [
+     "H",
+     "Halve the dose with a strong CYP2D6 inhibitor"
+    ],
+    [
+     "A",
+     "Abrupt stop is allowed at 10 mg a day or less"
+    ],
+    [
+     "L",
+     "Long half-life, about 66 hours"
+    ],
+    [
+     "T",
+     "Twenty-one days or more off before an MAOI"
+    ]
+   ],
+   "fact": "Vortioxetine has its own rules for interacting drugs, stopping, half-life and the MAOI gap.",
+   "note": "From 15 or 20 mg a day, the label recommends 10 mg for 1 week before stopping.",
+   "from": [
+    "vortioxetine"
+   ]
+  },
+  {
+   "id": "mntm-1",
+   "kind": "app",
+   "cls": "tca-maoi",
+   "topic": "sidefx",
+   "form": "sentence",
+   "title": "Six TCAs rated high for anticholinergic effects",
+   "phrase": "A Cactus Drinks Dust In Texas",
+   "letters": [
+    [
+     "A",
+     "Amitriptyline"
+    ],
+    [
+     "C",
+     "Clomipramine"
+    ],
+    [
+     "D",
+     "Dosulepin (dothiepin)"
+    ],
+    [
+     "D",
+     "Doxepin"
+    ],
+    [
+     "I",
+     "Imipramine"
+    ],
+    [
+     "T",
+     "Trimipramine"
+    ]
+   ],
+   "fact": "Six tricyclics are rated high for anticholinergic effects such as dry mouth, constipation and urinary retention.",
+   "from": [
+    "amitriptyline",
+    "clomipramine",
+    "dothiepin",
+    "doxepin",
+    "imipramine",
+    "trimipramine"
+   ]
+  },
+  {
+   "id": "mntm-2",
+   "kind": "app",
+   "cls": "tca-maoi",
+   "topic": "sidefx",
+   "form": "sentence",
+   "title": "Six TCAs rated high for QTc",
+   "phrase": "A Dragging Drummer Is Playing Tardily",
+   "letters": [
+    [
+     "A",
+     "Amitriptyline"
+    ],
+    [
+     "D",
+     "Desipramine"
+    ],
+    [
+     "D",
+     "Dosulepin (dothiepin)"
+    ],
+    [
+     "I",
+     "Imipramine"
+    ],
+    [
+     "P",
+     "Protriptyline"
+    ],
+    [
+     "T",
+     "Trimipramine"
+    ]
+   ],
+   "fact": "Six tricyclics are rated high for QTc prolongation, a delay in the heart's electrical recovery between beats.",
+   "note": "A lower rating is not a clean bill. Lofepramine is rated moderate, yet torsades de pointes is among its serious effects.",
+   "from": [
+    "amitriptyline",
+    "desipramine",
+    "dothiepin",
+    "imipramine",
+    "protriptyline",
+    "trimipramine"
+   ]
+  },
+  {
+   "id": "mntm-3",
+   "kind": "app",
+   "cls": "tca-maoi",
+   "topic": "sidefx",
+   "form": "sentence",
+   "title": "Rated high for low blood pressure on standing",
+   "phrase": "Patients Can't Instantly Arise Today",
+   "letters": [
+    [
+     "P",
+     "Phenelzine"
+    ],
+    [
+     "C",
+     "Clomipramine"
+    ],
+    [
+     "I",
+     "Imipramine"
+    ],
+    [
+     "A",
+     "Amitriptyline"
+    ],
+    [
+     "T",
+     "Tranylcypromine"
+    ]
+   ],
+   "fact": "Three tricyclics and two MAOIs are rated high for orthostatic hypotension, a fall in blood pressure on standing.",
+   "note": "A moderate rating still matters: protriptyline's page warns of postural hypotension.",
+   "from": [
+    "phenelzine",
+    "clomipramine",
+    "imipramine",
+    "amitriptyline",
+    "tranylcypromine"
+   ]
+  },
+  {
+   "id": "mntm-4",
+   "kind": "app",
+   "cls": "tca-maoi",
+   "topic": "interactions",
+   "form": "sentence",
+   "title": "MAOI diet: foods and drinks to watch",
+   "phrase": "Big Feasts Can Set Heads Yelling",
+   "letters": [
+    [
+     "B",
+     "Beer: tap or unpasteurised with all three; with phenelzine or isocarboxazid any beer, even alcohol-free. Some labels rule out wine too"
+    ],
+    [
+     "F",
+     "Fava (broad) bean pods"
+    ],
+    [
+     "C",
+     "Cheese that is aged (with phenelzine, all but cottage and cream cheese)"
+    ],
+    [
+     "S",
+     "Sausage that is dry or cured, and sauerkraut"
+    ],
+    [
+     "H",
+     "Herring, pickled"
+    ],
+    [
+     "Y",
+     "Yeast extract"
+    ]
+   ],
+   "fact": "Phenelzine, tranylcypromine and isocarboxazid need a low-tyramine diet, because tyramine-rich food can cause a hypertensive crisis.",
+   "note": "Not the full list: liver, spoiled food, yoghurt and soy products are among others on one or more labels, and phenelzine rules out wine. The diet goes on for 2 weeks after stopping. The selegiline patch needs a tyramine diet from 9 mg/24 h. With moclobemide, large amounts are avoided.",
+   "from": [
+    "phenelzine",
+    "tranylcypromine",
+    "isocarboxazid"
+   ]
+  },
+  {
+   "id": "mntm-5",
+   "kind": "app",
+   "cls": "tca-maoi",
+   "topic": "interactions",
+   "form": "rule",
+   "title": "MAOI: four kinds of medicine that clash",
+   "phrase": "Cough, cold, pain, mood: the MAOI red flags",
+   "points": [
+    "Cough: dextromethorphan",
+    "Cold: decongestants such as pseudoephedrine",
+    "Pain: pethidine (meperidine)",
+    "Mood: SSRIs and SNRIs"
+   ],
+   "fact": "Some cough, cold, pain and antidepressant medicines can cause serotonin syndrome or a hypertensive crisis with an MAOI.",
+   "note": "Not the full list. Other antidepressants also clash. With the selegiline patch, the label asks for blood pressure monitoring with decongestants rather than ruling them out.",
+   "from": [
+    "phenelzine",
+    "tranylcypromine",
+    "isocarboxazid",
+    "selegiline-td",
+    "moclobemide"
+   ]
+  },
+  {
+   "id": "mntm-6",
+   "kind": "app",
+   "cls": "tca-maoi",
+   "topic": "use",
+   "form": "rule",
+   "title": "MAOI washouts in three numbers",
+   "phrase": "Two weeks off, five for fluoxetine, next day after moclobemide",
+   "points": [
+    "After an irreversible MAOI: generally 2 weeks before another antidepressant",
+    "After fluoxetine: 5 weeks before an irreversible MAOI",
+    "After moclobemide: another antidepressant can generally start the next day"
+   ],
+   "fact": "Switching to or from an MAOI needs a gap, and its length depends on which drug is stopping.",
+   "note": "The tranylcypromine label says at least 1 week, and the isocarboxazid label allows 1 week before another MAOI or a tricyclic. The next drug's label may ask for longer: SSRI, SNRI and TCA labels ask for at least 14 days. The next day rule is only for stopping moclobemide, not for starting it.",
+   "from": [
+    "phenelzine",
+    "tranylcypromine",
+    "isocarboxazid",
+    "selegiline-td",
+    "moclobemide"
+   ]
+  },
+  {
+   "id": "mntm-7",
+   "kind": "app",
+   "cls": "tca-maoi",
+   "topic": "use",
+   "form": "rule",
+   "title": "Selegiline patch: the dose where the diet starts",
+   "phrase": "Six needs no diet, nine does",
+   "points": [
+    "6 mg/24 h: no modified diet",
+    "9 or 12 mg/24 h: avoid tyramine-rich food and drink",
+    "Keep the diet 2 weeks after going down to 6 mg or stopping"
+   ],
+   "fact": "The 6 mg/24 h selegiline patch needs no modified diet, but 9 and 12 mg/24 h do.",
+   "note": "The diet is only one rule. Drug interactions apply at every patch strength.",
+   "from": [
+    "selegiline-td"
+   ]
+  }
+ ]
+};

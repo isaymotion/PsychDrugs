@@ -4,7 +4,7 @@ Psychiatric drug reviewer for residents and students: one page per drug (dosing,
 
 **Live site:** https://isaymotion.github.io/PsychDrugs/ · **Store steps:** [STORE.md](STORE.md)
 
-Version 0.12.21 (December 2026). App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com
+Version 0.12.22 (December 2026). App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com
 
 ## Content and review
 

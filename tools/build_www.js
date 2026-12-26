@@ -43,6 +43,15 @@ if (release) {
     fs.writeFileSync(path.join(out, 'data', 'cards.js'), 'window.PD_CARDS = ' + JSON.stringify(KD) + ';\n');
     console.log('Flashcard decks shipped: ' + (Object.keys(KD.decks).join(', ') || 'none yet (all draft)'));
   }
+  // Mnemonics: only when reviewed; an item goes with its lesson and its drugs
+  var np = path.join(root, 'data', 'mnemonics.js');
+  if (fs.existsSync(np)) {
+    require(np); var MNM = window.PD_MNEM, LC = (window.PD_LEARN || {}).classes || {}, kept = {}; keep.forEach(function (d) { if (!d.historical && !d.kind) kept[d.id] = 1; });
+    if (MNM.status !== 'reviewed') { MNM.items = []; }
+    MNM.items = MNM.items.filter(function (m) { return (!m.cls || LC[m.cls]) && (m.from || []).every(function (id) { return kept[id]; }); });
+    fs.writeFileSync(path.join(out, 'data', 'mnemonics.js'), 'window.PD_MNEM = ' + JSON.stringify(MNM) + ';\n');
+    console.log('Mnemonics shipped: ' + MNM.items.length + ' (plus those inside the lessons)');
+  }
   // Library: parts still in draft are left out; the menu, search and pages follow what is there
   var bp = path.join(root, 'data', 'library.js');
   if (fs.existsSync(bp)) {

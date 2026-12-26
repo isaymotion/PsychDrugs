@@ -4,6 +4,16 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.22',
+    date: '2026-12-27',
+    title: 'Mnemonics page',
+    items: [
+      { type: 'feature', text: 'New Mnemonics page with every memory hook in one place, at the top of Learn and in the menu. Look by class, by topic or by drug, or search. Practise them both ways, star the ones you want to keep, and add your own under any class or drug.', href: '#/learn/mnemonics' },
+      { type: 'content', text: '63 new mnemonics, so 91 in all: 56 written for this app from the reviewed drug and Library pages, and 7 classics shown with where they were published. Each has a fact line, links to its drug pages, and a note where it simplifies or is not the full list.', href: '#/learn/mnemonics' },
+      { type: 'feature', text: 'Drug pages show a Memory hook for the drug and a Mnemonics button. Receptor and transmitter pages in the Library show their hooks too.', href: '#/drugs/d/clozapine' }
+    ]
+  },
+  {
     version: '0.12.21',
     date: '2026-12-27',
     title: 'Drug page corrections',
