@@ -1,0 +1,333 @@
+
+## K ch21-2
+Selective serotonin reuptake inhibitors
+The SSRI class
+FDA-approved SSRI indications in the book (Table 21-15)
+Fluvoxamine is the exception
+Escitalopram now approved for pediatric GAD
+SSRI pharmacology
+SSRI half-lives
+Receptor profiles
+CYP450 inhibition by antidepressants (Table 21-16)
+Interaction rules worth memorizing
+Genotype-guided SSRI dosing
+SSRI indications
+Depression
+Suicidality warning
+Pregnancy and the postpartum period
+FDA panel on SSRIs in pregnancy
+Anxiety and related disorders
+Eating, premenstrual and off-label uses
+SSRI adverse effects
+Cardiac effects and the citalopram limits
+Serotonin syndrome symptoms (Table 21-17)
+Serotonin syndrome as it worsens
+Causes and treatment
+Overdose and discontinuation
+SSRI interactions, one drug at a time
+Laboratory interference
+SSRI dosing
+SSRI dosing for depression in the book
+Vortioxetine
+Vortioxetine (Trintellix)
+Dose check: vortioxetine with CYP inducers
+SNRIs and bupropion
+The SNRI class
+Do dual-action drugs work better?
+Venlafaxine and desvenlafaxine
+Indications
+Adverse effects
+Interactions and laboratory effects
+Dosing
+Duloxetine
+Current duloxetine label
+Milnacipran and levomilnacipran
+Bupropion
+Pharmacology
+Indications
+Adverse effects
+Interactions and laboratory effects
+Dosing in the book
+Dose check: bupropion dose limits
+Dextromethorphan–bupropion (Auvelity)
+Mirtazapine, nefazodone and trazodone
+Mirtazapine
+Adverse reactions with mirtazapine (Table 21-18)
+Precautions
+Nefazodone
+Adverse reactions with nefazodone 300 to 600 mg a day (Table 21-19)
+Interactions and dosing
+Label detail: nefazodone boxed warning
+Trazodone
+Adverse effects
+Priapism
+Interactions and dosing
+Tricyclic and tetracyclic antidepressants
+TCA pharmacology
+TCA and tetracyclic preparations (Table 21-20)
+TCA indications
+TCAs in children
+TCA adverse effects
+Pregnancy, lactation and ECT
+TCA interactions, dosing and overdose
+Interactions
+Before and during a TCA
+TCA dose ranges and plasma levels (Table 21-21)
+Correction: TCA level units
+Specific drugs
+TCA overdose
+Monoamine oxidase inhibitors
+MAOI pharmacology and indications
+Correction: the first MAOI
+The drugs
+Pharmacology
+Indications
+MAOI adverse effects and the tyramine reaction
+Why tyramine is dangerous
+Hypertensive crisis
+Treatment check: sublingual nifedipine
+Tyramine-rich foods (Table 21-22, abridged)
+Table footnotes worth knowing
+Withdrawal and overdose
+MAOI interactions and switching
+Drugs to avoid with MAOIs (Table 21-23, partial)
+Washout rules
+MAOI dosing
+MAOI preparations and doses (Table 21-24)
+Correction: what Emsam is approved for
+Thyroid hormones, novel agents and choosing a drug
+Thyroid hormones
+Thyroid testing in depression
+Correction: TRH test dose
+Ketamine and esketamine
+Correction: esketamine's brand and form
+Esketamine approved as monotherapy
+FDA warning on compounded ketamine
+Neurosteroids: brexanolone and zuranolone
+Brexanolone (Zulresso)
+Brexanolone extended to teenagers, then discontinued
+Zuranolone (Zurzuvae): the first oral drug for postpartum depression
+Other antidepressant approvals since the 12th edition
+Gepirone ER (Exxua)
+More antipsychotics approved as adjuncts in depression
+Dextromethorphan–bupropion
+Putting it together: choosing and switching
+Antidepressant profiles in brief (compiled from section 21.2)
+When the first antidepressant fails (book principles)
+Washouts to know
+
+## K ch21-10
+Anticholinergic agents
+Anticholinergic drugs at a glance
+Pharmacology
+Anticholinergic drugs (Table 21-57)
+Indications: parkinsonism, dystonia and akathisia
+Movement disorders and anticholinergics
+Adverse effects, intoxication and interactions
+Anticholinergic intoxication
+Correction: physostigmine is a cholinesterase inhibitor
+Drug interactions
+Dosing anticholinergics
+Neuroleptic-induced parkinsonism
+Acute dystonia
+Antihistamines
+Antihistamines: pharmacology and uses
+Antihistamines commonly used in psychiatry (Table 21-58)
+Indications
+Ranitidine withdrawn
+Antihistamines: adverse effects, interactions and laboratory effects
+Interactions and laboratory effects
+Hydroxyzine and the QT interval
+Antihistamines: dosing
+Dosage of common antihistamines (after Table 21-60)
+Clinical use
+Promethazine safety and dose corrections
+Dopamine agonists, precursors and amantadine
+Dopamine agonists and precursors
+Pharmacology of the dopaminergic drugs
+History of the class
+Indications
+Restless legs: dopamine agonists no longer first line
+Adverse effects, interactions and laboratory effects
+Adverse effects
+Interactions
+Impulse control disorders
+Dosing the dopamine agonists
+Dosing (text and Table 21-61)
+Amantadine
+Pharmacology
+Uses
+Adverse effects and interactions
+Correction: amantadine is no longer used for influenza
+Dosing amantadine
+Drugs for psychotropic-induced weight gain
+Why weight management matters
+FDA-approved weight-loss drugs in the book
+Approved weight-loss drugs (book)
+Off-label weight-loss drugs: topiramate, zonisamide, metformin and amphetamine
+Drugs approved for other conditions that cause weight loss
+Since the book: GLP-1 drugs and other weight-loss options
+Newer weight-loss drugs (post-publication)
+Liraglutide for antipsychotic-induced weight gain
+Semaglutide in schizophrenia
+Tirzepatide approved for weight management
+Naltrexone–bupropion
+Which drug works best for antipsychotic weight gain?
+GLP-1 drugs and suicidality; olanzapine–samidorphan
+Putting it together
+Matching the drug to the side effect
+Goal-based summary of section 21.10
+
+## S ch07
+Goals and labels
+So-called “antidepressants” and “mood stabilizers”
+Two different treatment philosophies
+Schizophrenia (Chapter 5)
+Mood disorders (Chapter 7)
+Conceptual, not a dosing manual
+Response, remission, relapse and recurrence
+Figure 7-3: phases of treatment
+The modern goal
+How well do monoamine reuptake blockers work?
+Figures 7-4 to 7-6: real-world numbers
+Remission protects, until it doesn’t
+Figure 7-5: what responds and what lingers
+Most common residual symptoms
+Least common residual symptoms
+Redefining “mood stabilizers”: a labile label
+“There is no such thing as a mood stabilizer.”
+“Long live the mood stabilizers.”
+Figures 7-7 and 7-8: four possible therapeutic actions in bipolar disorder
+Originally
+Drugs for unipolar depression
+SSRIs: what the six share
+Figures 7-11 to 7-15: the delayed cascade
+Two timelines
+The not-so-selective SSRIs
+Figures 7-16 to 7-21: the six SSRIs
+The odd one out in each
+SPARIs: vilazodone
+Figures 7-23 to 7-27: the SPARI sequence
+Tolerability
+A selective 5HT1A agonist for depression
+SNRIs: two-and-a-half actions
+Figure 7-33: why NET inhibition raises dopamine in the prefrontal cortex
+“Two-and-a-half actions”
+Occupancy differs by transporter
+Five SNRIs compared
+Figures 7-28 to 7-31
+Pain is a real symptom of depression
+NDRIs: bupropion
+How much transporter occupancy is enough?
+What PET shows
+Too much, too fast
+Clinical profile
+Agomelatine: melatonin and 5HT2C
+5HT2C antagonism (Figure 7-38)
+Circadian resynchronization (Figure 7-39)
+Mirtazapine and α2 antagonism
+What each of mirtazapine’s actions does
+Figure 7-41: α2 antagonism cuts two brake cables
+“California rocket fuel”
+Two homes for 5HT3 receptors
+Periphery and brainstem
+Brain (Figures 7-42, 7-43)
+SARIs: trazodone, one drug at two doses
+Figure 7-45: trazodone’s affinities, highest to lowest
+Figures 7-46 and 7-47
+Low dose (25–150 mg): hypnotic
+High dose (150–600 mg): antidepressant
+Figure 7-48: SSRI versus SARI
+Vortioxetine: multimodal and pro-cognitive
+The Fab Four of cognition (Figure 7-50)
+Figures 7-51 to 7-54: how each action releases neurotransmitters
+Treat cognition early
+Neuroactive steroids: brexanolone and SAGE-217
+The postpartum hypothesis
+Figure 7-56: where neuroactive steroids act
+Benzodiazepine-sensitive GABA-A
+Benzodiazepine-insensitive GABA-A
+Clues that boosting GABA could help depression
+SAGE-217 became zuranolone
+Brexanolone withdrawn from the market
+Treatment-resistant depression
+Choosing treatment with genetic testing
+Genotyping
+Phenotyping
+Weight of the evidence, not a verdict
+Augmenting with serotonin/dopamine agents
+The main augmenting agents
+Figure 7-58: α1 antagonism works like 5HT2A antagonism
+Sedation versus α1 alone
+Cariprazine approved as an adjunct for MDD
+Lumateperone approved as an adjunct for MDD
+Brexpiprazole: Alzheimer agitation yes, PTSD no
+Ketamine and esketamine
+Figures 7-60 to 7-62: from NMDA blockade to new synapses
+Ketamine and psychosis
+Esketamine as monotherapy
+Lithium, buspirone and thyroid hormone
+Combining two drugs for depression
+Figures 7-64 to 7-66
+If one is good…
+Second line: tricyclic antidepressants
+Therapeutic actions
+Four unwanted actions shared by all
+A loaded gun
+Table 7-2: some TCAs still in use
+Second line: MAO inhibitors
+Key facts
+Figures 7-69 to 7-71: MAO-A and MAO-B
+Two interaction types to know
+Dietary tyramine
+Drug–drug interactions
+Drugs for the bipolar spectrum
+Serotonin/dopamine blockers in mania
+Table 7-1: serotonin/dopamine blockers across the bipolar spectrum (US FDA, at publication)
+Lithium and valproate: yes in mania, no in schizophrenia
+Bipolar depression and mixed features
+Why avoid reuptake inhibitors here
+Proposed antidepressant mechanisms in bipolar depression (“treat from below”)
+Figures 7-72 and 7-73: why D3 matters
+Lumateperone for bipolar depression
+Lithium, the classic antimanic
+Possible mechanisms
+What lithium does
+Side effects and burden
+An unfortunate decline
+Anticonvulsants as “mood stabilizers”
+Table 7-3: anticonvulsant mood stabilizers (putative clinical actions)
+Read Table 7-3 as two columns
+Valproate and carbamazepine
+Valproate in practice
+Efficacy
+Tolerability and safety
+Two mania-minded anticonvulsants compared
+Lamotrigine and the doubtful anticonvulsants
+Curious features
+Minimizing rash
+Anticonvulsants with uncertain or doubtful efficacy in bipolar disorder
+A detail to check
+Combinations are the standard in bipolar disorder
+Figure 7-83
+Mania not controlled (evidence-based)
+Depression not controlled (practice-based)
+Future treatments
+Oral NMDA antagonists: dextromethorphan and dextromethadone
+Figures 7-84 and 7-85: three combinations
+Dextromethorphan–bupropion approved for depression
+Dextromethorphan–bupropion approved for Alzheimer agitation
+Deuterated dextromethorphan–quinidine trial failed
+Dextromethadone (esmethadone) halted
+Hallucinogen-assisted psychotherapy
+Two rationales
+[[drug:mdma|MDMA]] (Figure 7-87)
+[[drug:psilocybin|Psilocybin]] (Figure 7-88)
+MDMA-assisted therapy not approved
+Psilocybin (COMP360) nears an FDA filing
+Putting it together
+Clinical vignette: better but not well
+Clinical vignette: the dull rocket
+Clinical vignette: depressed with racing thoughts
+Clinical vignette: the rash at week three
+Clinical vignette: cheese and the cold remedy

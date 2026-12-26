@@ -1,0 +1,2394 @@
+{
+ "cls": "other-ad",
+ "cards": [
+  {
+   "id": "oa-c-uses-1",
+   "sec": "uses",
+   "kind": "recall",
+   "q": "What two uses of esketamine are on the US label, and which of them allows it to be given without an oral antidepressant?",
+   "a": "**Treatment-resistant depression** (with an oral antidepressant **or alone**) and **depression with acute suicidal thoughts or behaviour** (with an oral antidepressant)"
+  },
+  {
+   "id": "oa-c-uses-2",
+   "sec": "uses",
+   "kind": "choice",
+   "stem": "Which drug carries a US label for agitation in Alzheimer dementia?",
+   "options": [
+    "Low-dose trazodone at night",
+    "Bupropion XL or Aplenzin",
+    "Dextromethorphan–bupropion",
+    "Zuranolone as a short course"
+   ],
+   "answer": 2,
+   "why": "Dextromethorphan–bupropion has been labelled for agitation in Alzheimer dementia since April 2026, as well as for major depression in adults.",
+   "whyNot": [
+    "Low-dose trazodone is used off-label for sleep, although a US sleep guideline advises against it.",
+    "Bupropion XL and Aplenzin are labelled for preventing seasonal depression.",
+    "",
+    "Zuranolone is labelled for postpartum depression."
+   ]
+  },
+  {
+   "id": "oa-c-uses-3",
+   "sec": "uses",
+   "kind": "choice",
+   "stem": "Which of these uses is off-label in the US?",
+   "options": [
+    "Ketamine for resistant depression",
+    "Esketamine for resistant depression",
+    "Zuranolone for postpartum depression",
+    "Gepirone ER for major depression"
+   ],
+   "answer": 0,
+   "why": "The US label for ketamine covers anaesthesia only, so its use in treatment-resistant depression is off-label.",
+   "whyNot": [
+    "",
+    "Treatment-resistant depression is a labelled use of esketamine, with an oral antidepressant or alone.",
+    "Postpartum depression is the labelled use of zuranolone, from age 15.",
+    "Major depression in adults is a US labelled use of gepirone ER."
+   ]
+  },
+  {
+   "id": "oa-c-uses-4",
+   "sec": "uses",
+   "kind": "recall",
+   "q": "What is the standing of high-dose levothyroxine in mood disorders?",
+   "a": "**Off-label** add-on in **bipolar depression**, with weak evidence. Its label covers thyroid disease, and it is **not a standard add-on for major depression**."
+  },
+  {
+   "id": "oa-c-families-1",
+   "sec": "families",
+   "kind": "recall",
+   "q": "What does it tell you when an antidepressant is called 'atypical'?",
+   "a": "Only what it is **not**: not an SSRI, SNRI, tricyclic or MAOI. It says nothing about how it works or how safe it is."
+  },
+  {
+   "id": "oa-c-families-2",
+   "sec": "families",
+   "kind": "choice",
+   "stem": "Two antidepressants are both called 'atypical'. What should you assume about their warnings?",
+   "options": [
+    "They share one set of class warnings",
+    "They are safer than the older classes",
+    "Suicide risk needs less watching here",
+    "Each has dangers of its own to learn"
+   ],
+   "answer": 3,
+   "why": "The label 'atypical' is a mixed bag, so one drug's warnings do not automatically fit another; mood and suicide risk are still watched with every one.",
+   "whyNot": [
+    "The drugs sit in a mixed bag with different mechanisms, so there is no shared set to rely on.",
+    "The word atypical says nothing about how safe a drug is.",
+    "Mood and suicide risk are to be watched with every one of these drugs.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-ndri-1",
+   "sec": "ndri",
+   "kind": "choice",
+   "stem": "Why does bupropion cause few sexual side effects?",
+   "options": [
+    "It blocks 5-HT2 receptors",
+    "It is not a serotonin drug",
+    "It blocks alpha-2 receptors",
+    "It is a 5-HT1A agonist"
+   ],
+   "answer": 1,
+   "why": "Bupropion is thought to block reuptake of noradrenaline and dopamine; it does not act as a serotonin drug.",
+   "whyNot": [
+    "5-HT2 block is a main action of trazodone and nefazodone, and one of mirtazapine's.",
+    "",
+    "Alpha-2 block is how mirtazapine and mianserin release more noradrenaline.",
+    "A 5-HT1A agonist is what gepirone is, like its relative buspirone."
+   ]
+  },
+  {
+   "id": "oa-c-ndri-2",
+   "sec": "ndri",
+   "kind": "choice",
+   "stem": "Why is dopamine transporter block doubted as the whole explanation for bupropion's effect?",
+   "options": [
+    "Its metabolites do not reach the blood",
+    "It binds mainly to the serotonin pump",
+    "Slow forms abolish the peak in plasma",
+    "PET shows low transporter occupancy"
+   ],
+   "answer": 3,
+   "why": "A small PET study found about 14% occupancy, and a later paper puts the ceiling at 20 to 25%, which looks low for a main mechanism.",
+   "whyNot": [
+    "Its active metabolites do reach the blood, some at levels as high as or higher than bupropion's.",
+    "Bupropion is not a serotonin drug; it is thought to act on noradrenaline and dopamine.",
+    "Slower forms give a later and smoother peak, but the peak is not abolished.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-ndri-3",
+   "sec": "ndri",
+   "kind": "recall",
+   "q": "Why does the bupropion label ask for a lower dose in liver or kidney disease?",
+   "a": "Its **active metabolites** (such as hydroxybupropion) can build up in these patients."
+  },
+  {
+   "id": "oa-c-ndri-4",
+   "sec": "ndri",
+   "kind": "choice",
+   "stem": "Which statement about hydroxybupropion matches the guide?",
+   "options": [
+    "It is formed mainly by CYP2D6",
+    "It is an inactive waste product",
+    "It peaks far higher than bupropion",
+    "It is twice as potent in mice"
+   ],
+   "answer": 2,
+   "why": "CYP2B6 makes hydroxybupropion, and its peak is about 7 times that of bupropion itself.",
+   "whyNot": [
+    "The enzyme that makes it is CYP2B6; CYP2D6 is the enzyme that bupropion blocks.",
+    "It is active: in a mouse test it was about half as potent as bupropion.",
+    "",
+    "In a mouse test it was about half as potent as bupropion, not more."
+   ]
+  },
+  {
+   "id": "oa-c-alpha2-1",
+   "sec": "alpha2",
+   "kind": "recall",
+   "q": "How does mirtazapine raise noradrenaline and serotonin release without blocking a reuptake pump?",
+   "a": "It blocks **presynaptic alpha-2 receptors**, which normally act as a **brake** on release."
+  },
+  {
+   "id": "oa-c-alpha2-2",
+   "sec": "alpha2",
+   "kind": "choice",
+   "stem": "Which of mirtazapine's receptor blocks accounts for its sleepiness and increased appetite?",
+   "options": [
+    "Histamine H1",
+    "Alpha-2",
+    "5-HT2",
+    "5-HT3"
+   ],
+   "answer": 0,
+   "why": "H1 block gives sleepiness and more appetite.",
+   "whyNot": [
+    "",
+    "Alpha-2 block increases the release of noradrenaline and serotonin.",
+    "5-HT2 block may help sleep and spare some SSRI-type side effects, a proposed explanation.",
+    "5-HT3 block may spare some SSRI-type side effects, a proposed explanation."
+   ]
+  },
+  {
+   "id": "oa-c-alpha2-3",
+   "sec": "alpha2",
+   "kind": "choice",
+   "stem": "How should the idea that mirtazapine is more sedating at a low dose be treated?",
+   "options": [
+    "As a law proven across doses",
+    "As a model that is still open",
+    "As disproved by a large trial",
+    "As true of mianserin alone"
+   ],
+   "answer": 1,
+   "why": "The idea is that H1 block dominates at low doses and noradrenaline overtakes it higher up, but it is a model, not a law, and the question stays open.",
+   "whyNot": [
+    "Reviews repeat it mostly from older reports, and it has not been proven.",
+    "",
+    "The trial that did not show an orderly dose effect was small, in sleep apnoea, and its sleepiness scale may miss sedation.",
+    "The idea is described for mirtazapine; nothing is said about a dose effect for mianserin."
+   ]
+  },
+  {
+   "id": "oa-c-sari-1",
+   "sec": "sari",
+   "kind": "choice",
+   "stem": "A patient takes 50 mg of trazodone at night and remains depressed. How should this be counted?",
+   "options": [
+    "As a failed antidepressant trial",
+    "As a full dose for outpatient use",
+    "As a sleep dose, not a trial",
+    "As evidence of treatment resistance"
+   ],
+   "answer": 2,
+   "why": "Low-dose trazodone at night is a sleep dose and does not count as an antidepressant trial; one review puts the antidepressant range at 150 to 600 mg.",
+   "whyNot": [
+    "An antidepressant trial needs an antidepressant dose, 150 to 600 mg in one review.",
+    "Outpatients are usually given no more than 400 mg a day, and 50 mg is in the low sleep range.",
+    "",
+    "A sleep dose cannot show that an antidepressant has failed."
+   ]
+  },
+  {
+   "id": "oa-c-sari-2",
+   "sec": "sari",
+   "kind": "recall",
+   "q": "In the model of trazodone's two dose ranges, which action is added at antidepressant doses, and how sure is this?",
+   "a": "**Serotonin transporter** block. It rests on affinity data and computer simulation and still needs **brain imaging** to confirm it."
+  },
+  {
+   "id": "oa-c-sari-3",
+   "sec": "sari",
+   "kind": "choice",
+   "stem": "Which of these actions belongs to nefazodone and matters most for drug interactions?",
+   "options": [
+    "Inhibition of CYP2D6",
+    "Block of H1 receptors",
+    "Block of alpha-2 brakes",
+    "Inhibition of CYP3A4"
+   ],
+   "answer": 3,
+   "why": "Nefazodone inhibits CYP3A4, so it can affect other drugs handled by that enzyme.",
+   "whyNot": [
+    "The CYP2D6 inhibitor in this lesson is bupropion, which raises dextromethorphan levels.",
+    "H1 block is listed for trazodone, and also for mirtazapine.",
+    "Alpha-2 block is the action of mirtazapine and mianserin.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-sari-4",
+   "sec": "sari",
+   "kind": "choice",
+   "stem": "What is the maximum daily dose of trazodone on the US label for inpatients?",
+   "options": [
+    "400 mg",
+    "600 mg",
+    "300 mg",
+    "100 mg"
+   ],
+   "answer": 1,
+   "why": "The US label allows up to 600 mg a day for inpatients; outpatients usually have no more than 400 mg in divided doses.",
+   "whyNot": [
+    "This is the usual upper limit for outpatients.",
+    "",
+    "This is the higher dose used in the computer simulation.",
+    "This is the top of the low-dose range quoted in one review."
+   ]
+  },
+  {
+   "id": "oa-c-single-1",
+   "sec": "single",
+   "kind": "choice",
+   "stem": "Which antidepressant has a shape that suggests a tricyclic but is a mu-opioid agonist in laboratory tests?",
+   "options": [
+    "Tianeptine",
+    "Reboxetine",
+    "Gepirone",
+    "Mianserin"
+   ],
+   "answer": 0,
+   "why": "Tianeptine is a full mu-opioid agonist in laboratory tests, which also explains its misuse. It does not block the serotonin or noradrenaline transporters.",
+   "whyNot": [
+    "",
+    "Reboxetine blocks noradrenaline reuptake and little else.",
+    "Gepirone is a 5-HT1A agonist, like buspirone.",
+    "Mianserin blocks presynaptic alpha-2 receptors and raises noradrenaline turnover."
+   ]
+  },
+  {
+   "id": "oa-c-single-2",
+   "sec": "single",
+   "kind": "choice",
+   "stem": "A patient starts reboxetine. Which set of effects fits its single main action?",
+   "options": [
+    "Sleepiness and a larger appetite",
+    "Misuse linked to opioid receptors",
+    "Insomnia, dry mouth and a fast pulse",
+    "Raised levels of dextromethorphan"
+   ],
+   "answer": 2,
+   "why": "Reboxetine blocks noradrenaline reuptake, so expect insomnia, dry mouth, a fast pulse and slow urine flow.",
+   "whyNot": [
+    "Sleepiness and more appetite come from H1 block, as with mirtazapine.",
+    "Misuse explained by opioid action is the feature of tianeptine.",
+    "",
+    "Raising dextromethorphan levels is what bupropion does, by blocking CYP2D6."
+   ]
+  },
+  {
+   "id": "oa-c-single-3",
+   "sec": "single",
+   "kind": "recall",
+   "q": "What is gepirone's main action, which drug is its relative, and what is the proposed model of its effect?",
+   "a": "A **5-HT1A agonist**, like **buspirone**. Proposed: the braking receptors on serotonin neurons **lose sensitivity** over time and serotonin signalling settles."
+  },
+  {
+   "id": "oa-c-glutamate-1",
+   "sec": "glutamate",
+   "kind": "choice",
+   "stem": "Why is bupropion combined with dextromethorphan?",
+   "options": [
+    "It blocks CYP3A4, raising its levels",
+    "It induces CYP2B6, lowering mCPP",
+    "It blocks sigma-1, limiting misuse",
+    "It blocks CYP2D6, raising its levels"
+   ],
+   "answer": 3,
+   "why": "CYP2D6 breaks down dextromethorphan; bupropion blocks it, so levels rise and the half-life becomes about 3 times longer.",
+   "whyNot": [
+    "The enzyme concerned is CYP2D6; CYP3A4 is the one nefazodone inhibits.",
+    "CYP2B6 turns bupropion into hydroxybupropion, and mCPP comes from trazodone.",
+    "Sigma-1 receptors are a site that dextromethorphan itself acts on.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-glutamate-2",
+   "sec": "glutamate",
+   "kind": "recall",
+   "q": "Outline the proposed (unproven) chain from NMDA block to a fast antidepressant effect.",
+   "a": "NMDA block (perhaps first on **GABA neurons**) → brief **glutamate surge** → more **AMPA** activation → **BDNF and mTOR** signals → **new synapses**"
+  },
+  {
+   "id": "oa-c-glutamate-3",
+   "sec": "glutamate",
+   "kind": "choice",
+   "stem": "After a single ketamine infusion, when does relapse usually come?",
+   "options": [
+    "Within about 10 days",
+    "Within about 2 hours",
+    "Within about 24 hours",
+    "Within about 10 weeks"
+   ],
+   "answer": 0,
+   "why": "Fast is not the same as lasting: relapse after one infusion usually comes within about 10 days.",
+   "whyNot": [
+    "",
+    "About 2 hours is when improvement can start after an infusion.",
+    "About 24 hours is when the effect of an infusion peaks.",
+    "Relapse comes much sooner than this, usually within about 10 days."
+   ]
+  },
+  {
+   "id": "oa-c-glutamate-4",
+   "sec": "glutamate",
+   "kind": "choice",
+   "stem": "Which finding has made some researchers doubt that NMDA block is enough to explain ketamine's effect?",
+   "options": [
+    "Esketamine does not bind the receptor",
+    "A metabolite worked without that block",
+    "Glutamate release falls after a dose",
+    "It acts mainly at sigma-1 sites"
+   ],
+   "answer": 1,
+   "why": "In rodent studies the breakdown product hydroxynorketamine worked without blocking the NMDA receptor.",
+   "whyNot": [
+    "Esketamine, one mirror-image half of ketamine, does block the NMDA receptor.",
+    "",
+    "In the proposed model, glutamate release rises for a short time.",
+    "Sigma-1 action is described for dextromethorphan, another NMDA blocker."
+   ]
+  },
+  {
+   "id": "oa-c-neurosteroid-1",
+   "sec": "neurosteroid",
+   "kind": "recall",
+   "q": "In the hormone-drop model of postpartum depression, what happens to allopregnanolone, and what fails in women at risk?",
+   "a": "It **climbs through pregnancy** and **falls steeply after birth**; in women at risk, **GABA-A receptors** may not adjust in time."
+  },
+  {
+   "id": "oa-c-neurosteroid-2",
+   "sec": "neurosteroid",
+   "kind": "recall",
+   "q": "What is the weak point of the hormone-drop model of postpartum depression?",
+   "a": "**Every new mother** has the drop, yet **most do not become depressed**."
+  },
+  {
+   "id": "oa-c-neurosteroid-3",
+   "sec": "neurosteroid",
+   "kind": "choice",
+   "stem": "Which GABA-A receptors does zuranolone reach, in contrast to a benzodiazepine?",
+   "options": [
+    "Synaptic gamma-subunit only",
+    "Extrasynaptic delta only",
+    "Synaptic and extrasynaptic",
+    "Neither, as it acts on NMDA"
+   ],
+   "answer": 2,
+   "why": "Zuranolone reaches receptors in the synapse and those outside it (delta subunit).",
+   "whyNot": [
+    "This is the reach of a benzodiazepine, which acts on gamma-subunit receptors in the synapse.",
+    "Delta-subunit receptors outside the synapse are reached, but zuranolone also acts on those within it.",
+    "",
+    "NMDA receptor block is how ketamine and esketamine are described, not zuranolone."
+   ]
+  },
+  {
+   "id": "oa-c-neurosteroid-4",
+   "sec": "neurosteroid",
+   "kind": "choice",
+   "stem": "What kind of inhibition does zuranolone add, according to the laboratory work?",
+   "options": [
+    "Short bursts and background tone",
+    "Short bursts with no background",
+    "Background tone with no bursts",
+    "Neither, as it lowers GABA tone"
+   ],
+   "answer": 0,
+   "why": "It produces short bursts and also a steady background tone, unlike a benzodiazepine.",
+   "whyNot": [
+    "",
+    "Short bursts alone are the benzodiazepine pattern.",
+    "Zuranolone does give a steady background tone, but short bursts as well.",
+    "Zuranolone makes GABA-A receptors respond more strongly to GABA."
+   ]
+  },
+  {
+   "id": "oa-c-neurosteroid-5",
+   "sec": "neurosteroid",
+   "kind": "choice",
+   "stem": "What is known about where zuranolone binds on the GABA-A receptor?",
+   "options": [
+    "Exactly mapped on the gamma subunit",
+    "On the benzodiazepine site itself",
+    "Exactly mapped on the delta subunit",
+    "Apart from the benzodiazepine site"
+   ],
+   "answer": 3,
+   "why": "It is not the benzodiazepine site, and the exact site is unknown; such steroids are thought to act on the alpha subunit.",
+   "whyNot": [
+    "The exact site is unknown; gamma-subunit receptors are the ones a benzodiazepine reaches.",
+    "Zuranolone does not use the benzodiazepine site.",
+    "The exact site is unknown; delta refers to receptors outside the synapse that it reaches.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-thyroid-how-1",
+   "sec": "thyroid-how",
+   "kind": "recall",
+   "q": "How do T4 and T3 differ, and which has the trials behind it as an add-on for depression?",
+   "a": "**T4** (levothyroxine) is mostly a **store** that the body converts to **T3** (liothyronine), the active hormone. **T3** has the trials."
+  },
+  {
+   "id": "oa-c-thyroid-how-2",
+   "sec": "thyroid-how",
+   "kind": "recall",
+   "q": "What are the limits of the older trials of T3 add-on treatment in depression?",
+   "a": "Most added it to a **tricyclic** and were **short**, about 2 to 4 weeks; trials with **SSRIs are few and disagree**."
+  },
+  {
+   "id": "oa-c-thyroid-how-3",
+   "sec": "thyroid-how",
+   "kind": "choice",
+   "stem": "In which patients was T3 add-on treatment for depression mostly studied?",
+   "options": [
+    "Unipolar, hypothyroid",
+    "Unipolar, normal thyroid",
+    "Bipolar, normal thyroid",
+    "Bipolar, hypothyroid"
+   ],
+   "answer": 1,
+   "why": "Most participants were adults with unipolar depression and normal thyroid function.",
+   "whyNot": [
+    "The people studied mostly had normal thyroid function, so this is not treatment of a hidden thyroid disease.",
+    "",
+    "Normal thyroid function is right, but the adults studied mostly had unipolar depression.",
+    "The evidence comes mostly from unipolar depression with normal thyroid function."
+   ]
+  },
+  {
+   "id": "oa-c-thyroid-how-4",
+   "sec": "thyroid-how",
+   "kind": "recall",
+   "q": "What has been proposed to explain how T3 add-on treatment might help depression, and how sure is it?",
+   "a": "**None is proven**: switching on genes such as **BDNF**, changing **serotonin receptor** sensitivity, or an action through **noradrenaline** (unclear)."
+  },
+  {
+   "id": "oa-c-receptors-1",
+   "sec": "receptors",
+   "kind": "recall",
+   "q": "Sleepiness can come by different roads. What is the road for mirtazapine, and what is it for zuranolone?",
+   "a": "**Mirtazapine:** block of histamine **H1** receptors. **Zuranolone:** through **GABA** (GABA-A receptors)."
+  },
+  {
+   "id": "oa-c-receptors-2",
+   "sec": "receptors",
+   "kind": "recall",
+   "q": "Which enzyme do bupropion and nefazodone each block, and which drug levels rise as a result?",
+   "a": "**Bupropion:** CYP2D6, raising **desipramine and dextromethorphan**. **Nefazodone:** CYP3A4, raising **simvastatin and triazolam**."
+  },
+  {
+   "id": "oa-c-receptors-3",
+   "sec": "receptors",
+   "kind": "choice",
+   "stem": "Block of which receptor links a blood pressure drop on standing with priapism?",
+   "options": [
+    "Alpha-2",
+    "Alpha-1",
+    "Histamine H1",
+    "NMDA"
+   ],
+   "answer": 1,
+   "why": "Alpha-1 block gives postural blood pressure drop and priapism; trazodone does this most.",
+   "whyNot": [
+    "Alpha-2 block releases more noradrenaline and serotonin, as with mirtazapine.",
+    "",
+    "H1 block gives sleepiness and more appetite.",
+    "NMDA block is linked to rapid antidepressant action with dissociation."
+   ]
+  },
+  {
+   "id": "oa-c-receptors-4",
+   "sec": "receptors",
+   "kind": "choice",
+   "stem": "Which of these drugs blocks the NMDA glutamate receptor?",
+   "options": [
+    "Dextromethorphan",
+    "Bupropion",
+    "Nefazodone",
+    "Mirtazapine"
+   ],
+   "answer": 0,
+   "why": "Dextromethorphan blocks NMDA, but how the combination tablet works is unclear.",
+   "whyNot": [
+    "",
+    "Bupropion strongly blocks CYP2D6 and weakly blocks NET in the combination tablet.",
+    "Nefazodone blocks the enzyme CYP3A4, raising simvastatin and triazolam.",
+    "Mirtazapine blocks alpha-2 receptors, and also histamine H1."
+   ]
+  },
+  {
+   "id": "oa-c-d-main-1",
+   "sec": "d-main",
+   "kind": "recall",
+   "q": "After a patient has a seizure on bupropion, can it be continued or restarted later?",
+   "a": "**No**: stop it and **never restart**. The seizure risk is **dose-related**."
+  },
+  {
+   "id": "oa-c-d-main-2",
+   "sec": "d-main",
+   "kind": "recall",
+   "q": "On mirtazapine, which symptoms should prompt concern about agranulocytosis, and what is the step if the white count is low?",
+   "a": "**Sore throat or fever**; **stop** mirtazapine if these occur with a low white count."
+  },
+  {
+   "id": "oa-c-d-main-3",
+   "sec": "d-main",
+   "kind": "choice",
+   "stem": "A man who smokes has depression and is worried about weight gain and sexual side effects. Which drug's profile fits these concerns?",
+   "options": [
+    "Mirtazapine",
+    "Trazodone",
+    "Bupropion",
+    "Nefazodone"
+   ],
+   "answer": 2,
+   "why": "Bupropion is activating, with little weight gain or sexual dysfunction, and is also used for smoking cessation (check seizure risk).",
+   "whyNot": [
+    "Mirtazapine has little sexual dysfunction but increases appetite and weight.",
+    "Trazodone is a sedating drug with a risk of priapism, and is not listed as a smoking cessation aid.",
+    "",
+    "Nefazodone keeps weight and libido close to placebo, but carries a boxed warning for liver failure and is not a smoking aid."
+   ]
+  },
+  {
+   "id": "oa-c-d-main-4",
+   "sec": "d-main",
+   "kind": "choice",
+   "stem": "Which drug's label added DRESS, with the advice to stop immediately if it is suspected?",
+   "options": [
+    "Mirtazapine",
+    "Trazodone",
+    "Nefazodone",
+    "Bupropion"
+   ],
+   "answer": 0,
+   "why": "DRESS was added to the mirtazapine label in 11/2021.",
+   "whyNot": [
+    "",
+    "Trazodone's serious effects include priapism, QT prolongation and orthostatic syncope.",
+    "Nefazodone's signature hazard is liver failure, with strong CYP3A4 inhibition.",
+    "Bupropion's hazards include dose-related seizures and Stevens-Johnson syndrome."
+   ]
+  },
+  {
+   "id": "oa-c-d-main-5",
+   "sec": "d-main",
+   "kind": "choice",
+   "stem": "Trazodone is often used off-label for sleep. What does the guide note about this?",
+   "options": [
+    "It is a US labelled use for insomnia",
+    "A US sleep guideline advises against it",
+    "A lower dose removes any QT concern",
+    "Priapism is not seen when used at night"
+   ],
+   "answer": 1,
+   "why": "Off-label use for sleep is common, but a US sleep guideline advises against it.",
+   "whyNot": [
+    "In the US, trazodone is licensed only for major depression.",
+    "",
+    "QT prolongation and torsades have been reported even at 100 mg a day or less.",
+    "A low night-time sleep dose does not rule out priapism; an erection over 4 hours is an emergency."
+   ]
+  },
+  {
+   "id": "oa-c-d-nonus-1",
+   "sec": "d-nonus",
+   "kind": "recall",
+   "q": "How is mianserin overdose managed, and which drug is avoided if the overdose is mixed?",
+   "a": "**No antidote**: observe at least 6 hours (24 if symptomatic) with ECG, electrolytes and glucose, and give supportive care. **No flumazenil** in mixed overdose."
+  },
+  {
+   "id": "oa-c-d-nonus-2",
+   "sec": "d-nonus",
+   "kind": "recall",
+   "q": "What is the place of naloxone in tianeptine overdose?",
+   "a": "The French label gives **no antidote**, but naloxone has **reversed opioid-like toxicity** in case reports; support airway and breathing."
+  },
+  {
+   "id": "oa-c-d-nonus-3",
+   "sec": "d-nonus",
+   "kind": "choice",
+   "stem": "Which drug is a selective noradrenaline reuptake inhibitor whose efficacy is disputed and which is not approved in the US?",
+   "options": [
+    "Mianserin",
+    "Tianeptine",
+    "Nefazodone",
+    "Reboxetine"
+   ],
+   "answer": 3,
+   "why": "A 2010 analysis including unpublished trials found no clear benefit of reboxetine over placebo, and the FDA did not approve it.",
+   "whyNot": [
+    "Mianserin blocks presynaptic alpha-adrenoceptors and is strongly antihistaminic.",
+    "Tianeptine is related structurally to the tricyclics and acts as a mu-opioid agonist.",
+    "Nefazodone is available in the US as a generic and can cause liver failure.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-d-nonus-4",
+   "sec": "d-nonus",
+   "kind": "choice",
+   "stem": "A man starting reboxetine should be warned about which problem, much more frequent in men?",
+   "options": [
+    "Bone marrow suppression",
+    "Urinary hesitancy or retention",
+    "Opioid-like dependence",
+    "Liver failure with new jaundice"
+   ],
+   "answer": 1,
+   "why": "Urinary hesitancy, retention or painful urination is much more frequent in men on reboxetine.",
+   "whyNot": [
+    "Bone marrow suppression is the key hazard of mianserin.",
+    "",
+    "Opioid-like dependence is a risk of tianeptine at high doses.",
+    "Life-threatening liver failure is the boxed warning of nefazodone."
+   ]
+  },
+  {
+   "id": "oa-c-d-nonus-5",
+   "sec": "d-nonus",
+   "kind": "choice",
+   "stem": "What starting dose of reboxetine is given for an adult with kidney or liver impairment?",
+   "options": [
+    "4 mg twice a day",
+    "6 mg twice a day",
+    "2 mg twice a day",
+    "8 mg twice a day"
+   ],
+   "answer": 2,
+   "why": "With kidney or liver impairment the start is 2 mg twice a day.",
+   "whyNot": [
+    "This is the usual adult start, without kidney or liver impairment.",
+    "This totals 12 mg a day, which is the maximum dose.",
+    "",
+    "This would exceed the maximum of 12 mg a day."
+   ]
+  },
+  {
+   "id": "oa-c-d-rapid-2",
+   "sec": "d-rapid",
+   "kind": "recall",
+   "q": "Which organ injuries can long-term or repeated ketamine use cause?",
+   "a": "**Bladder and urinary tract injury** (cystitis, small bladder, ureteric stenosis, hydronephrosis) and **liver and bile duct injury**."
+  },
+  {
+   "id": "oa-c-d-rapid-3",
+   "sec": "d-rapid",
+   "kind": "choice",
+   "stem": "How is the standard off-label ketamine dose for depression given intravenously?",
+   "options": [
+    "0.5 mg/kg over 40 minutes",
+    "0.5 mg/kg over 60 seconds",
+    "4.5 mg/kg over 40 minutes",
+    "4.5 mg/kg over 60 seconds"
+   ],
+   "answer": 0,
+   "why": "For depression the dose is 0.5 mg/kg IV over 40 minutes, far below anaesthetic doses.",
+   "whyNot": [
+    "",
+    "The dose is right, but 60 seconds is the rate used for anaesthetic induction.",
+    "The time is right, but 4.5 mg/kg is the top of the anaesthetic induction range.",
+    "This is anaesthetic induction dosing, far higher than the depression dose."
+   ]
+  },
+  {
+   "id": "oa-c-d-rapid-4",
+   "sec": "d-rapid",
+   "kind": "choice",
+   "stem": "Which history is a contraindication listed for esketamine in the US?",
+   "options": [
+    "Past seizure on an antidepressant",
+    "Active liver disease at baseline",
+    "Priapism on an earlier medicine",
+    "Past intracerebral haemorrhage"
+   ],
+   "answer": 3,
+   "why": "Aneurysmal vascular disease, arteriovenous malformation, past intracerebral haemorrhage and hypersensitivity are contraindications.",
+   "whyNot": [
+    "A seizure means bupropion must be stopped and not restarted.",
+    "Active liver disease is a reason not to start nefazodone.",
+    "Priapism is a hazard of trazodone and, rarely, nefazodone, through alpha-1 block.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-d-rapid-5",
+   "sec": "d-rapid",
+   "kind": "choice",
+   "stem": "What applies to the first generic esketamine spray, approved by the FDA in December 2026?",
+   "options": [
+    "No REMS, being a generic",
+    "Same REMS and 2-hour rule",
+    "Labelled for anaesthesia",
+    "Meant for use at home"
+   ],
+   "answer": 1,
+   "why": "The generic is for use with an oral antidepressant and keeps the same REMS and 2-hour observation rule.",
+   "whyNot": [
+    "The generic carries the same restricted programme as the original.",
+    "",
+    "Anaesthesia is the labelled use of racemic ketamine.",
+    "Esketamine is given in a certified setting under supervision."
+   ]
+  },
+  {
+   "id": "oa-c-d-newer-1",
+   "sec": "d-newer",
+   "kind": "recall",
+   "q": "In the dextromethorphan-bupropion tablet, what does bupropion do to dextromethorphan levels, and how?",
+   "a": "It **inhibits CYP2D6**, which **raises** dextromethorphan levels and makes its half-life about 3 times longer."
+  },
+  {
+   "id": "oa-c-d-newer-2",
+   "sec": "d-newer",
+   "kind": "recall",
+   "q": "Which monitoring is required with gepirone ER, and for what risk?",
+   "a": "**ECG** monitoring, for **QT prolongation**."
+  },
+  {
+   "id": "oa-c-d-newer-3",
+   "sec": "d-newer",
+   "kind": "choice",
+   "stem": "Which history should be checked before starting dextromethorphan-bupropion?",
+   "options": [
+    "Seizure or eating disorder",
+    "Sickle cell disease or myeloma",
+    "Thyroid cancer or thyroid surgery",
+    "Obesity or a wish to lose weight"
+   ],
+   "answer": 0,
+   "why": "The tablet carries all the bupropion rules, including seizures and eating disorders; withdrawal and MAOI history are checked too.",
+   "whyNot": [
+    "",
+    "These make priapism a bigger concern when trazodone is considered.",
+    "Thyroid cancer is a use of the thyroid hormones; it is not a history named for this tablet.",
+    "Obesity is named in the boxed warning of the thyroid hormones."
+   ]
+  },
+  {
+   "id": "oa-c-d-newer-4",
+   "sec": "d-newer",
+   "kind": "choice",
+   "stem": "What limit does the guide give for dosing dextromethorphan-bupropion?",
+   "options": [
+    "1 dose a day, taken at bedtime",
+    "3 doses a day, 6 hours apart",
+    "4 doses a day, 4 hours apart",
+    "2 doses a day, 8 hours apart"
+   ],
+   "answer": 3,
+   "why": "No more than 2 doses a day, at least 8 hours apart.",
+   "whyNot": [
+    "Starting treatment is one dose in the morning, and bedtime dosing is not described.",
+    "This exceeds the limit of 2 doses a day and the 8-hour gap.",
+    "This is far over the limit of 2 doses a day.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-d-newer-5",
+   "sec": "d-newer",
+   "kind": "choice",
+   "stem": "What is the main receptor action thought to explain how gepirone works?",
+   "options": [
+    "GABA-A positive modulation",
+    "5-HT1A receptor agonism",
+    "NMDA receptor antagonism",
+    "Dopamine reuptake block"
+   ],
+   "answer": 1,
+   "why": "Gepirone is thought to act as a selective serotonin 5-HT1A receptor agonist.",
+   "whyNot": [
+    "This is the action of zuranolone, a neuroactive steroid.",
+    "",
+    "Dextromethorphan is an uncompetitive NMDA antagonist.",
+    "Bupropion weakly blocks noradrenaline and dopamine reuptake."
+   ]
+  },
+  {
+   "id": "oa-c-d-thyroid-1",
+   "sec": "d-thyroid",
+   "kind": "recall",
+   "q": "What does the boxed warning shared by liothyronine and levothyroxine say?",
+   "a": "**Not for obesity or weight loss.** Larger doses can cause serious or life-threatening toxicity, especially with **sympathomimetic amines**."
+  },
+  {
+   "id": "oa-c-d-thyroid-2",
+   "sec": "d-thyroid",
+   "kind": "choice",
+   "stem": "Where does high-dose levothyroxine for bipolar depression stand, according to the guide?",
+   "options": [
+    "First-line and labelled",
+    "Second-line and off-label",
+    "Third-line and off-label",
+    "Standard add-on treatment"
+   ],
+   "answer": 2,
+   "why": "It is third-line and off-label; the 300 mcg/day trial dose is supraphysiological and needs specialist monitoring.",
+   "whyNot": [
+    "The labelled uses are hypothyroidism, thyroid cancer and myxoedema coma.",
+    "Second line is the place of liothyronine as an add-on in depression.",
+    "",
+    "It is not a standard augmenter, and the support for high doses is weak."
+   ]
+  },
+  {
+   "id": "oa-c-d-thyroid-3",
+   "sec": "d-thyroid",
+   "kind": "choice",
+   "stem": "How should a patient be told to take levothyroxine?",
+   "options": [
+    "Fasting, before breakfast",
+    "With a fatty evening meal",
+    "With food, at any time",
+    "Together with an iron tablet"
+   ],
+   "answer": 0,
+   "why": "It is taken on an empty stomach, 30 to 60 minutes before breakfast.",
+   "whyNot": [
+    "",
+    "Fat-containing food in the evening is how zuranolone is taken.",
+    "Taking with food is the instruction for gepirone ER.",
+    "Iron, calcium and antacids reduce absorption; keep them at least 4 hours apart."
+   ]
+  },
+  {
+   "id": "oa-c-d-thyroid-4",
+   "sec": "d-thyroid",
+   "kind": "recall",
+   "q": "What must be treated before starting thyroid hormone in a patient who also has adrenal insufficiency, and why?",
+   "a": "The **adrenal insufficiency**, because otherwise thyroid hormone can bring on an **acute adrenal crisis**."
+  },
+  {
+   "id": "oa-c-d-thyroid-5",
+   "sec": "d-thyroid",
+   "kind": "choice",
+   "stem": "Which statement about the half-life of levothyroxine is correct?",
+   "options": [
+    "Longer in hyperthyroidism",
+    "Same whatever the thyroid",
+    "Shorter than that of T3",
+    "Longer in hypothyroidism"
+   ],
+   "answer": 3,
+   "why": "It is 6 to 7 days, 3 to 4 in hyperthyroidism and 9 to 10 in hypothyroidism.",
+   "whyNot": [
+    "In hyperthyroidism it is shorter, about 3 to 4 days.",
+    "It varies: about 3 to 4, 6 to 7 or 9 to 10 days by thyroid state.",
+    "T3 has a half-life of about 2.5 days, shorter than T4.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-evidence-1",
+   "sec": "evidence",
+   "kind": "recall",
+   "q": "What did the 2010 reanalysis of reboxetine show once unpublished data were included?",
+   "a": "Remission was **not clearly better than placebo**, and it was **worse than with SSRIs**. It is the classic example of **publication bias**."
+  },
+  {
+   "id": "oa-c-evidence-2",
+   "sec": "evidence",
+   "kind": "choice",
+   "stem": "In the large network meta-analysis of 21 antidepressants, which drug came out more effective than several others?",
+   "options": [
+    "Trazodone",
+    "Mirtazapine",
+    "Reboxetine",
+    "Nefazodone"
+   ],
+   "answer": 1,
+   "why": "Mirtazapine was more effective than several others.",
+   "whyNot": [
+    "Trazodone was less effective, and more people dropped out.",
+    "",
+    "Reboxetine was less effective, and more people dropped out.",
+    "The guide names nefazodone neither among the more effective nor among the less effective drugs."
+   ]
+  },
+  {
+   "id": "oa-c-evidence-3",
+   "sec": "evidence",
+   "kind": "choice",
+   "stem": "Which patients were left out of that large network meta-analysis, limiting how far it applies?",
+   "options": [
+    "Adults in trials lasting about 8 weeks",
+    "Adults taking trazodone or reboxetine",
+    "Treatment-resistant or psychotic depression",
+    "Adults taking mirtazapine or bupropion"
+   ],
+   "answer": 2,
+   "why": "People with treatment-resistant or psychotic depression were excluded.",
+   "whyNot": [
+    "Most of the pooled trials lasted about 8 weeks, so these were included.",
+    "Both drugs were analysed and came out less effective.",
+    "",
+    "Both drugs belong to the analysis; mirtazapine did better than several others."
+   ]
+  },
+  {
+   "id": "oa-c-evidence-4",
+   "sec": "evidence",
+   "kind": "choice",
+   "stem": "In esketamine trials for depression with acute suicidal thoughts, what was found at 24 hours against placebo?",
+   "options": [
+    "Depression fell faster; suicide risk did not clearly differ",
+    "Suicide risk fell faster; depression did not differ",
+    "Both depression and suicide risk fell clearly faster",
+    "Neither depression nor suicide risk differed from placebo"
+   ],
+   "answer": 0,
+   "why": "Depression scores fell faster than on placebo, but the suicide-risk score did not differ clearly.",
+   "whyNot": [
+    "",
+    "The faster fall was in depression scores, not in the suicide-risk score.",
+    "The suicide-risk score did not differ clearly from placebo.",
+    "Depression scores did fall faster than on placebo."
+   ]
+  },
+  {
+   "id": "oa-c-evidence-5",
+   "sec": "evidence",
+   "kind": "recall",
+   "q": "In treatment-resistant depression without psychosis, how did ketamine compare with ECT over 3 weeks?",
+   "a": "Ketamine was **not worse than ECT**: response 55.4% against 41.2%."
+  },
+  {
+   "id": "oa-c-boxed-1",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which of these drugs carries a boxed warning for respiratory depression after each dose?",
+   "options": [
+    "Ketamine",
+    "Zuranolone",
+    "Nefazodone",
+    "Esketamine"
+   ],
+   "answer": 3,
+   "why": "Esketamine is boxed for sedation, dissociation and respiratory depression, and for abuse and misuse, and is given under a REMS.",
+   "whyNot": [
+    "No boxed warning is listed for it; it is labelled as an anaesthetic.",
+    "Its box is for impaired driving after each dose.",
+    "Its extra box is for life-threatening liver failure.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-boxed-2",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which of these drugs has no boxed warning about suicidal thoughts in young people?",
+   "options": [
+    "Mirtazapine",
+    "Zuranolone",
+    "Esketamine",
+    "Gepirone ER"
+   ],
+   "answer": 1,
+   "why": "Zuranolone is boxed for impaired driving. Suicidal thoughts are still listed on its page, so mood is watched.",
+   "whyNot": [
+    "It is one of the seven drugs with the suicidality box.",
+    "",
+    "It carries the suicidality box as well as boxes for sedation and abuse.",
+    "Its boxed warning is for suicidal thoughts and behaviour in young people."
+   ]
+  },
+  {
+   "id": "oa-c-boxed-3",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "Mianserin, reboxetine and tianeptine have no boxed warning. Why does that not show they are safe?",
+   "a": "They have **no US label**, so they **cannot have a US box**. No box does not mean no danger."
+  },
+  {
+   "id": "oa-c-seizures-1",
+   "sec": "seizures",
+   "kind": "recall",
+   "q": "How does the seizure risk with bupropion relate to dose?",
+   "a": "It is **dose related**: about 0.1% at up to 300 mg a day of SR, about 0.4% at 400 mg, and roughly ten times more between 450 and 600 mg a day of immediate release."
+  },
+  {
+   "id": "oa-c-seizures-2",
+   "sec": "seizures",
+   "kind": "choice",
+   "stem": "For how long after an MAOI does bupropion stay contraindicated?",
+   "options": [
+    "2 days",
+    "7 days",
+    "14 days",
+    "60 days"
+   ],
+   "answer": 2,
+   "why": "An MAOI within 14 days is a contraindication.",
+   "whyNot": [
+    "The excluded window is longer than this.",
+    "One week is shorter than the excluded window.",
+    "",
+    "The excluded window is two weeks, not two months."
+   ]
+  },
+  {
+   "id": "oa-c-seizures-3",
+   "sec": "seizures",
+   "kind": "choice",
+   "stem": "What is the most the US label allows for bupropion XL in moderate to severe liver impairment?",
+   "options": [
+    "100 mg once every day",
+    "150 mg once every day",
+    "300 mg every other day",
+    "150 mg every other day"
+   ],
+   "answer": 3,
+   "why": "XL is limited to 150 mg every other day in moderate to severe liver impairment.",
+   "whyNot": [
+    "A limit of 100 mg a day is one of the options given for SR.",
+    "This is double the XL limit given for moderate to severe impairment.",
+    "This averages 150 mg a day, double the XL limit of 150 mg every other day.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-seizures-4",
+   "sec": "seizures",
+   "kind": "recall",
+   "q": "After a seizure on bupropion has been managed, what happens to the drug?",
+   "a": "It is **stopped and never restarted**. Also ask about an **overdose**."
+  },
+  {
+   "id": "oa-c-liver-1",
+   "sec": "liver",
+   "kind": "recall",
+   "q": "What is checked before starting nefazodone, and which findings mean it should not be started?",
+   "a": "**Transaminases**. Do not start with **active liver disease or raised values**."
+  },
+  {
+   "id": "oa-c-liver-2",
+   "sec": "liver",
+   "kind": "recall",
+   "q": "A patient on nefazodone has jaundice and dark urine, and is drowsy. What should be done?",
+   "a": "**Stop the drug**, call for **senior help** at once and follow the hospital protocol. Do not wait for a routine visit or repeat test, and **never restart** it."
+  },
+  {
+   "id": "oa-c-liver-3",
+   "sec": "liver",
+   "kind": "choice",
+   "stem": "What does the guide say about periodic liver tests during nefazodone treatment?",
+   "options": [
+    "Shown to prevent any liver failure",
+    "Replace teaching warning signs",
+    "Not shown to stop serious injury",
+    "Make a restart safe afterwards"
+   ],
+   "answer": 2,
+   "why": "Periodic tests may be considered, but they have not been shown to prevent serious injury.",
+   "whyNot": [
+    "No one has shown that periodic tests prevent serious injury.",
+    "Teaching the warning signs is asked for during treatment.",
+    "",
+    "After stopping for liver injury, nefazodone is never restarted."
+   ]
+  },
+  {
+   "id": "oa-c-liver-4",
+   "sec": "liver",
+   "kind": "choice",
+   "stem": "When does nefazodone liver failure usually start, counted from the first dose?",
+   "options": [
+    "2 weeks to 6 months",
+    "1 to 3 days",
+    "1 to 2 years",
+    "2 to 5 years"
+   ],
+   "answer": 0,
+   "why": "It usually starts between 2 weeks and 6 months after the first dose.",
+   "whyNot": [
+    "",
+    "The usual onset given begins at about 2 weeks.",
+    "The usual onset is within the first 6 months.",
+    "The usual onset is much earlier, within 6 months."
+   ]
+  },
+  {
+   "id": "oa-c-priapism-1",
+   "sec": "priapism",
+   "kind": "recall",
+   "q": "An erection on trazodone has lasted more than 4 hours. What are the first steps?",
+   "a": "It is an **emergency**, painful or not: **stop trazodone**, send to an **emergency department** now, and call **urology** and senior help."
+  },
+  {
+   "id": "oa-c-priapism-2",
+   "sec": "priapism",
+   "kind": "choice",
+   "stem": "Which receptor action is the usual explanation for priapism on trazodone?",
+   "options": [
+    "Histamine H1 block",
+    "Dopamine D2 block",
+    "Muscarinic block",
+    "Alpha-1 block"
+   ],
+   "answer": 3,
+   "why": "Alpha-1 block is the usual explanation.",
+   "whyNot": [
+    "The usual explanation is adrenergic, not histaminic.",
+    "The explanation given is alpha-1 block, not an action at dopamine receptors.",
+    "The explanation given is alpha-1 block, not an anticholinergic action.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-priapism-3",
+   "sec": "priapism",
+   "kind": "choice",
+   "stem": "Which history makes priapism a bigger concern, so that another drug should be weighed?",
+   "options": [
+    "Past anorexia nervosa",
+    "Sickle cell disease",
+    "Active liver disease",
+    "Treated hypothyroidism"
+   ],
+   "answer": 1,
+   "why": "Sickle cell disease, myeloma, leukaemia, a bent or scarred penis, and earlier long erections all matter.",
+   "whyNot": [
+    "This contraindicates bupropion.",
+    "",
+    "This is a reason not to start nefazodone.",
+    "This is treated with levothyroxine and is not listed as a priapism risk."
+   ]
+  },
+  {
+   "id": "oa-c-priapism-4",
+   "sec": "priapism",
+   "kind": "choice",
+   "stem": "What does the guide say about QT prolongation and torsades with trazodone?",
+   "options": [
+    "Not reported below 300 mg a day",
+    "Not reported with trazodone so far",
+    "Reported even at 100 mg a day or less",
+    "A risk that low doses remove fully"
+   ],
+   "answer": 2,
+   "why": "It has been reported even at 100 mg a day or less.",
+   "whyNot": [
+    "It has been reported at low doses too.",
+    "Both prolongation and torsades have been reported.",
+    "",
+    "A low dose does not remove the risk; look for other QT drugs and heart disease."
+   ]
+  },
+  {
+   "id": "oa-c-priapism-5",
+   "sec": "priapism",
+   "kind": "recall",
+   "q": "Which blood pressure check does trazodone call for, and what harm is being guarded against?",
+   "a": "**Lying and standing** blood pressure, because of the postural drop: **fainting and falls**, especially at night."
+  },
+  {
+   "id": "oa-c-sedation-weight-1",
+   "sec": "sedation-weight",
+   "kind": "recall",
+   "q": "Which antidepressant in the guide is rated **high for both** sedation and weight gain?",
+   "a": "**Mirtazapine**; cholesterol can rise too"
+  },
+  {
+   "id": "oa-c-sedation-weight-2",
+   "sec": "sedation-weight",
+   "kind": "recall",
+   "q": "When should a patient starting mirtazapine first be weighed?",
+   "a": "**Before** the drug is started, not once weight gain is already obvious"
+  },
+  {
+   "id": "oa-c-sedation-weight-3",
+   "sec": "sedation-weight",
+   "kind": "choice",
+   "stem": "Which of these antidepressants is rated none or minimal for both sedation and weight gain?",
+   "options": [
+    "Bupropion",
+    "Mianserin",
+    "Trazodone",
+    "Mirtazapine"
+   ],
+   "answer": 0,
+   "why": "Bupropion is rated none or minimal for sedation and weight gain, and in the seasonal trials more patients lost 5 lb or more than on placebo.",
+   "whyNot": [
+    "",
+    "Mianserin is rated high for sedation and moderate for weight gain.",
+    "Trazodone is one of the drugs rated high for sedation.",
+    "Mirtazapine is rated high for both sedation and weight gain."
+   ]
+  },
+  {
+   "id": "oa-c-sedation-weight-4",
+   "sec": "sedation-weight",
+   "kind": "choice",
+   "stem": "For sexual side effects, no antidepressant here is rated high. Which one of these is rated moderate?",
+   "options": [
+    "Bupropion",
+    "Reboxetine",
+    "Tianeptine",
+    "Gepirone ER"
+   ],
+   "answer": 1,
+   "why": "No drug is rated high for sexual side effects, and reboxetine is the only one rated moderate.",
+   "whyNot": [
+    "Bupropion is rated none or minimal for sexual side effects.",
+    "",
+    "Tianeptine is rated none or minimal for sexual side effects.",
+    "Gepirone ER is rated none or minimal for sexual side effects."
+   ]
+  },
+  {
+   "id": "oa-c-blood-1",
+   "sec": "blood",
+   "kind": "choice",
+   "stem": "What routine blood count monitoring does the UK mianserin label ask for?",
+   "options": [
+    "At weekly intervals for one year",
+    "A single count at the end of week 1",
+    "At 4-week intervals for 3 months",
+    "No set counts unless symptoms appear"
+   ],
+   "answer": 2,
+   "why": "The UK label asks for a count every 4 weeks during the first 3 months.",
+   "whyNot": [
+    "The mianserin schedule is every 4 weeks for the first 3 months, not weekly for a year.",
+    "A single early count proves little, since problems can start weeks later.",
+    "",
+    "This is the position of the US mirtazapine label, which sets no routine counts."
+   ]
+  },
+  {
+   "id": "oa-c-blood-2",
+   "sec": "blood",
+   "kind": "choice",
+   "stem": "A patient on mianserin reports fever, sore throat and mouth ulcers. What does the guide say to do?",
+   "options": [
+    "Continue it and recheck in 4 weeks",
+    "Check a count and stop if it is low",
+    "Halve the dose and treat the sore throat",
+    "Stop the drug at once and check a count"
+   ],
+   "answer": 3,
+   "why": "On mianserin the drug is stopped at once while the blood count is checked.",
+   "whyNot": [
+    "Every 4 weeks is the routine schedule for the first 3 months, not the response to symptoms.",
+    "This is what the US label asks for mirtazapine, not for mianserin.",
+    "These symptoms call for a blood count the same day, not treatment of the throat alone.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-blood-3",
+   "sec": "blood",
+   "kind": "recall",
+   "q": "Both mirtazapine and mianserin can lower the white cell count. When does mianserin's bone marrow suppression most often appear, and in whom should you be especially watchful?",
+   "a": "Most often after **4 to 6 weeks** (usually reversible); watch **older people** especially"
+  },
+  {
+   "id": "oa-c-blood-4",
+   "sec": "blood",
+   "kind": "choice",
+   "stem": "A patient on mirtazapine has a fever and a low neutrophil count. What is the right response?",
+   "options": [
+    "Stop the drug and call for senior help",
+    "Continue and repeat the count in a week",
+    "Give a throat remedy and review later",
+    "Lower the dose and monitor temperature"
+   ],
+   "answer": 0,
+   "why": "Fever with a low neutrophil count is an emergency: stop the drug, call for senior help at once and follow the hospital protocol.",
+   "whyNot": [
+    "",
+    "A low count with fever is an emergency and cannot wait a week.",
+    "Fever with a low neutrophil count is an emergency: stop the drug and call for senior help now, not later.",
+    "On mirtazapine the drug is stopped if the count is low, not reduced."
+   ]
+  },
+  {
+   "id": "oa-c-dissociation-1",
+   "sec": "dissociation",
+   "kind": "recall",
+   "q": "For how long at least should a patient be observed after esketamine and after a ketamine infusion, and what else governs discharge?",
+   "a": "**Esketamine:** at least 2 hours, with pulse oximetry; **ketamine infusion:** at least 1 hour; discharge only when **clinically stable**"
+  },
+  {
+   "id": "oa-c-dissociation-2",
+   "sec": "dissociation",
+   "kind": "choice",
+   "stem": "In a long esketamine study, at about what time after dosing did dissociation and blood pressure both peak?",
+   "options": [
+    "10 minutes",
+    "40 minutes",
+    "90 minutes",
+    "4 hours"
+   ],
+   "answer": 1,
+   "why": "Both peaked at about 40 minutes and had mostly settled by 1.5 hours. This is not a discharge time: observe for at least 2 hours.",
+   "whyNot": [
+    "The peak came later than this, at about 40 minutes.",
+    "",
+    "By about 1.5 hours both had mostly settled.",
+    "The label says blood pressure may stay up for about 4 hours; that is not the peak."
+   ]
+  },
+  {
+   "id": "oa-c-dissociation-3",
+   "sec": "dissociation",
+   "kind": "recall",
+   "q": "What long-term bladder harm should you ask about in patients on ketamine or esketamine, and what drives the risk?",
+   "a": "**Urinary symptoms** (urgency, frequency, pain, blood); **dose and frequency** drive the risk, and early on stopping usually helps"
+  },
+  {
+   "id": "oa-c-dissociation-4",
+   "sec": "dissociation",
+   "kind": "choice",
+   "stem": "Which of these does Canadian guidance list as a relative contraindication to ketamine?",
+   "options": [
+    "Mild nausea",
+    "Transient dizziness",
+    "Psychotic symptoms",
+    "Recent dissociation"
+   ],
+   "answer": 2,
+   "why": "Canadian guidance lists psychotic symptoms as a relative contraindication to ketamine.",
+   "whyNot": [
+    "Nausea is a common effect after a dose, not a contraindication named here.",
+    "Dizziness is a common effect in the hours after a dose.",
+    "",
+    "Dissociation is an expected early effect that usually passes the same day."
+   ]
+  },
+  {
+   "id": "oa-c-dissociation-5",
+   "sec": "dissociation",
+   "kind": "choice",
+   "stem": "A patient becomes hard to rouse and breathes slowly during a ketamine infusion. What comes first?",
+   "options": [
+    "Slow the infusion and recheck in an hour",
+    "Finish the dose while watching closely",
+    "Wait, as sedation passes the same day",
+    "Stop the infusion and support breathing"
+   ],
+   "answer": 3,
+   "why": "Stop the infusion, support the airway and breathing, keep monitoring, call for senior help and follow the hospital protocol.",
+   "whyNot": [
+    "This is an emergency; the infusion is stopped and monitoring continues without a gap.",
+    "Slow breathing during a dose calls for stopping the infusion, not completing it.",
+    "Most trouble does pass the same day, but slow breathing still needs action at once.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-cns-2",
+   "sec": "cns",
+   "kind": "recall",
+   "q": "A woman takes zuranolone at 9 p.m. What is the earliest she should drive, and why is feeling well not enough?",
+   "a": "**9 a.m.** (at least 12 hours later); patients may **feel fine and still drive badly**"
+  },
+  {
+   "id": "oa-c-cns-3",
+   "sec": "cns",
+   "kind": "recall",
+   "q": "What should you ask and advise about infant care after a dose of zuranolone?",
+   "a": "Do not care for the infant **alone** for at least **12 hours** after a dose; ask **who else is at home**"
+  },
+  {
+   "id": "oa-c-cns-4",
+   "sec": "cns",
+   "kind": "choice",
+   "stem": "A patient on zuranolone cannot avoid a benzodiazepine. What should be considered?",
+   "options": [
+    "A higher dose of zuranolone",
+    "A lower dose of zuranolone",
+    "A morning dose of zuranolone",
+    "A longer course of zuranolone"
+   ],
+   "answer": 1,
+   "why": "If a mix with alcohol, benzodiazepines, opioids or tricyclics cannot be avoided, consider a lower zuranolone dose.",
+   "whyNot": [
+    "Sedatives add to its effect, so the dose is considered for lowering, not raising.",
+    "",
+    "Zuranolone is taken in the evening; the advice for this mix is to consider a lower dose.",
+    "The advice for an unavoidable mix concerns the dose, not the length of the course."
+   ]
+  },
+  {
+   "id": "oa-c-misuse-1",
+   "sec": "misuse",
+   "kind": "choice",
+   "stem": "A patient who admits only to a \"mood supplement\" has chills, sweating, muscle pain and anxiety. Which drug should you suspect?",
+   "options": [
+    "Bupropion",
+    "Zuranolone",
+    "Dextromethorphan",
+    "Tianeptine"
+   ],
+   "answer": 3,
+   "why": "Tianeptine misuse looks opioid-like, with tolerance and then this withdrawal picture as it wears off.",
+   "whyNot": [
+    "Bupropion misuse gives a weaker cocaine-like high and seizures, after crushing and snorting or injecting.",
+    "Zuranolone is Schedule IV, with abuse potential like that of alprazolam in studies.",
+    "Dextromethorphan gives euphoria, then distorted senses and dissociation as the dose climbs.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-misuse-2",
+   "sec": "misuse",
+   "kind": "choice",
+   "stem": "Which misused drug is linked to seizures and, when injected, to skin ulcers that do not heal?",
+   "options": [
+    "Bupropion",
+    "Dextromethorphan",
+    "Zuranolone",
+    "Esketamine"
+   ],
+   "answer": 0,
+   "why": "Bupropion tablets may be crushed and snorted or injected, with seizures and non-healing ulcers from injection.",
+   "whyNot": [
+    "",
+    "Dextromethorphan gives euphoria, then distorted senses and dissociation as the dose climbs.",
+    "Zuranolone is Schedule IV, with abuse potential like that of alprazolam in studies.",
+    "Esketamine is Schedule III and boxed for abuse and misuse; its picture includes dissociation and bladder pain."
+   ]
+  },
+  {
+   "id": "oa-c-misuse-3",
+   "sec": "misuse",
+   "kind": "choice",
+   "stem": "In studies, the abuse potential of zuranolone was like that of which drug?",
+   "options": [
+    "Ketamine",
+    "Alprazolam",
+    "Tianeptine",
+    "Bupropion"
+   ],
+   "answer": 1,
+   "why": "Zuranolone is Schedule IV, and its abuse potential in studies was like that of alprazolam.",
+   "whyNot": [
+    "Ketamine is Schedule III, with dissociation, tolerance and bladder pain.",
+    "",
+    "Tianeptine gives an opioid-like picture of misuse.",
+    "Misused bupropion gives a weaker cocaine-like high."
+   ]
+  },
+  {
+   "id": "oa-c-misuse-4",
+   "sec": "misuse",
+   "kind": "recall",
+   "q": "How does dextromethorphan misuse change as the dose climbs, and where do people get it?",
+   "a": "**Euphoria**, then **distorted senses**, then **full dissociation**; it is sold in **cough medicines**"
+  },
+  {
+   "id": "oa-c-misuse-5",
+   "sec": "misuse",
+   "kind": "recall",
+   "q": "What clues in the history suggest misuse of a prescribed or bought antidepressant-type drug?",
+   "a": "**Early refills**, lost prescriptions, several prescribers, and **\"supplements\"** from petrol stations or websites"
+  },
+  {
+   "id": "oa-c-thyroid-risk-2",
+   "sec": "thyroid-risk",
+   "kind": "recall",
+   "q": "A patient on add-on thyroid hormone becomes anxious, shaky, sweaty and sleepless. What should you think of, and what is the trap?",
+   "a": "**Too much thyroid hormone**; it can be **mistaken for the illness** you are treating"
+  },
+  {
+   "id": "oa-c-thyroid-risk-3",
+   "sec": "thyroid-risk",
+   "kind": "recall",
+   "q": "Which heart and bone harms come with too much thyroid hormone?",
+   "a": "**Heart:** fast pulse, angina, atrial fibrillation. **Bone:** density falls with long over-replacement."
+  },
+  {
+   "id": "oa-c-thyroid-risk-4",
+   "sec": "thyroid-risk",
+   "kind": "choice",
+   "stem": "For T3 add-on, what thyroid monitoring schedule does one review give after starting?",
+   "options": [
+    "At 1 week, then every month after that",
+    "At 6 months, then every 2 years after",
+    "Before starting, with no later testing",
+    "At 3 months, then every 6 to 12 months"
+   ],
+   "answer": 3,
+   "why": "The review rechecks at 3 months, then every 6 months or at least once a year.",
+   "whyNot": [
+    "The review's first recheck is at 3 months, with later checks far less often.",
+    "Every 2 years is the bone density scan interval one review advises after the menopause.",
+    "The firm rule is to test before adding the hormone and also while it continues.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-serotonin-bp-1",
+   "sec": "serotonin-bp",
+   "kind": "recall",
+   "q": "After a serotonergic drug is added, raised or taken in excess, which findings signal possible **serotonin syndrome**?",
+   "a": "**Clonus**; tremor with brisk reflexes; or agitation and sweating with inducible or eye clonus"
+  },
+  {
+   "id": "oa-c-serotonin-bp-2",
+   "sec": "serotonin-bp",
+   "kind": "recall",
+   "q": "In a suspected serotonin syndrome, which signs mean it is **severe**, and what is standard then?",
+   "a": "**High temperature or rigidity**; cooling and benzodiazepines"
+  },
+  {
+   "id": "oa-c-serotonin-bp-3",
+   "sec": "serotonin-bp",
+   "kind": "choice",
+   "stem": "Which of these has no MAOI ban with a drug-free gap?",
+   "options": [
+    "Bupropion",
+    "Trazodone",
+    "Zuranolone",
+    "Mirtazapine"
+   ],
+   "answer": 2,
+   "why": "The five without such a ban are zuranolone, the two thyroid hormones, ketamine and esketamine.",
+   "whyNot": [
+    "Bupropion is not serotonergic itself, but it is one of the drugs with an MAOI ban and gap.",
+    "Trazodone can cause serotonin syndrome and has an MAOI ban with a drug-free gap.",
+    "",
+    "Mirtazapine can cause serotonin syndrome and has an MAOI ban with a drug-free gap."
+   ]
+  },
+  {
+   "id": "oa-c-serotonin-bp-4",
+   "sec": "serotonin-bp",
+   "kind": "choice",
+   "stem": "Which drug is not serotonergic itself but can still raise blood pressure?",
+   "options": [
+    "Bupropion",
+    "Mirtazapine",
+    "Trazodone",
+    "Mianserin"
+   ],
+   "answer": 0,
+   "why": "Bupropion is not serotonergic itself; blood pressure can rise, more with a nicotine patch.",
+   "whyNot": [
+    "",
+    "Mirtazapine can cause serotonin syndrome, mainly with a second serotonergic drug.",
+    "Trazodone is serotonergic, and blood pressure can fall on standing.",
+    "Mianserin has serotonin toxicity reported in overdose and can lower pressure on standing."
+   ]
+  },
+  {
+   "id": "oa-c-serotonin-bp-5",
+   "sec": "serotonin-bp",
+   "kind": "choice",
+   "stem": "A patient has been exposed to an irreversible MAOI. Which drug is flagged for a severe rise in blood pressure with it?",
+   "options": [
+    "Nefazodone",
+    "Tianeptine",
+    "Mianserin",
+    "Gepirone"
+   ],
+   "answer": 1,
+   "why": "Tianeptine has a dangerous reaction with irreversible MAOIs, with a severe rise in blood pressure.",
+   "whyNot": [
+    "Nefazodone can cause serotonin syndrome through reuptake blockade and can lower pressure on standing.",
+    "",
+    "Mianserin has serotonin toxicity reported in overdose and can lower pressure on standing.",
+    "Gepirone can cause serotonin syndrome, mainly with a second serotonergic drug."
+   ]
+  },
+  {
+   "id": "oa-c-overdose-1",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "After a **bupropion** overdose, when do seizures usually start, how late can they start, and how long should you observe?",
+   "a": "Usually at **2 to 8 hours**, but up to **24 hours**; observe **at least 24 hours**"
+  },
+  {
+   "id": "oa-c-overdose-2",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "A wide QRS after bupropion overdose: what is used, and what is the catch?",
+   "a": "**Sodium bicarbonate**, but the response can be poor"
+  },
+  {
+   "id": "oa-c-overdose-3",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "A patient looks well on day 1 after a large overdose. For which drug are signs especially liable to be delayed by days?",
+   "options": [
+    "Mirtazapine",
+    "Zuranolone",
+    "Nefazodone",
+    "Levothyroxine"
+   ],
+   "answer": 3,
+   "why": "Signs of thyroid hormone overdose can be delayed by days, so being well on day 1 does not clear the patient.",
+   "whyNot": [
+    "Mirtazapine overdose is often mild, with drowsiness and a fast pulse.",
+    "Zuranolone overdose gives deep sleepiness and confusion, worse with other sedatives.",
+    "Nefazodone overdose gives nausea, vomiting and drowsiness, often with other drugs involved.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-overdose-4",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "After a mirtazapine overdose, a patient is in deep coma. How should this be read?",
+   "options": [
+    "Another drug is involved until proved otherwise",
+    "This is the expected picture of mirtazapine alone",
+    "Serotonin toxicity is the single likely explanation",
+    "Flumazenil should be given as the next routine step"
+   ],
+   "answer": 0,
+   "why": "Mirtazapine overdose is often mild, so deep coma means another drug until proved otherwise.",
+   "whyNot": [
+    "",
+    "Mirtazapine alone is often mild, with drowsiness and a fast pulse.",
+    "Deep coma after mirtazapine means another drug until proved otherwise, so do not settle on serotonin toxicity as the one explanation.",
+    "The guide warns against flumazenil in a mixed overdose involving mianserin."
+   ]
+  },
+  {
+   "id": "oa-c-overdose-5",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Which drug in overdose can look like opioid poisoning, with falling consciousness and slow breathing?",
+   "options": [
+    "Reboxetine",
+    "Trazodone",
+    "Tianeptine",
+    "Bupropion"
+   ],
+   "answer": 2,
+   "why": "Tianeptine gives falling consciousness and slow breathing; naloxone by protocol has reversed it in case reports, though not always.",
+   "whyNot": [
+    "Reboxetine overdose causes anxiety and low or high blood pressure.",
+    "Trazodone overdose causes drowsiness, low blood pressure and long QT; breathing arrest can occur, but the opioid-like picture is described for tianeptine.",
+    "",
+    "Bupropion overdose causes seizures, fast pulse, agitation and tremor."
+   ]
+  },
+  {
+   "id": "oa-c-choosing-1",
+   "sec": "choosing",
+   "kind": "recall",
+   "q": "In the matching of profiles to problems, which drugs are to be avoided in **epilepsy or an eating disorder**, and does past history count?",
+   "a": "**Bupropion and the dextromethorphan combination**; yes, past history counts too"
+  },
+  {
+   "id": "oa-c-choosing-2",
+   "sec": "choosing",
+   "kind": "recall",
+   "q": "For a patient who wants to **stop smoking**, what does bupropion add, and which drug works better?",
+   "a": "About **6 to 8 more quitters per 100 people**; **varenicline** works better"
+  },
+  {
+   "id": "oa-c-choosing-3",
+   "sec": "choosing",
+   "kind": "choice",
+   "stem": "A depressed patient has poor sleep and weight loss. Which profile fits best?",
+   "options": [
+    "Bupropion",
+    "Mirtazapine",
+    "Gepirone ER",
+    "Reboxetine"
+   ],
+   "answer": 1,
+   "why": "Mirtazapine fits poor sleep and weight loss; check later weight gain and fever.",
+   "whyNot": [
+    "Bupropion fits wishes such as stopping smoking or avoiding sexual side effects, and can bring insomnia.",
+    "",
+    "Gepirone ER is one to avoid in long QT and in severe liver disease.",
+    "Reboxetine can move blood pressure up or down, with a fast pulse."
+   ]
+  },
+  {
+   "id": "oa-c-choosing-4",
+   "sec": "choosing",
+   "kind": "choice",
+   "stem": "A patient has liver disease. Which antidepressant does the guide rule out outright?",
+   "options": [
+    "Trazodone",
+    "Bupropion",
+    "Mirtazapine",
+    "Nefazodone"
+   ],
+   "answer": 3,
+   "why": "In liver disease the rule is not nefazodone; gepirone ER and mianserin are excluded in severe disease.",
+   "whyNot": [
+    "Trazodone has not been studied in liver disease: caution, but the guide does not rule it out.",
+    "Bupropion needs a sharply reduced dose in moderate to severe disease (UK Zyban is contraindicated in severe cirrhosis), but is not ruled out for liver disease as a whole.",
+    "Mirtazapine has no liver dosing guidance, although clearance was about 30% lower in a single-dose study; it is not ruled out.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-choosing-5",
+   "sec": "choosing",
+   "kind": "choice",
+   "stem": "For less severe depression, what does NICE say about antidepressants?",
+   "options": [
+    "Not offered routinely as the first treatment",
+    "Offered first, with an SSRI as the usual choice",
+    "Offered first, with bupropion as the usual choice",
+    "Not offered until ECT has been tried and failed"
+   ],
+   "answer": 0,
+   "why": "For less severe depression NICE does not offer antidepressants routinely as the first treatment.",
+   "whyNot": [
+    "",
+    "An SSRI is the usual first choice when NICE does advise an antidepressant.",
+    "CANMAT, not NICE, is where bupropion is listed among the first-line drugs.",
+    "ECT appears in NICE as one of the further-line options after treatment has not worked."
+   ]
+  },
+  {
+   "id": "oa-c-resistant-1",
+   "sec": "resistant",
+   "kind": "recall",
+   "q": "What does **treatment-resistant** depression usually mean?",
+   "a": "At least **2 antidepressants**, each at a proper dose for long enough, have not worked"
+  },
+  {
+   "id": "oa-c-resistant-2",
+   "sec": "resistant",
+   "kind": "recall",
+   "q": "Before calling depression resistant, what does NICE say to check first?",
+   "a": "The **diagnosis**, **adherence**, and **social and physical problems**"
+  },
+  {
+   "id": "oa-c-resistant-3",
+   "sec": "resistant",
+   "kind": "choice",
+   "stem": "In CANMAT 2023, which situation favours adding a drug rather than switching?",
+   "options": [
+    "No response to a drug that is well tolerated",
+    "Partial response with a well tolerated drug",
+    "Partial response with bothersome side effects",
+    "No response and side effects that bother"
+   ],
+   "answer": 1,
+   "why": "Adding is favoured after a partial response to a well tolerated drug.",
+   "whyNot": [
+    "No response at all points towards switching.",
+    "",
+    "Side effects that bother the patient point towards switching.",
+    "No response and bothersome side effects are both reasons to think of switching."
+   ]
+  },
+  {
+   "id": "oa-c-resistant-4",
+   "sec": "resistant",
+   "kind": "choice",
+   "stem": "Which of these is a first-line add-on for resistant depression in CANMAT 2023?",
+   "options": [
+    "Quetiapine XR",
+    "Lithium",
+    "Brexpiprazole",
+    "Esketamine"
+   ],
+   "answer": 2,
+   "why": "The first-line add-ons are aripiprazole and brexpiprazole.",
+   "whyNot": [
+    "Quetiapine XR is a second-line add-on in CANMAT 2023.",
+    "Lithium is a second-line add-on in CANMAT 2023.",
+    "",
+    "Esketamine is second line in CANMAT, and NICE does not recommend it for the NHS."
+   ]
+  },
+  {
+   "id": "oa-c-resistant-5",
+   "sec": "resistant",
+   "kind": "choice",
+   "stem": "In VAST-D, which comparison showed a clear difference in remission?",
+   "options": [
+    "Adding bupropion against switching to it",
+    "Adding aripiprazole against adding bupropion",
+    "Adding mirtazapine against adding placebo",
+    "Adding aripiprazole against switching to bupropion"
+   ],
+   "answer": 3,
+   "why": "Remission was 28.9% adding aripiprazole and 22.3% switching to bupropion, the one clear difference.",
+   "whyNot": [
+    "Adding bupropion gave 26.9% against 22.3% for the switch, which was not a clear difference.",
+    "Adding aripiprazole gave 28.9% against 26.9% for adding bupropion, which was not a clear difference.",
+    "Mirtazapine added to an SSRI or SNRI was tested in MIR, with no clear benefit.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-combos-1",
+   "sec": "combos",
+   "kind": "recall",
+   "q": "Bupropion is added to another antidepressant. Which enzyme does it strongly inhibit, and which drugs may need lower doses?",
+   "a": "**CYP2D6**: paroxetine, fluoxetine, sertraline, venlafaxine and metoprolol"
+  },
+  {
+   "id": "oa-c-combos-2",
+   "sec": "combos",
+   "kind": "recall",
+   "q": "What did CO-MED find for its two combinations as a first step?",
+   "a": "**Bupropion + escitalopram** was no better than escitalopram alone; **venlafaxine + mirtazapine** was no better, with more side effects"
+  },
+  {
+   "id": "oa-c-combos-3",
+   "sec": "combos",
+   "kind": "choice",
+   "stem": "In pooled results, which pairing did better than one drug?",
+   "options": [
+    "Mirtazapine or mianserin with an SSRI or SNRI",
+    "Bupropion with an SSRI, taken as a whole group",
+    "Bupropion with escitalopram as a first step",
+    "Mianserin or mirtazapine used with bupropion"
+   ],
+   "answer": 0,
+   "why": "Mirtazapine or mianserin with an SSRI or SNRI was better than one drug in pooled results, although some big single trials were negative.",
+   "whyNot": [
+    "",
+    "Bupropion with an SSRI was not better overall, with a small signal in non-responders.",
+    "In CO-MED this pair was no better than escitalopram alone as a first step.",
+    "The pooled pairs described are each added to an SSRI or SNRI type drug, not to one another."
+   ]
+  },
+  {
+   "id": "oa-c-combos-4",
+   "sec": "combos",
+   "kind": "choice",
+   "stem": "A patient on an SSRI needs a second drug partly to help sexual side effects. Which addition fits that extra aim?",
+   "options": [
+    "Lithium",
+    "Bupropion",
+    "Mianserin",
+    "Venlafaxine"
+   ],
+   "answer": 1,
+   "why": "Bupropion with an SSRI is also useful for the sexual side effects of the SSRI.",
+   "whyNot": [
+    "Lithium is a second-line add-on for resistant depression in CANMAT 2023; it is not named here for sexual side effects.",
+    "",
+    "Mianserin in combination is noted as also useful for sleep and appetite.",
+    "Venlafaxine with mirtazapine in CO-MED was no better and had more side effects."
+   ]
+  },
+  {
+   "id": "oa-c-session-2",
+   "sec": "session",
+   "kind": "recall",
+   "q": "Which blood pressure thresholds does CANMAT give for starting and pausing **ketamine**?",
+   "a": "Do not start above **140/90**; pause above **160/100**"
+  },
+  {
+   "id": "oa-c-session-3",
+   "sec": "session",
+   "kind": "choice",
+   "stem": "Before an esketamine nasal spray session, which fasting advice applies?",
+   "options": [
+    "No food for 30 minutes and no drink for 2 hours",
+    "No food or drink from midnight before the dose",
+    "No food for 2 hours and no drink for 30 minutes",
+    "No food for 4 hours and no drink for 2 hours"
+   ],
+   "answer": 2,
+   "why": "For the spray: no food for 2 hours and no drink for 30 minutes.",
+   "whyNot": [
+    "The two times are reversed here: the longer gap is for food.",
+    "The advice is far shorter than an overnight fast: hours for food and minutes for drink.",
+    "",
+    "These gaps are longer than stated, which is 2 hours for food and 30 minutes for drink."
+   ]
+  },
+  {
+   "id": "oa-c-session-4",
+   "sec": "session",
+   "kind": "choice",
+   "stem": "During an esketamine session, when is blood pressure checked again after the dose?",
+   "options": [
+    "At about 5 minutes",
+    "At about 15 minutes",
+    "At about 2 hours",
+    "At about 40 minutes"
+   ],
+   "answer": 3,
+   "why": "After the spray, blood pressure is checked again at about 40 minutes.",
+   "whyNot": [
+    "Five minutes is the gap left between spray devices.",
+    "No check at this time is named; the repeat check comes later, near the peak.",
+    "Two hours is the minimum observation period after esketamine.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-ppd-1",
+   "sec": "ppd",
+   "kind": "recall",
+   "q": "In postpartum depression, what does US obstetric guidance put first, and where does zuranolone fit?",
+   "a": "**Psychotherapy, medication or both** first, with an SSRI as the first medicine. Zuranolone is an option **mainly for severe illness**."
+  },
+  {
+   "id": "oa-c-ppd-2",
+   "sec": "ppd",
+   "kind": "recall",
+   "q": "A woman has confusion and odd beliefs about her baby after childbirth. What should you think of, and what follows?",
+   "a": "Possible **postpartum psychosis**: an **emergency** needing senior and psychiatric help now, not a 14-day course of zuranolone."
+  },
+  {
+   "id": "oa-c-ppd-3",
+   "sec": "ppd",
+   "kind": "choice",
+   "stem": "Which timing of depression fits the ACOG update's narrower advice to consider zuranolone, within 12 months of delivery?",
+   "options": [
+    "First trimester or within 12 weeks of birth",
+    "Any trimester or within 6 months of birth",
+    "Third trimester or within 4 weeks of birth",
+    "Any time in the first year after the birth"
+   ],
+   "answer": 2,
+   "why": "The ACOG update is for severe depression that began in the third trimester or within 4 weeks of birth.",
+   "whyNot": [
+    "The guide's ACOG advice does not extend to onset in the first trimester; it starts at the third.",
+    "The 12 months in the advice is the window after delivery for treating, not an onset in any trimester.",
+    "",
+    "Within 12 months of delivery is when to consider treatment, while onset has its own narrower limit."
+   ]
+  },
+  {
+   "id": "oa-c-ppd-4",
+   "sec": "ppd",
+   "kind": "choice",
+   "stem": "A mother takes her evening dose of zuranolone. Besides not driving, what does ACOG add for at least the next 12 hours?",
+   "options": [
+    "No caring for the baby alone",
+    "No breastfeeding the infant",
+    "No food until the morning",
+    "No other antidepressant taken"
+   ],
+   "answer": 0,
+   "why": "ACOG adds that she should not care for the baby alone in that time, including feeding, changing and bathing.",
+   "whyNot": [
+    "",
+    "Little gets into milk, effects on the baby are unstudied, and breastfeeding is a shared decision.",
+    "The dose itself is taken with fatty food; no fast afterwards is described.",
+    "The course may be given alone or together with an antidepressant."
+   ]
+  },
+  {
+   "id": "oa-c-ppd-5",
+   "sec": "ppd",
+   "kind": "choice",
+   "stem": "Which group was left out of the zuranolone trials for postpartum depression, and is one in which ACOG advises against it?",
+   "options": [
+    "Women with severe depression",
+    "Women with bipolar disorder",
+    "Women also on antidepressants",
+    "Women who are breastfeeding"
+   ],
+   "answer": 1,
+   "why": "Bipolar disorder, psychosis, past suicide attempt and active suicidal thoughts or risk were excluded, and ACOG advises against zuranolone in these.",
+   "whyNot": [
+    "Severe postpartum depression is the population that was actually studied.",
+    "",
+    "The course may be given alone or with an antidepressant.",
+    "Breastfeeding is treated as a shared decision, since little drug reaches milk."
+   ]
+  },
+  {
+   "id": "oa-c-interactions-1",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "Name the three sources of most interaction trouble with these antidepressants.",
+   "a": "**MAOIs, liver enzymes and sedatives**"
+  },
+  {
+   "id": "oa-c-interactions-2",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "What happens to levels when bupropion is added to a CYP2D6 substrate such as desipramine or metoprolol?",
+   "a": "They **rise** (desipramine about 5-fold), so lower doses may be needed."
+  },
+  {
+   "id": "oa-c-interactions-3",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient on gepirone ER needs a moderate CYP3A4 inhibitor. What does the guide say to do with gepirone?",
+   "options": [
+    "Stop it as contraindicated",
+    "Keep the dose unchanged",
+    "Raise the gepirone dose",
+    "Halve the gepirone dose"
+   ],
+   "answer": 3,
+   "why": "With a moderate inhibitor the gepirone dose is halved; strong inhibitors are contraindicated.",
+   "whyNot": [
+    "Contraindication applies to strong CYP3A4 inhibitors, which raise exposure about 5-fold.",
+    "No change with a moderate inhibitor is the advice for zuranolone, not gepirone.",
+    "A higher dose is what may be needed for trazodone or mirtazapine with carbamazepine.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-interactions-4",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient is stopping nefazodone and is due to start an MAOI. What is the shortest gap the guide gives?",
+   "options": [
+    "24 hours",
+    "7 days",
+    "14 days",
+    "5 weeks"
+   ],
+   "answer": 1,
+   "why": "Allow at least 7 days after nefazodone before an MAOI, and 14 days in the other direction.",
+   "whyNot": [
+    "24 hours is the French figure for the gap between tianeptine and a following MAOI.",
+    "",
+    "14 days is the wait needed after an MAOI before nefazodone is started.",
+    "No gap of 5 weeks is given; the nefazodone gaps are counted in days."
+   ]
+  },
+  {
+   "id": "oa-c-interactions-5",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "Which of these antidepressants has no CYP enzyme listed as one it depends on?",
+   "options": [
+    "Tianeptine",
+    "Reboxetine",
+    "Trazodone",
+    "Bupropion"
+   ],
+   "answer": 0,
+   "why": "On the CYP map, tianeptine depends on none of the listed enzymes.",
+   "whyNot": [
+    "",
+    "Reboxetine depends on CYP3A4, so azoles and macrolides raise its levels.",
+    "Trazodone depends on CYP3A4, and carbamazepine lowers its levels.",
+    "Bupropion depends on CYP2B6 and also blocks CYP2D6."
+   ]
+  },
+  {
+   "id": "oa-c-before-1",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Which four questions does the guide ask everyone to cover before starting one of these antidepressants?",
+   "a": "**Bipolar disorder**, **suicidal thoughts**, the **last antidepressant and its stop date**, and **what else** the patient takes"
+  },
+  {
+   "id": "oa-c-before-2",
+   "sec": "before",
+   "kind": "recall",
+   "q": "What must you ask about before ketamine or esketamine with regard to blood vessels and blood pressure?",
+   "a": "**Aneurysm or vascular malformation and past brain bleeding** (esketamine contraindicated), and conditions where a **sharp pressure rise** would be dangerous (ketamine contraindicated)."
+  },
+  {
+   "id": "oa-c-before-3",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Which antidepressant calls for a routine blood count every 4 weeks for 3 months (UK advice)?",
+   "options": [
+    "Mirtazapine",
+    "Nefazodone",
+    "Mianserin",
+    "Reboxetine"
+   ],
+   "answer": 2,
+   "why": "Mianserin has a routine count every 4 weeks for 3 months in the UK.",
+   "whyNot": [
+    "Mirtazapine has a symptom-led white cell count, done if there are signs of infection.",
+    "Nefazodone needs transaminases before starting, for liver injury.",
+    "",
+    "Reboxetine calls for pulse and blood pressure, and potassium in some patients."
+   ]
+  },
+  {
+   "id": "oa-c-before-4",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Which check does the guide call for before starting gepirone ER, during titration and periodically?",
+   "options": [
+    "A blood count",
+    "Transaminases",
+    "Sodium level",
+    "An ECG"
+   ],
+   "answer": 3,
+   "why": "Gepirone needs an ECG before starting, during titration and periodically, with electrolytes corrected first.",
+   "whyNot": [
+    "A scheduled blood count belongs to mianserin.",
+    "Transaminases before starting are the check for nefazodone.",
+    "Sodium is checked with symptoms or risk, as with mirtazapine or trazodone.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-before-5",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "A patient on bupropion has a seizure. What does the guide say to do?",
+   "options": [
+    "Stop it and do not restart",
+    "Halve the dose and monitor",
+    "Restart once the EEG is normal",
+    "Taper it over 7 to 14 days"
+   ],
+   "answer": 0,
+   "why": "After a seizure, bupropion is stopped and never restarted.",
+   "whyNot": [
+    "",
+    "Halving a dose is the advice for gepirone with a moderate CYP3A4 inhibitor.",
+    "No restart after a test is allowed; a seizure ends bupropion treatment.",
+    "A taper over 7 to 14 days is the advice for stopping tianeptine."
+   ]
+  },
+  {
+   "id": "oa-c-special-1",
+   "sec": "special",
+   "kind": "recall",
+   "q": "Among the antidepressants in this chapter, which has a US approval for a mood disorder under age 18, and for what?",
+   "a": "**Zuranolone**: **postpartum depression only**, from **age 15** (since November 2026)"
+  },
+  {
+   "id": "oa-c-special-2",
+   "sec": "special",
+   "kind": "recall",
+   "q": "ECT is planned for a patient on bupropion. What is the concern?",
+   "a": "It may **lengthen the seizure**, and status epilepticus has been reported, so some teams lower or stop it first."
+  },
+  {
+   "id": "oa-c-special-3",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "In which of these is nefazodone contraindicated or not to be started?",
+   "options": [
+    "Creatinine clearance of 40",
+    "Raised transaminases",
+    "Age over 65 years",
+    "Dialysis for renal failure"
+   ],
+   "answer": 1,
+   "why": "Nefazodone is not to be started with active liver disease or raised transaminases.",
+   "whyNot": [
+    "Nefazodone levels do not change at creatinine clearance 7 to 60.",
+    "",
+    "Older adults are given a lower starting dose of 50 mg twice a day.",
+    "Lack of dialysis data is noted for esketamine, not a bar on nefazodone."
+   ]
+  },
+  {
+   "id": "oa-c-special-4",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "A woman on mirtazapine or trazodone asks about breastfeeding her healthy, full-term baby. What does the NHS specialist service say?",
+   "options": [
+    "Contraindicated during breastfeeding",
+    "Stop feeding for 5 days after dosing",
+    "Accepts with caution, prefers others",
+    "Preferred over an SSRI for feeding"
+   ],
+   "answer": 2,
+   "why": "Both are accepted with caution, but an SSRI or a tricyclic is preferred, and the baby should be watched.",
+   "whyNot": [
+    "Contraindication in breastfeeding is the UK position for mianserin.",
+    "Not feeding during treatment or for 5 days after applies to dextromethorphan with bupropion.",
+    "",
+    "The service prefers an SSRI or a tricyclic over these two."
+   ]
+  },
+  {
+   "id": "oa-c-special-5",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "For which of these does the guide give a lower-dose figure in kidney impairment?",
+   "options": [
+    "Trazodone",
+    "Nefazodone",
+    "Esketamine",
+    "Reboxetine"
+   ],
+   "answer": 3,
+   "why": "Reboxetine is started at 2 mg twice a day in kidney impairment.",
+   "whyNot": [
+    "Trazodone has not been studied in kidney disease, so no figure is given.",
+    "Nefazodone levels do not change at creatinine clearance 7 to 60.",
+    "No guidance is given for esketamine, and there are no data in dialysis.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-stopping-1",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "How long does CANMAT advise continuing antidepressant treatment after remission?",
+   "a": "**6 to 12 months**, and **2 years or more** when recurrence is likely"
+  },
+  {
+   "id": "oa-c-stopping-2",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "When does suicide risk rise besides early in treatment, and what should you arrange?",
+   "a": "In the **month after stopping**: book a visit after the last tablet."
+  },
+  {
+   "id": "oa-c-stopping-3",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "In general, how should the gaps between dose cuts change as an antidepressant taper nears its end?",
+   "options": [
+    "They get longer",
+    "They get shorter",
+    "They stay equal",
+    "They are dropped"
+   ],
+   "answer": 0,
+   "why": "Taper over weeks to months, leaving longer between dose cuts towards the end.",
+   "whyNot": [
+    "",
+    "Shortening the gaps runs against the advice to slow down near the end.",
+    "Even spacing is not the advice; the end of the taper is spaced out more.",
+    "Dropping the gaps would speed the taper, the opposite of spacing the last cuts further apart."
+   ]
+  },
+  {
+   "id": "oa-c-stopping-4",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "When switching from mirtazapine to an MAOI, what does the guide say is needed?",
+   "options": [
+    "A 2-week overlap",
+    "A direct swap",
+    "A drug-free gap",
+    "A 4-week overlap"
+   ],
+   "answer": 2,
+   "why": "Most switches from mirtazapine use a cross-taper, but the MAOIs are the exception and need a drug-free gap.",
+   "whyNot": [
+    "A cross-taper over 2 to 4 weeks is for most other antidepressants.",
+    "An immediate swap is not advised for an MAOI, which needs time without drug.",
+    "",
+    "A cross-taper of up to 4 weeks applies to switches to most non-MAOI antidepressants."
+   ]
+  },
+  {
+   "id": "oa-c-stopping-5",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "Which pair of antidepressants is rated high for withdrawal symptoms?",
+   "options": [
+    "Bupropion and mirtazapine",
+    "Paroxetine and venlafaxine",
+    "Trazodone and zuranolone",
+    "Bupropion and trazodone"
+   ],
+   "answer": 1,
+   "why": "Paroxetine and venlafaxine are the ones rated high for withdrawal.",
+   "whyNot": [
+    "CANMAT rates the withdrawal risk of these two as low.",
+    "",
+    "Trazodone is tapered and zuranolone stopped after its course; neither is rated high.",
+    "Bupropion is rated low, and trazodone has a labelled syndrome but no high rating."
+   ]
+  },
+  {
+   "id": "oa-c-cases-1",
+   "sec": "cases",
+   "kind": "recall",
+   "q": "A man took 30 bupropion tablets 3 hours ago, feels well and has a normal ECG. How long must he stay, and why?",
+   "a": "**At least 24 hours**, because **seizures can come that late**"
+  },
+  {
+   "id": "oa-c-cases-2",
+   "sec": "cases",
+   "kind": "recall",
+   "q": "A patient on nefazodone, recently given simvastatin elsewhere, has aching thighs and dark urine. What do you suspect?",
+   "a": "**Muscle breakdown** from raised simvastatin (CYP3A4 block), which can damage the kidneys; dark urine can also mean **nefazodone liver injury**."
+  },
+  {
+   "id": "oa-c-cases-3",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A young woman wants an antidepressant that will not cause weight gain, but had bulimia at 17. What is the teaching point about bupropion?",
+   "options": [
+    "Suitable as the bulimia is past",
+    "Suitable at a lower starting dose",
+    "Acceptable as the combination form",
+    "Contraindicated despite the profile"
+   ],
+   "answer": 3,
+   "why": "Past bulimia is a contraindication to bupropion and to the dextromethorphan combination.",
+   "whyNot": [
+    "A history of bulimia still counts, however long ago it was.",
+    "A lower dose does not remove a contraindication.",
+    "The dextromethorphan combination carries the same contraindication.",
+    ""
+   ]
+  },
+  {
+   "id": "oa-c-cases-4",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A man arrives drowsy with slow breathing after a petrol station \"mood and focus\" product. What comes first?",
+   "options": [
+    "Obtain a 12-lead ECG",
+    "Support the breathing",
+    "Await a urine screen",
+    "Assess suicide risk"
+   ],
+   "answer": 1,
+   "why": "Support the breathing first, then call for senior help and the poison centre; give naloxone as the hospital protocol directs.",
+   "whyNot": [
+    "An ECG should be checked, but it does not come before supporting the breathing.",
+    "",
+    "No urine result is among the first steps, which begin with breathing and senior help.",
+    "Risk assessment matters after an overdose, once the airway and breathing are safe."
+   ]
+  },
+  {
+   "id": "oa-c-cases-5",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "Two weeks into mirtazapine, a woman has fever and mouth ulcers. What is the first step?",
+   "options": [
+    "White cell count today",
+    "Recheck in two weeks",
+    "Start an antibiotic",
+    "Check liver enzymes"
+   ],
+   "answer": 0,
+   "why": "Take a white cell count today; if it is low stop mirtazapine, and fever with a low neutrophil count is an emergency.",
+   "whyNot": [
+    "",
+    "Delay is unsafe, since fever with a low neutrophil count is an emergency.",
+    "Treating the ulcers blindly misses the need to check for a low count.",
+    "Transaminase checks belong to nefazodone and its liver injury."
+   ]
+  }
+ ]
+}
