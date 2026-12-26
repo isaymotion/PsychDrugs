@@ -173,3 +173,18 @@
 .lrcls .lrprog{border:0;background:transparent}
 .lrcls__links{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}
 .lrcls__links .filter{text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+
+/* Learn hub as tabs (0.12.3): one list at a time, one row per lesson */
+.lrtabs{display:flex;gap:4px;padding:4px;background:var(--tint);border:1px solid var(--rule);border-radius:14px}
+.lrtab{flex:1 1 auto;min-width:0;min-height:44px;padding:4px 6px;white-space:nowrap;border:0;border-radius:10px;background:transparent;color:var(--ink-2);font:700 .86rem/1.15 var(--sans);cursor:pointer}
+.lrtab[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.lrtab:focus-visible{outline:3px solid var(--focus);outline-offset:1px}
+.lrpanel{display:flex;flex-direction:column;gap:10px}
+.lrpanel[hidden]{display:none}
+.lrpanel>.lrnote{margin:0}
+.lrpanel .lrsubh{margin:8px 0 -4px}
+.lrprog--go{position:relative;padding-right:34px}
+.lrprog--go::after{content:"\203A";position:absolute;right:14px;top:10px;font:400 1.3rem/1 var(--sans);color:var(--ink-3)}
+.lrnote--soon{padding:10px 14px;border:1px dashed var(--rule);border-radius:14px;color:var(--ink-2)}
+@media print{.lrtabs{display:none}.lrpanel[hidden]{display:flex}}
+@media (max-width:359px){.lrtab{white-space:normal;font-size:.8rem}}

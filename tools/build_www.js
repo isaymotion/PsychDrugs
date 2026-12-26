@@ -30,7 +30,7 @@ if (release) {
   // Study guides: only reviewed ones
   var gp = path.join(root, 'data', 'guide.js');
   if (fs.existsSync(gp)) {
-    require(gp); var GD = window.PD_GUIDE; Object.keys(GD.classes).forEach(function (k) { if (GD.classes[k].status !== 'reviewed') delete GD.classes[k]; });
+    require(gp); var GD = window.PD_GUIDE; Object.keys(GD.classes).forEach(function (k) { if (GD.classes[k].status !== 'reviewed') { delete GD.classes[k]; return; } GD.classes[k].parts.forEach(function (p) { p.sections = p.sections.filter(function (x) { return !x.draft; }); }); GD.classes[k].parts = GD.classes[k].parts.filter(function (p) { return p.sections.length; }); });
     if (!Object.keys(GD.classes).length) GD.src = {};
     fs.writeFileSync(path.join(out, 'data', 'guide.js'), 'window.PD_GUIDE = ' + JSON.stringify(GD) + ';\n');
     console.log('Study guides shipped: ' + (Object.keys(GD.classes).join(', ') || 'none yet'));
