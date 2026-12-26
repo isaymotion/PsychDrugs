@@ -1,0 +1,1831 @@
+[
+ {
+  "id": "alcohol",
+  "name": "Alcohol",
+  "kind": "substance",
+  "cls": "substances",
+  "group": "alc",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "CNS depressant. **Withdrawal can kill**: ask every admitted patient about drinking and time of last drink. Watch for Wernicke encephalopathy, suicide risk and methanol in unregistered liquor.",
+  "mechanism": "Depresses the central nervous system, mainly by **enhancing GABA-A inhibition and blocking NMDA glutamate receptors**. Tolerance crosses over to benzodiazepines and barbiturates.",
+  "ind": [],
+  "indications": {
+   "approved": [],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": []
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**No known safe amount or safe time** in pregnancy; can cause lifelong fetal alcohol spectrum disorders. Treat withdrawal as an inpatient where possible, with obstetric input; benzodiazepines are preferred, not valproate. Disulfiram is contraindicated.",
+   "lactation": "Not drinking is safest. If drinking, wait at least 2 hours per drink before nursing; pumping and discarding does not clear it faster.",
+   "renal": "For relapse medicines: **no acamprosate** if creatinine clearance is 30 mL/min or less.",
+   "hepatic": "Use **lorazepam** (or oxazepam) for withdrawal. No naltrexone in acute hepatitis or liver failure; acamprosate is not metabolised by the liver.",
+   "elderly": "Lorazepam is the safer benzodiazepine. More falls and drug interactions.",
+   "pediatric": "Young children are at significant risk of **hypoglycaemia** after ingestion."
+  },
+  "effects": {
+   "common": [],
+   "serious": []
+  },
+  "profile": {},
+  "monitoring": [],
+  "interactions": [
+   "**Benzodiazepines, opioids (including buprenorphine):** deeper sedation and respiratory depression",
+   "**Bupropion:** may further raise seizure risk",
+   "**Antidepressants:** more drowsiness, poorer adherence; with MAOIs, tyramine in beer and wine can raise blood pressure sharply",
+   "**Disulfiram with alcohol:** dangerous reaction. Do not combine disulfiram with metronidazole"
+  ],
+  "pk": {
+   "half": "",
+   "notes": []
+  },
+  "notes": [],
+  "also": [
+   "ethanol",
+   "alcohol use disorder",
+   "delirium tremens",
+   "lambanog",
+   "methanol"
+  ],
+  "sub": {
+   "danger": [
+    "Slow or stopped breathing, coma, vomiting with aspiration; 400 mg/dL or more may be fatal",
+    "**Withdrawal seizures or delirium tremens**",
+    "**Wernicke:** confusion, eye movement signs, unsteady gait",
+    "**Methanol:** blurred vision, fast breathing, acidosis after bootleg liquor",
+    "Head injury, hypoglycaemia or another drug hiding behind \"drunk\""
+   ],
+   "care": [
+    "**Airway first**; recovery position, watch breathing; fluids for low blood pressure (they do not speed clearance)",
+    "Check **glucose** at once",
+    "Give **thiamine** (see its page) before or with glucose; do not delay glucose to wait for it",
+    "**Methanol suspected:** fomepizole (ethanol if unavailable), bicarbonate for acidosis, folinic or folic acid, **early haemodialysis**",
+    "Decide discharge on clinical state, not on a single blood level"
+   ],
+   "body": [
+    "Slurred speech, unsteady gait, nystagmus",
+    "Flushing, vomiting, slow responses",
+    "Low blood sugar, low temperature or injury may be present"
+   ],
+   "mind": [
+    "Disinhibition, impaired judgment, mood swings, aggression",
+    "Memory gaps (blackouts)",
+    "Lethargy to stupor as levels rise"
+   ],
+   "wd": {
+    "pattern": "Tremor, sweating, anxiety, insomnia, nausea, fast pulse; may progress to seizures, hallucinations and delirium tremens",
+    "time": "Minor symptoms from about 6 hours; **seizures 6 to 48 hours**; hallucinosis 12 to 24 hours; **delirium tremens usually 48 to 72 hours**, lasting up to 5 days",
+    "care": [
+     "**Benzodiazepines are first line** (see diazepam, lorazepam); long-acting preferred, **lorazepam** in liver disease or older age",
+     "**CIWA-Ar** (mild under 10, moderate 10 to 18, severe 19 or more) guides symptom-triggered dosing; it is not diagnostic",
+     "Do not use CIWA-Ar in delirium (needs self-report); read high scores with caution in medical or surgical patients",
+     "**Delirium tremens: ICU.** Antipsychotic only as an add-on, never alone; phenobarbital only with experienced staff",
+     "**Thiamine to prevent Wernicke.** Prefer IV or IM for inpatients, the undernourished and severe withdrawal; oral is an option for low-risk outpatients. Correct magnesium and fluids"
+    ]
+   },
+   "psych": [
+    "**Wernicke is often missed:** the full triad may be absent. Treat with high-dose parenteral thiamine; oral is not reliable",
+    "**Korsakoff:** lasting memory loss with confabulation",
+    "**Alcohol-induced psychosis:** mostly voices with a clear sensorium; give an antipsychotic with benzodiazepine cover",
+    "Separate from delirium tremens (disoriented, tremulous, mostly visual) and from schizophrenia (timeline)",
+    "**Ask about suicide:** alcohol use disorder is a well established risk factor"
+   ],
+   "treat": [
+    "**Naltrexone or acamprosate** first for moderate to severe alcohol use disorder (see their pages). **No naltrexone with opioid use**",
+    "**Disulfiram:** only for an abstinence goal, with informed consent; never while intoxicated; check liver tests; avoid in psychosis or severe heart disease",
+    "Disulfiram reaction: flushing, headache, vomiting, fast pulse, low blood pressure; can occur up to 14 days after the last dose",
+    "FDA-approved: naltrexone, acamprosate, disulfiram. Topiramate or gabapentin are second-line options",
+    "Pair with counselling; **Twelve-Step Facilitation** has high-certainty evidence for abstinence",
+    "Antidepressants do not treat the alcohol disorder; use them for a co-occurring illness"
+   ],
+   "test": [
+    "**Breath or blood ethanol:** recent use only (under 12 hours)",
+    "**Urine EtG/EtS:** about 1 day, up to 130 hours after heavy use; mouthwash and hand sanitiser can cause false positives",
+    "**PEth (blood):** about 2 to 4 weeks with regular drinking; up to about 12 days after a single occasion or light use",
+    "**CDT, GGT, MCV:** markers of longer heavy use, falling over weeks; GGT and MCV are not specific"
+   ],
+   "legal": {
+    "ph": "Legal product. RA 10586 bans drink-driving: an offence from 0.05% in private vehicles, and at **any level above 0.0%** in trucks, buses, motorcycles and public utility vehicles",
+    "us": "Legal from age 21; driving limit 0.08% (0.05% in Utah)",
+    "medical": "Ethanol is a second-line antidote for methanol poisoning. **Unregistered lambanog** may contain methanol: in December 2019 at least 23 people died in Laguna and Quezon"
+   }
+  },
+  "sources": [
+   {
+    "label": "ASAM alcohol withdrawal management guideline (2020)",
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "APA guideline, pharmacological treatment of alcohol use disorder",
+    "url": "https://psychiatryonline.org/doi/full/10.1176/appi.books.9781615371969.alcohol03",
+    "date": "2026-12"
+   },
+   {
+    "label": "Merck Manual Professional, alcohol toxicity and withdrawal",
+    "url": "https://www.merckmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/alcohol-toxicity-and-withdrawal",
+    "date": "2026-12"
+   },
+   {
+    "label": "Merck Manual Professional, alcohol use disorder and rehabilitation",
+    "url": "https://www.merckmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/alcohol-use-disorders-and-rehabilitation",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls, delirium tremens",
+    "url": "https://ncbi.nlm.nih.gov/books/NBK482134",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls, Wernicke encephalopathy",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK470344/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Benzodiazepines for withdrawal in older adults and liver disease, PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8700792/",
+    "date": "2026-12"
+   },
+   {
+    "label": "NIAAA review of alcohol use disorder medicines",
+    "url": "https://arcr.niaaa.nih.gov/media/1501/download",
+    "date": "2026-12"
+   },
+   {
+    "label": "Disulfiram prescribing information, DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07abe950-3565-418c-8086-b804406a8c87",
+    "date": "2026-12"
+   },
+   {
+    "label": "Alcohol use biomarkers, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5987059",
+    "date": "2026-12"
+   },
+   {
+    "label": "Acute alcoholic hallucinosis, review",
+    "url": "https://karger.com/psp/article/56/5/383/836125/Acute-Alcoholic-Hallucinosis-A-Review",
+    "date": "2026-12"
+   },
+   {
+    "label": "NIAAA, alcohol and medicine interactions",
+    "url": "https://niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/alcohol-medication-interactions-potentially-dangerous-mixes",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane, Alcoholics Anonymous and 12-step programmes",
+    "url": "https://www.cochrane.org/CD012880/ADDICTN_alcoholics-anonymous-aa-and-other-12-step-programs-alcohol-use-disorder",
+    "date": "2026-12"
+   },
+   {
+    "label": "MSF methanol poisoning protocol (2023)",
+    "url": "https://methanolpoisoning.msf.org/wp-content/uploads/2023/03/MSF_International_Methanol-Poisoning_Protocol_v2_20230110_EN.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Philippines lambanog warning, Daily Tribune (2024)",
+    "url": "https://tribune.net.ph/2024/12/17/fda-warns-public-anew-vs-unregistered-lambanog-consumption",
+    "date": "2026-12"
+   },
+   {
+    "label": "RA 10586, Supreme Court E-Library",
+    "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/57102",
+    "date": "2026-12"
+   },
+   {
+    "label": "RA 10586 implementing rules, Supreme Court E-Library",
+    "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/63134",
+    "date": "2026-12"
+   },
+   {
+    "label": "NHTSA, drunk driving",
+    "url": "https://nhtsa.gov/DrunkDriving",
+    "date": "2026-12"
+   },
+   {
+    "label": "CDC, alcohol in pregnancy",
+    "url": "https://www.cdc.gov/alcohol-pregnancy/about/",
+    "date": "2026-12"
+   },
+   {
+    "label": "CDC, alcohol and breastfeeding",
+    "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/vaccine-medication-drugs/alcohol.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "WHO, suicide fact sheet",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/suicide",
+    "date": "2026-12"
+   },
+   {
+    "label": "Alcohol pharmacology review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6761820",
+    "date": "2026-12"
+   },
+   {
+    "label": "PEth test, American Family Physician (2023)",
+    "url": "https://www.aafp.org/afp/2023/0700/diagnostic-tests-phosphatidylethanol-test-alcohol-consumption.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "cannabis",
+  "name": "Cannabis",
+  "kind": "substance",
+  "cls": "substances",
+  "group": "can",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Main active compound is THC. Think of it in **new psychosis, unexplained cyclic vomiting** or a suddenly drowsy child. Synthetic cannabinoids can be far more dangerous and are **missed by routine urine tests**.",
+  "mechanism": "THC acts on the brain's cannabinoid receptors. Synthetic cannabinoids are separate man-made compounds sold for similar effects.",
+  "ind": [],
+  "indications": {
+   "approved": [],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": []
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Avoid in pregnancy and when trying to conceive; effects on the fetus are not clear.",
+   "lactation": "THC passes into breast milk: advise against use while breastfeeding.",
+   "renal": "",
+   "hepatic": "",
+   "elderly": "",
+   "pediatric": "Consider THC ingestion in a child with unexplained altered mental status; young children can have **breathing depression**. Heavy use starting in adolescence is linked to cognitive impairment."
+  },
+  "effects": {
+   "common": [],
+   "serious": []
+  },
+  "profile": {},
+  "monitoring": [],
+  "interactions": [
+   "**Clozapine, olanzapine:** cannabis smoke induces CYP1A2 much as tobacco smoke does; **stopping smoking can raise levels** and cause toxicity, so recheck dose and side effects (levels for clozapine)"
+  ],
+  "pk": {
+   "half": "",
+   "notes": []
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "US scheduling split",
+    "text": "In April 2026, FDA-approved marijuana products and state-licensed medical marijuana moved to Schedule III; other marijuana stays in Schedule I. On 18 December 2026 a DEA judge recommended no change for the rest; this is not final.",
+    "source": "DEA administrative law judge recommended decision, 18 December 2026"
+   }
+  ],
+  "also": [
+   "marijuana",
+   "THC",
+   "synthetic cannabinoids",
+   "K2",
+   "cannabinoid hyperemesis"
+  ],
+  "sub": {
+   "danger": [
+    "**Synthetic cannabinoids:** severe agitation, seizures, high temperature, rhabdomyolysis, kidney injury, heart attack",
+    "Psychosis with risk to self or others",
+    "Chest pain (myocardial ischaemia is reported)",
+    "**Child after swallowing THC:** drowsiness, slow breathing",
+    "Persistent vomiting with dehydration"
+   ],
+   "care": [
+    "Mostly **observation and supportive care** in a calm place",
+    "ECG and troponin for chest pain",
+    "Synthetic cannabinoids: IV fluids and **IV benzodiazepines**; check creatine kinase, creatinine, urine myoglobin; admit if hot, still agitated or tachycardic, or creatinine raised",
+    "**Hyperemesis:** fluids, antiemetics; haloperidol or topical capsaicin may help (weak evidence)",
+    "Admit or refer if psychosis persists"
+   ],
+   "body": [
+    "Red eyes, dry mouth, increased appetite",
+    "Fast heart rate",
+    "Slower reactions and poor coordination, up to 24 hours"
+   ],
+   "mind": [
+    "Euphoria, relaxation, altered sense of time",
+    "Anxiety, panic, paranoia, especially in new users",
+    "Psychotic symptoms; can worsen schizophrenia"
+   ],
+   "wd": {
+    "pattern": "Irritability, anger, anxiety, poor sleep with vivid dreams, low mood, low appetite; sometimes sweating, headache, stomach pain",
+    "time": "Starts 24 to 48 hours after stopping, **peaks days 2 to 6**; in heavy users may last 2 to 3 weeks or longer, sleep problems longer still",
+    "care": [
+     "Supportive counselling and explanation first",
+     "No approved medicine; treat insomnia and other symptoms as needed",
+     "Watch for relapse and mood changes"
+    ]
+   },
+   "psych": [
+    "**Psychosis:** higher THC dose raises acute risk; bipolar disorder and psychosis vulnerability matter most",
+    "**Follow up cannabis-induced psychosis:** in a Danish study nearly half (47.4%) later had schizophrenia or bipolar disorder",
+    "Linked with depression and anxiety; causation not shown",
+    "**Hyperemesis syndrome:** cyclic vomiting, relief with hot baths; usually settles within 48 hours of stopping, so advise stopping"
+   ],
+   "treat": [
+    "**No FDA-approved medicine** for cannabis use disorder",
+    "**Motivational enhancement, CBT, contingency management**",
+    "Treat co-occurring psychiatric illness"
+   ],
+   "test": [
+    "Urine detects THC-COOH: about 2 days after single use, 2 to 4 weeks with daily use, longer if very heavy",
+    "A positive result does not show current intoxication",
+    "False positives: efavirenz, dronabinol, hemp foods, proton pump inhibitors, some NSAIDs; confirm if it matters",
+    "**Synthetic cannabinoids are not detected** on routine screens"
+   ],
+   "legal": {
+    "ph": "Dangerous drug under RA 9165. A medical cannabis bill passed House committees in February 2026 but is **not law**",
+    "us": "Split: FDA-approved and state-licensed medical marijuana in Schedule III; other marijuana in **Schedule I**",
+    "medical": "US-approved: dronabinol and nabilone (chemotherapy nausea), cannabidiol solution (certain childhood seizures)"
+   }
+  },
+  "sources": [
+   {
+    "label": "Merck Manual Professional, marijuana (June 2026)",
+    "url": "https://www.merckmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/marijuana-cannabis",
+    "date": "2026-12"
+   },
+   {
+    "label": "Merck Manual Professional, synthetic cannabinoids",
+    "url": "https://merckmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/cannabinoids-synthetic",
+    "date": "2026-12"
+   },
+   {
+    "label": "Connor et al., cannabis use and use disorder, Addiction (2022)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9110555",
+    "date": "2026-12"
+   },
+   {
+    "label": "Treatment of cannabis use disorder, review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11602823",
+    "date": "2026-12"
+   },
+   {
+    "label": "Acute cannabis-associated psychotic symptoms, meta-analysis, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11236708/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Conversion after substance-induced psychosis, Psychiatric News",
+    "url": "https://psychnews.psychiatryonline.org/doi/10.1176/appi.pn.2018.1a4",
+    "date": "2026-12"
+   },
+   {
+    "label": "Smoking cessation and clozapine or olanzapine, PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11981356/",
+    "date": "2026-12"
+   },
+   {
+    "label": "AAFP, urine drug tests (2019)",
+    "url": "https://www.aafp.org/pubs/afp/issues/2019/0101/p33.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "DEA recommended decision on marijuana rescheduling (December 2026)",
+    "url": "https://www.dea.gov/sites/default/files/2026-12/Proposed%20Marijuana%20Rescheduling_RD.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "DISA, marijuana rescheduling update (December 2026)",
+    "url": "https://disa.com/news/dea-marijuana-rescheduling-dot-drug-testing/",
+    "date": "2026-12"
+   },
+   {
+    "label": "RA 9165, Comprehensive Dangerous Drugs Act",
+    "url": "https://www.pntr.gov.ph/wp-content/uploads/2021/04/RA-9165.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "House panels approve medical cannabis bill, Daily Tribune (2026)",
+    "url": "https://tribune.net.ph/2026/02/24/house-panel-revives-medical-cannabis-bill",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cannabis law in the Philippines, Cannigma (September 2026)",
+    "url": "https://cannigma.com/regulation/cannabis-laws-in-the-philippines/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Medicines and smoking, NHS trust guide (2022)",
+    "url": "https://www.tewv.nhs.uk/wp-content/uploads/2022/02/MSS25-Medicines-and-Smoking-v2.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "cocaine",
+  "name": "Cocaine",
+  "kind": "substance",
+  "cls": "substances",
+  "group": "stim",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Short-acting stimulant. Think of it in a young patient with **chest pain, agitation or new paranoia**. The crash that follows can bring low mood and **suicide risk**.",
+  "mechanism": "Blocks reuptake of dopamine, norepinephrine and serotonin. It also blocks sodium channels, which explains its local anaesthetic effect and the arrhythmias.",
+  "ind": [],
+  "indications": {
+   "approved": [],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": []
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Harms the fetus; raises the risk of miscarriage and **placental abruption**. Offer contingency management and psychosocial care.",
+   "lactation": "Should not be used while breastfeeding. Exposed infants have had irritability, vomiting, tremor and high blood pressure.",
+   "renal": "Untreated toxicity can cause rhabdomyolysis and kidney failure.",
+   "hepatic": "",
+   "elderly": "",
+   "pediatric": "Adolescents: use age-adapted contingency management, CBT or community reinforcement."
+  },
+  "effects": {
+   "common": [],
+   "serious": []
+  },
+  "profile": {},
+  "monitoring": [],
+  "interactions": [
+   "**Clozapine:** raised cocaine levels in a small study, with one near-faint",
+   "**Clozapine, chlorpromazine:** avoid for stimulant psychosis (seizure risk)",
+   "**Alcohol:** forms cocaethylene, which lasts longer than cocaine",
+   "**Disulfiram:** the cocaine nasal solution label says to avoid the combination",
+   "**Bupropion** (used for this disorder): not with a seizure history, anorexia, bulimia, an MAOI, or abrupt alcohol or sedative withdrawal"
+  ],
+  "pk": {
+   "half": "",
+   "notes": []
+  },
+  "also": [
+   "coke",
+   "crack",
+   "crack cocaine",
+   "cocaine use disorder",
+   "stimulant use disorder"
+  ],
+  "sub": {
+   "danger": [
+    "Chest pain, arrhythmia, wide QRS, very high blood pressure",
+    "**High temperature**, seizures, delirium",
+    "Stroke signs, tearing chest pain (aortic dissection), severe abdominal pain (gut ischaemia)",
+    "Slow breathing: suspect **fentanyl** in the supply and give naloxone",
+    "Fever with low neutrophils or purple skin lesions: think of **levamisole** in the cocaine"
+   ],
+   "care": [
+    "Airway, breathing, circulation; check glucose and temperature",
+    "**Benzodiazepine first** for agitation, fast heart rate, high blood pressure and seizures",
+    "Cool at once if hot; cold water immersion when severe",
+    "Chest pain: serial ECG and cardiac markers. Wide QRS: **sodium bicarbonate**",
+    "Blood pressure still high: calcium channel blocker or vasodilator preferred. **β-blockers** are debated; if one is used, labetalol or carvedilol",
+    "Avoid chlorpromazine and other phenothiazines: lower seizure threshold, hinder cooling"
+   ],
+   "body": [
+    "Wide pupils, sweating, tremor",
+    "Fast heart rate, high blood pressure, raised temperature",
+    "Long use: cardiomyopathy, hole in the nasal septum"
+   ],
+   "mind": [
+    "Euphoria, energy, alertness",
+    "Anxiety, panic, agitation",
+    "Paranoia, hallucinations, delirium"
+   ],
+   "wd": {
+    "pattern": "**Crash:** fatigue, sleepiness, low mood, big appetite, vivid unpleasant dreams, craving. Often no visible physical signs.",
+    "time": "Starts soon after the last use. Low mood and craving can last weeks to months.",
+    "care": [
+     "Supportive care in a calm place; treat the symptoms present",
+     "**Ask about suicide** as intoxication wears off, and again in withdrawal"
+    ]
+   },
+   "psych": [
+    "Can look like mania, panic disorder or a primary psychosis: **get the timeline** and a urine test",
+    "Stimulant psychosis: benzodiazepine for agitation, antipsychotic for psychotic symptoms",
+    "Low mood, anxiety and insomnia: assess and treat by severity",
+    "Long heavy use: poorer attention and verbal memory in some people"
+   ],
+   "treat": [
+    "**Contingency management** (rewards for negative tests) has the strongest evidence; add CBT",
+    "Off-label, weak evidence: **bupropion**, **topiramate**, **modafinil** (not with alcohol use disorder or past psychosis)",
+    "Stimulant options (topiramate with mixed amphetamine salts, long-acting amphetamine): addiction specialists only",
+    "Give **naloxone**; advise fentanyl test strips for anyone still using"
+   ],
+   "test": [
+    "Urine looks for **benzoylecgonine**, usually up to about 4 days; can be longer with heavy use",
+    "Cocaine itself is found for only about 1 day",
+    "Levamisole clears fast, so a negative test for it does not rule it out"
+   ],
+   "legal": {
+    "ph": "Dangerous drug under RA 9165",
+    "us": "Schedule II",
+    "medical": "FDA-approved nasal solutions (Goprelto, Numbrino): local anaesthesia for nasal procedures in adults."
+   }
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "Stimulant use disorder guideline",
+    "text": "ASAM and AAAP issued a guideline: contingency management is the main treatment; several medicines are conditional, off-label options.",
+    "source": "ASAM/AAAP guideline"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASAM/AAAP stimulant use disorder guideline (2024), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11105801/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Merck Manual Professional, cocaine (June 2026)",
+    "url": "https://www.merckmanuals.com/en-ca/professional/special-subjects/illicit-drugs-and-intoxicants/cocaine",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls, cocaine toxicity",
+    "url": "https://ncbi.nlm.nih.gov/books/NBK430976/",
+    "date": "2026-12"
+   },
+   {
+    "label": "MedlinePlus, cocaine withdrawal",
+    "url": "https://medlineplus.gov/ency/article/000947.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "Levamisole-adulterated cocaine, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3498128",
+    "date": "2026-12"
+   },
+   {
+    "label": "Recurrent levamisole neutropenia, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4385627",
+    "date": "2026-12"
+   },
+   {
+    "label": "CDC, fentanyl in cocaine and methamphetamine samples",
+    "url": "https://stacks.cdc.gov/view/cdc/136129",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drug-induced hyperthermia treatment, University of Calgary (2024)",
+    "url": "https://cumming.ucalgary.ca/sites/default/files/teams/127/Drug%20Induced%20Hyperthermia%20Acute%20Treatment%20May%202024.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Clozapine and cocaine interaction study, PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10891628/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mayo Clinic Laboratories, cocaine confirmation, urine",
+    "url": "https://www.mayocliniclabs.com/test-catalog/overview/9286",
+    "date": "2026-12"
+   },
+   {
+    "label": "LactMed, cocaine",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK501588/",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA, Goprelto prescribing information (2023)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/209963s005lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Numbrino label, NDC List",
+    "url": "https://ndclist.com/ndc/81665-300/label",
+    "date": "2026-12"
+   },
+   {
+    "label": "DEA, drug scheduling",
+    "url": "https://www.dea.gov/drug-information/drug-scheduling",
+    "date": "2026-12"
+   },
+   {
+    "label": "Republic Act 9165 (ADB copy)",
+    "url": "https://lpr.adb.org/sites/default/files/2024-08/philippines-comprehensive-dangerous-drugs-act-of-2002-republi-act-no-9165.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "mdpv",
+  "name": "MDPV (bath salts)",
+  "kind": "substance",
+  "cls": "substances",
+  "group": "stim",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Synthetic cathinone stimulant sold as \"bath salts\". Think of it in **severe agitation, paranoia or delirium with a negative routine drug screen**.",
+  "mechanism": "Potent blocker of the **dopamine and norepinephrine transporters**; more potent than cocaine at the dopamine transporter.",
+  "ind": [],
+  "indications": {
+   "approved": [],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": []
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "As for other stimulants: offer contingency management and psychosocial care.",
+   "lactation": "Advise against breastfeeding during active stimulant use.",
+   "renal": "Watch for rhabdomyolysis and kidney failure.",
+   "hepatic": "Liver failure has been reported.",
+   "elderly": "",
+   "pediatric": ""
+  },
+  "effects": {
+   "common": [],
+   "serious": []
+  },
+  "profile": {},
+  "monitoring": [],
+  "interactions": [
+   "**Chlorpromazine, clozapine:** avoid for stimulant psychosis (seizure risk)",
+   "**Other drugs:** products often hold undisclosed substances, and co-use is common"
+  ],
+  "pk": {
+   "half": "",
+   "notes": []
+  },
+  "also": [
+   "bath salts",
+   "methylenedioxypyrovalerone",
+   "synthetic cathinone",
+   "cathinones"
+  ],
+  "sub": {
+   "danger": [
+    "**Agitated delirium** with violence or self-harm",
+    "**High temperature**, seizures or status epilepticus",
+    "Ventricular arrhythmia, heart attack, stroke",
+    "Rhabdomyolysis, kidney or liver failure, disseminated clotting",
+    "Low sodium, brain swelling"
+   ],
+   "care": [
+    "**Benzodiazepine first** for agitation, seizures, fast heart rate and high blood pressure",
+    "Cool at once if hot (ice bath or evaporative cooling)",
+    "IV fluids, ECG, continuous monitoring; ICU when severe",
+    "Check CK, sodium, kidney and liver function",
+    "Restraint only when needed for safety"
+   ],
+   "body": [
+    "Fast heart rate, high blood pressure, raised temperature",
+    "Wide pupils, teeth grinding, palpitations, headache"
+   ],
+   "mind": [
+    "Agitation, combativeness, panic",
+    "Severe paranoia, delusions, hallucinations",
+    "Confusion and delirium"
+   ],
+   "wd": {
+    "pattern": "No well-defined withdrawal syndrome; research is limited. Craving, a compulsion to redose and low mood are reported.",
+    "time": "",
+    "care": [
+     "Supportive care; treat the symptoms present",
+     "**Ask about suicide** as intoxication wears off and afterwards"
+    ]
+   },
+   "psych": [
+    "Can look like a primary psychosis or mania: **get the timeline**",
+    "Psychosis: benzodiazepine for agitation; antipsychotic for psychotic symptoms",
+    "Suicidal thoughts and self-harm are reported: assess risk and keep the person observed"
+   ],
+   "treat": [
+    "No MDPV-specific treatment; care follows stimulant use disorder",
+    "**Contingency management** is the main treatment; add CBT",
+    "Give naloxone, since the supply of stimulants may be contaminated with opioids"
+   ],
+   "test": [
+    "**Not detected by routine drug screens**, including most amphetamine immunoassays",
+    "Can give a **false-positive PCP** immunoassay",
+    "Confirmation needs a send-out laboratory test"
+   ],
+   "legal": {
+    "ph": "Dangerous drug under RA 9165 (1971 Convention Schedule II substance on the DDB list)",
+    "us": "Schedule I since July 2012",
+    "medical": "No accepted medical use."
+   }
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Merck Manual Professional, cathinones (June 2026)",
+    "url": "https://www.merckmanuals.com/en-ca/professional/special-subjects/illicit-drugs-and-intoxicants/cathinones",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of synthetic cathinone pharmacology and toxicity, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4462040",
+    "date": "2026-12"
+   },
+   {
+    "label": "MDPV \"bath salts\" intoxication review, Am J Med (2012), PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22682791/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Synthetic cathinones clinical review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3706256",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drug testing of synthetic cathinones, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107059",
+    "date": "2026-12"
+   },
+   {
+    "label": "ASAM/AAAP stimulant use disorder guideline (2024), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11105801/",
+    "date": "2026-12"
+   },
+   {
+    "label": "DDB, lists of controlled substances (August 2023)",
+    "url": "https://ddb.gov.ph/wp-content/uploads/2023/08/Updated-Lists-of-Controlled-Substances-as-of-August-2023.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Republic Act 9165 (ADB copy)",
+    "url": "https://lpr.adb.org/sites/default/files/2024-08/philippines-comprehensive-dangerous-drugs-act-of-2002-republi-act-no-9165.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Federal Register, cathinone scheduling (2013)",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2013-04-12/html/2013-08673.htm",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "lsd",
+  "name": "LSD (lysergide)",
+  "kind": "substance",
+  "cls": "substances",
+  "group": "hal",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "also": [
+   "lysergic acid diethylamide",
+   "lysergide",
+   "acid",
+   "DT120"
+  ],
+  "summary": "Long-acting psychedelic. Think of it with sudden perceptual change, panic or new psychosis. **Start with a calm room and a benzodiazepine.** Not an approved medicine.",
+  "mechanism": "Partial agonist at serotonin receptors. The hallucinogenic effect comes mainly from **5-HT2A** agonism.",
+  "ind": [],
+  "indications": {
+   "approved": [],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": []
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Effect on miscarriage and birth defects is not known.",
+   "lactation": "Not studied. Advise against breastfeeding while LSD is in the body; watch the baby for wide pupils, fast heart rate or unusual eye movements.",
+   "renal": "",
+   "hepatic": "",
+   "elderly": "",
+   "pediatric": ""
+  },
+  "effects": {
+   "common": [],
+   "serious": []
+  },
+  "profile": {},
+  "monitoring": [],
+  "sub": {
+   "danger": [
+    "**High temperature** or fast, irregular heart rhythm",
+    "Severe agitation, aggression or unsafe behaviour: injury is a real risk",
+    "Suicidal thoughts, or psychosis that does not clear",
+    "The product may be something else or mixed (NBOMe, PCP, ketamine, fentanyl)"
+   ],
+   "care": [
+    "**Calm, quiet room**, reassurance and one-to-one observation",
+    "**Benzodiazepine** (see lorazepam or diazepam) for severe anxiety or agitation",
+    "Hot or tachyarrhythmic: benzodiazepine and cooling",
+    "ECG, and look for other substances taken",
+    "Restraints only as a last resort; antipsychotic if psychosis persists (risperidone has been reported to worsen HPPD)"
+   ],
+   "body": [
+    "Wide pupils, blurred vision, sweating",
+    "Fast heart rate, high blood pressure, raised temperature",
+    "Nausea, vomiting, poor coordination"
+   ],
+   "mind": [
+    "Altered perception, synaesthesia, mood swings",
+    "Depersonalisation and impaired judgment",
+    "Panic or paranoia (a \"bad trip\")"
+   ],
+   "wd": {
+    "pattern": "**No recognised withdrawal syndrome** and no physical dependence. Tolerance builds quickly and fades quickly.",
+    "time": "Effects usually last 8 to 12 hours, sometimes longer",
+    "care": [
+     "After use, ask about low mood, anxiety and suicidal thoughts",
+     "Ask about visual symptoms that persist (HPPD)"
+    ]
+   },
+   "psych": [
+    "Higher concern with a **personal or family history of psychosis or bipolar disorder**",
+    "Persistent psychosis needs psychiatric care",
+    "**HPPD:** visual snow, trails, halos or flashes long after use, even after one use; rule out epilepsy, tumour, delirium and primary psychosis",
+    "HPPD treatment evidence is weak: clonidine, clonazepam or lamotrigine reported to help; **risperidone has been reported to worsen it**"
+   ],
+   "treat": [
+    "**No approved medicine** for hallucinogen use disorder",
+    "Offer CBT or motivational interviewing (limited evidence)",
+    "Assess and treat co-occurring psychiatric and substance use disorders"
+   ],
+   "test": [
+    "**Not on routine urine drug screens**",
+    "Special LC-MS/MS test for LSD and its metabolite, which lasts longer",
+    "Detectable in urine for roughly 34 to 120 hours in reviewed data"
+   ],
+   "legal": {
+    "ph": "Dangerous drug under RA 9165 (1971 Convention Schedule I on the DDB list)",
+    "us": "Schedule I",
+    "medical": "None approved (checked December 2026). DT120 (lysergide, Definium, formerly MindMed): phase 3 results company-reported positive in major depression and generalised anxiety; NDA planned for first half of 2027."
+   }
+  },
+  "interactions": [
+   "**Lithium: avoid combining.** Seizures are reported; the evidence is weak (mostly anonymous online reports)",
+   "**SSRIs:** usually blunt the effects (small studies)",
+   "**MAOIs:** weakened effects in small older studies",
+   "**Tricyclics** (imipramine, desipramine, clomipramine): stronger effects in small reports"
+  ],
+  "pk": {
+   "half": "",
+   "notes": []
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "DT120 phase 3 trials",
+    "text": "Company-reported positive results: Emerge in major depression, Voyage and Panorama in generalised anxiety, and the company reports no suicidality signal. Still investigational; filing planned for the first half of 2027.",
+    "source": "Definium Therapeutics results release, 9 November 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Merck Manual Professional, hallucinogens (June 2026)",
+    "url": "https://www.merckmanuals.com/en-ca/professional/special-subjects/illicit-drugs-and-intoxicants/hallucinogens",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls, lysergic acid diethylamide toxicity",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK553216/",
+    "date": "2026-12"
+   },
+   {
+    "label": "NIDA, hallucinogens and dissociative drugs",
+    "url": "https://nida.nih.gov/research-topics/hallucinogens",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pharmacology of LSD, review (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6494066/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Classic psychedelic drug interactions, systematic review (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10851641",
+    "date": "2026-12"
+   },
+   {
+    "label": "HPPD review (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5870365",
+    "date": "2026-12"
+   },
+   {
+    "label": "HPPD case report and review (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10615149/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Psychedelic use and psychosis or bipolar history, survey (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10922895",
+    "date": "2026-12"
+   },
+   {
+    "label": "Hallucinogen use disorder review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13668960",
+    "date": "2026-12"
+   },
+   {
+    "label": "MotherToBaby, LSD (June 2026)",
+    "url": "https://mothertobaby.org/fact-sheets/lsd/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Philippines Republic Act 9165",
+    "url": "https://hrlibrary.umn.edu/research/Philippines/RA_9165.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "US Schedule I list, 21 CFR 1308.11",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title21-vol9/pdf/CFR-2023-title21-vol9-part1308.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Definium Therapeutics Q3 2026 results (company, 9 November 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001813814/000119312526453595/dftx-ex99_1.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "Hallucinogen use disorder, psychosocial treatment, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11932799/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lithium with psychedelics, analysis of reports, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12856569/",
+    "date": "2026-12"
+   },
+   {
+    "label": "DDB, lists of controlled substances (August 2023)",
+    "url": "https://ddb.gov.ph/wp-content/uploads/2023/08/Updated-Lists-of-Controlled-Substances-as-of-August-2023.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "DT120 Emerge results (company, June 2026)",
+    "url": "https://ir.definiumtx.com/news-events/press-releases/detail/232/definium-therapeutics-announces-positive-topline-results-from-phase-3-emerge-study-of-dt120-orally-disintegrating-tablet-odt-in-major-depressive-disorder",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "psilocybin",
+  "name": "Psilocybin",
+  "kind": "substance",
+  "cls": "substances",
+  "group": "hal",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "also": [
+   "magic mushrooms",
+   "shrooms",
+   "psilocin",
+   "COMP360"
+  ],
+  "summary": "Psychedelic found in some mushrooms. Panic, perceptual change or new psychosis are the usual problems. **Always ask whether a wild mushroom was eaten.** FDA is reviewing a synthetic form; **not approved**.",
+  "mechanism": "Converted to psilocin, a serotonin agonist; effects come mainly from **5-HT2A** receptors.",
+  "ind": [],
+  "indications": {
+   "approved": [],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": []
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No human studies on miscarriage, birth defects or later development.",
+   "lactation": "Not studied; effect on a nursing child unknown.",
+   "renal": "",
+   "hepatic": "",
+   "elderly": "",
+   "pediatric": ""
+  },
+  "effects": {
+   "common": [],
+   "serious": []
+  },
+  "profile": {},
+  "monitoring": [],
+  "sub": {
+   "danger": [
+    "**Wrong mushroom:** amatoxin species (Amanita and others) cause liver failure",
+    "Vomiting and diarrhoea starting **6 hours or more** (up to about 24) after mushrooms: treat as possible amatoxin; call poison control. Early symptoms do not rule it out",
+    "**Apparent recovery can mislead:** liver failure may follow after about 48 hours",
+    "High temperature, fast irregular heart rhythm, unsafe behaviour or suicidal thoughts"
+   ],
+   "care": [
+    "**Calm, quiet room** and reassurance",
+    "**Benzodiazepine** (see lorazepam or diazepam) for severe anxiety or agitation",
+    "Hot or tachyarrhythmic: benzodiazepine and cooling",
+    "Fluids, antiemetic and electrolytes as needed; restraints only as a last resort",
+    "Suspected amatoxin: liver tests, urgent toxicology advice and early contact with a liver transplant centre. **Do not discharge** on early normal tests or during apparent recovery"
+   ],
+   "body": [
+    "Wide pupils, sweating, palpitations",
+    "Fast heart rate, raised blood pressure or temperature",
+    "Nausea, vomiting, headache"
+   ],
+   "mind": [
+    "Altered perception and hallucinations, euphoria",
+    "Fear, confusion, anxiety or panic",
+    "Impaired judgment, depersonalisation"
+   ],
+   "wd": {
+    "pattern": "**No recognised withdrawal syndrome.** Tolerance can develop quickly.",
+    "time": "Mushrooms: starts within about 20 to 40 minutes; usually lasts 4 to 6 hours",
+    "care": [
+     "After use, ask about low mood, anxiety and suicidal thoughts",
+     "Ask about visual symptoms that persist (HPPD)"
+    ]
+   },
+   "psych": [
+    "Higher concern with a **personal or family history of psychosis or bipolar disorder**; trials exclude these",
+    "Persistent psychosis needs psychiatric care",
+    "**HPPD** can follow: visual disturbances long after use; may last months to years",
+    "Trial safety: suicidal thoughts or serious self-injury were seen with higher doses in a phase 2 trial in treatment-resistant depression; company reports no imbalance in phase 3"
+   ],
+   "treat": [
+    "**No approved medicine** for hallucinogen use disorder",
+    "Offer CBT or motivational interviewing (limited evidence)",
+    "Assess and treat co-occurring disorders"
+   ],
+   "test": [
+    "**Not on routine urine drug screens**",
+    "Special test for psilocin; in one study measurable for about 24 hours"
+   ],
+   "legal": {
+    "ph": "Dangerous drug (psilocybin and psilocin, 1971 Convention Schedule I on the DDB list)",
+    "us": "Schedule I federally; state programmes in Oregon and Colorado (adult services) and New Mexico (medical)",
+    "medical": "No FDA-approved product (checked December 2026). COMP360 NDA for treatment-resistant depression accepted with priority review; target date 4 July 2027. Australia: authorised psychiatrists may prescribe for treatment-resistant depression since July 2023."
+   }
+  },
+  "interactions": [
+   "**Lithium: avoid combining.** Seizures are reported; the evidence is weak (mostly anonymous online reports)",
+   "**SSRIs:** may blunt effects (escitalopram reduced unpleasant effects in one study)",
+   "**Antipsychotics:** risperidone weakens effects; haloperidol reduced some effects but raised anxiety",
+   "**MAOIs:** not studied; MAO-A helps break down psilocin, so effects could be stronger or longer"
+  ],
+  "pk": {
+   "half": "",
+   "notes": []
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "FDA review of COMP360",
+    "text": "Announced 23 December 2026: application for treatment-resistant depression accepted, priority review, target date **4 July 2027**; the company says FDA plans to act earlier. Not approved yet; US rescheduling is also needed before launch.",
+    "source": "Compass Pathways announcement, 23 December 2026"
+   },
+   {
+    "year": "2023",
+    "title": "Australia",
+    "text": "From 1 July 2023 authorised psychiatrists may prescribe psilocybin for treatment-resistant depression only, as an unapproved product.",
+    "source": "TGA questions and answers"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Merck Manual Professional, hallucinogens (June 2026)",
+    "url": "https://www.merckmanuals.com/en-ca/professional/special-subjects/illicit-drugs-and-intoxicants/hallucinogens",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls, mushroom toxicity",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK537111/",
+    "date": "2026-12"
+   },
+   {
+    "label": "NIDA, psychedelic drugs as medicines",
+    "url": "https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs-medicines",
+    "date": "2026-12"
+   },
+   {
+    "label": "Classic psychedelic drug interactions, systematic review (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10851641",
+    "date": "2026-12"
+   },
+   {
+    "label": "Urinary excretion of psilocin, controlled study (PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12191719/",
+    "date": "2026-12"
+   },
+   {
+    "label": "HPPD case report and review (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10615149/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Psychedelic use and psychosis or bipolar history, survey (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10922895",
+    "date": "2026-12"
+   },
+   {
+    "label": "Hallucinogen use disorder review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13668960",
+    "date": "2026-12"
+   },
+   {
+    "label": "MotherToBaby, psilocybin mushrooms (NCBI Bookshelf)",
+    "url": "https://ncbi.nlm.nih.gov/books/NBK582810",
+    "date": "2026-12"
+   },
+   {
+    "label": "PDEA warning on magic mushrooms (Philstar, May 2024)",
+    "url": "https://philstar.com/nation/2024/05/25/2357665/pdea-warns-vs-magic-mushrooms",
+    "date": "2026-12"
+   },
+   {
+    "label": "US Schedule I list, 21 CFR 1308.11",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title21-vol9/pdf/CFR-2023-title21-vol9-part1308.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "State psilocybin programmes (Harris Sliwoski, December 2026)",
+    "url": "https://harris-sliwoski.com/psilocybin-map/",
+    "date": "2026-12"
+   },
+   {
+    "label": "TGA, psilocybine and MDMA rescheduling questions and answers",
+    "url": "https://www.tga.gov.au/resources/publication/scheduling-decisions-final/notice-final-decision-amend-or-not-amend-current-poisons-standard-june-2022-acms-38-psilocybine-and-mdma/re-scheduling-psilocybin-and-mdma-poisons-standard-questions-and-answers",
+    "date": "2026-12"
+   },
+   {
+    "label": "Compass Pathways, FDA acceptance of COMP360 application (company, 23 December 2026)",
+    "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx",
+    "date": "2026-12"
+   },
+   {
+    "label": "COMP360 phase 3 safety, company interview (HCPlive)",
+    "url": "https://www.hcplive.com/view/comp360-safety-data-phase-3-trd-trials-steve-levine-md",
+    "date": "2026-12"
+   },
+   {
+    "label": "Phase 2b psilocybin safety summary (DynaMed EBM Focus)",
+    "url": "https://about.ebsco.com/clinical-decisions/dynamed-solutions/about/ebm-focus/psilocybin-may-not-be-safe-or-offer-long-term",
+    "date": "2026-12"
+   },
+   {
+    "label": "Hallucinogen use disorder, psychosocial treatment, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11932799/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Amatoxin poisoning review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4863189",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lithium with psychedelics, analysis of reports, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12856569/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Serotonergic psychedelic and MDMA interactions, review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9177763",
+    "date": "2026-12"
+   },
+   {
+    "label": "DDB, lists of controlled substances (August 2023)",
+    "url": "https://ddb.gov.ph/wp-content/uploads/2023/08/Updated-Lists-of-Controlled-Substances-as-of-August-2023.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "mescaline",
+  "name": "Mescaline (peyote)",
+  "kind": "substance",
+  "cls": "substances",
+  "group": "hal",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "also": [
+   "peyote",
+   "Lophophora williamsii",
+   "San Pedro cactus",
+   "huachuma"
+  ],
+  "summary": "Long-acting psychedelic from peyote and some other cacti. Expect **nausea and vomiting** and a mildly stimulant picture as well as altered perception.",
+  "mechanism": "A **phenethylamine**. Perceptual effects are mainly from **5-HT2A** agonism; it also acts at 5-HT1A and alpha-2 receptors.",
+  "ind": [],
+  "indications": {
+   "approved": [],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": []
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safety data are lacking; advise avoiding it.",
+   "lactation": "Safety data are lacking; advise avoiding it.",
+   "renal": "",
+   "hepatic": "",
+   "elderly": "",
+   "pediatric": ""
+  },
+  "effects": {
+   "common": [],
+   "serious": []
+  },
+  "profile": {},
+  "monitoring": [],
+  "sub": {
+   "danger": [
+    "**High temperature**, fast irregular heart rhythm, seizures",
+    "Severe agitation or unsafe behaviour",
+    "Electrolyte disturbance; vomiting blood (Mallory-Weiss tear)",
+    "Botulism has followed badly stored peyote buttons"
+   ],
+   "care": [
+    "**Calm, quiet room** and reassurance",
+    "**Benzodiazepine** (see lorazepam or diazepam) for agitation, severe anxiety or seizures",
+    "Cool if hot; check electrolytes and ECG",
+    "Look for other substances and other causes; restraints only as a last resort"
+   ],
+   "body": [
+    "**Nausea, vomiting**, abdominal pain",
+    "Wide pupils, mild rise in heart rate and blood pressure",
+    "Raised temperature, tremor, dizziness, headache"
+   ],
+   "mind": [
+    "Euphoria, altered sense of time, hallucinations",
+    "Anxiety, panic, disorganised behaviour",
+    "Paranoia, delusions, depersonalisation"
+   ],
+   "wd": {
+    "pattern": "**No recognised withdrawal syndrome.** Tolerance builds quickly and lasts a few days.",
+    "time": "Starts in 30 to 90 minutes; lasts about 8 to 12 hours",
+    "care": [
+     "After use, ask about low mood, anxiety and suicidal thoughts",
+     "Ask about visual symptoms that persist (HPPD)"
+    ]
+   },
+   "psych": [
+    "May raise psychosis risk in people with mental illness",
+    "Be careful with a **personal or family history of psychosis or bipolar disorder**",
+    "Acute reactions can look like schizophrenia: take a timeline",
+    "**HPPD** can follow"
+   ],
+   "treat": [
+    "**No approved medicine** for hallucinogen use disorder",
+    "Offer CBT or motivational interviewing (limited evidence)",
+    "Assess and treat co-occurring disorders"
+   ],
+   "test": [
+    "**Not on routine urine drug screens**; needs a special test",
+    "Most leaves the body in urine within about 24 hours"
+   ],
+   "legal": {
+    "ph": "Dangerous drug (mescaline, 1971 Convention Schedule I on the DDB list); PDEA has warned about peyote cactus",
+    "us": "Schedule I (mescaline and peyote). Peyote used in bona fide Native American Church religious ceremonies is exempt",
+    "medical": "No approved medical use (checked December 2026)"
+   }
+  },
+  "interactions": [
+   "Mescaline interactions are poorly studied",
+   "**Lithium:** avoid combining; seizures are reported with LSD and psilocybin (weak evidence), none studied with mescaline"
+  ],
+  "pk": {
+   "half": "",
+   "notes": []
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Merck Manual Professional, hallucinogens (June 2026)",
+    "url": "https://www.merckmanuals.com/en-ca/professional/special-subjects/illicit-drugs-and-intoxicants/hallucinogens",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mescaline review (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8902264",
+    "date": "2026-12"
+   },
+   {
+    "label": "WikEM, mescaline toxicity",
+    "url": "https://wikem.org/wiki/Mescaline_toxicity",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com, peyote monograph",
+    "url": "https://drugs.com/npp/peyote.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "HPPD case report and review (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10615149/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Psychedelic use and psychosis or bipolar history, survey (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10922895",
+    "date": "2026-12"
+   },
+   {
+    "label": "Classic psychedelic drug interactions, systematic review (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10851641",
+    "date": "2026-12"
+   },
+   {
+    "label": "Hallucinogen use disorder review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13668960",
+    "date": "2026-12"
+   },
+   {
+    "label": "PDEA warning on peyote (Manila Bulletin, December 2025)",
+    "url": "https://mb.com.ph/2025/12/12/pdea-sounds-alarm-over-peyote-cactus-linked-to-potent-hallucinogen",
+    "date": "2026-12"
+   },
+   {
+    "label": "US Schedule I list, 21 CFR 1308.11",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2023-title21-vol9/pdf/CFR-2023-title21-vol9-part1308.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Native American Church exemption, 21 CFR 1307.31",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2011-title21-vol9/pdf/CFR-2011-title21-vol9-sec1307-31.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Hallucinogen use disorder, psychosocial treatment, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11932799/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lithium with psychedelics, analysis of reports, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12856569/",
+    "date": "2026-12"
+   },
+   {
+    "label": "DDB, lists of controlled substances (August 2023)",
+    "url": "https://ddb.gov.ph/wp-content/uploads/2023/08/Updated-Lists-of-Controlled-Substances-as-of-August-2023.pdf",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "mdma",
+  "name": "MDMA",
+  "kind": "substance",
+  "cls": "substances",
+  "group": "hal",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "\"Ecstasy\". Filed with the hallucinogens in DSM-5-TR, but its **toxicity is stimulant and serotonergic**. Watch for **hyperthermia, low sodium and serotonin syndrome**.",
+  "mechanism": "Releases serotonin and blocks its reuptake, with amphetamine-like stimulant effects. Broken down mainly by CYP2D6, which it also partly inhibits.",
+  "ind": [],
+  "indications": {
+   "approved": [],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": []
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "May harm the fetus; prenatal exposure was linked to motor delays up to 2 years in one study.",
+   "lactation": "Do not breastfeed while using. After a single exposure, express and discard milk for 48 hours.",
+   "renal": "Rhabdomyolysis can follow hyperthermia.",
+   "hepatic": "",
+   "elderly": "",
+   "pediatric": ""
+  },
+  "effects": {
+   "common": [],
+   "serious": []
+  },
+  "profile": {},
+  "monitoring": [],
+  "interactions": [
+   "**MAOIs:** serotonin toxicity that can be fatal; never combine",
+   "**Ritonavir:** blocks its metabolism; a death has been reported",
+   "**SSRIs, duloxetine:** blunt the effects in small studies; paroxetine also raised MDMA levels. No washout period is established",
+   "**Bupropion:** raised MDMA levels and its pleasurable effects",
+   "**Other serotonergic drugs:** add to the risk of serotonin syndrome"
+  ],
+  "pk": {
+   "half": "",
+   "notes": []
+  },
+  "also": [
+   "ecstasy",
+   "molly",
+   "methylenedioxymethamphetamine",
+   "midomafetamine"
+  ],
+  "sub": {
+   "danger": [
+    "**High temperature** (above 40 °C is the strongest predictor of death)",
+    "**Low sodium** with confusion, seizures or brain swelling",
+    "**Serotonin syndrome**: clonus, rigidity, agitation, heat",
+    "Ventricular arrhythmia, status epilepticus",
+    "Rhabdomyolysis, clotting failure, multiorgan failure"
+   ],
+   "care": [
+    "**Benzodiazepine first** for agitation, seizures, fast heart rate and high blood pressure",
+    "**Cool at once** and actively; antipyretics do not help this heat; avoid physical restraint",
+    "**Check sodium early.** Seizures or reduced consciousness with low sodium: hypertonic (3%) saline at once. Mild or no symptoms: restrict fluids, recheck often. No hypotonic fluids; avoid fast overcorrection",
+    "Serotonin syndrome: stop serotonergic drugs (also avoid fentanyl); consider cyproheptadine if moderate or severe",
+    "ECG and monitoring; assume other drugs may be in the pill"
+   ],
+   "body": [
+    "Fast heart rate, high blood pressure, raised temperature",
+    "Wide pupils"
+   ],
+   "mind": [
+    "Euphoria, emotional openness, feeling close to others",
+    "Agitation, overactivity",
+    "Lasts about 4 to 6 hours"
+   ],
+   "wd": {
+    "pattern": "No recognised withdrawal syndrome and no significant physical symptoms. **Low mood** is common days after use.",
+    "time": "Mood often dips 2 to 5 days after use.",
+    "care": [
+     "Assess mood, anxiety and irritability; treat what persists",
+     "**Ask about suicide** if mood is low"
+    ]
+   },
+   "psych": [
+    "Days after use: depression, anxiety, irritability, poor attention and memory",
+    "Some long-term users develop a paranoid psychosis",
+    "Memory, learning and attention problems may persist up to 2 years after stopping",
+    "Heavy use goes with low mood and anxiety; other drugs and earlier mood problems may explain much of it"
+   ],
+   "treat": [
+    "**No approved medicine** for MDMA use disorder",
+    "Counselling, **CBT** and relapse prevention",
+    "Look for other substance use and co-occurring disorders"
+   ],
+   "test": [
+    "Urine amphetamine immunoassays **react unreliably**: a negative screen does not exclude it",
+    "Confirmation (LC-MS/MS) measures MDMA and its metabolite MDA; usually detectable about 3 to 5 days"
+   ],
+   "legal": {
+    "ph": "Dangerous drug under RA 9165, named in the Act",
+    "us": "Schedule I (checked 26 December 2026)",
+    "medical": "**Not FDA approved** (checked 26 December 2026). FDA declined approval for PTSD in August 2024; a resubmission was reported in August 2026, with no FDA acceptance or decision date found. Australia allows authorised psychiatrists to prescribe it for PTSD only, since July 2023."
+   }
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Australia: prescribing for PTSD",
+    "text": "From 1 July 2023, authorised psychiatrists with ethics approval may prescribe MDMA for PTSD in a controlled setting.",
+    "source": "TGA"
+   },
+   {
+    "year": "2024",
+    "title": "FDA declined approval",
+    "text": "In August 2024 the FDA did not approve MDMA-assisted therapy for PTSD and asked for more data on durability, safety and bias.",
+    "source": "HCPlive"
+   },
+   {
+    "year": "2026",
+    "title": "Application reported resubmitted",
+    "text": "Resilient Pharmaceuticals (formerly Lykos) was reported in August 2026 to have resubmitted without a new phase 3 trial.",
+    "source": "HCPlive"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Merck Manual Professional, MDMA (June 2026)",
+    "url": "https://www.merckmanuals.com/en-ca/professional/special-subjects/illicit-drugs-and-intoxicants/methylenedioxymethamphetamine",
+    "date": "2026-12"
+   },
+   {
+    "label": "Serotonin toxicity review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608",
+    "date": "2026-12"
+   },
+   {
+    "label": "MDMA drug interactions, systematic review (2022), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9177763",
+    "date": "2026-12"
+   },
+   {
+    "label": "Recreational drug and antiretroviral interactions, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4547966",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ecstasy use and dependence review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3931692",
+    "date": "2026-12"
+   },
+   {
+    "label": "NIDA, MDMA research report",
+    "url": "https://nida.nih.gov/sites/default/files/1763-mdma-ecstasy-abuse.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "MotherToBaby, MDMA, NCBI Bookshelf",
+    "url": "https://ncbi.nlm.nih.gov/books/NBK582535",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mayo Clinic Laboratories, amphetamines confirmation, urine",
+    "url": "https://www.mayocliniclabs.com/test-catalog/overview/8257",
+    "date": "2026-12"
+   },
+   {
+    "label": "PsychDB, other hallucinogen use disorder",
+    "url": "https://psychdb.com/addictions/hallucinogens/3-other-use-disorder",
+    "date": "2026-12"
+   },
+   {
+    "label": "HCPlive, MDMA application resubmitted (August 2026)",
+    "url": "https://www.hcplive.com/view/mdma-assisted-therapy-nda-resubmitted-fda-ptsd",
+    "date": "2026-12"
+   },
+   {
+    "label": "Blossom, Resilient Pharmaceuticals status",
+    "url": "https://www.moreblossom.com/stakeholders/resilient-pharmaceuticals",
+    "date": "2026-12"
+   },
+   {
+    "label": "TGA, MDMA and psilocybin rescheduling questions",
+    "url": "https://www.tga.gov.au/resources/publication/scheduling-decisions-final/notice-final-decision-amend-or-not-amend-current-poisons-standard-june-2022-acms-38-psilocybine-and-mdma/re-scheduling-psilocybin-and-mdma-poisons-standard-questions-and-answers",
+    "date": "2026-12"
+   },
+   {
+    "label": "OPB/NPR, psychedelics and FDA status (24 December 2026)",
+    "url": "https://www.opb.org/article/2026/12/24/psilocybin-mdma-legal-fda-dea/",
+    "date": "2026-12"
+   },
+   {
+    "label": "DEA, drug scheduling",
+    "url": "https://www.dea.gov/drug-information/drug-scheduling",
+    "date": "2026-12"
+   },
+   {
+    "label": "Republic Act 9165 (ADB copy)",
+    "url": "https://lpr.adb.org/sites/default/files/2024-08/philippines-comprehensive-dangerous-drugs-act-of-2002-republi-act-no-9165.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "DDB, lists of controlled substances (August 2023)",
+    "url": "https://ddb.gov.ph/wp-content/uploads/2023/08/Updated-Lists-of-Controlled-Substances-as-of-August-2023.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "MDMA hyponatraemia review (2026), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12887917/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "phencyclidine",
+  "name": "Phencyclidine (PCP)",
+  "kind": "substance",
+  "cls": "substances",
+  "group": "diss",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Dissociative drug. Think of it with **nystagmus, sudden violence, not feeling pain** or a psychosis that mimics schizophrenia. Main dangers: **injury, high temperature, rhabdomyolysis** and seizures.",
+  "mechanism": "Blocks the **NMDA glutamate receptor** and partly stimulates D2 receptors. Related to ketamine, which shares the NMDA block; PCP's D2 action is linked to more hallucinations and dysphoria.",
+  "ind": [],
+  "indications": {
+   "approved": [],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": []
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Newborns exposed in the womb have been reported with jitteriness, raised muscle tone and vomiting. Check the newborn.",
+   "lactation": "PCP use is a contraindication to breastfeeding.",
+   "renal": "",
+   "hepatic": "",
+   "elderly": "",
+   "pediatric": ""
+  },
+  "effects": {
+   "common": [],
+   "serious": []
+  },
+  "profile": {},
+  "monitoring": [],
+  "interactions": [
+   "**Antipsychotics:** can worsen hyperthermia and lower the seizure threshold; avoid while the patient is hot"
+  ],
+  "pk": {
+   "half": "",
+   "notes": []
+  },
+  "notes": [],
+  "also": [
+   "PCP",
+   "angel dust",
+   "dissociative",
+   "ketamine-like",
+   "NMDA antagonist"
+  ],
+  "sub": {
+   "danger": [
+    "**Violent or dangerous behaviour**, with little response to pain; injuries",
+    "**High temperature** (can exceed 40 °C), muscle rigidity",
+    "**Rhabdomyolysis** and kidney failure",
+    "Seizures, coma, very high blood pressure, arrhythmia"
+   ],
+   "care": [
+    "Protect patient and staff; **quiet, dim, calm space** and close watch",
+    "**Benzodiazepine first** for agitation, seizures, high blood pressure and hyperthermia (see lorazepam, diazepam)",
+    "Cool actively if hot; check glucose and look for head injury",
+    "Check **creatine kinase** and urine myoglobin; give IV fluids for rhabdomyolysis",
+    "Prefer medicine to physical restraint, which can worsen muscle breakdown",
+    "**Do not acidify the urine:** causes acidaemia and can injure the kidneys"
+   ],
+   "body": [
+    "**Nystagmus** (eye jerking), fast heart rate, high blood pressure",
+    "Unsteadiness, slurred speech, numbness, rigidity",
+    "Raised temperature"
+   ],
+   "mind": [
+    "Dissociation, blank stare, catatonic posturing",
+    "Agitation, confusion, sense of invulnerability",
+    "Hallucinations, delusions, amnesia"
+   ],
+   "wd": {
+    "pattern": "No well established withdrawal syndrome; anxiety, irritability, agitation, confusion and hallucinations have been reported after stopping",
+    "time": "Signs of intoxication usually last 4 to 8 hours, up to 24 to 48 hours after large overdose; symptoms can recur as the drug leaves fat stores",
+    "care": [
+     "Treat the symptoms present; watch temperature and for seizures",
+     "Assess mood and suicide risk"
+    ]
+   },
+   "psych": [
+    "Psychosis can look like schizophrenia and **last several weeks**: review the diagnosis over time",
+    "Basis of the **glutamate model of schizophrenia**: it mimics positive, negative and cognitive symptoms, though not the whole illness",
+    "Antipsychotic (haloperidol or a newer agent) may help persisting psychosis **once temperature is normal**; watch QT",
+    "Rule out hypoglycaemia, hypoxia, brain infection or injury, thyroid storm, NMS and other drugs",
+    "Long-term use: memory problems, depression, anxiety and **suicide risk**"
+   ],
+   "treat": [
+    "No medicine is approved or proven to block PCP or treat its use disorder",
+    "Counselling aimed at behaviour change, with family support",
+    "Residential care if severe; treat co-occurring illness"
+   ],
+   "test": [
+    "Urine screen: usually **2 to 4 days**, sometimes over a week; weeks with chronic use",
+    "**False positives:** dextromethorphan, diphenhydramine, ibuprofen, tramadol, venlafaxine; confirm if it matters",
+    "A positive result shows exposure, not toxicity"
+   ],
+   "legal": {
+    "ph": "Dangerous drug under RA 9165 (1971 Convention Schedule II on the DDB list)",
+    "us": "Schedule II",
+    "medical": "None now; development as an anaesthetic was dropped because of delirium with hallucinations"
+   }
+  },
+  "sources": [
+   {
+    "label": "Merck Manual Professional, ketamine and phencyclidine",
+    "url": "https://www.merckmanuals.com/professional/special-subjects/recreational-drugs-and-intoxicants/ketamine-and-phencyclidine-pcp",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls, phencyclidine toxicity",
+    "url": "https://www.statpearls.com/point-of-care/30335",
+    "date": "2026-12"
+   },
+   {
+    "label": "Bey and Patel, phencyclidine intoxication, review (2007), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2859735/",
+    "date": "2026-12"
+   },
+   {
+    "label": "University of Calgary toxicology, PCP (2021)",
+    "url": "https://cumming.ucalgary.ca/sites/default/files/teams/127/PCP%20May%202021.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "DEA drug information, phencyclidine",
+    "url": "https://www.deadiversion.usdoj.gov/drug_chem_info/pcp.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "NMDA antagonist models of schizophrenia, review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4556466",
+    "date": "2026-12"
+   },
+   {
+    "label": "False-positive PCP urine screens, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4384887",
+    "date": "2026-12"
+   },
+   {
+    "label": "Venlafaxine false-positive PCP immunoassay, PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11901076/",
+    "date": "2026-12"
+   },
+   {
+    "label": "MedlinePlus, PCP use disorder",
+    "url": "https://medlineplus.gov/ency/patientinstructions/000797.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "Neonatal manifestations of maternal PCP use (1981)",
+    "url": "https://www.scilit.com/publications/a6b1ddac066ba63e296136ed452d9d1f",
+    "date": "2026-12"
+   },
+   {
+    "label": "RA 9165 text, University of Minnesota library",
+    "url": "https://hrlibrary.umn.edu/research/Philippines/RA_9165.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "UNODC, phencyclidine",
+    "url": "https://www.unodc.org/LSS/SubstanceGroup/Details/6bf165ed-82e7-47e0-9eaa-daacc42d99cd",
+    "date": "2026-12"
+   },
+   {
+    "label": "DDB, lists of controlled substances (August 2023)",
+    "url": "https://ddb.gov.ph/wp-content/uploads/2023/08/Updated-Lists-of-Controlled-Substances-as-of-August-2023.pdf",
+    "date": "2026-12"
+   }
+  ]
+ }
+]

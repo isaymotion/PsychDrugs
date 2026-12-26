@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.11',
+    date: '2026-12-26',
+    title: 'Substances of use',
+    items: [
+      { type: 'content', text: 'Nine new draft pages in a new class, Substances of use: alcohol, cannabis, cocaine, MDPV, MDMA, LSD, psilocybin, mescaline and phencyclidine. Each covers emergencies, intoxication, withdrawal, psychiatric effects, treatment and drug tests.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.10',
     date: '2026-12-26',
     title: 'Antipsychotics flashcards and five guide sections reviewed',
