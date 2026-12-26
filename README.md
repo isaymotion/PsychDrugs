@@ -4,7 +4,7 @@ Psychiatric drug reviewer for residents and students: one page per drug (dosing,
 
 **Live site:** https://isaymotion.github.io/PsychDrugs/ · **Store steps:** [STORE.md](STORE.md)
 
-Version 0.9.1 (December 2026). App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com
+Version 0.10.0 (December 2026). App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com
 
 ## Content and review
 
@@ -26,7 +26,7 @@ Each drug in `data/drugs.js` has a `status`:
 index.html, css/, js/app.js     isaymotion shell (menu, search, theme, text size, backup, What's new)
 js/drugs.js, css/drugs.css      drug screens: list, drug page, compare, deck, monitoring sheet
 js/learn.js, css/learn.css, data/learn.js   Learn: class lessons, comparison grid, side-effect pages, question engine
-js/library.js, js/diagrams.js, css/library.css, data/library.js   Library: transmitters, targets, cheat sheets, drawings, circuits, NbN, checklists (data built by learn-tools branch, tools/library)
+js/library.js, js/diagrams.js, css/library.css, data/library.js, data/library-more.js + js/libmerge.js (expansion)   Library: transmitters, targets, cheat sheets, drawings, circuits, NbN, checklists (data built by learn-tools branch, tools/library)
 js/tour.js, data/howto.js        How to Use guide and guided tour
 js/native.js                    haptics, share and daily reminder inside the native apps (no-op on the web)
 data/drugs.js                   window.PD: classes and drugs

@@ -35,6 +35,15 @@ if (release) {
     fs.writeFileSync(path.join(out, 'data', 'library.js'), 'window.PD_LIB = ' + JSON.stringify(B) + ';\n');
     console.log('Library parts shipped: ' + (Object.keys(S).filter(function (k) { return S[k] === 'reviewed'; }).join(', ') || 'cheat sheets only'));
   }
+  // Library expansion: the same rule, section by section
+  var mp = path.join(root, 'data', 'library-more.js');
+  if (fs.existsSync(mp)) {
+    require(mp); var M = window.PD_LIB2 || {}, S2 = M.status || {}, own = { diagrams: ['occupancy', 'pathway'] };
+    Object.keys(S2).forEach(function (k) { if (S2[k] !== 'reviewed') { (own[k] || [k]).forEach(function (x) { delete M[x]; }); if (M.more) delete M.more[k]; } });
+    var left = JSON.stringify(Object.assign({}, M, { src: null })); Object.keys(M.src || {}).forEach(function (k) { if (left.indexOf('"' + k + '"') < 0) delete M.src[k]; });
+    fs.writeFileSync(path.join(out, 'data', 'library-more.js'), 'window.PD_LIB2 = ' + JSON.stringify(M) + ';\n');
+    console.log('Library expansion shipped: ' + (Object.keys(S2).filter(function (k) { return S2[k] === 'reviewed'; }).join(', ') || 'nothing yet (all draft)'));
+  }
   cp.execFileSync(process.execPath, [path.join(root, 'tools', 'check_release.js'), path.join(out, 'data', 'drugs.js')], { stdio: 'inherit' });
   console.log('Release www/ built with ' + keep.length + ' reviewed drugs.');
 } else console.log('Development www/ built (all drugs, including unreviewed).');

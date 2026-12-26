@@ -4,6 +4,16 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.10.0',
+    date: '2026-12-26',
+    title: 'A much larger Library',
+    items: [
+      { type: 'content', text: 'New in the Library, marked Draft until reviewed: 75 more receptors and targets, 6 more transmitters, and 84 symptoms with their circuits, grouped by disorder. The pages that were already there have more detail.', href: '#/library' },
+      { type: 'content', text: 'Also Draft: NbN-style names for 93 more drugs, six more occupancy meters, a fifth dopamine pathway and ten more monitoring rows.', href: '#/library/nbn' },
+      { type: 'feature', text: 'Every new fact has a link to its own source.', href: '#/library/targets' }
+    ]
+  },
+  {
     version: '0.9.1',
     date: '2026-12-26',
     title: 'SSRIs and SNRIs lesson reviewed',

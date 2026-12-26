@@ -45,8 +45,10 @@ window.HOWTO = {
       body: [
         { steps: ['Open **Library** from the menu or from Home.', 'Choose a part, such as **Receptors and targets** or **Symptoms and circuits**.', 'Tap a target, transmitter or drug to follow the links between them.'] },
         'In **Receptors and targets**, the side-effect mapper starts from a side effect and shows the target behind it.',
+        'In **Symptoms and circuits**, start with the core circuits, then open a disorder to see each symptom, its circuit and what drugs aim for.',
+        'Each line under **Worth knowing** has its own source link. Tap it to read the original.',
         '**Cheat sheets** has one sheet for each class. Tap **Print or save as PDF** to keep a copy.',
-        { note: 'The drawings are schematic and are not for choosing doses.' }
+        { note: 'Pages marked Draft are waiting for review. The drawings are schematic and are not for choosing doses.' }
       ],
       tour: [
         { at: '#/library', target: 'main .lrrow', title: 'Seven parts', text: 'Transmitters, targets, cheat sheets, diagrams, circuits, NbN names and monitoring checklists.' },

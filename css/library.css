@@ -73,6 +73,7 @@
 .dia-badge { --pc: var(--ink-3); pointer-events: none; }
 .dia-badge--high { --pc: var(--m-case); } .dia-badge--low { --pc: var(--m-drug); } .dia-badge--normal { --pc: var(--m-clin); }
 .dia-badge--blocked { --pc: var(--m-guide); } .dia-badge--eased { --pc: var(--m-hy); } .dia-badge--tuned { --pc: var(--m-mech); }
+.dia-path--unknown, .dia-badge--unknown, .dia__lv--unknown { --pc: var(--ink-3); }
 .dia-badge circle { fill: var(--pc); stroke: var(--surface); stroke-width: 1.5; }
 .dia-badge text { font: 800 10px/1 var(--sans); fill: #10201A; }
 :root:not([data-theme="dark"]) .dia-badge text { fill: #fff; }
@@ -153,3 +154,13 @@
 .rv__o{margin:0;padding-left:1.5em;font-size:.92rem;line-height:1.5} .rv__o .is-ans{font-weight:700}
 .rv__n[hidden]{display:none!important}
 .rv textarea{width:100%;box-sizing:border-box;font:400 1rem/1.4 var(--sans);padding:8px 10px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink)}
+
+/* expansion: folding groups and per-line sources */
+.libgrp { margin: 10px 0; } .libgrp > summary { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; padding: 10px 14px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--r-md); font: 700 1rem/1.3 var(--sans); color: var(--ink); cursor: pointer; }
+.libgrp > summary::-webkit-details-marker { display: none; } .libgrp[open] > summary { margin-bottom: 8px; } .libgrp__n { font-weight: 600; font-size: .85rem; color: var(--ink-3); }
+.libfacts li { margin-bottom: 10px; } .librefs { display: block; margin: 3px 0 0; font: 500 .78rem/1.5 var(--sans); } .libref { display: inline-block; margin-right: 10px; }
+.libdl--stack { display: block; } .libdl--stack dt { margin-top: 8px; } .libdl--stack dd { margin: 1px 0 0; }
+.lib .lrrx__a { flex: 0 0 43%; font-size: .84rem; overflow-wrap: break-word; } .lib .lrrx__b { min-width: 0; }
+@media (max-width: 374px) { .lib .lrrx { flex-direction: column; gap: 4px; } .lib .lrrx__a { flex: none; max-width: none; } }
+ .lrrx__b .lrtag { align-self: flex-start; }
+.dia__title .lrtag { vertical-align: 2px; }

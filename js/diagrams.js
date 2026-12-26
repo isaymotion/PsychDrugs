@@ -125,7 +125,7 @@
   function occHTML(spec) {
     var o = occOf(spec), all = data().occupancy || {};
     var pick = spec.pick && !spec.blind ? '<div class="dia__chips dia__chips--pick" role="group" aria-label="Target">' + Object.keys(all).map(function (k) { return chip('target:' + k, esc(all[k].chip || tname(k)), k === spec.target); }).join('') + '</div>' : '';
-    return '<figcaption class="dia__title">' + esc(spec.title || o.title) + '</figcaption>' + pick +
+    return '<figcaption class="dia__title">' + esc(spec.title || o.title) + '' + (o.d ? ' <span class="lrtag lrtag--draft">Draft</span>' : '') + '</figcaption>' + pick +
       '<div class="dia__ctl"><label class="dia__lab" for="' + spec.uid + '-r">' + esc(o.slide || 'Slide to change how many are ' + (o.unit || 'occupied')) + '</label>' +
       '<div class="dia__slide dia__slide--occ"><input type="range" id="' + spec.uid + '-r" min="0" max="100" step="1" value="' + Math.round(spec.v) + '" data-dia-in="v" aria-valuetext="' + (spec.blind ? 'hidden' : Math.round(spec.v) + ' percent') + '"' + (spec.blind ? ' disabled' : '') + '></div></div>' +
       '<div class="dia__out">' + occOut(spec) + '</div>' +
@@ -174,7 +174,7 @@
       var b = NODES[PATHS[p.id].b], lv = st.p[p.id].lv, dim = spec.path && spec.path !== p.id;
       s += '<g class="dia-badge dia-badge--' + lv + (dim ? ' is-dim' : '') + '" aria-hidden="true"><circle cx="' + b[0] + '" cy="' + b[1] + '" r="8.5"/><text x="' + b[0] + '" y="' + (b[1] + 3.6) + '" text-anchor="middle">' + LEVELS[lv].sym + '</text></g>';
     });
-    return '<svg class="dia__svg dia__svg--brain" viewBox="0 0 360 256" role="img" aria-label="' + esc('Schematic side view of the brain with four dopamine pathways' + (spec.blind ? '' : ': ' + st.label)) + '">' + s + '</svg>';
+    return '<svg class="dia__svg dia__svg--brain" viewBox="0 0 360 256" role="img" aria-label="' + esc('Schematic side view of the brain with ' + (P.paths.length === 5 ? 'five' : 'four') + ' dopamine pathways' + (spec.blind ? '' : ': ' + st.label)) + '">' + s + '</svg>';
   }
   function pathOut(spec) {
     var P = data().pathways, st = stateOf(spec);
@@ -196,7 +196,7 @@
   }
   function pathHTML(spec) {
     var P = data().pathways, st = stateOf(spec);
-    return '<figcaption class="dia__title">' + esc(spec.title || P.title) + '</figcaption>' +
+    return '<figcaption class="dia__title">' + esc(spec.title || P.title) + '' + (P.d ? ' <span class="lrtag lrtag--draft">Draft</span>' : '') + '</figcaption>' +
       (spec.blind ? '' : '<div class="dia__chips dia__chips--pick" role="group" aria-label="Condition">' + P.states.map(function (x) { return chip('state:' + x.id, esc(x.label), x.id === spec.state); }).join('') + '</div>') +
       '<div class="dia__out">' + pathOut(spec) + '</div>' +
       '<p class="dia__note">' + esc(P.note || 'An original schematic: positions are approximate and the brain is not drawn to scale.') + '</p>' +
@@ -288,8 +288,8 @@
   };
   dia.list = function () {
     return [{ kind: 'spectrum', title: 'Agonist slider', blurb: 'Slide from inverse agonist to full agonist and see what the receptor does. Includes D2.' },
-      { kind: 'occupancy', title: 'Occupancy meter', blurb: 'How much of D2 or SERT is blocked when effects and side effects begin.' },
-      { kind: 'pathways', title: 'Dopamine pathways', blurb: 'Four pathways: untreated, on a D2 antagonist and on a partial agonist.' },
+      { kind: 'occupancy', title: 'Occupancy meter', blurb: 'How much of a receptor or transporter is blocked when effects and side effects begin.' },
+      { kind: 'pathways', title: 'Dopamine pathways', blurb: ((data().pathways || {}).paths || []).length === 5 ? 'Five pathways: untreated, on a D2 antagonist and on a partial agonist.' : 'Four pathways: untreated, on a D2 antagonist and on a partial agonist.' },
       { kind: 'ring', title: 'Side-effect ring', blurb: 'One drug’s side-effect levels at a glance, beside another from the same class.' }];
   };
 
