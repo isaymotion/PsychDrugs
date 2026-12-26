@@ -1,0 +1,21 @@
+// Builds data/guide.js from tools/guide/<class>.js. Run from PsychDrugs/: node ../pd-dev/tools/guide/build_guides.js   Keeps the status it finds; new guides are draft.
+const fs=require('fs'),path=require('path');global.window={};const root=process.cwd();['drugs','library','library-more','learn'].forEach(f=>require(path.join(root,'data',f+'.js')));
+const LS=Object.assign({},window.PD_LIB.src,window.PD_LIB2.src),err=[],BY={};window.PD.drugs.forEach(d=>{if(d.status==='reviewed')BY[d.id]=d;});
+const OWN={int:['INTEGRATE 2025: international guidelines for the algorithmic treatment of schizophrenia','https://pubmed.ncbi.nlm.nih.gov/40179920/'],apa:['APA 2020 schizophrenia guideline: statements','https://psychiatryonline.org/doi/10.1176/appi.books.9780890424841.Schizophrenia02'],
+ huhn:['Huhn 2019: 32 oral antipsychotics, network meta-analysis','https://pubmed.ncbi.nlm.nih.gov/31303314/'],trrip:['Howes 2017: TRRIP consensus on treatment resistance','https://pmc.ncbi.nlm.nih.gov/articles/PMC6231547'],
+ eps:['StatPearls: Extrapyramidal side effects','https://www.ncbi.nlm.nih.gov/books/NBK534115/'],nms:['Berman 2011: Neuroleptic malignant syndrome, a review','https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098'],
+ cpt:['University of Calgary: drug-induced EPS, timing table','https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20Pearl%20Drug%20Induced%20EPS.pdf'],pdp:LS.ghei,
+ tdspot:['Debrey 2021: Tardive dyskinesia, current treatment','https://pmc.ncbi.nlm.nih.gov/articles/PMC8412148'],tdcar:['Caroff 2020: Tardive dyskinesia pharmacotherapy','https://pmc.ncbi.nlm.nih.gov/articles/PMC7609206'],tdgol:['Golsorkhi 2024: VMAT2 inhibitors for tardive dyskinesia','https://pmc.ncbi.nlm.nih.gov/articles/PMC10941689/'],
+ trsthird:['Treatment-resistant schizophrenia: neurobiology review','https://pmc.ncbi.nlm.nih.gov/articles/PMC6735262'],negsec:['Mosolov 2022: Primary and secondary negative symptoms','https://pmc.ncbi.nlm.nih.gov/articles/PMC8761803'],
+ swrev:['CNS Drugs 2025: strategies for switching oral antipsychotics','https://link.springer.com/article/10.1007/s40263-025-01206-3'],sw13:['CNS Drugs 2013: withdrawal and rebound when switching','https://pubmed.ncbi.nlm.nih.gov/23821039/'],swaus:['Australian Prescriber 2019: antipsychotic withdrawal','https://pmc.ncbi.nlm.nih.gov/articles/PMC6787301'],swhos:['Switching antipsychotics: guidance review 2011','https://pmc.ncbi.nlm.nih.gov/articles/PMC3244501'],swcar:['Carlat fact sheet: discontinuing and switching antipsychotics','https://www.thecarlatreport.com/ext/resources/factsheets/factsheetlibrary/Inpatient-Fact-Sheet_Discontinuing-and-Switching-Antipsychotics.docx.pdf']};
+const f=path.join(root,'data/guide.js');let old={classes:{}};if(fs.existsSync(f)){require(f);old=window.PD_GUIDE;}
+const out={src:{},classes:{}};
+fs.readdirSync(__dirname).filter(x=>x.endsWith('.js')&&x!=='build_guides.js').forEach(x=>{const g=require(path.join(__dirname,x)),o=old.classes[g.cls]||{},ids={};
+ g.parts.forEach(p=>p.sections.forEach(s=>{if(ids[s.id])err.push('dup '+s.id);ids[s.id]=1;s.src.forEach(k=>{const v=OWN[k]||LS[k];if(!v)err.push('src '+k);else out.src[k]=v;});s.from.forEach(i=>{if(!BY[i])err.push(s.id+' from '+i);});
+  const t=JSON.stringify(s.blocks);(t.match(/\[\[\^?[a-z0-9-]+\]\]/g)||[]).forEach(m=>{if(!BY[m.replace(/[\[\]^]/g,'')])err.push(s.id+' link '+m);});
+  if(!s.src.length&&!s.from.length&&s.blocks.some(b=>/callout|table|defs|flow|case/.test(b.type)))err.push(s.id+' has no source');}));
+ if(/kaplan|sadock|stahl|\u2014/i.test(JSON.stringify(g)))err.push('banned '+x);
+ out.classes[g.cls]={status:o.status||'draft',reviewed:o.reviewed||null,intro:g.intro,objectives:g.objectives,parts:g.parts};});
+if(err.length){console.error(err.join('\n'));process.exit(1);}
+fs.writeFileSync(f,'/* Study guides (js/guide.js). Built by tools/guide/build_guides.js on the learn-tools branch: edit there.\n   Written for this app from the reviewed entries and the open sources in `src`. No textbook text. status: draft until Isay marks it reviewed. */\nwindow.PD_GUIDE = '+JSON.stringify(out)+';\n');
+Object.keys(out.classes).forEach(c=>{const s=out.classes[c].parts.flatMap(p=>p.sections);console.log(c,out.classes[c].status,s.length,'sections',JSON.stringify(s).split(/\s+/).length,'words');});
