@@ -15,6 +15,14 @@ window.APP_CHANGELOG = [
     ]
   },
   {
+    version: '0.6.1',
+    date: '2026-12-26',
+    title: 'Supplements rewritten: 12 drafts',
+    items: [
+      { type: 'content', text: "Twelve supplements and herbs rewritten from regulator, NIH and guideline sources, as drafts awaiting review: St. John's wort, kava, kratom, valerian, 5-HTP, SAMe, L-methylfolate, NAC, omega-3, ginkgo, ginseng and huperzine A. Kratom is a safety entry with no dose. New filter: Negative symptoms (schizophrenia).", href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.6.0',
     date: '2026-12-26',
     title: 'Learn: short lessons that test you first',

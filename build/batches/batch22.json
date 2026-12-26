@@ -1,0 +1,1991 @@
+[
+ {
+  "id": "st-johns-wort",
+  "name": "St. John's wort",
+  "cls": "supplement",
+  "group": "herb",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Herbal **dietary supplement** (Hypericum perforatum), not FDA-approved. **Check every other medicine first: it lowers the levels of many drugs and can add to serotonergic drugs.** Supported for mild to moderate depression (WFSBP/CANMAT 2022; CANMAT 2023).",
+  "mechanism": "**Hyperforin** switches on the pregnane X receptor, **inducing CYP3A4 and P-glycoprotein** (also CYP2C9, 2C19, 2B6). Adds to serotonergic effects; its antidepressant mechanism is not settled.",
+  "ind": [
+   "dep"
+  ],
+  "indications": {
+   "approved": [
+    "None (dietary supplement, not FDA-approved)"
+   ],
+   "other": [
+    "**Depression, supported:** CANMAT 2023 first-line for mild and second-line for moderate episodes; WFSBP/CANMAT 2022 recommends it alone for mild to moderate depression",
+    "No data to support maintenance treatment or severe depression"
+   ]
+  },
+  "boxed": [],
+  "forms": "Capsules, tablets, liquid extracts, teas. **Products differ**, especially in hyperforin content. Studied: dry extracts, 3:1 to 7:1",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "600-1800 mg a day of a 3:1 to 7:1 dry extract in 1-3 doses (WFSBP/CANMAT 2022; EU monograph). Some extracts: 500-1200 mg a day",
+   "max": "1800 mg a day (highest dose in the EU monograph)",
+   "notes": [
+    "The dose applies only to the studied extract, not to any bottle labelled St. John's wort.",
+    "EU monograph: benefit expected within 4 weeks.",
+    "**Stopping:** enzyme induction wears off in **about 1 week**. Levels of other drugs then **rise**: recheck doses and levels."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Not recommended:** safety not established; animal reproductive toxicity.",
+   "lactation": "Not recommended by the EU monograph. Little passes into milk, but colic, drowsiness and lethargy are reported in infants.",
+   "renal": "No adequate data.",
+   "hepatic": "No adequate data. Liver injury from the herb itself is unlikely (LiverTox E).",
+   "elderly": "EU monograph gives the adult dose; review all other medicines.",
+   "pediatric": "Not recommended under 18: insufficient data."
+  },
+  "effects": {
+   "common": [
+    "Stomach upset, nausea, diarrhoea",
+    "Fatigue, dizziness, headache, restlessness, trouble sleeping",
+    "**Photosensitivity** and skin tingling, more in fair skin. UK advice: do not use with known photosensitivity or during phototherapy",
+    "Dry mouth, sexual dysfunction, allergic rash"
+   ],
+   "serious": [
+    "**Treatment failure of other drugs** (transplant rejection, unplanned pregnancy, loss of HIV control, clots)",
+    "**Serotonin syndrome**, mainly with serotonergic drugs",
+    "**Mania or worse psychosis** (case reports); caution in bipolar disorder and schizophrenia; may worsen anxiety",
+    "**Overdose:** seizures, confusion. Supportive care; shield from sunlight and UV for 1-2 weeks"
+   ]
+  },
+  "profile": {
+   "serotonin": "H",
+   "interact": "H",
+   "liver": "N",
+   "bleed": "L",
+   "sedation": "L"
+  },
+  "monitoring": [
+   "**Ask about it directly** at intake and before any new prescription",
+   "Full medicine list, including contraception",
+   "Mood, suicide risk, switch to mania",
+   "Serotonin toxicity if another serotonergic drug was taken",
+   "Levels or INR of interacting drugs when it is started **and** stopped",
+   "Before surgery: tell the anaesthetist; UK product advice is to stop 10 days ahead"
+  ],
+  "interactions": [
+   "**SSRIs, SNRIs, TCAs, MAOIs, buspirone, triptans, tramadol, dextromethorphan:** serotonin syndrome; do not combine. Tranylcypromine: one review advises a 14-day gap.",
+   "**Hormonal contraceptives (pill, patch, ring, implant):** may fail; unplanned pregnancies reported, including with implants. **Advise against combining.** If St. John's wort is continued, use an intrauterine method; with any other hormonal method add condoms during use and for 28 days after stopping.",
+   "**Warfarin and other coumarins: contraindicated** (less anticoagulation).",
+   "**DOACs:** apixaban label says avoid (stroke risk); rivaroxaban levels may also fall. **Clopidogrel:** stronger effect, more bleeding.",
+   "**Ciclosporin, tacrolimus, sirolimus, everolimus: contraindicated** (rejection).",
+   "**HIV protease and reverse transcriptase inhibitors (e.g. efavirenz, nevirapine): contraindicated.**",
+   "**Irinotecan, imatinib and other affected cancer drugs: contraindicated.**",
+   "**Digoxin:** lower levels.",
+   "**Clozapine:** strong inducer; label says not recommended.",
+   "**Quetiapine:** much lower levels. With a potent inducer for more than 7-14 days the label allows up to 5 times the dose, going back to the original dose within 7-14 days of stopping it; avoiding St. John's wort is simpler.",
+   "**Methadone, buprenorphine:** lower levels, **withdrawal**; sedation and breathing depression may follow when it is stopped.",
+   "**Carbamazepine, phenytoin, phenobarbital, valproate:** levels may fall; seizure risk.",
+   "**Benzodiazepines** (alprazolam, diazepam, midazolam): less effect.",
+   "Also lowers or may lower: amitriptyline, aripiprazole, lithium (listed by a UK label), methylphenidate, oxycodone, simvastatin, calcium channel blockers, omeprazole, theophylline, thyroxine.",
+   "**Hyperforin matters:** products giving 1 mg a day or less showed no clinically relevant interactions in one review (authors partly industry-linked). Content is often unknown: treat every product as interacting."
+  ],
+  "pk": {
+   "half": "Hypericin about 20 hours",
+   "notes": [
+    "Hyperforin peaks at about 3-4 hours; induction grows with hyperforin dose."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "EMA HMPC monograph, Hypericum perforatum, revision 1 (2022)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hypericum-perforatum-l-herba-revision-1_en.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "UK SmPC, St John's wort tablets (revised 2018)",
+    "url": "https://www.medicines.org.uk/emc/product/9038/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "WFSBP/CANMAT nutraceutical guideline (2022), full article",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/15622975.2021.2013041",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT depression guideline 2023 update",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
+    "date": "2026-12"
+   },
+   {
+    "label": "NCCIH, St. John's wort",
+    "url": "https://nccih.nih.gov/health/stjohnswort/ataglance.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "NCCIH, St. John's wort and depression: in depth",
+    "url": "https://www.nccih.nih.gov/health/stjohnswort/sjw-and-depression.htm?lang=en",
+    "date": "2026-12"
+   },
+   {
+    "label": "LiverTox, St. John's wort",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK548880/",
+    "date": "2026-12"
+   },
+   {
+    "label": "LactMed, St. John's wort",
+    "url": "https://ncbi.nlm.nih.gov/books/n/lactmed/LM862",
+    "date": "2026-12"
+   },
+   {
+    "label": "Recovery of CYP3A after stopping (study)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2432480",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed, Clozaril (clozapine)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cf63b13-48b2-4b07-b241-617725b52f6b",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed, quetiapine tablets (rev. 4/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45c4c3a4-3acc-413e-9746-4816d513fac6",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed, methadone oral concentrate",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7b30c78-c531-4dc5-9552-d68daa3210d1",
+    "date": "2026-12"
+   },
+   {
+    "label": "DailyMed, Suboxone film",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54c487ac-750b-462e-a4cb-dcab1dd43ba8",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA label, Eliquis (apixaban), 2025",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/202155Orig1s039%2Cs040lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "MSD Manual, St. John's wort interactions",
+    "url": "https://www.msdmanuals.com/home/multimedia/table/some-drug-interactions-with-st-johns-wort",
+    "date": "2026-12"
+   },
+   {
+    "label": "Herb-drug interaction review (CNS herbs), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10656908/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of St John's wort interactions and hyperforin (2020), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056460",
+    "date": "2026-12"
+   },
+   {
+    "label": "Same review, PubMed record (author interests)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31742659/",
+    "date": "2026-12"
+   },
+   {
+    "label": "MHRA Drug Safety Update: St John's wort and hormonal contraceptives (2014)",
+    "url": "https://www.gov.uk/drug-safety-update/st-john-s-wort-interaction-with-hormonal-contraceptives-including-implants",
+    "date": "2026-12"
+   },
+   {
+    "label": "NHS Specialist Pharmacy Service: contraception with enzyme-inducing medicines",
+    "url": "https://sps.nhs.uk/articles/using-contraception-with-enzyme-inducing-medicines",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "kava",
+  "name": "Kava kava",
+  "cls": "supplement",
+  "group": "herb",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Herbal **dietary supplement** (Piper methysticum root), not FDA-approved. **Can cause severe liver injury, including liver failure.** Not supported for generalised anxiety disorder (WFSBP/CANMAT 2022). Not recommended.",
+  "mechanism": "Active compounds are kavalactones; sedative and muscle-relaxant. How they act is not settled.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "None (dietary supplement, not FDA-approved)"
+   ],
+   "other": [
+    "**Generalised anxiety disorder: not supported.** WFSBP/CANMAT 2022 does not recommend it; a 16-week trial in 171 adults found no benefit over placebo",
+    "Short-term anxiety symptoms: the same guideline and NCCIH note possible benefit; this does not outweigh the liver risk"
+   ]
+  },
+  "boxed": [],
+  "forms": "Capsules, tablets, extracts, powdered root, kava drinks. **Content and quality vary**; the trial used a water extract of dried root",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": [
+    "**No dose is recommended.** The amounts used in studies appear only in the liver warning under Serious side effects.",
+    "**Stop at once** for jaundice, nausea or unusual tiredness, and **do not restart** after liver injury.",
+    "US: FDA warned about liver injury in 2002; its 2020 review found kava not generally recognised as safe in ordinary foods. Supplements are still sold.",
+    "EU: no herbal monograph, because harm outweighs benefit (2017)."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Avoid:** may raise uterine tone; safety studies lacking.",
+   "lactation": "**Avoid:** harmful constituents may pass into milk.",
+   "renal": "No adequate data.",
+   "hepatic": "**Do not use** with liver disease or other liver risk.",
+   "elderly": "No adequate data; sedation; avoid in Parkinson disease.",
+   "pediatric": "Not recommended."
+  },
+  "effects": {
+   "common": [
+    "Stomach upset, diarrhoea, headache, dizziness, drowsiness",
+    "Poorer memory and tremor (more than placebo in the trial)",
+    "**Kava dermopathy** with heavy or long use: dry scaly skin, red eyes, yellow skin, hair or nails; reversible"
+   ],
+   "serious": [
+    "**Liver injury** (LiverTox A): usually 2-24 weeks after starting; liver failure, transplant and death reported. **Study doses are not proven safe:** trials used about 60-280 mg kavalactones a day, and one trial at 120 mg twice daily found more abnormal liver tests than placebo",
+    "Movement disorders (torticollis, oculogyric crisis, worse parkinsonism); blood count changes with heavy use",
+    "**Impaired driving**",
+    "**Overdose:** vomiting, drowsiness, agitation, fast heart rate. Call a poison centre; check liver tests. With kratom-containing products also seizures and high blood pressure",
+    "Cancer signal in animal studies (FDA 2020, EMA 2017); meaning for people unclear"
+   ]
+  },
+  "profile": {
+   "serotonin": "N",
+   "interact": "H",
+   "liver": "H",
+   "bleed": "N",
+   "sedation": "M"
+  },
+  "monitoring": [
+   "**Ask about kava drinks and supplements**, and whether they also contain kratom",
+   "**Liver tests** and symptoms of liver injury",
+   "Alcohol and sedative use",
+   "Mood (depression reported), memory, movements, skin"
+  ],
+  "interactions": [
+   "**Alcohol, benzodiazepines, barbiturates, other sedatives:** added sedation; avoid. Alcohol may also add to liver risk.",
+   "**Liver-toxic drugs:** avoid the combination.",
+   "**Levodopa:** may work less well. **Ropinirole:** higher levels. Caution also with antipsychotics and other dopamine drugs.",
+   "**CYP1A2, 2C9, 2C19, 3A4** inhibited in laboratory studies and CYP2E1 in people: FDA sees high interaction potential.",
+   "**Anaesthetics:** effect may increase; tell the anaesthetist.",
+   "Serotonin syndrome, mania, bleeding, seizures (kava alone): no adequate data."
+  ],
+  "pk": {
+   "half": "Not established",
+   "notes": []
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Poison centre reports",
+    "text": "US kava exposure reports have risen again; in 2025, 30% also involved kratom.",
+    "source": "CDC MMWR, 2 April 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "LiverTox, kava",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK548637/",
+    "date": "2026-12"
+   },
+   {
+    "label": "NIH ODS, kava (FDA 2002 advisory)",
+    "url": "https://ods.od.nih.gov/healthinformation/kava.aspx",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA memorandum on kava, 11 August 2020",
+    "url": "https://fda.gov/media/169556/download",
+    "date": "2026-12"
+   },
+   {
+    "label": "NCCIH, kava (April 2025)",
+    "url": "https://www.nccih.nih.gov/health/kava",
+    "date": "2026-12"
+   },
+   {
+    "label": "WFSBP/CANMAT nutraceutical guideline (2022), full article",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/15622975.2021.2013041",
+    "date": "2026-12"
+   },
+   {
+    "label": "Kava for generalised anxiety disorder, 16-week trial (2020)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31813230/",
+    "date": "2026-12"
+   },
+   {
+    "label": "CDC MMWR, kava and kratom poison centre reports (2026)",
+    "url": "https://www.cdc.gov/mmwr/volumes/75/wr/pdfs/mm7512a1-H.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "EMA HMPC public statement on kava (2017)",
+    "url": "https://www.ema.europa.eu/en/documents/public-statement/public-statement-piper-methysticum-g-forst-rhizoma_en.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Merck Manual Professional, kava",
+    "url": "https://www.merckmanuals.com/professional/special-subjects/dietary-supplements/kava",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com, kava",
+    "url": "https://www.drugs.com/ingredient/kava.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of kava anxiety trials, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6999799",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "kratom",
+  "name": "Kratom",
+  "cls": "supplement",
+  "group": "herb",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Leaf of Mitragyna speciosa with stimulant and opioid-like effects, sold as a supplement but **not lawfully marketed as one in the US**. **Not recommended:** dependence, withdrawal, seizures, liver injury, and breathing danger with other depressants. No proven medical use; no guideline recommendation found.",
+  "mechanism": "**Mitragynine** and **7-hydroxymitragynine (7-OH)** act on **mu-opioid receptors** (partial agonists); also adrenergic and serotonergic actions. 7-OH binds far more strongly, more than morphine.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "None (not FDA-approved; not lawfully marketed as a dietary supplement)"
+   ],
+   "other": [
+    "No supported use: **ask why** it is taken, and treat that problem"
+   ]
+  },
+  "boxed": [],
+  "forms": "Leaf powder, capsules, teas, extracts, drinks; **concentrated or semi-synthetic 7-OH products**. Contents are unreliable: fentanyl, Salmonella and heavy metals reported",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "",
+   "max": "",
+   "notes": [
+    "No dose is given: kratom is not recommended and no safe amount is established."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Avoid:** newborn withdrawal reported (jitteriness, irritability, stiffness, tremor, high-pitched cry). Ask in pregnancy; routine drug screens may miss it.",
+   "lactation": "**Avoid:** opioid-like effects; infant withdrawal is a concern and safety is not established.",
+   "renal": "No adequate data; kidney injury reported.",
+   "hepatic": "Avoid: liver injury reported.",
+   "elderly": "No adequate data.",
+   "pediatric": "No adequate data; do not use."
+  },
+  "effects": {
+   "common": [
+    "Low doses: energy, anxiety, insomnia, fast heart rate",
+    "High doses: sedation, euphoria, constipation",
+    "Nausea, vomiting, dizziness, agitation"
+   ],
+   "serious": [
+    "**Dependence and withdrawal**",
+    "**Seizures**",
+    "**Liver injury:** usually within 1-8 weeks, mainly cholestatic with jaundice; rare, but liver transplants reported",
+    "**Breathing depression**, mostly with 7-OH products, high use or other depressants",
+    "Hallucinations, high blood pressure, QT prolongation (case reports), cardiac arrest; deaths, usually with other drugs",
+    "**Overdose:** slowed or stopped breathing, loss of consciousness, seizures. Airway and breathing first; **give naloxone** even though reversal may be partial (repeat or infuse as needed); treat seizures; call a poison centre"
+   ]
+  },
+  "profile": {
+   "serotonin": "L",
+   "interact": "H",
+   "liver": "H",
+   "bleed": "N",
+   "sedation": "M"
+  },
+  "monitoring": [
+   "**Ask by name** about kratom and 7-OH, including drinks and shots",
+   "Pattern of use, withdrawal, use disorder; opioid and other substance use",
+   "Liver tests; jaundice",
+   "Breathing and sedation; seizures"
+  ],
+  "interactions": [
+   "**Opioids, benzodiazepines, alcohol, other depressants:** breathing depression; avoid.",
+   "**CYP3A inhibitor:** raised midazolam levels in a study; watch other benzodiazepines, **methadone, quetiapine, trazodone**.",
+   "CYP2D6 and P-glycoprotein inhibition seen in the laboratory; importance unclear.",
+   "Seizure-threshold lowering and QT-prolonging drugs: extra caution, as both problems are reported with kratom."
+  ],
+  "pk": {
+   "half": "Not established",
+   "notes": []
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "US: concentrated 7-OH now Schedule I (temporary)",
+    "text": "From 9 December 2026 to 9 December 2028, 7-hydroxymitragynine and mitragynine pseudoindoxyl are Schedule I above 1 mg/g or 1 mg/mL, or when the mitragynine ratio is under 100. **Leaf and mitragynine are not federally scheduled**; state laws differ.",
+    "source": "DEA temporary order, Federal Register, 9 December 2026"
+   },
+   {
+    "year": "2026",
+    "title": "Philippines: legal status",
+    "text": "Not found on the Dangerous Drugs Board list dated 20 July 2026. **This does not mean it is legal or safe:** check the DDB and PH FDA.",
+    "source": "DDB list of scheduled controlled substances"
+   },
+   {
+    "year": "2026",
+    "title": "Managing withdrawal (no approved treatment)",
+    "text": "Starts about 12-24 hours after last use and lasts about a week, like opioid withdrawal. Reported approaches: gradual taper; clonidine for adrenergic symptoms; hydroxyzine, gabapentin and comfort care. **Buprenorphine** is used for dependence on the strength of case reports and surveys; methadone and naltrexone have even less. No guideline or controlled trial.",
+    "source": "Cleveland Clinic Journal of Medicine, August 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "FDA and Kratom (December 2025)",
+    "url": "https://www.fda.gov/news-events/public-health-focus/fda-and-kratom",
+    "date": "2026-12"
+   },
+   {
+    "label": "DEA temporary scheduling order, 9 December 2026",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24914.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Federal Register page for the same order (state laws)",
+    "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24914/schedules-of-controlled-substances-temporary-placement-of-7-hydroxymitragynine-and-mitragynine",
+    "date": "2026-12"
+   },
+   {
+    "label": "Philippine DDB list of controlled substances, 20 July 2026",
+    "url": "https://ddb.gov.ph/wp-content/uploads/2026/08/2026_7-Updated-Lists-of-controlled-substances.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "CDC, kratom (15 December 2026)",
+    "url": "https://www.cdc.gov/overdose-prevention/situation-summary/kratom.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "NCCIH, kratom",
+    "url": "https://www.nccih.nih.gov/health/kratom",
+    "date": "2026-12"
+   },
+   {
+    "label": "NIDA, kratom",
+    "url": "https://nida.nih.gov/research-topics/kratom",
+    "date": "2026-12"
+   },
+   {
+    "label": "Kratom review, Cleveland Clinic Journal of Medicine (2026)",
+    "url": "https://www.ccjm.org/content/ccjom/93/8/487.full.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Kratom enzyme inhibition, laboratory study, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10353077/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of kratom clinical reports, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9130800",
+    "date": "2026-12"
+   },
+   {
+    "label": "Systematic review of kratom liver injury, PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41803068/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Kratom hepatitis case report and review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8989780",
+    "date": "2026-12"
+   },
+   {
+    "label": "Kratom and neonatal abstinence syndrome, review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8225511/",
+    "date": "2026-12"
+   },
+   {
+    "label": "LactMed, kratom",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK617437/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "valerian",
+  "name": "Valerian",
+  "cls": "supplement",
+  "group": "herb",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [],
+   "ph": []
+  },
+  "summary": "Herbal **dietary supplement** (Valeriana officinalis root), not FDA-approved. **Evidence is weak:** the American Academy of Sleep Medicine (2017) suggests not using it for chronic insomnia (weak recommendation); no good evidence in anxiety disorders. **Adds to sedatives.**",
+  "mechanism": "Root constituents include valerenic acid and valepotriates. How it sedates is not settled.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "None (dietary supplement, not FDA-approved)"
+   ],
+   "other": [
+    "**Chronic insomnia: not supported.** AASM 2017 suggests not using it (weak recommendation); a 2020 meta-analysis found no clear gain in sleep quality overall",
+    "**Anxiety disorders: not supported.** Cochrane (2006): one small trial, no difference from placebo",
+    "The EU monograph accepts one extract for mild nervous tension and sleep disorders (not a diagnosis of insomnia or anxiety disorder)"
+   ]
+  },
+  "boxed": [],
+  "forms": "Capsules, tablets, liquid extracts, tinctures, teas. **Composition varies** between products and batches",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "EU monograph, ethanol (40-70%) dry extract 3-7.4:1: 400-600 mg up to 3 times daily. Insomnia trials: 300-900 mg of extract",
+   "max": "4 single doses a day (EU monograph)",
+   "notes": [
+    "Applies to the named extract only.",
+    "EU: see a doctor if symptoms last beyond 2 weeks. NCCIH: 300-600 mg a day appears safe in adults for up to 6 weeks; longer is unknown.",
+    "**Do not stop abruptly after long use:** withdrawal (anxiety, irritability, insomnia, heart symptoms, rarely hallucinations or delirium) is reported.",
+    "Slow onset: not for acute use; the EU monograph advises 2-4 weeks. For sleep, take half to one hour before bed."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Not recommended: safety not established.",
+   "lactation": "Not recommended: no data; laboratory toxicity concern.",
+   "renal": "No adequate data.",
+   "hepatic": "No adequate data; rare liver injury (LiverTox C).",
+   "elderly": "No adequate data; watch sedation and falls.",
+   "pediatric": "Not recommended under 12."
+  },
+  "effects": {
+   "common": [
+    "Headache, dizziness, stomach upset, nausea, cramps",
+    "Drowsiness, including next morning; mental dullness",
+    "Excitability, uneasiness, vivid dreams"
+   ],
+   "serious": [
+    "**Impaired driving and machine use**",
+    "**Liver injury** (LiverTox C): rare, usually 3-12 weeks after starting, mostly with mixed herbal products",
+    "**Overdose:** fatigue, abdominal cramps, chest tightness, light-headedness, hand tremor, wide pupils; in the reported case gone within 24 hours. Supportive care; check for other substances"
+   ]
+  },
+  "profile": {
+   "serotonin": "N",
+   "interact": "L",
+   "liver": "M",
+   "bleed": "N",
+   "sedation": "M"
+  },
+  "monitoring": [
+   "Ask about sleep remedies and mixed herbal products",
+   "Daytime sleepiness, driving, falls",
+   "Liver symptoms; liver tests if they appear",
+   "Withdrawal after long use",
+   "Look for the cause of the insomnia or anxiety"
+  ],
+  "interactions": [
+   "**Alcohol, benzodiazepines, barbiturates, opioids, anaesthetics (propofol):** added sedation; avoid.",
+   "Kava, St. John's wort, melatonin and other sedating products: possible added effect.",
+   "CYP3A4 and P-glycoprotein inhibition mainly in the laboratory; one study found alprazolam levels about 19% higher.",
+   "Serotonin syndrome, mania, bleeding, seizures: no adequate data."
+  ],
+  "pk": {
+   "half": "Not established",
+   "notes": []
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "EMA HMPC monograph, valerian root, revision 1 (2016)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-valeriana-officinalis-l-radix_en.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "AASM insomnia pharmacotherapy guideline (2017)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane: valerian for anxiety disorders (2006)",
+    "url": "https://www.cochrane.org/CD004515/DEPRESSN_valerian-for-anxiety-disorders",
+    "date": "2026-12"
+   },
+   {
+    "label": "Valerian systematic review and meta-analysis (2020), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7585905",
+    "date": "2026-12"
+   },
+   {
+    "label": "NCCIH, valerian (May 2025)",
+    "url": "https://nccih.nih.gov/health/valerian",
+    "date": "2026-12"
+   },
+   {
+    "label": "NIH ODS, valerian (health professional)",
+    "url": "https://ods.od.nih.gov/factsheets/Valerian-HealthProfessional/",
+    "date": "2026-12"
+   },
+   {
+    "label": "LiverTox, valerian",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK548255/",
+    "date": "2026-12"
+   },
+   {
+    "label": "LactMed, valerian (2021)",
+    "url": "https://ncbi.nlm.nih.gov/books/NBK501815/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Merck Manual Professional, valerian",
+    "url": "https://www.merckmanuals.com/professional/special-subjects/dietary-supplements/valerian",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "hydroxytryptophan",
+  "name": "5-Hydroxytryptophan",
+  "cls": "supplement",
+  "group": "supp",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "5-HTP"
+   ],
+   "ph": []
+  },
+  "summary": "A **dietary supplement**, not FDA-approved. **Evidence in depression is weak** (small, old, mostly poorly controlled trials); no guideline recommendation found for 5-HTP. **Serotonin syndrome risk with serotonergic drugs, especially MAOIs.** Purity and content may vary between products.",
+  "mechanism": "**Direct precursor of serotonin**: skips the rate-limiting step and is converted to serotonin in the brain and the periphery.",
+  "ind": [
+   "dep"
+  ],
+  "indications": {
+   "approved": [
+    "None (dietary supplement, not FDA-approved)"
+   ],
+   "other": [
+    "**Depression (weak evidence):** Cochrane (2002) found 2 usable trials (64 people, tryptophan and 5-HTP) in which the supplement beat placebo, but the evidence was too weak to be conclusive; a 2020 meta-analysis was positive with few placebo controls. No guideline recommendation found",
+    "Insomnia: very limited data. The American Academy of Sleep Medicine (2017) advises against the related tryptophan"
+   ]
+  },
+  "boxed": [],
+  "forms": "Capsules and tablets sold as supplements, some enteric-coated",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "Depression studies: **200 to 300 mg a day in 3 or 4 divided doses**",
+   "max": "Not established",
+   "notes": [
+    "Splitting the dose limits nausea.",
+    "Some trials added carbidopa; this is specialist research use and raises 5-HTP levels many times over."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate safety data.",
+   "lactation": "No adequate safety data.",
+   "renal": "No adequate data.",
+   "hepatic": "No adequate data.",
+   "elderly": "No adequate data.",
+   "pediatric": "Safety not established. In behaviourally at-risk children, 100 mg twice daily caused agitation in 20%."
+  },
+  "effects": {
+   "common": [
+    "**Nausea and vomiting** (dose-related)",
+    "Diarrhoea, abdominal pain, bloating, loss of appetite",
+    "Headache, dizziness, sleepiness"
+   ],
+   "serious": [
+    "**Serotonin syndrome** (agitation or confusion, sweating, fast pulse, fever, clonus): can be fatal. One review found no documented human case, but treat the risk as real",
+    "**Mania:** reported when added to phenelzine",
+    "**Eosinophilia-myalgia syndrome:** a serious, sometimes fatal illness tied to contaminated L-tryptophan. An impurity (“peak X”) was also reported in some 5-HTP products; its importance is unclear, and NIH reports no comparable toxic contaminants in later analyses",
+    "Scleroderma-like illness reported with carbidopa",
+    "**Overdose:** watch for serotonin toxicity; stop, give supportive care, call a poison centre"
+   ]
+  },
+  "profile": {
+   "serotonin": "H",
+   "interact": "M",
+   "liver": "N",
+   "bleed": "N",
+   "sedation": "L"
+  },
+  "monitoring": [
+   "**Ask about all serotonergic medicines** and supplements before use",
+   "Serotonin toxicity signs, especially after dose changes",
+   "Mood switching",
+   "Muscle pain with a high eosinophil count: stop and investigate"
+  ],
+  "interactions": [
+   "**MAOIs: avoid** (serotonin syndrome; mania reported with phenelzine).",
+   "**SSRIs, SNRIs, clomipramine** and other serotonergic drugs: serotonin syndrome risk; may add to their effect.",
+   "**Carbidopa:** raises 5-HTP levels about tenfold; Drugs.com says generally avoid. Anxiety and a scleroderma-like illness reported.",
+   "Raises urine 5-HIAA: **can confuse tests for carcinoid tumour**.",
+   "Seizures, bleeding, liver injury: no adequate data."
+  ],
+  "pk": {
+   "half": "About 2 hours (immediate release); about 4 hours with a decarboxylase inhibitor such as carbidopa",
+   "notes": [
+    "Crosses the blood-brain barrier; much is converted to serotonin outside the brain unless a decarboxylase inhibitor is added."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Cochrane: tryptophan and 5-HTP for depression (2002)",
+    "url": "https://www.cochrane.org/evidence/CD003198_tryptophan-and-5-hydroxytryptophan-depression",
+    "date": "2026-12"
+   },
+   {
+    "label": "5-HTP in depression, meta-analysis, Nutrition Reviews 2020",
+    "url": "https://academic.oup.com/nutritionreviews/article-abstract/78/1/77/5555860?redirectedFrom=fulltext&login=false",
+    "date": "2026-12"
+   },
+   {
+    "label": "Slow-release 5-HTP review (authors have commercial interests), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5728156/",
+    "date": "2026-12"
+   },
+   {
+    "label": "5-HTP physiology and toxicology review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7796270/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mania after 5-HTP with an MAOI, case report, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3253963/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Scleroderma-like illness with 5-HTP and carbidopa, NEJM 1980",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6997735/",
+    "date": "2026-12"
+   },
+   {
+    "label": "NCCIH: sleep disorders and complementary approaches",
+    "url": "https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches",
+    "date": "2026-12"
+   },
+   {
+    "label": "5-HTP monograph, Drugs.com (updated 7/2026)",
+    "url": "https://www.drugs.com/npp/5-htp.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "5-HTP and carbidopa interaction, Drugs.com",
+    "url": "https://www.drugs.com/drug-interactions/5-htp-with-carbidopa-1-10727-513-0.html?professional=1",
+    "date": "2026-12"
+   },
+   {
+    "label": "WFSBP/CANMAT taskforce summary paper, Braz J Psychiatry 2022",
+    "url": "https://www.scielo.br/j/jbpsiq/a/Mvf4SzZTchY8YYbHKd3FkhJ/?format=pdf&lang=en",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "s-adenosylmethionine",
+  "name": "S-adenosyl-L-methionine",
+  "cls": "supplement",
+  "group": "supp",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "SAMe"
+   ],
+   "ph": []
+  },
+  "summary": "A **dietary supplement**, not FDA-approved. **Weak, mixed evidence** in major depression: CANMAT 2023 lists it third line as an add-on (mild to moderate). **Can trigger mania**; take care with serotonergic drugs. Salt form, strength and quality differ between products.",
+  "mechanism": "Natural **methyl donor** made from methionine; takes part in making monoamine neurotransmitters.",
+  "ind": [
+   "dep"
+  ],
+  "indications": {
+   "approved": [
+    "None (dietary supplement, not FDA-approved)"
+   ],
+   "other": [
+    "**Major depression:** CANMAT 2023 third-line add-on. WFSBP/CANMAT taskforce 2022: weak support as add-on, not as monotherapy",
+    "**Trial data conflict:** a 2024 meta-analysis found benefit over placebo but none as an add-on; Cochrane (2016) found no clear difference from placebo for SAMe alone, while its one add-on trial (73 people) favoured SAMe, all low or very low certainty"
+   ]
+  },
+  "boxed": [],
+  "forms": "Oral tablets (often enteric-coated) sold as supplements; tosylate or butanedisulfonate salts. Injected forms were used in some trials",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "Oral depression trials: **usually a target of 1,600 mg a day**, in divided doses (range 200 to 1,600 mg; some went to 3,200 mg)",
+   "max": "Not established",
+   "notes": [
+    "**Check what the mg means:** the label may count SAMe itself or the whole salt. Compare products by SAMe content.",
+    "Trials took it 30 to 60 minutes before meals or 2 hours after; a high-fat meal cut absorption by almost half in a study of one tablet."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safety not established for mood use (it has been studied for cholestasis of pregnancy).",
+   "lactation": "No adequate data.",
+   "renal": "No adequate data.",
+   "hepatic": "Studied in liver disease; no psychiatric dosing data in hepatic impairment.",
+   "elderly": "No specific dosing data. A serotonin syndrome case involved a 71-year-old taking clomipramine.",
+   "pediatric": "No adequate dosing or safety data."
+  },
+  "effects": {
+   "common": [
+    "Nausea, diarrhoea, constipation",
+    "Mild insomnia, dizziness, headache",
+    "Irritability, anxiety, sweating"
+   ],
+   "serious": [
+    "**Mania or hypomania**, mainly in **bipolar disorder** (and with injected forms); in bipolar disorder use only with close supervision, if at all",
+    "**Serotonin syndrome:** one case reported with a clomipramine dose increase",
+    "Theoretical concern in immunocompromised people (e.g. HIV) about *Pneumocystis* growth",
+    "**Overdose:** no adequate data; watch for agitation, mania and serotonin toxicity, give supportive care and call a poison centre"
+   ]
+  },
+  "profile": {
+   "serotonin": "M",
+   "interact": "L",
+   "liver": "N",
+   "bleed": "N",
+   "sedation": "N"
+  },
+  "monitoring": [
+   "**Screen for bipolar disorder** before use",
+   "Mood switching, sleep, agitation",
+   "Serotonin toxicity when combined with serotonergic drugs",
+   "Depression score; stop if no benefit"
+  ],
+  "interactions": [
+   "**Serotonergic drugs** (SSRIs, SNRIs, clomipramine and other tricyclics, **MAOIs**, linezolid, methylene blue, tramadol), L-tryptophan, St John's wort: possible serotonin syndrome; monitor closely.",
+   "**Levodopa:** SAMe may reduce its effect.",
+   "Bleeding, liver injury, seizures, driving, CYP interactions: no adequate data."
+  ],
+  "pk": {
+   "half": "Not well established; about 8 to 16 hours fasting in a study of one investigational enteric-coated tablet",
+   "notes": [
+    "Food delays and lowers absorption."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "NCCIH: SAMe in depth (updated 1/2017)",
+    "url": "https://www.nccih.nih.gov/health/sadenosylLmethionine-same-in-depth",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT 2023 depression guideline update (Lam et al. 2024)",
+    "url": "https://equallywell.org.au/wp-content/uploads/2025/08/lam-et-al-2024-canadian-network-for-mood-and-anxiety-treatments-canmat-2023-update-on-clinical-guidelines-for.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "WFSBP/CANMAT nutraceutical guideline (2022), full article",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/15622975.2021.2013041",
+    "date": "2026-12"
+   },
+   {
+    "label": "Taskforce summary paper, Braz J Psychiatry 2022",
+    "url": "https://www.scielo.br/j/jbpsiq/a/Mvf4SzZTchY8YYbHKd3FkhJ/?format=pdf&lang=en",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane review: SAMe for depression in adults (2016), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6457972/",
+    "date": "2026-12"
+   },
+   {
+    "label": "SAMe meta-analysis, European Psychiatry 2024, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11863058/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Clinician-oriented systematic review of SAMe in MDD, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7487540/",
+    "date": "2026-12"
+   },
+   {
+    "label": "SAMe for neuropsychiatric disorders, review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5501081/",
+    "date": "2026-12"
+   },
+   {
+    "label": "SAMe pharmacokinetic study (MSI-195), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7734772/",
+    "date": "2026-12"
+   },
+   {
+    "label": "SAMe monograph, Drugs.com (updated 5/2026)",
+    "url": "https://drugs.com/npp/same.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "l-methylfolate",
+  "name": "L-methylfolate",
+  "cls": "supplement",
+  "group": "mf",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Deplin",
+    "Elfolate"
+   ],
+   "ph": []
+  },
+  "summary": "Active folate sold in the US as a **medical food**, not an FDA-approved drug. **Modest evidence as an add-on** to an antidepressant in major depression (CANMAT 2023: second line, mild to moderate; small effect), not as monotherapy. Limited evidence for negative symptoms of schizophrenia. Folate content and form can differ between products.",
+  "mechanism": "**Active form of folate** (5-MTHF), the main form in plasma; a cofactor source for methylation and monoamine synthesis.",
+  "ind": [
+   "dep",
+   "neg"
+  ],
+  "indications": {
+   "approved": [
+    "None (medical food)"
+   ],
+   "other": [
+    "**Major depression, add-on to an SSRI/SNRI:** CANMAT 2023 second line (mild to moderate). WFSBP/CANMAT 2022 provisionally recommends 15 mg a day; plain folic acid is not recommended",
+    "**Negative symptoms of schizophrenia, add-on:** provisionally recommended (++) by WFSBP/CANMAT 2022 at 1 to 15 mg a day; evidence is small (a 55-patient trial improved one negative-symptom scale but not another)"
+   ]
+  },
+  "boxed": [],
+  "forms": "Capsules and tablets, commonly 7.5 mg and 15 mg; some products combine it with vitamin B12 or other ingredients",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "**15 mg once daily**, added to an SSRI (positive trial, 75 patients, 60 days); also 15 mg for 12 weeks added to antipsychotics",
+   "max": "Not established for this use",
+   "notes": [
+    "**7.5 mg was no better than placebo** in the first trial (148 patients; some arms went up to 15 mg). The second trial at 15 mg gave response 32.3% vs 14.6% (number needed to treat about 6).",
+    "A meta-analysis found a small benefit (response ratio 1.25); trials had moderate to high risk of bias.",
+    "US rules do not require a prescription for medical foods, although products such as Deplin are dispensed as prescription only."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate data for psychiatric doses. Ask the prescriber; dose needs differ in pregnancy.",
+   "lactation": "No adequate data for psychiatric doses.",
+   "renal": "No adequate data.",
+   "hepatic": "No adequate data.",
+   "elderly": "No adequate data for this use. **Check B12** before high-dose folate.",
+   "pediatric": "No adequate data for psychiatric use."
+  },
+  "effects": {
+   "common": [
+    "Side effects similar to placebo in the depression trials"
+   ],
+   "serious": [
+    "**Can hide vitamin B12 deficiency:** blood counts improve while **nerve damage continues**",
+    "Manic symptoms: one trial patient on 15 mg withdrew. Ask about bipolar disorder",
+    "Allergic reactions (rash, hives, swelling, trouble breathing)",
+    "**Overdose:** no adequate data; supportive care and poison centre advice"
+   ]
+  },
+  "profile": {
+   "serotonin": "N",
+   "interact": "L",
+   "liver": "N",
+   "bleed": "N",
+   "sedation": "N"
+  },
+  "monitoring": [
+   "**Vitamin B12** status before and during use",
+   "Mood switching, especially with a bipolar history",
+   "Seizure control and antiseizure drug levels",
+   "Depression or negative-symptom scores; stop if no benefit"
+  ],
+  "interactions": [
+   "**Antiseizure drugs** (carbamazepine, valproate, phenytoin, fosphenytoin, phenobarbital, primidone): they can lower folate, and folate may **lower their levels**. Drugs.com also lists lamotrigine.",
+   "**Methotrexate** (a folate antagonist), pyrimethamine, trimethoprim, triamterene: check before combining.",
+   "Sulfasalazine reduces folate absorption.",
+   "**Raltitrexed:** avoid (methylfolate may weaken it). **Capecitabine:** listed as interacting; ask the oncologist first.",
+   "Serotonin syndrome, bleeding, liver injury, driving: no adequate data."
+  ],
+  "pk": {
+   "half": "Not established",
+   "notes": [
+    "Already in the active form; bioavailability at least equal to folic acid."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "CANMAT 2023 depression guideline update (Lam et al. 2024)",
+    "url": "https://equallywell.org.au/wp-content/uploads/2025/08/lam-et-al-2024-canadian-network-for-mood-and-anxiety-treatments-canmat-2023-update-on-clinical-guidelines-for.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "WFSBP/CANMAT nutraceutical guideline (2022), full article",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/15622975.2021.2013041",
+    "date": "2026-12"
+   },
+   {
+    "label": "Taskforce summary paper, Braz J Psychiatry 2022",
+    "url": "https://www.scielo.br/j/jbpsiq/a/Mvf4SzZTchY8YYbHKd3FkhJ/?format=pdf&lang=en",
+    "date": "2026-12"
+   },
+   {
+    "label": "Two add-on trials in SSRI-resistant depression, Papakostas 2012",
+    "url": "https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.11071114",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meta-analysis of L-methylfolate augmentation, Pharmacopsychiatry 2022",
+    "url": "https://www.thieme-connect.de/products/ejournals/html/10.1055/a-1681-2047",
+    "date": "2026-12"
+   },
+   {
+    "label": "L-methylfolate in schizophrenia trial, Roffman, Mol Psychiatry",
+    "url": "https://www.nature.com/articles/mp201741",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA medical foods FAQ guidance (2023)",
+    "url": "https://www.fda.gov/media/97726/download",
+    "date": "2026-12"
+   },
+   {
+    "label": "NIH ODS folate fact sheet",
+    "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Deplin, Drugs.com (reviewed 10/2025)",
+    "url": "https://www.drugs.com/mtm/deplin.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Methylfolate professional advice, Drugs.com",
+    "url": "https://www.drugs.com/ppa/methylfolate.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "n-acetylcysteine",
+  "name": "N-acetylcysteine",
+  "cls": "supplement",
+  "group": "mf",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "NAC"
+   ],
+   "ph": []
+  },
+  "summary": "Sold as a supplement; as a prescription product it is the **paracetamol (acetaminophen) overdose antidote**, its labelled use. Psychiatric use is off-label: best evidence in adult **trichotillomania** (one small trial); **weak or mixed** for OCD, skin picking and negative symptoms of schizophrenia; **not supported** for cannabis use disorder or, on balance, bipolar depression. Supplement content may vary between products.",
+  "mechanism": "**Antioxidant** precursor that also modulates **glutamate**.",
+  "ind": [
+   "ocd",
+   "neg"
+  ],
+  "indications": {
+   "approved": [
+    "Acetylcysteine (prescription): antidote for paracetamol (acetaminophen) overdose. Supplement forms: none"
+   ],
+   "other": [
+    "**Trichotillomania, adults:** response 56% vs 16% on placebo at 12 weeks (one trial, 50 people; Cochrane 2021, moderate certainty). **Children 8 to 17:** no clear benefit (25% vs 21%)",
+    "**Skin picking:** 47% vs 19% much or very much improved in completers of a 12-week trial (66 adults)",
+    "**OCD, add-on:** small effect in a 2024 meta-analysis (6 trials, 195 adults): borderline at 5 to 8 weeks, none shown at 12 weeks or more. The WFSBP/CANMAT taskforce (2022) gives weak support for OCD-related disorders",
+    "**Negative symptoms of schizophrenia, add-on:** provisionally recommended (++) by WFSBP/CANMAT 2022, but trial results are **mixed**: a 52-week trial in clozapine-resistant illness found no benefit",
+    "**Bipolar depression:** not recommended by the taskforce; meta-analyses disagree and Cochrane found no clear benefit",
+    "**Cannabis use disorder:** no effect in adults (302 people, contingency management in both groups) or in youth without contingency management (192 people, 2025). A 2012 youth trial with contingency management was positive"
+   ]
+  },
+  "boxed": [],
+  "forms": "Supplement capsules, tablets and powder. Prescription injection and oral forms are for antidote or mucus-thinning use",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "OCD trials: mostly 600 to 3,000 mg a day. Skin picking: 1,200 to 3,000 mg a day (12 weeks). Schizophrenia add-on: **1 to 3 g a day** (WFSBP/CANMAT 2022; most trials about 2,000 mg). Cannabis trials: 1,200 mg twice daily",
+   "max": "Not established",
+   "notes": [
+    "These are **psychiatric trial doses**, not an approved regimen.",
+    "**Paracetamol overdose is a different, weight-based regimen: see the label or call a poison centre.** Never treat an overdose with supplement capsules."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human studies; crosses the placenta. US injection label: use only if clearly needed; UK oral label: preferably avoid. Do not withhold the antidote on the basis of this entry.",
+   "lactation": "Unknown whether it passes into milk. The US injection label suggests nursing may resume 30 hours after a dose.",
+   "renal": "No adequate data for psychiatric dosing.",
+   "hepatic": "Half-life about 80% longer in severe liver damage. No psychiatric dosing data.",
+   "elderly": "No adequate data.",
+   "pediatric": "Psychiatric use: no clear benefit in childhood trichotillomania; youth cannabis results conflict."
+  },
+  "effects": {
+   "common": [
+    "**Nausea** (32.7% vs 17.0% on placebo at 2,400 mg a day in youth) and **reflux** (14.3% vs 3.2%)",
+    "Vomiting, diarrhoea, abdominal pain",
+    "Headache, rash, itching"
+   ],
+   "serious": [
+    "**Intravenous use: anaphylactoid reactions** (17% within 2 hours in one trial; 7.9% of adults and 9.5% of children after marketing), mostly early in the infusion. Extra care in **asthma**; one death reported",
+    "Oral: anaphylaxis (very rare), bronchospasm",
+    "**Previous allergic-type reaction to acetylcysteine:** do not use the supplement. In paracetamol overdose, discuss with a poison centre rather than withholding the antidote",
+    "Bleeding reported; platelet aggregation is reduced (relevance unclear). Tell the surgeon before an operation",
+    "Severe skin reactions (SJS/TEN) reported, often with other drugs: stop if skin or mouth lesions appear",
+    "**Oral overdose:** nausea, vomiting, diarrhoea; supportive care"
+   ]
+  },
+  "profile": {
+   "serotonin": "N",
+   "interact": "L",
+   "liver": "N",
+   "bleed": "L",
+   "sedation": "N"
+  },
+  "monitoring": [
+   "Target symptoms; stop if no benefit after an agreed trial period",
+   "Stomach side effects",
+   "Asthma, peptic ulcer history, bleeding risk",
+   "Carbamazepine level and blood pressure where these drugs are used"
+  ],
+  "interactions": [
+   "**Nitroglycerin:** significant hypotension and headache; monitor.",
+   "**Carbamazepine:** levels may fall below the therapeutic range; check levels.",
+   "**Activated charcoal** may reduce its effect.",
+   "Oral antibiotics: UK label advises taking them at least 2 hours apart.",
+   "No adequate data with SSRIs, lithium or other psychotropics.",
+   "Serotonin syndrome, mania, seizures, sedation and driving: no adequate data."
+  ],
+  "pk": {
+   "half": "About 5.6 hours (intravenous, adults)",
+   "notes": [
+    "Protein binding about 83%."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "FDA proposes to allow NAC in supplements",
+    "text": "Proposed rule (docket FDA-2025-N-2699, November 2026) would let NAC be sold as a dietary supplement ingredient. **Not final**; FDA continues enforcement discretion meanwhile.",
+    "source": "FDA proposed rule, Federal Register document 2026-23351"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WFSBP/CANMAT nutraceutical guideline (2022), full article",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/15622975.2021.2013041",
+    "date": "2026-12"
+   },
+   {
+    "label": "Taskforce summary paper, Braz J Psychiatry 2022",
+    "url": "https://www.scielo.br/j/jbpsiq/a/Mvf4SzZTchY8YYbHKd3FkhJ/?format=pdf&lang=en",
+    "date": "2026-12"
+   },
+   {
+    "label": "Acetylcysteine injection label, DailyMed (revised 12/2018)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d990ef51-ced2-4359-b99b-092334d2dc9b",
+    "date": "2026-12"
+   },
+   {
+    "label": "Oral acetylcysteine 200 mg SmPC, EMC (UK)",
+    "url": "https://www.medicines.org.uk/emc/product/2488/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA proposed rule on N-acetyl-L-cysteine (2026)",
+    "url": "https://public-inspection.federalregister.gov/2026-23351.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane review, pharmacotherapy for trichotillomania (2021)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34582562/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Paediatric trichotillomania trial, Bloch 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23452680/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Skin-picking trial, Grant 2016",
+    "url": "https://experts.umn.edu/en/publications/n-acetylcysteine-in-the-treatment-of-excoriation-disorder-a-rando/",
+    "date": "2026-12"
+   },
+   {
+    "label": "OCD meta-analysis 2024, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11456833/",
+    "date": "2026-12"
+   },
+   {
+    "label": "NAC in schizophrenia, review 2026, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700614",
+    "date": "2026-12"
+   },
+   {
+    "label": "Clozapine-resistant schizophrenia trial 2022, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9673271",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane bipolar depression, NAC summary table",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8499740/table/CD011611-tbl-0005",
+    "date": "2026-12"
+   },
+   {
+    "label": "Commentary on NAC meta-analyses in depression, J Clin Psychiatry 2021",
+    "url": "https://www.psychiatrist.com/jcp/depression/n-acetylcysteine-augmentation-for-patients-with-major-depressive-disorder-and-bipolar-depression",
+    "date": "2026-12"
+   },
+   {
+    "label": "Youth cannabis use disorder trial 2025, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11914066/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Adult cannabis use disorder trial, Gray 2017",
+    "url": "https://scholars.uky.edu/en/publications/a-randomized-placebo-controlled-trial-of-n-acetylcysteine-for-can/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Acetylcysteine in pregnancy, Drugs.com",
+    "url": "https://www.drugs.com/pregnancy/acetylcysteine.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "omega-3",
+  "name": "Omega-3 fatty acids",
+  "cls": "supplement",
+  "group": "mf",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Lovaza (omega-3-acid ethyl esters)",
+    "Vascepa (icosapent ethyl)",
+    "Fish oil supplements"
+   ],
+   "ph": []
+  },
+  "summary": "Fish-oil EPA and DHA, sold as supplements; two kinds of prescription product are approved for **high triglycerides only**. Best psychiatric use: **EPA-rich add-on to an antidepressant** in major depression, though guidelines disagree on how strong that evidence is. Does not prevent depression. **Raises the risk of atrial fibrillation and bleeding.**",
+  "mechanism": "Long-chain n-3 fatty acids (**EPA and DHA**). How they might act on mood is not established.",
+  "ind": [
+   "dep"
+  ],
+  "indications": {
+   "approved": [
+    "**Lovaza and generics:** with diet, to lower triglycerides of 500 mg/dL or more in adults",
+    "**Vascepa (icosapent ethyl):** the same use; also added to a maximal statin to lower cardiovascular events in adults with triglycerides of 150 mg/dL or more plus cardiovascular disease, or diabetes with 2 or more other risk factors",
+    "Supplement forms: none (not FDA-approved for any use)"
+   ],
+   "other": [
+    "**Major depression, add-on:** supported by the WFSBP/CANMAT nutraceutical taskforce (2022, strongest grade) and ISNPR (2019). CANMAT 2023 lists omega-3 third line, for mild depression only. Cochrane (2021): small effect, probably not clinically meaningful, very low certainty",
+    "**Depression, on its own:** evidence inadequate",
+    "**Bipolar depression, add-on:** weak (taskforce 2022, lowest positive grade). Not shown to help mania",
+    "Schizophrenia: the taskforce reports no efficacy. ADHD: mixed data",
+    "**Prevention of depression:** not supported (VITAL-DEP trial). **Dementia:** no benefit shown (Cochrane 2016)"
+   ]
+  },
+  "boxed": [],
+  "forms": "Prescription 1 g capsules (ethyl esters of EPA + DHA, or icosapent ethyl, also 0.5 g). Supplement capsules and liquids of very different EPA and DHA content",
+  "dose": {
+   "start": "ISNPR (2019): at least 1 g of EPA a day",
+   "titration": "If tolerated but response is only partial: raise to at least 2 g of EPA a day over 2 to 4 weeks (ISNPR)",
+   "range": "Depression add-on: **1 to 2 g of EPA a day** (pure EPA, or EPA:DHA above 2:1) for at least 8 weeks (ISNPR 2019)",
+   "max": "No upper limit set; FDA considers up to 5 g a day of EPA plus DHA from supplements safe when used as directed",
+   "notes": [
+    "**Count the EPA, not the fish-oil weight.** Read the label for mg of EPA and DHA per capsule.",
+    "Prescription triglyceride dose is different: **4 g of product a day** (once or split; icosapent ethyl 2 g twice daily with food). It is not a psychiatric dose. A Lovaza 1 g capsule has about 465 mg EPA and 375 mg DHA, a ratio well under 2:1.",
+    "No benefit by 8 weeks: check adherence, product quality and tolerability before deciding (ISNPR).",
+    "Store airtight and away from light; refrigerate after opening. Choose a product with an antioxidant."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Human data with the prescription products are insufficient. ISNPR advises caution in perinatal depression; benefit there is not established.",
+   "lactation": "EPA and DHA are normal parts of breast milk. LactMed cites 250 to 375 mg a day of DHA plus EPA as usual advice for nursing mothers; infant data at higher doses are limited and mixed.",
+   "renal": "Not studied with the prescription products.",
+   "hepatic": "Prescription labels: monitor ALT and AST in liver impairment.",
+   "elderly": "No overall difference in safety seen with the prescription products.",
+   "pediatric": "Prescription products not established in children. Too little evidence for depression in children."
+  },
+  "effects": {
+   "common": [
+    "Fishy taste, belching, bad breath",
+    "Heartburn, dyspepsia, nausea, diarrhoea",
+    "Smelly sweat, headache",
+    "Icosapent ethyl: muscle and joint pain, leg swelling, constipation, gout"
+   ],
+   "serious": [
+    "**Atrial fibrillation or flutter:** a meta-analysis found higher risk, more above 1 g a day (hazard ratio 1.49) than at 1 g or less (1.12). Icosapent ethyl 4 g: admission for it 3% vs 2% on placebo; more likely with past AF",
+    "**Bleeding:** icosapent ethyl 12% vs 10% on placebo; higher with aspirin, clopidogrel or warfarin",
+    "Allergic reactions, including anaphylaxis (postmarketing); **caution with fish or shellfish allergy**. Prescription products are contraindicated after a previous severe reaction to them",
+    "**LDL cholesterol rises** with DHA-containing products; EPA alone did not raise it",
+    "Serotonin syndrome, seizures: no adequate data. Mania: no adequate data either way",
+    "**Overdose:** no adequate data; watch for bleeding and stomach upset and treat symptoms"
+   ]
+  },
+  "profile": {
+   "serotonin": "N",
+   "interact": "L",
+   "liver": "N",
+   "bleed": "M",
+   "sedation": "N"
+  },
+  "monitoring": [
+   "**Ask about palpitations and past atrial fibrillation** before and during treatment",
+   "Bleeding and bruising; surgery plans; fish or shellfish allergy",
+   "At higher doses: LDL cholesterol, liver enzymes, fasting glucose, haemoglobin (ISNPR)",
+   "**Products vary:** ask which brand and how much EPA. Tests of supplements have found some below their label amounts or oxidised"
+  ],
+  "interactions": [
+   "**Warfarin, anticoagulants, antiplatelets (including aspirin):** more bleeding; watch INR with warfarin, although 3 to 6 g a day usually changes it little.",
+   "**Antidepressants:** omega-3 is studied as an add-on; no adequate data on a specific interaction.",
+   "No clinically significant cytochrome P450 inhibition expected.",
+   "Lithium, clozapine, carbamazepine, oral contraceptives: no adequate data.",
+   "Sedation and driving: no concern identified."
+  ],
+  "pk": {
+   "half": "EPA from icosapent ethyl: about 89 hours",
+   "notes": [
+    "EPA and DHA are absorbed from the prescription esters and build up in plasma lipids."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "CANMAT depression update",
+    "text": "Omega-3 is now third line, for mild depression only, because high-quality evidence was judged insufficient.",
+    "source": "CANMAT 2023 update, Can J Psychiatry 2024"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Lovaza label, DailyMed (revised 11/2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21cfa4ce-0b05-47ed-b268-339eb1b83b75",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lovaza label text, repackager, DailyMed (2016)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56fa49bf-ee99-4152-aa21-072128738afb",
+    "date": "2026-12"
+   },
+   {
+    "label": "Icosapent ethyl (generic) label, DailyMed (7/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45f8bb41-bdb1-4afc-83ec-9dc69720ee9c",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vascepa label, FDA (12/2019)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/202057s035lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "ISNPR omega-3 guideline for major depression (2019)",
+    "url": "https://karger.com/pps/article/88/5/263/283146/International-Society-for-Nutritional-Psychiatry",
+    "date": "2026-12"
+   },
+   {
+    "label": "CANMAT depression guideline, 2023 update",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
+    "date": "2026-12"
+   },
+   {
+    "label": "WFSBP/CANMAT nutraceutical guideline (2022), full article",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/15622975.2021.2013041",
+    "date": "2026-12"
+   },
+   {
+    "label": "Taskforce summary paper, Braz J Psychiatry (2022)",
+    "url": "https://www.scielo.br/j/jbpsiq/a/Mvf4SzZTchY8YYbHKd3FkhJ/?format=pdf&lang=en",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane review: omega-3 for depression in adults (2021), abstract",
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004692.pub5/pdf/CDSR/CD004692/CD004692_abstract.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Hallahan 2016, omega-3 in depression meta-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/9406129",
+    "date": "2026-12"
+   },
+   {
+    "label": "VITAL-DEP trial (JAMA 2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8693224",
+    "date": "2026-12"
+   },
+   {
+    "label": "Omega-3 in bipolar disorder, review (2016)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9398217/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane: omega-3 for dementia (2016)",
+    "url": "https://www.cochrane.org/evidence/CD009002_omega-3-fatty-acids-treatment-dementia",
+    "date": "2026-12"
+   },
+   {
+    "label": "Atrial fibrillation meta-analysis (Circulation 2021)",
+    "url": "https://ncbi.nlm.nih.gov/pubmed/34612056",
+    "date": "2026-12"
+   },
+   {
+    "label": "EPA vs DHA and LDL cholesterol, meta-analysis",
+    "url": "https://www.ncbi.nlm.nih.gov/pubmed/21975919",
+    "date": "2026-12"
+   },
+   {
+    "label": "NIH ODS omega-3 fact sheet",
+    "url": "https://ods.od.nih.gov/factsheets/omega3FattyAcids-HealthProfessional/",
+    "date": "2026-12"
+   },
+   {
+    "label": "NCCIH omega-3 supplements",
+    "url": "https://www.nccih.nih.gov/health/omega3-supplements-in-depth",
+    "date": "2026-12"
+   },
+   {
+    "label": "LactMed: marine oils",
+    "url": "https://ncbi.nlm.nih.gov/books/NBK501898/pdf/Bookshelf_NBK501898.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Fish oil supplement content and oxidation, New Zealand (2017)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5431122",
+    "date": "2026-12"
+   },
+   {
+    "label": "Fish oil supplement oxidation, New Zealand (2015)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4300506/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "ginkgo",
+  "name": "Ginkgo biloba",
+  "cls": "supplement",
+  "group": "herb",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Ginkgo leaf supplements"
+   ],
+   "ph": []
+  },
+  "summary": "Leaf-extract supplement, not FDA-approved. In mild dementia the benefit is small and disputed (the EU herbal monograph accepts it; NICE advises against); it **does not prevent dementia**. Weak add-on evidence for negative symptoms of schizophrenia. **Can cause bleeding.**",
+  "mechanism": "Not established. Extract reduces platelet aggregation and may improve cerebral perfusion; flavonoids, ginkgolides and bilobalide are the studied constituents.",
+  "ind": [
+   "cog"
+  ],
+  "indications": {
+   "approved": [
+    "None (dietary supplement, not FDA-approved)"
+   ],
+   "other": [
+    "**Mild dementia and age-related cognitive impairment:** disputed. The EU herbal monograph accepts it (well-established use), and meta-analyses of the extract EGb 761 at 240 mg a day are positive (2014; mild dementia, 2025). Cochrane (2009) found the benefit unreliable. **NICE: do not offer herbal formulations for dementia**",
+    "**Dementia prevention:** not supported; two large trials (GEM, GuidAge) were negative",
+    "**Negative symptoms of schizophrenia, add-on:** weak (WFSBP/CANMAT taskforce 2022, weakly recommended; meta-analysis positive)",
+    "**Tardive dyskinesia:** three Chinese trials positive at 240 mg a day; better trials needed",
+    "**Antidepressant sexual dysfunction:** not supported; three placebo-controlled trials found no benefit"
+   ]
+  },
+  "boxed": [],
+  "forms": "Standardised dry leaf extract (the trial extract is EGb 761) and many unstandardised tablets, capsules and drinks",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "Standardised leaf extract **240 mg a day** (120 mg twice daily in the prevention trials of EGb 761); tardive dyskinesia trials 240 mg a day for 12 weeks",
+   "max": "EU monograph daily dose for the extract: 240 mg",
+   "notes": [
+    "Treat for at least 8 weeks; if no improvement after 3 months, review whether to continue (EU monograph).",
+    "Trial results apply to the named extract. In one analysis of 59 ginkgo products, 48 were adulterated.",
+    "**Stop 3 to 4 days before surgery.**"
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Contraindicated** (EU monograph): bleeding and early labour are concerns.",
+   "lactation": "Not recommended; passage into milk unknown.",
+   "renal": "No adequate data.",
+   "hepatic": "No adequate data.",
+   "elderly": "The usual studied group; same dose. Watch for bleeding and drug interactions.",
+   "pediatric": "Not established; not for use under 18."
+  },
+  "effects": {
+   "common": [
+    "**Headache** (very common)",
+    "Dizziness",
+    "Nausea, vomiting, diarrhoea, abdominal pain"
+   ],
+   "serious": [
+    "**Bleeding**, including in the brain, eye and gut (case reports and monograph); large trials did not show more major bleeding than placebo",
+    "**Seizures:** cannot be excluded in epilepsy; reports of seizures, including recurrence on valproate",
+    "Allergic reactions, including anaphylactic shock",
+    "**Raw or roasted seeds are toxic** (ginkgotoxin): vomiting and convulsions. Seek urgent care; vitamin B6 is the main treatment",
+    "Tumours in rodent studies; IARC classes the leaf extract as possibly carcinogenic to humans",
+    "Serotonin syndrome, mania, liver injury: no adequate data",
+    "**Overdose** of leaf extract: none reported in the EU monograph; treat symptoms and watch for bleeding and seizures"
+   ]
+  },
+  "profile": {
+   "serotonin": "N",
+   "interact": "M",
+   "liver": "N",
+   "bleed": "M",
+   "sedation": "N"
+  },
+  "monitoring": [
+   "**Ask about bleeding risk, anticoagulants, antiplatelets and planned surgery**",
+   "Seizure history",
+   "Full medicine list, especially HIV drugs",
+   "**Products vary:** record the brand and extract"
+  ],
+  "interactions": [
+   "**Warfarin and other anticoagulants, antiplatelets (aspirin, clopidogrel), NSAIDs:** bleeding; monitor when starting, changing or stopping ginkgo.",
+   "**Efavirenz:** lowers efavirenz levels, with a case of HIV treatment failure; do not combine.",
+   "**Dabigatran:** may raise exposure (P-glycoprotein). **Nifedipine:** peak levels may rise, up to double in some people.",
+   "**Trazodone:** one case of coma in a patient with Alzheimer’s disease also on other drugs.",
+   "**CYP enzymes:** data conflict; may induce CYP2C19 (possible lower levels of omeprazole and other substrates).",
+   "Drugs that lower the seizure threshold (some antipsychotics): caution.",
+   "Lithium, clozapine, SSRIs, oral contraceptives, cholinesterase inhibitors: no adequate data.",
+   "Sedation and driving: no adequate studies."
+  ],
+  "pk": {
+   "half": "Ginkgolide A about 5 hours, ginkgolide B 9 to 11 hours, bilobalide 3 to 4 hours",
+   "notes": []
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "EMA HMPC monograph: Ginkgo folium (2015)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-ginkgo-biloba-l-folium_en.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE NG97 dementia guideline, recommendation 1.4.6",
+    "url": "https://www.nice.org.uk/guidance/ng97/resources/AD-assessment-management-and-support-for-people-living-with-AD-and-their-carers-pdf-1837760199109",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane: ginkgo for cognitive impairment and dementia (2009)",
+    "url": "https://www.cochrane.org/evidence/CD003120_there-no-convincing-evidence-ginkgo-biloba-efficacious-dementia-and-cognitive-impairment",
+    "date": "2026-12"
+   },
+   {
+    "label": "NCCIH ginkgo",
+    "url": "https://nccih.nih.gov/health/ginkgo/ataglance.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "GEM trial, cognitive decline (2009)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2832285",
+    "date": "2026-12"
+   },
+   {
+    "label": "GuidAge trial (2012)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22959217/",
+    "date": "2026-12"
+   },
+   {
+    "label": "WFSBP/CANMAT nutraceutical guideline (2022), full article",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/15622975.2021.2013041",
+    "date": "2026-12"
+   },
+   {
+    "label": "Taskforce summary paper, Braz J Psychiatry (2022)",
+    "url": "https://www.scielo.br/j/jbpsiq/a/Mvf4SzZTchY8YYbHKd3FkhJ/?format=pdf&lang=en",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ginkgo add-on in schizophrenia, meta-analysis (2010)",
+    "url": "https://researchers.westernsydney.edu.au/en/publications/review-and-meta-analysis-of-usage-of-ginkgo-as-an-adjunct-therapy/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ginkgo for tardive dyskinesia, meta-analysis (2016)",
+    "url": "https://thieme-connect.com/products/ejournals/abstract/10.1055/s-0042-102884",
+    "date": "2026-12"
+   },
+   {
+    "label": "Antidepressant sexual dysfunction, review of herbal trials",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8264219",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ginkgo toxicity review (2017)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6373469",
+    "date": "2026-12"
+   },
+   {
+    "label": "Herb-drug interaction case reports, review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2014604/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Efavirenz and ginkgo case report, aidsmap (2009)",
+    "url": "https://aidsmap.com/news/dont-take-ginkgo-biloba-efavirenz",
+    "date": "2026-12"
+   },
+   {
+    "label": "Quality of 59 ginkgo products, UCL",
+    "url": "https://discovery.ucl.ac.uk/10078013/5/Heinrich%20Arruda%20et%20al%20-%20Ginkgo%20-%20JEP%202018-4220%20%20Revised%20manuscript%2020190701%20-%20Clean.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "EGb 761 in dementia, meta-analysis (2014)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4259871",
+    "date": "2026-12"
+   },
+   {
+    "label": "EGb 761 in mild dementia, meta-analysis (2025)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39895346/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "ginseng",
+  "name": "Ginseng",
+  "cls": "supplement",
+  "group": "herb",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Asian (Korean, Chinese) ginseng supplements"
+   ],
+   "ph": []
+  },
+  "summary": "Root supplement (Panax ginseng), not FDA-approved. **Weak, conflicting evidence for fatigue**; not supported for depression. Causes insomnia; **mania has been reported, including with phenelzine**.",
+  "mechanism": "Not established. Ginsenosides are the studied constituents.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "None (dietary supplement, not FDA-approved)"
+   ],
+   "other": [
+    "**Fatigue and weakness:** weak. The EU herbal monograph (2024) accepts it on traditional use only. Meta-analyses conflict: one (2022) found a small benefit in disease-related fatigue; a 2023 one found no significant overall effect",
+    "**Depression:** not supported; only small trials, no guideline recommendation found",
+    "**Schizophrenia:** not established; one 4-week trial of North American ginseng improved visual working memory. No guideline recommendation found",
+    "**Dementia:** **NICE advises against offering it**"
+   ]
+  },
+  "boxed": [],
+  "forms": "Root powder, extracts, teas, capsules; also in energy drinks and mixtures. Asian and American ginseng are different species",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "White ginseng root powder **600 to 2000 mg a day** (EU monograph, 2024); fatigue trials ranged from 100 mg to 3 g a day, depending on the preparation",
+   "max": "Not established",
+   "notes": [
+    "EU monograph: use for up to 3 months.",
+    "Review if symptoms last more than 2 weeks.",
+    "Doses are not interchangeable between powders, extracts and species.",
+    "Products vary; record the species, extract and brand, and watch for mixtures."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Not recommended**: safety not established; one constituent caused birth defects in animals.",
+   "lactation": "Not recommended; safety unknown.",
+   "renal": "No adequate data.",
+   "hepatic": "No adequate data; rare liver injury reported.",
+   "elderly": "Same dose as adults in the EU monograph. Check diabetes and anticoagulant medicines.",
+   "pediatric": "Not recommended under 18."
+  },
+  "effects": {
+   "common": [
+    "**Insomnia**",
+    "Stomach discomfort, nausea, vomiting, diarrhoea, constipation",
+    "Headache"
+   ],
+   "serious": [
+    "**Mania and psychosis** (case reports), including mania in people taking phenelzine",
+    "Liver injury (rare), reported with imatinib and other CYP3A4-handled drugs",
+    "Severe rash, severe allergic reactions (rare)",
+    "May lower blood sugar; may affect clotting; may worsen autoimmune disease",
+    "Serotonin syndrome, seizures: no adequate data",
+    "**Overdose:** no cases in the EU monograph; treat symptoms, check glucose, sleep and mental state"
+   ]
+  },
+  "profile": {
+   "serotonin": "L",
+   "interact": "M",
+   "liver": "L",
+   "bleed": "L",
+   "sedation": "N"
+  },
+  "monitoring": [
+   "**Sleep and mood switching**, especially in bipolar disorder",
+   "Glucose in diabetes",
+   "INR with warfarin",
+   "Liver tests if symptoms, especially with imatinib or other CYP3A4 drugs"
+  ],
+  "interactions": [
+   "**Phenelzine and other MAOIs:** mania, insomnia, headache and tremor reported; avoid.",
+   "**Warfarin:** results differ. A case of falling INR; American ginseng lowered INR in volunteers; Panax ginseng did not in a small study. Check INR.",
+   "**CYP3A4:** ginseng can inhibit it; liver injury reported with imatinib and raltegravir, possible with atorvastatin.",
+   "**Insulin and glucose-lowering drugs:** possible extra lowering of glucose.",
+   "**Alcohol:** possible interaction.",
+   "SSRIs, lithium, clozapine, carbamazepine, oral contraceptives, transplant drugs, benzodiazepines, opioids, cholinesterase inhibitors: no adequate data.",
+   "Sedation and driving: no adequate data."
+  ],
+  "pk": {
+   "half": "",
+   "notes": []
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "EU monograph revised",
+    "text": "Fatigue and weakness remain a traditional-use indication only; clinical evidence is considered insufficient.",
+    "source": "EMA HMPC monograph on Panax ginseng, revision 1"
+   }
+  ],
+  "sources": [
+   {
+    "label": "EMA HMPC monograph: Panax ginseng, revision 1 (2024)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-panax-ginseng-camey-radix-revision-1_en.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "EMA ginseng summary",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/ginseng-radix",
+    "date": "2026-12"
+   },
+   {
+    "label": "NCCIH Asian ginseng",
+    "url": "https://www.nccih.nih.gov/health/asian-ginseng",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE NG97 dementia guideline, recommendation 1.4.6",
+    "url": "https://www.nice.org.uk/guidance/ng97/resources/AD-assessment-management-and-support-for-people-living-with-AD-and-their-carers-pdf-1837760199109",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ginseng for disease-related fatigue, meta-analysis (2022)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9239648",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ginseng and fatigue, meta-analysis (2023)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10457628/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Korean red ginseng, residual depression, uncontrolled study",
+    "url": "https://scholarworks.korea.ac.kr/kumedicine/handle/2020.sw.kumedicine/7602",
+    "date": "2026-12"
+   },
+   {
+    "label": "North American ginseng in schizophrenia, trial (2012)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22213250/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mania and psychosis with St John’s wort and ginseng (2005)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2993537",
+    "date": "2026-12"
+   },
+   {
+    "label": "Herb-drug interaction case reports, review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2014604/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Panax ginseng adverse effects and interactions, review (2002)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12020172/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ginseng and warfarin in healthy men (2004)",
+    "url": "https://www.bps.ac.uk/publishing/our-journals/british-journal-of-clinical-pharmacology/volume-57/issue-5/effect-of-st-john-s-wort-and-ginseng-on-the-pharma",
+    "date": "2026-12"
+   },
+   {
+    "label": "American ginseng and warfarin, trial summary (AFP 2005)",
+    "url": "https://www.aafp.org/pubs/afp/issues/2005/0501/p1802.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ginseng liver injury and CYP3A4, letter (2019)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6595312",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "huperzine-a",
+  "name": "Huperzine A",
+  "cls": "supplement",
+  "group": "supp",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Huperzine A supplements (from Huperzia serrata)"
+   ],
+   "ph": []
+  },
+  "summary": "Plant alkaloid sold in the US as a supplement, not FDA-approved; a licensed drug for Alzheimer disease in China. It is a **cholinesterase inhibitor**, so **do not add it to donepezil, rivastigmine or galantamine**. Evidence in dementia is weak and conflicting.",
+  "mechanism": "**Acetylcholinesterase inhibitor**: raises acetylcholine.",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "None (dietary supplement, not FDA-approved)"
+   ],
+   "other": [
+    "**Alzheimer disease:** not established. Meta-analyses of mostly Chinese trials of moderate or poor quality are positive; the US phase II trial missed its primary outcome. Cochrane (2008): not enough evidence to recommend",
+    "**Vascular dementia and mild cognitive impairment:** no good evidence",
+    "No guideline recommendation found. NICE advises against herbal formulations for dementia (it does not name huperzine)",
+    "US status: the Department of Defense supplement-safety programme says it is unclear whether huperzine A can legally be sold as a supplement"
+   ]
+  },
+  "boxed": [],
+  "forms": "Capsules and tablets, often mixed with other “memory” or “nootropic” ingredients",
+  "dose": {
+   "start": "",
+   "titration": "",
+   "range": "US phase II: **200 micrograms twice daily** (no benefit on the primary outcome) or 400 micrograms twice daily (possible benefit); Chinese trials 0.2 to 0.8 mg a day",
+   "max": "Not established",
+   "notes": [
+    "**Micrograms, not milligrams:** 0.2 mg is 200 micrograms.",
+    "These are trial doses, not a recommended regimen.",
+    "**Content is unreliable:** in 22 US products a serving ranged from unmeasurably low to 267.1 micrograms, and only 2 were within 10% of the label."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate data; avoid unsupervised use.",
+   "lactation": "No adequate data.",
+   "renal": "No adequate data.",
+   "hepatic": "No adequate data.",
+   "elderly": "The studied group. Check pulse, falls, fainting and other medicines.",
+   "pediatric": "No adequate data; not established."
+  },
+  "effects": {
+   "common": [
+    "**Nausea**, vomiting, diarrhoea, loss of appetite",
+    "Dizziness, sweating, blurred vision",
+    "Insomnia, vivid dreams, muscle cramps, headache"
+   ],
+   "serious": [
+    "**Slow heart rate** is reported; abnormal ECG (ischaemia, arrhythmia) in one trial",
+    "**Take the same care as with donepezil** (class effects): heart block, fainting, peptic ulcer or NSAID use, asthma or COPD, seizures, urinary obstruction",
+    "Liver injury has been reported",
+    "Seizures with huperzine itself, serotonin syndrome, mania, bleeding: no adequate data",
+    "**Overdose:** cholinergic poisoning (tremor, drooling, tearing, excess airway secretions, incontinence). Stop it, give supportive care, watch breathing and pulse, call a poison centre"
+   ]
+  },
+  "profile": {
+   "serotonin": "N",
+   "interact": "M",
+   "liver": "L",
+   "bleed": "N",
+   "sedation": "N"
+  },
+  "monitoring": [
+   "**Ask about memory supplements** before starting any cholinesterase inhibitor",
+   "Pulse, blood pressure and ECG if heart disease, fainting or rate-slowing drugs",
+   "Nausea, weight, appetite",
+   "Record the brand; contents vary and may include unlisted substances",
+   "Before surgery: tell the anaesthetist (cholinesterase inhibitors add to succinylcholine)"
+  ],
+  "interactions": [
+   "**Donepezil, rivastigmine, galantamine:** same action, so additive cholinergic effects are expected; do not combine.",
+   "**Other cholinergic drugs:** additive effects expected.",
+   "**Anticholinergic drugs:** opposing actions expected.",
+   "**Beta-blockers and other drugs that slow the heart:** extra slowing is a concern.",
+   "SSRIs, lithium, clozapine, carbamazepine, warfarin, oral contraceptives, HIV and transplant drugs: no adequate data.",
+   "Driving: dizziness or blurred vision may impair it."
+  ],
+  "pk": {
+   "half": "About 5 hours (healthy adults)",
+   "notes": [
+    "Absorbed well by mouth in animal studies; reaches the brain."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "US phase II trial of huperzine A (Neurology 2011)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3269774/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Huperzine A in Alzheimer disease, meta-analysis (2013)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781107",
+    "date": "2026-12"
+   },
+   {
+    "label": "Huperzine A in Alzheimer and vascular dementia, meta-analysis (2014)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3930088",
+    "date": "2026-12"
+   },
+   {
+    "label": "Huperzine A review, including China approval (2014)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4003111/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane: huperzine A for Alzheimer disease (2008)",
+    "url": "https://www.cochrane.org/CD005592/DEMENTIA_huperzine-a-for-alzheimers-disease",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane: huperzine A for vascular dementia",
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD007365.pub2/pdf/CDSR/CD007365/CD007365_abstract.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cochrane: huperzine A for mild cognitive impairment",
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008827.pub2/pdf/CDSR/CD008827/CD008827_abstract.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "NICE NG97 dementia guideline, recommendation 1.4.6",
+    "url": "https://www.nice.org.uk/guidance/ng97/resources/AD-assessment-management-and-support-for-people-living-with-AD-and-their-carers-pdf-1837760199109",
+    "date": "2026-12"
+   },
+   {
+    "label": "Operation Supplement Safety (US DoD): huperzine",
+    "url": "https://www.opss.org/article/huperzine-dietary-supplements-brain-health",
+    "date": "2026-12"
+   },
+   {
+    "label": "Huperzine A content of US supplements (2020)",
+    "url": "https://www.pubmed.gov/31990212/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Huperzine A monograph, Drugs.com",
+    "url": "https://drugs.com/npp/huperzine-a.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Aricept (donepezil) label, DailyMed, for class cautions",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975",
+    "date": "2026-12"
+   }
+  ]
+ }
+]
