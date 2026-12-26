@@ -4,8 +4,8 @@
   "name": "Tadalafil",
   "cls": "sexual",
   "group": "pde5",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Cialis",
@@ -157,8 +157,8 @@
   "name": "Vardenafil",
   "cls": "sexual",
   "group": "pde5",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Levitra",
@@ -287,8 +287,8 @@
   "name": "Avanafil",
   "cls": "sexual",
   "group": "pde5",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Stendra"
@@ -390,8 +390,8 @@
   "name": "Pramipexole",
   "cls": "sideeffect",
   "group": "da",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Mirapex",
@@ -557,8 +557,8 @@
   "name": "Ropinirole",
   "cls": "sideeffect",
   "group": "da",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Requip",
@@ -700,8 +700,8 @@
   "name": "Cyproheptadine",
   "cls": "sideeffect",
   "group": "ah",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -861,8 +861,8 @@
   "name": "Orlistat",
   "cls": "sideeffect",
   "group": "wt",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Xenical",
@@ -1016,8 +1016,8 @@
   "name": "Zonisamide",
   "cls": "mood-stabilizers",
   "group": "otherac",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Zonegran",
@@ -1175,8 +1175,8 @@
   "name": "Amlodipine",
   "cls": "mood-stabilizers",
   "group": "ccb",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Norvasc",
@@ -1316,8 +1316,8 @@
   "name": "Solriamfetol",
   "cls": "stimulants",
   "group": "wake",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Sunosi"
