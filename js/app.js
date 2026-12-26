@@ -93,6 +93,7 @@
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',
     star: '<path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/>',
     book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h7"/>',
+    page: '<path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/>',
     grid: '<path d="M12 3v18M4 7h5v10H4zM15 7h5v10h-5z"/>',
     check: '<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>',
     list: '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
@@ -126,7 +127,9 @@
     { label: 'What’s new', tkey: 'nav.whatsNew', href: '#/whats-new', icon: 'news', group: 'App', tile: false, badge: 'news' },
     { label: 'About', tkey: 'nav.about', href: '#/about', icon: 'info', group: 'App', tile: false }
   ];
-  if (window.PDLib) NAV = NAV.filter(function (n) { return n.group !== 'App'; }).concat(PDLib.nav(), NAV.filter(function (n) { return n.group === 'App'; }));
+  /* Study guides get their own menu group, one entry per guide (prefix: true keeps the entry lit on every section of the guide). */
+  var GUIDE_NAV = window.PDGuide ? PDGuide.list().filter(function (c) { return !window.PDLearn || PDLearn.hasClass(c); }).map(function (c) { return { label: PDGuide.label(c), href: '#/learn/class/' + c + '/guide', icon: 'page', group: 'Study guides', tile: false, prefix: true, draft: PDGuide.draft(c) }; }) : [];
+  NAV = NAV.filter(function (n) { return n.group !== 'App'; }).concat(GUIDE_NAV, window.PDLib ? PDLib.nav() : [], NAV.filter(function (n) { return n.group === 'App'; }));
   var NAV_GROUPS = { Start: 'nav.start', Screens: 'nav.screens', App: 'nav.app' };   // group name -> strings key
   function navLabel(n) { return n.tkey ? t(n.tkey) : n.label; }
 
@@ -465,8 +468,8 @@
     });
     var html = groups.map(function (g) {
       return '<div class="nav-group"><div class="nav-label">' + esc(NAV_GROUPS[g.label] ? t(NAV_GROUPS[g.label]) : g.label) + '</div><ul>' + g.items.map(function (n) {
-        var active = n.href === cur;
-        return '<li><a class="nav-item' + (active ? ' is-active' : '') + '" href="' + esc(n.href) + '"' + (active ? ' aria-current="page"' : '') + '>' + icon(n.icon) + '<span>' + esc(navLabel(n)) + '</span>' +
+        var active = n.href === cur || (n.prefix && cur.indexOf(n.href + '/') === 0);
+        return '<li><a class="nav-item' + (active ? ' is-active' : '') + '" href="' + esc(n.href) + '"' + (active ? ' aria-current="page"' : '') + '>' + icon(n.icon) + '<span>' + esc(navLabel(n)) + '</span>' + (n.draft ? '<span class="nav-tag">Draft</span>' : '') +
           (n.badge ? '<span class="badge" data-badge="' + esc(n.badge) + '" hidden></span>' : '') + '</a></li>';
       }).join('') + '</ul></div>';
     }).join('');

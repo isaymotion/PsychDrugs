@@ -27,6 +27,8 @@ window.HOWTO = {
         'On each question, pick an answer, say **Sure** or **Guess**, then tap **Check answer**. Missed questions and guesses come back in **Mixed 10**, on Home and at the top of Learn.',
         'Each class page also has a monitoring timeline, key interactions, short cases, a name drill and mnemonics. **Compared** has columns for kidney, liver, older adults, under 18 and pregnancy.',
         '**Exam mode** gives 20 questions in 20 minutes. Answers and reasons come at the end.',
+        'The Learn page has four parts: **Lessons by class**, **Study guides**, **Lessons by side effect** and **More**. Tap a name in the row at the top to jump to a part. Under each lesson, **Study guide**, **Compared** and **Exam mode** open that page in one tap.',
+        '**Study guides** are also in the menu: tap **More** on a phone, or use the menu on the left on a wide screen.',
         '**My notes** keeps your own words for a class, drug or side effect. Add a card there and it comes back in Mixed 10. Do not write patient details in notes.',
         'The side effect lessons show the numbers to know, which drugs cause the problem, who is at risk and what to monitor.',
         { note: 'The levels in a grid compare drugs of the same class only. High sedation in one class is not the same as high sedation in another.' }

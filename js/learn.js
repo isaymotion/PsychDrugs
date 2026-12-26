@@ -161,6 +161,7 @@
     return '<p class="crumb"><a href="' + href + '">' + ICO_BACK + esc(label) + '</a></p><header class="page__head"><h1>' + esc(title) + draftTag(src) + '</h1>' + (sub ? '<p>' + sub + '</p>' : '') + '</header>';
   }
   function bar(p) { return '<span class="lrbar" role="img" aria-label="' + p + ' percent"><i style="width:' + Math.max(0, Math.min(100, p)) + '%"></i></span>'; }
+  function hubLabel(id, t, n) { return '<h2 class="lrlabel lrlabel--sec" id="' + id + '">' + esc(t) + (n ? ' <span class="lrcount">' + n + '</span>' : '') + '</h2>'; }
   function label(t, right) { return '<h2 class="lrlabel">' + esc(t) + (right || '') + '</h2>'; }
   function rowLink(href, title, sub, cls) { return '<a class="lrrow' + (cls ? ' ' + cls : '') + '" href="' + href + '"><span class="lrrow__b"><span class="lrrow__t">' + title + '</span>' + (sub ? '<span class="lrrow__s">' + esc(sub) + '</span>' : '') + '</span><span class="lrrow__go" aria-hidden="true">&rsaquo;</span></a>'; }
   function soonRow(title, sub) { return '<div class="lrrow lrrow--soon"><span class="lrrow__b"><span class="lrrow__t">' + esc(title) + '</span><span class="lrrow__s">' + esc(sub || 'Coming') + '</span></span></div>'; }
@@ -214,19 +215,33 @@
       var tk = Object.keys(topics);
       if (tk.length) h += '<div>' + label('My weak spots') + '<div class="lrchips">' + tk.slice(0, 8).map(function (t) { return '<button type="button" class="filter" data-act="weak" data-topic="' + esc(t) + '">' + esc(t) + (topics[t] > 1 ? ' <small>' + topics[t] + '</small>' : '') + '</button>'; }).join('') + '</div></div>';
     }
-    if (GU) { var gl = GU.list().filter(function (id) { return CLS[id]; }); if (gl.length) h += label('Study guides') + gl.map(guideRow).join(''); }
-    h += label('By class') + cl.map(function (id) { var e = essState(id); return '<a class="lrprog" href="#/learn/class/' + esc(id) + '"><span class="lrrow__t">' + esc(CLS[id].label) + draftTag(L.classes[id]) + '</span><span class="lrrow__s">' + esc(e.text) + '</span>' + bar(e.pct) + '</a>'; }).join('');
+    var gl = GU ? GU.list().filter(function (id) { return CLS[id]; }) : [];
+    /* Jump row, then four sections in the same order: lessons, study guides, side effects, more. */
+    h += '<nav class="lrchips" aria-label="Jump to">' + [['lr-lessons', 'Lessons'], ['lr-guides', 'Study guides'], ['lr-effects', 'Side effects'], ['lr-more', 'More']].filter(function (j) { return j[0] !== 'lr-guides' || gl.length; }).map(function (j) { return '<button type="button" class="filter" data-act="jump" data-to="' + j[0] + '">' + j[1] + '</button>'; }).join('') + '</nav>';
+    function lessonCard(id) {
+      var e = essState(id), base = '#/learn/class/' + esc(id);
+      return '<div class="lrcls"><a class="lrprog" href="' + base + '"><span class="lrrow__t">' + esc(CLS[id].label) + draftTag(L.classes[id]) + '</span><span class="lrrow__s">' + esc(e.text) + '</span>' + bar(e.pct) + '</a>' +
+        '<div class="lrcls__links">' + (GU && GU.has(id) ? '<a class="filter" href="' + base + '/guide">Study guide</a>' : '') + '<a class="filter" href="' + base + '/grid">Compared</a><a class="filter" href="' + base + '/exam">Exam mode</a></div></div>';
+    }
+    h += hubLabel('lr-lessons', 'Lessons by class', cl.length);
     var restC = []; D.classes.forEach(function (c) {
-      if (L.classes[c.id]) return;
-      var got = []; cl.forEach(function (id) { if (CLS[id].base === c.id) got = got.concat(L.classes[id].groups); });
+      if (L.classes[c.id]) { h += lessonCard(c.id); return; }
+      var part = cl.filter(function (id) { return CLS[id].base === c.id; }), got = [];
+      part.forEach(function (id) { got = got.concat(L.classes[id].groups); });
+      if (!part.length) { restC.push(c.label); return; }
       var left = c.groups.filter(function (g) { return got.indexOf(g.id) < 0; });
-      if (!got.length) restC.push([c.label, 'Coming']); else if (left.length) restC.push([c.label + ': the rest', 'Coming: ' + left.map(function (g) { return g.short || g.label; }).join(', ')]);
+      h += '<h3 class="lrsubh">' + esc(c.label) + '</h3>' + part.map(lessonCard).join('') + (left.length ? soonRow('The rest of the ' + c.label.toLowerCase(), 'Coming: ' + left.map(function (g) { return g.short || g.label; }).join(', ')) : '');
     });
-    if (restC.length) h += '<details class="lrmore"><summary>Show all ' + D.classes.length + ' classes</summary>' + restC.map(function (c) { return soonRow(c[0], c[1]); }).join('') + '</details>';
-    h += label('By side effect') + ef.map(function (id) { var e = L.effects[id], s = p.e[id]; return '<a class="lrprog" href="#/learn/effect/' + esc(id) + '"><span class="lrrow__t">' + esc(e.title) + draftTag(e) + '</span><span class="lrrow__s">' + (s ? s.s + ' of ' + s.n + ' correct' : 'Not started') + '</span>' + bar(s ? pct(s.s, s.n) : 0) + '</a>'; }).join('');
+    if (restC.length) h += '<details class="lrmore"><summary>' + restC.length + ' more classes to come</summary>' + restC.map(function (c) { return soonRow(c, 'Coming'); }).join('') + '</details>';
+    if (gl.length) {
+      var noG = cl.filter(function (id) { return !GU.has(id); });
+      h += hubLabel('lr-guides', 'Study guides', gl.length) + '<p class="lrnote">One chapter to read for each class. They are also in the menu.</p>' + gl.map(guideRow).join('') +
+        (noG.length ? '<details class="lrmore"><summary>' + noG.length + ' more guides to come</summary>' + noG.map(function (id) { return soonRow(CLS[id].label + ' study guide', 'Coming'); }).join('') + '</details>' : '');
+    }
+    h += hubLabel('lr-effects', 'Lessons by side effect', ef.length) + ef.map(function (id) { var e = L.effects[id], s = p.e[id]; return '<a class="lrprog" href="#/learn/effect/' + esc(id) + '"><span class="lrrow__t">' + esc(e.title) + draftTag(e) + '</span><span class="lrrow__s">' + (s ? s.s + ' of ' + s.n + ' correct' : 'Not started') + '</span>' + bar(s ? pct(s.s, s.n) : 0) + '</a>'; }).join('');
     var restE = EFFECTS.filter(function (e) { return !L.effects[e[0]]; });
-    if (restE.length) h += '<details class="lrmore"><summary>Show all ' + EFFECTS.length + ' side effects</summary>' + restE.map(function (e) { return soonRow(e[1], 'Coming'); }).join('') + '</details>';
-    h += emergRow('The ones you must not miss') + rowLink('#/learn/notes', 'My notes', 'Your own notes and cards');
+    if (restE.length) h += '<details class="lrmore"><summary>' + restE.length + ' more side effects to come</summary>' + restE.map(function (e) { return soonRow(e[1], 'Coming'); }).join('') + '</details>';
+    h += hubLabel('lr-more', 'More') + emergRow('The ones you must not miss') + rowLink('#/learn/notes', 'My notes', 'Your own notes and cards');
     if (PH) h += '<label class="lrtoggle"><input type="checkbox" data-act="pnf"' + (pnfFirst() ? ' checked' : '') + '><span><span class="lrrow__t">Philippine formulary first</span><span class="lrrow__s">Drills and grids use PNF drugs before the rest</span></span></label>';
     return h + '<p class="dnote">' + (/lrtag--draft/.test(h) ? 'Lessons marked Draft are waiting for review. ' : '') + 'A study aid, not a prescribing tool.</p></div>';
   }
@@ -752,7 +767,7 @@
   }
 
   window.PDLearn = {
-    html: html, after: after,
+    html: html, after: after, hasClass: function (id) { return !!CLS[id]; },
     title: function () { return T; },
     meta: function () { var m = mixed(); return m.total ? m.total + ' to review today' : 'Classes and side effects'; },
     homeCards: function () { return Object.keys(L.classes).length || Object.keys(L.effects).length ? '<div class="lr lr--home">' + todayCard() + emergRow(EMERG.slice(0, 4).map(function (x) { return x[1].replace(' and torsades', '').replace('Neuroleptic malignant syndrome', 'NMS').replace('QT prolongation', 'QT'); }).join(', ')) + '</div>' : ''; },
