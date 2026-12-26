@@ -1,0 +1,6 @@
+# riluzole
+
+- WRONG (minor): "high-fat meal lowers the peak by about 55%" is the Tiglutik suspension figure. For tablets (Rilutek) peak falls about 45% and AUC about 20%. Section 12.3. https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020599s019lbl.pdf ; https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857
+- OMISSION (important): stop rules. Discontinue if liver dysfunction appears (e.g. raised bilirubin), whatever the ALT; discontinue immediately if interstitial lung disease develops (entry only says "look for lung disease"). Pancreatitis stop is only in the 2025 note. Section 5, same URLs.
+- Checked, matches: 50 mg every 12 h, empty stomach, 5x ULN, monthly for 3 months, neutropenia first 2 months, contraindication, CYP1A2 examples, smokers 20%, hepatic 1.7x/3x, half-life 12 h, bioavailability 60%, asthenia/nausea rates, overdose, pancreatitis added 09/2025, Exservan ended 30 Sep 2024 (statement 8 Jul 2024), Tiglutik label current (rev 7/2026), OCD pilot and paediatric null, troriluzole OCD failure (12 Aug 2025), bipolar pilot negative.
+- Brand status: Rilutek still has a Covis listing (https://medthority.com/fda/r/rilutek/rilutek-riluzole-50-mg1-covis-pharma-us-inc, link seen in search, not opened); current supply not confirmed.

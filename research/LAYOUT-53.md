@@ -14,3 +14,5 @@ Keys: `kind:"substance"` + `sub{danger,care,body,mind,wd{pattern,time,care},psyc
 Batch 23: centanafadine, oveporexton and 8 other US drugs; then the rest of the usual pages; substances and trials last.
 
 Batch 23 (0.10.2): centanafadine, oveporexton, nicotine, tetrabenazine, dantrolene, ondansetron, dronabinol, nabilone (historical, not usual), cannabidiol, eslicarbazepine.
+
+Batch 24 (0.12.1): the last 13 US drugs: rasagiline, safinamide, reserpine (historical), doxylamine, morphine, fentanyl, caffeine, levothyroxine (= "thyroid hormones"), lidocaine, cyclobenzaprine, riluzole, dextromethorphan-quinidine (holds quinidine as a search word), dextromethorphan. New class `othermed`. US group finished.

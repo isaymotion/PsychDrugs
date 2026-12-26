@@ -1,4 +1,6 @@
-# PsychDrugs handoff (updated 2026-12-26, 0.10.2)
+# PsychDrugs handoff (older copy; master = project doc claude/handoff.md)
+
+> **Read the project doc `claude/handoff.md` first.** This file was last synced in full at about 0.9.4. Since then: 0.11.1 batch 23 reviewed; 0.12.1 (6f0a1bd) batch 24 drafts, awaiting review. Next: batch 25, the 13 drugs not sold in the US (build the tag first).
 
 ## 1. Project and audience
 - **PsychDrugs**: a paid psychiatric drug reviewer for iOS (App Store) and Android (Google Play), plus a free web version. Owner: Ma. Isabella P. Navarro, MD (Isay), incoming psychiatry first year, MMWGH, Mariveles, Bataan. Users: psychiatry residents, students and nurses (Philippines first).

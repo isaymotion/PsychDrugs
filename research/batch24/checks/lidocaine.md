@@ -1,0 +1,7 @@
+# lidocaine
+
+- WRONG (minor): hepatic line "IV half-life is about 2.5-fold longer in Child-Pugh B and 3.5-fold in C" - the label comparator is **mild impairment (Child-Pugh A)**, not normal liver. Add "than in Child-Pugh A". IV label 12.3/8. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017584s044lbl.pdf
+- Brand status: Lidoderm is still listed under brand: Endo's own listing shows marketing end 03/31/2025 https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=f1c40164-4626-4290-9012-c00e33420a33 , but TPU Pharma (Teikoku) lists LIDODERM, NDA020612, marketing start 12/2024 https://medthority.com/fda/l/lidoderm/lidoderm-lidocaine-700-mg1-tpu-pharma-inc . Entry is acceptable; current shelf availability not confirmed.
+- Fluvoxamine: the IV label (7) itself states clearance fell 41% (matches entry). Primary study page (PubMed 14749694) could not be retrieved. Same label also supports propranolol 41-47% (single dose; only 17-25% with continuous infusion - optional).
+- OMISSION (minor): IV label: active metabolites (MEGX, GX) accumulate in renal impairment and can cause CNS toxicity; half-life also prolonged with infusions over 24 h. Section 12.3, same URL.
+- Checked, matches: 3 patches / 12 h in 24, ZTlido equivalence, used-patch warning, heat, debilitated smaller area, 3 +/- 2% absorbed, IV bolus and 3 mg/kg / 300 mg per hour, CYP1A2, half-life 1.5-2 h, patch contraindication, pregnancy/lactation, FDA 4% warning (26 Mar 2024), NeuPSIG 2025 second line.

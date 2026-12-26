@@ -1,0 +1,2 @@
+# safinamide
+No wrong facts and no important omissions found. Contraindications (MAOIs/linezolid, opioids/tramadol, SNRIs, TCA/tetracyclic/triazolopyridine, cyclobenzaprine, methylphenidate, amphetamines, St John's wort, dextromethorphan, Child-Pugh C), 14 days, SSRI lowest dose, major psychotic disorder, retinal monitoring, dosing/taper, percentages, half-life match the label (rev 8/2021). https://www.drugs.com/pro/xadago.html and https://www.supernus.com/xadago-prescribing-information.pdf

@@ -1,0 +1,4 @@
+# levothyroxine
+No wrong facts found. Current Synthroid (rev 2/2024) gives NO mcg figure for older/cardiac patients: only "less than 1.6 mcg/kg/day", titrate every 6-8 weeks in cardiac disease/AF risk. Entry is consistent; the old 12.5-25 mcg figure is not needed. Boxed warning, biotin 2 days, sertraline, binders, myxoedema IV dose, half-life, CANMAT bipolar third-line, CANMAT MDD T3 second-line, trial result, 2026 Class II recall all match.
+- OMISSION (important): oestrogens/oestrogen-containing oral contraceptives raise TBG and can raise the levothyroxine dose needed. Section 7. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc
+- OMISSION (minor): tyrosine-kinase inhibitors (imatinib) can cause hypothyroidism; grapefruit juice (food interaction). Same section and URL.

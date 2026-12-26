@@ -1,0 +1,4 @@
+# caffeine
+No wrong facts found (OTC directions, citrate doses and base = half, neonatal half-life, clozapine 47% in 7 patients/5 days, fluvoxamine 4.9 to 56 h, lithium case report, ECT study 69 patients/about 22 s).
+- OMISSION (important): overdose management and dangers are too thin. Also: hypokalaemia, ventricular arrhythmias, hypotension, seizures; lethal intake about 10 g or more (deaths reported from 5 g); benzodiazepines first-line for seizures (phenytoin not recommended), beta-blocker such as esmolol for tachyarrhythmia, replace potassium, activated charcoal if recent, haemodialysis if severe. StatPearls, caffeine toxicity. https://www.ncbi.nlm.nih.gov/books/NBK532910/
+- OMISSION (minor): caffeine citrate: serum levels above 50 mg/L are associated with serious toxicity. Label (rev 12/2022). https://www.drugs.com/pro/caffeine-citrate.html
