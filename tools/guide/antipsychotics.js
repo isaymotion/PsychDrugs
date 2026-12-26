@@ -1,7 +1,8 @@
 // Study guide text: antipsychotics. Written for this app from the reviewed entries (`from`) and the open sources in build_guides.js (`src`). No book text.
 const p=t=>({type:'p',text:t}),h=t=>({type:'h',text:t}),li=(items,title,ordered)=>({type:'list',items,title,ordered}),defs=(items,title)=>({type:'defs',items,title}),
  call=(kind,text,title)=>({type:'callout',kind,text,title}),tb=(caption,head,rows,note,wide)=>({type:'table',caption,head,rows,note,wide}),flow=(title,steps)=>({type:'flow',title,steps}),cs=(text,point)=>({type:'case',text,point}),
- S=(id,title,blocks,src,from)=>({id,title,blocks,src:src||[],from:from||[]});
+ S=(id,title,blocks,src,from)=>({id,title,blocks,src:src||[],from:from||[]}),
+ N=(...a)=>Object.assign(S(...a),{draft:true}); // added after Isay's review of the guide: draft until she approves it
 module.exports={cls:'antipsychotics',intro:'This guide takes you from how antipsychotics work to how they are used on the ward. Read it once from top to bottom, then come back to single sections. Tap a drug name for its full page.',
 objectives:['Explain the wanted and unwanted effects of D2 blockade with the dopamine pathways','Place each drug in its family and say what sets it apart','Recognise dystonia, akathisia, parkinsonism, tardive dyskinesia and NMS, and know the first step for each','Plan baseline tests and follow-up for any antipsychotic, and for clozapine','Say when a trial has failed, and when to think of clozapine'],
 parts:[
@@ -54,6 +55,22 @@ parts:[
   p('The labels "first" and "second" generation hide large differences inside each group. A network meta-analysis of 402 trials and 32 drugs found that differences in **benefit** were mostly gradual, while differences in **side effects** were marked. Clozapine, amisulpride, olanzapine and risperidone were among those that worked better than many others.'),
   call('key','Choose mostly by side-effect profile. The clear exception is treatment resistance, where clozapine stands apart.')],['huhn'],['clozapine','amisulpride','olanzapine','risperidone']),
  S('grid','The whole class compared',[p('Use this table to rule drugs in or out for the patient in front of you. Then open the drug page.'),{type:'grid',caption:'Side-effect levels'},p('To drill it one column at a time, use *Compared* on the class page.')]),
+ N('equiv','Dose equivalents: comparing doses across drugs',[
+  p('A dose equivalent answers one question: how many milligrams of drug B do about the same work as a given dose of drug A? The old yardstick is **chlorpromazine 100 mg a day**. Newer tables use **olanzapine 1 mg a day**.'),
+  p('There is no gold standard. Four methods are in use, and they give different numbers for the same drug.'),
+  defs([['Minimum effective dose','The lowest dose that beat placebo in fixed-dose trials. It comes from acute, multi-episode schizophrenia and says nothing about side effects.'],
+   ['Classical mean dose','The average dose doctors reached in flexible-dose trials. It depends on the dose range each trial allowed.'],
+   ['Expert consensus','43 experts from 18 countries were asked what dose matches olanzapine 20 mg a day. It is opinion, and it assumes doses scale in a straight line.'],
+   ['Defined daily dose (DDD)','A WHO unit for counting drug use. It was never meant to show equal effect. Use it only when nothing better exists.']],'The four methods'),
+  tb('Oral dose equivalents, mg a day',['Drug','Equals chlorpromazine 100 mg (minimum effective dose)','Equals olanzapine 1 mg: consensus','Mean dose','DDD'],[
+   ['[[^chlorpromazine]]','100','30.3','38.9','30'],['[[^haloperidol]]','1.6','0.5','0.74','0.8'],['[[^fluphenazine]]','No figure','0.6','No figure','1'],['[[^trifluoperazine]]','No figure','1','No figure','2'],
+   ['[[^perphenazine]]','No figure','1.49','No figure','3'],['[[^thioridazine]]','No figure','25','No figure','30'],['[[^risperidone]]','0.8','0.3','0.38','0.5'],['[[^paliperidone]]','1.2','0.45','No figure','0.6'],
+   ['[[^olanzapine]]','3','1','1','1'],['[[^quetiapine]]','60','37','32.3','40'],['[[^aripiprazole]]','4','1.49','1.41','1.5'],['[[^ziprasidone]]','16','8','7.9','8'],
+   ['[[^lurasidone]]','16','No figure','No figure','6'],['[[^asenapine]]','4','No figure','0.89','2'],['[[^amisulpride]]','No figure','34.5','38.3','40'],['[[^clozapine]]','120, very uncertain','20','30.6','30']],
+   'Figures as printed in the two source papers. For brexpiprazole, cariprazine and lumateperone, the sources read give no agreed figure.',true),
+  p('Look at [[quetiapine]]: the dose that equals olanzapine 1 mg is 20 mg by the minimum effective dose method and 40 mg by DDD. A table can tell you roughly where a dose sits. It cannot tell you the exact dose.'),
+  call('caution','Use these tables to compare doses roughly, for example when you read a chart or a study. Do not use them as a formula to convert a patient from one drug to another. When switching, start from the new drug\'s own dosing and go by response and side effects.')],
+ ['eq14','eq16'],['chlorpromazine','haloperidol','fluphenazine','trifluoperazine','perphenazine','thioridazine','risperidone','paliperidone','olanzapine','quetiapine','aripiprazole','ziprasidone','lurasidone','asenapine','amisulpride','clozapine']),
  S('fga-high','High-potency first-generation drugs',[p('Potent D2 block, little sedation from most, and the most EPS. Raised prolactin is common. [[^haloperidol]] is the one you will meet most often.'),{type:'drugs',group:'fga-high'},
   call('caution','[[^haloperidol]] is contraindicated in Parkinson disease and dementia with Lewy bodies.')],[],['haloperidol','fluphenazine','flupenthixol','droperidol','pimozide']),
  S('fga-mid','Mid-potency first-generation drugs',[p('These sit between the two ends. [[^zuclopenthixol]] is sedating and comes as a short-acting acetate injection as well as a depot. Inhaled [[loxapine]] can cause bronchospasm.'),{type:'drugs',group:'fga-mid'}],[],['zuclopenthixol','loxapine']),
@@ -78,7 +95,21 @@ parts:[
  S('cloz-danger','Clozapine: the dangers to name out loud',[
   defs([['Neutropenia','Highest risk in the first 18 weeks. Fever of 38.5 °C or more: hold clozapine and check the ANC.'],['Myocarditis','Mostly in the first 2 months. Chest pain, fast pulse, fever, breathlessness or a flu-like illness.'],['Constipation and ileus','Can kill. Ask at every visit and treat early. Avoid adding other anticholinergics where possible.'],['Seizures','Dose-related, about 5% by 1 year.'],['Collapse','Low blood pressure, slow pulse and fainting, above all while the dose is rising. **Take great care with benzodiazepines, especially injected ones, during this time**: collapse and respiratory arrest have been reported.']]),
   cs('A 34-year-old man in week 3 of clozapine has a fever, a pulse of 120 and chest discomfort. The team thinks of influenza.','In the first 2 months this is possible **myocarditis**, and fever also calls for an **ANC**. Hold clozapine and assess both today.'),
-  cs('A woman stable on clozapine is admitted to a smoke-free ward. A week later she is very drowsy and drooling.','Stopping smoking removes CYP1A2 induction, so her level has **risen**. Reduce the dose and check a level.')],[],['clozapine'])]},
+  cs('A woman stable on clozapine is admitted to a smoke-free ward. A week later she is very drowsy and drooling.','Stopping smoking removes CYP1A2 induction, so her level has **risen**. Reduce the dose and check a level.')],[],['clozapine']),
+ N('cloz-rechallenge','After severe neutropenia: can clozapine be restarted?',[
+  p('The US label says to **stop** [[clozapine]] when the ANC falls below 500/µL. It generally advises against trying again. It allows an exception when the risk of the illness without clozapine is judged greater than the risk of neutropenia returning, for example when no other treatment is left.'),
+  p('If it is tried, a haematologist is involved, the ANC must first be back to 1,500/µL (1,000/µL and at least the person\'s own baseline in benign ethnic neutropenia), and monitoring starts again as for a new patient.'),
+  tb('What happened when it was tried',['Report','After neutropenia','After agranulocytosis'],[
+   ['UK and Ireland, 2006: 53 people rechallenged after a low white count','20 (38%) had a second fall. In most of them it was more severe and came sooner','Not reported separately'],
+   ['Review of published cases, 2012','78 of 112 (70%) could continue','3 of 15 (20%) could continue'],
+   ['Pooled cases, 2018','128 of 203 (63%) could continue','3 of 17 (18%) could continue']],
+   'Published cases, not trials. Failures are less likely to be published, so the true figures may be worse.'),
+  call('key','The lower the count fell, the worse the odds. After mild or moderate neutropenia a new trial often works. After agranulocytosis it usually fails.'),
+  li(['**A second fall tends to come early.** In the 2012 review the mean was about 4 weeks, although one came after 3 years. Watch most closely from the first day.',
+   '**Check that clozapine was the cause.** Benign ethnic neutropenia has its own lower limits in the label, so a low count in that group may not be a reason to stop.',
+   '**Lithium or G-CSF** have been added to hold the count up. In reports, 82 of 94 people given lithium and about three quarters of 59 given G-CSF could continue. These are uncontrolled cases, and the decision belongs to a specialist team.',
+   '**Rules differ by country.** UK product information still says not to give clozapine again after it was stopped for a low count. In 2025 European regulators moved to ANC-only monitoring with a stop limit of ANC below 1,000/µL. Follow your hospital protocol.'],'Points to know')],
+ ['clzl','rdunk','rmanu','rmanu18','rboaz','rgcsf','ruk','reu'],['clozapine'])]},
 {title:'Side effects',sections:[
  S('eps','Acute movement side effects',[
   p('Three problems look different, arrive at different times and need different treatment. Name the right one first.'),
@@ -122,7 +153,27 @@ parts:[
   p('For the full picture see [QT prolongation](#/learn/effect/qt) in Learn.')],[],['ziprasidone','thioridazine','pimozide','droperidol','haloperidol','iloperidone']),
  S('other-ae','Sedation, blood pressure, blood count and the rest',[
   defs([['Sedation','Highest with chlorpromazine, clozapine, levomepromazine, olanzapine, quetiapine, thioridazine and zuclopenthixol. Give more of the dose at night where the label allows.'],['Drop in blood pressure on standing','From alpha-1 block. Highest with chlorpromazine, clozapine, iloperidone, levomepromazine, quetiapine and thioridazine. Do not treat a severe drop with **epinephrine** after haloperidol, droperidol, thiothixene or a phenothiazine: pressure can fall further.'],['Anticholinergic effects','Dry mouth, constipation, retention, confusion. Highest with chlorpromazine, clozapine and thioridazine.'],['Seizures','The whole class can lower the threshold. Clozapine most, by dose.'],['Heat','Many labels warn of poor temperature control. Think of it in hot weather, dehydration and hard exercise.'],['Eyes and skin','Long high-dose phenothiazines can cause skin pigment and deposits in the lens and cornea. Thioridazine can damage the retina above recommended doses. The US quetiapine label asks for lens checks.'],['Swallowing','Dysphagia and aspiration can occur, above all in older people.']]),
-  {type:'monitoring',tracks:['blood']}],[],['chlorpromazine','clozapine','quetiapine','iloperidone','haloperidol','levomepromazine','olanzapine','thioridazine','zuclopenthixol','aripiprazole','droperidol','thiothixene'])]},
+  {type:'monitoring',tracks:['blood']}],[],['chlorpromazine','clozapine','quetiapine','iloperidone','haloperidol','levomepromazine','olanzapine','thioridazine','zuclopenthixol','aripiprazole','droperidol','thiothixene']),
+ N('overdose','Overdose',[
+  p('Most antipsychotic overdoses cause drowsiness, a fast pulse and low blood pressure, and most people recover with supportive care. The dangers are coma with an unprotected airway, QT prolongation with arrhythmia, and seizures. Anticholinergic signs and acute dystonia can also appear.'),
+  p('Do not assume a newer drug is safer. In an Australian series of 3,180 overdoses, about 16% of people needed intensive care after second-generation drugs and about 15% after first-generation drugs.'),
+  tb('What stands out, drug by drug',['Drug','In overdose'],[
+   ['[[^thioridazine]]','More QT prolongation, wide QRS and arrhythmia than other older drugs'],
+   ['[[^chlorpromazine]] and other phenothiazines','Coma, low blood pressure and seizures. Effects usually begin within 2 to 4 hours'],
+   ['[[^quetiapine]]','Above about 3 g: deep sedation, low blood pressure and a very fast pulse. Delirium can occur. After large amounts, coma can last more than 3 days'],
+   ['[[^clozapine]]','Sedation or delirium, fast pulse, drooling, aspiration, seizures and slowed breathing'],
+   ['[[^olanzapine]]','Sedation with a state that goes up and down, small pupils, fast pulse. Can last 48 hours'],
+   ['[[^amisulpride]]','Above about 4 g: QT prolongation, torsades de pointes, slow pulse. ECG monitoring for at least 16 hours']],
+   'Amounts are from toxicology references. They are guides to risk, not safe limits.'),
+  flow('What is done',[['Call for help','An overdose is a medical emergency. Move the patient to emergency care and ask the poison centre.'],
+   ['Airway and breathing','Drowsy patients can lose their airway and aspirate.'],
+   ['ECG','At arrival and repeated. How long to monitor depends on the drug and the form taken.'],
+   ['Low blood pressure','IV fluid first. If a vasopressor is needed, noradrenaline is the usual choice. Adrenaline is generally avoided: with alpha receptors blocked, its beta-2 effect can lower the pressure further.'],
+   ['Arrhythmia and seizures','Magnesium for torsades, with potassium and other electrolytes corrected. A benzodiazepine for seizures.'],
+   ['Charcoal','Only early, with a protected airway, and on poison centre advice.']]),
+  call('key','There is no antidote, and dialysis does not remove these drugs usefully. Care is supportive.'),
+  p('One event looks like an overdose but is not one: sedation and delirium after an [[olanzapine]] pamoate injection. It is reported after fewer than 1 in 1,000 injections, at any injection, and mostly within 3 hours. This is why the patient is observed for at least 3 hours every time.')],
+ ['odwik','odlptz','odlqtp','odlclz','odlolz','odlami','odberl','odbuck','odcons','odrel'],['thioridazine','chlorpromazine','quetiapine','clozapine','olanzapine','amisulpride'])]},
 {title:'Using them well',sections:[
  S('before','Before the first dose',[
   li(['Ask what worked and what was hated before, and what the patient wants to avoid.','Personal and family history: diabetes, obesity, heart disease, sudden death, movement problems, seizures, low white count.','Pregnancy, breastfeeding, smoking, alcohol, other drugs and all other medicines.','Weight, BMI, waist, blood pressure and pulse.','Glucose or HbA1c, lipids, kidney and liver function, full blood count.','ECG where there is a heart risk or a QT-prolonging drug. INTEGRATE asks for an ECG and prolactin in everyone at baseline.','A look for abnormal movements, so you know later what is new.']),
@@ -144,6 +195,36 @@ parts:[
   p('This section is about the injections. Calming the situation and offering oral medicine come first, as your ward protocol sets out.'),
   {type:'short'},
   call('caution','Do not give IM olanzapine together with an injected benzodiazepine: excess sedation and breathing problems have been reported.')],[],['haloperidol','olanzapine','ziprasidone','chlorpromazine','zuclopenthixol']),
+ N('delirium','Antipsychotics and delirium',[
+  p('You will often be asked for "something for the delirium". Trials do not support routine use. Antipsychotics have not been shown to prevent delirium or to make it end sooner.'),
+  tb('What the trials found',['Study','Who','Result'],[
+   ['MIND-USA, 2018','566 intensive care patients: IV haloperidol, ziprasidone or placebo','No difference in days alive without delirium or coma'],
+   ['AID-ICU, 2022','1,000 intensive care patients: IV haloperidol or placebo','No significant gain in days alive and out of hospital at 90 days'],
+   ['Cochrane review, 2018','9 trials, 727 patients outside intensive care','No clear effect on severity or on how soon it cleared. Low-quality evidence']]),
+  li(['**First:** look for and treat the causes, and use non-drug steps.',
+   '**When a drug is considered:** only if those steps have failed and the person is severely distressed or at risk of harm.',
+   '**NICE:** short-term haloperidol at the lowest dose, usually for a week or less.',
+   '**APA 2025:** low doses, about half the usual adult dose or less. Review the order after 3 to 5 days. Check at discharge that it was stopped. Not for prevention.',
+   '**Intensive care (SCCM 2025):** no recommendation for or against.'],'What guidelines say'),
+  call('caution','In Parkinson disease and dementia with Lewy bodies, [[haloperidol]] can make movement much worse. The APA guideline prefers a second-generation drug such as [[quetiapine]] there. Check the QT interval and the other QT drugs first, above all before IV use.'),
+  p('Antipsychotics can also **cause** delirium. The anticholinergic ones carry the risk: [[clozapine]], [[chlorpromazine]] and [[olanzapine]]. In one inpatient study, 14 of 139 people on clozapine (10%) had delirium. It was linked to older age and to other anticholinergic drugs given with it, and mild cases were often missed.'),
+  cs('A 68-year-old woman on olanzapine, amitriptyline and an antihistamine becomes muddled at night and picks at the sheets. The nurse asks for more olanzapine.','Count the **anticholinergic load** first. Three such drugs in an older person can cause this picture, and more of one will not help. Review the drugs and look for a medical cause.')],
+ ['dlnice','dlapa','dlapag','dlsccm','dlmind','dlaid','dlcoch','dlcent'],['haloperidol','quetiapine','clozapine','chlorpromazine','olanzapine']),
+ N('labtests','Laboratory tests that antipsychotics can confuse',[
+  p('Urine drug screens are immunoassays. They react to shapes, and some antipsychotics have the wrong shape. A positive screen that does not fit the history is not proof.'),
+  tb('False-positive urine drug screens',['Screen reads positive for','Reported with','How strong is the report'],[
+   ['Tricyclic antidepressants','[[^quetiapine]], phenothiazines','In the quetiapine US label, plus case reports'],
+   ['Methadone','[[^quetiapine]], [[olanzapine]]','In the quetiapine US label, plus case reports'],
+   ['Amphetamine','[[^aripiprazole]]','Case reports only. One laboratory study found no reaction on one assay, so it may depend on the test kit'],
+   ['Fentanyl','[[^risperidone]] and [[paliperidone]]','One case with laboratory confirmation'],
+   ['LSD','[[^haloperidol]], [[chlorpromazine]], [[risperidone]]','Listed in reviews'],
+   ['Buprenorphine','[[^amisulpride]]','Laboratory only, at very high concentrations']],
+   'Promethazine, a related phenothiazine, gave a false-positive amphetamine screen in about a third of 22 samples on one assay.',true),
+  call('key','Before a positive screen changes a diagnosis, a discharge or a legal report, ask for confirmation by mass spectrometry (GC-MS or LC-MS).'),
+  li(['**Pregnancy test:** the [[chlorpromazine]] and [[thioridazine]] labels say false positives have been reported, less often with blood than urine. No open study of current test kits was found, so confirm an unexpected result with a serum hCG.',
+   '**Phenylketonuria test:** the chlorpromazine label says phenothiazines may give a false positive.'],'Other tests'),
+  cs('A man admitted on quetiapine has a urine screen positive for tricyclics. He denies taking any, and his ECG is normal.','Quetiapine is a known cause of this result. Do not record a tricyclic overdose on the screen alone. Ask for a confirmatory test if the answer matters.')],
+ ['lbqtp','lbalg','lbmor','lbcar','lbrack','lbsait','lbmel','lbcpz','lbthz'],['quetiapine','olanzapine','aripiprazole','risperidone','paliperidone','haloperidol','chlorpromazine','amisulpride','thioridazine']),
  S('interactions','Interactions, food and smoking',[{type:'interactions',caption:'The pairs to know by heart'},p('Two must be taken **with food**: [[lurasidone]] (at least 350 calories) and [[ziprasidone]] (food can double its absorption). [[^xanomeline-trospium]] is the reverse: at least 1 hour before or 2 hours after a meal. After [[asenapine]], nothing to eat or drink for 10 minutes. Food also changes the levels of [[paliperidone]], [[quetiapine]] XR and [[amisulpride]].')],[],['clozapine','olanzapine','quetiapine','lurasidone','ziprasidone','haloperidol','xanomeline-trospium','asenapine','paliperidone','amisulpride']),
  S('special','Special groups',[p('Tap a group. Each line is a short form of the drug entry.'),{type:'special'},
   call('caution','In older people with dementia, antipsychotics raise the risk of death and stroke. Try other care first, and review often.')],[],['risperidone','haloperidol','brexpiprazole']),
