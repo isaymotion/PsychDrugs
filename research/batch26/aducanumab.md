@@ -1,0 +1,4 @@
+# aducanumab facts (Dec 2026)
+- Label rev 8/2023 (drugs.com/pro/aduhelm): 1 mg/kg inf 1-2; 3 mg/kg 3-4; 6 mg/kg 5-6; 10 mg/kg from 7; every 4 weeks over about 1 hour; missed dose at least 21 days apart. MRI within 1 year before, then before infusions 5, 7, 9, 12. Vials 170 mg/1.7 mL, 300 mg/3 mL (100 mg/mL). No contraindications listed.
+- ARIA any 41% vs 10%; ARIA-E 35 vs 3; microhaemorrhage 19 vs 7; siderosis 15 vs 2; symptomatic 10% (homozygote 16, heterozygote 11, noncarrier 5); haemorrhage >1 cm 0.5 vs 0.4; headache 21 vs 16; fall 15 vs 12; diarrhoea 9 vs 7; confusion 8 vs 4. Mean age 70. Aspirin up to 325 mg allowed. Half-life 24.8 days.
+- FDA list: approval 6/7/2021, withdrawn 11/1/2024. Biogen announcement January 31, 2024 (not for safety or efficacy). EU application withdrawn 20 April 2022. Trials EMERGE, ENGAGE stopped March 2019 (Biogen 10-K FY2021).

@@ -1,6 +1,6 @@
 # PsychDrugs handoff (older copy; master = project doc claude/handoff.md)
 
-> **Read the project doc `claude/handoff.md` first.** This file was last synced in full at about 0.9.4. Since then: batches 23 and 24 reviewed (0.11.1, 0.12.3); 0.12.5 batch 25 drafts (13 not sold in the US), awaiting review. Next: batch 26, the 4 historical entries, then substances.
+> **Read the project doc `claude/handoff.md` first.** This file was last synced in full at about 0.9.4. Since then: batches 23 to 25 reviewed (0.11.1, 0.12.3, 0.12.6); 0.12.7 batch 26 drafts (aducanumab, iproniazid, mazindol, pipotiazine), awaiting review. Next: the 9 substances, then the 3 in trials.
 
 ## 1. Project and audience
 - **PsychDrugs**: a paid psychiatric drug reviewer for iOS (App Store) and Android (Google Play), plus a free web version. Owner: Ma. Isabella P. Navarro, MD (Isay), incoming psychiatry first year, MMWGH, Mariveles, Bataan. Users: psychiatry residents, students and nurses (Philippines first).
