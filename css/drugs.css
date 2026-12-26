@@ -188,3 +188,6 @@ input.dinput{flex:1 1 220px}
 .dhead__meta .dtag{margin-left:0}
 .dhist{--c:var(--ink-3);margin:12px 0}
 .dhist p:not(.callout__title){margin:0 0 6px}
+/* long web addresses in source lines and notes must wrap, or the page slides sideways on phones */
+.dupd,.dupd__src{overflow-wrap:anywhere}
+#main h1,#main p,#main li{overflow-wrap:break-word}

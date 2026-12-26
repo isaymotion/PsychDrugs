@@ -14,6 +14,31 @@ window.APP_CHANGELOG = [
     ]
   },
   {
+    version: '0.9.4',
+    date: '2026-12-26',
+    title: 'Drug pages fit the phone screen',
+    items: [
+      { type: 'correction', text: 'Drug pages no longer slide sideways on phones: long web addresses and long drug names now wrap.', href: '#/drugs' },
+      { type: 'content', text: 'Fluoxetine, pregnancy: the postpartum haemorrhage line now says when the risk applies (use in the month before delivery).', href: '#/drugs' }
+    ]
+  },
+  {
+    version: '0.9.3',
+    date: '2026-12-26',
+    title: 'Fluoxetine: bleeding warning added',
+    items: [
+      { type: 'content', text: 'Fluoxetine now warns about bleeding with NSAIDs, aspirin, warfarin and other anticoagulants (FDA label), in interactions, serious effects and monitoring.', href: '#/drugs/d/fluoxetine' }
+    ]
+  },
+  {
+    version: '0.9.2',
+    date: '2026-12-26',
+    title: 'Supplements reviewed',
+    items: [
+      { type: 'content', text: 'Reviewed by Dr. Navarro: the 12 supplements and herbs. Every drug in the app is now reviewed.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.9.1',
     date: '2026-12-26',
     title: 'SSRIs and SNRIs lesson reviewed',
