@@ -15,6 +15,7 @@ const f=path.join(root,'data/cards.js');let old={decks:{}};if(fs.existsSync(f)){
 const lessonQs=[];Object.values(L.classes).forEach(c=>{let a=c.questions||[];['monitoring','interactions','cases'].forEach(p=>{if(c[p])a=a.concat(c[p].questions||[]);});a.forEach(q=>lessonQs.push(q));});Object.values(L.effects).forEach(e=>(e.questions||[]).forEach(q=>lessonQs.push(q)));
 const STOP=new Set('a an the of in on for to is are was were which what who when how does do did with and or not this that these those it its as by at from be has have had one four most least best'.split(' '));
 const words=s=>new Set(String(s).toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w=>w.length>2&&!STOP.has(w)));
+const nums=t=>(String(t).match(/\d+(?:[.,]\d+)?/g)||[]).join(' ');   // answers with different figures are not repeats (30 mL/min vs 50 mL/min)
 const overlap=(a,b)=>{const A=words(a),B=words(b);let n=0;A.forEach(w=>{if(B.has(w))n++;});return n/Math.max(1,Math.min(A.size,B.size));};
 // --check <file>: test one batch file (any path) against the rules and write nothing. --live: a NEW deck starts as reviewed (cards pass at once).
 const ARG=process.argv.slice(2),ONE=ARG.indexOf('--check')>=0?path.resolve(ARG[ARG.indexOf('--check')+1]):null,LIVE=ARG.includes('--live'),TODAY=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
@@ -46,7 +47,7 @@ const out={decks:{}};
   if(abs.filter(Boolean).length===1)W(c.id+' one option alone has an absolute word: '+op[abs.indexOf(true)]);
   if(hed.filter(Boolean).length===1)W(c.id+' one option alone is hedged: '+op[hed.indexOf(true)]);
   pos[c.answer]++;
-  lessonQs.forEach(q=>{const a=q.options[q.answer].t;if(overlap(a,op[c.answer])>=0.8&&overlap(q.stem,c.stem)>=0.6)E(c.id+' repeats lesson question '+q.id);});
+  lessonQs.forEach(q=>{const a=q.options[q.answer].t;if(nums(a)===nums(op[c.answer])&&overlap(a,op[c.answer])>=0.8&&overlap(q.stem,c.stem)>=0.6)E(c.id+' repeats lesson question '+q.id);});
  });
  d.cards.forEach((a,i)=>d.cards.slice(i+1).forEach(b=>{if(a.sec===b.sec&&overlap(a.stem||a.q,b.stem||b.q)>=0.8)W(a.id+' and '+b.id+' look alike');}));
  if(choice.length&&longest/choice.length>0.3)E('correct option is the longest in '+longest+' of '+choice.length+' choice cards (limit 30%)');

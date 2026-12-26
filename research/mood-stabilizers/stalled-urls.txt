@@ -1,0 +1,12 @@
+# A. The two WebFetch calls that did not complete (my task was stopped while each was pending; not retried)
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/    CANMAT/ISBD 2018 bipolar guideline: first-line lists, lithium levels
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11058959/    CANMAT/ISBD 2023 update: newer evidence, bipolar depression and maintenance
+
+# B. Later fetches that failed or were refused (no permission prompt reported)
+https://gov.uk/drug-safety-update/valproate-belvo-convulex-depakote-dyzantil-epilim-epilim-chrono-or-chronosphere-episenta-epival-and-syonellv-review-by-two-specialists-is-required-for-initiating-valproate-but-not-for-male-patients-already-taking-valproate    MHRA valproate two-specialist rule. Refused by the fetch proxy (HTTP 403, address too long)
+https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-serious-breathing-problems-seizure-and-nerve-pain-medicines-gabapentin-neurontin    FDA gabapentinoid breathing warning. Failed at the site (client error)
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6688930/    Lithium level task force. Returned a redirect only; the pmc.ncbi.nlm.nih.gov copy from my own search opened
+
+# C. Opened, but with nothing usable
+https://webarchive.library.unt.edu/eot2008/20090116154210/http:/www.fda.gov/cder/drug/infopage/antiepileptics/default.htm    FDA 2008 suicidality alert: empty page
+https://psychiatryonline.org/doi/10.1176/appi.focus.20230009    CANMAT 2023 update, publisher copy: abstract and paywall only

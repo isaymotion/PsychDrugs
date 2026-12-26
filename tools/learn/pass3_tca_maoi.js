@@ -5,7 +5,7 @@
 const fs=require('fs'),path=require('path');global.window={};const root=process.cwd();
 ['drugs','learn','library','library-more'].forEach(f=>require(path.join(root,'data',f+'.js')));
 const D=window.PD,L=window.PD_LEARN,LIB=window.PD_LIB,ID='tca-maoi',GROUPS=['tca','maoi'],TP='TCAs and MAOIs',BY={},err=[];
-D.drugs.forEach(d=>{if(d.cls==='antidepressants'&&GROUPS.includes(d.group)&&d.status==='reviewed'&&!d.historical)BY[d.id]=d;});
+D.drugs.forEach(d=>{if(d.cls==='antidepressants'&&GROUPS.includes(d.group)&&d.status==='reviewed'&&!d.historical&&!d.kind)BY[d.id]=d;});
 const ALL=Object.keys(BY),TCA=ALL.filter(i=>BY[i].group==='tca'),MAOI=ALL.filter(i=>BY[i].group==='maoi');
 const src=ids=>ids.map(i=>{if(!BY[i]){err.push('source '+i);return null;}const s=BY[i].sources[0];return{label:s.label,url:s.url};}).filter(Boolean);
 const lib=k=>{const s=LIB.src[k]||window.PD_LIB2.src[k];if(!s){err.push('lib '+k);return{};}return{label:s[0],url:s[1]};};

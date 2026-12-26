@@ -35,7 +35,7 @@ Do not run the builder without `--check`. Do not edit any file other than your t
 - `**bold**` for the few words to remember. No headings inside paragraphs.
 - Each section: 60 to 350 words of your own text, usually 1 or 2 paragraphs plus ONE table, list, flow or definition list, and often one callout (`key`, `pearl`, `exam`, `caution`, `emergency`). 4 to 8 short cases (`cs(text, point)`) across the chapter, worded as study questions, never as advice for a real patient.
 - Section titles like the model: plain and specific ("Hyponatraemia: who and when", not "Electrolytes").
-- 25 to 35 sections in 5 parts. Whole chapter about 4,500 to 6,500 words of written text.
+- 25 to 35 sections in 5 parts, about 4,500 to 6,500 words of written text, unless the task message gives another size (a whole class can need 40 or more sections).
 
 ## Automatic blocks (drawn by the app from reviewed data; give them a short lead-in paragraph)
 - `{type:'families'}`: table of groups and drugs in this lesson.
@@ -48,3 +48,7 @@ Do not use `pathways`, `depots` or `short` (antipsychotics only).
 ## Before you finish
 Re-read every section against its sources once more. Check each table cell. Run the checker. Then write notes.md.
 Your final message: number of sections, number of new sources, and the three most important points from notes.md.
+
+
+## Opening web pages (writers and checkers)
+A WebFetch by a sub-agent goes through only for a URL that one of ITS OWN WebSearch calls returned, word for word. A URL copied from entries.json, a `.src.json` file, another page or a redirect notice stops on a permission prompt that nobody can answer, and the agent hangs. So search first (page title or key words), fetch only what the search returned, never retry a URL that stalled, and list a page you could not open instead of guessing.

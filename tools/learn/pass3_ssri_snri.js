@@ -5,7 +5,7 @@
 const fs=require('fs'),path=require('path');global.window={};const root=process.cwd();
 ['drugs','learn','library'].forEach(f=>require(path.join(root,'data',f+'.js')));
 const D=window.PD,L=window.PD_LEARN,LIB=window.PD_LIB,ID='ssri-snri',GROUPS=['ssri','snri'],TP='SSRIs and SNRIs',BY={},err=[];
-D.drugs.forEach(d=>{if(d.cls==='antidepressants'&&GROUPS.includes(d.group)&&d.status==='reviewed'&&!d.historical)BY[d.id]=d;});
+D.drugs.forEach(d=>{if(d.cls==='antidepressants'&&GROUPS.includes(d.group)&&d.status==='reviewed'&&!d.historical&&!d.kind)BY[d.id]=d;});
 const ALL=Object.keys(BY),SSRI=ALL.filter(i=>BY[i].group==='ssri'),SNRI=ALL.filter(i=>BY[i].group==='snri');
 const src=ids=>ids.map(i=>{if(!BY[i]){err.push('source '+i);return null;}const s=BY[i].sources[0];return{label:s.label,url:s.url};}).filter(Boolean);
 const lib=k=>{const s=LIB.src[k];if(!s){err.push('lib '+k);return{};}return{label:s[0],url:s[1]};};
@@ -198,6 +198,8 @@ JSON.stringify(lesson,(k,v)=>{if((k==='from'||k==='drugs')&&Array.isArray(v))v.f
 if(/kaplan|sadock|stahl|—/i.test(JSON.stringify(lesson)))err.push('banned text');
 const old=L.classes[ID];if(old&&!process.argv.includes('--force')&&[old].concat(Object.values(old)).some(x=>x&&x.status==='reviewed'))err.push('reviewed content; use --force');
 if(err.length){console.error(err.join('\n'));process.exit(1);}
+// --keep (with --force): keeps the status and review date already in data/learn.js (without it, --force resets the lesson to draft)
+if(old&&process.argv.includes('--keep'))[[lesson,old]].concat(['monitoring','interactions','special','cases','mnemonics'].map(k=>[lesson[k],old[k]||{}])).forEach(([n,o])=>{if(o.status){n.status=o.status;n.reviewed=o.reviewed;}});
 L.classes[ID]=lesson;
 const f=path.join(root,'data/learn.js'),head=fs.readFileSync(f,'utf8').split('window.PD_LEARN')[0];
 fs.writeFileSync(f,head+'window.PD_LEARN = '+JSON.stringify(L,null,1)+';\n');console.log('ok',ALL.length,'drugs,',qs.length,'questions');
