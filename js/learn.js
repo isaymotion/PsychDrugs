@@ -26,7 +26,7 @@
 
   /* ---------- data helpers: reviewed, current drugs only ---------- */
   var BY = {}, CLS = {};
-  D.drugs.forEach(function (d) { if (d.status === 'reviewed' && !d.historical) BY[d.id] = d; });
+  D.drugs.forEach(function (d) { if (d.status === 'reviewed' && !d.historical && !d.kind) BY[d.id] = d;   /* d.kind: substances of use and drugs still in trials have a page, but no lesson is built from them */ });
   D.classes.forEach(function (c) { CLS[c.id] = c; });
   // a big class is taught in parts: a lesson with `cls` and `groups` behaves like a small class of its own (levels still compare the whole class)
   Object.keys(L.classes).forEach(function (id) {
@@ -252,6 +252,7 @@
       if (L.classes[c.id]) { body += lessonRow(c.id); return; }
       var part = cl.filter(function (id) { return CLS[id].base === c.id; }), got = [];
       part.forEach(function (id) { got = got.concat(L.classes[id].groups); });
+      if (!D.drugs.some(function (d) { return d.cls === c.id && !d.kind; })) return;   /* a class of d.kind entries only (substances of use) gets no lesson */
       if (!part.length) { restC.push(c.label.toLowerCase()); return; }
       var left = c.groups.filter(function (g) { return got.indexOf(g.id) < 0; });
       body += '<h2 class="lrsubh">' + esc(c.label) + '</h2>' + part.map(lessonRow).join('');

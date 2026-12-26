@@ -6,7 +6,7 @@
   'use strict';
   var G = window.PD_GUIDE, D = window.PD, V = window.PDView, LE = window.PD_LEARN || { classes: {} }, LB = window.PD_LIB || {}; if (!G || !D || !V) return;
   var BY = {}, CL = {}, KEY = 'pd:v1:learnGuide', T = 'Study guide', WIDE = '(min-width:1100px) and (orientation:landscape),(min-width:1280px)', spy = null;
-  D.drugs.forEach(function (d) { if (d.status === 'reviewed') BY[d.id] = d; }); D.classes.forEach(function (c) { CL[c.id] = c; });
+  D.drugs.forEach(function (d) { if (d.status === 'reviewed' && !d.kind) BY[d.id] = d; }); D.classes.forEach(function (c) { CL[c.id] = c; });
   var LV = { H: 'High', M: 'Moderate', L: 'Low', N: 'None or minimal' };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function nm(id) { var d = D.drugs.filter(function (x) { return x.id === id; })[0]; return d ? d.name : id; }
@@ -28,7 +28,7 @@
   function profile(d) {
     var c = CL[d.cls], x = d.dose || {}, rows = [['Works by', V.fmt(d.mechanism || '')], ['Used for', ((d.indications || {}).approved || []).map(V.fmt).join('; ')], ['Boxed warning', (d.boxed || []).map(V.fmt).join(' ')],
       ['Start', V.fmt(x.start || '')], ['Usual range', V.fmt(x.range || '')], ['Maximum', V.fmt(x.max || '')], ['Common effects', ((d.effects || {}).common || []).map(V.fmt).join('; ')], ['Serious effects', ((d.effects || {}).serious || []).map(V.fmt).join('; ')], ['Half-life', V.fmt((d.pk || {}).half || '')]];
-    return '<details class="gprof" id="gp-' + esc(d.id) + '"><summary><span class="gprof__n">' + esc(d.name) + '</span><span class="gprof__s">' + V.fmt(d.summary || '') + '</span></summary><div class="gprof__b"><p class="gprof__l">' +
+    return '<details class="gprof" id="gp-' + esc(d.id) + '"><summary><span class="gprof__n">' + esc(d.name) + (d.nonus ? ' <span class="dtag dtag--nonus" title="Not sold in the US">Not sold in the US</span>' : '') + '</span><span class="gprof__s">' + V.fmt(d.summary || '') + '</span></summary><div class="gprof__b"><p class="gprof__l">' +
       (c.profile || []).filter(function (p) { return d.profile && d.profile[p[0]]; }).map(function (p) { return '<span>' + V.pips(d.profile[p[0]], p[1]) + ' ' + esc(p[1]) + '</span>'; }).join('') + '</p><dl>' +
       rows.filter(function (r) { return r[1]; }).map(function (r) { return '<dt>' + r[0] + '</dt><dd>' + r[1] + '</dd>'; }).join('') + '</dl><p><a class="btn btn--small" href="#/drugs/d/' + esc(d.id) + '">Full page and sources</a></p></div></details>';
   }

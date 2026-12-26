@@ -6,7 +6,7 @@
 (function () {
   'use strict';
   var LIB = window.PD_LIB || {}, PD = window.PD || { drugs: [], classes: [] }, dia = window.PDDia = {};
-  var DRUGS = PD.drugs.filter(function (d) { return d.status === 'reviewed' && !d.historical; });
+  var DRUGS = PD.drugs.filter(function (d) { return d.status === 'reviewed' && !d.historical && !d.kind; });
   function srcA(keys) { return (keys || []).map(function (k) { var x = (LIB.src || {})[k]; return x ? '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + esc(x[0]) + '</a>' : ''; }).filter(Boolean).join('; '); }
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }

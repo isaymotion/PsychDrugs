@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.15',
+    date: '2026-12-26',
+    title: 'Learn and Library leave out substances of use and drugs still in trials',
+    items: [
+      { type: 'content', text: 'Lessons, study guides, flashcards, cheat sheets and drawings are now built only from medicines in use. Substances of use and drugs still in trials keep their own pages. Study guide drug profiles show a tag for medicines not sold in the US.', href: '#/learn' }
+    ]
+  },
+  {
     version: '0.12.14',
     date: '2026-12-26',
     title: 'Three drugs still in trials; haloperidol EPS figure corrected',

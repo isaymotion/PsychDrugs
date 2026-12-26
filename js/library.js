@@ -6,7 +6,7 @@
   'use strict';
   var D = window.PD, V = window.PDView, L = window.PD_LIB || {}, DIA = window.PDDia; if (!D || !V) return;
   var fmt = V.fmt, T = 'Library', BY = {}, st = L.status || {};
-  D.drugs.forEach(function (d) { if (d.status === 'reviewed' && !d.historical) BY[d.id] = d; });
+  D.drugs.forEach(function (d) { if (d.status === 'reviewed' && !d.historical && !d.kind) BY[d.id] = d; });
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function find(a, id) { a = a || []; for (var i = 0; i < a.length; i++) if (a[i].id === id) return a[i]; return null; }
   function dl(id) { return BY[id] ? '<a href="#/drugs/d/' + esc(id) + '">' + esc(BY[id].name) + '</a>' : ''; }
