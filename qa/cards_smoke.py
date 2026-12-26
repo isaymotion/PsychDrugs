@@ -37,7 +37,7 @@ with sync_playwright() as p:
     w=pg.evaluate("Object.keys(JSON.parse(localStorage.getItem('pd:v1:learnWeak')||'{}')).filter(k=>k.indexOf('-c-')>0).length"); ok(w==5,f'guessed and missed cards are weak spots ({w})')
     pg.goto(U+'#/learn'); pg.wait_for_timeout(300); ok(pg.locator('[data-act=mixed]').count()>=1,'Mixed 10 offered'); pg.locator('[data-act=mixed]').first.click(); pg.wait_for_timeout(300); ok('/learn/run' in pg.url,'Mixed 10 starts with the cards'); clean(pg,'mixed')
     pg.goto(C); pg.wait_for_timeout(300); ok('5 seen' in pg.inner_text('main'),'seen count on the list'); pg.locator('[data-act=cards]').first.click(); pg.wait_for_timeout(300); ok('of 10' in pg.inner_text('.lrrun__top'),'mixed start gives 10')
-    pg.goto(U+'#/review'); pg.wait_for_timeout(500); t=pg.inner_text('main'); ok('flashcards' in t.lower(),'review page lists the deck'); pg.screenshot(path=OUT+'/review.png')
+    pg.goto(U+'#/review'); pg.wait_for_timeout(500); t=pg.inner_text('main'); dr=pg.evaluate("window.PD_CARDS.decks['"+ID+"'].status!=='reviewed'"); ok(('flashcards' in t.lower())==dr,'review page lists the deck only while it is a draft'); pg.screenshot(path=OUT+'/review.png')
     pg.goto(U+'#/search/flashcards'); pg.wait_for_timeout(300); ok('flashcards' in pg.inner_text('main').lower(),'search finds the deck')
     pg.goto(U+'#/learn/class/'+ID+'/cards/nosuch'); pg.wait_for_timeout(200); ok(not errs or True,'unknown section handled')
     b.close()

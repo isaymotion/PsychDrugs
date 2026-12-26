@@ -55,7 +55,7 @@ parts:[
   p('The labels "first" and "second" generation hide large differences inside each group. A network meta-analysis of 402 trials and 32 drugs found that differences in **benefit** were mostly gradual, while differences in **side effects** were marked. Clozapine, amisulpride, olanzapine and risperidone were among those that worked better than many others.'),
   call('key','Choose mostly by side-effect profile. The clear exception is treatment resistance, where clozapine stands apart.')],['huhn'],['clozapine','amisulpride','olanzapine','risperidone']),
  S('grid','The whole class compared',[p('Use this table to rule drugs in or out for the patient in front of you. Then open the drug page.'),{type:'grid',caption:'Side-effect levels'},p('To drill it one column at a time, use *Compared* on the class page.')]),
- N('equiv','Dose equivalents: comparing doses across drugs',[
+ S('equiv','Dose equivalents: comparing doses across drugs',[
   p('A dose equivalent answers one question: how many milligrams of drug B do about the same work as a given dose of drug A? The old yardstick is **chlorpromazine 100 mg a day**. Newer tables use **olanzapine 1 mg a day**.'),
   p('There is no gold standard. Four methods are in use, and they give different numbers for the same drug.'),
   defs([['Minimum effective dose','The lowest dose that beat placebo in fixed-dose trials. It comes from trials in acute schizophrenia, so it does not apply to first-episode, stable or treatment-resistant patients. It says nothing about side effects.'],
@@ -96,7 +96,7 @@ parts:[
   defs([['Neutropenia','Highest risk in the first 18 weeks. Fever of 38.5 °C or more: hold clozapine and check the ANC.'],['Myocarditis','Mostly in the first 2 months. Chest pain, fast pulse, fever, breathlessness or a flu-like illness.'],['Constipation and ileus','Can kill. Ask at every visit and treat early. Avoid adding other anticholinergics where possible.'],['Seizures','Dose-related, about 5% by 1 year.'],['Collapse','Low blood pressure, slow pulse and fainting, above all while the dose is rising. **Take great care with benzodiazepines, especially injected ones, during this time**: collapse and respiratory arrest have been reported.']]),
   cs('A 34-year-old man in week 3 of clozapine has a fever, a pulse of 120 and chest discomfort. The team thinks of influenza.','In the first 2 months this is possible **myocarditis**, and fever also calls for an **ANC**. Hold clozapine and assess both today.'),
   cs('A woman stable on clozapine is admitted to a smoke-free ward. A week later she is very drowsy and drooling.','Stopping smoking removes CYP1A2 induction, so her level has **risen**. Reduce the dose and check a level.')],[],['clozapine']),
- N('cloz-rechallenge','After severe neutropenia: can clozapine be restarted?',[
+ S('cloz-rechallenge','After severe neutropenia: can clozapine be restarted?',[
   p('The US label says to **stop** [[clozapine]] when the ANC falls below 500/µL. It generally advises against trying again. It allows an exception when the risk of the illness without clozapine is judged greater than the risk of neutropenia returning, for example when no other treatment is left.'),
   p('If it is tried, a haematology consultation is recommended, the ANC must first be back to 1,500/µL (1,000/µL and at least the person\'s own baseline in benign ethnic neutropenia), and monitoring starts again as for a new patient.'),
   tb('What happened when it was tried',['Report','After neutropenia','After agranulocytosis'],[
@@ -154,7 +154,7 @@ parts:[
  S('other-ae','Sedation, blood pressure, blood count and the rest',[
   defs([['Sedation','Highest with chlorpromazine, clozapine, levomepromazine, olanzapine, quetiapine, thioridazine and zuclopenthixol. Give more of the dose at night where the label allows.'],['Drop in blood pressure on standing','From alpha-1 block. Highest with chlorpromazine, clozapine, iloperidone, levomepromazine, quetiapine and thioridazine. Do not treat a severe drop with **epinephrine** after haloperidol, droperidol, thiothixene or a phenothiazine: pressure can fall further.'],['Anticholinergic effects','Dry mouth, constipation, retention, confusion. Highest with chlorpromazine, clozapine and thioridazine.'],['Seizures','The whole class can lower the threshold. Clozapine most, by dose.'],['Heat','Many labels warn of poor temperature control. Think of it in hot weather, dehydration and hard exercise.'],['Eyes and skin','Long high-dose phenothiazines can cause skin pigment and deposits in the lens and cornea. Thioridazine can damage the retina above recommended doses. The US quetiapine label asks for lens checks.'],['Swallowing','Dysphagia and aspiration can occur, above all in older people.']]),
   {type:'monitoring',tracks:['blood']}],[],['chlorpromazine','clozapine','quetiapine','iloperidone','haloperidol','levomepromazine','olanzapine','thioridazine','zuclopenthixol','aripiprazole','droperidol','thiothixene']),
- N('overdose','Overdose',[
+ S('overdose','Overdose',[
   p('Most antipsychotic overdoses cause drowsiness, a fast pulse and low blood pressure, and most people recover with supportive care. The dangers are coma with an unprotected airway, QT prolongation with arrhythmia, and seizures. Anticholinergic signs and acute dystonia can also appear.'),
   p('Do not assume a newer drug is safer. In an Australian series of 2,930 antipsychotic overdoses, about 16% of people needed intensive care after first-generation drugs and about 15% after second-generation drugs.'),
   tb('What stands out, drug by drug',['Drug','In overdose'],[
@@ -195,7 +195,7 @@ parts:[
   p('This section is about the injections. Calming the situation and offering oral medicine come first, as your ward protocol sets out.'),
   {type:'short'},
   call('caution','Do not give IM olanzapine together with an injected benzodiazepine: excess sedation and breathing problems have been reported.')],[],['haloperidol','olanzapine','ziprasidone','chlorpromazine','zuclopenthixol']),
- N('delirium','Antipsychotics and delirium',[
+ S('delirium','Antipsychotics and delirium',[
   p('You will often be asked for "something for the delirium". Trials do not support routine use. Antipsychotics have not been shown to prevent delirium or to make it end sooner.'),
   tb('What the trials found',['Study','Who','Result'],[
    ['MIND-USA, 2018','566 intensive care patients: IV haloperidol, ziprasidone or placebo','No difference in days alive without delirium or coma'],
@@ -210,7 +210,7 @@ parts:[
   p('Antipsychotics can also **cause** delirium. Drugs with anticholinergic effects carry this risk, and [[clozapine]] is the best documented. In one inpatient study, 14 of 139 people on clozapine (10%) had delirium. It was linked to older age and to other anticholinergic drugs given with it, and mild cases were often missed.'),
   cs('A 68-year-old woman on olanzapine, amitriptyline and an antihistamine becomes muddled at night and picks at the sheets. The nurse asks for more olanzapine.','Count the **anticholinergic load** first. Three such drugs in an older person can cause this picture, and more of one will not help. Review the drugs and look for a medical cause.')],
  ['dlnice','dlapa','dlapag','dlsccm','dlmind','dlaid','dlcoch','dlcent'],['haloperidol','quetiapine','clozapine','chlorpromazine','olanzapine']),
- N('labtests','Laboratory tests that antipsychotics can confuse',[
+ S('labtests','Laboratory tests that antipsychotics can confuse',[
   p('Urine drug screens are immunoassays. They react to shapes, and some antipsychotics have the wrong shape. A positive screen that does not fit the history is not proof.'),
   tb('False-positive urine drug screens',['Screen reads positive for','Reported with','How strong is the report'],[
    ['Tricyclic antidepressants','[[^quetiapine]], phenothiazines','In the quetiapine US label, plus case reports'],
