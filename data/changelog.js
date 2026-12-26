@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.9.3',
+    date: '2026-12-26',
+    title: 'Fluoxetine: bleeding warning added',
+    items: [
+      { type: 'content', text: 'Fluoxetine now warns about bleeding with NSAIDs, aspirin, warfarin and other anticoagulants (FDA label), in interactions, serious effects and monitoring.', href: '#/drugs/d/fluoxetine' }
+    ]
+  },
+  {
     version: '0.9.2',
     date: '2026-12-26',
     title: 'Supplements reviewed',
