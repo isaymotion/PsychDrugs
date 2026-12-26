@@ -3436,8 +3436,8 @@ window.PD_LEARN = {
    }
   },
   "ssri-snri": {
-   "status": "draft",
-   "reviewed": null,
+   "status": "reviewed",
+   "reviewed": "2026-12-26",
    "cls": "antidepressants",
    "groups": [
     "ssri",
@@ -4714,8 +4714,8 @@ window.PD_LEARN = {
     }
    ],
    "monitoring": {
-    "status": "draft",
-    "reviewed": null,
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
     "tracks": [
      {
       "id": "everyone",
@@ -5122,8 +5122,8 @@ window.PD_LEARN = {
     ]
    },
    "interactions": {
-    "status": "draft",
-    "reviewed": null,
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
     "lead": "The pairs worth knowing by heart. Every drug page has the full list.",
     "pairs": [
      {
@@ -5518,8 +5518,8 @@ window.PD_LEARN = {
     ]
    },
    "special": {
-    "status": "draft",
-    "reviewed": null,
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
     "cols": [
      {
       "id": "kidney",
@@ -5702,8 +5702,8 @@ window.PD_LEARN = {
     ]
    },
    "cases": {
-    "status": "draft",
-    "reviewed": null,
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
     "note": "A study question about drug profiles. It is not a treatment recommendation.",
     "questions": [
      {
@@ -6029,8 +6029,8 @@ window.PD_LEARN = {
     ]
    },
    "mnemonics": {
-    "status": "draft",
-    "reviewed": null,
+    "status": "reviewed",
+    "reviewed": "2026-12-26",
     "items": [
      {
       "id": "ss-mn-1",
