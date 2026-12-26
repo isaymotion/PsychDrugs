@@ -24,6 +24,7 @@
   D.classes.forEach(function (c) { CLS[c.id] = c; });
   function clsOf(d) { return d.cls ? CLS[d.cls] : null; }
   function grpOf(d) { var c = clsOf(d); if (!c) return null; for (var i = 0; i < c.groups.length; i++) if (c.groups[i].id === d.group) return c.groups[i]; return null; }
+  /* d.also (optional): other names that find the drug in search, e.g. allopregnanolone for brexanolone */
   function brands(d) { var b = (d.brands && d.brands.us) || []; return b.concat((d.brands && d.brands.ph) || []); }
   function drugLink(d) { return '<a href="#/drugs/d/' + esc(d.id) + '">' + esc(d.name) + '</a>'; }
   var ICO_BACK = '<svg class="crumb__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -45,6 +46,35 @@
     var h = d.historical; if (!h) return '';
     return '<div class="callout dhist"><p class="callout__title">Historical entry: not marketed in the US' + (h.since ? ' since ' + esc(h.since) : '') + '</p>' + (h.reason ? '<p>' + fmt(h.reason) + '</p>' : '') +
       (h.replaced ? '<p><strong>Used instead:</strong> ' + fmt(h.replaced) + '</p>' : '') + '<p>Kept for study and exams. Any doses shown come from a former or foreign label, not current US advice.</p></div>';
+  }
+
+  /* Page kinds other than an ordinary drug (d.kind). 'substance': drug of abuse, d.sub holds the clinical picture; no
+     dose of any kind. 'trial': not approved anywhere, d.trial holds stage, date checked, studies. Both keep the usual keys. */
+  var KIND = { substance: 'Substance', trial: 'In trials' };
+  function kindTag(d) { return KIND[d.kind] ? '<span class="dtag dtag--' + d.kind + '">' + KIND[d.kind] + '</span>' : ''; }
+  function trialBox(d) {
+    var t = d.trial; if (d.kind !== 'trial' || !t) return '';
+    return '<div class="callout dtrial"><p class="callout__title">Not approved: cannot be prescribed</p>' + dl([['Stage', t.stage], ['Studied for', t.target], ['Developer', t.maker], ['Status checked', t.asof]]) + '</div>';
+  }
+  function kindSections(d) {
+    if (d.kind === 'substance') { var x = d.sub; return [
+      ['de', 'Emergency', block('Danger signs', list(x.danger)) + block('First steps', list(x.care))],
+      ['dt', 'Intoxication', block('Body', list(x.body)) + block('Mental state', list(x.mind))],
+      ['dw', 'Withdrawal', dl([['Pattern', x.wd.pattern], ['Timing', x.wd.time]]) + block('Care', list(x.wd.care))],
+      ['dp', 'In psychiatry', list(x.psych)],
+      ['di', 'With psychiatric drugs', list(d.interactions)],
+      ['dq', 'Use disorder treatment', list(x.treat)],
+      ['dg', 'Drug test', list(x.test)],
+      ['dm', 'Mechanism', d.mechanism ? '<p>' + fmt(d.mechanism) + '</p>' : ''],
+      ['dsp', 'Special populations', dl(POP.map(function (p) { return [p[1], d.special && d.special[p[0]]]; }))],
+      ['dl', 'Legal and medical status', dl([['Philippines', x.legal.ph], ['US', x.legal.us], ['Medical use', x.legal.medical]])]
+    ]; }
+    var t = d.trial; return [
+      ['dm', 'Mechanism', d.mechanism ? '<p>' + fmt(d.mechanism) + '</p>' : ''],
+      ['dr', 'Main trials', t.studies.map(function (s) { return '<aside class="dstudy"><p class="dstudy__h"><strong>' + esc(s.name) + '</strong><span class="dstudy__r dstudy__r--' + esc(s.result) + '">' + { met: 'Met its goal', missed: 'Missed its goal', running: 'Running' }[s.result] + '</span></p><p class="dstudy__w">' + fmt(s.who) + '</p><p>' + fmt(s.text) + '</p></aside>'; }).join('')],
+      ['dx', 'Safety so far', list(t.safety)],
+      ['dwhy', 'Why it matters', list(t.why)]
+    ];
   }
 
   /* ---------- side-effect levels (N none/minimal, L low, M moderate, H high) ---------- */
@@ -86,7 +116,7 @@
   }
   function rowHTML(d) {
     var br = brands(d).join(', ');
-    return '<li data-q="' + esc((d.name + ' ' + br).toLowerCase()) + '"><a class="drow" href="#/drugs/d/' + esc(d.id) + '"><span class="drow__t">' + esc(d.name) + histTag(d) + (PH ? PH.badge(d.id) : '') + '</span>' + statusChip(d) +
+    return '<li data-q="' + esc((d.name + ' ' + br + ' ' + (d.also || []).join(' ')).toLowerCase()) + '"><a class="drow" href="#/drugs/d/' + esc(d.id) + '"><span class="drow__t">' + esc(d.name) + histTag(d) + kindTag(d) + (PH ? PH.badge(d.id) : '') + '</span>' + statusChip(d) +
       (br ? '<span class="drow__b">' + esc(br) + '</span>' : '') + (d.summary ? '<span class="drow__s">' + fmt(d.summary) + '</span>' : '') + miniBars(d) + '</a></li>';
   }
   function viewList() {
@@ -100,10 +130,11 @@
       var inner = gl.map(function (g) {
         var gd = ds.filter(function (d) { return g.id ? d.group === g.id : !c.groups.some(function (x) { return x.id === d.group; }); });
         if (!gd.length) return '';
+        var cmp = gd.filter(function (d) { return !d.kind; });
         var scope = g.id ? 'grp-' + c.id + ':' + g.id : 'cls-' + (c.id || 'other');
         return '<div class="dsub">' + (g.label ? '<div class="dsub__h"><h3>' + esc(g.label) + ' <small>(' + gd.length + ')</small></h3><div class="dsub__a">' +
           '<a class="btn btn--small" href="#/drugs/deck/' + esc(scope) + '">Drill</a>' +
-          (gd.length > 1 ? '<a class="btn btn--small" href="#/drugs/compare/' + gd.slice(0, 4).map(function (d) { return esc(d.id); }).join(',') + '">Compare</a>' : '') + '</div></div>' : '') +
+          (cmp.length > 1 ? '<a class="btn btn--small" href="#/drugs/compare/' + cmp.slice(0, 4).map(function (d) { return esc(d.id); }).join(',') + '">Compare</a>' : '') + '</div></div>' : '') +
           '<ul class="drows">' + gd.map(rowHTML).join('') + '</ul></div>';
       }).join('');
       return '<section class="dgrp"><h2>' + esc(c.label) + ' <small>' + ds.length + '</small></h2>' + inner + '</section>';
@@ -141,20 +172,20 @@
   function viewDrug(id) {
     var d = BY[id]; if (!d) return missing();
     var c = clsOf(d), g = grpOf(d), us = (d.brands && d.brands.us) || [], ph = (d.brands && d.brands.ph) || [];
-    var top = '<header class="page__head dhead"><h1>' + esc(d.name) + '</h1><p class="dhead__meta">' + statusChip(d) + histTag(d) +
+    var top = '<header class="page__head dhead"><h1>' + esc(d.name) + '</h1><p class="dhead__meta">' + statusChip(d) + histTag(d) + kindTag(d) +
       (us.length ? '<span>US: ' + esc(us.join(', ')) + '</span>' : '') + (ph.length ? '<span>Philippines: ' + esc(ph.join(', ')) + '</span>' : '') + '</p>' +
       (c ? '<p class="bkd__tools"><a class="chip" href="#/drugs" data-cls="' + esc(c.id) + '">' + esc(c.label) + (g ? ' · ' + esc(g.short || g.label) : '') + '</a></p>' : '') +
-      (d.summary ? '<p class="dlead">' + fmt(d.summary) + '</p>' : '') + (PH ? PH.drugLine(d.id) : '') + '</header>';
+      (d.summary ? '<p class="dlead">' + fmt(d.summary) + '</p>' : '') + (PH && !d.kind ? PH.drugLine(d.id) : '') + '</header>';
     var nDeck = deckCards('drug-' + d.id).length;
     var acts = '<p class="dacts">' + (nDeck ? '<a class="btn btn--solid btn--small" href="#/drugs/deck/drug-' + esc(d.id) + '">Drill ' + nDeck + ' card' + (nDeck === 1 ? '' : 's') + '</a>' : '') +
-      '<a class="btn btn--small" href="#/drugs/compare/' + esc(d.id) + '">Compare with…</a>' +
+      (d.kind ? '' : '<a class="btn btn--small" href="#/drugs/compare/' + esc(d.id) + '">Compare with…</a>') +
       (window.PDLearn ? '<a class="btn btn--small" href="#/learn/notes/drug:' + esc(d.id) + '">My notes</a>' : '') +
       (window.PDNative && (PDNative.isNative || navigator.share) ? '<button type="button" class="btn btn--small" data-share>Share</button>' : '') +
-      (d.historical ? '' : '<button type="button" class="btn btn--small" data-mon-add="' + esc(d.id) + '">' + (monSel().indexOf(d.id) >= 0 ? 'On monitoring sheet' : 'Add to monitoring sheet') + '</button>') + '</p>';
+      (d.historical || d.kind ? '' : '<button type="button" class="btn btn--small" data-mon-add="' + esc(d.id) + '">' + (monSel().indexOf(d.id) >= 0 ? 'On monitoring sheet' : 'Add to monitoring sheet') + '</button>') + '</p>';
     var warn = d.status !== 'reviewed' ? '<div class="callout dcall"><p class="callout__title">' + esc(STATUS[d.status]) + '</p>This entry has not yet been checked against current prescribing information. Do not rely on it.</div>' : '';
     var boxed = d.boxed && d.boxed.length ? '<div class="callout dbox"><p class="callout__title">Boxed warning</p>' + list(d.boxed) + '</div>' : '';
     var fx = dims(d);
-    var sections = [
+    var sections = (d.kind ? kindSections(d) : [
       ['dm', 'Mechanism', d.mechanism ? '<p>' + fmt(d.mechanism) + '</p>' : ''],
       ['du', 'Uses', d.indications ? (d.indications.approved.length ? block(d.historical ? 'Former approved uses' : 'Approved', list(d.indications.approved)) : '') + (d.indications.other.length ? block('Other uses', list(d.indications.other)) : '') : ''],
       ['dd', d.historical ? 'Former dosing' : 'Dosing', block('Forms', d.forms ? '<p>' + fmt(d.forms) + '</p>' : '') +
@@ -165,13 +196,13 @@
         block('Common', list(d.effects.common)) + block('Serious', list(d.effects.serious))],
       ['dn', 'Monitoring', list(d.monitoring)],
       ['di', 'Interactions', list(d.interactions)],
-      ['dk', 'Kinetics', (d.pk.half ? '<p><strong>Half-life:</strong> ' + fmt(d.pk.half) + '</p>' : '') + list(d.pk.notes)],
+      ['dk', 'Kinetics', (d.pk.half ? '<p><strong>Half-life:</strong> ' + fmt(d.pk.half) + '</p>' : '') + list(d.pk.notes)]]).concat([
       ['dup', 'Recent changes', (d.notes || []).map(function (u) { return '<aside class="dupd"><p class="dupd__h"><span class="dupd__y">' + esc(u.year) + '</span>' + esc(u.title || 'Update') + '</p><p>' + fmt(u.text) + '</p>' + (u.source ? '<p class="dupd__src">Source: ' + esc(u.source) + '</p>' : '') + '</aside>'; }).join('')],
       ['dsrc', 'Sources', ((d.sources || []).length ? '<ul class="dlist">' + d.sources.map(function (s) { return '<li>' + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + '</a>' : esc(s.label)) + (s.date ? ' <span class="dnone">(' + esc(s.date) + ')</span>' : '') + '</li>'; }).join('') + '</ul>' : '<p class="dnone">Sources are added when this entry is reviewed.</p>') +
-        '<p class="dnote">' + (d.reviewed ? 'Last reviewed ' + esc(d.reviewed) + '. ' : '') + 'For study and review. Check current prescribing information and your hospital’s protocols before prescribing.</p>']
-    ].filter(function (x) { return x[2]; });
+        '<p class="dnote">' + (d.reviewed ? 'Last reviewed ' + esc(d.reviewed) + '. ' : '') + (d.kind === 'substance' ? 'For study and clinical care. No amounts or ways of use are given.' : d.kind === 'trial' ? 'For study only. Status can change: check a trial registry or the regulator.' : 'For study and review. Check current prescribing information and your hospital’s protocols before prescribing.') + '</p>']
+    ]).filter(function (x) { return x[2]; });
     T = d.name;
-    return '<div class="wrap page dpage"><p class="crumb"><a href="#/drugs">' + ICO_BACK + 'Drugs</a></p>' + top + histBox(d) + acts + warn + boxed +
+    return '<div class="wrap page dpage"><p class="crumb"><a href="#/drugs">' + ICO_BACK + 'Drugs</a></p>' + top + histBox(d) + trialBox(d) + acts + warn + boxed +
       '<nav class="dtoc" aria-label="On this page">' + sections.map(function (x) { return '<a href="#/drugs/d/' + esc(d.id) + '" data-jump="' + x[0] + '">' + x[1] + '</a>'; }).join('') + '</nav>' +
       sections.map(function (x) { return sec(x[0], x[1], x[2]); }).join('') + (fx.length ? KEY : '') + '</div>';
   }
@@ -193,7 +224,7 @@
   /* ---------- compare ---------- */
   function viewCompare(arg) {
     var ids = String(arg || '').split(',').filter(function (x) { return BY[x]; }).slice(0, 4);
-    var opts = D.drugs.map(function (d) { return '<option value="' + esc(d.id) + '">' + esc(d.name) + '</option>'; }).join('');
+    var opts = D.drugs.filter(function (d) { return !d.kind; }).map(function (d) { return '<option value="' + esc(d.id) + '">' + esc(d.name) + '</option>'; }).join('');
     var picker = '<div class="dpick">' + [0, 1, 2, 3].map(function (i) {
       return '<label><span class="sr-only">Drug ' + (i + 1) + '</span><select class="dinput" data-cmp="' + i + '"><option value="">' + (i < 2 ? 'Choose a drug' : 'Add a drug (optional)') + '</option>' + opts.replace('value="' + (ids[i] || '#') + '"', 'value="' + (ids[i] || '#') + '" selected') + '</select></label>';
     }).join('') + '</div>', body;
@@ -228,6 +259,11 @@
   function firstSentence(s) { s = plain(s); var m = s.match(/^.*?[.;](\s|$)/); return (m ? m[0] : s).trim(); }
   function cardsFor(d) {
     var c = [], n = d.name;
+    if (d.kind === 'substance') {
+      c.push({ id: d.id + ':tox', q: 'Signs of **' + n + '** intoxication?', a: d.sub.body.concat(d.sub.mind).join('\n') });
+      c.push({ id: d.id + ':care', q: 'First steps in **' + n + '** toxicity?', a: d.sub.care.join('\n') });
+      c.push({ id: d.id + ':wd', q: '**' + n + '** withdrawal: pattern and timing?', a: d.sub.wd.pattern + '\n' + d.sub.wd.time });
+    }
     if (d.mechanism) c.push({ id: d.id + ':mech', q: 'Mechanism of **' + n + '**?', a: d.mechanism });
     if (d.dose.range && !d.historical) c.push({ id: d.id + ':dose', q: (d.cls === 'supplement' ? 'Studied dose of **' : 'Usual dose range of **') + n + '**?', a: d.dose.range + (d.dose.max ? '\nMaximum: ' + d.dose.max : '') });
     if (d.effects.serious.length) c.push({ id: d.id + ':se', q: 'Serious side effects of **' + n + '**?', a: d.effects.serious.slice(0, 4).join('\n') });
@@ -322,7 +358,7 @@
   function monSel() { return store.get('drugMonSheet', []).filter(function (x) { return BY[x]; }); }
   function viewMonitor() {
     var sel = monSel();
-    var opts = D.drugs.filter(function (d) { return sel.indexOf(d.id) < 0 && d.monitoring.length && !d.historical; }).map(function (d) { return '<option value="' + esc(d.id) + '">' + esc(d.name) + '</option>'; }).join('');
+    var opts = D.drugs.filter(function (d) { return sel.indexOf(d.id) < 0 && d.monitoring.length && !d.historical && !d.kind; }).map(function (d) { return '<option value="' + esc(d.id) + '">' + esc(d.name) + '</option>'; }).join('');
     T = 'Monitoring sheet';
     return '<div class="wrap page dpage dmonpage"><div class="dnoprint">' + head('Monitoring sheet', 'Pick the drugs a patient is on and print one checklist.', '#/drugs', 'Drugs') + tools('monitor') +
       '<div class="dbar"><label class="dscope"><span>Add a drug</span><select class="dinput" id="dmon-add"><option value="">Choose…</option>' + opts + '</select></label>' +
@@ -351,7 +387,7 @@
     due: dueCount,
     title: function () { return T; },
     index: function () {
-      return D.drugs.map(function (d) { return { title: d.name, text: 'drug ' + d.name + ' ' + brands(d).join(' ') + ' ' + plain(d.summary), href: '#/drugs/d/' + d.id, kind: 'Drug' }; });
+      return D.drugs.map(function (d) { return { title: d.name, text: 'drug ' + d.name + ' ' + brands(d).join(' ') + ' ' + (d.also || []).join(' ') + ' ' + plain(d.summary), href: '#/drugs/d/' + d.id, kind: 'Drug' }; });
     },
     html: function (a) {
       var r = a[0] || '';

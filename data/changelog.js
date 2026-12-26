@@ -14,6 +14,14 @@ window.APP_CHANGELOG = [
     ]
   },
   {
+    version: '0.9.5',
+    date: '2026-12-26',
+    title: 'Page layouts for substances and drugs in trials',
+    items: [
+      { type: 'content', text: 'Two new page layouts are ready for the next drugs: substances of use, and drugs still in trials. Searching allopregnanolone now finds brexanolone.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.9.4',
     date: '2026-12-26',
     title: 'Drug pages fit the phone screen',
