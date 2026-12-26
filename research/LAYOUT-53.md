@@ -1,4 +1,4 @@
-# The 53 PsychStudy-only entries: page layouts and grouping (PROPOSED 2026-12-26, awaiting Isay)
+# The 53 PsychStudy-only entries: page layouts and grouping (APPROVED by Isay 2026-12-26, all three questions yes; code on main since 0.9.5)
 Isay chose path B on 2026-12-26. Code: branch `layout-53` (js/drugs.js, css/drugs.css; not on main). Sample data: `layout-53/make_samples.js <copy>/data/drugs.js` (cocaine, ulotaront; samples only, never merge as they are).
 Keys: `kind:"substance"` + `sub{danger,care,body,mind,wd{pattern,time,care},psych,treat,test,legal{ph,us,medical}}`; `kind:"trial"` + `trial{stage,target,maker,asof,studies[{name,result met|missed|running,who,text}],safety,why}`. All usual keys stay, empty. No amounts or ways of use on substance pages.
 ## Groups (US status of the first four groups is from general knowledge: confirm each while drafting)
@@ -12,3 +12,5 @@ Keys: `kind:"substance"` + `sub{danger,care,body,mind,wd{pattern,time,care},psyc
 1. Both layouts OK? 2. Leave allopregnanolone out? 3. Substances as their own class? Proposed yes to all.
 ## Order once approved
 Batch 23: centanafadine, oveporexton and 8 other US drugs; then the rest of the usual pages; substances and trials last.
+
+Batch 23 (0.10.2): centanafadine, oveporexton, nicotine, tetrabenazine, dantrolene, ondansetron, dronabinol, nabilone (historical, not usual), cannabidiol, eslicarbazepine.
