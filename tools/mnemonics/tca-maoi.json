@@ -1,0 +1,247 @@
+[
+ {
+  "id": "mntm-1",
+  "cls": "tca-maoi",
+  "topic": "sidefx",
+  "form": "sentence",
+  "title": "Six TCAs rated high for anticholinergic effects",
+  "phrase": "A Cactus Drinks Dust In Texas",
+  "letters": [
+   [
+    "A",
+    "Amitriptyline"
+   ],
+   [
+    "C",
+    "Clomipramine"
+   ],
+   [
+    "D",
+    "Dosulepin (dothiepin)"
+   ],
+   [
+    "D",
+    "Doxepin"
+   ],
+   [
+    "I",
+    "Imipramine"
+   ],
+   [
+    "T",
+    "Trimipramine"
+   ]
+  ],
+  "fact": "Six tricyclics are rated high for anticholinergic effects such as dry mouth, constipation and urinary retention.",
+  "from": [
+   "amitriptyline",
+   "clomipramine",
+   "dothiepin",
+   "doxepin",
+   "imipramine",
+   "trimipramine"
+  ],
+  "grid": {
+   "lesson": "tca-maoi",
+   "dim": "ach",
+   "level": "H"
+  }
+ },
+ {
+  "id": "mntm-2",
+  "cls": "tca-maoi",
+  "topic": "sidefx",
+  "form": "sentence",
+  "title": "Six TCAs rated high for QTc",
+  "phrase": "A Dragging Drummer Is Playing Tardily",
+  "letters": [
+   [
+    "A",
+    "Amitriptyline"
+   ],
+   [
+    "D",
+    "Desipramine"
+   ],
+   [
+    "D",
+    "Dosulepin (dothiepin)"
+   ],
+   [
+    "I",
+    "Imipramine"
+   ],
+   [
+    "P",
+    "Protriptyline"
+   ],
+   [
+    "T",
+    "Trimipramine"
+   ]
+  ],
+  "fact": "Six tricyclics are rated high for QTc prolongation, a delay in the heart's electrical recovery between beats.",
+  "note": "A lower rating is not a clean bill. Lofepramine is rated moderate, yet torsades de pointes is among its serious effects.",
+  "from": [
+   "amitriptyline",
+   "desipramine",
+   "dothiepin",
+   "imipramine",
+   "protriptyline",
+   "trimipramine"
+  ],
+  "grid": {
+   "lesson": "tca-maoi",
+   "dim": "qtc",
+   "level": "H"
+  }
+ },
+ {
+  "id": "mntm-3",
+  "cls": "tca-maoi",
+  "topic": "sidefx",
+  "form": "sentence",
+  "title": "Rated high for low blood pressure on standing",
+  "phrase": "Patients Can't Instantly Arise Today",
+  "letters": [
+   [
+    "P",
+    "Phenelzine"
+   ],
+   [
+    "C",
+    "Clomipramine"
+   ],
+   [
+    "I",
+    "Imipramine"
+   ],
+   [
+    "A",
+    "Amitriptyline"
+   ],
+   [
+    "T",
+    "Tranylcypromine"
+   ]
+  ],
+  "fact": "Three tricyclics and two MAOIs are rated high for orthostatic hypotension, a fall in blood pressure on standing.",
+  "from": [
+   "phenelzine",
+   "clomipramine",
+   "imipramine",
+   "amitriptyline",
+   "tranylcypromine"
+  ],
+  "grid": {
+   "lesson": "tca-maoi",
+   "dim": "ortho",
+   "level": "H"
+  },
+  "note": "A moderate rating still matters: protriptyline's page warns of postural hypotension."
+ },
+ {
+  "id": "mntm-4",
+  "cls": "tca-maoi",
+  "topic": "interactions",
+  "form": "sentence",
+  "title": "MAOI diet: foods and drinks to watch",
+  "phrase": "Big Feasts Can Set Heads Yelling",
+  "letters": [
+   [
+    "B",
+    "Beer: tap or unpasteurised with all three; with phenelzine or isocarboxazid any beer, even alcohol-free. Some labels rule out wine too"
+   ],
+   [
+    "F",
+    "Fava (broad) bean pods"
+   ],
+   [
+    "C",
+    "Cheese that is aged (with phenelzine, all but cottage and cream cheese)"
+   ],
+   [
+    "S",
+    "Sausage that is dry or cured, and sauerkraut"
+   ],
+   [
+    "H",
+    "Herring, pickled"
+   ],
+   [
+    "Y",
+    "Yeast extract"
+   ]
+  ],
+  "fact": "Phenelzine, tranylcypromine and isocarboxazid need a low-tyramine diet, because tyramine-rich food can cause a hypertensive crisis.",
+  "note": "Not the full list: liver, spoiled food, yoghurt and soy products are among others on one or more labels, and phenelzine rules out wine. The diet goes on for 2 weeks after stopping. The selegiline patch needs a tyramine diet from 9 mg/24 h. With moclobemide, large amounts are avoided.",
+  "from": [
+   "phenelzine",
+   "tranylcypromine",
+   "isocarboxazid"
+  ]
+ },
+ {
+  "id": "mntm-5",
+  "cls": "tca-maoi",
+  "topic": "interactions",
+  "form": "rule",
+  "title": "MAOI: four kinds of medicine that clash",
+  "phrase": "Cough, cold, pain, mood: the MAOI red flags",
+  "points": [
+   "Cough: dextromethorphan",
+   "Cold: decongestants such as pseudoephedrine",
+   "Pain: pethidine (meperidine)",
+   "Mood: SSRIs and SNRIs"
+  ],
+  "fact": "Some cough, cold, pain and antidepressant medicines can cause serotonin syndrome or a hypertensive crisis with an MAOI.",
+  "note": "Not the full list. Other antidepressants also clash. With the selegiline patch, the label asks for blood pressure monitoring with decongestants rather than ruling them out.",
+  "from": [
+   "phenelzine",
+   "tranylcypromine",
+   "isocarboxazid",
+   "selegiline-td",
+   "moclobemide"
+  ]
+ },
+ {
+  "id": "mntm-6",
+  "cls": "tca-maoi",
+  "topic": "use",
+  "form": "rule",
+  "title": "MAOI washouts in three numbers",
+  "phrase": "Two weeks off, five for fluoxetine, next day after moclobemide",
+  "points": [
+   "After an irreversible MAOI: generally 2 weeks before another antidepressant",
+   "After fluoxetine: 5 weeks before an irreversible MAOI",
+   "After moclobemide: another antidepressant can generally start the next day"
+  ],
+  "fact": "Switching to or from an MAOI needs a gap, and its length depends on which drug is stopping.",
+  "note": "The tranylcypromine label says at least 1 week, and the isocarboxazid label allows 1 week before another MAOI or a tricyclic. The next drug's label may ask for longer: SSRI, SNRI and TCA labels ask for at least 14 days. The next day rule is only for stopping moclobemide, not for starting it.",
+  "from": [
+   "phenelzine",
+   "tranylcypromine",
+   "isocarboxazid",
+   "selegiline-td",
+   "moclobemide"
+  ]
+ },
+ {
+  "id": "mntm-7",
+  "cls": "tca-maoi",
+  "topic": "use",
+  "form": "rule",
+  "title": "Selegiline patch: the dose where the diet starts",
+  "phrase": "Six needs no diet, nine does",
+  "points": [
+   "6 mg/24 h: no modified diet",
+   "9 or 12 mg/24 h: avoid tyramine-rich food and drink",
+   "Keep the diet 2 weeks after going down to 6 mg or stopping"
+  ],
+  "fact": "The 6 mg/24 h selegiline patch needs no modified diet, but 9 and 12 mg/24 h do.",
+  "note": "The diet is only one rule. Drug interactions apply at every patch strength.",
+  "from": [
+   "selegiline-td"
+  ]
+ }
+]

@@ -1,0 +1,213 @@
+[
+ {
+  "id": "mnsc-1",
+  "cls": null,
+  "topic": "science",
+  "form": "acronym",
+  "title": "Blocking H1: what follows",
+  "phrase": "NAP",
+  "letters": [
+   [
+    "N",
+    "Nodding off: sleepiness"
+   ],
+   [
+    "A",
+    "Appetite goes up"
+   ],
+   [
+    "P",
+    "Pounds are gained: weight gain"
+   ]
+  ],
+  "fact": "Blocking the histamine H1 receptor causes sleepiness, appetite gain and weight gain.",
+  "lib": [
+   "target:h1",
+   "nt:histamine"
+  ]
+ },
+ {
+  "id": "mnsc-2",
+  "cls": null,
+  "topic": "science",
+  "form": "sentence",
+  "title": "Blocking muscarinic receptors",
+  "phrase": "Dusty Camels Usually Blink, Confused",
+  "letters": [
+   [
+    "D",
+    "Dry mouth"
+   ],
+   [
+    "C",
+    "Constipation"
+   ],
+   [
+    "U",
+    "Urinary retention"
+   ],
+   [
+    "B",
+    "Blurred vision"
+   ],
+   [
+    "C",
+    "Confusion"
+   ]
+  ],
+  "fact": "Blocking muscarinic receptors causes dry mouth, constipation, urinary retention, blurred vision and confusion.",
+  "lib": [
+   "target:musc",
+   "nt:acetylcholine"
+  ]
+ },
+ {
+  "id": "mnsc-3",
+  "cls": null,
+  "topic": "science",
+  "form": "acronym",
+  "title": "Blocking D2: four unwanted effects",
+  "phrase": "TAPE",
+  "letters": [
+   [
+    "T",
+    "Tardive dyskinesia"
+   ],
+   [
+    "A",
+    "Akathisia"
+   ],
+   [
+    "P",
+    "Prolactin raised"
+   ],
+   [
+    "E",
+    "EPS (extrapyramidal symptoms)"
+   ]
+  ],
+  "fact": "Blocking D2 eases positive symptoms of psychosis and nausea, but can cause EPS, akathisia, tardive dyskinesia and raised prolactin.",
+  "lib": [
+   "target:d2",
+   "nt:dopamine"
+  ],
+  "note": "Not the full list: neuroleptic malignant syndrome is not included. Akathisia and tardive dyskinesia are often counted among the EPS."
+ },
+ {
+  "id": "mnsc-4",
+  "cls": null,
+  "topic": "science",
+  "form": "rule",
+  "title": "5-HT2A or 5-HT2C?",
+  "phrase": "A for antipsychotics, C for calories",
+  "points": [
+   "5-HT2A: most second-generation antipsychotics block it, along with D2",
+   "2A blockade goes with less EPS than D2 blockade alone",
+   "5-HT2C: blocking it adds to weight gain, with H1 blockade",
+   "Agomelatine blocks 2C as part of its antidepressant action"
+  ],
+  "fact": "5-HT2A blockade goes with less EPS, while 5-HT2C blockade adds to weight gain.",
+  "note": "A memory aid only: these are not the only actions of either receptor.",
+  "lib": [
+   "target:5ht2a",
+   "target:5ht2c"
+  ]
+ },
+ {
+  "id": "mnsc-5",
+  "cls": null,
+  "topic": "science",
+  "form": "rule",
+  "title": "GABA-A or GABA-B?",
+  "phrase": "A acts at once, B bides its time",
+  "points": [
+   "GABA-A: a chloride channel, fast",
+   "GABA-B: G-protein-coupled, slow",
+   "Benzodiazepines make the GABA-A channel open more often"
+  ],
+  "fact": "GABA-A is a fast chloride channel; GABA-B is a slow G-protein-coupled receptor.",
+  "lib": [
+   "nt:gaba",
+   "target:gabaa"
+  ]
+ },
+ {
+  "id": "mnsc-6",
+  "cls": null,
+  "topic": "science",
+  "form": "acronym",
+  "title": "Blocking DAT: the downsides",
+  "phrase": "AIM",
+  "letters": [
+   [
+    "A",
+    "Appetite loss"
+   ],
+   [
+    "I",
+    "Insomnia"
+   ],
+   [
+    "M",
+    "Misuse risk"
+   ]
+  ],
+  "fact": "Blocking the dopamine transporter improves attention and wakefulness, with a risk of misuse, appetite loss and insomnia.",
+  "lib": [
+   "target:dat"
+  ]
+ },
+ {
+  "id": "mnsc-7",
+  "cls": null,
+  "topic": "science",
+  "form": "rule",
+  "title": "Blocking SERT: three unwanted effects",
+  "phrase": "Stomach, sex, salt",
+  "points": [
+   "Stomach: early nausea",
+   "Sex: sexual side effects",
+   "Salt: low sodium in older people"
+  ],
+  "fact": "Blocking the serotonin transporter can cause early nausea, sexual side effects, and low sodium in older people.",
+  "lib": [
+   "target:sert"
+  ],
+  "note": "Not the full list: bleeding risk and serotonin syndrome are not included."
+ },
+ {
+  "id": "mnsc-8",
+  "cls": null,
+  "topic": "science",
+  "form": "sentence",
+  "title": "CYP3A4: what raises and lowers levels",
+  "phrase": "Grapefruit Cake Keeps, Cars Rush off",
+  "letters": [
+   [
+    "G",
+    "Grapefruit: levels rise"
+   ],
+   [
+    "C",
+    "Clarithromycin: levels rise"
+   ],
+   [
+    "K",
+    "Ketoconazole: levels rise"
+   ],
+   [
+    "C",
+    "Carbamazepine: levels fall"
+   ],
+   [
+    "R",
+    "Rifampicin: levels fall"
+   ]
+  ],
+  "fact": "Levels of CYP3A4-cleared drugs rise with clarithromycin, ketoconazole and grapefruit, and fall with carbamazepine and rifampicin.",
+  "note": "These are examples, not every CYP3A4 inhibitor or inducer. The first three words keep levels up; the cars take them away.",
+  "lib": [
+   "target:cyp3a4"
+  ]
+ }
+]

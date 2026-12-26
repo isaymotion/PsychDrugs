@@ -1,0 +1,341 @@
+[
+ {
+  "id": "mnx-1",
+  "cls": null,
+  "topic": "emergency",
+  "form": "rule",
+  "title": "Serotonin reaction or NMS: what tells them apart",
+  "phrase": "Jerks suggest serotonin; a dopamine blocker suggests NMS",
+  "points": [
+   "Shared: fever, rigidity, confusion, unstable vital signs",
+   "Myoclonus: think of a serotonin reaction",
+   "Serotonergic drugs, above all with an MAOI: serotonin",
+   "Dopamine blockers, including amoxapine: NMS"
+  ],
+  "fact": "Entries list fever, rigidity, confusion and unstable vital signs for both; myoclonus appears in the serotonin list.",
+  "note": "A simplification. The signs overlap, so the list of drugs taken matters most.",
+  "from": [
+   "isocarboxazid",
+   "amoxapine",
+   "haloperidol"
+  ],
+  "why": "isocarboxazid effects.serious (serotonergic reactions); amoxapine monitoring (NMS signs) and effects.serious; haloperidol effects.serious NMS"
+ },
+ {
+  "id": "mnx-2",
+  "cls": null,
+  "topic": "interactions",
+  "form": "sentence",
+  "title": "Serotonin syndrome risk beyond SSRIs and SNRIs",
+  "phrase": "Serotonin Tank Tipping Toward Big Flood Looming",
+  "letters": [
+   [
+    "S",
+    "St John's wort"
+   ],
+   [
+    "T",
+    "Tramadol"
+   ],
+   [
+    "T",
+    "Triptans"
+   ],
+   [
+    "T",
+    "Tryptophan"
+   ],
+   [
+    "B",
+    "Buspirone"
+   ],
+   [
+    "F",
+    "Fentanyl"
+   ],
+   [
+    "L",
+    "Lithium"
+   ]
+  ],
+  "fact": "St John's wort, tramadol, triptans, tryptophan, buspirone, fentanyl and lithium can add to serotonin syndrome risk.",
+  "note": "Not the full list. Antidepressants and MAOIs, including linezolid and IV methylene blue, matter too.",
+  "from": [
+   "amitriptyline"
+  ],
+  "why": "amitriptyline interactions (serotonergic drugs list)"
+ },
+ {
+  "id": "mnx-3",
+  "cls": null,
+  "topic": "sidefx",
+  "form": "sentence",
+  "title": "Four everyday anticholinergic effects",
+  "phrase": "Dams Block Up Creeks",
+  "letters": [
+   [
+    "D",
+    "Dry mouth"
+   ],
+   [
+    "B",
+    "Blurred vision"
+   ],
+   [
+    "U",
+    "Urinary retention"
+   ],
+   [
+    "C",
+    "Constipation"
+   ]
+  ],
+  "fact": "Common anticholinergic effects are dry mouth, blurred vision, urinary retention and constipation.",
+  "from": [
+   "amitriptyline",
+   "imipramine",
+   "nortriptyline",
+   "chlorpromazine"
+  ],
+  "why": "amitriptyline/imipramine/nortriptyline effects.common[0]; chlorpromazine effects.common (anticholinergic effects)"
+ },
+ {
+  "id": "mnx-4",
+  "cls": null,
+  "topic": "monitoring",
+  "form": "sentence",
+  "title": "Watch the blood count: four to remember",
+  "phrase": "Check Counts, Mind Marrow",
+  "letters": [
+   [
+    "C",
+    "Clozapine: severe neutropenia (boxed)"
+   ],
+   [
+    "C",
+    "Carbamazepine: aplastic anaemia, agranulocytosis (boxed)"
+   ],
+   [
+    "M",
+    "Mianserin: full blood count every 4 weeks at first (UK)"
+   ],
+   [
+    "M",
+    "Mirtazapine: white count if fever or sore throat"
+   ]
+  ],
+  "fact": "Clozapine, carbamazepine, mianserin and mirtazapine carry notable warnings about low blood counts.",
+  "note": "Not the full list. Many other entries also list low blood counts. Mianserin is not sold in the US.",
+  "from": [
+   "clozapine",
+   "carbamazepine",
+   "mianserin",
+   "mirtazapine"
+  ],
+  "why": "clozapine boxed (neutropenia); carbamazepine boxed (aplastic anaemia, agranulocytosis); mianserin effects.serious[0], monitoring (FBC 4-weekly); mirtazapine effects.serious[0], monitoring (WCC if infection)"
+ },
+ {
+  "id": "mnx-5",
+  "cls": null,
+  "topic": "interactions",
+  "form": "sentence",
+  "title": "Strong CYP2D6 blockers",
+  "phrase": "Bolt, Fasten, Padlock, Latch",
+  "letters": [
+   [
+    "B",
+    "Bupropion"
+   ],
+   [
+    "F",
+    "Fluoxetine"
+   ],
+   [
+    "P",
+    "Paroxetine"
+   ],
+   [
+    "L",
+    "Levomepromazine"
+   ]
+  ],
+  "fact": "Bupropion, fluoxetine, paroxetine and levomepromazine are described as strong CYP2D6 inhibitors.",
+  "note": "Dextromethorphan-bupropion contains bupropion. Quinidine is also strong. Levomepromazine is not sold in the US.",
+  "from": [
+   "bupropion",
+   "fluoxetine",
+   "paroxetine",
+   "levomepromazine"
+  ],
+  "why": "bupropion mechanism; fluoxetine mechanism; paroxetine mechanism; levomepromazine mechanism (UK SmPC)"
+ },
+ {
+  "id": "mnx-6",
+  "cls": null,
+  "topic": "interactions",
+  "form": "sentence",
+  "title": "Strong enzyme inducers that drop drug levels",
+  "phrase": "Speedy Cleaners Rinse Pills Promptly",
+  "letters": [
+   [
+    "S",
+    "St John's wort"
+   ],
+   [
+    "C",
+    "Carbamazepine"
+   ],
+   [
+    "R",
+    "Rifampicin (rifampin)"
+   ],
+   [
+    "P",
+    "Phenytoin"
+   ],
+   [
+    "P",
+    "Phenobarbital"
+   ]
+  ],
+  "fact": "St John's wort, carbamazepine, rifampicin, phenytoin and phenobarbital are inducers that can sharply lower levels of other drugs.",
+  "note": "Not the full list. How much a level falls depends on the drug affected.",
+  "from": [
+   "haloperidol",
+   "nimodipine",
+   "clozapine"
+  ],
+  "why": "haloperidol interactions.1 (all five); nimodipine interactions (strong inducers, all five); clozapine interactions (strong 3A4 inducers: carbamazepine, phenytoin, rifampicin, St John's wort)"
+ },
+ {
+  "id": "mnx-7",
+  "cls": null,
+  "topic": "monitoring",
+  "form": "sentence",
+  "title": "Entries that ask for an ECG before starting",
+  "phrase": "Get The Paper Chart Done",
+  "letters": [
+   [
+    "G",
+    "Gepirone"
+   ],
+   [
+    "T",
+    "Thioridazine"
+   ],
+   [
+    "P",
+    "Pimozide"
+   ],
+   [
+    "C",
+    "Clozapine"
+   ],
+   [
+    "D",
+    "Droperidol"
+   ]
+  ],
+  "fact": "Gepirone, thioridazine, pimozide, clozapine and droperidol call for an ECG before treatment starts.",
+  "note": "Not the full list. Some drugs not sold in the US, such as sertindole, also need one. Droperidol needs one before every dose.",
+  "from": [
+   "gepirone",
+   "thioridazine",
+   "pimozide",
+   "clozapine",
+   "droperidol"
+  ],
+  "why": "gepirone monitoring[0]; thioridazine monitoring[0]; pimozide monitoring[0]; clozapine monitoring (baseline ECG); droperidol monitoring[0] and boxed"
+ },
+ {
+  "id": "mnx-8",
+  "cls": null,
+  "topic": "special",
+  "form": "rule",
+  "title": "Kidney cut-offs: when to avoid the drug",
+  "phrase": "Kidney ladder: sixty, fifty, then two at thirty",
+  "points": [
+   "Below 60: xanomeline-trospium not recommended",
+   "Below 50: avoid zonisamide",
+   "Below 30: avoid lithium",
+   "Below 30: avoid duloxetine"
+  ],
+  "fact": "Entries advise against xanomeline-trospium below 60, zonisamide below 50, and lithium or duloxetine below 30.",
+  "note": "Not the full list. Kidney function is in mL/min; labels differ in using eGFR, GFR or creatinine clearance.",
+  "from": [
+   "xanomeline-trospium",
+   "zonisamide",
+   "lithium",
+   "duloxetine"
+  ],
+  "why": "special.renal of each"
+ },
+ {
+  "id": "mnx-9",
+  "cls": null,
+  "topic": "special",
+  "form": "sentence",
+  "title": "Antiseizure drugs with clear risk of birth defects",
+  "phrase": "Very Careful Pregnancy Talk",
+  "letters": [
+   [
+    "V",
+    "Valproate: spina bifida, lower IQ"
+   ],
+   [
+    "C",
+    "Carbamazepine: spina bifida, face and heart defects"
+   ],
+   [
+    "P",
+    "Phenytoin: clefts and heart defects"
+   ],
+   [
+    "T",
+    "Topiramate: oral clefts"
+   ]
+  ],
+  "fact": "Valproate, carbamazepine, phenytoin and topiramate can cause major birth defects.",
+  "note": "Not the full list. Other entries, such as lithium and paroxetine, also describe a smaller risk to the baby's heart.",
+  "from": [
+   "valproate",
+   "carbamazepine",
+   "phenytoin",
+   "topiramate"
+  ],
+  "why": "special.pregnancy of each"
+ },
+ {
+  "id": "mnx-10",
+  "cls": null,
+  "topic": "use",
+  "form": "rule",
+  "title": "From an SSRI or SNRI to an MAOI: how long to wait",
+  "phrase": "Count down: five weeks, then 21, 14, 7, 5 days",
+  "points": [
+   "5 weeks: fluoxetine",
+   "21 days: vortioxetine",
+   "14 days: the other SSRIs",
+   "7 days: venlafaxine, desvenlafaxine, levomilnacipran",
+   "5 days: duloxetine, milnacipran"
+  ],
+  "fact": "The gap before an MAOI depends on which SSRI or SNRI is being stopped.",
+  "note": "The other direction is simpler: at least 14 days after an MAOI before starting any of these.",
+  "from": [
+   "fluoxetine",
+   "vortioxetine",
+   "citalopram",
+   "escitalopram",
+   "fluvoxamine",
+   "paroxetine",
+   "sertraline",
+   "vilazodone",
+   "venlafaxine",
+   "desvenlafaxine",
+   "levomilnacipran",
+   "duloxetine",
+   "milnacipran"
+  ],
+  "why": "dose.notes / interactions MAOI gap of each; ssri-snri lesson must-know agrees"
+ }
+]

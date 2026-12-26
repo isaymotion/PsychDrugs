@@ -1,0 +1,327 @@
+[
+ {
+  "id": "mnap-1",
+  "cls": "antipsychotics",
+  "topic": "sidefx",
+  "form": "sentence",
+  "title": "Extrapyramidal effects: four kinds and when to look",
+  "phrase": "Dancers Always Perfect Timing",
+  "letters": [
+   [
+    "D",
+    "Dystonia: mostly in the first days, more in males and younger patients"
+   ],
+   [
+    "A",
+    "Akathisia: watch early in treatment and after dose rises"
+   ],
+   [
+    "P",
+    "Parkinsonism: tremor, rigidity and slowness, dose-related; looked for at every visit"
+   ],
+   [
+    "T",
+    "Tardive dyskinesia: watch for it on long-term treatment"
+   ]
+  ],
+  "fact": "Extrapyramidal effects include dystonia, akathisia, parkinsonism and tardive dyskinesia.",
+  "note": "The order is a rough guide, not a fixed timeline, and the details are not the same for every drug.",
+  "from": [
+   "lumateperone",
+   "aripiprazole",
+   "risperidone",
+   "haloperidol"
+  ]
+ },
+ {
+  "id": "mnap-2",
+  "cls": "antipsychotics",
+  "topic": "sidefx",
+  "form": "sentence",
+  "title": "Rated high for weight gain",
+  "phrase": "Check Charts, Observe Ounces",
+  "letters": [
+   [
+    "C",
+    "Chlorpromazine"
+   ],
+   [
+    "C",
+    "Clozapine"
+   ],
+   [
+    "O",
+    "Olanzapine"
+   ],
+   [
+    "O",
+    "Olanzapine with samidorphan"
+   ]
+  ],
+  "fact": "Chlorpromazine, clozapine, olanzapine and olanzapine with samidorphan are the antipsychotics rated high for weight gain.",
+  "note": "Ratings compare antipsychotics with each other. Samidorphan is added to lessen olanzapine's weight gain, but weight gain can still occur.",
+  "from": [
+   "chlorpromazine",
+   "clozapine",
+   "olanzapine",
+   "olanzapine-samidorphan"
+  ],
+  "grid": {
+   "lesson": "antipsychotics",
+   "dim": "weight",
+   "level": "H"
+  }
+ },
+ {
+  "id": "mnap-3",
+  "cls": "antipsychotics",
+  "topic": "sidefx",
+  "form": "sentence",
+  "title": "Five to know with high sedation",
+  "phrase": "Cozy Comforter On, Quiet Time",
+  "letters": [
+   [
+    "C",
+    "Chlorpromazine"
+   ],
+   [
+    "C",
+    "Clozapine"
+   ],
+   [
+    "O",
+    "Olanzapine"
+   ],
+   [
+    "Q",
+    "Quetiapine"
+   ],
+   [
+    "T",
+    "Thioridazine"
+   ]
+  ],
+  "fact": "Chlorpromazine, clozapine, olanzapine, quetiapine and thioridazine are rated high for sedation.",
+  "note": "Not the full list. Cyamemazine, levomepromazine, zotepine and zuclopenthixol (none sold in the US) are also rated high.",
+  "from": [
+   "chlorpromazine",
+   "clozapine",
+   "olanzapine",
+   "quetiapine",
+   "thioridazine"
+  ],
+  "grid": {
+   "lesson": "antipsychotics",
+   "dim": "sedation",
+   "level": "H"
+  }
+ },
+ {
+  "id": "mnap-4",
+  "cls": "antipsychotics",
+  "topic": "sidefx",
+  "form": "sentence",
+  "title": "Rated high for anticholinergic effects",
+  "phrase": "Can't Chew Toast",
+  "letters": [
+   [
+    "C",
+    "Chlorpromazine"
+   ],
+   [
+    "C",
+    "Clozapine"
+   ],
+   [
+    "T",
+    "Thioridazine"
+   ]
+  ],
+  "fact": "Chlorpromazine, clozapine and thioridazine are the antipsychotics rated high for anticholinergic effects.",
+  "note": "Ratings compare antipsychotics with each other. Clozapine more often causes excess saliva than a dry mouth, and its constipation can progress to fatal bowel obstruction.",
+  "from": [
+   "chlorpromazine",
+   "clozapine",
+   "thioridazine"
+  ],
+  "grid": {
+   "lesson": "antipsychotics",
+   "dim": "ach",
+   "level": "H"
+  }
+ },
+ {
+  "id": "mnap-5",
+  "cls": "antipsychotics",
+  "topic": "sidefx",
+  "form": "sentence",
+  "title": "Rated high for orthostatic hypotension",
+  "phrase": "Check Carefully If Legs Quiver Today",
+  "letters": [
+   [
+    "C",
+    "Chlorpromazine"
+   ],
+   [
+    "C",
+    "Clozapine"
+   ],
+   [
+    "I",
+    "Iloperidone"
+   ],
+   [
+    "L",
+    "Levomepromazine"
+   ],
+   [
+    "Q",
+    "Quetiapine"
+   ],
+   [
+    "T",
+    "Thioridazine"
+   ]
+  ],
+  "fact": "Chlorpromazine, clozapine, iloperidone, levomepromazine, quetiapine and thioridazine are rated high for orthostatic hypotension.",
+  "note": "Levomepromazine is not sold in the US.",
+  "from": [
+   "chlorpromazine",
+   "clozapine",
+   "iloperidone",
+   "levomepromazine",
+   "quetiapine",
+   "thioridazine"
+  ],
+  "grid": {
+   "lesson": "antipsychotics",
+   "dim": "ortho",
+   "level": "H"
+  }
+ },
+ {
+  "id": "mnap-6",
+  "cls": "antipsychotics",
+  "topic": "monitoring",
+  "form": "acronym",
+  "title": "Clozapine checks beyond the blood count",
+  "phrase": "BEST",
+  "letters": [
+   [
+    "B",
+    "Bowel habit before starting and at every visit"
+   ],
+   [
+    "E",
+    "ECG and electrolytes at baseline"
+   ],
+   [
+    "S",
+    "Smoking status: levels rise when a patient stops"
+   ],
+   [
+    "T",
+    "Temperature: fever of 38.5 °C or more means holding clozapine and checking the ANC, at any stage; myocarditis watch (chest pain, fast pulse, fever) in the first 2 months"
+   ]
+  ],
+  "fact": "Besides the ANC, clozapine needs checks of bowel habit, ECG and electrolytes, smoking status, and fever and cardiac symptoms.",
+  "note": "Not every check: weight, glucose and lipids are followed too.",
+  "from": [
+   "clozapine"
+  ]
+ },
+ {
+  "id": "mnap-7",
+  "cls": "antipsychotics",
+  "topic": "use",
+  "form": "sentence",
+  "title": "Second-generation drugs with a long-acting injection",
+  "phrase": "Poke Once, Rest Awhile",
+  "letters": [
+   [
+    "P",
+    "Paliperidone"
+   ],
+   [
+    "O",
+    "Olanzapine"
+   ],
+   [
+    "R",
+    "Risperidone"
+   ],
+   [
+    "A",
+    "Aripiprazole"
+   ]
+  ],
+  "fact": "Among second-generation antipsychotics, paliperidone, olanzapine, risperidone and aripiprazole have long-acting injections.",
+  "note": "First-generation depots also exist: flupenthixol, fluphenazine, haloperidol, pipotiazine and zuclopenthixol. Availability differs by country.",
+  "from": [
+   "paliperidone",
+   "olanzapine",
+   "risperidone",
+   "aripiprazole"
+  ]
+ },
+ {
+  "id": "mnap-8",
+  "cls": "antipsychotics",
+  "topic": "monitoring",
+  "form": "acronym",
+  "title": "After every olanzapine pamoate injection",
+  "phrase": "WAIT",
+  "letters": [
+   [
+    "W",
+    "Watch continuously for at least 3 hours"
+   ],
+   [
+    "A",
+    "Alert: confirm the patient is alert before release"
+   ],
+   [
+    "I",
+    "In a registered facility with emergency access"
+   ],
+   [
+    "T",
+    "Taken home accompanied, with no driving that day"
+   ]
+  ],
+  "fact": "The olanzapine pamoate label asks for at least 3 hours of observation after each injection because of post-injection delirium/sedation syndrome.",
+  "note": "These are the US label rules; local requirements may differ. The label says cases have also started after the 3 hours.",
+  "from": [
+   "olanzapine"
+  ],
+  "sources": [
+   {
+    "label": "Zyprexa Relprevv prescribing information, revised 05/2026 (FDA)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022173s043lbl022173s040lbl.pdf"
+   }
+  ]
+ },
+ {
+  "id": "mnap-9",
+  "cls": "antipsychotics",
+  "topic": "monitoring",
+  "form": "rule",
+  "title": "Metabolic checks: when to do them",
+  "phrase": "Sugar and fats: start, week twelve, then yearly",
+  "points": [
+   "Before starting: weight, glucose or HbA1c, and lipids",
+   "Olanzapine: weight every month for 3 months, then every 3 months",
+   "At 12 weeks: glucose or HbA1c, and lipids",
+   "Then every year; more often if gaining weight (stated for olanzapine)"
+  ],
+  "fact": "For olanzapine, quetiapine, risperidone, paliperidone and aripiprazole, weight, glucose and lipids are checked at baseline, 12 weeks and then yearly; with olanzapine, weight is also checked monthly for 3 months, then every 3 months.",
+  "note": "This schedule is in the olanzapine, quetiapine, risperidone, paliperidone and aripiprazole entries. Some other entries say baseline, then periodically.",
+  "from": [
+   "olanzapine",
+   "quetiapine",
+   "risperidone",
+   "paliperidone",
+   "aripiprazole"
+  ]
+ }
+]

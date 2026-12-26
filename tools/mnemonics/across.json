@@ -1,0 +1,235 @@
+[
+ {
+  "id": "mnx-1",
+  "cls": null,
+  "topic": "emergency",
+  "form": "rule",
+  "title": "Serotonin reaction or NMS: two emergencies that overlap",
+  "phrase": "Same alarm signs: read the whole drug list; jerks lean to serotonin",
+  "points": [
+   "Either one: fever, rigidity, confusion, unstable vital signs",
+   "Myoclonus leans to a serotonin reaction, but its absence does not rule one out",
+   "Serotonergic drugs, above all with an MAOI: serotonin reaction",
+   "Dopamine blockers: NMS. With amoxapine or a mixed drug list, both stay in mind"
+  ],
+  "fact": "Serotonin syndrome and neuroleptic malignant syndrome share fever, rigidity, confusion and unstable vital signs, so the drugs taken are the main clue.",
+  "note": "Both are medical emergencies, urgent even before it is clear which one it is. Jerks also occur with lithium toxicity or an MAOI alone.",
+  "from": [
+   "isocarboxazid",
+   "amoxapine",
+   "haloperidol",
+   "lithium",
+   "phenelzine",
+   "clomipramine"
+  ]
+ },
+ {
+  "id": "mnx-2",
+  "cls": null,
+  "topic": "interactions",
+  "form": "sentence",
+  "title": "Serotonin syndrome risk beyond SSRIs and SNRIs",
+  "phrase": "Serotonin Tank Tipping Toward Big Flood Looming",
+  "letters": [
+   [
+    "S",
+    "St John's wort"
+   ],
+   [
+    "T",
+    "Tramadol"
+   ],
+   [
+    "T",
+    "Triptans"
+   ],
+   [
+    "T",
+    "Tryptophan"
+   ],
+   [
+    "B",
+    "Buspirone"
+   ],
+   [
+    "F",
+    "Fentanyl"
+   ],
+   [
+    "L",
+    "Lithium"
+   ]
+  ],
+  "fact": "St John's wort, tramadol, triptans, tryptophan, buspirone, fentanyl and lithium can add to serotonin syndrome risk.",
+  "note": "Not the full list. Antidepressants and MAOIs, including linezolid and IV methylene blue, matter too. So do dextromethorphan and pethidine.",
+  "from": [
+   "amitriptyline"
+  ]
+ },
+ {
+  "id": "mnx-4",
+  "cls": null,
+  "topic": "monitoring",
+  "form": "sentence",
+  "title": "Watch the blood count: four to remember",
+  "phrase": "Check Counts, Mind Marrow",
+  "letters": [
+   [
+    "C",
+    "Clozapine: severe neutropenia (boxed)"
+   ],
+   [
+    "C",
+    "Carbamazepine: aplastic anaemia, agranulocytosis (boxed)"
+   ],
+   [
+    "M",
+    "Mianserin: blood count every 4 weeks for the first 3 months (UK)"
+   ],
+   [
+    "M",
+    "Mirtazapine: white count if fever or sore throat"
+   ]
+  ],
+  "fact": "Clozapine, carbamazepine, mianserin and mirtazapine carry notable warnings about low blood counts.",
+  "note": "Not the full list. Valproate also needs routine counts, and many other entries list low blood counts. Mianserin is not sold in the US.",
+  "from": [
+   "clozapine",
+   "carbamazepine",
+   "mianserin",
+   "mirtazapine"
+  ]
+ },
+ {
+  "id": "mnx-5",
+  "cls": null,
+  "topic": "interactions",
+  "form": "sentence",
+  "title": "Strong CYP2D6 blockers",
+  "phrase": "Bolt, Fasten, Padlock, Latch",
+  "letters": [
+   [
+    "B",
+    "Bupropion"
+   ],
+   [
+    "F",
+    "Fluoxetine"
+   ],
+   [
+    "P",
+    "Paroxetine"
+   ],
+   [
+    "L",
+    "Levomepromazine"
+   ]
+  ],
+  "fact": "Bupropion, fluoxetine, paroxetine and levomepromazine are described as strong CYP2D6 inhibitors.",
+  "note": "Not the full list: quinidine is also strong. Dextromethorphan-bupropion contains bupropion. Levomepromazine is not sold in the US.",
+  "from": [
+   "bupropion",
+   "fluoxetine",
+   "paroxetine",
+   "levomepromazine"
+  ]
+ },
+ {
+  "id": "mnx-6",
+  "cls": null,
+  "topic": "interactions",
+  "form": "sentence",
+  "title": "Strong enzyme inducers that drop drug levels",
+  "phrase": "Speedy Cleaners Rinse Pills Promptly",
+  "letters": [
+   [
+    "S",
+    "St John's wort"
+   ],
+   [
+    "C",
+    "Carbamazepine"
+   ],
+   [
+    "R",
+    "Rifampicin (rifampin)"
+   ],
+   [
+    "P",
+    "Phenytoin"
+   ],
+   [
+    "P",
+    "Phenobarbital"
+   ]
+  ],
+  "fact": "St John's wort, carbamazepine, rifampicin, phenytoin and phenobarbital are inducers that can sharply lower levels of other drugs.",
+  "note": "Not the full list. How much a level falls depends on the drug affected.",
+  "from": [
+   "haloperidol",
+   "nimodipine",
+   "clozapine"
+  ]
+ },
+ {
+  "id": "mnx-7",
+  "cls": null,
+  "topic": "monitoring",
+  "form": "sentence",
+  "title": "Entries that ask for an ECG before starting",
+  "phrase": "Get The Paper Chart Done",
+  "letters": [
+   [
+    "G",
+    "Gepirone"
+   ],
+   [
+    "T",
+    "Thioridazine"
+   ],
+   [
+    "P",
+    "Pimozide"
+   ],
+   [
+    "C",
+    "Clozapine"
+   ],
+   [
+    "D",
+    "Droperidol"
+   ]
+  ],
+  "fact": "Gepirone, thioridazine, pimozide, clozapine and droperidol call for an ECG before treatment starts.",
+  "note": "Not the full list. Many other drugs need an ECG when there is heart risk, high doses or another QT-prolonging drug. Some not sold in the US, such as sertindole, need one before starting. Droperidol needs one before every dose.",
+  "from": [
+   "gepirone",
+   "thioridazine",
+   "pimozide",
+   "clozapine",
+   "droperidol"
+  ]
+ },
+ {
+  "id": "mnx-8",
+  "cls": null,
+  "topic": "special",
+  "form": "rule",
+  "title": "Kidney cut-offs: when to avoid the drug",
+  "phrase": "Kidney ladder: sixty, fifty, thirty",
+  "points": [
+   "Below 60: xanomeline-trospium not recommended",
+   "Below 50: avoid zonisamide",
+   "Below 30: avoid lithium",
+   "Below 30: avoid duloxetine"
+  ],
+  "fact": "Entries advise against xanomeline-trospium below 60, zonisamide below 50, and lithium or duloxetine below 30.",
+  "note": "Not the full list. Also below 30: cariprazine and dextromethorphan-bupropion are not recommended. Below 50: paliperidone injections are not recommended. Lithium needs a lower start well before 30. Numbers are in mL/min; labels differ in using eGFR, GFR or creatinine clearance.",
+  "from": [
+   "xanomeline-trospium",
+   "zonisamide",
+   "lithium",
+   "duloxetine"
+  ]
+ }
+]

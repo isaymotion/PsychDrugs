@@ -1,0 +1,277 @@
+[
+ {
+  "id": "mncl-2",
+  "kind": "published",
+  "cls": null,
+  "topic": "emergency",
+  "form": "rule",
+  "title": "Anticholinergic toxicity: the classic sayings",
+  "phrase": "Hot, blind, dry, red and mad",
+  "points": [
+   "Hot as a hare: fever",
+   "Blind as a bat: dilated pupils",
+   "Dry as a bone: dry mouth, dry eyes, less sweating",
+   "Red as a beet: flushed skin",
+   "Mad as a hatter: delirium"
+  ],
+  "fact": "Anticholinergic toxicity can cause fever, dilated pupils, dryness, flushing and delirium.",
+  "note": "Both sources also give full as a flask: urinary retention. A fast heart rate is common and is not one of these five. Not every sign need be present.",
+  "sources": [
+   {
+    "label": "Anticholinergic syndrome, Clinical Practice Guideline (The Royal Children's Hospital Melbourne)",
+    "url": "https://www.rch.org.au/clinicalguide/guideline_index/Anticholinergic_syndrome/"
+   },
+   {
+    "label": "Anticholinergic agents (anticholinergic toxidrome), CHEMM (US Department of Health and Human Services)",
+    "url": "https://chemm.hhs.gov/anticholinergic.htm"
+   }
+  ]
+ },
+ {
+  "id": "mncl-3",
+  "kind": "published",
+  "cls": null,
+  "topic": "special",
+  "form": "acronym",
+  "title": "Benzodiazepines less affected by liver disease",
+  "phrase": "LOT",
+  "letters": [
+   [
+    "L",
+    "Lorazepam"
+   ],
+   [
+    "O",
+    "Oxazepam"
+   ],
+   [
+    "T",
+    "Temazepam"
+   ]
+  ],
+  "fact": "Lorazepam, oxazepam and temazepam are cleared by conjugation and have no active metabolites.",
+  "note": "They are still handled by the liver. Their half-lives change little in liver disease, but they can still oversedate and can worsen hepatic encephalopathy.",
+  "from": [
+   "lorazepam",
+   "oxazepam",
+   "temazepam"
+  ],
+  "sources": [
+   {
+    "label": "Hayes BD. All benzodiazepines are metabolized by the liver (University of Maryland Emergency Medicine Educational Pearls, 2013)",
+    "url": "https://www.medschool.umaryland.edu/em/cme/umem-educational-pearls/?id=2245"
+   }
+  ]
+ },
+ {
+  "id": "mncl-4",
+  "kind": "published",
+  "cls": null,
+  "topic": "symptoms",
+  "form": "acronym",
+  "title": "Symptoms of major depression",
+  "phrase": "SIG E CAPS",
+  "letters": [
+   [
+    "S",
+    "Suicidal thoughts"
+   ],
+   [
+    "I",
+    "Interests decreased"
+   ],
+   [
+    "G",
+    "Guilt"
+   ],
+   [
+    "E",
+    "Energy decreased"
+   ],
+   [
+    "C",
+    "Concentration decreased"
+   ],
+   [
+    "A",
+    "Appetite disturbance (up or down)"
+   ],
+   [
+    "P",
+    "Psychomotor changes (agitation or slowing)"
+   ],
+   [
+    "S",
+    "Sleep disturbance (more or less)"
+   ]
+  ],
+  "fact": "The letters stand for eight symptoms checked when assessing for major depression.",
+  "note": "Depressed mood itself is not a letter. This is a symptom prompt, not the full diagnostic criteria.",
+  "sources": [
+   {
+    "label": "Caplan JP, Stern TA. Mnemonics in a mnutshell: 32 aids to psychiatric diagnosis (Current Psychiatry, 2008)",
+    "url": "https://cdn.mdedge.com/files/s3fs-public/Document/September-2017/0710CP_Article2.pdf"
+   }
+  ],
+  "origin": "Created by Carey Gross, MD, as credited in Caplan and Stern (2008)."
+ },
+ {
+  "id": "mncl-5",
+  "kind": "published",
+  "cls": null,
+  "topic": "symptoms",
+  "form": "acronym",
+  "title": "Symptoms of mania",
+  "phrase": "DIG FAST",
+  "letters": [
+   [
+    "D",
+    "Distractibility"
+   ],
+   [
+    "I",
+    "Indiscretion"
+   ],
+   [
+    "G",
+    "Grandiosity"
+   ],
+   [
+    "F",
+    "Flight of ideas"
+   ],
+   [
+    "A",
+    "Activity increase"
+   ],
+   [
+    "S",
+    "Sleep deficit"
+   ],
+   [
+    "T",
+    "Talkativeness"
+   ]
+  ],
+  "fact": "The letters stand for seven symptoms checked when assessing for mania.",
+  "note": "Elevated or irritable mood is not a letter. This is a symptom prompt, not the full diagnostic criteria.",
+  "sources": [
+   {
+    "label": "Caplan JP, Stern TA. Mnemonics in a mnutshell: 32 aids to psychiatric diagnosis (Current Psychiatry, 2008)",
+    "url": "https://cdn.mdedge.com/files/s3fs-public/Document/September-2017/0710CP_Article2.pdf"
+   }
+  ],
+  "origin": "Created by Massachusetts General Hospital faculty or trainees, according to Caplan and Stern (2008); no person is named."
+ },
+ {
+  "id": "mncl-6",
+  "kind": "published",
+  "cls": null,
+  "topic": "symptoms",
+  "form": "acronym",
+  "title": "Four screening questions for alcohol problems",
+  "phrase": "CAGE",
+  "letters": [
+   [
+    "C",
+    "Cut down: felt you should cut down on drinking?"
+   ],
+   [
+    "A",
+    "Annoyed: have people annoyed you by criticizing it?"
+   ],
+   [
+    "G",
+    "Guilty: ever felt bad or guilty about it?"
+   ],
+   [
+    "E",
+    "Eye-opener: a morning drink to steady nerves or get rid of a hangover?"
+   ]
+  ],
+  "fact": "CAGE is a four-question screen for alcohol problems.",
+  "note": "A screening tool only. It does not diagnose alcohol use disorder.",
+  "sources": [
+   {
+    "label": "The basics of alcohol screening, brief intervention and referral to treatment in the emergency department (West J Emerg Med, 2007)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2672213/table/t1-0080088"
+   },
+   {
+    "label": "Caplan JP, Stern TA. Mnemonics in a mnutshell: 32 aids to psychiatric diagnosis (Current Psychiatry, 2008)",
+    "url": "https://cdn.mdedge.com/files/s3fs-public/Document/September-2017/0710CP_Article2.pdf"
+   }
+  ],
+  "origin": "Ewing JA, JAMA 1984, as cited by both sources."
+ },
+ {
+  "id": "mncl-7",
+  "kind": "published",
+  "cls": "tca-maoi",
+  "topic": "emergency",
+  "form": "rule",
+  "title": "Tricyclic overdose: key dangers",
+  "phrase": "Three Cs + A",
+  "fact": "Tricyclic overdose can cause convulsions, coma, cardiac conduction problems and anticholinergic effects.",
+  "note": "It is not the full picture. A wide QRS, arrhythmias and low blood pressure can be life threatening; low blood pressure is not one of the four.",
+  "sources": [
+   {
+    "label": "Poison Alert: Tricyclic antidepressants, still toxic after all these years (Missouri Poison Center, 2022)",
+    "url": "https://missouripoisoncenter.org/poison-alert-tricyclic-antidepressants-still-toxic-after-all-these-years/"
+   }
+  ],
+  "points": [
+   "Convulsions",
+   "Coma",
+   "Cardiac conduction changes",
+   "Anticholinergic effects"
+  ]
+ },
+ {
+  "id": "mncl-8",
+  "kind": "published",
+  "cls": null,
+  "topic": "emergency",
+  "form": "acronym",
+  "title": "Serotonin syndrome: signs",
+  "phrase": "SHIVERS",
+  "letters": [
+   [
+    "S",
+    "Shivering"
+   ],
+   [
+    "H",
+    "Hyperreflexia and myoclonus"
+   ],
+   [
+    "I",
+    "Increased temperature"
+   ],
+   [
+    "V",
+    "Vital sign instability"
+   ],
+   [
+    "E",
+    "Encephalopathy"
+   ],
+   [
+    "R",
+    "Restlessness and incoordination"
+   ],
+   [
+    "S",
+    "Sweating"
+   ]
+  ],
+  "fact": "Serotonin syndrome shows neuromuscular, autonomic and mental status signs.",
+  "note": "Not diagnostic criteria. A high temperature is usually seen only in severe cases.",
+  "sources": [
+   {
+    "label": "Christensen RC. Get serotonin syndrome down cold with SHIVERS (Current Psychiatry, 2006)",
+    "url": "https://mdedge.com/psychiatry/article/62032/get-serotonin-syndrome-down-cold-shivers"
+   }
+  ],
+  "origin": "Richard C. Christensen, MD, MA, Current Psychiatry, 2006."
+ }
+]

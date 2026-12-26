@@ -1,0 +1,243 @@
+[
+ {
+  "id": "mnss-1",
+  "cls": "ssri-snri",
+  "topic": "use",
+  "form": "rule",
+  "title": "Gap from each drug to an MAOI",
+  "phrase": "Five, three, two, one weeks, then five days",
+  "points": [
+   "5 weeks: fluoxetine",
+   "3 weeks: vortioxetine",
+   "2 weeks: the other SSRIs, including vilazodone",
+   "1 week: venlafaxine, desvenlafaxine, levomilnacipran",
+   "5 days: duloxetine, milnacipran"
+  ],
+  "fact": "The wait after stopping one of these before an MAOI runs from 5 weeks down to 5 days, depending on the drug.",
+  "note": "These are minimum gaps before starting an MAOI; MAOI labels can ask for longer. After an irreversible MAOI the wait is at least 14 days for every drug here. After moclobemide, another antidepressant can generally start the next day.",
+  "from": [
+   "citalopram",
+   "desvenlafaxine",
+   "duloxetine",
+   "escitalopram",
+   "fluoxetine",
+   "fluvoxamine",
+   "levomilnacipran",
+   "milnacipran",
+   "paroxetine",
+   "sertraline",
+   "venlafaxine",
+   "vilazodone",
+   "vortioxetine"
+  ]
+ },
+ {
+  "id": "mnss-2",
+  "cls": "ssri-snri",
+  "topic": "use",
+  "form": "acronym",
+  "title": "Fluoxetine: what the long half-life does",
+  "phrase": "SLOW",
+  "letters": [
+   [
+    "S",
+    "Self-tapers partly when stopped"
+   ],
+   [
+    "L",
+    "Long gap: 5 weeks before an MAOI"
+   ],
+   [
+    "O",
+    "Ongoing high tricyclic levels for 3 weeks or more after stopping"
+   ],
+   [
+    "W",
+    "Weeks before a dose change shows in blood levels"
+   ]
+  ],
+  "fact": "Fluoxetine and its active metabolite leave slowly, so its effects on levels and interactions last for weeks.",
+  "from": [
+   "fluoxetine",
+   "amitriptyline"
+  ],
+  "note": "The 3 weeks is how long levels can stay raised, not the wait: at least 5 weeks are allowed after fluoxetine before a tricyclic is started."
+ },
+ {
+  "id": "mnss-3",
+  "cls": "ssri-snri",
+  "topic": "special",
+  "form": "acronym",
+  "title": "Paroxetine: cautions that set it apart",
+  "phrase": "TAPER",
+  "letters": [
+   [
+    "T",
+    "Tamoxifen may work less well (CYP2D6 block)"
+   ],
+   [
+    "A",
+    "Anticholinergic effects rated moderate, higher than the others here"
+   ],
+   [
+    "P",
+    "Pregnancy: small rise in heart defects with first-trimester use"
+   ],
+   [
+    "E",
+    "Elderly: start 10 mg, maximum 40 mg a day (immediate-release)"
+   ],
+   [
+    "R",
+    "Rough discontinuation: lower the dose week by week"
+   ]
+  ],
+  "fact": "Paroxetine carries extra cautions for tamoxifen, anticholinergic effects, pregnancy, older adults and stopping.",
+  "note": "The older-adult doses are from the US label for immediate-release tablets. Controlled-release has its own figures.",
+  "from": [
+   "paroxetine"
+  ]
+ },
+ {
+  "id": "mnss-4",
+  "cls": "ssri-snri",
+  "topic": "interactions",
+  "form": "acronym",
+  "title": "Fluvoxamine: five drugs that are off-limits",
+  "phrase": "TRAPT",
+  "letters": [
+   [
+    "T",
+    "Tizanidine"
+   ],
+   [
+    "R",
+    "Ramelteon"
+   ],
+   [
+    "A",
+    "Alosetron"
+   ],
+   [
+    "P",
+    "Pimozide"
+   ],
+   [
+    "T",
+    "Thioridazine"
+   ]
+  ],
+  "fact": "Fluvoxamine blocks several CYP enzymes, so these five drugs are ruled out with it.",
+  "note": "Not the full list. MAOIs, linezolid and IV methylene blue are also ruled out. These are US label rules: ramelteon is contraindicated on the extended-release label and 'should not be used' on the tablet label.",
+  "from": [
+   "fluvoxamine"
+  ]
+ },
+ {
+  "id": "mnss-5",
+  "cls": "ssri-snri",
+  "topic": "sidefx",
+  "form": "acronym",
+  "title": "Low sodium: who is at higher risk",
+  "phrase": "OLD",
+  "letters": [
+   [
+    "O",
+    "Older adults"
+   ],
+   [
+    "L",
+    "Low fluid volume (volume depletion)"
+   ],
+   [
+    "D",
+    "Diuretics"
+   ]
+  ],
+  "fact": "Low sodium from an SSRI or SNRI is more likely in older adults, with fluid loss and with diuretics.",
+  "from": [
+   "sertraline",
+   "paroxetine",
+   "venlafaxine",
+   "duloxetine"
+  ]
+ },
+ {
+  "id": "mnss-6",
+  "cls": "ssri-snri",
+  "topic": "monitoring",
+  "form": "rule",
+  "title": "SNRIs: which vital signs to watch",
+  "phrase": "Every SNRI gets a cuff; nacipran, a pulse",
+  "points": [
+   "All five SNRIs: blood pressure before and during treatment",
+   "Venlafaxine: the rise goes up with the dose",
+   "Levomilnacipran and milnacipran: check heart rate too"
+  ],
+  "fact": "Blood pressure is checked with every SNRI, and the two drugs ending in nacipran also raise the heart rate.",
+  "from": [
+   "venlafaxine",
+   "desvenlafaxine",
+   "duloxetine",
+   "levomilnacipran",
+   "milnacipran"
+  ]
+ },
+ {
+  "id": "mnss-7",
+  "cls": "ssri-snri",
+  "topic": "use",
+  "form": "acronym",
+  "title": "Vilazodone: three things to remember",
+  "phrase": "FED",
+  "letters": [
+   [
+    "F",
+    "Food: taken with food; fasting about halves exposure"
+   ],
+   [
+    "E",
+    "Enzyme CYP3A4: strong blockers cap it at 20 mg a day"
+   ],
+   [
+    "D",
+    "Diarrhoea and nausea are common"
+   ]
+  ],
+  "fact": "Vilazodone is taken with food, depends on CYP3A4 and often upsets the gut.",
+  "from": [
+   "vilazodone"
+  ]
+ },
+ {
+  "id": "mnss-8",
+  "cls": "ssri-snri",
+  "topic": "use",
+  "form": "acronym",
+  "title": "Vortioxetine: how it differs",
+  "phrase": "HALT",
+  "letters": [
+   [
+    "H",
+    "Halve the dose with a strong CYP2D6 inhibitor"
+   ],
+   [
+    "A",
+    "Abrupt stop is allowed at 10 mg a day or less"
+   ],
+   [
+    "L",
+    "Long half-life, about 66 hours"
+   ],
+   [
+    "T",
+    "Twenty-one days or more off before an MAOI"
+   ]
+  ],
+  "fact": "Vortioxetine has its own rules for interacting drugs, stopping, half-life and the MAOI gap.",
+  "note": "From 15 or 20 mg a day, the label recommends 10 mg for 1 week before stopping.",
+  "from": [
+   "vortioxetine"
+  ]
+ }
+]

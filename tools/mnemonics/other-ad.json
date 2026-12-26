@@ -1,0 +1,234 @@
+[
+ {
+  "id": "mnoa-1",
+  "cls": "other-ad",
+  "topic": "sidefx",
+  "form": "acronym",
+  "title": "Mirtazapine: main traits",
+  "phrase": "SNACK",
+  "letters": [
+   [
+    "S",
+    "Sleepiness, rated high"
+   ],
+   [
+    "N",
+    "Neutrophils can fall: rare agranulocytosis"
+   ],
+   [
+    "A",
+    "Appetite and weight go up"
+   ],
+   [
+    "C",
+    "Cholesterol and triglycerides can rise"
+   ],
+   [
+    "K",
+    "Kind to sexual function: little dysfunction"
+   ]
+  ],
+  "fact": "Mirtazapine causes sleepiness, weight gain and raised lipids, has little sexual dysfunction, and rarely causes agranulocytosis.",
+  "from": [
+   "mirtazapine"
+  ],
+  "note": "Not every warning: it also has the suicidality box. Fever or sore throat calls for a white cell count."
+ },
+ {
+  "id": "mnoa-2",
+  "cls": "other-ad",
+  "topic": "monitoring",
+  "form": "rule",
+  "title": "Nefazodone and the liver",
+  "phrase": "Check before, stop at three, never again",
+  "points": [
+   "Before: do not start with active liver disease or raised baseline transaminases",
+   "Three: stop if AST or ALT reaches 3 times the upper limit, or failure is suspected",
+   "Never again: do not restart"
+  ],
+  "fact": "Nefazodone has a boxed warning for liver failure. Transaminases are checked at baseline, and it is stopped for good at 3 times the upper limit of normal or if failure is suspected.",
+  "note": "Warning signs of liver injury are taught and watched for. Periodic liver tests may be considered but are not proven to prevent serious injury.",
+  "from": [
+   "nefazodone"
+  ]
+ },
+ {
+  "id": "mnoa-3",
+  "cls": "other-ad",
+  "topic": "monitoring",
+  "form": "acronym",
+  "title": "Ketamine infusion: what is watched",
+  "phrase": "BOAT",
+  "letters": [
+   [
+    "B",
+    "Blood pressure and heart rate"
+   ],
+   [
+    "O",
+    "Oxygen saturation"
+   ],
+   [
+    "A",
+    "Awareness: consciousness and dissociation"
+   ],
+   [
+    "T",
+    "Thoughts of suicide, checked before discharge"
+   ]
+  ],
+  "fact": "Blood pressure, heart rate, oxygen saturation and consciousness are watched before, during and for at least 1 hour after a ketamine infusion.",
+  "note": "Not the full list. Depression scores are followed, and repeated dosing also needs liver tests (including ALP and GGT), urinary symptom checks and misuse checks. Use for depression is off-label.",
+  "from": [
+   "ketamine"
+  ]
+ },
+ {
+  "id": "mnoa-4",
+  "cls": "other-ad",
+  "topic": "use",
+  "form": "rule",
+  "title": "Zuranolone: how it is taken, and driving",
+  "phrase": "Fourteen fatty suppers, twelve hours off the road",
+  "points": [
+   "A 14-day course for postpartum depression, age 15 and older",
+   "Each dose in the evening with fat-containing food",
+   "No driving or hazardous tasks for at least 12 hours after each dose",
+   "Patients may not be able to judge their own impairment"
+  ],
+  "fact": "Zuranolone is a 14-day evening course taken with fatty food, with no driving for at least 12 hours after each dose.",
+  "from": [
+   "zuranolone"
+  ],
+  "note": "US label. The limit covers other hazardous tasks too, for the whole 14-day course."
+ },
+ {
+  "id": "mnoa-5",
+  "cls": "other-ad",
+  "topic": "interactions",
+  "form": "acronym",
+  "title": "Gepirone: checks before the first dose",
+  "phrase": "MEAL",
+  "letters": [
+   [
+    "M",
+    "MAOIs: contraindicated, with 14 days washout each way"
+   ],
+   [
+    "E",
+    "ECG: do not start if QTc is above 450 msec"
+   ],
+   [
+    "A",
+    "Azoles and other strong CYP3A4 inhibitors: contraindicated"
+   ],
+   [
+    "L",
+    "Liver impairment that is severe: contraindicated"
+   ]
+  ],
+  "fact": "Gepirone, which is taken with food, is contraindicated with MAOIs, strong CYP3A4 inhibitors, a baseline QTc above 450 msec and severe liver impairment.",
+  "note": "Not the full list. Congenital long QT and hypersensitivity are also contraindications. Electrolytes are corrected and bipolar history is screened before starting.",
+  "from": [
+   "gepirone"
+  ]
+ },
+ {
+  "id": "mnoa-6",
+  "cls": "other-ad",
+  "topic": "interactions",
+  "form": "acronym",
+  "title": "Dextromethorphan-bupropion: four cautions",
+  "phrase": "PAIR",
+  "letters": [
+   [
+    "P",
+    "Poor CYP2D6 metaboliser: once a day only"
+   ],
+   [
+    "A",
+    "Amphetamine urine screen can be falsely positive"
+   ],
+   [
+    "I",
+    "Inhibitors of CYP2D6, if strong: once a day only"
+   ],
+   [
+    "R",
+    "Raised blood pressure: checked before and during"
+   ]
+  ],
+  "fact": "The pair needs a reduced dose with low CYP2D6 activity, can raise blood pressure and can give a false-positive amphetamine screen.",
+  "note": "Not the full list. It is contraindicated with a seizure disorder, bulimia or anorexia, abrupt withdrawal of alcohol or sedatives, and MAOIs within 14 days. Moderate kidney impairment also calls for once a day; in severe impairment it is not recommended.",
+  "from": [
+   "dextromethorphan-bupropion"
+  ]
+ },
+ {
+  "id": "mnoa-7",
+  "cls": "other-ad",
+  "topic": "emergency",
+  "form": "acronym",
+  "title": "Tianeptine: the opioid side",
+  "phrase": "HOOK",
+  "letters": [
+   [
+    "H",
+    "High doses cause opioid-like dependence"
+   ],
+   [
+    "O",
+    "Overdose can bring coma: airway and breathing"
+   ],
+   [
+    "O",
+    "Online and shop products: FDA warns against all"
+   ],
+   [
+    "K",
+    "Kept to 37.5 mg a day at most in France"
+   ]
+  ],
+  "fact": "Tianeptine acts on mu-opioid receptors, so high doses can cause dependence and opioid-like toxicity.",
+  "note": "Never FDA-approved. The French limit is lower, 25 mg a day, in some patients. Stopping can bring withdrawal that looks like opioid withdrawal.",
+  "from": [
+   "tianeptine"
+  ]
+ },
+ {
+  "id": "mnoa-8",
+  "cls": "other-ad",
+  "topic": "monitoring",
+  "form": "acronym",
+  "title": "Thyroid hormone add-on: what is checked",
+  "phrase": "GLAND",
+  "letters": [
+   [
+    "G",
+    "Glucose, in diabetes"
+   ],
+   [
+    "L",
+    "Levels: TSH and thyroid hormones"
+   ],
+   [
+    "A",
+    "Adrenal insufficiency, uncorrected: contraindicated"
+   ],
+   [
+    "N",
+    "Nervousness, tremor, insomnia: signs of too much"
+   ],
+   [
+    "D",
+    "Dysrhythmia: watch pulse, rhythm and heart symptoms"
+   ]
+  ],
+  "fact": "With liothyronine or levothyroxine, thyroid levels, the heart and glucose are watched, and uncorrected adrenal insufficiency is a contraindication.",
+  "note": "Not the full list. Bone health is watched with long-term over-replacement. Both add-on uses here are off-label; levothyroxine is not a standard add-on for major depression.",
+  "from": [
+   "liothyronine",
+   "levothyroxine"
+  ]
+ }
+]

@@ -1,0 +1,268 @@
+[
+ {
+  "id": "mnms-1",
+  "cls": "mood-stabilizers",
+  "topic": "emergency",
+  "form": "sentence",
+  "title": "Early signs of lithium toxicity",
+  "phrase": "Clumsy, Drowsy, Weak? Very Dangerous",
+  "letters": [
+   [
+    "C",
+    "Clumsiness (poor coordination)"
+   ],
+   [
+    "D",
+    "Drowsiness"
+   ],
+   [
+    "W",
+    "Weakness of the muscles"
+   ],
+   [
+    "V",
+    "Vomiting"
+   ],
+   [
+    "D",
+    "Diarrhoea"
+   ]
+  ],
+  "fact": "Early signs of lithium toxicity are poor coordination, drowsiness, muscle weakness, vomiting and diarrhoea.",
+  "note": "Not the full list: lightheadedness and tremor (a coarse tremor points to toxicity) also count. These signs are urgent: lithium is stopped and a level checked. Toxicity can occur at a normal level.",
+  "from": [
+   "lithium"
+  ]
+ },
+ {
+  "id": "mnms-2",
+  "cls": "mood-stabilizers",
+  "topic": "sidefx",
+  "form": "sentence",
+  "title": "Lithium: common early side effects in adults",
+  "phrase": "Thirsty People Tremble Nightly",
+  "letters": [
+   [
+    "T",
+    "Thirst"
+   ],
+   [
+    "P",
+    "Polyuria"
+   ],
+   [
+    "T",
+    "Tremor (fine)"
+   ],
+   [
+    "N",
+    "Nausea"
+   ]
+  ],
+  "fact": "Thirst, polyuria, fine tremor and nausea are common early in adults on lithium.",
+  "note": "A coarse or worsening tremor is different: it can signal toxicity.",
+  "from": [
+   "lithium"
+  ]
+ },
+ {
+  "id": "mnms-3",
+  "cls": "mood-stabilizers",
+  "topic": "sidefx",
+  "form": "sentence",
+  "title": "Valproate: common side effects",
+  "phrase": "Some Hair Will Not Thrive",
+  "letters": [
+   [
+    "S",
+    "Somnolence"
+   ],
+   [
+    "H",
+    "Hair loss (alopecia)"
+   ],
+   [
+    "W",
+    "Weight gain"
+   ],
+   [
+    "N",
+    "Nausea"
+   ],
+   [
+    "T",
+    "Tremor"
+   ]
+  ],
+  "fact": "Valproate commonly causes somnolence, hair loss, nausea and tremor, and can cause weight gain.",
+  "note": "Not the full list. Dizziness, vomiting and weakness are also common. New or marked nausea, vomiting or drowsiness can also signal pancreatitis or high ammonia.",
+  "from": [
+   "valproate"
+  ]
+ },
+ {
+  "id": "mnms-4",
+  "cls": "mood-stabilizers",
+  "topic": "boxed",
+  "form": "rule",
+  "title": "Carbamazepine: two boxed warnings, two checks first",
+  "phrase": "Gene for the skin, count for the blood",
+  "points": [
+   "Skin box: SJS and TEN, linked to HLA-B*1502",
+   "Test the gene first in at-risk ancestry, including parts of the Philippines",
+   "Blood box: aplastic anaemia and agranulocytosis",
+   "Get a complete blood count before starting"
+  ],
+  "fact": "Carbamazepine is boxed for serious skin reactions linked to HLA-B*1502 and for aplastic anaemia and agranulocytosis.",
+  "note": "The gene and ancestry wording is from the US label. A negative test does not end the watch for rash: it does not predict DRESS or milder rashes.",
+  "from": [
+   "carbamazepine"
+  ]
+ },
+ {
+  "id": "mnms-5",
+  "cls": "mood-stabilizers",
+  "topic": "interactions",
+  "form": "sentence",
+  "title": "Carbamazepine lowers or weakens these",
+  "phrase": "Can Also Hamper Drugs",
+  "letters": [
+   [
+    "C",
+    "Clozapine"
+   ],
+   [
+    "A",
+    "Aripiprazole"
+   ],
+   [
+    "H",
+    "Hormonal contraceptives"
+   ],
+   [
+    "D",
+    "DOACs (direct oral anticoagulants)"
+   ]
+  ],
+  "fact": "Carbamazepine can lower clozapine and aripiprazole levels and makes hormonal contraceptives and DOACs less effective.",
+  "note": "Not the full list. With clozapine the pair is not recommended, as it also adds bone marrow risk. Carbamazepine also induces its own metabolism over 3 to 5 weeks.",
+  "from": [
+   "carbamazepine"
+  ]
+ },
+ {
+  "id": "mnms-6",
+  "cls": "mood-stabilizers",
+  "topic": "use",
+  "form": "rule",
+  "title": "Lamotrigine titration depends on the partner drug",
+  "phrase": "Valproate: half the dose. Inducers: double the dose",
+  "points": [
+   "Weeks 1 to 2: 25 mg every other day with valproate, 25 mg daily with neither, 50 mg daily with inducers",
+   "Usual targets: 100, 200 and 400 mg a day in the same order",
+   "Inducers include carbamazepine, phenytoin, phenobarbital, primidone, rifampin and lopinavir/ritonavir",
+   "Inducer column applies when valproate is not also taken"
+  ],
+  "fact": "In the US label table for adults with bipolar I, lamotrigine doses are lower with valproate and higher with enzyme inducers.",
+  "note": "A simplification of the US label: not every weekly step is exactly half or double (week 6 is one exception).",
+  "from": [
+   "lamotrigine"
+  ]
+ },
+ {
+  "id": "mnms-7",
+  "cls": "mood-stabilizers",
+  "topic": "special",
+  "form": "sentence",
+  "title": "The four rated high for teratogenic risk",
+  "phrase": "Very Careful Pregnancy Talk",
+  "letters": [
+   [
+    "V",
+    "Valproate"
+   ],
+   [
+    "C",
+    "Carbamazepine"
+   ],
+   [
+    "P",
+    "Phenytoin"
+   ],
+   [
+    "T",
+    "Topiramate"
+   ]
+  ],
+  "fact": "In this lesson, valproate, carbamazepine, phenytoin and topiramate are rated high for teratogenic risk.",
+  "note": "Levels compare drugs within this class only. A lower rating, such as for lithium, does not mean no risk.",
+  "from": [
+   "valproate",
+   "carbamazepine",
+   "phenytoin",
+   "topiramate"
+  ],
+  "grid": {
+   "lesson": "mood-stabilizers",
+   "dim": "teratogen",
+   "level": "H"
+  }
+ },
+ {
+  "id": "mnms-8",
+  "cls": "mood-stabilizers",
+  "topic": "sidefx",
+  "form": "acronym",
+  "title": "Topiramate: its particular problems",
+  "phrase": "STONES",
+  "letters": [
+   [
+    "S",
+    "Slowed thinking"
+   ],
+   [
+    "T",
+    "Tingling (paraesthesia)"
+   ],
+   [
+    "O",
+    "Overheating from reduced sweating, especially in children"
+   ],
+   [
+    "N",
+    "Nearsightedness of sudden onset, with angle-closure glaucoma"
+   ],
+   [
+    "E",
+    "Excess acid (metabolic acidosis)"
+   ],
+   [
+    "S",
+    "Shedding weight (weight loss)"
+   ]
+  ],
+  "fact": "Topiramate can cause cognitive slowing, tingling, reduced sweating, acute myopia with glaucoma, metabolic acidosis, weight loss and kidney stones.",
+  "note": "Not the full list: fetal harm, including oral clefts, also matters. Sudden blurred vision or eye pain needs urgent assessment. The word STONES itself recalls kidney stones.",
+  "from": [
+   "topiramate"
+  ]
+ },
+ {
+  "id": "mnms-9",
+  "cls": "mood-stabilizers",
+  "topic": "special",
+  "form": "rule",
+  "title": "Gabapentin and pregabalin: think kidneys",
+  "phrase": "Out by the kidney, not the liver",
+  "points": [
+   "Both are dosed by creatinine clearance",
+   "Liver metabolism is absent or negligible",
+   "Both can depress breathing with opioids, other sedatives or lung disease"
+  ],
+  "fact": "Gabapentin and pregabalin are excreted mainly unchanged in urine, so dosing goes by creatinine clearance.",
+  "from": [
+   "gabapentin",
+   "pregabalin"
+  ]
+ }
+]
