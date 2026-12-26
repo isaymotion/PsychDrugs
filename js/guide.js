@@ -74,6 +74,10 @@
     if (f.length) a.push('<li>Drug entries in this app, each with its own label sources: ' + f.map(function (i) { return link(i); }).join(', ') + '</li>');
     return a.length ? '<details class="lrsrc gsrc"><summary>Sources: ' + ((s.src || []).length + f.length) + '</summary><ul>' + a.join('') + '</ul></details>' : '';
   }
+  function cardsLink(cls, id) {   // flashcards made from this section (data/cards.js), run by js/learn.js
+    var PL = window.PDLearn, n = PL && PL.cards ? PL.cards(cls, id) : 0;
+    return n ? '<p class="gcards"><a class="btn btn--small" href="#/learn/class/' + esc(cls) + '/cards/' + esc(id) + '">Flashcards for this section: ' + n + '</a>' + (PL.cardsDraft(cls) ? ' <span class="lrtag lrtag--draft">Draft</span>' : '') + '</p>' : '';
+  }
   function body(cls, s) { return s.blocks.map(function (b) { return block(b, cls); }).join(''); }
 
   /* ---------- the page ---------- */
@@ -91,7 +95,7 @@
       '<p class="gintro">' + fmt(g.intro) + '</p><section class="gobj"><h2>By the end you should be able to</h2><ul>' + g.objectives.map(function (o) { return '<li>' + fmt(o) + '</li>'; }).join('') + '</ul></section>' +
       all.map(function (x) {
         var h = x.pi !== last ? '<div class="gpart"><p>Part ' + (x.pi + 1) + '</p><h2>' + esc(x.p.title) + '</h2></div>' : ''; last = x.pi;
-        return h + '<section class="gsec" id="g-' + x.s.id + '" data-id="' + x.s.id + '"><h3 tabindex="-1"><span class="gsec__n">' + x.n + '</span>' + esc(x.s.title) + (x.s.draft && g.status === 'reviewed' ? ' <span class="lrtag lrtag--draft">Draft</span>' : '') + '</h3>' + body(cls, x.s) + sources(cls, x.s) + '<label class="gdone"><input type="checkbox" data-read="' + x.s.id + '"' + (m.read[x.s.id] ? ' checked' : '') + '> <span>I have read this section</span></label></section>';
+        return h + '<section class="gsec" id="g-' + x.s.id + '" data-id="' + x.s.id + '"><h3 tabindex="-1"><span class="gsec__n">' + x.n + '</span>' + esc(x.s.title) + (x.s.draft && g.status === 'reviewed' ? ' <span class="lrtag lrtag--draft">Draft</span>' : '') + '</h3>' + body(cls, x.s) + sources(cls, x.s) + cardsLink(cls, x.s.id) + '<label class="gdone"><input type="checkbox" data-read="' + x.s.id + '"' + (m.read[x.s.id] ? ' checked' : '') + '> <span>I have read this section</span></label></section>';
       }).join('') +
       '<section class="lrcard gend"><h2>Now test yourself</h2><p>Reading feels like knowing. A test shows what stayed.</p><div class="lracts"><a class="btn btn--solid" href="#/learn/class/' + esc(cls) + '/essentials">Essentials: pre-test and post-test</a><a class="btn" href="#/learn/class/' + esc(cls) + '/exam">Exam mode</a></div></section>' +
       '<p class="dnote">A study aid, not a prescribing tool. Check doses against current labeling and follow your hospital protocol.</p></div></div></div>';

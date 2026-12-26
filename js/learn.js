@@ -5,6 +5,8 @@
    Content comes from data/learn.js (window.PD_LEARN) and the reviewed, non-historical drugs in data/drugs.js.
    Storage (all under pd:v1:, so the backup covers it): learn (progress), learnSRS (question spacing), learnWeak (weak spots),
    learnNotes ({cls:<id>|drug:<id>|eff:<id>: {t,d}}), learnCards (the user's own cards), learnMine (the user's own mnemonics).
+   Flashcards: #/learn/class/<cls>/cards[/<section>], from data/cards.js (window.PD_CARDS), one deck per study guide. Choice cards run
+   as questions and recall cards as flip cards in the same engine; both use learnSRS and learnWeak, so missed ones return in Mixed 10.
    Plain ES5, no dependencies. A lesson that names a drug id missing from the data still works (release builds). */
 (function () {
   'use strict';
@@ -68,7 +70,29 @@
     if (REG) return REG; REG = {};
     Object.keys(L.classes).forEach(function (id) { classQs(id).forEach(function (q) { if (valid(q)) REG[q.id] = q; }); });
     Object.keys(L.effects).forEach(function (id) { (L.effects[id].questions || []).forEach(function (q) { if (valid(q)) REG[q.id] = q; }); });
+    Object.keys(CD).forEach(function (cls) { deck(cls).forEach(function (c) {
+      var t = 'Flashcards: ' + gsec(cls, c.sec).title;
+      if (c.kind === 'choice') { var q = { id: c.id, topic: t, stem: c.stem, options: c.options.map(function (o) { return { t: o }; }), answer: c.answer, why: c.why, whyNot: c.whyNot, sec: c.sec, gcls: cls }; if (valid(q)) REG[c.id] = q; }
+      else RC[c.id] = { rc: true, id: c.id, q: c.q, a: c.a, sec: c.sec, gcls: cls, topic: t };
+    }); });
     return REG;
+  }
+  /* flashcards (data/cards.js): one deck per study guide; a card whose guide section is missing (store build) is left out */
+  var CD = (window.PD_CARDS || {}).decks || {}, GDT = window.PD_GUIDE || {}, RC = {};
+  function gsec(cls, id) { var g = (GDT.classes || {})[cls], r = null; if (g) g.parts.forEach(function (p) { p.sections.forEach(function (s) { if (s.id === id) r = s; }); }); return r; }
+  function deck(cls, sec) { var d = CD[cls]; return d && L.classes[cls] && CLS[cls] ? d.cards.filter(function (c) { return gsec(cls, c.sec) && (!sec || c.sec === sec); }) : []; }
+  function itemOf(id) { var r = reg(); return r[id] ? { q: r[id] } : RC[id] ? { card: RC[id] } : null; }
+  function secLine(cls, sec) {   // link back to the guide section a card came from, with that section's sources
+    var s = gsec(cls, sec); if (!s) return '';
+    return '<p class="lrlinks"><a href="#/learn/class/' + esc(cls) + '/guide/' + esc(sec) + '">Read the section: ' + esc(s.title) + '</a></p>' + srcList((s.src || []).map(function (k) { var x = (GDT.src || {})[k]; return x && { label: x[0], url: x[1] }; })) + fromSrc(s.from);
+  }
+  function cardFoot(cd) { return cd.rc ? secLine(cd.gcls, cd.sec) : '<p class="lrlinks">' + (cd.own ? '<a href="#/learn/notes/' + esc(cd.k) + '">My notes: ' + esc(noteName(cd.k)) + '</a>' : '<a href="#/drugs/d/' + esc(cd.drug) + '">' + esc(nm(cd.drug)) + ' page</a>') + '</p>'; }
+  function cardSecs(cls) { var by = {}, order = []; deck(cls).forEach(function (c) { if (!by[c.sec]) { by[c.sec] = []; order.push(c.sec); } by[c.sec].push(c); }); return order.map(function (id) { return { id: id, s: gsec(cls, id), cards: by[id] }; }); }
+  function cardStat(cards) { var srs = store.get('learnSRS', {}), td = today(), seen = 0, due = 0; cards.forEach(function (c) { var x = srs[c.id]; if (x) { seen++; if (x.d <= td) due++; } }); return { seen: seen, due: due }; }
+  function startCards(cls, sec) {
+    var cs = deck(cls, sec), srs = store.get('learnSRS', {}), td = today();
+    if (!sec) cs = shuffle(cs).sort(function (a, b) { function rank(c) { var x = srs[c.id]; return !x ? 0 : x.d <= td ? 1 : 2; } return rank(a) - rank(b); }).slice(0, 10);   // new cards first, then due ones
+    reg(); start({ kind: 'cards', title: sec ? 'Flashcards: ' + gsec(cls, sec).title : 'Flashcards: ' + low(cls), items: shuffle(cs).map(function (c) { return itemOf(c.id); }), back: '#/learn/class/' + cls + '/cards' });
   }
   function pool(src, name) { return (src.questions || []).filter(function (q) { return valid(q) && (!name || q.pool === name); }); }
   function items(qs) { return qs.map(function (q) { return { q: q }; }); }
@@ -141,13 +165,13 @@
   function ownDue() { var srs = store.get('learnSRS', {}), td = today(); return store.get('learnCards', []).filter(function (c) { return !srs[c.id] || srs[c.id].d <= td; }); }
   function mixed() {
     var r = reg(), srs = store.get('learnSRS', {}), weak = store.get('learnWeak', {}), td = today(), ids = {};
-    Object.keys(weak).forEach(function (id) { if (r[id]) ids[id] = 1; });
-    Object.keys(srs).forEach(function (id) { if (r[id] && srs[id].d <= td) ids[id] = 1; });
+    Object.keys(weak).forEach(function (id) { if (r[id] || RC[id]) ids[id] = 1; });
+    Object.keys(srs).forEach(function (id) { if ((r[id] || RC[id]) && srs[id].d <= td) ids[id] = 1; });
     var qs = Object.keys(ids), deck = V.due(), own = ownDue().length;
     return { q: qs, deck: deck, own: own, total: Math.min(10, qs.length + deck + own) };
   }
   function startMixed() {
-    var m = mixed(), r = reg(), own = shuffle(ownDue()).slice(0, 4).map(function (c) { return { card: { own: true, id: c.id, q: c.q, a: c.a, k: c.k } }; }), qs = shuffle(m.q).slice(0, 10 - own.length).map(function (id) { return { q: r[id] }; });
+    var m = mixed(), r = reg(), own = shuffle(ownDue()).slice(0, 4).map(function (c) { return { card: { own: true, id: c.id, q: c.q, a: c.a, k: c.k } }; }), qs = shuffle(m.q).slice(0, 10 - own.length).map(itemOf);
     qs = qs.concat(own);
     var cards = V.dueCards(10 - qs.length).map(function (c) { return { card: c }; });
     start({ kind: 'mixed', title: 'Mixed 10', items: shuffle(qs.concat(cards)), back: '#/learn' });
@@ -237,7 +261,7 @@
     if (gl.length) h += panel('guides', '<p class="lrnote">One chapter to read for each class. They are also in the menu.</p>' + gl.map(guideRow).join('') + coming(cl.filter(function (id) { return !GU.has(id); }).map(function (id) { return CLS[id].label; })));
     h += panel('effects', emergRow('The ones you must not miss') + ef.map(function (id) { var e = L.effects[id], s = p.e[id]; return '<a class="lrprog lrprog--go" href="#/learn/effect/' + esc(id) + '"><span class="lrrow__t">' + esc(e.title) + draftTag(e) + '</span><span class="lrrow__s">' + (s ? s.s + ' of ' + s.n + ' correct' : 'Not started') + '</span>' + bar(s ? pct(s.s, s.n) : 0) + '</a>'; }).join('') +
       coming(EFFECTS.filter(function (e) { return !L.effects[e[0]]; }).map(function (e) { return e[1]; })));
-    var weak = store.get('learnWeak', {}), topics = {}; Object.keys(weak).forEach(function (id) { if (reg()[id]) topics[weak[id].t] = (topics[weak[id].t] || 0) + 1; });
+    var weak = store.get('learnWeak', {}), topics = {}; Object.keys(weak).forEach(function (id) { if (reg()[id] || RC[id]) topics[weak[id].t] = (topics[weak[id].t] || 0) + 1; });
     var tk = Object.keys(topics);
     h += panel('mine', (tk.length ? '<div>' + label('My weak spots') + '<div class="lrchips">' + tk.slice(0, 8).map(function (t) { return '<button type="button" class="filter" data-act="weak" data-topic="' + esc(t) + '">' + esc(t) + (topics[t] > 1 ? ' <small>' + topics[t] + '</small>' : '') + '</button>'; }).join('') + '</div></div>' : '<p class="lrnote">Questions you miss or guess are collected here as weak spots.</p>') +
       rowLink('#/learn/notes', 'My notes', 'Your own notes and cards') +
@@ -272,10 +296,22 @@
     return '<div class="wrap page lr">' + head(CLS[cls].label, '', '#/learn', 'Learn', src) +
       '<section class="lrcard lrcard--start"><div class="lrsplit"><h2>Essentials</h2><span class="lrrow__s">' + (e.step > 5 ? 'Done' : 'Step ' + e.step + ' of 5') + '</span></div><p>' + esc(e.text) + '</p>' + bar(e.pct) +
       '<a class="btn btn--solid" href="' + base + '/essentials">' + esc(e.go) + '</a></section>' +
-      (GU && GU.has(cls) ? label('Read it') + guideRow(cls) : '') + label('Study this class') + '<div class="lrtiles">' + TOOLS.filter(function (t) { return hasTool(cls, t[0]); }).map(function (t) {
+      (GU && GU.has(cls) ? label('Read it') + guideRow(cls) + (deck(cls).length ? rowLink(base + '/cards', 'Flashcards' + draftTag(CD[cls]), deck(cls).length + ' cards from the study guide, section by section') : '') : '') + label('Study this class') + '<div class="lrtiles">' + TOOLS.filter(function (t) { return hasTool(cls, t[0]); }).map(function (t) {
         return '<a class="lrtile" href="' + (t[0] === 'notes' ? '#/learn/notes/cls:' + esc(cls) : t[0] === 'sheet' ? '#/library/cheat/' + esc(baseId(cls)) : base + '/' + t[0]) + '">' + tico(t[2]) + '<span class="lrrow__b"><span class="lrtile__t">' + t[1] + (src[t[0]] && src[t[0]].status ? draftTag(src[t[0]]) : '') + '</span><span class="lrtile__s">' + esc(toolSub(cls, t[0])) + '</span></span></a>';
       }).join('') + SOON.map(function (t) { return '<div class="lrtile lrtile--soon">' + tico('clock') + '<span class="lrrow__b"><span class="lrtile__t">' + t + '</span><span class="lrtile__s">Coming</span></span></div>'; }).join('') + '</div>' +
       '<p class="dnote"><a href="#/drugs/deck/cls-' + esc(baseId(cls)) + '">Drug deck for ' + (CLS[cls].base ? 'all ' + esc(among(cls)) : 'this class') + '</a></p></div>';
+  }
+
+  function viewCards(cls, sec) {
+    var d = CD[cls], list = cardSecs(cls).filter(function (x) { return !sec || x.id === sec; }), base = '#/learn/class/' + esc(cls), all = deck(cls), st = cardStat(all);
+    var h = '<div class="wrap page lr lr--narrow">' + head('Flashcards', esc(CLS[cls].label) + ' study guide', sec ? base + '/cards' : base, sec ? 'All flashcards' : CLS[cls].label, d) +
+      '<section class="lrcard"><p>Each card comes from one section of the study guide. Some ask you to say the answer aloud. Others give four choices, and every wrong choice is explained. Cards you miss come back in <strong>Mixed 10</strong>.</p>' +
+      (sec ? '' : '<div class="lracts"><button type="button" class="btn btn--solid" data-act="cards" data-sec="">Start ' + Math.min(10, all.length) + ' mixed cards</button></div><p class="dnote">' + all.length + ' cards. ' + st.seen + ' seen' + (st.due ? ', ' + st.due + ' due again' : '') + '.</p>') + '</section>' + label(sec ? 'This section' : 'By section');
+    list.forEach(function (x) { var s = cardStat(x.cards);
+      h += '<button type="button" class="lrrow lrrow--btn" data-act="cards" data-sec="' + esc(x.id) + '"><span class="lrrow__b"><span class="lrrow__t">' + esc(x.s.title) + '</span><span class="lrrow__s">' + x.cards.length + ' cards' + (s.seen ? ', ' + s.seen + ' seen' : '') + (s.due ? ', ' + s.due + ' due again' : '') + '</span></span><span class="lrtoday__go">Start</span></button>'; });
+    if (sec) h += '<p class="dnote"><a href="' + base + '/guide/' + esc(sec) + '">Read this section in the study guide</a></p>';
+    else if (GU && GU.has(cls)) h += '<p class="dnote">More sections get cards as they are written. <a href="' + base + '/guide">Open the study guide</a></p>';
+    return h + '</div>';
   }
 
   function hideWords(text) {
@@ -611,8 +647,8 @@
     var h = '<div class="wrap page lr lr--narrow lrrun"><div class="lrsplit lrrun__top"><span>' + esc(c.title) + '</span><span>' + (S.i + 1) + ' of ' + total + '</span></div>' + bar(Math.round(100 * S.i / total));
     if (it.card) {
       var cd = it.card;
-      h += '<p class="lrk">' + (cd.own ? 'My card' : 'Drug deck card') + '</p><p class="lrstem">' + fmt(cd.q).replace(/\n/g, '<br>') + '</p>' + (S.flip
-        ? '<section class="lrcard"><p>' + fmt(cd.a).replace(/\n/g, '<br>') + '</p><p class="lrlinks">' + (cd.own ? '<a href="#/learn/notes/' + esc(cd.k) + '">My notes: ' + esc(noteName(cd.k)) + '</a>' : '<a href="#/drugs/d/' + esc(cd.drug) + '">' + esc(nm(cd.drug)) + ' page</a>') + '</p></section><div class="drate" role="group" aria-label="How well did you know it?">' + [[1, 'Again'], [2, 'Hard'], [3, 'Good'], [4, 'Easy']].map(function (g) { return '<button type="button" class="btn drate__b drate__b--' + g[0] + '" data-act="rate" data-g="' + g[0] + '">' + g[1] + '<small>' + (cd.own ? ownNext(cd.id, g[0]) : V.nextLabel(cd.id, g[0])) + '</small></button>'; }).join('') + '</div>'
+      h += '<p class="lrk">' + (cd.own ? 'My card' : cd.rc ? 'Flashcard: say it, then check' : 'Drug deck card') + '</p><p class="lrstem">' + fmt(cd.q).replace(/\n/g, '<br>') + '</p>' + (S.flip
+        ? '<section class="lrcard"><p>' + fmt(cd.a).replace(/\n/g, '<br>') + '</p>' + cardFoot(cd) + '</section><div class="drate" role="group" aria-label="How well did you know it?">' + [[1, 'Again'], [2, 'Hard'], [3, 'Good'], [4, 'Easy']].map(function (g) { return '<button type="button" class="btn drate__b drate__b--' + g[0] + '" data-act="rate" data-g="' + g[0] + '">' + g[1] + '<small>' + (cd.own || cd.rc ? ownNext(cd.id, g[0]) : V.nextLabel(cd.id, g[0])) + '</small></button>'; }).join('') + '</div>'
         : '<div class="lracts"><button type="button" class="btn btn--solid" data-act="flip">Show answer</button></div>');
     } else {
       var q = it.q;
@@ -629,7 +665,7 @@
         h += '<p class="lrverdict ' + (right ? 'is-ok' : 'is-bad') + '" role="status">' + (right ? 'Correct.' : 'Not this time.') + ' You said <strong>' + (last.sure ? 'Sure' : 'Guess') + '</strong>.' + (q.gen ? '' : right && last.sure ? '' : ' Added to your weak spots.') + '</p>' +
           '<section class="lrcard lrwhy"><p class="lrk">Why</p><p>' + fmt(q.why || '') + '</p>' +
           ((q.whyNot || []).some(Boolean) ? '<p class="lrk">Why not the others</p>' + q.options.map(function (o, i) { return i !== q.answer && q.whyNot[i] ? '<p class="lrnot">' + (q.whyNot[i].toLowerCase().indexOf(o.t.toLowerCase()) === 0 ? '' : '<strong>' + esc(o.t) + ':</strong> ') + fmt(q.whyNot[i]) + '</p>' : ''; }).join('') : '') +
-          '<p class="lrlinks">' + (ad && BY[ad] ? '<a href="#/drugs/d/' + esc(ad) + '">' + esc(nm(ad)) + ' page</a>' : '') + '</p>' + srcList(q.sources) + fromSrc(q.from) + '</section>' +
+          '<p class="lrlinks">' + (ad && BY[ad] ? '<a href="#/drugs/d/' + esc(ad) + '">' + esc(nm(ad)) + ' page</a>' : '') + '</p>' + srcList(q.sources) + fromSrc(q.from) + (q.sec ? secLine(q.gcls, q.sec) : '') + '</section>' +
           '<div class="lracts"><button type="button" class="btn btn--solid lrwide" data-act="next">' + (S.i + 1 < total ? 'Next question' : 'See results') + '</button></div>';
       }
     }
@@ -674,6 +710,7 @@
       if (!t) return viewClass(a[1]);
       if (t === 'guide') { if (!GU || !GU.has(a[1])) return missing(); var gh = GU.html(a[1]); T = GU.title(); return gh; }
       if (t === 'essentials') return viewEss(a[1], a[3], a[4]);
+      if (t === 'cards') return deck(a[1], a[3]).length ? viewCards(a[1], a[3]) : missing();
       if (t === 'grid') return viewGrid(a[1], a[3]);
       if (!hasTool(a[1], t)) return missing();
       if (t === 'family') return viewFamily(a[1]);
@@ -710,7 +747,8 @@
     }
     if (k === 'jump') { var t = document.getElementById(b.getAttribute('data-to')); if (t) t.scrollIntoView({ behavior: window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); return; }
     if (k === 'mixed') return startMixed();
-    if (k === 'weak') { var tp = b.getAttribute('data-topic'), w = store.get('learnWeak', {}), r = reg(); return start({ kind: 'drill', title: tp, items: items(shuffle(Object.keys(w).filter(function (id) { return r[id] && w[id].t === tp; }).map(function (id) { return r[id]; }))), back: '#/learn' }); }
+    if (k === 'weak') { var tp = b.getAttribute('data-topic'), w = store.get('learnWeak', {}), r = reg(); return start({ kind: 'drill', title: tp, items: shuffle(Object.keys(w).filter(function (id) { return (r[id] || RC[id]) && w[id].t === tp; })).map(itemOf), back: '#/learn' }); }
+    if (k === 'cards') return startCards(cls, b.getAttribute('data-sec') || '');
     if (k === 'start') return startEss(cls, b.getAttribute('data-kind'));
     if (k === 'skip') { p = P(); cp(p, cls).pre = { s: 0, n: 0, day: today() }; save(p); return rerender(); }
     if (k === 'know') {
@@ -751,7 +789,7 @@
     if (k === 'sure') { S.sure = b.getAttribute('data-v') === '1'; rerender(); focusAct('check'); return; }
     if (k === 'check') { if (S.pick == null || S.sure == null) return; check(); rerender(); focusAct('next'); return; }
     if (k === 'flip') { S.flip = true; rerender(); return; }
-    if (k === 'rate') { var rc = S.cfg.items[S.i].card, rg = +b.getAttribute('data-g'); if (rc.own) { var rs = store.get('learnSRS', {}); rs[rc.id] = srsNext(rs[rc.id], rg); store.set('learnSRS', rs); } else V.rate(rc.id, rg); return next(); }
+    if (k === 'rate') { var rc = S.cfg.items[S.i].card, rg = +b.getAttribute('data-g'); if (rc.own || rc.rc) { var rs = store.get('learnSRS', {}); rs[rc.id] = srsNext(rs[rc.id], rg); store.set('learnSRS', rs); if (rc.rc) { var rw = store.get('learnWeak', {}); if (rg <= 2) rw[rc.id] = { t: rc.topic, d: today() }; else delete rw[rc.id]; store.set('learnWeak', rw); } } else V.rate(rc.id, rg); return next(); }
     if (k === 'next') return next();
     if (k === 'end') { if (S.log.length || S.i) finish(); else { var bk = S.cfg.back || '#/learn'; S = null; location.hash = bk; } }
   }
@@ -773,6 +811,7 @@
 
   window.PDLearn = {
     html: html, after: after, hasClass: function (id) { return !!CLS[id]; },
+    cards: function (cls, sec) { return deck(cls, sec).length; }, cardsDraft: function (cls) { return !!CD[cls] && CD[cls].status !== 'reviewed'; },
     title: function () { return T; },
     meta: function () { var m = mixed(); return m.total ? m.total + ' to review today' : 'Classes and side effects'; },
     homeCards: function () { return Object.keys(L.classes).length || Object.keys(L.effects).length ? '<div class="lr lr--home">' + todayCard() + emergRow(EMERG.slice(0, 4).map(function (x) { return x[1].replace(' and torsades', '').replace('Neuroleptic malignant syndrome', 'NMS').replace('QT prolongation', 'QT'); }).join(', ')) + '</div>' : ''; },
@@ -781,6 +820,7 @@
       Object.keys(L.classes).forEach(function (id) { if (CLS[id]) out.push({ title: CLS[id].label + ' essentials', text: (CLS[id].baseLabel ? CLS[id].baseLabel.toLowerCase() + ' ' : '') + 'lesson class comparison grid family map receptor depots must-know boxed warnings monitoring timeline interactions name drill mnemonics exam mode notes special groups kidney liver pregnancy ' + CLS[id].label, href: '#/learn/class/' + id, kind: 'Lesson' }); });
       Object.keys(L.effects).forEach(function (id) { out.push({ title: L.effects[id].title, text: 'side effect lesson ' + (L.effects[id].lead || ''), href: '#/learn/effect/' + id, kind: 'Lesson' }); });
       if (GU) out = out.concat(GU.index());
+      Object.keys(CD).forEach(function (id) { if (deck(id).length) out.push({ title: CLS[id].label + ' flashcards', text: 'flashcards flash cards study guide recall choice quiz ' + cardSecs(id).map(function (x) { return x.s.title; }).join(' '), href: '#/learn/class/' + id + '/cards', kind: 'Lesson' }); });
       out.push({ title: 'My notes', text: 'my notes own cards mnemonic', href: '#/learn/notes', kind: 'Page' });
       return out;
     }

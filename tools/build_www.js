@@ -35,6 +35,14 @@ if (release) {
     fs.writeFileSync(path.join(out, 'data', 'guide.js'), 'window.PD_GUIDE = ' + JSON.stringify(GD) + ';\n');
     console.log('Study guides shipped: ' + (Object.keys(GD.classes).join(', ') || 'none yet'));
   }
+  // Flashcards: only decks marked reviewed, and only cards whose guide section ships
+  var kp = path.join(root, 'data', 'cards.js');
+  if (fs.existsSync(kp)) {
+    require(kp); var KD = window.PD_CARDS, GS = (window.PD_GUIDE || { classes: {} }).classes;
+    Object.keys(KD.decks).forEach(function (k) { var ok = {}; if (GS[k]) GS[k].parts.forEach(function (p) { p.sections.forEach(function (x) { ok[x.id] = 1; }); }); if (KD.decks[k].status !== 'reviewed' || !GS[k]) delete KD.decks[k]; else KD.decks[k].cards = KD.decks[k].cards.filter(function (c) { return ok[c.sec]; }); });
+    fs.writeFileSync(path.join(out, 'data', 'cards.js'), 'window.PD_CARDS = ' + JSON.stringify(KD) + ';\n');
+    console.log('Flashcard decks shipped: ' + (Object.keys(KD.decks).join(', ') || 'none yet (all draft)'));
+  }
   // Library: parts still in draft are left out; the menu, search and pages follow what is there
   var bp = path.join(root, 'data', 'library.js');
   if (fs.existsSync(bp)) {

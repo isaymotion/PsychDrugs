@@ -27,6 +27,7 @@ window.HOWTO = {
         'On each question, pick an answer, say **Sure** or **Guess**, then tap **Check answer**. Missed questions and guesses come back in **Mixed 10**, on Home and at the top of Learn.',
         'Each class page also has a monitoring timeline, key interactions, short cases, a name drill and mnemonics. **Compared** has columns for kidney, liver, older adults, under 18 and pregnancy.',
         '**Exam mode** gives 20 questions in 20 minutes. Answers and reasons come at the end.',
+        '**Flashcards** come from the study guide, section by section. Open them from the class page, or tap **Flashcards for this section** under a guide section. Some cards ask you to say the answer aloud, others give four choices with every wrong choice explained. Cards you miss come back in **Mixed 10**.',
         'The Learn page shows one list at a time. Tap **Classes**, **Guides**, **Side effects** or **My study** under the top card. Tap a class to open its page: the lesson, the study guide, **Compared**, **Exam mode** and the other tools are all there.',
         '**Study guides** are also in the menu: tap **More** on a phone, or use the menu on the left on a wide screen.',
         '**My notes** keeps your own words for a class, drug or side effect. Add a card there and it comes back in Mixed 10. Do not write patient details in notes.',

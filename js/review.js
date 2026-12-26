@@ -75,6 +75,16 @@
       return { id: m.id, t: m.title + ': ' + m.phrase, raw: m, h: ul(m.letters.map(function (l) { return '<b>' + esc(l[0]) + '</b> ' + fmt(l[1]); })) + (m.note ? '<p>' + fmt(m.note) + '</p>' : '') + srcs(m.sources) + evidence(m.from, MN[m.id] || ['boxed', 'mechanism']) };
     }));
   });
+  var CDK = (window.PD_CARDS || {}).decks || {}, GDT = window.PD_GUIDE || {};
+  Object.keys(CDK).forEach(function (cls) {
+    var d = CDK[cls], g = (GDT.classes || {})[cls], secs = {}; if (!g) return;
+    g.parts.forEach(function (p) { p.sections.forEach(function (s) { secs[s.id] = s; }); });
+    part(cls + '-cards', 'Study guides', (CL[cls] ? CL[cls].label : cls) + ' flashcards', d.status, '#/learn/class/' + cls + '/cards', 'For each card: is there exactly one right answer, does any choice give itself away, and is the line under each wrong choice true?', d.cards.filter(function (c) { return secs[c.sec]; }).map(function (c) {
+      var s = secs[c.sec], from = '<p class="rv__s">From the guide section <a href="#/learn/class/' + esc(cls) + '/guide/' + esc(c.sec) + '">' + esc(s.title) + '</a>. ' + ((s.src || []).map(function (k) { var x = (GDT.src || {})[k]; return x ? ext(x[1], x[0]) : ''; }).filter(Boolean).join('; ') || 'Sources: the drug entries named in that section') + '</p>';
+      if (c.kind === 'choice') { var o = ques({ id: c.id, stem: c.stem, options: c.options.map(function (t) { return { t: t }; }), answer: c.answer, why: c.why, whyNot: c.whyNot }, []); o.raw = c; o.h += from; return o; }
+      return { id: c.id, t: c.q, raw: c, h: '<p><b>Answer:</b> ' + fmt(c.a) + '</p>' + from };
+    }));
+  });
   if (window.PDGuide && PDGuide.review) PDGuide.review().forEach(function (g) { part(g.cls + '-guide' + (g.added ? '-added' : ''), 'Study guides', g.label + ' study guide' + (g.added ? ': sections added after your review' : ''), g.status, '#/learn/class/' + g.cls + '/guide', 'Only the newly written text is shown. Tables and drug profiles taken from reviewed parts are left out. Is each section correct, and is anything important missing?', g.items); });
   var S = LB.status || {}, G = 'Library';
   part('monitoring', G, 'Monitoring checklists', S.monitoring, '#/library/monitoring', 'Start here in the Library: these are the numbers people may act on.', (LB.monitoring || []).map(function (m) {
