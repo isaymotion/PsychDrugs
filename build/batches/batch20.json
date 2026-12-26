@@ -4,8 +4,8 @@
   "name": "Amobarbital",
   "cls": "anxiolytics",
   "group": "barb",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Amytal Sodium (discontinued)"
@@ -127,8 +127,8 @@
   "name": "Pentobarbital",
   "cls": "anxiolytics",
   "group": "barb",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Nembutal (discontinued)"
@@ -237,8 +237,8 @@
   "name": "Methohexital",
   "cls": "anxiolytics",
   "group": "barb",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Brevital Sodium"
@@ -367,8 +367,8 @@
   "name": "Nadolol",
   "cls": "anxiolytics",
   "group": "beta",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Corgard (discontinued)"
@@ -529,8 +529,8 @@
   "name": "Pindolol",
   "cls": "anxiolytics",
   "group": "beta",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Visken (discontinued)"
@@ -679,8 +679,8 @@
   "name": "Isradipine",
   "cls": "mood-stabilizers",
   "group": "ccb",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "DynaCirc (discontinued)"
@@ -804,8 +804,8 @@
   "name": "Nimodipine",
   "cls": "mood-stabilizers",
   "group": "ccb",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Nimotop (discontinued)",
@@ -945,8 +945,8 @@
   "name": "Tiagabine",
   "cls": "mood-stabilizers",
   "group": "otherac",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Gabitril"
@@ -1077,8 +1077,8 @@
   "name": "Serdexmethylphenidate–dexmethylphenidate",
   "cls": "stimulants",
   "group": "mph",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Azstarys"
@@ -1200,8 +1200,8 @@
   "name": "Sodium oxybate (GHB)",
   "cls": "hypnotics",
   "group": "oxy",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Xyrem",
