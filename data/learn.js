@@ -9224,6 +9224,3079 @@ window.PD_LEARN = {
      }
     ]
    }
+  },
+  "other-ad": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "cls": "antidepressants",
+   "groups": [
+    "atypical",
+    "rapid",
+    "newad",
+    "augment"
+   ],
+   "label": "Other antidepressants",
+   "drillAlso": [
+    "ssri",
+    "snri",
+    "tca",
+    "maoi"
+   ],
+   "boxed": {
+    "shared": "**No single box covers this group.** The commonest one, **suicidal thoughts and behaviour in young people**, is on 7 of the 14: bupropion, mirtazapine, trazodone, nefazodone, dextromethorphan–bupropion, gepirone and esketamine. Some without that box still list suicidal thoughts and behaviour on their pages, so watch mood with all antidepressant use.",
+    "exceptions": [
+     {
+      "drugs": [
+       "nefazodone"
+      ],
+      "text": "Also boxed for **life-threatening liver failure**."
+     },
+     {
+      "drugs": [
+       "esketamine"
+      ],
+      "text": "Also boxed for **sedation, dissociation and respiratory depression** after each dose, and for **abuse and misuse**. Given only through a **restricted programme (REMS)**."
+     },
+     {
+      "drugs": [
+       "zuranolone"
+      ],
+      "text": "Boxed for **impaired driving**: no driving or hazardous tasks for at least 12 hours after each dose."
+     },
+     {
+      "drugs": [
+       "liothyronine",
+       "levothyroxine"
+      ],
+      "text": "Boxed: **not for obesity or weight loss**. Larger doses can cause serious or life-threatening toxicity."
+     }
+    ],
+    "none": [
+     "ketamine",
+     "mianserin",
+     "reboxetine",
+     "tianeptine"
+    ],
+    "sources": [
+     {
+      "label": "Wellbutrin XL FDA label, revised 11/2025",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021515s049lbl.pdf"
+     },
+     {
+      "label": "Auvelity prescribing information (FDA, revised 4/2026)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215430s009s018lbl.pdf"
+     },
+     {
+      "label": "Spravato prescribing information (Janssen), revised 3/2026, via Drugs.com",
+      "url": "https://www.drugs.com/pro/spravato.html"
+     },
+     {
+      "label": "Exxua full prescribing information (revised 7/2025)",
+      "url": "https://exxuahcp.com/pdf/exxua-full-prescribing-information.pdf"
+     },
+     {
+      "label": "Ketalar prescribing information (revised 3/2026), FDA",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/016812s057lbl.pdf"
+     },
+     {
+      "label": "Synthroid label, DailyMed (revised 2/2024)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc"
+     },
+     {
+      "label": "Cytomel label, DailyMed (revised 4/2025)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51452b31-ff68-4e0c-b982-c15502ebf1d3"
+     },
+     {
+      "label": "Mianserin 30 mg tablets SmPC, emc (Viatris, revised September 2026)",
+      "url": "https://www.medicines.org.uk/emc/product/2741/smpc"
+     },
+     {
+      "label": "Remeron / RemeronSolTab FDA label, effective 6 August 2025 (version 8), via FDALabel",
+      "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98ad1917-a094-44f5-a28f-a64a8cfcd887/spl-doc"
+     },
+     {
+      "label": "Nefazodone (Teva) prescribing information, DailyMed copy (revised 7/2025)",
+      "url": "https://fda.report/DailyMed/51ff7db5-aaf9-4c3c-86e6-958ebf16b60f"
+     },
+     {
+      "label": "Edronax 4 mg tablets SmPC, emc (Pfizer, April 2025)",
+      "url": "https://www.medicines.org.uk/emc/product/1578/smpc"
+     },
+     {
+      "label": "Stablon 12.5 mg product information, French public medicines database (text updated July 2019)",
+      "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65411280/extrait"
+     },
+     {
+      "label": "Trazodone hydrochloride tablets (Zydus source label), DailyMed, repackager A-S Medication, revised 7/2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=007f38e0-653b-43e4-a1c1-b59997b2762a"
+     },
+     {
+      "label": "Zurzuvae FDA label (FDALabel, effective 6/2026)",
+      "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/f18e53b0-d0bb-422d-8de7-ab64b7292b29/spl-doc?hl"
+     }
+    ]
+   },
+   "mustKnow": [
+    {
+     "id": "oa-mk-01",
+     "title": "Who carries which box",
+     "text": "Seven carry the {{suicidality}} box. Others are different: nefazodone adds {{liver failure}}, zuranolone is boxed for {{impaired driving}}, and the thyroid hormones are boxed against use for {{weight loss}}. Ketamine, mianserin, reboxetine and tianeptine have {{no boxed warning}}.",
+     "drugs": [
+      "bupropion",
+      "dextromethorphan-bupropion",
+      "esketamine",
+      "gepirone",
+      "ketamine",
+      "levothyroxine",
+      "liothyronine",
+      "mianserin",
+      "mirtazapine",
+      "nefazodone",
+      "reboxetine",
+      "tianeptine",
+      "trazodone",
+      "zuranolone"
+     ],
+     "sources": [
+      {
+       "label": "Wellbutrin XL FDA label, revised 11/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021515s049lbl.pdf"
+      },
+      {
+       "label": "Auvelity prescribing information (FDA, revised 4/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215430s009s018lbl.pdf"
+      },
+      {
+       "label": "Spravato prescribing information (Janssen), revised 3/2026, via Drugs.com",
+       "url": "https://www.drugs.com/pro/spravato.html"
+      },
+      {
+       "label": "Exxua full prescribing information (revised 7/2025)",
+       "url": "https://exxuahcp.com/pdf/exxua-full-prescribing-information.pdf"
+      },
+      {
+       "label": "Ketalar prescribing information (revised 3/2026), FDA",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/016812s057lbl.pdf"
+      },
+      {
+       "label": "Synthroid label, DailyMed (revised 2/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc"
+      },
+      {
+       "label": "Cytomel label, DailyMed (revised 4/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51452b31-ff68-4e0c-b982-c15502ebf1d3"
+      },
+      {
+       "label": "Mianserin 30 mg tablets SmPC, emc (Viatris, revised September 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/2741/smpc"
+      },
+      {
+       "label": "Remeron / RemeronSolTab FDA label, effective 6 August 2025 (version 8), via FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98ad1917-a094-44f5-a28f-a64a8cfcd887/spl-doc"
+      },
+      {
+       "label": "Nefazodone (Teva) prescribing information, DailyMed copy (revised 7/2025)",
+       "url": "https://fda.report/DailyMed/51ff7db5-aaf9-4c3c-86e6-958ebf16b60f"
+      },
+      {
+       "label": "Edronax 4 mg tablets SmPC, emc (Pfizer, April 2025)",
+       "url": "https://www.medicines.org.uk/emc/product/1578/smpc"
+      },
+      {
+       "label": "Stablon 12.5 mg product information, French public medicines database (text updated July 2019)",
+       "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65411280/extrait"
+      },
+      {
+       "label": "Trazodone hydrochloride tablets (Zydus source label), DailyMed, repackager A-S Medication, revised 7/2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=007f38e0-653b-43e4-a1c1-b59997b2762a"
+      },
+      {
+       "label": "Zurzuvae FDA label (FDALabel, effective 6/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/f18e53b0-d0bb-422d-8de7-ab64b7292b29/spl-doc?hl"
+      }
+     ]
+    },
+    {
+     "id": "oa-mk-02",
+     "title": "Bupropion and seizures",
+     "text": "Seizure risk with bupropion is related to {{dose}}. US ceilings: SR {{400 mg}} a day, no more than 200 mg in one dose. XL {{300 mg}} once daily. It is contraindicated with a seizure disorder, or current or past {{bulimia or anorexia}}. Also with abrupt stopping of alcohol, {{benzodiazepines}}, barbiturates or antiepileptics, and within {{14 days}} of an MAOI. The combination with dextromethorphan carries these contraindications too.",
+     "drugs": [
+      "bupropion",
+      "dextromethorphan-bupropion"
+     ],
+     "sources": [
+      {
+       "label": "Wellbutrin XL FDA label, revised 11/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021515s049lbl.pdf"
+      },
+      {
+       "label": "Auvelity prescribing information (FDA, revised 4/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215430s009s018lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "oa-mk-03",
+     "title": "Bupropion blocks CYP2D6",
+     "text": "Bupropion strongly inhibits {{CYP2D6}}: desipramine exposure rises about {{5 times}}. In the combination tablet this raises {{dextromethorphan}} levels. With a strong CYP2D6 inhibitor or in a poor metaboliser, the combination is taken only {{once a day}}.",
+     "drugs": [
+      "bupropion",
+      "dextromethorphan-bupropion"
+     ],
+     "sources": [
+      {
+       "label": "Wellbutrin XL FDA label, revised 11/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021515s049lbl.pdf"
+      },
+      {
+       "label": "Auvelity prescribing information (FDA, revised 4/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215430s009s018lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "oa-mk-04",
+     "title": "Mirtazapine and mianserin",
+     "text": "Both are rated high for sedation. Mirtazapine also increases {{appetite and weight}} and has little sexual dysfunction. Rare {{agranulocytosis}} occurs with it. Mianserin, not sold in the US, can suppress the {{bone marrow}}: the UK asks for a blood count every {{4 weeks}} for the first 3 months.",
+     "drugs": [
+      "mirtazapine",
+      "mianserin"
+     ],
+     "sources": [
+      {
+       "label": "Remeron / RemeronSolTab FDA label, effective 6 August 2025 (version 8), via FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98ad1917-a094-44f5-a28f-a64a8cfcd887/spl-doc"
+      },
+      {
+       "label": "Mianserin 30 mg tablets SmPC, emc (Viatris, revised September 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/2741/smpc"
+      }
+     ]
+    },
+    {
+     "id": "oa-mk-05",
+     "title": "Trazodone",
+     "text": "Trazodone causes {{priapism}}: a man with an erection over {{4 hours}} should stop it and seek care. It is rated high for {{sedation}} and for blood pressure drops on standing, and can prolong {{QT}}. Its US label covers major depression only. A US sleep guideline gives a weak recommendation {{against}} it for insomnia.",
+     "drugs": [
+      "trazodone"
+     ],
+     "sources": [
+      {
+       "label": "Trazodone hydrochloride tablets (Zydus source label), DailyMed, repackager A-S Medication, revised 7/2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=007f38e0-653b-43e4-a1c1-b59997b2762a"
+      }
+     ]
+    },
+    {
+     "id": "oa-mk-06",
+     "title": "Nefazodone",
+     "text": "The liver box: about 1 death or transplant per {{250,000 to 300,000}} patient-years. Do not start with active liver disease or raised baseline transaminases. Stop if AST or ALT reaches {{3 times}} the upper limit, and do not restart. It inhibits {{CYP3A4}}, so simvastatin levels rise about {{20 times}}.",
+     "drugs": [
+      "nefazodone"
+     ],
+     "sources": [
+      {
+       "label": "Nefazodone (Teva) prescribing information, DailyMed copy (revised 7/2025)",
+       "url": "https://fda.report/DailyMed/51ff7db5-aaf9-4c3c-86e6-958ebf16b60f"
+      }
+     ]
+    },
+    {
+     "id": "oa-mk-07",
+     "title": "Reboxetine and tianeptine",
+     "text": "{{Reboxetine}} is a selective noradrenaline reuptake inhibitor whose efficacy is disputed. {{Tianeptine}} also acts on {{mu-opioid}} receptors, so high doses cause opioid-like dependence. The French maximum is {{37.5 mg}} a day, lower in some patients. The FDA warns against any tianeptine product sold in shops or online.",
+     "drugs": [
+      "reboxetine",
+      "tianeptine"
+     ],
+     "sources": [
+      {
+       "label": "Edronax 4 mg tablets SmPC, emc (Pfizer, April 2025)",
+       "url": "https://www.medicines.org.uk/emc/product/1578/smpc"
+      },
+      {
+       "label": "Stablon 12.5 mg product information, French public medicines database (text updated July 2019)",
+       "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65411280/extrait"
+      }
+     ]
+    },
+    {
+     "id": "oa-mk-08",
+     "title": "Ketamine and esketamine",
+     "text": "Ketamine is approved for {{anaesthesia}} only, so its use in depression is {{off-label}}. Esketamine nasal spray is approved in adults for treatment-resistant depression and, with an oral antidepressant, for depression with acute suicidal thoughts. After each esketamine dose, watch for at least {{2 hours}}, and no driving until the {{next day}} after restful sleep. Esketamine is {{contraindicated}} with aneurysmal vascular disease, arteriovenous malformation or past intracerebral haemorrhage. Ketamine is contraindicated if a significant rise in blood pressure would be a serious hazard.",
+     "drugs": [
+      "ketamine",
+      "esketamine"
+     ],
+     "sources": [
+      {
+       "label": "Ketalar prescribing information (revised 3/2026), FDA",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/016812s057lbl.pdf"
+      },
+      {
+       "label": "Spravato prescribing information (Janssen), revised 3/2026, via Drugs.com",
+       "url": "https://www.drugs.com/pro/spravato.html"
+      }
+     ]
+    },
+    {
+     "id": "oa-mk-09",
+     "title": "Gepirone and zuranolone",
+     "text": "Gepirone needs an {{ECG}}: do not start if QTc is above {{450 msec}}. Zuranolone is a {{14-day}} course for {{postpartum}} depression, taken in the evening with fatty food. No driving for at least {{12 hours}} after each dose.",
+     "drugs": [
+      "gepirone",
+      "zuranolone"
+     ],
+     "sources": [
+      {
+       "label": "Exxua full prescribing information (revised 7/2025)",
+       "url": "https://exxuahcp.com/pdf/exxua-full-prescribing-information.pdf"
+      },
+      {
+       "label": "Zurzuvae FDA label (FDALabel, effective 6/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/f18e53b0-d0bb-422d-8de7-ab64b7292b29/spl-doc?hl"
+      }
+     ]
+    },
+    {
+     "id": "oa-mk-10",
+     "title": "Thyroid hormones as add-ons",
+     "text": "For augmenting an antidepressant, CANMAT keeps {{liothyronine (T3)}} second-line, off-label. Levothyroxine is not a standard augmenter in major depression: its main psychiatric use is treating {{hypothyroidism}}, including that caused by {{lithium}}. Both are contraindicated with uncorrected {{adrenal insufficiency}}.",
+     "drugs": [
+      "liothyronine",
+      "levothyroxine"
+     ],
+     "sources": [
+      {
+       "label": "Cytomel label, DailyMed (revised 4/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51452b31-ff68-4e0c-b982-c15502ebf1d3"
+      },
+      {
+       "label": "Synthroid label, DailyMed (revised 2/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "label": "Contains bupropion",
+     "drugs": [
+      "bupropion",
+      "dextromethorphan-bupropion"
+     ]
+    },
+    {
+     "label": "Also used to stop smoking",
+     "drugs": [
+      "bupropion"
+     ]
+    },
+    {
+     "label": "Not sold or approved in the US",
+     "drugs": [
+      "mianserin",
+      "reboxetine",
+      "tianeptine"
+     ]
+    },
+    {
+     "label": "Depression use is off-label",
+     "drugs": [
+      "ketamine"
+     ]
+    },
+    {
+     "label": "Restricted programme (REMS)",
+     "drugs": [
+      "esketamine"
+     ]
+    },
+    {
+     "label": "For postpartum depression",
+     "drugs": [
+      "zuranolone"
+     ]
+    },
+    {
+     "label": "Augmentation is off-label",
+     "drugs": [
+      "liothyronine"
+     ]
+    }
+   ],
+   "familyRule": "These drugs share **no single mechanism** and no single warning. Learn each by what sets it apart: its boxed warning, if any, its main danger and its interactions.",
+   "receptors": [
+    {
+     "target": "Histamine H1 receptors",
+     "effect": "Sleepiness and more appetite",
+     "dim": "sedation",
+     "note": "Mirtazapine, trazodone and mianserin block it. Other drugs here are sedating by other routes.",
+     "sources": [
+      {
+       "label": "Table: antipsychotic side effects and their receptors (2024)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11194005/table/t0003"
+      },
+      {
+       "label": "Remeron / RemeronSolTab FDA label, effective 6 August 2025 (version 8), via FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98ad1917-a094-44f5-a28f-a64a8cfcd887/spl-doc"
+      },
+      {
+       "label": "Trazodone hydrochloride tablets (Zydus source label), DailyMed, repackager A-S Medication, revised 7/2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=007f38e0-653b-43e4-a1c1-b59997b2762a"
+      },
+      {
+       "label": "Mianserin 30 mg tablets SmPC, emc (Viatris, revised September 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/2741/smpc"
+      }
+     ]
+    },
+    {
+     "target": "Alpha-1 receptors",
+     "effect": "Blood pressure drop on standing and priapism",
+     "dim": "ortho",
+     "note": "Trazodone most. Nefazodone can lower standing blood pressure and rarely causes priapism.",
+     "sources": [
+      {
+       "label": "StatPearls: Trazodone",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK470560/"
+      },
+      {
+       "label": "Table: antidepressant classes, actions and side effects (2023)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9953611/table/biomedicines-11-00550-t001"
+      },
+      {
+       "label": "Trazodone hydrochloride tablets (Zydus source label), DailyMed, repackager A-S Medication, revised 7/2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=007f38e0-653b-43e4-a1c1-b59997b2762a"
+      },
+      {
+       "label": "Nefazodone (Teva) prescribing information, DailyMed copy (revised 7/2025)",
+       "url": "https://fda.report/DailyMed/51ff7db5-aaf9-4c3c-86e6-958ebf16b60f"
+      }
+     ]
+    },
+    {
+     "target": "Alpha-2 receptors",
+     "effect": "More noradrenaline and serotonin released",
+     "dim": null,
+     "note": "Mirtazapine. Mianserin also blocks presynaptic alpha-adrenoceptors and raises noradrenaline turnover.",
+     "sources": [
+      {
+       "label": "Neuroscience, 2nd ed.: The biogenic amines (NCBI Bookshelf)",
+       "url": "https://ncbi.nlm.nih.gov/books/NBK11035"
+      },
+      {
+       "label": "Remeron / RemeronSolTab FDA label, effective 6 August 2025 (version 8), via FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98ad1917-a094-44f5-a28f-a64a8cfcd887/spl-doc"
+      },
+      {
+       "label": "Mianserin 30 mg tablets SmPC, emc (Viatris, revised September 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/2741/smpc"
+      }
+     ]
+    },
+    {
+     "target": "NMDA glutamate receptor",
+     "effect": "Rapid antidepressant action with dissociation",
+     "dim": null,
+     "note": "Ketamine and esketamine. Dextromethorphan also blocks it, but how the combination tablet works is unclear.",
+     "sources": [
+      {
+       "label": "StatPearls: glutamate",
+       "url": "https://ncbi.nlm.nih.gov/books/NBK537267"
+      },
+      {
+       "label": "Ketalar prescribing information (revised 3/2026), FDA",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/016812s057lbl.pdf"
+      },
+      {
+       "label": "Spravato prescribing information (Janssen), revised 3/2026, via Drugs.com",
+       "url": "https://www.drugs.com/pro/spravato.html"
+      },
+      {
+       "label": "Auvelity prescribing information (FDA, revised 4/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215430s009s018lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Norepinephrine transporter (NET)",
+     "effect": "Changes in pulse and blood pressure",
+     "dim": null,
+     "note": "Reboxetine is selective for it. Bupropion blocks it weakly in the combination tablet.",
+     "sources": [
+      {
+       "label": "Table: antidepressant classes, actions and side effects (2023)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9953611/table/biomedicines-11-00550-t001"
+      },
+      {
+       "label": "Edronax 4 mg tablets SmPC, emc (Pfizer, April 2025)",
+       "url": "https://www.medicines.org.uk/emc/product/1578/smpc"
+      },
+      {
+       "label": "Auvelity prescribing information (FDA, revised 4/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215430s009s018lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "CYP2D6",
+     "effect": "Higher levels of desipramine and dextromethorphan",
+     "dim": null,
+     "note": "Bupropion blocks this enzyme strongly.",
+     "sources": [
+      {
+       "label": "Wellbutrin XL FDA label, revised 11/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021515s049lbl.pdf"
+      },
+      {
+       "label": "Auvelity prescribing information (FDA, revised 4/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215430s009s018lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "CYP3A4",
+     "effect": "Higher levels of simvastatin and triazolam",
+     "dim": null,
+     "note": "Nefazodone blocks this enzyme.",
+     "sources": [
+      {
+       "label": "Nefazodone (Teva) prescribing information, DailyMed copy (revised 7/2025)",
+       "url": "https://fda.report/DailyMed/51ff7db5-aaf9-4c3c-86e6-958ebf16b60f"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "oa-q-01",
+     "pool": "pre",
+     "topic": "Boxed warnings: Other antidepressants",
+     "kind": "fact",
+     "stem": "Which of these is boxed for life-threatening liver failure?",
+     "options": [
+      {
+       "t": "Mirtazapine",
+       "drug": "mirtazapine"
+      },
+      {
+       "t": "Nefazodone",
+       "drug": "nefazodone"
+      },
+      {
+       "t": "Trazodone",
+       "drug": "trazodone"
+      },
+      {
+       "t": "Reboxetine",
+       "drug": "reboxetine"
+      }
+     ],
+     "answer": 1,
+     "why": "Nefazodone is boxed for liver failure and for suicidality.",
+     "whyNot": [
+      "Boxed for suicidality only.",
+      "",
+      "Boxed for suicidality only.",
+      "No boxed warning."
+     ],
+     "from": [
+      "nefazodone",
+      "mirtazapine",
+      "trazodone",
+      "reboxetine"
+     ],
+     "mk": "oa-mk-01"
+    },
+    {
+     "id": "oa-q-02",
+     "pool": "pre",
+     "topic": "Contraindications: Other antidepressants",
+     "kind": "fact",
+     "stem": "Which history rules out bupropion?",
+     "options": [
+      {
+       "t": "Past migraine"
+      },
+      {
+       "t": "Past asthma"
+      },
+      {
+       "t": "Past bulimia"
+      },
+      {
+       "t": "Past shingles"
+      }
+     ],
+     "answer": 2,
+     "why": "Current or past bulimia or anorexia nervosa is a contraindication.",
+     "whyNot": [
+      "Not a listed contraindication.",
+      "Not a listed contraindication.",
+      "",
+      "Not a listed contraindication."
+     ],
+     "from": [
+      "bupropion"
+     ],
+     "mk": "oa-mk-02"
+    },
+    {
+     "id": "oa-q-03",
+     "pool": "pre",
+     "topic": "CYP interactions: Other antidepressants",
+     "kind": "fact",
+     "stem": "Which of these four is rated highest for CYP interactions?",
+     "options": [
+      {
+       "t": "Tianeptine",
+       "drug": "tianeptine"
+      },
+      {
+       "t": "Esketamine",
+       "drug": "esketamine"
+      },
+      {
+       "t": "Mianserin",
+       "drug": "mianserin"
+      },
+      {
+       "t": "Bupropion",
+       "drug": "bupropion"
+      }
+     ],
+     "answer": 3,
+     "why": "Bupropion and its main metabolite strongly inhibit CYP2D6.",
+     "whyNot": [
+      "Rated low.",
+      "Rated low.",
+      "Rated low.",
+      ""
+     ],
+     "from": [
+      "bupropion",
+      "tianeptine",
+      "esketamine",
+      "mianserin"
+     ],
+     "mk": "oa-mk-03",
+     "cmp": "interact"
+    },
+    {
+     "id": "oa-q-04",
+     "pool": "pre",
+     "topic": "Priapism: Other antidepressants",
+     "kind": "case",
+     "stem": "A man on trazodone has had an erection for 5 hours. What should he do?",
+     "options": [
+      {
+       "t": "Stop it and seek care"
+      },
+      {
+       "t": "Take the next dose early"
+      },
+      {
+       "t": "Wait until the next visit"
+      },
+      {
+       "t": "Halve the dose and wait"
+      }
+     ],
+     "answer": 0,
+     "why": "An erection over 4 hours means stopping the drug and seeking care.",
+     "whyNot": [
+      "",
+      "This adds more of the cause.",
+      "Over 4 hours needs care now.",
+      "Waiting is not safe."
+     ],
+     "from": [
+      "trazodone"
+     ],
+     "mk": "oa-mk-05"
+    },
+    {
+     "id": "oa-q-05",
+     "pool": "pre",
+     "topic": "Esketamine: Other antidepressants",
+     "kind": "fact",
+     "stem": "Which of these is given only through a restricted safety programme?",
+     "options": [
+      {
+       "t": "Zuranolone",
+       "drug": "zuranolone"
+      },
+      {
+       "t": "Esketamine",
+       "drug": "esketamine"
+      },
+      {
+       "t": "Gepirone ER",
+       "drug": "gepirone"
+      },
+      {
+       "t": "Mirtazapine",
+       "drug": "mirtazapine"
+      }
+     ],
+     "answer": 1,
+     "why": "Spravato is available only through its REMS programme.",
+     "whyNot": [
+      "Boxed for driving, with no programme listed.",
+      "",
+      "Needs ECG checks, with no programme listed.",
+      "No programme listed."
+     ],
+     "from": [
+      "esketamine",
+      "zuranolone",
+      "gepirone",
+      "mirtazapine"
+     ],
+     "mk": "oa-mk-08"
+    },
+    {
+     "id": "oa-q-06",
+     "pool": "post",
+     "topic": "Boxed warnings: Other antidepressants",
+     "kind": "fact",
+     "stem": "Zuranolone carries a boxed warning. What is it about?",
+     "options": [
+      {
+       "t": "Liver failure"
+      },
+      {
+       "t": "Weight loss misuse"
+      },
+      {
+       "t": "Impaired driving"
+      },
+      {
+       "t": "Respiratory depression"
+      }
+     ],
+     "answer": 2,
+     "why": "No driving or hazardous tasks for at least 12 hours after each dose.",
+     "whyNot": [
+      "This is in the nefazodone box.",
+      "This is in the thyroid hormone box.",
+      "",
+      "This is in the esketamine box."
+     ],
+     "from": [
+      "zuranolone",
+      "nefazodone",
+      "liothyronine",
+      "esketamine"
+     ],
+     "mk": "oa-mk-01"
+    },
+    {
+     "id": "oa-q-07",
+     "pool": "post",
+     "topic": "Seizures: Other antidepressants",
+     "kind": "case",
+     "stem": "A woman drinks heavily and has just stopped suddenly. Which drug is contraindicated for her now?",
+     "options": [
+      {
+       "t": "Mirtazapine",
+       "drug": "mirtazapine"
+      },
+      {
+       "t": "Trazodone",
+       "drug": "trazodone"
+      },
+      {
+       "t": "Gepirone ER",
+       "drug": "gepirone"
+      },
+      {
+       "t": "Bupropion",
+       "drug": "bupropion"
+      }
+     ],
+     "answer": 3,
+     "why": "Abrupt stopping of alcohol, benzodiazepines, barbiturates or antiepileptics rules bupropion out.",
+     "whyNot": [
+      "Its entry lists no such contraindication.",
+      "Its entry lists no such contraindication.",
+      "Its entry lists no such contraindication.",
+      ""
+     ],
+     "from": [
+      "bupropion",
+      "mirtazapine",
+      "trazodone",
+      "gepirone"
+     ],
+     "mk": "oa-mk-02"
+    },
+    {
+     "id": "oa-q-08",
+     "pool": "post",
+     "topic": "CYP interactions: Other antidepressants",
+     "kind": "case",
+     "stem": "Bupropion is added for a man on desipramine. What happens to the desipramine exposure?",
+     "options": [
+      {
+       "t": "It rises about 5-fold"
+      },
+      {
+       "t": "It falls about 5-fold"
+      },
+      {
+       "t": "It stays the same"
+      },
+      {
+       "t": "It rises about 5 per cent"
+      }
+     ],
+     "answer": 0,
+     "why": "Bupropion and its main metabolite strongly inhibit CYP2D6.",
+     "whyNot": [
+      "",
+      "Bupropion blocks the enzyme, so levels rise.",
+      "Bupropion is a strong inhibitor.",
+      "Far too small."
+     ],
+     "from": [
+      "bupropion"
+     ],
+     "mk": "oa-mk-03"
+    },
+    {
+     "id": "oa-q-09",
+     "pool": "post",
+     "topic": "Blood counts: Other antidepressants",
+     "kind": "fact",
+     "stem": "Which drug has a UK schedule of blood counts every 4 weeks for the first 3 months?",
+     "options": [
+      {
+       "t": "Mirtazapine",
+       "drug": "mirtazapine"
+      },
+      {
+       "t": "Mianserin",
+       "drug": "mianserin"
+      },
+      {
+       "t": "Trazodone",
+       "drug": "trazodone"
+      },
+      {
+       "t": "Bupropion",
+       "drug": "bupropion"
+      }
+     ],
+     "answer": 1,
+     "why": "Mianserin can suppress the bone marrow.",
+     "whyNot": [
+      "A white cell count is checked when there are signs of infection.",
+      "",
+      "No blood count schedule is listed.",
+      "No blood count schedule is listed."
+     ],
+     "from": [
+      "mianserin",
+      "mirtazapine",
+      "trazodone",
+      "bupropion"
+     ],
+     "mk": "oa-mk-04"
+    },
+    {
+     "id": "oa-q-10",
+     "pool": "post",
+     "topic": "Orthostasis: Other antidepressants",
+     "kind": "case",
+     "stem": "A woman faints on standing. Which of these antidepressants is rated high for this effect?",
+     "options": [
+      {
+       "t": "Mirtazapine",
+       "drug": "mirtazapine"
+      },
+      {
+       "t": "Nefazodone",
+       "drug": "nefazodone"
+      },
+      {
+       "t": "Trazodone",
+       "drug": "trazodone"
+      },
+      {
+       "t": "Bupropion",
+       "drug": "bupropion"
+      }
+     ],
+     "answer": 2,
+     "why": "Trazodone blocks alpha-1 receptors.",
+     "whyNot": [
+      "Rated low.",
+      "Rated low.",
+      "",
+      "Rated none or minimal."
+     ],
+     "from": [
+      "trazodone",
+      "mirtazapine",
+      "nefazodone",
+      "bupropion"
+     ],
+     "mk": "oa-mk-05",
+     "cmp": "ortho"
+    },
+    {
+     "id": "oa-q-11",
+     "pool": "post",
+     "topic": "Liver: Other antidepressants",
+     "kind": "fact",
+     "stem": "On nefazodone, at what AST or ALT level is the drug stopped?",
+     "options": [
+      {
+       "t": "Any rise above normal"
+      },
+      {
+       "t": "10 times the upper limit"
+      },
+      {
+       "t": "20 times the upper limit"
+      },
+      {
+       "t": "3 times the upper limit"
+      }
+     ],
+     "answer": 3,
+     "why": "It is not restarted after that.",
+     "whyNot": [
+      "The stopping line is 3 times.",
+      "Far too late.",
+      "Far too late.",
+      ""
+     ],
+     "from": [
+      "nefazodone"
+     ],
+     "mk": "oa-mk-06"
+    },
+    {
+     "id": "oa-q-12",
+     "pool": "post",
+     "topic": "Tianeptine: Other antidepressants",
+     "kind": "case",
+     "stem": "A man has opioid-like withdrawal after using a shop-bought \"mood\" product. Which drug should be asked about?",
+     "options": [
+      {
+       "t": "Tianeptine",
+       "drug": "tianeptine"
+      },
+      {
+       "t": "Reboxetine",
+       "drug": "reboxetine"
+      },
+      {
+       "t": "Mianserin",
+       "drug": "mianserin"
+      },
+      {
+       "t": "Gepirone ER",
+       "drug": "gepirone"
+      }
+     ],
+     "answer": 0,
+     "why": "Tianeptine is a mu-opioid agonist. The FDA warns against shop and online products.",
+     "whyNot": [
+      "",
+      "It blocks noradrenaline reuptake, with no opioid action listed.",
+      "No opioid action is listed.",
+      "It acts on a serotonin receptor."
+     ],
+     "from": [
+      "tianeptine",
+      "reboxetine",
+      "mianserin",
+      "gepirone"
+     ],
+     "mk": "oa-mk-07"
+    },
+    {
+     "id": "oa-q-13",
+     "pool": "post",
+     "topic": "Ketamine: Other antidepressants",
+     "kind": "fact",
+     "stem": "Which statement about ketamine for depression is correct?",
+     "options": [
+      {
+       "t": "It is FDA approved"
+      },
+      {
+       "t": "It is an off-label use"
+      },
+      {
+       "t": "It uses induction doses"
+      },
+      {
+       "t": "It is a nasal spray REMS"
+      }
+     ],
+     "answer": 1,
+     "why": "The usual off-label dose is 0.5 mg/kg IV over 40 minutes.",
+     "whyNot": [
+      "Ketamine is approved for anaesthesia only.",
+      "",
+      "Anaesthetic doses must never be used for depression.",
+      "This describes esketamine."
+     ],
+     "from": [
+      "ketamine",
+      "esketamine"
+     ],
+     "mk": "oa-mk-08"
+    },
+    {
+     "id": "oa-q-14",
+     "pool": "post",
+     "topic": "QT: Other antidepressants",
+     "kind": "case",
+     "stem": "A man has a QTc of 470 msec before treatment. Which drug must not be started?",
+     "options": [
+      {
+       "t": "Bupropion",
+       "drug": "bupropion"
+      },
+      {
+       "t": "Zuranolone",
+       "drug": "zuranolone"
+      },
+      {
+       "t": "Gepirone ER",
+       "drug": "gepirone"
+      },
+      {
+       "t": "Liothyronine (T3)",
+       "drug": "liothyronine"
+      }
+     ],
+     "answer": 2,
+     "why": "Gepirone is not started if QTc is above 450 msec.",
+     "whyNot": [
+      "Its entry asks for no ECG.",
+      "No QT limit is listed.",
+      "",
+      "No QTc start limit is listed."
+     ],
+     "from": [
+      "gepirone",
+      "bupropion",
+      "zuranolone",
+      "liothyronine"
+     ],
+     "mk": "oa-mk-09"
+    },
+    {
+     "id": "oa-q-15",
+     "pool": "post",
+     "topic": "Augmentation: Other antidepressants",
+     "kind": "fact",
+     "stem": "Which thyroid hormone does CANMAT keep second-line for augmenting an antidepressant?",
+     "options": [
+      {
+       "t": "Levothyroxine (T4)"
+      },
+      {
+       "t": "Both equally"
+      },
+      {
+       "t": "Neither one"
+      },
+      {
+       "t": "Liothyronine (T3)",
+       "drug": "liothyronine"
+      }
+     ],
+     "answer": 3,
+     "why": "This use is off-label, and the trials are old and small.",
+     "whyNot": [
+      "CANMAT names T3, not T4.",
+      "Only T3 is named.",
+      "T3 is second-line.",
+      ""
+     ],
+     "from": [
+      "liothyronine",
+      "levothyroxine"
+     ],
+     "mk": "oa-mk-10"
+    },
+    {
+     "id": "oa-q-16",
+     "pool": "retest",
+     "topic": "Boxed warnings: Other antidepressants",
+     "kind": "fact",
+     "stem": "Which of these has no boxed warning listed?",
+     "options": [
+      {
+       "t": "Ketamine",
+       "drug": "ketamine"
+      },
+      {
+       "t": "Esketamine",
+       "drug": "esketamine"
+      },
+      {
+       "t": "Zuranolone",
+       "drug": "zuranolone"
+      },
+      {
+       "t": "Nefazodone",
+       "drug": "nefazodone"
+      }
+     ],
+     "answer": 0,
+     "why": "Ketamine has no boxed warning, though it has serious risks.",
+     "whyNot": [
+      "",
+      "Boxed for sedation, misuse and suicidality.",
+      "Boxed for impaired driving.",
+      "Boxed for liver failure and suicidality."
+     ],
+     "from": [
+      "ketamine",
+      "esketamine",
+      "zuranolone",
+      "nefazodone"
+     ],
+     "mk": "oa-mk-01"
+    },
+    {
+     "id": "oa-q-17",
+     "pool": "retest",
+     "topic": "Seizures: Other antidepressants",
+     "kind": "fact",
+     "stem": "What is the labelled single-dose ceiling for bupropion SR?",
+     "options": [
+      {
+       "t": "100 mg"
+      },
+      {
+       "t": "200 mg"
+      },
+      {
+       "t": "300 mg"
+      },
+      {
+       "t": "450 mg"
+      }
+     ],
+     "answer": 1,
+     "why": "SR goes up to 400 mg a day, never more than 200 mg in one dose, because seizure risk rises with dose.",
+     "whyNot": [
+      "Below the ceiling.",
+      "",
+      "Above the ceiling.",
+      "Above the ceiling."
+     ],
+     "from": [
+      "bupropion"
+     ],
+     "mk": "oa-mk-02"
+    },
+    {
+     "id": "oa-q-18",
+     "pool": "retest",
+     "topic": "CYP interactions: Other antidepressants",
+     "kind": "case",
+     "stem": "A woman takes a strong CYP2D6 inhibitor. How is dextromethorphan–bupropion dosed?",
+     "options": [
+      {
+       "t": "Twice a day as usual"
+      },
+      {
+       "t": "Three times a day"
+      },
+      {
+       "t": "Once a day only"
+      },
+      {
+       "t": "Every other week"
+      }
+     ],
+     "answer": 2,
+     "why": "The same applies to CYP2D6 poor metabolisers.",
+     "whyNot": [
+      "The inhibitor raises dextromethorphan further.",
+      "Never more than 2 doses a day.",
+      "",
+      "No such schedule is listed."
+     ],
+     "from": [
+      "dextromethorphan-bupropion"
+     ],
+     "mk": "oa-mk-03"
+    },
+    {
+     "id": "oa-q-19",
+     "pool": "retest",
+     "topic": "Weight: Other antidepressants",
+     "kind": "fact",
+     "stem": "Which profile fits mirtazapine best?",
+     "options": [
+      {
+       "t": "Alert, weight loss, seizure risk"
+      },
+      {
+       "t": "Alert, urine retention, not in US"
+      },
+      {
+       "t": "Liver boxed, CYP3A4 interactions"
+      },
+      {
+       "t": "Sleepy, hungrier, few sexual effects"
+      }
+     ],
+     "answer": 3,
+     "why": "H1 blockade explains the sedation and appetite gain.",
+     "whyNot": [
+      "This fits bupropion.",
+      "This fits reboxetine.",
+      "This fits nefazodone.",
+      ""
+     ],
+     "from": [
+      "mirtazapine",
+      "bupropion",
+      "reboxetine",
+      "nefazodone"
+     ],
+     "mk": "oa-mk-04"
+    },
+    {
+     "id": "oa-q-20",
+     "pool": "retest",
+     "topic": "Tianeptine: Other antidepressants",
+     "kind": "fact",
+     "stem": "What is the French daily maximum for tianeptine?",
+     "options": [
+      {
+       "t": "37.5 mg"
+      },
+      {
+       "t": "12.5 mg"
+      },
+      {
+       "t": "75 mg"
+      },
+      {
+       "t": "150 mg"
+      }
+     ],
+     "answer": 0,
+     "why": "The French information says never to exceed it.",
+     "whyNot": [
+      "",
+      "This is one dose, taken 3 times a day.",
+      "Twice the ceiling.",
+      "Far above the ceiling."
+     ],
+     "from": [
+      "tianeptine"
+     ],
+     "mk": "oa-mk-07"
+    },
+    {
+     "id": "oa-q-21",
+     "pool": "retest",
+     "topic": "Esketamine: Other antidepressants",
+     "kind": "case",
+     "stem": "When may a patient drive again after an esketamine session?",
+     "options": [
+      {
+       "t": "As soon as the BP has fallen"
+      },
+      {
+       "t": "Next day, after restful sleep"
+      },
+      {
+       "t": "After the 2-hour observation"
+      },
+      {
+       "t": "After 12 hours, without sleep"
+      }
+     ],
+     "answer": 1,
+     "why": "The patient needs a driver home.",
+     "whyNot": [
+      "Clinical stability with falling pressure allows discharge, not driving.",
+      "",
+      "A driver must take them home.",
+      "Sleep is required; 12 hours is the zuranolone rule, not this one."
+     ],
+     "from": [
+      "esketamine",
+      "zuranolone"
+     ],
+     "mk": "oa-mk-08"
+    },
+    {
+     "id": "oa-q-22",
+     "pool": "retest",
+     "topic": "Zuranolone: Other antidepressants",
+     "kind": "case",
+     "stem": "A mother with postpartum depression starts zuranolone. How long is one course?",
+     "options": [
+      {
+       "t": "4 weeks"
+      },
+      {
+       "t": "6 months"
+      },
+      {
+       "t": "14 days"
+      },
+      {
+       "t": "1 year"
+      }
+     ],
+     "answer": 2,
+     "why": "50 mg each evening with fat-containing food.",
+     "whyNot": [
+      "This is the first phase of esketamine for suicidal thoughts.",
+      "Longer use is not established.",
+      "",
+      "Longer use is not established."
+     ],
+     "from": [
+      "zuranolone",
+      "esketamine"
+     ],
+     "mk": "oa-mk-09"
+    },
+    {
+     "id": "oa-q-23",
+     "pool": "retest",
+     "topic": "Thyroid: Other antidepressants",
+     "kind": "case",
+     "stem": "A woman on lithium has become hypothyroid. Which drug is usually added?",
+     "options": [
+      {
+       "t": "Mirtazapine",
+       "drug": "mirtazapine"
+      },
+      {
+       "t": "Nefazodone",
+       "drug": "nefazodone"
+      },
+      {
+       "t": "Reboxetine",
+       "drug": "reboxetine"
+      },
+      {
+       "t": "Levothyroxine",
+       "drug": "levothyroxine"
+      }
+     ],
+     "answer": 3,
+     "why": "Levothyroxine is usually added, and lithium continued if it is working.",
+     "whyNot": [
+      "It is not a thyroid hormone.",
+      "It is not a thyroid hormone.",
+      "It is not a thyroid hormone.",
+      ""
+     ],
+     "from": [
+      "levothyroxine",
+      "mirtazapine",
+      "nefazodone",
+      "reboxetine"
+     ],
+     "mk": "oa-mk-10"
+    }
+   ],
+   "monitoring": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "tracks": [
+     {
+      "id": "mood",
+      "label": "Mood",
+      "title": "Mood and suicide risk",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "Screen for **bipolar disorder**. Ask what was stopped and when, above all an **MAOI**"
+       },
+       {
+        "when": "First weeks",
+        "what": "**Suicidal thoughts and behaviour**, agitation, switch to mania"
+       },
+       {
+        "when": "After each dose change",
+        "what": "Suicidal thoughts again"
+       },
+       {
+        "when": "When stopping",
+        "what": "Taper mirtazapine and trazodone where possible, and tianeptine over 7 to 14 days"
+       }
+      ],
+      "from": [
+       "bupropion",
+       "mirtazapine",
+       "trazodone",
+       "nefazodone",
+       "dextromethorphan-bupropion",
+       "gepirone",
+       "reboxetine",
+       "tianeptine"
+      ]
+     },
+     {
+      "id": "seizure",
+      "label": "Bupropion",
+      "title": "Bupropion and the combination tablet",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Seizure risk**, eating disorder, abrupt stopping of alcohol, benzodiazepines, barbiturates or antiepileptics, MAOI use, other bupropion products"
+       },
+       {
+        "when": "Before and during",
+        "what": "**Blood pressure**"
+       },
+       {
+        "when": "Combination tablet",
+        "what": "Sodium in older people or with symptoms, falls, signs of misuse, digoxin level if on digoxin"
+       },
+       {
+        "when": "After a seizure",
+        "what": "Stop bupropion and **never restart**"
+       }
+      ],
+      "from": [
+       "bupropion",
+       "dextromethorphan-bupropion"
+      ]
+     },
+     {
+      "id": "session",
+      "label": "Ketamine and esketamine",
+      "title": "Around each ketamine or esketamine dose",
+      "steps": [
+       {
+        "when": "Before",
+        "what": "**Blood pressure**. For ketamine: written consent, and screen for psychosis and substance use"
+       },
+       {
+        "when": "Esketamine",
+        "what": "Blood pressure again at about 40 minutes. Observe at least **2 hours** with pulse oximetry"
+       },
+       {
+        "when": "Ketamine infusion",
+        "what": "Blood pressure, heart rate, oxygen and consciousness before, during and for at least **1 hour** after"
+       },
+       {
+        "when": "Repeated dosing",
+        "what": "**Bladder symptoms** and misuse. For ketamine also **liver tests** with ALP and GGT"
+       }
+      ],
+      "note": "CANMAT advises not to start ketamine above 140/90 and to pause above 160/100. US FDA, 10 October 2023: compounded ketamine, oral products included, is unapproved, with no established safe psychiatric dose, and at-home use adds risk.",
+      "from": [
+       "ketamine",
+       "esketamine"
+      ]
+     },
+     {
+      "id": "heart",
+      "label": "Heart",
+      "title": "Pulse, pressure and ECG",
+      "steps": [
+       {
+        "when": "Gepirone",
+        "what": "**ECG** before starting, during titration and periodically. Correct electrolytes first"
+       },
+       {
+        "when": "Mianserin",
+        "what": "ECG with heart disease or other QT-prolonging drugs"
+       },
+       {
+        "when": "Trazodone",
+        "what": "Cardiac and QT risk, lying and standing blood pressure, and falls"
+       },
+       {
+        "when": "Nefazodone",
+        "what": "Standing blood pressure"
+       },
+       {
+        "when": "Reboxetine",
+        "what": "Pulse and blood pressure"
+       }
+      ],
+      "from": [
+       "gepirone",
+       "mianserin",
+       "trazodone",
+       "nefazodone",
+       "reboxetine"
+      ]
+     },
+     {
+      "id": "blood",
+      "label": "Blood tests",
+      "title": "Blood count, liver, sodium",
+      "steps": [
+       {
+        "when": "Mianserin",
+        "what": "**Blood count every 4 weeks** for 3 months (UK). Stop and check at once for fever, sore throat, mouth ulcers or other infection"
+       },
+       {
+        "when": "Mirtazapine",
+        "what": "White cell count if there are signs of infection. Stop if fever or sore throat comes with a low count"
+       },
+       {
+        "when": "Nefazodone",
+        "what": "**Transaminases** before starting. Teach the signs of liver injury"
+       },
+       {
+        "when": "Sodium",
+        "what": "With symptoms on **mirtazapine**, or on tianeptine in older people. On **trazodone**, check in older, diuretic-treated or volume-depleted patients"
+       },
+       {
+        "when": "Reboxetine",
+        "what": "Potassium in older age, long-term use or with potassium-losing diuretics"
+       }
+      ],
+      "note": "The mirtazapine label sets no routine ECG, liver or lipid schedule.",
+      "from": [
+       "mianserin",
+       "mirtazapine",
+       "nefazodone",
+       "tianeptine",
+       "trazodone",
+       "reboxetine"
+      ]
+     },
+     {
+      "id": "thyroid",
+      "label": "Thyroid",
+      "title": "Thyroid hormones",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**TSH** and thyroid levels. Rule out uncorrected **adrenal insufficiency**"
+       },
+       {
+        "when": "During treatment",
+        "what": "Pulse, rhythm and heart symptoms, above all in older or cardiac patients"
+       },
+       {
+        "when": "Levothyroxine dose change",
+        "what": "TSH 6 to 8 weeks later"
+       },
+       {
+        "when": "Long term",
+        "what": "Bone health. Glucose in diabetes"
+       }
+      ],
+      "from": [
+       "liothyronine",
+       "levothyroxine"
+      ]
+     },
+     {
+      "id": "safety",
+      "label": "Safety",
+      "title": "Driving, misuse and pregnancy",
+      "steps": [
+       {
+        "when": "Zuranolone",
+        "what": "**No driving** until at least 12 hours after each dose. Pregnancy status and contraception"
+       },
+       {
+        "when": "Esketamine",
+        "what": "No driving until the next day after restful sleep"
+       },
+       {
+        "when": "Tianeptine",
+        "what": "**Misuse**: early refills, rising dose, several prescribers"
+       },
+       {
+        "when": "Before surgery",
+        "what": "Planned surgery: stop nefazodone as long beforehand as is feasible. Tianeptine: 24 to 48 hours before general anaesthesia"
+       }
+      ],
+      "from": [
+       "zuranolone",
+       "esketamine",
+       "tianeptine",
+       "nefazodone"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "oa-mon-01",
+      "pool": "part",
+      "topic": "Monitoring: Other antidepressants",
+      "kind": "fact",
+      "stem": "How long is a patient observed after an esketamine dose, at the least?",
+      "options": [
+       {
+        "t": "15 minutes"
+       },
+       {
+        "t": "2 hours"
+       },
+       {
+        "t": "30 minutes"
+       },
+       {
+        "t": "1 hour"
+       }
+      ],
+      "answer": 1,
+      "why": "Observation is with pulse oximetry, and discharge waits until stable.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "esketamine"
+      ]
+     },
+     {
+      "id": "oa-mon-02",
+      "pool": "part",
+      "topic": "Monitoring: Other antidepressants",
+      "kind": "fact",
+      "stem": "Which test is checked before and during repeated ketamine dosing?",
+      "options": [
+       {
+        "t": "Lipid profile"
+       },
+       {
+        "t": "Serum calcium"
+       },
+       {
+        "t": "Liver tests"
+       },
+       {
+        "t": "Uric acid"
+       }
+      ],
+      "answer": 2,
+      "why": "Repeated use can injure the liver and bile ducts.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "ketamine"
+      ]
+     },
+     {
+      "id": "oa-mon-03",
+      "pool": "part",
+      "topic": "Monitoring: Other antidepressants",
+      "kind": "case",
+      "stem": "A woman on mianserin has a fever and mouth ulcers. What is done at once?",
+      "options": [
+       {
+        "t": "Raise the dose and recheck"
+       },
+       {
+        "t": "Wait for the next 4-week test"
+       },
+       {
+        "t": "Order a lipid profile"
+       },
+       {
+        "t": "Stop and check a blood count"
+       }
+      ],
+      "answer": 3,
+      "why": "Mianserin can suppress the bone marrow.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "mianserin"
+      ]
+     },
+     {
+      "id": "oa-mon-04",
+      "pool": "part",
+      "topic": "Monitoring: Other antidepressants",
+      "kind": "fact",
+      "stem": "Which drug needs an ECG before starting and during titration?",
+      "options": [
+       {
+        "t": "Gepirone ER",
+        "drug": "gepirone"
+       },
+       {
+        "t": "Bupropion",
+        "drug": "bupropion"
+       },
+       {
+        "t": "Zuranolone",
+        "drug": "zuranolone"
+       },
+       {
+        "t": "Mirtazapine",
+        "drug": "mirtazapine"
+       }
+      ],
+      "answer": 0,
+      "why": "Gepirone can prolong QT.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "gepirone",
+       "bupropion",
+       "zuranolone",
+       "mirtazapine"
+      ]
+     },
+     {
+      "id": "oa-mon-05",
+      "pool": "part",
+      "topic": "Monitoring: Other antidepressants",
+      "kind": "fact",
+      "stem": "Which check is advised before and during bupropion treatment?",
+      "options": [
+       {
+        "t": "Plasma drug level"
+       },
+       {
+        "t": "Blood pressure"
+       },
+       {
+        "t": "Routine ECG"
+       },
+       {
+        "t": "White cell count"
+       }
+      ],
+      "answer": 1,
+      "why": "It can raise blood pressure. No levels or routine ECG are required.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "bupropion"
+      ]
+     },
+     {
+      "id": "oa-mon-06",
+      "pool": "part",
+      "topic": "Monitoring: Other antidepressants",
+      "kind": "case",
+      "stem": "A man taking tianeptine keeps asking for early refills. What does this suggest?",
+      "options": [
+       {
+        "t": "Low sodium"
+       },
+       {
+        "t": "Thyroid excess"
+       },
+       {
+        "t": "Possible misuse"
+       },
+       {
+        "t": "Serotonin syndrome"
+       }
+      ],
+      "answer": 2,
+      "why": "Early refills and a rising dose are warning signs.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "tianeptine"
+      ]
+     },
+     {
+      "id": "oa-mon-07",
+      "pool": "part",
+      "topic": "Monitoring: Other antidepressants",
+      "kind": "case",
+      "stem": "An older woman on liothyronine has a new irregular pulse. What is the main concern?",
+      "options": [
+       {
+        "t": "Low blood count"
+       },
+       {
+        "t": "Liver failure"
+       },
+       {
+        "t": "Low blood sugar"
+       },
+       {
+        "t": "Atrial fibrillation"
+       }
+      ],
+      "answer": 3,
+      "why": "It is the commonest arrhythmia with overtreatment.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "liothyronine"
+      ]
+     },
+     {
+      "id": "oa-mon-08",
+      "pool": "part",
+      "topic": "Monitoring: Other antidepressants",
+      "kind": "fact",
+      "stem": "Which drug needs contraception during treatment and for 1 week after?",
+      "options": [
+       {
+        "t": "Zuranolone",
+        "drug": "zuranolone"
+       },
+       {
+        "t": "Reboxetine",
+        "drug": "reboxetine"
+       },
+       {
+        "t": "Trazodone",
+        "drug": "trazodone"
+       },
+       {
+        "t": "Nefazodone",
+        "drug": "nefazodone"
+       }
+      ],
+      "answer": 0,
+      "why": "It may cause fetal harm.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "zuranolone"
+      ]
+     }
+    ]
+   },
+   "interactions": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "lead": "The pairs worth knowing by heart. Every drug page has the full list.",
+    "pairs": [
+     {
+      "a": "Bupropion or dextromethorphan–bupropion",
+      "b": "an MAOI",
+      "text": "**Contraindicated.** Leave at least 14 days in either direction. Do not start with linezolid or IV methylene blue.",
+      "dir": "no",
+      "from": [
+       "bupropion",
+       "dextromethorphan-bupropion"
+      ]
+     },
+     {
+      "a": "Mirtazapine, trazodone or gepirone",
+      "b": "an MAOI",
+      "text": "**Contraindicated**, linezolid and IV methylene blue included, with a 14-day gap.",
+      "dir": "no",
+      "from": [
+       "mirtazapine",
+       "trazodone",
+       "gepirone"
+      ]
+     },
+     {
+      "a": "Nefazodone",
+      "b": "an MAOI",
+      "text": "Wait **14 days** after an MAOI, and at least **7 days** after nefazodone before an MAOI.",
+      "dir": "no",
+      "from": [
+       "nefazodone"
+      ]
+     },
+     {
+      "a": "Reboxetine, mianserin or tianeptine",
+      "b": "an MAOI",
+      "text": "**Do not combine.** After an MAOI wait 2 weeks before any of the three. Before an MAOI: mianserin 1 to 2 weeks (moclobemide 1 week), tianeptine 24 hours (France). Our entry gives no figure for the gap before an MAOI after reboxetine. That does not mean none is needed: check before starting the MAOI.",
+      "dir": "no",
+      "from": [
+       "reboxetine",
+       "mianserin",
+       "tianeptine"
+      ]
+     },
+     {
+      "a": "Bupropion",
+      "b": "CYP2D6 substrates such as desipramine or metoprolol",
+      "text": "Their levels rise, desipramine about 5-fold. Lower doses may be needed.",
+      "dir": "up",
+      "from": [
+       "bupropion"
+      ]
+     },
+     {
+      "a": "Nefazodone",
+      "b": "triazolam, alprazolam or simvastatin",
+      "text": "CYP3A4 block. **Triazolam**: avoid in most patients, including older people; if used, cut the starting dose by 75%. **Alprazolam**: cut the starting dose by 50%. Simvastatin rises about 20-fold.",
+      "dir": "up",
+      "from": [
+       "nefazodone"
+      ]
+     },
+     {
+      "a": "Nefazodone",
+      "b": "carbamazepine or pimozide",
+      "text": "**Contraindicated.**",
+      "dir": "no",
+      "from": [
+       "nefazodone"
+      ]
+     },
+     {
+      "a": "Gepirone",
+      "b": "strong CYP3A4 inhibitors",
+      "text": "**Contraindicated**: exposure about 5-fold. With a moderate inhibitor, halve the dose.",
+      "dir": "no",
+      "from": [
+       "gepirone"
+      ]
+     },
+     {
+      "a": "Gepirone or zuranolone",
+      "b": "CYP3A4 inducers",
+      "text": "**Gepirone**: avoid strong inducers, which cut exposure sharply. **Zuranolone**: avoid CYP3A4 inducers.",
+      "dir": "down",
+      "from": [
+       "gepirone",
+       "zuranolone"
+      ]
+     },
+     {
+      "a": "Trazodone or mirtazapine",
+      "b": "carbamazepine",
+      "text": "Levels fall (trazodone by 76%, mirtazapine by about 60%). A higher dose may be needed.",
+      "dir": "down",
+      "from": [
+       "trazodone",
+       "mirtazapine"
+      ]
+     },
+     {
+      "a": "Zuranolone",
+      "b": "alcohol, benzodiazepines, opioids or tricyclics",
+      "text": "Additive CNS depression. Consider a lower dose if unavoidable.",
+      "dir": "risk",
+      "from": [
+       "zuranolone"
+      ]
+     },
+     {
+      "a": "Zuranolone",
+      "b": "strong CYP3A4 inhibitors",
+      "text": "Use **30 mg**. Moderate inhibitors: no change.",
+      "dir": "up",
+      "from": [
+       "zuranolone"
+      ]
+     },
+     {
+      "a": "Esketamine",
+      "b": "benzodiazepines, opioids or alcohol",
+      "text": "Additive sedation.",
+      "dir": "risk",
+      "from": [
+       "esketamine"
+      ]
+     },
+     {
+      "a": "Esketamine",
+      "b": "MAOIs or psychostimulants",
+      "text": "Blood pressure may rise.",
+      "dir": "risk",
+      "from": [
+       "esketamine"
+      ]
+     },
+     {
+      "a": "Bupropion or dextromethorphan–bupropion",
+      "b": "other drugs that lower the seizure threshold",
+      "text": "More seizure risk: use caution.",
+      "dir": "risk",
+      "from": [
+       "bupropion",
+       "dextromethorphan-bupropion"
+      ]
+     },
+     {
+      "a": "Ketamine",
+      "b": "benzodiazepines, opioids or alcohol",
+      "text": "**Deep sedation**, respiratory depression, coma and death are possible.",
+      "dir": "risk",
+      "from": [
+       "ketamine"
+      ]
+     },
+     {
+      "a": "Ketamine",
+      "b": "thyroid hormones",
+      "text": "Marked rise in blood pressure and heart rate can occur.",
+      "dir": "risk",
+      "from": [
+       "liothyronine",
+       "levothyroxine"
+      ]
+     },
+     {
+      "a": "Liothyronine or levothyroxine",
+      "b": "tricyclics",
+      "text": "Effects of both may rise, with a risk of arrhythmia.",
+      "dir": "up",
+      "from": [
+       "liothyronine",
+       "levothyroxine"
+      ]
+     },
+     {
+      "a": "Mirtazapine, trazodone, gepirone or dextromethorphan–bupropion",
+      "b": "other serotonergic drugs",
+      "text": "Risk of serotonin syndrome: use care and monitor.",
+      "dir": "risk",
+      "from": [
+       "mirtazapine",
+       "trazodone",
+       "gepirone",
+       "dextromethorphan-bupropion"
+      ]
+     },
+     {
+      "a": "Reboxetine",
+      "b": "azole antifungals, macrolides or fluvoxamine",
+      "text": "**Do not combine**: reboxetine levels rise.",
+      "dir": "no",
+      "from": [
+       "reboxetine"
+      ]
+     },
+     {
+      "a": "Levothyroxine",
+      "b": "iron, calcium or antacids",
+      "text": "Absorption falls. Keep at least 4 hours apart.",
+      "dir": "down",
+      "from": [
+       "levothyroxine"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "oa-ix-01",
+      "pool": "part",
+      "topic": "Interactions: Other antidepressants",
+      "kind": "case",
+      "stem": "A man on nefazodone is prescribed simvastatin. What is the risk?",
+      "options": [
+       {
+        "t": "Low blood sugar"
+       },
+       {
+        "t": "Muscle injury"
+       },
+       {
+        "t": "Low sodium"
+       },
+       {
+        "t": "Urine retention"
+       }
+      ],
+      "answer": 1,
+      "why": "Nefazodone blocks CYP3A4, and simvastatin rises about 20-fold.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "nefazodone"
+      ]
+     },
+     {
+      "id": "oa-ix-02",
+      "pool": "part",
+      "topic": "Interactions: Other antidepressants",
+      "kind": "fact",
+      "stem": "Which drug is contraindicated with a strong CYP3A4 inhibitor?",
+      "options": [
+       {
+        "t": "Zuranolone",
+        "drug": "zuranolone"
+       },
+       {
+        "t": "Trazodone",
+        "drug": "trazodone"
+       },
+       {
+        "t": "Gepirone ER",
+        "drug": "gepirone"
+       },
+       {
+        "t": "Mirtazapine",
+        "drug": "mirtazapine"
+       }
+      ],
+      "answer": 2,
+      "why": "With the other three the advice is a lower dose or care, not a ban.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "gepirone",
+       "zuranolone",
+       "trazodone",
+       "mirtazapine"
+      ]
+     },
+     {
+      "id": "oa-ix-03",
+      "pool": "part",
+      "topic": "Interactions: Other antidepressants",
+      "kind": "fact",
+      "stem": "What does carbamazepine do to trazodone levels?",
+      "options": [
+       {
+        "t": "Raises them"
+       },
+       {
+        "t": "Leaves them unchanged"
+       },
+       {
+        "t": "Doubles them"
+       },
+       {
+        "t": "Lowers them"
+       }
+      ],
+      "answer": 3,
+      "why": "Levels fell by 76%.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "trazodone"
+      ]
+     },
+     {
+      "id": "oa-ix-04",
+      "pool": "part",
+      "topic": "Interactions: Other antidepressants",
+      "kind": "fact",
+      "stem": "Which of these is taken at least 4 hours apart from iron?",
+      "options": [
+       {
+        "t": "Levothyroxine",
+        "drug": "levothyroxine"
+       },
+       {
+        "t": "Reboxetine",
+        "drug": "reboxetine"
+       },
+       {
+        "t": "Zuranolone",
+        "drug": "zuranolone"
+       },
+       {
+        "t": "Trazodone",
+        "drug": "trazodone"
+       }
+      ],
+      "answer": 0,
+      "why": "Iron, calcium and antacids reduce its absorption.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "levothyroxine"
+      ]
+     },
+     {
+      "id": "oa-ix-05",
+      "pool": "part",
+      "topic": "Interactions: Other antidepressants",
+      "kind": "case",
+      "stem": "A woman on reboxetine needs erythromycin. What is the concern?",
+      "options": [
+       {
+        "t": "Reboxetine stops working"
+       },
+       {
+        "t": "Reboxetine levels rise"
+       },
+       {
+        "t": "Erythromycin stops working"
+       },
+       {
+        "t": "Thyroid levels fall"
+       }
+      ],
+      "answer": 1,
+      "why": "Reboxetine is cleared by CYP3A4, so macrolides are not combined with it.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "reboxetine"
+      ]
+     },
+     {
+      "id": "oa-ix-06",
+      "pool": "part",
+      "topic": "Interactions: Other antidepressants",
+      "kind": "fact",
+      "stem": "Which drug’s starting dose is halved when given with nefazodone?",
+      "options": [
+       {
+        "t": "Digoxin"
+       },
+       {
+        "t": "Lovastatin"
+       },
+       {
+        "t": "Alprazolam"
+       },
+       {
+        "t": "Ciclosporin"
+       }
+      ],
+      "answer": 2,
+      "why": "Nefazodone raises alprazolam levels.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "nefazodone"
+      ]
+     },
+     {
+      "id": "oa-ix-07",
+      "pool": "part",
+      "topic": "Interactions: Other antidepressants",
+      "kind": "case",
+      "stem": "A man on zuranolone drinks alcohol in the evening. What is the main risk?",
+      "options": [
+       {
+        "t": "Higher blood pressure"
+       },
+       {
+        "t": "Serotonin syndrome"
+       },
+       {
+        "t": "Seizure from withdrawal"
+       },
+       {
+        "t": "More CNS depression"
+       }
+      ],
+      "answer": 3,
+      "why": "Sedatives add to its drowsiness.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "zuranolone"
+      ]
+     },
+     {
+      "id": "oa-ix-08",
+      "pool": "part",
+      "topic": "Interactions: Other antidepressants",
+      "kind": "fact",
+      "stem": "Which wrong urine drug screen result can bupropion cause?",
+      "options": [
+       {
+        "t": "False-positive amphetamine"
+       },
+       {
+        "t": "False-positive opioid"
+       },
+       {
+        "t": "False-positive cannabis"
+       },
+       {
+        "t": "False-negative cocaine"
+       }
+      ],
+      "answer": 0,
+      "why": "Both bupropion products can cause it.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "bupropion",
+       "dextromethorphan-bupropion"
+      ]
+     }
+    ]
+   },
+   "special": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "cols": [
+     {
+      "id": "kidney",
+      "label": "Kidney",
+      "cats": [
+       {
+        "label": "Lower dose",
+        "drugs": {
+         "bupropion": "Consider a lower or less frequent dose if GFR is under 90",
+         "dextromethorphan-bupropion": "Moderate: once a day. Severe: not recommended",
+         "gepirone": "CrCl below 50: max 36.3 mg",
+         "mirtazapine": "May be needed in moderate to severe disease; no cut-offs given",
+         "reboxetine": "Start 2 mg twice a day",
+         "tianeptine": "CrCl below 19: max 25 mg a day",
+         "zuranolone": "eGFR under 60: 30 mg"
+        }
+       },
+       {
+        "label": "Caution, no dose figure",
+        "drugs": {
+         "trazodone": "Not studied",
+         "mianserin": "Normal precautions and monitoring"
+        }
+       },
+       {
+        "label": "No change in levels",
+        "drugs": {
+         "nefazodone": "Creatinine clearance 7 to 60"
+        }
+       },
+       {
+        "label": "No guidance given",
+        "drugs": {
+         "esketamine": "No data in dialysis",
+         "ketamine": "",
+         "levothyroxine": "",
+         "liothyronine": "Cleared mainly by the kidneys"
+        }
+       }
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "cats": [
+       {
+        "label": "Contraindicated or not to be started",
+        "drugs": {
+         "gepirone": "Severe disease. Moderate: max 36.3 mg",
+         "mianserin": "Severe disease. Caution in milder disease",
+         "nefazodone": "Active liver disease or raised transaminases"
+        }
+       },
+       {
+        "label": "Not recommended in severe impairment",
+        "drugs": {
+         "dextromethorphan-bupropion": "No change if mild or moderate",
+         "esketamine": "Moderate impairment raises exposure"
+        }
+       },
+       {
+        "label": "Lower dose",
+        "drugs": {
+         "bupropion": "Moderate to severe: sharply reduced. UK Zyban: contraindicated in severe cirrhosis",
+         "reboxetine": "Start 2 mg twice a day",
+         "tianeptine": "Child-Pugh C: max 25 mg a day",
+         "zuranolone": "Severe: 30 mg"
+        }
+       },
+       {
+        "label": "Caution, no dose figure",
+        "drugs": {
+         "trazodone": "Not studied"
+        }
+       },
+       {
+        "label": "No dosing guidance",
+        "drugs": {
+         "ketamine": "Repeated use can injure the liver and bile ducts",
+         "levothyroxine": "",
+         "liothyronine": "",
+         "mirtazapine": "In a single-dose study, clearance was about 30% lower"
+        }
+       }
+      ]
+     },
+     {
+      "id": "older",
+      "label": "Older adults",
+      "shared": "The rows are about dose. Watch also for **low sodium** and falls where an entry says so.",
+      "cats": [
+       {
+        "label": "Lower dose given in the entry",
+        "drugs": {
+         "bupropion": "UK Zyban for smoking only: 150 mg a day. In trials of other forms, no overall difference",
+         "esketamine": "UK label: start 28 mg from 65",
+         "gepirone": "Start 18.2 mg, max 36.3 mg",
+         "liothyronine": "Start 5 mcg",
+         "mianserin": "Start at no more than 30 mg a day. UK: over 65, use only if other antidepressants have not worked, or with glaucoma or an enlarged prostate",
+         "nefazodone": "Start 50 mg twice a day"
+        }
+       },
+       {
+        "label": "Lower dose, no figure",
+        "drugs": {
+         "ketamine": "Low end of the range",
+         "levothyroxine": "Start low: atrial fibrillation and angina risk",
+         "mirtazapine": "Start low. Low sodium and oversedation"
+        }
+       },
+       {
+        "label": "Not recommended",
+        "drugs": {
+         "reboxetine": "Exposure is much higher"
+        }
+       },
+       {
+        "label": "No change for age alone",
+        "drugs": {
+         "tianeptine": "France: frail and under 55 kg, max 25 mg a day. Singapore: max 25 mg a day over 70"
+        }
+       },
+       {
+        "label": "Caution, or little data",
+        "drugs": {
+         "dextromethorphan-bupropion": "No overall difference. Watch sodium",
+         "trazodone": "Limited experience. Low sodium",
+         "zuranolone": "No experience"
+        }
+       }
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "shared": "Except for zuranolone (US: postpartum depression from age 15, since November 2026), none of these has an established antidepressant use under 18. Seven carry the boxed warning on suicidal thoughts in young people.",
+      "sources": [
+       {
+        "label": "FDA approval letter, 13 November 2026: zuranolone from age 15",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217369Orig1s004ltr.pdf"
+       }
+      ],
+      "cats": [
+       {
+        "label": "Approved from age 15 (US)",
+        "drugs": {
+         "zuranolone": "Postpartum depression only, since November 2026"
+        }
+       },
+       {
+        "label": "Labelled for thyroid disease, not for mood",
+        "drugs": {
+         "levothyroxine": "Weight-based doses by age",
+         "liothyronine": "Dose by age and weight"
+        }
+       },
+       {
+        "label": "Contraindicated or should not be used",
+        "drugs": {
+         "mianserin": "Under 18",
+         "reboxetine": "Under 18",
+         "tianeptine": "Contraindicated under 15; not recommended 15 to 17"
+        }
+       },
+       {
+        "label": "Not approved or not established",
+        "drugs": {
+         "bupropion": "",
+         "dextromethorphan-bupropion": "",
+         "esketamine": "",
+         "gepirone": "Trials at 7 to 17 did not show efficacy",
+         "ketamine": "Not established under 16",
+         "mirtazapine": "",
+         "nefazodone": "",
+         "trazodone": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "shared": "The rows show pregnancy only. Breastfeeding: contraindicated with mianserin (UK); not with dextromethorphan–bupropion or for 5 days after; not recommended with esketamine; discouraged with tianeptine; ketamine’s label limits it to anaesthesia.",
+      "cats": [
+       {
+        "label": "Not recommended, or may harm the fetus",
+        "drugs": {
+         "dextromethorphan-bupropion": "Stop if pregnancy occurs",
+         "esketamine": "May cause fetal harm",
+         "zuranolone": "Contraception during and for 1 week after"
+        }
+       },
+       {
+        "label": "Avoid, or only if benefit outweighs risk",
+        "drugs": {
+         "gepirone": "Third trimester: possible newborn lung pressure problem",
+         "ketamine": "CANMAT: relative contraindication for depression",
+         "mianserin": "Avoid without compelling reasons",
+         "nefazodone": "No adequate studies",
+         "reboxetine": "Limited data",
+         "tianeptine": "Avoid: limited human data"
+        }
+       },
+       {
+        "label": "Human data, no clear overall signal",
+        "drugs": {
+         "bupropion": "Heart defect findings are inconsistent",
+         "trazodone": "No link to major defects, though data have limits"
+        }
+       },
+       {
+        "label": "Mainly animal data",
+        "drugs": {
+         "mirtazapine": "No malformations in animals; pregnancy loss in rats at high doses"
+        }
+       },
+       {
+        "label": "Treatment continues, needs may rise",
+        "drugs": {
+         "levothyroxine": "Check TSH and free T4 at confirmation and each trimester",
+         "liothyronine": "Check TSH each trimester"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "cases": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "note": "A study question about drug profiles. It is not a treatment recommendation.",
+    "questions": [
+     {
+      "id": "oa-case-01",
+      "pool": "part",
+      "topic": "Profiles: Other antidepressants",
+      "kind": "case",
+      "stem": "A 45-year-old crane operator cannot afford to be drowsy at work. Looking only at sedation, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Mirtazapine",
+        "drug": "mirtazapine"
+       },
+       {
+        "t": "Trazodone",
+        "drug": "trazodone"
+       },
+       {
+        "t": "Mianserin",
+        "drug": "mianserin"
+       },
+       {
+        "t": "Bupropion",
+        "drug": "bupropion"
+       }
+      ],
+      "answer": 3,
+      "why": "**Bupropion** is rated none or minimal for sedation. Its seizure risk and contraindications still need checking.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "Rated high.",
+       ""
+      ],
+      "cmp": "sedation",
+      "from": [
+       "mirtazapine",
+       "trazodone",
+       "mianserin",
+       "bupropion"
+      ]
+     },
+     {
+      "id": "oa-case-02",
+      "pool": "part",
+      "topic": "Profiles: Other antidepressants",
+      "kind": "case",
+      "stem": "A 29-year-old woman asks which option is most likely to add weight. Looking only at weight gain, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Bupropion",
+        "drug": "bupropion"
+       },
+       {
+        "t": "Nefazodone",
+        "drug": "nefazodone"
+       },
+       {
+        "t": "Mirtazapine",
+        "drug": "mirtazapine"
+       },
+       {
+        "t": "Reboxetine",
+        "drug": "reboxetine"
+       }
+      ],
+      "answer": 2,
+      "why": "**Mirtazapine** is rated high for weight gain.",
+      "whyNot": [
+       "Rated none or minimal.",
+       "Rated none or minimal.",
+       "",
+       "Rated none or minimal."
+      ],
+      "cmp": "weight",
+      "from": [
+       "bupropion",
+       "nefazodone",
+       "mirtazapine",
+       "reboxetine"
+      ]
+     },
+     {
+      "id": "oa-case-03",
+      "pool": "part",
+      "topic": "Profiles: Other antidepressants",
+      "kind": "case",
+      "stem": "A 36-year-old man asks which option is most likely to affect his sex life. Looking only at sexual side effects, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Bupropion",
+        "drug": "bupropion"
+       },
+       {
+        "t": "Reboxetine",
+        "drug": "reboxetine"
+       },
+       {
+        "t": "Gepirone ER",
+        "drug": "gepirone"
+       },
+       {
+        "t": "Tianeptine",
+        "drug": "tianeptine"
+       }
+      ],
+      "answer": 1,
+      "why": "**Reboxetine** is rated moderate for sexual side effects.",
+      "whyNot": [
+       "Rated none or minimal.",
+       "",
+       "Rated none or minimal.",
+       "Rated none or minimal."
+      ],
+      "cmp": "sexual",
+      "from": [
+       "bupropion",
+       "reboxetine",
+       "gepirone",
+       "tianeptine"
+      ]
+     },
+     {
+      "id": "oa-case-04",
+      "pool": "part",
+      "topic": "Profiles: Other antidepressants",
+      "kind": "case",
+      "stem": "A 70-year-old man has an enlarged prostate. Looking only at anticholinergic effects, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Reboxetine",
+        "drug": "reboxetine"
+       },
+       {
+        "t": "Gepirone ER",
+        "drug": "gepirone"
+       },
+       {
+        "t": "Esketamine",
+        "drug": "esketamine"
+       },
+       {
+        "t": "Zuranolone",
+        "drug": "zuranolone"
+       }
+      ],
+      "answer": 0,
+      "why": "**Reboxetine** is rated moderate for anticholinergic effects.",
+      "whyNot": [
+       "",
+       "Rated none or minimal.",
+       "Rated none or minimal.",
+       "Rated none or minimal."
+      ],
+      "cmp": "ach",
+      "from": [
+       "reboxetine",
+       "gepirone",
+       "esketamine",
+       "zuranolone"
+      ]
+     },
+     {
+      "id": "oa-case-05",
+      "pool": "part",
+      "topic": "Profiles: Other antidepressants",
+      "kind": "case",
+      "stem": "A 74-year-old woman has fallen twice after getting up from a chair. Looking only at blood pressure drops on standing, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Bupropion",
+        "drug": "bupropion"
+       },
+       {
+        "t": "Tianeptine",
+        "drug": "tianeptine"
+       },
+       {
+        "t": "Zuranolone",
+        "drug": "zuranolone"
+       },
+       {
+        "t": "Trazodone",
+        "drug": "trazodone"
+       }
+      ],
+      "answer": 3,
+      "why": "**Trazodone** is rated high for blood pressure drops on standing.",
+      "whyNot": [
+       "Rated none or minimal.",
+       "Rated none or minimal.",
+       "Rated none or minimal.",
+       ""
+      ],
+      "cmp": "ortho",
+      "from": [
+       "bupropion",
+       "tianeptine",
+       "zuranolone",
+       "trazodone"
+      ]
+     },
+     {
+      "id": "oa-case-06",
+      "pool": "part",
+      "topic": "Profiles: Other antidepressants",
+      "kind": "case",
+      "stem": "A 50-year-old woman has a borderline QTc on her last ECG. Looking only at QTc and heart conduction, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Gepirone ER",
+        "drug": "gepirone"
+       },
+       {
+        "t": "Trazodone",
+        "drug": "trazodone"
+       },
+       {
+        "t": "Bupropion",
+        "drug": "bupropion"
+       },
+       {
+        "t": "Mianserin",
+        "drug": "mianserin"
+       }
+      ],
+      "answer": 2,
+      "why": "**Bupropion** is rated none or minimal for QTc and heart conduction. A low rating does not remove the need to check her other medicines.",
+      "whyNot": [
+       "Rated moderate.",
+       "Rated moderate.",
+       "",
+       "Rated moderate."
+      ],
+      "cmp": "qtc",
+      "from": [
+       "gepirone",
+       "trazodone",
+       "bupropion",
+       "mianserin"
+      ]
+     },
+     {
+      "id": "oa-case-07",
+      "pool": "part",
+      "topic": "Profiles: Other antidepressants",
+      "kind": "case",
+      "stem": "A 66-year-old man takes many medicines. Looking only at CYP interactions, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Bupropion",
+        "drug": "bupropion"
+       },
+       {
+        "t": "Tianeptine",
+        "drug": "tianeptine"
+       },
+       {
+        "t": "Dextromethorphan–bupropion",
+        "drug": "dextromethorphan-bupropion"
+       },
+       {
+        "t": "Nefazodone",
+        "drug": "nefazodone"
+       }
+      ],
+      "answer": 1,
+      "why": "**Tianeptine** is rated low for CYP interactions. It is not cleared by CYP450, but it has opioid action and must not be combined with irreversible MAOIs.",
+      "whyNot": [
+       "Rated high.",
+       "",
+       "Rated high.",
+       "Rated high."
+      ],
+      "cmp": "interact",
+      "from": [
+       "bupropion",
+       "tianeptine",
+       "dextromethorphan-bupropion",
+       "nefazodone"
+      ]
+     },
+     {
+      "id": "oa-case-08",
+      "pool": "part",
+      "topic": "Profiles: Other antidepressants",
+      "kind": "case",
+      "stem": "A team is checking which drug is most likely to clash with other medicines through liver enzymes. Looking only at CYP interactions, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Nefazodone",
+        "drug": "nefazodone"
+       },
+       {
+        "t": "Ketamine",
+        "drug": "ketamine"
+       },
+       {
+        "t": "Tianeptine",
+        "drug": "tianeptine"
+       },
+       {
+        "t": "Liothyronine (T3)",
+        "drug": "liothyronine"
+       }
+      ],
+      "answer": 0,
+      "why": "**Nefazodone** is rated high for CYP interactions.",
+      "whyNot": [
+       "",
+       "Rated low.",
+       "Rated low.",
+       "Rated low."
+      ],
+      "cmp": "interact",
+      "from": [
+       "nefazodone",
+       "ketamine",
+       "tianeptine",
+       "liothyronine"
+      ]
+     }
+    ]
+   },
+   "mnemonics": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "items": [
+     {
+      "id": "oa-mn-1",
+      "kind": "app",
+      "title": "Boxes beyond the usual suicidality one",
+      "phrase": "Never Eat Zebra Tails",
+      "letters": [
+       [
+        "N",
+        "Nefazodone: liver failure"
+       ],
+       [
+        "E",
+        "Esketamine: sedation, dissociation, breathing, misuse, restricted programme"
+       ],
+       [
+        "Z",
+        "Zuranolone: driving"
+       ],
+       [
+        "T",
+        "Thyroid hormones: not for weight loss"
+       ]
+      ],
+      "from": [
+       "nefazodone",
+       "esketamine",
+       "zuranolone",
+       "liothyronine",
+       "levothyroxine"
+      ]
+     },
+     {
+      "id": "oa-mn-2",
+      "kind": "app",
+      "title": "Who must not take bupropion",
+      "phrase": "Some Eels Wriggle Madly",
+      "letters": [
+       [
+        "S",
+        "Seizure disorder"
+       ],
+       [
+        "E",
+        "Eating disorder: bulimia or anorexia, now or past"
+       ],
+       [
+        "W",
+        "Withdrawal: abrupt stop of alcohol, benzodiazepines, barbiturates or antiepileptics"
+       ],
+       [
+        "M",
+        "MAOI within 14 days"
+       ]
+      ],
+      "note": "Also no second bupropion product.",
+      "from": [
+       "bupropion",
+       "dextromethorphan-bupropion"
+      ]
+     },
+     {
+      "id": "oa-mn-3",
+      "kind": "app",
+      "title": "Trazodone: four things to watch",
+      "phrase": "Sleepy Puppies Often Quiver",
+      "letters": [
+       [
+        "S",
+        "Sleepiness"
+       ],
+       [
+        "P",
+        "Priapism"
+       ],
+       [
+        "O",
+        "Orthostatic drop in blood pressure"
+       ],
+       [
+        "Q",
+        "QT prolongation"
+       ]
+      ],
+      "from": [
+       "trazodone"
+      ]
+     },
+     {
+      "id": "oa-mn-4",
+      "kind": "app",
+      "title": "The six rated high for sedation",
+      "phrase": "Koalas Enjoy Zoning Till Midday Mostly",
+      "letters": [
+       [
+        "K",
+        "Ketamine"
+       ],
+       [
+        "E",
+        "Esketamine"
+       ],
+       [
+        "Z",
+        "Zuranolone"
+       ],
+       [
+        "T",
+        "Trazodone"
+       ],
+       [
+        "M",
+        "Mirtazapine"
+       ],
+       [
+        "M",
+        "Mianserin"
+       ]
+      ],
+      "from": [
+       "ketamine",
+       "esketamine",
+       "zuranolone",
+       "trazodone",
+       "mirtazapine",
+       "mianserin"
+      ]
+     },
+     {
+      "id": "oa-mn-5",
+      "kind": "app",
+      "title": "An esketamine session",
+      "phrase": "BOND",
+      "letters": [
+       [
+        "B",
+        "Blood pressure before, and at about 40 minutes"
+       ],
+       [
+        "O",
+        "Observe at least 2 hours"
+       ],
+       [
+        "N",
+        "No driving until the next day after sleep"
+       ],
+       [
+        "D",
+        "Designated certified setting (REMS)"
+       ]
+      ],
+      "from": [
+       "esketamine"
+      ]
+     }
+    ]
+   }
   }
  },
  "effects": {

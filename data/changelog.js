@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.19',
+    date: '2026-12-27',
+    title: 'Other antidepressants: lesson, study guide and flashcards',
+    items: [
+      { type: 'content', text: 'New in Learn: the other antidepressants, 14 drugs (bupropion, mirtazapine, trazodone, nefazodone, mianserin, reboxetine, tianeptine, ketamine, esketamine, dextromethorphan-bupropion, gepirone, zuranolone, liothyronine, levothyroxine). A lesson with pre-test and post-test, a 41-section study guide and 163 flashcards.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.18',
     date: '2026-12-26',
     title: 'Corrections to the TCAs and MAOIs lesson and ten drug pages',
