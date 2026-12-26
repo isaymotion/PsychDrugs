@@ -4,6 +4,16 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.16',
+    date: '2026-12-26',
+    title: 'Two new study guides: SSRIs and SNRIs, TCAs and MAOIs',
+    items: [
+      { type: 'content', text: 'Study guide for SSRIs and SNRIs: 38 sections, from how they work to switching and stopping, with serotonin syndrome, low sodium, bleeding, QT, pregnancy and overdose.', href: '#/learn/class/ssri-snri/guide' },
+      { type: 'content', text: 'Study guide for TCAs and MAOIs: 36 sections, with tricyclic and MAOI overdose, the tyramine reaction, the MAOI diet today, washouts, blood levels and surgery.', href: '#/learn/class/tca-maoi/guide' },
+      { type: 'content', text: 'Both guides were written from the reviewed drug pages and open sources, and checked section by section by a second reader. Every section lists its sources.' }
+    ]
+  },
+  {
     version: '0.12.15',
     date: '2026-12-26',
     title: 'Learn and Library leave out substances of use and drugs still in trials',
