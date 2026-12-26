@@ -4,6 +4,15 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.11.0',
+    date: '2026-12-26',
+    title: 'New lesson: TCAs and MAOIs',
+    items: [
+      { type: 'content', text: 'TCAs and MAOIs, marked Draft until reviewed: 14 drugs, ten must-know points, tests, monitoring, interactions, special groups, cases and mnemonics.', href: '#/learn/class/tca-maoi' },
+      { type: 'correction', text: 'Exam mode now always has the full 20 questions. Before, it could come up one or two short.', href: '#/learn' }
+    ]
+  },
+  {
     version: '0.10.1',
     date: '2026-12-26',
     title: 'Library expansion reviewed',

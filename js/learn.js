@@ -34,6 +34,7 @@
   function baseId(cls) { return (CLS[cls] && CLS[cls].base) || cls; }
   function low(cls) { return CLS[cls].name || CLS[cls].label.toLowerCase(); }            // "antipsychotics", "SSRIs and SNRIs"
   function among(cls) { return (CLS[cls].baseLabel || CLS[cls].label).toLowerCase(); }   // the class its levels are relative to
+  function lc(t) { return String(t).replace(/\b[A-Z](?=[a-z])/g, function (m) { return m.toLowerCase(); }); }   // lower case, but QTc, CYP, EPS and QRS stay as they are
   function nm(id) { return BY[id] ? BY[id].name : id; }
   function inPNF(id) { return !!(PH && PH.inPNF && PH.inPNF(id)); }
   function clsDrugs(cls) { var c = CLS[cls], b = baseId(cls), gs = c && c.base ? c.groups.map(function (g) { return g.id; }) : null; return D.drugs.filter(function (d) { return BY[d.id] && d.cls === b && (!gs || gs.indexOf(d.group) >= 0); }); }
@@ -76,7 +77,7 @@
   /* generated drills: only clear gaps (two levels or more), so no question rests on a judgement call */
   function gridPool(cls) { var all = clsDrugs(cls), f = all.filter(function (d) { return inPNF(d.id); }); return pnfFirst() && f.length >= 4 ? f : all; }
   function genGrid(cls, dim, max) {
-    var ds = gridPool(cls).filter(function (d) { return d.profile && d.profile[dim]; }), out = [], lab = dimLabel(cls, dim).toLowerCase(), cl = low(cls);
+    var ds = gridPool(cls).filter(function (d) { return d.profile && d.profile[dim]; }), out = [], lab = lc(dimLabel(cls, dim)), cl = low(cls);
     shuffle(ds).forEach(function (a) {
       if (out.length >= (max || 5)) return;
       var la = LV[a.profile[dim]], most = la === 3, least = la <= 1;
@@ -347,7 +348,7 @@
         return '<a class="lrdrug" href="#/drugs/d/' + esc(d.id) + '"><span class="lrdrug__n">' + esc(d.name) + '</span>' + strip(d, cls, dim) + '</a>';
       }).join('') + '</div>';
     });
-    return h + '<p class="dnote">' + c.profile.filter(function (p) { return p[0] !== dim; }).map(function (p) { return '<b>' + esc(abbr(p[0])) + '</b> ' + esc(dimLabel(cls, p[0]).toLowerCase()); }).join(', ') + '. H high, M moderate, L low, N none or minimal. Levels compare ' + esc(among(cls)) + ' with each other only.</p></div>';
+    return h + '<p class="dnote">' + c.profile.filter(function (p) { return p[0] !== dim; }).map(function (p) { return '<b>' + esc(abbr(p[0])) + '</b> ' + esc(lc(dimLabel(cls, p[0]))); }).join(', ') + '. H high, M moderate, L low, N none or minimal. Levels compare ' + esc(among(cls)) + ' with each other only.</p></div>';
   }
 
   function viewFamily(cls) {
@@ -486,7 +487,7 @@
     f = ['app', 'published', 'mine'].indexOf(f) >= 0 ? f : '';
     var its = m.items.filter(function (x) { return (!f || x.kind === f) && (!x.from || x.from.every(function (id) { return BY[id]; })); });
     return '<div class="wrap page lr lr--narrow">' + partHead(cls, 'mnemonics', 'Mnemonics') +
-      '<nav class="lrchips" aria-label="Show">' + [['', 'All (' + (m.items.length + mine.length) + ')'], ['app', 'Written for this app'], ['published', 'Published, cited'], ['mine', 'Mine']].map(function (x) { return '<a class="filter" href="' + base + (x[0] ? '/' + x[0] : '') + '"' + (x[0] === f ? ' aria-current="page"' : '') + '>' + x[1] + '</a>'; }).join('') + '</nav>' +
+      '<nav class="lrchips" aria-label="Show">' + [['', 'All (' + (m.items.length + mine.length) + ')'], ['app', 'Written for this app'], ['published', 'Published, cited'], ['mine', 'Mine']].filter(function (x) { return x[0] !== 'published' || m.items.some(function (i) { return i.kind === 'published'; }); }).map(function (x) { return '<a class="filter" href="' + base + (x[0] ? '/' + x[0] : '') + '"' + (x[0] === f ? ' aria-current="page"' : '') + '>' + x[1] + '</a>'; }).join('') + '</nav>' +
       (f === 'mine' ? '' : its.map(function (x) {
         return '<section class="lrcard"><div class="lrsplit"><h2>' + esc(x.title) + '</h2><span class="lrtag">' + (x.kind === 'app' ? 'This app' : 'Published') + '</span></div><p class="lrphrase">' + esc(x.phrase) + '</p><ul class="lrletters">' + x.letters.map(function (l) { return '<li><b>' + esc(l[0]) + '</b>' + hideWords('{{' + l[1] + '}}') + '</li>'; }).join('') + '</ul>' + (x.note ? '<p class="lrrow__s">' + esc(x.note) + '</p>' : '') +
           '<div class="lracts"><button type="button" class="btn btn--small" data-act="reveal-all">Show all</button></div>' + srcList(x.sources) + fromSrc(x.from) + '</section>';
@@ -522,12 +523,13 @@
   /* Exam mode: 20 questions, 20 minutes, no feedback until the end. Re-test questions are left out so the re-test stays new. */
   var EXAM_N = 20, EXAM_MIN = 20, clock = null;
   function examItems(cls) {
-    var src = L.classes[cls], main = shuffle(pool(src, 'pre').concat(pool(src, 'post'))).slice(0, 9), seen = {}, out;
+    var src = L.classes[cls], main = shuffle(pool(src, 'pre').concat(pool(src, 'post'))).slice(0, 9), seen = {}, out = [];
+    function add(a) { a.forEach(function (q) { if (out.length < EXAM_N && !seen[q.stem]) { seen[q.stem] = 1; out.push(q); } }); }
     function part(ks, n) { var a = []; ks.forEach(function (k) { if (src[k]) a = a.concat(pool(src[k])); }); return shuffle(a).slice(0, n); }
-    out = main.concat(part(['cases'], 3), part(['monitoring', 'interactions'], 4));
-    shuffle(CLS[cls].profile).forEach(function (p) { if (out.length < EXAM_N) out = out.concat(genGrid(cls, p[0], 1)); });
-    if (out.length < EXAM_N) out = out.concat(genNames(cls, 'group', EXAM_N - out.length));
-    return shuffle(out.filter(function (q) { if (seen[q.stem]) return false; seen[q.stem] = 1; return true; })).slice(0, EXAM_N);
+    add(main); add(part(['cases'], 3)); add(part(['monitoring', 'interactions'], 4));
+    shuffle(CLS[cls].profile).forEach(function (p) { add(genGrid(cls, p[0], 1)); });
+    add(genNames(cls, 'group', EXAM_N));   // tops the set up to 20
+    return shuffle(out);
   }
   function viewExam(cls) {
     var on = S && S.exam && S.cfg.cls === cls, last = (P().c[cls] || {}).exam;
@@ -698,14 +700,14 @@
     if (k === 'griddone') { p = P(); cp(p, cls).grid = 1; save(p); location.hash = '#/learn/class/' + cls + '/essentials'; return rerender(); }
     if (k === 'drill') { var dim = b.getAttribute('data-dim'); return start({ kind: 'drill', cls: null, title: dimLabel(cls, dim) + ' drill', items: items(genGrid(cls, dim, 6)), back: '#/learn/class/' + cls + '/grid/' + dim }); }
     if (k === 'drill-family') return start({ kind: 'drill', title: 'Which group?', back: '#/learn/class/' + cls + '/family', items: items(genGroups(cls, 'Groups: ' + low(cls), 8)) });
-    if (k === 'drill-rx') { var rx = L.classes[cls].receptors || []; return start({ kind: 'drill', title: 'Effect to cause', back: '#/learn/class/' + cls + '/receptors', items: items(genFrom(rx.map(function (r) { return { r: r, why: r.note || '' }; }), function (x) { return 'Blocking which target explains **' + x.r.effect.toLowerCase() + '**?'; }, function (x) { return x.r.target; }, null, 'Receptors: ' + low(cls), 6)) }); }
+    if (k === 'drill-rx') { var rx = L.classes[cls].receptors || []; return start({ kind: 'drill', title: 'Effect to cause', back: '#/learn/class/' + cls + '/receptors', items: items(genFrom(rx.map(function (r) { return { r: r, why: r.note || '' }; }), function (x) { return 'Blocking which target explains **' + lc(x.r.effect) + '**?'; }, function (x) { return x.r.target; }, null, 'Receptors: ' + low(cls), 6)) }); }
     if (k === 'drill-depot') { var dp = (L.classes[cls].depots || []).filter(function (x) { return BY[x.drug]; }); return start({ kind: 'drill', title: 'Depot intervals', back: '#/learn/class/' + cls + '/depots', items: items(genFrom(dp.map(function (x) { return { x: x, why: x.cover || '' }; }), function (y) { return 'How often is the **' + nm(y.x.drug) + '** depot usually given?'; }, function (y) { return y.x.every; }, null, 'Depots: ' + low(cls), 6)) }); }
     if (k === 'start-eff') { var ef = b.getAttribute('data-eff'); return start({ kind: 'effect', eff: ef, title: L.effects[ef].title, items: items(shuffle(pool(L.effects[ef])).slice(0, 5)), back: '#/learn/effect/' + ef }); }
     if (k === 'drill-red') { var qs = []; EMERG.forEach(function (x) { if (L.effects[x[0]]) qs = qs.concat(pool(L.effects[x[0]])); }); return start({ kind: 'drill', title: 'The red set', items: items(shuffle(qs).slice(0, 8)), back: '#/learn/emergencies' }); }
     if (k === 'reveal-all') { var card = b.closest('.lrcard'); [].forEach.call(card.querySelectorAll('.lrhide'), function (x) { x.classList.add('is-open'); x.setAttribute('aria-label', x.textContent); }); return; }
     if (k === 'drill-part') { var pk = b.getAttribute('data-part'), pt = { monitoring: 'When is it due?', interactions: 'Interactions drill', cases: 'Which profile fits?' }[pk]; return start({ kind: 'drill', title: pt, items: items(shuffle(pool(L.classes[cls][pk])).slice(0, +(b.getAttribute('data-n') || 8))), back: '#/learn/class/' + cls + '/' + pk }); }
     if (k === 'names') { var md = b.getAttribute('data-mode'); return start({ kind: 'drill', title: 'Name drill', items: items(genNames(cls, md, 15)), back: '#/learn/class/' + cls + '/names' }); }
-    if (k === 'exam') { var ex = items(examItems(cls)); start({ kind: 'exam', cls: cls, title: 'Exam: ' + CLS[cls].label.toLowerCase(), items: ex, back: '#/learn/class/' + cls + '/exam' }, { end: Date.now() + EXAM_MIN * 60000, pick: ex.map(function () { return null; }), flag: [], review: false }); return tick(); }
+    if (k === 'exam') { var ex = items(examItems(cls)); start({ kind: 'exam', cls: cls, title: 'Exam: ' + low(cls), items: ex, back: '#/learn/class/' + cls + '/exam' }, { end: Date.now() + EXAM_MIN * 60000, pick: ex.map(function () { return null; }), flag: [], review: false }); return tick(); }
     if (k === 'mine-add') { var mt = val('lr-mt'), mx = val('lr-mx'); if (!mt || !mx) return say('Fill in both boxes first.'); var mm = store.get('learnMine', {}); (mm[cls] = mm[cls] || []).push({ t: mt, x: mx }); store.set('learnMine', mm); return rerender(); }
     if (k === 'mine-del') { if (!confirm('Delete this mnemonic?')) return; var md2 = store.get('learnMine', {}); (md2[cls] || []).splice(+b.getAttribute('data-i'), 1); store.set('learnMine', md2); return rerender(); }
     if (k === 'note-save') { var nk = b.getAttribute('data-key'), ns = store.get('learnNotes', {}), nt = val('lr-note'); if (nt) ns[nk] = { t: nt, d: today() }; else delete ns[nk]; store.set('learnNotes', ns); document.getElementById('lr-saved').textContent = nt ? 'Saved.' : 'Note removed.'; return; }
