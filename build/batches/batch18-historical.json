@@ -4,8 +4,8 @@
   "name": "Mesoridazine",
   "cls": "antipsychotics",
   "group": "fga-low",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Serentil"
@@ -113,8 +113,8 @@
   "name": "Chlorprothixene",
   "cls": "antipsychotics",
   "group": "fga-low",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Taractan"
@@ -223,8 +223,8 @@
   "name": "Tacrine",
   "cls": "cognitive",
   "group": "chei",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Cognex"
@@ -325,8 +325,8 @@
   "name": "Chloral hydrate",
   "cls": "anxiolytics",
   "group": "oldsed",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Aquachloral",
@@ -446,8 +446,8 @@
   "name": "Brexanolone",
   "cls": "antidepressants",
   "group": "rapid",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Zulresso"

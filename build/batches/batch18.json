@@ -4,8 +4,8 @@
   "name": "Amoxapine",
   "cls": "antidepressants",
   "group": "tca",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Asendin (discontinued)"
@@ -141,8 +141,8 @@
   "name": "Maprotiline",
   "cls": "antidepressants",
   "group": "tca",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Ludiomil (discontinued)"
@@ -252,8 +252,8 @@
   "name": "Protriptyline",
   "cls": "antidepressants",
   "group": "tca",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Vivactil (discontinued)"
@@ -384,8 +384,8 @@
   "name": "Trimipramine",
   "cls": "antidepressants",
   "group": "tca",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Surmontil (discontinued)"
@@ -518,8 +518,8 @@
   "name": "Nefazodone",
   "cls": "antidepressants",
   "group": "atypical",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Serzone (brand discontinued 2004)"
@@ -662,8 +662,8 @@
   "name": "Isocarboxazid",
   "cls": "antidepressants",
   "group": "maoi",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Marplan"
@@ -800,8 +800,8 @@
   "name": "Gepirone ER",
   "cls": "antidepressants",
   "group": "newad",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Exxua"
@@ -924,8 +924,8 @@
   "name": "Milnacipran",
   "cls": "antidepressants",
   "group": "snri",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Savella"
@@ -1048,8 +1048,8 @@
   "name": "Pitolisant",
   "cls": "stimulants",
   "group": "wake",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Wakix"
@@ -1178,8 +1178,8 @@
   "name": "Tasimelteon",
   "cls": "hypnotics",
   "group": "mel",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Hetlioz",
