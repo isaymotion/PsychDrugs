@@ -7,8 +7,8 @@
   "also": [
    "Dolmatil"
   ],
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -157,8 +157,8 @@
   "also": [
    "Serdolect"
   ],
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -294,8 +294,8 @@
   "also": [
    "Lonasen"
   ],
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -425,8 +425,8 @@
   "also": [
    "Lullan"
   ],
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -540,8 +540,8 @@
   "also": [
    "Lodopin"
   ],
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -677,8 +677,8 @@
   "name": "Cyamemazine",
   "cls": "antipsychotics",
   "group": "fga-low",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "also": [
    "Tercian"
   ],
@@ -817,8 +817,8 @@
   "name": "Dosulepin (dothiepin)",
   "cls": "antidepressants",
   "group": "tca",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "also": [
    "dosulepin",
    "Prothiaden"
@@ -965,8 +965,8 @@
   "name": "Lofepramine",
   "cls": "antidepressants",
   "group": "tca",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "also": [
    "Gamanil"
   ],
@@ -1088,8 +1088,8 @@
   "name": "Mianserin",
   "cls": "antidepressants",
   "group": "atypical",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -1211,8 +1211,8 @@
   "name": "Reboxetine",
   "cls": "antidepressants",
   "group": "atypical",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "also": [
    "Edronax"
   ],
@@ -1350,8 +1350,8 @@
   "name": "Tianeptine",
   "cls": "antidepressants",
   "group": "atypical",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "also": [
    "Stablon",
    "Coaxil"
@@ -1495,8 +1495,8 @@
   "name": "Zopiclone",
   "cls": "hypnotics",
   "group": "z",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "also": [
    "Imovane",
    "Zimovane"
@@ -1638,8 +1638,8 @@
   "name": "Nabiximols",
   "cls": "othermed",
   "group": "neuro",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "also": [
    "Sativex",
    "THC:CBD"
