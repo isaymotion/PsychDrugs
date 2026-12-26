@@ -91,3 +91,4 @@ body.tabbar-hidden .jump:not(:focus-within):not([open]){transform:translateY(-11
 .guide .dnote{margin-top:14px}
 @media (prefers-reduced-motion:reduce){.jump{transition:none}}
 @media print{.jump,.jumpnav--side,.gdone,.gend,.gcont{display:none!important}.gprof,.gsec{break-inside:avoid}}
+.gsec h3 .lrtag{align-self:flex-start;flex:none;margin-top:5px}
