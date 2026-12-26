@@ -1,4 +1,9 @@
-/* PsychDrugs Learn content (window.PD_LEARN = {
+/* PsychDrugs Learn content, read by js/learn.js.
+   Drafts written by Claude from the reviewed drug entries in data/drugs.js; every item carries its sources.
+   status: "draft" shows a Draft tag on the web and is left out of store builds (tools/build_www.js --release).
+   Only Isay sets status "reviewed" and the reviewed date. Never copy text or mnemonics from textbooks here.
+   depots[].pnf = the depot form itself is in the Philippine National Formulary (checked against data/ph-formulary.js). */
+window.PD_LEARN = {
  "classes": {
   "antipsychotics": {
    "status": "draft",
