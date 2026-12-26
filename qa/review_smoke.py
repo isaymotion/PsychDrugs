@@ -23,14 +23,14 @@ with sync_playwright() as p:
         pg.goto(U+'#/search/review'); pg.wait_for_timeout(200); assert 'Review drafts' not in pg.inner_text('main')
         b.close(); print('empty queue ok, PROBLEMS',errs); sys.exit(1 if errs else 0)
     c=b.new_context(viewport={'width':390,'height':844},permissions=['clipboard-read','clipboard-write']); pg=c.new_page(); pg.on('pageerror',lambda e:errs.append(str(e))); pg.on('dialog',lambda d:d.accept())
-    pg.goto(U+'#/review/antipsychotics-monitoring'); pg.wait_for_timeout(300)
+    pg.goto(U+'#/review/'+[x[0] for x in parts if x[0].endswith('-monitoring')][0]); pg.wait_for_timeout(300)
     k=pg.locator('.rv__c'); k.nth(0).locator('[data-rv=ok]').click(); k.nth(1).locator('[data-rv=fix]').click(); k.nth(1).locator('textarea').fill('Say monthly')
     pg.screenshot(path=OUT+'/part.png'); print(pg.inner_text('[data-rv-count]')); pg.reload(); pg.wait_for_timeout(300)
     assert k.nth(1).locator('textarea').input_value()=='Say monthly'
     pg.click('[data-rv=copy]'); pg.wait_for_timeout(100); r=pg.evaluate('navigator.clipboard.readText()'); assert '[CHANGE]' in r and 'Say monthly' in r; print(r)
     pg.click('[data-rv=rest]'); assert '1 to change' in pg.inner_text('[data-rv-count]'); 
     pg.goto(U+'#/review'); pg.wait_for_timeout(200); pg.screenshot(path=OUT+'/hub.png')
-    pg.goto(U+'#/review/antipsychotics-special'); pg.wait_for_timeout(200); pg.screenshot(path=OUT+'/special.png')
+    pg.goto(U+'#/review/'+[x[0] for x in parts if x[0].endswith('-special')][0]); pg.wait_for_timeout(200); pg.screenshot(path=OUT+'/special.png')
     pg.goto(U+'#/search/review'); pg.wait_for_timeout(200); assert 'Review drafts' in pg.inner_text('main')
     b.close()
 print('PROBLEMS',errs)
