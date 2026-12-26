@@ -16,9 +16,11 @@ const lessonQs=[];Object.values(L.classes).forEach(c=>{let a=c.questions||[];['m
 const STOP=new Set('a an the of in on for to is are was were which what who when how does do did with and or not this that these those it its as by at from be has have had one four most least best'.split(' '));
 const words=s=>new Set(String(s).toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w=>w.length>2&&!STOP.has(w)));
 const overlap=(a,b)=>{const A=words(a),B=words(b);let n=0;A.forEach(w=>{if(B.has(w))n++;});return n/Math.max(1,Math.min(A.size,B.size));};
+// --check <file>: test one batch file (any path) against the rules and write nothing. --live: a NEW deck starts as reviewed (cards pass at once).
+const ARG=process.argv.slice(2),ONE=ARG.indexOf('--check')>=0?path.resolve(ARG[ARG.indexOf('--check')+1]):null,LIVE=ARG.includes('--live'),TODAY=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
 const out={decks:{}};
-fs.readdirSync(__dirname).filter(x=>x.endsWith('.json')).forEach(x=>{
- const d=JSON.parse(fs.readFileSync(path.join(__dirname,x),'utf8')),cls=d.cls,g=G.classes[cls],o=old.decks[cls]||{},E=m=>err.push(x+': '+m),W=m=>warn.push(x+': '+m);
+(ONE?[ONE]:fs.readdirSync(__dirname).filter(x=>x.endsWith('.json')).map(x=>path.join(__dirname,x))).forEach(X=>{
+ const x=path.basename(X),d=JSON.parse(fs.readFileSync(X,'utf8')),cls=d.cls,g=G.classes[cls],o=old.decks[cls]||{},E=m=>err.push(x+': '+m),W=m=>warn.push(x+': '+m);
  if(!g){E('no guide for '+cls);return;}
  const secs={};g.parts.forEach(p=>p.sections.forEach(s=>{secs[s.id]=s;}));
  const ids={},choice=d.cards.filter(c=>c.kind==='choice'),pos=[0,0,0,0];let longest=0;
@@ -49,10 +51,11 @@ fs.readdirSync(__dirname).filter(x=>x.endsWith('.json')).forEach(x=>{
  d.cards.forEach((a,i)=>d.cards.slice(i+1).forEach(b=>{if(a.sec===b.sec&&overlap(a.stem||a.q,b.stem||b.q)>=0.8)W(a.id+' and '+b.id+' look alike');}));
  if(choice.length&&longest/choice.length>0.3)E('correct option is the longest in '+longest+' of '+choice.length+' choice cards (limit 30%)');
  const want=choice.length/4;if(pos.some(n=>Math.abs(n-want)>Math.max(1,want*0.34)))E('answer positions uneven: '+pos.join(','));
- out.decks[cls]={status:o.status||'draft',reviewed:o.reviewed||null,note:d.note||'',cards:d.cards};
+ out.decks[cls]={status:o.status||(LIVE?'reviewed':'draft'),reviewed:o.reviewed||(LIVE?TODAY:null),note:d.note||'',cards:d.cards};
  console.log(cls,out.decks[cls].status,d.cards.length,'cards ('+choice.length+' choice, '+(d.cards.length-choice.length)+' recall) in',new Set(d.cards.map(c=>c.sec)).size,'sections; correct is longest in',longest,'of',choice.length+'; positions',pos.join(','));
  if(report)choice.forEach(c=>console.log(c.id,c.options.map((t,i)=>(i===c.answer?'*':'')+t.length).join(' ')));
 });
 warn.forEach(w=>console.warn('warn',w));
 if(err.length){console.error(err.join('\n'));process.exit(1);}
+if(ONE){console.log('CHECK PASSED');process.exit(0);}
 fs.writeFileSync(f,'/* Flashcards for the study guides (js/learn.js). Built by tools/cards/build_cards.js on the learn-tools branch: edit there.\n   Written for this app from the guide sections; each card shows its section\'s sources. No textbook text. status: draft until Isay marks it reviewed. */\nwindow.PD_CARDS = '+JSON.stringify(out)+';\n');

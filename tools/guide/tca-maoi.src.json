@@ -1,0 +1,198 @@
+{
+ "tmstat": [
+  "StatPearls: Tricyclic antidepressants",
+  "https://www.ncbi.nlm.nih.gov/books/NBK557791/"
+ ],
+ "tmcpic": [
+  "CPIC 2016 update: CYP2D6, CYP2C19 and tricyclic antidepressants",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5478479"
+ ],
+ "tmagnp": [
+  "AGNP 2017: consensus guidelines for therapeutic drug monitoring",
+  "https://www.thieme-connect.com/products/ejournals/html/10.1055/s-0043-116492"
+ ],
+ "tmperry": [
+  "Perry 1987: antidepressant response and TCA plasma levels (abstract)",
+  "https://link.springer.com/article/10.2165/00003088-198713060-00003"
+ ],
+ "tmcard": [
+  "Yekehtaz 2013: cardiovascular considerations in antidepressant therapy",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4434967"
+ ],
+ "tmaapi": [
+  "AAPP MAOI guideline: introduction and pharmacology",
+  "https://aapp.org/guideline/maoi/intro"
+ ],
+ "tmaape": [
+  "AAPP MAOI guideline: adverse effects",
+  "https://aapp.org/guideline/maoi/effects"
+ ],
+ "tmaapx": [
+  "AAPP MAOI guideline: food and drug interactions",
+  "https://aapp.org/guideline/maoi/interactions"
+ ],
+ "tmpres": [
+  "Van den Eynde 2022: the prescriber's guide to classic MAO inhibitors",
+  "https://www.cambridge.org/core/product/29C70FD3DA65E23A024D5E05C4369983/core-reader"
+ ],
+ "tmgill": [
+  "Gillman 2017: MAO inhibitors, drug interactions and dietary tyramine",
+  "https://www.cambridge.org/core/product/52112573CADFD3303357C09E80617422/core-reader"
+ ],
+ "tmflock": [
+  "Flockhart 2012: dietary restrictions and drug interactions with MAOIs",
+  "https://www.psychiatrist.com/jcp/dietary-restrictions-drug-interactions-monoamine-oxidase"
+ ],
+ "tmedin": [
+  "Edinoff 2022: clinically relevant drug interactions with MAOIs",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9680847"
+ ],
+ "tmrew": [
+  "Van den Eynde 2026: MAOI antidepressants, a history being rewritten",
+  "https://www.psychiatrist.com/wp-content/uploads/2025/11/25com16111.pdf"
+ ],
+ "tmtyr": [
+  "StatPearls: tyramine",
+  "https://www.ncbi.nlm.nih.gov/books/NBK563197/"
+ ],
+ "tmcheese": [
+  "Hypertensive crisis and cheese (review)",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2738414/"
+ ],
+ "tmwsh": [
+  "West Suffolk Hospital (NHS): MAOI diet sheet",
+  "https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/NutritionandDieteticService/MAOI-Monoamine-Oxidase-Inhibitors-Diet-Sheet.pdf"
+ ],
+ "tmcip": [
+  "Cipriani 2018: 21 antidepressants, network meta-analysis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5889788"
+ ],
+ "tmnice": [
+  "NICE NG222: depression in adults (PDF)",
+  "https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909"
+ ],
+ "tmcg173": [
+  "NICE CG173: neuropathic pain, recommendations",
+  "https://www.nice.org.uk/guidance/cg173/chapter/Recommendations"
+ ],
+ "tmcg150": [
+  "NICE CG150: headaches in over 12s (PDF)",
+  "https://www.nice.org.uk/guidance/cg150/resources/headaches-in-over-12s-diagnosis-and-management-pdf-35109624582853"
+ ],
+ "tmcg111": [
+  "NICE CG111: bedwetting in under 19s, recommendations",
+  "https://www.nice.org.uk/guidance/CG111/chapter/recommendations"
+ ],
+ "tmcg31": [
+  "NICE CG31: OCD and body dysmorphic disorder, recommendations",
+  "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations"
+ ],
+ "tmaasm": [
+  "AASM 2017: drug treatment of chronic insomnia",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/"
+ ],
+ "tmlitfl": [
+  "LITFL: tricyclic overdose and sodium channel blocker toxicity",
+  "https://litfl.com/tricyclic-overdose-sodium-channel-blocker-toxicity/"
+ ],
+ "tmbruc": [
+  "Bruccoleri 2016: sodium bicarbonate for QRS widening, review",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4781799"
+ ],
+ "tmaus": [
+  "Austin Health 2022: tricyclic poisoning guideline",
+  "https://www.austin.org.au/Assets/Files/Tricyclic%20Guideline_Oct%202022%5B1%5D.pdf"
+ ],
+ "tmausm": [
+  "Austin Health: MAOI poisoning guideline",
+  "https://austin.org.au/Assets/Files/MAOI%20final_ZK%20%5B1%5D.pdf"
+ ],
+ "tmwik": [
+  "WikEM: MAOI toxicity",
+  "https://wikem.org/wiki/MAOI_toxicity"
+ ],
+ "tmhaw": [
+  "Hawton 2010: toxicity of antidepressants in the UK, 2000 to 2006",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2862059"
+ ],
+ "tmvolp": [
+  "Volpi-Abadie 2013: serotonin syndrome",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3865832"
+ ],
+ "tmella": [
+  "Ellahi 2015: serotonin syndrome, a spectrum of toxicity",
+  "https://www.cambridge.org/core/product/BB07FCAF5DC69DF5FFC0AEB113147A9E/core-reader"
+ ],
+ "tmscot": [
+  "Scotton 2019: serotonin syndrome, features and management",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+ ],
+ "tmb6": [
+  "Malcolm 1994: phenelzine reduces plasma vitamin B6 (abstract)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC1188621/"
+ ],
+ "tmbeers": [
+  "AGS 2023: Beers Criteria for older adults",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568"
+ ],
+ "tmthase": [
+  "Thase 1995: MAOIs in the treatment of depression, meta-analysis (abstract)",
+  "https://www.nature.com/articles/1380253"
+ ],
+ "tmsps": [
+  "NHS Specialist Pharmacy Service: switching from an MAOI",
+  "https://sps.nhs.uk/articles/maoi-to-other-antidepressants-switching-in-adults/"
+ ],
+ "tmspsb": [
+  "NHS Specialist Pharmacy Service: tricyclics during breastfeeding",
+  "https://www.sps.nhs.uk/articles/using-tricyclic-antidepressants-during-breastfeeding/"
+ ],
+ "tmbump": [
+  "UKTIS bumps leaflet: amitriptyline in pregnancy",
+  "https://www.medicinesinpregnancy.org/leaflets-a-z/amitriptyline"
+ ],
+ "tmukp": [
+  "UKCPA perioperative handbook: phenelzine",
+  "https://periop-handbook.ukclinicalpharmacy.org/drug/phenelzine/"
+ ],
+ "tmukm": [
+  "UKCPA perioperative handbook: moclobemide",
+  "https://periop-handbook.ukclinicalpharmacy.org/drug/moclobemide/"
+ ],
+ "tmoa": [
+  "OpenAnesthesia: MAO inhibitors and anaesthetic interactions",
+  "https://www.openanesthesia.org/keywords/mao-inhibitors-anesthetic-interactions/"
+ ],
+ "tmect": [
+  "Zolezzi 2016: medication management during ECT",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4844444"
+ ],
+ "tmwil": [
+  "Wilens 1996: heart effects of TCAs in children and adolescents (abstract)",
+  "https://pubmed.ncbi.nlm.nih.gov/8936916/"
+ ],
+ "tmhens": [
+  "Henssler 2019: antidepressant withdrawal and rebound",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6637660"
+ ],
+ "tmclomuk": [
+  "UK product information (emc): clomipramine capsules",
+  "https://www.medicines.org.uk/emc/product/2550/smpc"
+ ],
+ "tmcg113": [
+  "NICE CG113: treatments for panic disorder, information for the public",
+  "https://www.nice.org.uk/guidance/cg113/ifp/chapter/What-treatments-should-I-be-offered-for-panic-disorder"
+ ],
+ "tmamil": [
+  "DailyMed: amitriptyline tablets, US label",
+  "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5dc3c2d7-60a2-4754-be33-1f9401c925a4"
+ ],
+ "tmclomus": [
+  "FDA label 2019: clomipramine (Anafranil)",
+  "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/019906s043lbl.pdf"
+ ],
+ "tmspst": [
+  "NHS Specialist Pharmacy Service: tricyclics to other antidepressants, switching in adults",
+  "https://sps.nhs.uk/articles/tricyclics-to-other-antidepressants-switching-in-adults/"
+ ]
+}

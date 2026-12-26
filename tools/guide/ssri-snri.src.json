@@ -1,0 +1,214 @@
+{
+ "sscanmat": [
+  "CANMAT 2023: guideline for major depression in adults",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/"
+ ],
+ "ssnice": [
+  "NICE NG222: depression in adults, treatment and management (PDF)",
+  "https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909"
+ ],
+ "ssnicebmj": [
+  "Mavranezouli 2022: summary of the NICE depression guideline (accepted version)",
+  "https://discovery.ucl.ac.uk/10152602/3/Mavranezouli_BMJ%20NICE%20Depression%20summary%20accepted.pdf"
+ ],
+ "sscip": [
+  "Cipriani 2018: 21 antidepressants, network meta-analysis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5889788/"
+ ],
+ "ssfuru": [
+  "Furukawa 2019: dose and response for SSRIs, venlafaxine and mirtazapine",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6586944"
+ ],
+ "sssans": [
+  "Sansone 2014: SNRIs, a pharmacological comparison",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4008300"
+ ],
+ "ssvennet": [
+  "Patient study: venlafaxine dose and block of the two transporters",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9017767"
+ ],
+ "sshunter": [
+  "Volpi-Abadie 2013: Serotonin syndrome",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3865832"
+ ],
+ "ssafp": [
+  "AFP 2010: prevention, diagnosis and management of serotonin syndrome",
+  "https://www.aafp.org/pubs/afp/issues/2010/0501/p1139.html"
+ ],
+ "sstript": [
+  "Orlova 2018: triptans with SSRIs or SNRIs and serotonin syndrome",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5885255"
+ ],
+ "ssmhrasex": [
+  "MHRA 2026: antidepressants, suicidal thoughts and lasting sexual dysfunction",
+  "https://www.gov.uk/drug-safety-update/antidepressants-new-safety-measures-for-all-patients-to-improve-communication-of-the-risk-of-suicidal-thoughts-and-behaviours-and-persistent-sexual-dysfunction"
+ ],
+ "sssexrev": [
+  "Tran 2025: managing sexual dysfunction from antidepressants, review",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12433685"
+ ],
+ "sssexcoch": [
+  "Cochrane review: strategies for sexual dysfunction caused by antidepressants",
+  "https://cochrane.org/evidence/CD003382_strategies-managing-sexual-dysfunction-caused-antidepressants"
+ ],
+ "ssbleed": [
+  "Alam 2022: SSRIs with NSAIDs and upper gut bleeding, meta-analysis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9402708"
+ ],
+ "ssnadk": [
+  "Leth-Moller 2016: antidepressants and hyponatraemia, Danish registers",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4874104"
+ ],
+ "ssnathz": [
+  "Matsuura 2025: hyponatraemia with SSRIs and thiazides in older adults",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11905335/"
+ ],
+ "ssrcp": [
+  "RCPsych 2024: Stopping antidepressants",
+  "https://www.rcpsych.ac.uk/mental-health/treatments-and-wellbeing/stopping-antidepressants?searchTerms=OCD"
+ ],
+ "ssmhraqt": [
+  "MHRA 2011: citalopram and escitalopram, QT interval prolongation",
+  "https://www.gov.uk/drug-safety-update/citalopram-and-escitalopram-qt-interval-prolongation"
+ ],
+ "ssstone": [
+  "Stone 2009: suicidality in adult antidepressant trials, FDA analysis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2725270"
+ ],
+ "sslitssri": [
+  "LITFL: SSRI toxicity",
+  "https://litfl.com/ssri-toxicity/"
+ ],
+ "sslitsnri": [
+  "LITFL: SNRI toxicity",
+  "https://litfl.com/snri-toxicity/"
+ ],
+ "sslitcit": [
+  "LITFL: citalopram overdose",
+  "https://litfl.com/citalopram-overdose/"
+ ],
+ "sshawton": [
+  "Hawton 2010: toxicity of antidepressants in overdose",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2862059"
+ ],
+ "ssbloch": [
+  "Bloch 2010: SSRI dose and response in OCD, meta-analysis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2888928"
+ ],
+ "sspaxos": [
+  "Paxos 2022: beyond first-line treatment in OCD",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9645290/"
+ ],
+ "sskatz": [
+  "Katzman 2014: Canadian guideline for anxiety disorders, PTSD and OCD",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4120194"
+ ],
+ "ssjit": [
+  "Sinclair 2009: jitteriness and anxiety on starting antidepressants, review",
+  "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/antidepressantinduced-jitterinessanxiety-syndrome-systematicreview/635B85506FA0D008FEF309F1AE5EBF5E"
+ ],
+ "ssstard": [
+  "Pigott 2023: STAR*D reanalysis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373710/"
+ ],
+ "sskeks": [
+  "Keks 2016: switching and stopping antidepressants",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4919171"
+ ],
+ "sstaylor": [
+  "Taylor 2006: early onset of SSRI action, meta-analysis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2211759/"
+ ],
+ "ssvilaz": [
+  "Chauhan 2022: vilazodone, updated review",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9206504"
+ ],
+ "sscog": [
+  "McIntyre and others 2016: vortioxetine and cognition, three trials pooled",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5091829"
+ ],
+ "sscompare": [
+  "Sanchez 2014: escitalopram, paroxetine and sertraline compared",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4047306"
+ ],
+ "sstargets": [
+  "Table: SSRIs and their other targets",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8857005/table/Tab1"
+ ],
+ "ssedin": [
+  "Edinoff 2021: SSRIs and adverse effects, review",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8395812"
+ ],
+ "sscpic": [
+  "CPIC 2023: CYP2D6, CYP2C19 and other genes with serotonin reuptake inhibitors",
+  "https://files.cpicpgx.org/data/guideline/publication/serotonin_reuptake_inhibitor_antidepressants/2023/37032427.pdf"
+ ],
+ "sstam": [
+  "Kelly 2010: SSRIs, tamoxifen and breast cancer death",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817754"
+ ],
+ "sspain": [
+  "Obata 2017: how antidepressants relieve neuropathic pain",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5713449"
+ ],
+ "ssmania": [
+  "Patel 2015: antidepressants and later mania, London cohort",
+  "https://bmjopen.bmj.com/content/5/12/e008341.full"
+ ],
+ "ssbrux": [
+  "Garrett 2018: SSRI-associated bruxism, case reports reviewed",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5914744"
+ ],
+ "ssresid": [
+  "Israel 2010: residual symptoms in major depression",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4033933"
+ ],
+ "ssremis": [
+  "Mendlewicz 2008: towards remission in depression",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181889"
+ ],
+ "sscombo": [
+  "Henssler 2022: combining antidepressants, meta-analysis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8851370"
+ ],
+ "sspphn": [
+  "Psychiatric Times: newborn pulmonary hypertension study, figures",
+  "https://psychiatrictimes.com/view/new-analysis-antidepressants-pregnancy-finds-little-added-risk-newborn-pulmonary-hypertension"
+ ],
+ "ssacog": [
+  "ACOG 2023: treating mental health conditions in pregnancy and postpartum",
+  "https://starlegacyfoundation.org/wp-content/uploads/ACOG-2023-Treatment-and-management-of-mental-health-conditions-during-pregnancy.pdf"
+ ],
+ "ssapafda": [
+  "APA and partners 2025: letter on the FDA panel on SSRIs in pregnancy",
+  "https://www.psychiatry.org/getattachment/35594477-00d8-4025-bb1e-be42ca52284e/APA-Letter-FDA-Panel-SSRIs-Pregnancy-08182025.pdf"
+ ],
+ "sssmfm": [
+  "SMFM: pregnancy, depression and SSRIs",
+  "https://www.smfm.org/news/getting-the-facts-straight-pregnancy-depression-and-ssris"
+ ],
+ "ssbris": [
+  "FDA label 2025: paroxetine 7.5 mg (Brisdelle)",
+  "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204516s009s014lbl.pdf"
+ ],
+ "ssplate": [
+  "Roweth 2018: citalopram, platelets and serotonin uptake",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5823918"
+ ],
+ "sssertl": [
+  "DailyMed: sertraline tablets, US label (hyponatraemia warning)",
+  "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7"
+ ],
+ "ssblunt": [
+  "Goodwin 2017: emotional blunting with antidepressants, online survey of 669 patients",
+  "https://ora.ox.ac.uk/objects/uuid:8a7067a3-7b21-481f-ac80-32f1929d3ff7/files/m36d35fac5273c3389dfd4036795d061d"
+ ],
+ "sspristiq": [
+  "FDA label 2023: desvenlafaxine (Pristiq), false-positive urine screens",
+  "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021992s051lbl.pdf"
+ ],
+ "sscpicop": [
+  "CPIC 2021: CYP2D6 and opioid therapy (codeine, tramadol)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8249478"
+ ]
+}

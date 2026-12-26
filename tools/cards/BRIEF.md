@@ -1,13 +1,13 @@
-# Flashcard drafting brief (PsychDrugs antipsychotics study guide)
+# Flashcard drafting brief (PsychDrugs study guides)
 
 You write study flashcards for psychiatry residents. Each card belongs to ONE guide section and may use
 ONLY facts stated in that section's text file `/tmp/secs/<sec>.txt` (already your own-words study guide; do not
 add outside knowledge, do not name any textbook). British-style plain wording, as in the section text.
 
-Style examples: `/tmp/cards/pilot.json` (40 approved cards). Read it first and match it.
+Style examples: `/home/claude/pd-dev/tools/cards/antipsychotics.json` (185 approved cards). Read the first 40 and match them.
 
 ## Output
-One JSON file: `{"cls":"antipsychotics","cards":[ ... ]}` at the path given in your task. Card ids: `ap-c-<sec>-<n>` (n from 1).
+One JSON file: `{"cls":"<lesson id>","cards":[ ... ]}` at the path given in your task (use only that file name: no shared scratch files). Card ids: `<prefix>-c-<sec>-<n>` (n from 1; lesson id and prefix are in your task).
 
 - Recall card: `{"id","sec","kind":"recall","q","a"}`. `a` may use **bold** for key words. Short, one idea.
 - Choice card: `{"id","sec","kind":"choice","stem","options":[4],"answer":0-3,"why","whyNot":[4]}`.
@@ -23,7 +23,7 @@ For sections that are mostly drug profiles, ask what sets a drug apart, not list
 Quote a number only if the section gives it, exactly as given, with its hedge ("about").
 
 ## Rules the checker enforces (run it until it prints CHECK PASSED)
-`node /tmp/cards/check_batch.js <your file>`
+`cd /home/claude/psychdrugs && node ../pd-dev/tools/cards/build_cards.js --check <your file>`
 - 4 different options; alike in length (longest <= 1.4 x shortest, or <= 10 characters longer) and in form
   (all end the same way; all start with a capital or none do).
 - The correct option is the single longest option in at most 30% of your choice cards. Aim for it to be the
