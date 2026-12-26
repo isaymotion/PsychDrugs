@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.9',
+    date: '2026-12-26',
+    title: 'Batch 26 reviewed; three group names shortened',
+    items: [
+      { type: 'content', text: 'Aducanumab, iproniazid, mazindol and pipotiazine are now reviewed (26 December 2026), so all 247 drugs are reviewed. Three group names were shortened: Newer agents (antidepressants), Newer mechanisms (antipsychotics) and Orexin receptor antagonists (hypnotics).', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.8',
     date: '2026-12-26',
     title: 'Flashcards for the antipsychotics study guide (draft pilot)',
