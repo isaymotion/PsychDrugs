@@ -1,0 +1,870 @@
+[
+ {
+  "id": "memantine-donepezil",
+  "name": "Memantine ER–donepezil",
+  "cls": "cognitive",
+  "group": "nmda",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Namzaric"
+   ],
+   "ph": []
+  },
+  "summary": "Once-daily capsule of extended-release memantine plus donepezil 10 mg for **moderate to severe Alzheimer dementia** in patients **already stable on donepezil 10 mg**. Brand and generics in the US.",
+  "mechanism": "**Memantine** blocks NMDA receptors; **donepezil** is a cholinesterase inhibitor that raises brain acetylcholine.",
+  "ind": [
+   "severe"
+  ],
+  "indications": {
+   "approved": [
+    "Moderate to severe dementia of the Alzheimer type in patients stabilised on donepezil 10 mg once daily"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "ER capsules (memantine/donepezil) 7/10, 14/10, 21/10, 28/10 mg",
+  "dose": {
+   "start": "On donepezil 10 mg but no memantine: **7/10 mg once daily in the evening**",
+   "titration": "Raise the memantine part by 7 mg no sooner than every week if tolerated: 14/10, 21/10, then 28/10 mg",
+   "range": "Maintenance 28/10 mg once daily in the evening",
+   "max": "28/10 mg a day; **severe renal impairment 14/10 mg**",
+   "notes": [
+    "Already on memantine (10 mg twice daily or ER 28 mg) **and** donepezil 10 mg: switch straight to 28/10 mg the day after the last separate doses.",
+    "**CrCl 5 to 29 mL/min:** from donepezil alone, 7/10 mg, then 14/10 mg after at least a week. From memantine (5 mg twice daily or ER 14 mg) plus donepezil, switch to 14/10 mg.",
+    "Swallow whole, or open and sprinkle all of it on applesauce and swallow without chewing. Do not split the dose.",
+    "Missed dose: take the next one as scheduled. **Never double.**"
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data; some fetal effects in animals at doses above the human dose.",
+   "lactation": "No data on whether either drug reaches breast milk.",
+   "renal": "**CrCl 5 to 29: target 14/10 mg.** No change for mild or moderate impairment.",
+   "hepatic": "No change for mild or moderate impairment; not studied in severe.",
+   "elderly": "No meaningful age-related difference in most side effects.",
+   "pediatric": "Not established. Memantine failed in autism trials."
+  },
+  "effects": {
+   "common": [
+    "Memantine added to a cholinesterase inhibitor (vs placebo): headache 6% vs 5%, **dizziness 5% vs 1%**, diarrhea 5% vs 4%",
+    "Somnolence, constipation, weight gain (each 3% vs 1%)",
+    "Nausea, vomiting and diarrhea from donepezil at the start, usually transient, sometimes lasting 1 to 3 weeks"
+   ],
+   "serious": [
+    "**Bradycardia, heart block, syncope**, even without known conduction disease",
+    "Stomach ulcer and GI bleeding",
+    "Seizures",
+    "Bladder outflow obstruction; worse breathing in asthma or COPD",
+    "Exaggerated muscle relaxation with succinylcholine-type anaesthetics",
+    "Neuroleptic malignant syndrome (post-marketing, donepezil). The donepezil-only label also lists **QTc prolongation, torsade de pointes** and rhabdomyolysis"
+   ]
+  },
+  "profile": {
+   "gi": "M",
+   "cardiac": "M",
+   "liver": "N",
+   "interact": "M",
+   "burden": "L"
+  },
+  "monitoring": [
+   "**Pulse, fainting and falls**; ECG if there is heart disease, QT risk or bradycardia",
+   "Kidney function (sets the maximum dose)",
+   "Black stools or anaemia, especially with ulcer history or **NSAIDs**",
+   "Weight, appetite and GI effects after starting",
+   "Tell the anaesthetist before surgery"
+  ],
+  "interactions": [
+   "**Alkaline urine** raises memantine: at urine pH 8 clearance falls about 80% (carbonic anhydrase inhibitors, sodium bicarbonate).",
+   "**Anticholinergic** drugs and donepezil work against each other.",
+   "Succinylcholine-type blockers and cholinergic agonists (bethanechol): additive effect.",
+   "Amantadine, ketamine, dextromethorphan (other NMDA antagonists): not studied, caution.",
+   "CYP3A4 (ketoconazole) or CYP2D6 (quinidine) inhibitors may raise donepezil.",
+   "Inducers such as **carbamazepine**, phenytoin, phenobarbital, rifampin and dexamethasone may lower donepezil.",
+   "**Contraindicated** only with hypersensitivity to memantine, donepezil or piperidine derivatives."
+  ],
+  "pk": {
+   "half": "Memantine about 60 to 80 hours; donepezil about 70 hours",
+   "notes": [
+    "Peaks: memantine 9 to 12 hours, donepezil 3 to 4 hours.",
+    "Memantine leaves mainly unchanged in urine; donepezil uses CYP2D6, CYP3A4 and glucuronidation.",
+    "**Overdose:** agitation, confusion, somnolence, coma, bradycardia; cholinergic crisis (vomiting, salivation, low blood pressure, breathing depression, seizures). Supportive care; atropine for the cholinergic signs."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Namzaric label, AbbVie (revised 3/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa",
+    "date": "2026-12"
+   },
+   {
+    "label": "Drugs.com: generic Namzaric availability",
+    "url": "https://www.drugs.com/availability/generic-namzaric.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Aricept (donepezil) label (revised 12/2021)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=98e451e1-e4d7-4439-a675-c5457ba20975",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "bremelanotide",
+  "name": "Bremelanotide",
+  "cls": "sexual",
+  "group": "desire",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Vyleesi"
+   ],
+   "ph": []
+  },
+  "summary": "As-needed self-injection for **acquired, generalized hypoactive sexual desire disorder in premenopausal women**. **Raises blood pressure briefly: not with uncontrolled hypertension or cardiovascular disease.** Nausea is very common. Lowers **oral naltrexone** levels.",
+  "mechanism": "**Melanocortin receptor agonist**.",
+  "ind": [
+   "hsdd"
+  ],
+  "indications": {
+   "approved": [
+    "Acquired, generalized hypoactive sexual desire disorder (HSDD) in **premenopausal** women. Not for postmenopausal women, men, or to enhance sexual performance"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Subcutaneous autoinjector 1.75 mg",
+  "dose": {
+   "start": "1.75 mg subcutaneously (abdomen or thigh) **at least 45 minutes** before expected sexual activity",
+   "titration": "No titration",
+   "range": "1.75 mg as needed",
+   "max": "**1 dose in 24 hours**; more than **8 doses a month** not recommended",
+   "notes": [
+    "**Stop after 8 weeks** if she reports no improvement.",
+    "Do not use daily: hyperpigmentation becomes common."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Human data insufficient; animal fetal harm at high exposures. **Use effective contraception; stop if pregnancy is suspected.**",
+   "lactation": "Only clinically insignificant amounts reach milk; effects on the infant are not expected.",
+   "renal": "No change at eGFR 30 to 89. Below 30: caution (more nausea and vomiting likely).",
+   "hepatic": "No change in Child-Pugh A or B; caution in C (not studied).",
+   "elderly": "Not established.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Nausea 40%** (placebo 1%): 13% needed an antiemetic, 8% stopped",
+    "Flushing 20%",
+    "Injection-site reactions 13% (placebo 8%)",
+    "Headache 11%, vomiting 5%"
+   ],
+   "serious": [
+    "**Blood pressure rise**: up to about 6/3 mmHg, peaking 2 to 4 hours after a dose, usually gone within 12 hours; heart rate falls by up to 5 bpm",
+    "**Focal hyperpigmentation**: 1% with up to 8 doses a month, **38% after 8 days of daily dosing**; higher risk with darker skin and may not reverse",
+    "One case of acute hepatitis in the open-label extension (drug cause not excluded)"
+   ]
+  },
+  "profile": {
+   "cardiac": "M",
+   "interact": "M",
+   "ae": "H",
+   "burden": "M"
+  },
+  "monitoring": [
+   "**Blood pressure and cardiovascular risk** before starting and periodically; not recommended if risk is high",
+   "Ask about **naltrexone** (alcohol or opioid use disorder)",
+   "Skin, gums and face for new dark patches: consider stopping",
+   "Nausea (worst with the first dose, 21%, then about 3% a dose); ondansetron beforehand did not help in the label data",
+   "Pregnancy and contraception; benefit at 8 weeks"
+  ],
+  "interactions": [
+   "**Contraindicated:** uncontrolled hypertension or known cardiovascular disease.",
+   "**Avoid with oral naltrexone** for alcohol or opioid use disorder: naltrexone exposure may fall markedly, risking treatment failure.",
+   "Slows gastric emptying, so oral drugs may be absorbed more slowly and less completely. **Avoid with oral drugs that need a threshold level**, such as antibiotics.",
+   "Consider stopping if a drug needed for fast relief (for example indomethacin) acts late."
+  ],
+  "pk": {
+   "half": "About 2.7 hours (1.9 to 4.0)",
+   "notes": [
+    "Peak about 1 hour after injection.",
+    "Broken down by peptide hydrolysis; mostly excreted in urine (64.8%)."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "New company",
+    "text": "Cosette Pharmaceuticals completed its purchase of Vyleesi from Palatin (announced January 2024).",
+    "source": "Cosette Pharmaceuticals announcement"
+   },
+   {
+    "year": "2026",
+    "title": "Label update (October 2026)",
+    "text": "FDA approved changes to the use-in-specific-populations section. The approved population is unchanged: **premenopausal women only**.",
+    "source": "FDA supplement S-005 approval letter and label"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Vyleesi label, Cosette (revised 10/2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210557s005lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval letter, NDA 210557/S-005 (22 October 2026)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/210557Orig1s005ltr.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vyleesi label, DailyMed (revised 11/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f1d0c1b5-2f39-4bad-a6a4-0066e3ad5dcf&amp=&type=display",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cosette Pharmaceuticals acquires Vyleesi (January 2024)",
+    "url": "https://cosettepharma.com/cosette-pharmaceuticals-acquires-vyleesi-bremelanotide-injection-from-palatin-technologies-inc/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "flibanserin",
+  "name": "Flibanserin",
+  "cls": "sexual",
+  "group": "desire",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Addyi"
+   ],
+   "ph": []
+  },
+  "summary": "Daily bedtime tablet for acquired, generalised hypoactive sexual desire disorder (HSDD) in **women under 65**, before or after menopause (extended December 2025). **Boxed warning: low blood pressure and fainting** with alcohol timing errors, CYP3A4 inhibitors or liver impairment.",
+  "mechanism": "**5-HT1A agonist** and **5-HT2A antagonist**; how this improves desire is not known.",
+  "ind": [
+   "hsdd"
+  ],
+  "indications": {
+   "approved": [
+    "Acquired, generalised HSDD in women under 65, not explained by a medical or psychiatric condition, relationship problems, or effects of a medicine or drug. Not for men or to enhance performance"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Alcohol:** wait at least 2 hours after 1 to 2 standard drinks before the bedtime dose; **skip the dose after 3 or more**. No alcohol after the dose until the next day.",
+   "**Contraindicated with moderate or strong CYP3A4 inhibitors.**",
+   "**Contraindicated in hepatic impairment.**"
+  ],
+  "forms": "Tablets 100 mg",
+  "dose": {
+   "start": "100 mg once daily at bedtime",
+   "titration": "None",
+   "range": "100 mg at bedtime",
+   "max": "100 mg a day",
+   "notes": [
+    "**Stop after 8 weeks** if symptoms have not improved.",
+    "Missed dose: take the next one at bedtime the following day. Do not double.",
+    "Before a moderate or strong CYP3A4 inhibitor: stop flibanserin 2 days ahead (monitor if the inhibitor must start sooner).",
+    "After the inhibitor: restart 2 weeks after its last dose.",
+    "One standard drink here means 14 g of pure alcohol."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No human studies. Animal fetal harm only at doses toxic to the mother.",
+   "lactation": "Not recommended.",
+   "renal": "Little effect on levels.",
+   "hepatic": "**Contraindicated** in any degree of impairment (exposure up 4.5-fold).",
+   "elderly": "Not indicated at 65 and older.",
+   "pediatric": "Not indicated."
+  },
+  "effects": {
+   "common": [
+    "Dizziness (premenopausal 11.4% vs 2.2% placebo)",
+    "Somnolence (11.2% vs 2.9%)",
+    "Nausea (10.4% vs 3.9%)",
+    "Fatigue (9.2% vs 5.5%)",
+    "After menopause the rates were lower: dizziness 7.9%, somnolence 7.7%, nausea 6.6%"
+   ],
+   "serious": [
+    "**Hypotension and syncope**",
+    "**CNS depression**: somnolence, sedation or fatigue 21% vs 8% placebo before menopause, 10% vs 6% after; no driving for at least 6 hours after a dose and until the effect is known",
+    "Hypersensitivity, including anaphylaxis and angioedema",
+    "Mammary tumours in female mice; human relevance unknown"
+   ]
+  },
+  "profile": {
+   "cardiac": "M",
+   "interact": "H",
+   "ae": "M",
+   "burden": "M"
+  },
+  "monitoring": [
+   "**Alcohol use**, before prescribing and at each visit",
+   "Full medicine list, including antifungals, antibiotics, supplements and grapefruit juice",
+   "Liver disease",
+   "Sleepiness, dizziness, fainting",
+   "**Benefit at 8 weeks**",
+   "HSDD caused by a medicine is outside the label: one early-stopped safety trial in women on SSRIs or SNRIs showed no significant efficacy difference from placebo"
+  ],
+  "interactions": [
+   "**Alcohol**: severe hypotension and syncope.",
+   "Also contraindicated with known hypersensitivity to flibanserin or a tablet ingredient.",
+   "**Contraindicated CYP3A4 inhibitors, for example:** **nefazodone**, atazanavir, ketoconazole, itraconazole, posaconazole, clarithromycin, ritonavir, ciprofloxacin, diltiazem, erythromycin, **fluconazole** (exposure up 7-fold), verapamil, grapefruit juice.",
+   "Weak CYP3A4 inhibitors (oral contraceptives, **fluoxetine**, cimetidine, ginkgo): several together can add up.",
+   "Strong CYP2C19 inhibitors may raise levels; the label's examples include proton pump inhibitors, SSRIs, benzodiazepines and antifungals.",
+   "**Other CNS depressants** (opioids, benzodiazepines, hypnotics, diphenhydramine): more sedation.",
+   "CYP3A4 inducers (carbamazepine, phenytoin, rifampin, St John's wort): not recommended.",
+   "**Digoxin**: level (AUC) doubles; monitor for toxicity.",
+   "**CYP2C19 poor metabolisers** (about 2% to 15% of Asians): higher levels; watch for hypotension."
+  ],
+  "pk": {
+   "half": "About 11 hours",
+   "notes": [
+    "Peak 0.75 to 4 hours; food increases absorption. Bioavailability 33%, protein binding about 98%.",
+    "Mainly CYP3A4, some CYP2C19."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Now approved for all women under 65",
+    "text": "December 2025: the indication widened from premenopausal women to all women under 65.",
+    "source": "FDA approval letter, NDA 022526/S-013"
+   },
+   {
+    "year": "2025",
+    "title": "REMS removed",
+    "text": "January 2025: FDA ended the REMS. The boxed warning and Medication Guide remain.",
+    "source": "FDA approval letter, NDA 022526/S-012"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ADDYI prescribing information (revised 12/2025)",
+    "url": "https://addyi.com/wp-content/uploads/2025/12/2025-12-11_PI_02.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval letter S-013, women under 65 (12/2025)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/022526Orig1s013ltr.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval letter S-012, REMS removal (1/2025)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/022526Orig1s012ltr.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Generic Addyi availability, Drugs.com",
+    "url": "https://www.drugs.com/availability/generic-addyi.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Safety of flibanserin in women treated with antidepressants, J Sex Med 2018",
+    "url": "https://academic.oup.com/jsm/article/15/1/43/6980451",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "phenylephrine",
+  "name": "Phenylephrine (priapism)",
+  "cls": "sexual",
+  "group": "other",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Biorphen",
+    "Immphentiv"
+   ],
+   "ph": []
+  },
+  "summary": "Alpha-agonist injected into the penis for **acute ischaemic priapism**, with aspiration of blood. This is off-label: the injection is labelled for low blood pressure, given IV. **Priapism over 4 hours is an emergency: call urology.** Trazodone and antipsychotics are the psychiatric link.",
+  "mechanism": "**Alpha-1 agonist**: constricts smooth muscle and vessels in the corpora cavernosa so the erection can drain.",
+  "ind": [
+   "priapism"
+  ],
+  "indications": {
+   "approved": [
+    "Clinically important hypotension from vasodilation during anaesthesia, adults (IV)",
+    "Septic or other vasodilatory shock, adults (IV; 10 mg/mL vial product)"
+   ],
+   "other": [
+    "Acute ischaemic priapism, intracavernosal (off-label; first-line in US and European urology guidelines)"
+   ]
+  },
+  "boxed": [],
+  "forms": "Injection: 10 mg/mL vials (**must be diluted**) and ready-to-use 100 microgram/mL. Also sold OTC as nasal sprays and oral decongestants; **oral products do not treat priapism**",
+  "dose": {
+   "start": "Intracavernosal: **100 to 500 micrograms** in 1 mL normal saline (AUA/SMSNA). European guideline: **200 micrograms**",
+   "titration": "Repeat while aspirating and checking blood pressure. Interval differs: at least 5 minutes (AUA/SMSNA), 3 to 5 minutes (EAU), 10 minutes (BAUS, UK)",
+   "range": "100 to 500 micrograms per injection, for up to 1 hour",
+   "max": "EAU: **1 mg (1,000 micrograms) within 1 hour**; BAUS: 1,000 micrograms total. AUA/SMSNA sets no limit on the number of injections, but stop if blood pressure changes",
+   "notes": [
+    "**Never inject the 10 mg/mL vial undiluted.** Ask pharmacy to premix if possible and check micrograms against mg every time.",
+    "Dilution example (BAUS): 1 mL (10 mg) plus 49 mL normal saline gives **200 micrograms/mL**; 1 mL is one dose.",
+    "Inject into the side of the shaft near the base (3 or 9 o'clock).",
+    "If injections plus aspiration fail over 1 hour or more, move to a surgical shunt. Consider surgery earlier if over 36 hours.",
+    "Check that it is ischaemic (aspirated blood gas) before treating as such.",
+    "**IV doses are different** (hypotension only): bolus 50 to 250 micrograms; anaesthesia infusion 0.5 to 1.4 micrograms/kg/min; septic shock 0.5 to 6 micrograms/kg/min."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "IV labels: caesarean-section data have not shown a risk of major birth defects or miscarriage; no first- or second-trimester data. Used for low blood pressure during caesarean spinal or epidural anaesthesia.",
+   "lactation": "Not addressed in the label.",
+   "renal": "IV label: dialysis patients respond more; consider lower doses.",
+   "hepatic": "IV label: in cirrhosis the response is weaker; larger doses may be needed.",
+   "elderly": "IV label: start at the low end.",
+   "pediatric": "IV use not established. For priapism, the European guideline advises lower doses in children."
+  },
+  "effects": {
+   "common": [
+    "Raised blood pressure, headache",
+    "Reflex slow heart rate",
+    "Nausea, vomiting, nervousness (IV label)"
+   ],
+   "serious": [
+    "**Hypertensive crisis**, arrhythmia",
+    "**Heart attack and intracranial bleeding** (reported after penile injection)",
+    "Worsening angina, heart failure or pulmonary arterial hypertension",
+    "IV: tissue necrosis if it leaks from the vein; sulphite allergy with the 10 mg/mL vial"
+   ]
+  },
+  "profile": {
+   "cardiac": "M",
+   "interact": "M",
+   "ae": "M",
+   "burden": "H"
+  },
+  "monitoring": [
+   "**Blood pressure and heart rate** during the injections (EAU: every 15 minutes for 1 hour afterwards)",
+   "Closer watch with hypertension, heart disease or MAOI use. Past stroke: AUA/SMSNA advises close monitoring, EAU says do not give",
+   "Whether the penis has softened; aspirated blood turning bright red",
+   "Afterwards: urology follow-up. Review **antipsychotics** and **trazodone**: restarting the causative drug can bring priapism back; if an antipsychotic is still needed, one with low alpha-1 affinity (e.g. aripiprazole) is a reasonable choice"
+  ],
+  "interactions": [
+   "**Contraindications for priapism (EAU):** past stroke or other cerebrovascular disease, and malignant, poorly controlled or significant hypertension.",
+   "**MAOIs** (e.g. selegiline): label says the pressor effect is increased. EAU advises against the combination; AUA/SMSNA notes no reported toxicity in priapism and suggests low, gradual doses with blood pressure monitoring.",
+   "**Tricyclics** and noradrenaline reuptake inhibitors such as **atomoxetine**: stronger pressor effect.",
+   "Also stronger with beta-blockers, clonidine, steroids, ergot alkaloids and atropine. Labels disagree on guanfacine and reserpine (stronger in one, weaker in another): watch blood pressure.",
+   "Alpha-blockers, including phenothiazines such as **chlorpromazine**, and amiodarone weaken the effect."
+  ],
+  "pk": {
+   "half": "About 5 minutes (IV)",
+   "notes": [
+    "Broken down mainly by monoamine oxidase."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2024",
+    "title": "Oral phenylephrine as a decongestant",
+    "text": "FDA proposed removing oral phenylephrine from OTC decongestants as ineffective (November 2024). As of July 2026 the order was not final and products could still be sold. The proposal does not cover the injection or nasal sprays.",
+    "source": "Federal Register, 8 November 2024; Drugs.com, July 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "AUA/SMSNA guideline: acute ischaemic priapism, unabridged (2021)",
+    "url": "https://auanet.org/documents/Guidelines/PDF/priapism/Acute%20Ischemic%20Priapism%20an%20AUASMSNA%20Guideline%20Unabridged%20%5Bpdf%5D%202021.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "AUA/SMSNA guideline: diagnosis and management of priapism (2022)",
+    "url": "https://www.auanet.org/documents/Guidelines/PDF/priapism/Priapism.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "EAU guideline: priapism chapter (current web version)",
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/priapism",
+    "date": "2026-12"
+   },
+   {
+    "label": "BAUS consensus: priapism",
+    "url": "https://www.baus.org.uk/_userfiles/pages/files/professionals/sections/andrology/Priapism.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Phenylephrine injection label (Immphentiv and 10 mg/mL), Hikma, DailyMed (updated 8/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1a7ab4b-0afe-4463-a039-5be0323cf2f7",
+    "date": "2026-12"
+   },
+   {
+    "label": "Biorphen prescribing information (revised 2/2026), Drugs.com",
+    "url": "https://drugs.com/pro/biorphen.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Psychotropic-induced priapism: case report and review, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8302361",
+    "date": "2026-12"
+   },
+   {
+    "label": "Trazodone label, DailyMed (revised 10/2022)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2d3f1d0b-3686-f4d7-e063-6394a90a1a76",
+    "date": "2026-12"
+   },
+   {
+    "label": "Federal Register: proposed order on oral phenylephrine (November 2024)",
+    "url": "https://www.federalregister.gov/documents/2024/11/08/2024-25910/amending-over-the-counter-monograph-m012-cold-cough-allergy-bronchodilator-and-antiasthmatic-drug",
+    "date": "2026-12"
+   },
+   {
+    "label": "Phenylephrine status, Drugs.com (updated 7/2026)",
+    "url": "https://www.drugs.com/phenylephrine.html",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "physostigmine",
+  "name": "Physostigmine",
+  "cls": "sideeffect",
+  "group": "achol",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Physostigmine salicylate (generic, unapproved)",
+    "Anticholium (imported, unapproved)"
+   ],
+   "ph": []
+  },
+  "summary": "IV cholinesterase inhibitor that crosses into the brain and reverses **anticholinergic delirium**. **Never FDA-approved**, and US supply has been unreliable since 2023. **Give slowly, on a cardiac monitor, with atropine at the bedside.**",
+  "mechanism": "**Reversible cholinesterase inhibitor**: raises acetylcholine. As a tertiary amine it crosses the blood-brain barrier (neostigmine does not), so it reverses both central and peripheral anticholinergic effects.",
+  "ind": [
+   "toxic"
+  ],
+  "indications": {
+   "approved": [
+    "None (never FDA-approved)"
+   ],
+   "other": [
+    "**Anticholinergic toxicity (unapproved product)**: the US label describes reversing central nervous system effects of drugs that cause the anticholinergic syndrome. Poison centres keep it for significant delirium or agitation.",
+    "Imported Anticholium carries a German label with a wider list of poisonings and postoperative uses (not FDA-reviewed)."
+   ]
+  },
+  "boxed": [],
+  "forms": "Injection. US generic: 1 mg/mL, 2 mL ampule. Imported Anticholium: 2 mg/5 mL (**0.4 mg/mL**), IV only. Check the concentration before drawing up.",
+  "dose": {
+   "start": "Poison centre practice, adults: **0.5 to 1 mg IV over 5 to 10 minutes** (Missouri) or 1 mg over 5 minutes (Utah). US label for overdose: 2 mg IM or slow IV, **never faster than 1 mg per minute**; may repeat if life-threatening signs (arrhythmia, convulsions, coma) recur",
+   "titration": "Partial response: a further dose, after 10 to 15 minutes in the Missouri protocol. Re-dose if delirium returns",
+   "range": "Missouri: up to 2 mg in the first hour. Utah: further doses every 1 to 2 hours as needed",
+   "max": "Adults: at most 2 mg in the first hour (Missouri). Children (US label): **0.02 mg/kg** IM or slow IV, no faster than **0.5 mg per minute**; may repeat every 5 to 10 minutes if toxicity persists and there are no cholinergic signs, to a total of 2 mg",
+   "notes": [
+    "Utah protocol for children: 0.02 mg/kg over 5 minutes, at most 0.5 mg a dose. **Adults and children: stop if heart rate falls below 70.**",
+    "US label after anaesthesia: 0.5 to 1 mg IM or IV, may repeat every 10 to 30 minutes.",
+    "Works in about 2 minutes but lasts only **45 to 60 minutes**. The poisoning often outlasts it: keep watching for relapse.",
+    "Anticholium has its own, higher-dose label. Do not mix the two sets of instructions."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Safety not established. It crosses the placenta; the Anticholium label allows it only if absolutely necessary.",
+   "lactation": "Not known whether it passes into breast milk; weigh benefit against risk.",
+   "renal": "No dose adjustment given in the labels.",
+   "hepatic": "No dose adjustment given in the labels.",
+   "elderly": "No separate dose. Look hard for heart disease and conduction block first.",
+   "pediatric": "Weight-based dose with a slower rate limit (see dosing)."
+  },
+  "effects": {
+   "common": [
+    "Salivation (9% in a review of 2,299 patients)",
+    "Nausea and vomiting (4%)",
+    "Sweating"
+   ],
+   "serious": [
+    "**Bradycardia and seizures**, especially if pushed too fast",
+    "**Asystole**, reported in tricyclic overdose",
+    "**Cholinergic crisis** with too much: the antidote is atropine",
+    "Bronchospasm, excess airway secretions, hypotension",
+    "Sulfite (sodium bisulfite) allergy in the US product, including anaphylaxis and asthma attacks"
+   ]
+  },
+  "profile": {
+   "anticholinergic": "N",
+   "sedation": "N",
+   "cardiac": "H",
+   "psych": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**12-lead ECG first**: check PR and QRS",
+   "Continuous cardiac monitoring; airway support and **atropine at the bedside**",
+   "Heart rate, breathing, secretions and seizures during and after each dose",
+   "**Stop** for excess salivation, vomiting, urination or defecation; lower the dose for heavy sweating or nausea",
+   "Recurrence of delirium after the drug wears off"
+  ],
+  "interactions": [
+   "**US label contraindications:** asthma, gangrene, diabetes, cardiovascular disease, mechanical bowel or urinary obstruction, any vagotonic state.",
+   "**Contraindicated:** succinylcholine, decamethonium and choline esters.",
+   "**Tricyclic overdose or a wide QRS (over 100 ms): do not give.** Also avoid if the R wave in aVR is over 3 mm. Diphenhydramine in high dose can widen the QRS too.",
+   "Other cholinesterase inhibitors (dementia drugs): additive effect, caution.",
+   "Atropine reverses its action."
+  ],
+  "pk": {
+   "half": "Action lasts about 45 to 60 minutes (labels give no half-life)",
+   "notes": [
+    "Crosses the blood-brain barrier."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "US maker closed; German import allowed",
+    "text": "Akorn stopped operating in February 2023. From September 2023 FDA allowed temporary import of Anticholium (Provepharm), which has a different strength and label.",
+    "source": "ASHP shortage detail; Koehler importation letter"
+   },
+   {
+    "year": "2026",
+    "title": "Supply still uncertain",
+    "text": "ASHP (August 2026) still lists a shortage and says no more imported stock will come after the last lot, **whose labelled expiry was May 2026**. A poison centre page (updated March 2026) says HealthFirst is resuming US production, without a date. **Ask pharmacy what is actually on the shelf.**",
+    "source": "ASHP; Missouri Poison Center"
+   },
+   {
+    "year": "2026",
+    "title": "If it is unavailable: rivastigmine",
+    "text": "Poison centres use rivastigmine off-label instead: Missouri gives 3 mg by mouth every 2 hours until symptoms are controlled, to at most 12 mg; Utah gives 6 mg, then 3 mg hourly as needed, to at most 12 mg a day. Rivastigmine capsules (1.5, 3 and 6 mg) are in the Philippine formulary. Benzodiazepines can calm agitation but do not reverse the delirium.",
+    "source": "Missouri Poison Center; Utah Poison Control Center; review of physostigmine in anticholinergic poisoning; PNF EML 2022"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Philippine National Formulary Essential Medicines List, 8th ed. (as of 2 November 2022)",
+    "url": "https://www.philhealth.gov.ph/partners/providers/pdf/PNF-EML_11022022.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Physostigmine salicylate label, Akorn (unapproved drug, revised 9/2022)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=a7d04b2c-fe34-480d-8f7c-7cbcf447a70b&type=pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Physostigmine salicylate label, HealthFirst repackager (updated 1/2023)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a448a78-356c-50f7-e053-2995a90adefa",
+    "date": "2026-12"
+   },
+   {
+    "label": "Anticholium label, Provepharm import (updated 11/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b90b50e8-c8f1-4f2d-be6e-4d269b8c362c",
+    "date": "2026-12"
+   },
+   {
+    "label": "ASHP shortage detail: physostigmine injection (updated 13 August 2026)",
+    "url": "https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=721&loginreturnUrl=SSOCheckOnly",
+    "date": "2026-12"
+   },
+   {
+    "label": "Temporary importation letter for Anticholium (September 2023)",
+    "url": "https://www.fda.gov/media/173483/download",
+    "date": "2026-12"
+   },
+   {
+    "label": "Utah Poison Control Center: physostigmine or rivastigmine (February 2024)",
+    "url": "https://poisoncontrol.utah.edu/news/2024/02/physostigmine-or-rivastigmine-anticholinergic-toxicity",
+    "date": "2026-12"
+   },
+   {
+    "label": "Missouri Poison Center: anticholinergic delirium (updated March 2026)",
+    "url": "https://missouripoisoncenter.org/updated-treatment-for-anticholinergic-delirium-physostigmine-rivastigmine/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Arens and Kearney, adverse effects of physostigmine (J Med Toxicol 2019)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6597673",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review: physostigmine in anticholinergic poisoning",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7773307",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "yohimbine",
+  "name": "Yohimbine",
+  "cls": "sexual",
+  "group": "other",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Yocon"
+   ],
+   "ph": []
+  },
+  "summary": "Alpha-2 blocker from the yohimbe tree, **with no FDA-approved use**, now met mostly as a supplement. Weak, old evidence in erectile dysfunction; the American Urological Association (2018) does not support it. **Raises blood pressure and can provoke panic.**",
+  "mechanism": "**Alpha-2 adrenergic antagonist**: raises noradrenaline release and sympathetic outflow.",
+  "ind": [
+   "ed"
+  ],
+  "indications": {
+   "approved": [
+    "None (no FDA-approved indication)"
+   ],
+   "other": [
+    "Erectile dysfunction (weak evidence; the American Urological Association's 2018 guideline lists it among treatments that are ineffective, unsafe or not well enough studied)"
+   ]
+  },
+  "boxed": [],
+  "forms": "Prescription tablets 5.4 mg (unapproved; current US supply uncertain). Yohimbe or yohimbine supplements; compounding powder",
+  "dose": {
+   "start": "Studied for erectile dysfunction: 5.4 mg three times daily",
+   "titration": "With side effects: 2.7 mg three times daily, then back up",
+   "range": "Studied: 5.4 mg three or four times daily, or 6 mg three times daily",
+   "max": "Not established",
+   "notes": [
+    "These are doses used in trials or drug references, not an approved regimen.",
+    "The manufacturer's advice: avoid in older people, in people with a psychiatric diagnosis, and in heart or kidney patients with past gastric or duodenal ulcer; do not use in kidney disease.",
+    "**Antidepressant sexual dysfunction:** a small open trial looked positive (8 of 9 improved), but in a placebo-controlled trial of several add-ons in 107 women on fluoxetine, 10.8 mg a day was **no better than placebo**."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "May be unsafe by mouth; avoid.",
+   "lactation": "May be unsafe by mouth; avoid.",
+   "renal": "Contraindicated in kidney disease.",
+   "hepatic": "No dosing data; slower removal may increase its effects.",
+   "elderly": "Manufacturer advises against use.",
+   "pediatric": "Safety and effectiveness not established under 18."
+  },
+  "effects": {
+   "common": [
+    "**Raised blood pressure and heart rate**",
+    "Irritability, tremor",
+    "**Anxiety** and urinary frequency, mainly at higher doses"
+   ],
+   "serious": [
+    "**Panic attacks**: provoked in 37 of 68 people with panic disorder or agoraphobia in a challenge study, against 1 of 20 healthy people",
+    "Mania (case reports); may worsen depression and other psychiatric illness",
+    "May worsen angina, heart disease and high blood pressure",
+    "Irregular heartbeat, heart attack, seizures",
+    "**Overdose:** fast heart rate, high blood pressure, fever, sweating, tremor, seizures, psychosis; collapse and death reported. No antidote: supportive care"
+   ]
+  },
+  "profile": {
+   "cardiac": "H",
+   "interact": "H",
+   "ae": "H",
+   "burden": "M"
+  },
+  "monitoring": [
+   "**Ask about supplements** for sex, bodybuilding or weight loss. Content is unreliable: in 49 US brands a serving held none to 12.1 mg, and only 11 stated an amount, which was often wrong (true content 23% to 147% of the label)",
+   "Blood pressure and heart rate",
+   "Anxiety, panic, mood switching and sleep",
+   "History of panic disorder, bipolar disorder, hypertension, heart or kidney disease"
+  ],
+  "interactions": [
+   "**SSRIs and SNRIs** (fluoxetine, sertraline, escitalopram, duloxetine, desvenlafaxine): Drugs.com lists the combination as usually not recommended.",
+   "**MAOIs** (e.g. phenelzine, tranylcypromine, methylene blue): risk of hypertensive crisis; do not combine.",
+   "**Tricyclics**, SNRIs and atomoxetine: excess rise in blood pressure.",
+   "**Opposes clonidine, guanfacine** and guanabenz.",
+   "**CYP2D6** clears nearly all of it: paroxetine raised exposure, and poor metabolisers have far higher levels (AUC over 100 times higher after 5 mg in one study)."
+  ],
+  "pk": {
+   "half": "About 0.6 hours; about 6.6 hours in CYP2D6 poor metabolisers",
+   "notes": [
+    "Oral bioavailability varies widely (under 10% to 90%).",
+    "Protein binding about 97%."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "AUA guideline: erectile dysfunction (2018), Other Treatments",
+    "url": "https://www.auanet.org/documents/guidelines/ed%20website%20final.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Yohimbine dosage, Drugs.com (data updated 10/2026)",
+    "url": "https://www.drugs.com/dosage/yohimbine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Yohimbine monograph, Drugs.com (updated 5/2026)",
+    "url": "https://www.drugs.com/mtm/yohimbine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Yohimbine US brand listing, Drugs.com",
+    "url": "https://www.drugs.com/ingredient/yohimbine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "AUA erectile dysfunction guideline (2005 update)",
+    "url": "https://www.auanet.org/documents/education/clinical-guidance/erectile-dysfunction.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meta-analysis of yohimbine for erectile dysfunction, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9612744",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meston 2004, including the placebo-controlled antidepressant trial",
+    "url": "https://labs.la.utexas.edu/mestonlab/files/2014/10/2004-2-Meston.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Open trial in fluoxetine sexual dysfunction, J Clin Psychiatry 1992",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1564046/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Yohimbine-induced panic attacks, Am J Psychiatry 1987",
+    "url": "https://ajp.psychiatryonline.org/doi/10.1176/ajp.144.8.1030",
+    "date": "2026-12"
+   },
+   {
+    "label": "Manic symptoms after yohimbine, Am J Psychiatry 1984",
+    "url": "https://scholars.mssm.edu/en/publications/three-cases-of-manic-symptoms-following-yohimbine-administration-2/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Yohimbine clinical review 2001, PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11744068/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Yohimbine interactions, Pharmacy Times",
+    "url": "https://www.pharmacytimes.com/view/yohimbine-old-drug-with-new-interactions",
+    "date": "2026-12"
+   },
+   {
+    "label": "Autonomic drug review (tricyclic interaction), PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3297419",
+    "date": "2026-12"
+   },
+   {
+    "label": "Yohimbine and CYP2D6 phase I study 2020, PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7329762",
+    "date": "2026-12"
+   },
+   {
+    "label": "Yohimbe, NCCIH",
+    "url": "https://nccih.nih.gov/health/yohimbe",
+    "date": "2026-12"
+   },
+   {
+    "label": "Yohimbine overdose, Vanderbilt Poison Center (2022)",
+    "url": "https://www.vumc.org/poison-control/toxicology-question-week/feb-15-2022-yohimbine-or-no-himbine-potentially-fatal-over-counter",
+    "date": "2026-12"
+   },
+   {
+    "label": "Yohimbine content of US supplements, Cohen 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26391406/",
+    "date": "2026-12"
+   }
+  ]
+ }
+]
