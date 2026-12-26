@@ -18,6 +18,10 @@ with sync_playwright() as p:
             if see and w==1280: pg.goto(U+see); pg.wait_for_timeout(80); errs+= [('dead',see)] if 'Not here yet' in pg.inner_text('main') else []
         if w==1280: print(sum(x[1] for x in parts),parts)
         pg.close()
+    if not parts: # nothing in draft: the page says so and search does not offer it
+        pg=b.new_page(); pg.goto(U+'#/review'); pg.wait_for_timeout(300); assert 'Nothing is waiting for review' in pg.inner_text('main')
+        pg.goto(U+'#/search/review'); pg.wait_for_timeout(200); assert 'Review drafts' not in pg.inner_text('main')
+        b.close(); print('empty queue ok, PROBLEMS',errs); sys.exit(1 if errs else 0)
     c=b.new_context(viewport={'width':390,'height':844},permissions=['clipboard-read','clipboard-write']); pg=c.new_page(); pg.on('pageerror',lambda e:errs.append(str(e))); pg.on('dialog',lambda d:d.accept())
     pg.goto(U+'#/review/antipsychotics-monitoring'); pg.wait_for_timeout(300)
     k=pg.locator('.rv__c'); k.nth(0).locator('[data-rv=ok]').click(); k.nth(1).locator('[data-rv=fix]').click(); k.nth(1).locator('textarea').fill('Say monthly')
