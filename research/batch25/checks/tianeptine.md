@@ -1,0 +1,6 @@
+# tianeptine: check
+French dose 12.5 mg tds, 25 mg limit groups, age limit, MAOI 2 weeks / 24 h, 28-day secure prescription match. DEA: still only a PROPOSED rule (8 July 2026); I found no final or temporary order up to late December 2026. Entry is right. French label says MAOI combination "deconseillee" and names irreversible MAOIs.
+- WRONG, minor (note 2025): "warnings from 2023". FDA warnings are older (reporting of an FDA warning dates to February 2022). Say "since at least 2022" or drop the year. https://medicalxpress.com/news/2022-02-fda-dangers-unapproved-drug-tianeptine.pdf (seen as a search result, not opened) ; https://www.fda.gov/consumers/consumer-updates/tianeptine-products-linked-serious-harm-overdoses-death
+- UNSUPPORTED, minor (pk): MC5 half-life "7 to 12 hours" is not in the French RCP or the PMC review cited, and the entry labels itself French product information. Add a source or remove the figure. https://base-donnees-publique.medicaments.gouv.fr/medicament/65411280/extrait
+- MINOR omission (4.3): hypersensitivity is a contraindication. Same URL.
+- MINOR omission (4.8): extrapyramidal disorders and dyskinesia; rare bullous skin reactions; acne. (4.4) hyponatraemia caution also with diuretics; contains sucrose. Same URL.

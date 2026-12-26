@@ -16,3 +16,5 @@ Batch 23: centanafadine, oveporexton and 8 other US drugs; then the rest of the 
 Batch 23 (0.10.2): centanafadine, oveporexton, nicotine, tetrabenazine, dantrolene, ondansetron, dronabinol, nabilone (historical, not usual), cannabidiol, eslicarbazepine.
 
 Batch 24 (0.12.1): the last 13 US drugs: rasagiline, safinamide, reserpine (historical), doxylamine, morphine, fentanyl, caffeine, levothyroxine (= "thyroid hormones"), lidocaine, cyclobenzaprine, riluzole, dextromethorphan-quinidine (holds quinidine as a search word), dextromethorphan. New class `othermed`. US group finished.
+
+Batch 25 (0.12.5): the 13 not sold in the US, with the tag (entry key `nonus {where, label}`; also set on amisulpride, agomelatine, levomepromazine, moclobemide, flupenthixol, zuclopenthixol). Next: 4 historical, then substances and in-trials.

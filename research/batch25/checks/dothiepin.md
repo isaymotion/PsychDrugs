@@ -1,0 +1,5 @@
+# dothiepin: check
+No wrong dose, limit, contraindication, interaction interval or half-life found. 2007 "avoid" advice, specialist-only initiation, max 225 mg (hospital, UK) / 200 mg (AU), 14-day MAOI interval all match.
+- MINOR (citation): the NICE NG222 source supports no dosulepin claim; I found no mention of dosulepin in NG222. The "Do not switch to, or start, dosulepin" wording is from the older NICE CG90, still quoted by NHS Dorset (April 2026). Drop the NG222 source or cite CG90 wording as superseded/quoted. https://nhsdorset.nhs.uk/medicines/?p=3173 ; https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909
+- MINOR (labelling): in the UK SmPC the MAOI rule is in 4.5 (not listed in 4.3 Contraindications), so "Contraindicated: MAOIs" is slightly stronger than the UK label; the Australian PI does contraindicate. https://www.medicines.org.uk/emc/product/101606/smpc
+- MINOR omission (4.9): UK: seek medical attention if more than 5 mg/kg taken; assess all children; monitor at least 6 hours. https://www.medicines.org.uk/emc/product/101606/smpc
