@@ -4,6 +4,15 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.9.4',
+    date: '2026-12-26',
+    title: 'Drug pages fit the phone screen',
+    items: [
+      { type: 'correction', text: 'Drug pages no longer slide sideways on phones: long web addresses and long drug names now wrap.', href: '#/drugs' },
+      { type: 'content', text: 'Fluoxetine, pregnancy: the postpartum haemorrhage line now says when the risk applies (use in the month before delivery).', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.9.3',
     date: '2026-12-26',
     title: 'Fluoxetine: bleeding warning added',
