@@ -199,7 +199,7 @@
     if (restE.length) h += '<details class="lrmore"><summary>Show all ' + EFFECTS.length + ' side effects</summary>' + restE.map(function (e) { return soonRow(e[1], 'Coming'); }).join('') + '</details>';
     h += emergRow('The ones you must not miss');
     if (PH) h += '<label class="lrtoggle"><input type="checkbox" data-act="pnf"' + (pnfFirst() ? ' checked' : '') + '><span><span class="lrrow__t">Philippine formulary first</span><span class="lrrow__s">Drills and grids use PNF drugs before the rest</span></span></label>';
-    return h + '<p class="dnote">Lessons marked Draft are waiting for review. A study aid, not a prescribing tool.</p></div>';
+    return h + '<p class="dnote">' + (/lrtag--draft/.test(h) ? 'Lessons marked Draft are waiting for review. ' : '') + 'A study aid, not a prescribing tool.</p></div>';
   }
 
   var TOOLS = [['family', 'Family map', 'tree'], ['receptors', 'Receptor to effect', 'link'], ['grid', 'Compared', 'cmp'], ['depots', 'Depots and forms', 'inj']];

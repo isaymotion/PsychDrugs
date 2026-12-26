@@ -4,6 +4,17 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.6.0',
+    date: '2026-12-26',
+    title: 'Learn: short lessons that test you first',
+    items: [
+      { type: 'feature', text: 'Learn is new, with its own tab. Antipsychotics come first: a pre-test, ten must-know points, a comparison grid of the whole class, a post-test, and a re-test 3 days later. There is also a family map, receptor-to-effect card, and a list of depots and forms.', href: '#/learn' },
+      { type: 'feature', text: 'The first side effect lesson is QT prolongation: numbers to know, which drugs, who is at risk and what to monitor.', href: '#/learn/effect/qt' },
+      { type: 'feature', text: 'Mixed 10 on Home puts your missed questions, guesses and due Deck cards in one short daily queue.', href: '#/' },
+      { type: 'update', text: 'Compare moved from the bottom bar to the menu and Home, to make room for Learn.', href: '#/drugs/compare' }
+    ]
+  },
+  {
     version: '0.5.7',
     date: '2026-12-26',
     title: 'Six more drugs reviewed',

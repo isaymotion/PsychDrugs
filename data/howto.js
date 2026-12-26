@@ -3,7 +3,7 @@
 window.HOWTO = {
   prefix: 'pd:v1:',
   shared: window.Capacitor ? ['around', 'display', 'backup', 'updates'] : ['around', 'display', 'backup', 'offline', 'install', 'updates'],   // the store build has no Offline copy panel and is already installed
-  quick: ['around', 'find', 'deck', 'compare', 'display', 'backup'],
+  quick: ['around', 'find', 'learn', 'deck', 'compare', 'display', 'backup'],
   topics: [
     {
       id: 'find', title: 'Look up a drug', summary: 'Doses, side effects, monitoring, interactions',
@@ -21,6 +21,21 @@ window.HOWTO = {
       ]
     },
     {
+      id: 'learn', title: 'Study a class in Learn', summary: 'Short lessons that test you first',
+      body: [
+        { steps: ['Tap **Learn** and choose a class.', 'Under **Essentials**, take the pre-test, read the must-know points, look at the grid, then take the post-test.', 'Come back after 3 days for the re-test. A score of 4 or 5 marks the class as done.'] },
+        'On each question, pick an answer, say **Sure** or **Guess**, then tap **Check answer**. Missed questions and guesses come back in **Mixed 10**, on Home and at the top of Learn.',
+        'The side effect lessons show the numbers to know, which drugs cause the problem, who is at risk and what to monitor.',
+        { note: 'The levels in a grid compare drugs of the same class only. High sedation in one class is not the same as high sedation in another.' }
+      ],
+      tour: [
+        { quick: true, home: true, target: ['.tabbar a[href="#/learn"]', { sel: '#sidenav a[href="#/learn"]', text: 'Short lessons for each drug class and side effect. They test you first, then teach.' }], title: 'Learn a class', text: 'Short lessons for each drug class and side effect. They test you first, then teach.' },
+        { at: '#/learn/class/antipsychotics', target: 'main .lrcard--start', title: 'Start with Essentials', text: 'Five steps, about 10 minutes: pre-test, must-know points, grid, post-test, and a re-test 3 days later.' },
+        { at: '#/learn/class/antipsychotics/grid/weight', target: 'main .lrchips', title: 'Compare the whole class', text: 'Choose a side effect to sort the class from high to low.' },
+        { at: '#/learn/effect/qt', target: 'main h1', title: 'One page per side effect', text: 'Numbers to know, which drugs, who is at risk and what to monitor, then five questions.' }
+      ]
+    },
+    {
       id: 'deck', title: 'Memorize with the drug deck', summary: 'Spaced cards on dose, mechanism and more',
       body: [
         { steps: ['Tap **Deck**. Choose one class under **Cards from**, or keep all drugs.', 'Answer in your head, then tap **Show answer**.', 'Rate yourself **Again**, **Hard**, **Good** or **Easy**.'] },
@@ -35,7 +50,7 @@ window.HOWTO = {
     },
     {
       id: 'compare', title: 'Compare drugs', summary: 'Two to four, side by side',
-      body: ['Tap **Compare** and choose two to four drugs. **Compare with…** on a drug page starts with that drug already filled in.'],
+      body: ['Open **Compare** from the menu or from Home and choose two to four drugs. **Compare with…** on a drug page starts with that drug already filled in.'],
       tour: [
         { quick: true, at: '#/drugs/compare', target: 'main select', title: 'Compare drugs', text: 'Choose two to four drugs and see them side by side.' }
       ]

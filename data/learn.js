@@ -6,8 +6,8 @@
 window.PD_LEARN = {
  "classes": {
   "antipsychotics": {
-   "status": "draft",
-   "reviewed": null,
+   "status": "reviewed",
+   "reviewed": "2026-12-26",
    "boxed": {
     "shared": "Most antipsychotics carry a boxed warning for **higher death rates in elderly people with dementia-related psychosis**.",
     "exceptions": [
@@ -1712,8 +1712,8 @@ window.PD_LEARN = {
  },
  "effects": {
   "qt": {
-   "status": "draft",
-   "reviewed": null,
+   "status": "reviewed",
+   "reviewed": "2026-12-26",
    "title": "QT prolongation",
    "lead": "QT prolongation is delayed heart repolarisation seen on the ECG, and it matters because it can lead to **torsades de pointes** and sudden death.",
    "numbers": [
