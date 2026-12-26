@@ -1,0 +1,278 @@
+{
+ "msdef": [
+  "Malhi 2018: a framework for defining a mood stabiliser",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6066982"
+ ],
+ "mscanmat": [
+  "CANMAT/ISBD 2018: bipolar disorder guideline (accepted manuscript)",
+  "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/142934/bdi12609_am.pdf?sequence=2"
+ ],
+ "msnice": [
+  "NICE CG185: bipolar disorder, recommendations",
+  "https://www.nice.org.uk/guidance/cg185/chapter/1-Guidance"
+ ],
+ "msbap": [
+  "BAP 2016: evidence-based guidelines for bipolar disorder",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4922419"
+ ],
+ "mslimech": [
+  "Review: neuroprotective effects and mechanisms of lithium",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4063497"
+ ],
+ "msasm": [
+  "Table: antiseizure medications and their targets",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8580162/table/T1"
+ ],
+ "msnma": [
+  "Cipriani 2011: antimanic drugs in acute mania, network meta-analysis (abstract)",
+  "https://www.psych.ox.ac.uk/publication/172046"
+ ],
+ "mslisch": [
+  "Cochrane 2015: lithium for schizophrenia",
+  "https://www.cochrane.org/CD003834/SCHIZ_lithium-schizophrenia"
+ ],
+ "msvpsch": [
+  "Cochrane 2016: valproate for schizophrenia (abstract)",
+  "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004028.pub4/pdf/CDSR/CD004028/CD004028_abstract.pdf"
+ ],
+ "msdecl": [
+  "Countering the declining use of lithium therapy (opinion paper, 2023)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10460327"
+ ],
+ "msgaba": [
+  "Systematic review 2021: gabapentin and pregabalin in bipolar disorder",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8469561"
+ ],
+ "mstop": [
+  "Cochrane: topiramate for acute episodes in bipolar disorder",
+  "https://www.cochrane.org/evidence/CD003384_topiramate-acute-affective-episodes-bipolar-disorder"
+ ],
+ "mslama": [
+  "Geddes 2009: lamotrigine for bipolar depression, five trials pooled (abstract)",
+  "https://www.neuroscience.ox.ac.uk/publications/98077"
+ ],
+ "mslamm": [
+  "Goodwin 2004: lamotrigine and lithium maintenance trials pooled (abstract)",
+  "https://www.psychiatrist.com/jcp/pooled-analysis-placebo-controlled-month-trials-lamotrigine/"
+ ],
+ "mslicht": [
+  "Licht 2012: lithium, still a major option in bipolar disorder",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6493602"
+ ],
+ "mslichtt": [
+  "Table: signs of lithium intoxication and who is at risk",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6493602/table/t2"
+ ],
+ "msisbd": [
+  "Nolen 2019: optimal lithium level, ISBD/IGSLI task force",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6688930"
+ ],
+ "mstox": [
+  "Murphy 2023: management of lithium intoxication",
+  "https://www.cambridge.org/core/product/201F1A8AB3A6C76B61C72DFC55D79DE7/core-reader"
+ ],
+ "msextrip": [
+  "EXTRIP 2015: dialysis for lithium poisoning",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+ ],
+ "mssilent": [
+  "Review: syndrome of irreversible lithium-effectuated neurotoxicity",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9567090"
+ ],
+ "msint": [
+  "Australian Prescriber 2020: lithium therapy and its interactions",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7358048"
+ ],
+ "mspj": [
+  "Pharmaceutical Journal: lithium monitoring and toxicity",
+  "https://pharmaceutical-journal.com/article/ld/lithium-monitoring-and-toxicity-management"
+ ],
+ "msren": [
+  "Review 2015: lithium nephrotoxicity",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4456600"
+ ],
+ "mstoxp": [
+  "McKnight 2012: lithium toxicity profile, meta-analysis (abstract)",
+  "https://ora.ox.ac.uk/objects/uuid:a736fefd-981f-4615-af0d-9ac71c23cd52"
+ ],
+ "msgit": [
+  "Gitlin 2016: lithium side effects and toxicity",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5164879"
+ ],
+ "mscalc": [
+  "Expert opinion 2022: high calcium in people on lithium",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9780408"
+ ],
+ "mshpt": [
+  "BJPsych Advances: primary hyperparathyroidism and psychiatry",
+  "https://www.cambridge.org/core/product/244AE2F2C49F37C671A725650E8BD8BF/core-reader"
+ ],
+ "msecg": [
+  "Mehta 2017: lithium-induced ECG changes, review",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6490621"
+ ],
+ "mswbc": [
+  "Outpatient study: white cell counts and psychotropic drugs",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366915"
+ ],
+ "mshse": [
+  "HSE Ireland: lithium patient booklet",
+  "https://assets.hse.ie/media/documents/Lithium_Therapy_Patient_Information_Booklet.pdf"
+ ],
+ "msnhsh": [
+  "NHS: how and when to take lithium",
+  "https://www.nhs.uk/medicines/lithium/how-and-when-to-take-lithium/"
+ ],
+ "msnhsq": [
+  "NHS: common questions about lithium",
+  "https://www.nhs.uk/medicines/lithium/common-questions-about-lithium/"
+ ],
+ "msnhsm": [
+  "NHS: lithium with other medicines",
+  "https://www.nhs.uk/medicines/lithium/taking-lithium-with-other-medicines-and-herbal-supplements"
+ ],
+ "msstop": [
+  "Tondo 2020: discontinuing psychotropic drug treatment (editorial)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7176895"
+ ],
+ "mscpic": [
+  "CPIC 2017: HLA genes with carbamazepine and oxcarbazepine",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474"
+ ],
+ "msscar": [
+  "Korean registry 2019: severe skin reactions to antiepileptic drugs",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6658409"
+ ],
+ "msmedscar": [
+  "Medsafe 2005: severe skin reactions to medicines",
+  "https://medsafe.govt.nz/profs/puarticles/scars.htm"
+ ],
+ "mshlh": [
+  "FDA 2018: lamotrigine and haemophagocytic lymphohistiocytosis",
+  "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-serious-immune-system-reaction-seizure-and-mental-health"
+ ],
+ "msarr": [
+  "FDA 2021: lamotrigine and heart rhythm",
+  "https://www.fda.gov/drugs/studies-show-increased-risk-heart-rhythm-problems-seizure-and-mental-health-medicine-lamotrigine"
+ ],
+ "msvpal": [
+  "DailyMed: divalproex delayed-release tablets, US label",
+  "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0bef10ed-e4b5-95ae-e063-6294a90a86eb"
+ ],
+ "msvhe": [
+  "Case report 2013: valproate with topiramate and high ammonia",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3668941"
+ ],
+ "msvhep": [
+  "Case report and review 2023: valproate encephalopathy at a normal level",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9908421"
+ ],
+ "msmhrav": [
+  "MHRA: valproate, reproductive risks",
+  "https://gov.uk/guidance/valproate-reproductive-risks"
+ ],
+ "msmhram": [
+  "MHRA 2025: two-specialist review and men already on valproate",
+  "https://gov.uk/government/news/update-on-2-specialist-review-requirements-for-male-patients-already-taking-valproate"
+ ],
+ "msmhraf": [
+  "MHRA 2025: valproate, updated safety and educational materials",
+  "https://www.gov.uk/drug-safety-update/valproate-belvo-convulex-depakote-dyzantil-epilim-epilim-chrono-or-chronosphere-episenta-epival-and-syonellv-updated-safety-and-educational-materials-to-support-patient-discussion-on-reproductive-risks"
+ ],
+ "msmhran": [
+  "MHRA 2024: children of fathers taking valproate",
+  "https://www.gov.uk/government/news/mhra-update-on-new-study-on-risk-in-children-born-to-men-taking-valproate"
+ ],
+ "msmhraaed": [
+  "MHRA 2021: antiepileptic drugs in pregnancy",
+  "https://gov.uk/drug-safety-update/antiepileptic-drugs-in-pregnancy-updated-advice-following-comprehensive-safety-review"
+ ],
+ "msmhratop": [
+  "MHRA 2024: topiramate pregnancy prevention programme",
+  "https://www.gov.uk/drug-safety-update/topiramate-topamax-introduction-of-new-safety-measures-including-a-pregnancy-prevention-programme"
+ ],
+ "mspat": [
+  "Patorno 2017: lithium in pregnancy and heart defects",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5667676"
+ ],
+ "msnicep": [
+  "NICE CG192: antenatal and postnatal mental health (PDF)",
+  "https://www.nice.org.uk/guidance/cg192/resources/antenatal-and-postnatal-mental-health-clinical-management-and-service-guidance-35109869806789"
+ ],
+ "msmed": [
+  "Medsafe 1999: carbamazepine and blood dyscrasias",
+  "https://www.medsafe.govt.nz/profs/puarticles/carbam.htm"
+ ],
+ "mstohen": [
+  "Tohen 1995: blood dyscrasias with carbamazepine and valproate (abstract)",
+  "https://ajp.psychiatryonline.org/doi/abs/10.1176/ajp.152.3.413"
+ ],
+ "msna": [
+  "Review 2024: hyponatraemia with anticonvulsants",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11066697"
+ ],
+ "msind": [
+  "Zaccara 2023: antiseizure medications and antipsychotic levels",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10514545"
+ ],
+ "msaed": [
+  "Mula 2012: topiramate and cognition, review",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4110841"
+ ],
+ "msfda": [
+  "Medsafe 2009: antiepileptics and suicidality, the FDA analysis",
+  "https://www.medsafe.govt.nz/profs/PUArticles/Antiepileptics%20&%20suicidality-May09.htm"
+ ],
+ "msbreath": [
+  "University of Utah 2019: FDA breathing warning for gabapentinoids",
+  "https://pharmacyservices.utah.edu/alerts/2019/gabapentin-pregabalin.php"
+ ],
+ "msclassc": [
+  "MHRA 2019: gabapentinoids, abuse and new controls",
+  "https://www.gov.uk/drug-safety-update/pregabalin-lyrica-gabapentin-neurontin-and-risk-of-abuse-and-dependence-new-scheduling-requirements-from-1-april"
+ ],
+ "msdep": [
+  "MHRA 2026: dependence and withdrawal with gabapentinoids",
+  "https://www.gov.uk/drug-safety-update/improving-information-supplied-with-gabapentinoids-pregabalin-slash-gabapentin-benzodiazepines-and-z-drugs"
+ ],
+ "mslvpa": [
+  "LITFL: sodium valproate overdose",
+  "https://litfl.com/sodium-valproate-overdose/"
+ ],
+ "mslcbz": [
+  "LITFL: carbamazepine toxicity",
+  "https://litfl.com/carbamazepine-toxicity-tox-library/"
+ ],
+ "mslccb": [
+  "LITFL: calcium channel blocker toxicity",
+  "https://litfl.com/calcium-channel-blocker-toxicity/"
+ ],
+ "msca": [
+  "BMJ Open 2017: calcium channels and bipolar disorder (review protocol)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5372050"
+ ],
+ "msisad": [
+  "ISBD 2013: antidepressants in bipolar disorder, task force (abstract)",
+  "https://ora.ox.ac.uk/objects/uuid:b53d7f58-b706-4b7a-bd54-d8760198dc42"
+ ],
+ "msbal": [
+  "BALANCE 2010: lithium, valproate or both (abstract)",
+  "https://ora.ox.ac.uk/objects/uuid:17240470-bd3f-4b5a-b5a9-ca7ff03ea34f"
+ ],
+ "msrib": [
+  "Riblet 2022: lithium and suicide, meta-analysis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9707499"
+ ],
+ "mskatz": [
+  "Katz 2022: lithium and repeat suicidal events in veterans",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600458"
+ ],
+ "msagg": [
+  "Cochrane: antiepileptic drugs for recurrent aggression",
+  "https://www.cochrane.org/evidence/CD003499_antiepileptic-drugs-treating-recurrent-aggression"
+ ],
+ "msng222": [
+  "NICE NG222: further-line treatment of depression (PDF)",
+  "https://nice.org.uk/guidance/ng222/resources/furtherline-treatment-pdf-11131007009"
+ ]
+}
