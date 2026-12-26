@@ -4,6 +4,15 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.0',
+    date: '2026-12-26',
+    title: 'Study guides, starting with antipsychotics',
+    items: [
+      { type: 'content', text: 'New in Learn: a study guide you read from top to bottom. The first one covers antipsychotics in 40 short sections, marked Draft until reviewed.', href: '#/learn/class/antipsychotics/guide' },
+      { type: 'feature', text: 'Jump to any section, tick what you have read, and continue where you stopped. On a wide screen, Aa lets you choose where the section list sits.', href: '#/learn' }
+    ]
+  },
+  {
     version: '0.11.2',
     date: '2026-12-26',
     title: 'TCAs and MAOIs lesson reviewed',
