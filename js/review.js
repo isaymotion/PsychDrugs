@@ -8,6 +8,7 @@
   var D = window.PD, V = window.PDView, LE = window.PD_LEARN || {}, LB = window.PD_LIB || {}, KEY = 'pd:v1:reviewMarks'; if (!D || !V) return;
   var fmt = V.fmt, BY = {}, CL = {}, T = 'Review drafts';
   D.drugs.forEach(function (d) { BY[d.id] = d; }); D.classes.forEach(function (c) { CL[c.id] = c; });
+  Object.keys(LE.classes || {}).forEach(function (id) { if (LE.classes[id].label) CL[id] = { label: LE.classes[id].label }; });
   function marks() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
   function put(m) { try { localStorage.setItem(KEY, JSON.stringify(m)); } catch (e) {} }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -21,6 +22,7 @@
   /* ---------- what the entries say ---------- */
   var GET = {
     monitoring: ['Monitoring', function (d) { return d.monitoring; }], interactions: ['Interactions', function (d) { return d.interactions; }],
+    approved: ['Approved for', function (d) { return (d.indications || {}).approved; }],
     boxed: ['Boxed warning', function (d) { return d.boxed; }], mechanism: ['Mechanism', function (d) { return [d.mechanism]; }],
     serious: ['Serious effects', function (d) { return (d.effects || {}).serious; }], dose: ['Dose notes', function (d) { return (d.dose || {}).notes; }],
     pk: ['Kinetics', function (d) { return (d.pk || {}).notes; }], lai: ['Long-acting injection', function (d) { return d.lai ? Object.keys(d.lai).map(function (k) { return d.lai[k]; }) : []; }]
@@ -47,9 +49,17 @@
   var PARTS = [];
   function part(id, group, name, status, see, tip, items) { if (status && status !== 'reviewed' && items.length) PARTS.push({ id: id, group: group, name: name, see: see, tip: tip, items: items }); }
   var COL = { kidney: 'renal', liver: 'hepatic', older: 'elderly', children: 'pediatric', pregnancy: 'pregnancy' };
-  var MN = { 'ap-mn-1': ['boxed'], 'ap-mn-2': ['mechanism'], 'ap-mn-3': ['p:qtc'], 'ap-mn-4': ['p:prolactin'], 'ap-mn-5': ['interactions'], 'ap-mn-6': ['dose', 'pk'] };
+  var MN = { 'ap-mn-1': ['boxed'], 'ap-mn-2': ['mechanism'], 'ap-mn-3': ['p:qtc'], 'ap-mn-4': ['p:prolactin'], 'ap-mn-5': ['interactions'], 'ap-mn-6': ['dose', 'pk'], 'ss-mn-1': ['dose', 'hepatic'], 'ss-mn-2': ['p:interact'], 'ss-mn-3': ['mechanism'], 'ss-mn-4': ['p:sexual'] };
   Object.keys(LE.classes || {}).forEach(function (cls) {
-    var c = LE.classes[cls], g = 'Learn: ' + (CL[cls] ? CL[cls].label : cls), u = '#/learn/class/' + cls + '/', x;
+    var c = LE.classes[cls], g = 'Learn: ' + (CL[cls] ? CL[cls].label : cls), u = '#/learn/class/' + cls + '/', x, ess = [], ds = D.drugs.filter(function (d) { return d.cls === (c.cls || cls) && (!c.groups || c.groups.indexOf(d.group) >= 0) && d.status === 'reviewed' && !d.historical; }).map(function (d) { return d.id; });
+    // the lesson itself: boxed card, family map, receptor rows, depots, must-know points, then the test questions
+    if ((x = c.boxed)) ess.push({ id: 'boxed', t: 'Boxed warnings: shared and exceptions', raw: x, h: '<p>' + fmt(x.shared) + '</p>' + ul((x.exceptions || []).map(function (e) { return '<b>' + esc(e.drugs.map(nm).join(', ')) + ':</b> ' + fmt(e.text); })) + ((x.none || []).length ? '<p>None listed: ' + esc(x.none.map(nm).join(', ')) + '</p>' : '') + srcs(x.sources) + evidence(ds, ['boxed']) });
+    if (c.familyRule || (c.tags || []).length) ess.push({ id: 'family', t: 'Family map: rule and labels', raw: [c.familyRule, c.tags], h: '<p>' + fmt(c.familyRule || '') + '</p>' + ul((c.tags || []).map(function (t) { return '<b>' + esc(t.label) + ':</b> ' + esc(t.drugs.map(nm).join(', ')); })) + evidence((c.tags || []).reduce(function (a, t) { return a.concat(t.drugs); }, []), ['mechanism', 'approved']) });
+    if ((c.receptors || []).length) ess.push({ id: 'receptors', t: 'Receptor to effect', raw: c.receptors, h: ul(c.receptors.map(function (r) { return '<b>' + esc(r.target) + ':</b> ' + esc(r.effect) + '. ' + fmt(r.note || '') + srcs(r.sources); })) });
+    if ((c.depots || []).length) ess.push({ id: 'depots', t: 'Depots and forms', raw: [c.depots, c.shortActing], h: ul(c.depots.map(function (r) { return '<b>' + esc(nm(r.drug)) + ':</b> ' + fmt(r.every) + '. ' + fmt(r.cover) + (r.extra ? '. ' + fmt(r.extra) : ''); }).concat((c.shortActing || []).map(function (r) { return '<b>' + esc(nm(r.drug)) + ':</b> ' + fmt(r.text); }))) + evidence(c.depots.map(function (r) { return r.drug; }), ['lai']) });
+    (c.mustKnow || []).forEach(function (m, i) { ess.push({ id: m.id, t: 'Must-know ' + (i + 1) + ': ' + m.title, raw: m, h: '<p>' + fmt(m.text).replace(/\{\{(.+?)\}\}/g, '<u>$1</u>') + '</p>' + srcs(m.sources) + evidence(m.drugs, ['boxed', 'dose', 'serious', 'monitoring', 'interactions', 'pregnancy']) }); });
+    part(cls + '-essentials', g, 'Essentials: the lesson', c.status, u + 'essentials/know/1', 'Are these the ten points worth knowing? Underlined words are hidden until tapped.', ess);
+    part(cls + '-questions', g, 'Essentials: pre-test, post-test, re-test', c.status, u + 'essentials', 'Is there exactly one right answer, and is each reason fair?', (c.questions || []).map(function (q) { var o = ques(q, ['dose', 'monitoring', 'interactions', 'serious', 'boxed']); o.t = ({ pre: 'Pre-test', post: 'Post-test', retest: 'Re-test' }[q.pool] || 'Question') + ': ' + q.stem; return o; }));
     if ((x = c.monitoring)) part(cls + '-monitoring', g, 'Monitoring timeline', x.status, u + 'monitoring', 'Check the timing words: weekly, at 12 weeks, every year.', x.tracks.map(function (t) {
       return { id: 'track-' + t.id, t: t.title, raw: t, h: dl(t.steps.map(function (s) { return [s.when, fmt(s.what)]; })) + (t.note ? '<p>' + fmt(t.note) + '</p>' : '') + srcs(t.sources) + evidence(t.from, ['monitoring']) };
     }).concat(x.questions.map(function (q) { return ques(q, ['monitoring', 'boxed']); })));

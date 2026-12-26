@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.9.0',
+    date: '2026-12-26',
+    title: 'Learn: SSRIs and SNRIs',
+    items: [
+      { type: 'content', text: 'New lesson, marked Draft until reviewed: SSRIs and SNRIs. Ten must-know points, 23 test questions, a monitoring timeline, interactions, short cases, mnemonics and grid columns for kidney, liver, older adults, under 18 and pregnancy.', href: '#/learn/class/ssri-snri' }
+    ]
+  },
+  {
     version: '0.8.2',
     date: '2026-12-26',
     title: 'Learn and Library parts reviewed',

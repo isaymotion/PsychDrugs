@@ -26,9 +26,17 @@
   var BY = {}, CLS = {};
   D.drugs.forEach(function (d) { if (d.status === 'reviewed' && !d.historical) BY[d.id] = d; });
   D.classes.forEach(function (c) { CLS[c.id] = c; });
+  // a big class is taught in parts: a lesson with `cls` and `groups` behaves like a small class of its own (levels still compare the whole class)
+  Object.keys(L.classes).forEach(function (id) {
+    var l = L.classes[id], c = CLS[l.cls]; if (!l.cls || !c) return;
+    CLS[id] = { id: id, base: c.id, baseLabel: c.label, label: l.label, name: l.label, profile: c.profile, groups: c.groups.filter(function (g) { return l.groups.indexOf(g.id) >= 0; }), also: c.groups.filter(function (g) { return (l.drillAlso || []).indexOf(g.id) >= 0; }) };
+  });
+  function baseId(cls) { return (CLS[cls] && CLS[cls].base) || cls; }
+  function low(cls) { return CLS[cls].name || CLS[cls].label.toLowerCase(); }            // "antipsychotics", "SSRIs and SNRIs"
+  function among(cls) { return (CLS[cls].baseLabel || CLS[cls].label).toLowerCase(); }   // the class its levels are relative to
   function nm(id) { return BY[id] ? BY[id].name : id; }
   function inPNF(id) { return !!(PH && PH.inPNF && PH.inPNF(id)); }
-  function clsDrugs(cls) { return D.drugs.filter(function (d) { return BY[d.id] && d.cls === cls; }); }
+  function clsDrugs(cls) { var c = CLS[cls], b = baseId(cls), gs = c && c.base ? c.groups.map(function (g) { return g.id; }) : null; return D.drugs.filter(function (d) { return BY[d.id] && d.cls === b && (!gs || gs.indexOf(d.group) >= 0); }); }
   function dimLabel(cls, k) { var p = (CLS[cls] && CLS[cls].profile) || []; for (var i = 0; i < p.length; i++) if (p[i][0] === k) return p[i][1].replace(' and metabolic', ''); return k; }
   function dlink(id, bold) { var n = esc(nm(id)); return BY[id] ? '<a href="#/drugs/d/' + esc(id) + '">' + (bold ? '<strong>' + n + '</strong>' : n) + '</a>' : n; }
   var LEVELS = ['H', 'M', 'L', 'N'], LNAME = { H: 'High', M: 'Moderate', L: 'Low', N: 'None or minimal' }, LV = { N: 0, L: 1, M: 2, H: 3 };
@@ -68,7 +76,7 @@
   /* generated drills: only clear gaps (two levels or more), so no question rests on a judgement call */
   function gridPool(cls) { var all = clsDrugs(cls), f = all.filter(function (d) { return inPNF(d.id); }); return pnfFirst() && f.length >= 4 ? f : all; }
   function genGrid(cls, dim, max) {
-    var ds = gridPool(cls).filter(function (d) { return d.profile && d.profile[dim]; }), out = [], lab = dimLabel(cls, dim).toLowerCase(), cl = CLS[cls].label.toLowerCase();
+    var ds = gridPool(cls).filter(function (d) { return d.profile && d.profile[dim]; }), out = [], lab = dimLabel(cls, dim).toLowerCase(), cl = low(cls);
     shuffle(ds).forEach(function (a) {
       if (out.length >= (max || 5)) return;
       var la = LV[a.profile[dim]], most = la === 3, least = la <= 1;
@@ -79,13 +87,14 @@
       out.push({ id: 'g:' + cls + ':' + dim + ':' + a.id, gen: true, topic: dimLabel(cls, dim) + ': ' + cl,
         stem: 'Which of these four is rated ' + (most ? 'highest' : 'lowest') + ' for ' + lab + '?',
         options: opts.map(function (d) { return { t: d.name, drug: d.id }; }), answer: opts.indexOf(a),
-        why: '**' + a.name + '** is rated ' + LNAME[a.profile[dim]].toLowerCase() + ' for ' + lab + ' among ' + cl + '.',
+        why: '**' + a.name + '** is rated ' + LNAME[a.profile[dim]].toLowerCase() + ' for ' + lab + ' among ' + among(cls) + '.',
         whyNot: opts.map(function (d) { return d === a ? '' : 'Rated ' + LNAME[d.profile[dim]].toLowerCase() + '.'; }) });
     });
     return out;
   }
-  function genFrom(list, stemFn, keyFn, labelFn, topic, max) {   // "which label goes with this item?" from a list of {item -> label} pairs
+  function genFrom(list, stemFn, keyFn, labelFn, topic, max, extra) {   // "which label goes with this item?" from a list of {item -> label} pairs
     var labels = []; list.forEach(function (x) { var k = keyFn(x); if (labels.indexOf(k) < 0) labels.push(k); });
+    (extra || []).forEach(function (k) { if (labels.indexOf(k) < 0) labels.push(k); });
     if (labels.length < 3) return [];
     return shuffle(list).slice(0, max || 6).map(function (x, n) {
       var right = keyFn(x), opts = shuffle([right].concat(shuffle(labels.filter(function (k) { return k !== right; })).slice(0, 3)));
@@ -205,8 +214,13 @@
       if (tk.length) h += '<div>' + label('My weak spots') + '<div class="lrchips">' + tk.slice(0, 8).map(function (t) { return '<button type="button" class="filter" data-act="weak" data-topic="' + esc(t) + '">' + esc(t) + (topics[t] > 1 ? ' <small>' + topics[t] + '</small>' : '') + '</button>'; }).join('') + '</div></div>';
     }
     h += label('By class') + cl.map(function (id) { var e = essState(id); return '<a class="lrprog" href="#/learn/class/' + esc(id) + '"><span class="lrrow__t">' + esc(CLS[id].label) + draftTag(L.classes[id]) + '</span><span class="lrrow__s">' + esc(e.text) + '</span>' + bar(e.pct) + '</a>'; }).join('');
-    var restC = D.classes.filter(function (c) { return !L.classes[c.id]; });
-    if (restC.length) h += '<details class="lrmore"><summary>Show all ' + D.classes.length + ' classes</summary>' + restC.map(function (c) { return soonRow(c.label, 'Coming'); }).join('') + '</details>';
+    var restC = []; D.classes.forEach(function (c) {
+      if (L.classes[c.id]) return;
+      var got = []; cl.forEach(function (id) { if (CLS[id].base === c.id) got = got.concat(L.classes[id].groups); });
+      var left = c.groups.filter(function (g) { return got.indexOf(g.id) < 0; });
+      if (!got.length) restC.push([c.label, 'Coming']); else if (left.length) restC.push([c.label + ': the rest', 'Coming: ' + left.map(function (g) { return g.short || g.label; }).join(', ')]);
+    });
+    if (restC.length) h += '<details class="lrmore"><summary>Show all ' + D.classes.length + ' classes</summary>' + restC.map(function (c) { return soonRow(c[0], c[1]); }).join('') + '</details>';
     h += label('By side effect') + ef.map(function (id) { var e = L.effects[id], s = p.e[id]; return '<a class="lrprog" href="#/learn/effect/' + esc(id) + '"><span class="lrrow__t">' + esc(e.title) + draftTag(e) + '</span><span class="lrrow__s">' + (s ? s.s + ' of ' + s.n + ' correct' : 'Not started') + '</span>' + bar(s ? pct(s.s, s.n) : 0) + '</a>'; }).join('');
     var restE = EFFECTS.filter(function (e) { return !L.effects[e[0]]; });
     if (restE.length) h += '<details class="lrmore"><summary>Show all ' + EFFECTS.length + ' side effects</summary>' + restE.map(function (e) { return soonRow(e[1], 'Coming'); }).join('') + '</details>';
@@ -229,7 +243,7 @@
     if (k === 'cases') return src.cases.questions.filter(valid).length + ' short cases';
     if (k === 'names') return 'Brand, generic, group';
     if (k === 'mnemonics') { var mine = (store.get('learnMine', {})[cls] || []).length; return src.mnemonics.items.length + (mine ? ' and ' + mine + ' of yours' : ' to learn'); }
-    if (k === 'sheet') return 'Print or save as PDF';
+    if (k === 'sheet') return CLS[cls].base ? 'All ' + among(cls) : 'Print or save as PDF';
     if (k === 'exam') return EXAM_N + ' questions, timed';
     if (k === 'notes') return store.get('learnNotes', {})['cls:' + cls] ? 'Saved' : 'Add your own';
     return (src.depots || []).filter(function (x) { return BY[x.drug]; }).length + ' depots';
@@ -241,9 +255,9 @@
       '<section class="lrcard lrcard--start"><div class="lrsplit"><h2>Essentials</h2><span class="lrrow__s">' + (e.step > 5 ? 'Done' : 'Step ' + e.step + ' of 5') + '</span></div><p>' + esc(e.text) + '</p>' + bar(e.pct) +
       '<a class="btn btn--solid" href="' + base + '/essentials">' + esc(e.go) + '</a></section>' +
       label('Study this class') + '<div class="lrtiles">' + TOOLS.filter(function (t) { return hasTool(cls, t[0]); }).map(function (t) {
-        return '<a class="lrtile" href="' + (t[0] === 'notes' ? '#/learn/notes/cls:' + esc(cls) : t[0] === 'sheet' ? '#/library/cheat/' + esc(cls) : base + '/' + t[0]) + '">' + tico(t[2]) + '<span class="lrrow__b"><span class="lrtile__t">' + t[1] + (src[t[0]] && src[t[0]].status ? draftTag(src[t[0]]) : '') + '</span><span class="lrtile__s">' + esc(toolSub(cls, t[0])) + '</span></span></a>';
+        return '<a class="lrtile" href="' + (t[0] === 'notes' ? '#/learn/notes/cls:' + esc(cls) : t[0] === 'sheet' ? '#/library/cheat/' + esc(baseId(cls)) : base + '/' + t[0]) + '">' + tico(t[2]) + '<span class="lrrow__b"><span class="lrtile__t">' + t[1] + (src[t[0]] && src[t[0]].status ? draftTag(src[t[0]]) : '') + '</span><span class="lrtile__s">' + esc(toolSub(cls, t[0])) + '</span></span></a>';
       }).join('') + SOON.map(function (t) { return '<div class="lrtile lrtile--soon">' + tico('clock') + '<span class="lrrow__b"><span class="lrtile__t">' + t + '</span><span class="lrtile__s">Coming</span></span></div>'; }).join('') + '</div>' +
-      '<p class="dnote"><a href="#/drugs/deck/cls-' + esc(cls) + '">Drug deck for this class</a></p></div>';
+      '<p class="dnote"><a href="#/drugs/deck/cls-' + esc(baseId(cls)) + '">Drug deck for ' + (CLS[cls].base ? 'all ' + esc(among(cls)) : 'this class') + '</a></p></div>';
   }
 
   function hideWords(text) {
@@ -301,7 +315,7 @@
       qs = all.filter(hit).concat(all.filter(function (q) { return !hit(q); })).slice(0, 5);
       qs = shuffle(qs);
     }
-    start({ kind: kind, cls: cls, title: { pre: 'Pre-test', post: 'Post-test', re: 'Re-test' }[kind] + ', ' + CLS[cls].label.toLowerCase(), items: items(qs), back: '#/learn/class/' + cls + '/essentials' });
+    start({ kind: kind, cls: cls, title: { pre: 'Pre-test', post: 'Post-test', re: 'Re-test' }[kind] + ', ' + low(cls), items: items(qs), back: '#/learn/class/' + cls + '/essentials' });
   }
 
   function strip(d, cls, skip) {
@@ -318,7 +332,7 @@
       '<nav class="lrchips" aria-label="Side effect">' + c.profile.map(function (p) { return '<a class="filter" href="' + base + '/grid/' + p[0] + '"' + (p[0] === dim ? ' aria-current="page"' : '') + '>' + esc(dimLabel(cls, p[0])) + '</a>'; }).join('') + '</nav>' +
       (sp ? '<p class="lrk">Special groups' + draftTag(sp) + '</p><nav class="lrchips" aria-label="Special groups">' + sp.cols.map(function (x) { return '<a class="filter" href="' + base + '/grid/sp-' + esc(x.id) + '"' + (x === col ? ' aria-current="page"' : '') + '>' + esc(x.label) + '</a>'; }).join('') + '</nav>' : '') +
       '<div class="lrsplit">' + (PH && f.length >= 4 ? '<label class="dchk"><input type="checkbox" data-act="pnf"' + (only ? ' checked' : '') + '> PNF only (' + f.length + ' of ' + all.length + ')</label>' : '<span></span>') +
-      (col ? '' : '<button type="button" class="btn btn--solid" data-act="drill" data-dim="' + esc(dim) + '">Drill this column</button>') + '</div>';
+      (col || !genGrid(cls, dim, 1).length ? '' : '<button type="button" class="btn btn--solid" data-act="drill" data-dim="' + esc(dim) + '">Drill this column</button>') + '</div>';
     if (col) {
       var ok = {}; ds.forEach(function (d) { ok[d.id] = 1; });
       return h + (col.shared ? '<p class="lrshared">' + fmt(col.shared) + '</p>' : '') + col.cats.map(function (k) {
@@ -333,7 +347,7 @@
         return '<a class="lrdrug" href="#/drugs/d/' + esc(d.id) + '"><span class="lrdrug__n">' + esc(d.name) + '</span>' + strip(d, cls, dim) + '</a>';
       }).join('') + '</div>';
     });
-    return h + '<p class="dnote">' + c.profile.filter(function (p) { return p[0] !== dim; }).map(function (p) { return '<b>' + esc(abbr(p[0])) + '</b> ' + esc(dimLabel(cls, p[0]).toLowerCase()); }).join(', ') + '. H high, M moderate, L low, N none or minimal. Levels compare ' + esc(c.label.toLowerCase()) + ' with each other only.</p></div>';
+    return h + '<p class="dnote">' + c.profile.filter(function (p) { return p[0] !== dim; }).map(function (p) { return '<b>' + esc(abbr(p[0])) + '</b> ' + esc(dimLabel(cls, p[0]).toLowerCase()); }).join(', ') + '. H high, M moderate, L low, N none or minimal. Levels compare ' + esc(among(cls)) + ' with each other only.</p></div>';
   }
 
   function viewFamily(cls) {
@@ -441,9 +455,13 @@
     }); }); });
     return out;
   }
+  function genGroups(cls, topic, max) {
+    var c = CLS[cls];
+    return genFrom(gridPool(cls).map(function (d) { return { d: d, why: '**' + d.name + '** is in the group: ' + groupName(c, d.group) + '.' }; }), function (x) { return 'Which group does **' + x.d.name + '** belong to?'; }, function (x) { return x.d.group; }, function (g) { return groupName(c, g); }, topic, max, (c.also || []).map(function (g) { return g.id; }));
+  }
   function genNames(cls, mode, max) {
-    var c = CLS[cls], topic = 'Names: ' + c.label.toLowerCase();
-    if (mode === 'group') return genFrom(gridPool(cls).map(function (d) { return { d: d, why: '' }; }), function (x) { return 'Which group does **' + x.d.name + '** belong to?'; }, function (x) { return x.d.group; }, function (g) { return groupName(c, g); }, topic, max);
+    var c = CLS[cls], topic = 'Names: ' + low(cls);
+    if (mode === 'group') return genGroups(cls, topic, max);
     var bl = brandList(cls), a = shuffle(bl.filter(function (x) { return x.ph; })).concat(shuffle(bl.filter(function (x) { return !x.ph; })));
     if (!PH) a = shuffle(a);
     return a.slice(0, max).map(function (x, n) {
@@ -455,13 +473,13 @@
         options: o.map(function (y) { return toG ? { t: y.d.name, drug: y.d.id } : { t: y.b }; }), answer: o.indexOf(x), why: '**' + x.b + '** is ' + x.d.name + '.', whyNot: o.map(function (y) { return y === x ? '' : toG ? 'Brand: ' + y.b + '.' : 'This is ' + y.d.name + '.'; }) };
     }).filter(Boolean);
   }
-  function groupName(c, g) { for (var i = 0; i < c.groups.length; i++) if (c.groups[i].id === g) return c.groups[i].short || c.groups[i].label; return g; }
+  function groupName(c, g) { var a = c.groups.concat(c.also || []); for (var i = 0; i < a.length; i++) if (a[i].id === g) return a[i].short || a[i].label; return g; }
   function viewNames(cls) {
     var bl = brandList(cls), ph = bl.filter(function (x) { return x.ph; }).length;
     function b(m, t, sub) { return '<button type="button" class="lrrow lrrow--btn" data-act="names" data-mode="' + m + '"><span class="lrrow__b"><span class="lrrow__t">' + t + '</span><span class="lrrow__s">' + sub + '</span></span><span class="lrrow__go" aria-hidden="true">&rsaquo;</span></button>'; }
     return '<div class="wrap page lr lr--narrow">' + partHead(cls, '', 'Name drill', 'Up to 15 questions, a new set each time.') +
-      b('generic', 'Brand to generic', bl.length + ' brands' + (ph ? ', the ' + ph + ' Philippine ones first' : '')) + b('brand', 'Generic to brand', 'Pick the brand that belongs to the drug') + b('group', 'Generic to group', 'High potency, second-generation and so on') +
-      '<p class="dnote">Philippine brands are only those confirmed in the drug entries. The rest are US brands.</p></div>';
+      b('generic', 'Brand to generic', bl.length + ' brands' + (ph ? ', the ' + ph + ' Philippine ones first' : '')) + b('brand', 'Generic to brand', 'Pick the brand that belongs to the drug') + b('group', 'Generic to group', CLS[cls].groups.slice(0, 2).map(function (g) { return esc(g.short || g.label); }).join(', ') + (CLS[cls].groups.length > 2 ? ' and so on' : '')) +
+      '<p class="dnote">' + (ph ? 'Philippine brands are only those confirmed in the drug entries. The rest are US brands.' : 'US brands. No Philippine brand is confirmed in these drug entries yet.') + '</p></div>';
   }
   function viewMnemonics(cls, f) {
     var m = L.classes[cls].mnemonics, mine = store.get('learnMine', {})[cls] || [], base = '#/learn/class/' + esc(cls) + '/mnemonics';
@@ -679,9 +697,9 @@
     }
     if (k === 'griddone') { p = P(); cp(p, cls).grid = 1; save(p); location.hash = '#/learn/class/' + cls + '/essentials'; return rerender(); }
     if (k === 'drill') { var dim = b.getAttribute('data-dim'); return start({ kind: 'drill', cls: null, title: dimLabel(cls, dim) + ' drill', items: items(genGrid(cls, dim, 6)), back: '#/learn/class/' + cls + '/grid/' + dim }); }
-    if (k === 'drill-family') { var c = CLS[cls]; return start({ kind: 'drill', title: 'Which group?', back: '#/learn/class/' + cls + '/family', items: items(genFrom(gridPool(cls).map(function (d) { return { d: d, why: '' }; }), function (x) { return 'Which group does **' + x.d.name + '** belong to?'; }, function (x) { return x.d.group; }, function (g) { for (var i = 0; i < c.groups.length; i++) if (c.groups[i].id === g) return c.groups[i].short || c.groups[i].label; return g; }, 'Groups: ' + c.label.toLowerCase(), 8)) }); }
-    if (k === 'drill-rx') { var rx = L.classes[cls].receptors || []; return start({ kind: 'drill', title: 'Effect to cause', back: '#/learn/class/' + cls + '/receptors', items: items(genFrom(rx.map(function (r) { return { r: r, why: r.note || '' }; }), function (x) { return 'Blocking which target explains **' + x.r.effect.toLowerCase() + '**?'; }, function (x) { return x.r.target; }, null, 'Receptors: ' + CLS[cls].label.toLowerCase(), 6)) }); }
-    if (k === 'drill-depot') { var dp = (L.classes[cls].depots || []).filter(function (x) { return BY[x.drug]; }); return start({ kind: 'drill', title: 'Depot intervals', back: '#/learn/class/' + cls + '/depots', items: items(genFrom(dp.map(function (x) { return { x: x, why: x.cover || '' }; }), function (y) { return 'How often is the **' + nm(y.x.drug) + '** depot usually given?'; }, function (y) { return y.x.every; }, null, 'Depots: ' + CLS[cls].label.toLowerCase(), 6)) }); }
+    if (k === 'drill-family') return start({ kind: 'drill', title: 'Which group?', back: '#/learn/class/' + cls + '/family', items: items(genGroups(cls, 'Groups: ' + low(cls), 8)) });
+    if (k === 'drill-rx') { var rx = L.classes[cls].receptors || []; return start({ kind: 'drill', title: 'Effect to cause', back: '#/learn/class/' + cls + '/receptors', items: items(genFrom(rx.map(function (r) { return { r: r, why: r.note || '' }; }), function (x) { return 'Blocking which target explains **' + x.r.effect.toLowerCase() + '**?'; }, function (x) { return x.r.target; }, null, 'Receptors: ' + low(cls), 6)) }); }
+    if (k === 'drill-depot') { var dp = (L.classes[cls].depots || []).filter(function (x) { return BY[x.drug]; }); return start({ kind: 'drill', title: 'Depot intervals', back: '#/learn/class/' + cls + '/depots', items: items(genFrom(dp.map(function (x) { return { x: x, why: x.cover || '' }; }), function (y) { return 'How often is the **' + nm(y.x.drug) + '** depot usually given?'; }, function (y) { return y.x.every; }, null, 'Depots: ' + low(cls), 6)) }); }
     if (k === 'start-eff') { var ef = b.getAttribute('data-eff'); return start({ kind: 'effect', eff: ef, title: L.effects[ef].title, items: items(shuffle(pool(L.effects[ef])).slice(0, 5)), back: '#/learn/effect/' + ef }); }
     if (k === 'drill-red') { var qs = []; EMERG.forEach(function (x) { if (L.effects[x[0]]) qs = qs.concat(pool(L.effects[x[0]])); }); return start({ kind: 'drill', title: 'The red set', items: items(shuffle(qs).slice(0, 8)), back: '#/learn/emergencies' }); }
     if (k === 'reveal-all') { var card = b.closest('.lrcard'); [].forEach.call(card.querySelectorAll('.lrhide'), function (x) { x.classList.add('is-open'); x.setAttribute('aria-label', x.textContent); }); return; }
@@ -733,7 +751,7 @@
     homeCards: function () { return Object.keys(L.classes).length || Object.keys(L.effects).length ? '<div class="lr lr--home">' + todayCard() + emergRow(EMERG.slice(0, 4).map(function (x) { return x[1].replace(' and torsades', '').replace('Neuroleptic malignant syndrome', 'NMS').replace('QT prolongation', 'QT'); }).join(', ')) + '</div>' : ''; },
     index: function () {
       var out = [{ title: 'Learn', text: 'learn lessons class essentials side effects pre-test post-test quiz drill emergencies', href: '#/learn', kind: 'Page' }];
-      Object.keys(L.classes).forEach(function (id) { if (CLS[id]) out.push({ title: CLS[id].label + ' essentials', text: 'lesson class comparison grid family map receptor depots must-know boxed warnings monitoring timeline interactions name drill mnemonics exam mode notes special groups kidney liver pregnancy ' + CLS[id].label, href: '#/learn/class/' + id, kind: 'Lesson' }); });
+      Object.keys(L.classes).forEach(function (id) { if (CLS[id]) out.push({ title: CLS[id].label + ' essentials', text: (CLS[id].baseLabel ? CLS[id].baseLabel.toLowerCase() + ' ' : '') + 'lesson class comparison grid family map receptor depots must-know boxed warnings monitoring timeline interactions name drill mnemonics exam mode notes special groups kidney liver pregnancy ' + CLS[id].label, href: '#/learn/class/' + id, kind: 'Lesson' }); });
       Object.keys(L.effects).forEach(function (id) { out.push({ title: L.effects[id].title, text: 'side effect lesson ' + (L.effects[id].lead || ''), href: '#/learn/effect/' + id, kind: 'Lesson' }); });
       out.push({ title: 'My notes', text: 'my notes own cards mnemonic', href: '#/learn/notes', kind: 'Page' });
       return out;

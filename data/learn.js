@@ -3434,6 +3434,2757 @@ window.PD_LEARN = {
      }
     ]
    }
+  },
+  "ssri-snri": {
+   "status": "draft",
+   "reviewed": null,
+   "cls": "antidepressants",
+   "groups": [
+    "ssri",
+    "snri"
+   ],
+   "label": "SSRIs and SNRIs",
+   "drillAlso": [
+    "tca",
+    "maoi"
+   ],
+   "boxed": {
+    "shared": "All of them carry the boxed warning on **suicidal thoughts and behaviour in children, adolescents and young adults**. Watch everyone who starts one, above all early and when the dose changes.",
+    "exceptions": [
+     {
+      "drugs": [
+       "fluoxetine"
+      ],
+      "text": "The combination with olanzapine (Symbyax) is also boxed for **higher death rates in elderly people with dementia-related psychosis**."
+     }
+    ],
+    "none": [],
+    "sources": [
+     {
+      "label": "Celexa full prescribing information (AbbVie), revised 10/2023",
+      "url": "https://www.rxabbvie.com/pdf/celexa_pi.pdf"
+     },
+     {
+      "label": "Effexor XR (Viatris) label, DailyMed, revised 8/2023",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
+     },
+     {
+      "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+     },
+     {
+      "label": "Symbyax prescribing information (FDA label PDF), revised 9/2021",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/021520s054lbl.pdf"
+     }
+    ]
+   },
+   "mustKnow": [
+    {
+     "id": "ss-mk-01",
+     "title": "Boxed warning, and what to ask first",
+     "text": "All of them are boxed for {{suicidal thoughts and behaviour}} in children, adolescents and young adults. Before the first dose, ask about a personal or family history of {{bipolar disorder}} or mania.",
+     "drugs": [
+      "sertraline",
+      "citalopram",
+      "venlafaxine",
+      "vilazodone"
+     ],
+     "sources": [
+      {
+       "label": "Zoloft prescribing information, revised 8/2023 (FDA); page notes it may not be the latest",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf"
+      },
+      {
+       "label": "Celexa full prescribing information (AbbVie), revised 10/2023",
+       "url": "https://www.rxabbvie.com/pdf/celexa_pi.pdf"
+      },
+      {
+       "label": "Effexor XR (Viatris) label, DailyMed, revised 8/2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
+      },
+      {
+       "label": "Viibryd prescribing information (AbbVie, revised 10/2023)",
+       "url": "https://www.rxabbvie.com/pdf/viibryd_pi.pdf"
+      }
+     ]
+    },
+    {
+     "id": "ss-mk-02",
+     "title": "Sexual side effects",
+     "text": "{{Paroxetine}}, {{sertraline}} and {{venlafaxine}} are rated high for sexual side effects. {{Vilazodone}} is the only one of this set rated low.",
+     "drugs": [
+      "paroxetine",
+      "sertraline",
+      "venlafaxine",
+      "vilazodone"
+     ],
+     "sources": [
+      {
+       "label": "Paxil tablets and oral suspension (Apotex), DailyMed, revised 9/2026, updated 29 September 2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e"
+      },
+      {
+       "label": "Zoloft prescribing information, revised 8/2023 (FDA); page notes it may not be the latest",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf"
+      },
+      {
+       "label": "Effexor XR (Viatris) label, DailyMed, revised 8/2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
+      },
+      {
+       "label": "Viibryd prescribing information (AbbVie, revised 10/2023)",
+       "url": "https://www.rxabbvie.com/pdf/viibryd_pi.pdf"
+      }
+     ]
+    },
+    {
+     "id": "ss-mk-03",
+     "title": "The MAOI gap",
+     "text": "After an MAOI, wait at least {{14 days}} before starting any of these. Going the other way the gap depends on the drug: {{5 weeks}} after fluoxetine, {{21 days}} after vortioxetine, 14 days after the other SSRIs, 7 days after venlafaxine, desvenlafaxine or levomilnacipran, and 5 days after duloxetine or milnacipran.",
+     "drugs": [
+      "fluoxetine",
+      "vortioxetine",
+      "sertraline",
+      "venlafaxine",
+      "duloxetine",
+      "milnacipran"
+     ],
+     "sources": [
+      {
+       "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+      },
+      {
+       "label": "Trintellix (Takeda) label, DailyMed, revised 2/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a5b68e2-14d0-419d-9ec6-1ca97145e838"
+      },
+      {
+       "label": "Zoloft prescribing information, revised 8/2023 (FDA); page notes it may not be the latest",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf"
+      },
+      {
+       "label": "Effexor XR (Viatris) label, DailyMed, revised 8/2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
+      },
+      {
+       "label": "Cymbalta prescribing information (Lilly), revised 8/2023",
+       "url": "https://uspl.lilly.com/cymbalta/cymbalta.html"
+      },
+      {
+       "label": "Savella prescribing information, DailyMed (revised 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16a4a314-f97e-4e91-95e9-576a3773d284"
+      }
+     ]
+    },
+    {
+     "id": "ss-mk-04",
+     "title": "Citalopram has a ceiling",
+     "text": "Citalopram prolongs the QT interval with dose: never above {{40 mg}} a day. The limit is {{20 mg}} a day over age 60, in liver impairment, in CYP2C19 poor metabolisers, and with a CYP2C19 inhibitor such as {{omeprazole}}.",
+     "drugs": [
+      "citalopram"
+     ],
+     "sources": [
+      {
+       "label": "Celexa full prescribing information (AbbVie), revised 10/2023",
+       "url": "https://www.rxabbvie.com/pdf/celexa_pi.pdf"
+      }
+     ]
+    },
+    {
+     "id": "ss-mk-05",
+     "title": "The three strongest enzyme blockers",
+     "text": "{{Fluoxetine}} and {{paroxetine}} are strong CYP2D6 inhibitors. {{Fluvoxamine}} blocks CYP1A2, 2C9, 2C19 and 3A4, and must not be given with {{tizanidine}}.",
+     "drugs": [
+      "fluoxetine",
+      "paroxetine",
+      "fluvoxamine"
+     ],
+     "sources": [
+      {
+       "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+      },
+      {
+       "label": "Paxil tablets and oral suspension (Apotex), DailyMed, revised 9/2026, updated 29 September 2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e"
+      },
+      {
+       "label": "Fluvoxamine maleate tablets prescribing information (FDA label PDF), revised 8/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021519s026lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "ss-mk-06",
+     "title": "Two cautions for paroxetine",
+     "text": "Paroxetine may make {{tamoxifen}} work less well, because it blocks CYP2D6. Use in the {{first trimester}} is linked to a small rise in {{heart defects}} in the baby.",
+     "drugs": [
+      "paroxetine"
+     ],
+     "sources": [
+      {
+       "label": "Paxil tablets and oral suspension (Apotex), DailyMed, revised 9/2026, updated 29 September 2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e"
+      }
+     ]
+    },
+    {
+     "id": "ss-mk-07",
+     "title": "SNRIs and blood pressure",
+     "text": "Check {{blood pressure}} before and during treatment with every SNRI. With venlafaxine the rise goes up with the {{dose}}. Levomilnacipran and milnacipran also raise the {{heart rate}}.",
+     "drugs": [
+      "venlafaxine",
+      "desvenlafaxine",
+      "duloxetine",
+      "levomilnacipran",
+      "milnacipran"
+     ],
+     "sources": [
+      {
+       "label": "Effexor XR (Viatris) label, DailyMed, revised 8/2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
+      },
+      {
+       "label": "Pristiq FDA label, revised 8/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021992s051lbl.pdf"
+      },
+      {
+       "label": "Cymbalta prescribing information (Lilly), revised 8/2023",
+       "url": "https://uspl.lilly.com/cymbalta/cymbalta.html"
+      },
+      {
+       "label": "Fetzima prescribing information (AbbVie, revised 4/2024)",
+       "url": "https://www.rxabbvie.com/pdf/fetzima_pi.pdf"
+      },
+      {
+       "label": "Savella prescribing information, DailyMed (revised 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16a4a314-f97e-4e91-95e9-576a3773d284"
+      }
+     ]
+    },
+    {
+     "id": "ss-mk-08",
+     "title": "Stopping",
+     "text": "{{Taper}} rather than stop suddenly. Sudden stopping is a marked problem with {{venlafaxine}} and {{paroxetine}}. {{Fluoxetine}} partly tapers itself because of its long half-life. Vortioxetine is the exception: 10 mg or less can be stopped at once, and higher doses go to 10 mg for a week first.",
+     "drugs": [
+      "venlafaxine",
+      "paroxetine",
+      "fluoxetine",
+      "vortioxetine"
+     ],
+     "sources": [
+      {
+       "label": "Effexor XR (Viatris) label, DailyMed, revised 8/2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
+      },
+      {
+       "label": "Paxil tablets and oral suspension (Apotex), DailyMed, revised 9/2026, updated 29 September 2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e"
+      },
+      {
+       "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+      },
+      {
+       "label": "Trintellix (Takeda) label, DailyMed, revised 2/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a5b68e2-14d0-419d-9ec6-1ca97145e838"
+      }
+     ]
+    },
+    {
+     "id": "ss-mk-09",
+     "title": "When to avoid duloxetine",
+     "text": "Avoid duloxetine in {{chronic liver disease}} or cirrhosis, and when the GFR is under {{30 mL/min}}.",
+     "drugs": [
+      "duloxetine"
+     ],
+     "sources": [
+      {
+       "label": "Cymbalta prescribing information (Lilly), revised 8/2023",
+       "url": "https://uspl.lilly.com/cymbalta/cymbalta.html"
+      }
+     ]
+    },
+    {
+     "id": "ss-mk-10",
+     "title": "Bleeding and low sodium",
+     "text": "SSRIs and SNRIs can raise the risk of {{bleeding}}, more so with NSAIDs, aspirin or warfarin. Any of them can cause {{low sodium}}, above all in {{older adults}} and people on diuretics.",
+     "drugs": [
+      "sertraline",
+      "paroxetine",
+      "venlafaxine",
+      "duloxetine"
+     ],
+     "sources": [
+      {
+       "label": "Zoloft prescribing information, revised 8/2023 (FDA); page notes it may not be the latest",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf"
+      },
+      {
+       "label": "Paxil tablets and oral suspension (Apotex), DailyMed, revised 9/2026, updated 29 September 2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e"
+      },
+      {
+       "label": "Effexor XR (Viatris) label, DailyMed, revised 8/2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
+      },
+      {
+       "label": "Cymbalta prescribing information (Lilly), revised 8/2023",
+       "url": "https://uspl.lilly.com/cymbalta/cymbalta.html"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "label": "Also act on serotonin receptors",
+     "drugs": [
+      "vilazodone",
+      "vortioxetine"
+     ]
+    },
+    {
+     "label": "Closely related",
+     "drugs": [
+      "citalopram",
+      "escitalopram"
+     ]
+    },
+    {
+     "label": "Venlafaxine and its active metabolite",
+     "drugs": [
+      "venlafaxine",
+      "desvenlafaxine"
+     ]
+    },
+    {
+     "label": "US label is for fibromyalgia only",
+     "drugs": [
+      "milnacipran"
+     ]
+    }
+   ],
+   "familyRule": "Both groups block **serotonin** reuptake. **SNRIs** also block **norepinephrine** reuptake, which is why every SNRI needs blood pressure checks.",
+   "receptors": [
+    {
+     "target": "Serotonin transporter (SERT)",
+     "effect": "Early nausea and sexual side effects",
+     "dim": "sexual",
+     "note": "Every SSRI and SNRI blocks it.",
+     "sources": [
+      {
+       "label": "Ferguson 2001: SSRI adverse effects and tolerability",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC181155/"
+      },
+      {
+       "label": "Table: antidepressant classes, actions and side effects (2023)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9953611/table/biomedicines-11-00550-t001"
+      }
+     ]
+    },
+    {
+     "target": "Serotonin transporter (SERT)",
+     "effect": "Low sodium in older people",
+     "dim": null,
+     "note": "More likely with a diuretic.",
+     "sources": [
+      {
+       "label": "Ferguson 2001: SSRI adverse effects and tolerability",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC181155/"
+      },
+      {
+       "label": "Zoloft prescribing information, revised 8/2023 (FDA); page notes it may not be the latest",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Norepinephrine transporter (NET)",
+     "effect": "Higher blood pressure and heart rate",
+     "dim": null,
+     "note": "SNRIs only. Fastest pulse with levomilnacipran and milnacipran.",
+     "sources": [
+      {
+       "label": "Table: antidepressant classes, actions and side effects (2023)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9953611/table/biomedicines-11-00550-t001"
+      },
+      {
+       "label": "Fetzima prescribing information (AbbVie, revised 4/2024)",
+       "url": "https://www.rxabbvie.com/pdf/fetzima_pi.pdf"
+      },
+      {
+       "label": "Savella prescribing information, DailyMed (revised 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16a4a314-f97e-4e91-95e9-576a3773d284"
+      },
+      {
+       "label": "Effexor XR (Viatris) label, DailyMed, revised 8/2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
+      }
+     ]
+    },
+    {
+     "target": "Muscarinic receptors",
+     "effect": "Dry mouth and constipation",
+     "dim": "ach",
+     "note": "Paroxetine is rated moderate, the others low or none. Dry mouth can still occur with a low rating.",
+     "sources": [
+      {
+       "label": "StatPearls: Physiology, Acetylcholine",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK557825/"
+      },
+      {
+       "label": "Paxil tablets and oral suspension (Apotex), DailyMed, revised 9/2026, updated 29 September 2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e"
+      }
+     ]
+    },
+    {
+     "target": "CYP2D6",
+     "effect": "Higher levels of tricyclics and metoprolol",
+     "dim": "interact",
+     "note": "Fluoxetine and paroxetine block it strongly, duloxetine moderately.",
+     "sources": [
+      {
+       "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+      },
+      {
+       "label": "Paxil tablets and oral suspension (Apotex), DailyMed, revised 9/2026, updated 29 September 2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e"
+      },
+      {
+       "label": "Cymbalta prescribing information (Lilly), revised 8/2023",
+       "url": "https://uspl.lilly.com/cymbalta/cymbalta.html"
+      }
+     ]
+    },
+    {
+     "target": "CYP1A2",
+     "effect": "Higher levels of tizanidine and theophylline",
+     "dim": null,
+     "note": "Fluvoxamine. It blocks CYP2C9, 2C19 and 3A4 too.",
+     "sources": [
+      {
+       "label": "Fluvoxamine maleate tablets prescribing information (FDA label PDF), revised 8/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021519s026lbl.pdf"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "ss-q-01",
+     "pool": "pre",
+     "topic": "Switching: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "Fluoxetine has just been stopped. How long must pass before an MAOI can start?",
+     "options": [
+      {
+       "t": "At least 3 days"
+      },
+      {
+       "t": "At least 5 weeks"
+      },
+      {
+       "t": "At least 1 week"
+      },
+      {
+       "t": "At least 2 weeks"
+      }
+     ],
+     "answer": 1,
+     "why": "Fluoxetine and its active metabolite leave slowly, so its gap is the longest of the group.",
+     "whyNot": [
+      "Far too short for any of these drugs.",
+      "",
+      "This is the gap after venlafaxine, not fluoxetine.",
+      "This is the gap after most other SSRIs."
+     ],
+     "from": [
+      "fluoxetine"
+     ],
+     "mk": "ss-mk-03"
+    },
+    {
+     "id": "ss-q-02",
+     "pool": "pre",
+     "topic": "QTc and dose: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "What daily dose of citalopram should never be exceeded, even in a healthy young adult?",
+     "options": [
+      {
+       "t": "20 mg"
+      },
+      {
+       "t": "60 mg"
+      },
+      {
+       "t": "40 mg"
+      },
+      {
+       "t": "80 mg"
+      }
+     ],
+     "answer": 2,
+     "why": "Citalopram prolongs the QT interval with dose, so 40 mg a day is never exceeded.",
+     "whyNot": [
+      "This is the limit for four groups, such as people over 60.",
+      "Above the limit, because of QT prolongation.",
+      "",
+      "Above the limit, because of QT prolongation."
+     ],
+     "from": [
+      "citalopram"
+     ],
+     "mk": "ss-mk-04"
+    },
+    {
+     "id": "ss-q-03",
+     "pool": "pre",
+     "topic": "CYP interactions: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "Which of these four is rated highest for CYP interactions?",
+     "options": [
+      {
+       "t": "Escitalopram",
+       "drug": "escitalopram"
+      },
+      {
+       "t": "Desvenlafaxine",
+       "drug": "desvenlafaxine"
+      },
+      {
+       "t": "Levomilnacipran",
+       "drug": "levomilnacipran"
+      },
+      {
+       "t": "Paroxetine",
+       "drug": "paroxetine"
+      }
+     ],
+     "answer": 3,
+     "why": "Paroxetine is a strong CYP2D6 inhibitor and is rated high.",
+     "whyNot": [
+      "Rated low.",
+      "Rated low.",
+      "Rated low.",
+      ""
+     ],
+     "from": [
+      "paroxetine",
+      "escitalopram",
+      "desvenlafaxine",
+      "levomilnacipran"
+     ],
+     "mk": "ss-mk-05",
+     "cmp": "interact"
+    },
+    {
+     "id": "ss-q-04",
+     "pool": "pre",
+     "topic": "Blood pressure: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "What should be checked before starting venlafaxine and regularly afterwards?",
+     "options": [
+      {
+       "t": "Blood pressure"
+      },
+      {
+       "t": "Neutrophil count"
+      },
+      {
+       "t": "Prolactin"
+      },
+      {
+       "t": "Thyroid function"
+      }
+     ],
+     "answer": 0,
+     "why": "Venlafaxine can cause a sustained, dose-related rise in blood pressure.",
+     "whyNot": [
+      "",
+      "This belongs to clozapine.",
+      "Its entry does not ask for this.",
+      "Its entry does not ask for this."
+     ],
+     "from": [
+      "venlafaxine"
+     ],
+     "mk": "ss-mk-07"
+    },
+    {
+     "id": "ss-q-05",
+     "pool": "pre",
+     "topic": "Boxed warnings: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "What does the boxed warning shared by all SSRIs and SNRIs concern?",
+     "options": [
+      {
+       "t": "Severe neutropenia"
+      },
+      {
+       "t": "Suicidal thoughts and behaviour in young people"
+      },
+      {
+       "t": "Death in dementia-related psychosis"
+      },
+      {
+       "t": "Liver failure"
+      }
+     ],
+     "answer": 1,
+     "why": "It covers children, adolescents and young adults.",
+     "whyNot": [
+      "This is boxed for clozapine.",
+      "",
+      "This is the shared warning of antipsychotics.",
+      "This is not their shared warning."
+     ],
+     "from": [
+      "sertraline",
+      "venlafaxine"
+     ],
+     "mk": "ss-mk-01"
+    },
+    {
+     "id": "ss-q-06",
+     "pool": "post",
+     "topic": "Boxed warnings: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "In the pooled trials on the citalopram label, which age group had the most extra cases of suicidal thoughts and behaviour per 1,000 treated?",
+     "options": [
+      {
+       "t": "18 to 24"
+      },
+      {
+       "t": "25 to 64"
+      },
+      {
+       "t": "Under 18"
+      },
+      {
+       "t": "65 and over"
+      }
+     ],
+     "answer": 2,
+     "why": "About 14 extra cases per 1,000 under 18. The extra risk shrinks with age, and at 25 and over there were fewer cases than on placebo.",
+     "whyNot": [
+      "About 5 extra cases per 1,000.",
+      "About 1 case fewer per 1,000.",
+      "",
+      "About 6 cases fewer per 1,000."
+     ],
+     "from": [
+      "citalopram"
+     ],
+     "mk": "ss-mk-01"
+    },
+    {
+     "id": "ss-q-07",
+     "pool": "post",
+     "topic": "Sexual side effects: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "Which of these four is rated lowest for sexual side effects?",
+     "options": [
+      {
+       "t": "Paroxetine",
+       "drug": "paroxetine"
+      },
+      {
+       "t": "Sertraline",
+       "drug": "sertraline"
+      },
+      {
+       "t": "Venlafaxine",
+       "drug": "venlafaxine"
+      },
+      {
+       "t": "Vilazodone",
+       "drug": "vilazodone"
+      }
+     ],
+     "answer": 3,
+     "why": "Vilazodone is rated low.",
+     "whyNot": [
+      "Rated high.",
+      "Rated high.",
+      "Rated high.",
+      ""
+     ],
+     "from": [
+      "vilazodone",
+      "paroxetine",
+      "sertraline",
+      "venlafaxine"
+     ],
+     "mk": "ss-mk-02",
+     "cmp": "sexual"
+    },
+    {
+     "id": "ss-q-08",
+     "pool": "post",
+     "topic": "Switching: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "Venlafaxine is being replaced by an MAOI. What is the shortest gap after the last venlafaxine dose?",
+     "options": [
+      {
+       "t": "7 days"
+      },
+      {
+       "t": "1 day"
+      },
+      {
+       "t": "14 days"
+      },
+      {
+       "t": "5 weeks"
+      }
+     ],
+     "answer": 0,
+     "why": "At least 7 days after venlafaxine, and at least 14 days after an MAOI.",
+     "whyNot": [
+      "",
+      "Too short: this risks serotonin syndrome.",
+      "This is the gap in the other direction, from an MAOI to venlafaxine.",
+      "This is the gap after fluoxetine."
+     ],
+     "from": [
+      "venlafaxine"
+     ],
+     "mk": "ss-mk-03"
+    },
+    {
+     "id": "ss-q-09",
+     "pool": "post",
+     "topic": "QTc and dose: SSRIs and SNRIs",
+     "kind": "case",
+     "stem": "A 68-year-old woman with normal liver tests takes citalopram for depression. What is the most she should take in a day?",
+     "options": [
+      {
+       "t": "10 mg"
+      },
+      {
+       "t": "20 mg"
+      },
+      {
+       "t": "30 mg"
+      },
+      {
+       "t": "40 mg"
+      }
+     ],
+     "answer": 1,
+     "why": "Over age 60 the limit is 20 mg a day.",
+     "whyNot": [
+      "This is the limit for escitalopram in older adults.",
+      "",
+      "Above the limit over age 60.",
+      "This is the limit for younger adults."
+     ],
+     "from": [
+      "citalopram",
+      "escitalopram"
+     ],
+     "mk": "ss-mk-04"
+    },
+    {
+     "id": "ss-q-10",
+     "pool": "post",
+     "topic": "CYP interactions: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "Which SSRI must not be given with tizanidine?",
+     "options": [
+      {
+       "t": "Sertraline",
+       "drug": "sertraline"
+      },
+      {
+       "t": "Citalopram",
+       "drug": "citalopram"
+      },
+      {
+       "t": "Fluvoxamine",
+       "drug": "fluvoxamine"
+      },
+      {
+       "t": "Escitalopram",
+       "drug": "escitalopram"
+      }
+     ],
+     "answer": 2,
+     "why": "Fluvoxamine raised tizanidine exposure about 33 times. The pair is contraindicated.",
+     "whyNot": [
+      "Its entry does not list tizanidine.",
+      "Its entry does not list tizanidine.",
+      "",
+      "Its entry does not list tizanidine."
+     ],
+     "from": [
+      "fluvoxamine",
+      "sertraline",
+      "citalopram",
+      "escitalopram"
+     ],
+     "mk": "ss-mk-05"
+    },
+    {
+     "id": "ss-q-11",
+     "pool": "post",
+     "topic": "CYP interactions: SSRIs and SNRIs",
+     "kind": "case",
+     "stem": "A woman with breast cancer takes tamoxifen. Which SSRI may make tamoxifen work less well by strongly blocking CYP2D6?",
+     "options": [
+      {
+       "t": "Citalopram",
+       "drug": "citalopram"
+      },
+      {
+       "t": "Escitalopram",
+       "drug": "escitalopram"
+      },
+      {
+       "t": "Vilazodone",
+       "drug": "vilazodone"
+      },
+      {
+       "t": "Paroxetine",
+       "drug": "paroxetine"
+      }
+     ],
+     "answer": 3,
+     "why": "Tamoxifen needs CYP2D6 to form its active metabolite, endoxifen. Paroxetine lowers endoxifen.",
+     "whyNot": [
+      "Not a strong CYP2D6 inhibitor.",
+      "Not a strong CYP2D6 inhibitor.",
+      "Not a strong CYP2D6 inhibitor.",
+      ""
+     ],
+     "from": [
+      "paroxetine"
+     ],
+     "mk": "ss-mk-06",
+     "also": [
+      "ss-mk-05"
+     ]
+    },
+    {
+     "id": "ss-q-12",
+     "pool": "post",
+     "topic": "Blood pressure: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "Which of these four needs blood pressure and heart rate checks before and during treatment?",
+     "options": [
+      {
+       "t": "Levomilnacipran",
+       "drug": "levomilnacipran"
+      },
+      {
+       "t": "Sertraline",
+       "drug": "sertraline"
+      },
+      {
+       "t": "Escitalopram",
+       "drug": "escitalopram"
+      },
+      {
+       "t": "Vortioxetine",
+       "drug": "vortioxetine"
+      }
+     ],
+     "answer": 0,
+     "why": "It is an SNRI, and it raises the heart rate by about 7 beats a minute on average.",
+     "whyNot": [
+      "",
+      "An SSRI. Its entry sets no blood pressure checks.",
+      "An SSRI. Its entry sets no blood pressure checks.",
+      "Its entry sets no blood pressure checks."
+     ],
+     "from": [
+      "levomilnacipran",
+      "sertraline",
+      "escitalopram",
+      "vortioxetine"
+     ],
+     "mk": "ss-mk-07"
+    },
+    {
+     "id": "ss-q-13",
+     "pool": "post",
+     "topic": "Stopping: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "Which of these four partly tapers itself when it is stopped?",
+     "options": [
+      {
+       "t": "Paroxetine",
+       "drug": "paroxetine"
+      },
+      {
+       "t": "Fluoxetine",
+       "drug": "fluoxetine"
+      },
+      {
+       "t": "Venlafaxine",
+       "drug": "venlafaxine"
+      },
+      {
+       "t": "Sertraline",
+       "drug": "sertraline"
+      }
+     ],
+     "answer": 1,
+     "why": "Its active metabolite, norfluoxetine, has a half-life of 4 to 16 days.",
+     "whyNot": [
+      "Known for discontinuation symptoms.",
+      "",
+      "Known for a marked discontinuation syndrome.",
+      "Needs a gradual taper. Half-life about 26 hours."
+     ],
+     "from": [
+      "fluoxetine",
+      "paroxetine",
+      "venlafaxine",
+      "sertraline"
+     ],
+     "mk": "ss-mk-08"
+    },
+    {
+     "id": "ss-q-14",
+     "pool": "post",
+     "topic": "Liver and kidney: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "Which of these four should be avoided in cirrhosis?",
+     "options": [
+      {
+       "t": "Vortioxetine",
+       "drug": "vortioxetine"
+      },
+      {
+       "t": "Vilazodone",
+       "drug": "vilazodone"
+      },
+      {
+       "t": "Duloxetine",
+       "drug": "duloxetine"
+      },
+      {
+       "t": "Levomilnacipran",
+       "drug": "levomilnacipran"
+      }
+     ],
+     "answer": 2,
+     "why": "Duloxetine is avoided in chronic liver disease and cirrhosis.",
+     "whyNot": [
+      "No dose change in liver impairment.",
+      "No dose change in liver impairment.",
+      "",
+      "No dose change in liver impairment."
+     ],
+     "from": [
+      "duloxetine",
+      "vortioxetine",
+      "vilazodone",
+      "levomilnacipran"
+     ],
+     "mk": "ss-mk-09"
+    },
+    {
+     "id": "ss-q-15",
+     "pool": "post",
+     "topic": "Bleeding and sodium: SSRIs and SNRIs",
+     "kind": "case",
+     "stem": "A 76-year-old woman on a diuretic starts sertraline. Which blood result needs watching most?",
+     "options": [
+      {
+       "t": "Calcium"
+      },
+      {
+       "t": "Neutrophil count"
+      },
+      {
+       "t": "Prolactin"
+      },
+      {
+       "t": "Sodium"
+      }
+     ],
+     "answer": 3,
+     "why": "Older age and diuretics both raise the risk of low sodium.",
+     "whyNot": [
+      "Its entry does not ask for this.",
+      "This belongs to clozapine.",
+      "Its entry does not ask for this.",
+      ""
+     ],
+     "from": [
+      "sertraline"
+     ],
+     "mk": "ss-mk-10"
+    },
+    {
+     "id": "ss-q-16",
+     "pool": "retest",
+     "topic": "Switching: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "An MAOI has been stopped. How long must pass before any SSRI or SNRI can start?",
+     "options": [
+      {
+       "t": "At least 14 days"
+      },
+      {
+       "t": "At least 2 days"
+      },
+      {
+       "t": "At least 5 days"
+      },
+      {
+       "t": "At least 7 days"
+      }
+     ],
+     "answer": 0,
+     "why": "The gap after an MAOI is the same for all of them.",
+     "whyNot": [
+      "",
+      "Too short: this risks serotonin syndrome.",
+      "This is the gap from duloxetine or milnacipran to an MAOI.",
+      "This is the gap from venlafaxine to an MAOI."
+     ],
+     "from": [
+      "sertraline",
+      "venlafaxine",
+      "duloxetine",
+      "milnacipran"
+     ],
+     "mk": "ss-mk-03"
+    },
+    {
+     "id": "ss-q-17",
+     "pool": "retest",
+     "topic": "QTc and dose: SSRIs and SNRIs",
+     "kind": "case",
+     "stem": "A 40-year-old man on citalopram starts omeprazole. What is his citalopram limit now?",
+     "options": [
+      {
+       "t": "10 mg a day"
+      },
+      {
+       "t": "20 mg a day"
+      },
+      {
+       "t": "40 mg a day"
+      },
+      {
+       "t": "60 mg a day"
+      }
+     ],
+     "answer": 1,
+     "why": "Omeprazole blocks CYP2C19 and raises citalopram levels.",
+     "whyNot": [
+      "Lower than the label asks.",
+      "",
+      "This was his limit before omeprazole.",
+      "Never allowed."
+     ],
+     "from": [
+      "citalopram"
+     ],
+     "mk": "ss-mk-04",
+     "also": [
+      "ss-mk-05"
+     ]
+    },
+    {
+     "id": "ss-q-18",
+     "pool": "retest",
+     "topic": "CYP interactions: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "Which of these four is rated lowest for CYP interactions?",
+     "options": [
+      {
+       "t": "Fluoxetine",
+       "drug": "fluoxetine"
+      },
+      {
+       "t": "Fluvoxamine",
+       "drug": "fluvoxamine"
+      },
+      {
+       "t": "Milnacipran",
+       "drug": "milnacipran"
+      },
+      {
+       "t": "Paroxetine",
+       "drug": "paroxetine"
+      }
+     ],
+     "answer": 2,
+     "why": "Milnacipran is rated none or minimal. More than half of a dose leaves unchanged in the urine.",
+     "whyNot": [
+      "Rated high.",
+      "Rated high.",
+      "",
+      "Rated high."
+     ],
+     "from": [
+      "milnacipran",
+      "fluoxetine",
+      "fluvoxamine",
+      "paroxetine"
+     ],
+     "mk": "ss-mk-05",
+     "cmp": "interact"
+    },
+    {
+     "id": "ss-q-19",
+     "pool": "retest",
+     "topic": "Pregnancy: SSRIs and SNRIs",
+     "kind": "fact",
+     "stem": "Which SSRI entry warns of heart defects after first-trimester use?",
+     "options": [
+      {
+       "t": "Sertraline",
+       "drug": "sertraline"
+      },
+      {
+       "t": "Fluoxetine",
+       "drug": "fluoxetine"
+      },
+      {
+       "t": "Citalopram",
+       "drug": "citalopram"
+      },
+      {
+       "t": "Paroxetine",
+       "drug": "paroxetine"
+      }
+     ],
+     "answer": 3,
+     "why": "The rise is small: less than two-fold overall.",
+     "whyNot": [
+      "No clear overall rise in major birth defects.",
+      "Its entry lists late-pregnancy risks only.",
+      "Its entry lists late-pregnancy risks only.",
+      ""
+     ],
+     "from": [
+      "paroxetine",
+      "sertraline",
+      "fluoxetine",
+      "citalopram"
+     ],
+     "mk": "ss-mk-06"
+    },
+    {
+     "id": "ss-q-20",
+     "pool": "retest",
+     "topic": "Blood pressure: SSRIs and SNRIs",
+     "kind": "case",
+     "stem": "Blood pressure stays high on venlafaxine. What does its entry say to do?",
+     "options": [
+      {
+       "t": "Lower the dose or stop"
+      },
+      {
+       "t": "Raise the dose"
+      },
+      {
+       "t": "Carry on and recheck in a year"
+      },
+      {
+       "t": "Add a second SNRI"
+      }
+     ],
+     "answer": 0,
+     "why": "The rise is dose-related.",
+     "whyNot": [
+      "",
+      "The rise is dose-related, so this could make it worse.",
+      "A sustained rise needs action.",
+      "This adds to the problem and to serotonin risk."
+     ],
+     "from": [
+      "venlafaxine"
+     ],
+     "mk": "ss-mk-07"
+    },
+    {
+     "id": "ss-q-21",
+     "pool": "retest",
+     "topic": "Stopping: SSRIs and SNRIs",
+     "kind": "case",
+     "stem": "During a venlafaxine taper the symptoms become intolerable. What does its entry suggest?",
+     "options": [
+      {
+       "t": "Stop at once"
+      },
+      {
+       "t": "Go back to the last dose, then taper more slowly"
+      },
+      {
+       "t": "Double the original dose"
+      },
+      {
+       "t": "Start an MAOI the same day"
+      }
+     ],
+     "answer": 1,
+     "why": "Some people need months to come off.",
+     "whyNot": [
+      "This makes discontinuation symptoms more likely.",
+      "",
+      "Its entry does not suggest this.",
+      "Contraindicated: a gap is needed."
+     ],
+     "from": [
+      "venlafaxine"
+     ],
+     "mk": "ss-mk-08"
+    },
+    {
+     "id": "ss-q-22",
+     "pool": "retest",
+     "topic": "Liver and kidney: SSRIs and SNRIs",
+     "kind": "case",
+     "stem": "A man has a GFR of 22 mL/min. Which of these four should he avoid?",
+     "options": [
+      {
+       "t": "Sertraline",
+       "drug": "sertraline"
+      },
+      {
+       "t": "Vortioxetine",
+       "drug": "vortioxetine"
+      },
+      {
+       "t": "Duloxetine",
+       "drug": "duloxetine"
+      },
+      {
+       "t": "Vilazodone",
+       "drug": "vilazodone"
+      }
+     ],
+     "answer": 2,
+     "why": "Duloxetine is avoided when the GFR is under 30.",
+     "whyNot": [
+      "No change in kidney impairment.",
+      "No change in kidney impairment.",
+      "",
+      "No change. Studied down to a GFR of 15."
+     ],
+     "from": [
+      "duloxetine",
+      "sertraline",
+      "vortioxetine",
+      "vilazodone"
+     ],
+     "mk": "ss-mk-09"
+    },
+    {
+     "id": "ss-q-23",
+     "pool": "retest",
+     "topic": "Bleeding and sodium: SSRIs and SNRIs",
+     "kind": "case",
+     "stem": "A man on warfarin starts paroxetine. What needs closer watching?",
+     "options": [
+      {
+       "t": "Neutrophil count"
+      },
+      {
+       "t": "Prolactin"
+      },
+      {
+       "t": "Serum calcium"
+      },
+      {
+       "t": "INR and signs of bleeding"
+      }
+     ],
+     "answer": 3,
+     "why": "SSRIs and SNRIs add to the bleeding risk of anticoagulants.",
+     "whyNot": [
+      "This belongs to clozapine.",
+      "Its entry does not ask for this.",
+      "Its entry does not ask for this.",
+      ""
+     ],
+     "from": [
+      "paroxetine"
+     ],
+     "mk": "ss-mk-10"
+    }
+   ],
+   "monitoring": {
+    "status": "draft",
+    "reviewed": null,
+    "tracks": [
+     {
+      "id": "everyone",
+      "label": "Everyone",
+      "title": "Checks for every SSRI and SNRI",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "Ask about personal or family **bipolar disorder**, mania or hypomania. Ask about bleeding risk, NSAIDs and warfarin"
+       },
+       {
+        "when": "First months",
+        "what": "**Suicidal thoughts and behaviour**, worsening mood or new agitation"
+       },
+       {
+        "when": "After each dose change",
+        "what": "Suicidal thoughts again"
+       },
+       {
+        "when": "If at higher risk",
+        "what": "**Sodium** in older adults and people on diuretics. **INR** with warfarin"
+       },
+       {
+        "when": "When stopping",
+        "what": "Taper (vortioxetine 10 mg or less can simply stop). Ask about dizziness, nausea, tingling and irritability"
+       }
+      ],
+      "note": "The labels set no routine blood test schedule for SSRIs.",
+      "from": [
+       "sertraline",
+       "escitalopram",
+       "paroxetine",
+       "venlafaxine",
+       "vilazodone",
+       "vortioxetine"
+      ]
+     },
+     {
+      "id": "bp",
+      "label": "Blood pressure",
+      "title": "SNRIs: blood pressure and pulse",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Blood pressure**. Control it first if it is high. Heart rate too for levomilnacipran and milnacipran"
+       },
+       {
+        "when": "During treatment",
+        "what": "Regular blood pressure checks. Heart rate too for levomilnacipran and milnacipran"
+       },
+       {
+        "when": "If it stays high",
+        "what": "Venlafaxine: lower the dose or stop"
+       }
+      ],
+      "note": "The entries say regularly or periodically. None gives fixed dates.",
+      "from": [
+       "venlafaxine",
+       "desvenlafaxine",
+       "duloxetine",
+       "levomilnacipran",
+       "milnacipran"
+      ]
+     },
+     {
+      "id": "heart",
+      "label": "Heart",
+      "title": "Citalopram: ECG and electrolytes",
+      "steps": [
+       {
+        "when": "Before starting, if at risk",
+        "what": "**Potassium and magnesium**, corrected first"
+       },
+       {
+        "when": "During treatment, if at risk",
+        "what": "Repeat potassium and magnesium. **ECG** with other QT-prolonging drugs, or if it must be used despite long QT, slow pulse, recent heart attack or uncompensated heart failure"
+       },
+       {
+        "when": "Dizziness, palpitations or fainting",
+        "what": "Needs evaluation"
+       },
+       {
+        "when": "QTc stays above 500 ms",
+        "what": "**Stop citalopram**"
+       }
+      ],
+      "note": "Best avoided in congenital long QT, slow pulse, low potassium or magnesium, recent heart attack or uncompensated heart failure, unless the benefit clearly outweighs the risk.",
+      "from": [
+       "citalopram"
+      ]
+     },
+     {
+      "id": "organs",
+      "label": "Liver and kidney",
+      "title": "Liver and kidney checks",
+      "steps": [
+       {
+        "when": "Duloxetine",
+        "what": "**Liver tests**. Avoid in chronic liver disease or cirrhosis, and if the GFR is under 30"
+       },
+       {
+        "when": "Levomilnacipran and milnacipran",
+        "what": "**Kidney function**, because it sets the dose limit"
+       },
+       {
+        "when": "Milnacipran",
+        "what": "**Liver tests** if there is jaundice. Avoid in chronic liver disease or heavy alcohol use"
+       },
+       {
+        "when": "Venlafaxine and desvenlafaxine",
+        "what": "Kidney and liver function, because both change the dose"
+       }
+      ],
+      "note": "This track goes by drug, not by date.",
+      "from": [
+       "duloxetine",
+       "levomilnacipran",
+       "milnacipran",
+       "venlafaxine",
+       "desvenlafaxine"
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "title": "Growth in children",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "Height and weight"
+       },
+       {
+        "when": "During treatment",
+        "what": "Height and weight with fluoxetine and duloxetine, weight and growth with sertraline, growth with fluvoxamine"
+       }
+      ],
+      "from": [
+       "fluoxetine",
+       "duloxetine",
+       "sertraline",
+       "fluvoxamine"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "ss-mon-01",
+      "pool": "part",
+      "topic": "Monitoring: SSRIs and SNRIs",
+      "kind": "fact",
+      "stem": "When is the watch for suicidal thoughts closest?",
+      "options": [
+       {
+        "t": "Only after a year"
+       },
+       {
+        "t": "In the first months and after dose changes"
+       },
+       {
+        "t": "Only when stopping"
+       },
+       {
+        "t": "Only in people over 65"
+       }
+      ],
+      "answer": 1,
+      "why": "The labels ask for closer watching early and when the dose changes.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "sertraline",
+       "escitalopram"
+      ]
+     },
+     {
+      "id": "ss-mon-02",
+      "pool": "part",
+      "topic": "Monitoring: SSRIs and SNRIs",
+      "kind": "fact",
+      "stem": "What should be asked about before the first dose of any SSRI or SNRI?",
+      "options": [
+       {
+        "t": "Colour blindness"
+       },
+       {
+        "t": "Recent travel"
+       },
+       {
+        "t": "Past mania or hypomania"
+       },
+       {
+        "t": "Handedness"
+       }
+      ],
+      "answer": 2,
+      "why": "Personal or family bipolar disorder is asked about first, because these drugs can bring on mania.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "sertraline",
+       "vilazodone"
+      ]
+     },
+     {
+      "id": "ss-mon-03",
+      "pool": "part",
+      "topic": "Monitoring: SSRIs and SNRIs",
+      "kind": "fact",
+      "stem": "Duloxetine is about to start. When is blood pressure checked?",
+      "options": [
+       {
+        "t": "Only if there is a headache"
+       },
+       {
+        "t": "Only at 12 weeks"
+       },
+       {
+        "t": "Never"
+       },
+       {
+        "t": "Before starting and periodically"
+       }
+      ],
+      "answer": 3,
+      "why": "Its entry asks for blood pressure before treatment and periodically.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "duloxetine"
+      ]
+     },
+     {
+      "id": "ss-mon-04",
+      "pool": "part",
+      "topic": "Monitoring: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "On citalopram the QTc is 515 ms, and still 515 ms on repeat. What does the label ask for?",
+      "options": [
+       {
+        "t": "Stop citalopram"
+       },
+       {
+        "t": "Repeat the ECG in 6 months"
+       },
+       {
+        "t": "Raise the dose"
+       },
+       {
+        "t": "Add pimozide"
+       }
+      ],
+      "answer": 0,
+      "why": "Citalopram is stopped if the QTc stays above 500 ms. Pimozide is contraindicated with it.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "citalopram"
+      ]
+     },
+     {
+      "id": "ss-mon-05",
+      "pool": "part",
+      "topic": "Monitoring: SSRIs and SNRIs",
+      "kind": "fact",
+      "stem": "Which two blood results are corrected before citalopram in someone at risk of QT prolongation?",
+      "options": [
+       {
+        "t": "Sodium and calcium"
+       },
+       {
+        "t": "Potassium and magnesium"
+       },
+       {
+        "t": "Glucose and lipids"
+       },
+       {
+        "t": "ALT and bilirubin"
+       }
+      ],
+      "answer": 1,
+      "why": "Low potassium or magnesium adds to the QT risk.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "citalopram"
+      ]
+     },
+     {
+      "id": "ss-mon-06",
+      "pool": "part",
+      "topic": "Monitoring: SSRIs and SNRIs",
+      "kind": "fact",
+      "stem": "Besides blood pressure, what is checked before and during levomilnacipran?",
+      "options": [
+       {
+        "t": "Neutrophil count"
+       },
+       {
+        "t": "Prolactin"
+       },
+       {
+        "t": "Heart rate"
+       },
+       {
+        "t": "Peak flow"
+       }
+      ],
+      "answer": 2,
+      "why": "Mean heart rate rises by about 7 beats a minute.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "levomilnacipran"
+      ]
+     },
+     {
+      "id": "ss-mon-07",
+      "pool": "part",
+      "topic": "Monitoring: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "A 9-year-old takes fluoxetine for OCD. What is followed over time besides mood?",
+      "options": [
+       {
+        "t": "Neutrophil count"
+       },
+       {
+        "t": "Serum level every week"
+       },
+       {
+        "t": "Prolactin"
+       },
+       {
+        "t": "Height and weight"
+       }
+      ],
+      "answer": 3,
+      "why": "Its entry asks for height and weight in children.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "fluoxetine"
+      ]
+     },
+     {
+      "id": "ss-mon-08",
+      "pool": "part",
+      "topic": "Monitoring: SSRIs and SNRIs",
+      "kind": "fact",
+      "stem": "Which test sets the maximum dose of levomilnacipran?",
+      "options": [
+       {
+        "t": "Kidney function"
+       },
+       {
+        "t": "Liver tests"
+       },
+       {
+        "t": "Thyroid function"
+       },
+       {
+        "t": "Lipids"
+       }
+      ],
+      "answer": 0,
+      "why": "Maximum 80 mg at CrCl 30 to 59 and 40 mg at 15 to 29. The liver needs no dose change.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "levomilnacipran"
+      ]
+     }
+    ]
+   },
+   "interactions": {
+    "status": "draft",
+    "reviewed": null,
+    "lead": "The pairs worth knowing by heart. Every drug page has the full list.",
+    "pairs": [
+     {
+      "a": "Any SSRI or SNRI",
+      "b": "an MAOI",
+      "text": "**Contraindicated**: serotonin syndrome. Linezolid and IV methylene blue count as MAOIs.",
+      "dir": "no",
+      "from": [
+       "sertraline",
+       "escitalopram",
+       "venlafaxine",
+       "duloxetine"
+      ]
+     },
+     {
+      "a": "Fluoxetine, now stopped",
+      "b": "an MAOI",
+      "text": "Wait **at least 5 weeks**.",
+      "dir": "no",
+      "from": [
+       "fluoxetine"
+      ]
+     },
+     {
+      "a": "Citalopram, escitalopram, fluoxetine, fluvoxamine, paroxetine or sertraline",
+      "b": "pimozide",
+      "text": "**Contraindicated** with all six.",
+      "dir": "no",
+      "from": [
+       "citalopram",
+       "escitalopram",
+       "fluoxetine",
+       "fluvoxamine",
+       "paroxetine",
+       "sertraline"
+      ]
+     },
+     {
+      "a": "Fluoxetine, fluvoxamine, paroxetine or duloxetine",
+      "b": "thioridazine",
+      "text": "**Do not combine**: thioridazine prolongs the QT interval, and these can raise its level.",
+      "dir": "no",
+      "from": [
+       "fluoxetine",
+       "fluvoxamine",
+       "paroxetine",
+       "duloxetine"
+      ]
+     },
+     {
+      "a": "Fluvoxamine",
+      "b": "tizanidine",
+      "text": "**Contraindicated**: tizanidine exposure rises about 33 times.",
+      "dir": "no",
+      "from": [
+       "fluvoxamine"
+      ]
+     },
+     {
+      "a": "Fluvoxamine",
+      "b": "theophylline",
+      "text": "Theophylline is cleared at about a third of the usual rate. Use one-third of the usual dose.",
+      "dir": "up",
+      "from": [
+       "fluvoxamine"
+      ]
+     },
+     {
+      "a": "Fluvoxamine",
+      "b": "duloxetine",
+      "text": "Duloxetine exposure rises about 6 times. **Avoid.**",
+      "dir": "up",
+      "from": [
+       "duloxetine"
+      ]
+     },
+     {
+      "a": "Fluoxetine",
+      "b": "imipramine or desipramine",
+      "text": "Tricyclic levels rise 2 to 10 times and can stay up for 3 weeks or more after fluoxetine stops.",
+      "dir": "up",
+      "from": [
+       "fluoxetine"
+      ]
+     },
+     {
+      "a": "Paroxetine",
+      "b": "tamoxifen",
+      "text": "Less endoxifen, the active form, so tamoxifen may work less well. Consider an antidepressant with little or no effect on CYP2D6.",
+      "dir": "down",
+      "from": [
+       "paroxetine"
+      ]
+     },
+     {
+      "a": "Citalopram",
+      "b": "omeprazole or cimetidine",
+      "text": "Citalopram levels rise. Limit it to **20 mg a day**.",
+      "dir": "up",
+      "from": [
+       "citalopram"
+      ]
+     },
+     {
+      "a": "Vortioxetine",
+      "b": "bupropion, fluoxetine or paroxetine",
+      "text": "Vortioxetine levels rise. **Halve its dose**, then restore it when the other drug stops.",
+      "dir": "up",
+      "from": [
+       "vortioxetine"
+      ]
+     },
+     {
+      "a": "Vilazodone",
+      "b": "clarithromycin or itraconazole",
+      "text": "Strong CYP3A4 inhibitors raise vilazodone. No more than **20 mg a day**.",
+      "dir": "up",
+      "from": [
+       "vilazodone"
+      ]
+     },
+     {
+      "a": "Any SSRI or SNRI",
+      "b": "NSAIDs, aspirin or warfarin",
+      "text": "More bleeding. With warfarin, watch the INR.",
+      "dir": "risk",
+      "from": [
+       "escitalopram",
+       "sertraline",
+       "venlafaxine",
+       "levomilnacipran"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "ss-ix-01",
+      "pool": "part",
+      "topic": "Interactions: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "Fluvoxamine is added for a man on theophylline. How much theophylline does the entry advise?",
+      "options": [
+       {
+        "t": "The usual dose"
+       },
+       {
+        "t": "One-third of the usual dose"
+       },
+       {
+        "t": "Twice the usual dose"
+       },
+       {
+        "t": "One and a half times the usual dose"
+       }
+      ],
+      "answer": 1,
+      "why": "Fluvoxamine cuts theophylline clearance to about a third.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "fluvoxamine"
+      ]
+     },
+     {
+      "id": "ss-ix-02",
+      "pool": "part",
+      "topic": "Interactions: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "A patient on escitalopram is prescribed linezolid. What is the danger?",
+      "options": [
+       {
+        "t": "Severe neutropenia"
+       },
+       {
+        "t": "Kidney stones"
+       },
+       {
+        "t": "Serotonin syndrome"
+       },
+       {
+        "t": "Loss of antibiotic effect"
+       }
+      ],
+      "answer": 2,
+      "why": "Linezolid acts as an MAOI. The pair is contraindicated.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "escitalopram"
+      ]
+     },
+     {
+      "id": "ss-ix-03",
+      "pool": "part",
+      "topic": "Interactions: SSRIs and SNRIs",
+      "kind": "fact",
+      "stem": "How does paroxetine interfere with tamoxifen?",
+      "options": [
+       {
+        "t": "It raises endoxifen"
+       },
+       {
+        "t": "It stops tamoxifen being absorbed"
+       },
+       {
+        "t": "It speeds tamoxifen out through the kidney"
+       },
+       {
+        "t": "It lowers the active form, endoxifen"
+       }
+      ],
+      "answer": 3,
+      "why": "Paroxetine blocks CYP2D6, which makes endoxifen.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "paroxetine"
+      ]
+     },
+     {
+      "id": "ss-ix-04",
+      "pool": "part",
+      "topic": "Interactions: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "Bupropion is added to vortioxetine. What happens to the vortioxetine dose?",
+      "options": [
+       {
+        "t": "It is halved"
+       },
+       {
+        "t": "It is doubled"
+       },
+       {
+        "t": "It stays the same"
+       },
+       {
+        "t": "It is tripled"
+       }
+      ],
+      "answer": 0,
+      "why": "Bupropion is a strong CYP2D6 inhibitor. The dose is restored when it stops.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "vortioxetine"
+      ]
+     },
+     {
+      "id": "ss-ix-05",
+      "pool": "part",
+      "topic": "Interactions: SSRIs and SNRIs",
+      "kind": "fact",
+      "stem": "What does fluvoxamine do to duloxetine exposure?",
+      "options": [
+       {
+        "t": "Halves it"
+       },
+       {
+        "t": "Raises it about 6 times"
+       },
+       {
+        "t": "Leaves it unchanged"
+       },
+       {
+        "t": "Lowers it by about 20%"
+       }
+      ],
+      "answer": 1,
+      "why": "Duloxetine is cleared by CYP1A2, which fluvoxamine blocks. Avoid the pair.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "duloxetine"
+      ]
+     },
+     {
+      "id": "ss-ix-06",
+      "pool": "part",
+      "topic": "Interactions: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "A woman on vilazodone 40 mg needs clarithromycin. What is the most vilazodone she should take meanwhile?",
+      "options": [
+       {
+        "t": "40 mg a day"
+       },
+       {
+        "t": "60 mg a day"
+       },
+       {
+        "t": "20 mg a day"
+       },
+       {
+        "t": "80 mg a day"
+       }
+      ],
+      "answer": 2,
+      "why": "Clarithromycin is a strong CYP3A4 inhibitor. The previous dose returns when it stops.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "vilazodone"
+      ]
+     },
+     {
+      "id": "ss-ix-07",
+      "pool": "part",
+      "topic": "Interactions: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "Fluoxetine was stopped 2 weeks ago and imipramine is planned. What should be expected?",
+      "options": [
+       {
+        "t": "Imipramine levels will be low"
+       },
+       {
+        "t": "No effect, because fluoxetine is gone"
+       },
+       {
+        "t": "Imipramine will not be absorbed"
+       },
+       {
+        "t": "Imipramine levels can still run high"
+       }
+      ],
+      "answer": 3,
+      "why": "The effect on tricyclics can last 3 weeks or more. The label advises starting low if fluoxetine was taken in the past 5 weeks.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "fluoxetine"
+      ]
+     },
+     {
+      "id": "ss-ix-08",
+      "pool": "part",
+      "topic": "Interactions: SSRIs and SNRIs",
+      "kind": "fact",
+      "stem": "Which drug is contraindicated with sertraline?",
+      "options": [
+       {
+        "t": "Pimozide"
+       },
+       {
+        "t": "Lithium"
+       },
+       {
+        "t": "Digoxin"
+       },
+       {
+        "t": "Atenolol"
+       }
+      ],
+      "answer": 0,
+      "why": "Sertraline raised pimozide levels by about 40%. It does not change the levels of the other three.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "sertraline"
+      ]
+     }
+    ]
+   },
+   "special": {
+    "status": "draft",
+    "reviewed": null,
+    "cols": [
+     {
+      "id": "kidney",
+      "label": "Kidney",
+      "cats": [
+       {
+        "label": "Not recommended below a limit",
+        "drugs": {
+         "duloxetine": "Avoid if GFR is under 30",
+         "levomilnacipran": "End-stage. Max 80 mg at CrCl 30 to 59, 40 mg at 15 to 29",
+         "milnacipran": "End-stage. Halve at CrCl 5 to 29"
+        }
+       },
+       {
+        "label": "Lower dose",
+        "drugs": {
+         "desvenlafaxine": "Max 50 mg at CrCl 30 to 50. Below 30: 25 mg a day, or 50 mg every other day",
+         "paroxetine": "Severe: start 10 mg, max 40 mg (not CR)",
+         "venlafaxine": "Cut by 25 to 50% at CrCl 30 to 89, and by half or more below 30 or on dialysis"
+        }
+       },
+       {
+        "label": "No dose change",
+        "drugs": {
+         "citalopram": "Mild to moderate. No data below CrCl 20",
+         "escitalopram": "Mild to moderate. Not studied below CrCl 20",
+         "fluoxetine": "No routine reduction",
+         "fluvoxamine": "No build-up at CrCl 5 to 45",
+         "sertraline": "",
+         "vilazodone": "Studied down to GFR 15",
+         "vortioxetine": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "cats": [
+       {
+        "label": "Avoid",
+        "drugs": {
+         "duloxetine": "Chronic liver disease or cirrhosis",
+         "milnacipran": "Chronic liver disease or heavy alcohol use",
+         "sertraline": "Moderate or severe. Mild: half the usual dose"
+        }
+       },
+       {
+        "label": "Lower dose or slower start",
+        "drugs": {
+         "citalopram": "Max 20 mg",
+         "desvenlafaxine": "Moderate or severe: 50 mg, never above 100 mg",
+         "escitalopram": "10 mg",
+         "fluoxetine": "Lower or less frequent dose",
+         "fluvoxamine": "Lower start, slower rise",
+         "paroxetine": "Severe: start 10 mg, max 40 mg (not CR)",
+         "venlafaxine": "Cut the dose by half, or more if severe"
+        }
+       },
+       {
+        "label": "No dose change",
+        "drugs": {
+         "levomilnacipran": "",
+         "vilazodone": "",
+         "vortioxetine": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "older",
+      "label": "Older adults",
+      "shared": "Shared: a higher risk of **low sodium**. The rows are about dose.",
+      "cats": [
+       {
+        "label": "Lower maximum dose",
+        "drugs": {
+         "citalopram": "Max 20 mg over age 60",
+         "escitalopram": "10 mg",
+         "paroxetine": "Start 10 mg, max 40 mg (not CR)"
+        }
+       },
+       {
+        "label": "Lower dose or slower start",
+        "drugs": {
+         "duloxetine": "Anxiety: 30 mg for 2 weeks, then 60 mg. Otherwise no change. More falls",
+         "fluoxetine": "Lower or less frequent dose",
+         "fluvoxamine": "Clearance about half. Start low",
+         "sertraline": "Low end of the range"
+        }
+       },
+       {
+        "label": "No change for age alone",
+        "drugs": {
+         "desvenlafaxine": "Check kidney function. More drops in blood pressure on standing",
+         "levomilnacipran": "",
+         "milnacipran": "Check kidney function",
+         "venlafaxine": "",
+         "vilazodone": "",
+         "vortioxetine": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "shared": "All carry the boxed warning on suicidal thoughts in young people. Ages are the youngest given in each entry.",
+      "cats": [
+       {
+        "label": "Has a labelled use",
+        "drugs": {
+         "duloxetine": "From 7 (anxiety), 13 (fibromyalgia)",
+         "escitalopram": "From 7 (anxiety), 12 (depression)",
+         "fluoxetine": "From 7 (OCD), 8 (depression)",
+         "fluvoxamine": "From 8 (OCD), tablets",
+         "sertraline": "From 6 (OCD)"
+        }
+       },
+       {
+        "label": "No labelled use",
+        "drugs": {
+         "citalopram": "Two trials were not enough",
+         "desvenlafaxine": "Trials did not show benefit",
+         "levomilnacipran": "No better than placebo in two studies",
+         "milnacipran": "Not recommended",
+         "paroxetine": "Trials did not show benefit",
+         "venlafaxine": "Studies did not support use",
+         "vilazodone": "No benefit in two trials",
+         "vortioxetine": "No better than placebo in two trials"
+        }
+       }
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "shared": "SSRIs late in pregnancy may raise the risk of **persistent pulmonary hypertension of the newborn**. SSRIs and SNRIs late in pregnancy can cause **breathing, feeding or adaptation problems in the newborn**, and near delivery they can add to **postpartum haemorrhage**. The rows show anything further.",
+      "cats": [
+       {
+        "label": "First-trimester warning",
+        "drugs": {
+         "paroxetine": "Small rise in heart defects (under two-fold)"
+        }
+       },
+       {
+        "label": "Linked to preeclampsia",
+        "drugs": {
+         "desvenlafaxine": "Mid to late exposure",
+         "venlafaxine": "Late exposure"
+        }
+       },
+       {
+        "label": "Some human data",
+        "drugs": {
+         "duloxetine": "No clear rise in major birth defects",
+         "sertraline": "No clear rise in major birth defects. Avoid the concentrate: contains alcohol"
+        }
+       },
+       {
+        "label": "No or too few human data",
+        "drugs": {
+         "milnacipran": "Not enough to judge birth-defect risk",
+         "vortioxetine": "Limited"
+        }
+       },
+       {
+        "label": "Nothing further in the entry",
+        "drugs": {
+         "citalopram": "",
+         "escitalopram": "",
+         "fluoxetine": "",
+         "fluvoxamine": "",
+         "levomilnacipran": "",
+         "vilazodone": ""
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "cases": {
+    "status": "draft",
+    "reviewed": null,
+    "note": "A study question about drug profiles. It is not a treatment recommendation.",
+    "questions": [
+     {
+      "id": "ss-case-01",
+      "pool": "part",
+      "topic": "Profiles: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "A 58-year-old man takes nine medicines for his heart, lungs and diabetes, and has new depression. Looking only at CYP interactions, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Fluoxetine",
+        "drug": "fluoxetine"
+       },
+       {
+        "t": "Fluvoxamine",
+        "drug": "fluvoxamine"
+       },
+       {
+        "t": "Paroxetine",
+        "drug": "paroxetine"
+       },
+       {
+        "t": "Escitalopram",
+        "drug": "escitalopram"
+       }
+      ],
+      "answer": 3,
+      "why": "**Escitalopram** is rated low for CYP interactions.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "Rated high.",
+       ""
+      ],
+      "cmp": "interact",
+      "from": [
+       "fluoxetine",
+       "fluvoxamine",
+       "paroxetine",
+       "escitalopram"
+      ]
+     },
+     {
+      "id": "ss-case-02",
+      "pool": "part",
+      "topic": "Profiles: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "A 34-year-old woman with OCD also takes theophylline and warfarin, so the team wants to know which drug to be most wary of. Looking only at CYP interactions, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Desvenlafaxine",
+        "drug": "desvenlafaxine"
+       },
+       {
+        "t": "Escitalopram",
+        "drug": "escitalopram"
+       },
+       {
+        "t": "Fluvoxamine",
+        "drug": "fluvoxamine"
+       },
+       {
+        "t": "Venlafaxine",
+        "drug": "venlafaxine"
+       }
+      ],
+      "answer": 2,
+      "why": "**Fluvoxamine** is rated high for CYP interactions.",
+      "whyNot": [
+       "Rated low.",
+       "Rated low.",
+       "",
+       "Rated low."
+      ],
+      "cmp": "interact",
+      "from": [
+       "desvenlafaxine",
+       "escitalopram",
+       "fluvoxamine",
+       "venlafaxine"
+      ]
+     },
+     {
+      "id": "ss-case-03",
+      "pool": "part",
+      "topic": "Profiles: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "A 29-year-old man stopped his last antidepressant because of delayed ejaculation. Looking only at sexual side effects, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Paroxetine",
+        "drug": "paroxetine"
+       },
+       {
+        "t": "Vilazodone",
+        "drug": "vilazodone"
+       },
+       {
+        "t": "Sertraline",
+        "drug": "sertraline"
+       },
+       {
+        "t": "Venlafaxine",
+        "drug": "venlafaxine"
+       }
+      ],
+      "answer": 1,
+      "why": "**Vilazodone** is rated low for sexual side effects.",
+      "whyNot": [
+       "Rated high.",
+       "",
+       "Rated high.",
+       "Rated high."
+      ],
+      "cmp": "sexual",
+      "from": [
+       "paroxetine",
+       "vilazodone",
+       "sertraline",
+       "venlafaxine"
+      ]
+     },
+     {
+      "id": "ss-case-04",
+      "pool": "part",
+      "topic": "Profiles: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "A 55-year-old woman has a borderline QTc on her last ECG. Looking only at QTc, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Citalopram",
+        "drug": "citalopram"
+       },
+       {
+        "t": "Duloxetine",
+        "drug": "duloxetine"
+       },
+       {
+        "t": "Fluvoxamine",
+        "drug": "fluvoxamine"
+       },
+       {
+        "t": "Vortioxetine",
+        "drug": "vortioxetine"
+       }
+      ],
+      "answer": 0,
+      "why": "**Citalopram** is rated moderate for QTc.",
+      "whyNot": [
+       "",
+       "Rated none or minimal.",
+       "Rated none or minimal.",
+       "Rated none or minimal."
+      ],
+      "cmp": "qtc",
+      "from": [
+       "citalopram",
+       "duloxetine",
+       "fluvoxamine",
+       "vortioxetine"
+      ]
+     },
+     {
+      "id": "ss-case-05",
+      "pool": "part",
+      "topic": "Profiles: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "A 72-year-old man has constipation and slow urine flow. Looking only at anticholinergic effects, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Escitalopram",
+        "drug": "escitalopram"
+       },
+       {
+        "t": "Fluoxetine",
+        "drug": "fluoxetine"
+       },
+       {
+        "t": "Vortioxetine",
+        "drug": "vortioxetine"
+       },
+       {
+        "t": "Paroxetine",
+        "drug": "paroxetine"
+       }
+      ],
+      "answer": 3,
+      "why": "**Paroxetine** is rated moderate for anticholinergic effects.",
+      "whyNot": [
+       "Rated none or minimal.",
+       "Rated none or minimal.",
+       "Rated none or minimal.",
+       ""
+      ],
+      "cmp": "ach",
+      "from": [
+       "escitalopram",
+       "fluoxetine",
+       "vortioxetine",
+       "paroxetine"
+      ]
+     },
+     {
+      "id": "ss-case-06",
+      "pool": "part",
+      "topic": "Profiles: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "A 47-year-old woman takes tamoxifen and several other drugs cleared by the liver. Looking only at CYP interactions, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Paroxetine",
+        "drug": "paroxetine"
+       },
+       {
+        "t": "Fluoxetine",
+        "drug": "fluoxetine"
+       },
+       {
+        "t": "Desvenlafaxine",
+        "drug": "desvenlafaxine"
+       },
+       {
+        "t": "Fluvoxamine",
+        "drug": "fluvoxamine"
+       }
+      ],
+      "answer": 2,
+      "why": "**Desvenlafaxine** is rated low for CYP interactions.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "",
+       "Rated high."
+      ],
+      "cmp": "interact",
+      "from": [
+       "paroxetine",
+       "fluoxetine",
+       "desvenlafaxine",
+       "fluvoxamine"
+      ]
+     },
+     {
+      "id": "ss-case-07",
+      "pool": "part",
+      "topic": "Profiles: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "A 41-year-old man on metoprolol is choosing between four options with his doctor. Looking only at CYP interactions, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Milnacipran",
+        "drug": "milnacipran"
+       },
+       {
+        "t": "Paroxetine",
+        "drug": "paroxetine"
+       },
+       {
+        "t": "Desvenlafaxine",
+        "drug": "desvenlafaxine"
+       },
+       {
+        "t": "Levomilnacipran",
+        "drug": "levomilnacipran"
+       }
+      ],
+      "answer": 1,
+      "why": "**Paroxetine** is rated high for CYP interactions.",
+      "whyNot": [
+       "Rated none or minimal.",
+       "",
+       "Rated low.",
+       "Rated low."
+      ],
+      "cmp": "interact",
+      "from": [
+       "milnacipran",
+       "paroxetine",
+       "desvenlafaxine",
+       "levomilnacipran"
+      ]
+     },
+     {
+      "id": "ss-case-08",
+      "pool": "part",
+      "topic": "Profiles: SSRIs and SNRIs",
+      "kind": "case",
+      "stem": "A 50-year-old woman may later need a tricyclic, so her team is thinking ahead about drug levels. Looking only at CYP interactions, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Fluoxetine",
+        "drug": "fluoxetine"
+       },
+       {
+        "t": "Escitalopram",
+        "drug": "escitalopram"
+       },
+       {
+        "t": "Venlafaxine",
+        "drug": "venlafaxine"
+       },
+       {
+        "t": "Levomilnacipran",
+        "drug": "levomilnacipran"
+       }
+      ],
+      "answer": 0,
+      "why": "**Fluoxetine** is rated high for CYP interactions. A low rating does not mean no effect: escitalopram doubled desipramine exposure.",
+      "whyNot": [
+       "",
+       "Rated low.",
+       "Rated low.",
+       "Rated low."
+      ],
+      "cmp": "interact",
+      "from": [
+       "fluoxetine",
+       "escitalopram",
+       "venlafaxine",
+       "levomilnacipran"
+      ]
+     }
+    ]
+   },
+   "mnemonics": {
+    "status": "draft",
+    "reviewed": null,
+    "items": [
+     {
+      "id": "ss-mn-1",
+      "kind": "app",
+      "title": "Citalopram: the four groups limited to 20 mg",
+      "phrase": "PAIL",
+      "letters": [
+       [
+        "P",
+        "Poor metaboliser (CYP2C19)"
+       ],
+       [
+        "A",
+        "Age over 60"
+       ],
+       [
+        "I",
+        "Inhibitor of CYP2C19, such as omeprazole"
+       ],
+       [
+        "L",
+        "Liver impairment"
+       ]
+      ],
+      "from": [
+       "citalopram"
+      ]
+     },
+     {
+      "id": "ss-mn-2",
+      "kind": "app",
+      "title": "The three rated high for CYP interactions",
+      "phrase": "Fast Food Problems",
+      "letters": [
+       [
+        "F",
+        "Fluoxetine"
+       ],
+       [
+        "F",
+        "Fluvoxamine"
+       ],
+       [
+        "P",
+        "Paroxetine"
+       ]
+      ],
+      "from": [
+       "fluoxetine",
+       "fluvoxamine",
+       "paroxetine"
+      ]
+     },
+     {
+      "id": "ss-mn-3",
+      "kind": "app",
+      "title": "The five SNRIs",
+      "phrase": "Very Daring Doctors Love Mornings",
+      "letters": [
+       [
+        "V",
+        "Venlafaxine"
+       ],
+       [
+        "D",
+        "Desvenlafaxine"
+       ],
+       [
+        "D",
+        "Duloxetine"
+       ],
+       [
+        "L",
+        "Levomilnacipran"
+       ],
+       [
+        "M",
+        "Milnacipran"
+       ]
+      ],
+      "from": [
+       "desvenlafaxine",
+       "duloxetine",
+       "levomilnacipran",
+       "milnacipran",
+       "venlafaxine"
+      ]
+     },
+     {
+      "id": "ss-mn-4",
+      "kind": "app",
+      "title": "The three rated high for sexual side effects",
+      "phrase": "Patients Stay Very quiet",
+      "letters": [
+       [
+        "P",
+        "Paroxetine"
+       ],
+       [
+        "S",
+        "Sertraline"
+       ],
+       [
+        "V",
+        "Venlafaxine"
+       ]
+      ],
+      "note": "People often do not mention it, so ask.",
+      "from": [
+       "paroxetine",
+       "sertraline",
+       "venlafaxine"
+      ]
+     },
+     {
+      "id": "ss-mn-5",
+      "kind": "published",
+      "title": "Antidepressant discontinuation syndrome",
+      "phrase": "FINISH",
+      "letters": [
+       [
+        "F",
+        "Flu-like symptoms"
+       ],
+       [
+        "I",
+        "Insomnia"
+       ],
+       [
+        "N",
+        "Nausea"
+       ],
+       [
+        "I",
+        "Imbalance"
+       ],
+       [
+        "S",
+        "Sensory disturbances"
+       ],
+       [
+        "H",
+        "Hyperarousal"
+       ]
+      ],
+      "sources": [
+       {
+        "label": "Antidepressant discontinuation syndrome (CMAJ 2017)",
+        "url": "https://www.cmaj.ca/content/189/21/e747"
+       }
+      ]
+     }
+    ]
+   }
   }
  },
  "effects": {
