@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.17',
+    date: '2026-12-26',
+    title: 'Flashcards for the two antidepressant study guides',
+    items: [
+      { type: 'content', text: '156 flashcards for the SSRIs and SNRIs guide and 150 for the TCAs and MAOIs guide. Each belongs to one guide section, and every wrong answer says what it is true of.', href: '#/learn/class/ssri-snri/cards' }
+    ]
+  },
+  {
     version: '0.12.16',
     date: '2026-12-26',
     title: 'Two new study guides: SSRIs and SNRIs, TCAs and MAOIs',
