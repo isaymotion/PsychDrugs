@@ -4,6 +4,22 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.11.2',
+    date: '2026-12-26',
+    title: 'TCAs and MAOIs lesson reviewed',
+    items: [
+      { type: 'content', text: 'The TCAs and MAOIs lesson is now reviewed, so its Draft tags are gone.', href: '#/learn/class/tca-maoi' }
+    ]
+  },
+  {
+    version: '0.11.1',
+    date: '2026-12-26',
+    title: 'Ten more drugs reviewed',
+    items: [
+      { type: 'content', text: 'The ten newest drugs are now reviewed: centanafadine, oveporexton, nicotine, tetrabenazine, dantrolene, ondansetron, dronabinol, nabilone, cannabidiol and eslicarbazepine.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.11.0',
     date: '2026-12-26',
     title: 'New lesson: TCAs and MAOIs',

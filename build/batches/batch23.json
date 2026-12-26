@@ -4,8 +4,8 @@
   "name": "Centanafadine",
   "cls": "stimulants",
   "group": "nonstim",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Simtriyo"
@@ -143,8 +143,8 @@
   "name": "Oveporexton",
   "cls": "stimulants",
   "group": "wake",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Orzeyful"
@@ -275,8 +275,8 @@
   "name": "Nicotine replacement",
   "cls": "substance",
   "group": "smoking",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "NicoDerm CQ",
@@ -429,8 +429,8 @@
   "name": "Tetrabenazine",
   "cls": "sideeffect",
   "group": "vmat2",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Xenazine"
@@ -549,8 +549,8 @@
   "name": "Dantrolene",
   "cls": "sideeffect",
   "group": "nms",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Dantrium",
@@ -678,8 +678,8 @@
   "name": "Ondansetron",
   "cls": "sideeffect",
   "group": "nausea",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Zofran"
@@ -815,8 +815,8 @@
   "name": "Dronabinol",
   "cls": "sideeffect",
   "group": "nausea",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Marinol",
@@ -957,8 +957,8 @@
   "name": "Nabilone",
   "cls": "sideeffect",
   "group": "nausea",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "historical": {
    "since": "2026",
    "reason": "The only US product, Cesamet, is listed as discontinued with a marketing end date of 28 September 2026, and no US generic is listed. No reason was found."
@@ -1088,8 +1088,8 @@
   "name": "Cannabidiol",
   "cls": "mood-stabilizers",
   "group": "otherac",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Epidiolex"
@@ -1224,8 +1224,8 @@
   "name": "Eslicarbazepine",
   "cls": "mood-stabilizers",
   "group": "otherac",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Aptiom"
