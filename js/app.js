@@ -132,7 +132,7 @@
 
   /* ===== Search index: fill with {title, text, href, kind}. Rebuild it from your own data if you like.
      The shell's own entries (What's new, About) are added by shellIndex() so they follow the language. ===== */
-  var SEARCH_INDEX = (window.PDView ? PDView.index() : []).concat(window.PDPH ? PDPH.index() : []).concat(window.PDLearn ? PDLearn.index() : []).concat(window.PDLib ? PDLib.index() : []);
+  var SEARCH_INDEX = (window.PDView ? PDView.index() : []).concat(window.PDPH ? PDPH.index() : []).concat(window.PDLearn ? PDLearn.index() : []).concat(window.PDLib ? PDLib.index() : []).concat(window.PDReview ? PDReview.index() : []);
   function shellIndex() {
     return [
       { title: t('nav.whatsNew'), text: t('search.newsText'), href: '#/whats-new', kind: t('nav.app') },
@@ -723,6 +723,12 @@
   TITLES.library = 'Library';
   VIEWS.library = function () { return window.PDLib ? PDLib.html([].slice.call(arguments)) : missingView(); };
   AFTER.library = function () { if (!window.PDLib) return; PDLib.after(); document.title = PDLib.title() + ' — ' + APP_NAME; };
+  /* ===== Draft review (js/review.js; web only, not in store builds) ===== */
+  if (window.PDReview) {
+    TITLES.review = 'Review drafts';
+    VIEWS.review = function () { return PDReview.html([].slice.call(arguments)); };
+    AFTER.review = function () { PDReview.after([].slice.call(arguments)); document.title = PDReview.title() + ' — ' + APP_NAME; };
+  }
   /* ===== Philippine Formulary (js/ph.js) ===== */
   TITLES.ph = 'Philippine Formulary';
   VIEWS.ph = function () { return window.PDPH ? PDPH.view(function (id) { return window.PDView && PDView.has(id); }) : missingView(); };

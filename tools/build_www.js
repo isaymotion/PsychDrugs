@@ -11,6 +11,9 @@ var idx = path.join(out, 'index.html');
 fs.writeFileSync(idx, fs.readFileSync(idx, 'utf8').replace(/<script src="js\/offline\.js"[^>]*><\/script>\s*/, ''));
 fs.rmSync(path.join(out, 'js', 'offline.js'), { force: true });
 if (release) {
+  // the draft review page is a web tool only
+  fs.rmSync(path.join(out, 'js', 'review.js'), { force: true });
+  fs.writeFileSync(idx, fs.readFileSync(idx, 'utf8').replace(/<script src="js\/review\.js"[^>]*><\/script>\s*/, ''));
   global.window = {}; require(path.join(root, 'data', 'drugs.js'));
   var D = window.PD, keep = D.drugs.filter(function (d) { return d.status === 'reviewed'; });
   if (!keep.length) { console.error('Release build refused: no drug is reviewed yet.'); process.exit(1); }

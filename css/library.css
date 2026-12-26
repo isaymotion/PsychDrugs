@@ -139,3 +139,17 @@
   .libmx{overflow:visible} .libmx th,.libmx td{padding:2px 3px;font-size:7.5pt} .libmx tr{break-inside:avoid}
   .lib .lv,.dia-cell{print-color-adjust:exact;-webkit-print-color-adjust:exact}
 }
+/* Draft review (js/review.js, web only) */
+.rv__c[data-s="ok"]{border-color:var(--good,var(--accent))} .rv__c[data-s="fix"]{border-color:var(--bad)}
+.rv.is-hiding .rv__c[data-s="ok"],.rv.is-hiding .rv__c[data-s="fix"]{display:none}
+.rv .lracts .btn{min-height:44px}
+.rv [data-rv][aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.rv__bar{display:flex;align-items:center;justify-content:space-between;gap:10px;font:700 .9rem/1.3 var(--sans)}
+.rv__bar .btn{min-height:44px}
+.rv .rv__f{margin:4px 0 0;font:700 .74rem/1.3 var(--sans);color:var(--ink-3)}
+.rv .rv__s{font-size:.82rem;color:var(--ink-2);overflow-wrap:anywhere}
+.rv__e{padding:10px 0;border-top:1px solid var(--rule);display:flex;flex-direction:column;gap:4px}
+.rv__pairs>div{padding:8px 0;border-top:1px solid var(--rule)} .rv__pairs>div:first-child{border-top:0}
+.rv__o{margin:0;padding-left:1.5em;font-size:.92rem;line-height:1.5} .rv__o .is-ans{font-weight:700}
+.rv__n[hidden]{display:none!important}
+.rv textarea{width:100%;box-sizing:border-box;font:400 1rem/1.4 var(--sans);padding:8px 10px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink)}
