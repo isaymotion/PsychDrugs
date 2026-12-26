@@ -1,0 +1,15 @@
+# Task: fact sheet + entry for substance-of-use pages (PsychDrugs)
+Audience: psychiatry residents and nurses (Philippines first). Read BATCH-27-NOTES.md in this folder first: its page rules are absolute.
+## Step 1: fact sheet /home/claude/facts/<id>.md
+Use WebSearch, then WebFetch ONLY URLs returned by your own WebSearch (never self-built or edited URLs; if a page shows a bot check or fails, move on to another source). Terse bullets, each with its source URL. Save each substance as soon as it is done.
+Good sources: Merck Manual Professional, StatPearls (NCBI Bookshelf), ASAM guidelines (alcohol withdrawal 2020; stimulant use disorder ASAM/AAAP 2024), NICE (CG100, CG115), APA alcohol use disorder guideline 2018, NIDA, CDC, Mayo Clinic Laboratories (tests), DEA/Federal Register, PH RA 9165 text (lawphil, DDB, PDEA), peer-reviewed reviews on PMC, LactMed, FDA. At least 4 sources per substance, at least one official or guideline.
+Collect: mechanism; danger signs and emergency first steps (what to give first, what to avoid); intoxication signs, body and mind; withdrawal pattern, timing, care; psychiatric presentations (induced psychosis, mood, HPPD, differential, suicide risk); treatment of the use disorder (approved medicines, psychosocial, evidence strength); drug test (what is measured, usual detection window, false results, not on routine panels); interactions with psychiatric drugs (lithium, SSRIs, MAOIs, clozapine, benzodiazepines, bupropion, antipsychotics, methadone: only the sourced ones); pregnancy, lactation, older adults, adolescents, liver; legal status PH and US; accepted medical use or trial status as of December 2026.
+## Step 2: entry /home/claude/b27/<id>.js  (`module.exports = {…}`)
+Keys, all required: id,name,kind:"substance",cls:"substances",group,status:"draft",reviewed:null,brands,summary,mechanism,ind,indications{approved:[],other:[]},boxed,forms,dose,lai,special{pregnancy,lactation,renal,hepatic,elderly,pediatric},effects,profile,monitoring,interactions[],pk,notes[],sources[{label,url,date}],
+also:[common other names, max 5, clinical search words],
+sub:{danger[],care[],body[],mind[],wd{pattern,time,care[]},psych[],treat[],test[],legal{ph,us,medical}}
+Special: "" where nothing sourced. `notes`: {year:"2026",title,text,source} for real changes 2023 to 2026 only.
+Model for depth and tone: the cocaine sample in /home/claude/pd-dev/research/layout-53/make_samples.js (approved by the owner). Each list 2 to 6 bullets, each bullet one short line. `**bold**` for the one or two things not to miss. Own words, plain English, exact numbers. No meta text ("not captured", "not verified", "sources reviewed"). No em dashes. Never name Kaplan, Sadock, Stahl, or write "synopsis".
+Every number in the entry must be in your fact sheet.
+Check: from /home/claude/PsychDrugs run `node ../pd-dev/tools/build_batch.js /home/claude/b27 /tmp/check-<firstid>.json <ids>` and `node ../pd-dev/tools/numcheck.js /home/claude/b27/<id>.js /home/claude/facts/<id>.md`; fix errors. Do NOT merge, commit or edit the repo.
+Reply briefly: files written, weak points, anything left out.

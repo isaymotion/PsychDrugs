@@ -20,3 +20,5 @@ Batch 24 (0.12.1): the last 13 US drugs: rasagiline, safinamide, reserpine (hist
 Batch 25 (0.12.5): the 13 not sold in the US, with the tag (entry key `nonus {where, label}`; also set on amisulpride, agomelatine, levomepromazine, moclobemide, flupenthixol, zuclopenthixol). Next: 4 historical, then substances and in-trials.
 
 Batch 26 (0.12.7): aducanumab and iproniazid (historical), mazindol (nonus, Japan) and pipothiazine (nonus, France). Next: 9 substances, then 3 in trials.
+
+Batch 27 (0.12.11): the 9 substances, class `substances` (groups alc, can, stim, hal, diss). Rules BATCH-27-NOTES.md, brief BRIEF-SUBSTANCE.md. Next: 3 in trials (dextromethadone, roluperidone, ulotaront).
