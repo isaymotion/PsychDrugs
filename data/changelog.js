@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.7',
+    date: '2026-12-26',
+    title: 'Flashcards for the antipsychotics study guide (draft pilot)',
+    items: [
+      { type: 'content', text: 'Learn: 40 flashcards for eight sections of the antipsychotics study guide. Some ask you to say the answer aloud, others give four choices with every wrong choice explained. Open them from the class page or under a guide section. Missed cards come back in Mixed 10. The five guide sections added on 26 December were corrected after a second check and are still drafts.', href: '#/learn/class/antipsychotics/cards' }
+    ]
+  },
+  {
     version: '0.12.6',
     date: '2026-12-26',
     title: 'Thirteen drugs not sold in the US reviewed',

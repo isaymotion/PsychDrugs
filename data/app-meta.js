@@ -3,7 +3,7 @@ window.APP_META = {
   name: 'PsychDrugs',
   short: 'PsychDrugs',
   tagline: 'Psychiatric drug reviewer',
-  version: '0.12.6',
+  version: '0.12.7',
   repo: 'PsychDrugs',
   attribution: 'App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com'
 };
