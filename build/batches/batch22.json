@@ -4,8 +4,8 @@
   "name": "St. John's wort",
   "cls": "supplement",
   "group": "herb",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -207,8 +207,8 @@
   "name": "Kava kava",
   "cls": "supplement",
   "group": "herb",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -358,8 +358,8 @@
   "name": "Kratom",
   "cls": "supplement",
   "group": "herb",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -531,8 +531,8 @@
   "name": "Valerian",
   "cls": "supplement",
   "group": "herb",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [],
    "ph": []
@@ -663,8 +663,8 @@
   "name": "5-Hydroxytryptophan",
   "cls": "supplement",
   "group": "supp",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "5-HTP"
@@ -805,8 +805,8 @@
   "name": "S-adenosyl-L-methionine",
   "cls": "supplement",
   "group": "supp",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "SAMe"
@@ -944,8 +944,8 @@
   "name": "L-methylfolate",
   "cls": "supplement",
   "group": "mf",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Deplin",
@@ -1086,8 +1086,8 @@
   "name": "N-acetylcysteine",
   "cls": "supplement",
   "group": "mf",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "NAC"
@@ -1272,8 +1272,8 @@
   "name": "Omega-3 fatty acids",
   "cls": "supplement",
   "group": "mf",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Lovaza (omega-3-acid ethyl esters)",
@@ -1482,8 +1482,8 @@
   "name": "Ginkgo biloba",
   "cls": "supplement",
   "group": "herb",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Ginkgo leaf supplements"
@@ -1666,8 +1666,8 @@
   "name": "Ginseng",
   "cls": "supplement",
   "group": "herb",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Asian (Korean, Chinese) ginseng supplements"
@@ -1838,8 +1838,8 @@
   "name": "Huperzine A",
   "cls": "supplement",
   "group": "supp",
-  "status": "draft",
-  "reviewed": null,
+  "status": "reviewed",
+  "reviewed": "2026-12-26",
   "brands": {
    "us": [
     "Huperzine A supplements (from Huperzia serrata)"
