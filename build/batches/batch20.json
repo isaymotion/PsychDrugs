@@ -1,0 +1,1358 @@
+[
+ {
+  "id": "amobarbital",
+  "name": "Amobarbital",
+  "cls": "anxiolytics",
+  "group": "barb",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Amytal Sodium (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "**No longer marketed in the US** (supply stopped by 2025): intermediate-acting barbiturate once used for sedation, insomnia, seizures and the **Amytal interview**.",
+  "mechanism": "Barbiturate that depresses the central nervous system, acting at the GABAA receptor–chloride channel. Induces liver enzymes.",
+  "ind": [
+   "insomnia",
+   "catatonia",
+   "seizure"
+  ],
+  "indications": {
+   "approved": [
+    "Sedation in adults (former US label)",
+    "Short-term treatment of insomnia; effect on sleep appears to be lost after 2 weeks (former US label)",
+    "Sedation before anaesthesia (former US label)"
+   ],
+   "other": [
+    "Catatonic mutism: a small blinded trial (20 inpatients) found IV amobarbital better than saline (6 of 10 vs 0 of 10 responded)",
+    "Acute seizures and status epilepticus by IV or IM injection (listed in the AHFS monograph)",
+    "Drug-assisted (Amytal) interview, or narcoanalysis: a historical use"
+   ]
+  },
+  "boxed": [],
+  "forms": "No current US supply. Former US product: powder for injection, 500 mg vial (Schedule II)",
+  "dose": {
+   "start": "Former label (adults): sedation 30 to 50 mg 2 or 3 times a day; sleep 65 to 200 mg at bedtime",
+   "titration": "Former label: IM average 65 mg to 500 mg (no more than 5 mL per site)",
+   "range": "Former label: adult doses as above; age 6 to 12 years, IV 65 mg to 500 mg",
+   "max": "Former label: **1 g** as a single adult dose; **IV no faster than 50 mg a minute**",
+   "notes": [
+    "Former label: lower the dose in older or debilitated patients and in kidney or liver impairment.",
+    "Taper slowly after long-term use."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Former label: **can harm the fetus**. Use in the last trimester can cause withdrawal in the newborn; use in labour can depress newborn breathing.",
+   "lactation": "Former label: small amounts pass into milk; caution.",
+   "renal": "Former label: reduce the dose.",
+   "hepatic": "Former label: **contraindicated in marked liver impairment**; lower starting dose in liver damage.",
+   "elderly": "Former label: lower dose; may cause excitement, depression or confusion.",
+   "pediatric": "Former label: not established under 6 years."
+  },
+  "effects": {
+   "common": [
+    "Sleepiness (about 1 to 3 in 100)"
+   ],
+   "serious": [
+    "**Respiratory depression, apnoea, laryngospasm and low blood pressure**, especially with fast IV injection",
+    "**Dependence**; abrupt withdrawal can cause delirium, seizures and death",
+    "Agitation, confusion, hallucinations; paradoxical excitement in people with pain",
+    "Hypersensitivity, liver damage",
+    "Tissue injury if the alkaline solution leaks or enters an artery"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "H",
+   "overdose": "H",
+   "cognitive": "M",
+   "onset": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "If met abroad or in old records: breathing and blood pressure during and after IV use",
+   "Suicide risk and substance use history"
+  ],
+  "interactions": [
+   "Former label contraindications: **porphyria** (manifest or latent), barbiturate allergy, marked liver impairment, breathing disease with dyspnoea or obstruction.",
+   "**Alcohol and other CNS depressants** add to sedation and respiratory depression; MAOIs prolong the effect.",
+   "Enzyme induction weakens **warfarin**, corticosteroids, doxycycline and **oestradiol** (another contraceptive method may be needed). It also lowers griseofulvin absorption.",
+   "Valproate raises amobarbital levels; phenytoin levels may change either way."
+  ],
+  "pk": {
+   "half": "16 to 40 hours (mean 25)",
+   "notes": [
+    "Metabolised by the liver.",
+    "**Overdose** causes CNS depression, slow reflexes, underbreathing, low blood pressure and low temperature, and can progress to pulmonary oedema and death. Protect the airway and support breathing and circulation; activated charcoal may help; dialysis or haemoperfusion for serious poisoning."
+   ]
+  },
+  "notes": [],
+  "historical": {
+   "since": "by 2025",
+   "reason": "Bausch, the only US supplier, had the vials on back order in 2023–2024 with no reason given; the drug is now listed as discontinued."
+  },
+  "sources": [
+   {
+    "label": "Amytal Sodium prescribing information, Bausch Health (revised 7/2020)",
+    "url": "https://pi.bauschhealth.com/globalassets/BHC/PI/AmytalSodium-PI.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Amytal Sodium label on Drugs.com (kinetics, adverse reactions, overdose)",
+    "url": "https://www.drugs.com/pro/amytal-sodium.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "AHFS amobarbital monograph (revised 4/2025)",
+    "url": "https://www.drugs.com/monograph/Amobarbital.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Amobarbital injection shortage (updated 7/2024)",
+    "url": "https://www.drugs.com/drug-shortages/amobarbital-sodium-injection-937",
+    "date": "2026-12"
+   },
+   {
+    "label": "Controlled trial of the amobarbital interview for catatonic mutism, Am J Psychiatry 1992",
+    "url": "https://ajp.psychiatryonline.org/doi/abs/10.1176/ajp.149.2.202",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "pentobarbital",
+  "name": "Pentobarbital",
+  "cls": "anxiolytics",
+  "group": "barb",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Nembutal (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "Short-acting barbiturate, now a **hospital injection** (generic only in the US) for sedation and emergency seizure control. Narrow margin of safety and strong enzyme induction.",
+  "mechanism": "Barbiturate that depresses the central nervous system, acting at the GABAA receptor–chloride channel. Induces liver enzymes.",
+  "ind": [
+   "insomnia",
+   "seizure"
+  ],
+  "indications": {
+   "approved": [
+    "Sedation",
+    "Short-term treatment of insomnia; effect on sleep appears to be lost after about 2 weeks",
+    "Sedation before anaesthesia",
+    "Emergency control of acute convulsions (status epilepticus, eclampsia, meningitis, tetanus, some poisonings), in anaesthetic doses"
+   ],
+   "other": [
+    "Barbiturate dependence: older practice was to stabilise on pentobarbital until withdrawal signs stopped, then taper (1968 report); not a current standard"
+   ]
+  },
+  "boxed": [],
+  "forms": "Injection 50 mg/mL in 20 mL (1 g) and 50 mL (2.5 g) multiple-dose vials; contains propylene glycol and alcohol. Schedule II",
+  "dose": {
+   "start": "IM, adults: 150 to 200 mg once. IV, 70 kg adult: usually 100 mg first",
+   "titration": "IV: wait at least 1 minute, then small extra doses up to a total of 200 to 500 mg in healthy adults",
+   "range": "IM, children: 2 to 6 mg/kg once, no more than 100 mg",
+   "max": "**IV no faster than 50 mg a minute**; IM no more than 5 mL per site",
+   "notes": [
+    "Lower the dose in older or debilitated patients and in kidney or liver disease.",
+    "After long use, **taper gradually**.",
+    "Historical taper for barbiturate dependence (1968): no faster than 100 mg a day, after 3 to 5 days of stabilisation."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "**Can harm the fetus**; newborns exposed late in pregnancy can have withdrawal.",
+   "lactation": "Small amounts pass into milk; caution.",
+   "renal": "Reduce the dose.",
+   "hepatic": "Caution and a lower starting dose; **do not give with early signs of hepatic coma**.",
+   "elderly": "Lower dose; start at the low end.",
+   "pediatric": "Animal data: long or repeated sedative exposure (over 3 hours) can injure the developing brain; the human window may extend to about age 3."
+  },
+  "effects": {
+   "common": [
+    "Sleepiness (about 1 to 3 in 100)"
+   ],
+   "serious": [
+    "**Respiratory depression, apnoea, laryngospasm and low blood pressure**, especially with fast IV injection",
+    "**Dependence**; abrupt withdrawal can cause seizures and death",
+    "Agitation, confusion, hallucinations; paradoxical excitement in people with pain",
+    "Angioedema, rash, liver damage",
+    "Tissue injury if the alkaline solution leaks; **injection into an artery** can cause anything from brief pain to gangrene"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "H",
+   "overdose": "H",
+   "cognitive": "M",
+   "onset": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "**Breathing, blood pressure and level of sedation** during and after IV doses",
+   "Mood, suicide risk and substance use history: use **with caution, if at all**, in depression, suicidal tendencies or past drug abuse",
+   "Signs of dependence and withdrawal with repeated use",
+   "INR with warfarin; phenytoin levels if combined"
+  ],
+  "interactions": [
+   "Contraindications: **porphyria** (manifest or latent) and barbiturate sensitivity.",
+   "**Alcohol, other sedatives and antihistamines** add to CNS depression; MAOIs prolong the effect.",
+   "Enzyme induction weakens **warfarin**, corticosteroids, doxycycline, **oestradiol and progestins** (another contraceptive method may be needed). It also lowers griseofulvin absorption.",
+   "Valproate can slow barbiturate breakdown; phenytoin levels change unpredictably."
+  ],
+  "pk": {
+   "half": "15 to 50 hours, depending on dose",
+   "notes": [
+    "IV onset is almost immediate.",
+    "**Overdose** causes CNS and breathing depression, loss of reflexes, low blood pressure, low temperature, coma and shock. Treatment is mainly supportive (airway, oxygen, fluids); haemodialysis in severe cases."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Pentobarbital sodium injection label, Hikma, DailyMed (revised 3/2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d375b92a-baa1-4d63-9ad1-1467dcfde7d5",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nembutal prescribing information, Akorn (revised 3/2022), Drugs.com",
+    "url": "https://www.drugs.com/pro/nembutal.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Diagnosis and treatment of drug dependence of the barbiturate type, Am J Psychiatry 1968 (abstract)",
+    "url": "https://ajp.psychiatryonline.org/doi/10.1176/ajp.125.6.758",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "methohexital",
+  "name": "Methohexital",
+  "cls": "anxiolytics",
+  "group": "barb",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Brevital Sodium"
+   ],
+   "ph": []
+  },
+  "summary": "Ultra-short-acting barbiturate anaesthetic, widely used to induce anaesthesia for **ECT** (an off-label use). For monitored settings with airway support only.",
+  "mechanism": "Barbiturate general anaesthetic acting on the GABAA receptor–chloride channel. Reaches the brain within 30 seconds; the effect of one dose ends by redistribution.",
+  "ind": [
+   "ect"
+  ],
+  "indications": {
+   "approved": [
+    "Adults, IV: induction of anaesthesia, alone or with weak inhaled agents; maintenance for longer procedures with opioid analgesics",
+    "Adults, IV: anaesthesia for short, minimally painful procedures; inducing a hypnotic state",
+    "Children over 1 month, rectal or IM: induction and short procedures (IV use in children is not established)"
+   ],
+   "other": [
+    "Anaesthesia for **ECT**: often regarded as the standard agent. A meta-analysis found **longer seizures than with propofol** (few, very mixed trials); response rates did not differ"
+   ]
+  },
+  "boxed": [
+   "Use only in hospital or ambulatory settings with **continuous breathing (pulse oximetry) and heart monitoring**, with resuscitation drugs, airway and ventilation equipment and trained staff immediately available.",
+   "A deeply sedated patient needs a **dedicated monitor who is not the person doing the procedure**."
+  ],
+  "forms": "Powder for solution, 500 mg multiple-dose vial (Schedule IV)",
+  "dose": {
+   "start": "Adult induction (label): 1% solution at about 1 mL every 5 seconds; usual **1 to 1.5 mg/kg IV** (about 70 mg on average; range 50 to 120 mg or more)",
+   "titration": "Maintenance of anaesthesia: 20 to 40 mg about every 4 to 7 minutes, or a 0.2% drip at about 3 mL a minute, adjusted to the patient",
+   "range": "ECT (off-label): trial doses about **0.75 to 1.5 mg/kg IV**",
+   "max": "Adult IV solution no stronger than 1%; no fixed maximum dose given",
+   "notes": [
+    "Children over 1 month (label): IM 5% solution 6.6 to 10 mg/kg, or rectal 1% solution 25 mg/kg.",
+    "Older adults: start at the low end.",
+    "Do not mix with acidic drugs such as atropine or succinylcholine, or dilute with lactated Ringer's.",
+    "Outpatients should not drive or use machines for 8 to 12 hours."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human studies; animal studies showed no harm. Crosses the placenta.",
+   "lactation": "Caution.",
+   "renal": "Use with caution; no set dose change.",
+   "hepatic": "Cleared by the liver; in severe liver disease consider another agent.",
+   "elderly": "Start at the low end of the dose range.",
+   "pediatric": "Animal data: long or repeated anaesthesia (over 3 hours) can injure the developing brain, from the third trimester to about age 3. Do not withhold needed anaesthesia."
+  },
+  "effects": {
+   "common": [
+    "Hiccups, coughing, muscle twitching",
+    "Brief low blood pressure and fast heart rate",
+    "Pain at the injection site"
+   ],
+   "serious": [
+    "**Apnoea, hypoventilation, laryngospasm**, bronchospasm, cardiorespiratory arrest",
+    "Seizures in people with a seizure history, especially focal",
+    "Emergence delirium, restlessness",
+    "Anaphylaxis (rare)",
+    "Clots or gangrene if injected into an artery"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "L",
+   "overdose": "H",
+   "cognitive": "L",
+   "onset": "H",
+   "interact": "M"
+  },
+  "monitoring": [
+   "**Continuous pulse oximetry and cardiac monitoring**, blood pressure, breathing until recovered",
+   "Airway equipment and trained staff at hand"
+  ],
+  "interactions": [
+   "Contraindications: **porphyria** (latent or manifest), barbiturate allergy, or any reason general anaesthesia is unsafe.",
+   "Adds to other CNS depressants, including alcohol and propylene glycol.",
+   "Long-term **barbiturate or phenytoin** use may make it less effective.",
+   "May change the metabolism of phenytoin, anticoagulants, corticosteroids, halothane and alcohol.",
+   "Use with caution in asthma or obstructive lung disease, heart disease or heart failure, severe high or low blood pressure, severe anaemia and extreme obesity."
+  ],
+  "pk": {
+   "half": "Very short action after one dose (redistribution)",
+   "notes": [
+    "Metabolised by the liver and excreted by the kidneys; less build-up than thiopental.",
+    "**Overdose**: breathing and CNS depression, low blood pressure, muscle overactivity, convulsions, collapse. Support airway, breathing and circulation; diazepam and phenytoin for seizures."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2026",
+    "title": "Recall of two Brevital lots",
+    "text": "In October 2026, Par recalled lots **86930 and 88623** of the 500 mg vial because of cellulose particles that could block blood vessels. Check stock.",
+    "source": "FDA recall notice, Par Health, October 2026"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Brevital Sodium prescribing information (revised 7/2024), Drugs.com",
+    "url": "https://www.drugs.com/pro/brevital-sodium.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA: Par recall of two Brevital lots (October 2026)",
+    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/par-health-issues-voluntary-nationwide-recall-two-lots-brevitalr-sodium-500-mgvial-civ-methohexital",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meta-analysis of anaesthetic agents in ECT for major depression (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4726191",
+    "date": "2026-12"
+   },
+   {
+    "label": "Narrative overview of anaesthetics in ECT, Life 2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8466199",
+    "date": "2026-12"
+   },
+   {
+    "label": "US Pharmacist: methohexital vs propofol in ECT",
+    "url": "https://uspharmacist.com/article/comparison-of-methohexital-and-propofol-anesthesia-in-electroconvulsive-therapy",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "name": "Nadolol",
+  "cls": "anxiolytics",
+  "group": "beta",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Corgard (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "Long-acting, **nonselective** beta-blocker for hypertension and angina, cleared by the kidneys. **US: generic only**; the Corgard brand is discontinued. Psychiatric evidence is thin. **Contraindicated in asthma; do not stop suddenly.**",
+  "mechanism": "**Nonselective beta-adrenergic antagonist** (beta-1 and beta-2).",
+  "ind": [
+   "aggression"
+  ],
+  "indications": {
+   "approved": [
+    "Hypertension and long-term treatment of angina pectoris (adults)",
+    "No psychiatric indication"
+   ],
+   "other": [
+    "Aggression (off-label): **weak and mixed**. In 34 acutely aggressive men with schizophrenia, 120 mg a day added to antipsychotics improved overall psychiatric ratings at week 1, but not significantly by week 2. Small older trials in intellectual disability reported fewer destructive behaviours. A 2020 evidence summary found lower-quality evidence suggesting no benefit for aggression",
+    "Antipsychotic-induced akathisia (off-label): **very limited**. Case reports and small studies suggest help; the same 2020 summary found no clear benefit for beta-blockers as a group"
+   ]
+  },
+  "boxed": [
+   "**Do not stop abruptly.** Angina has worsened and myocardial infarction has occurred. Reduce over 1 to 2 weeks with close monitoring; restart promptly if angina worsens. Taper even if used only for blood pressure. Boxed on the Corgard label, but not on every generic label."
+  ],
+  "forms": "Generic tablets 20, 40, 80 mg",
+  "dose": {
+   "start": "Hypertension or angina: 40 mg once daily",
+   "titration": "Increase by 40 to 80 mg (angina: every 3 to 7 days)",
+   "range": "Usual 40 or 80 mg once daily. No established psychiatric dose",
+   "max": "Hypertension: up to 320 mg once daily. Angina: 240 mg (higher not established)",
+   "notes": [
+    "**Renal dosing interval** (creatinine clearance, mL/min/1.73 m²): over 50, every 24 hours; 31 to 50, every 24 to 36 hours; 10 to 30, every 24 to 48 hours; under 10, every 40 to 60 hours.",
+    "May be taken with or without food.",
+    "The aggression trial used 120 mg a day; this is a study dose, not a label dose."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human studies; use only if benefit justifies risk. Newborns exposed near delivery have had **bradycardia and low glucose**.",
+   "lactation": "Passes into milk extensively (infant receives about 5% of the weight-adjusted maternal dose). **Other beta-blockers are preferred** (propranolol, labetalol, metoprolol), especially for newborn or preterm infants.",
+   "renal": "Excreted unchanged by the kidneys: **lengthen the dosing interval**. Removed by dialysis.",
+   "hepatic": "Not metabolised by the liver.",
+   "elderly": "Check kidney function and pulse; adjust the interval to renal function.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Slow pulse**",
+    "Dizziness or tiredness (about 2%)",
+    "Cold extremities (about 2%)",
+    "Sedation or behaviour change (under 1%)"
+   ],
+   "serious": [
+    "**Rebound angina or MI** on abrupt stop",
+    "**Bronchospasm**",
+    "Heart failure, heart block, low blood pressure",
+    "Hidden signs of **hypoglycaemia** or thyrotoxicosis"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "dependence": "N",
+   "overdose": "H",
+   "cognitive": "N",
+   "onset": "M",
+   "interact": "L"
+  },
+  "monitoring": [
+   "Heart rate and blood pressure",
+   "Kidney function",
+   "Signs of heart failure and wheeze",
+   "Glucose in diabetes"
+  ],
+  "interactions": [
+   "**Contraindicated:** bronchial asthma, sinus bradycardia, heart block greater than first degree, cardiogenic shock, overt heart failure.",
+   "**Reserpine** and other catecholamine-depleting drugs: hypotension and bradycardia.",
+   "**Digoxin:** added slowing of the heart.",
+   "**Phenothiazines:** blood pressure may fall further, especially at large doses.",
+   "Drugs with anticholinergic effects may oppose the slowing of the heart.",
+   "**Antidiabetic drugs:** doses may need adjusting.",
+   "General anaesthetics: exaggerated hypotension.",
+   "Adrenaline may work less well in anaphylaxis."
+  ],
+  "pk": {
+   "half": "About 20 to 24 hours (longer in kidney failure)",
+   "notes": [
+    "About 30% absorbed; peak at 3 to 4 hours; about 30% protein bound.",
+    "Water-soluble; not metabolised; steady state in 6 to 9 days.",
+    "Overdose: atropine for bradycardia, vasopressors, bronchodilator; haemodialysis removes the drug."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Corgard label text, DrugCentral copy (no revision date shown)",
+    "url": "https://drugcentral.org/label/bcae071c-bd67-4fa9-be40-3325ebf04119/view",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nadolol tablets label, DailyMed (Bryant Ranch, updated 5/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c154d99c-e4fb-41d0-8fac-e1982672e8d7",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nadolol tablets label, DailyMed (A-S Medication, updated 6/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4580b85b-437c-4c52-bf31-5976968ecd5c",
+    "date": "2026-12"
+   },
+   {
+    "label": "LactMed: nadolol (revised 12/2025)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK501157/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nadolol monograph, Drugs.com",
+    "url": "https://www.drugs.com/monograph/nadolol.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Corgard availability, Drugs.com",
+    "url": "https://www.drugs.com/availability/generic-corgard.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Corgard Orange Book listing (Assyro mirror)",
+    "url": "https://www.assyro.com/tools/fda-orange-book/product/corgard",
+    "date": "2026-12"
+   },
+   {
+    "label": "Citrome 1996: adjunctive nadolol in aggressive schizophrenia",
+    "url": "https://www.psychiatrist.com/jcp/adjunctive-nadolol-treatment-acutely-aggressive-schizophrenic/",
+    "date": "2026-12"
+   },
+   {
+    "label": "NeuRA evidence summary: beta-blockers in schizophrenia",
+    "url": "https://library.neura.edu.au/wp-content/uploads/2013/05/Technical_commentary_Beta-blockers-1.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "National Academies: beta-blockers and aggression in intellectual disability",
+    "url": "https://www.nationalacademies.org/read/4420/chapter/105",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nadolol for akathisia, Am J Psychiatry 1985 (case reports)",
+    "url": "https://ajp.psychiatryonline.org/doi/abs/10.1176/ajp.142.5.640",
+    "date": "2026-12"
+   },
+   {
+    "label": "Akathisia treatment review, 2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8374932",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "pindolol",
+  "name": "Pindolol",
+  "cls": "anxiolytics",
+  "group": "beta",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Visken (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "Nonselective beta-blocker for hypertension with **partial agonist (ISA) activity**, also studied as an add-on to speed antidepressant response. **US: generic only.** **Not for asthma; never with thioridazine.**",
+  "mechanism": "**Beta-adrenergic antagonist with intrinsic sympathomimetic activity**, so resting heart rate falls less than with other beta-blockers.",
+  "ind": [
+   "aggression"
+  ],
+  "indications": {
+   "approved": [
+    "Hypertension, alone or with other antihypertensives (adults)",
+    "No psychiatric indication"
+   ],
+   "other": [
+    "Adding to an SSRI in **non-resistant** major depression (off-label): may speed response. In 30 patients on citalopram, pindolol gave more sustained remission and a faster first response (22 vs 30 days). Pooled data favour it early (first 2 to 4 weeks), with a small or uncertain gain later",
+    "**SSRI-resistant** depression: **negative**. Five trials with 154 patients found no significant benefit",
+    "Explosive behaviour with brain disease or injury (off-label): **very limited**, one double-blind crossover study in 11 patients showed benefit"
+   ]
+  },
+  "boxed": [],
+  "forms": "Generic tablets 5, 10 mg (scored)",
+  "dose": {
+   "start": "Hypertension: 5 mg twice daily",
+   "titration": "If needed, add 10 mg a day after 3 to 4 weeks, and at the same intervals",
+   "range": "No established psychiatric dose",
+   "max": "60 mg a day",
+   "notes": [
+    "**Do not stop abruptly**: reduce over 1 to 2 weeks, especially with ischaemic heart disease. This is a label warning, not a boxed one.",
+    "Depression add-on: in a pooled subgroup of resistant patients, 7.5 mg once daily did better than 2.5 mg three times daily. This is a research finding, not a recommended dose."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human studies; use only if benefit justifies risk. No birth defects in animal studies.",
+   "lactation": "Passes into milk. **The label says not to breastfeed** while taking it.",
+   "renal": "No dose table. **Use with caution**: poor kidney function usually changes clearance only a little, but clearance falls in uraemia.",
+   "hepatic": "**Use with caution**: in cirrhosis the half-life ranges from 2.5 to over 30 hours.",
+   "elderly": "Half-life about 7 hours (up to 15).",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "Dizziness (9% vs 1% on placebo)",
+    "Fatigue (8% vs 4%)",
+    "Joint pain (7%), swelling (6%), nausea (5%)",
+    "Insomnia, vivid dreams and nervousness occur at rates near placebo"
+   ],
+   "serious": [
+    "**Rebound angina or MI** on abrupt stop",
+    "**Bronchospasm**",
+    "Heart failure, heart block, severe bradycardia",
+    "Hidden signs of **hypoglycaemia** or thyrotoxicosis; abrupt stop can trigger thyroid storm",
+    "Minor persistent rise in liver enzymes (7%)"
+   ]
+  },
+  "profile": {
+   "sedation": "L",
+   "dependence": "N",
+   "overdose": "M",
+   "cognitive": "N",
+   "onset": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Heart rate and blood pressure",
+   "Signs of heart failure and wheeze",
+   "Glucose in diabetes",
+   "With antidepressant add-on: mood and suicide risk"
+  ],
+  "interactions": [
+   "**Contraindicated:** bronchial asthma, overt heart failure, cardiogenic shock, second or third degree heart block, severe bradycardia.",
+   "**Thioridazine: do not combine.** Both drug levels rise; the thioridazine label contraindicates it.",
+   "**Reserpine** and other catecholamine-depleting drugs: hypotension and marked bradycardia.",
+   "**Digoxin:** higher risk of bradycardia.",
+   "**Antidiabetic drugs:** doses may need adjusting.",
+   "Anaesthesia: tell the anaesthetist; beta-blockade may add risk at surgery.",
+   "Adrenaline may work less well in anaphylaxis."
+  ],
+  "pk": {
+   "half": "3 to 4 hours (about 7 in the elderly)",
+   "notes": [
+    "Over 95% absorbed; peak within 1 hour; 40% protein bound.",
+    "35 to 40% excreted unchanged in urine; the rest metabolised.",
+    "Overdose: atropine, glucagon, vasopressors, bronchodilator."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Pindolol tablets label, DailyMed (PD-Rx, updated 7/2026)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79a8d97b-9461-4914-bcbb-f6f64a39e5e7",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pindolol tablets label, DailyMed (renal and hepatic wording)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0daed7b3-6017-4611-8c3a-2f390470f8bc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pindolol prescribing information, Drugs.com copy (label 4/2025)",
+    "url": "https://drugs.com/pro/pindolol.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Thioridazine label, Drugs.com copy: pindolol contraindication",
+    "url": "https://www.drugs.com/pro/thioridazine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pindolol availability, Medfinder (commercial blog, 2026)",
+    "url": "https://www.medfinder.com/blog/pindolol-shortage-update-what-patients-need-to-know-in-2026",
+    "date": "2026-12"
+   },
+   {
+    "label": "Portella 2011: citalopram plus pindolol trial",
+    "url": "https://www.pubmed.gov/21034693/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Portella: trial and meta-analysis, J Clin Psychiatry",
+    "url": "https://www.psychiatrist.com/jcp/depression/really-accelerate-enhance-selective-serotonin-reuptake",
+    "date": "2026-12"
+   },
+   {
+    "label": "Meta-analysis in SSRI-resistant depression",
+    "url": "https://www.pubmed.gov/25689398/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Whale 2010: systematic review of pindolol augmentation",
+    "url": "https://research.brighton.ac.uk/en/publications/pindolol-augmentation-of-serotonin-reuptake-inhibitors-for-the-tr/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Greendyke and Kanter 1986: pindolol in organic brain disease",
+    "url": "https://pesquisa.bvsalud.org/sms/resource/pt/mdl-3525523",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "isradipine",
+  "name": "Isradipine",
+  "cls": "mood-stabilizers",
+  "group": "ccb",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "DynaCirc (discontinued)"
+   ],
+   "ph": []
+  },
+  "summary": "Calcium channel blocker for high blood pressure, explored in bipolar depression. **US: generic capsules only.** **Mood evidence is very thin**: one small open pilot, and a controlled trial that ended without results.",
+  "mechanism": "**L-type calcium channel blocker** (dihydropyridine).",
+  "ind": [],
+  "indications": {
+   "approved": [
+    "Hypertension, alone or with thiazide diuretics (adults)",
+    "No psychiatric indication"
+   ],
+   "other": [
+    "Bipolar depression (off-label): **unproven**. In an open pilot (12 enrolled, only 4 finished), depression scores fell and 2 of 10 assessed remitted; one had possible hypomanic symptoms. A placebo-controlled trial was terminated with very few patients and no results. A 2016 review found no robust conclusions possible"
+   ]
+  },
+  "boxed": [],
+  "forms": "Generic capsules 2.5, 5 mg. Controlled-release DynaCirc CR is discontinued",
+  "dose": {
+   "start": "Hypertension: 2.5 mg twice daily",
+   "titration": "By 5 mg a day every 2 to 4 weeks",
+   "range": "Hypertension 5 to 10 mg a day. No established psychiatric dose",
+   "max": "20 mg a day (little added effect above 10 mg, more side effects)",
+   "notes": [
+    "Elderly, liver impairment or mild kidney impairment: still start at 2.5 mg twice daily.",
+    "The bipolar depression pilot went from 2.5 mg up to 10 mg a day over 8 weeks; a study dose only."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human studies; use only if benefit outweighs risk.",
+   "lactation": "Unknown whether it passes into milk; decide between breastfeeding and the drug.",
+   "renal": "Exposure about 45% higher in mild to moderate impairment; lower on haemodialysis. Not removed by dialysis.",
+   "hepatic": "Exposure about 52% higher; start at 2.5 mg twice daily.",
+   "elderly": "Exposure about 40% higher.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "Dizziness (7.3% vs 4.4% on placebo)",
+    "**Ankle swelling** (7.2% vs 3.0%)",
+    "Palpitations (4%), fatigue (4%), flushing (3%)"
+   ],
+   "serious": [
+    "Symptomatic **low blood pressure**",
+    "Caution in heart failure, especially with a beta-blocker"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "L",
+   "cognitive": "N",
+   "rash": "L",
+   "blood": "N",
+   "liver": "N",
+   "renal": "N",
+   "teratogen": "L",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Blood pressure and heart rate",
+   "Ankle swelling and signs of heart failure",
+   "If used for mood: watch for hypomania"
+  ],
+  "interactions": [
+   "**Contraindicated:** hypersensitivity to an ingredient.",
+   "**Rifampin:** isradipine levels can become undetectable.",
+   "**Cimetidine:** exposure up about 50%; a lower dose may be needed.",
+   "Fentanyl anaesthesia with a beta-blocker and calcium channel blocker: severe hypotension reported."
+  ],
+  "pk": {
+   "half": "Early phase 1.5 to 2 hours; terminal about 8 hours",
+   "notes": [
+    "About 15 to 24% bioavailable (first-pass).",
+    "Overdose: hypotension and tachycardia; fluids and vasoconstrictors if needed."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Isradipine capsules label, AvKARE, FDA label service (effective 1/2026)",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/fdb4c50e-6e6f-a43d-e053-6294a90aa24f/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Isradipine prescribing information, Drugs.com copy",
+    "url": "https://www.drugs.com/pro/isradipine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Isradipine shortage page, Drugs.com (12/2023)",
+    "url": "https://www.drugs.com/drug-shortages/isradipine-capsules-914",
+    "date": "2026-12"
+   },
+   {
+    "label": "Isradipine availability, Medfinder (commercial blog, 2026)",
+    "url": "https://www.medfinder.com/blog/isradipine-shortage-providers-prescribers-2026",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ostacher 2014: isradipine pilot in bipolar depression",
+    "url": "https://read.qxmd.com/read/24372835/pilot-investigation-of-isradipine-in-the-treatment-of-bipolar-depression-motivated-by-genome-wide-association",
+    "date": "2026-12"
+   },
+   {
+    "label": "Trial NCT01784666: adjunctive isradipine (registry mirror)",
+    "url": "https://ctv.veeva.com/study/adjunctive-isradipine-for-the-treatment-of-bipolar-depression",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cipriani 2016: calcium channel antagonists in bipolar disorder",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5030455/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "nimodipine",
+  "name": "Nimodipine",
+  "cls": "mood-stabilizers",
+  "group": "ccb",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Nimotop (discontinued)",
+    "Nymalize"
+   ],
+   "ph": []
+  },
+  "summary": "Calcium channel blocker for subarachnoid haemorrhage, studied in rapidly cycling mood disorders. **Mood evidence is very thin**: small, old studies only. **Never give capsule contents IV** (deaths).",
+  "mechanism": "**L-type calcium channel blocker** (dihydropyridine).",
+  "ind": [
+   "rapid"
+  ],
+  "indications": {
+   "approved": [
+    "Improving neurological outcome after aneurysmal subarachnoid haemorrhage (adults)",
+    "No psychiatric indication"
+   ],
+   "other": [
+    "Treatment-refractory rapid or ultradian cycling and recurrent brief depression (off-label): **preliminary**. A blind crossover study with placebo found response in 5 of 9 completers; a later report found moderate to marked response in 10 of 30. A 2016 review judged evidence for this kind of drug too weak for firm conclusions"
+   ]
+  },
+  "boxed": [
+   "**Capsules: do not give the contents IV or by any other parenteral route.** Deaths and serious events (cardiac arrest, cardiovascular collapse, low blood pressure, slow heart rate) have followed. The Nymalize oral solution label has no box, but it is for enteral use only."
+  ],
+  "forms": "Capsules 30 mg (generic). Oral solution 6 mg/mL (Nymalize; 30 mg and 60 mg syringes, bottle) and generic 3 mg/mL: **check the concentration**. No marketed Nimotop brand",
+  "dose": {
+   "start": "Subarachnoid haemorrhage: 60 mg every 4 hours, starting within 96 hours",
+   "titration": "None; fixed dose",
+   "range": "60 mg every 4 hours for 21 days. No established psychiatric dose",
+   "max": "Labelled dose 60 mg every 4 hours",
+   "notes": [
+    "Take 1 hour before or 2 hours after meals.",
+    "**Cirrhosis: 30 mg every 4 hours**, with close blood pressure and pulse checks.",
+    "By feeding tube, use the oral solution and follow its flushing instructions rather than drawing up capsule contents."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data. Birth defects in rabbits and harm to rat embryos.",
+   "lactation": "Found in human milk. The capsule label advises not breastfeeding.",
+   "renal": "No renal dose guidance.",
+   "hepatic": "**Halve the dose in cirrhosis** (30 mg every 4 hours).",
+   "elderly": "Blood levels about 2-fold higher; dose cautiously.",
+   "pediatric": "Not established."
+  },
+  "effects": {
+   "common": [
+    "**Low blood pressure** (4.4% overall; 3.8% at the labelled dose vs 1.2% on placebo)",
+    "Headache",
+    "Nausea, slow heart rate"
+   ],
+   "serious": [
+    "**Cardiac arrest and death if capsule contents are injected**",
+    "Marked hypotension, especially with CYP3A4 inhibitors or cirrhosis"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "N",
+   "cognitive": "N",
+   "rash": "N",
+   "blood": "N",
+   "liver": "N",
+   "renal": "N",
+   "teratogen": "M",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Blood pressure and pulse, closely in cirrhosis",
+   "Medicine list for CYP3A4 inhibitors and inducers"
+  ],
+  "interactions": [
+   "**Strong CYP3A4 inhibitors** (clarithromycin, ritonavir, ketoconazole, itraconazole, voriconazole, **nefazodone**): **contraindicated on the capsule label**; the Nymalize label says generally avoid.",
+   "**Strong inducers** (**carbamazepine**, phenytoin, phenobarbital, rifampin, St John's wort): avoid; levels and effect fall.",
+   "**Fluoxetine**, erythromycin, fluconazole, amiodarone, cimetidine: monitor blood pressure; dose may need lowering.",
+   "**Grapefruit juice:** avoid; its effect may last at least 4 days.",
+   "**Antihypertensives** (including beta-blockers, ACE inhibitors, diuretics, other calcium channel blockers) and PDE5 inhibitors: blood pressure may fall further."
+  ],
+  "pk": {
+   "half": "Terminal 8 to 9 hours; early phase 1 to 2 hours (hence 4-hourly dosing)",
+   "notes": [
+    "About 13% bioavailable (first-pass, CYP3A4); over 95% protein bound.",
+    "Less than 1% excreted unchanged in urine."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Nymalize label, DailyMed (revised 8/2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e660fa26-b5c4-4d6d-8887-9e22b6666a10",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nimodipine capsules prescribing information, Drugs.com copy (rev. 9/2022)",
+    "url": "https://www.drugs.com/pro/nimodipine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nimodipine monograph, Drugs.com",
+    "url": "https://www.drugs.com/monograph/nimotop.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Federal Register 2014: Nimotop not withdrawn for safety or effectiveness",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2014-04-02/pdf/2014-07332.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nimodipine marketed products, DrugPatentWatch",
+    "url": "https://www.drugpatentwatch.com/p/generic-api/NIMODIPINE",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pazzaglia 1993: nimodipine in ultra-rapid cycling",
+    "url": "https://stanfordhealthcare.org/publications/264/264120.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pazzaglia 1998: nimodipine and carbamazepine augmentation",
+    "url": "https://mayoclinic.elsevierpure.com/en/publications/nimodipine-monotherapy-and-carbamazepine-augmentation-in-patients/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cipriani 2016: calcium channel antagonists in bipolar disorder",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5030455/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Nimodipine oral solution label (Camber), DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f829de8b-fabd-4aec-ac8d-c9aaef7be55b&type=display",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "tiagabine",
+  "name": "Tiagabine",
+  "cls": "mood-stabilizers",
+  "group": "otherac",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Gabitril"
+   ],
+   "ph": []
+  },
+  "summary": "Antiseizure drug approved only as **add-on treatment for partial seizures from age 12**. It has no approved psychiatric use, and placebo-controlled trials in generalized anxiety did not support it. **It can cause new seizures in people without epilepsy.**",
+  "mechanism": "**Blocks GABA reuptake** at the GAT-1 transporter, so more GABA stays in the synapse.",
+  "ind": [
+   "epilepsy"
+  ],
+  "indications": {
+   "approved": [
+    "Add-on therapy for partial seizures, ages 12 and older. Not established under 12"
+   ],
+   "other": []
+  },
+  "boxed": [],
+  "forms": "Tablets 2, 4, 12, 16 mg (generic; check which strengths of brand Gabitril are stocked)",
+  "dose": {
+   "start": "**With an enzyme inducer** (e.g. carbamazepine, phenytoin): 4 mg once a day. **Without one: use less** (no set starting schedule in the label)",
+   "titration": "With inducers, adults: add 4 to 8 mg a day each week. Ages 12 to 18: add 4 mg in week 2, then 4 to 8 mg a week",
+   "range": "With inducers, adults: 32 to 56 mg a day in 2 to 4 doses",
+   "max": "With inducers: **56 mg a day** (adults), 32 mg a day (12 to 18)",
+   "notes": [
+    "**Without enzyme inducers, blood levels are more than twice as high.** Go lower and slower. By exposure, 12 mg a day without inducers is about 32 mg a day with them; 22 mg is about 56 mg.",
+    "Typical titration with inducers: 4, 8, 12, 16, 20 to 24, then 24 to 32 mg a day in weeks 1 to 6.",
+    "Take with food. No loading dose; avoid fast or large increases.",
+    "**Withdraw gradually** (withdrawal seizures), unless safety requires a faster stop."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "Teratogenic in animals; no adequate human studies. Use only if clearly needed. North American AED Pregnancy Registry: 1-888-233-2334.",
+   "lactation": "Unknown in human milk (present in rat milk). Use only if benefit clearly outweighs risk.",
+   "renal": "No dose change needed: levels were similar across kidney function, including severe impairment and haemodialysis.",
+   "hepatic": "Moderate impairment (Child-Pugh B): free-drug clearance down about 60%. **Lower doses or longer intervals** may be needed.",
+   "elderly": "Levels similar to younger adults, but very few patients over 65 were studied.",
+   "pediatric": "Approved from age 12."
+  },
+  "effects": {
+   "common": [
+    "Dizziness (27% vs 15% placebo)",
+    "Weakness or lack of energy (20% vs 14%), sleepiness (18% vs 15%)",
+    "Nervousness (10% vs 3%), tremor (9% vs 3%)",
+    "Nausea (11% vs 9%), abdominal pain, diarrhoea, vomiting",
+    "Poor concentration (6% vs 2%)"
+   ],
+   "serious": [
+    "**Seizures and status epilepticus in people without epilepsy**, at doses as low as 4 mg a day. Often with drugs that lower the seizure threshold (antidepressants, antipsychotics, stimulants, opioids) or near a dose increase. **Stop it** and evaluate",
+    "**Suicidal thoughts or behaviour** (antiseizure drug class warning)",
+    "Withdrawal seizures; status epilepticus; sudden unexpected death in epilepsy",
+    "Confusion, speech or language problems, marked sleepiness; non-convulsive status epilepticus",
+    "Serious rash, including one case of Stevens-Johnson syndrome (cause uncertain)",
+    "Overdose: no antidote. Protect the airway, monitor vital signs, give supportive care, call poison control; dialysis is unlikely to help"
+   ]
+  },
+  "profile": {
+   "weight": "N",
+   "sedation": "M",
+   "cognitive": "M",
+   "rash": "L",
+   "blood": "N",
+   "liver": "N",
+   "renal": "N",
+   "teratogen": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Seizures, especially after dose increases",
+   "Mood and suicidal thoughts",
+   "Confusion, concentration and sedation",
+   "Other drugs that induce enzymes: recheck the dose when one is started or stopped",
+   "Liver disease: watch for toxicity"
+  ],
+  "interactions": [
+   "Contraindicated: allergy to tiagabine or any ingredient.",
+   "**Carbamazepine, phenytoin, phenobarbital, primidone**: raise tiagabine clearance by about 60%. Stopping an inducer raises tiagabine levels.",
+   "**St John's wort** may also speed its metabolism.",
+   "**Antidepressants, antipsychotics, stimulants, opioids**: lower the seizure threshold.",
+   "Alcohol and triazolam: possible added sedation.",
+   "Valproate levels fall about 10%.",
+   "No significant effect with oral contraceptives, warfarin, digoxin, theophylline or cimetidine."
+  ],
+  "pk": {
+   "half": "7 to 9 hours; **2 to 5 hours with enzyme inducers**",
+   "notes": [
+    "Peak about 45 minutes fasting; food slows absorption but not the amount absorbed.",
+    "96% protein bound; metabolised mainly by CYP3A."
+   ]
+  },
+  "notes": [],
+  "sources": [
+   {
+    "label": "Tiagabine tablets label (Teva, revised 9/2021), DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=953ef3cc-e3cb-480f-b9ea-256520fd62b8",
+    "date": "2026-12"
+   },
+   {
+    "label": "Gabitril label (FDA, 2015)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/020646s018lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Gabitril label (Teva, revised 9/2021), Drugs.com copy",
+    "url": "https://drugs.com/pro/gabitril.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Gabitril repackaged label (updated 8/2016), DailyMed: exposure with and without inducers",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72b7f357-8827-4a8b-b55a-01fbce47ae80",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pollack et al. Tiagabine in generalized anxiety disorder, J Clin Psychiatry 2005",
+    "url": "https://www.psychiatrist.com/jcp/selective-gaba-reuptake-inhibitor-tiagabine-treatment/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of GAD pharmacotherapy (PMC6340395)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6340395/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "serdexmethylphenidate",
+  "name": "Serdexmethylphenidate–dexmethylphenidate",
+  "cls": "stimulants",
+  "group": "mph",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Azstarys"
+   ],
+   "ph": []
+  },
+  "summary": "Once-daily methylphenidate capsule for **ADHD from age 6**: a prodrug (serdexmethylphenidate) plus immediately active dexmethylphenidate. **Not mg-for-mg interchangeable** with other methylphenidate products. **Boxed warning: abuse, misuse and addiction.**",
+  "mechanism": "**Methylphenidate-type CNS stimulant.** Serdexmethylphenidate is converted to dexmethylphenidate, mainly in the lower gut.",
+  "ind": [
+   "adhd"
+  ],
+  "indications": {
+   "approved": [
+    "ADHD, ages 6 and older. **Not recommended under 6**"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**Abuse, misuse and addiction:** high potential for abuse and misuse. Misuse can cause **overdose and death**, more so at higher doses or if snorted or injected. Assess risk before prescribing, teach patient and family, and keep reassessing."
+  ],
+  "forms": "Capsules (serdexmethylphenidate/dexmethylphenidate): 26.1/5.2 mg, 39.2/7.8 mg, 52.3/10.4 mg",
+  "dose": {
+   "start": "39.2/7.8 mg once in the morning (age 6 to adult)",
+   "titration": "After 1 week. Ages 6 to 12: up to 52.3/10.4 mg or down to 26.1/5.2 mg. Age 13 and older: up to 52.3/10.4 mg",
+   "range": "26.1/5.2 to 52.3/10.4 mg once a day",
+   "max": "**52.3/10.4 mg once a day**",
+   "notes": [
+    "**Switching:** stop the other methylphenidate and titrate as for a new start. **No mg-for-mg substitution.**",
+    "With or without food. Swallow whole, or sprinkle into 50 mL of water or 2 tablespoons of applesauce; take within 10 minutes and do not store.",
+    "Before starting: cardiac history, family history of sudden death or ventricular arrhythmia, physical exam; ask about tics and Tourette's.",
+    "Reduce or stop for paradoxical worsening or adverse effects. Stop if no improvement after a month of dose adjustment."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data. Rat studies showed delayed bone formation at about 3 times the maximum human dose. Pregnancy registry: 1-866-961-2388.",
+   "lactation": "Methylphenidate passes into milk in small amounts (infant dose 0.16% to 0.7% of the weight-adjusted maternal dose). Monitor the infant.",
+   "renal": "Not studied; little effect expected.",
+   "hepatic": "Not studied.",
+   "elderly": "No patients 65 or older in trials.",
+   "pediatric": "Approved ages 6 to 17. **Under 6: not recommended** (higher levels, more adverse effects including weight loss). Monitor growth."
+  },
+  "effects": {
+   "common": [
+    "Decreased appetite, weight loss",
+    "Insomnia, anxiety, irritability, dizziness",
+    "Nausea, abdominal pain, dyspepsia, vomiting",
+    "Raised BP, fast heart rate"
+   ],
+   "serious": [
+    "**Abuse, addiction and overdose** (boxed warning); dependence and tolerance",
+    "**Sudden death** with structural heart abnormality or serious heart disease",
+    "BP and heart rate rise (average 2 to 4 mm Hg, 3 to 6 bpm)",
+    "New or worse psychosis or mania",
+    "**Priapism**; Raynaud and other peripheral vasculopathy",
+    "Growth suppression in children",
+    "Acute angle-closure glaucoma, raised eye pressure",
+    "Tics and worsening of Tourette's",
+    "Overdose: arrhythmia, BP changes, agitation, hallucinations, seizures, hyperthermia, rhabdomyolysis. Supportive care; dialysis not useful"
+   ]
+  },
+  "profile": {
+   "abuse": "H",
+   "appetite": "H",
+   "insomnia": "M",
+   "cardio": "M",
+   "interact": "M"
+  },
+  "monitoring": [
+   "Blood pressure and pulse",
+   "Cardiac symptoms",
+   "Children: height and weight; consider interrupting if growth lags",
+   "Psychosis, mania, tics",
+   "Fingers and toes; eye symptoms",
+   "Abuse, misuse and diversion"
+  ],
+  "interactions": [
+   "**MAOIs: contraindicated**, also within 14 days of one (hypertensive crisis).",
+   "Also contraindicated: allergy to methylphenidate or serdexmethylphenidate.",
+   "Antihypertensives: effect may be reduced; monitor BP.",
+   "Halogenated anaesthetics: do not take it on the day of surgery.",
+   "Risperidone: watch for extrapyramidal symptoms."
+  ],
+  "pk": {
+   "half": "Dexmethylphenidate about 11.7 hours; serdexmethylphenidate about 5.7 hours",
+   "notes": [
+    "Dexmethylphenidate peaks at about 2 hours fasted, 4 to 4.5 hours with food.",
+    "Inactivated mainly to ritalinic acid. Schedule II product (the prodrug alone is Schedule IV)."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2025",
+    "title": "Limitation of use under age 6",
+    "text": "In June 2025 FDA required all extended-release ADHD stimulants to state that **children under 6** have higher drug levels and more adverse effects, including weight loss. The Azstarys label (9/2025) says it is not recommended at that age.",
+    "source": "FDA Drug Safety Communication, 30 June 2025; Azstarys label, revised 9/2025"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Azstarys label (revised 9/2025), DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663",
+    "date": "2026-12"
+   },
+   {
+    "label": "Azstarys label PDF (revised 9/2025), FDA",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212994s012lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Drug Safety Communication on extended-release stimulants and weight loss (30 June 2025)",
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "id": "sodium-oxybate",
+  "name": "Sodium oxybate (GHB)",
+  "cls": "hypnotics",
+  "group": "oxy",
+  "status": "draft",
+  "reviewed": null,
+  "brands": {
+   "us": [
+    "Xyrem",
+    "Xywav",
+    "Lumryz"
+   ],
+   "ph": []
+  },
+  "summary": "The sodium salt of GHB, taken at night for **narcolepsy (cataplexy or daytime sleepiness) from age 7**. Three products differ: Xyrem and generics (twice nightly), Xywav (lower-sodium mixed salts) and Lumryz (once nightly). **Never with alcohol or sedative hypnotics.** Schedule III, restricted programme (REMS).",
+  "mechanism": "**Gamma-hydroxybutyrate (GHB)**, a strong CNS depressant.",
+  "ind": [
+   "narcolepsy"
+  ],
+  "indications": {
+   "approved": [
+    "**Xyrem and generic sodium oxybate:** cataplexy or excessive daytime sleepiness in narcolepsy, age 7 and older",
+    "**Xywav:** the same from age 7, plus **idiopathic hypersomnia in adults**",
+    "**Lumryz:** cataplexy or excessive daytime sleepiness in narcolepsy, age 7 and older"
+   ],
+   "other": []
+  },
+  "boxed": [
+   "**CNS depression:** can cause **clinically significant respiratory depression** and obtundation.",
+   "**Abuse and misuse:** it is GHB; illicit GHB is linked to seizures, respiratory depression, coma and death. Available **only through a REMS** programme."
+  ],
+  "forms": "Xyrem and generics: oral solution. Xywav: oral solution, 0.5 g/mL total salts. Lumryz: packets of 4.5, 6, 7.5 and 9 g for extended-release suspension",
+  "dose": {
+   "start": "Adults with narcolepsy: **4.5 g a night**. Xyrem and Xywav: 2.25 g at bedtime, then 2.25 g 2.5 to 4 hours later. Lumryz: 4.5 g once at bedtime",
+   "titration": "Add up to 1.5 g a night each week",
+   "range": "Adults with narcolepsy: 6 to 9 g a night",
+   "max": "**9 g a night** (higher doses not studied)",
+   "notes": [
+    "**Xyrem and Xywav, children 7+ (each of the two doses; start, weekly step, max):** 20 to under 30 kg: up to 1 g, 0.5 g, 3 g. 30 to under 45 kg: up to 1.5 g, 0.5 g, 3.75 g. 45 kg or more: up to 2.25 g, 0.75 g, 4.5 g. Under 20 kg: not enough data.",
+    "**Lumryz, children 7+:** 45 kg or more: start 4.5 g, max 9 g. Under 45 kg: cannot be started on Lumryz (packet strengths too large); max once stabilised 6 g (20 to under 30 kg), 7.5 g (30 to under 45 kg).",
+    "**Xywav, idiopathic hypersomnia:** twice nightly, start up to 4.5 g, max 9 g a night; once nightly, start up to 3 g, max 6 g. Raise by up to 1.5 g weekly.",
+    "**Switching:** Xyrem to Xywav gram for gram, same schedule. Twice-nightly oxybate to Lumryz at the nearest total nightly grams.",
+    "Take at least 2 hours after eating, **in bed**, and lie down (sleep can come within minutes).",
+    "Xyrem and Xywav: dilute each dose in about 60 mL of water and prepare both before bed. Missed second dose: skip it. **Never take both doses together.**",
+    "Lumryz: mix in about 80 mL of water (not hot) and take within 30 minutes."
+   ]
+  },
+  "lai": null,
+  "special": {
+   "pregnancy": "No adequate human data. Animal studies showed no clear developmental harm, but more stillbirths in rats at the highest dose.",
+   "lactation": "Passes into human milk; effect on the infant not known.",
+   "renal": "**Consider the sodium load** in kidney impairment (see monitoring).",
+   "hepatic": "Exposure about doubles in cirrhosis. **Xyrem and Xywav: start at half the dose.** **Lumryz: do not start it** (a patient already stable on another oxybate may be switched if a suitable strength exists).",
+   "elderly": "Very little trial data over 65; start at the low end.",
+   "pediatric": "Approved from age 7; not established below. Watch breathing, weight and bedwetting."
+  },
+  "effects": {
+   "common": [
+    "Nausea (8 to 20% vs 3% placebo with Xyrem, dose related), dizziness (9 to 15% vs 4%)",
+    "Vomiting, headache, bedwetting",
+    "Children: nausea 20%, bedwetting 19%, vomiting 18%, headache 17%, weight loss 13%",
+    "Xywav also: decreased appetite, sweating, anxiety, parasomnia, diarrhoea; insomnia in idiopathic hypersomnia"
+   ],
+   "serious": [
+    "**Respiratory depression**, obtundation; central apnoea and oxygen desaturation",
+    "**Abuse, misuse**, dependence and withdrawal (seen with illicit GHB use)",
+    "**Depression and suicidality**",
+    "Confusion; sleepwalking and other parasomnias",
+    "Falls with injury from sudden sleep onset",
+    "Overdose: support the airway and breathing; atropine for bradycardia. **Naloxone and flumazenil do not reverse it.** Call poison control"
+   ]
+  },
+  "profile": {
+   "sedation": "H",
+   "dependence": "H",
+   "complex": "M",
+   "onset": "H",
+   "interact": "H"
+  },
+  "monitoring": [
+   "Before and during treatment: alcohol or substance use, **sleep-related breathing disorder**, other CNS depressants",
+   "REMS review within the first 3 months, then about every 3 months",
+   "Mood and suicidal thoughts; confusion; parasomnias",
+   "**Sodium per night:** Xyrem and Lumryz about 820 mg at 4.5 g and 1,640 mg at 9 g; Xywav about 87 to 131 mg at 6 to 9 g. Take care in heart failure, hypertension and kidney disease",
+   "No driving or hazardous activity for at least 6 hours after a dose",
+   "Misuse and diversion"
+  ],
+  "interactions": [
+   "**Contraindicated: alcohol and sedative hypnotics.**",
+   "**Contraindicated** in succinic semialdehyde dehydrogenase deficiency.",
+   "Other CNS depressants add to sedation and breathing risk.",
+   "**Divalproex with Xyrem or Xywav:** raises exposure (about 25% with Xyrem). **Cut the oxybate dose by at least 20%** when adding divalproex; start lower if the patient already takes it.",
+   "Divalproex with Lumryz: the label finds the level change not clinically meaningful, but added sedation cannot be ruled out."
+  ],
+  "pk": {
+   "half": "0.5 to 1 hour",
+   "notes": [
+    "Peak: Xyrem 0.5 to 1.25 hours fasting; Xywav about 1.3 hours; Lumryz about 1.5 hours.",
+    "A high-fat meal delays and lowers the peak (by 59% with Xyrem).",
+    "Metabolised to carbon dioxide and water; under 5% unchanged in urine; under 1% protein bound."
+   ]
+  },
+  "notes": [
+   {
+    "year": "2023",
+    "title": "Once-nightly Lumryz approved",
+    "text": "FDA approved extended-release sodium oxybate (Lumryz) for adults with narcolepsy in May 2023.",
+    "source": "FDA approval letter, NDA 214755, 1 May 2023"
+   },
+   {
+    "year": "2024",
+    "title": "Lumryz extended to age 7",
+    "text": "In October 2024 Lumryz was approved for children aged 7 and older with narcolepsy.",
+    "source": "NeurologyLive, October 2024; Lumryz label"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Xyrem label (revised 7/2025), DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=926eb076-a4a8-45e4-91ef-411f0aa4f3ca",
+    "date": "2026-12"
+   },
+   {
+    "label": "Xywav label (revised 7/2025), DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e0ae43a-037f-42af-8e23-a0e51d75abe8",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lumryz label (revised 8/2026), DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10e5e40c-52f3-4c73-8a34-2c29c690a934",
+    "date": "2026-12"
+   },
+   {
+    "label": "Sodium oxybate authorised generic label (Hikma, revised 4/2023), DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bcef2c95-35e9-464d-9025-652acff769e7",
+    "date": "2026-12"
+   },
+   {
+    "label": "Oxybate REMS document (May 2025), FDA",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021196Orig1s047,212690Orig1s017lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lower-sodium oxybate review: sodium content (PMC8604214)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8604214",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA approval letter, Lumryz (1 May 2023)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/214755Orig1s000ltr.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "NeurologyLive: Lumryz pediatric approval (October 2024)",
+    "url": "https://www.neurologylive.com/view/fda-approves-avadel-sodium-oxybate-cataplexy-eds-pedatric-narcolepsy",
+    "date": "2026-12"
+   }
+  ]
+ }
+]
