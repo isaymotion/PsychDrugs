@@ -1,6 +1,6 @@
 // Builds data/cards.js (window.PD_CARDS) from tools/cards/<class>.json. Run from PsychDrugs/: node ../pd-dev/tools/cards/build_cards.js [--report]
 // One deck per study guide. Every card belongs to one guide section (sec) and shows that section's sources.
-// Keeps the status it finds; a new deck is draft. Only Isay sets reviewed (edit status in data/cards.js).
+// Keeps the status it finds; a new deck is draft. Isay, 2026-12-26 21:40: new cards no longer wait for her review (they pass at once, after a second-agent check), and thin sections may have fewer cards or none.
 // Rules checked here (approved by Isay, 2026-12-26):
 //  - recall cards {id,sec,kind:'recall',q,a} and choice cards {id,sec,kind:'choice',stem,options[4],answer,why,whyNot[4]}
 //  - a whyNot line for every wrong option, saying what that option IS true of

@@ -1,7 +1,135 @@
 {
  "cls": "antipsychotics",
- "note": "Pilot, 2026-12-26: 8 sections, 5 cards each (2 recall, 3 choice). Facts come only from the guide sections named in sec.",
+ "note": "Pilot 2026-12-26: 8 sections, 5 cards each. Then 34 more sections, up to 5 cards each, fewer where the section is thin; none for grid, mustknow and mnemonics (already drilled in the lesson). Facts come only from the guide sections named in sec.",
  "cards": [
+  {
+   "id": "ap-c-uses-1",
+   "sec": "uses",
+   "kind": "recall",
+   "q": "Which two specific situations is clozapine labelled for?",
+   "a": "**Treatment-resistant schizophrenia**, and **recurrent suicidal behaviour** in schizophrenia or schizoaffective disorder"
+  },
+  {
+   "id": "ap-c-uses-2",
+   "sec": "uses",
+   "kind": "recall",
+   "q": "Which antipsychotics carry a US label for bipolar depression, and which one needs a partner drug?",
+   "a": "Cariprazine, lumateperone, lurasidone, quetiapine; and olanzapine **only with fluoxetine**"
+  },
+  {
+   "id": "ap-c-uses-3",
+   "sec": "uses",
+   "kind": "choice",
+   "stem": "Which antipsychotic has a US label for agitation in Alzheimer dementia, though not for as-needed use?",
+   "options": [
+    "Brexpiprazole",
+    "Aripiprazole",
+    "Risperidone",
+    "Quetiapine"
+   ],
+   "answer": 0,
+   "why": "The labelled drug for agitation in Alzheimer dementia is brexpiprazole, and it is not for as-needed use.",
+   "whyNot": [
+    "",
+    "Aripiprazole is labelled for uses such as Tourette disorder and irritability in autism.",
+    "Risperidone is labelled for uses such as mania and irritability in autism.",
+    "Quetiapine is labelled for uses such as mania and bipolar depression."
+   ]
+  },
+  {
+   "id": "ap-c-uses-4",
+   "sec": "uses",
+   "kind": "choice",
+   "stem": "Which of these antipsychotics does NOT have schizophrenia among its US labelled uses?",
+   "options": [
+    "Lurasidone",
+    "Asenapine",
+    "Pimozide",
+    "Iloperidone"
+   ],
+   "answer": 2,
+   "why": "Nearly all antipsychotics are labelled for schizophrenia; the exceptions are pimozide, pimavanserin and droperidol.",
+   "whyNot": [
+    "Lurasidone is not among the exceptions, and is also labelled for bipolar depression.",
+    "Asenapine is not among the exceptions, and is also labelled for mania or mixed episodes.",
+    "",
+    "Iloperidone is not among the exceptions, and is also labelled for mania or mixed episodes."
+   ]
+  },
+  {
+   "id": "ap-c-uses-5",
+   "sec": "uses",
+   "kind": "choice",
+   "stem": "Which pair of antipsychotics is labelled for irritability in autism?",
+   "options": [
+    "Haloperidol and pimozide",
+    "Aripiprazole and risperidone",
+    "Olanzapine and quetiapine",
+    "Cariprazine and lurasidone"
+   ],
+   "answer": 1,
+   "why": "Aripiprazole and risperidone are the two drugs labelled for irritability in autism.",
+   "whyNot": [
+    "Haloperidol and pimozide are labelled for Tourette disorder, as is aripiprazole.",
+    "",
+    "Olanzapine and quetiapine have labels for mania, among other uses.",
+    "Cariprazine and lurasidone are among the drugs labelled for bipolar depression."
+   ]
+  },
+  {
+   "id": "ap-c-pathways-1",
+   "sec": "pathways",
+   "kind": "recall",
+   "q": "Name the dopamine pathway behind each effect of a D2 antagonist: easing of positive symptoms, EPS, and raised prolactin.",
+   "a": "**Positive symptoms ease:** mesolimbic; **EPS:** nigrostriatal; **prolactin rises:** tuberoinfundibular"
+  },
+  {
+   "id": "ap-c-pathways-2",
+   "sec": "pathways",
+   "kind": "recall",
+   "q": "Why should the mesolimbic account of psychosis be treated as a simplification?",
+   "a": "Newer imaging work puts much of the extra dopamine in the **dorsal (associative) striatum**."
+  },
+  {
+   "id": "ap-c-pathways-3",
+   "sec": "pathways",
+   "kind": "choice",
+   "stem": "Which dopamine pathway is proposed to underlie the negative and cognitive symptoms of schizophrenia?",
+   "options": [
+    "Nigrostriatal",
+    "Mesolimbic",
+    "Tuberoinfundibular",
+    "Mesocortical"
+   ],
+   "answer": 3,
+   "why": "The mesocortical pathway runs from the VTA to the prefrontal cortex and is proposed to underlie negative and cognitive symptoms.",
+   "whyNot": [
+    "The nigrostriatal pathway serves movement, and blocking it gives EPS.",
+    "The mesolimbic pathway is linked to delusions and hallucinations.",
+    "The tuberoinfundibular pathway holds prolactin down.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-pathways-4",
+   "sec": "pathways",
+   "kind": "choice",
+   "stem": "Compared with a D2 antagonist, what does a D2 partial agonist tend to do in the nigrostriatal pathway?",
+   "options": [
+    "More stiffness, with akathisia rare",
+    "Less stiffness, with akathisia common",
+    "More stiffness, with akathisia common",
+    "Less stiffness, with akathisia rare"
+   ],
+   "answer": 1,
+   "why": "A partial agonist causes less stiffness in this pathway, but akathisia remains common.",
+   "whyNot": [
+    "A partial agonist eases stiffness compared with an antagonist, and akathisia is not rare with it.",
+    "",
+    "Stiffness is less with a partial agonist, although akathisia is indeed common.",
+    "Stiffness is indeed less, but akathisia is the common problem with partial agonists."
+   ]
+  },
   {
    "id": "ap-c-occupancy-1",
    "sec": "occupancy",
@@ -74,6 +202,888 @@
     "Anticholinergics treat acute dystonia but can worsen tardive dyskinesia.",
     "Benzodiazepines are one of the options for akathisia and for neuroleptic malignant syndrome.",
     ""
+   ]
+  },
+  {
+   "id": "ap-c-partial-1",
+   "sec": "partial",
+   "kind": "recall",
+   "q": "On aripiprazole or brexpiprazole, which urges should you ask about directly, and why directly?",
+   "a": "**Gambling, shopping, eating and sexual** urges; patients rarely link them to a tablet"
+  },
+  {
+   "id": "ap-c-partial-2",
+   "sec": "partial",
+   "kind": "recall",
+   "q": "What does a D2 partial agonist do where dopamine signalling is high, and where it is low?",
+   "a": "**High:** it lowers it. **Low:** it supplies a little. Hence little prolactin rise and usually modest EPS."
+  },
+  {
+   "id": "ap-c-partial-3",
+   "sec": "partial",
+   "kind": "choice",
+   "stem": "With which D2 partial agonist is akathisia described as less of a problem?",
+   "options": [
+    "Cariprazine",
+    "Aripiprazole",
+    "Brexpiprazole",
+    "Lurasidone"
+   ],
+   "answer": 2,
+   "why": "Akathisia is common with aripiprazole, the main problem with cariprazine, and less of a problem with brexpiprazole.",
+   "whyNot": [
+    "Akathisia is the main problem with cariprazine.",
+    "Akathisia is common with aripiprazole.",
+    "",
+    "Lurasidone is a 5-HT1A partial agonist, but is not one of the D2 partial agonists."
+   ]
+  },
+  {
+   "id": "ap-c-serotonin-1",
+   "sec": "serotonin",
+   "kind": "recall",
+   "q": "5-HT2A block goes with less EPS and prolactin rise, but it is not free. Which two unwanted effects has it been linked to?",
+   "a": "**More food intake** and **weaker glucose uptake** by muscle"
+  },
+  {
+   "id": "ap-c-serotonin-2",
+   "sec": "serotonin",
+   "kind": "choice",
+   "stem": "Which drug shows that blocking 5-HT2A with D2 does not guarantee a small prolactin rise?",
+   "options": [
+    "Clozapine",
+    "Aripiprazole",
+    "Brexpiprazole",
+    "Risperidone"
+   ],
+   "answer": 3,
+   "why": "Risperidone blocks both receptors and still raises prolactin a lot.",
+   "whyNot": [
+    "Clozapine occupies few D2 receptors, which goes with little prolactin rise.",
+    "Aripiprazole is a D2 partial agonist, with little prolactin rise.",
+    "Brexpiprazole is a D2 partial agonist, with little prolactin rise.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-mood-1",
+   "sec": "mood",
+   "kind": "recall",
+   "q": "Which metabolite of quetiapine may explain its effect in depression, and what two actions does it have?",
+   "a": "**Norquetiapine:** blocks the norepinephrine transporter and is a 5-HT1A partial agonist"
+  },
+  {
+   "id": "ap-c-mood-2",
+   "sec": "mood",
+   "kind": "choice",
+   "stem": "Which antipsychotic's effect on mood is proposed to come from likely 5-HT2A block with D2 partial agonism?",
+   "options": [
+    "Cariprazine",
+    "Lumateperone",
+    "Lurasidone",
+    "Quetiapine"
+   ],
+   "answer": 1,
+   "why": "For lumateperone the proposed explanation is likely 5-HT2A block with D2 partial agonism.",
+   "whyNot": [
+    "Cariprazine is described as a D2 and D3 partial agonist that prefers D3.",
+    "",
+    "Lurasidone has strong 5-HT7 block and 5-HT1A partial agonism.",
+    "Quetiapine has a metabolite that blocks the norepinephrine transporter."
+   ]
+  },
+  {
+   "id": "ap-c-mood-3",
+   "sec": "mood",
+   "kind": "choice",
+   "stem": "Which drug pairs strong 5-HT7 block with 5-HT1A partial agonism?",
+   "options": [
+    "Cariprazine",
+    "Lumateperone",
+    "Quetiapine",
+    "Lurasidone"
+   ],
+   "answer": 3,
+   "why": "Lurasidone has strong 5-HT7 block and 5-HT1A partial agonism.",
+   "whyNot": [
+    "Cariprazine is a D2 and D3 partial agonist that prefers D3.",
+    "Lumateperone likely combines 5-HT2A block with D2 partial agonism.",
+    "Quetiapine works partly through norquetiapine, which blocks the norepinephrine transporter.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-mood-4",
+   "sec": "mood",
+   "kind": "choice",
+   "stem": "You want to know which antipsychotics work in bipolar depression. Which of these is the better guide?",
+   "options": [
+    "Its labelled uses",
+    "Its receptor profile",
+    "Its potency group",
+    "Its dopamine block"
+   ],
+   "answer": 0,
+   "why": "The receptor actions are only proposed explanations; the label, not the receptor list, tells you which drugs work.",
+   "whyNot": [
+    "",
+    "The receptor list offers proposed explanations but does not tell you which drugs work.",
+    "Potency groups sort first-generation drugs by how many milligrams are needed.",
+    "Lower dopamine signalling is thought to help mania; only some drugs work in depression."
+   ]
+  },
+  {
+   "id": "ap-c-receptors-1",
+   "sec": "receptors",
+   "kind": "recall",
+   "q": "How is xanomeline-trospium thought to work, and what does each part do?",
+   "a": "**Xanomeline** is thought to stimulate M1 and M4 muscarinic receptors in the brain; **trospium** blocks muscarinic effects in the body. It does not block dopamine."
+  },
+  {
+   "id": "ap-c-receptors-2",
+   "sec": "receptors",
+   "kind": "choice",
+   "stem": "Which receptor action explains why iloperidone has to be titrated?",
+   "options": [
+    "Histamine H1 block",
+    "Muscarinic block",
+    "Alpha-1 block",
+    "D2 block"
+   ],
+   "answer": 2,
+   "why": "Alpha-1 block causes orthostatic hypotension, which is why iloperidone is titrated.",
+   "whyNot": [
+    "Histamine H1 block gives sedation.",
+    "Muscarinic block gives anticholinergic effects.",
+    "",
+    "D2 block gives EPS and raised prolactin."
+   ]
+  },
+  {
+   "id": "ap-c-receptors-3",
+   "sec": "receptors",
+   "kind": "choice",
+   "stem": "With olanzapine, block of which receptor is linked to appetite and weight gain as well as sedation?",
+   "options": [
+    "Muscarinic",
+    "Histamine H1",
+    "Alpha-1",
+    "Dopamine D2"
+   ],
+   "answer": 1,
+   "why": "Histamine H1 block causes sedation, and with olanzapine it is also linked to appetite and weight gain.",
+   "whyNot": [
+    "Muscarinic block gives anticholinergic effects.",
+    "",
+    "Alpha-1 block gives orthostatic hypotension.",
+    "D2 block gives EPS and raised prolactin."
+   ]
+  },
+  {
+   "id": "ap-c-receptors-4",
+   "sec": "receptors",
+   "kind": "choice",
+   "stem": "Which drug acts mainly at 5-HT2A, hardly touches dopamine and is used only for Parkinson disease psychosis?",
+   "options": [
+    "Brexpiprazole",
+    "Xanomeline",
+    "Iloperidone",
+    "Pimavanserin"
+   ],
+   "answer": 3,
+   "why": "Pimavanserin acts mainly at 5-HT2A and is used only for Parkinson disease psychosis.",
+   "whyNot": [
+    "Brexpiprazole is a D2 partial agonist, labelled for uses such as agitation in Alzheimer dementia.",
+    "Xanomeline is thought to stimulate M1 and M4 receptors, and is used for schizophrenia.",
+    "Iloperidone is titrated because of alpha-1 block.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-families-1",
+   "sec": "families",
+   "kind": "recall",
+   "q": "As a tendency, how do high-potency and low-potency first-generation drugs differ in side effects?",
+   "a": "**High potency:** more EPS. **Low potency:** more sedation, low blood pressure and anticholinergic effects."
+  },
+  {
+   "id": "ap-c-families-2",
+   "sec": "families",
+   "kind": "recall",
+   "q": "What did the network meta-analysis of 32 antipsychotics find about differences in benefit and in side effects, and what follows for choosing?",
+   "a": "Differences in benefit were **mostly gradual**; differences in side effects were **marked**. Choose mostly by side-effect profile."
+  },
+  {
+   "id": "ap-c-families-3",
+   "sec": "families",
+   "kind": "choice",
+   "stem": "What does \"potency\" refer to when first-generation antipsychotics are sorted by it?",
+   "options": [
+    "How many milligrams are needed",
+    "How large the benefit will be",
+    "How long one dose keeps working",
+    "How fast the symptoms first ease"
+   ],
+   "answer": 0,
+   "why": "Potency means how many milligrams are needed, not how well the drug works.",
+   "whyNot": [
+    "",
+    "Differences in benefit between antipsychotics are mostly gradual, and potency does not measure them.",
+    "Potency concerns the size of the dose, not how long its action lasts.",
+    "Potency concerns the size of the dose, not the speed of response."
+   ]
+  },
+  {
+   "id": "ap-c-families-4",
+   "sec": "families",
+   "kind": "choice",
+   "stem": "Which drug belongs to the high-potency group?",
+   "options": [
+    "Perphenazine",
+    "Chlorpromazine",
+    "Fluphenazine",
+    "Thioridazine"
+   ],
+   "answer": 2,
+   "why": "Fluphenazine is listed with the high-potency first-generation drugs.",
+   "whyNot": [
+    "Perphenazine is listed as intermediate potency.",
+    "Chlorpromazine is listed as low potency.",
+    "",
+    "Thioridazine is listed as low potency."
+   ]
+  },
+  {
+   "id": "ap-c-families-5",
+   "sec": "families",
+   "kind": "choice",
+   "stem": "In which situation does one antipsychotic clearly stand apart, so that side effects are not the main basis for choice?",
+   "options": [
+    "First-episode psychosis",
+    "Treatment resistance",
+    "Bipolar depression",
+    "Acute manic episodes"
+   ],
+   "answer": 1,
+   "why": "Treatment resistance is the clear exception, where clozapine stands apart.",
+   "whyNot": [
+    "In a first episode the choice still rests mostly on the side-effect profile.",
+    "",
+    "Several drugs are labelled for bipolar depression, so no single one stands apart there.",
+    "Most drugs in the class that were tested for mania have the label, so no single one stands apart there."
+   ]
+  },
+  {
+   "id": "ap-c-equiv-1",
+   "sec": "equiv",
+   "kind": "recall",
+   "q": "How should dose equivalent tables be used, and how is a patient's new drug dosed when switching?",
+   "a": "Use them to **compare doses roughly**, not as a conversion formula. Start from the **new drug's own dosing** and go by response and side effects."
+  },
+  {
+   "id": "ap-c-equiv-2",
+   "sec": "equiv",
+   "kind": "recall",
+   "q": "In which patients do minimum effective dose equivalents not apply, and why?",
+   "a": "**First-episode, stable or treatment-resistant** patients, because the figures come from fixed-dose trials in acute schizophrenia."
+  },
+  {
+   "id": "ap-c-equiv-3",
+   "sec": "equiv",
+   "kind": "choice",
+   "stem": "Which dose equivalence measure was never meant to show equal effect?",
+   "options": [
+    "Defined daily dose",
+    "Minimum effective dose",
+    "Classical mean dose",
+    "Expert consensus dose"
+   ],
+   "answer": 0,
+   "why": "The defined daily dose is a WHO unit for counting drug use. Use it only when nothing better exists.",
+   "whyNot": [
+    "",
+    "This is the lowest dose that beat placebo in fixed-dose trials.",
+    "This is the average dose doctors reached in flexible-dose trials.",
+    "This is what experts judged to match olanzapine 20 mg a day."
+   ]
+  },
+  {
+   "id": "ap-c-equiv-4",
+   "sec": "equiv",
+   "kind": "choice",
+   "stem": "By the minimum effective dose method, what haloperidol dose a day matches chlorpromazine 100 mg?",
+   "options": [
+    "0.8 mg",
+    "1.6 mg",
+    "4 mg",
+    "16 mg"
+   ],
+   "answer": 1,
+   "why": "The table gives 1.6 mg of haloperidol as equal to 100 mg of chlorpromazine by this method.",
+   "whyNot": [
+    "0.8 mg is the figure for risperidone by this method.",
+    "",
+    "4 mg is the figure for aripiprazole by this method.",
+    "16 mg is the figure for ziprasidone and lurasidone by this method."
+   ]
+  },
+  {
+   "id": "ap-c-equiv-5",
+   "sec": "equiv",
+   "kind": "choice",
+   "stem": "What does the guide say about the methods for working out antipsychotic dose equivalents?",
+   "options": [
+    "The consensus method is the gold standard",
+    "The methods agree closely for most drugs",
+    "There is no gold standard among them",
+    "The defined daily dose is the preferred one"
+   ],
+   "answer": 2,
+   "why": "Four methods are in use, there is no gold standard, and they give different numbers for the same drug.",
+   "whyNot": [
+    "Expert consensus is opinion, and it assumes doses scale in a straight line.",
+    "The methods give different numbers for the same drug, as quetiapine shows.",
+    "",
+    "The defined daily dose is for use only when nothing better exists."
+   ]
+  },
+  {
+   "id": "ap-c-fga-high-1",
+   "sec": "fga-high",
+   "kind": "recall",
+   "q": "According to the droperidol boxed warning, what is checked before every dose, and above what QTc is the dose withheld?",
+   "a": "A **12-lead ECG**; do not give if QTc is above **440 ms in men** or **450 ms in women**."
+  },
+  {
+   "id": "ap-c-fga-high-2",
+   "sec": "fga-high",
+   "kind": "recall",
+   "q": "How does haloperidol's receptor profile explain its pattern of side effects?",
+   "a": "Potent D2 block gives marked **EPS and raised prolactin**; little histamine, muscarinic or alpha-1 block keeps sedation, anticholinergic effects and hypotension **modest**."
+  },
+  {
+   "id": "ap-c-fga-high-3",
+   "sec": "fga-high",
+   "kind": "choice",
+   "stem": "In which of these conditions is haloperidol contraindicated?",
+   "options": [
+    "Tourette disorder",
+    "Chronic schizophrenia",
+    "Bipolar manic episodes",
+    "Dementia with Lewy bodies"
+   ],
+   "answer": 3,
+   "why": "Haloperidol is contraindicated in Parkinson disease and in dementia with Lewy bodies.",
+   "whyNot": [
+    "Tourette disorder is one of the labelled uses of oral haloperidol.",
+    "Chronic schizophrenia needing long-term injections is a use of haloperidol decanoate.",
+    "Manic episodes are not among the contraindications given, which are Parkinson disease and dementia with Lewy bodies.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-fga-high-4",
+   "sec": "fga-high",
+   "kind": "choice",
+   "stem": "What is the maximum daily dose of pimozide for an adult who is a CYP2D6 poor metaboliser?",
+   "options": [
+    "2 mg a day",
+    "4 mg a day",
+    "10 mg a day",
+    "20 mg a day"
+   ],
+   "answer": 1,
+   "why": "For CYP2D6 poor metabolisers the adult maximum is 4 mg a day.",
+   "whyNot": [
+    "2 mg a day is the top of the adult starting range.",
+    "",
+    "10 mg a day, or 0.2 mg/kg if less, is the general maximum.",
+    "20 mg a day is the maximum for IM haloperidol lactate."
+   ]
+  },
+  {
+   "id": "ap-c-fga-high-5",
+   "sec": "fga-high",
+   "kind": "choice",
+   "stem": "According to its US label, which high-potency drug is approved for Tourette disorder alone, after standard treatment has failed?",
+   "options": [
+    "Haloperidol",
+    "Droperidol",
+    "Pimozide",
+    "Thiothixene"
+   ],
+   "answer": 2,
+   "why": "Pimozide is approved only for Tourette disorder, after standard treatment has not worked well enough.",
+   "whyNot": [
+    "Haloperidol treats Tourette tics but is also labelled for schizophrenia.",
+    "Droperidol is approved only for nausea and vomiting around surgery.",
+    "",
+    "Thiothixene is used for schizophrenia."
+   ]
+  },
+  {
+   "id": "ap-c-fga-mid-1",
+   "sec": "fga-mid",
+   "kind": "recall",
+   "q": "What is the boxed danger of inhaled loxapine, and how is its use restricted?",
+   "a": "**Bronchospasm** that can lead to respiratory arrest. Certified healthcare settings only, through a **REMS** programme."
+  },
+  {
+   "id": "ap-c-fga-mid-2",
+   "sec": "fga-mid",
+   "kind": "recall",
+   "q": "Which liver enzyme is an important pathway for perphenazine, and what changes its levels?",
+   "a": "**CYP2D6**. The person's CYP2D6 status and interacting antidepressants change perphenazine levels."
+  },
+  {
+   "id": "ap-c-fga-mid-3",
+   "sec": "fga-mid",
+   "kind": "recall",
+   "q": "Which zuclopenthixol form is used for initial treatment of acute psychosis, and how long does its effect last?",
+   "a": "The **acetate injection (Acuphase)**; its effect lasts **2 to 3 days**."
+  },
+  {
+   "id": "ap-c-fga-mid-4",
+   "sec": "fga-mid",
+   "kind": "choice",
+   "stem": "For which drug does the label say that excessive weight gain has not been seen?",
+   "options": [
+    "Loxapine",
+    "Perphenazine",
+    "Molindone",
+    "Zuclopenthixol"
+   ],
+   "answer": 2,
+   "why": "With molindone, weight may go up or down towards normal, and the label says excessive gain has not been seen.",
+   "whyNot": [
+    "Loxapine lists weight gain or loss, without that label statement.",
+    "Perphenazine is noted for CYP2D6 and antidepressant effects on its levels.",
+    "",
+    "Zuclopenthixol lists increased appetite and weight as common effects."
+   ]
+  },
+  {
+   "id": "ap-c-fga-mid-5",
+   "sec": "fga-mid",
+   "kind": "choice",
+   "stem": "Why is zuclopenthixol more sedating than flupenthixol?",
+   "options": [
+    "Stronger muscarinic agonist action",
+    "Partial agonism at D2 receptors",
+    "Much weaker blockade of D1 receptors",
+    "Alpha-1 and antihistamine effects"
+   ],
+   "answer": 3,
+   "why": "Zuclopenthixol has alpha-1 and 5-HT2 blockade and some antihistamine effect. In flupenthixol the 5-HT2A and alpha-1 blockade are weaker and there is little antihistamine action.",
+   "whyNot": [
+    "Muscarinic M1 and M4 agonism is how xanomeline is thought to act.",
+    "D2 partial agonism is how aripiprazole works.",
+    "Zuclopenthixol is a D1 and D2 antagonist, like flupenthixol.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-fga-low-1",
+   "sec": "fga-low",
+   "kind": "recall",
+   "q": "When may thioridazine be used for schizophrenia, and what danger is the reason?",
+   "a": "Only after **inadequate response to other antipsychotics** (at least two tried is advised), because of dose-related **QTc prolongation**, torsades and sudden death."
+  },
+  {
+   "id": "ap-c-fga-low-2",
+   "sec": "fga-low",
+   "kind": "recall",
+   "q": "Which four drugs are listed as contraindicated with both cyamemazine and levomepromazine?",
+   "a": "**Citalopram, escitalopram, hydroxyzine and domperidone**"
+  },
+  {
+   "id": "ap-c-fga-low-3",
+   "sec": "fga-low",
+   "kind": "recall",
+   "q": "Which liver enzyme does levomepromazine strongly inhibit, according to its UK product information?",
+   "a": "**CYP2D6**"
+  },
+  {
+   "id": "ap-c-fga-low-4",
+   "sec": "fga-low",
+   "kind": "choice",
+   "stem": "In the UK label, which drug is used at lower doses for negative symptoms and higher doses for positive ones?",
+   "options": [
+    "Sulpiride",
+    "Thioridazine",
+    "Chlorpromazine",
+    "Levomepromazine"
+   ],
+   "answer": 0,
+   "why": "For sulpiride, negative symptoms take below 800 mg a day and positive symptoms at least 400 mg twice daily.",
+   "whyNot": [
+    "",
+    "Thioridazine is reserved for schizophrenia that has failed other antipsychotics.",
+    "Chlorpromazine is usually given at about 200 to 800 mg a day.",
+    "Levomepromazine is used when reduced psychomotor activity is wanted."
+   ]
+  },
+  {
+   "id": "ap-c-fga-low-5",
+   "sec": "fga-low",
+   "kind": "choice",
+   "stem": "Above what daily dose does long-term chlorpromazine usually give little added benefit?",
+   "options": [
+    "400 mg a day",
+    "800 mg a day",
+    "2,000 mg a day",
+    "1,000 mg a day"
+   ],
+   "answer": 3,
+   "why": "Up to 2,000 mg a day has been used, but there is usually little added benefit above 1,000 mg a day for long periods.",
+   "whyNot": [
+    "About 400 mg a day is the usual dose in less acute illness.",
+    "800 mg a day is the top of the usual range, and the thioridazine maximum.",
+    "2,000 mg a day is the highest dose that has been used.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-sga-partial-1",
+   "sec": "sga-partial",
+   "kind": "recall",
+   "q": "What behaviour problems should you ask about directly in a patient on aripiprazole, and what is done if they appear?",
+   "a": "**Impulse-control problems**: gambling, compulsive shopping, eating or sexual behaviour. **Reduce or stop** the drug."
+  },
+  {
+   "id": "ap-c-sga-partial-2",
+   "sec": "sga-partial",
+   "kind": "recall",
+   "q": "Why can akathisia or EPS on cariprazine appear weeks after starting and fade slowly?",
+   "a": "Its active metabolite **DDCAR lasts 1 to 3 weeks**, so effects build up and wear off slowly."
+  },
+  {
+   "id": "ap-c-sga-partial-3",
+   "sec": "sga-partial",
+   "kind": "choice",
+   "stem": "Which drug is approved for agitation associated with Alzheimer dementia?",
+   "options": [
+    "Aripiprazole",
+    "Brexpiprazole",
+    "Cariprazine",
+    "Lumateperone"
+   ],
+   "answer": 1,
+   "why": "Brexpiprazole is labelled for agitation due to Alzheimer dementia, not for as-needed use.",
+   "whyNot": [
+    "Aripiprazole is labelled for irritability with autistic disorder and Tourette disorder.",
+    "",
+    "Cariprazine is labelled for schizophrenia, bipolar I episodes and add-on in depression.",
+    "Lumateperone is used for schizophrenia, bipolar depression and add-on treatment in major depression."
+   ]
+  },
+  {
+   "id": "ap-c-sga-partial-4",
+   "sec": "sga-partial",
+   "kind": "choice",
+   "stem": "What sets cariprazine's receptor action apart from the other partial agonists?",
+   "options": [
+    "Less D2 activity than aripiprazole",
+    "Antagonism at noradrenergic alpha-2C",
+    "Higher affinity for D3 than for D2",
+    "Inverse agonism at 5-HT2A sites"
+   ],
+   "answer": 2,
+   "why": "Cariprazine is a D2/D3 partial agonist with higher affinity for D3.",
+   "whyNot": [
+    "Lower intrinsic D2 activity than aripiprazole is true of brexpiprazole.",
+    "Alpha-1B and 2C antagonism is listed for brexpiprazole.",
+    "",
+    "Inverse agonism at 5-HT2A is the likely action of pimavanserin."
+   ]
+  },
+  {
+   "id": "ap-c-sga-partial-5",
+   "sec": "sga-partial",
+   "kind": "choice",
+   "stem": "Why does prolactin usually fall on aripiprazole?",
+   "options": [
+    "It is a partial agonist at D2",
+    "It blocks muscarinic receptors",
+    "It is an inverse agonist at 5-HT2C",
+    "It is cleared by CYP2D6 and 3A4"
+   ],
+   "answer": 0,
+   "why": "As a partial agonist it lowers excess dopamine signalling without blocking it fully, so prolactin usually falls and EPS are modest.",
+   "whyNot": [
+    "",
+    "Muscarinic block is linked with effects such as dry mouth and constipation.",
+    "Inverse agonism at 5-HT2A and 5-HT2C is the likely action of pimavanserin.",
+    "This describes how aripiprazole is broken down, not its effect on prolactin."
+   ]
+  },
+  {
+   "id": "ap-c-sga-1",
+   "sec": "sga",
+   "kind": "recall",
+   "q": "Which two second generation antipsychotics does the guide call lighter on weight, and how must both be taken?",
+   "a": "**Lurasidone** and **ziprasidone**. Both must be taken **with food**."
+  },
+  {
+   "id": "ap-c-sga-2",
+   "sec": "sga",
+   "kind": "recall",
+   "q": "Which two second generation antipsychotics does the guide say go by kidney function?",
+   "a": "**Paliperidone** and **amisulpride**"
+  },
+  {
+   "id": "ap-c-sga-3",
+   "sec": "sga",
+   "kind": "choice",
+   "stem": "Which drug is used in high doses for positive symptoms and in low doses for negative symptoms?",
+   "options": [
+    "Amisulpride",
+    "Iloperidone",
+    "Lurasidone",
+    "Quetiapine"
+   ],
+   "answer": 0,
+   "why": "At high doses amisulpride blocks postsynaptic D2; at low doses it blocks presynaptic autoreceptors and increases dopamine release.",
+   "whyNot": [
+    "",
+    "Iloperidone needs slow titration to limit a fall in blood pressure.",
+    "Lurasidone is lighter on weight and must be taken with food.",
+    "Quetiapine has very little EPS, at the price of sedation and low blood pressure."
+   ]
+  },
+  {
+   "id": "ap-c-sga-4",
+   "sec": "sga",
+   "kind": "choice",
+   "stem": "A patient needs an opioid for pain. Which of these antipsychotic options must not be given with it?",
+   "options": [
+    "Olanzapine given on its own",
+    "Olanzapine with samidorphan",
+    "Quetiapine extended release",
+    "Paliperidone palmitate depot"
+   ],
+   "answer": 1,
+   "why": "Samidorphan is an opioid antagonist: it can precipitate withdrawal, and overdose can follow if the blockade is overridden.",
+   "whyNot": [
+    "Olanzapine alone brings the most weight gain after clozapine, but has no opioid antagonist.",
+    "",
+    "Quetiapine XR is a sedating option that is also an antidepressant add-on.",
+    "Paliperidone palmitate runs monthly, 3-monthly or 6-monthly."
+   ]
+  },
+  {
+   "id": "ap-c-sga-5",
+   "sec": "sga",
+   "kind": "choice",
+   "stem": "Which antipsychotic is kept second line in the EU because of QT prolongation and needs a strict ECG schedule?",
+   "options": [
+    "Zotepine",
+    "Perospirone",
+    "Sertindole",
+    "Blonanserin"
+   ],
+   "answer": 2,
+   "why": "Sertindole is licensed only for patients who could not tolerate at least one other antipsychotic.",
+   "whyNot": [
+    "Zotepine is known for dose related seizures, sedation and low uric acid.",
+    "Perospirone is used in Japan and taken three times daily after meals.",
+    "",
+    "Blonanserin comes as tablets after meals or a daily skin patch."
+   ]
+  },
+  {
+   "id": "ap-c-new-1",
+   "sec": "new",
+   "kind": "recall",
+   "q": "In xanomeline–trospium, what is trospium for?",
+   "a": "It is a mainly **peripheral muscarinic antagonist** that offsets xanomeline's side effects."
+  },
+  {
+   "id": "ap-c-new-2",
+   "sec": "new",
+   "kind": "recall",
+   "q": "On xanomeline–trospium, which three organs and which vital sign does the guide say to watch?",
+   "a": "**Bladder, liver, gut and heart rate** (blood pressure can also rise)."
+  },
+  {
+   "id": "ap-c-new-3",
+   "sec": "new",
+   "kind": "choice",
+   "stem": "How is xanomeline thought to act against psychosis?",
+   "options": [
+    "Inverse agonist at 5-HT2A sites",
+    "Agonist at TAAR1 receptors",
+    "Partial agonist at D2 receptors",
+    "Agonist at M1 and M4 receptors"
+   ],
+   "answer": 3,
+   "why": "Xanomeline is thought to be a central M1 and M4 muscarinic agonist. It is not a dopamine blocker.",
+   "whyNot": [
+    "Inverse agonism at 5-HT2A is the likely action of pimavanserin.",
+    "TAAR1 is the target of ulotaront, which did not beat placebo in phase 3.",
+    "D2 partial agonism is the action of aripiprazole.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-new-4",
+   "sec": "new",
+   "kind": "choice",
+   "stem": "Pimavanserin is used for hallucinations and delusions in which condition?",
+   "options": [
+    "Parkinson disease psychosis",
+    "First-episode schizophrenia",
+    "Treatment-resistant illness",
+    "Alzheimer disease agitation"
+   ],
+   "answer": 0,
+   "why": "Pimavanserin is for hallucinations and delusions of Parkinson disease psychosis.",
+   "whyNot": [
+    "",
+    "In a first episode, INTEGRATE suggests aripiprazole if there is no preference.",
+    "In treatment-resistant schizophrenia, clozapine is the drug to think of.",
+    "Agitation in Alzheimer dementia is a labelled use of brexpiprazole."
+   ]
+  },
+  {
+   "id": "ap-c-new-5",
+   "sec": "new",
+   "kind": "choice",
+   "stem": "What pimavanserin dose does the guide give with a strong CYP3A4 inhibitor?",
+   "options": [
+    "34 mg once a day",
+    "17 mg once a day",
+    "10 mg once a day",
+    "68 mg once a day"
+   ],
+   "answer": 2,
+   "why": "The usual dose is 34 mg once a day, lowered to 10 mg with a strong CYP3A4 inhibitor.",
+   "whyNot": [
+    "34 mg is the usual and maximum dose without that interaction.",
+    "17 mg is half the usual dose, but the guide gives 10 mg.",
+    "",
+    "68 mg is double the maximum of 34 mg once a day."
+   ]
+  },
+  {
+   "id": "ap-c-boxed-1",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "Besides death in elderly dementia-related psychosis, what is clozapine boxed for?",
+   "a": "**Severe neutropenia**; orthostatic hypotension with bradycardia and syncope; **seizures**; **myocarditis**, pericarditis and cardiomyopathy"
+  },
+  {
+   "id": "ap-c-boxed-2",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "Aripiprazole, brexpiprazole, cariprazine, lumateperone, lurasidone and quetiapine carry which extra boxed warning, and what is it mostly tied to?",
+   "a": "**Suicidal thoughts and behaviour** in young people, mostly tied to antidepressant use or the depression indication."
+  },
+  {
+   "id": "ap-c-boxed-3",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which drug's label has a boxed warning for QT prolongation but no boxed dementia warning?",
+   "options": [
+    "Thioridazine",
+    "Droperidol",
+    "Haloperidol",
+    "Pimavanserin"
+   ],
+   "answer": 1,
+   "why": "Droperidol is boxed for QT prolongation and torsades, with an ECG before every dose, and has no boxed dementia warning.",
+   "whyNot": [
+    "Thioridazine carries both the QTc warning and the dementia warning.",
+    "",
+    "Haloperidol carries the boxed warning for death in elderly dementia-related psychosis.",
+    "Pimavanserin has a dementia warning, with an exception for Parkinson disease psychosis."
+   ]
+  },
+  {
+   "id": "ap-c-boxed-4",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which depot is also boxed for a post-injection delirium and sedation syndrome?",
+   "options": [
+    "Aripiprazole monohydrate",
+    "Haloperidol decanoate",
+    "Fluphenazine decanoate",
+    "Olanzapine pamoate"
+   ],
+   "answer": 3,
+   "why": "The olanzapine pamoate depot (Relprevv) is boxed for post-injection delirium/sedation syndrome.",
+   "whyNot": [
+    "Aripiprazole's extra boxed warning, on the oral form, is for suicidal thoughts.",
+    "Haloperidol carries the dementia warning, not this one.",
+    "Fluphenazine carries the dementia warning, not this one.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-boxed-5",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "For which of these drugs is no boxed warning listed?",
+   "options": [
+    "Xanomeline–trospium",
+    "Pimavanserin",
+    "Loxapine capsules",
+    "Brexpiprazole"
+   ],
+   "answer": 0,
+   "why": "Xanomeline–trospium is in the group with no boxed warning listed.",
+   "whyNot": [
+    "",
+    "Pimavanserin has the dementia warning, with a Parkinson disease exception.",
+    "Loxapine capsules carry the warning for death in elderly dementia-related psychosis.",
+    "Brexpiprazole is boxed for dementia-related death and suicidal thoughts."
+   ]
+  },
+  {
+   "id": "ap-c-cloz-why-1",
+   "sec": "cloz-why",
+   "kind": "recall",
+   "q": "For which two uses does clozapine have proof, both recommended by the APA guideline?",
+   "a": "**Treatment-resistant schizophrenia** and **lowering recurrent suicidal behaviour** in schizophrenia or schizoaffective disorder"
+  },
+  {
+   "id": "ap-c-cloz-why-2",
+   "sec": "cloz-why",
+   "kind": "choice",
+   "stem": "Apart from its two recommended uses, when does the APA guideline suggest clozapine?",
+   "options": [
+    "Negative symptoms predominate",
+    "A first episode has just begun",
+    "Tablets are being missed a lot",
+    "Aggression stays a high risk"
+   ],
+   "answer": 3,
+   "why": "The guideline suggests clozapine when aggression remains a high risk despite other treatment.",
+   "whyNot": [
+    "For persistent negative symptoms INTEGRATE names other steps, including cariprazine, aripiprazole or low-dose amisulpride.",
+    "In a first episode with no preference, aripiprazole is the INTEGRATE suggestion.",
+    "A long-acting injection is what APA suggests when adherence is poor or uncertain, or when the person prefers it.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-cloz-why-3",
+   "sec": "cloz-why",
+   "kind": "choice",
+   "stem": "Which receptor actions of clozapine explain its sedation, constipation and low blood pressure?",
+   "options": [
+    "H1, muscarinic and alpha-1 block",
+    "Weak D2 block with stronger D4 block",
+    "D2 and D3 block at presynaptic sites",
+    "Partial agonism at D2 and 5-HT1A sites"
+   ],
+   "answer": 0,
+   "why": "Strong H1, muscarinic and alpha-1 blockade explains these three effects.",
+   "whyNot": [
+    "",
+    "Low D2 occupancy explains why EPS and raised prolactin are nearly absent.",
+    "This is the basis for low-dose amisulpride in negative symptoms.",
+    "Partial agonism at D2 is thought to be part of how lumateperone works."
    ]
   },
   {
@@ -151,6 +1161,140 @@
    ]
   },
   {
+   "id": "ap-c-cloz-danger-1",
+   "sec": "cloz-danger",
+   "kind": "choice",
+   "stem": "A man on clozapine has not opened his bowels for several days. How does the guide say to view this?",
+   "options": [
+    "A nuisance that settles with time",
+    "A possibly fatal danger to treat now",
+    "A sign that the level is too low",
+    "A reason to add an anticholinergic"
+   ],
+   "answer": 1,
+   "why": "Constipation and ileus can kill: ask at every visit and treat early.",
+   "whyNot": [
+    "Clozapine constipation can lead to ileus, which can be fatal.",
+    "",
+    "Constipation is a clozapine adverse effect that can kill; it is not a sign of a low level.",
+    "Other anticholinergics add to constipation and are avoided where possible."
+   ]
+  },
+  {
+   "id": "ap-c-cloz-danger-2",
+   "sec": "cloz-danger",
+   "kind": "choice",
+   "stem": "In week 3 of clozapine a man has fever, a pulse of 120 and chest discomfort. Which danger must be assessed today, along with the ANC?",
+   "options": [
+    "Paralytic ileus",
+    "Lowered sodium",
+    "Myocarditis",
+    "Seizure activity"
+   ],
+   "answer": 2,
+   "why": "Myocarditis mostly occurs in the first 2 months, with chest pain, fast pulse, fever, breathlessness or a flu-like illness. Hold clozapine and assess for it and check the ANC today.",
+   "whyNot": [
+    "Ileus is linked with constipation, which should be asked about at every visit.",
+    "SIADH is listed for some other antipsychotics, such as zotepine and perospirone.",
+    "",
+    "Seizures with clozapine are dose related, about 5% by 1 year."
+   ]
+  },
+  {
+   "id": "ap-c-cloz-danger-3",
+   "sec": "cloz-danger",
+   "kind": "choice",
+   "stem": "A woman stable on clozapine becomes drowsy and drooling a week after moving to a smoke-free ward. Why?",
+   "options": [
+    "CYP2D6 has been strongly blocked",
+    "Kidney clearance has slowed down",
+    "Nicotine withdrawal has set in",
+    "CYP1A2 induction has worn off"
+   ],
+   "answer": 3,
+   "why": "Smoking induces CYP1A2. When it stops, the clozapine level rises, so reduce the dose and check a level.",
+   "whyNot": [
+    "CYP2D6 inhibitors matter for drugs such as iloperidone, which then needs half doses.",
+    "Dosing by kidney function applies to paliperidone and amisulpride.",
+    "The problem is a raised clozapine level, which needs a dose cut and a level.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-cloz-danger-4",
+   "sec": "cloz-danger",
+   "kind": "choice",
+   "stem": "While the clozapine dose is rising, with which drugs does the guide say to take great care because of collapse and respiratory arrest?",
+   "options": [
+    "Benzodiazepines",
+    "Anticholinergics",
+    "VMAT2 inhibitors",
+    "Lithium preparations"
+   ],
+   "answer": 0,
+   "why": "Great care is needed with benzodiazepines, especially injected ones, during titration.",
+   "whyNot": [
+    "",
+    "These add to constipation and ileus, and are best avoided where possible.",
+    "VMAT2 inhibitors are used to treat tardive dyskinesia.",
+    "Lithium has been added in reports to hold the neutrophil count up."
+   ]
+  },
+  {
+   "id": "ap-c-cloz-rechallenge-1",
+   "sec": "cloz-rechallenge",
+   "kind": "recall",
+   "q": "If clozapine is rechallenged after severe neutropenia, what does the US label require or recommend first and afterwards?",
+   "a": "**Haematology consultation**; ANC back to 1,500/µL (in benign ethnic neutropenia, 1,000/µL and at least own baseline); **monitoring restarts** as for a new patient"
+  },
+  {
+   "id": "ap-c-cloz-rechallenge-2",
+   "sec": "cloz-rechallenge",
+   "kind": "choice",
+   "stem": "When does the US label allow a rechallenge after the ANC has fallen below 500 per µL?",
+   "options": [
+    "The count recovered within one week",
+    "Illness risk outweighs neutropenia risk",
+    "Lithium has been started beforehand",
+    "Clozapine levels were low at the fall"
+   ],
+   "answer": 1,
+   "why": "The label generally advises against it, with an exception when the illness without clozapine is the greater risk.",
+   "whyNot": [
+    "Recovery of the count is needed first, but speed of recovery is not the stated test.",
+    "",
+    "Lithium has been added in uncontrolled reports, not set as the label's condition.",
+    "The clozapine level is not the label's test; it weighs the risk of the illness against the risk of neutropenia."
+   ]
+  },
+  {
+   "id": "ap-c-cloz-rechallenge-3",
+   "sec": "cloz-rechallenge",
+   "kind": "choice",
+   "stem": "In published cases, after which earlier event did a clozapine rechallenge usually fail?",
+   "options": [
+    "Mild neutropenia",
+    "Moderate neutropenia",
+    "Agranulocytosis",
+    "Benign ethnic neutropenia"
+   ],
+   "answer": 2,
+   "why": "In the 2012 and 2018 reports only about 1 in 5 or fewer could continue after agranulocytosis.",
+   "whyNot": [
+    "After mild or moderate neutropenia a new trial often works.",
+    "After moderate neutropenia a new trial often works.",
+    "",
+    "This group has its own lower limits, so a low count may not be a reason to stop."
+   ]
+  },
+  {
+   "id": "ap-c-cloz-rechallenge-4",
+   "sec": "cloz-rechallenge",
+   "kind": "recall",
+   "q": "On rechallenge, when does a second fall in the count tend to happen, and what follows for monitoring?",
+   "a": "**Early**: the mean was about 4 weeks in the 2012 review, although one came after 3 years. **Watch most closely from the first day.**"
+  },
+  {
    "id": "ap-c-eps-1",
    "sec": "eps",
    "kind": "recall",
@@ -223,6 +1367,33 @@
     "Older women are the group at higher risk of parkinsonism.",
     "Older women are the group at higher risk of tardive dyskinesia."
    ]
+  },
+  {
+   "id": "ap-c-balance-1",
+   "sec": "balance",
+   "kind": "choice",
+   "stem": "Why does an anticholinergic help antipsychotic parkinsonism, on the guide's teaching model?",
+   "options": [
+    "It raises dopamine release a lot",
+    "It blocks fewer D2 receptors there",
+    "It depletes dopamine from vesicles",
+    "It offsets excess acetylcholine tone"
+   ],
+   "answer": 3,
+   "why": "Blocking dopamine lets acetylcholine gain the upper hand in the striatum; an anticholinergic restores the balance.",
+   "whyNot": [
+    "Low-dose amisulpride is described as increasing dopamine release.",
+    "Lowering the antipsychotic is what reduces D2 block.",
+    "Loading less dopamine into vesicles is how VMAT2 inhibitors act.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-balance-2",
+   "sec": "balance",
+   "kind": "recall",
+   "q": "How do lowering the antipsychotic and giving an anticholinergic affect parkinsonism compared with tardive dyskinesia?",
+   "a": "**Parkinsonism:** lowering helps; an anticholinergic can help. **Tardive dyskinesia:** lowering may worsen it for a while; an anticholinergic can worsen it."
   },
   {
    "id": "ap-c-td-1",
@@ -370,6 +1541,351 @@
     "90% of acute dystonias appear within 5 days.",
     "Most cases of neuroleptic malignant syndrome, but not nearly all, begin within 2 weeks.",
     ""
+   ]
+  },
+  {
+   "id": "ap-c-metabolic-1",
+   "sec": "metabolic",
+   "kind": "recall",
+   "q": "Which antipsychotics does the guide rate highest for weight, glucose and lipid problems?",
+   "a": "**Clozapine**, **olanzapine** (with or without samidorphan) and **chlorpromazine**"
+  },
+  {
+   "id": "ap-c-metabolic-2",
+   "sec": "metabolic",
+   "kind": "recall",
+   "q": "A patient on an antipsychotic has new thirst and passes a lot of urine. What is the concern and the first step?",
+   "a": "**Diabetes, including diabetic ketoacidosis**: check glucose **the same day**. Vomiting or drowsiness with it is an emergency."
+  },
+  {
+   "id": "ap-c-metabolic-3",
+   "sec": "metabolic",
+   "kind": "choice",
+   "stem": "What rise in weight over 3 months does the guide give as the point to act?",
+   "options": [
+    "2% or more",
+    "5% or more",
+    "10% or more",
+    "15% or more"
+   ],
+   "answer": 1,
+   "why": "A rise of 5% or more in 3 months calls for action: a switch, adding metformin, or a GLP-1 receptor agonist.",
+   "whyNot": [
+    "A 2% rise is below the action point of 5% that the guide gives.",
+    "",
+    "A 5% gain already meets the action point, so waiting for 10% would delay action.",
+    "A 15% gain is far beyond the 5% point at which the guide says to act."
+   ]
+  },
+  {
+   "id": "ap-c-metabolic-4",
+   "sec": "metabolic",
+   "kind": "choice",
+   "stem": "According to INTEGRATE, what is advised when starting clozapine, before any weight has been gained?",
+   "options": [
+    "Offer metformin, after checking kidney function",
+    "Offer a GLP-1 agonist, after checking the HbA1c",
+    "Add samidorphan, after checking liver function",
+    "Wait for a 5% weight gain before any medicine"
+   ],
+   "answer": 0,
+   "why": "INTEGRATE advises offering metformin from the start with clozapine, or with olanzapine at high cardiometabolic risk, after checking kidney function.",
+   "whyNot": [
+    "",
+    "A GLP-1 receptor agonist is listed as an option once weight has risen by 5% or more in 3 months.",
+    "Samidorphan appears in combination with olanzapine, which is still rated highest for metabolic effects.",
+    "Acting at a 5% gain is the general rule, but INTEGRATE advises not waiting with clozapine."
+   ]
+  },
+  {
+   "id": "ap-c-metabolic-5",
+   "sec": "metabolic",
+   "kind": "choice",
+   "stem": "What does INTEGRATE ask to be measured every week for the first 6 weeks of treatment?",
+   "options": [
+    "Glucose, lipids and blood pressure",
+    "Weight, fasting glucose and lipids",
+    "Weight, waist and blood pressure",
+    "Waist, lipids and fasting glucose"
+   ],
+   "answer": 2,
+   "why": "INTEGRATE asks for weekly weight, waist and blood pressure for 6 weeks, plus fasting glucose at 4 weeks and all baseline tests again at 3 months.",
+   "whyNot": [
+    "Lipids are not weekly; they are repeated with all baseline tests at 3 months.",
+    "Fasting glucose is checked at 4 weeks under INTEGRATE, not every week.",
+    "",
+    "Lipids and fasting glucose are blood tests done at set points, not weekly."
+   ]
+  },
+  {
+   "id": "ap-c-prolactin-1",
+   "sec": "prolactin",
+   "kind": "recall",
+   "q": "Why do antipsychotics raise prolactin?",
+   "a": "Dopamine holds prolactin down, so **D2 block** lets it rise."
+  },
+  {
+   "id": "ap-c-prolactin-2",
+   "sec": "prolactin",
+   "kind": "recall",
+   "q": "Symptoms of raised prolactin trouble a patient. What does INTEGRATE suggest?",
+   "a": "Switch to a **partial agonist**, or add **aripiprazole 5 mg a day**"
+  },
+  {
+   "id": "ap-c-prolactin-3",
+   "sec": "prolactin",
+   "kind": "choice",
+   "stem": "Which of these antipsychotics is rated high for raising prolactin?",
+   "options": [
+    "Quetiapine",
+    "Clozapine",
+    "Cariprazine",
+    "Amisulpride"
+   ],
+   "answer": 3,
+   "why": "Amisulpride is rated high, with risperidone, paliperidone, haloperidol and several other first-generation drugs.",
+   "whyNot": [
+    "Quetiapine is rated none or minimal for raising prolactin.",
+    "Clozapine is rated none or minimal for raising prolactin.",
+    "Cariprazine is rated none or minimal for raising prolactin.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-prolactin-4",
+   "sec": "prolactin",
+   "kind": "choice",
+   "stem": "Which long-term concern does the guide name if high prolactin is left untreated?",
+   "options": [
+    "Lens deposits",
+    "Bone density",
+    "Retinal damage",
+    "QT prolongation"
+   ],
+   "answer": 1,
+   "why": "High prolactin that goes untreated for a long time matters for bone density.",
+   "whyNot": [
+    "Lens deposits can follow long high-dose phenothiazine treatment.",
+    "",
+    "Retinal damage is linked to thioridazine above the recommended doses.",
+    "QT prolongation is a heart effect, rated high for ziprasidone, thioridazine, pimozide and droperidol."
+   ]
+  },
+  {
+   "id": "ap-c-qt-1",
+   "sec": "qt",
+   "kind": "recall",
+   "q": "Which antipsychotics are rated high for QTc prolongation?",
+   "a": "**Ziprasidone, thioridazine, pimozide and droperidol**"
+  },
+  {
+   "id": "ap-c-qt-2",
+   "sec": "qt",
+   "kind": "recall",
+   "q": "For haloperidol, in which situations does the guide call for an ECG?",
+   "a": "**IV use**, **high doses**, **heart disease** or **other QT-prolonging drugs**"
+  },
+  {
+   "id": "ap-c-qt-3",
+   "sec": "qt",
+   "kind": "recall",
+   "q": "At what QTc should thioridazine, once started, be stopped?",
+   "a": "If QTc is **over 500 ms**"
+  },
+  {
+   "id": "ap-c-qt-4",
+   "sec": "qt",
+   "kind": "recall",
+   "q": "A patient on iloperidone has palpitations, dizziness or fainting. What does the guide call for, and at what QTc is the drug stopped?",
+   "a": "Do an **ECG** (check potassium and magnesium if at risk). Stop if QTc **stays over 500 ms**."
+  },
+  {
+   "id": "ap-c-other-ae-1",
+   "sec": "other-ae",
+   "kind": "recall",
+   "q": "After which antipsychotics should a severe drop in blood pressure not be treated with epinephrine, and why?",
+   "a": "**Haloperidol, droperidol, thiothixene or a phenothiazine**: blood pressure **can fall further**"
+  },
+  {
+   "id": "ap-c-other-ae-2",
+   "sec": "other-ae",
+   "kind": "recall",
+   "q": "On antipsychotics other than clozapine, at what ANC do many labels say to stop?",
+   "a": "Below **1,000/mm³**"
+  },
+  {
+   "id": "ap-c-other-ae-3",
+   "sec": "other-ae",
+   "kind": "choice",
+   "stem": "Which receptor block causes the drop in blood pressure on standing?",
+   "options": [
+    "Alpha-1",
+    "Histamine H1",
+    "Muscarinic M1",
+    "Dopamine D2"
+   ],
+   "answer": 0,
+   "why": "The postural drop comes from alpha-1 block.",
+   "whyNot": [
+    "",
+    "Histamine H1 is not the receptor the guide names for the drop on standing.",
+    "Muscarinic block goes with anticholinergic effects such as dry mouth, constipation and retention.",
+    "D2 block is what lets prolactin rise."
+   ]
+  },
+  {
+   "id": "ap-c-other-ae-4",
+   "sec": "other-ae",
+   "kind": "choice",
+   "stem": "Which drug can damage the retina when given above the recommended doses?",
+   "options": [
+    "Quetiapine",
+    "Chlorpromazine",
+    "Levomepromazine",
+    "Thioridazine"
+   ],
+   "answer": 3,
+   "why": "Thioridazine can damage the retina above recommended doses.",
+   "whyNot": [
+    "The US quetiapine label asks for lens checks, not for a retinal dose limit.",
+    "Chlorpromazine calls for a blood count with fever or sore throat; long high-dose phenothiazines affect skin, lens and cornea.",
+    "Levomepromazine is listed among the most sedating drugs and those causing a postural drop.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-other-ae-5",
+   "sec": "other-ae",
+   "kind": "choice",
+   "stem": "A patient on chlorpromazine develops a fever and sore throat. Which check does the guide call for?",
+   "options": [
+    "A prolactin level",
+    "A blood count",
+    "A 12-lead ECG",
+    "A lens check"
+   ],
+   "answer": 1,
+   "why": "With fever or sore throat on chlorpromazine, check a blood count.",
+   "whyNot": [
+    "A prolactin level is checked when there are symptoms of raised prolactin.",
+    "",
+    "A 12-lead ECG before each dose belongs to droperidol monitoring.",
+    "A lens check is what the US quetiapine label asks for."
+   ]
+  },
+  {
+   "id": "ap-c-overdose-1",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "In antipsychotic overdose with low blood pressure, what is given first, which vasopressor is usual, and why is adrenaline generally avoided?",
+   "a": "**IV fluid** first, then **noradrenaline** if needed. With alpha receptors blocked, adrenaline's **beta-2 effect** can lower the pressure further."
+  },
+  {
+   "id": "ap-c-overdose-2",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "Is there an antidote for antipsychotic overdose, and is dialysis useful?",
+   "a": "**No antidote**, and dialysis does **not** remove these drugs usefully. Care is supportive."
+  },
+  {
+   "id": "ap-c-overdose-3",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Above about 4 g in overdose, which drug is noted for QT prolongation, torsades de pointes and a slow pulse?",
+   "options": [
+    "Quetiapine",
+    "Olanzapine",
+    "Amisulpride",
+    "Clozapine"
+   ],
+   "answer": 2,
+   "why": "Amisulpride above about 4 g can cause these, and needs ECG monitoring for at least 16 hours.",
+   "whyNot": [
+    "Quetiapine above about 3 g causes deep sedation, low blood pressure and a fast pulse.",
+    "Olanzapine causes fluctuating sedation, small pupils and a fast pulse.",
+    "",
+    "Clozapine causes sedation or delirium, fast pulse, drooling, aspiration and seizures."
+   ]
+  },
+  {
+   "id": "ap-c-overdose-4",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "Under what conditions may activated charcoal be given after an antipsychotic overdose?",
+   "a": "**Early only**, in a patient **awake enough to protect the airway or already intubated**, and on **poison centre advice**"
+  },
+  {
+   "id": "ap-c-overdose-5",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "An antipsychotic overdose is complicated by torsades de pointes. Which drug treatment does the guide give, along with correcting potassium?",
+   "options": [
+    "Adrenaline",
+    "Magnesium",
+    "Noradrenaline",
+    "A benzodiazepine"
+   ],
+   "answer": 1,
+   "why": "Magnesium is given for torsades, with potassium and other electrolytes corrected.",
+   "whyNot": [
+    "Adrenaline is generally avoided because it can lower the blood pressure further.",
+    "",
+    "Noradrenaline is the usual vasopressor for low blood pressure that does not respond to fluid.",
+    "A benzodiazepine is the treatment for seizures in overdose."
+   ]
+  },
+  {
+   "id": "ap-c-before-1",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Why look for abnormal movements before the first antipsychotic dose?",
+   "a": "So that you know later **what is new**."
+  },
+  {
+   "id": "ap-c-before-2",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Which rating scale does the guide give for tardive dyskinesia in long-term treatment?",
+   "a": "The **AIMS**"
+  },
+  {
+   "id": "ap-c-before-3",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Besides the routine physical and blood checks, which pair of tests does INTEGRATE ask for at baseline in everyone?",
+   "options": [
+    "EEG and prolactin",
+    "ECG and troponin",
+    "ECG and prolactin",
+    "EEG and troponin"
+   ],
+   "answer": 2,
+   "why": "INTEGRATE asks for an ECG and prolactin in everyone at baseline; otherwise an ECG is for heart risk or a QT-prolonging drug.",
+   "whyNot": [
+    "An EEG is not part of the baseline checks the guide lists.",
+    "Troponin is not part of the baseline checks the guide lists.",
+    "",
+    "Neither an EEG nor troponin is in the baseline checks the guide lists."
+   ]
+  },
+  {
+   "id": "ap-c-before-4",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "With which drug should you keep watching for akathisia for several weeks after every dose change?",
+   "options": [
+    "Cariprazine",
+    "Haloperidol",
+    "Fluphenazine",
+    "Quetiapine"
+   ],
+   "answer": 0,
+   "why": "For cariprazine, keep watching for several weeks after every change.",
+   "whyNot": [
+    "",
+    "Haloperidol is one where the guide stresses looking for EPS at every visit.",
+    "Fluphenazine is one where the guide stresses looking for EPS at every visit.",
+    "The guide gives no several-week akathisia watch for quetiapine; it names cariprazine for this."
    ]
   },
   {
@@ -521,6 +2037,484 @@
    ]
   },
   {
+   "id": "ap-c-lai-1",
+   "sec": "lai",
+   "kind": "recall",
+   "q": "For whom does APA suggest long-acting injectable antipsychotics, and what should be shown first?",
+   "a": "People who **prefer** them or whose **adherence is poor or uncertain**. Show first that the **oral form is tolerated**."
+  },
+  {
+   "id": "ap-c-lai-2",
+   "sec": "lai",
+   "kind": "recall",
+   "q": "What must happen after every olanzapine pamoate injection, and why?",
+   "a": "Watch the patient for **at least 3 hours**: **post-injection delirium and sedation** can follow."
+  },
+  {
+   "id": "ap-c-lai-3",
+   "sec": "lai",
+   "kind": "choice",
+   "stem": "Which depot calls for a 100 mg test dose first in a depot-naive patient?",
+   "options": [
+    "Flupenthixol",
+    "Zuclopenthixol",
+    "Fluphenazine",
+    "Haloperidol"
+   ],
+   "answer": 1,
+   "why": "Zuclopenthixol has a 100 mg test dose first in depot-naive patients.",
+   "whyNot": [
+    "Flupenthixol also has a test dose, but it is 20 mg.",
+    "",
+    "The guide gives no 100 mg test dose for fluphenazine.",
+    "For haloperidol the guide gives a first injection of at most 100 mg, not a test dose."
+   ]
+  },
+  {
+   "id": "ap-c-lai-4",
+   "sec": "lai",
+   "kind": "choice",
+   "stem": "Below what creatinine clearance are paliperidone injections not recommended?",
+   "options": [
+    "30 mL/min",
+    "40 mL/min",
+    "60 mL/min",
+    "50 mL/min"
+   ],
+   "answer": 3,
+   "why": "Paliperidone injections are not recommended if CrCl is under 50 mL/min.",
+   "whyNot": [
+    "30 is well below the limit of 50 that the guide gives for paliperidone injections.",
+    "40 is below the limit of 50 that the guide gives for paliperidone injections.",
+    "60 is above the limit of 50, so it is not the cut-off the guide gives.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-lai-5",
+   "sec": "lai",
+   "kind": "choice",
+   "stem": "How long is oral cover needed when starting long-acting risperidone as the Consta product?",
+   "options": [
+    "7 days",
+    "14 days",
+    "3 weeks",
+    "6 weeks"
+   ],
+   "answer": 2,
+   "why": "Consta needs 3 weeks of oral cover, Rykindo 7 days, and the other risperidone products none.",
+   "whyNot": [
+    "7 days is the oral cover for the Rykindo risperidone product.",
+    "14 days is one of the oral cover options for aripiprazole depots.",
+    "",
+    "6 weeks is longer than any oral cover given; Consta needs 3 weeks."
+   ]
+  },
+  {
+   "id": "ap-c-agitation-1",
+   "sec": "agitation",
+   "kind": "recall",
+   "q": "In acute agitation, what comes before any antipsychotic injection?",
+   "a": "**Calming the situation** and **offering oral medicine**, as the ward protocol sets out"
+  },
+  {
+   "id": "ap-c-agitation-2",
+   "sec": "agitation",
+   "kind": "recall",
+   "q": "What IM dose of haloperidol lactate does the guide give for agitation, and what is the daily maximum?",
+   "a": "**2 to 5 mg**, up to hourly if needed (often 4 to 8 hourly is enough); maximum **20 mg a day**"
+  },
+  {
+   "id": "ap-c-agitation-3",
+   "sec": "agitation",
+   "kind": "choice",
+   "stem": "Which other injection should not be given together with IM olanzapine, because of excess sedation and breathing problems?",
+   "options": [
+    "A haloperidol injection",
+    "A benzodiazepine injection",
+    "A ziprasidone injection",
+    "A chlorpromazine injection"
+   ],
+   "answer": 1,
+   "why": "Excess sedation and breathing problems have been reported with IM olanzapine plus an injected benzodiazepine.",
+   "whyNot": [
+    "The reported warning with IM olanzapine names injected benzodiazepines, not haloperidol. This does not mean that stacking antipsychotic injections is safe.",
+    "",
+    "The reported warning with IM olanzapine names injected benzodiazepines. Ziprasidone has its own cautions: it is contraindicated with other QT-prolonging drugs.",
+    "IM chlorpromazine is for acutely disturbed inpatients, and needs blood pressure watched."
+   ]
+  },
+  {
+   "id": "ap-c-agitation-4",
+   "sec": "agitation",
+   "kind": "choice",
+   "stem": "Which injection for acute psychosis lasts 2 to 3 days and has a limit on the whole course?",
+   "options": [
+    "Olanzapine IM",
+    "Haloperidol lactate",
+    "Levomepromazine",
+    "Zuclopenthixol acetate"
+   ],
+   "answer": 3,
+   "why": "Zuclopenthixol acetate lasts 2 to 3 days; the course limit is 400 mg, 4 injections and 2 weeks.",
+   "whyNot": [
+    "IM olanzapine is 10 mg, with up to 3 doses 2 to 4 hours apart.",
+    "Haloperidol lactate may be repeated up to hourly, to a maximum of 20 mg a day.",
+    "The levomepromazine injection is repeatable every 6 to 8 hours.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-agitation-5",
+   "sec": "agitation",
+   "kind": "choice",
+   "stem": "A doctor wants IM droperidol for a disturbed patient. According to the US label summarised in the guide, what is its approval limited to?",
+   "options": [
+    "Surgical nausea and vomiting",
+    "Acutely disturbed inpatients",
+    "Severe agitation of any cause",
+    "Acute psychosis including mania"
+   ],
+   "answer": 0,
+   "why": "Droperidol is approved only for surgical nausea and vomiting, with a maximum first dose of 2.5 mg and an ECG before every dose.",
+   "whyNot": [
+    "",
+    "IM use in acutely disturbed inpatients is what the guide lists for chlorpromazine.",
+    "An injection for severe agitation is what the guide lists for levomepromazine.",
+    "Acute psychosis including mania is the UK use of zuclopenthixol acetate."
+   ]
+  },
+  {
+   "id": "ap-c-delirium-1",
+   "sec": "delirium",
+   "kind": "recall",
+   "q": "What did trials find about antipsychotics for preventing or shortening delirium?",
+   "a": "They have **not been shown** to prevent delirium or to make it end sooner; trials do not support routine use"
+  },
+  {
+   "id": "ap-c-delirium-2",
+   "sec": "delirium",
+   "kind": "recall",
+   "q": "When does the guide say an antipsychotic may be considered in delirium, and what comes first?",
+   "a": "**First:** look for and treat causes, and use non-drug steps. **Drug:** only if these have failed and the person is severely distressed or at risk of harm."
+  },
+  {
+   "id": "ap-c-delirium-3",
+   "sec": "delirium",
+   "kind": "choice",
+   "stem": "A patient with Lewy body dementia has delirium with severe distress despite other steps. Which drug does the APA guideline prefer over haloperidol?",
+   "options": [
+    "Chlorpromazine",
+    "Fluphenazine",
+    "Quetiapine",
+    "Droperidol"
+   ],
+   "answer": 2,
+   "why": "Haloperidol can make movement much worse here, so the APA guideline prefers a second-generation drug such as quetiapine.",
+   "whyNot": [
+    "Chlorpromazine is a first-generation drug; the APA preference here is for a second-generation one.",
+    "Fluphenazine is a first-generation, high-potency drug; the APA preference here is for a second-generation one. Haloperidol itself is contraindicated in Parkinson disease and Lewy body dementia.",
+    "",
+    "Droperidol is approved only for surgical nausea and vomiting."
+   ]
+  },
+  {
+   "id": "ap-c-delirium-4",
+   "sec": "delirium",
+   "kind": "choice",
+   "stem": "A 68-year-old on olanzapine, amitriptyline and an antihistamine is muddled at night. The nurse asks for more olanzapine. What comes first?",
+   "options": [
+    "Give the extra olanzapine",
+    "Review the anticholinergic load",
+    "Add regular IV haloperidol",
+    "Start a preventive antipsychotic"
+   ],
+   "answer": 1,
+   "why": "Three anticholinergic drugs in an older person can cause this picture. Review the drugs and look for a medical cause.",
+   "whyNot": [
+    "Olanzapine adds to the anticholinergic load, so more of it will not help.",
+    "",
+    "Trials do not support routine antipsychotics for delirium, and causes come first.",
+    "The APA guideline says antipsychotics are not for prevention of delirium."
+   ]
+  },
+  {
+   "id": "ap-c-delirium-5",
+   "sec": "delirium",
+   "kind": "choice",
+   "stem": "Which antipsychotic is the best documented cause of delirium?",
+   "options": [
+    "Clozapine",
+    "Quetiapine",
+    "Haloperidol",
+    "Ziprasidone"
+   ],
+   "answer": 0,
+   "why": "Drugs with anticholinergic effects can cause delirium, and clozapine is the best documented.",
+   "whyNot": [
+    "",
+    "Quetiapine is the drug APA prefers over haloperidol in Parkinson disease and Lewy body dementia.",
+    "Haloperidol is the drug NICE names for short-term use in delirium.",
+    "Ziprasidone was one of the drugs tested against placebo in the MIND-USA trial."
+   ]
+  },
+  {
+   "id": "ap-c-labtests-1",
+   "sec": "labtests",
+   "kind": "recall",
+   "q": "A urine drug screen is positive but does not fit the history of a patient on an antipsychotic. What should you ask for before acting on it?",
+   "a": "**Confirmation by mass spectrometry** (GC-MS or LC-MS), since immunoassay screens can give false positives"
+  },
+  {
+   "id": "ap-c-labtests-2",
+   "sec": "labtests",
+   "kind": "recall",
+   "q": "Apart from urine drug screens, which two laboratory tests do older phenothiazine labels say may give false positives?",
+   "a": "**Pregnancy test** (chlorpromazine and thioridazine; confirm with serum hCG) and **phenylketonuria test** (chlorpromazine)"
+  },
+  {
+   "id": "ap-c-labtests-3",
+   "sec": "labtests",
+   "kind": "choice",
+   "stem": "A man on quetiapine denies other drugs, but his urine screen is positive. Which result is quetiapine known to cause?",
+   "options": [
+    "Fentanyl",
+    "Buprenorphine",
+    "Amphetamine",
+    "Tricyclics"
+   ],
+   "answer": 3,
+   "why": "Quetiapine can give a false-positive tricyclic screen (also methadone). Do not record an overdose on the screen alone.",
+   "whyNot": [
+    "A false-positive fentanyl screen was reported with risperidone and paliperidone.",
+    "A false-positive buprenorphine screen is a laboratory finding with amisulpride.",
+    "False-positive amphetamine screens are reported with aripiprazole, in case reports.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-labtests-4",
+   "sec": "labtests",
+   "kind": "choice",
+   "stem": "Case reports link which antipsychotic with a false-positive urine screen for amphetamine?",
+   "options": [
+    "Olanzapine",
+    "Amisulpride",
+    "Aripiprazole",
+    "Risperidone"
+   ],
+   "answer": 2,
+   "why": "Aripiprazole is reported in case reports only, and the result may depend on the test kit.",
+   "whyNot": [
+    "Olanzapine is reported with a false-positive methadone screen.",
+    "Amisulpride is linked with a false-positive buprenorphine screen, in the laboratory only.",
+    "",
+    "Risperidone is linked with a false-positive fentanyl screen."
+   ]
+  },
+  {
+   "id": "ap-c-labtests-5",
+   "sec": "labtests",
+   "kind": "choice",
+   "stem": "A patient on paliperidone has a positive urine drug screen. Which false positive has been reported with this drug?",
+   "options": [
+    "Methadone",
+    "Fentanyl",
+    "Tricyclics",
+    "Amphetamine"
+   ],
+   "answer": 1,
+   "why": "Risperidone and paliperidone were linked with a false-positive fentanyl screen in a laboratory study that also used patient samples.",
+   "whyNot": [
+    "False-positive methadone screens are reported with quetiapine and olanzapine.",
+    "",
+    "False-positive tricyclic screens are reported with quetiapine and phenothiazines.",
+    "False-positive amphetamine screens are reported with aripiprazole."
+   ]
+  },
+  {
+   "id": "ap-c-interactions-1",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "A patient who smokes and takes clozapine or olanzapine moves to a smoke-free ward. What happens to drug levels, and what is done for clozapine?",
+   "a": "Levels **rise**. For clozapine, **reduce the dose and check a level**."
+  },
+  {
+   "id": "ap-c-interactions-2",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "Which two antipsychotics must be taken with food, and which one must be taken away from meals?",
+   "a": "**With food:** lurasidone (at least 350 calories) and ziprasidone. **Away from meals:** xanomeline–trospium (at least 1 hour before or 2 hours after a meal)."
+  },
+  {
+   "id": "ap-c-interactions-3",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient stable on clozapine needs fluvoxamine. What dose of clozapine does the guide give?",
+   "options": [
+    "One third of the dose",
+    "One sixth of the dose",
+    "Half of the usual dose",
+    "Twice the usual dose"
+   ],
+   "answer": 0,
+   "why": "Fluvoxamine can triple clozapine levels, so give one third of the dose.",
+   "whyNot": [
+    "",
+    "One sixth is the quetiapine dose cut with a strong CYP3A4 inhibitor.",
+    "Half the usual dose is the zuclopenthixol advice in liver disease.",
+    "Fluvoxamine raises clozapine levels, so the dose goes down, not up."
+   ]
+  },
+  {
+   "id": "ap-c-interactions-4",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient on lurasidone needs carbamazepine, a strong CYP3A4 inducer. What does the guide say about this pair?",
+   "options": [
+    "Raise the lurasidone dose",
+    "Cut to one sixth of the dose",
+    "It is contraindicated",
+    "Give one third of the dose"
+   ],
+   "answer": 2,
+   "why": "Lurasidone is contraindicated both with strong CYP3A4 inhibitors and with strong inducers.",
+   "whyNot": [
+    "A higher dose does not get round it; the pair is contraindicated with inducers as well as inhibitors.",
+    "Cutting to one sixth is the quetiapine advice with a strong CYP3A4 inhibitor.",
+    "",
+    "One third of the dose is the clozapine advice with fluvoxamine."
+   ]
+  },
+  {
+   "id": "ap-c-special-1",
+   "sec": "special",
+   "kind": "recall",
+   "q": "Which serious risks do antipsychotics raise in older people with dementia, and what does the guide advise?",
+   "a": "They raise the risk of **death and stroke**. Try other care first, and review often."
+  },
+  {
+   "id": "ap-c-special-2",
+   "sec": "special",
+   "kind": "recall",
+   "q": "What effect in the newborn do nearly all antipsychotic entries warn of after third trimester use?",
+   "a": "**EPS or withdrawal signs** in the newborn"
+  },
+  {
+   "id": "ap-c-special-3",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Which antipsychotic is not recommended when creatinine clearance is below 30 mL/min?",
+   "options": [
+    "Aripiprazole",
+    "Lumateperone",
+    "Cariprazine",
+    "Lurasidone"
+   ],
+   "answer": 2,
+   "why": "Cariprazine is not recommended below a creatinine clearance of 30 mL/min.",
+   "whyNot": [
+    "Aripiprazole needs no dose change in kidney disease.",
+    "Lumateperone needs no dose change in kidney disease.",
+    "",
+    "Lurasidone has a lower maximum if creatinine clearance is under 50."
+   ]
+  },
+  {
+   "id": "ap-c-special-4",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "A patient has severe liver impairment (Child-Pugh C). Which of these antipsychotics is contraindicated?",
+   "options": [
+    "Amisulpride",
+    "Aripiprazole",
+    "Paliperidone",
+    "Asenapine"
+   ],
+   "answer": 3,
+   "why": "Asenapine is contraindicated in severe liver impairment (Child-Pugh C).",
+   "whyNot": [
+    "Amisulpride has no set dose change in liver disease.",
+    "Oral aripiprazole has no set dose change in any Child-Pugh class.",
+    "Paliperidone has no set change in mild or moderate disease; severe disease was not studied.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-special-5",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Which of these has no labelled use under 18 and is listed as not established?",
+   "options": [
+    "Lurasidone",
+    "Clozapine",
+    "Asenapine",
+    "Risperidone"
+   ],
+   "answer": 1,
+   "why": "Clozapine is listed as not established under 18.",
+   "whyNot": [
+    "Lurasidone has labelled uses from 10 (bipolar depression) and 13 (schizophrenia).",
+    "",
+    "Asenapine has a labelled use from 10 for mania.",
+    "Risperidone has oral labelled uses from 5 (autism), 10 (mania) and 13 (schizophrenia)."
+   ]
+  },
+  {
+   "id": "ap-c-negative-1",
+   "sec": "negative",
+   "kind": "recall",
+   "q": "What is the difference between primary and secondary negative symptoms, and why look for secondary ones first?",
+   "a": "**Primary:** part of the illness, generally respond poorly to current drugs. **Secondary:** caused by something treatable, so they **can improve**."
+  },
+  {
+   "id": "ap-c-negative-2",
+   "sec": "negative",
+   "kind": "recall",
+   "q": "Name the treatable causes of secondary negative symptoms that the guide lists.",
+   "a": "**Positive symptoms, depression, parkinsonism, sedation**, and substance use or isolation"
+  },
+  {
+   "id": "ap-c-negative-3",
+   "sec": "negative",
+   "kind": "choice",
+   "stem": "A patient on an antipsychotic is slow and stiff, with little arm swing and a flat face. What is the next step?",
+   "options": [
+    "Lower the dose or switch",
+    "Raise the dose slowly",
+    "Add an antidepressant",
+    "Move the dose to night"
+   ],
+   "answer": 0,
+   "why": "This is parkinsonism causing secondary negative symptoms: lower the dose or switch.",
+   "whyNot": [
+    "",
+    "More dopamine block gives a flatter patient when parkinsonism is mistaken for worsening illness.",
+    "An antidepressant or therapy is for depression: sadness, guilt and hopelessness.",
+    "Moving the dose to night is an option for sedation."
+   ]
+  },
+  {
+   "id": "ap-c-negative-4",
+   "sec": "negative",
+   "kind": "choice",
+   "stem": "Negative symptoms persist and dominate the picture although positive symptoms are controlled. Which drug does INTEGRATE suggest at a low dose in this situation?",
+   "options": [
+    "Haloperidol",
+    "Quetiapine",
+    "Amisulpride",
+    "Clozapine"
+   ],
+   "answer": 2,
+   "why": "INTEGRATE suggests careful dose reduction within range, then cariprazine or aripiprazole, or low-dose amisulpride when negative symptoms dominate.",
+   "whyNot": [
+    "Haloperidol is not among the drugs the guide lists for persistent negative symptoms.",
+    "Quetiapine is not among the drugs the guide lists for persistent negative symptoms.",
+    "",
+    "Clozapine is not among the drugs the guide lists for persistent negative symptoms."
+   ]
+  },
+  {
    "id": "ap-c-switching-1",
    "sec": "switching",
    "kind": "recall",
@@ -592,6 +2586,80 @@
     "",
     "Quetiapine is listed for muscarinic and histamine rebound, but is not singled out for dopamine rebound.",
     "Chlorpromazine is listed for muscarinic rebound, but is not singled out for dopamine rebound."
+   ]
+  },
+  {
+   "id": "ap-c-stopping-1",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "According to INTEGRATE, when may stopping an antipsychotic be considered, and how is it tapered?",
+   "a": "After **more than 2 years of full remission** with no earlier relapse on stopping; taper over **at least 6 months** with close follow-up"
+  },
+  {
+   "id": "ap-c-stopping-2",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "What should be agreed with the patient and family before an antipsychotic dose comes down?",
+   "a": "**Early warning signs** of relapse"
+  },
+  {
+   "id": "ap-c-stopping-3",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "Clozapine must be withdrawn, though not as an emergency. Over what period does the guide say to taper it, when possible?",
+   "options": [
+    "1 to 2 days",
+    "1 to 2 weeks",
+    "1 to 2 months",
+    "At least 6 months"
+   ],
+   "answer": 1,
+   "why": "Clozapine is tapered over 1 to 2 weeks when possible.",
+   "whyNot": [
+    "Stopping at once, not a short taper, is what neutropenia or myocarditis calls for.",
+    "",
+    "The guide's clozapine taper is shorter than this, at 1 to 2 weeks.",
+    "At least 6 months is the INTEGRATE taper after long full remission."
+   ]
+  },
+  {
+   "id": "ap-c-stopping-4",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "Which clozapine problem means stopping at once rather than tapering?",
+   "options": [
+    "Sedation",
+    "Weight gain",
+    "Smoking cessation",
+    "Myocarditis"
+   ],
+   "answer": 3,
+   "why": "Neutropenia or myocarditis means clozapine is stopped at once.",
+   "whyNot": [
+    "Sedation is managed by lowering the dose, moving it to night, or switching.",
+    "Weight gain is a side effect the guide weighs in choosing a drug, not a reason to stop clozapine at once.",
+    "Stopping smoking raises levels: reduce the dose and check a level.",
+    ""
+   ]
+  },
+  {
+   "id": "ap-c-cases-1",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A man with Parkinson disease has frightening visual hallucinations. What should be reviewed first?",
+   "options": [
+    "His haloperidol dose",
+    "His blood counts",
+    "His Parkinson medicines",
+    "His prolactin level"
+   ],
+   "answer": 2,
+   "why": "Review the Parkinson medicines first. Pimavanserin is labelled for this, and low-dose clozapine works but needs blood counts.",
+   "whyNot": [
+    "Haloperidol is contraindicated in this situation.",
+    "Blood counts are needed if low-dose clozapine is used.",
+    "",
+    "A prolactin level is checked for symptoms such as missed periods."
    ]
   }
  ]
