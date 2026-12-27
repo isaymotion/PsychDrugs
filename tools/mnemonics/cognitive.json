@@ -1,0 +1,184 @@
+[
+ {
+  "id": "mncg-1",
+  "cls": "cognitive",
+  "topic": "use",
+  "form": "rule",
+  "title": "Which drug is labelled for which stage",
+  "phrase": "Antibodies early, memantine late, donepezil throughout",
+  "points": [
+   "Antibodies: MCI or mild dementia with confirmed amyloid",
+   "Memantine and the fixed capsule: moderate to severe",
+   "Donepezil and the rivastigmine patch: mild to severe",
+   "Galantamine and oral rivastigmine: mild to moderate"
+  ],
+  "fact": "Anti-amyloid antibodies are for MCI or mild dementia, memantine for moderate to severe disease and donepezil for mild to severe.",
+  "note": "US labels for Alzheimer disease. The fixed capsule is for people already stable on donepezil 10 mg. Rivastigmine is also labelled for mild to moderate Parkinson disease dementia.",
+  "from": [
+   "donepezil",
+   "galantamine",
+   "rivastigmine",
+   "memantine",
+   "memantine-donepezil",
+   "lecanemab",
+   "donanemab"
+  ],
+  "why": "indications.approved of each"
+ },
+ {
+  "id": "mncg-2",
+  "cls": "cognitive",
+  "topic": "use",
+  "form": "rule",
+  "title": "Donepezil 23 mg: when and how",
+  "phrase": "Ten for three before twenty-three",
+  "points": [
+   "At least 3 months on 10 mg first",
+   "Moderate to severe disease only",
+   "Do not split, crush or chew the tablet",
+   "More nausea than 10 mg, especially under 55 kg"
+  ],
+  "fact": "Donepezil 23 mg is only for moderate to severe disease after at least 3 months on 10 mg.",
+  "from": [
+   "donepezil"
+  ],
+  "why": "dose.titration, dose.notes, special.elderly, effects.common"
+ },
+ {
+  "id": "mncg-3",
+  "cls": "cognitive",
+  "topic": "special",
+  "form": "rule",
+  "title": "Galantamine limits in kidney and liver impairment",
+  "phrase": "Sixteen if moderate, none if severe",
+  "points": [
+   "Liver, Child-Pugh 7 to 9: generally not above 16 mg a day",
+   "Kidney, CrCl 9 to 59: generally not above 16 mg a day",
+   "Liver, Child-Pugh 10 to 15: not recommended",
+   "Kidney, CrCl under 9: not recommended"
+  ],
+  "fact": "Galantamine is generally capped at 16 mg a day in moderate liver impairment or CrCl 9 to 59, and not recommended in severe impairment.",
+  "from": [
+   "galantamine"
+  ],
+  "why": "dose.notes (hepatic, renal), special.renal, special.hepatic"
+ },
+ {
+  "id": "mncg-4",
+  "cls": "cognitive",
+  "topic": "special",
+  "form": "rule",
+  "title": "Memantine targets in severe kidney impairment",
+  "phrase": "Severe kidneys, memantine halves",
+  "points": [
+   "Immediate-release: 5 mg twice a day, not 10 mg twice",
+   "Extended-release: 14 mg, not 28 mg",
+   "Fixed capsule: 14/10 mg, not 28/10 mg"
+  ],
+  "fact": "With CrCl 5 to 29, the memantine target is half the usual one.",
+  "note": "Only the memantine part of the fixed capsule halves; donepezil stays at 10 mg.",
+  "from": [
+   "memantine",
+   "memantine-donepezil"
+  ],
+  "why": "memantine dose.notes, dose.range; combination dose.max, special.renal"
+ },
+ {
+  "id": "mncg-5",
+  "cls": "cognitive",
+  "topic": "names",
+  "form": "rule",
+  "title": "ARIA-E and ARIA-H: which is which",
+  "phrase": "E swells, H bleeds",
+  "points": [
+   "ARIA-E: oedema",
+   "ARIA-H: microhaemorrhages and superficial siderosis",
+   "Both anti-amyloid antibodies are boxed for ARIA",
+   "Haemorrhage over 1 cm can also occur"
+  ],
+  "fact": "ARIA-E is brain oedema and ARIA-H is haemorrhage, seen on MRI.",
+  "from": [
+   "lecanemab",
+   "donanemab"
+  ],
+  "why": "boxed, effects.common, interactions (ARIA-H grading) of each"
+ },
+ {
+  "id": "mncg-6",
+  "cls": "cognitive",
+  "topic": "emergency",
+  "form": "sentence",
+  "title": "Symptoms that call for an ARIA check",
+  "phrase": "Have Concerns? View Films Soon",
+  "letters": [
+   [
+    "H",
+    "Headache"
+   ],
+   [
+    "C",
+    "Confusion"
+   ],
+   [
+    "V",
+    "Vision change"
+   ],
+   [
+    "F",
+    "Focal signs"
+   ],
+   [
+    "S",
+    "Seizure"
+   ]
+  ],
+  "fact": "Headache, confusion, vision change, focal signs or seizure on lecanemab call for urgent review and MRI.",
+  "note": "The symptom list is from the lecanemab entry. Donanemab also needs MRI for symptoms. ARIA can mimic a stroke.",
+  "from": [
+   "lecanemab"
+  ],
+  "why": "monitoring line 2"
+ },
+ {
+  "id": "mncg-7",
+  "cls": "cognitive",
+  "topic": "emergency",
+  "form": "rule",
+  "title": "ARIA severity: carry on or hold",
+  "phrase": "Only quiet, mild ARIA carries on",
+  "points": [
+   "No symptoms and mild on MRI: may continue",
+   "Moderate or severe: suspend",
+   "ARIA-H with any symptoms: suspend",
+   "Severe ARIA-H or bleed over 1 cm: also decide on stopping"
+  ],
+  "fact": "Treatment continues in asymptomatic mild ARIA and is generally suspended when ARIA is more severe.",
+  "note": "Simplified. Mildly symptomatic ARIA-E with mild MRI changes is left to clinical judgment.",
+  "from": [
+   "lecanemab",
+   "donanemab"
+  ],
+  "why": "interactions (ARIA-E, ARIA-H, haemorrhage over 1 cm) of each"
+ },
+ {
+  "id": "mncg-8",
+  "cls": "cognitive",
+  "topic": "use",
+  "form": "rule",
+  "title": "Lecanemab and donanemab: schedule and stopping",
+  "phrase": "Donanemab can be done, lecanemab carries on",
+  "points": [
+   "Donanemab: IV every 4 weeks",
+   "Donanemab: consider stopping when PET shows minimal plaque",
+   "Lecanemab: IV every 2 weeks or SC weekly at the start",
+   "Lecanemab after 18 months: continue, or IV every 4 weeks or SC weekly"
+  ],
+  "fact": "Donanemab is given every 4 weeks and can be stopped once plaque is minimal, while lecanemab moves to continued or maintenance dosing.",
+  "note": "US labels.",
+  "from": [
+   "lecanemab",
+   "donanemab"
+  ],
+  "why": "dose.start, dose.range, dose.notes of each"
+ }
+]
