@@ -301,6 +301,30 @@ window.PD_MNEM = {
   "se-mn-6": {
    "topic": "boxed",
    "fact": "Semaglutide is contraindicated with medullary thyroid carcinoma or MEN 2 and needs watching for pancreas, anaesthesia and eye problems."
+  },
+  "sx-mn-1": {
+   "topic": "monitoring",
+   "fact": "Before a PDE-5 inhibitor, check fitness for sexual activity, past NAION or retinitis pigmentosa, and medicines such as nitrates, recreational nitrites, riociguat, alpha-blockers and CYP3A4 inhibitors."
+  },
+  "sx-mn-2": {
+   "topic": "emergency",
+   "fact": "On a PDE-5 inhibitor, sudden loss of sight or hearing, or an erection over 4 hours, is an emergency: call for senior help."
+  },
+  "sx-mn-3": {
+   "topic": "interactions",
+   "fact": "Nitrates are contraindicated with all four PDE-5 inhibitors; even in a life-threatening emergency US labels say at least 12 hours after avanafil and 48 after tadalafil, with no safe interval established for sildenafil or vardenafil, and no wait makes a nitrate safe."
+  },
+  "sx-mn-4": {
+   "topic": "boxed",
+   "fact": "Flibanserin's box covers alcohol timing, moderate or strong CYP3A4 inhibitors and liver impairment."
+  },
+  "sx-mn-5": {
+   "topic": "sidefx",
+   "fact": "Bremelanotide commonly causes nausea, briefly raises blood pressure and can darken the skin."
+  },
+  "sx-mn-6": {
+   "topic": "sidefx",
+   "fact": "Yohimbine can cause anxiety and panic and raise blood pressure, and supplement content is unreliable."
   }
  },
  "items": [
@@ -2631,6 +2655,210 @@ window.PD_MNEM = {
    "note": "These are examples, not every CYP3A4 inhibitor or inducer. The first three words keep levels up; the cars take them away.",
    "lib": [
     "target:cyp3a4"
+   ]
+  },
+  {
+   "id": "mnsx-1",
+   "kind": "app",
+   "cls": "sexual",
+   "topic": "names",
+   "form": "sentence",
+   "title": "Telling the four PDE-5 inhibitors apart",
+   "phrase": "Quick Sight, Long Rhythm",
+   "letters": [
+    [
+     "Q",
+     "Quick: avanafil, as early as about 15 minutes before sex (50 mg: about 30 minutes)"
+    ],
+    [
+     "S",
+     "Sight: sildenafil, abnormal vision is a listed common effect"
+    ],
+    [
+     "L",
+     "Long: tadalafil, effect up to 36 hours"
+    ],
+    [
+     "R",
+     "Rhythm: vardenafil, QT prolongation"
+    ]
+   ],
+   "fact": "Among the four, avanafil can be taken closest to sex, abnormal vision is a listed common effect of sildenafil, tadalafil lasts longest and vardenafil prolongs the QT interval.",
+   "note": "The four words follow the drugs in alphabetical order. Sight here means the common visual effect; sudden vision loss is a warning for all four.",
+   "from": [
+    "avanafil",
+    "sildenafil",
+    "tadalafil",
+    "vardenafil"
+   ]
+  },
+  {
+   "id": "mnsx-2",
+   "kind": "app",
+   "cls": "sexual",
+   "topic": "interactions",
+   "form": "rule",
+   "title": "Before a PDE-5 inhibitor: the nitrate and -ciguat question",
+   "phrase": "Nitrate, nitrite, -ciguat: ask every time",
+   "points": [
+    "Nitrates and other nitric oxide donors in any form, regular or now and then",
+    "Nitrites used recreationally",
+    "Riociguat and other -ciguat drugs (guanylate cyclase stimulators)",
+    "Ask before every prescription"
+   ],
+   "fact": "PDE-5 inhibitors are contraindicated with nitrates and with riociguat and other guanylate cyclase stimulators, and recreational nitrites are part of the question.",
+   "note": "Not the full list. Avanafil is also not used with strong CYP3A4 inhibitors, and the heart, eye and medicine checks are also needed.",
+   "from": [
+    "avanafil",
+    "sildenafil",
+    "tadalafil",
+    "vardenafil"
+   ]
+  },
+  {
+   "id": "mnsx-3",
+   "kind": "app",
+   "cls": "sexual",
+   "topic": "emergency",
+   "form": "rule",
+   "title": "Chest pain after a PDE-5 inhibitor: an emergency",
+   "phrase": "Chest pain: senior help, which drug, when",
+   "points": [
+    "It is an emergency: call for senior help",
+    "Find out which drug and when it was taken; tell the team",
+    "Nitrates are contraindicated with all four",
+    "US label, life-threatening need only: not before 12 hours (avanafil) or 48 (tadalafil), then only with close monitoring",
+    "Sildenafil and vardenafil: no safe interval established"
+   ],
+   "fact": "Chest pain after a PDE-5 inhibitor is an emergency in which the drug and the time of the last dose decide what can be said about nitrates.",
+   "note": "The nitrate waits are US label minimums, and no interval makes a nitrate safe; the 2024 Princeton IV consensus gives 24 hours for avanafil, sildenafil and vardenafil and 48 for tadalafil. The first steps are this app's wording; follow the hospital protocol.",
+   "from": [
+    "avanafil",
+    "sildenafil",
+    "tadalafil",
+    "vardenafil"
+   ]
+  },
+  {
+   "id": "mnsx-4",
+   "kind": "app",
+   "cls": "sexual",
+   "topic": "use",
+   "form": "rule",
+   "title": "Flibanserin: the timing rules in twos",
+   "phrase": "Two hours, two days, two weeks",
+   "points": [
+    "2 hours: wait at least this long after 1 to 2 standard drinks before the bedtime dose",
+    "2 days: stop flibanserin this long before a moderate or strong CYP3A4 inhibitor",
+    "2 weeks: restart this long after the inhibitor's last dose"
+   ],
+   "fact": "Flibanserin has waits of at least 2 hours after 1 to 2 drinks, 2 days before a moderate or strong CYP3A4 inhibitor and 2 weeks after that inhibitor ends.",
+   "note": "US label; one standard drink means 14 g of alcohol. After 3 or more drinks the dose is skipped, and there is no alcohol after a dose until the next day. If the inhibitor must start sooner than 2 days, the label advises monitoring.",
+   "from": [
+    "flibanserin"
+   ]
+  },
+  {
+   "id": "mnsx-5",
+   "kind": "app",
+   "cls": "sexual",
+   "topic": "interactions",
+   "form": "rule",
+   "title": "Bremelanotide and other oral medicines",
+   "phrase": "Slow stomach, short-changed pills",
+   "points": [
+    "Oral drugs may be absorbed more slowly and less completely",
+    "Oral naltrexone for alcohol or opioid use disorder: avoid, treatment may fail",
+    "Oral drugs that need a threshold level, such as antibiotics: avoid",
+    "A fast-relief drug acting late: consider stopping bremelanotide"
+   ],
+   "fact": "Bremelanotide slows gastric emptying and can lower the absorption of oral drugs, and it should be avoided with oral naltrexone for alcohol or opioid use disorder.",
+   "note": "The naltrexone warning stands on its own: slow stomach emptying is not stated to be its cause.",
+   "from": [
+    "bremelanotide"
+   ]
+  },
+  {
+   "id": "mnsx-6",
+   "kind": "app",
+   "cls": "sexual",
+   "topic": "science",
+   "form": "rule",
+   "title": "Yohimbine: how it acts and what follows",
+   "phrase": "Brake off, noradrenaline up",
+   "points": [
+    "It blocks alpha-2, the brake on noradrenaline release",
+    "Blood pressure and heart rate rise",
+    "Anxiety and panic can follow",
+    "It opposes clonidine and guanfacine"
+   ],
+   "fact": "Yohimbine blocks alpha-2 receptors, which raises noradrenaline release and sympathetic outflow.",
+   "note": "Not the full list. MAOIs are not combined with it (hypertensive crisis). The brake picture is a simplification of alpha-2 blockade.",
+   "from": [
+    "yohimbine"
+   ]
+  },
+  {
+   "id": "mnsx-7",
+   "kind": "app",
+   "cls": "sexual",
+   "topic": "emergency",
+   "form": "rule",
+   "title": "Priapism and phenylephrine: an emergency",
+   "phrase": "Call urology, confirm, watch pressure, review drugs",
+   "points": [
+    "Over 4 hours: an emergency; call urology and senior help",
+    "Confirm it is ischaemic (aspirated blood gas)",
+    "Watch blood pressure and heart rate during and after the injections",
+    "Afterwards review antipsychotics and trazodone"
+   ],
+   "fact": "Priapism over 4 hours is an emergency in which urology is called, ischaemia is confirmed, blood pressure and heart rate are watched during off-label intracavernosal phenylephrine, and the causative drug is reviewed afterwards.",
+   "note": "Injection is for urology or the emergency team; follow hospital protocol. The European guideline says not to give it after a past stroke or other cerebrovascular disease, or with malignant, poorly controlled or significant hypertension, and advises against it with MAOIs. For past stroke, the US one advises close monitoring.",
+   "from": [
+    "phenylephrine"
+   ]
+  },
+  {
+   "id": "mnsx-8",
+   "kind": "app",
+   "cls": "sexual",
+   "topic": "interactions",
+   "form": "rule",
+   "title": "Strong or moderate CYP3A4 inhibitors",
+   "phrase": "Avanafil stops at strong, flibanserin at moderate",
+   "points": [
+    "Avanafil: strong inhibitors, do not use; moderate ones, dose capped",
+    "Flibanserin: moderate or strong inhibitors, contraindicated",
+    "Sildenafil, tadalafil, vardenafil: inhibitors raise levels; dose limits or avoidance by product, for some moderate ones too (such as erythromycin with sildenafil or vardenafil)"
+   ],
+   "fact": "Avanafil is not used with strong CYP3A4 inhibitors, and flibanserin is contraindicated with moderate or strong ones.",
+   "note": "US labels. Product rules differ, for example Revatio and Adcirca, so check the drug page. Nefazodone is a strong one.",
+   "from": [
+    "avanafil",
+    "flibanserin",
+    "sildenafil",
+    "tadalafil",
+    "vardenafil"
+   ]
+  },
+  {
+   "id": "mnsx-9",
+   "kind": "app",
+   "cls": "sexual",
+   "topic": "use",
+   "form": "rule",
+   "title": "PDE-5 inhibitors with other approved uses",
+   "phrase": "Sildenafil adds one use, tadalafil two",
+   "points": [
+    "Sildenafil: pulmonary arterial hypertension (Revatio)",
+    "Tadalafil: pulmonary arterial hypertension (Adcirca, Tadliq)",
+    "Tadalafil: benign prostatic hyperplasia (Cialis)"
+   ],
+   "fact": "Sildenafil also has a product for pulmonary arterial hypertension, and tadalafil has products for that and for benign prostatic hyperplasia.",
+   "note": "US approvals. Doses and rules differ between the brands.",
+   "from": [
+    "sildenafil",
+    "tadalafil"
    ]
   },
   {

@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.36',
+    date: '2026-12-27',
+    title: 'Drugs for sexual disorders in Learn',
+    items: [
+      { type: 'content', text: 'New in Learn: drugs for sexual disorders, with a lesson (8 drugs, 36 questions), a study guide (43 sections: sexual side effects of psychiatric drugs, PDE-5 inhibitors and nitrates, priapism, low desire, yohimbine), 153 flashcards and 15 mnemonics.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.35',
     date: '2026-12-27',
     title: 'Side-effect drugs in Learn, and corrections to twelve drug pages',

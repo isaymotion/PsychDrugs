@@ -33594,6 +33594,2531 @@ window.PD_LEARN = {
      }
     ]
    }
+  },
+  "sexual": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "rxActs": true,
+   "boxed": {
+    "sharedLabel": "No shared box",
+    "shared": "There is **no box for the whole class**. 1 of the 8 drugs here has a US boxed warning: flibanserin. A combination product is separate: **Opsynvi** (macitentan with tadalafil, for pulmonary arterial hypertension) carries a boxed warning for **fetal harm** and is contraindicated in pregnancy. **No box does not mean no serious risk**: PDE-5 inhibitors are contraindicated with nitrates, phenylephrine injection can cause hypertensive crisis, bremelanotide raises blood pressure, and yohimbine can provoke panic.",
+    "exceptions": [
+     {
+      "drugs": [
+       "flibanserin"
+      ],
+      "text": "**Low blood pressure and fainting.** **Alcohol:** wait at least 2 hours after 1 to 2 standard drinks before the bedtime dose, skip the dose after 3 or more, and take no alcohol after the dose until the next day. **Contraindicated with moderate or strong CYP3A4 inhibitors** and **in hepatic impairment**. FDA ended the REMS in January 2025; **the boxed warning and Medication Guide remain**. Fainting: call for senior help and follow the hospital protocol."
+     }
+    ],
+    "none": [
+     "avanafil",
+     "bremelanotide",
+     "phenylephrine",
+     "sildenafil",
+     "tadalafil",
+     "vardenafil",
+     "yohimbine"
+    ],
+    "sources": [
+     {
+      "label": "ADDYI prescribing information (revised 12/2025)",
+      "url": "https://addyi.com/wp-content/uploads/2025/12/2025-12-11_PI_02.pdf"
+     },
+     {
+      "label": "FDA approval letter S-012, REMS removal (1/2025)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/022526Orig1s012ltr.pdf"
+     },
+     {
+      "label": "Opsynvi approval, Johnson & Johnson (March 2024)",
+      "url": "https://www.jnj.com/media-center/press-releases/u-s-fda-approves-opsynvi-macitentan-and-tadalafil-as-the-first-and-onlyonce-daily-single-tablet-combination-therapy-for-patients-with-pulmonary-arterial-hypertension-pah"
+     }
+    ]
+   },
+   "mustKnow": [
+    {
+     "id": "sx-mk-01",
+     "title": "What PDE-5 inhibitors do",
+     "text": "They slow {{cGMP}} breakdown, which strengthens {{nitric oxide}}-driven {{smooth muscle}} relaxation. All four are labelled for {{erectile dysfunction}} in men. Sildenafil and tadalafil also have products for {{pulmonary arterial hypertension}}, and tadalafil (Cialis) for {{benign prostatic hyperplasia}}.",
+     "drugs": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "sources": [
+      {
+       "label": "Stendra label, Metuchen, DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=fa7d93e3-b69b-4e02-8146-89760cd8e9d6&type=pdf"
+      },
+      {
+       "label": "Viagra label, Pfizer (revised 12/2017)",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652"
+      },
+      {
+       "label": "Cialis label, Eli Lilly (revised 6/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/bcd8f8ab-81a2-4891-83db-24a0b0e25895/spl-doc"
+      },
+      {
+       "label": "Levitra label, FDA (revised 3/2023)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021400s023lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sx-mk-02",
+     "title": "Nitrates and riociguat: never together",
+     "text": "All four are contraindicated with {{nitrates}} and with {{riociguat}}. Ask before every prescription, including recreational {{nitrites}}. Life-threatening emergency needing a nitrate: wait at least {{12 hours}} after avanafil and {{48 hours}} after tadalafil, and monitor closely. Sildenafil and vardenafil: {{no safe interval}} is established. The sildenafil and vardenafil pages add nitric oxide donors in any form; guidelines name further medicines. The hour figures are US label figures; guidelines give others (see the study guide). No interval makes a nitrate safe: it is then given only under close medical supervision. Chest pain after one of these drugs is an emergency: say which drug and when, call for senior help and follow the hospital protocol.",
+     "drugs": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "sources": [
+      {
+       "label": "Stendra label, Metuchen, DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=fa7d93e3-b69b-4e02-8146-89760cd8e9d6&type=pdf"
+      },
+      {
+       "label": "Viagra label, Pfizer (revised 12/2017)",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652"
+      },
+      {
+       "label": "Cialis label, Eli Lilly (revised 6/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/bcd8f8ab-81a2-4891-83db-24a0b0e25895/spl-doc"
+      },
+      {
+       "label": "Levitra label, FDA (revised 3/2023)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021400s023lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sx-mk-03",
+     "title": "Telling the four apart",
+     "text": "Avanafil: as early as about {{15 minutes}} before sex (50 mg: about 30 minutes). Sildenafil (Viagra): about {{1 hour}} (30 minutes to 4 hours). Vardenafil: about {{60 minutes}}; its {{dissolving tablet}} is not interchangeable with the 10 mg film-coated one. Tadalafil: effect up to {{36 hours}}, and it can be taken {{daily}}. A {{high-fat}} meal delays avanafil and sildenafil.",
+     "drugs": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "sources": [
+      {
+       "label": "Stendra label, Metuchen, DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=fa7d93e3-b69b-4e02-8146-89760cd8e9d6&type=pdf"
+      },
+      {
+       "label": "Viagra label, Pfizer (revised 12/2017)",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652"
+      },
+      {
+       "label": "Cialis label, Eli Lilly (revised 6/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/bcd8f8ab-81a2-4891-83db-24a0b0e25895/spl-doc"
+      },
+      {
+       "label": "Levitra label, FDA (revised 3/2023)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021400s023lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sx-mk-04",
+     "title": "Alpha-blockers, CYP3A4 and QT",
+     "text": "Alpha-blockers add to the {{blood pressure}} fall: be {{stable}} on the blocker first (daily tadalafil for BPH: not recommended together). Strong CYP3A4 inhibitors: {{do not use}} avanafil; tadalafil as needed at most {{10 mg in 72 hours}}; vardenafil has caps down to 2.5 mg in {{72 hours}}; with ritonavir, Viagra at most {{25 mg in 48 hours}} (Revatio: not recommended with strong inhibitors). Vardenafil prolongs the {{QT interval}}.",
+     "drugs": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "sources": [
+      {
+       "label": "Stendra label, Metuchen, DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=fa7d93e3-b69b-4e02-8146-89760cd8e9d6&type=pdf"
+      },
+      {
+       "label": "Viagra label, Pfizer (revised 12/2017)",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652"
+      },
+      {
+       "label": "Cialis label, Eli Lilly (revised 6/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/bcd8f8ab-81a2-4891-83db-24a0b0e25895/spl-doc"
+      },
+      {
+       "label": "Levitra label, FDA (revised 3/2023)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021400s023lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sx-mk-05",
+     "title": "Heart check before prescribing",
+     "text": "Check fitness for {{sexual activity}}. Depending on the drug, use is not recommended, or needs caution, with a recent {{heart attack}} or {{stroke}}, {{unstable angina}}, heart failure, serious arrhythmia, or blood pressure that is too {{low}} or too high. Cut-offs and time windows {{differ}} between the four: read the drug page.",
+     "drugs": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "sources": [
+      {
+       "label": "Stendra label, Metuchen, DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=fa7d93e3-b69b-4e02-8146-89760cd8e9d6&type=pdf"
+      },
+      {
+       "label": "Viagra label, Pfizer (revised 12/2017)",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652"
+      },
+      {
+       "label": "Cialis label, Eli Lilly (revised 6/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/bcd8f8ab-81a2-4891-83db-24a0b0e25895/spl-doc"
+      },
+      {
+       "label": "Levitra label, FDA (revised 3/2023)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021400s023lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sx-mk-06",
+     "title": "Warning signs on a PDE-5 inhibitor",
+     "text": "An erection lasting over {{4 hours}} ({{priapism}}) needs urgent care. Sudden loss of {{vision}} (possible {{NAION}}): stop and get same-day emergency care. Sudden {{hearing}} loss: stop the drug and get same-day emergency care. For either, call for senior help and follow the hospital protocol. For a lasting erection, call urology too. The avanafil, tadalafil and vardenafil pages list caution with {{sickle cell}} disease, myeloma, leukaemia, penile deformity or past NAION; treat sildenafil the same way: its page does not list them yet.",
+     "drugs": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "sources": [
+      {
+       "label": "Stendra label, Metuchen, DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=fa7d93e3-b69b-4e02-8146-89760cd8e9d6&type=pdf"
+      },
+      {
+       "label": "Viagra label, Pfizer (revised 12/2017)",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652"
+      },
+      {
+       "label": "Cialis label, Eli Lilly (revised 6/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/bcd8f8ab-81a2-4891-83db-24a0b0e25895/spl-doc"
+      },
+      {
+       "label": "Levitra label, FDA (revised 3/2023)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021400s023lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sx-mk-07",
+     "title": "Priapism is an emergency",
+     "text": "Over {{4 hours}}: call {{urology}}. The psychiatric link is {{trazodone}} and {{antipsychotics}}. Confirm it is {{ischaemic}} (aspirated blood gas). Urology or the emergency team aspirate blood and give {{intracavernosal}} phenylephrine (off-label) while watching {{blood pressure}} and heart rate. Call for senior help and follow the hospital protocol. **Check first**: the European (EAU) guideline lists past stroke or cerebrovascular disease and malignant, poorly controlled or significant hypertension as contraindications, and advises against it with MAOIs. For past stroke, the US (AUA/SMSNA) guideline instead advises close monitoring. Afterwards, review the causative drug.",
+     "drugs": [
+      "phenylephrine"
+     ],
+     "sources": [
+      {
+       "label": "AUA/SMSNA guideline: acute ischaemic priapism, unabridged (2021)",
+       "url": "https://auanet.org/documents/Guidelines/PDF/priapism/Acute%20Ischemic%20Priapism%20an%20AUASMSNA%20Guideline%20Unabridged%20%5Bpdf%5D%202021.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sx-mk-08",
+     "title": "Sexual side effects of psychiatric drugs",
+     "text": "None of these is a {{labelled}} use. **Sildenafil** has trial support for antidepressant-related sexual dysfunction in {{men}} with depression in remission; in {{women}} the entry reports one positive 8-week trial, so do not treat that as settled. **Tadalafil**: evidence for erectile dysfunction is {{thin}} with antidepressants and rests on one {{small}} trial with antipsychotics. **Yohimbine** added to fluoxetine in women was {{no better than placebo}} in one trial, and Drugs.com lists it with SSRIs and SNRIs as usually not recommended. For what to check and try first, see the study guide.",
+     "drugs": [
+      "sildenafil",
+      "tadalafil",
+      "yohimbine"
+     ],
+     "sources": [
+      {
+       "label": "Viagra label, Pfizer (revised 12/2017)",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652"
+      },
+      {
+       "label": "Cialis label, Eli Lilly (revised 6/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/bcd8f8ab-81a2-4891-83db-24a0b0e25895/spl-doc"
+      },
+      {
+       "label": "AUA guideline: erectile dysfunction (2018), Other Treatments",
+       "url": "https://www.auanet.org/documents/guidelines/ed%20website%20final.pdf"
+      },
+      {
+       "label": "Nurnberg et al., sildenafil for SRI sexual dysfunction in men, RCT (2003)",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/12503977/"
+      },
+      {
+       "label": "Nurnberg et al., JAMA 2008 trial in women (summary)",
+       "url": "https://www.sciencedaily.com/releases/2008/07/080722162119.htm"
+      },
+      {
+       "label": "Cochrane review, antidepressant sexual dysfunction (Taylor et al., 2013)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12052305/"
+      },
+      {
+       "label": "Meta-analysis, PDE5 inhibitors with antipsychotics (Neuropsychiatric Disease and Treatment)",
+       "url": "https://www.dovepress.com/efficacy-and-safety-of-phosphodiesterase-5-inhibitors-for-erectile-dys-peer-reviewed-fulltext-article-NDT"
+      },
+      {
+       "label": "Meston 2004, including the placebo-controlled antidepressant trial",
+       "url": "https://labs.la.utexas.edu/mestonlab/files/2014/10/2004-2-Meston.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sx-mk-09",
+     "title": "Low sexual desire in women",
+     "text": "**Flibanserin** ({{daily}}, bedtime): for acquired, generalised hypoactive sexual desire disorder in women under {{65}} (US label since December 2025), not explained by a medical or psychiatric condition, relationship problems or a medicine or drug. Alcohol: wait 2 hours after 1 to 2 standard drinks, skip the dose after 3 or more, none after the dose until the next day. Sleepiness. Fainting is an emergency: call for senior help and follow the hospital protocol. Contraindicated: moderate or strong CYP3A4 inhibitors and {{liver impairment}}. **Bremelanotide** ({{as-needed}} injection): same disorder, {{premenopausal}} women only. Contraindicated: uncontrolled {{hypertension}} or cardiovascular disease. Brief blood pressure rise, {{nausea}}, darkened skin; avoid with oral {{naltrexone}}. Neither is for men or performance. No improvement at 8 weeks: stop.",
+     "drugs": [
+      "bremelanotide",
+      "flibanserin"
+     ],
+     "sources": [
+      {
+       "label": "Vyleesi label, Cosette (revised 10/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210557s005lbl.pdf"
+      },
+      {
+       "label": "ADDYI prescribing information (revised 12/2025)",
+       "url": "https://addyi.com/wp-content/uploads/2025/12/2025-12-11_PI_02.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sx-mk-10",
+     "title": "Yohimbine",
+     "text": "An {{alpha-2}} blocker with {{no FDA-approved}} use and weak evidence in erectile dysfunction. It raises blood pressure and heart rate and can provoke {{anxiety}} and {{panic}}; {{mania}} is reported. Do not combine with {{MAOIs}}. Contraindicated in kidney disease. Supplement content is {{unreliable}}.",
+     "drugs": [
+      "yohimbine"
+     ],
+     "sources": [
+      {
+       "label": "AUA guideline: erectile dysfunction (2018), Other Treatments",
+       "url": "https://www.auanet.org/documents/guidelines/ed%20website%20final.pdf"
+      },
+      {
+       "label": "Yohimbine content of US supplements, Cohen 2016",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/26391406/"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "label": "US boxed warning",
+     "drugs": [
+      "flibanserin"
+     ]
+    },
+    {
+     "label": "Contraindicated with nitrates",
+     "drugs": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ]
+    },
+    {
+     "label": "Labelled for low sexual desire in women",
+     "drugs": [
+      "bremelanotide",
+      "flibanserin"
+     ]
+    },
+    {
+     "label": "Also has a product for pulmonary arterial hypertension",
+     "drugs": [
+      "sildenafil",
+      "tadalafil"
+     ]
+    },
+    {
+     "label": "Also labelled for prostate symptoms (BPH)",
+     "drugs": [
+      "tadalafil"
+     ]
+    },
+    {
+     "label": "Stop after 8 weeks without benefit",
+     "drugs": [
+      "bremelanotide",
+      "flibanserin"
+     ]
+    },
+    {
+     "label": "Rated high for drug interactions",
+     "drugs": [
+      "avanafil",
+      "flibanserin",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil",
+      "yohimbine"
+     ]
+    }
+   ],
+   "familyRule": "**PDE-5 inhibitors** (the \"-afil\" drugs) are the erection drugs (some also treat lung or prostate conditions): never with nitrates, check the heart, and stop and get same-day care for sudden loss of sight or hearing. **Desire drugs** are different: flibanserin is daily with strict alcohol and CYP3A4 rules; bremelanotide is an as-needed injection that raises blood pressure briefly. **Phenylephrine** is here for priapism, an emergency. **Yohimbine** has no approved use and can raise blood pressure and provoke panic.",
+   "receptors": [
+    {
+     "target": "PDE5 enzyme (inhibited)",
+     "effect": "Slower cGMP breakdown and stronger smooth muscle relaxation; headache, flushing, low blood pressure",
+     "dim": null,
+     "note": "Avanafil, sildenafil, tadalafil and vardenafil.",
+     "sources": [
+      {
+       "label": "Stendra label, Metuchen, DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=fa7d93e3-b69b-4e02-8146-89760cd8e9d6&type=pdf"
+      },
+      {
+       "label": "Viagra label, Pfizer (revised 12/2017)",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652"
+      },
+      {
+       "label": "Cialis label, Eli Lilly (revised 6/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/bcd8f8ab-81a2-4891-83db-24a0b0e25895/spl-doc"
+      },
+      {
+       "label": "Levitra label, FDA (revised 3/2023)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021400s023lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Alpha-1 adrenergic receptor (agonist)",
+     "effect": "Constricts penile smooth muscle and vessels so an erection can drain; blood pressure can rise",
+     "dim": null,
+     "note": "Phenylephrine.",
+     "sources": [
+      {
+       "label": "AUA/SMSNA guideline: acute ischaemic priapism, unabridged (2021)",
+       "url": "https://auanet.org/documents/Guidelines/PDF/priapism/Acute%20Ischemic%20Priapism%20an%20AUASMSNA%20Guideline%20Unabridged%20%5Bpdf%5D%202021.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Alpha-2 adrenergic receptor (antagonist)",
+     "effect": "More noradrenaline release; raised blood pressure, anxiety, panic",
+     "dim": null,
+     "note": "Yohimbine.",
+     "sources": [
+      {
+       "label": "AUA guideline: erectile dysfunction (2018), Other Treatments",
+       "url": "https://www.auanet.org/documents/guidelines/ed%20website%20final.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Melanocortin receptors (agonist)",
+     "effect": "Used for low sexual desire; nausea, flushing, raised blood pressure, darkened skin",
+     "dim": null,
+     "note": "Bremelanotide.",
+     "sources": [
+      {
+       "label": "Vyleesi label, Cosette (revised 10/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210557s005lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "5-HT1A receptor (agonist)",
+     "effect": "One of flibanserin's actions; how it improves desire is not known",
+     "dim": null,
+     "note": "Flibanserin.",
+     "sources": [
+      {
+       "label": "ADDYI prescribing information (revised 12/2025)",
+       "url": "https://addyi.com/wp-content/uploads/2025/12/2025-12-11_PI_02.pdf"
+      }
+     ]
+    },
+    {
+     "target": "5-HT2A receptor (antagonist)",
+     "effect": "One of flibanserin's actions; how it improves desire is not known",
+     "dim": null,
+     "note": "Flibanserin.",
+     "sources": [
+      {
+       "label": "ADDYI prescribing information (revised 12/2025)",
+       "url": "https://addyi.com/wp-content/uploads/2025/12/2025-12-11_PI_02.pdf"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "sx-q-01",
+     "pool": "pre",
+     "topic": "Nitrates: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "Which of these is contraindicated with every PDE-5 inhibitor?",
+     "options": [
+      {
+       "t": "Alpha-blockers"
+      },
+      {
+       "t": "Organic nitrates"
+      },
+      {
+       "t": "CYP3A4 inhibitors"
+      },
+      {
+       "t": "Antihypertensives"
+      }
+     ],
+     "answer": 1,
+     "why": "Nitrates in any form are contraindicated.",
+     "whyNot": [
+      "Used with care: be stable on the blocker first.",
+      "",
+      "Dose caps or avoidance, depending on drug and strength.",
+      "They add to the blood pressure fall; not a contraindication here."
+     ],
+     "from": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "mk": "sx-mk-02"
+    },
+    {
+     "id": "sx-q-02",
+     "pool": "pre",
+     "topic": "Low desire: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "Which of these is a self-injection used as needed for low sexual desire?",
+     "options": [
+      {
+       "t": "Flibanserin",
+       "drug": "flibanserin"
+      },
+      {
+       "t": "Sildenafil",
+       "drug": "sildenafil"
+      },
+      {
+       "t": "Bremelanotide",
+       "drug": "bremelanotide"
+      },
+      {
+       "t": "Yohimbine",
+       "drug": "yohimbine"
+      }
+     ],
+     "answer": 2,
+     "why": "A subcutaneous autoinjector, labelled for acquired, generalised hypoactive sexual desire disorder in premenopausal women.",
+     "whyNot": [
+      "A tablet taken every day at bedtime.",
+      "Its labelled uses are erectile dysfunction and pulmonary arterial hypertension.",
+      "",
+      "It has no FDA-approved use."
+     ],
+     "from": [
+      "bremelanotide",
+      "flibanserin",
+      "sildenafil",
+      "yohimbine"
+     ],
+     "mk": "sx-mk-09"
+    },
+    {
+     "id": "sx-q-03",
+     "pool": "pre",
+     "topic": "Approval: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "Which of these has no FDA-approved use at all?",
+     "options": [
+      {
+       "t": "Phenylephrine"
+      },
+      {
+       "t": "Flibanserin",
+       "drug": "flibanserin"
+      },
+      {
+       "t": "Vardenafil",
+       "drug": "vardenafil"
+      },
+      {
+       "t": "Yohimbine",
+       "drug": "yohimbine"
+      }
+     ],
+     "answer": 3,
+     "why": "Yohimbine has no FDA-approved indication; it is now met mostly as a supplement.",
+     "whyNot": [
+      "Approved IV for low blood pressure; the penile injection is off-label.",
+      "Approved for low sexual desire in women under 65.",
+      "Approved for erectile dysfunction in men.",
+      ""
+     ],
+     "from": [
+      "yohimbine",
+      "phenylephrine",
+      "flibanserin",
+      "vardenafil"
+     ],
+     "mk": "sx-mk-10"
+    },
+    {
+     "id": "sx-q-04",
+     "pool": "pre",
+     "topic": "Priapism: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "Beyond what length does an erection need urgent care?",
+     "options": [
+      {
+       "t": "4 hours"
+      },
+      {
+       "t": "1 hour"
+      },
+      {
+       "t": "12 hours"
+      },
+      {
+       "t": "36 hours"
+      }
+     ],
+     "answer": 0,
+     "why": "Over 4 hours is priapism: urgent care. Call for senior help and follow the hospital protocol.",
+     "whyNot": [
+      "",
+      "Injections for priapism may be repeated for up to 1 hour.",
+      "That is the wait before a nitrate after avanafil.",
+      "Beyond this, earlier surgery is considered."
+     ],
+     "from": [
+      "phenylephrine",
+      "avanafil"
+     ],
+     "mk": "sx-mk-06"
+    },
+    {
+     "id": "sx-q-05",
+     "pool": "pre",
+     "topic": "Mechanism: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "How does a PDE-5 inhibitor act?",
+     "options": [
+      {
+       "t": "Raises noradrenaline release"
+      },
+      {
+       "t": "Slows cGMP breakdown"
+      },
+      {
+       "t": "Constricts penile vessels"
+      },
+      {
+       "t": "Activates melanocortin receptors"
+      }
+     ],
+     "answer": 1,
+     "why": "This strengthens nitric oxide-driven smooth muscle relaxation.",
+     "whyNot": [
+      "That is yohimbine.",
+      "",
+      "That is phenylephrine.",
+      "That is bremelanotide."
+     ],
+     "from": [
+      "sildenafil",
+      "yohimbine",
+      "phenylephrine",
+      "bremelanotide"
+     ],
+     "mk": "sx-mk-01"
+    },
+    {
+     "id": "sx-q-06",
+     "pool": "post",
+     "topic": "Other uses: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "Which PDE-5 inhibitor is also labelled for benign prostatic hyperplasia?",
+     "options": [
+      {
+       "t": "Sildenafil",
+       "drug": "sildenafil"
+      },
+      {
+       "t": "Avanafil",
+       "drug": "avanafil"
+      },
+      {
+       "t": "Tadalafil",
+       "drug": "tadalafil"
+      },
+      {
+       "t": "Vardenafil",
+       "drug": "vardenafil"
+      }
+     ],
+     "answer": 2,
+     "why": "Cialis is labelled for BPH (5 mg daily).",
+     "whyNot": [
+      "Its other labelled use is pulmonary arterial hypertension.",
+      "Labelled for erectile dysfunction only.",
+      "",
+      "Labelled for erectile dysfunction only."
+     ],
+     "from": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "mk": "sx-mk-01"
+    },
+    {
+     "id": "sx-q-07",
+     "pool": "post",
+     "topic": "Nitrate wait: Drugs for sexual disorders",
+     "kind": "case",
+     "stem": "A man who took tadalafil has a life-threatening problem needing a nitrate. What wait does the entry give?",
+     "options": [
+      {
+       "t": "At least 12 hours"
+      },
+      {
+       "t": "At least 4 hours"
+      },
+      {
+       "t": "None is established"
+      },
+      {
+       "t": "At least 48 hours"
+      }
+     ],
+     "answer": 3,
+     "why": "A US label figure; guidelines give others (see the study guide). No interval makes a nitrate safe: it is given only under close medical supervision. Call for senior help and follow the hospital protocol.",
+     "whyNot": [
+      "That is the avanafil figure.",
+      "4 hours is the priapism threshold.",
+      "That is the wording for sildenafil and vardenafil.",
+      ""
+     ],
+     "from": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "mk": "sx-mk-02"
+    },
+    {
+     "id": "sx-q-08",
+     "pool": "post",
+     "topic": "Onset: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "Which can be taken as early as about 15 minutes before sex?",
+     "options": [
+      {
+       "t": "Avanafil",
+       "drug": "avanafil"
+      },
+      {
+       "t": "Sildenafil",
+       "drug": "sildenafil"
+      },
+      {
+       "t": "Vardenafil",
+       "drug": "vardenafil"
+      },
+      {
+       "t": "Tadalafil",
+       "drug": "tadalafil"
+      }
+     ],
+     "answer": 0,
+     "why": "At the 100 mg starting dose; at 50 mg it is about 30 minutes.",
+     "whyNot": [
+      "",
+      "Viagra is taken about 1 hour before.",
+      "It is taken about 60 minutes before.",
+      "Its as-needed line says before sex; its median peak is 2 hours."
+     ],
+     "from": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "mk": "sx-mk-03"
+    },
+    {
+     "id": "sx-q-09",
+     "pool": "post",
+     "topic": "QT: Drugs for sexual disorders",
+     "kind": "case",
+     "stem": "A man has congenital long QT. For which drug does the entry say to avoid it for this reason?",
+     "options": [
+      {
+       "t": "Avanafil",
+       "drug": "avanafil"
+      },
+      {
+       "t": "Vardenafil",
+       "drug": "vardenafil"
+      },
+      {
+       "t": "Sildenafil",
+       "drug": "sildenafil"
+      },
+      {
+       "t": "Tadalafil",
+       "drug": "tadalafil"
+      }
+     ],
+     "answer": 1,
+     "why": "Avoid it too with class IA or class III antiarrhythmics.",
+     "whyNot": [
+      "Its entry gives no QT warning, which does not by itself show it is safe for the heart.",
+      "",
+      "Its entry gives no QT warning, which does not by itself show it is safe for the heart.",
+      "Its entry gives no QT warning, which does not by itself show it is safe for the heart."
+     ],
+     "from": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "mk": "sx-mk-04"
+    },
+    {
+     "id": "sx-q-10",
+     "pool": "post",
+     "topic": "Heart attack: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "After a heart attack, for how long is tadalafil not recommended?",
+     "options": [
+      {
+       "t": "Within 2 weeks"
+      },
+      {
+       "t": "Within 6 months"
+      },
+      {
+       "t": "Within 90 days"
+      },
+      {
+       "t": "Within 2 years"
+      }
+     ],
+     "answer": 2,
+     "why": "Tadalafil: 90 days. The other three entries use 6 months.",
+     "whyNot": [
+      "The tadalafil window is longer.",
+      "That is its stroke window, and the heart attack window for the other three.",
+      "",
+      "No entry gives this window."
+     ],
+     "from": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "mk": "sx-mk-05"
+    },
+    {
+     "id": "sx-q-11",
+     "pool": "post",
+     "topic": "Vision: Drugs for sexual disorders",
+     "kind": "case",
+     "stem": "A man on sildenafil suddenly loses vision. What does the entry say to do?",
+     "options": [
+      {
+       "t": "Halve the next dose"
+      },
+      {
+       "t": "Wait for four hours"
+      },
+      {
+       "t": "Stop only if painful"
+      },
+      {
+       "t": "Stop and seek care"
+      }
+     ],
+     "answer": 3,
+     "why": "This may be NAION: emergency care the same day. Call for senior help and follow the hospital protocol.",
+     "whyNot": [
+      "A lower dose is not the advice for this.",
+      "4 hours applies to a lasting erection.",
+      "The entry says to stop and seek care; it sets no condition about pain.",
+      ""
+     ],
+     "from": [
+      "sildenafil"
+     ],
+     "mk": "sx-mk-06"
+    },
+    {
+     "id": "sx-q-12",
+     "pool": "post",
+     "topic": "Priapism: Drugs for sexual disorders",
+     "kind": "case",
+     "stem": "A man on trazodone has had a painful erection for 5 hours. What is needed?",
+     "options": [
+      {
+       "t": "Urology care now"
+      },
+      {
+       "t": "Review next week"
+      },
+      {
+       "t": "Wait to 36 hours"
+      },
+      {
+       "t": "Oral decongestant"
+      }
+     ],
+     "answer": 0,
+     "why": "Call urology and senior help and follow the hospital protocol.",
+     "whyNot": [
+      "",
+      "Over 4 hours is an emergency now.",
+      "Past 36 hours, earlier surgery is considered; do not wait for it.",
+      "Oral products do not treat priapism."
+     ],
+     "from": [
+      "phenylephrine"
+     ],
+     "mk": "sx-mk-07"
+    },
+    {
+     "id": "sx-q-13",
+     "pool": "post",
+     "topic": "Antidepressants: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "How does the sildenafil entry class its use for antidepressant-related sexual dysfunction?",
+     "options": [
+      {
+       "t": "Labelled, for men only"
+      },
+      {
+       "t": "Off-label, with trials"
+      },
+      {
+       "t": "Labelled, for all"
+      },
+      {
+       "t": "Contraindicated use"
+      }
+     ],
+     "answer": 1,
+     "why": "Trials in men and in women, with depression in remission, favoured it over placebo.",
+     "whyNot": [
+      "The labelled uses are erectile dysfunction and pulmonary arterial hypertension.",
+      "",
+      "The label does not include this use.",
+      "It is described as off-label, not contraindicated."
+     ],
+     "from": [
+      "sildenafil"
+     ],
+     "mk": "sx-mk-08"
+    },
+    {
+     "id": "sx-q-14",
+     "pool": "post",
+     "topic": "CYP3A4: Drugs for sexual disorders",
+     "kind": "case",
+     "stem": "A woman on flibanserin is prescribed fluconazole. What is the rule for this pair?",
+     "options": [
+      {
+       "t": "Halve the dose"
+      },
+      {
+       "t": "2 hours apart"
+      },
+      {
+       "t": "Contraindicated"
+      },
+      {
+       "t": "Take them with food"
+      }
+     ],
+     "answer": 2,
+     "why": "Fluconazole raised exposure 7-fold.",
+     "whyNot": [
+      "No dose reduction makes the pair acceptable.",
+      "2 hours is part of the alcohol rule.",
+      "",
+      "Food increases flibanserin absorption."
+     ],
+     "from": [
+      "flibanserin"
+     ],
+     "mk": "sx-mk-09"
+    },
+    {
+     "id": "sx-q-15",
+     "pool": "post",
+     "topic": "Panic: Drugs for sexual disorders",
+     "kind": "case",
+     "stem": "A man with panic disorder takes yohimbine. What did a challenge study show it can do?",
+     "options": [
+      {
+       "t": "Lower pressure"
+      },
+      {
+       "t": "Relieve anxiety"
+      },
+      {
+       "t": "Cause deep sleep"
+      },
+      {
+       "t": "Provoke panic"
+      }
+     ],
+     "answer": 3,
+     "why": "Attacks were provoked in 37 of 68 people with panic disorder or agoraphobia.",
+     "whyNot": [
+      "It raises blood pressure.",
+      "It can cause anxiety.",
+      "Irritability and tremor are listed, not deep sleep.",
+      ""
+     ],
+     "from": [
+      "yohimbine"
+     ],
+     "mk": "sx-mk-10"
+    },
+    {
+     "id": "sx-q-16",
+     "pool": "retest",
+     "topic": "Contraindications: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "Besides nitrates, which drug is contraindicated with PDE-5 inhibitors?",
+     "options": [
+      {
+       "t": "Riociguat"
+      },
+      {
+       "t": "Bosentan"
+      },
+      {
+       "t": "Finasteride"
+      },
+      {
+       "t": "Amlodipine"
+      }
+     ],
+     "answer": 0,
+     "why": "It is a guanylate cyclase stimulator.",
+     "whyNot": [
+      "",
+      "A CYP3A inducer that lowers sildenafil levels.",
+      "Used with tadalafil to start BPH treatment.",
+      "Adds to the blood pressure fall."
+     ],
+     "from": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "mk": "sx-mk-02"
+    },
+    {
+     "id": "sx-q-17",
+     "pool": "retest",
+     "topic": "Formulations: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "Which drug has a dissolving tablet that is not interchangeable with its 10 mg film-coated tablet?",
+     "options": [
+      {
+       "t": "Sildenafil",
+       "drug": "sildenafil"
+      },
+      {
+       "t": "Vardenafil",
+       "drug": "vardenafil"
+      },
+      {
+       "t": "Tadalafil",
+       "drug": "tadalafil"
+      },
+      {
+       "t": "Avanafil",
+       "drug": "avanafil"
+      }
+     ],
+     "answer": 1,
+     "why": "The dissolving tablet gives higher exposure.",
+     "whyNot": [
+      "The entry describes no dissolving tablet.",
+      "",
+      "The entry describes no dissolving tablet.",
+      "The entry describes no dissolving tablet."
+     ],
+     "from": [
+      "avanafil",
+      "sildenafil",
+      "tadalafil",
+      "vardenafil"
+     ],
+     "mk": "sx-mk-03"
+    },
+    {
+     "id": "sx-q-18",
+     "pool": "retest",
+     "topic": "Alpha-blockers: Drugs for sexual disorders",
+     "kind": "case",
+     "stem": "A man takes an alpha-blocker and asks about avanafil. What comes first?",
+     "options": [
+      {
+       "t": "Stop all alpha-blockers"
+      },
+      {
+       "t": "Start at 200 mg"
+      },
+      {
+       "t": "Stable blocker first"
+      },
+      {
+       "t": "Add a nitrate"
+      }
+     ],
+     "answer": 2,
+     "why": "Then start at 50 mg.",
+     "whyNot": [
+      "Stopping the blocker is advised for daily tadalafil in BPH.",
+      "The start in this case is 50 mg.",
+      "",
+      "Nitrates are contraindicated."
+     ],
+     "from": [
+      "avanafil",
+      "tadalafil"
+     ],
+     "mk": "sx-mk-04"
+    },
+    {
+     "id": "sx-q-19",
+     "pool": "retest",
+     "topic": "Blood pressure: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "What does bremelanotide do to blood pressure after a dose?",
+     "options": [
+      {
+       "t": "A deep fall"
+      },
+      {
+       "t": "No change"
+      },
+      {
+       "t": "A lasting rise"
+      },
+      {
+       "t": "A brief rise"
+      }
+     ],
+     "answer": 3,
+     "why": "It is contraindicated in uncontrolled hypertension or known cardiovascular disease.",
+     "whyNot": [
+      "Severe low blood pressure is the flibanserin concern.",
+      "A rise of up to about 6/3 mmHg is listed.",
+      "It is usually gone within 12 hours.",
+      ""
+     ],
+     "from": [
+      "bremelanotide",
+      "flibanserin"
+     ],
+     "mk": "sx-mk-09"
+    },
+    {
+     "id": "sx-q-20",
+     "pool": "retest",
+     "topic": "Alcohol: Drugs for sexual disorders",
+     "kind": "case",
+     "stem": "A woman on flibanserin has had 3 standard drinks this evening. What about tonight's dose?",
+     "options": [
+      {
+       "t": "Skip that dose"
+      },
+      {
+       "t": "Take it in 2 hours"
+      },
+      {
+       "t": "Take half of it"
+      },
+      {
+       "t": "Take it on waking"
+      }
+     ],
+     "answer": 0,
+     "why": "3 or more drinks means no dose that night.",
+     "whyNot": [
+      "",
+      "The 2-hour wait is for 1 to 2 drinks.",
+      "No half dose is described.",
+      "The dose is for bedtime only."
+     ],
+     "from": [
+      "flibanserin"
+     ],
+     "mk": "sx-mk-09"
+    },
+    {
+     "id": "sx-q-21",
+     "pool": "retest",
+     "topic": "Skin: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "What becomes common if bremelanotide is used every day?",
+     "options": [
+      {
+       "t": "Loss of hearing"
+      },
+      {
+       "t": "Dark skin patches"
+      },
+      {
+       "t": "Loss of vision"
+      },
+      {
+       "t": "Longer QT interval"
+      }
+     ],
+     "answer": 1,
+     "why": "38% after 8 days of daily dosing; it may not reverse.",
+     "whyNot": [
+      "That is a PDE-5 inhibitor warning.",
+      "",
+      "That is a PDE-5 inhibitor warning.",
+      "That is the vardenafil concern."
+     ],
+     "from": [
+      "bremelanotide",
+      "vardenafil",
+      "sildenafil"
+     ],
+     "mk": "sx-mk-09"
+    },
+    {
+     "id": "sx-q-22",
+     "pool": "retest",
+     "topic": "Supplements: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "What did a study of 49 US yohimbine supplements find?",
+     "options": [
+      {
+       "t": "Contents matched"
+      },
+      {
+       "t": "None had any drug"
+      },
+      {
+       "t": "Labels often wrong"
+      },
+      {
+       "t": "All held 5.4 mg each"
+      }
+     ],
+     "answer": 2,
+     "why": "Ask about supplements for sex, bodybuilding or weight loss.",
+     "whyNot": [
+      "Only 11 stated an amount, which was often wrong.",
+      "A serving held from none to 12.1 mg.",
+      "",
+      "5.4 mg is a studied dose, not what supplements held."
+     ],
+     "from": [
+      "yohimbine"
+     ],
+     "mk": "sx-mk-10"
+    },
+    {
+     "id": "sx-q-23",
+     "pool": "retest",
+     "topic": "Past stroke: Drugs for sexual disorders",
+     "kind": "fact",
+     "stem": "What is said about penile phenylephrine after a past stroke?",
+     "options": [
+      {
+       "t": "Always safe"
+      },
+      {
+       "t": "Never discussed"
+      },
+      {
+       "t": "It is the first choice"
+      },
+      {
+       "t": "Guidelines differ"
+      }
+     ],
+     "answer": 3,
+     "why": "AUA/SMSNA advises close monitoring; the European (EAU) guideline says do not give.",
+     "whyNot": [
+      "Intracranial bleeding has been reported.",
+      "Both AUA/SMSNA and EAU address it.",
+      "It is first-line for priapism in general, but after a stroke EAU says do not give.",
+      ""
+     ],
+     "from": [
+      "phenylephrine"
+     ],
+     "mk": "sx-mk-07"
+    }
+   ],
+   "monitoring": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "tracks": [
+     {
+      "id": "pdebefore",
+      "label": "Before a PDE-5 inhibitor",
+      "title": "Before prescribing a PDE-5 inhibitor",
+      "steps": [
+       {
+        "when": "Every prescription",
+        "what": "**Nitrates**, including recreational nitrites, and **riociguat** (contraindicated)"
+       },
+       {
+        "when": "Heart",
+        "what": "**Fitness for sexual activity**; recent heart attack or stroke, angina, heart failure, arrhythmia, blood pressure"
+       },
+       {
+        "when": "Medicines",
+        "what": "**Alpha-blockers**, antihypertensives, **CYP3A4 inhibitors**"
+       },
+       {
+        "when": "Organs",
+        "what": "**Kidney and liver** function: limits differ by drug"
+       },
+       {
+        "when": "Eyes, penis, blood",
+        "what": "The avanafil, tadalafil and vardenafil pages list caution with past **NAION**, penile deformity, sickle cell disease, myeloma and leukaemia, and do not recommend use in **retinitis pigmentosa**. Treat **sildenafil** the same way: its page does not list these yet"
+       },
+       {
+        "when": "Vardenafil",
+        "what": "**QT history** and QT-prolonging drugs, including antipsychotics"
+       },
+       {
+        "when": "Tadalafil for BPH",
+        "what": "Consider **prostate cancer** and other causes first"
+       }
+      ],
+      "from": [
+       "avanafil",
+       "sildenafil",
+       "tadalafil",
+       "vardenafil"
+      ]
+     },
+     {
+      "id": "pdeon",
+      "label": "PDE-5: warning signs",
+      "title": "During PDE-5 treatment: warning signs",
+      "head": [
+       "What happens",
+       "What to do"
+      ],
+      "steps": [
+       {
+        "when": "Erection over 4 hours",
+        "what": "**Emergency**: urgent urology care; call for senior help and follow the hospital protocol"
+       },
+       {
+        "when": "Sudden loss of vision",
+        "what": "**Stop and get same-day emergency care** (possible NAION); call for senior help and follow the hospital protocol"
+       },
+       {
+        "when": "Sudden loss of hearing",
+        "what": "**Stop the drug and get same-day emergency care** (eye or ear specialist); call for senior help and follow the hospital protocol"
+       },
+       {
+        "when": "Chest pain",
+        "what": "**Emergency**: say which drug and when it was taken; **nitrates are contraindicated**. Call for senior help and follow the hospital protocol"
+       },
+       {
+        "when": "Fainting or very low blood pressure",
+        "what": "**Urgent review**; call for senior help and follow the hospital protocol"
+       }
+      ],
+      "from": [
+       "avanafil",
+       "sildenafil",
+       "tadalafil",
+       "vardenafil"
+      ]
+     },
+     {
+      "id": "flib",
+      "label": "Flibanserin",
+      "title": "Flibanserin",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Alcohol use**; **liver impairment** (contraindicated); full medicine list: **moderate or strong CYP3A4 inhibitors** are contraindicated (check antifungals, antibiotics, supplements, grapefruit juice)"
+       },
+       {
+        "when": "Each visit",
+        "what": "**Alcohol use**"
+       },
+       {
+        "when": "During treatment",
+        "what": "**Sleepiness**, dizziness, **fainting**; no driving for at least 6 hours after a dose and until the effect is known"
+       },
+       {
+        "when": "At 8 weeks",
+        "what": "**Stop** if symptoms have not improved"
+       },
+       {
+        "when": "Collapse or fainting",
+        "what": "**Emergency**: call for senior help and follow the hospital protocol"
+       }
+      ],
+      "from": [
+       "flibanserin"
+      ]
+     },
+     {
+      "id": "brem",
+      "label": "Bremelanotide",
+      "title": "Bremelanotide",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Blood pressure and cardiovascular risk**: contraindicated with uncontrolled hypertension or known cardiovascular disease; not recommended if risk is high"
+       },
+       {
+        "when": "Medicines",
+        "what": "Oral **naltrexone**; oral drugs that need a threshold level, such as antibiotics"
+       },
+       {
+        "when": "Periodically",
+        "what": "**Blood pressure**"
+       },
+       {
+        "when": "Skin",
+        "what": "New **dark patches** on skin, gums or face: consider stopping"
+       },
+       {
+        "when": "Pregnancy",
+        "what": "**Effective contraception**; stop if pregnancy is suspected"
+       },
+       {
+        "when": "Nausea",
+        "what": "Worst with the first dose (21% with that dose), then about 3% with each later dose"
+       },
+       {
+        "when": "At 8 weeks",
+        "what": "**Stop** if no improvement"
+       }
+      ],
+      "from": [
+       "bremelanotide"
+      ]
+     },
+     {
+      "id": "yoh",
+      "label": "Yohimbine",
+      "title": "Yohimbine, often a supplement",
+      "steps": [
+       {
+        "when": "Ask",
+        "what": "**Supplements** for sex, bodybuilding or weight loss"
+       },
+       {
+        "when": "History",
+        "what": "**Panic disorder, bipolar disorder**, hypertension, heart disease; **kidney disease** (contraindicated)"
+       },
+       {
+        "when": "Medicines",
+        "what": "**MAOIs** (do not combine); SSRIs, SNRIs (usually not recommended); tricyclics, SNRIs, atomoxetine (excess rise in blood pressure); clonidine, guanfacine, guanabenz (opposed); paroxetine (raises yohimbine levels)"
+       },
+       {
+        "when": "Follow",
+        "what": "**Blood pressure and heart rate**; anxiety, panic, mood switching, sleep. Very high blood pressure: call for senior help and follow the hospital protocol"
+       },
+       {
+        "when": "Overdose",
+        "what": "Fast heart rate, high blood pressure, fever, tremor, seizures, psychosis; collapse and death reported. **No antidote**: supportive care. Call for senior help, follow the hospital protocol and contact the poison centre"
+       }
+      ],
+      "from": [
+       "yohimbine"
+      ]
+     },
+     {
+      "id": "priap",
+      "label": "Priapism pathway",
+      "title": "Acute ischaemic priapism",
+      "head": [
+       "Step",
+       "What happens"
+      ],
+      "steps": [
+       {
+        "when": "Over 4 hours",
+        "what": "**Emergency: call urology** and senior help"
+       },
+       {
+        "when": "Confirm",
+        "what": "**Ischaemic** priapism, by aspirated blood gas"
+       },
+       {
+        "when": "Check first",
+        "what": "**Past stroke** or cerebrovascular disease, and **malignant, poorly controlled or significant hypertension**: the European (EAU) guideline lists these as contraindications (for past stroke, AUA/SMSNA advises close monitoring). **MAOI** use: EAU advises against."
+       },
+       {
+        "when": "Treat",
+        "what": "In the guideline pathway, urology or the emergency team: **aspiration** and **intracavernosal phenylephrine** (off-label); follow the hospital protocol"
+       },
+       {
+        "when": "During",
+        "what": "**Blood pressure and heart rate**; heart disease also needs closer watch. Very high blood pressure: call for senior help and follow the hospital protocol"
+       },
+       {
+        "when": "Not settling",
+        "what": "If injections plus aspiration fail over 1 hour or more: **surgical shunt** (earlier surgery considered if the priapism has lasted over 36 hours)"
+       },
+       {
+        "when": "Afterwards",
+        "what": "Urology follow-up; review **antipsychotics** and **trazodone**: restarting the causative drug can bring it back"
+       }
+      ],
+      "from": [
+       "phenylephrine"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "sx-mon-1",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for sexual disorders",
+      "kind": "fact",
+      "stem": "What should be considered before treating BPH symptoms with tadalafil?",
+      "options": [
+       {
+        "t": "Thyroid disease"
+       },
+       {
+        "t": "Prostate cancer"
+       },
+       {
+        "t": "Bladder stones"
+       },
+       {
+        "t": "Liver cirrhosis"
+       }
+      ],
+      "answer": 1,
+      "why": "Consider prostate cancer and other causes first.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "tadalafil"
+      ]
+     },
+     {
+      "id": "sx-mon-2",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for sexual disorders",
+      "kind": "fact",
+      "stem": "With which eye condition is avanafil not recommended?",
+      "options": [
+       {
+        "t": "Allergic conjunctivitis"
+       },
+       {
+        "t": "Short-sightedness"
+       },
+       {
+        "t": "Retinitis pigmentosa"
+       },
+       {
+        "t": "Dry eye disease"
+       }
+      ],
+      "answer": 2,
+      "why": "Past NAION also calls for caution.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "avanafil"
+      ]
+     },
+     {
+      "id": "sx-mon-3",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for sexual disorders",
+      "kind": "fact",
+      "stem": "When is the benefit of flibanserin judged, with stopping if none?",
+      "options": [
+       {
+        "t": "At 1 week"
+       },
+       {
+        "t": "At 6 months"
+       },
+       {
+        "t": "At 1 year"
+       },
+       {
+        "t": "At 8 weeks"
+       }
+      ],
+      "answer": 3,
+      "why": "Stop after 8 weeks without improvement.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "flibanserin"
+      ]
+     },
+     {
+      "id": "sx-mon-4",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for sexual disorders",
+      "kind": "case",
+      "stem": "A woman on bremelanotide notices new dark patches on her face. What does the entry advise?",
+      "options": [
+       {
+        "t": "Consider stopping"
+       },
+       {
+        "t": "Use it daily instead"
+       },
+       {
+        "t": "Double the dose"
+       },
+       {
+        "t": "Ignore it, as it fades"
+       }
+      ],
+      "answer": 0,
+      "why": "The darkening may not reverse.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "bremelanotide"
+      ]
+     },
+     {
+      "id": "sx-mon-5",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for sexual disorders",
+      "kind": "case",
+      "stem": "A man has new anxiety and raised blood pressure. Which question could uncover yohimbine?",
+      "options": [
+       {
+        "t": "Any recent travel?"
+       },
+       {
+        "t": "Any sex supplements?"
+       },
+       {
+        "t": "Any new glasses?"
+       },
+       {
+        "t": "Any change of job?"
+       }
+      ],
+      "answer": 1,
+      "why": "Yohimbine is met mostly as a supplement.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "yohimbine"
+      ]
+     },
+     {
+      "id": "sx-mon-6",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for sexual disorders",
+      "kind": "fact",
+      "stem": "What is watched during penile phenylephrine injections?",
+      "options": [
+       {
+        "t": "Blood sugar and ketones"
+       },
+       {
+        "t": "Serum sodium level"
+       },
+       {
+        "t": "Pressure and pulse"
+       },
+       {
+        "t": "Urine output only"
+       }
+      ],
+      "answer": 2,
+      "why": "Hypertensive crisis and arrhythmia are the dangers.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "phenylephrine"
+      ]
+     }
+    ]
+   },
+   "interactions": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "lead": "The pairs worth knowing by heart. Each drug page lists more.",
+    "pairs": [
+     {
+      "a": "Any PDE-5 inhibitor",
+      "b": "nitrates in any form",
+      "text": "**Contraindicated**. Nitrate wait in a life-threatening emergency: avanafil at least **12 hours**, tadalafil at least **48 hours**; sildenafil and vardenafil: **no safe interval established**. These are US label figures; guidelines give other figures and name further medicines: see the study guide. No interval makes a nitrate safe: it is then given only under close medical supervision.",
+      "dir": "no",
+      "from": [
+       "avanafil",
+       "sildenafil",
+       "tadalafil",
+       "vardenafil"
+      ]
+     },
+     {
+      "a": "Any PDE-5 inhibitor",
+      "b": "riociguat and other guanylate cyclase stimulators",
+      "text": "**Contraindicated**.",
+      "dir": "no",
+      "from": [
+       "avanafil",
+       "sildenafil",
+       "tadalafil",
+       "vardenafil"
+      ]
+     },
+     {
+      "a": "Any PDE-5 inhibitor",
+      "b": "alpha-blockers",
+      "text": "**Blood pressure falls** add up. Be stable on the blocker first; daily tadalafil for BPH: not recommended together.",
+      "dir": "risk",
+      "from": [
+       "avanafil",
+       "sildenafil",
+       "tadalafil",
+       "vardenafil"
+      ]
+     },
+     {
+      "a": "Any PDE-5 inhibitor",
+      "b": "another PDE-5 inhibitor (avanafil, vardenafil: or any other erection treatment)",
+      "text": "**Do not combine**: not recommended (avanafil: also not studied).",
+      "dir": "no",
+      "from": [
+       "avanafil",
+       "sildenafil",
+       "tadalafil",
+       "vardenafil"
+      ]
+     },
+     {
+      "a": "Avanafil",
+      "b": "strong CYP3A4 inhibitors, including nefazodone",
+      "text": "**Do not use**. Moderate inhibitors: at most 50 mg in 24 hours.",
+      "dir": "no",
+      "from": [
+       "avanafil"
+      ]
+     },
+     {
+      "a": "Sildenafil",
+      "b": "ritonavir",
+      "text": "Exposure **rises 11-fold**. Viagra: at most 25 mg in 48 hours. Revatio: strong CYP3A inhibitors are **not recommended**.",
+      "dir": "up",
+      "from": [
+       "sildenafil"
+      ]
+     },
+     {
+      "a": "Tadalafil",
+      "b": "strong CYP3A4 inhibitors",
+      "text": "Levels **rise**: as needed at most 10 mg in 72 hours, daily at most 2.5 mg. Adcirca: avoid potent ones.",
+      "dir": "up",
+      "from": [
+       "tadalafil"
+      ]
+     },
+     {
+      "a": "Vardenafil",
+      "b": "CYP3A4 inhibitors",
+      "text": "Levels **rise**: follow the dose caps. No dissolving tablet with moderate or potent ones.",
+      "dir": "up",
+      "from": [
+       "vardenafil"
+      ]
+     },
+     {
+      "a": "Vardenafil",
+      "b": "class IA or class III antiarrhythmics",
+      "text": "**Avoid**: QT prolongation.",
+      "dir": "no",
+      "from": [
+       "vardenafil"
+      ]
+     },
+     {
+      "a": "Flibanserin",
+      "b": "alcohol",
+      "text": "**Severe low blood pressure and fainting**. Wait 2 hours after 1 to 2 standard drinks before the dose; skip it after 3 or more; no alcohol after the dose until the next day.",
+      "dir": "risk",
+      "from": [
+       "flibanserin"
+      ]
+     },
+     {
+      "a": "Flibanserin",
+      "b": "moderate or strong CYP3A4 inhibitors, such as fluconazole, erythromycin or nefazodone",
+      "text": "**Contraindicated**. Stop flibanserin 2 days before; restart 2 weeks after the last inhibitor dose.",
+      "dir": "no",
+      "from": [
+       "flibanserin"
+      ]
+     },
+     {
+      "a": "Flibanserin",
+      "b": "opioids, benzodiazepines, hypnotics, diphenhydramine",
+      "text": "**More sedation**.",
+      "dir": "risk",
+      "from": [
+       "flibanserin"
+      ]
+     },
+     {
+      "a": "Flibanserin",
+      "b": "carbamazepine, phenytoin, rifampin or St John's wort",
+      "text": "**Not recommended** (CYP3A4 inducers).",
+      "dir": "down",
+      "from": [
+       "flibanserin"
+      ]
+     },
+     {
+      "a": "Flibanserin",
+      "b": "weak CYP3A4 inhibitors: oral contraceptives, fluoxetine, cimetidine, ginkgo",
+      "text": "**Several together can add up**.",
+      "dir": "up",
+      "from": [
+       "flibanserin"
+      ]
+     },
+     {
+      "a": "Flibanserin",
+      "b": "digoxin",
+      "text": "Digoxin level (AUC) **doubles**: monitor for toxicity.",
+      "dir": "up",
+      "from": [
+       "flibanserin"
+      ]
+     },
+     {
+      "a": "Bremelanotide",
+      "b": "oral naltrexone for alcohol or opioid use disorder",
+      "text": "**Avoid**: naltrexone exposure may fall markedly, risking treatment failure.",
+      "dir": "down",
+      "from": [
+       "bremelanotide"
+      ]
+     },
+     {
+      "a": "Bremelanotide",
+      "b": "oral drugs that need a threshold level, such as antibiotics",
+      "text": "**Avoid**: it slows gastric emptying, so absorption may be slower and less complete.",
+      "dir": "down",
+      "from": [
+       "bremelanotide"
+      ]
+     },
+     {
+      "a": "Phenylephrine (penile)",
+      "b": "MAOIs, tricyclics or atomoxetine",
+      "text": "**Stronger pressor effect**. Guidelines differ on MAOIs.",
+      "dir": "up",
+      "from": [
+       "phenylephrine"
+      ]
+     },
+     {
+      "a": "Yohimbine",
+      "b": "MAOIs, including methylene blue",
+      "text": "**Do not combine**: hypertensive crisis.",
+      "dir": "no",
+      "from": [
+       "yohimbine"
+      ]
+     },
+     {
+      "a": "Yohimbine",
+      "b": "SSRIs, SNRIs, tricyclics or atomoxetine",
+      "text": "SSRIs and SNRIs: **usually not recommended** (Drugs.com). Tricyclics, SNRIs and atomoxetine: **excess rise in blood pressure**.",
+      "dir": "risk",
+      "from": [
+       "yohimbine"
+      ]
+     },
+     {
+      "a": "Yohimbine",
+      "b": "clonidine, guanfacine or guanabenz",
+      "text": "Yohimbine **opposes** them.",
+      "dir": "down",
+      "from": [
+       "yohimbine"
+      ]
+     },
+     {
+      "a": "Yohimbine",
+      "b": "paroxetine (a CYP2D6 inhibitor)",
+      "text": "Yohimbine exposure **rises**. SSRIs with yohimbine are also usually not recommended (Drugs.com).",
+      "dir": "up",
+      "from": [
+       "yohimbine"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "sx-int-1",
+      "pool": "part",
+      "topic": "Interactions: Drugs for sexual disorders",
+      "kind": "case",
+      "stem": "A man on avanafil starts diltiazem. What is the limit?",
+      "options": [
+       {
+        "t": "200 mg in 24 hours"
+       },
+       {
+        "t": "50 mg in 24 hours"
+       },
+       {
+        "t": "100 mg in 24 hours"
+       },
+       {
+        "t": "No limit is needed"
+       }
+      ],
+      "answer": 1,
+      "why": "Diltiazem is a moderate CYP3A4 inhibitor.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "avanafil"
+      ]
+     },
+     {
+      "id": "sx-int-2",
+      "pool": "part",
+      "topic": "Interactions: Drugs for sexual disorders",
+      "kind": "fact",
+      "stem": "What does flibanserin do to digoxin exposure?",
+      "options": [
+       {
+        "t": "Halves it"
+       },
+       {
+        "t": "Abolishes it"
+       },
+       {
+        "t": "Doubles it"
+       },
+       {
+        "t": "Leaves it as is"
+       }
+      ],
+      "answer": 2,
+      "why": "Monitor for digoxin toxicity.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "flibanserin"
+      ]
+     },
+     {
+      "id": "sx-int-3",
+      "pool": "part",
+      "topic": "Interactions: Drugs for sexual disorders",
+      "kind": "case",
+      "stem": "A man on ritonavir is given vardenafil. What is the cap?",
+      "options": [
+       {
+        "t": "2.5 mg in 24 hours"
+       },
+       {
+        "t": "5 mg in 24 hours"
+       },
+       {
+        "t": "20 mg in 24 hours"
+       },
+       {
+        "t": "2.5 mg in 72 hours"
+       }
+      ],
+      "answer": 3,
+      "why": "Ritonavir raised exposure 49-fold.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "vardenafil"
+      ]
+     },
+     {
+      "id": "sx-int-4",
+      "pool": "part",
+      "topic": "Interactions: Drugs for sexual disorders",
+      "kind": "case",
+      "stem": "A man on clonidine takes yohimbine. What is expected?",
+      "options": [
+       {
+        "t": "Clonidine is opposed"
+       },
+       {
+        "t": "Clonidine is doubled"
+       },
+       {
+        "t": "Nothing changes"
+       },
+       {
+        "t": "Yohimbine is blocked fully"
+       }
+      ],
+      "answer": 0,
+      "why": "The entry says yohimbine opposes clonidine, guanfacine and guanabenz.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "yohimbine"
+      ]
+     },
+     {
+      "id": "sx-int-5",
+      "pool": "part",
+      "topic": "Interactions: Drugs for sexual disorders",
+      "kind": "fact",
+      "stem": "Which drug's exposure may fall markedly with bremelanotide?",
+      "options": [
+       {
+        "t": "Oral sertraline"
+       },
+       {
+        "t": "Oral naltrexone"
+       },
+       {
+        "t": "Oral lithium"
+       },
+       {
+        "t": "Oral lorazepam"
+       }
+      ],
+      "answer": 1,
+      "why": "Avoid the pair in alcohol or opioid use disorder.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "bremelanotide"
+      ]
+     },
+     {
+      "id": "sx-int-6",
+      "pool": "part",
+      "topic": "Interactions: Drugs for sexual disorders",
+      "kind": "fact",
+      "stem": "What does chlorpromazine do to the effect of phenylephrine?",
+      "options": [
+       {
+        "t": "Strengthens it"
+       },
+       {
+        "t": "Prolongs it"
+       },
+       {
+        "t": "Weakens it"
+       },
+       {
+        "t": "Does nothing"
+       }
+      ],
+      "answer": 2,
+      "why": "Alpha-blockers, including phenothiazines, weaken it.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "phenylephrine"
+      ]
+     }
+    ]
+   },
+   "special": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "cols": [
+     {
+      "id": "kidney",
+      "label": "Kidney",
+      "shared": "No specific advice does not mean no risk or no need to adjust. Read the entry.",
+      "cats": [
+       {
+        "label": "Contraindicated or do not use in severe disease, dialysis or kidney disease",
+        "drugs": {
+         "avanafil": "Severe disease or dialysis: do not use",
+         "vardenafil": "Not for dialysis; no adjustment at CrCl 30 to 80",
+         "yohimbine": "Contraindicated in kidney disease"
+        }
+       },
+       {
+        "label": "Lower dose, or a product or use not recommended",
+        "drugs": {
+         "sildenafil": "Viagra: CrCl under 30, start 25 mg; Revatio: no adjustment",
+         "tadalafil": "Under 30 or dialysis: Adcirca avoid, daily Cialis not recommended, as needed at most 5 mg in 72 hours; otherwise reduce by CrCl"
+        }
+       },
+       {
+        "label": "Caution or a lower dose to consider",
+        "drugs": {
+         "bremelanotide": "eGFR below 30: caution",
+         "phenylephrine": "IV label: dialysis patients respond more; consider lower doses"
+        }
+       },
+       {
+        "label": "No important effect stated",
+        "drugs": {
+         "flibanserin": "Little effect on levels"
+        }
+       }
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "shared": "No specific advice does not mean no risk or no need to adjust. Read the entry.",
+      "cats": [
+       {
+        "label": "Contraindicated, not recommended or do not use at some level",
+        "drugs": {
+         "flibanserin": "Contraindicated in any impairment",
+         "avanafil": "Severe: do not use",
+         "vardenafil": "Child-Pugh C: do not use; B: start 5 mg, at most 10 mg, no dissolving tablet",
+         "tadalafil": "Severe: not recommended or avoid; A or B: limits"
+        }
+       },
+       {
+        "label": "Lower starting dose",
+        "drugs": {
+         "sildenafil": "Viagra: start 25 mg; Revatio: severe not studied"
+        }
+       },
+       {
+        "label": "Caution or a changed response",
+        "drugs": {
+         "bremelanotide": "Child-Pugh C: caution, not studied",
+         "phenylephrine": "IV label: weaker response in cirrhosis",
+         "yohimbine": "No dosing data; slower removal may increase effects"
+        }
+       }
+      ]
+     },
+     {
+      "id": "older",
+      "label": "Older adults",
+      "shared": "The rows group what each entry says about age. A drug in a lower row is not thereby recommended.",
+      "cats": [
+       {
+        "label": "Advised against or not indicated",
+        "drugs": {
+         "yohimbine": "Manufacturer advises against use",
+         "flibanserin": "Not indicated at 65 and older"
+        }
+       },
+       {
+        "label": "Lower dose or low start to consider",
+        "drugs": {
+         "sildenafil": "Over 65: consider 25 mg (Viagra)",
+         "vardenafil": "65 and older: consider 5 mg",
+         "phenylephrine": "IV label: start at the low end"
+        }
+       },
+       {
+        "label": "Too few data: not established",
+        "drugs": {
+         "bremelanotide": ""
+        }
+       },
+       {
+        "label": "No dose change for age stated",
+        "drugs": {
+         "avanafil": "No overall differences in trials",
+         "tadalafil": "No change for age alone"
+        }
+       }
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "shared": "A labelled use at one age or for one purpose is not approval for another.",
+      "cats": [
+       {
+        "label": "A labelled use from some age, for one product only",
+        "drugs": {
+         "sildenafil": "Revatio from age 1 (deaths rose with dose in long-term data); Viagra not indicated"
+        }
+       },
+       {
+        "label": "Not indicated",
+        "drugs": {
+         "vardenafil": "",
+         "flibanserin": ""
+        }
+       },
+       {
+        "label": "Not established",
+        "drugs": {
+         "avanafil": "",
+         "tadalafil": "",
+         "bremelanotide": "",
+         "phenylephrine": "IV use; priapism: European guideline advises lower doses",
+         "yohimbine": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "shared": "Read the full entry before drawing any conclusion. The rows group what each one says.",
+      "cats": [
+       {
+        "label": "Avoid or stop",
+        "drugs": {
+         "yohimbine": "May be unsafe by mouth",
+         "bremelanotide": "Effective contraception; stop if pregnancy is suspected"
+        }
+       },
+       {
+        "label": "Not for use in women",
+        "drugs": {
+         "avanafil": "No human data",
+         "vardenafil": "No human data"
+        }
+       },
+       {
+        "label": "Limited data; no drug-linked risk shown",
+        "drugs": {
+         "sildenafil": "Data from Revatio; Viagra is not for women",
+         "tadalafil": "PAH data; Cialis is not for women; but Opsynvi (with macitentan) is contraindicated (fetal harm)",
+         "phenylephrine": "IV, caesarean data; none for first or second trimester"
+        }
+       },
+       {
+        "label": "No or too few human data",
+        "drugs": {
+         "flibanserin": "Animal fetal harm only at doses toxic to the mother"
+        }
+       }
+      ]
+     },
+     {
+      "id": "lactation",
+      "label": "Breastfeeding",
+      "shared": "Read the full entry before drawing any conclusion. The rows group what each one says.",
+      "cats": [
+       {
+        "label": "Not recommended or avoid",
+        "drugs": {
+         "flibanserin": "Not recommended",
+         "yohimbine": "May be unsafe by mouth"
+        }
+       },
+       {
+        "label": "Not for use in women",
+        "drugs": {
+         "avanafil": "No human data",
+         "vardenafil": "No human data"
+        }
+       },
+       {
+        "label": "In milk, or limited or no human milk data",
+        "drugs": {
+         "sildenafil": "Drug and active metabolite reach milk; limited data",
+         "tadalafil": "No human milk data; present in rat milk. Weigh need against breastfeeding"
+        }
+       },
+       {
+        "label": "Only clinically insignificant amounts reach milk",
+        "drugs": {
+         "bremelanotide": "Effects on the infant are not expected"
+        }
+       },
+       {
+        "label": "Not addressed in the label",
+        "drugs": {
+         "phenylephrine": ""
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "cases": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "note": "A study question about drug profiles. It is not a treatment recommendation.",
+    "questions": [
+     {
+      "id": "sx-case-01",
+      "pool": "part",
+      "topic": "Profiles: Drugs for sexual disorders",
+      "kind": "case",
+      "stem": "Looking only at monitoring burden in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Avanafil",
+        "drug": "avanafil"
+       },
+       {
+        "t": "Sildenafil",
+        "drug": "sildenafil"
+       },
+       {
+        "t": "Vardenafil",
+        "drug": "vardenafil"
+       },
+       {
+        "t": "Phenylephrine (priapism)",
+        "drug": "phenylephrine"
+       }
+      ],
+      "answer": 3,
+      "why": "**Phenylephrine (priapism)** is rated high for monitoring burden. Blood pressure and heart rate are watched during the injections.",
+      "whyNot": [
+       "Rated low.",
+       "Rated low.",
+       "Rated low.",
+       ""
+      ],
+      "cmp": "burden",
+      "from": [
+       "avanafil",
+       "sildenafil",
+       "vardenafil",
+       "phenylephrine"
+      ]
+     }
+    ]
+   },
+   "mnemonics": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "items": [
+     {
+      "id": "sx-mn-1",
+      "kind": "app",
+      "title": "Before a PDE-5 inhibitor: three checks",
+      "phrase": "Heart, Eyes, Pills",
+      "letters": [
+       [
+        "H",
+        "Heart fit for sexual activity, and blood pressure"
+       ],
+       [
+        "E",
+        "Eyes: vision, past NAION and retinitis pigmentosa; ask with all four, though the sildenafil page does not list them yet"
+       ],
+       [
+        "P",
+        "Pills and sprays: nitrates (and recreational nitrites), riociguat, alpha-blockers, CYP3A4 inhibitors"
+       ]
+      ],
+      "note": "Not the full list. Kidney and liver function also matter. The avanafil, tadalafil and vardenafil pages also list penile deformity and blood disorders; treat sildenafil the same way: its page does not list them yet.",
+      "from": [
+       "avanafil",
+       "sildenafil",
+       "tadalafil",
+       "vardenafil"
+      ]
+     },
+     {
+      "id": "sx-mn-2",
+      "kind": "app",
+      "title": "PDE-5 inhibitor: emergency warning signs",
+      "phrase": "See, Hear, Clock",
+      "letters": [
+       [
+        "S",
+        "Sight suddenly lost: stop, emergency care the same day"
+       ],
+       [
+        "H",
+        "Hearing suddenly lost: stop, medical care the same day"
+       ],
+       [
+        "C",
+        "Clock past 4 hours of erection: urgent care, call urology"
+       ]
+      ],
+      "note": "Not the full list. Chest pain or fainting is also an emergency. For any of these, call for senior help and follow the hospital protocol.",
+      "from": [
+       "avanafil",
+       "sildenafil",
+       "tadalafil",
+       "vardenafil"
+      ]
+     },
+     {
+      "id": "sx-mn-3",
+      "kind": "app",
+      "title": "Nitrate after a PDE-5 inhibitor: US label minimum waits, emergency only",
+      "phrase": "Short, Long, Unknown",
+      "letters": [
+       [
+        "S",
+        "Short wait: avanafil (not sildenafil), at least 12 hours"
+       ],
+       [
+        "L",
+        "Long wait: tadalafil, at least 48 hours"
+       ],
+       [
+        "U",
+        "Unknown: sildenafil and vardenafil, no safe interval established"
+       ]
+      ],
+      "note": "Nitrates are contraindicated with all four. The waits are US label figures, only for a life-threatening emergency; the 2024 Princeton IV consensus says 24 hours for avanafil, sildenafil and vardenafil and 48 for tadalafil. No interval makes a nitrate safe: senior and cardiology decide, and it is given only under close medical supervision.",
+      "from": [
+       "avanafil",
+       "sildenafil",
+       "tadalafil",
+       "vardenafil"
+      ]
+     },
+     {
+      "id": "sx-mn-4",
+      "kind": "app",
+      "title": "Flibanserin: the three boxed items",
+      "phrase": "Drink, Inhibitor, Liver",
+      "letters": [
+       [
+        "D",
+        "Drink rules: wait at least 2 hours after 1 to 2 standard drinks before the bedtime dose; skip the dose after 3 or more; none after the dose until the next day"
+       ],
+       [
+        "I",
+        "Inhibitor of CYP3A4, moderate or strong: contraindicated"
+       ],
+       [
+        "L",
+        "Liver impairment: contraindicated"
+       ]
+      ],
+      "note": "The US box is about low blood pressure and fainting. Sleepiness and other sedating drugs also matter.",
+      "from": [
+       "flibanserin"
+      ]
+     },
+     {
+      "id": "sx-mn-5",
+      "kind": "app",
+      "title": "Bremelanotide: three effects",
+      "phrase": "Queasy, Pressed, Patchy",
+      "letters": [
+       [
+        "Q",
+        "Queasy: nausea is very common"
+       ],
+       [
+        "P",
+        "Pressed: a brief rise in blood pressure"
+       ],
+       [
+        "P",
+        "Patchy: darkened skin that may not reverse"
+       ]
+      ],
+      "note": "Not the full list. Not with uncontrolled hypertension or cardiovascular disease; avoid with oral naltrexone for alcohol or opioid use disorder.",
+      "from": [
+       "bremelanotide"
+      ]
+     },
+     {
+      "id": "sx-mn-6",
+      "kind": "app",
+      "title": "Yohimbine: what to think of",
+      "phrase": "Jumpy Pulse, Mystery Pills",
+      "letters": [
+       [
+        "J",
+        "Jumpy: anxiety, panic and irritability"
+       ],
+       [
+        "P",
+        "Pulse and blood pressure go up"
+       ],
+       [
+        "M",
+        "Mystery content in supplements"
+       ],
+       [
+        "P",
+        "Pills to keep apart: MAOIs, including methylene blue (hypertensive crisis)"
+       ]
+      ],
+      "note": "Not the full list. SSRIs and SNRIs (usually not recommended), tricyclics, mania, seizures and kidney disease also matter.",
+      "from": [
+       "yohimbine"
+      ]
+     }
+    ]
+   }
   }
  },
  "effects": {
