@@ -1,0 +1,74 @@
+# Facts gathered (all pages opened 2026-12-27 by WebFetch from own search results)
+- sptask22 WFSBP/CANMAT taskforce 2022 full article https://informahealthcare.com/doi/full/10.1080/15622975.2021.2013041 : only Grade A evidence (meta-analysis or 2+ RCTs); +++ recommended, ++ provisionally, + weakly, +/- not currently recommended (mixed), - not recommended; 80% consensus. Unipolar: SJW mono mild-moderate +++; omega-3 adj +++, mono +/-; saffron ++; curcumin ++; probiotics adj ++ mono +; zinc adj ++; methylfolate 15 mg adj ++; folic acid -; vit D +; lavender +; SAMe adj + mono +/-; NAC, tryptophan/5-HTP, creatine, rhodiola, vit C +/-; inositol, magnesium -. Bipolar dep: omega-3 adj +; NAC +/-. Anxiety: ashwagandha GAD ++, lavender GAD ++, galphimia +, NAC OCD adj +, trichotillomania +/-, chamomile +/-, kava GAD -. Schizophrenia neg: NAC ++, methylfolate ++, ginkgo +, omega-3 -, vit D body - but abstract +. ADHD: micronutrients +, vit D adj +, omega-3/zinc/ginkgo +/-. Dementia and sleep not covered. (page read to char 100000 of 121525)
+- sptasksum scielo summary https://scielo.br/j/jbpsiq/a/Mvf4SzZTchY8YYbHKd3FkhJ : varied doses, failure to standardise active constituents
+- lc23 CANMAT 2023 https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/ : first line = level 1/2 evidence + clinical support; second = level 3+; third = level 4+. CAM alone only for mild; adjunct in moderate. SJW 1st mild, 2nd moderate; severe/maintenance data lacking. L-methylfolate 2nd (adjunct mild-mod), small effect. SAMe down 2nd->3rd. Omega-3 down 2nd->3rd (mild). Saffron, lavender, roseroot 3rd mild, RCT major limitations. DHEA 3rd.
+- spisnpr ISNPR 2019 https://karger.com/pps/article/88/5/263/283146/International-Society-for-Nutritional-Psychiatry : pure EPA or EPA:DHA >2:1; 1 g start to 2 g; 8 wks; adjunct; DHA-predominant ineffective.
+- spcoch3 Cochrane 2021 omega-3 https://pmc.ncbi.nlm.nih.gov/articles/PMC8612309 : 35 studies; 34 vs placebo 1,924 people; ~2.5 HAMD points, MCID 3.0; very low certainty; remission/response not different clearly
+- spvital VITAL-DEP https://pmc.ncbi.nlm.nih.gov/articles/PMC8693224 : 18,353 adults 50+; 1 g fish oil (465 EPA, 375 DHA); median 5.3 y; HR 1.13 (1.01-1.26); 13.9 vs 12.3 per 1000 py; no mood diff
+- sphyp02 JAMA 2002 https://pubmed.ncbi.nlm.nih.gov/11939866/ : 340 outpatients, 8 wk; HAM-D fall placebo 9.20, SJW 8.68, sertraline 10.53; full response 31.9/23.9/24.8% ABSTRACT
+- spnice222 NG222 https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909 rec 1.4.38 [2009] : may benefit less severe; do not prescribe or advise; doses, variation, interactions (contraceptives, anticoagulants, anticonvulsants)
+- spcochsjw Cochrane 2008 https://pubmed.ncbi.nlm.nih.gov/18843608/ : 29 trials 5,489; 9 larger RR 1.28, 9 smaller 1.87; vs SSRI 1.00 (12 trials), vs TCA 1.02; fewer dropouts AE; German-speaking more favourable ABSTRACT
+- spapay Apaydin 2016 https://pmc.ncbi.nlm.nih.gov/articles/PMC5010734 : 35 RCT 6,993; response RR 1.53 vs placebo; 1.01 vs ADs; one trial of severe only (vs imipramine)
+- spafpg AFP 2023 https://www.aafp.org/afp/2023/0200/editorial-major-depressive-disorder-guidelines : VA/DoD, ACP, APA: SJW (or exercise) for those who decline; low-quality evidence; omega-3: APA insufficient, VA/DoD recommends against
+- spmhra MHRA 2014 https://www.gov.uk/drug-safety-update/st-john-s-wort-interaction-with-hormonal-contraceptives-including-implants : advise not to take; 19 Yellow Cards since 2000, 15 unplanned pregnancies
+- spsps NHS SPS https://sps.nhs.uk/articles/using-contraception-with-enzyme-inducing-medicines : affected: combined pill/patch/ring, POP, implant; not: injection, IUD/IUS; condoms during +28 d
+- sphyf Nicolussi 2020 https://pmc.ncbi.nlm.nih.gov/articles/PMC7056460 : hyperforin PXR; hypericin not; <=1 mg/day threshold; 3 of 4 authors employed by SJW maker
+- spimai Imai 2008 https://pmc.ncbi.nlm.nih.gov/articles/PMC2432480 : 12 men, 14 days; clearance 1.40x, 1.17x day 3, 0.96x day 7
+- spfdaqa FDA Q&A https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements : no approval before sale; disclaimer; 75 days NDI; acts mainly after marketing; no routine testing
+- spfdamf FDA medical foods Mar 2023 https://fda.gov/media/97726/download : physician supervision; distinctive nutritional needs; no Rx needed; "Rx only" not allowed; examples inborn errors
+- speph ephedra 2004 https://www.govinfo.gov/content/pkg/FR-2004-02-11/html/04-2912.htm : adulterated, unreasonable risk; effective 12 Apr 2004; psychiatric effects, palpitations, tremor, insomnia (RAND)
+- spemah EMA https://www.ema.europa.eu/de/human-regulatory-overview/herbal-medicinal-products : traditional: 30 y incl 15 in EU, no trials, plausible, no supervision; WEU: 10 y EU, literature, recognised efficacy
+- spphao DOH AO 2010-0008, 18 Mar 2010 https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/52051 : ads must say in Filipino that the product is not a medicine and should not be used to treat any illness
+- spphca Inquirer 22 Dec 2014 https://lifestyle.inquirer.net/?p=180816 : Court of Appeals upheld order
+- spems EMS surveillance https://pubmed.ncbi.nlm.nih.gov/2398610/ : by 10 Jul 1990 1,531 cases, 27 deaths, 97% tryptophan ABSTRACT
+- sptuck Tucker 2018 https://pmc.ncbi.nlm.nih.gov/articles/PMC6324457 : 776 products 2007-2016; sexual 45.5%, weight 40.9%, muscle 11.9%; sibutramine 84.9% of weight loss; fluoxetine 17 weight-loss; dapoxetine 14
+- spnchs https://www.cdc.gov/nchs/products/databriefs/db399.htm : 57.6% adults 20+ 2017-18; 63.8 women 50.8 men; 60+ women 80.2; omega-3 21.8% of 60+
+- spfoley Foley 2019 https://pmc.ncbi.nlm.nih.gov/articles/PMC6367405 : 33% disclosed; reasons
+- spactam https://actamedicaphilippina.upm.edu.ph/index.php/acta/article/view/304 : 3,072 Filipinos 20-50 Luzon; CAM 43%
+- spcebu https://philjournalsci.dost.gov.ph/?p=5716 : 316 Metro Cebu users/respondents 2023, purposive; 57% tell providers
+- sphmds https://pmc.ncbi.nlm.nih.gov/articles/PMC2965367 : US 1997-98 9,585; psychiatric problem SJW 3.3 vs 0.8%
+Stalled (do not cite): CDC 00001738, ODS WYNTK, PMC2823569
+## Second run (2026-12-27)
+- spwise NCCIH https://www.nccih.nih.gov/health/using-dietary-supplements-wisely/ : "standardized/verified/certified" word does not guarantee quality; FDA found warfarin, phenytoin in supplements; ~23,000 ER visits a year (2015); tell team early before surgery. No USP/NSF.
+- spkrdeath CDC 2019 https://pmc.ncbi.nlm.nih.gov/articles/PMC6459583 : 27,338 overdose deaths Jul 2016-Dec 2017 (27 states); 152 kratom positive; cause in 91; only substance in 7; fentanyl a cause 65.1%, heroin 32.9%, benzos 22.4%
+- spkrsurv https://pmc.ncbi.nlm.nih.gov/articles/PMC7423016 : 2017 online 2,798 users; pain 91, anxiety 67, depression 65, cutting opioids 41%; self-selected, positive bias
+- spkrnsduh https://pmc.ncbi.nlm.nih.gov/articles/PMC8319032 : 2019 NSDUH 0.7% past-year age 12+; 10.4% of prescription OUD
+- sp7ohrec HHS 29 Jul 2025 https://www.hhs.gov/press-room/fda-7-oh-scheduling-recommendation.html : FDA recommended scheduling; not leaf
+- sp7ohdea Healio 7 Dec 2026 https://www.healio.com/news/primary-care/20261207/dea-announces-temporary-scheduling-for-kratomderived-opioids : announced 4 Dec 2026; >1 mg/g or mL or ratio <100:1; below threshold not = lawful/safe
+- spseed https://pmc.ncbi.nlm.nih.gov/articles/PMC7007935 : case; 80 fried seeds; onset 1-12 h; anti-B6, less GABA
+- spashw NCCIH https://nccih.nih.gov/health/ashwagandha : liver injury rare; avoid pregnancy, breastfeeding; thyroid; before surgery; sedatives, antiseizure
+- spanx NCCIH https://nccih.nih.gov/health/providers/digest/anxiety-science : chamomile preliminary, allergy, ciclosporin + warfarin interactions; lavender oral oil, sedatives; kava 6-wk trial 75
+- spashed editorial PMC11403136 : Denmark ban (authors object, advocacy)
+- sporange NCCIH https://nccih.nih.gov/health/bitterorange : synephrine; events reported, mixed products; only 5 of 23 near label
+- spaasld AASLD https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/ : HDS about 20% of DILI in adults (DILIN); 180-day history; T7 https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/table/T7 products
+- sparis CMAJ 2004 https://pmc.ncbi.nlm.nih.gov/articles/PMC514638 : aristolochic acid cancer + kidney failure; >100 Belgian women
+- spphen MMWR 2020 https://pmc.ncbi.nlm.nih.gov/articles/PMC7470459 : 1,320 exposures 2009-2019; coma 80 (6.2%); 3 deaths; withdrawal anxiety, agitation, psychosis; not allowed as supplement ingredient
+- spenergy Richards 2016 https://pmc.ncbi.nlm.nih.gov/articles/PMC4892220 : 12 cases; mania in bipolar, worse psychosis; cannot prove cause
+- spwho WHO 2019 https://cdn.who.int/media/docs/default-source/mental-health/dementia/english_foreward_executive_summary_dementia_guidelines.pdf : vit B, E, PUFA, multi-complex not recommended; moderate, strong
+- sptian FDA 9 May 2025 https://www.fda.gov/consumers/consumer-updates/tianeptine-products-linked-serious-harm-overdoses-death : 4 (2013) -> ~350 (2024) cases
+- spkrtx https://pmc.ncbi.nlm.nih.gov/articles/PMC10111073 2023 review: MOUD not evaluated for KUD; case reports bup-nx; no controlled
+Not opened: BfR ashwagandha PDF (redirect); GuidAge figures (abstract page had none)
+## Third batch
+- spspaqi OpenAnesthesia, updated 9 Jul 2025 https://www.openanesthesia.org/keywords/herbal-supplements-and-anesthesia/ : SPAQI consensus: stop 2 weeks: ginkgo, ginseng, kava, SJW, garlic, ginger; fish oil continue; valerian continue (mixed; taper); ephedra stop
+- spprac EMA PRAC Sept 2023 https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-25-28-september-2023 : AF common side effect of omega-3-acid ethyl esters; dose related, highest 4 g; stop permanently if AF
+- spneura https://pmc.ncbi.nlm.nih.gov/articles/PMC6018097 : NEURAPRO 304, 1.4 g/d 6 mo; 3.4 y: 12 vs 14%; Vienna 2010 positive
+- spfolrev https://pmc.ncbi.nlm.nih.gov/articles/PMC10490031/ : low folate associated; reverse causation; simple model lacks sufficient support; BH4; lamotrigine
+- spmthfr CAP https://documents.cap.org/documents/MTHFR_ClinicanHandout.pdf : not for clots, pregnancy loss etc; depression listed as a limited indication for folate, though MTHFR-depression link not confirmed. ACMG 2020 addendum https://www.nature.com/articles/s41436-020-0843-0.pdf : 2013 guideline now a "clinical practice resource"
+- spbfarm https://bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RV_STP/g-l/kavakava.html?nn=702280 : revoked 21 Dec 2007; court overturned 25 Feb 2015; new revocation Dec 2019
+- spcochkava https://www.cochrane.org/evidence/CD003383_kava-extract-treating-anxiety : 12 trials 700; HAM-A 7 trials 380, 3.9 points (0.1-7.7); small, not robust
+- spfdakava 11 Aug 2020 https://fda.gov/media/169556/download : advisory 25 Mar 2002; WHO 93 cases, 7 deaths, 14 transplants; organic extracts higher rate; also aqueous in heavy drinkers
+- spkratom26 MMWR 2026 https://www.cdc.gov/mmwr/volumes/75/wr/mm7511a1.htm : 14,449 reports 2015-2025; 258 -> 3,434; 233 deaths, 79% multiple; opioids 62%
+- spkava26 https://www.cdc.gov/mmwr/volumes/75/wr/mm7512a1.htm : 3,101 2000-2025; 42 (2010) -> 203 (2025); 30% kratom; 8 deaths
+- spnacfda 1 Aug 2022 https://www.fda.gov/food/cfsan-constituent-updates/fda-releases-final-guidance-enforcement-discretion-certain-nac-products
+- spmsdgin https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/ginseng?ruleredirectid=746 : Siberian = Eleutherococcus, other genus
+- spb12 https://pmc.ncbi.nlm.nih.gov/articles/PMC6543499 : B12 neuro/psych; folate masks; <20% macrocytic anaemia; vegans, metformin, acid drugs, older
+- spdilin https://pmc.ncbi.nlm.nih.gov/articles/PMC4293199 : 7% 2004-05 -> 20% 2010-12; transplant 13 vs 3%
+- spmel24 MMWR 2024 https://www.cdc.gov/mmwr/volumes/73/wr/mm7309a5.htm : ~10,930 ED visits <=5y 2019-2022; 93.5% not hospitalised; gummies 47.3%
+- spsamehd https://pmc.ncbi.nlm.nih.gov/articles/PMC6917851 : 189 parent; 65 non-responders doubled; no diff SAMe, escitalopram, placebo
+- sphrt https://pmc.ncbi.nlm.nih.gov/articles/PMC5328413 : HRT first line
+- spusp https://usp.org/node/11126 : mark meaning
+- spaasld p2: stop at once; ALF = coagulopathy+encephalopathy -> transplant centre, ~25% spontaneous recovery; rechallenge generally avoided; NAC may be considered in DILI ALF adults
+- tmect https://pmc.ncbi.nlm.nih.gov/articles/PMC4844444 : no studies of herbs on ECT; ginkgo may raise threshold/bleeding; ginseng, valerian, kava sedate; SJW may potentiate succinylcholine; succinylcholine drug of choice
+- spnacmech Dean 2011 https://pmc.ncbi.nlm.nih.gov/articles/PMC3044191 : glutathione precursor; cystine-glutamate antiporter -> less glutamate release; hypothesis
+- sphypmech 2004 abstract https://pmc.ncbi.nlm.nih.gov/articles/PMC6741737 : hyperforin blocks uptake of 5-HT, NA, DA, GABA, glutamate; not at transporter site; sodium; unsettled
+- spvaler https://pmc.ncbi.nlm.nih.gov/articles/PMC7585905 : 60 studies 6,894; sleep quality 10 studies 1,065; inconsistent, extract quality; authors: could be safe and effective; no severe AEs

@@ -1,29 +1,274 @@
 {
- "sptask22": ["WFSBP and CANMAT taskforce 2022: guideline on nutrients and herbs in psychiatric disorders","https://informahealthcare.com/doi/full/10.1080/15622975.2021.2013041"],
- "sptasksum": ["Taskforce summary paper, Brazilian Journal of Psychiatry 2022","https://scielo.br/j/jbpsiq/a/Mvf4SzZTchY8YYbHKd3FkhJ"],
- "spisnpr": ["ISNPR 2019: practice guideline on omega-3 in major depression","https://karger.com/pps/article/88/5/263/283146/International-Society-for-Nutritional-Psychiatry"],
- "spcoch3": ["Cochrane 2021: omega-3 for depression in adults","https://pmc.ncbi.nlm.nih.gov/articles/PMC8612309"],
- "spvital": ["VITAL-DEP 2021: omega-3 to prevent depression (JAMA)","https://pmc.ncbi.nlm.nih.gov/articles/PMC8693224"],
- "sphyp02": ["Hypericum Depression Trial 2002: St. John's wort, sertraline and placebo (abstract)","https://pubmed.ncbi.nlm.nih.gov/11939866/"],
- "spnice222": ["NICE NG222: depression in adults, recommendation 1.4.38 on St. John's wort","https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909"],
- "spcochsjw": ["Cochrane 2008: St. John's wort for major depression (abstract)","https://pubmed.ncbi.nlm.nih.gov/18843608/"],
- "spapay": ["Apaydin 2016: St. John's wort for major depression, systematic review","https://pmc.ncbi.nlm.nih.gov/articles/PMC5010734"],
- "spafpg": ["American Family Physician 2023: US depression guidelines compared","https://www.aafp.org/afp/2023/0200/editorial-major-depressive-disorder-guidelines"],
- "spmhra": ["MHRA 2014: St. John's wort and hormonal contraceptives","https://www.gov.uk/drug-safety-update/st-john-s-wort-interaction-with-hormonal-contraceptives-including-implants"],
- "spsps": ["NHS Specialist Pharmacy Service: contraception with enzyme-inducing medicines","https://sps.nhs.uk/articles/using-contraception-with-enzyme-inducing-medicines"],
- "sphyf": ["Nicolussi 2020: St. John's wort interactions and hyperforin (three authors employed by a maker)","https://pmc.ncbi.nlm.nih.gov/articles/PMC7056460"],
- "spimai": ["Imai 2008: how fast CYP3A recovers after St. John's wort","https://pmc.ncbi.nlm.nih.gov/articles/PMC2432480"],
- "spfdaqa": ["FDA: questions and answers on dietary supplements","https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements"],
- "spfdamf": ["FDA March 2023: frequently asked questions about medical foods, third edition","https://fda.gov/media/97726/download"],
- "speph": ["FDA final rule, 11 February 2004: supplements with ephedrine alkaloids","https://www.govinfo.gov/content/pkg/FR-2004-02-11/html/04-2912.htm"],
- "spemah": ["European Medicines Agency: herbal medicinal products, routes to market","https://www.ema.europa.eu/de/human-regulatory-overview/herbal-medicinal-products"],
- "spphao": ["Philippine Department of Health Administrative Order 2010-0008: food supplement advertisements","https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/52051"],
- "spphca": ["Philippine Daily Inquirer, 22 December 2014: Court of Appeals upholds the supplement order","https://lifestyle.inquirer.net/?p=180816"],
- "spems": ["National surveillance 1990: eosinophilia-myalgia syndrome (abstract)","https://pubmed.ncbi.nlm.nih.gov/2398610/"],
- "sptuck": ["Tucker 2018: hidden drugs in supplements named in FDA warnings","https://pmc.ncbi.nlm.nih.gov/articles/PMC6324457"],
- "spnchs": ["US National Center for Health Statistics 2021: supplement use among adults, 2017 to 2018","https://www.cdc.gov/nchs/products/databriefs/db399.htm"],
- "spfoley": ["Foley 2019: telling medical providers about complementary medicine, meta-analysis","https://pmc.ncbi.nlm.nih.gov/articles/PMC6367405"],
- "spactam": ["Acta Medica Philippina: complementary medicine use in 3,072 adults in Luzon (abstract)","https://actamedicaphilippina.upm.edu.ph/index.php/acta/article/view/304"],
- "spcebu": ["Philippine Journal of Science: herbal supplement use in Metro Cebu, 2023 survey (abstract)","https://philjournalsci.dost.gov.ph/?p=5716"],
- "sphmds": ["US household survey 1997 to 1998: herbs, supplements and mental health","https://pmc.ncbi.nlm.nih.gov/articles/PMC2965367"]
+ "sptask22": [
+  "WFSBP and CANMAT taskforce 2022: guideline on nutrients and herbs in psychiatric disorders",
+  "https://informahealthcare.com/doi/full/10.1080/15622975.2021.2013041"
+ ],
+ "sptasksum": [
+  "Taskforce summary paper, Brazilian Journal of Psychiatry 2022",
+  "https://scielo.br/j/jbpsiq/a/Mvf4SzZTchY8YYbHKd3FkhJ"
+ ],
+ "spisnpr": [
+  "ISNPR 2019: practice guideline on omega-3 in major depression",
+  "https://karger.com/pps/article/88/5/263/283146/International-Society-for-Nutritional-Psychiatry"
+ ],
+ "spcoch3": [
+  "Cochrane 2021: omega-3 for depression in adults",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8612309"
+ ],
+ "spvital": [
+  "VITAL-DEP 2021: omega-3 to prevent depression (JAMA)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8693224"
+ ],
+ "sphyp02": [
+  "Hypericum Depression Trial 2002: St. John's wort, sertraline and placebo (abstract)",
+  "https://pubmed.ncbi.nlm.nih.gov/11939866/"
+ ],
+ "spnice222": [
+  "NICE NG222: depression in adults, recommendation 1.4.38 on St. John's wort",
+  "https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909"
+ ],
+ "spcochsjw": [
+  "Cochrane 2008: St. John's wort for major depression (abstract)",
+  "https://pubmed.ncbi.nlm.nih.gov/18843608/"
+ ],
+ "spapay": [
+  "Apaydin 2016: St. John's wort for major depression, systematic review",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5010734"
+ ],
+ "spafpg": [
+  "American Family Physician 2023: US depression guidelines compared",
+  "https://www.aafp.org/afp/2023/0200/editorial-major-depressive-disorder-guidelines"
+ ],
+ "spmhra": [
+  "MHRA 2014: St. John's wort and hormonal contraceptives",
+  "https://www.gov.uk/drug-safety-update/st-john-s-wort-interaction-with-hormonal-contraceptives-including-implants"
+ ],
+ "spsps": [
+  "NHS Specialist Pharmacy Service: contraception with enzyme-inducing medicines",
+  "https://sps.nhs.uk/articles/using-contraception-with-enzyme-inducing-medicines"
+ ],
+ "sphyf": [
+  "Nicolussi 2020: St. John's wort interactions and hyperforin (three authors employed by a maker)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7056460"
+ ],
+ "spimai": [
+  "Imai 2008: how fast CYP3A recovers after St. John's wort",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2432480"
+ ],
+ "spfdaqa": [
+  "FDA: questions and answers on dietary supplements",
+  "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements"
+ ],
+ "spfdamf": [
+  "FDA March 2023: frequently asked questions about medical foods, third edition",
+  "https://fda.gov/media/97726/download"
+ ],
+ "speph": [
+  "FDA final rule, 11 February 2004: supplements with ephedrine alkaloids",
+  "https://www.govinfo.gov/content/pkg/FR-2004-02-11/html/04-2912.htm"
+ ],
+ "spemah": [
+  "European Medicines Agency: herbal medicinal products, routes to market",
+  "https://www.ema.europa.eu/de/human-regulatory-overview/herbal-medicinal-products"
+ ],
+ "spphao": [
+  "Philippine Department of Health Administrative Order 2010-0008: food supplement advertisements",
+  "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/52051"
+ ],
+ "spphca": [
+  "Philippine Daily Inquirer, 22 December 2014: Court of Appeals upholds the supplement order",
+  "https://lifestyle.inquirer.net/?p=180816"
+ ],
+ "spems": [
+  "National surveillance 1990: eosinophilia-myalgia syndrome (abstract)",
+  "https://pubmed.ncbi.nlm.nih.gov/2398610/"
+ ],
+ "sptuck": [
+  "Tucker 2018: hidden drugs in supplements named in FDA warnings",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6324457"
+ ],
+ "spnchs": [
+  "US National Center for Health Statistics 2021: supplement use among adults, 2017 to 2018",
+  "https://www.cdc.gov/nchs/products/databriefs/db399.htm"
+ ],
+ "spfoley": [
+  "Foley 2019: telling medical providers about complementary medicine, meta-analysis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6367405"
+ ],
+ "spactam": [
+  "Acta Medica Philippina: complementary medicine use in 3,072 adults in Luzon (abstract)",
+  "https://actamedicaphilippina.upm.edu.ph/index.php/acta/article/view/304"
+ ],
+ "spcebu": [
+  "Philippine Journal of Science: herbal supplement use in Metro Cebu, 2023 survey (abstract)",
+  "https://philjournalsci.dost.gov.ph/?p=5716"
+ ],
+ "sphmds": [
+  "US household survey 1997 to 1998: herbs, supplements and mental health",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2965367"
+ ],
+ "spwise": [
+  "NCCIH: using dietary supplements wisely",
+  "https://www.nccih.nih.gov/health/using-dietary-supplements-wisely/"
+ ],
+ "spusp": [
+  "USP: what the USP Verified Mark means",
+  "https://usp.org/node/11126"
+ ],
+ "spkrdeath": [
+  "CDC 2019: overdose deaths with kratom detected, 2016 to 2017",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6459583"
+ ],
+ "spkrsurv": [
+  "Online survey of 2,798 kratom users, 2017",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7423016"
+ ],
+ "spkrnsduh": [
+  "Palamar 2021: past-year kratom use in the 2019 US national survey",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8319032"
+ ],
+ "spkratom26": [
+  "CDC 2026: kratom reports to US poison centres, 2015 to 2025",
+  "https://www.cdc.gov/mmwr/volumes/75/wr/mm7511a1.htm"
+ ],
+ "spkava26": [
+  "CDC 2026: kava reports to US poison centres, 2000 to 2025",
+  "https://www.cdc.gov/mmwr/volumes/75/wr/mm7512a1.htm"
+ ],
+ "spkrtx": [
+  "Review 2023: kratom, dependence and treatment",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10111073"
+ ],
+ "sp7ohrec": [
+  "US health department, 29 July 2025: FDA recommends control of 7-OH",
+  "https://www.hhs.gov/press-room/fda-7-oh-scheduling-recommendation.html"
+ ],
+ "sp7ohdea": [
+  "Healio, 7 December 2026: DEA temporary scheduling of 7-OH",
+  "https://www.healio.com/news/primary-care/20261207/dea-announces-temporary-scheduling-for-kratomderived-opioids"
+ ],
+ "spseed": [
+  "Case report and review: seizures after eating ginkgo seeds",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7007935"
+ ],
+ "spashw": [
+  "NCCIH: ashwagandha",
+  "https://nccih.nih.gov/health/ashwagandha"
+ ],
+ "spashed": [
+  "Editorial 2024 against the Danish ashwagandha ban (authors work in the field)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11403136"
+ ],
+ "spanx": [
+  "NCCIH digest: anxiety and complementary approaches",
+  "https://nccih.nih.gov/health/providers/digest/anxiety-science"
+ ],
+ "sporange": [
+  "NCCIH: bitter orange",
+  "https://nccih.nih.gov/health/bitterorange"
+ ],
+ "spaasld": [
+  "AASLD guidance 2022: liver injury from drugs, herbs and supplements",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/"
+ ],
+ "spaasldt": [
+  "AASLD guidance 2022: table of herbs and supplements that injure the liver",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/table/T7"
+ ],
+ "spdilin": [
+  "Navarro 2014: supplement liver injury in the US DILI Network",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4293199"
+ ],
+ "sparis": [
+  "Canadian Medical Association Journal 2004: herbs with aristolochic acid",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC514638"
+ ],
+ "spphen": [
+  "CDC 2020: phenibut reports to US poison centres, 2009 to 2019",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7470459"
+ ],
+ "spenergy": [
+  "Richards 2016: energy drinks and mental health, review",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892220"
+ ],
+ "spwho": [
+  "WHO 2019: lowering the risk of cognitive decline and dementia, summary",
+  "https://cdn.who.int/media/docs/default-source/mental-health/dementia/english_foreward_executive_summary_dementia_guidelines.pdf"
+ ],
+ "sptian": [
+  "FDA, 9 May 2025: tianeptine products, serious harm and deaths",
+  "https://www.fda.gov/consumers/consumer-updates/tianeptine-products-linked-serious-harm-overdoses-death"
+ ],
+ "spspaqi": [
+  "OpenAnesthesia 2025: herbal supplements and anaesthesia, with the SPAQI consensus",
+  "https://www.openanesthesia.org/keywords/herbal-supplements-and-anesthesia/"
+ ],
+ "spprac": [
+  "EMA safety committee, September 2023: omega-3 medicines and atrial fibrillation",
+  "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-25-28-september-2023"
+ ],
+ "spneura": [
+  "NEURAPRO follow-up: omega-3 to prevent psychosis",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018097"
+ ],
+ "spfolrev": [
+  "Review 2023: folate and depression",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10490031/"
+ ],
+ "spmthfr": [
+  "College of American Pathologists: MTHFR testing, handout for clinicians",
+  "https://documents.cap.org/documents/MTHFR_ClinicanHandout.pdf"
+ ],
+ "spacmg": [
+  "American College of Medical Genetics 2020: addendum on MTHFR testing",
+  "https://www.nature.com/articles/s41436-020-0843-0.pdf"
+ ],
+ "spbfarm": [
+  "German regulator (BfArM): kava, dates of its decisions",
+  "https://bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RV_STP/g-l/kavakava.html?nn=702280"
+ ],
+ "spcochkava": [
+  "Cochrane: kava extract for anxiety",
+  "https://www.cochrane.org/evidence/CD003383_kava-extract-treating-anxiety"
+ ],
+ "spfdakava": [
+  "FDA memorandum, 11 August 2020: kava",
+  "https://fda.gov/media/169556/download"
+ ],
+ "spnacfda": [
+  "FDA, 1 August 2022: final guidance on NAC supplements",
+  "https://www.fda.gov/food/cfsan-constituent-updates/fda-releases-final-guidance-enforcement-discretion-certain-nac-products"
+ ],
+ "spmsdgin": [
+  "MSD Manual, professional: ginseng",
+  "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/ginseng?ruleredirectid=746"
+ ],
+ "spb12": [
+  "Review: vitamin B12 deficiency",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6543499"
+ ],
+ "spmel24": [
+  "CDC 2024: emergency visits for melatonin in young children, 2019 to 2022",
+  "https://www.cdc.gov/mmwr/volumes/73/wr/mm7309a5.htm"
+ ],
+ "spsamehd": [
+  "Trial analysis: doubling SAMe, escitalopram or placebo in non-responders",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6917851"
+ ],
+ "sphrt": [
+  "Review: trichotillomania and its treatment",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5328413"
+ ],
+ "spnacmech": [
+  "Dean 2011: N-acetylcysteine in psychiatry, review",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3044191"
+ ],
+ "sphypmech": [
+  "Review 2004: how hyperforin acts (abstract)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6741737"
+ ],
+ "spvaler": [
+  "Shinjyo 2020: valerian for sleep, systematic review",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7585905"
+ ]
 }
