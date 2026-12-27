@@ -1058,11 +1058,12 @@
     "Zyprexa Zydis",
     "Zyprexa IntraMuscular",
     "Zyprexa Relprevv",
-    "Symbyax (with fluoxetine)"
+    "Symbyax (with fluoxetine)",
+    "Weltruza"
    ],
    "ph": []
   },
-  "summary": "Highly effective, sedating, and the most weight gain after clozapine; short-acting IM for agitation; pamoate depot every 2 or 4 weeks needs 3 hours of observation after each injection.",
+  "summary": "Highly effective, sedating, and the most weight gain after clozapine; short-acting IM for agitation; pamoate depot (Relprevv) every 2 or 4 weeks needs 3 hours of observation after each injection; monthly subcutaneous Weltruza has no required observation period.",
   "mechanism": "**5-HT2A and D2 antagonist** (thienobenzodiazepine) with strong H1, muscarinic and moderate alpha-1 blockade, which explains sedation, appetite and weight gain, and anticholinergic effects. Cleared by glucuronidation and **CYP1A2**, so smoking speeds clearance.",
   "ind": [
    "schizophrenia",
@@ -1074,7 +1075,7 @@
   ],
   "indications": {
    "approved": [
-    "Schizophrenia: adults and adolescents 13 to 17 (oral); adults (Relprevv)",
+    "Schizophrenia: adults and adolescents 13 to 17 (oral); adults (Relprevv, Weltruza)",
     "Bipolar I mania or mixed episodes: adults and adolescents 13 to 17 alone; adults with lithium or valproate; maintenance (oral)",
     "With fluoxetine: bipolar I depression (adults and ages 10 to 17) and treatment-resistant depression (adults). Olanzapine alone is not indicated for these",
     "Agitation in schizophrenia or bipolar I mania, adults (IM)"
@@ -1085,7 +1086,7 @@
    "Increased mortality in elderly patients with dementia-related psychosis; not approved for that use.",
    "**Relprevv: post-injection delirium/sedation syndrome** — observe for at least 3 hours after every injection in a registered facility."
   ],
-  "forms": "Tablets 2.5, 5, 7.5, 10, 15, 20 mg; orally disintegrating (Zydis) 5, 10, 15, 20 mg; IM injection 10 mg vial (short-acting); Zyprexa Relprevv (olanzapine pamoate) 210, 300, 405 mg vials, gluteal IM only",
+  "forms": "Tablets 2.5, 5, 7.5, 10, 15, 20 mg; orally disintegrating (Zydis) 5, 10, 15, 20 mg; IM injection 10 mg vial (short-acting); Zyprexa Relprevv (olanzapine pamoate) 210, 300, 405 mg vials, gluteal IM only; Weltruza (olanzapine extended-release) 318, 425, 531 mg single-dose vials for reconstitution, monthly subcutaneous abdominal injection only",
   "dose": {
    "start": "Schizophrenia: 5 to 10 mg once a day, aiming for 10 mg within a few days. Mania: 10 to 15 mg once a day (10 mg with lithium or valproate)",
    "titration": "Steps of 5 mg; at least a week apart in schizophrenia, at least 24 hours apart in mania",
@@ -1095,23 +1096,24 @@
     "Start at 5 mg in the debilitated, those prone to hypotension, slow metabolisers (for example non-smoking women over 65) or the frail elderly.",
     "Adolescents: start 2.5 or 5 mg, target 10 mg.",
     "**IM for agitation**: 10 mg (5 or 7.5 mg if needed; elderly 5 mg; debilitated 2.5 mg). May repeat up to 3 doses of 10 mg, 2 to 4 hours apart; check for orthostatic hypotension before each repeat. Not IV or SC. Avoid giving with parenteral benzodiazepines (excess sedation, cardiorespiratory depression).",
-    "With fluoxetine (evening): start olanzapine 5 mg plus fluoxetine 20 mg; olanzapine 5 to 12.5 mg for bipolar depression, 5 to 20 mg for resistant depression."
+    "With fluoxetine (evening): start olanzapine 5 mg plus fluoxetine 20 mg; olanzapine 5 to 12.5 mg for bipolar depression, 5 to 20 mg for resistant depression.",
+    "**Weltruza** with a strong CYP1A2 inhibitor (for example fluvoxamine): consider a lower dose; if 318 mg is not tolerated, use another olanzapine product at a lower dose or another treatment. With strong CYP1A2 or glucuronidation inducers: monitor and consider a higher dose."
    ]
   },
   "lai": {
-   "product": "**Zyprexa Relprevv** (olanzapine pamoate), deep gluteal IM only with a 19-gauge 1.5 inch needle (2 inch in obesity); aspirate first and use a new kit if blood appears. Confirm tolerability with oral olanzapine first. **REMS program**: prescriber, facility and patient must be enrolled.",
-   "start": "From the stable oral dose, for the first 8 weeks: **10 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 15 mg → 300 mg every 2 weeks; 20 mg → 300 mg every 2 weeks.** Debilitated or hypotension-prone patients: 150 mg every 4 weeks, raised cautiously.",
-   "maintenance": "After 8 weeks: **10 mg → 150 mg every 2 weeks or 300 mg every 4 weeks; 15 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 20 mg → 300 mg every 2 weeks.** Doses above 300 mg every 2 weeks or 405 mg every 4 weeks not studied.",
-   "overlap": "No oral overlap is required; the higher first-8-week doses do the loading.",
-   "missed": "The label gives no missed-dose rule. **After every injection**: continuous observation for at least **3 hours** in a registered facility with emergency access; confirm the patient is alert before release, accompanied home, and does not drive for the rest of the day."
+   "product": "**Zyprexa Relprevv** (olanzapine pamoate), deep gluteal IM only with a 19-gauge 1.5 inch needle (2 inch in obesity); aspirate first and use a new kit if blood appears. Confirm tolerability with oral olanzapine first. **REMS program**: prescriber, facility, patient and pharmacy must be enrolled. **Weltruza** (olanzapine extended-release), monthly **subcutaneous, abdomen only** (not within 2 inches of the navel), prepared and given by a healthcare professional. If tolerability is not already shown, establish it with oral olanzapine first.",
+   "start": "**Relprevv**, from the stable oral dose, for the first 8 weeks: **10 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 15 mg → 300 mg every 2 weeks; 20 mg → 300 mg every 2 weeks.** Debilitated or hypotension-prone patients: 150 mg every 4 weeks, raised cautiously. **Weltruza**, once a month: **oral 10 mg a day → 318 mg; 15 mg → 425 mg; 20 mg → 531 mg.** No loading dose. Switching from oral olanzapine, give the first injection the day after the last tablet.",
+   "maintenance": "**Relprevv**, after 8 weeks: **10 mg → 150 mg every 2 weeks or 300 mg every 4 weeks; 15 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 20 mg → 300 mg every 2 weeks.** Doses above 300 mg every 2 weeks or 405 mg every 4 weeks not studied. **Weltruza**: same monthly dose as at the start (318, 425 or 531 mg).",
+   "overlap": "**Relprevv**: no oral overlap is required; the higher first-8-week doses do the loading. **Weltruza**: no oral supplementation and no loading dose.",
+   "missed": "**Relprevv**: the label gives no missed-dose rule. **After every injection**: continuous observation for at least **3 hours** in a registered facility with emergency access; confirm the patient is alert before release, accompanied home, and does not drive for the rest of the day. **Weltruza**: may be given up to **1 week early or late**; if more than 5 weeks have passed since the last dose, give it as soon as possible and time later doses from that date. No set observation period, but warn about post-injection delirium/sedation syndrome at every injection."
   },
   "special": {
    "pregnancy": "Neonatal EPS or withdrawal after third-trimester exposure; no teratogenicity in animal studies. Pregnancy registry available. Screen for gestational diabetes.",
    "lactation": "Passes into breast milk; watch the infant for sedation, irritability, poor feeding and EPS.",
    "renal": "No dose change (only 7% excreted unchanged); not removed by dialysis.",
    "hepatic": "Little effect on kinetics in mild to moderate impairment; use caution and check liver tests.",
-   "elderly": "Start 5 mg (IM 5 mg); half-life about 1.5 times longer; orthostasis, falls and anticholinergic effects. Boxed dementia warning.",
-   "pediatric": "Oral for schizophrenia and mania from 13 years (with fluoxetine for bipolar depression from 10). Adolescents gain more weight and have larger rises in lipids, prolactin and liver enzymes than adults. Relprevv not studied under 18."
+   "elderly": "Start 5 mg (IM 5 mg); half-life about 1.5 times longer; orthostasis, falls and anticholinergic effects. Boxed dementia warning. Weltruza trials had no one 65 or older; its lowest strength, 318 mg, matches 10 mg a day by mouth, so use another form if a lower dose is needed.",
+   "pediatric": "Oral for schizophrenia and mania from 13 years (with fluoxetine for bipolar depression from 10). Adolescents gain more weight and have larger rises in lipids, prolactin and liver enzymes than adults. Relprevv not studied under 18; Weltruza safety and effectiveness not established under 18."
   },
   "effects": {
    "common": [
@@ -1120,11 +1122,12 @@
     "Dry mouth, constipation, dyspepsia",
     "Dizziness, orthostatic hypotension",
     "Asthenia, tremor, akathisia",
-    "Raised ALT, prolactin, lipids"
+    "Raised ALT, prolactin, lipids",
+    "Injection-site reactions with **Weltruza**: 29% vs 8% on placebo over 8 weeks (pain 10% vs 4%)"
    ],
    "serious": [
     "Hyperglycaemia, diabetes (including ketoacidosis), marked dyslipidaemia",
-    "**Post-injection delirium/sedation syndrome** (Relprevv): in under 0.1% of injections, about 2% of patients over time",
+    "**Post-injection delirium/sedation syndrome** (Relprevv): in under 0.1% of injections, about 2% of patients over time; no cases in Weltruza premarketing trials, but its risk is unknown",
     "DRESS (drug reaction with eosinophilia and systemic symptoms)",
     "Neuroleptic malignant syndrome",
     "Tardive dyskinesia",
@@ -1147,7 +1150,8 @@
    "Blood pressure and orthostasis during titration and with IM use",
    "Liver tests if symptoms or hepatic disease",
    "CBC if past leukopenia",
-   "Relprevv: 3-hour post-injection observation and REMS documentation"
+   "Relprevv: 3-hour post-injection observation and REMS documentation",
+   "Weltruza: warn about post-injection delirium/sedation syndrome at every injection and watch for signs of olanzapine overdose; no set observation period"
   ],
   "interactions": [
    "**Smoking** (CYP1A2 induction) raises clearance about 40%: levels rise when a patient stops smoking, for example on admission to a smoke-free ward.",
@@ -1171,6 +1175,12 @@
     "title": "Hyperprolactinaemia warning",
     "text": "The US label added a separate warning on **hyperprolactinaemia** in January 2025.",
     "source": "Zyprexa prescribing information, revised January 2026"
+   },
+   {
+    "year": "2026",
+    "title": "Monthly subcutaneous olanzapine",
+    "text": "On 9 October 2026 Teva announced FDA approval of **Weltruza** for schizophrenia in adults. Unlike Relprevv, its label has no boxed warning for post-injection delirium/sedation syndrome (the dementia boxed warning remains). The syndrome was not seen in premarketing trials, but the risk is unknown.",
+    "source": "Weltruza prescribing information, revised October 2026; Teva press release"
    }
   ],
   "sources": [
@@ -1183,6 +1193,16 @@
     "label": "Zyprexa Relprevv prescribing information (FDA label)",
     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022173s043lbl022173s040lbl.pdf",
     "date": "2026-05"
+   },
+   {
+    "label": "Weltruza (olanzapine) prescribing information (FDA label), revised October 2026",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Teva press release: FDA approval of Weltruza, 9 October 2026",
+    "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+    "date": "2026-12"
    }
   ]
  },

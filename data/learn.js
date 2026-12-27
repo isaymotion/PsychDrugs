@@ -567,13 +567,17 @@ window.PD_LEARN = {
     },
     {
      "drug": "olanzapine",
-     "every": "Every 2 or 4 weeks",
-     "cover": "No oral overlap required",
-     "extra": "Observe for at least 3 hours after every injection",
+     "every": "Relprevv (into muscle): every 2 or 4 weeks. Weltruza (under the skin): once a month",
+     "cover": "No oral overlap or loading dose for either",
+     "extra": "Relprevv: observe for at least 3 hours after every injection. Weltruza: no set observation period, but warn about the same syndrome each time",
      "sources": [
       {
        "label": "Zyprexa Relprevv prescribing information (FDA label)",
        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022173s043lbl022173s040lbl.pdf"
+      },
+      {
+       "label": "Weltruza (olanzapine) prescribing information (FDA label), revised October 2026",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf"
       }
      ]
     },
@@ -15454,7 +15458,7 @@ window.PD_LEARN = {
     {
      "id": "ax-mk-08",
      "title": "Beta-blockers",
-     "text": "None here has a US-labelled psychiatric use. Propranolol is used off-label for {{akathisia}} (20 to 120 mg a day) and performance anxiety (about 40 mg 1 hour before, though evidence is {{insufficient}} for routine use). Atenolol was {{negative}} in social anxiety disorder. Never stop one {{abruptly}}. Propranolol, nadolol and pindolol are contraindicated in {{asthma}}; atenolol is generally avoided in it too. All five can hide signs of {{hypoglycaemia}} and thyrotoxicosis.",
+     "text": "None here has a US-labelled psychiatric use. Propranolol is used off-label for {{akathisia}} (20 to 120 mg a day) and performance anxiety (about 40 mg 1 hour before, though evidence is {{insufficient}} for routine use). Atenolol was {{negative}} in social anxiety disorder. Never stop one {{abruptly}}. In overdose {{propranolol}} is singled out: seizures and a wide QRS. Propranolol, nadolol and pindolol are contraindicated in {{asthma}}; atenolol is generally avoided in it too. All five can hide signs of {{hypoglycaemia}} and thyrotoxicosis.",
      "drugs": [
       "propranolol",
       "atenolol",
@@ -15488,7 +15492,7 @@ window.PD_LEARN = {
     {
      "id": "ax-mk-09",
      "title": "Barbiturates and meprobamate",
-     "text": "Phenobarbital, pentobarbital, methohexital and meprobamate are rated {{high}} for overdose danger. The three barbiturates are contraindicated in {{porphyria}}, and meprobamate in acute intermittent porphyria. Phenobarbital and pentobarbital are {{enzyme inducers}} that weaken warfarin and {{hormonal contraceptives}} (pentobarbital: progestins as well as oestrogens). Phenobarbital lasts: half-life {{53 to 118 hours}} in adults. Abrupt withdrawal of phenobarbital, pentobarbital or meprobamate can cause {{seizures}}.",
+     "text": "Phenobarbital, pentobarbital, methohexital and meprobamate are rated {{high}} for overdose danger. The three barbiturates are contraindicated in {{porphyria}}, and meprobamate in acute intermittent porphyria. Phenobarbital and pentobarbital are {{enzyme inducers}} that weaken warfarin and {{hormonal contraceptives}} (oestrogens and progestins). Phenobarbital lasts: half-life {{53 to 118 hours}} in adults. Abrupt withdrawal of phenobarbital, pentobarbital or meprobamate can cause {{seizures}}.",
      "drugs": [
       "phenobarbital",
       "pentobarbital",
@@ -17137,7 +17141,7 @@ window.PD_LEARN = {
      {
       "a": "Phenobarbital or pentobarbital",
       "b": "warfarin, corticosteroids or hormonal contraceptives",
-      "text": "Enzyme induction makes them **work less well**. The pentobarbital page names progestins as well as oestrogens, so a progestin-only method is not a safe swap.",
+      "text": "Enzyme induction makes them **work less well**. Oestrogens and progestins are both affected, so a progestin-only method is not a safe swap.",
       "dir": "down",
       "from": [
        "phenobarbital",
@@ -17452,6 +17456,7 @@ window.PD_LEARN = {
         "drugs": {
          "midazolam": "Cirrhosis: half-life up 2.5 times",
          "estazolam": "Label asks for caution",
+         "chlordiazepoxide": "Cirrhosis: clearance about 3-fold lower; metabolites accumulate",
          "meprobamate": "Can accumulate",
          "methohexital": "Severe: consider another agent",
          "pindolol": "Use with caution",
@@ -17468,7 +17473,6 @@ window.PD_LEARN = {
        {
         "label": "No specific dose given",
         "drugs": {
-         "chlordiazepoxide": "Usual precautions; check liver tests in long use",
          "clorazepate": "Check liver tests in long use",
          "oxazepam": "No active metabolite",
          "flurazepam": "Watch for excess sedation",
@@ -17482,36 +17486,41 @@ window.PD_LEARN = {
      {
       "id": "older",
       "label": "Older adults",
-      "shared": "The rows show only what each drug page says. A drug outside the first row is not thereby recommended for older adults: sedatives add to falls, confusion and breathing risk.",
+      "shared": "The first row is the 2023 Beers Criteria. For benzodiazepines the criteria list exceptions: seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, anaesthesia for procedures. The notes give the label start if one is used. A drug in a lower row is not thereby recommended: sedatives add to falls, confusion and breathing risk.",
       "cats": [
        {
-        "label": "Listed as a drug to avoid",
+        "label": "Beers Criteria 2023: avoid",
         "drugs": {
-         "meprobamate": "Beers criteria"
+         "meprobamate": "Dependence and marked sedation",
+         "alprazolam": "If used: start low",
+         "chlordiazepoxide": "If used: 10 mg a day or less at first",
+         "clonazepam": "If used: start low",
+         "clorazepate": "If used: 7.5 to 15 mg a day",
+         "diazepam": "If used: 2 to 2.5 mg; accumulates",
+         "lorazepam": "If used: start 1 to 2 mg a day",
+         "midazolam": "If used: lower doses; more breathing depression",
+         "oxazepam": "If used: 10 mg three times a day",
+         "estazolam": "If used: 0.5 mg if small or debilitated",
+         "temazepam": "If used: start 7.5 mg",
+         "triazolam": "If used: start 0.125 mg, maximum 0.25 mg",
+         "phenobarbital": "No exceptions listed; may excite or confuse"
+        }
+       },
+       {
+        "label": "Off the main Beers list, still potentially inappropriate",
+        "drugs": {
+         "flurazepam": "15 mg only",
+         "quazepam": "Start low; more sensitive",
+         "pentobarbital": "Lower dose"
         }
        },
        {
         "label": "Start lower or go carefully",
         "drugs": {
-         "alprazolam": "Start low",
-         "chlordiazepoxide": "Start 5 mg two to four times a day, no more than 10 mg a day at first",
-         "clonazepam": "Start low",
-         "clorazepate": "7.5 to 15 mg a day",
-         "diazepam": "2 to 2.5 mg; accumulates",
-         "lorazepam": "Start 1 to 2 mg a day",
-         "midazolam": "Lower doses; more breathing depression",
-         "oxazepam": "10 mg three times a day",
-         "estazolam": "0.5 mg if small or debilitated",
-         "flurazepam": "15 mg only",
-         "quazepam": "Start low; more sensitive",
-         "temazepam": "Start 7.5 mg",
-         "triazolam": "Start 0.125 mg, maximum 0.25 mg",
          "atenolol": "Start low",
          "metoprolol": "Start low",
          "propranolol": "Low end of the range",
          "methohexital": "Low end of the range",
-         "pentobarbital": "Lower dose",
-         "phenobarbital": "Reduce; may excite or confuse",
          "dexmedetomidine": "Lower Igalmi doses"
         }
        },

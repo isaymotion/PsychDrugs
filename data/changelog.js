@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.25',
+    date: '2026-12-27',
+    title: 'Drug page corrections: olanzapine, beta-blockers, sedatives',
+    items: [
+      { type: 'correction', text: 'Olanzapine: the monthly injection under the skin (Weltruza) added beside Zyprexa Relprevv. Beta-blockers: propranolol is now rated high for overdose danger, with its overdose signs; atenolol, metoprolol and nadolol are rated moderate. Benzodiazepines and barbiturates: the 2023 Beers Criteria line for older adults. Also corrected: phenobarbital (withdrawal timing, contraceptives), chlordiazepoxide (older adults, liver, metabolites), lorazepam (alcohol withdrawal, catatonia), thiamine and glucose, diazepam, clonazepam, triazolam, nadolol, pindolol and pentobarbital.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.24',
     date: '2026-12-27',
     title: 'Anxiolytics and sedatives: lesson, study guide, flashcards and mnemonics',

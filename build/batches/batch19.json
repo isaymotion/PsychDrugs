@@ -301,7 +301,7 @@
    "lactation": "Passes into breast milk. **Breastfeeding is not recommended.**",
    "renal": "No specific dose given.",
    "hepatic": "No specific dose given. Metabolised in the liver; check liver tests with long use.",
-   "elderly": "**Start low** (7.5 to 15 mg/day for anxiety), raise slowly and watch closely.",
+   "elderly": "**Start low** (7.5 to 15 mg/day for anxiety), raise slowly and watch closely. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
    "pediatric": "Not recommended under age 9."
   },
   "effects": {
@@ -372,6 +372,11 @@
     "label": "Tranxene T-Tab NDC record (discontinued 2023), NDCList",
     "url": "https://ndclist.com/ndc/55292-304",
     "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "date": "2026-12"
    }
   ]
  },
@@ -422,7 +427,7 @@
    "lactation": "**Breastfeeding is not recommended** (long half-life, accumulation, infant sedation and withdrawal).",
    "renal": "No specific dose given; the label asks for caution.",
    "hepatic": "No specific dose given; the label asks for caution.",
-   "elderly": "1 mg to start if healthy; **0.5 mg** if small or debilitated.",
+   "elderly": "1 mg to start if healthy; **0.5 mg** if small or debilitated. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
    "pediatric": "Safety and effectiveness under 18 not established."
   },
   "effects": {
@@ -487,6 +492,11 @@
     "label": "Abbott to discontinue ProSom, BioSpace, May 2007",
     "url": "https://www.biospace.com/b-abbott-b-to-discontinue-prosom-estazolam",
     "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "date": "2026-12"
    }
   ]
  },
@@ -537,7 +547,7 @@
    "lactation": "**Breastfeeding is not recommended** (long half-life, accumulation, infant sedation and poor feeding).",
    "renal": "No specific dose given. Watch for excess sedation.",
    "hepatic": "No specific dose given. Watch for excess sedation.",
-   "elderly": "**Limit to 15 mg.** The metabolite lasts far longer in older men (mean 160 vs 74 hours).",
+   "elderly": "**Limit to 15 mg.** The metabolite lasts far longer in older men (mean 160 vs 74 hours). Beers Criteria 2023: moved off the main list (low US use), but the panel still considers it **potentially inappropriate** in older adults.",
    "pediatric": "Safety and effectiveness not established."
   },
   "effects": {
@@ -605,6 +615,11 @@
     "label": "Dalmane brand status, GoodRx",
     "url": "https://www.goodrx.com/dalmane/what-is",
     "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "date": "2026-12"
    }
   ]
  },
@@ -655,7 +670,7 @@
    "lactation": "Passes into breast milk. Weigh benefit against need; watch the infant for sedation, poor feeding and poor weight gain.",
    "renal": "No specific dose given.",
    "hepatic": "No specific dose given; extensively metabolised in the liver.",
-   "elderly": "More sensitive: start low and watch closely. The longest-lasting metabolite stays about **twice as long**.",
+   "elderly": "More sensitive: start low and watch closely. The longest-lasting metabolite stays about **twice as long**. Beers Criteria 2023: moved off the main list (low US use), but the panel still considers it **potentially inappropriate** in older adults.",
    "pediatric": "Safety and effectiveness not established."
   },
   "effects": {
@@ -724,6 +739,11 @@
    {
     "label": "Doral product site (availability), Galt Pharmaceuticals",
     "url": "https://doralrx.com/",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
     "date": "2026-12"
    }
   ]

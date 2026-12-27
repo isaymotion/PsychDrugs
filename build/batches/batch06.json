@@ -49,7 +49,7 @@
    "lactation": "Passes into milk and may cause sedation or withdrawal in the infant. **Breastfeeding is not recommended.**",
    "renal": "No renal dosing section in the label.",
    "hepatic": "Half-life was 19.7 h vs 11.4 h in alcoholic liver disease. Lower the dose.",
-   "elderly": "Clearance is lower and levels higher (half-life about 16 h). Start low.",
+   "elderly": "Clearance is lower and levels higher (half-life about 16 h). Start low. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
    "pediatric": "Not approved for children; not established."
   },
   "effects": {
@@ -106,6 +106,11 @@
    {
     "label": "Alprazolam extended-release tablets (Teva), DailyMed label, revised 5/2023",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f6e4656-689f-46a6-a8ed-54ee55583357",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
     "date": "2026-12"
    }
   ]
@@ -242,7 +247,7 @@
   ],
   "forms": "Capsules 5, 10, 25 mg",
   "dose": {
-   "start": "Mild to moderate anxiety: 5 or 10 mg three to four times a day. Severe anxiety: 20 or 25 mg three to four times a day. Elderly or debilitated: 5 mg two to four times a day, not above 10 mg/day at the start",
+   "start": "Mild to moderate anxiety: 5 or 10 mg three to four times a day. Severe anxiety: 20 or 25 mg three to four times a day. Elderly or debilitated: 10 mg a day or less at first (for example 5 mg twice a day), raised gradually as tolerated within 5 mg two to four times a day",
    "titration": "Adjust to response. Alcohol withdrawal: 50 to 100 mg, repeated as needed",
    "range": "Use the per-dose ranges above. Children 6 and over: 5 mg two to four times a day, may rise to 10 mg two to three times a day",
    "max": "Alcohol withdrawal: up to 300 mg/day, then reduce to maintenance. No other maximum stated",
@@ -258,8 +263,8 @@
    "pregnancy": "Late use can cause neonatal sedation and withdrawal (a registry exists). First-trimester use may raise malformation risk; avoid.",
    "lactation": "Breastfeeding is not recommended.",
    "renal": "No specific adjustment; usual precautions.",
-   "hepatic": "No specific adjustment; usual precautions. Check liver tests with long use.",
-   "elderly": "Start at 5 mg two to four times a day; confusion and ataxia are more likely.",
+   "hepatic": "**Caution:** clearance is about 3-fold lower in cirrhosis and active metabolites accumulate. With significant liver disease, ASAM 2020 advises a benzodiazepine that depends less on hepatic metabolism. Check liver tests with long use.",
+   "elderly": "Start with **10 mg a day or less** (for example 5 mg twice a day) and raise gradually only as tolerated, within 5 mg two to four times a day; confusion and ataxia are more likely. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
    "pediatric": "From age 6: 5 mg two to four times a day. Not recommended under 6."
   },
   "effects": {
@@ -302,7 +307,7 @@
    "half": "24 to 48 hours per label",
    "notes": [
     "Peak levels after several hours. Urine: 1 to 2% unchanged, 3 to 6% as conjugate.",
-    "Active metabolite half-lives and protein binding were not established in the source."
+    "**Active metabolites**: desmethylchlordiazepoxide, demoxepam, desmethyldiazepam (nordiazepam) and oxazepam. Nordiazepam's half-life may be as long as **4 to 6 days**; in cirrhosis, clearance of the parent drug is about 3-fold lower."
    ]
   },
   "notes": [],
@@ -315,6 +320,31 @@
    {
     "label": "Chlordiazepoxide professional label text, Drugs.com (Rev. 04-2021-00)",
     "url": "https://drugs.com/pro/chlordiazepoxide.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Greenblatt et al., Clinical pharmacokinetics of chlordiazepoxide, Clin Pharmacokinet 1978 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/359214/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pedersen et al., Active chlordiazepoxide metabolites in a patient needing life support, Basic Clin Pharmacol Toxicol 2020",
+    "url": "https://curis.ku.dk/ws/files/289974054/Active_chlordiazepoxide_metabolites_in_a_patient_needing_life_support_after_treatment_of_alcohol_abstinence_accepted_version_.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Chlordiazepoxide HCl capsules, DailyMed label",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68c7d8a7-08b3-4a1a-acbd-09bbe67b8d4a",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "date": "2026-12"
+   },
+   {
+    "label": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020",
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
     "date": "2026-12"
    }
   ]
@@ -369,7 +399,7 @@
    "lactation": "Passes into milk. Watch the infant for sedation, poor feeding and poor weight gain.",
    "renal": "Metabolites are renally excreted; use caution. No numeric adjustment.",
    "hepatic": "**Contraindicated in clinical or biochemical evidence of significant liver disease**; caution otherwise.",
-   "elderly": "Too few patients 65 and over were studied; start low.",
+   "elderly": "Too few patients 65 and over were studied; start low. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
    "pediatric": "Panic not established under 18. Used for seizures in children; long-term use may affect development."
   },
   "effects": {
@@ -404,7 +434,7 @@
   "interactions": [
    "**Opioids and other CNS depressants** (alcohol, barbiturates): additive sedation.",
    "CYP3A inhibitors (for example fluconazole) may raise levels.",
-   "**Enzyme inducers** (phenytoin, carbamazepine, lamotrigine, phenobarbital) lower clonazepam levels by about 38%.",
+   "**Enzyme inducers** (phenytoin, carbamazepine, phenobarbital; the label also lists lamotrigine) lower clonazepam levels by about 38%.",
    "Monitor phenytoin levels. Valproate may precipitate absence status.",
    "Sertraline, fluoxetine, felbamate, ranitidine: no meaningful pharmacokinetic effect."
   ],
@@ -412,7 +442,7 @@
    "half": "30 to 40 hours",
    "notes": [
     "Peak 1 to 4 hours; PK is dose-independent.",
-    "Full clinical pharmacology section was not available to the source reader."
+    "Reduced at the 7-nitro group, then acetylated, hydroxylated or glucuronidated; CYP3A may play an important role."
    ]
   },
   "notes": [],
@@ -420,6 +450,11 @@
    {
     "label": "Klonopin tablets (H2-Pharma), DailyMed label, page updated 12/2025",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
     "date": "2026-12"
    }
   ]
@@ -479,7 +514,7 @@
    "lactation": "Present in milk (about one tenth of maternal plasma). **Breastfeeding is not recommended.**",
    "renal": "No dosing section; metabolites are renally excreted, so use caution.",
    "hepatic": "**Contraindicated in severe hepatic insufficiency.** In cirrhosis half-life rises 2 to 5 times; in chronic active hepatitis clearance is about halved.",
-   "elderly": "Start at 2 to 2.5 mg; diazepam and desmethyldiazepam accumulate.",
+   "elderly": "Start at 2 to 2.5 mg; diazepam and desmethyldiazepam accumulate. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
    "pediatric": "Not established under 6 months (tablets). Injection not established in neonates (30 days or younger); benzyl alcohol can cause gasping syndrome in neonates."
   },
   "effects": {
@@ -490,7 +525,7 @@
    ],
    "serious": [
     "**Respiratory depression** and apnoea, with opioids or alcohol; apnoea or cardiac arrest especially with IV use in the elderly",
-    "Abuse, misuse, addiction; dependence and withdrawal",
+    "Abuse, misuse, addiction; dependence and withdrawal reactions, **including seizures**, after abrupt stopping or rapid dose cuts",
     "Injection: venous thrombosis or phlebitis; **propylene glycol toxicity** (reported above 900 mg/day in alcohol withdrawal)",
     "Neonatal sedation and withdrawal"
    ]
@@ -539,6 +574,16 @@
     "label": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020",
     "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
     "date": "2026-12"
+   },
+   {
+    "label": "Diazepam tablets label, DailyMed (revised 3/2021)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef1a2b14-13ee-5d01-e053-2995a90a48c7",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "date": "2026-12"
    }
   ]
  },
@@ -562,7 +607,8 @@
    "insomnia",
    "seizure",
    "catatonia",
-   "agitation"
+   "agitation",
+   "alcohol"
   ],
   "indications": {
    "approved": [
@@ -572,7 +618,8 @@
    ],
    "other": [
     "Catatonia: benzodiazepines are generally first-line; lorazepam challenge of 1 to 2 mg IV, 1 to 2 mg IM or 2 mg by mouth (British Association for Psychopharmacology guideline, 2023)",
-    "Acute severe agitation: haloperidol plus lorazepam is listed as an option (ACEP 2024 clinical policy, Level B)"
+    "Acute severe agitation: haloperidol plus lorazepam is listed as an option (ACEP 2024 clinical policy, Level B)",
+    "Alcohol withdrawal (off-label): with **significant liver disease**, ASAM 2020 advises a benzodiazepine that depends less on hepatic metabolism; a 2024 liver review gives lorazepam (or oxazepam) as such a choice. ASAM generally prefers longer-acting agents and names lorazepam or diazepam after a withdrawal seizure"
    ]
   },
   "boxed": [
@@ -591,7 +638,8 @@
     "Pre-anaesthetic: IM 0.05 mg/kg, maximum 4 mg, at least 2 hours before. IV 2 mg or 0.044 mg/kg (whichever is smaller; up to 0.05 mg/kg, total 4 mg) 15 to 20 minutes before. Over 50 years, usually do not exceed the initial dose. Not recommended under 18.",
     "IV: dilute 1:1 with sterile water, saline or dextrose 5%; maximum rate 2 mg/min. IM: give undiluted, deep into muscle.",
     "Catatonia challenge: reassess about 5 minutes after IV, 15 minutes after IM and 30 minutes after oral dosing. A positive response is about a 50% fall in catatonic signs.",
-    "Children: tablets not established under 12. Status epilepticus in children is not established (a trial in ages 3 months to 17 years did not show efficacy); contraindicated in premature infants because of benzyl alcohol."
+    "Children: tablets not established under 12. Status epilepticus in children is not established (a trial in ages 3 months to 17 years did not show efficacy); contraindicated in premature infants because of benzyl alcohol.",
+    "Catatonia: doses **above the licensed maximum** may be needed, raised in steps while watching sedation and breathing. A treatment trial may be judged complete when catatonia is adequately treated, side effects stop titration, or the dose has reached **at least 16 mg a day** (BAP 2023, grade C)."
    ]
   },
   "lai": null,
@@ -600,7 +648,7 @@
    "lactation": "Passes into milk. Not for breastfeeding women unless benefit outweighs risk.",
    "renal": "No specific adjustment. Injection: no change for a single dose; caution with frequent doses and not recommended in hepatic and/or renal failure.",
    "hepatic": "Caution in severe insufficiency or encephalopathy; lower doses may be enough.",
-   "elderly": "Tablet start dose no more than 2 mg. Clearance is about 20% lower (IV study).",
+   "elderly": "Tablet start dose no more than 2 mg. Clearance is about 20% lower (IV study). Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
    "pediatric": "Tablets not established under 12. Injection not recommended under 18 for sedation."
   },
   "effects": {
@@ -672,6 +720,21 @@
     "label": "ACEP clinical policy on severe agitation, 2024",
     "url": "https://www.acep.org/siteassets/new-pdfs/clinical-policies/severe-agitation-cp.pdf",
     "date": "2026-12"
+   },
+   {
+    "label": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020",
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ratner et al., Management of alcohol withdrawal syndrome in patients with alcohol-associated liver disease, Hepatol Commun 2024",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10805424/",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "date": "2026-12"
    }
   ]
  },
@@ -728,7 +791,7 @@
    "lactation": "Low levels in milk. The mother may pump and discard milk for at least 4 to 8 hours after a dose.",
    "renal": "Acute renal failure slows elimination; use smaller doses and monitor closely.",
    "hepatic": "Alcoholic cirrhosis: half-life up 2.5 times, clearance down 50%. Heart failure: half-life doubled, clearance down 25%.",
-   "elderly": "Use lower doses (see dosing); more sensitive to respiratory depression.",
+   "elderly": "Use lower doses (see dosing); more sensitive to respiratory depression. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
    "pediatric": "Weight-based dosing by age (see dosing). Neonates: no rapid IV injection. Paediatric neurotoxicity warning applies."
   },
   "effects": {
@@ -787,6 +850,11 @@
     "label": "Searles Quick et al., Front Psychiatry 2021;12:750686",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8688542",
     "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "date": "2026-12"
    }
   ]
  },
@@ -833,7 +901,8 @@
     "**Do not stop abruptly**: angina and myocardial infarction can worsen. Taper over weeks.",
     "Psychiatric doses are off-label (see Other uses): akathisia 20 to 120 mg a day; performance anxiety about 40 mg an hour before, other regimens 10 to 80 mg titrated to a pulse of 55 to 65.",
     "Food rich in protein raises tablet bioavailability by about 50%.",
-    "Contraindicated in cardiogenic shock, sinus bradycardia, heart block beyond first degree, bronchial asthma and hypersensitivity."
+    "Contraindicated in cardiogenic shock, sinus bradycardia, heart block beyond first degree, bronchial asthma and hypersensitivity.",
+    "Prescribing for anxiety: **assess suicide and self-harm risk**, repeatedly, and **limit the quantity** (a 2024 British Journal of General Practice article suggests, for example, at most 2 weeks' supply)."
    ]
   },
   "lai": null,
@@ -855,13 +924,14 @@
     "**Angina or myocardial infarction on abrupt cessation**",
     "Cardiac failure; bronchospasm in non-allergic asthma or chronic lung disease",
     "Masks hypoglycaemia and thyrotoxicosis symptoms in diabetes and thyroid disease",
-    "Hypersensitivity and skin reactions, including Stevens-Johnson syndrome and toxic epidermal necrolysis"
+    "Hypersensitivity and skin reactions, including Stevens-Johnson syndrome and toxic epidermal necrolysis",
+    "Overdose: bradycardia, low blood pressure, **seizures**, coma, wide QRS, ventricular arrhythmias; **can be fatal** and can act fast. Propranolol is singled out among beta-blockers for this danger"
    ]
   },
   "profile": {
    "sedation": "L",
    "dependence": "N",
-   "overdose": "L",
+   "overdose": "H",
    "cognitive": "N",
    "onset": "M",
    "interact": "H"
@@ -874,7 +944,7 @@
   ],
   "interactions": [
    "**CYP2D6 inhibitors** (fluoxetine, paroxetine, amiodarone, quinidine, ritonavir) raise propranolol levels.",
-   "**Thioridazine** levels rise 55 to 369% and chlorpromazine about 70% (thioridazine at 160 mg/day or more with the long-acting form).",
+   "**Thioridazine: do not combine** (contraindicated in the thioridazine label). Long-acting propranolol at 160 mg a day or more raised thioridazine levels 55 to 369%. **Chlorpromazine** raises propranolol levels about 70%.",
    "**Verapamil, diltiazem, digitalis**: bradycardia and AV block.",
    "**Clonidine**: antagonised, with rebound hypertension on withdrawal. Epinephrine: hypertension.",
    "Rifampin, phenytoin, phenobarbital and smoking lower levels. Propafenone AUC rises over 200%; lidocaine about 25%; theophylline clearance falls 30 to 52%; also affects warfarin."
@@ -907,6 +977,26 @@
    {
     "label": "Szeleszczuk and Fraczkowski, Int J Mol Sci 2022;23(17):10099 (performance anxiety)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9456064",
+    "date": "2026-12"
+   },
+   {
+    "label": "BJGP 2024: propranolol, anxiety and overdose risk",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526748",
+    "date": "2026-12"
+   },
+   {
+    "label": "HSSIB investigation: harm from propranolol overdose",
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "date": "2026-12"
+   },
+   {
+    "label": "LITFL: beta-blocker toxicity",
+    "url": "https://litfl.com/beta-blocker-toxicity/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Thioridazine label (Mylan, 8/2026), DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=56b3f4c2-52af-4947-b225-6808ae9f26f5&type=pdf",
     "date": "2026-12"
    }
   ]

@@ -302,7 +302,7 @@
    "lactation": "Passes into breast milk. Watch the infant for sedation, poor feeding and poor weight gain.",
    "renal": "No specific dose adjustment given.",
    "hepatic": "No specific dose adjustment given. Glucuronidation produces no active metabolite.",
-   "elderly": "**Start low: 10 mg 3 times a day.** Take care if a fall in blood pressure could cause cardiac problems.",
+   "elderly": "**Start low: 10 mg 3 times a day.** Take care if a fall in blood pressure could cause cardiac problems. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
    "pediatric": "Safety and effectiveness not established under age 6. No established dose for ages 6 to 12."
   },
   "effects": {
@@ -348,6 +348,11 @@
    {
     "label": "Oxazepam capsule label (Epic Pharma), DailyMed, revised 9/2025",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6d9142-3647-4591-8f84-31b61b755634",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
     "date": "2026-12"
    }
   ]
@@ -399,7 +404,7 @@
    "lactation": "Passes into breast milk. Watch the infant for sedation, poor feeding and poor weight gain.",
    "renal": "Usual precautions; no specific dose given.",
    "hepatic": "Usual precautions; no specific dose given.",
-   "elderly": "**Start 7.5 mg.** Oversedation, dizziness, confusion, ataxia and falls increase with larger doses.",
+   "elderly": "**Start 7.5 mg.** Oversedation, dizziness, confusion, ataxia and falls increase with larger doses. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
    "pediatric": "Safety and effectiveness not established."
   },
   "effects": {
@@ -456,6 +461,11 @@
     "label": "Temazepam capsule label, DailyMed, updated 11/2026",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=432252c6-648f-4c53-976c-ee271ba435bd",
     "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "date": "2026-12"
    }
   ]
  },
@@ -506,7 +516,7 @@
    "lactation": "Watch the infant for sedation, poor feeding and poor weight gain. May pump and discard during treatment and for 28 hours after a dose.",
    "renal": "No specific dosing given.",
    "hepatic": "No specific dosing given. Cleared by liver CYP3A.",
-   "elderly": "Higher levels from slower clearance. **Start 0.125 mg; maximum 0.25 mg.**",
+   "elderly": "Higher levels from slower clearance. **Start 0.125 mg; maximum 0.25 mg.** Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
    "pediatric": "Safety and effectiveness not established."
   },
   "effects": {
@@ -557,7 +567,7 @@
    "half": "1.5 to 5.5 hours",
    "notes": [
     "Peak within 2 hours.",
-    "CYP3A hydroxylation, then glucuronides."
+    "CYP3A hydroxylation to 1-hydroxy- and 4-hydroxytriazolam, then glucuronides, **presumably inactive**, excreted mainly in urine."
    ]
   },
   "sources": [
@@ -574,6 +584,11 @@
    {
     "label": "FDA: examples of drugs that interact with CYP enzymes and transporters",
     "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
     "date": "2026-12"
    }
   ]
@@ -635,7 +650,7 @@
    "lactation": "Passes into milk and may build up. **Sedation, breathing depression and withdrawal** have been reported in exposed infants.",
    "renal": "Reduce the dose.",
    "hepatic": "Reduce the dose in liver disease. **Contraindicated in marked impairment.**",
-   "elderly": "Reduce the dose. May cause excitement, depression or confusion.",
+   "elderly": "Reduce the dose. May cause excitement, depression or confusion. Beers Criteria 2023: **avoid** (physical dependence, tolerance to sleep benefit, overdose risk even at low doses).",
    "pediatric": "May cause excitement instead of sedation; linked to cognitive deficits."
   },
   "effects": {
@@ -665,13 +680,13 @@
    "**Levels:** sedated therapeutic range 5 to 40 mcg/mL; usual lethal level 100 to 200 mcg/mL",
    "Breathing and sedation",
    "Blood, kidney and liver tests during long use",
-   "Withdrawal signs: minor from 8 to 12 hours (anxiety, tremor, insomnia, orthostasis); convulsions or delirium may start within 16 hours",
+   "Withdrawal signs: the tablet label times them for **barbiturates as a group** (minor from 8 to 12 hours: anxiety, tremor, insomnia, orthostasis; convulsions or delirium may occur within 16 hours). A barbiturate review says withdrawal may also develop 2 to 8 days after abrupt stopping; with long-acting phenobarbital, **a quiet first day does not rule it out**",
    "Mood and suicide risk; limit the quantity supplied",
    "Sezaby: ECG and electrolytes in higher-risk infants"
   ],
   "interactions": [
    "**Contraindicated:** barbiturate hypersensitivity; **porphyria** (manifest or latent; acute porphyrias for Sezaby); marked liver impairment; respiratory disease with obvious breathlessness or obstruction.",
-   "**Enzyme induction** (CYP3A, 2B6, 2C, UGT): lowers warfarin effect, corticosteroids, doxycycline and oestrogen contraceptives (consider another method).",
+   "**Enzyme induction** (CYP3A, 2B6, 2C, UGT): lowers the effect of warfarin, corticosteroids, doxycycline and **steroid hormones, including oestradiol and progesterone**. Pregnancies have been reported on oral contraceptives: the label suggests **another contraceptive method**.",
    "Griseofulvin absorption falls; avoid the pair. Phenytoin levels vary; monitor.",
    "**Valproate raises phenobarbital levels.** CYP2C9, 2C19, 2E1 or UGT inhibitors may also raise them; inducers lower them.",
    "**Opioids**, alcohol and other CNS depressants add to sedation and breathing depression; MAOIs prolong the effect.",
@@ -698,6 +713,16 @@
    {
     "label": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020",
     "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "StatPearls: Barbiturates, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539731/",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
     "date": "2026-12"
    }
   ]

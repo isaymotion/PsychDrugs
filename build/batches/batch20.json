@@ -135,7 +135,7 @@
    ],
    "ph": []
   },
-  "summary": "Short-acting barbiturate, now a **hospital injection** (generic only in the US) for sedation and emergency seizure control. Narrow margin of safety and strong enzyme induction.",
+  "summary": "Barbiturate classed as **short-acting** by duration of effect, although its elimination half-life is 15 to 50 hours. Now a **hospital injection** (generic only in the US) for sedation and emergency seizure control. Narrow margin of safety and strong enzyme induction.",
   "mechanism": "Barbiturate that depresses the central nervous system, acting at the GABAA receptor–chloride channel. Induces liver enzymes.",
   "ind": [
    "insomnia",
@@ -171,7 +171,7 @@
    "lactation": "Small amounts pass into milk; caution.",
    "renal": "Reduce the dose.",
    "hepatic": "Caution and a lower starting dose; **do not give with early signs of hepatic coma**.",
-   "elderly": "Lower dose; start at the low end.",
+   "elderly": "Lower dose; start at the low end. Beers Criteria 2023: moved off the main list, but the panel still considers it **potentially inappropriate** in older adults.",
    "pediatric": "Animal data: long or repeated sedative exposure (over 3 hours) can injure the developing brain; the human window may extend to about age 3."
   },
   "effects": {
@@ -228,6 +228,11 @@
    {
     "label": "Diagnosis and treatment of drug dependence of the barbiturate type, Am J Psychiatry 1968 (abstract)",
     "url": "https://ajp.psychiatryonline.org/doi/10.1176/ajp.125.6.758",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
     "date": "2026-12"
    }
   ]
@@ -425,13 +430,14 @@
     "**Rebound angina or MI** on abrupt stop",
     "**Bronchospasm**",
     "Heart failure, heart block, low blood pressure",
-    "Hidden signs of **hypoglycaemia** or thyrotoxicosis"
+    "Hidden signs of **hypoglycaemia** or thyrotoxicosis",
+    "Overdose: bradycardia, low blood pressure, heart failure, bronchospasm; action is long"
    ]
   },
   "profile": {
    "sedation": "L",
    "dependence": "N",
-   "overdose": "H",
+   "overdose": "M",
    "cognitive": "N",
    "onset": "M",
    "interact": "L"
@@ -450,7 +456,8 @@
    "Drugs with anticholinergic effects may oppose the slowing of the heart.",
    "**Antidiabetic drugs:** doses may need adjusting.",
    "General anaesthetics: exaggerated hypotension.",
-   "Adrenaline may work less well in anaphylaxis."
+   "Adrenaline may work less well in anaphylaxis.",
+   "**Verapamil, diltiazem**: added slowing of the heart and AV conduction (heart block); verapamil can also further weaken contraction."
   ],
   "pk": {
    "half": "About 20 to 24 hours (longer in kidney failure)",
@@ -521,6 +528,26 @@
     "label": "Akathisia treatment review, 2021",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8374932",
     "date": "2026-12"
+   },
+   {
+    "label": "Nadolol tablets label (GSMS, Rev. 11/2025), FDA label service",
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/33dcfdb9-1741-71e1-e063-6294a90afdff/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)",
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "date": "2026-12"
+   },
+   {
+    "label": "Verapamil tablets label, DailyMed (Rev. 11/2008)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cardizem label, DailyMed (Rev. 4/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+    "date": "2026-12"
    }
   ]
  },
@@ -586,7 +613,8 @@
     "**Bronchospasm**",
     "Heart failure, heart block, severe bradycardia",
     "Hidden signs of **hypoglycaemia** or thyrotoxicosis; abrupt stop can trigger thyroid storm",
-    "Minor persistent rise in liver enzymes (7%)"
+    "Minor persistent rise in liver enzymes (7%)",
+    "Overdose: bradycardia, heart failure, low blood pressure, bronchospasm. In one 500 mg case blood pressure rose and the patient recovered; 250 mg taken with diazepam and nitrazepam caused coma and hypotension"
    ]
   },
   "profile": {
@@ -610,7 +638,8 @@
    "**Digoxin:** higher risk of bradycardia.",
    "**Antidiabetic drugs:** doses may need adjusting.",
    "Anaesthesia: tell the anaesthetist; beta-blockade may add risk at surgery.",
-   "Adrenaline may work less well in anaphylaxis."
+   "Adrenaline may work less well in anaphylaxis.",
+   "**Verapamil, diltiazem**: added slowing of the heart and AV conduction (heart block); verapamil can also further weaken contraction."
   ],
   "pk": {
    "half": "3 to 4 hours (about 7 in the elderly)",
@@ -670,6 +699,21 @@
    {
     "label": "Greendyke and Kanter 1986: pindolol in organic brain disease",
     "url": "https://pesquisa.bvsalud.org/sms/resource/pt/mdl-3525523",
+    "date": "2026-12"
+   },
+   {
+    "label": "Pindolol tablets label (Sun Pharma), DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b331a73f-bf7b-4442-8901-36d016530279",
+    "date": "2026-12"
+   },
+   {
+    "label": "Verapamil tablets label, DailyMed (Rev. 11/2008)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cardizem label, DailyMed (Rev. 4/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
     "date": "2026-12"
    }
   ]

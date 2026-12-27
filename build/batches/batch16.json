@@ -1308,7 +1308,7 @@
   "profile": {
    "sedation": "L",
    "dependence": "N",
-   "overdose": "H",
+   "overdose": "M",
    "cognitive": "N",
    "onset": "M",
    "interact": "L"
@@ -1376,6 +1376,16 @@
    {
     "label": "Atenolol in string players: controlled trial",
     "url": "https://pubmed.ncbi.nlm.nih.gov/6129674/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)",
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "date": "2026-12"
+   },
+   {
+    "label": "HSSIB investigation: propranolol overdose, comparison with other beta-blockers",
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
     "date": "2026-12"
    }
   ]

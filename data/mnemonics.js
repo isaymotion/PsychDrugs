@@ -668,7 +668,7 @@ window.PD_MNEM = {
     ]
    ],
    "fact": "Among second-generation antipsychotics, paliperidone, olanzapine, risperidone and aripiprazole have long-acting injections.",
-   "note": "First-generation depots also exist: flupenthixol, fluphenazine, haloperidol, pipotiazine and zuclopenthixol. Availability differs by country.",
+   "note": "First-generation depots also exist: flupenthixol, fluphenazine, haloperidol, pipotiazine and zuclopenthixol. Olanzapine has two: the pamoate into muscle (Relprevv) and, on a US label since October 2026, a monthly injection under the skin (Weltruza). Availability differs by country.",
    "from": [
     "paliperidone",
     "olanzapine",

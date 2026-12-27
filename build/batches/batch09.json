@@ -497,7 +497,7 @@
    "us": [],
    "ph": []
   },
-  "summary": "Vitamin B1 replacement. In psychiatry its key use is preventing and treating Wernicke's encephalopathy in people with alcohol use disorder: **give it before or with glucose**. Rare but serious anaphylaxis with injections; do not let that stop treatment when Wernicke's is possible.",
+  "summary": "Vitamin B1 replacement. In psychiatry its key use is preventing and treating Wernicke's encephalopathy in people with alcohol use disorder: **give it early to anyone at risk who gets glucose** (ASAM 2020: either order or together). Rare but serious anaphylaxis with injections; do not let that stop treatment when Wernicke's is possible.",
   "mechanism": "Thiamine is converted in the body (with ATP) to thiamine pyrophosphate, a cofactor for carbohydrate metabolism. Replacing it corrects the deficiency that drives Wernicke's encephalopathy and beriberi. It reaches all tissues, with the highest levels in liver, brain, kidney and heart.",
   "ind": [
    "aud"
@@ -522,7 +522,7 @@
    "range": "Guidelines: EFNS 200 mg three times daily, preferably IV, for suspected or manifest Wernicke's. NICE CG100: oral thiamine prophylaxis for harmful or dependent drinkers; parenteral thiamine for suspected Wernicke's (minimum 5 days unless Wernicke's is excluded), then oral. NICE gives no doses on the page reviewed",
    "max": "Not set in the labels. UK SmPC allows up to 1000 mg per dose in the first 12 hours of Wernicke-Korsakoff treatment. Single parenteral doses of 100 to 500 mg caused no toxic effects (label overdose data)",
    "notes": [
-    "**Give thiamine before or with glucose** in anyone at risk; carbohydrate first can precipitate Wernicke's. EFNS says the same.",
+    "**Give thiamine to anyone at risk who receives glucose.** EFNS 2010 says to give it before any carbohydrate; ASAM 2020 (alcohol withdrawal) says thiamine and glucose can be given **in any order or together**. **Never hold back glucose from a hypoglycaemic patient while waiting for thiamine.**",
     "**Do not withhold parenteral thiamine over anaphylaxis fear** when Wernicke's is possible. Have resuscitation facilities available.",
     "UK SmPC, IV: dilute in 50 to 250 mL of 5% glucose or 0.9% saline and **infuse over 30 minutes**. IM: undiluted into a large muscle.",
     "UK tablets (adults, elderly, children over 3): mild chronic deficiency 50 mg daily; severe deficiency 100 mg three times daily. Not recommended under 3 years.",
@@ -568,7 +568,7 @@
   ],
   "interactions": [
    "**Contraindicated** in hypersensitivity to thiamine or any ingredient.",
-   "**Glucose:** give thiamine before or with IV glucose in at-risk patients.",
+   "**Glucose:** at-risk patients need thiamine with it. EFNS 2010: thiamine before any carbohydrate; ASAM 2020: any order or together.",
    "5-fluorouracil and thiosemicarbazones antagonise thiamine (UK tablets). UK 125 mg/mL: 5-fluorouracil, capecitabine, ifosfamide and furosemide may reduce its effect.",
    "Pabrinex: pyridoxine in the product may reduce the effect of levodopa.",
    "High doses can give a false-positive urobilinogen test and may interfere with spectrophotometric theophylline assays."
@@ -627,6 +627,16 @@
    {
     "label": "EFNS guidelines on diagnosis, therapy and prevention of Wernicke encephalopathy (Galvin et al., Eur J Neurol 2010), abstract",
     "url": "https://pesquisa.bvsalud.org/mtci/resource/pt/mdl-20642790",
+    "date": "2026-12"
+   },
+   {
+    "label": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020",
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Open article on glucose and thiamine order: hypoglycaemic patients need immediate glucose (PMC3556948)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3556948/",
     "date": "2026-12"
    }
   ]
