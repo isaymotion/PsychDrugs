@@ -1,0 +1,26 @@
+{
+ "sx-mn-1": {
+  "topic": "monitoring",
+  "fact": "Before a PDE-5 inhibitor, check fitness for sexual activity, past NAION or retinal disease, and medicines such as nitrates, riociguat, alpha-blockers and CYP3A4 inhibitors."
+ },
+ "sx-mn-2": {
+  "topic": "emergency",
+  "fact": "Sudden loss of sight or hearing, or an erection over 4 hours, needs care at once."
+ },
+ "sx-mn-3": {
+  "topic": "interactions",
+  "fact": "In a life-threatening emergency the nitrate wait is at least 12 hours after avanafil and 48 hours after tadalafil, with no safe interval established for sildenafil or vardenafil."
+ },
+ "sx-mn-4": {
+  "topic": "boxed",
+  "fact": "Flibanserin's box covers alcohol timing, moderate or strong CYP3A4 inhibitors and liver impairment."
+ },
+ "sx-mn-5": {
+  "topic": "sidefx",
+  "fact": "Bremelanotide commonly causes nausea, briefly raises blood pressure and can darken the skin."
+ },
+ "sx-mn-6": {
+  "topic": "sidefx",
+  "fact": "Yohimbine can cause anxiety and panic and raise blood pressure, and supplement content is unreliable."
+ }
+}
