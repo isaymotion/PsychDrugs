@@ -1,0 +1,113 @@
+# Card checks applied, lesson substance
+
+Output: /home/claude/pd-dev/tools/cards/substance.json (checker: CHECK PASSED, no warnings). Ids without the su-c- prefix; gaps in numbering kept. whyNot/options indexes count from 0.
+
+## Findings
+- check 1 | alcohol-how-5 | ERROR | applied as proposed: options: Safest not past 14 for women, 21 for men / Safest not past 14 units, both sexes / Safest not past 21 units, both sexes / Under 15 US drinks a week for men (answer 1); whyNot[2]: "The UK figure is 14 units a week, not 21, for men and women alike."
+- check 1 | aud-drugs-4 | ERROR | applied as proposed: stem: "A patient with alcohol use disorder has a creatinine clearance of 40 mL/min. What acamprosate dose does the US label give?"; whyNot[3]: "The US label bars acamprosate at a creatinine clearance of 30 mL/min or less, not at 40."
+- check 1 | acamprosate-naltrexone-3 | ERROR | applied as proposed: stem: "A patient with alcohol dependence has cirrhosis and normal kidney function. Which choice fits best?"
+- check 1 | opioid-effects-2 | ERROR | applied as proposed: a: "Any three: **low sex hormones** (FDA: causal link uncertain), **adrenal insufficiency** (rare), **opioid-induced hyperalgesia**, **central sleep apnoea** with fentanyl"
+- check 1 | what-3 | WEAK | applied as proposed: q: "In a review of 19 cohorts, how did the death rate from any cause on methadone compare with the rate after leaving it?"; a: "About **three times higher after leaving**: 36.1 against 11.3 per 1,000 person-years"
+- check 1 | cycle-3 | WEAK | applied as proposed: a: "The brain changes **do not reverse as soon as the drug leaves the body**: a **cue** can still set off craving and a weakened **prefrontal cortex** struggles to refuse."
+- check 1 | opioid-system-3 | WEAK | applied as proposed: a: "Buprenorphine binds the mu receptor **very tightly** and **lets go slowly**, so naloxone may not displace all of it. Still give it in an overdose, support breathing and call for senior help.". (the overdose sentence is from overdose.txt, kept for safety as the checker said)
+- check 1 | opioid-system-5 | WEAK | applied as proposed: whyNot[2]: "The three opioid pairs given are endorphins, enkephalins and dynorphins; endocannabinoids are not among them."
+- check 1 | assess-2 | WEAK | other wording: stem: "A patient in opioid withdrawal scores 28 on the COWS. In which band is this?"; options: In the moderate COWS band / In the moderately severe band / In the severe COWS band / In the mild COWS band (answer 1). The proposed bare options (17 against 4 characters) fail the length rule.
+- check 1 | stages-4 | WEAK | applied as proposed: q: "In motivational interviewing, which clinician manner goes with less drinking, and which with more?"; a: "**Empathy** with less; **confrontation** with more". Now a recall card.
+- check 1 | alcohol-withdrawal-3 | WEAK | other wording: options: Give haloperidol and reassess / Score him on CIWA-Ar first / Get senior help at once / Await blood results first (answer 2); whyNot[0]: "ASAM says never to give an antipsychotic without a benzodiazepine, as it lowers the seizure threshold."; whyNot[1]: "This is already an emergency and cannot wait for a score."; whyNot[3]: "Look for other causes too, but do not delay calling for help.". Options as proposed; whyNot[0] now names ASAM, whose rule it is (alcohol-withdrawal-care.txt).
+- check 1 | alcohol-withdrawal-5 | WEAK | other wording: why: "Any one of these: over 30 units a day; SADQ over 30; epilepsy, or seizures or delirium tremens in an earlier assisted withdrawal; benzodiazepines to withdraw too; or 15 to 20 units a day with significant psychiatric or physical illness, learning disability or cognitive impairment.". Proposed text, with "significant illness" given in full as in the section ("psychiatric or physical").
+- check 1 | alcohol-withdrawal-care-2 | WEAK | applied as proposed: a: "**Alternatives** for mild or moderate withdrawal, or **added**. **Not on their own** if withdrawal is severe or there has been a **seizure or delirium**."
+- check 1 | wernicke-3 | WEAK | applied as proposed: options[1]: "Give injected thiamine now"; why: "Do not wait for the triad: all three features were recorded in only 16% of people whose brains later showed the disease. Suspected Wernicke is treated with thiamine by injection, now."
+- check 1 | wernicke-4 | WEAK | applied as proposed: whyNot[0]: "Oral thiamine is for prevention in lower-risk drinkers, or follows the injections; it does not treat suspected Wernicke."
+- check 1 | aud-evidence-3 | WEAK | applied as proposed: stem: "In the 2014 review, which medicine helped prevent a return to any drinking but had no clear effect on a return to heavy drinking?"
+- check 1 | disulfiram-2 | WEAK | applied as proposed: a: "**No.** US boxed warning: never give it to a person who is intoxicated or **without their full knowledge**. The reaction can kill."
+- check 1 | disulfiram-3 | WEAK | other wording: options: No: risk lasts up to 14 days / Yes: risk ends after 24 hours / Yes: risk ends after 12 hours / Yes: risk ends as craving goes (answer 0); why: "A reaction can happen up to 14 days after the last tablet, so he should not drink tonight. This does not mean drinking is safe after that.". why as proposed. Key begins "No:" (not "Don't:") and the wrong options were reworded to "Yes: ..." so the key is not the only one of its form; whyNot lines unchanged.
+- check 1 | opioid-effects-3 | WEAK | applied as proposed: options[2]: "A psychostimulant"; whyNot[2]: "No psychostimulant is advised; the standing problem with long-term opioids is the bowel."
+- check 1 | opioid-effects-5 | WEAK | dropped: Trivia.
+- check 1 | overdose-4 | WEAK | applied as proposed: stem: "A person has overdosed on illegal fentanyl that may also contain xylazine. What is the right approach?"
+- check 1 | overdose-5 | WEAK | applied as proposed: why: "Tramadol overdose can itself cause seizures and naloxone may raise that risk. If breathing is poor, still ventilate and give naloxone, and call for senior help early."
+- check 2 | analgesics-1 | ERROR | applied as proposed: q: "A patient on tablet or injectable naltrexone needs planned surgery. Under ASAM (2020), how long before surgery is each form stopped, and when may naltrexone restart?"; a: "**ASAM (2020):** **tablets** 72 hours before; **injection** about 30 days before. Tell the anaesthetist early. Restart only after **3 to 7 days off opioids**, **confirmed opioid-free**, with the addiction clinician."
+- check 2 | reversal-drugs-5 | WEAK | other wording: stem: "Which statement about buying opioid antagonists without prescription in the US fits the guide?"; options: Nalmefene injectors are sold, naloxone is not / Both antidotes are sold in any nasal strength / Neither antidote is sold without prescription / Naloxone 4 mg spray is sold, nalmefene is not (answer 3); whyNot[0]: "The nalmefene auto-injector is not sold without prescription."; whyNot[1]: "Only the 4 mg naloxone spray is named as sold this way; nalmefene is not."; whyNot[2]: "The 4 mg naloxone spray was approved for this in March 2023.". Proposed, except the key reads "Naloxone 4 mg spray is sold, nalmefene is not" so that it is not the single longest.
+- check 2 | opioid-withdrawal-4 | WEAK | applied as proposed: stem: "After stopping or finishing which of these should a patient be watched for withdrawal for several months?"
+- check 2 | a2-3 | WEAK | applied as proposed: a: "The label says to stop the **beta-blocker first**, several days **before clonidine is tapered**. Stopping clonidine suddenly gives a **noradrenaline surge**: headache, agitation, very high blood pressure."
+- check 2 | buprenorphine-3 | WEAK | applied as proposed: whyNot[1]: "This is far shorter than the ASAM wait after methadone."
+- check 2 | fentanyl-induction-3 | WEAK | applied as proposed: a: "**Under 1%**. But patients already had **at least some withdrawal**, were seen **in hospital**, and the way the injection was given is **not the labelled one**. Still **see withdrawal** before the first dose."
+- check 2 | depots-1 | WEAK | applied as proposed: whyNot[2]: "This is longer than the label asks; 4 weeks is the dosing interval, not the wait."
+- check 2 | depots-2 | WEAK | applied as proposed: stem: "By the US label of February 2025, what does a patient not yet on buprenorphine need before the first Sublocade injection?"
+- check 2 | oud-evidence-5 | WEAK | applied as proposed: q: "In cohort studies, death rates on buprenorphine look lower than on methadone. Why should you not conclude from this that buprenorphine is safer?"
+- check 2 | nrt-1 | WEAK | applied as proposed: q: "For US nicotine products, how do you choose the starting strength of a patch, and of gum or lozenge?"
+- check 2 | smoking-induction-3 | WEAK | applied as proposed: stem: "A smoker on clozapine is admitted for a brief stay to a smoke-free ward. Which advice from the UK NHS Specialist Pharmacy Service applies?"
+- check 2 | smoking-induction-4 | WEAK | applied as proposed: why: "The enzyme slows over about a week, but changes may show within 3 to 5 days. Do not wait: check the level now, again in about a week, and look for side effects daily."
+- check 2 | smoking-induction-5 | WEAK | other wording: options: It stays put until quit day / It may already rise / It may fall at this stage / It shifts on patches (answer 1). Key as proposed. "No change before quit day" would reword to something also defensible or leave one hedged/absolute option alone, so the three wrong options were reworded; whyNot lines unchanged.
+- check 2 | smoking-other-3 | WEAK | other wording: stem: "What did WHO conclude in December 2023 about e-cigarettes for quitting?"; options: Proven to work at population level / Better than licensed medicines / Not shown to work at population level / Harmless enough to offer to the young (answer 2). Proposed, except "Better than every licensed medicine" lost "every" (lone absolute word).
+- check 2 | receptors-1 | WEAK | applied as proposed: q: "Among this chapter's drug entries, which two are partial agonists to know for exams, and at which receptor does each act?"
+- check 3 | liver-3 | ERROR | dropped
+- check 3 | compare-2 | ERROR | dropped: Checker said drop. Its nalmefene wording was therefore not used.
+- check 3 | compare-5 | ERROR | dropped
+- check 3 | precipitated-4 | ERROR | other wording: options: Opioids can deepen the withdrawal / Naltrexone turns opioids into a toxin / The liver would fail within minutes / Breathing can stop as the block fades (answer 3). Key as proposed; two wrong options reworded so the key is not the single longest and not the only hedged one.
+- check 3 | precipitated-3 | WEAK | applied as proposed: stem: "A patient develops severe withdrawal after a first buprenorphine dose. You have called for senior help. What does ASAM (2023) give as the usual first step in treatment?"
+- check 3 | resp-2 | WEAK | dropped
+- check 3 | resp-3 | WEAK | applied as proposed: stem: "A patient on methadone maintenance, awake and breathing normally, is also taking a benzodiazepine. What did the FDA advise in September 2017?"
+- check 3 | resp-4 | WEAK | applied as proposed: why: "Sleepiness comes before silence. Count the breaths before waking him, because talking to him makes them look better than they are. If he cannot be roused or breathing is slow or shallow, it is an emergency: call for help, support the airway and breathing and give naloxone."
+- check 3 | resp-5 | WEAK | applied as proposed: why: "A fentanyl patch carries particular risk in the first 72 hours, and with any heat or fever. The first days and every increase are risky times for opioids in general."
+- check 3 | qt-1 | WEAK | applied as proposed: a: "**Do not let a missing ECG become a refusal**, and ask everyone about **fainting, heart disease and family history**. An ECG is still advised for those at risk (American Pain Society 2014: before starting)."
+- check 3 | qt-2 | WEAK | applied as proposed: a: "**Call for senior help** and follow the hospital protocol or poison centre; **ECG and electrolytes today, with cardiac monitoring**. Do not leave it for another day."
+- check 3 | qt-3 | WEAK | applied as proposed: whyNot[1]: "A lower dose or another opioid is what it suggests to think of at 450 to under 500 ms."
+- check 3 | qt-5 | WEAK | other wording: options[1]: "Mostly past 200 mg, but long QT occurs lower"; options[2]: "The risk is unrelated to the daily methadone dose". Key as proposed; one wrong option lengthened so the key is not the single longest.
+- check 3 | liver-4 | WEAK | applied as proposed: options[0]: "Monitor if compensated, avoid if decompensated"
+- check 3 | liver-5 | WEAK | applied as proposed: options[3]: "It lengthens the QT interval"
+- check 3 | precipitated-2 | WEAK | applied as proposed: q: "Before giving naltrexone, what checks help to prevent precipitated withdrawal?"
+- check 3 | serotonin-5 | WEAK | applied as proposed: why: "Morphine and tramadol are contraindicated with MAOIs, also within 14 days. The other three are not safe either: fentanyl and buprenorphine are not recommended, and methadone is to be avoided."
+- check 3 | special-1 | WEAK | applied as proposed: a: "**Kidney:** acamprosate, morphine, varenicline, lofexidine. **Liver:** naltrexone, disulfiram, the buprenorphines. A rule of thumb only: **lofexidine and morphine also need lower doses in liver disease**."
+- check 3 | young-old-4 | WEAK | applied as proposed: options[0]: "Offer medicine too, such as buprenorphine"
+- check 3 | young-old-5 | WEAK | applied as proposed: why: "The label does not recommend it: it did not help smokers of 16 and under. NICE says not under 18. A 2025 trial in people aged 16 to 25 who vaped was positive, which is not approval."
+- check 3 | comorbid-2 | WEAK | applied as proposed: a: "**Deciding which came first.** Look after **both from the start, in one plan**, keep both questions open and reassess when he has been without the drug."
+- check 3 | interactions-1 | WEAK | other wording: q: "Which drug groups add to the sedation caused by opioids?"; a: "**Benzodiazepines, alcohol, gabapentinoids** and **alpha-2 agonists**". q as proposed; the answer no longer begins "Opioids with", since the question now names opioids.
+- check 3 | interactions-4 | WEAK | applied as proposed: whyNot[0]: "Morphine also carries a serotonin warning, but tramadol is named above all."
+- check 3 | harm-reduction-5 | WEAK | applied as proposed: options[2]: "Randomised trials proved they work"
+- check 3 | stopping-5 | WEAK | other wording: stem: "What does British guidance (2017) tell services about missed appointments?"; options: Avoid abrupt discharge / Discharge after two misses / Stop the medicine at once / Restart it as an inpatient (answer 0); why: "UK guidance says to avoid abrupt discharge for missed appointments.". Proposed, except "Restart only as an inpatient" became "Restart it as an inpatient" (lone absolute word).
+
+## Duplicate pairs
+- check 1 | dropped stages-2, kept smoking-evidence-3
+- check 1 | dropped stages-3, kept no-drug-1
+- check 1 | dropped compare-1, kept alcohol-other-1
+- check 1 | dropped comorbid-3, kept alcohol-other-2
+- check 1 | dropped liver-3, kept acamprosate-naltrexone-3
+- check 1 | dropped reversal-drugs-1, kept overdose-1
+- check 1 | dropped resp-2, kept overdose-3
+- check 1 | dropped harm-reduction-3, kept overdose-4
+- check 1 | dropped compare-5, kept overdose-2
+- check 2 | dropped reversal-drugs-1, kept overdose-1
+- check 2 | dropped methadone-4, kept cases-1
+- check 2 | dropped before-3, kept depots-1
+- check 2 | dropped boxed-2, kept depots-4
+- check 2 | dropped compare-5, kept depots-5
+- check 2 | dropped cases-2, kept smoking-induction-1
+- check 2 | dropped pregnancy-5, kept nrt-5. Checkers disagree (check 3 names nrt-5). nrt.txt teaches NICE and CDC on nicotine replacement in pregnancy in its own paragraph, pregnancy.txt in one table line, so nrt-5 stays.
+- check 2 | dropped compare-4, kept varenicline-3
+- check 2 | dropped before-2, kept smoking-evidence-2
+- check 2 | dropped stages-2, kept smoking-evidence-3
+- check 3 | dropped resp-2, kept overdose-3
+- check 3 | dropped resp-1, kept methadone-2. Check 2 allowed both as partial overlap; check 3 said drop.
+- check 3 | dropped comorbid-5, kept resp-3
+- check 3 | dropped liver-3, kept acamprosate-naltrexone-3
+- check 3 | dropped cases-3, kept pregnancy-1
+- check 3 | nrt-5 / pregnancy-5 | NOT APPLIED: nrt-5 kept and pregnancy-5 dropped instead (see check 2, same pair).
+- check 3 | dropped comorbid-3, kept alcohol-other-2
+- check 3 | dropped stages-3, kept no-drug-1
+- check 3 | dropped harm-reduction-3, kept overdose-4
+- check 3 | dropped before-2, kept smoking-evidence-2
+- check 3 | dropped before-3, kept depots-1
+- check 3 | dropped stopping-2, kept depots-5. Check 2 allowed both as partial overlap; check 3 said drop.
+- check 3 | dropped compare-1, kept alcohol-other-1
+- check 3 | dropped compare-2, kept reversal-drugs-1 (dropped). reversal-drugs-1 is itself dropped; overdose-1 carries the fact.
+- check 3 | dropped compare-4, kept varenicline-3
+- check 3 | dropped compare-5, kept depots-5
+- check 3 | dropped methadone-4, kept cases-1. Named pair is cases-1 / methadone-4: methadone-4 dropped, cases-1 kept.
+- check 3 | dropped cases-2, kept smoking-induction-1
+
+## Totals
+- Cards in 238; dropped 22 (opioid-effects-5 as trivia, 21 as duplicates or checker drops); final 216.
+- 126 choice, 90 recall.
+- Key is the single longest option in 23 of 126 choice cards (18.3%, limit 30%).
+- Answer positions 0/1/2/3: 30 / 31 / 34 / 31.
+- Cards per section: what 3, terms 4, reward 4, cycle 4, opioid-system 5, assess 5, stages 3, alcohol-how 5, alcohol-withdrawal 5, alcohol-withdrawal-care 5, wernicke 5, aud-drugs 5, aud-evidence 5, disulfiram 5, acamprosate-naltrexone 5, alcohol-other 5, opioid-effects 4, overdose 5, reversal-drugs 4, opioid-withdrawal 4, withdrawal-care 5, a2 5, methadone 4, buprenorphine 5, fentanyl-induction 3, depots 5, oud-evidence 5, analgesics 5, boxed 1, nicotine-how 4, smoking-induction 5, nrt 5, varenicline 5, smoking-other 5, smoking-evidence 4, receptors 1, resp 3, qt 5, liver 4, precipitated 5, serotonin 5, pregnancy 4, special 2, young-old 5, comorbid 3, no-drug 5, harm-reduction 4, before 3, interactions 5, stopping 4, compare 1, cases 1.
