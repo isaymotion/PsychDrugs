@@ -1,0 +1,790 @@
+[
+ {
+  "id": "naltrexone-er",
+  "path": "special.hepatic",
+  "op": "replace",
+  "old": "No change for Child-Pugh A or B; severe impairment not studied. Stop if acute hepatitis appears.",
+  "new": "**Do not use in acute hepatitis or liver failure** (APA 2018). ACG 2024: **avoid in decompensated cirrhosis** (any Child-Pugh class) or liver failure; may be used in compensated cirrhosis. Stop if acute hepatitis appears. Label: kinetics unchanged in Child-Pugh A or B, not proof of safety; severe not studied.",
+  "why": "Same gap as the tablet entry; 'No change for Child-Pugh A or B' reads as safe. Needs the owner's yes",
+  "evidence": [
+   {
+    "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+    "says": "APA recommends (1C) that naltrexone not be used by patients who have acute hepatitis or hepatic failure"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545",
+    "says": "May be used in compensated cirrhosis but should be avoided in decompensated cirrhosis or liver failure"
+   },
+   {
+    "url": "https://labeling.alkermes.com/uspi_vivitrol.pdf",
+    "says": "8.7: pharmacokinetics not altered in Child-Pugh A and B; severe not evaluated; 5.4 discontinue for acute hepatitis"
+   }
+  ]
+ },
+ {
+  "id": "naltrexone-er",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "APA Practice Guideline for Alcohol Use Disorder, 2018",
+   "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+   "date": "2026-12"
+  },
+  "why": "Source for hepatic text",
+  "evidence": [
+   {
+    "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+    "says": "1C statement on acute hepatitis or hepatic failure"
+   }
+  ]
+ },
+ {
+  "id": "naltrexone-er",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "ACG Clinical Guideline: Alcohol-Associated Liver Disease, Am J Gastroenterol 2024 (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545",
+   "date": "2026-12"
+  },
+  "why": "Source for hepatic text",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545",
+    "says": "Avoid in decompensated cirrhosis or liver failure"
+   }
+  ]
+ },
+ {
+  "id": "benztropine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Overdose is atropine-like; physostigmine salicylate 1 to 2 mg SC or IV, repeated after 2 hours if needed, otherwise supportive care",
+  "new": "**Anticholinergic overdose:** confusion, hallucinations, fits, coma, large pupils, fast pulse, no sweating, fever, retention, respiratory arrest. **Call for senior help; follow hospital protocol or poison centre.** Support airway, breathing; cool. Physostigmine (label antidote): only with senior or poison centre, after ECG, on cardiac monitor; check contraindications; **not if tricyclic overdose or wide QRS possible**.",
+  "why": "Remove overdose antidote dose; give signs, first actions and cautions",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c002005d-a478-48d4-b345-cb87edcb061f",
+    "says": "Overdosage: atropine-like; CNS depression or stimulation, confusion, hallucinations, delirium, coma, convulsions, tachycardia, palpitations, raised BP, shock, dry mouth, dilated pupils, blurred vision, urinary symptoms, anhidrosis, hyperthermia, respiratory arrest; physostigmine may reverse; supportive care, maintain respiration, cooling."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53b134eb-b341-4fe4-a3ca-90a7da011974",
+    "says": "Overdosage resembles atropine or antihistamine poisoning: CNS depression, confusion, hallucinations, hyperthermia, convulsions, respiratory arrest; physostigmine reported to reverse."
+   },
+   {
+    "url": "https://missouripoisoncenter.org/perils-of-physostigmine/",
+    "says": "Physostigmine contraindicated after tricyclics or sodium channel blockers; avoid with widened QRS; only if ECG free of conduction delays; continuous cardiac monitoring."
+   },
+   {
+    "url": "https://poisoncontrol.utah.edu/news/2024/02/physostigmine-or-rivastigmine-anticholinergic-toxicity",
+    "says": "All patients need an ECG; contraindicated with QRS over 100 ms, R in aVR over 3 mm, or tricyclic ingestion."
+   }
+  ]
+ },
+ {
+  "id": "benztropine",
+  "path": "dose.start",
+  "op": "replace",
+  "old": "Drug-induced EPS: 1 to 4 mg once or twice a day",
+  "new": "Drug-induced EPS: 1 to 4 mg once or twice a day, **not above 6 mg a day in total**",
+  "why": "4 mg twice a day would exceed the 6 mg maximum",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53b134eb-b341-4fe4-a3ca-90a7da011974",
+    "says": "Opening paragraph of Dosage and Administration (above all indication subheadings): raise in 0.5 mg steps every 5 or 6 days to a maximum of 6 mg. Drug-induced extrapyramidal disorders: 1 to 4 mg once or twice a day."
+   }
+  ]
+ },
+ {
+  "id": "benztropine",
+  "path": "dose.range",
+  "op": "replace",
+  "old": "Drug-induced EPS 1 to 4 mg once or twice a day",
+  "new": "Drug-induced EPS 1 to 4 mg once or twice a day, not above 6 mg a day",
+  "why": "Make range agree with max",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53b134eb-b341-4fe4-a3ca-90a7da011974",
+    "says": "Opening paragraph of Dosage and Administration (above all indication subheadings): raise in 0.5 mg steps every 5 or 6 days to a maximum of 6 mg. Drug-induced extrapyramidal disorders: 1 to 4 mg once or twice a day."
+   }
+  ]
+ },
+ {
+  "id": "benztropine",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Start low; older and thin patients generally cannot tolerate large doses. No pharmacokinetic data.",
+  "new": "Start low; older and thin patients generally cannot tolerate large doses. No pharmacokinetic data. Beers Criteria 2023: avoid oral benztropine; not recommended to prevent or treat antipsychotic-induced extrapyramidal symptoms, and more effective drugs exist for Parkinson disease (strong recommendation, moderate-quality evidence).",
+  "why": "Add Beers 2023",
+  "evidence": [
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Antiparkinsonian agents with strong anticholinergic activity, benztropine (oral) and trihexyphenidyl: not recommended for prevention or treatment of extrapyramidal symptoms due to antipsychotics; more effective agents for Parkinson disease; Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "benztropine",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Misuse** for euphoria or hallucinations is reported, less often than with trihexyphenidyl. Watch for requests for more drug or higher doses. Do not stop abruptly after misuse; withdraw gradually with senior advice.",
+  "why": "Misuse not mentioned",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8962297",
+    "says": "2022 systematic review: trihexyphenidyl most reported (25 of 48 articles), benztropine second; euphoria and hallucinations reported; misusers ask for dose increases; abrupt stopping linked to withdrawal; some cases tapered gradually."
+   }
+  ]
+ },
+ {
+  "id": "benztropine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Benztropine mesylate tablets (Chartwell, DailyMed, updated December 2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c002005d-a478-48d4-b345-cb87edcb061f",
+   "date": "2026-12"
+  },
+  "why": "Source for overdose signs",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c002005d-a478-48d4-b345-cb87edcb061f",
+    "says": "Current tablet label."
+   }
+  ]
+ },
+ {
+  "id": "benztropine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Missouri Poison Center: perils of physostigmine",
+   "url": "https://missouripoisoncenter.org/perils-of-physostigmine/",
+   "date": "2026-12"
+  },
+  "why": "Source for physostigmine cautions",
+  "evidence": [
+   {
+    "url": "https://missouripoisoncenter.org/perils-of-physostigmine/",
+    "says": "Contraindications and ECG."
+   }
+  ]
+ },
+ {
+  "id": "benztropine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Utah Poison Control Center: physostigmine or rivastigmine (February 2024)",
+   "url": "https://poisoncontrol.utah.edu/news/2024/02/physostigmine-or-rivastigmine-anticholinergic-toxicity",
+   "date": "2026-12"
+  },
+  "why": "Source for physostigmine cautions",
+  "evidence": [
+   {
+    "url": "https://poisoncontrol.utah.edu/news/2024/02/physostigmine-or-rivastigmine-anticholinergic-toxicity",
+    "says": "QRS, tricyclic, ECG."
+   }
+  ]
+ },
+ {
+  "id": "benztropine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS Beers Criteria 2023 (full article, open copy)",
+   "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for Beers line",
+  "evidence": [
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Antiparkinsonian agents with strong anticholinergic activity, benztropine (oral) and trihexyphenidyl: not recommended for prevention or treatment of extrapyramidal symptoms due to antipsychotics; more effective agents for Parkinson disease; Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "benztropine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Misuse of anticholinergic medications: a systematic review (Biomedicines 2022, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8962297",
+   "date": "2026-12"
+  },
+  "why": "Source for misuse line",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8962297",
+    "says": "Systematic review."
+   }
+  ]
+ },
+ {
+  "id": "trihexyphenidyl",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "**Sensitivity rises with age, especially over 60.** Start low; cognitive impairment is seen.",
+  "new": "**Sensitivity rises with age, especially over 60.** Start low; cognitive impairment is seen. Beers Criteria 2023: avoid trihexyphenidyl; not recommended to prevent or treat antipsychotic-induced extrapyramidal symptoms, and more effective drugs exist for Parkinson disease (strong recommendation, moderate-quality evidence).",
+  "why": "Add Beers 2023",
+  "evidence": [
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Antiparkinsonian agents with strong anticholinergic activity, benztropine (oral) and trihexyphenidyl: not recommended for prevention or treatment of extrapyramidal symptoms due to antipsychotics; more effective agents for Parkinson disease; Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "trihexyphenidyl",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Misuse** for euphoria or hallucinations is reported, more than for other anticholinergics, mostly in people with schizophrenia, often with other substance use. Watch for requests for higher doses or exaggerated stiffness. Do not stop abruptly; withdraw gradually with senior advice.",
+  "why": "Misuse not mentioned",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8962297",
+    "says": "Trihexyphenidyl most reported (25 of 48 articles); euphoria, hallucinations; schizophrenia the commonest comorbidity, many also used other substances; misusers may exaggerate extrapyramidal symptoms, ask for dose increases; abrupt stopping caused withdrawal; some tapered."
+   }
+  ]
+ },
+ {
+  "id": "trihexyphenidyl",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS Beers Criteria 2023 (full article, open copy)",
+   "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for Beers line",
+  "evidence": [
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Antiparkinsonian agents with strong anticholinergic activity, benztropine (oral) and trihexyphenidyl: not recommended for prevention or treatment of extrapyramidal symptoms due to antipsychotics; more effective agents for Parkinson disease; Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "trihexyphenidyl",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Misuse of anticholinergic medications: a systematic review (Biomedicines 2022, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8962297",
+   "date": "2026-12"
+  },
+  "why": "Source for misuse line",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8962297",
+    "says": "Systematic review."
+   }
+  ]
+ },
+ {
+  "id": "biperiden",
+  "path": "dose.max",
+  "op": "replace",
+  "old": "Prolonged-release tablet: 12 mg a day (3 tablets). Not stated for tablets or injection in the Swedish SmPC; MSF guidance gives 12 mg a day",
+  "new": "**Tablets: 16 mg a day** (Desma SmPC, Akineton 2 mg). Prolonged-release: 12 mg a day (Irish SmPC). MSF guidance, more cautious: 12 mg a day. The Swedish SmPC states no maximum for tablets or injection.",
+  "why": "Oral ranges allow 16 mg; say which source gives which maximum",
+  "evidence": [
+   {
+    "url": "https://www.e-lactancia.org/media/papers/Biperiden-DS-Desma2016.pdf",
+    "says": "Akineton 2 mg tablets SmPC (Desma GmbH, Germany): adults with Parkinson syndrome, maintenance 3 to 16 mg a day; maximum daily dose 16 mg biperiden hydrochloride (8 tablets)."
+   },
+   {
+    "url": "https://assets.hpra.ie/products/Human/25754/Licence_PA1253-002-001_17122020173233.pdf",
+    "says": "Akineton Retard 4 mg: maximum 12 mg (3 tablets) daily."
+   }
+  ]
+ },
+ {
+  "id": "biperiden",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Akineton 2 mg tablets SmPC text (Desma, Germany; undated copy hosted by e-lactancia)",
+   "url": "https://www.e-lactancia.org/media/papers/Biperiden-DS-Desma2016.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for 16 mg maximum",
+  "evidence": [
+   {
+    "url": "https://www.e-lactancia.org/media/papers/Biperiden-DS-Desma2016.pdf",
+    "says": "Akineton 2 mg tablets SmPC (Desma GmbH, Germany): adults with Parkinson syndrome, maintenance 3 to 16 mg a day; maximum daily dose 16 mg biperiden hydrochloride (8 tablets)."
+   }
+  ]
+ },
+ {
+  "id": "hydroxyzine",
+  "path": "dose.max",
+  "op": "replace",
+  "old": "No maximum stated on the labels",
+  "new": "US labels state no maximum. **EU and UK (2015): 100 mg a day in adults**; older people: avoid, or at most 50 mg a day if unavoidable; children up to 40 kg: 2 mg/kg a day. Lowest dose, shortest time. The US anxiety and child doses above can exceed these limits.",
+  "why": "QT-prolonging drug shown with no maximum",
+  "evidence": [
+   {
+    "url": "https://www.ema.europa.eu/en/news/new-restrictions-minimise-risks-effects-heart-rhythm-hydroxyzine-containing-medicines",
+    "says": "Adults maximum 100 mg a day; elderly use not recommended, if unavoidable maximum 50 mg a day; children up to 40 kg maximum 2 mg/kg/day; contraindicated with known QT prolongation or risk factors (cardiovascular disease, low potassium or magnesium, family history of sudden cardiac death, significant bradycardia, QT-prolonging drugs); elderly eliminate it more slowly, more anticholinergic effects."
+   },
+   {
+    "url": "https://gov.uk/drug-safety-update/hydroxyzine-atarax-ucerax-risk-of-qt-interval-prolongation-and-torsade-de-pointes",
+    "says": "April 2015: adults 100 mg a day; elderly 50 mg if unavoidable; children up to 40 kg 2 mg/kg a day; do not prescribe with prolonged QT or risk factors; lowest effective dose for as short a time as possible."
+   }
+  ]
+ },
+ {
+  "id": "hydroxyzine",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Start low and monitor for confusion and over-sedation.",
+  "new": "Start low and monitor for confusion and over-sedation. **EU and UK: avoid** (slower elimination, more anticholinergic and other adverse effects); if unavoidable, at most 50 mg a day.",
+  "why": "EU/UK older-age limit",
+  "evidence": [
+   {
+    "url": "https://www.ema.europa.eu/en/news/new-restrictions-minimise-risks-effects-heart-rhythm-hydroxyzine-containing-medicines",
+    "says": "Adults maximum 100 mg a day; elderly use not recommended, if unavoidable maximum 50 mg a day; children up to 40 kg maximum 2 mg/kg/day; contraindicated with known QT prolongation or risk factors (cardiovascular disease, low potassium or magnesium, family history of sudden cardiac death, significant bradycardia, QT-prolonging drugs); elderly eliminate it more slowly, more anticholinergic effects."
+   },
+   {
+    "url": "https://gov.uk/drug-safety-update/hydroxyzine-atarax-ucerax-risk-of-qt-interval-prolongation-and-torsade-de-pointes",
+    "says": "April 2015: adults 100 mg a day; elderly 50 mg if unavoidable; children up to 40 kg 2 mg/kg a day; do not prescribe with prolonged QT or risk factors; lowest effective dose for as short a time as possible."
+   }
+  ]
+ },
+ {
+  "id": "hydroxyzine",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Contraindicated (EU, UK):** known QT prolongation (congenital or acquired) or any risk factor for it: heart disease, low potassium or magnesium, family history of sudden cardiac death, marked bradycardia, or another QT-prolonging drug.",
+  "why": "EU/UK contraindication",
+  "evidence": [
+   {
+    "url": "https://www.ema.europa.eu/en/news/new-restrictions-minimise-risks-effects-heart-rhythm-hydroxyzine-containing-medicines",
+    "says": "Adults maximum 100 mg a day; elderly use not recommended, if unavoidable maximum 50 mg a day; children up to 40 kg maximum 2 mg/kg/day; contraindicated with known QT prolongation or risk factors (cardiovascular disease, low potassium or magnesium, family history of sudden cardiac death, significant bradycardia, QT-prolonging drugs); elderly eliminate it more slowly, more anticholinergic effects."
+   },
+   {
+    "url": "https://gov.uk/drug-safety-update/hydroxyzine-atarax-ucerax-risk-of-qt-interval-prolongation-and-torsade-de-pointes",
+    "says": "April 2015: adults 100 mg a day; elderly 50 mg if unavoidable; children up to 40 kg 2 mg/kg a day; do not prescribe with prolonged QT or risk factors; lowest effective dose for as short a time as possible."
+   }
+  ]
+ },
+ {
+  "id": "hydroxyzine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "EMA: new restrictions on hydroxyzine and heart rhythm (2015)",
+   "url": "https://www.ema.europa.eu/en/news/new-restrictions-minimise-risks-effects-heart-rhythm-hydroxyzine-containing-medicines",
+   "date": "2026-12"
+  },
+  "why": "New source",
+  "evidence": [
+   {
+    "url": "https://www.ema.europa.eu/en/news/new-restrictions-minimise-risks-effects-heart-rhythm-hydroxyzine-containing-medicines",
+    "says": "Adults maximum 100 mg a day; elderly use not recommended, if unavoidable maximum 50 mg a day; children up to 40 kg maximum 2 mg/kg/day; contraindicated with known QT prolongation or risk factors (cardiovascular disease, low potassium or magnesium, family history of sudden cardiac death, significant bradycardia, QT-prolonging drugs); elderly eliminate it more slowly, more anticholinergic effects."
+   }
+  ]
+ },
+ {
+  "id": "hydroxyzine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA Drug Safety Update: hydroxyzine and QT prolongation (April 2015)",
+   "url": "https://gov.uk/drug-safety-update/hydroxyzine-atarax-ucerax-risk-of-qt-interval-prolongation-and-torsade-de-pointes",
+   "date": "2026-12"
+  },
+  "why": "New source",
+  "evidence": [
+   {
+    "url": "https://gov.uk/drug-safety-update/hydroxyzine-atarax-ucerax-risk-of-qt-interval-prolongation-and-torsade-de-pointes",
+    "says": "April 2015: adults 100 mg a day; elderly 50 mg if unavoidable; children up to 40 kg 2 mg/kg a day; do not prescribe with prolonged QT or risk factors; lowest effective dose for as short a time as possible."
+   }
+  ]
+ },
+ {
+  "id": "diphenhydramine",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "People about 60 and older are more prone to dizziness, sedation and hypotension.",
+  "new": "People about 60 and older are more prone to dizziness, sedation and hypotension. **Beers Criteria 2023: avoid** oral diphenhydramine (strongly anticholinergic, cleared more slowly); use for acute severe allergic reaction may be appropriate (strong, moderate-quality evidence). The injection label still names parkinsonism in older people unable to take stronger agents; watch closely for confusion, falls and retention.",
+  "why": "Make elderly advice match summary",
+  "evidence": [
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "First-generation antihistamines, diphenhydramine (oral), doxylamine, hydroxyzine and others: highly anticholinergic, clearance reduced with age; diphenhydramine for acute severe allergic reaction may be appropriate; Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "diphenhydramine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS Beers Criteria 2023 (full article, open copy)",
+   "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+   "date": "2026-12"
+  },
+  "why": "New source",
+  "evidence": [
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "First-generation antihistamines, diphenhydramine (oral), doxylamine, hydroxyzine and others: highly anticholinergic, clearance reduced with age; diphenhydramine for acute severe allergic reaction may be appropriate; Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "doxylamine",
+  "path": "special.renal",
+  "op": "append",
+  "new": "Doxylamine–pyridoxine: not studied. Irish SmPC: use with caution, metabolites may build up and the dose may need adjusting. These data are for the pregnancy combination.",
+  "why": "Field empty",
+  "evidence": [
+   {
+    "url": "https://assets.hpra.ie/products/Human/36868/Licence_PA22998-001-001_27032026114503.pdf",
+    "says": "Doxylamine/pyridoxine 10 mg/10 mg: no pharmacokinetic studies in renal or hepatic impairment; use with caution (metabolites may accumulate in renal, metabolism may be reduced in hepatic impairment); dose adjustment possible."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/021876s016lbl.pdf",
+    "says": "Diclegis: no pharmacokinetic studies in hepatic or renal impaired patients."
+   }
+  ]
+ },
+ {
+  "id": "doxylamine",
+  "path": "special.hepatic",
+  "op": "append",
+  "new": "Doxylamine–pyridoxine: not studied. Irish SmPC: use with caution, metabolism may be slower and the dose may need adjusting. These data are for the pregnancy combination.",
+  "why": "Field empty",
+  "evidence": [
+   {
+    "url": "https://assets.hpra.ie/products/Human/36868/Licence_PA22998-001-001_27032026114503.pdf",
+    "says": "Doxylamine/pyridoxine 10 mg/10 mg: no pharmacokinetic studies in renal or hepatic impairment; use with caution (metabolites may accumulate in renal, metabolism may be reduced in hepatic impairment); dose adjustment possible."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/021876s016lbl.pdf",
+    "says": "Diclegis: no pharmacokinetic studies in hepatic or renal impaired patients."
+   }
+  ]
+ },
+ {
+  "id": "doxylamine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Doxylamine/pyridoxine Exeltis 10 mg/10 mg SmPC, Irish HPRA (2026)",
+   "url": "https://assets.hpra.ie/products/Human/36868/Licence_PA22998-001-001_27032026114503.pdf",
+   "date": "2026-12"
+  },
+  "why": "New source",
+  "evidence": [
+   {
+    "url": "https://assets.hpra.ie/products/Human/36868/Licence_PA22998-001-001_27032026114503.pdf",
+    "says": "Doxylamine/pyridoxine 10 mg/10 mg: no pharmacokinetic studies in renal or hepatic impairment; use with caution (metabolites may accumulate in renal, metabolism may be reduced in hepatic impairment); dose adjustment possible."
+   }
+  ]
+ },
+ {
+  "id": "valbenazine",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Do not combine with tetrabenazine, deutetrabenazine or reserpine.** The Ingrezza label does not address this. The rule is borrowed from the Xenazine and Austedo labels, which contraindicate these pairings and require 20 days after stopping reserpine before starting.",
+  "why": "No line on a second VMAT2 inhibitor or reserpine; sister labels contraindicate them.",
+  "evidence": [
+   {
+    "url": "https://pi.neurocrine.com/ingrezza/INGREZZA-Full-Prescribing-Information.pdf",
+    "says": "Revised 04/2026. Contraindication is hypersensitivity only; section 7 lists MAOIs, strong CYP3A4 inhibitors and inducers, strong CYP2D6 inhibitors, digoxin. No mention of reserpine, tetrabenazine or deutetrabenazine."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209241s029lbl.pdf",
+    "says": "2/2025 label: no mention of reserpine or concomitant VMAT2 inhibitors."
+   },
+   {
+    "url": "https://drugs.com/pro/xenazine.html",
+    "says": "Contraindicated with reserpine (at least 20 days after stopping before starting) and with deutetrabenazine or valbenazine."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
+    "says": "Austedo contraindicated in patients taking reserpine (at least 20 days), or tetrabenazine or valbenazine."
+   }
+  ]
+ },
+ {
+  "id": "valbenazine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Xenazine label, Drugs.com copy (VMAT2 and reserpine contraindications)",
+   "url": "https://drugs.com/pro/xenazine.html",
+   "date": "2026-12"
+  },
+  "why": "Source for the borrowed rule.",
+  "evidence": [
+   {
+    "url": "https://drugs.com/pro/xenazine.html",
+    "says": "Page opened this session; relied on for this drug's patch."
+   }
+  ]
+ },
+ {
+  "id": "valbenazine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Austedo / Austedo XR label, DailyMed (revised 2/2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
+   "date": "2026-12"
+  },
+  "why": "Source for the borrowed rule.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
+    "says": "Page opened this session; relied on for this drug's patch."
+   }
+  ]
+ },
+ {
+  "id": "tetrabenazine",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Strong CYP2D6 inhibitors** (fluoxetine, paroxetine, quinidine) raise the active metabolites about 3-fold and 9-fold: cap at 50 mg/day.",
+  "new": "**Strong CYP2D6 inhibitors** (fluoxetine, paroxetine, quinidine) raise the active metabolites (paroxetine study, AUC: **alpha-HTBZ about 3-fold, beta-HTBZ about 9-fold**): cap at 50 mg/day.",
+  "why": "Names which metabolite rises by which factor.",
+  "evidence": [
+   {
+    "url": "https://drugs.com/pro/xenazine.html",
+    "says": "Section 12.3: after paroxetine 20 mg daily, AUC of alpha-HTBZ rose about 3-fold and of beta-HTBZ 9-fold."
+   }
+  ]
+ },
+ {
+  "id": "bromocriptine",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "**Do not stop suddenly: taper.** Rapid reduction or stopping can cause a picture like neuroleptic malignant syndrome (**fever, rigidity, altered consciousness**, autonomic instability) or withdrawal symptoms such as apathy. If fever or rigidity appears, call for senior help at once and follow the hospital protocol.",
+  "why": "No line on stopping.",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017962s080s089lbl.pdf",
+    "says": "6/2026 label 5.11, 9.3, 17: discontinue gradually whenever possible; NMS-like complex (raised temperature, rigidity, altered consciousness, autonomic instability) with rapid dose reduction or withdrawal; apathy among withdrawal symptoms."
+   }
+  ]
+ },
+ {
+  "id": "bromocriptine",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "**In NMS it is only an add-on:** always stop the antipsychotic and give supportive care; never use it instead. Call for senior help. Reviews continue it at least 10 days (longer after a depot), then taper slowly: **stopping early risks relapse**.",
+  "why": "Sets the off-label NMS use in context and warns against early stopping.",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6386430/",
+    "says": "Management rests on stopping the causative medicine and aggressive supportive care; bromocriptine is added for moderate or severe NMS; continue at least 10 days then slow taper to minimise relapse."
+   },
+   {
+    "url": "https://emcrit.org/ibcc/nms/",
+    "says": "Continue for 10 days after NMS resolution to avoid recurrence, then taper very gradually."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098",
+    "says": "First step is stopping the neuroleptic; bromocriptine generally maintained at least 10 days for oral neuroleptics, 2 to 3 weeks for depot."
+   }
+  ]
+ },
+ {
+  "id": "bromocriptine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Review: an approach to the pharmacotherapy of neuroleptic malignant syndrome (PMC6386430)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6386430/",
+   "date": "2026-12"
+  },
+  "why": "Duration and relapse.",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6386430/",
+    "says": "Page opened this session; relied on for this drug's patch."
+   }
+  ]
+ },
+ {
+  "id": "bromocriptine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Berman 2011: neuroleptic malignant syndrome review, Neurohospitalist (PMC3726098)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098",
+   "date": "2026-12"
+  },
+  "why": "Depot duration.",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098",
+    "says": "Page opened this session; relied on for this drug's patch."
+   }
+  ]
+ },
+ {
+  "id": "cyproheptadine",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "**Label lists elderly or debilitated patients as a contraindication**; if used, start low.",
+  "new": "**Contraindicated** on the US label in elderly, debilitated patients; Beers 2023: avoid first-generation antihistamines.",
+  "why": "Old line contradicted itself (contraindicated, yet start low).",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c0b47c0-ecd2-450f-9dcb-c262db92866e",
+    "says": "Contraindications include elderly or debilitated patients."
+   },
+   {
+    "url": "https://drugs.com/pro/cyproheptadine.html",
+    "says": "Lists 'Elderly, debilitated patients' under contraindications."
+   },
+   {
+    "url": "https://gwep.usc.edu/wp-content/uploads/2023/11/AGS-2023-BEERS-Pocket-PRINTABLE.pdf",
+    "says": "Cyproheptadine listed among first-generation antihistamines; recommendation: avoid."
+   }
+  ]
+ },
+ {
+  "id": "cyproheptadine",
+  "path": "interactions",
+  "op": "replace",
+  "old": "Other contraindications: angle-closure glaucoma, stenosing peptic ulcer, symptomatic prostate enlargement, bladder neck or pyloroduodenal obstruction.",
+  "new": "**Contraindicated:** newborn or premature infants; nursing mothers; **elderly, debilitated patients**; hypersensitivity; angle-closure glaucoma; stenosing peptic ulcer; symptomatic prostate enlargement; bladder neck or pyloroduodenal obstruction.",
+  "why": "Completes the label's contraindication set (MAOIs stay in their own item).",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c0b47c0-ecd2-450f-9dcb-c262db92866e",
+    "says": "Contraindications: newborns and premature infants, nursing mothers, hypersensitivity, MAOI therapy, angle-closure glaucoma, stenosing peptic ulcer, symptomatic prostatic hypertrophy, bladder neck obstruction, pyloroduodenal obstruction, elderly or debilitated patients."
+   },
+   {
+    "url": "https://drugs.com/pro/cyproheptadine.html",
+    "says": "Same list."
+   }
+  ]
+ },
+ {
+  "id": "cyproheptadine",
+  "path": "indications.other",
+  "op": "append",
+  "new": "Clozapine drooling: a 2023 network meta-analysis found response better than placebo (RR 2.76), **low confidence**. But it is anticholinergic, and FDA advises **avoiding** anticholinergics that slow the gut with clozapine (life-threatening constipation, ileus). Discuss with a senior and prefer another option.",
+  "why": "Optional clozapine drooling line, with the bowel warning.",
+  "evidence": [
+   {
+    "url": "https://www.nature.com/articles/s41380-023-02266-x.pdf",
+    "says": "Mol Psychiatry 2023: 33 RCTs in NMA (n=1958); cyproheptadine response RR 2.76 (95% CI 2.00 to 3.82) vs placebo; low-confidence findings."
+   },
+   {
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can",
+    "says": "Avoid co-prescribing clozapine with other anticholinergic medicines that can cause gastrointestinal hypomotility; risk of serious bowel problems."
+   }
+  ]
+ },
+ {
+  "id": "cyproheptadine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 Beers Criteria pocket card",
+   "url": "https://gwep.usc.edu/wp-content/uploads/2023/11/AGS-2023-BEERS-Pocket-PRINTABLE.pdf",
+   "date": "2026-12"
+  },
+  "why": "Elderly line.",
+  "evidence": [
+   {
+    "url": "https://gwep.usc.edu/wp-content/uploads/2023/11/AGS-2023-BEERS-Pocket-PRINTABLE.pdf",
+    "says": "Page opened this session; relied on for this drug's patch."
+   }
+  ]
+ },
+ {
+  "id": "cyproheptadine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Network meta-analysis: clozapine-related sialorrhoea, Mol Psychiatry 2023",
+   "url": "https://www.nature.com/articles/s41380-023-02266-x.pdf",
+   "date": "2026-12"
+  },
+  "why": "Clozapine drooling.",
+  "evidence": [
+   {
+    "url": "https://www.nature.com/articles/s41380-023-02266-x.pdf",
+    "says": "Page opened this session; relied on for this drug's patch."
+   }
+  ]
+ },
+ {
+  "id": "cyproheptadine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "FDA safety communication: clozapine and constipation",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can",
+   "date": "2026-12"
+  },
+  "why": "Bowel warning.",
+  "evidence": [
+   {
+    "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can",
+    "says": "Page opened this session; relied on for this drug's patch."
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "indications.other",
+  "op": "replace",
+  "old": "Antipsychotic-induced akathisia: 20 to 120 mg a day; 6 of 7 placebo-controlled trials (194 patients, 2 to 12 days) showed improvement (Thippaiah et al., 2021)",
+  "new": "Antipsychotic-induced akathisia: 20 to 120 mg a day; 6 of 7 placebo-controlled trials (194 patients, 2 to 12 days) showed improvement (Thippaiah et al., 2021). **Evidence is disputed:** Cochrane 2004 (3 small trials, 51 people) found too little data; in a 2024 network meta-analysis the benefit was fragile.",
+  "why": "Adds that the evidence is disputed.",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6599862",
+    "says": "Cochrane 2004: 3 RCTs, 51 participants (two of propranolol, one of ICI 118,551); insufficient data to recommend beta-blockers for akathisia."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10921255",
+    "says": "2024 NMA: propranolol SMD -0.78 (95% CI -1.35 to -0.22); sensitivity analyses confirmed results for all drugs except cyproheptadine and propranolol."
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Cochrane 2004: beta-blockers for neuroleptic-induced akathisia (PMC6599862)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6599862",
+   "date": "2026-12"
+  },
+  "why": "Dispute.",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6599862",
+    "says": "Page opened this session; relied on for this drug's patch."
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Network meta-analysis 2024: akathisia treatments (PMC10921255)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10921255",
+   "date": "2026-12"
+  },
+  "why": "Dispute.",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10921255",
+    "says": "Page opened this session; relied on for this drug's patch."
+   }
+  ]
+ }
+]
