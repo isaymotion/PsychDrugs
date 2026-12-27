@@ -1,0 +1,26 @@
+{
+ "sp-mn-1": {
+  "topic": "interactions",
+  "fact": "St. John's wort can make hormonal contraceptives fail and is contraindicated with several transplant drugs and with warfarin and other coumarins."
+ },
+ "sp-mn-2": {
+  "topic": "interactions",
+  "fact": "St. John's wort, 5-hydroxytryptophan and SAMe carry a serotonin syndrome risk with serotonergic drugs."
+ },
+ "sp-mn-3": {
+  "topic": "sidefx",
+  "fact": "Kratom can cause dependence and withdrawal, seizures, liver injury and breathing depression."
+ },
+ "sp-mn-4": {
+  "topic": "monitoring",
+  "fact": "Before omega-3, ask about atrial fibrillation, fish or shellfish allergy and medicines that add to bleeding."
+ },
+ "sp-mn-5": {
+  "topic": "special",
+  "fact": "Huperzine A is a cholinesterase inhibitor dosed in micrograms that can slow the heart and must not be added to other cholinesterase inhibitors."
+ },
+ "sp-mn-6": {
+  "topic": "use",
+  "fact": "When a patient takes a supplement, check the product, the full medicine list and the reason for taking it."
+ }
+}
