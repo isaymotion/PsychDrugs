@@ -856,7 +856,8 @@
     "Zubsolv induction: day 1 up to 5.7/1.4 mg (1.4/0.36 mg first, then the rest in doses every 1.5 to 2 hours); day 2 up to 11.4/2.9 mg.",
     "Not all film strengths are bioequivalent to tablets; watch for over- or under-dosing when switching. Do not swap film strengths without the prescriber's approval.",
     "Take the film whole and let it dissolve. Weekly visits in the first month; monthly may do once stable.",
-    "Taper gradually when stopping."
+    "Taper gradually when stopping.",
+    "**Coming off methadone or another long-acting opioid (induce with buprenorphine alone):** wait for objective moderate withdrawal, generally not less than 24 hours since the last dose. Precipitated withdrawal is more likely above 30 mg of methadone a day or soon after the last methadone dose. Hours alone do not make it safe."
    ]
   },
   "lai": null,
@@ -890,14 +891,15 @@
    "resp": "M",
    "sedation": "M",
    "liver": "M",
-   "interact": "M"
+   "interact": "H"
   },
   "monitoring": [
    "Liver function tests before starting and periodically",
    "Urine drug testing and review at visits",
    "Sedation and breathing, especially with other depressants",
    "Dental check-ups; after the dose dissolves, rinse with water and swallow, and wait at least 1 hour before brushing",
-   "Offer naloxone for overdose rescue"
+   "Offer naloxone for overdose rescue",
+   "**Opioid withdrawal signs:** restlessness, anxiety or irritability, yawning, sweating, chills, runny nose and watery eyes, wide pupils, gooseflesh, tremor, muscle and bone aches, stomach cramps, nausea, vomiting, diarrhoea, fast pulse. A first buprenorphine dose needs objective, moderate withdrawal; a few mild signs are not enough. Check also after missed doses or fast cuts."
   ],
   "interactions": [
    "**Contraindicated:** hypersensitivity to buprenorphine or naloxone.",
@@ -940,6 +942,16 @@
    {
     "label": "FDA recommended labelling changes for transmucosal buprenorphine (12/2024)",
     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-changes-labeling-transmucosal-buprenorphine-products-indicated-treat-opioid-use",
+    "date": "2026-12"
+   },
+   {
+    "label": "Buprenorphine sublingual tablets, generic, DailyMed (revised Oct 16, 2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22412030-a641-28d8-e063-6294a90a2fef",
+    "date": "2026-12"
+   },
+   {
+    "label": "Clinical Opiate Withdrawal Scale (NIDA)",
+    "url": "https://nida.nih.gov/sites/default/files/ClinicalOpiateWithdrawalScale.pdf",
     "date": "2026-12"
    }
   ]
@@ -1047,12 +1059,28 @@
     "title": "Overdose reversal agent advice added",
     "text": "A December 2025 label update asks prescribers to discuss access to naloxone or nalmefene at the first and every later injection.",
     "source": "https://labeling.alkermes.com/uspi_vivitrol.pdf"
+   },
+   {
+    "year": "2013",
+    "title": "Liver boxed warning removed",
+    "text": "The FDA boxed warning on liver injury was removed from injectable and oral naltrexone in 2013. **The liver warning remains:** stop if symptoms or signs of acute hepatitis appear, and tell the patient to report them at once. Guidelines still advise against it in acute hepatitis or liver failure.",
+    "source": "Vivitrol label, July 2013; Stoddard and Zummo, J Clin Psychiatry 2015;76(12):1695"
    }
   ],
   "sources": [
    {
     "label": "Vivitrol prescribing information (Alkermes, revised 5/2026)",
     "url": "https://labeling.alkermes.com/uspi_vivitrol.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vivitrol label, revised July 2013 (FDA)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021897s020s023lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Stoddard and Zummo, removal of boxed warning for naltrexone hepatotoxicity, J Clin Psychiatry 2015",
+    "url": "https://www.psychiatrist.com/jcp/oral-long-acting-injectable-naltrexone-removal-boxed/",
     "date": "2026-12"
    }
   ]

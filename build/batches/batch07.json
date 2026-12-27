@@ -144,8 +144,8 @@
    "other": []
   },
   "boxed": [
-   "Sublingual tablets, film and Zubsolv: none.",
-   "**Sublocade and Brixadi: risk of serious harm or death with intravenous administration.** Sublocade forms a solid mass on contact with body fluids; Brixadi forms a liquid crystalline gel. Occlusion, local tissue damage and thromboembolic events (including pulmonary emboli) can result.",
+   "**Sublocade and Brixadi: risk of serious harm or death with intravenous administration.**",
+   "If injected IV, Sublocade forms a solid mass and Brixadi a liquid crystalline gel. Occlusion, local tissue damage and thromboembolic events (including pulmonary emboli) can result.",
    "Both injections are available only through a REMS. They are dispensed directly to a healthcare provider, never to the patient."
   ],
   "forms": "Suboxone film (buprenorphine/naloxone): 2/0.5, 4/1, 8/2, 12/3 mg. Zubsolv SL tablets: 0.7/0.18, 1.4/0.36, 2.9/0.71, 5.7/1.4, 8.6/2.1, 11.4/2.9 mg. Buprenorphine SL tablets: 2 mg, 8 mg. Sublocade: 100 mg/0.5 mL and 300 mg/1.5 mL prefilled syringes. Brixadi weekly: 8, 16, 24, 32 mg; monthly: 64, 96, 128 mg",
@@ -157,12 +157,13 @@
    "notes": [
     "**Patients on methadone or other long-acting opioids: use buprenorphine alone for induction** (the combination is not studied well enough), then change to the combination.",
     "Buprenorphine alone is preferred for induction; the combination is preferred for maintenance. Use of buprenorphine alone unsupervised is limited to patients who cannot tolerate the combination.",
-    "The buprenorphine-alone label says at least 4 hours after short-acting opioids (24 hours after long-acting); the combination labels say 6 hours. Wait for objective withdrawal either way.",
+    "**First dose (buprenorphine-alone label):** wait for objective moderate withdrawal. Short-acting opioids: not less than 4 hours since last use (combination labels: 6 hours). Methadone or other long-acting: generally not less than 24 hours. Precipitated withdrawal is more likely above 30 mg of methadone a day or soon after the last methadone dose. Hours alone do not make it safe.",
     "Once daily under the tongue (film: under the tongue or inside the cheek). Do not cut, chew or swallow. No food or drink until dissolved. Zubsolv dissolves in about 5 minutes (median); wait at least 1 hour before brushing teeth.",
     "Supervised start. Weekly visits in the first month are ideal. No maximum duration.",
     "Switching film from tablets: same dose first, then adjust. Films are not all bioequivalent to tablets, so do not substitute strengths without the prescriber. Zubsolv 5.7/1.4 mg gives the same buprenorphine as an 8/2 mg Suboxone tablet. Conversion: 2/0.5 to 1.4/0.36; 4/1 to 2.9/0.71; 8/2 to 5.7/1.4; 12/3 to 8.6/2.1; 16/4 to 11.4/2.9.",
     "**Hepatic:** mild, no change. Moderate, combination may not suit, not for induction, use with caution for maintenance if already stable. Severe: avoid the combination (naloxone exposure rises far more than buprenorphine).",
-    "Stopping: taper to ease withdrawal and warn about relapse risk."
+    "Stopping: taper to ease withdrawal and warn about relapse risk.",
+    "**Sublingual tablets, film and Zubsolv have no boxed warning.** This does not make them low risk: breathing depression (especially with benzodiazepines, alcohol or other sedatives) and accidental use by a child can kill. Advise locked storage and offer naloxone."
    ]
   },
   "lai": {
@@ -173,12 +174,12 @@
    "missed": "**Sublocade:** give the next dose as soon as possible, then the following dose at least 26 days later. Delays up to 2 weeks are not expected to matter clinically. **Brixadi:** weekly dose may be given up to 2 days early or late; monthly up to 1 week early or late. Beyond that, give the next dose as soon as practically possible."
   },
   "special": {
-   "pregnancy": "Human data are limited and show no increased risk of major malformations. Neonatal opioid withdrawal syndrome is expected and treatable. The dose may need to rise. In rats and rabbits, fetal death occurred at about 6 times and 0.3 times the 16 mg a day human dose.",
+   "pregnancy": "Human data are limited and show no increased risk of major malformations. Neonatal opioid withdrawal syndrome is expected and treatable. The dose may need to rise. In animals, fetal death was seen in rats at about 6 times, and in rabbits at about 0.3 times, the human sublingual dose of 16 mg a day.",
    "lactation": "Low levels in milk; the infant gets under 1% of the maternal dose. Watch the infant for drowsiness and breathing difficulty.",
    "renal": "Sublocade: no trial data; a small IV study found no PK difference on dialysis.",
    "hepatic": "Mild: no change. Moderate: not recommended for induction. Severe: avoid the combination. Sublocade and Brixadi: not for moderate to severe impairment.",
    "elderly": "Few patients 65 or older studied. Be cautious and monitor.",
-   "pediatric": "Not established."
+   "pediatric": "Current US sublingual labels (buprenorphine, Suboxone, Zubsolv): **safety and effectiveness not established in children**. The 2020 ASAM guideline describes buprenorphine as FDA-approved from age 16 and says medication may be considered for adolescents; do not rely on that age without checking the current label and getting specialist advice. Sublocade and Brixadi: adults."
   },
   "effects": {
    "common": [
@@ -201,17 +202,18 @@
   "profile": {
    "abuse": "M",
    "resp": "M",
-   "sedation": "L",
+   "sedation": "M",
    "liver": "M",
    "interact": "H"
   },
   "monitoring": [
-   "Liver function tests before treatment and periodically; for Sublocade and Brixadi, baseline and monthly (especially Sublocade 300 mg)",
+   "**Liver tests** before starting, then periodically. **Sublocade: monthly** (especially at 300 mg maintenance). Brixadi: periodically",
    "Withdrawal and sedation after injections, until stable or improving (Sublocade, December 2025 label)",
    "Signs of respiratory depression or sedation, especially with other CNS depressants",
    "QTc risk factors; dental health counselling",
    "REMS for both injections (Sublocade: SublocadeREMS.com; Brixadi: BRIXADIREMS.com)",
-   "Brixadi: the label says to strongly consider prescribing naloxone at start and renewal"
+   "Brixadi: the label says to strongly consider prescribing naloxone at start and renewal",
+   "**Opioid withdrawal signs:** restlessness, anxiety or irritability, yawning, sweating, chills, runny nose and watery eyes, wide pupils, gooseflesh, tremor, muscle and bone aches, stomach cramps, nausea, vomiting, diarrhoea, fast pulse. A first buprenorphine dose needs objective, moderate withdrawal; a few mild signs are not enough. Check also after missed doses or fast cuts."
   ],
   "interactions": [
    "**Benzodiazepines and other CNS depressants, including alcohol:** respiratory depression, sedation, coma, death. Stopping or tapering them is preferred in most cases.",
@@ -316,6 +318,21 @@
     "label": "FDA recommended labelling changes for transmucosal buprenorphine (12/2024)",
     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-changes-labeling-transmucosal-buprenorphine-products-indicated-treat-opioid-use",
     "date": "2026-12"
+   },
+   {
+    "label": "BRIXADI prescribing information, Braeburn (revised 12/2025)",
+    "url": "https://www.brixadi.com/pdfs/brixadi-prescribing-information.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "ASAM National Practice Guideline for OUD, 2020 focused update (copy, part 3)",
+    "url": "https://sites.rutgers.edu/mat-coe/wp-content/uploads/sites/473/2021/11/COPY-ASAM-National-Practice-Guideline-OUD-2020-Focused-Update_Part3.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Clinical Opiate Withdrawal Scale (NIDA)",
+    "url": "https://nida.nih.gov/sites/default/files/ClinicalOpiateWithdrawalScale.pdf",
+    "date": "2026-12"
    }
   ]
  },
@@ -359,7 +376,7 @@
    "notes": [
     "**Start only after at least 12 hours without alcohol.**",
     "Continue until the patient is fully recovered socially and has a basis for self-control; this can take months or years.",
-    "The old alcohol-test reaction is largely abandoned. The label says never to give it to patients over 50, and only under supervision in hospital or similar if used.",
+    "The old supervised alcohol **test reaction** is largely abandoned. The label says that test should never be given to a patient over 50; the age limit is for the test, not for disulfiram itself. If a test is used, only in hospital or with comparable supervision, with oxygen available.",
     "Elderly: use the low end of the range.",
     "No taper is specified."
    ]
@@ -400,16 +417,16 @@
    "Liver function tests at baseline and follow-up (the label suggests 10 to 14 days)",
    "Full blood count and serum chemistries",
    "Watch for psychosis, neuritis and signs of hepatitis",
-   "Give the patient an identification card about the alcohol reaction; advise avoiding hidden alcohol (cough syrups, tonics)"
+   "Give the patient an identification card about the alcohol reaction; advise avoiding hidden alcohol (sauces, vinegars, cough mixtures, tonics, aftershave lotions, back rubs)"
   ],
   "interactions": [
-   "**Contraindicated with metronidazole, paraldehyde, and alcohol or alcohol-containing products** (cough syrups, tonics).",
+   "**Contraindicated:** current or recent metronidazole, paraldehyde, alcohol or alcohol-containing preparations (such as cough syrups, tonics); **severe myocardial disease or coronary occlusion**; **psychoses**; hypersensitivity to disulfiram or other thiuram derivatives.",
    "Phenytoin: check baseline levels and watch for a rise.",
    "Warfarin and other oral anticoagulants: PT may rise; adjust on starting and stopping.",
    "Isoniazid: watch for unsteady gait or mental change; stop disulfiram if they occur.",
    "Barbiturates: used together without problems, but consider abuse potential.",
    "Benzodiazepines, tricyclics and MAOIs are not mentioned in this label.",
-   "Contraindicated in severe myocardial disease and psychoses."
+   "**Hidden alcohol:** warn the patient to avoid alcohol in disguised forms, including sauces, vinegars, cough mixtures, tonics, aftershave lotions and back rubs."
   ],
   "pk": {
    "half": "Not given in the label",
@@ -434,6 +451,11 @@
    {
     "label": "Cochrane review CD007024: disulfiram for cocaine dependence (Traccis et al., Jan 2024)",
     "url": "https://www.cochrane.org/CD007024",
+    "date": "2026-12"
+   },
+   {
+    "label": "Disulfiram tablets USP, DailyMed (updated 20 Aug 2024)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f5497f-fe84-43b2-8ff4-32d59edf3917",
     "date": "2026-12"
    }
   ]
@@ -514,7 +536,8 @@
     "**QT prolongation and torsades de pointes**, mostly at more than 200 mg a day. Risk factors: low potassium or magnesium, cardiac hypertrophy, diuretics, conduction abnormalities, other QT-prolonging drugs. Use in known QT prolongation has not been studied systematically.",
     "Addiction, abuse and misuse; accidental ingestion",
     "Neonatal opioid withdrawal syndrome",
-    "Adrenal insufficiency; serotonin syndrome; low blood pressure with phenothiazines or anaesthetics"
+    "Adrenal insufficiency; serotonin syndrome; low blood pressure with phenothiazines or anaesthetics",
+    "**Breathing depression peaks later, and lasts longer, than pain relief**, especially in the first days. The drug builds up, so a dose that seemed safe can become toxic. Drowsiness, nodding or slow breathing: assess at once, hold further doses, support breathing, call for senior help and follow the hospital protocol or poison centre. Naloxone wears off first."
    ]
   },
   "profile": {
@@ -529,15 +552,19 @@
    "Watch for sedation and breathing problems, especially after dose or drug changes",
    "Tell patients and carers about naloxone or nalmefene and strongly consider prescribing it. Naloxone wears off sooner than methadone, so keep monitoring until spontaneous breathing is reliably restored.",
    "Counsel on safe storage (Opioid Analgesic REMS: providers are strongly encouraged to complete the education)",
-   "Check other drugs for CYP and QT interactions whenever the regimen changes"
+   "Check other drugs for CYP and QT interactions whenever the regimen changes",
+   "**Before the first dose:** confirm current opioid use and tolerance. Give it supervised, only with withdrawal symptoms and no sedation or intoxication. Use less if tolerance is likely low (may be lost after more than 5 days without opioids). Do not dose by past treatment episodes or money spent. Deaths early in treatment have come from the drug building up.",
+   "**Opioid withdrawal signs:** restlessness, anxiety or irritability, yawning, sweating, chills, runny nose and watery eyes, wide pupils, gooseflesh, tremor, muscle and bone aches, stomach cramps, nausea, vomiting, diarrhoea, fast pulse. Look for them before the first methadone dose, after missed doses or a dose cut, and when an inducer is started or an inhibitor stopped."
   ],
   "interactions": [
    "**Contraindicated:** significant respiratory depression; acute or severe bronchial asthma in an unmonitored setting; known or suspected GI obstruction, including paralytic ileus; hypersensitivity.",
    "**Benzodiazepines and other CNS depressants:** profound sedation, respiratory depression, coma, death.",
-   "CYP3A4, 2B6, 2C19, 2C9 and 2D6 inhibitors raise methadone levels. **Stopping** a CYP3A4, 2B6, 2C19 or 2C9 inducer can also raise levels. Exact numbers are not given in the label.",
+   "**Inhibitors** of CYP3A4, 2B6, 2C19, 2C9 or 2D6 (e.g. fluvoxamine, sertraline, erythromycin, ketoconazole, fluconazole) raise methadone levels. Starting one: consider a lower dose and **watch breathing and sedation**; overdose can be fatal. Stopping one: watch for withdrawal.",
    "Serotonergic drugs (SSRIs, SNRIs, tricyclics, tramadol, MAOIs): serotonin syndrome. Avoid MAOIs within 14 days of stopping.",
    "**Buprenorphine and other mixed agonist-antagonist or partial agonist opioids: avoid** (risk of precipitated withdrawal).",
-   "QT-prolonging drugs: use caution."
+   "QT-prolonging drugs: use caution.",
+   "**Inducers** (rifampicin, carbamazepine, phenytoin, phenobarbital, St John's wort) lower levels. Starting one: watch for withdrawal; the dose may need raising. **Stopping one: levels rise and can cause fatal breathing depression**; consider a lower dose and watch breathing and sedation closely.",
+   "**Antivirals can lower methadone levels:** abacavir, efavirenz, nevirapine, nelfinavir, telaprevir, amprenavir and ritonavir, including ritonavir-boosted darunavir, lopinavir, saquinavir or tipranavir. Watch for withdrawal when one is started; the dose may need adjusting. Do not assume a protease inhibitor raises levels."
   ],
   "pk": {
    "half": "Terminal 8 to 59 hours (highly variable)",
@@ -604,6 +631,16 @@
     "label": "eCFR 42 CFR 8.12 (opioid treatment programme standards, 2024 rule)",
     "url": "https://www.ecfr.gov/current/title-42/chapter-I/subchapter-A/part-8/subpart-C/section-8.12",
     "date": "2026-12"
+   },
+   {
+    "label": "College of Physicians and Surgeons of Manitoba: methadone induction, titration and stabilisation for OUD",
+    "url": "https://cpsm.mb.ca/assets/PrescribingPracticesProgram/Recommendations%20for%20Methadone%20Induction,%20Titration,%20and%20Stabilization%20for%20OUD.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Clinical Opiate Withdrawal Scale (NIDA)",
+    "url": "https://nida.nih.gov/sites/default/files/ClinicalOpiateWithdrawalScale.pdf",
+    "date": "2026-12"
    }
   ]
  },
@@ -661,7 +698,7 @@
    "pregnancy": "Human data are insufficient. Animal studies showed early fetal loss at exposures about 2 to 11 times the human dose (oral label: rats 30 mg/kg/day, rabbits 60 mg/kg/day).",
    "lactation": "Naltrexone and 6-beta-naltrexol pass into milk (injection label). Oral label: unknown, use caution.",
    "renal": "Vivitrol: no change in mild impairment (CrCl 50 to 80 mL/min); use caution in moderate or severe, where it is not studied. Tablets: caution.",
-   "hepatic": "Vivitrol: no change in Child-Pugh A or B; severe not studied. Tablet exposure rises about 5-fold in compensated and 10-fold in decompensated cirrhosis.",
+   "hepatic": "**Do not use in acute hepatitis or liver failure** (APA 2018). ACG 2024: **avoid in decompensated cirrhosis** (any Child-Pugh class) or liver failure; may be used in compensated cirrhosis. Stop if acute hepatitis appears. Tablet exposure rises about 5-fold in compensated and 10-fold in decompensated cirrhosis. Vivitrol: kinetics unchanged in Child-Pugh A or B, not proof of safety; severe not studied.",
    "elderly": "Too few patients over 65 in the alcohol trials (2.6%) to say.",
    "pediatric": "Not established under 18."
   },
@@ -717,6 +754,12 @@
     "title": "Vivitrol overdose-reversal counselling",
     "text": "The Vivitrol label sections on dosing and opioid overdose vulnerability were updated in December 2025. At each injection **counsel on overdose-reversal agents** (naloxone, nalmefene) and strongly consider prescribing one.",
     "source": "Vivitrol prescribing information (Alkermes, revised 05/2026)"
+   },
+   {
+    "year": "2013",
+    "title": "Liver boxed warning removed",
+    "text": "The FDA boxed warning on liver injury was removed from oral and injectable naltrexone in 2013. **The liver warning remains:** stop if symptoms or signs of acute hepatitis appear, and tell the patient to report them at once. Guidelines still advise against it in acute hepatitis or liver failure.",
+    "source": "Stoddard and Zummo, J Clin Psychiatry 2015;76(12):1695; Vivitrol label, July 2013"
    }
   ],
   "sources": [
@@ -728,6 +771,26 @@
    {
     "label": "Naltrexone hydrochloride tablets 50 mg, DailyMed (SpecGx product, repackager label, revised 05/2026)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cbd0cad-7c56-ac0a-e063-6294a90a80e4",
+    "date": "2026-12"
+   },
+   {
+    "label": "Stoddard and Zummo, Oral and long-acting injectable naltrexone: removal of boxed warning for hepatotoxicity, J Clin Psychiatry 2015",
+    "url": "https://www.psychiatrist.com/jcp/oral-long-acting-injectable-naltrexone-removal-boxed/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vivitrol label, revised July 2013 (FDA)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021897s020s023lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "APA Practice Guideline for Alcohol Use Disorder, 2018",
+    "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+    "date": "2026-12"
+   },
+   {
+    "label": "ACG Clinical Guideline: Alcohol-Associated Liver Disease, Am J Gastroenterol 2024 (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545",
     "date": "2026-12"
    }
   ]
@@ -793,7 +856,7 @@
     "Accidental injury; sleepwalking",
     "Cardiovascular events",
     "Angioedema and hypersensitivity; serious skin reactions",
-    "Alcohol interaction (section 5.3)"
+    "**Alcohol**: stronger intoxication reported, sometimes with unusual or aggressive behaviour, often with amnesia for it"
    ]
   },
   "profile": {
@@ -814,7 +877,7 @@
    "No clinically meaningful pharmacokinetic interactions.",
    "**Transdermal nicotine** plus varenicline caused more side effects (36% stopped vs 6% on nicotine patch plus placebo).",
    "Quitting smoking can change levels or needs for **theophylline, warfarin and insulin**: monitor.",
-   "Alcohol: the label has a warning on alcohol interaction (section 5.3)."
+   "**Alcohol:** reports of **increased intoxication**, sometimes with unusual or aggressive behaviour and often amnesia for the events. Advise drinking less until the patient knows whether varenicline changes their alcohol tolerance."
   ],
   "pk": {
    "half": "About 24 hours",

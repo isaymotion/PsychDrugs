@@ -592,15 +592,16 @@
     "Overdose or death in people not used to opioids",
     "Raised liver enzymes (Sublocade: ALT over 3 times normal in 12.4% on 300 mg maintenance, 4.0% on placebo)",
     "QTc prolongation of 15 msec or less in thorough QT studies",
-    "Injection-site abscess, ulcer or necrosis (Sublocade, post-marketing)"
+    "Injection-site abscess, ulcer or necrosis (Sublocade, post-marketing)",
+    "**Precipitated withdrawal** in people still dependent on full agonists (heroin, methadone) if buprenorphine is given before these wear off. New to buprenorphine: give a transmucosal dose only in objective withdrawal (Sublocade: at least 6 hours after short-acting, 24 hours after long-acting opioids) and check tolerance before injecting."
    ]
   },
   "profile": {
    "abuse": "L",
    "resp": "M",
-   "sedation": "L",
+   "sedation": "M",
    "liver": "M",
-   "interact": "M"
+   "interact": "H"
   },
   "monitoring": [
    "**Liver tests** before starting; then monthly on Sublocade (especially 300 mg) or periodically on Brixadi",

@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.34',
+    date: '2026-12-27',
+    title: 'Corrections to nine addiction medicine pages',
+    items: [
+      { type: 'content', text: 'Disulfiram, naltrexone (tablets and injection), varenicline, nicotine, methadone and the three buprenorphine pages were corrected against current labels and guidelines: the full disulfiram contraindications and hidden-alcohol list, naltrexone in liver disease, what varenicline does with alcohol, the waiting time before a first buprenorphine dose after methadone, methadone interactions (inducers, inhibitors and antivirals), checks before a first methadone dose, and the signs of opioid withdrawal. The lesson, study guide and flashcards on drugs for substance use disorders follow the corrected pages.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.33',
     date: '2026-12-27',
     title: 'Drugs for substance use disorders in Learn',

@@ -291,7 +291,7 @@
    "ph": []
   },
   "summary": "First-line aid to **stopping smoking**: patch, gum, lozenge or nasal spray. **A patch plus a fast-acting form works better than one form.** Important: **tobacco smoke, not nicotine, lowers clozapine and olanzapine levels**, so these rise after quitting even with replacement.",
-  "mechanism": "Supplies **nicotine** without tobacco smoke, to ease withdrawal and craving.",
+  "mechanism": "Supplies **nicotine** without tobacco smoke. Nicotine is an **agonist at nicotinic acetylcholine receptors** (including alpha-4 beta-2) and raises **dopamine** in the reward pathway. Replacing it during abstinence eases withdrawal and craving.",
   "ind": [
    "smoking"
   ],
@@ -425,6 +425,11 @@
    {
     "label": "Australian Prescriber: smoking and drug interactions",
     "url": "https://australianprescriber.tg.org.au/articles/smoking-and-drug-interactions.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Paolini and De Biasi, Mechanistic insights into nicotine withdrawal, Biochem Pharmacol 2011 (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3312005",
     "date": "2026-12"
    }
   ]

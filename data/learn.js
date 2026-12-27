@@ -27070,7 +27070,7 @@ window.PD_LEARN = {
     {
      "id": "su-mk-02",
      "title": "Methadone",
-     "text": "In the US, treatment of opioid addiction is dispensed only by certified {{opioid treatment programmes}}, by mouth (some exceptions). First dose a single 20 to 30 mg, supervised, not above {{30 mg}}; label: day 1 should not ordinarily exceed {{40 mg}} (2024 federal cap 50 mg unless a reason is documented; guidelines start lower when tolerance is low or lost: see the study guide). **Start low, titrate slowly**: respiratory depression can be fatal. Half-life {{8 to 59 hours}}. {{QT prolongation}}, mostly, not only, above 200 mg a day. {{CYP inhibitors}}, or stopping an inducer, raise levels. {{Benzodiazepines}} and other depressants can kill.",
+     "text": "In the US, treatment of opioid addiction is dispensed only by certified {{opioid treatment programmes}}, by mouth (some exceptions). First dose a single 20 to 30 mg, supervised, not above {{30 mg}}; label: day 1 should not ordinarily exceed {{40 mg}} (2024 federal cap 50 mg unless a reason is documented; use less when tolerance is likely low; guideline figures are in the study guide). **Start low, titrate slowly**: respiratory depression can be fatal. Half-life {{8 to 59 hours}}. {{QT prolongation}}, mostly, not only, above 200 mg a day. {{CYP inhibitors}}, or stopping an inducer, raise levels. {{Benzodiazepines}} and other depressants can kill.",
      "drugs": [
       "methadone"
      ],
@@ -27084,7 +27084,7 @@ window.PD_LEARN = {
     {
      "id": "su-mk-03",
      "title": "Buprenorphine: the first dose",
-     "text": "Wait for objective {{moderate withdrawal}} (combination labels: at least {{6 hours}} after a short-acting opioid; that figure is not for methadone or other {{long-acting}} opioids, where buprenorphine alone is used on days 1 and 2). Given too early it can cause {{precipitated withdrawal}}. It has a {{ceiling}} on its effects, but breathing can still fail, especially with {{benzodiazepines or alcohol}}; people not used to opioids have died, and accidental ingestion by a {{child}} can be fatal.",
+     "text": "Wait for objective {{moderate withdrawal}} (combination labels: at least {{6 hours}} after a short-acting opioid; that figure is not for methadone or other {{long-acting}} opioids, where buprenorphine alone is used on days 1 and 2, generally at least 24 hours after the last dose; hours alone do not make it safe). Given too early it can cause {{precipitated withdrawal}}. It has a {{ceiling}} on its effects, but breathing can still fail, especially with {{benzodiazepines or alcohol}}; people not used to opioids have died, and accidental ingestion by a {{child}} can be fatal.",
      "drugs": [
       "buprenorphine",
       "buprenorphine-naloxone"
@@ -27127,7 +27127,7 @@ window.PD_LEARN = {
     {
      "id": "su-mk-05",
      "title": "Naltrexone",
-     "text": "The patient must be {{opioid-free}} first: at least {{7 to 10 days}} after short-acting opioids, and up to {{2 weeks}} after buprenorphine or methadone. Tolerance falls, so a lapse after stopping or a {{missed injection}} can be fatal. Stop if {{acute hepatitis}} appears. Tablets are daily; the injection is every {{4 weeks}}.",
+     "text": "The patient must be {{opioid-free}} first: at least {{7 to 10 days}} after short-acting opioids, and up to {{2 weeks}} after buprenorphine or methadone. Tolerance falls, so a lapse after stopping or a {{missed injection}} can be fatal. Do not use it in acute hepatitis or liver failure, and stop if {{acute hepatitis}} appears. Tablets are daily; the injection is every {{4 weeks}}.",
      "drugs": [
       "naltrexone",
       "naltrexone-er"
@@ -27426,6 +27426,18 @@ window.PD_LEARN = {
       {
        "label": "Guanfacine tablets label, DailyMed (updated 5/2026)",
        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=400be431-ad6c-4783-a513-ca8b47bf43ee"
+      }
+     ]
+    },
+    {
+     "target": "Nicotinic acetylcholine receptor (agonist)",
+     "effect": "Eases nicotine withdrawal and craving; raises dopamine in the reward pathway",
+     "dim": null,
+     "note": "Nicotine replacement (including at alpha-4 beta-2 receptors).",
+     "sources": [
+      {
+       "label": "NicoDerm CQ patch Drug Facts (updated 7/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93b2d1b9-83c1-40b5-b6af-90c38c8d6cef"
       }
      ]
     },
@@ -28328,15 +28340,15 @@ window.PD_LEARN = {
       "steps": [
        {
         "when": "Before starting",
-        "what": "**Benzodiazepines and other CNS depressants**; QT risk factors (low potassium or magnesium, cardiac hypertrophy, diuretics, conduction abnormalities, other **QT drugs**); **breathing**, severe asthma, bowel obstruction; other medicines for CYP and serotonin interactions"
+        "what": "**Current opioid use and tolerance**; give only with withdrawal symptoms and no sedation or intoxication; **benzodiazepines and other CNS depressants**; QT risk factors (low potassium or magnesium, cardiac hypertrophy, diuretics, conduction abnormalities, other **QT drugs**); **breathing**, severe asthma, bowel obstruction; other medicines for CYP and serotonin interactions"
        },
        {
         "when": "Day 1",
-        "what": "**Supervised** single first dose of 20 to 30 mg, not above **30 mg**; look again at 2 to 4 hours; label: the day should not ordinarily exceed **40 mg**; lower if tolerance is low or lost (see the study guide)"
+        "what": "**Supervised** single first dose of 20 to 30 mg, not above **30 mg**; look again at 2 to 4 hours; label: the day should not ordinarily exceed **40 mg**; **use less if tolerance is likely low** (it may be lost after more than 5 days without opioids)"
        },
        {
         "when": "Start and titration",
-        "what": "Close watch for **sedation and breathing**; steady state takes 3 to 5 days"
+        "what": "Close watch for **sedation and breathing**, which is depressed later and for longer than pain is relieved; steady state takes 3 to 5 days"
        },
        {
         "when": "ECG",
@@ -28362,7 +28374,7 @@ window.PD_LEARN = {
       "steps": [
        {
         "when": "Before the first dose",
-        "what": "**Objective moderate withdrawal**; time and type of the last opioid; on methadone or other long-acting opioids, buprenorphine alone for induction"
+        "what": "**Objective moderate withdrawal**; time and type of the last opioid; on methadone or other long-acting opioids, buprenorphine alone for induction, generally not less than 24 hours after the last dose (hours alone do not make it safe)"
        },
        {
         "when": "Before and periodically",
@@ -28405,7 +28417,7 @@ window.PD_LEARN = {
       "steps": [
        {
         "when": "Buprenorphine: before",
-        "what": "Transmucosal dose first (or existing treatment); **liver tests**; QT risk factors; Brixadi: latex allergy"
+        "what": "Transmucosal dose first (or existing treatment); if new to buprenorphine, give it only in **objective withdrawal**; **liver tests**; QT risk factors; Brixadi: latex allergy"
        },
        {
         "when": "Buprenorphine: after",
@@ -28449,7 +28461,7 @@ window.PD_LEARN = {
        },
        {
         "when": "Liver",
-        "what": "Stop and investigate for **dark urine, jaundice, abdominal pain**; single doses above 50 mg carry more liver risk"
+        "what": "**Not in acute hepatitis or liver failure**. Stop and investigate for **dark urine, jaundice, abdominal pain**; single doses above 50 mg carry more liver risk"
        },
        {
         "when": "At every visit",
@@ -28476,7 +28488,7 @@ window.PD_LEARN = {
       "steps": [
        {
         "when": "Before starting",
-        "what": "**Full knowledge**, not intoxicated, at least **12 hours** without alcohol (US label); severe heart muscle disease and psychoses are contraindications"
+        "what": "**Full knowledge**, not intoxicated, at least **12 hours** without alcohol (US label); severe heart muscle disease, coronary occlusion and psychoses are contraindications"
        },
        {
         "when": "Liver",
@@ -28488,7 +28500,7 @@ window.PD_LEARN = {
        },
        {
         "when": "Daily life",
-        "what": "Identification card; avoid **hidden alcohol** (cough syrups, tonics)"
+        "what": "Identification card; avoid **hidden alcohol** (sauces, vinegars, cough mixtures, tonics, aftershave lotions, back rubs)"
        },
        {
         "when": "After the last dose",
@@ -28907,8 +28919,26 @@ window.PD_LEARN = {
      {
       "a": "Methadone",
       "b": "inhibitors of CYP3A4, 2B6, 2C19, 2C9 or 2D6",
-      "text": "Levels **rise**. **Stopping** a CYP3A4, 2B6, 2C19 or 2C9 inducer can also raise them.",
+      "text": "Levels **rise**; watch breathing and sedation, as overdose can be fatal.",
       "dir": "up",
+      "from": [
+       "methadone"
+      ]
+     },
+     {
+      "a": "Methadone",
+      "b": "rifampicin, carbamazepine, phenytoin, phenobarbital or St John's wort (inducers)",
+      "text": "Levels **fall** (withdrawal). **Stopping** one raises them and can cause **fatal breathing depression**.",
+      "dir": "risk",
+      "from": [
+       "methadone"
+      ]
+     },
+     {
+      "a": "Methadone",
+      "b": "antivirals such as efavirenz, nevirapine or ritonavir-boosted protease inhibitors",
+      "text": "Levels **can fall**: watch for withdrawal. Do not assume a protease inhibitor raises them.",
+      "dir": "down",
       "from": [
        "methadone"
       ]
@@ -29042,7 +29072,7 @@ window.PD_LEARN = {
      },
      {
       "a": "Disulfiram",
-      "b": "alcohol (also in cough syrups and tonics), metronidazole or paraldehyde",
+      "b": "alcohol (also hidden in sauces, cough mixtures, tonics or lotions), current or recent metronidazole, or paraldehyde",
       "text": "**Contraindicated**.",
       "dir": "no",
       "from": [
@@ -29083,6 +29113,15 @@ window.PD_LEARN = {
       "dir": "up",
       "from": [
        "morphine"
+      ]
+     },
+     {
+      "a": "Varenicline",
+      "b": "alcohol",
+      "text": "**Stronger intoxication**, sometimes with aggression and memory loss: drink less until the effect is known.",
+      "dir": "risk",
+      "from": [
+       "varenicline"
       ]
      },
      {
@@ -29372,7 +29411,8 @@ window.PD_LEARN = {
          "buprenorphine": "Moderate: not for induction; severe: avoid combination; injections: not for moderate or severe",
          "buprenorphine-naloxone": "Avoid if severe; moderate: not for induction",
          "buprenorphine-er": "Not recommended if moderate or severe",
-         "fentanyl": "Patch: half if mild or moderate; avoid if severe"
+         "fentanyl": "Patch: half if mild or moderate; avoid if severe",
+         "naltrexone": "Not in acute hepatitis or liver failure; avoid in decompensated cirrhosis; tablet exposure rises 5 to 10-fold in cirrhosis"
         }
        },
        {
@@ -29389,15 +29429,14 @@ window.PD_LEARN = {
         "drugs": {
          "disulfiram": "Can cause liver failure",
          "guanfacine": "Chronic liver failure",
-         "naloxone": "Not established",
-         "naltrexone": "Tablet exposure rises 5 to 10-fold in cirrhosis"
+         "naloxone": "Not established"
         }
        },
        {
         "label": "No dose change stated (severe may be unstudied)",
         "drugs": {
          "acamprosate": "Child-Pugh A or B",
-         "naltrexone-er": "A or B; stop if acute hepatitis",
+         "naltrexone-er": "A or B; stop if acute hepatitis; guidelines: not in liver failure",
          "thiamine": "Not formally studied",
          "varenicline": ""
         }
@@ -29500,7 +29539,7 @@ window.PD_LEARN = {
         "label": "Not established",
         "drugs": {
          "methadone": "Under 18",
-         "buprenorphine": "",
+         "buprenorphine": "Sublingual labels; ASAM 2020 mentions age 16: check the current label and get specialist advice",
          "buprenorphine-naloxone": "A child swallowing it can die",
          "buprenorphine-er": "",
          "naltrexone": "",
@@ -29713,8 +29752,8 @@ window.PD_LEARN = {
         "drug": "clonidine"
        },
        {
-        "t": "Buprenorphine",
-        "drug": "buprenorphine"
+        "t": "Disulfiram",
+        "drug": "disulfiram"
        },
        {
         "t": "Varenicline",
@@ -29736,7 +29775,7 @@ window.PD_LEARN = {
       "cmp": "sedation",
       "from": [
        "clonidine",
-       "buprenorphine",
+       "disulfiram",
        "varenicline",
        "naltrexone"
       ]
@@ -30040,7 +30079,7 @@ window.PD_LEARN = {
         "Liver tests: liver failure can occur"
        ]
       ],
-      "note": "Not the full list. Severe heart muscle disease, psychoses, metronidazole and paraldehyde are contraindications; hidden alcohol counts.",
+      "note": "Not the full list. Severe heart muscle disease, coronary occlusion, psychoses, metronidazole and paraldehyde are contraindications; hidden alcohol counts.",
       "from": [
        "disulfiram"
       ]
