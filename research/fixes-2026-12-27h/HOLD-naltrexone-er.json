@@ -1,0 +1,58 @@
+[
+ {
+  "id": "naltrexone-er",
+  "path": "special.hepatic",
+  "op": "replace",
+  "old": "No change for Child-Pugh A or B; severe impairment not studied. Stop if acute hepatitis appears.",
+  "new": "**Do not use in acute hepatitis or liver failure** (APA 2018). ACG 2024: **avoid in decompensated cirrhosis** (any Child-Pugh class) or liver failure; may be used in compensated cirrhosis. Stop if acute hepatitis appears. Label: kinetics unchanged in Child-Pugh A or B, not proof of safety; severe not studied.",
+  "why": "Same gap as the tablet entry; 'No change for Child-Pugh A or B' reads as safe. Needs the owner's yes",
+  "evidence": [
+   {
+    "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+    "says": "APA recommends (1C) that naltrexone not be used by patients who have acute hepatitis or hepatic failure"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545",
+    "says": "May be used in compensated cirrhosis but should be avoided in decompensated cirrhosis or liver failure"
+   },
+   {
+    "url": "https://labeling.alkermes.com/uspi_vivitrol.pdf",
+    "says": "8.7: pharmacokinetics not altered in Child-Pugh A and B; severe not evaluated; 5.4 discontinue for acute hepatitis"
+   }
+  ]
+ },
+ {
+  "id": "naltrexone-er",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "APA Practice Guideline for Alcohol Use Disorder, 2018",
+   "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+   "date": "2026-12"
+  },
+  "why": "Source for hepatic text",
+  "evidence": [
+   {
+    "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+    "says": "1C statement on acute hepatitis or hepatic failure"
+   }
+  ]
+ },
+ {
+  "id": "naltrexone-er",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "ACG Clinical Guideline: Alcohol-Associated Liver Disease, Am J Gastroenterol 2024 (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545",
+   "date": "2026-12"
+  },
+  "why": "Source for hepatic text",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545",
+    "says": "Avoid in decompensated cirrhosis or liver failure"
+   }
+  ]
+ }
+]

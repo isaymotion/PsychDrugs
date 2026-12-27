@@ -1,0 +1,230 @@
+[
+ {
+  "id": "mnse-1",
+  "cls": "sideeffect",
+  "topic": "boxed",
+  "form": "rule",
+  "title": "Promethazine: the two boxed warnings",
+  "phrase": "Under two, never; injected, think gangrene",
+  "points": [
+   "Under 2 years: contraindicated, fatal respiratory depression",
+   "Injection by any route: severe tissue injury and gangrene",
+   "Deep IM is preferred; IV only if unavoidable, diluted",
+   "Contraindicated: subcutaneous, intra-arterial, or IV above 1 mg/mL"
+  ],
+  "fact": "Promethazine is boxed for fatal respiratory depression under 2 years and for severe tissue injury with injection.",
+  "note": "US label. At 2 years and over, caution still applies.",
+  "from": [
+   "promethazine"
+  ],
+  "why": "boxed (both); dose.notes (IV only if unavoidable)"
+ },
+ {
+  "id": "mnse-2",
+  "cls": "sideeffect",
+  "topic": "use",
+  "form": "rule",
+  "title": "Hydroxyzine: three contraindications",
+  "phrase": "Rhythm, Womb, Allergy",
+  "fact": "Hydroxyzine is contraindicated with a prolonged QT interval, in early pregnancy and with allergy to it, cetirizine or levocetirizine.",
+  "note": "US labels. They also say it should not be given to nursing mothers.",
+  "from": [
+   "hydroxyzine"
+  ],
+  "why": "dose.notes (contraindications); special.lactation",
+  "points": [
+   "Rhythm: prolonged QT interval",
+   "Womb: early pregnancy",
+   "Allergy: to hydroxyzine, cetirizine or levocetirizine"
+  ]
+ },
+ {
+  "id": "mnse-3",
+  "cls": "sideeffect",
+  "topic": "interactions",
+  "form": "rule",
+  "title": "Rasagiline: washout gaps",
+  "phrase": "Two weeks going out, five weeks after fluoxetine",
+  "points": [
+   "After rasagiline, wait 14 days before another MAOI",
+   "Also 14 days before pethidine, tramadol, methadone or propoxyphene",
+   "Also 14 days before SSRIs, SNRIs, and tricyclic, tetracyclic or trazodone-type antidepressants",
+   "After fluoxetine, wait at least 5 weeks before rasagiline"
+  ],
+  "fact": "Wait 14 days after rasagiline before MAOIs, certain opioids or antidepressants, and at least 5 weeks after fluoxetine before rasagiline.",
+  "note": "US label. The opioids and MAOIs are contraindicated; the antidepressants are not recommended. Also contraindicated: St John's wort, cyclobenzaprine and dextromethorphan.",
+  "from": [
+   "rasagiline"
+  ],
+  "why": "interactions lines 1 to 3"
+ },
+ {
+  "id": "mnse-4",
+  "cls": "sideeffect",
+  "topic": "sidefx",
+  "form": "acronym",
+  "title": "Dantrolene: main dangers",
+  "phrase": "LIMP",
+  "letters": [
+   [
+    "L",
+    "Liver injury, including fatal hepatitis (boxed for capsules)"
+   ],
+   [
+    "I",
+    "IV drug leaking from the vein causes tissue necrosis"
+   ],
+   [
+    "M",
+    "Muscle weakness, including breathing and swallowing"
+   ],
+   [
+    "P",
+    "Potassium rises and circulation collapses with IV dantrolene plus calcium channel blockers"
+   ]
+  ],
+  "fact": "Dantrolene can cause liver injury and breathing muscle weakness; IV drug can cause tissue necrosis if it leaks and, with calcium channel blockers, cardiovascular collapse.",
+  "note": "Use in neuroleptic malignant syndrome is off-label and never replaces stopping the antipsychotic and supportive care. In an emergency, call for senior help and follow the hospital protocol or poison centre.",
+  "from": [
+   "dantrolene"
+  ],
+  "why": "boxed; effects.serious; interactions (verapamil)"
+ },
+ {
+  "id": "mnse-5",
+  "cls": "sideeffect",
+  "topic": "special",
+  "form": "rule",
+  "title": "Amantadine: three things to hold in mind",
+  "phrase": "Kidneys set the dose, stopping needs care, watch the mind",
+  "points": [
+   "Dose by creatinine clearance; it accumulates in kidney disease",
+   "Extended-release forms: contraindicated with clearance below 15",
+   "Do not stop abruptly: NMS-like syndrome or parkinsonian crisis",
+   "Watch for suicidal thoughts, psychosis and impulse urges"
+  ],
+  "fact": "Amantadine is dosed by kidney function, should not be stopped abruptly and can cause psychiatric harm.",
+  "from": [
+   "amantadine"
+  ],
+  "why": "special.renal; dose.notes; effects.serious; monitoring"
+ },
+ {
+  "id": "mnse-6",
+  "cls": "sideeffect",
+  "topic": "monitoring",
+  "form": "acronym",
+  "title": "Bromocriptine: ergot safety checks",
+  "phrase": "ECHO",
+  "letters": [
+   [
+    "E",
+    "Echocardiogram before starting, then every 6 to 12 months"
+   ],
+   [
+    "C",
+    "Contraindicated with a history of heart valve disease or of fibrosis (pericardial, lung, pleural or retroperitoneal)"
+   ],
+   [
+    "H",
+    "Hypertension that is uncontrolled is a contraindication; fainting on standing can occur"
+   ],
+   [
+    "O",
+    "Other ergot alkaloids: allergy to them bars it; combining is not recommended"
+   ]
+  ],
+  "fact": "Bromocriptine is an ergot that needs an echocardiogram and is contraindicated with valve disease, fibrosis or uncontrolled hypertension.",
+  "note": "US label. It can also worsen psychosis. Not the full list of contraindications.",
+  "from": [
+   "bromocriptine"
+  ],
+  "why": "monitoring; interactions (contraindications); effects.serious"
+ },
+ {
+  "id": "mnse-7",
+  "cls": "sideeffect",
+  "topic": "sidefx",
+  "form": "sentence",
+  "title": "Ondansetron: what to check",
+  "phrase": "Quell Sickness, But Ask",
+  "letters": [
+   [
+    "Q",
+    "QT prolongation and torsade, dose dependent"
+   ],
+   [
+    "S",
+    "Serotonin syndrome, mostly with other serotonergic drugs"
+   ],
+   [
+    "B",
+    "Bowels: constipation and hidden ileus, a particular concern on clozapine"
+   ],
+   [
+    "A",
+    "Apomorphine is contraindicated: profound low blood pressure"
+   ]
+  ],
+  "fact": "Ondansetron can prolong the QT interval, cause serotonin syndrome, hide ileus and must not be combined with apomorphine.",
+  "from": [
+   "ondansetron"
+  ],
+  "why": "effects.serious; interactions"
+ },
+ {
+  "id": "mnse-8",
+  "cls": "sideeffect",
+  "topic": "special",
+  "form": "acronym",
+  "title": "Phentermine-topiramate: before and during",
+  "phrase": "TRIM",
+  "letters": [
+   [
+    "T",
+    "Teratogenic (oral clefts): contraindicated in pregnancy; test before and monthly"
+   ],
+   [
+    "R",
+    "REMS: dispensed only by certified pharmacies"
+   ],
+   [
+    "I",
+    "Intraocular risk: contraindicated in glaucoma; acute myopia and angle closure"
+   ],
+   [
+    "M",
+    "Mood and suicidal thoughts: the entry says to stop if they appear"
+   ]
+  ],
+  "fact": "Phentermine-topiramate is contraindicated in pregnancy and glaucoma, is under a REMS and needs mood monitoring.",
+  "note": "US label. Not the full list: also contraindicated with MAOIs (and within 14 days of one) and in hyperthyroidism; bicarbonate needs checking; the top dose is tapered because of seizure risk.",
+  "from": [
+   "phentermine-topiramate"
+  ],
+  "why": "summary; special.pregnancy; monitoring; interactions; effects.serious; dose.notes"
+ },
+ {
+  "id": "mnse-9",
+  "cls": "sideeffect",
+  "topic": "names",
+  "form": "rule",
+  "title": "How valbenazine differs from the two tetrabenazines",
+  "phrase": "Tetrabenazines forbid, valbenazine mostly adjusts",
+  "points": [
+   "Deutetrabenazine and tetrabenazine: MAOIs and reserpine contraindicated",
+   "Both: contraindicated in liver impairment",
+   "Both: in Huntington disease, contraindicated if suicidal or depression is untreated or inadequately treated",
+   "Valbenazine: avoid MAOIs; 40 mg in moderate or severe liver impairment",
+   "Valbenazine: its Huntington box states no contraindication"
+  ],
+  "fact": "Deutetrabenazine and tetrabenazine carry contraindications that valbenazine does not list; valbenazine instead has cautions and dose limits.",
+  "note": "US labels. Tetrabenazine says actively suicidal. All three have a boxed warning about depression and suicidality in Huntington disease, and neuroleptic malignant syndrome is a serious effect of all three. Fewer listed contraindications for valbenazine does not mean no risk.",
+  "from": [
+   "deutetrabenazine",
+   "tetrabenazine",
+   "valbenazine"
+  ],
+  "why": "boxed; special.hepatic; interactions of all three"
+ }
+]

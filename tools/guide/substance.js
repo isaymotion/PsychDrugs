@@ -286,7 +286,7 @@ parts:[
    ['ASAM 2020','10 to 30 mg; 2.5 to 10 mg if tolerance is low','Reassess in 2 to 4 hours','60 to 120 mg; raise by no more than 10 mg about every 5 days'],
    ['WHO 2009','Generally no more than 20 mg, certainly not above 30 mg','','60 to 120 mg']],'By mouth, supervised.',true),
   {type:'drugs',ids:['methadone']},
-  li(['**Lower the level (withdrawal):** rifampicin, [[carbamazepine]], [[phenytoin]], [[phenobarbital]], St John\'s wort.','**Raise it (sedation, QT):** [[fluvoxamine]] and other CYP inhibitors. **Stopping carbamazepine** also raises it.','**Add to sedation:** benzodiazepines, alcohol, gabapentinoids.','**Add to QT:** [[citalopram]], [[haloperidol]] and others; see "QT and the heart".'],'Interactions a psychiatrist causes'),
+  li(['**Lower the level (withdrawal):** rifampicin, [[carbamazepine]], [[phenytoin]], [[phenobarbital]], St John\'s wort; also antivirals such as efavirenz, nevirapine and ritonavir-boosted protease inhibitors.','**Raise it (sedation, QT):** [[fluvoxamine]] and other CYP inhibitors. **Stopping an inducer** such as carbamazepine also raises it, and can be fatal.','**Add to sedation:** benzodiazepines, alcohol, gabapentinoids.','**Add to QT:** [[citalopram]], [[haloperidol]] and others; see "QT and the heart".'],'Interactions a psychiatrist causes'),
   p(`**Rules differ by country.** In the US, methadone **for opioid use disorder** comes only from a certified opioid treatment programme (exceptions: an inpatient admitted for another condition, and an emergency of up to 3 days). This is not the rule for methadone prescribed for pain. Since 2 April 2024 take-home doses may cover up to 7 days in the first 2 weeks, 14 days from day 15 and 28 days from day 31, and nurse practitioners may order it where state law allows. NICE asks for supervised daily doses for at least the first 3 months. **Philippines:** a 2024 international review lists no opioid agonist treatment there.`),
   {type:'monitoring',tracks:['mtd']},
   p(`**Read that checklist with these in mind.** Before any dose, check current opioid use and tolerance, and benzodiazepines, alcohol and other sedatives. The single first dose of 20 to 30 mg is the US label; if tolerance is low or lost, ASAM (2020) gives only 2.5 to 10 mg. ECG advice differs: the label sets no schedule, while ASAM advises one with risk factors or an earlier QTc above 450 ms, and says to consider one above 120 mg a day; see "QT and the heart".`),
@@ -318,7 +318,7 @@ parts:[
    ['Where','Under the skin: abdomen, thigh, buttock, upper arm','Under the skin: the same sites','**Deep in the buttock muscle**'],
    ['Before the first','If not already on buprenorphine: one dose under the tongue and 1 hour of watching (label of February 2025; the older label asked for 7 days)','If not already on buprenorphine: a small test dose, when withdrawal can be seen. Those already on it need no test dose. Monthly only for people already on buprenorphine','**Opioid-free for at least 7 to 10 days**, up to 2 weeks after methadone or buprenorphine'],
    ['Dose late','As soon as possible; up to 2 weeks late rarely matters','Weekly 2 days either way, monthly 1 week','As soon as possible, **only if still opioid-free**'],
-   ['Liver','Not in moderate or severe disease','The same','Stop if acute hepatitis appears']],'US labels.',true),
+   ['Liver','Not in moderate or severe disease','The same','Stop if acute hepatitis appears; guidelines advise against it in acute hepatitis or liver failure']],'US labels.',true),
   {type:'drugs',ids:['buprenorphine-er','naltrexone-er']},
   call('caution',`**Boxed warning on both buprenorphine depots:** they set solid or turn to gel in body fluid. Injected into a **vein** they can block it and send clots to the lungs. That is why only a health professional handles them, under a safety programme (REMS), and the patient never takes one home.`),
   p(`**Naltrexone has the opposite danger.** It is not an opioid, so there is no withdrawal when it stops, but tolerance has gone. The risky days are the **end of the month**, a missed injection and the weeks after stopping. Say it aloud at every injection, and offer naloxone.`),
@@ -441,12 +441,12 @@ parts:[
  S('grid','The class compared',[
   p(`Read one column at a time. The levels compare these drugs **with each other only**. "Low" is not "none", and "none" is not "safe".`),
   {type:'grid',caption:'Side-effect levels'},
-  li(['**Misuse and breathing:** [[methadone]], [[morphine]] and [[fentanyl]] set the top. The sublingual buprenorphines and [[tramadol]] sit in the middle for both.','**Sedation:** high for morphine, fentanyl and, the surprise, [[clonidine]].','**Liver:** [[disulfiram]] alone is rated high. The naltrexones and the buprenorphines are moderate.','**Interactions:** high for methadone, sublingual [[buprenorphine]], fentanyl, tramadol and disulfiram.','**Cleanest rows:** [[acamprosate]] and [[thiamine]], with none in every column. The dangers of acamprosate are not in the grid: the **kidney**, and watching for suicidal thoughts.'],'What stands out'),
-  call('caution',`Two buprenorphine products differ by a step in some columns although the active drug is the same. Treat them alike.`)],[],['methadone','morphine','fentanyl','tramadol','clonidine','disulfiram','naltrexone','naltrexone-er'].concat(BUP,['acamprosate','thiamine'])),
+  li(['**Misuse and breathing:** [[methadone]], [[morphine]] and [[fentanyl]] set the top. The sublingual buprenorphines and [[tramadol]] sit in the middle for both.','**Sedation:** high for morphine, fentanyl and, the surprise, [[clonidine]].','**Liver:** [[disulfiram]] alone is rated high. The naltrexones and the buprenorphines are moderate.','**Interactions:** high for methadone, the buprenorphines, fentanyl, tramadol and disulfiram.','**Cleanest rows:** [[acamprosate]] and [[thiamine]], with none in every column. The dangers of acamprosate are not in the grid: the **kidney**, and watching for suicidal thoughts.'],'What stands out'),
+  call('caution',`The buprenorphine injection is rated a step lower for misuse than the sublingual forms, although the active drug is the same. Treat them alike.`)],[],['methadone','morphine','fentanyl','tramadol','clonidine','disulfiram','naltrexone','naltrexone-er'].concat(BUP,['acamprosate','thiamine'])),
  S('receptors','Where each drug acts',[
   p(`Nineteen drugs, but few targets. Cover the right-hand side and say the effect from the receptor alone. If you can do that, most side effects need no memorising.`),
   {type:'receptors',caption:'From receptor to effect'},
-  p(`Three things the table leaves out. [[^nicotine]] acts at the nicotinic receptor as an agonist and eases withdrawal and craving. [[^thiamine]] acts at no receptor: it is a cofactor for carbohydrate metabolism, and replacing it corrects the deficiency behind Wernicke encephalopathy. [[^nalmefene]] also comes as 18 mg tablets (EU and UK) to reduce drinking.`),
+  p(`Two things the table leaves out. [[^thiamine]] acts at no receptor: it is a cofactor for carbohydrate metabolism, and replacing it corrects the deficiency behind Wernicke encephalopathy. [[^nalmefene]] also comes as 18 mg tablets (EU and UK) to reduce drinking.`),
   call('exam',`Two partial agonists to know for exams: **buprenorphine** (mu) and **varenicline** (alpha4beta2).`)],[],ALL),
  S('resp','Slow breathing and sedation',[
   p(`**Sleepiness comes before silence.** A patient who falls asleep in the middle of a sentence is already in danger. Count the breaths before you wake him: talking to him makes them look better than they are.`),
@@ -473,7 +473,7 @@ parts:[
  S('liver','The liver',[
   tb('Which drug, which liver',['Drug','With liver disease'],[
    ['[[^acamprosate]]','No change in mild or moderate disease: it never touches the liver. **Check the kidneys**'],
-   ['[[^naltrexone]]','Tablet exposure rises about 5-fold in compensated and 10-fold in decompensated cirrhosis. American liver guidance accepts it, with monitoring, in compensated cirrhosis; **avoid it in decompensated cirrhosis** (ACG 2023) or liver failure'],
+   ['[[^naltrexone]]','Tablet exposure rises about 5-fold in compensated and 10-fold in decompensated cirrhosis. American liver guidance accepts it, with monitoring, in compensated cirrhosis; **avoid it in decompensated cirrhosis** (ACG 2024) or liver failure'],
    ['[[^disulfiram]]','**Can cause liver failure by itself.** Not advised at any stage of alcohol-related liver disease'],
    ['Baclofen (off-label)','Recommended by the American College of Gastroenterology in compensated alcohol-related liver disease'],
    ['[[^buprenorphine-naloxone]]','**Avoid in severe disease:** naloxone rises far more than buprenorphine. Moderate: not for starting'],
@@ -530,7 +530,7 @@ parts:[
  S('young-old','The young and the old',[
   p(`**Adolescents with opioid use disorder should be offered medicine too.** The American Academy of Pediatrics said so in 2016, naming buprenorphine. ASAM agrees: consider the full range.`),
   tb('Under 18',['Drug','Position'],[
-   ['Buprenorphine under the tongue','ASAM: approved in the US from **16 years**. Several current labels say that use in children is not established'],
+   ['Buprenorphine under the tongue','ASAM: approved in the US from **16 years**. Current sublingual labels say that use in children is not established: check the label and get specialist advice'],
    ['Methadone','US approval from 18. Under 18 it may still be considered, in an opioid treatment programme, with the consent the law requires (ASAM; federal rule 2024)'],
    ['Naltrexone','Not established under 18 (label)'],
    ['Nicotine replacement','Only on medical advice (US). NICE: consider from 12 years, with support'],

@@ -1,0 +1,26 @@
+{
+ "se-mn-1": {
+  "topic": "sidefx",
+  "fact": "VMAT2 inhibitors can cause low mood and suicidal thoughts, sleepiness, parkinsonism and QT prolongation."
+ },
+ "se-mn-2": {
+  "topic": "emergency",
+  "fact": "Physostigmine needs an ECG first, a slow injection on a cardiac monitor and atropine at the bedside."
+ },
+ "se-mn-3": {
+  "topic": "monitoring",
+  "fact": "With dopamine agonists, ask about impulsive urges, sudden sleep, psychotic symptoms and dizziness on standing."
+ },
+ "se-mn-4": {
+  "topic": "interactions",
+  "fact": "Safinamide is contraindicated with certain opioids, dextromethorphan, several antidepressants and stimulants."
+ },
+ "se-mn-5": {
+  "topic": "monitoring",
+  "fact": "Metformin needs kidney function checks, carries a boxed warning for lactic acidosis and can lower vitamin B12."
+ },
+ "se-mn-6": {
+  "topic": "boxed",
+  "fact": "Semaglutide is contraindicated with medullary thyroid carcinoma or MEN 2 and needs watching for pancreas, anaesthesia and eye problems."
+ }
+}

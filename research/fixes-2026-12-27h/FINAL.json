@@ -1,0 +1,367 @@
+[
+ {
+  "id": "disulfiram",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Contraindicated with metronidazole, paraldehyde, and alcohol or alcohol-containing products** (cough syrups, tonics).",
+  "new": "**Contraindicated:** current or recent metronidazole, paraldehyde, alcohol or alcohol-containing preparations (such as cough syrups, tonics); **severe myocardial disease or coronary occlusion**; **psychoses**; hypersensitivity to disulfiram or other thiuram derivatives."
+ },
+ {
+  "id": "disulfiram",
+  "path": "interactions",
+  "op": "replace",
+  "old": "Contraindicated in severe myocardial disease and psychoses.",
+  "new": "**Hidden alcohol:** warn the patient to avoid alcohol in disguised forms, including sauces, vinegars, cough mixtures, tonics, aftershave lotions and back rubs."
+ },
+ {
+  "id": "disulfiram",
+  "path": "monitoring",
+  "op": "replace",
+  "old": "Give the patient an identification card about the alcohol reaction; advise avoiding hidden alcohol (cough syrups, tonics)",
+  "new": "Give the patient an identification card about the alcohol reaction; advise avoiding hidden alcohol (sauces, vinegars, cough mixtures, tonics, aftershave lotions, back rubs)"
+ },
+ {
+  "id": "disulfiram",
+  "path": "dose.notes",
+  "op": "replace",
+  "old": "The old alcohol-test reaction is largely abandoned. The label says never to give it to patients over 50, and only under supervision in hospital or similar if used.",
+  "new": "The old supervised alcohol **test reaction** is largely abandoned. The label says that test should never be given to a patient over 50; the age limit is for the test, not for disulfiram itself. If a test is used, only in hospital or with comparable supervision, with oxygen available."
+ },
+ {
+  "id": "disulfiram",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Disulfiram tablets USP, DailyMed (updated 20 Aug 2024)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f5497f-fe84-43b2-8ff4-32d59edf3917",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "naltrexone",
+  "path": "notes",
+  "op": "append",
+  "new": {
+   "year": "2013",
+   "title": "Liver boxed warning removed",
+   "text": "The FDA boxed warning on liver injury was removed from oral and injectable naltrexone in 2013. **The liver warning remains:** stop if symptoms or signs of acute hepatitis appear, and tell the patient to report them at once. Guidelines still advise against it in acute hepatitis or liver failure.",
+   "source": "Stoddard and Zummo, J Clin Psychiatry 2015;76(12):1695; Vivitrol label, July 2013"
+  }
+ },
+ {
+  "id": "naltrexone",
+  "path": "special.hepatic",
+  "op": "replace",
+  "old": "Vivitrol: no change in Child-Pugh A or B; severe not studied. Tablet exposure rises about 5-fold in compensated and 10-fold in decompensated cirrhosis.",
+  "new": "**Do not use in acute hepatitis or liver failure** (APA 2018). ACG 2024: **avoid in decompensated cirrhosis** (any Child-Pugh class) or liver failure; may be used in compensated cirrhosis. Stop if acute hepatitis appears. Tablet exposure rises about 5-fold in compensated and 10-fold in decompensated cirrhosis. Vivitrol: kinetics unchanged in Child-Pugh A or B, not proof of safety; severe not studied."
+ },
+ {
+  "id": "naltrexone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Stoddard and Zummo, Oral and long-acting injectable naltrexone: removal of boxed warning for hepatotoxicity, J Clin Psychiatry 2015",
+   "url": "https://www.psychiatrist.com/jcp/oral-long-acting-injectable-naltrexone-removal-boxed/",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "naltrexone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Vivitrol label, revised July 2013 (FDA)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021897s020s023lbl.pdf",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "naltrexone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "APA Practice Guideline for Alcohol Use Disorder, 2018",
+   "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "naltrexone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "ACG Clinical Guideline: Alcohol-Associated Liver Disease, Am J Gastroenterol 2024 (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "naltrexone-er",
+  "path": "notes",
+  "op": "append",
+  "new": {
+   "year": "2013",
+   "title": "Liver boxed warning removed",
+   "text": "The FDA boxed warning on liver injury was removed from injectable and oral naltrexone in 2013. **The liver warning remains:** stop if symptoms or signs of acute hepatitis appear, and tell the patient to report them at once. Guidelines still advise against it in acute hepatitis or liver failure.",
+   "source": "Vivitrol label, July 2013; Stoddard and Zummo, J Clin Psychiatry 2015;76(12):1695"
+  }
+ },
+ {
+  "id": "naltrexone-er",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Vivitrol label, revised July 2013 (FDA)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021897s020s023lbl.pdf",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "varenicline",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Alcohol interaction (section 5.3)",
+  "new": "**Alcohol**: stronger intoxication reported, sometimes with unusual or aggressive behaviour, often with amnesia for it"
+ },
+ {
+  "id": "varenicline",
+  "path": "interactions",
+  "op": "replace",
+  "old": "Alcohol: the label has a warning on alcohol interaction (section 5.3).",
+  "new": "**Alcohol:** reports of **increased intoxication**, sometimes with unusual or aggressive behaviour and often amnesia for the events. Advise drinking less until the patient knows whether varenicline changes their alcohol tolerance."
+ },
+ {
+  "id": "nicotine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "Supplies **nicotine** without tobacco smoke, to ease withdrawal and craving.",
+  "new": "Supplies **nicotine** without tobacco smoke. Nicotine is an **agonist at nicotinic acetylcholine receptors** (including alpha-4 beta-2) and raises **dopamine** in the reward pathway. Replacing it during abstinence eases withdrawal and craving."
+ },
+ {
+  "id": "nicotine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Paolini and De Biasi, Mechanistic insights into nicotine withdrawal, Biochem Pharmacol 2011 (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3312005",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "buprenorphine",
+  "path": "monitoring",
+  "op": "replace",
+  "old": "Liver function tests before treatment and periodically; for Sublocade and Brixadi, baseline and monthly (especially Sublocade 300 mg)",
+  "new": "**Liver tests** before starting, then periodically. **Sublocade: monthly** (especially at 300 mg maintenance). Brixadi: periodically"
+ },
+ {
+  "id": "buprenorphine",
+  "path": "boxed",
+  "op": "replace",
+  "old": "Sublingual tablets, film and Zubsolv: none.",
+  "new": "**Sublocade and Brixadi: risk of serious harm or death with intravenous administration.**"
+ },
+ {
+  "id": "buprenorphine",
+  "path": "boxed",
+  "op": "replace",
+  "old": "**Sublocade and Brixadi: risk of serious harm or death with intravenous administration.** Sublocade forms a solid mass on contact with body fluids; Brixadi forms a liquid crystalline gel. Occlusion, local tissue damage and thromboembolic events (including pulmonary emboli) can result.",
+  "new": "If injected IV, Sublocade forms a solid mass and Brixadi a liquid crystalline gel. Occlusion, local tissue damage and thromboembolic events (including pulmonary emboli) can result."
+ },
+ {
+  "id": "buprenorphine",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "**Sublingual tablets, film and Zubsolv have no boxed warning.** This does not make them low risk: breathing depression (especially with benzodiazepines, alcohol or other sedatives) and accidental use by a child can kill. Advise locked storage and offer naloxone."
+ },
+ {
+  "id": "buprenorphine",
+  "path": "special.pediatric",
+  "op": "replace",
+  "old": "Not established.",
+  "new": "Current US sublingual labels (buprenorphine, Suboxone, Zubsolv): **safety and effectiveness not established in children**. The 2020 ASAM guideline describes buprenorphine as FDA-approved from age 16 and says medication may be considered for adolescents; do not rely on that age without checking the current label and getting specialist advice. Sublocade and Brixadi: adults."
+ },
+ {
+  "id": "buprenorphine",
+  "path": "special.pregnancy",
+  "op": "replace",
+  "old": "In rats and rabbits, fetal death occurred at about 6 times and 0.3 times the 16 mg a day human dose.",
+  "new": "In animals, fetal death was seen in rats at about 6 times, and in rabbits at about 0.3 times, the human sublingual dose of 16 mg a day."
+ },
+ {
+  "id": "buprenorphine",
+  "path": "dose.notes",
+  "op": "replace",
+  "old": "The buprenorphine-alone label says at least 4 hours after short-acting opioids (24 hours after long-acting); the combination labels say 6 hours. Wait for objective withdrawal either way.",
+  "new": "**First dose (buprenorphine-alone label):** wait for objective moderate withdrawal. Short-acting opioids: not less than 4 hours since last use (combination labels: 6 hours). Methadone or other long-acting: generally not less than 24 hours. Precipitated withdrawal is more likely above 30 mg of methadone a day or soon after the last methadone dose. Hours alone do not make it safe."
+ },
+ {
+  "id": "buprenorphine",
+  "path": "monitoring",
+  "op": "append",
+  "new": "**Opioid withdrawal signs:** restlessness, anxiety or irritability, yawning, sweating, chills, runny nose and watery eyes, wide pupils, gooseflesh, tremor, muscle and bone aches, stomach cramps, nausea, vomiting, diarrhoea, fast pulse. A first buprenorphine dose needs objective, moderate withdrawal; a few mild signs are not enough. Check also after missed doses or fast cuts."
+ },
+ {
+  "id": "buprenorphine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "BRIXADI prescribing information, Braeburn (revised 12/2025)",
+   "url": "https://www.brixadi.com/pdfs/brixadi-prescribing-information.pdf",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "buprenorphine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "ASAM National Practice Guideline for OUD, 2020 focused update (copy, part 3)",
+   "url": "https://sites.rutgers.edu/mat-coe/wp-content/uploads/sites/473/2021/11/COPY-ASAM-National-Practice-Guideline-OUD-2020-Focused-Update_Part3.pdf",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "buprenorphine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Clinical Opiate Withdrawal Scale (NIDA)",
+   "url": "https://nida.nih.gov/sites/default/files/ClinicalOpiateWithdrawalScale.pdf",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "buprenorphine-er",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Precipitated withdrawal** in people still dependent on full agonists (heroin, methadone) if buprenorphine is given before these wear off. New to buprenorphine: give a transmucosal dose only in objective withdrawal (Sublocade: at least 6 hours after short-acting, 24 hours after long-acting opioids) and check tolerance before injecting."
+ },
+ {
+  "id": "buprenorphine-er",
+  "path": "profile.sedation",
+  "op": "replace",
+  "old": "L",
+  "new": "M"
+ },
+ {
+  "id": "buprenorphine-er",
+  "path": "profile.interact",
+  "op": "replace",
+  "old": "M",
+  "new": "H"
+ },
+ {
+  "id": "buprenorphine-naloxone",
+  "path": "profile.interact",
+  "op": "replace",
+  "old": "M",
+  "new": "H"
+ },
+ {
+  "id": "buprenorphine-naloxone",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "**Coming off methadone or another long-acting opioid (induce with buprenorphine alone):** wait for objective moderate withdrawal, generally not less than 24 hours since the last dose. Precipitated withdrawal is more likely above 30 mg of methadone a day or soon after the last methadone dose. Hours alone do not make it safe."
+ },
+ {
+  "id": "buprenorphine-naloxone",
+  "path": "monitoring",
+  "op": "append",
+  "new": "**Opioid withdrawal signs:** restlessness, anxiety or irritability, yawning, sweating, chills, runny nose and watery eyes, wide pupils, gooseflesh, tremor, muscle and bone aches, stomach cramps, nausea, vomiting, diarrhoea, fast pulse. A first buprenorphine dose needs objective, moderate withdrawal; a few mild signs are not enough. Check also after missed doses or fast cuts."
+ },
+ {
+  "id": "buprenorphine-naloxone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Buprenorphine sublingual tablets, generic, DailyMed (revised Oct 16, 2024)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22412030-a641-28d8-e063-6294a90a2fef",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "buprenorphine-naloxone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Clinical Opiate Withdrawal Scale (NIDA)",
+   "url": "https://nida.nih.gov/sites/default/files/ClinicalOpiateWithdrawalScale.pdf",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "methadone",
+  "path": "interactions",
+  "op": "replace",
+  "old": "CYP3A4, 2B6, 2C19, 2C9 and 2D6 inhibitors raise methadone levels. **Stopping** a CYP3A4, 2B6, 2C19 or 2C9 inducer can also raise levels. Exact numbers are not given in the label.",
+  "new": "**Inhibitors** of CYP3A4, 2B6, 2C19, 2C9 or 2D6 (e.g. fluvoxamine, sertraline, erythromycin, ketoconazole, fluconazole) raise methadone levels. Starting one: consider a lower dose and **watch breathing and sedation**; overdose can be fatal. Stopping one: watch for withdrawal."
+ },
+ {
+  "id": "methadone",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Inducers** (rifampicin, carbamazepine, phenytoin, phenobarbital, St John's wort) lower levels. Starting one: watch for withdrawal; the dose may need raising. **Stopping one: levels rise and can cause fatal breathing depression**; consider a lower dose and watch breathing and sedation closely."
+ },
+ {
+  "id": "methadone",
+  "path": "monitoring",
+  "op": "append",
+  "new": "**Before the first dose:** confirm current opioid use and tolerance. Give it supervised, only with withdrawal symptoms and no sedation or intoxication. Use less if tolerance is likely low (may be lost after more than 5 days without opioids). Do not dose by past treatment episodes or money spent. Deaths early in treatment have come from the drug building up."
+ },
+ {
+  "id": "methadone",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Breathing depression peaks later, and lasts longer, than pain relief**, especially in the first days. The drug builds up, so a dose that seemed safe can become toxic. Drowsiness, nodding or slow breathing: assess at once, hold further doses, support breathing, call for senior help and follow the hospital protocol or poison centre. Naloxone wears off first."
+ },
+ {
+  "id": "methadone",
+  "path": "monitoring",
+  "op": "append",
+  "new": "**Opioid withdrawal signs:** restlessness, anxiety or irritability, yawning, sweating, chills, runny nose and watery eyes, wide pupils, gooseflesh, tremor, muscle and bone aches, stomach cramps, nausea, vomiting, diarrhoea, fast pulse. Look for them before the first methadone dose, after missed doses or a dose cut, and when an inducer is started or an inhibitor stopped."
+ },
+ {
+  "id": "methadone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "College of Physicians and Surgeons of Manitoba: methadone induction, titration and stabilisation for OUD",
+   "url": "https://cpsm.mb.ca/assets/PrescribingPracticesProgram/Recommendations%20for%20Methadone%20Induction,%20Titration,%20and%20Stabilization%20for%20OUD.pdf",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "methadone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Clinical Opiate Withdrawal Scale (NIDA)",
+   "url": "https://nida.nih.gov/sites/default/files/ClinicalOpiateWithdrawalScale.pdf",
+   "date": "2026-12"
+  }
+ },
+ {
+  "id": "buprenorphine",
+  "path": "profile.sedation",
+  "op": "replace",
+  "old": "L",
+  "new": "M"
+ },
+ {
+  "id": "methadone",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Antivirals can lower methadone levels:** abacavir, efavirenz, nevirapine, nelfinavir, telaprevir, amprenavir and ritonavir, including ritonavir-boosted darunavir, lopinavir, saquinavir or tipranavir. Watch for withdrawal when one is started; the dose may need adjusting. Do not assume a protease inhibitor raises levels."
+ },
+ {
+  "id": "naltrexone-er",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Stoddard and Zummo, removal of boxed warning for naltrexone hepatotoxicity, J Clin Psychiatry 2015",
+   "url": "https://www.psychiatrist.com/jcp/oral-long-acting-injectable-naltrexone-removal-boxed/",
+   "date": "2026-12"
+  }
+ }
+]

@@ -83,7 +83,7 @@
   "new": {
    "year": "2013",
    "title": "Liver boxed warning removed",
-   "text": "The FDA boxed warning on liver injury was removed from oral and injectable naltrexone in 2013. **The liver warning remains:** stop if symptoms or signs of acute hepatitis appear, and tell the patient to report them at once.",
+   "text": "The FDA boxed warning on liver injury was removed from oral and injectable naltrexone in 2013. **The liver warning remains:** stop if symptoms or signs of acute hepatitis appear, and tell the patient to report them at once. Guidelines still advise against it in acute hepatitis or liver failure.",
    "source": "Stoddard and Zummo, J Clin Psychiatry 2015;76(12):1695; Vivitrol label, July 2013"
   },
   "why": "Entry did not say the boxed warning was removed",
@@ -107,7 +107,7 @@
   "path": "special.hepatic",
   "op": "replace",
   "old": "Vivitrol: no change in Child-Pugh A or B; severe not studied. Tablet exposure rises about 5-fold in compensated and 10-fold in decompensated cirrhosis.",
-  "new": "**Do not use in acute hepatitis or liver failure** (APA 2018). ACG 2024 liver guideline: **avoid in decompensated cirrhosis** or liver failure; may be used in compensated cirrhosis. Label: stop if acute hepatitis appears. Tablet exposure rises about 5-fold in compensated and 10-fold in decompensated cirrhosis. Vivitrol: kinetics unchanged in Child-Pugh A or B (not proof of safety); severe not studied.",
+  "new": "**Do not use in acute hepatitis or liver failure** (APA 2018). ACG 2024: **avoid in decompensated cirrhosis** (any Child-Pugh class) or liver failure; may be used in compensated cirrhosis. Stop if acute hepatitis appears. Tablet exposure rises about 5-fold in compensated and 10-fold in decompensated cirrhosis. Vivitrol: kinetics unchanged in Child-Pugh A or B, not proof of safety; severe not studied.",
   "why": "No avoid line for acute hepatitis, liver failure or decompensated cirrhosis",
   "evidence": [
    {
@@ -203,8 +203,8 @@
   "new": {
    "year": "2013",
    "title": "Liver boxed warning removed",
-   "text": "The FDA boxed warning on liver injury was removed from injectable and oral naltrexone in 2013. **The liver warning remains:** stop if symptoms or signs of acute hepatitis appear, and tell the patient to report them at once.",
-   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021897s020s023lbl.pdf"
+   "text": "The FDA boxed warning on liver injury was removed from injectable and oral naltrexone in 2013. **The liver warning remains:** stop if symptoms or signs of acute hepatitis appear, and tell the patient to report them at once. Guidelines still advise against it in acute hepatitis or liver failure.",
+   "source": "Vivitrol label, July 2013; Stoddard and Zummo, J Clin Psychiatry 2015;76(12):1695"
   },
   "why": "Same gap as the tablet entry",
   "evidence": [
@@ -343,7 +343,7 @@
   "path": "boxed",
   "op": "replace",
   "old": "**Sublocade and Brixadi: risk of serious harm or death with intravenous administration.** Sublocade forms a solid mass on contact with body fluids; Brixadi forms a liquid crystalline gel. Occlusion, local tissue damage and thromboembolic events (including pulmonary emboli) can result.",
-  "new": "Sublocade forms a solid mass on contact with body fluids; Brixadi forms a liquid crystalline gel. Occlusion, local tissue damage and thromboembolic events (including pulmonary emboli) can result.",
+  "new": "If injected IV, Sublocade forms a solid mass and Brixadi a liquid crystalline gel. Occlusion, local tissue damage and thromboembolic events (including pulmonary emboli) can result.",
   "why": "Headline moved to the first item; avoids repeating it",
   "evidence": [
    {
@@ -368,7 +368,7 @@
   "id": "buprenorphine",
   "path": "dose.notes",
   "op": "append",
-  "new": "**Sublingual tablets, film and Zubsolv have no boxed warning.** This does not make them low risk: breathing depression (especially with benzodiazepines, alcohol or other sedatives) and accidental use by a child can kill.",
+  "new": "**Sublingual tablets, film and Zubsolv have no boxed warning.** This does not make them low risk: breathing depression (especially with benzodiazepines, alcohol or other sedatives) and accidental use by a child can kill. Advise locked storage and offer naloxone.",
   "why": "Keeps the fact removed from the boxed list",
   "evidence": [
    {
@@ -386,7 +386,7 @@
   "path": "special.pediatric",
   "op": "replace",
   "old": "Not established.",
-  "new": "Safety and effectiveness **not established in children** on current US sublingual labels (buprenorphine, Suboxone, Zubsolv). The 2020 ASAM guideline states that buprenorphine is FDA-approved from age 16 (not below) and that medication may be considered for adolescents. Sublocade and Brixadi: adult indications.",
+  "new": "Current US sublingual labels (buprenorphine, Suboxone, Zubsolv): **safety and effectiveness not established in children**. The 2020 ASAM guideline describes buprenorphine as FDA-approved from age 16 and says medication may be considered for adolescents; do not rely on that age without checking the current label and getting specialist advice. Sublocade and Brixadi: adults.",
   "why": "Tell both the label wording and the guideline's age-16 statement",
   "evidence": [
    {
@@ -430,7 +430,7 @@
   "path": "dose.notes",
   "op": "replace",
   "old": "The buprenorphine-alone label says at least 4 hours after short-acting opioids (24 hours after long-acting); the combination labels say 6 hours. Wait for objective withdrawal either way.",
-  "new": "**First dose (buprenorphine-alone label):** wait for objective withdrawal. Short-acting opioids: not less than 4 hours since last use (combination labels: 6 hours). Methadone or other long-acting: generally not less than 24 hours. Precipitated withdrawal is more likely above 30 mg of methadone a day or soon after the last methadone dose. Hours alone do not make it safe.",
+  "new": "**First dose (buprenorphine-alone label):** wait for objective moderate withdrawal. Short-acting opioids: not less than 4 hours since last use (combination labels: 6 hours). Methadone or other long-acting: generally not less than 24 hours. Precipitated withdrawal is more likely above 30 mg of methadone a day or soon after the last methadone dose. Hours alone do not make it safe.",
   "why": "Adds the label hedge and methadone risk factors",
   "evidence": [
    {
@@ -447,7 +447,7 @@
   "id": "buprenorphine",
   "path": "monitoring",
   "op": "append",
-  "new": "**Opioid withdrawal signs:** restlessness, anxiety or irritability, yawning, sweating, runny nose and watery eyes, wide pupils, gooseflesh, tremor, muscle and bone aches, stomach cramps, nausea, vomiting, diarrhoea, fast pulse. Look for them before a first buprenorphine dose, and when a dose is missed or cut too fast.",
+  "new": "**Opioid withdrawal signs:** restlessness, anxiety or irritability, yawning, sweating, chills, runny nose and watery eyes, wide pupils, gooseflesh, tremor, muscle and bone aches, stomach cramps, nausea, vomiting, diarrhoea, fast pulse. A first buprenorphine dose needs objective, moderate withdrawal; a few mild signs are not enough. Check also after missed doses or fast cuts.",
   "why": "No entry names the withdrawal signs; monitoring is where things to look for sit",
   "evidence": [
    {
@@ -586,7 +586,7 @@
   "id": "buprenorphine-naloxone",
   "path": "dose.notes",
   "op": "append",
-  "new": "**Coming off methadone or another long-acting opioid (induce with buprenorphine alone):** wait for objective withdrawal, generally not less than 24 hours since the last dose. Precipitated withdrawal is more likely above 30 mg of methadone a day or soon after the last methadone dose. Hours alone do not make it safe.",
+  "new": "**Coming off methadone or another long-acting opioid (induce with buprenorphine alone):** wait for objective moderate withdrawal, generally not less than 24 hours since the last dose. Precipitated withdrawal is more likely above 30 mg of methadone a day or soon after the last methadone dose. Hours alone do not make it safe.",
   "why": "No hours given for long-acting opioids",
   "evidence": [
    {
@@ -603,7 +603,7 @@
   "id": "buprenorphine-naloxone",
   "path": "monitoring",
   "op": "append",
-  "new": "**Opioid withdrawal signs:** restlessness, anxiety or irritability, yawning, sweating, runny nose and watery eyes, wide pupils, gooseflesh, tremor, muscle and bone aches, stomach cramps, nausea, vomiting, diarrhoea, fast pulse. Look for them before a first buprenorphine dose, and when a dose is missed or cut too fast.",
+  "new": "**Opioid withdrawal signs:** restlessness, anxiety or irritability, yawning, sweating, chills, runny nose and watery eyes, wide pupils, gooseflesh, tremor, muscle and bone aches, stomach cramps, nausea, vomiting, diarrhoea, fast pulse. A first buprenorphine dose needs objective, moderate withdrawal; a few mild signs are not enough. Check also after missed doses or fast cuts.",
   "why": "No entry names the withdrawal signs; monitoring is where things to look for sit",
   "evidence": [
    {
@@ -659,7 +659,7 @@
   "path": "interactions",
   "op": "replace",
   "old": "CYP3A4, 2B6, 2C19, 2C9 and 2D6 inhibitors raise methadone levels. **Stopping** a CYP3A4, 2B6, 2C19 or 2C9 inducer can also raise levels. Exact numbers are not given in the label.",
-  "new": "**Inhibitors** of CYP3A4, 2B6, 2C19, 2C9 or 2D6 (e.g. fluvoxamine, sertraline, erythromycin, ketoconazole, fluconazole, ritonavir) raise methadone levels. Starting one: consider a lower dose and **watch breathing and sedation**; overdose can be fatal. Stopping one: watch for withdrawal.",
+  "new": "**Inhibitors** of CYP3A4, 2B6, 2C19, 2C9 or 2D6 (e.g. fluvoxamine, sertraline, erythromycin, ketoconazole, fluconazole) raise methadone levels. Starting one: consider a lower dose and **watch breathing and sedation**; overdose can be fatal. Stopping one: watch for withdrawal.",
   "why": "Names the label's examples and what to do on start and stop",
   "evidence": [
    {
@@ -685,7 +685,7 @@
   "id": "methadone",
   "path": "monitoring",
   "op": "append",
-  "new": "**Before the first dose:** confirm current opioid use and tolerance. Give it supervised, only with withdrawal symptoms and no sedation or intoxication. Use less if tolerance is likely low (may be lost after more than 5 days without opioids). Do not dose by past treatment episodes or money spent. Early deaths follow build-up of the drug.",
+  "new": "**Before the first dose:** confirm current opioid use and tolerance. Give it supervised, only with withdrawal symptoms and no sedation or intoxication. Use less if tolerance is likely low (may be lost after more than 5 days without opioids). Do not dose by past treatment episodes or money spent. Deaths early in treatment have come from the drug building up.",
   "why": "Nothing on checking use and tolerance before starting",
   "evidence": [
    {
@@ -702,7 +702,7 @@
   "id": "methadone",
   "path": "effects.serious",
   "op": "append",
-  "new": "**Breathing depression peaks later, and lasts longer, than pain relief**, especially in the first days. The drug builds up, so a dose that seemed safe can become toxic. Drowsiness, nodding or slow breathing: assess at once, call for senior help and follow the hospital protocol or poison centre.",
+  "new": "**Breathing depression peaks later, and lasts longer, than pain relief**, especially in the first days. The drug builds up, so a dose that seemed safe can become toxic. Drowsiness, nodding or slow breathing: assess at once, hold further doses, support breathing, call for senior help and follow the hospital protocol or poison centre. Naloxone wears off first.",
   "why": "Delayed peak and build-up were missing",
   "evidence": [
    {
@@ -723,7 +723,7 @@
   "id": "methadone",
   "path": "monitoring",
   "op": "append",
-  "new": "**Opioid withdrawal signs:** restlessness, anxiety or irritability, yawning, sweating, runny nose and watery eyes, wide pupils, gooseflesh, tremor, muscle and bone aches, stomach cramps, nausea, vomiting, diarrhoea, fast pulse. Look for them before a first buprenorphine dose, and when a dose is missed or cut too fast.",
+  "new": "**Opioid withdrawal signs:** restlessness, anxiety or irritability, yawning, sweating, chills, runny nose and watery eyes, wide pupils, gooseflesh, tremor, muscle and bone aches, stomach cramps, nausea, vomiting, diarrhoea, fast pulse. Look for them before the first methadone dose, after missed doses or a dose cut, and when an inducer is started or an inhibitor stopped.",
   "why": "No entry names the withdrawal signs; monitoring is where things to look for sit",
   "evidence": [
    {
@@ -782,5 +782,39 @@
   "new": "M",
   "why": "Reviewer: same active drug as the combination (M); make the three alike",
   "evidence": []
+ },
+ {
+  "id": "methadone",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Antivirals can lower methadone levels:** abacavir, efavirenz, nevirapine, nelfinavir, telaprevir, amprenavir and ritonavir, including ritonavir-boosted darunavir, lopinavir, saquinavir or tipranavir. Watch for withdrawal when one is started; the dose may need adjusting. Do not assume a protease inhibitor raises levels.",
+  "why": "Label lists these as lowering levels; ritonavir would otherwise read as raising them",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eddf7077-02fb-4771-9823-31984f4ff2bb",
+    "says": "Antiretrovirals abacavir, amprenavir, darunavir+ritonavir, efavirenz, nelfinavir, nevirapine, ritonavir, telaprevir, lopinavir+ritonavir, saquinavir+ritonavir, tipranavir+ritonavir: increased clearance or decreased methadone levels"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ec41ab86-a948-44e4-b21c-c65a22cdf294",
+    "says": "Monitor for withdrawal and adjust methadone dose"
+   }
+  ]
+ },
+ {
+  "id": "naltrexone-er",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Stoddard and Zummo, removal of boxed warning for naltrexone hepatotoxicity, J Clin Psychiatry 2015",
+   "url": "https://www.psychiatrist.com/jcp/oral-long-acting-injectable-naltrexone-removal-boxed/",
+   "date": "2026-12"
+  },
+  "why": "Supports the oral part of the 2013 note",
+  "evidence": [
+   {
+    "url": "https://www.psychiatrist.com/jcp/oral-long-acting-injectable-naltrexone-removal-boxed",
+    "says": "Both oral and injectable prescribing information revised in 2013; boxed warning removed"
+   }
+  ]
  }
 ]
