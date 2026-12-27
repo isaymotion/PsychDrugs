@@ -1,0 +1,2200 @@
+{
+ "cls": "othermed",
+ "cards": [
+  {
+   "id": "om-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "The six drugs in this chapter are not a family. What **three reasons** bring a drug into it?",
+   "a": "They **interact with psychiatric drugs**, they **cause psychiatric symptoms**, or they were **tried in a psychiatric illness**."
+  },
+  {
+   "id": "om-c-what-2",
+   "sec": "what",
+   "kind": "recall",
+   "q": "For every medicine from another clinic, which **three things** should you ask?",
+   "a": "**Does it clash** with what I prescribe? **Could it be causing** what I see? **Has the patient told anyone** about it?"
+  },
+  {
+   "id": "om-c-medlist-1",
+   "sec": "medlist",
+   "kind": "choice",
+   "stem": "In a study of older hospital patients on many medicines, what was the commonest kind of mismatch in the medicine list?",
+   "options": [
+    "A wrong dose",
+    "A drug left out",
+    "A drug listed twice",
+    "A wrong timing"
+   ],
+   "answer": 1,
+   "why": "90% of the patients had at least one mismatch, and most mismatches were drugs left out.",
+   "whyNot": [
+    "Dose is one of the items to write down, but omissions made up most mismatches.",
+    "",
+    "The same drug twice is a clash to check for, but it was not the commonest mismatch.",
+    "How often a medicine is taken should be written down, but omissions led the mismatches."
+   ]
+  },
+  {
+   "id": "om-c-medlist-2",
+   "sec": "medlist",
+   "kind": "choice",
+   "stem": "A family brings the box of a cold remedy for a patient on an MAOI. What should you read on it?",
+   "options": [
+    "The brand name",
+    "The maker's name",
+    "The active ingredients",
+    "The front-label claim"
+   ],
+   "answer": 2,
+   "why": "Read the active ingredients and not the brand, because one cold product can hold four drugs.",
+   "whyNot": [
+    "The brand can hide what is inside: one cold product can hold four drugs.",
+    "The maker does not tell you which drugs could clash with the MAOI.",
+    "",
+    "A claim about colds or sleep does not list the hidden drugs that matter."
+   ]
+  },
+  {
+   "id": "om-c-medlist-3",
+   "sec": "medlist",
+   "kind": "recall",
+   "q": "Which question does the guide say to ask **everyone on an MAOI**, and when?",
+   "a": "\"**What do you take when you catch a cold?**\" Ask it **before the cold comes**."
+  },
+  {
+   "id": "om-c-medlist-4",
+   "sec": "medlist",
+   "kind": "choice",
+   "stem": "Which hidden drug in cough and cold mixtures matters for the liver?",
+   "options": [
+    "Doxylamine",
+    "Pseudoephedrine",
+    "Diphenhydramine",
+    "Paracetamol"
+   ],
+   "answer": 3,
+   "why": "The guide lists paracetamol among the hidden drugs in cough and cold mixtures, and the liver is the concern.",
+   "whyNot": [
+    "Doxylamine is a sedating antihistamine, a concern for confusion.",
+    "Pseudoephedrine is a hidden ingredient where blood pressure is the concern.",
+    "Diphenhydramine is a sedating antihistamine, a concern for confusion.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-psych-from-drugs-1",
+   "sec": "psych-from-drugs",
+   "kind": "recall",
+   "q": "New psychiatric symptoms follow a change in medicines. Which **three clues** help to show the drug is the cause?",
+   "a": "The **timing**, a **body sign that does not fit** a primary psychiatric illness, and an **unusual age** for a first episode."
+  },
+  {
+   "id": "om-c-psych-from-drugs-2",
+   "sec": "psych-from-drugs",
+   "kind": "choice",
+   "stem": "A young person has dissociation and delusions with nystagmus, an unsteady gait and empty blister packs. Which drug does this picture point to?",
+   "options": [
+    "Cyclobenzaprine",
+    "Nabiximols",
+    "Dextromethorphan",
+    "Riluzole"
+   ],
+   "answer": 2,
+   "why": "Youth, nystagmus, unsteady gait and empty blister packs point to dextromethorphan. It needs senior help and the hospital protocol or poison centre.",
+   "whyNot": [
+    "Suspect cyclobenzaprine with dry mouth, full bladder and fast pulse, often in an older person.",
+    "Suspect nabiximols in the first weeks of the spray or after a rise in sprays.",
+    "",
+    "Riluzole is rarely the first suspect and causes drowsiness or poor sleep."
+   ]
+  },
+  {
+   "id": "om-c-psych-from-drugs-3",
+   "sec": "psych-from-drugs",
+   "kind": "choice",
+   "stem": "A patient becomes agitated and psychotic after many lidocaine patches, and the skin looks blue-grey. What comes first?",
+   "options": [
+    "Take off the lidocaine and get senior help",
+    "Start an antipsychotic, then look for the cause",
+    "Remove half of the patches and watch closely",
+    "Give a benzodiazepine and leave the patches on"
+   ],
+   "answer": 0,
+   "why": "This is an emergency, with possible methaemoglobinaemia: remove every source, call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "",
+    "The picture may be drug toxicity, so the source must be dealt with first.",
+    "Every source has to be removed, not some of them.",
+    "Leaving the source on lets the toxicity go on; benzodiazepines are named for seizures."
+   ]
+  },
+  {
+   "id": "om-c-psych-from-drugs-4",
+   "sec": "psych-from-drugs",
+   "kind": "recall",
+   "q": "Confusion with **nystagmus and ataxia**: what two things should you think of, and which needs thiamine at once?",
+   "a": "**Intoxication** (for example dextromethorphan, PCP, ketamine, lithium, anticonvulsants) and **Wernicke encephalopathy**, which needs **thiamine at once**. Call for **senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "om-c-psych-from-drugs-5",
+   "sec": "psych-from-drugs",
+   "kind": "choice",
+   "stem": "A confused patient has clonus and sweating after a new medicine. Which picture should you think of first?",
+   "options": [
+    "Anticholinergic toxicity",
+    "Serotonin syndrome",
+    "Wernicke encephalopathy",
+    "Ketamine intoxication"
+   ],
+   "answer": 1,
+   "why": "Clonus and sweating point to serotonin toxicity; call for senior help the same moment and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "Anticholinergic toxicity is suggested by dry skin and a full bladder.",
+    "",
+    "Wernicke encephalopathy is suggested by confusion with nystagmus and ataxia.",
+    "Ketamine is among the intoxications to think of with nystagmus and ataxia."
+   ]
+  },
+  {
+   "id": "om-c-serotonin-1",
+   "sec": "serotonin",
+   "kind": "choice",
+   "stem": "An infection team starts linezolid in a patient on an SSRI. Which action of linezolid makes this a serotonin risk?",
+   "options": [
+    "It blocks the CYP2D6 enzyme",
+    "It blocks the CYP1A2 enzyme",
+    "It blocks NMDA receptors",
+    "It blocks monoamine oxidase A"
+   ],
+   "answer": 3,
+   "why": "Linezolid reversibly blocks monoamine oxidase A; most cases the FDA reported were with SSRIs or SNRIs.",
+   "whyNot": [
+    "CYP2D6 blocking is what quinidine and bupropion do to dextromethorphan.",
+    "CYP1A2 blocking is the fluvoxamine and ciprofloxacin problem with tizanidine.",
+    "NMDA block is the dextromethorphan action behind dissociation.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-serotonin-2",
+   "sec": "serotonin",
+   "kind": "choice",
+   "stem": "According to the FDA in 2011, when may linezolid be given with a serotonergic drug?",
+   "options": [
+    "Whenever the SSRI dose is in the low range",
+    "After the patient has been stable on an SSRI",
+    "In life-threatening or urgent infection",
+    "If cyproheptadine is given alongside as cover"
+   ],
+   "answer": 2,
+   "why": "It should generally not be combined except in life-threatening or urgent infection; then the serotonergic drug is stopped and the patient watched.",
+   "whyNot": [
+    "A low dose is not the exception that the FDA statement gives.",
+    "Being stable on an SSRI is not an exception, and most reported cases were with SSRIs or SNRIs.",
+    "",
+    "Cyproheptadine is named for treating the syndrome, not as cover for the combination."
+   ]
+  },
+  {
+   "id": "om-c-serotonin-3",
+   "sec": "serotonin",
+   "kind": "recall",
+   "q": "Which serotonergic pairing should be **feared most**, and what do two other serotonin drugs together need?",
+   "a": "An **MAO inhibitor plus a serotonin drug**, which the labels forbid. Two other serotonin drugs need a **warning, a start date and a plan**."
+  },
+  {
+   "id": "om-c-serotonin-4",
+   "sec": "serotonin",
+   "kind": "choice",
+   "stem": "A patient with serotonin syndrome is feverish. Why do antipyretics not help?",
+   "options": [
+    "The fever comes from muscle work itself",
+    "The heat comes from a hidden infection",
+    "The drugs stop antipyretics being absorbed",
+    "The fever settles by itself without any care"
+   ],
+   "answer": 0,
+   "why": "Fever here comes from muscle activity. Care is cooling and fluids; call for senior help and follow the hospital protocol or poison centre, with intensive care for rising temperature or stiff muscles.",
+   "whyNot": [
+    "",
+    "The guide gives muscle work, not infection, as the source of this fever.",
+    "No absorption problem is described; the fever has a muscular source.",
+    "This is an emergency that needs cooling, supportive care and senior help."
+   ]
+  },
+  {
+   "id": "om-c-serotonin-5",
+   "sec": "serotonin",
+   "kind": "recall",
+   "q": "Serotonin syndrome is suspected on the ward. What are the **first actions**?",
+   "a": "This is an **emergency**: **stop all serotonergic drugs**, check temperature, pulse, blood pressure, clonus and rigidity, **call for senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "om-c-pain-how-1",
+   "sec": "pain-how",
+   "kind": "recall",
+   "q": "Name the **three IASP kinds of pain** and what lies behind each.",
+   "a": "**Nociceptive:** tissue outside the nervous system is hurt. **Neuropathic:** sensory pathways are damaged or diseased. **Nociplastic:** processing is altered with no damage or lesion found that explains it."
+  },
+  {
+   "id": "om-c-pain-how-2",
+   "sec": "pain-how",
+   "kind": "choice",
+   "stem": "Which is the usual example of nociplastic pain?",
+   "options": [
+    "Shingles",
+    "Fibromyalgia",
+    "Arthritis",
+    "Diabetic nerves"
+   ],
+   "answer": 1,
+   "why": "Fibromyalgia is the usual example: processing is altered without explaining damage, and the pain is real.",
+   "whyNot": [
+    "Shingles damages nerves and is an example of neuropathic pain.",
+    "",
+    "Arthritis hurts tissue and is an example of nociceptive pain.",
+    "Diabetic nerve damage is an example of neuropathic pain."
+   ]
+  },
+  {
+   "id": "om-c-pain-how-3",
+   "sec": "pain-how",
+   "kind": "choice",
+   "stem": "In the descending inhibition model, through which spinal receptor does brainstem noradrenaline quieten pain?",
+   "options": [
+    "Alpha-1",
+    "Beta-1",
+    "Beta-2",
+    "Alpha-2"
+   ],
+   "answer": 3,
+   "why": "Noradrenaline acts on alpha-2 receptors in the spinal cord, which is why tricyclics and SNRIs can relieve pain.",
+   "whyNot": [
+    "The guide names a different alpha receptor subtype for this effect.",
+    "The model does not use a beta receptor to damp the spinal signal.",
+    "The model does not use a beta receptor to damp the spinal signal.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-pain-how-4",
+   "sec": "pain-how",
+   "kind": "recall",
+   "q": "What limit should you state when explaining **central sensitisation** to a colleague?",
+   "a": "It is described in nerve cells; in a living person it can **only be inferred**, not measured directly."
+  },
+  {
+   "id": "om-c-pain-how-5",
+   "sec": "pain-how",
+   "kind": "choice",
+   "stem": "What does the guide say about the timing of pain relief from antidepressants compared with mood?",
+   "options": [
+    "Pain relief follows after the mood has lifted",
+    "Pain relief and mood lift arrive at the same time",
+    "Pain relief can start before the mood lifts",
+    "A week without relief can show the drug has failed"
+   ],
+   "answer": 2,
+   "why": "Relief can start within days to a week, while mood takes about two to four weeks; one week is still not a fair trial.",
+   "whyNot": [
+    "People who are not depressed benefit too, so relief does not wait for mood.",
+    "The guide gives days to a week for pain and about two to four weeks for mood.",
+    "",
+    "One week is not a fair trial: the dose and several weeks still matter."
+   ]
+  },
+  {
+   "id": "om-c-pain-mood-1",
+   "sec": "pain-mood",
+   "kind": "recall",
+   "q": "In a 2023 meta-analysis of people with chronic pain, about what share had **thought of suicide** and had **made an attempt**, and what limit applies?",
+   "a": "**28.9%** had thought of it and **10.8%** had attempted it, at some time. Studies differed widely and there was **no comparison with the general population**."
+  },
+  {
+   "id": "om-c-pain-mood-2",
+   "sec": "pain-mood",
+   "kind": "choice",
+   "stem": "A patient with chronic pain discloses current suicidal thoughts and has tablets at home. What is the right response?",
+   "options": [
+    "Do not leave them alone; get senior help the same day",
+    "Send them home with a routine clinic review next month",
+    "Add an antidepressant and ask again at the next visit",
+    "Reassure them that pain brings on such thoughts"
+   ],
+   "answer": 0,
+   "why": "With risk present, do not leave the person alone or send them home before a senior has seen them, and follow the hospital suicide protocol.",
+   "whyNot": [
+    "",
+    "A senior has to see the person before they go home.",
+    "Treating depression does not replace same-day senior assessment of risk.",
+    "Reassurance does not address thoughts, plan and means."
+   ]
+  },
+  {
+   "id": "om-c-pain-mood-3",
+   "sec": "pain-mood",
+   "kind": "choice",
+   "stem": "Which single drug is approved in the US for depression, generalised anxiety and several kinds of pain?",
+   "options": [
+    "Amitriptyline",
+    "Duloxetine",
+    "Pregabalin",
+    "Citalopram"
+   ],
+   "answer": 1,
+   "why": "Duloxetine can do two jobs at once, with US approval for depression, generalised anxiety and several pains.",
+   "whyNot": [
+    "Amitriptyline is a tricyclic used for nerve pain; it is not the drug the guide names with these US approvals.",
+    "",
+    "Pregabalin is used for nerve pain, but it is not the drug named for this combination.",
+    "Citalopram is not recommended for nerve pain."
+   ]
+  },
+  {
+   "id": "om-c-pain-mood-4",
+   "sec": "pain-mood",
+   "kind": "recall",
+   "q": "Asking about means in a patient with chronic pain: which **medicines at home** are both treatment and means?",
+   "a": "**Tricyclics, opioids and muscle relaxants**. Ask what tablets are at home and how many."
+  },
+  {
+   "id": "om-c-neuropathic-drugs-1",
+   "sec": "neuropathic-drugs",
+   "kind": "choice",
+   "stem": "Under the 2025 NeuPSIG recommendations, which of these is a first-line treatment for neuropathic pain?",
+   "options": [
+    "Capsaicin 8% patch",
+    "Botulinum toxin A",
+    "Gabapentin",
+    "Tramadol"
+   ],
+   "answer": 2,
+   "why": "First line is tricyclics, SNRIs and gabapentin, pregabalin or mirogabalin.",
+   "whyNot": [
+    "The capsaicin 8% patch is a second-line treatment.",
+    "Botulinum toxin A is third line despite a low NNT.",
+    "",
+    "Tramadol sits with the opioids in third line."
+   ]
+  },
+  {
+   "id": "om-c-neuropathic-drugs-2",
+   "sec": "neuropathic-drugs",
+   "kind": "choice",
+   "stem": "Botulinum toxin A has a lower NNT than tricyclics, yet NeuPSIG ranks it third. Why?",
+   "options": [
+    "A lower NNT means that the drug works less well",
+    "Its trials showed no real benefit over placebo",
+    "NeuPSIG ranks treatments by their year of approval",
+    "Rank also weighs certainty, harm and access"
+   ],
+   "answer": 3,
+   "why": "The line depends on certainty, harm and access as well as the NNT.",
+   "whyNot": [
+    "A lower NNT means fewer people need treatment for one to benefit.",
+    "Its NNT was 2.7 with moderate certainty, so benefit was found.",
+    "Year of approval is not how NeuPSIG sets the line.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-neuropathic-drugs-3",
+   "sec": "neuropathic-drugs",
+   "kind": "recall",
+   "q": "When does NeuPSIG say the **lidocaine 5% patch** may be a first choice, and how certain is the evidence?",
+   "a": "For **pain in one place** in a **vulnerable person**, such as an older one on many drugs, because it is well tolerated. Certainty is **very low**."
+  },
+  {
+   "id": "om-c-neuropathic-drugs-4",
+   "sec": "neuropathic-drugs",
+   "kind": "choice",
+   "stem": "Which drug does NICE CG173 name first for trigeminal neuralgia?",
+   "options": [
+    "Carbamazepine",
+    "Amitriptyline",
+    "Duloxetine",
+    "Lamotrigine"
+   ],
+   "answer": 0,
+   "why": "NICE treats trigeminal neuralgia separately, with carbamazepine first.",
+   "whyNot": [
+    "",
+    "Amitriptyline is one of the four drugs NICE puts side by side for other neuropathic pain.",
+    "Duloxetine is one of the four drugs NICE puts side by side for other neuropathic pain.",
+    "NICE says not to start lamotrigine outside specialist clinics."
+   ]
+  },
+  {
+   "id": "om-c-neuropathic-drugs-5",
+   "sec": "neuropathic-drugs",
+   "kind": "recall",
+   "q": "A chart shows a tricyclic for nerve pain beside **fluoxetine or paroxetine**. What is the catch?",
+   "a": "Both **block CYP2D6** and can **raise the tricyclic level** a lot. Tricyclics are also dangerous in overdose, so ask about suicide."
+  },
+  {
+   "id": "om-c-fibro-drugs-1",
+   "sec": "fibro-drugs",
+   "kind": "choice",
+   "stem": "Which single treatment for fibromyalgia has EULAR 2016's \"strong for\" rating?",
+   "options": [
+    "Duloxetine",
+    "Exercise",
+    "Pregabalin",
+    "Amitriptyline"
+   ],
+   "answer": 1,
+   "why": "Exercise is the only treatment with a strong recommendation in EULAR 2016.",
+   "whyNot": [
+    "EULAR 2016 gives duloxetine a weak recommendation for use.",
+    "",
+    "EULAR 2016 gives pregabalin a weak recommendation for use.",
+    "EULAR 2016 gives low-dose amitriptyline a weak recommendation for use."
+   ]
+  },
+  {
+   "id": "om-c-fibro-drugs-2",
+   "sec": "fibro-drugs",
+   "kind": "choice",
+   "stem": "How do NICE (2021) and HAS in France (2025) differ on pregabalin for fibromyalgia-type pain?",
+   "options": [
+    "NICE says to consider it; HAS says not to use it",
+    "NICE puts it first; HAS puts it behind duloxetine",
+    "NICE says not to start it; HAS prefers gabapentin",
+    "Both give it a strong recommendation for daily use"
+   ],
+   "answer": 2,
+   "why": "NICE says do not start pregabalin; HAS puts gabapentin before pregabalin because of misuse.",
+   "whyNot": [
+    "NICE says do not start it, and HAS ranks it behind gabapentin.",
+    "NICE does not put it first; it advises against starting it.",
+    "",
+    "Neither gives it a strong recommendation; EULAR's is weak."
+   ]
+  },
+  {
+   "id": "om-c-fibro-drugs-3",
+   "sec": "fibro-drugs",
+   "kind": "recall",
+   "q": "What did the trials of **sublingual cyclobenzaprine** in fibromyalgia show?",
+   "a": "RELIEF and RESILIENT were **positive** over 14 weeks, but the average gain over placebo was **small** (0.4 and 0.7 points on 0 to 10). **RALLY showed no benefit** and was stopped early."
+  },
+  {
+   "id": "om-c-fibro-drugs-4",
+   "sec": "fibro-drugs",
+   "kind": "choice",
+   "stem": "EULAR 2016 advises only weakly against SSRIs in fibromyalgia. Which of these does it advise against firmly?",
+   "options": [
+    "Amitriptyline",
+    "Tramadol",
+    "Milnacipran",
+    "Strong opioids"
+   ],
+   "answer": 3,
+   "why": "Strong opioids are strongly advised against, and NICE and HAS are also against them.",
+   "whyNot": [
+    "EULAR 2016 gives low-dose amitriptyline a weak recommendation for use.",
+    "EULAR 2016 gives tramadol a weak recommendation for use.",
+    "EULAR 2016 gives milnacipran a weak recommendation for use.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-fibro-drugs-5",
+   "sec": "fibro-drugs",
+   "kind": "recall",
+   "q": "What does the **2016 ACR revision** ask for to diagnose fibromyalgia, and does depression exclude it?",
+   "a": "Pain in **at least 4 of 5 body regions** for **at least 3 months**, with enough points on the widespread pain index and symptom severity scale. It **can be diagnosed beside** depression."
+  },
+  {
+   "id": "om-c-cyclobenzaprine-1",
+   "sec": "cyclobenzaprine",
+   "kind": "recall",
+   "q": "A psychiatrist reads \"cyclobenzaprine\" on a chart. What drug class should it bring to mind, and what follows from that?",
+   "a": "A **tricyclic** in all but name: sedating, anticholinergic, risky for a sick heart and **forbidden with MAOIs** and for 14 days after one. It is not an antidepressant."
+  },
+  {
+   "id": "om-c-cyclobenzaprine-2",
+   "sec": "cyclobenzaprine",
+   "kind": "recall",
+   "q": "How long are cyclobenzaprine tablets or ER capsules meant to be used for acute muscle spasm, and with what?",
+   "a": "**2 to 3 weeks at most**, with rest and physiotherapy"
+  },
+  {
+   "id": "om-c-cyclobenzaprine-3",
+   "sec": "cyclobenzaprine",
+   "kind": "choice",
+   "stem": "What is the low-dose sublingual cyclobenzaprine product (Tonmya) labelled for?",
+   "options": [
+    "Acute painful muscle spasm",
+    "Spasticity after a stroke",
+    "Fibromyalgia in adults",
+    "Major depressive disorder"
+   ],
+   "answer": 2,
+   "why": "Tonmya is taken under the tongue every night for fibromyalgia; it does not share doses or liver rules with the tablets or capsules.",
+   "whyNot": [
+    "Tablets and extended-release capsules are the products for acute muscle spasm.",
+    "Cyclobenzaprine does not help the spasticity of stroke or multiple sclerosis.",
+    "",
+    "Despite its tricyclic-like structure it has no approved use in mood."
+   ]
+  },
+  {
+   "id": "om-c-cyclobenzaprine-4",
+   "sec": "cyclobenzaprine",
+   "kind": "choice",
+   "stem": "A man with spasticity from multiple sclerosis asks for cyclobenzaprine. What does the guide say?",
+   "options": [
+    "It does not treat spasticity",
+    "It is labelled for spasticity",
+    "Its sublingual form treats it",
+    "It works if taken for months"
+   ],
+   "answer": 0,
+   "why": "Cyclobenzaprine does not treat spasticity arising from brain or spinal cord disease.",
+   "whyNot": [
+    "",
+    "The labelled uses are acute muscle spasm (tablets, ER capsules) and fibromyalgia (Tonmya).",
+    "The sublingual tablet, Tonmya, is labelled for fibromyalgia.",
+    "Months of this sedating, anticholinergic drug bring harm without proof of gain."
+   ]
+  },
+  {
+   "id": "om-c-cyclo-safety-1",
+   "sec": "cyclo-safety",
+   "kind": "choice",
+   "stem": "A woman stopped rasagiline 5 days ago and is now prescribed cyclobenzaprine. What is the correct reading?",
+   "options": [
+    "Acceptable, as rasagiline is for Parkinson disease",
+    "Acceptable at half the usual daily maximum dose",
+    "Contraindicated until 5 weeks have passed",
+    "Contraindicated until 14 days have passed"
+   ],
+   "answer": 3,
+   "why": "Cyclobenzaprine is contraindicated with MAOIs and for 14 days after the last dose, rasagiline and safinamide included.",
+   "whyNot": [
+    "Rasagiline and safinamide are named among the MAOIs covered by the contraindication.",
+    "A lower dose is the rule for mild liver impairment with tablets and Tonmya, not for MAOIs.",
+    "The gap the guide gives after stopping an MAOI is 14 days.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-cyclo-safety-3",
+   "sec": "cyclo-safety",
+   "kind": "choice",
+   "stem": "In a Texas poison-centre study of cyclobenzaprine taken alone, no wide QRS was found. How should this be used at the bedside?",
+   "options": [
+    "The ECG can be skipped if the patient is awake",
+    "Still record an ECG and monitor the heart",
+    "Monitor children, but skip the ECG in adults",
+    "A mixed overdose can be treated as low risk"
+   ],
+   "answer": 1,
+   "why": "An average finding is not a bedside guarantee: the study left out mixed overdoses and the label still warns of tricyclic-like effects. An overdose is an emergency: call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "Being awake does not replace the ECG; the guide says an ECG is quick.",
+    "",
+    "Cardiac monitoring is part of overdose care for adults too.",
+    "The study left out mixed overdoses, so it gives no reassurance about them."
+   ]
+  },
+  {
+   "id": "om-c-cyclo-safety-4",
+   "sec": "cyclo-safety",
+   "kind": "choice",
+   "stem": "Which statement about cyclobenzaprine in older adults matches the 2023 Beers Criteria?",
+   "options": [
+    "Preferred over other muscle relaxants at night",
+    "Avoid it: harms are clear and benefit doubtful",
+    "Acceptable long term if the dose is kept low",
+    "Avoid it when the kidney function is impaired"
+   ],
+   "answer": 1,
+   "why": "Sedation, anticholinergic effects and fractures, with doubtful benefit at tolerable doses, lead Beers to say avoid.",
+   "whyNot": [
+    "Beers lists cyclobenzaprine to avoid, along with methocarbamol, carisoprodol and orphenadrine.",
+    "",
+    "Beers doubts that there is benefit at the doses older people can stand.",
+    "The kidney threshold in this guide belongs to baclofen (eGFR below 60)."
+   ]
+  },
+  {
+   "id": "om-c-cyclo-safety-5",
+   "sec": "cyclo-safety",
+   "kind": "recall",
+   "q": "Emergency: a cyclobenzaprine overdose arrives drowsy with a fast pulse. What are the first steps, short of specific drug treatment?",
+   "a": "An **emergency**: call for **senior help** and follow the hospital protocol or poison centre. Protect the airway, monitor the heart, repeat the ECG, ask what else was taken, check **paracetamol**; suicide risk assessment once awake"
+  },
+  {
+   "id": "om-c-relaxants-1",
+   "sec": "relaxants",
+   "kind": "choice",
+   "stem": "A patient has been taking carisoprodol for months. Why does this matter to a psychiatrist?",
+   "options": [
+    "It blocks CYP1A2 and raises clozapine levels",
+    "It is an MAO inhibitor, so SSRIs are forbidden",
+    "It becomes dextrorphan, which causes psychosis",
+    "It becomes meprobamate, which causes dependence"
+   ],
+   "answer": 3,
+   "why": "Carisoprodol turns into meprobamate, an old sedative; stopping can bring agitation, insomnia, twitching and seizures.",
+   "whyNot": [
+    "No such effect is given for carisoprodol; CYP1A2 matters here because tizanidine depends on it.",
+    "The MAO inhibitors named in this chapter include linezolid and methylene blue, not carisoprodol.",
+    "Dextrorphan is the product of dextromethorphan.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-relaxants-2",
+   "sec": "relaxants",
+   "kind": "choice",
+   "stem": "A patient on fluvoxamine for OCD is offered tizanidine for neck spasm. What is the rule?",
+   "options": [
+    "Contraindicated, as CYP1A2 is blocked",
+    "Allowed if tizanidine is given at night",
+    "Contraindicated, as CYP2D6 is blocked",
+    "Allowed, with a routine check in a month"
+   ],
+   "answer": 0,
+   "why": "Fluvoxamine blocks CYP1A2 and raised tizanidine exposure about 33-fold; ciprofloxacin is contraindicated for the same reason.",
+   "whyNot": [
+    "",
+    "This is a contraindication, so timing the dose does not solve it.",
+    "CYP2D6 is the enzyme that matters for dextromethorphan.",
+    "Tizanidine with fluvoxamine is contraindicated, not a pair to monitor."
+   ]
+  },
+  {
+   "id": "om-c-relaxants-3",
+   "sec": "relaxants",
+   "kind": "recall",
+   "q": "A patient with an implanted pump for spasticity has new confusion, fever and stiffness, and the pump may be failing. What should you suspect, and what is the key step?",
+   "a": "**Baclofen withdrawal, an emergency**: call for **senior help** and follow the hospital protocol or poison centre. **Restore baclofen by the same route**; get the pump team urgently, as tablets may not be enough"
+  },
+  {
+   "id": "om-c-relaxants-4",
+   "sec": "relaxants",
+   "kind": "recall",
+   "q": "Which psychiatric or medical emergencies can sudden baclofen withdrawal imitate?",
+   "a": "**Sepsis**, **neuroleptic malignant syndrome** and **serotonin syndrome**. Ask about a missed refill, an unwritten admission order or a failing pump, and call for **senior help** and follow the hospital protocol or poison centre: it is an emergency."
+  },
+  {
+   "id": "om-c-relaxants-5",
+   "sec": "relaxants",
+   "kind": "choice",
+   "stem": "What did a 2021 BMJ meta-analysis find for non-benzodiazepine antispasmodics in low back pain?",
+   "options": [
+    "A large and lasting gain in pain",
+    "A gain that appeared after 3 months",
+    "An early gain too small to matter",
+    "Less pain with fewer side effects"
+   ],
+   "answer": 2,
+   "why": "About 8 points less pain out of 100 in the first two weeks (very low certainty), more side effects, and no gain at 3 to 13 weeks.",
+   "whyNot": [
+    "At 3 to 13 weeks the analysis found no gain at all.",
+    "The only difference reported was in the first two weeks.",
+    "",
+    "Side effects were more frequent in the first two weeks (low certainty)."
+   ]
+  },
+  {
+   "id": "om-c-lidocaine-1",
+   "sec": "lidocaine",
+   "kind": "recall",
+   "q": "What are the dosing time and number limits for the lidocaine patch for post-herpetic neuralgia?",
+   "a": "No more than **3 patches**, for no more than **12 hours in any 24**, on intact skin. Check the chart has an off time"
+  },
+  {
+   "id": "om-c-lidocaine-2",
+   "sec": "lidocaine",
+   "kind": "choice",
+   "stem": "About how much of the lidocaine in a skin patch is absorbed?",
+   "options": [
+    "About 30% of the dose",
+    "About 60% of the dose",
+    "About 3% of the dose",
+    "About 90% of the dose"
+   ],
+   "answer": 2,
+   "why": "Very little reaches the blood from the patch, about 3% of the dose, so the used patch still holds much of the drug.",
+   "whyNot": [
+    "The absorption is about ten times smaller than this.",
+    "Most of the drug stays in the patch, which is why used patches are folded away.",
+    "",
+    "The intravenous route is the one that delivers plenty to the brain."
+   ]
+  },
+  {
+   "id": "om-c-lidocaine-3",
+   "sec": "lidocaine",
+   "kind": "choice",
+   "stem": "Which of these uses of lidocaine does the guide call off-label?",
+   "options": [
+    "Patch for local nerve pain other than after shingles",
+    "Patch for pain that persists after an attack of shingles",
+    "Injection to numb the skin or a nerve before a procedure",
+    "Intravenous use for life-threatening ventricular arrhythmia"
+   ],
+   "answer": 0,
+   "why": "The patch is approved for pain after shingles; other local nerve pain is an off-label, second-line use.",
+   "whyNot": [
+    "",
+    "Post-herpetic neuralgia is the approved use of the patch.",
+    "Local anaesthesia for procedures and nerve blocks is a standard use of the injection.",
+    "This is a labelled use of the intravenous form, given in a monitored bed."
+   ]
+  },
+  {
+   "id": "om-c-lidocaine-4",
+   "sec": "lidocaine",
+   "kind": "recall",
+   "q": "What should a patient be told about heat and used lidocaine patches?",
+   "a": "**No heating pad or hot-water bottle** on top. **Fold** the used patch and keep it from **children and pets**, as much of the drug is still inside"
+  },
+  {
+   "id": "om-c-lidocaine-5",
+   "sec": "lidocaine",
+   "kind": "choice",
+   "stem": "Which pair of drugs does the guide name as slowing lidocaine clearance?",
+   "options": [
+    "Fluoxetine and paroxetine",
+    "Rasagiline and safinamide",
+    "Tramadol and pethidine",
+    "Fluvoxamine and propranolol"
+   ],
+   "answer": 3,
+   "why": "Both slow its clearance, which matters for intravenous lidocaine and much less for the patch.",
+   "whyNot": [
+    "These matter most with dextromethorphan, because they raise its level.",
+    "These are MAO-B drugs that matter with dextromethorphan and cyclobenzaprine.",
+    "These are named with cyclobenzaprine for serotonin syndrome.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-last-1",
+   "sec": "last",
+   "kind": "choice",
+   "stem": "Shortly after a nerve block a patient is suddenly anxious and talking nonsense, with a metallic taste. What comes to mind first?",
+   "options": [
+    "A first-episode panic attack",
+    "Local anaesthetic systemic toxicity",
+    "Neuroleptic malignant syndrome",
+    "Dextromethorphan intoxication"
+   ],
+   "answer": 1,
+   "why": "Tingling round the mouth, odd taste, tinnitus, agitation and confusion are early signs; this is an emergency: call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "Anxiety straight after a block must be read as possible toxicity, especially with a metallic taste.",
+    "",
+    "This is one of the pictures that baclofen withdrawal can imitate.",
+    "Its clues include nystagmus, ataxia and wide pupils after cough medicine."
+   ]
+  },
+  {
+   "id": "om-c-last-2",
+   "sec": "last",
+   "kind": "recall",
+   "q": "Emergency: new twitching and confusion during a lidocaine infusion. What are the first steps?",
+   "a": "**Stop the lidocaine**, call the **resuscitation team** and **senior help**, follow the hospital protocol or poison centre. Airway and oxygen, ECG and blood pressure, **benzodiazepines** for seizures, early **IV lipid emulsion**; CPR if no pulse"
+  },
+  {
+   "id": "om-c-last-3",
+   "sec": "last",
+   "kind": "choice",
+   "stem": "A parent asks for viscous lidocaine for a teething infant. What does the guide report?",
+   "options": [
+    "It is suitable if wiped on in small amounts",
+    "It is not for teething; a boxed warning",
+    "It is suitable below a 4% lidocaine strength",
+    "It is replaced by the 5% prescription patch"
+   ],
+   "answer": 1,
+   "why": "The FDA had at least 22 reports of serious harm, deaths included, in infants and young children given viscous lidocaine.",
+   "whyNot": [
+    "The FDA advice is that it is not for teething.",
+    "",
+    "The 4% figure belongs to the 2024 warning on over-the-counter skin products.",
+    "The 5% patch is a different product, approved for pain after shingles."
+   ]
+  },
+  {
+   "id": "om-c-last-4",
+   "sec": "last",
+   "kind": "recall",
+   "q": "Can local anaesthetic toxicity be ruled out if a patient has no early brain signs, or if the injection was over an hour ago?",
+   "a": "**No.** About **one case in five** shows heart signs alone; it can be **delayed an hour or more**, and with an infusion can appear **days** later. If suspected, it is an emergency: call for **senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "om-c-last-5",
+   "sec": "last",
+   "kind": "choice",
+   "stem": "Methaemoglobinaemia is suspected. Which history must the team hear before methylene blue is considered?",
+   "options": [
+    "Asthma or an ACE inhibitor prescription",
+    "Glaucoma or a blocked urinary bladder",
+    "Weak kidneys or a baclofen prescription",
+    "G6PD deficiency or a serotonergic drug"
+   ],
+   "answer": 3,
+   "why": "An emergency: call for senior help and follow the hospital protocol or poison centre. Tell the team first: methylene blue is not for people with G6PD deficiency, and it is an MAO inhibitor, so serotonergic drugs matter.",
+   "whyNot": [
+    "These matter when you assess a long-lasting cough.",
+    "These are cautions for anticholinergic relaxants such as orphenadrine.",
+    "Weak kidneys are a reason to avoid baclofen, because of encephalopathy.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-dxm-1",
+   "sec": "dxm",
+   "kind": "recall",
+   "q": "Which receptor action explains dissociation and hallucinations with dextromethorphan misuse, and which metabolite is stronger at it?",
+   "a": "**NMDA receptor block**; its CYP2D6 product **dextrorphan** is the stronger blocker"
+  },
+  {
+   "id": "om-c-dxm-2",
+   "sec": "dxm",
+   "kind": "choice",
+   "stem": "A patient on paroxetine, a CYP2D6 blocker, takes dextromethorphan. What does the guide say about serotonin risk?",
+   "options": [
+    "The blocker does not make the pair safer",
+    "The blocker removes the serotonin risk",
+    "The blocker lowers dextromethorphan levels",
+    "The pair is formally contraindicated"
+   ],
+   "answer": 0,
+   "why": "Dextromethorphan adds serotonin effect, and a CYP2D6 blocker does not make the pair safer. Paroxetine matters most because it also raises the dextromethorphan level: watch for serotonin syndrome.",
+   "whyNot": [
+    "",
+    "Serotonin syndrome remains a named risk with other serotonergic drugs.",
+    "Fluoxetine and paroxetine raise the dextromethorphan level.",
+    "With SSRIs and SNRIs the pair is not forbidden, but needs watching."
+   ]
+  },
+  {
+   "id": "om-c-dxm-4",
+   "sec": "dxm",
+   "kind": "recall",
+   "q": "Why can two different cold remedies be a problem even when each is taken as labelled?",
+   "a": "Both may contain dextromethorphan: the **daily maximum counts all products together** (120 mg in 24 hours from age 12), so the dose can quietly double"
+  },
+  {
+   "id": "om-c-cough-1",
+   "sec": "cough",
+   "kind": "choice",
+   "stem": "What did the Cochrane review of over-the-counter cough medicines conclude?",
+   "options": [
+    "Clear benefit in adults and in children",
+    "Clear proof that they do not work at all",
+    "No good evidence for or against them",
+    "Benefit in children but none in adults"
+   ],
+   "answer": 2,
+   "why": "Across 29 trials and 4,835 people there was no good evidence either way; adult results for dextromethorphan were mixed.",
+   "whyNot": [
+    "In children the small trials showed no benefit over placebo.",
+    "Some adult reports did find fewer coughs than placebo, so the evidence is mixed.",
+    "",
+    "The pattern leans the other way: adult results were mixed, child trials negative."
+   ]
+  },
+  {
+   "id": "om-c-cough-2",
+   "sec": "cough",
+   "kind": "recall",
+   "q": "A smoker has a lasting cough. At what age or smoking history does the guide say he needs a chest X-ray rather than a syrup?",
+   "a": "**Over 45**, or with **20 pack-years**"
+  },
+  {
+   "id": "om-c-cough-3",
+   "sec": "cough",
+   "kind": "choice",
+   "stem": "Which medicine class causes cough in 5 to 35% of users, leaving within a week to 3 months of stopping?",
+   "options": [
+    "ACE inhibitors",
+    "Beta blockers",
+    "Decongestants",
+    "Antihistamines"
+   ],
+   "answer": 0,
+   "why": "ACE inhibitor cough is common, and stopping it is a job for the prescriber.",
+   "whyNot": [
+    "",
+    "Propranolol appears in this chapter for slowing lidocaine clearance.",
+    "Pseudoephedrine in cough products can cause a hypertensive crisis with an MAOI.",
+    "In dextromethorphan products they add a dry, hot, confused picture."
+   ]
+  },
+  {
+   "id": "om-c-cough-4",
+   "sec": "cough",
+   "kind": "choice",
+   "stem": "A man on clozapine has a new cough with fever of 38.5 °C. What does the guide say?",
+   "options": [
+    "Give a cough syrup and review him next week",
+    "Continue clozapine unless the cough persists",
+    "Stop the ACE inhibitor and wait three months",
+    "Hold clozapine, check neutrophils, tell a senior"
+   ],
+   "answer": 3,
+   "why": "This needs an urgent same-day look, with a neutrophil count and a thought of myocarditis; at 38.5 °C or more the drug is held.",
+   "whyNot": [
+    "These features must not be suppressed; he needs to be seen the same day.",
+    "At 38.5 °C or more the clozapine entry says hold the drug and check the count.",
+    "That timing belongs to ACE inhibitor cough, not fever in a man on clozapine.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-cough-5",
+   "sec": "cough",
+   "kind": "recall",
+   "q": "Which cough features should not be suppressed but sent on for assessment?",
+   "a": "Fever, weight loss, **blood in the sputum**, marked breathlessness, hoarseness, much sputum, repeated pneumonia; tell a senior"
+  },
+  {
+   "id": "om-c-dxm-maoi-1",
+   "sec": "dxm-maoi",
+   "kind": "choice",
+   "stem": "A patient stopped phenelzine last week and wants a dextromethorphan syrup. What is the gap required?",
+   "options": [
+    "5 days after stopping the MAOI",
+    "14 days after stopping the MAOI",
+    "7 days after stopping the MAOI",
+    "No gap once the drug is stopped"
+   ],
+   "answer": 1,
+   "why": "The gap is 14 days, so stopping last week is not safe.",
+   "whyNot": [
+    "A week is already too short, so five days cannot be enough.",
+    "",
+    "The guide says that having stopped last week is not safe.",
+    "The MAO block outlasts the last dose, hence the 14 days."
+   ]
+  },
+  {
+   "id": "om-c-dxm-maoi-2",
+   "sec": "dxm-maoi",
+   "kind": "choice",
+   "stem": "A cough syrup holds dextromethorphan and pseudoephedrine. In a patient on an MAOI, which two crises can it bring?",
+   "options": [
+    "Serotonin syndrome and liver failure",
+    "Serotonin syndrome and hypertensive crisis",
+    "Liver failure and anticholinergic delirium",
+    "Respiratory depression and hyponatraemia"
+   ],
+   "answer": 1,
+   "why": "Dextromethorphan brings serotonin syndrome and pseudoephedrine a hypertensive crisis: two different emergencies.",
+   "whyNot": [
+    "Liver harm belongs to paracetamol, which is not in the syrup described.",
+    "",
+    "Those belong to paracetamol and antihistamine ingredients.",
+    "Neither is the MAOI interaction the guide describes for these ingredients."
+   ]
+  },
+  {
+   "id": "om-c-dxm-maoi-3",
+   "sec": "dxm-maoi",
+   "kind": "recall",
+   "q": "Which MAO inhibitors are met in infection care or theatre and so are easily missed before a cough medicine?",
+   "a": "**Linezolid** and **methylene blue**"
+  },
+  {
+   "id": "om-c-dxm-maoi-4",
+   "sec": "dxm-maoi",
+   "kind": "recall",
+   "q": "Emergency: a patient on an MAOI takes a cough mixture and now has fever, agitation and clonus. What do you do first?",
+   "a": "**Stop both drugs** without waiting for more signs; vital signs, temperature, ECG, clonus; call for **senior help** and follow the hospital protocol or poison centre. Rising temperature or stiffness needs **intensive care**; keep the bottle"
+  },
+  {
+   "id": "om-c-dxm-maoi-5",
+   "sec": "dxm-maoi",
+   "kind": "choice",
+   "stem": "Which two SSRIs matter most with dextromethorphan, because they also raise its level?",
+   "options": [
+    "Sertraline and citalopram",
+    "Fluvoxamine and sertraline",
+    "Citalopram and escitalopram",
+    "Fluoxetine and paroxetine"
+   ],
+   "answer": 3,
+   "why": "The pair with SSRIs is not forbidden, but these two also raise the dextromethorphan level.",
+   "whyNot": [
+    "The guide singles out the two SSRIs that raise the dextromethorphan level, and these are not them.",
+    "Fluvoxamine is the one to remember for tizanidine, through CYP1A2.",
+    "These are not the pair named for raising the dextromethorphan level.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-dxm-misuse-2",
+   "sec": "dxm-misuse",
+   "kind": "choice",
+   "stem": "How should urine drug testing be read when dextromethorphan misuse is suspected?",
+   "options": [
+    "A negative screen can rule it out",
+    "Standard screens can detect it well",
+    "A PCP assay can turn falsely positive",
+    "A tricyclic result can confirm it"
+   ],
+   "answer": 2,
+   "why": "Ordinary screens do not detect dextromethorphan, while some PCP assays turn falsely positive; neither result settles anything.",
+   "whyNot": [
+    "Ordinary urine screens do not detect dextromethorphan at all.",
+    "The ordinary urine screen does not detect the drug.",
+    "",
+    "A tricyclic result says nothing about dextromethorphan; cyclobenzaprine is one cause of a false one."
+   ]
+  },
+  {
+   "id": "om-c-dxm-misuse-3",
+   "sec": "dxm-misuse",
+   "kind": "recall",
+   "q": "In suspected dextromethorphan overdose, which level is checked in everyone, and why?",
+   "a": "**Paracetamol**, often in the same bottle: liver damage can **show late**, when the patient feels fine. An emergency: call for **senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "om-c-dxm-misuse-4",
+   "sec": "dxm-misuse",
+   "kind": "recall",
+   "q": "What does the guide say about antipsychotics for dextromethorphan intoxication?",
+   "a": "**Advice differs**: the drug page says avoid them in overdose; some sources allow a second-generation drug if psychosis persists, on weak evidence. **Leave it to a senior or the poison centre**. This is an emergency: call for senior help and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "om-c-dxm-misuse-5",
+   "sec": "dxm-misuse",
+   "kind": "choice",
+   "stem": "Psychosis attributed to dextromethorphan has not cleared although the drug should have. What is the next step?",
+   "options": [
+    "Put it down to the drug and discharge",
+    "Start the established withdrawal drug",
+    "Review the diagnosis and medical causes",
+    "Repeat the urine screen until positive"
+   ],
+   "answer": 2,
+   "why": "It usually passes as the drug clears; if it does not, look again at the diagnosis, other substances and medical causes.",
+   "whyNot": [
+    "The guide says not to put persisting psychosis down to the drug.",
+    "No drug treatment is established for the days after stopping.",
+    "",
+    "Ordinary urine screens do not detect dextromethorphan."
+   ]
+  },
+  {
+   "id": "om-c-cyp2d6-1",
+   "sec": "cyp2d6",
+   "kind": "recall",
+   "q": "Before judging the level of a drug cleared by **CYP2D6**, which two questions should you ask about the chart?",
+   "a": "**Which antidepressant** is on it, and **was one stopped lately**? Fluoxetine keeps the enzyme blocked for weeks after the last dose."
+  },
+  {
+   "id": "om-c-cyp2d6-2",
+   "sec": "cyp2d6",
+   "kind": "recall",
+   "q": "How does a CYP2D6 poor metaboliser differ in handling dextromethorphan?",
+   "a": "The half-life is about **15 to 20 hours** instead of about 2 to 3, with more parent drug: more **nausea, low mood and sedation**, and perhaps less of the high."
+  },
+  {
+   "id": "om-c-cyp2d6-3",
+   "sec": "cyp2d6",
+   "kind": "choice",
+   "stem": "A patient takes a strong CYP2D6 blocker. What happens with codeine or tramadol?",
+   "options": [
+    "Pain relief is much stronger",
+    "Pain relief tends to fail",
+    "The daily maximum is doubled",
+    "Seizure risk is abolished"
+   ],
+   "answer": 1,
+   "why": "Both need CYP2D6 to become active, so a blocked enzyme means poor pain relief.",
+   "whyNot": [
+    "Very fast metabolisers are the dangerous group, not people whose enzyme is blocked.",
+    "",
+    "Nothing doubles the maximum: the problem is that the drug is not turned into its active form.",
+    "With tramadol more parent drug remains, which carries serotonin and seizure risk."
+   ]
+  },
+  {
+   "id": "om-c-cyp2d6-4",
+   "sec": "cyp2d6",
+   "kind": "choice",
+   "stem": "Which of these is a **moderate** rather than strong CYP2D6 blocker on the FDA list?",
+   "options": [
+    "Paroxetine",
+    "Bupropion",
+    "Fluoxetine",
+    "Duloxetine"
+   ],
+   "answer": 3,
+   "why": "Duloxetine is moderate: it roughly halves the enzyme score in guidelines.",
+   "whyNot": [
+    "Paroxetine is a strong blocker, in effect making a normal metaboliser a poor one.",
+    "Bupropion is listed as a strong CYP2D6 blocker.",
+    "Fluoxetine is a strong blocker and its effect lasts for weeks after stopping.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-cyp2d6-5",
+   "sec": "cyp2d6",
+   "kind": "choice",
+   "stem": "Which pair is contraindicated with a strong CYP2D6 blocker because of QT danger?",
+   "options": [
+    "Thioridazine and pimozide",
+    "Aripiprazole and brexpiprazole",
+    "Desipramine and nortriptyline",
+    "Codeine and oral tramadol"
+   ],
+   "answer": 0,
+   "why": "Their levels rise when the enzyme is blocked, with a risk of QT prolongation.",
+   "whyNot": [
+    "",
+    "These usually need half the dose, not when added for depression.",
+    "Their levels rise several-fold: lower the dose and check levels.",
+    "With these the problem is failed activation and lost pain relief."
+   ]
+  },
+  {
+   "id": "om-c-dxm-products-1",
+   "sec": "dxm-products",
+   "kind": "recall",
+   "q": "In the two dextromethorphan combination **products**, what job do quinidine and bupropion share, and how do they differ?",
+   "a": "Both **block CYP2D6** so dextromethorphan is not cleared. Quinidine has no other job at this dose; **bupropion is also an antidepressant**."
+  },
+  {
+   "id": "om-c-dxm-products-2",
+   "sec": "dxm-products",
+   "kind": "recall",
+   "q": "A patient on dextromethorphan-quinidine or dextromethorphan-bupropion has a cough. What do you advise?",
+   "a": "**Leave dextromethorphan cough products alone**: never two of these at once. Ask the pharmacist for another remedy."
+  },
+  {
+   "id": "om-c-dxm-products-3",
+   "sec": "dxm-products",
+   "kind": "choice",
+   "stem": "Why can cough syrup not stand in for a dextromethorphan combination?",
+   "options": [
+    "Syrup contains a different opioid molecule",
+    "Syrup dextromethorphan cannot reach the brain",
+    "Unblocked, the drug is cleared within hours",
+    "Syrup is safe to use alongside an MAOI"
+   ],
+   "answer": 2,
+   "why": "Without a CYP2D6 blocker most people clear it quickly, and drinking more means more dextrorphan and other ingredients.",
+   "whyNot": [
+    "It is the same drug in all three products; the partner differs.",
+    "Misuse is a named danger of the cough medicine, so it does act on the brain.",
+    "",
+    "All three are never used with an MAOI or within 14 days of one."
+   ]
+  },
+  {
+   "id": "om-c-dxm-products-4",
+   "sec": "dxm-products",
+   "kind": "choice",
+   "stem": "Which dextromethorphan product carries a boxed warning for suicidal thoughts?",
+   "options": [
+    "The quinidine combination",
+    "The bupropion combination",
+    "The plain cough medicine",
+    "Each of the three products"
+   ],
+   "answer": 1,
+   "why": "Dextromethorphan-bupropion has its own dangers: seizures, blood pressure and suicidal thoughts (boxed).",
+   "whyNot": [
+    "Its named dangers are QT prolongation and low platelets.",
+    "",
+    "Its named dangers are misuse and hidden ingredients.",
+    "What all three share is the MAOI rule and the serotonin syndrome watch."
+   ]
+  },
+  {
+   "id": "om-c-pba-1",
+   "sec": "pba",
+   "kind": "recall",
+   "q": "Which two questions help separate **pseudobulbar affect** from depression?",
+   "a": "**Does the crying match what you feel**, in kind and strength? **How is your mood between the bouts?** Both conditions can be present."
+  },
+  {
+   "id": "om-c-pba-2",
+   "sec": "pba",
+   "kind": "recall",
+   "q": "What is the CNS-LS, and what can it not do?",
+   "a": "A **7-question** scale scored 7 to 35, usual cut-off **13**. It finds candidates but **does not make the diagnosis**."
+  },
+  {
+   "id": "om-c-pba-3",
+   "sec": "pba",
+   "kind": "choice",
+   "stem": "In which groups has the CNS-LS been validated?",
+   "options": [
+    "Stroke and Alzheimer dementia",
+    "Brain injury and Parkinson disease",
+    "Major depression and mania",
+    "ALS and multiple sclerosis"
+   ],
+   "answer": 3,
+   "why": "It was validated in ALS and multiple sclerosis, not in stroke, brain injury or dementia.",
+   "whyNot": [
+    "It was not validated in either stroke or dementia.",
+    "Brain injury is named as a group where it was not validated.",
+    "These are conditions to tell apart from pseudobulbar affect.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-pba-4",
+   "sec": "pba",
+   "kind": "choice",
+   "stem": "Sudden laughing comes with loss of awareness and confusion afterwards. What should you think of?",
+   "options": [
+    "Seizures: ask neurology",
+    "PBA: start the capsule",
+    "Mania: check sleep need",
+    "Low mood: screen again"
+   ],
+   "answer": 0,
+   "why": "Such features suggest gelastic or dacrystic seizures.",
+   "whyNot": [
+    "",
+    "Pseudobulbar affect has no loss of awareness or confusion afterwards in its description.",
+    "Mania lasts days to weeks, with little need for sleep and much energy.",
+    "Depression lasts weeks to months, with a sad or empty mood most of the day."
+   ]
+  },
+  {
+   "id": "om-c-pba-5",
+   "sec": "pba",
+   "kind": "choice",
+   "stem": "Which feature points to pseudobulbar affect rather than a depressive episode?",
+   "options": [
+    "Low mood lasting through most of the day",
+    "Changed sleep, appetite and energy levels",
+    "Sudden bouts lasting seconds to minutes",
+    "Feelings that stay hidden for a while"
+   ],
+   "answer": 2,
+   "why": "Pseudobulbar affect starts and stops suddenly and is brief; depression lasts weeks to months.",
+   "whyNot": [
+    "Low mood that lasts between bouts points to depression.",
+    "These are often changed in depression and not changed by pseudobulbar affect.",
+    "",
+    "Depression can often be hidden for a while; pseudobulbar bouts cannot be held back."
+   ]
+  },
+  {
+   "id": "om-c-dxq-1",
+   "sec": "dxq",
+   "kind": "recall",
+   "q": "What is the quinidine doing in the dextromethorphan-quinidine capsule, and which of its dangers remain?",
+   "a": "It is an **enzyme (CYP2D6) blocker, not an antiarrhythmic** at this dose. It still carries **QT, platelet, liver and lupus-like** dangers."
+  },
+  {
+   "id": "om-c-dxq-2",
+   "sec": "dxq",
+   "kind": "choice",
+   "stem": "For which condition is dextromethorphan-quinidine approved in US adults?",
+   "options": [
+    "Major depression",
+    "Pseudobulbar affect",
+    "Dementia agitation",
+    "Persistent cough"
+   ],
+   "answer": 1,
+   "why": "It treats pseudobulbar affect only, not depression or emotional patients in general.",
+   "whyNot": [
+    "Dextromethorphan-bupropion is the combination approved for major depression.",
+    "",
+    "Brexpiprazole and dextromethorphan-bupropion hold this approval.",
+    "Plain dextromethorphan is the cough medicine."
+   ]
+  },
+  {
+   "id": "om-c-dxq-5",
+   "sec": "dxq",
+   "kind": "recall",
+   "q": "Why should each review of a patient on dextromethorphan-quinidine ask whether to continue it?",
+   "a": "**Pseudobulbar affect can fade by itself**, so the capsule should still earn its place."
+  },
+  {
+   "id": "om-c-dxq-evidence-1",
+   "sec": "dxq-evidence",
+   "kind": "recall",
+   "q": "What did the main 12-week trial (STAR) of dextromethorphan-quinidine show, and in whom?",
+   "a": "About **49% fewer attacks** than placebo in people with **ALS or multiple sclerosis**; 51.4% against 29.4% had none in the last 14 days."
+  },
+  {
+   "id": "om-c-dxq-evidence-2",
+   "sec": "dxq-evidence",
+   "kind": "choice",
+   "stem": "How strong is the evidence for dextromethorphan-quinidine in pseudobulbar affect after stroke or dementia?",
+   "options": [
+    "Large placebo-controlled trial",
+    "Head-to-head trial with an SSRI",
+    "Open study without placebo",
+    "Negative phase 3 trial programme"
+   ],
+   "answer": 2,
+   "why": "PRISM II was open, uncontrolled and paid for by the maker, so the drug's share of the improvement is unknown.",
+   "whyNot": [
+    "The placebo-controlled main trial took people with ALS or multiple sclerosis.",
+    "No trial comparing the capsule with an SSRI was found.",
+    "",
+    "The negative phase 3 programme was AVP-786 for agitation in Alzheimer dementia."
+   ]
+  },
+  {
+   "id": "om-c-dxq-evidence-3",
+   "sec": "dxq-evidence",
+   "kind": "choice",
+   "stem": "What did the 2022 Cochrane review conclude about antidepressants for emotionalism after stroke?",
+   "options": [
+    "They clearly stop laughing outbursts",
+    "They probably reduce tearfulness",
+    "They work worse than the capsule does",
+    "They have no measurable effect on mood"
+   ],
+   "answer": 1,
+   "why": "Tearfulness probably falls (moderate certainty), while the effect on outbursts is uncertain; the use is off-label.",
+   "whyNot": [
+    "Whether they reduce outbursts of crying or laughing is uncertain.",
+    "",
+    "No trial that set the capsule against an SSRI was found.",
+    "The review found a probable reduction in tearfulness."
+   ]
+  },
+  {
+   "id": "om-c-dxq-evidence-4",
+   "sec": "dxq-evidence",
+   "kind": "choice",
+   "stem": "For emotional lability in multiple sclerosis, which drug does NICE (2022) say to consider?",
+   "options": [
+    "Fluoxetine",
+    "Citalopram",
+    "Sertraline",
+    "Amitriptyline"
+   ],
+   "answer": 3,
+   "why": "NICE, for multiple sclerosis, says to consider amitriptyline, an off-label use.",
+   "whyNot": [
+    "It appears in small or uncontrolled PBA trials, not as the NICE suggestion.",
+    "It reported benefit in small or uncontrolled trials in PBA reviews.",
+    "It reported benefit in small or uncontrolled trials in PBA reviews.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-dxq-evidence-5",
+   "sec": "dxq-evidence",
+   "kind": "recall",
+   "q": "Name one reason an SSRI (off-label) might still be chosen over the capsule for pseudobulbar affect.",
+   "a": "It **also treats depression**, which is often present, and it is what remains where the capsule is not sold. The capsule has the better proof and the approval."
+  },
+  {
+   "id": "om-c-dxq-heart-1",
+   "sec": "dxq-heart",
+   "kind": "recall",
+   "q": "When are the ECGs done for a patient at QT risk starting dextromethorphan-quinidine?",
+   "a": "**Before** the first dose and **3 to 4 hours after** it; repeat when a drug or a risk changes."
+  },
+  {
+   "id": "om-c-dxq-heart-2",
+   "sec": "dxq-heart",
+   "kind": "recall",
+   "q": "A patient on dextromethorphan-quinidine faints or has palpitations. What is the concern and the first action?",
+   "a": "**Torsades de pointes: an emergency.** Stop the capsule and every other QT-prolonging drug, **call the resuscitation team** and senior help, follow the hospital protocol or poison centre; no pulse means CPR and defibrillation."
+  },
+  {
+   "id": "om-c-dxq-heart-3",
+   "sec": "dxq-heart",
+   "kind": "choice",
+   "stem": "Which neurological condition can dextromethorphan-quinidine worsen?",
+   "options": [
+    "Myasthenia gravis",
+    "Parkinson disease",
+    "Multiple sclerosis",
+    "Motor neurone disease"
+   ],
+   "answer": 0,
+   "why": "Worsening of myasthenia gravis is one of the capsule's harms, alongside dizziness and falls.",
+   "whyNot": [
+    "",
+    "The guide does not list worsening of Parkinson disease for the capsule.",
+    "Pseudobulbar affect in multiple sclerosis is what the main trial treated.",
+    "People with ALS were in the main trial of the capsule."
+   ]
+  },
+  {
+   "id": "om-c-dxq-heart-4",
+   "sec": "dxq-heart",
+   "kind": "choice",
+   "stem": "A patient on the capsule has bruises, nosebleeds and tiny red spots. What should you do first?",
+   "options": [
+    "Continue and repeat bloods next month",
+    "Halve the dose and watch the skin signs",
+    "Stop the capsule and get senior help",
+    "Add potassium and continue the capsule"
+   ],
+   "answer": 2,
+   "why": "This suggests low platelets: stop first, get senior help, check platelets and liver tests the same day and do not restart. Follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "Waiting risks a worsening immune reaction; checks are needed the same day.",
+    "The capsule is stopped and not restarted, not reduced.",
+    "",
+    "Potassium is corrected for QT risk, not for low platelets."
+   ]
+  },
+  {
+   "id": "om-c-dxq-heart-5",
+   "sec": "dxq-heart",
+   "kind": "choice",
+   "stem": "What should be corrected before the first dose of dextromethorphan-quinidine?",
+   "options": [
+    "Low sodium and chloride",
+    "Low potassium and magnesium",
+    "Low calcium and phosphate",
+    "Low vitamin D and folate"
+   ],
+   "answer": 1,
+   "why": "Both raise the QT risk, so they are corrected first and kept right.",
+   "whyNot": [
+    "The guide names potassium and magnesium as the salts to correct.",
+    "",
+    "These are not the pair the guide asks you to correct.",
+    "These are not part of the heart checks before the capsule."
+   ]
+  },
+  {
+   "id": "om-c-dxq-interactions-1",
+   "sec": "dxq-interactions",
+   "kind": "recall",
+   "q": "A patient's dextromethorphan-quinidine is being stopped and their aripiprazole had been halved for it. What must be planned?",
+   "a": "The **way back up** in aripiprazole dose, because levels fall; plan it with the psychiatrist who knows the patient **before the last capsule**."
+  },
+  {
+   "id": "om-c-dxq-interactions-2",
+   "sec": "dxq-interactions",
+   "kind": "choice",
+   "stem": "A patient on tamoxifen is about to start dextromethorphan-quinidine. What should happen first?",
+   "options": [
+    "Raise the tamoxifen",
+    "Check digoxin level",
+    "Stop the tamoxifen",
+    "Tell the oncologist"
+   ],
+   "answer": 3,
+   "why": "Quinidine lowers the active metabolite endoxifen, so the oncologist needs to know before the first capsule.",
+   "whyNot": [
+    "The guide asks for the oncologist to be told, not for a dose change by you.",
+    "A level check applies to digoxin, which may double.",
+    "Stopping a cancer treatment is not what the guide advises.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-dxq-interactions-3",
+   "sec": "dxq-interactions",
+   "kind": "choice",
+   "stem": "Which drug on the chart may have its level double when dextromethorphan-quinidine starts?",
+   "options": [
+    "Digoxin",
+    "Codeine",
+    "Lithium",
+    "Tamoxifen"
+   ],
+   "answer": 0,
+   "why": "Digoxin levels may double, so check the level.",
+   "whyNot": [
+    "",
+    "Codeine is not turned into its active form, so pain relief may fail.",
+    "Lithium is not among the interactions the guide lists for the capsule.",
+    "Tamoxifen yields less of its active metabolite, endoxifen."
+   ]
+  },
+  {
+   "id": "om-c-dxq-interactions-4",
+   "sec": "dxq-interactions",
+   "kind": "choice",
+   "stem": "For dextromethorphan-quinidine, what do the 2023 Beers Criteria say for older adults with heart failure?",
+   "options": [
+    "List it as a preferred choice",
+    "Allow it with a yearly ECG",
+    "Put it on the avoid list",
+    "Caution, as for dementia alone"
+   ],
+   "answer": 2,
+   "why": "It is on the avoid list in heart failure, where the capsule is also **contraindicated**, and on the caution list for behavioural symptoms of dementia.",
+   "whyNot": [
+    "The Criteria flag it for concern and do not prefer it.",
+    "A yearly ECG rule is not what the Criteria are reported to say.",
+    "",
+    "Caution is the rating for behavioural symptoms of dementia; heart failure is avoid."
+   ]
+  },
+  {
+   "id": "om-c-dxq-interactions-5",
+   "sec": "dxq-interactions",
+   "kind": "recall",
+   "q": "An SSRI or tricyclic is on the chart with dextromethorphan-quinidine and signs of serotonin syndrome appear. What do you do?",
+   "a": "It is an emergency: **stop the capsule and the other serotonergic drugs, call for senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "om-c-dxq-agitation-1",
+   "sec": "dxq-agitation",
+   "kind": "recall",
+   "q": "What is the story of dextromethorphan-quinidine and its deuterated version (AVP-786) for agitation in Alzheimer dementia?",
+   "a": "A **positive phase 2** trial (2015), then mixed and **negative phase 3** results with AVP-786; development **stopped in May 2024**. Dextromethorphan-quinidine is not approved for agitation."
+  },
+  {
+   "id": "om-c-dxq-agitation-2",
+   "sec": "dxq-agitation",
+   "kind": "choice",
+   "stem": "Which two drugs held US approval for agitation in Alzheimer dementia as of December 2026?",
+   "options": [
+    "Brexpiprazole and dextromethorphan-quinidine",
+    "Brexpiprazole and dextromethorphan-bupropion",
+    "Risperidone and dextromethorphan-bupropion",
+    "Aripiprazole and dextromethorphan-quinidine"
+   ],
+   "answer": 1,
+   "why": "Both are approved, each with limits of its own, and neither is for as-needed use.",
+   "whyNot": [
+    "The quinidine combination is not approved for agitation.",
+    "",
+    "Risperidone is not one of the two US approvals the guide names.",
+    "Neither is named as a US approval for this agitation."
+   ]
+  },
+  {
+   "id": "om-c-dxq-agitation-4",
+   "sec": "dxq-agitation",
+   "kind": "recall",
+   "q": "Before any tablet for agitation in dementia, what should be looked for?",
+   "a": "**Pain, infection, constipation, fear, noise, a new drug.**"
+  },
+  {
+   "id": "om-c-screens-1",
+   "sec": "screens",
+   "kind": "recall",
+   "q": "What should you do when an unexpected urine screen result would change custody, discharge or a diagnosis?",
+   "a": "Send it for **confirmation by chromatography with mass spectrometry**, and write **'screen, unconfirmed'** in the notes."
+  },
+  {
+   "id": "om-c-screens-2",
+   "sec": "screens",
+   "kind": "choice",
+   "stem": "A patient with back pain on a new tablet screens positive for tricyclics. Which drug should you ask about?",
+   "options": [
+    "Cyclobenzaprine",
+    "Dextromethorphan",
+    "Efavirenz",
+    "Ibuprofen"
+   ],
+   "answer": 0,
+   "why": "Cyclobenzaprine can give a false positive tricyclic screen; still do an ECG and do not rule out a true tricyclic yet.",
+   "whyNot": [
+    "",
+    "Dextromethorphan can give a false positive PCP screen.",
+    "Efavirenz can give a false positive cannabis screen.",
+    "Ibuprofen is listed among causes of a false positive PCP screen."
+   ]
+  },
+  {
+   "id": "om-c-screens-3",
+   "sec": "screens",
+   "kind": "choice",
+   "stem": "A patient taking quetiapine has an unexpected positive urine screen. Which false positive fits?",
+   "options": [
+    "Phencyclidine (PCP)",
+    "Cannabinoid (THC)",
+    "Tricyclic antidepressant",
+    "Synthetic cannabinoid"
+   ],
+   "answer": 2,
+   "why": "Quetiapine is among the drugs that can trigger the tricyclic antibody, which recognises a shape and not a name.",
+   "whyNot": [
+    "Dextromethorphan, venlafaxine and tramadol are among causes of this one.",
+    "Efavirenz and proton pump inhibitors can cause this one.",
+    "",
+    "The ordinary screen does not detect synthetic cannabinoids at all."
+   ]
+  },
+  {
+   "id": "om-c-screens-4",
+   "sec": "screens",
+   "kind": "choice",
+   "stem": "A patient on nabiximols has a positive urine cannabis screen. How should it be read?",
+   "options": [
+    "It proves illicit use",
+    "It reflects real THC",
+    "It is a false positive",
+    "It points to synthetics"
+   ],
+   "answer": 1,
+   "why": "Nabiximols contains THC, so the result is a true positive and does not by itself show illicit use.",
+   "whyNot": [
+    "Prescribed THC gives the same result, so illicit use is not proven.",
+    "",
+    "The drug contains THC, so the antibody is detecting what it should.",
+    "The ordinary screen does not detect synthetic cannabinoids."
+   ]
+  },
+  {
+   "id": "om-c-screens-5",
+   "sec": "screens",
+   "kind": "recall",
+   "q": "Why does a negative ordinary urine screen not mean 'no drug'?",
+   "a": "It **does not detect dextromethorphan or synthetic cannabinoids**."
+  },
+  {
+   "id": "om-c-compare-1",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "For which drug must you watch both for **fluvoxamine** (level up) and for **smoking** (benefit may fall)?",
+   "options": [
+    "Nabiximols",
+    "Lidocaine",
+    "Cyclobenzaprine",
+    "Riluzole"
+   ],
+   "answer": 3,
+   "why": "Fluvoxamine may raise riluzole levels, and smoking may reduce its benefit.",
+   "whyNot": [
+    "Its clashes are sedatives, alcohol and carbamazepine.",
+    "Its clashes are other local anaesthetics and, by the vein, fluvoxamine.",
+    "Its clashes are an MAOI, or an SSRI with tramadol.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-als-1",
+   "sec": "als",
+   "kind": "recall",
+   "q": "In someone with ALS, how does the guide suggest telling apathy from depression, and which depressive features carry more weight?",
+   "a": "As a rough guide, **apathy troubles the family more, depression the person**; both can occur, so ask about mood and suicidal thoughts either way. Ask about **guilt, hopelessness and pleasure**, since ALS itself causes weight loss, fatigue and poor sleep."
+  },
+  {
+   "id": "om-c-als-2",
+   "sec": "als",
+   "kind": "recall",
+   "q": "A person with ALS says they want to die sooner and has a plan. What does the guide say to do?",
+   "a": "Do not argue or agree. **Stay with the person or arrange someone, get senior help the same day** and follow the hospital protocol. The same applies if you are unsure about intent."
+  },
+  {
+   "id": "om-c-als-3",
+   "sec": "als",
+   "kind": "choice",
+   "stem": "A man with ALS has weak hands and slurred speech. Which cognitive screen does the guide name as made for ALS, with scoring that allows for this?",
+   "options": [
+    "The MMSE",
+    "The ECAS",
+    "The MoCA",
+    "The FAB"
+   ],
+   "answer": 1,
+   "why": "The ECAS is a screen made for ALS whose scores allow for slow writing or speech.",
+   "whyNot": [
+    "The guide's screen made for ALS is the ECAS; it does not offer this one for weak hands and speech.",
+    "",
+    "The guide names the ECAS, not this test, as the screen whose scores allow for slow writing or speech.",
+    "This test is not the ALS-specific screen described, which is the ECAS."
+   ]
+  },
+  {
+   "id": "om-c-als-4",
+   "sec": "als",
+   "kind": "choice",
+   "stem": "A patient with ALS has a normal total score on the ECAS, but the family report a change in character. What follows from the guide?",
+   "options": [
+    "Cognitive change is now excluded",
+    "The change is due to low mood alone",
+    "A problem is not ruled out",
+    "Capacity is now established"
+   ],
+   "answer": 2,
+   "why": "A normal ECAS total does not rule out a problem: in one newer study 15% had a normal total but an abnormal second screen.",
+   "whyNot": [
+    "One newer study found patients with a normal ECAS total but an abnormal second screen.",
+    "Apathy is the commonest change in behaviour in ALS, so a family report is not proof of depression.",
+    "",
+    "Capacity belongs to a particular decision and moment, not to a screening score or a diagnosis."
+   ]
+  },
+  {
+   "id": "om-c-als-5",
+   "sec": "als",
+   "kind": "choice",
+   "stem": "Which is the commonest change in behaviour in ALS?",
+   "options": [
+    "Aggression",
+    "Compulsions",
+    "Disinhibition",
+    "Apathy"
+   ],
+   "answer": 3,
+   "why": "Apathy is the commonest change in behaviour in ALS.",
+   "whyNot": [
+    "The guide names apathy, not this, as the commonest behaviour change in ALS.",
+    "The commonest behaviour change given for ALS is apathy.",
+    "The guide singles out apathy as the commonest behaviour change.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-riluzole-1",
+   "sec": "riluzole",
+   "kind": "recall",
+   "q": "How much extra survival did riluzole give in the Cochrane review of trials, and what should the patient be told to expect in strength?",
+   "a": "About **2 to 3 months longer median survival** (58% against 49% alive at one year). It **slows ALS a little**, cures nothing and gives no strength you can see."
+  },
+  {
+   "id": "om-c-riluzole-2",
+   "sec": "riluzole",
+   "kind": "recall",
+   "q": "Clinic studies of riluzole report far larger survival gains than the trials. Why does the guide trust the trials more?",
+   "a": "The clinic studies had **no random allocation**: those given riluzole may have been **less ill or better cared for**."
+  },
+  {
+   "id": "om-c-riluzole-3",
+   "sec": "riluzole",
+   "kind": "choice",
+   "stem": "A family asks about tofersen. For whom did the FDA give it accelerated approval?",
+   "options": [
+    "ALS with an SOD1 mutation",
+    "Any newly diagnosed ALS",
+    "ALS with dementia",
+    "ALS worse on riluzole"
+   ],
+   "answer": 0,
+   "why": "Tofersen had FDA accelerated approval in April 2023 only for SOD1 ALS, based on a blood marker.",
+   "whyNot": [
+    "",
+    "Riluzole is the drug described as used for ALS in adults without a gene restriction.",
+    "The guide ties tofersen to a gene mutation, not to the dementia that overlaps with ALS.",
+    "The approval is defined by the SOD1 mutation, not by how riluzole has gone."
+   ]
+  },
+  {
+   "id": "om-c-riluzole-safety-1",
+   "sec": "riluzole-safety",
+   "kind": "recall",
+   "q": "Give the riluzole liver monitoring schedule in US labels and in UK product information.",
+   "a": "**US labels:** aminotransferases before and during treatment, and check for signs and symptoms of liver injury **monthly for 3 months**, then from time to time. **UK product information:** **ALT monthly for 3 months, every 3 months to the end of year one**, then from time to time."
+  },
+  {
+   "id": "om-c-riluzole-safety-2",
+   "sec": "riluzole-safety",
+   "kind": "recall",
+   "q": "A person on riluzole develops fever and a sore mouth. What is the first step, and what if neutrophils are low?",
+   "a": "**Neutrophil count at once and call for senior help now**: treat it as possible neutropenic sepsis and follow the hospital protocol. If neutrophils are low, **stop riluzole**."
+  },
+  {
+   "id": "om-c-riluzole-safety-3",
+   "sec": "riluzole-safety",
+   "kind": "choice",
+   "stem": "A person on riluzole has a new dry cough and breathlessness. What does the guide advise?",
+   "options": [
+    "Blame ALS and review next month",
+    "Check liver tests and carry on",
+    "Halve the dose, recheck in a week",
+    "Same-day X-ray and senior review"
+   ],
+   "answer": 3,
+   "why": "Riluzole can cause interstitial lung disease: same-day X-ray and senior review, and stop at once if it is found or strongly suspected.",
+   "whyNot": [
+    "The guide warns not to blame ALS alone for new breathlessness or cough.",
+    "Liver tests address liver injury, not the lung disease that these signs suggest.",
+    "If interstitial lung disease is found or strongly suspected, the drug is stopped at once.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-riluzole-safety-4",
+   "sec": "riluzole-safety",
+   "kind": "choice",
+   "stem": "A person with ALS on riluzole needs an antidepressant. Which one does the guide say to avoid, choosing something else?",
+   "options": [
+    "Fluvoxamine",
+    "Sertraline",
+    "Citalopram",
+    "Mirtazapine"
+   ],
+   "answer": 0,
+   "why": "Fluvoxamine blocks CYP1A2 and raises riluzole.",
+   "whyNot": [
+    "",
+    "The CYP1A2 blocker that the guide tells you to avoid with riluzole is fluvoxamine.",
+    "The guide singles out fluvoxamine, a CYP1A2 blocker, not this drug.",
+    "The guide's warning for depression in ALS on riluzole concerns fluvoxamine."
+   ]
+  },
+  {
+   "id": "om-c-riluzole-safety-5",
+   "sec": "riluzole-safety",
+   "kind": "choice",
+   "stem": "Under UK product information, above what multiple of the upper limit of liver tests is riluzole not started?",
+   "options": [
+    "2 times",
+    "3 times",
+    "5 times",
+    "10 times"
+   ],
+   "answer": 1,
+   "why": "The UK rule is not to start above 3 times the upper limit, or with liver disease; the US-based threshold is 5 times.",
+   "whyNot": [
+    "No threshold of this size is given; the UK figure is 3 times the upper limit.",
+    "",
+    "This is the general starting threshold given, and the level at which to stop on treatment, not the UK start rule.",
+    "The guide gives 3 times for the UK and 5 times otherwise, never a level this high."
+   ]
+  },
+  {
+   "id": "om-c-glutamate-psych-1",
+   "sec": "glutamate-psych",
+   "kind": "recall",
+   "q": "What is the standing of riluzole for OCD or treatment-resistant depression?",
+   "a": "**Tested, negative on the main outcomes, not proven.** Its only approved use is ALS."
+  },
+  {
+   "id": "om-c-glutamate-psych-2",
+   "sec": "glutamate-psych",
+   "kind": "recall",
+   "q": "A 2021 meta-analysis called riluzole positive in OCD. Why does the guide not rely on it?",
+   "a": "It pooled **two small studies** of only fair quality; the **later, larger** company programme (troriluzole) found no signal."
+  },
+  {
+   "id": "om-c-glutamate-psych-3",
+   "sec": "glutamate-psych",
+   "kind": "choice",
+   "stem": "What did the add-on trial of riluzole in treatment-resistant depression (104 adults, 8 weeks) find?",
+   "options": [
+    "Riluzole doubled the rate of response",
+    "Benefit appeared in outpatients alone",
+    "A quarter responded in each arm",
+    "Depression worsened on riluzole"
+   ],
+   "answer": 2,
+   "why": "The trial was negative: about a quarter responded on riluzole and on placebo alike.",
+   "whyNot": [
+    "Response was about the same on the drug and on placebo.",
+    "Positive secondary results in outpatients were reported in the OCD trial in adults.",
+    "",
+    "The guide reports a negative result, not worsening, for this trial."
+   ]
+  },
+  {
+   "id": "om-c-glutamate-psych-5",
+   "sec": "glutamate-psych",
+   "kind": "choice",
+   "stem": "Which glutamate-acting drug does the guide list as used off-label in depression?",
+   "options": [
+    "Ketamine",
+    "Esketamine",
+    "Memantine",
+    "Riluzole"
+   ],
+   "answer": 0,
+   "why": "Ketamine is off-label in depression.",
+   "whyNot": [
+    "",
+    "Esketamine is approved for treatment-resistant depression, with monitoring.",
+    "Memantine is listed as approved for moderate to severe Alzheimer dementia.",
+    "Riluzole was tested in depression and was negative; its only approved use is ALS."
+   ]
+  },
+  {
+   "id": "om-c-ms-spasticity-1",
+   "sec": "ms-spasticity",
+   "kind": "recall",
+   "q": "A person with MS develops new mania. Which early question does the guide tell you to ask, and what else is still needed?",
+   "a": "**High-dose steroids for a relapse in the past few weeks, by drip or tablets?** Still **assess risk** and look for other causes."
+  },
+  {
+   "id": "om-c-ms-spasticity-3",
+   "sec": "ms-spasticity",
+   "kind": "choice",
+   "stem": "Under NICE (2022), which is the first drug for spasticity in multiple sclerosis?",
+   "options": [
+    "Gabapentin (off-label)",
+    "Baclofen by mouth",
+    "THC and CBD spray",
+    "Cyclobenzaprine"
+   ],
+   "answer": 1,
+   "why": "Oral baclofen is the first step.",
+   "whyNot": [
+    "Gabapentin is the second step, if baclofen fails or is not tolerated.",
+    "",
+    "Nabiximols comes later, for moderate to severe spasticity.",
+    "Cyclobenzaprine is made for a sore, tight back, not for spasticity from brain or cord damage."
+   ]
+  },
+  {
+   "id": "om-c-ms-spasticity-4",
+   "sec": "ms-spasticity",
+   "kind": "choice",
+   "stem": "A person with MS on interferon beta has become depressed. What does the guide advise?",
+   "options": [
+    "Stop the interferon yourself that same day",
+    "Reassure her, as interferon cannot cause it",
+    "Treat it and refer any change promptly",
+    "Swap to glatiramer before assessing risk"
+   ],
+   "answer": 2,
+   "why": "Treat the depression, watch the risk and leave any change of interferon to the neurologist, promptly. The Avonex label still warns of depression and suicide.",
+   "whyNot": [
+    "Any change of interferon is left to the neurologist.",
+    "One US label still warns of depression and suicide and says to consider stopping.",
+    "",
+    "The trial found no difference in mood scores from glatiramer, and risk still needs watching."
+   ]
+  },
+  {
+   "id": "om-c-ms-spasticity-5",
+   "sec": "ms-spasticity",
+   "kind": "choice",
+   "stem": "When after starting high-dose steroids do psychiatric effects often appear?",
+   "options": [
+    "After about three months",
+    "After a year of use",
+    "After the taper is over",
+    "In the first five days"
+   ],
+   "answer": 3,
+   "why": "They often come within the first five days, and in most reports within two weeks or so; sources differ. Risk climbs steeply with dose.",
+   "whyNot": [
+    "Most reports place onset within two weeks or so, far earlier than this.",
+    "Onset is early in the course, often within days.",
+    "The guide describes early onset during the course, often within the first five days.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-nabiximols-1",
+   "sec": "nabiximols",
+   "kind": "recall",
+   "q": "What is the NICE (UK) rule for continuing nabiximols after the first trial?",
+   "a": "Offer a **4-week** trial, and continue only if the patient's own 0 to 10 spasticity rating improves by **at least 20%**. A specialist in MS spasticity starts and supervises it."
+  },
+  {
+   "id": "om-c-nabiximols-2",
+   "sec": "nabiximols",
+   "kind": "recall",
+   "q": "What is nabiximols licensed for in the UK, and what is its US status?",
+   "a": "**Moderate to severe MS spasticity** not relieved by other drugs. It is **not approved in the US**."
+  },
+  {
+   "id": "om-c-nabiximols-3",
+   "sec": "nabiximols",
+   "kind": "choice",
+   "stem": "What does NICE (2019) say about THC for chronic pain?",
+   "options": [
+    "Not to offer it, even with CBD",
+    "To offer it if CBD is added",
+    "To offer a 4-week trial of it",
+    "To offer it after baclofen"
+   ],
+   "answer": 0,
+   "why": "NICE says not to offer THC for chronic pain, with or without CBD.",
+   "whyNot": [
+    "",
+    "The advice is against THC whether or not CBD is added.",
+    "The 4-week, 20% rule applies to MS spasticity, not to chronic pain.",
+    "Those steps belong to MS spasticity, where the spray comes later."
+   ]
+  },
+  {
+   "id": "om-c-nabiximols-4",
+   "sec": "nabiximols",
+   "kind": "choice",
+   "stem": "Why does nabiximols carry a 4-week trial rule?",
+   "options": [
+    "Its benefit fades after a month",
+    "The average effect is small",
+    "Liver injury starts at one month",
+    "The US label demands a review"
+   ],
+   "answer": 1,
+   "why": "The average effect is small, so the rule spares people a drug that does nothing for them.",
+   "whyNot": [
+    "In one withdrawal study more responders kept their gain on the spray than on placebo after 12 more weeks.",
+    "",
+    "Liver injury with monitoring is a concern of riluzole, not the reason for this rule.",
+    "Nabiximols is not approved in the US, so there is no US label rule."
+   ]
+  },
+  {
+   "id": "om-c-cannabinoid-psych-1",
+   "sec": "cannabinoid-psych",
+   "kind": "recall",
+   "q": "A person on a cannabinoid medicine develops hallucinations or paranoia. How is it handled first?",
+   "a": "An **emergency**: **stop it**, quiet room with someone there, vital signs, glucose (ECG if chest pain or fast pulse), ask about suicide, other drugs and sprays, **call for senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "om-c-cannabinoid-psych-2",
+   "sec": "cannabinoid-psych",
+   "kind": "recall",
+   "q": "Why is 'it has CBD in it, so it is safe' wrong?",
+   "a": "THC alone brought on **psychotic and other psychiatric symptoms** in healthy adults, and **CBD's protection against THC is unproven**: only one of four small studies found it."
+  },
+  {
+   "id": "om-c-cannabinoid-psych-3",
+   "sec": "cannabinoid-psych",
+   "kind": "choice",
+   "stem": "Which **family** history contraindicates nabiximols in a person who has never been unwell?",
+   "options": [
+    "Epilepsy in the family",
+    "Heart disease in the family",
+    "Alcohol problems in the family",
+    "Psychosis in the family"
+   ],
+   "answer": 3,
+   "why": "Schizophrenia or any psychosis in the person or the family is a contraindication.",
+   "whyNot": [
+    "Seizures in the patient call for caution; family epilepsy is not a listed contraindication.",
+    "Serious heart disease in the patient is a reason to avoid; family history is not listed.",
+    "The patient's own drug use is asked about for misuse; this family history is not listed.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-cannabinoid-psych-4",
+   "sec": "cannabinoid-psych",
+   "kind": "choice",
+   "stem": "How long should contraception continue after stopping nabiximols, for men and women?",
+   "options": [
+    "For 3 months",
+    "For 2 weeks",
+    "For 1 year",
+    "Not needed"
+   ],
+   "answer": 0,
+   "why": "Reliable contraception is advised during use and for 3 months after, with a barrier added to hormonal methods.",
+   "whyNot": [
+    "",
+    "Two weeks after stopping is the interval given for cyclobenzaprine under the tongue (Tonmya).",
+    "The period given for nabiximols is 3 months after use.",
+    "Contraception is advised for both men and women during use and afterwards."
+   ]
+  },
+  {
+   "id": "om-c-cannabinoid-psych-5",
+   "sec": "cannabinoid-psych",
+   "kind": "choice",
+   "stem": "What did Cochrane (2025) find for THC products as treatment for cannabis use disorder?",
+   "options": [
+    "A clear gain over placebo in abstinence",
+    "No gain over placebo in abstinence",
+    "Enough gain for US approval in dependence",
+    "More days of cannabis use than on placebo"
+   ],
+   "answer": 1,
+   "why": "Cochrane found THC products no better than placebo for abstinence; the evidence overall is mixed.",
+   "whyNot": [
+    "One 12-week nabiximols trial cut days of use but gave no clear gain in abstinence.",
+    "",
+    "No approval for this use is described, and cannabis has no approved psychiatric use.",
+    "A 12-week trial of nabiximols found fewer days of use."
+   ]
+  },
+  {
+   "id": "om-c-boxed-1",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Among cyclobenzaprine, lidocaine, dextromethorphan, dextromethorphan–quinidine, riluzole and nabiximols, which two have no boxed warning yet are contraindicated in heart failure?",
+   "options": [
+    "Lidocaine by vein and oral riluzole",
+    "Nabiximols and plain dextromethorphan",
+    "Cyclobenzaprine and dextromethorphan–quinidine",
+    "Oral riluzole and nabiximols spray"
+   ],
+   "answer": 2,
+   "why": "Neither has a boxed warning in the products reviewed, yet both are contraindicated in heart failure.",
+   "whyNot": [
+    "Riluzole's serious risks are liver, white cells, lungs and pancreas; lidocaine's is toxicity at high levels.",
+    "Nabiximols is to be avoided in serious heart disease; the named heart failure pair is different.",
+    "",
+    "Neither is named as contraindicated in heart failure."
+   ]
+  },
+  {
+   "id": "om-c-special-1",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "A person has mild liver disease. Which product is not to be used at any degree of liver impairment?",
+   "options": [
+    "Cyclobenzaprine tablet",
+    "Dextromethorphan alone",
+    "Lidocaine skin patch",
+    "Cyclobenzaprine ER capsule"
+   ],
+   "answer": 3,
+   "why": "The extended-release capsule is not used in liver disease of any degree; tablets in mild disease need a lower dose given less often.",
+   "whyNot": [
+    "In mild disease the tablet is given at a lower dose, less often.",
+    "No label dose adjustment for liver disease is listed for it.",
+    "The caution is that severe liver disease raises the risk of toxic lidocaine levels.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-before-1",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Your patient takes **phenelzine** and also attends another clinic. What should a short letter to that clinic say?",
+   "a": "**Never give** dextromethorphan, cyclobenzaprine, tramadol, linezolid or methylene blue, and **call us before any other new medicine**."
+  },
+  {
+   "id": "om-c-interactions-1",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A person's nabiximols spray has 'stopped working'. Which new tablet could explain it?",
+   "options": [
+    "Ketoconazole",
+    "Carbamazepine",
+    "Fluconazole",
+    "Propranolol"
+   ],
+   "answer": 1,
+   "why": "Carbamazepine and other strong inducers, including St John's wort, lower nabiximols levels.",
+   "whyNot": [
+    "Ketoconazole raises THC levels, so it would not weaken the spray.",
+    "",
+    "Fluconazole raises THC levels, and stopping or starting it may need re-titration.",
+    "Propranolol is listed as raising lidocaine levels."
+   ]
+  },
+  {
+   "id": "om-c-receptors-1",
+   "sec": "receptors",
+   "kind": "recall",
+   "q": "Cyclobenzaprine is **anticholinergic**. What effects follow, and in which two conditions is caution needed?",
+   "a": "**Dry mouth and constipation**; caution with **urinary retention** and **angle-closure glaucoma**."
+  },
+  {
+   "id": "om-c-cases-1",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A woman with multiple sclerosis has schizophrenia and is stable on aripiprazole. She cannot sit still two weeks after dextromethorphan–quinidine was added. What was missed?",
+   "options": [
+    "Quinidine lowered her aripiprazole level",
+    "A steroid course had caused a new mania",
+    "Quinidine raised her aripiprazole level",
+    "Baclofen withdrawal had caused agitation"
+   ],
+   "answer": 2,
+   "why": "Quinidine blocks CYP2D6, so aripiprazole rose and the restlessness is probably akathisia; the label advises half the usual dose. Agree it with a senior, check the QT plan and ask about suicidal thoughts.",
+   "whyNot": [
+    "Quinidine blocks the CYP2D6 enzyme, so the level goes up.",
+    "Steroids are asked about in new mania with MS, but the change here was the new capsule.",
+    "",
+    "No baclofen is involved; its sudden stop causes hallucinations and seizures."
+   ]
+  }
+ ]
+}
