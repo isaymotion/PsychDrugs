@@ -270,5 +270,19 @@
  "spvaler": [
   "Shinjyo 2020: valerian for sleep, systematic review",
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7585905"
- ]
+ ],
+ "spvadod": ["VA/DoD 2022: clinical practice guideline for major depressive disorder", "https://www.healthquality.va.gov/guidelines/MH/mdd/VADoDMDDCPGFinal508.pdf"],
+ "spacp": ["ACP 2023 depression guideline, as reported by Healio", "https://www.healio.com/news/primary-care/20230123/acp-updates-treatment-guidelines-for-adults-with-depression"],
+ "spmhraec": ["MHRA, 15 September 2016: levonorgestrel emergency contraception and enzyme inducers", "https://www.gov.uk/drug-safety-update/levonorgestrel-containing-emergency-hormonal-contraception-advice-on-interactions-with-hepatic-enzyme-inducers-and-contraceptive-efficacy"],
+ "spmfpap": ["Papakostas 2012: L-methylfolate trials, full paper with funding statement", "https://cdn.shopify.com/s/files/1/0264/6369/9018/files/papakostas_2012_-_l-methylfolate_as_adjunctive_therapy_for_ssri-resistant_major_depression_-_results_of_two_randomized_double-blind_parallel-sequential_trials.pdf"],
+ "spnaclabel": ["DailyMed: acetylcysteine injection, US prescribing information", "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d990ef51-ced2-4359-b99b-092334d2dc9b"],
+ "spnacocd": ["Meta-analysis 2024: N-acetylcysteine added in obsessive-compulsive disorder", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11456833/"],
+ "spaan": ["American Academy of Neurology 2013: treatment of tardive syndromes (summary record)", "https://www.qxmd.com/r/23897874"],
+ "spgktd": ["Ginkgo extract for tardive dyskinesia: review of the trials from China", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3899488"],
+ "spdkash": ["NutraIngredients, May 2023: concern over ashwagandha in the EU, the Danish ban", "https://nutraingredients.com/Article/2023/05/17/Growing-concerns-over-safety-of-ashwagandha-in-EU-member-states"],
+ "spdeafr": ["Federal Register, 9 December 2026: DEA temporary scheduling order for 7-OH and mitragynine pseudoindoxyl", "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24914.pdf"],
+ "spltgar": ["LiverTox: Garcinia cambogia", "https://www.ncbi.nlm.nih.gov/books/NBK548087/"],
+ "spltturm": ["LiverTox: turmeric", "https://www.ncbi.nlm.nih.gov/books/NBK548561/"],
+ "spltash": ["LiverTox: ashwagandha", "https://www.ncbi.nlm.nih.gov/books/NBK548536/"],
+ "spfdatia": ["FDA warning, updated May 2025: do not buy or use tianeptine products", "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-warns-consumers-not-purchase-or-use-any-tianeptine-product-due-serious-risks"]
 }

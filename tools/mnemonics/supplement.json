@@ -5,7 +5,7 @@
   "topic": "use",
   "form": "rule",
   "title": "CANMAT 2023 depression lines for four products",
-  "phrase": "Mild: wort first, methylfolate second, SAMe and fish third",
+  "phrase": "Mild: wort first; add-ons methylfolate second, SAMe and fish third",
   "points": [
    "St. John's wort: first line for mild, second line for moderate depression",
    "L-methylfolate: second-line add-on, mild to moderate",
@@ -13,7 +13,7 @@
    "Omega-3: third line, mild depression only"
   ],
   "fact": "CANMAT 2023 rates St. John's wort first line (mild), L-methylfolate second-line add-on, and SAMe and omega-3 third line.",
-  "note": "CANMAT 2023 only; other guidelines grade some of these differently, omega-3 especially. No data support St. John's wort for severe depression or maintenance. Plain folic acid is not recommended. None is an FDA-approved drug in supplement form. St. John's wort interactions must be checked first.",
+  "note": "CANMAT 2023 only; other guidelines differ, on omega-3 and St. John's wort especially: see the study guide. L-methylfolate and SAMe are add-ons. No data for St. John's wort in severe depression or maintenance. Plain folic acid is not recommended. None is FDA-approved as a supplement. Check St. John's wort interactions first.",
   "from": [
    "st-johns-wort",
    "l-methylfolate",
@@ -146,6 +146,7 @@
   "from": [
    "st-johns-wort"
   ],
+  "note": "Other advice differs: see the study guide.",
   "why": "interactions (Hormonal contraceptives)"
  },
  {
@@ -196,7 +197,7 @@
   "letters": [
    [
     "B",
-    "Bleeding: more care with anticoagulants, antiplatelets and NSAIDs; stop 3 to 4 days before surgery"
+    "Bleeding: more care with anticoagulants, antiplatelets and NSAIDs; stop 3 to 4 days before surgery (EU monograph); other bodies advise longer: see the study guide; tell the anaesthetist early"
    ],
    [
     "E",
