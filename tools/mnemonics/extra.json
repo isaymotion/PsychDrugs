@@ -1,42 +1,186 @@
 {
- "ap-mn-1": {"topic": "boxed", "fact": "The US clozapine label carries five boxed warnings."},
- "ap-mn-2": {"topic": "names", "fact": "Three antipsychotics in this app are dopamine D2 partial agonists."},
- "ap-mn-3": {"topic": "sidefx", "fact": "Four antipsychotics are rated high for QT prolongation, compared with the rest of the class."},
- "ap-mn-4": {"topic": "sidefx", "fact": "These four are among the antipsychotics rated high for raised prolactin."},
- "ap-mn-5": {"topic": "interactions", "fact": "Tobacco smoke speeds up CYP1A2, so the levels of these two drugs rise when a patient stops smoking."},
- "ap-mn-6": {"topic": "use", "fact": "Two antipsychotics are absorbed properly only when taken with food."},
- "ap-mn-7": {"topic": "emergency", "fact": "The classic picture of neuroleptic malignant syndrome has five parts."},
- "ss-mn-1": {"topic": "use", "fact": "The US citalopram label limits four groups of patients to 20 mg a day because of QT risk."},
- "ss-mn-2": {"topic": "interactions", "fact": "Three drugs in this lesson are rated high for CYP interactions, compared with other antidepressants."},
- "ss-mn-3": {"topic": "names", "fact": "Five SNRIs are in this lesson."},
- "ss-mn-4": {"topic": "sidefx", "fact": "Three drugs in this lesson are rated high for sexual side effects, compared with other antidepressants."},
- "ss-mn-5": {"topic": "emergency", "fact": "Stopping an antidepressant suddenly can cause a group of symptoms that is often mistaken for relapse or a new illness."},
- "tm-mn-1": {"topic": "emergency", "fact": "Tricyclic labels name three things in the management of an overdose: the QRS width, heart monitoring and sodium bicarbonate."},
- "tm-mn-2": {"topic": "sidefx", "fact": "Five tricyclics are rated high for sedation, compared with other antidepressants."},
- "tm-mn-3": {"topic": "names", "fact": "Five MAOIs are in this lesson: three irreversible oral drugs, one patch and one reversible drug."},
- "tm-mn-4": {"topic": "emergency", "fact": "MAOI labels list the warning signs of a hypertensive crisis."},
- "tm-mn-5": {"topic": "sidefx", "fact": "Amoxapine blocks dopamine receptors, so it can cause the movement and emergency problems of an antipsychotic."},
- "oa-mn-1": {"topic": "boxed", "fact": "Four drugs or groups in this lesson carry a US boxed warning other than the antidepressant suicidality warning."},
- "oa-mn-2": {"topic": "special", "fact": "Bupropion labels list four contraindications linked to seizure risk or MAOI use."},
- "oa-mn-3": {"topic": "sidefx", "fact": "The trazodone entry names four effects to watch."},
- "oa-mn-4": {"topic": "sidefx", "fact": "Six drugs in this lesson are rated high for sedation, compared with other antidepressants."},
- "oa-mn-5": {"topic": "monitoring", "fact": "Each esketamine session follows the same four safety steps under the US programme."},
- "ms-mn-1": {"topic": "interactions", "fact": "Four common groups of medicines raise lithium levels."},
- "ms-mn-2": {"topic": "monitoring", "fact": "Besides the serum level, lithium needs three regular organ checks."},
- "ms-mn-3": {"topic": "boxed", "fact": "The US valproate label carries three boxed warnings."},
- "ms-mn-4": {"topic": "monitoring", "fact": "Three related anticonvulsants can lower the blood sodium."},
- "ms-mn-5": {"topic": "sidefx", "fact": "Three things raise the risk of a serious rash with lamotrigine."},
- "ms-mn-6": {"topic": "sidefx", "fact": "Three drugs in this class are rated high for serious rash."},
- "ax-mn-1": {"topic": "boxed", "fact": "Twelve of the thirteen benzodiazepines here carry the same three-part US boxed warning."},
- "ax-mn-2": {"topic": "interactions", "fact": "Alprazolam, triazolam and estazolam are contraindicated with ketoconazole and itraconazole."},
- "ax-mn-3": {"topic": "use", "fact": "Four benzodiazepines have a US label for alcohol withdrawal."},
- "ax-mn-4": {"topic": "special", "fact": "Nadolol, propranolol and pindolol block beta-2 receptors too and are contraindicated in bronchial asthma."},
- "ax-mn-5": {"topic": "sidefx", "fact": "Dexmedetomidine can cause sleepiness, low blood pressure, a slow heart rate and QT prolongation."},
- "ax-mn-6": {"topic": "emergency", "fact": "After flumazenil, seizures and returning sedation are the dangers, and breathing still needs support."},
- "hy-mn-1": {"topic": "interactions", "fact": "Fluvoxamine is contraindicated with ramelteon and agomelatine, and avoided with melatonin and tasimelteon."},
- "hy-mn-2": {"topic": "boxed", "fact": "After a complex sleep behaviour the Z drug is stopped at once, and a past episode on it is a contraindication."},
- "hy-mn-3": {"topic": "names", "fact": "Half-life rises from zaleplon (about 1 hour) through zolpidem and zopiclone to eszopiclone (about 6 hours)."},
- "hy-mn-4": {"topic": "sidefx", "fact": "Orexin antagonists are contraindicated in narcolepsy and can cause sleep paralysis, cataplexy-like symptoms and hallucinations."},
- "hy-mn-5": {"topic": "monitoring", "fact": "Agomelatine needs liver tests before starting, at about 3, 6, 12 and 24 weeks, and again after a dose increase."},
- "hy-mn-6": {"topic": "boxed", "fact": "Sodium oxybate is boxed for breathing and CNS depression and for abuse, is contraindicated with alcohol and sedative hypnotics, carries a sodium load and is supplied only through a REMS programme."}
+ "ap-mn-1": {
+  "topic": "boxed",
+  "fact": "The US clozapine label carries five boxed warnings."
+ },
+ "ap-mn-2": {
+  "topic": "names",
+  "fact": "Three antipsychotics in this app are dopamine D2 partial agonists."
+ },
+ "ap-mn-3": {
+  "topic": "sidefx",
+  "fact": "Four antipsychotics are rated high for QT prolongation, compared with the rest of the class."
+ },
+ "ap-mn-4": {
+  "topic": "sidefx",
+  "fact": "These four are among the antipsychotics rated high for raised prolactin."
+ },
+ "ap-mn-5": {
+  "topic": "interactions",
+  "fact": "Tobacco smoke speeds up CYP1A2, so the levels of these two drugs rise when a patient stops smoking."
+ },
+ "ap-mn-6": {
+  "topic": "use",
+  "fact": "Two antipsychotics are absorbed properly only when taken with food."
+ },
+ "ap-mn-7": {
+  "topic": "emergency",
+  "fact": "The classic picture of neuroleptic malignant syndrome has five parts."
+ },
+ "ss-mn-1": {
+  "topic": "use",
+  "fact": "The US citalopram label limits four groups of patients to 20 mg a day because of QT risk."
+ },
+ "ss-mn-2": {
+  "topic": "interactions",
+  "fact": "Three drugs in this lesson are rated high for CYP interactions, compared with other antidepressants."
+ },
+ "ss-mn-3": {
+  "topic": "names",
+  "fact": "Five SNRIs are in this lesson."
+ },
+ "ss-mn-4": {
+  "topic": "sidefx",
+  "fact": "Three drugs in this lesson are rated high for sexual side effects, compared with other antidepressants."
+ },
+ "ss-mn-5": {
+  "topic": "emergency",
+  "fact": "Stopping an antidepressant suddenly can cause a group of symptoms that is often mistaken for relapse or a new illness."
+ },
+ "tm-mn-1": {
+  "topic": "emergency",
+  "fact": "Tricyclic labels name three things in the management of an overdose: the QRS width, heart monitoring and sodium bicarbonate."
+ },
+ "tm-mn-2": {
+  "topic": "sidefx",
+  "fact": "Five tricyclics are rated high for sedation, compared with other antidepressants."
+ },
+ "tm-mn-3": {
+  "topic": "names",
+  "fact": "Five MAOIs are in this lesson: three irreversible oral drugs, one patch and one reversible drug."
+ },
+ "tm-mn-4": {
+  "topic": "emergency",
+  "fact": "MAOI labels list the warning signs of a hypertensive crisis."
+ },
+ "tm-mn-5": {
+  "topic": "sidefx",
+  "fact": "Amoxapine blocks dopamine receptors, so it can cause the movement and emergency problems of an antipsychotic."
+ },
+ "oa-mn-1": {
+  "topic": "boxed",
+  "fact": "Four drugs or groups in this lesson carry a US boxed warning other than the antidepressant suicidality warning."
+ },
+ "oa-mn-2": {
+  "topic": "special",
+  "fact": "Bupropion labels list four contraindications linked to seizure risk or MAOI use."
+ },
+ "oa-mn-3": {
+  "topic": "sidefx",
+  "fact": "The trazodone entry names four effects to watch."
+ },
+ "oa-mn-4": {
+  "topic": "sidefx",
+  "fact": "Six drugs in this lesson are rated high for sedation, compared with other antidepressants."
+ },
+ "oa-mn-5": {
+  "topic": "monitoring",
+  "fact": "Each esketamine session follows the same four safety steps under the US programme."
+ },
+ "ms-mn-1": {
+  "topic": "interactions",
+  "fact": "Four common groups of medicines raise lithium levels."
+ },
+ "ms-mn-2": {
+  "topic": "monitoring",
+  "fact": "Besides the serum level, lithium needs three regular organ checks."
+ },
+ "ms-mn-3": {
+  "topic": "boxed",
+  "fact": "The US valproate label carries three boxed warnings."
+ },
+ "ms-mn-4": {
+  "topic": "monitoring",
+  "fact": "Three related anticonvulsants can lower the blood sodium."
+ },
+ "ms-mn-5": {
+  "topic": "sidefx",
+  "fact": "Three things raise the risk of a serious rash with lamotrigine."
+ },
+ "ms-mn-6": {
+  "topic": "sidefx",
+  "fact": "Three drugs in this class are rated high for serious rash."
+ },
+ "ax-mn-1": {
+  "topic": "boxed",
+  "fact": "Twelve of the thirteen benzodiazepines here carry the same three-part US boxed warning."
+ },
+ "ax-mn-2": {
+  "topic": "interactions",
+  "fact": "Alprazolam, triazolam and estazolam are contraindicated with ketoconazole and itraconazole."
+ },
+ "ax-mn-3": {
+  "topic": "use",
+  "fact": "Four benzodiazepines have a US label for alcohol withdrawal."
+ },
+ "ax-mn-4": {
+  "topic": "special",
+  "fact": "Nadolol, propranolol and pindolol block beta-2 receptors too and are contraindicated in bronchial asthma."
+ },
+ "ax-mn-5": {
+  "topic": "sidefx",
+  "fact": "Dexmedetomidine can cause sleepiness, low blood pressure, a slow heart rate and QT prolongation."
+ },
+ "ax-mn-6": {
+  "topic": "emergency",
+  "fact": "After flumazenil, seizures and returning sedation are the dangers, and breathing still needs support."
+ },
+ "hy-mn-1": {
+  "topic": "interactions",
+  "fact": "Fluvoxamine is contraindicated with ramelteon and agomelatine, and avoided with melatonin and tasimelteon."
+ },
+ "hy-mn-2": {
+  "topic": "boxed",
+  "fact": "After a complex sleep behaviour the Z drug is stopped at once, and a past episode on it is a contraindication."
+ },
+ "hy-mn-3": {
+  "topic": "names",
+  "fact": "Half-life rises from zaleplon (about 1 hour) through zolpidem and zopiclone to eszopiclone (about 6 hours)."
+ },
+ "hy-mn-4": {
+  "topic": "sidefx",
+  "fact": "Orexin antagonists are contraindicated in narcolepsy and can cause sleep paralysis, cataplexy-like symptoms and hallucinations."
+ },
+ "hy-mn-5": {
+  "topic": "monitoring",
+  "fact": "Agomelatine needs liver tests before starting, at about 3, 6, 12 and 24 weeks, and again after a dose increase."
+ },
+ "hy-mn-6": {
+  "topic": "boxed",
+  "fact": "Sodium oxybate is boxed for breathing and CNS depression and for abuse, is contraindicated with alcohol and sedative hypnotics, carries a sodium load and is supplied only through a REMS programme."
+ },
+ "st-mn-1": {
+  "topic": "monitoring",
+  "fact": "Stimulant entries ask before starting about cardiac history, a family history of sudden death or ventricular arrhythmia, an exam, and tics."
+ },
+ "st-mn-2": {
+  "topic": "boxed",
+  "fact": "Atomoxetine carries a boxed warning for suicidal thoughts in children and adolescents, and is stopped for good after liver injury."
+ },
+ "st-mn-3": {
+  "topic": "sidefx",
+  "fact": "Clonidine ER and guanfacine ER cause sleepiness and lower pulse and pressure, and sudden stopping can cause rebound hypertension."
+ },
+ "st-mn-4": {
+  "topic": "emergency",
+  "fact": "A new rash on modafinil or armodafinil means stop at the first sign."
+ },
+ "st-mn-5": {
+  "topic": "use",
+  "fact": "Phentermine is for short-term weight loss, a few weeks, and is stopped when tolerance develops."
+ },
+ "st-mn-6": {
+  "topic": "interactions",
+  "fact": "Caffeine raises clozapine levels, cutting it sharply can raise lithium levels (case reports), and fluvoxamine lets caffeine build up."
+ }
 }
