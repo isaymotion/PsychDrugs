@@ -1,0 +1,2818 @@
+{
+ "cls": "cognitive",
+ "cards": [
+  {
+   "id": "cg-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "What three questions should you ask before reaching for a cognitive drug?",
+   "a": "**Is it dementia? Which one? Which stage?** The answers decide the drug, and sometimes the answer is no drug."
+  },
+  {
+   "id": "cg-c-what-3",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "A son asks what an anti-amyloid antibody can be expected to do for his father, who is eligible for one. Which answer matches the guide?",
+   "options": [
+    "Improve memory, on average",
+    "Slow the decline, on average",
+    "Bring back lost brain cells",
+    "Stop the illness progressing"
+   ],
+   "answer": 1,
+   "why": "The antibodies clear amyloid and make decline slower on average; they do not improve people.",
+   "whyNot": [
+    "The antibodies do not improve people; a small average gain in thinking is described for donepezil.",
+    "",
+    "No drug on this shelf cures dementia or restores lost cells.",
+    "The antibodies make the decline slower, which is different from halting it."
+   ]
+  },
+  {
+   "id": "cg-c-what-4",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "For which group are lecanemab and donanemab labelled in the US?",
+   "options": [
+    "Moderate to severe Alzheimer",
+    "Parkinson disease with dementia",
+    "Early Alzheimer, amyloid proved",
+    "Any dementia with loss of memory"
+   ],
+   "answer": 2,
+   "why": "The labels cover only mild cognitive impairment or mild dementia due to Alzheimer disease, with amyloid proved.",
+   "whyNot": [
+    "That is the group for memantine and the memantine ER and donepezil capsule.",
+    "Rivastigmine is the drug named for Parkinson disease dementia.",
+    "",
+    "Which dementia and which stage decide the drug, and antibodies need Alzheimer disease with amyloid."
+   ]
+  },
+  {
+   "id": "cg-c-mci-dementia-1",
+   "sec": "mci-dementia",
+   "kind": "recall",
+   "q": "What separates mild cognitive impairment from dementia?",
+   "a": "**Independence**, not a test score: in dementia, work or usual activities suffer. In MCI complex tasks are hardly affected."
+  },
+  {
+   "id": "cg-c-mci-dementia-2",
+   "sec": "mci-dementia",
+   "kind": "recall",
+   "q": "For dementia to be diagnosed, which two conditions must not explain the picture?",
+   "a": "**Delirium** and **major psychiatric illness**."
+  },
+  {
+   "id": "cg-c-mci-dementia-3",
+   "sec": "mci-dementia",
+   "kind": "choice",
+   "stem": "A woman is impaired on memory testing but still runs her household and pays the bills. What best describes her?",
+   "options": [
+    "Mild cognitive impairment",
+    "Normal cognitive ageing",
+    "Mild Alzheimer dementia",
+    "Probable Lewy body dementia"
+   ],
+   "answer": 0,
+   "why": "Impaired on testing with complex tasks hardly affected and independence kept is mild cognitive impairment.",
+   "whyNot": [
+    "",
+    "Normal ageing has no measurable loss beyond what is expected.",
+    "Dementia needs work or usual activities to suffer, as when someone else now pays the bills.",
+    "That needs dementia plus core features such as fluctuation or visual hallucinations."
+   ]
+  },
+  {
+   "id": "cg-c-mci-dementia-4",
+   "sec": "mci-dementia",
+   "kind": "choice",
+   "stem": "An older man with a worried family scores in the normal range on one MMSE in primary care. What does the guide advise?",
+   "options": [
+    "Accept it and discharge him",
+    "Diagnose mild impairment now",
+    "Exclude dementia if Mini-Cog agrees",
+    "Do not rule out dementia on it"
+   ],
+   "answer": 3,
+   "why": "NICE warns against ruling out dementia because of one normal score; primary care studies found sensitivity as low as 23%.",
+   "whyNot": [
+    "A normal MMSE reassures little, so it is not grounds for closing the matter.",
+    "Mild cognitive impairment means impairment on testing, and one score is not a verdict.",
+    "Mini-Cog and similar short tools are for the first look only.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-mci-dementia-5",
+   "sec": "mci-dementia",
+   "kind": "choice",
+   "stem": "Compared with the MMSE, what is the main limit of a MoCA score below 26 as a flag for impairment?",
+   "options": [
+    "It misses most mild cases",
+    "It suits severe disease best",
+    "It flags many healthy people",
+    "It settles the diagnosis alone"
+   ],
+   "answer": 2,
+   "why": "MoCA catches at least 94% but has a specificity of 60% or less, so many healthy people are wrongly flagged.",
+   "whyNot": [
+    "MoCA is the better tool for mild problems and catches at least 94%.",
+    "The MoCA is described as better for mild problems.",
+    "",
+    "No single screening score settles it; independence separates impairment from dementia."
+   ]
+  },
+  {
+   "id": "cg-c-reversible-1",
+   "sec": "reversible",
+   "kind": "recall",
+   "q": "What is the most common potentially reversible condition to look for when assessing dementia?",
+   "a": "**Depression**. Clues are past depression, severe low mood and little effort on testing."
+  },
+  {
+   "id": "cg-c-reversible-2",
+   "sec": "reversible",
+   "kind": "recall",
+   "q": "If you cannot tell delirium from dementia, what does NICE say to do?",
+   "a": "**Treat it as delirium first.** Delirium is an emergency on top of, or instead of, dementia."
+  },
+  {
+   "id": "cg-c-reversible-3",
+   "sec": "reversible",
+   "kind": "choice",
+   "stem": "A man has trouble walking first, then slowed thinking and bladder problems. The scan shows large ventricles. What should be suspected?",
+   "options": [
+    "Chronic subdural haematoma",
+    "Normal pressure hydrocephalus",
+    "Early Creutzfeldt-Jakob disease",
+    "Vitamin B12 deficiency"
+   ],
+   "answer": 1,
+   "why": "Gait trouble first, then thinking and bladder, with large ventricles points to normal pressure hydrocephalus.",
+   "whyNot": [
+    "A subdural haematoma is seen as such on CT or MRI.",
+    "",
+    "This is one cause to test for when decline is fast, over weeks or months.",
+    "Low B12 often gives no clue, which is why everyone gets the blood test."
+   ]
+  },
+  {
+   "id": "cg-c-reversible-4",
+   "sec": "reversible",
+   "kind": "choice",
+   "stem": "A woman's thinking has declined quickly over several weeks, and delirium has been excluded. What does NICE ask you to do next?",
+   "options": [
+    "Refer to neurology promptly",
+    "Repeat the testing in one year",
+    "Start donepezil and review",
+    "Order routine bloods alone"
+   ],
+   "answer": 0,
+   "why": "Fast decline over weeks or months is not routine; NICE says to refer to neurology, as some causes can be treated.",
+   "whyNot": [
+    "",
+    "Follow-up testing suits mild impairment, not a fast decline.",
+    "Which illness it is has to be known first, and rapid decline needs investigation.",
+    "Bloods are part of the usual work-up, but a fast decline is not routine."
+   ]
+  },
+  {
+   "id": "cg-c-reversible-5",
+   "sec": "reversible",
+   "kind": "choice",
+   "stem": "A patient with memory complaints takes several medicines. Which of these is an anticholinergic that can cloud thinking?",
+   "options": [
+    "Lorazepam",
+    "Thiamine",
+    "Donepezil",
+    "Amitriptyline"
+   ],
+   "answer": 3,
+   "why": "Benztropine, diphenhydramine and amitriptyline are the anticholinergics named.",
+   "whyNot": [
+    "Lorazepam is named too, but as a benzodiazepine.",
+    "Thiamine is what to think of when alcohol raises the chance of deficiency.",
+    "Donepezil is a cholinesterase inhibitor, which raises acetylcholine.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-ad-1",
+   "sec": "ad",
+   "kind": "recall",
+   "q": "Name the two abnormal protein deposits of Alzheimer disease and where each sits.",
+   "a": "**Plaques:** amyloid-beta outside the cells. **Tangles:** phosphorylated tau inside the cells."
+  },
+  {
+   "id": "cg-c-ad-2",
+   "sec": "ad",
+   "kind": "recall",
+   "q": "What does NICE say about using ApoE4 to diagnose Alzheimer disease?",
+   "a": "**Do not use it for diagnosis.** ApoE4 is common, only raises the risk and proves nothing on its own."
+  },
+  {
+   "id": "cg-c-ad-3",
+   "sec": "ad",
+   "kind": "choice",
+   "stem": "Where is glucose use typically low on FDG PET in Alzheimer disease?",
+   "options": [
+    "Mainly the frontal lobes on both sides",
+    "Mainly the occipital lobes on both sides",
+    "Temporoparietal and posterior cingulate",
+    "Mainly both halves of the cerebellum"
+   ],
+   "answer": 2,
+   "why": "Glucose use is typically low in the temporal and parietal lobes and the posterior cingulate.",
+   "whyNot": [
+    "In Alzheimer disease the usual low areas are the temporal and parietal lobes and the posterior cingulate.",
+    "In Alzheimer disease the usual low areas are the temporal and parietal lobes and the posterior cingulate.",
+    "",
+    "In Alzheimer disease the usual low areas are the temporal and parietal lobes and the posterior cingulate."
+   ]
+  },
+  {
+   "id": "cg-c-ad-4",
+   "sec": "ad",
+   "kind": "choice",
+   "stem": "Which of these genes, when altered, causes early Alzheimer disease that runs from parent to child?",
+   "options": [
+    "MAPT",
+    "PSEN1",
+    "ApoE4",
+    "GRN"
+   ],
+   "answer": 1,
+   "why": "Rare changes in APP, PSEN1 or PSEN2 cause early inherited disease.",
+   "whyNot": [
+    "MAPT is one of the main genes in behavioural frontotemporal dementia.",
+    "",
+    "ApoE4 is common and only raises the risk of the disease.",
+    "GRN is one of the main genes in behavioural frontotemporal dementia."
+   ]
+  },
+  {
+   "id": "cg-c-ad-5",
+   "sec": "ad",
+   "kind": "choice",
+   "stem": "Early memory loss is typical, but the MRI of the hippocampus looks normal. What is the right reading?",
+   "options": [
+    "It does not rule out the disease",
+    "It excludes Alzheimer disease",
+    "It points to a vascular cause",
+    "It proves this is normal ageing"
+   ],
+   "answer": 0,
+   "why": "Early on the MRI can look normal, and NICE does not let you rule out Alzheimer disease on CT or MRI alone.",
+   "whyNot": [
+    "",
+    "Shrinking of the hippocampus may appear, but early scans can be normal.",
+    "Vascular dementia is suggested by stroke signs and a stepwise or slow dysexecutive course.",
+    "Normal ageing is judged on thinking and daily life, not on a normal scan."
+   ]
+  },
+  {
+   "id": "cg-c-vascular-1",
+   "sec": "vascular",
+   "kind": "recall",
+   "q": "What does NICE say about cholinesterase inhibitors and memantine in vascular dementia?",
+   "a": "Consider them **only if** Alzheimer disease, Parkinson disease dementia or Lewy body disease is **suspected as well**."
+  },
+  {
+   "id": "cg-c-vascular-2",
+   "sec": "vascular",
+   "kind": "choice",
+   "stem": "Which story is most typical of vascular dementia after strokes?",
+   "options": [
+    "Slow loss of recent memory",
+    "Attention that comes and goes daily",
+    "Early change in personality",
+    "Sudden start, then steps down"
+   ],
+   "answer": 3,
+   "why": "Dementia after strokes starts suddenly and steps down, with plateaus or some recovery.",
+   "whyNot": [
+    "That is the usual story of Alzheimer disease.",
+    "Fluctuating attention is a core feature of dementia with Lewy bodies.",
+    "Personality change first is typical of frontotemporal dementia.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-vascular-3",
+   "sec": "vascular",
+   "kind": "choice",
+   "stem": "Which thinking problems are typical of the small vessel form of vascular dementia?",
+   "options": [
+    "Slowness and poor planning",
+    "Loss of recent memory first",
+    "Words that lose their meaning",
+    "Repeated visual hallucinations"
+   ],
+   "answer": 0,
+   "why": "Small vessel disease gives slowness and poor planning and attention.",
+   "whyNot": [
+    "",
+    "Recent memory going first is the usual Alzheimer story.",
+    "That describes the semantic language variant of frontotemporal dementia.",
+    "Detailed repeated hallucinations are a core Lewy body feature."
+   ]
+  },
+  {
+   "id": "cg-c-vascular-4",
+   "sec": "vascular",
+   "kind": "choice",
+   "stem": "An older person's MRI shows much white matter damage. What does NICE say about this finding?",
+   "options": [
+    "Enough alone to diagnose it",
+    "It rules out any mixed disease",
+    "Not enough alone to diagnose it",
+    "It calls for donepezil straight away"
+   ],
+   "answer": 2,
+   "why": "Vascular spots on MRI are common, so NICE says not to diagnose vascular dementia from the amount of white matter damage alone.",
+   "whyNot": [
+    "The extent of white matter change is not a diagnosis by itself.",
+    "More than one pathology is common, often Alzheimer changes plus infarcts.",
+    "",
+    "Cholinesterase inhibitors are considered only if a second dementia is suspected."
+   ]
+  },
+  {
+   "id": "cg-c-vascular-5",
+   "sec": "vascular",
+   "kind": "recall",
+   "q": "Which drugs on this shelf carry a US label for vascular dementia?",
+   "a": "**None.** Still treat vascular risks and ask the medical or stroke team about preventing further strokes."
+  },
+  {
+   "id": "cg-c-lewy-1",
+   "sec": "lewy",
+   "kind": "recall",
+   "q": "Name the four core features of dementia with Lewy bodies.",
+   "a": "**Fluctuating** attention and alertness, **visual hallucinations**, **REM sleep behaviour disorder** and **parkinsonism**."
+  },
+  {
+   "id": "cg-c-lewy-2",
+   "sec": "lewy",
+   "kind": "recall",
+   "q": "What is the one-year rule that separates dementia with Lewy bodies from Parkinson disease dementia?",
+   "a": "Dementia **before, or within a year of,** the movement problem: dementia with Lewy bodies. Parkinson disease for **more than a year** before dementia: Parkinson disease dementia."
+  },
+  {
+   "id": "cg-c-lewy-3",
+   "sec": "lewy",
+   "kind": "choice",
+   "stem": "A man with dementia with Lewy bodies becomes suddenly stiff, drowsy and confused after a new antipsychotic. What should be done first?",
+   "options": [
+    "Lower the dose and observe",
+    "Stop it and call senior help",
+    "Switch to haloperidol instead",
+    "Wait to see if it wears off"
+   ],
+   "answer": 1,
+   "why": "This is severe antipsychotic sensitivity: stop the drug, call for senior help at once, check for neuroleptic malignant syndrome and protect the airway.",
+   "whyNot": [
+    "The reaction carries a higher risk of death, so the drug is stopped, not reduced.",
+    "",
+    "Haloperidol is contraindicated in dementia with Lewy bodies on current US labels.",
+    "This is an emergency that calls for action at once under the hospital protocol."
+   ]
+  },
+  {
+   "id": "cg-c-lewy-4",
+   "sec": "lewy",
+   "kind": "choice",
+   "stem": "Cognition has declined and a transporter scan is abnormal, with no core clinical feature. Does this meet the bar for probable disease in the Lewy body criteria?",
+   "options": [
+    "Yes, the scan settles it",
+    "Yes, if the onset was slow",
+    "No, a scan adds nothing to it",
+    "No, a test alone is not enough"
+   ],
+   "answer": 3,
+   "why": "Probable disease needs two core features, or one core feature plus a supporting test.",
+   "whyNot": [
+    "A supporting test counts towards probable disease only alongside a core feature.",
+    "Speed of onset is not part of the rule for probable disease.",
+    "Such tests do count as strong support when a core feature is present.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-lewy-5",
+   "sec": "lewy",
+   "kind": "choice",
+   "stem": "Under NICE, which choice applies to mild to moderate dementia with Lewy bodies?",
+   "options": [
+    "Offer donepezil or rivastigmine",
+    "Offer galantamine as first pick",
+    "Offer memantine as first pick",
+    "Offer no drug for cognition"
+   ],
+   "answer": 0,
+   "why": "NICE says to offer donepezil or rivastigmine, with galantamine only if neither is tolerated.",
+   "whyNot": [
+    "",
+    "Galantamine is kept for when neither donepezil nor rivastigmine is tolerated.",
+    "Memantine is considered if inhibitors are not tolerated or are contraindicated.",
+    "Offering neither inhibitors nor memantine is the advice for frontotemporal dementia."
+   ]
+  },
+  {
+   "id": "cg-c-ftd-1",
+   "sec": "ftd",
+   "kind": "recall",
+   "q": "What does NICE say about cholinesterase inhibitors and memantine in frontotemporal dementia?",
+   "a": "**Do not offer them.** No drug is approved for the illness."
+  },
+  {
+   "id": "cg-c-ftd-2",
+   "sec": "ftd",
+   "kind": "recall",
+   "q": "Which language variant has long pauses for words, what usually causes it, and why does that matter?",
+   "a": "The **logopenic** type. It is usually caused by **Alzheimer disease**, which matters for treatment."
+  },
+  {
+   "id": "cg-c-ftd-3",
+   "sec": "ftd",
+   "kind": "choice",
+   "stem": "A man aged 55 has new shoplifting, a sweet tooth and no insight, with fair memory. What is the likeliest picture?",
+   "options": [
+    "Early onset dementia of Alzheimer type",
+    "Dementia with Lewy body disease",
+    "Behavioural variant frontotemporal",
+    "Small vessel vascular dementia"
+   ],
+   "answer": 2,
+   "why": "Disinhibition and changed eating with memory better kept point to the behavioural variant.",
+   "whyNot": [
+    "Alzheimer disease usually begins with loss of recent memory.",
+    "Lewy body disease shows fluctuation, hallucinations, dream enactment or parkinsonism.",
+    "",
+    "Small vessel disease gives slowness and poor planning, often with early gait change."
+   ]
+  },
+  {
+   "id": "cg-c-ftd-4",
+   "sec": "ftd",
+   "kind": "choice",
+   "stem": "In the semantic language variant, what is the speech like?",
+   "options": [
+    "Slow, effortful, poor grammar",
+    "Fluent, but words lose meaning",
+    "Long pauses to find a word",
+    "Slurred, with a shuffling gait"
+   ],
+   "answer": 1,
+   "why": "In the semantic form speech flows but words lose their meaning.",
+   "whyNot": [
+    "That describes the nonfluent form.",
+    "",
+    "Long pauses for words mark the logopenic type.",
+    "Shuffling is a sign of parkinsonism, as in Lewy body disease."
+   ]
+  },
+  {
+   "id": "cg-c-ftd-5",
+   "sec": "ftd",
+   "kind": "choice",
+   "stem": "A 2022 review finds the best evidence for behaviour symptoms in frontotemporal dementia with which drugs, used off-label?",
+   "options": [
+    "Antipsychotic drugs",
+    "Benzodiazepine drugs",
+    "Cholinesterase inhibitors",
+    "SSRIs and trazodone"
+   ],
+   "answer": 3,
+   "why": "The best evidence for behaviour is with SSRIs and trazodone, off-label, and it is thin.",
+   "whyNot": [
+    "The review finds the best evidence with SSRIs and trazodone, not antipsychotics.",
+    "The review finds the best evidence with SSRIs and trazodone, not benzodiazepines.",
+    "NICE says not to offer cholinesterase inhibitors or memantine here.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-compare-dementias-1",
+   "sec": "compare-dementias",
+   "kind": "recall",
+   "q": "Give the usual first sign of each: Alzheimer, vascular, Lewy body and frontotemporal dementia.",
+   "a": "**Alzheimer:** recent memory. **Vascular:** slowness, poor planning, or a stroke. **Lewy body:** fluctuating attention, visions. **Frontotemporal:** personality or language."
+  },
+  {
+   "id": "cg-c-compare-dementias-2",
+   "sec": "compare-dementias",
+   "kind": "choice",
+   "stem": "Which pathology belongs to frontotemporal dementia?",
+   "options": [
+    "Tau or TDP-43 protein",
+    "Amyloid and tau tangles",
+    "Lewy bodies in neurons",
+    "Infarcts and vessel harm"
+   ],
+   "answer": 0,
+   "why": "Frontotemporal dementia shows tau or TDP-43.",
+   "whyNot": [
+    "",
+    "Amyloid plaques with tau tangles are the Alzheimer pathology.",
+    "Lewy bodies define the Lewy body dementias.",
+    "Infarcts and small vessel damage are the vascular pathology."
+   ]
+  },
+  {
+   "id": "cg-c-compare-dementias-3",
+   "sec": "compare-dementias",
+   "kind": "recall",
+   "q": "In alcohol-related brain damage, besides stopping the alcohol, what must not be missed, and when is its treatment given?",
+   "a": "**Wernicke encephalopathy** must not be missed; **thiamine** is given **early**."
+  },
+  {
+   "id": "cg-c-compare-dementias-4",
+   "sec": "compare-dementias",
+   "kind": "choice",
+   "stem": "A patient with multiple sclerosis has cognitive problems. What does NICE say about cholinesterase inhibitors and memantine?",
+   "options": [
+    "Offer an inhibitor first",
+    "Do not offer either drug",
+    "Consider memantine alone",
+    "Offer the two together"
+   ],
+   "answer": 1,
+   "why": "NICE says not to offer cholinesterase inhibitors or memantine for cognitive problems in multiple sclerosis.",
+   "whyNot": [
+    "Offering an inhibitor is the NICE advice in Parkinson disease dementia, for example.",
+    "",
+    "Memantine alone is considered in some dementias when inhibitors are not possible.",
+    "Adding memantine to an inhibitor is a step considered in Alzheimer disease."
+   ]
+  },
+  {
+   "id": "cg-c-ach-1",
+   "sec": "ach",
+   "kind": "recall",
+   "q": "In Alzheimer disease, is the cholinergic damage mainly on the sending or the receiving side, and why does that matter for treatment?",
+   "a": "Mainly the **sending** side: the receiving **M1 receptors** are mostly still there, so protecting the remaining acetylcholine may bring back some signal."
+  },
+  {
+   "id": "cg-c-ach-2",
+   "sec": "ach",
+   "kind": "recall",
+   "q": "What two limits should you state when explaining the cholinergic hypothesis?",
+   "a": "It does **not explain the whole disease**, and it does **not** make the cholinergic loss the **first cause**. It is a model."
+  },
+  {
+   "id": "cg-c-ach-3",
+   "sec": "ach",
+   "kind": "choice",
+   "stem": "Degeneration of cells in which structure accounts for the cortical loss of acetylcholine in Alzheimer disease?",
+   "options": [
+    "Cerebral cortex as a whole",
+    "Small cortical blood vessels",
+    "Nucleus basalis of Meynert",
+    "Hippocampus and limbic system"
+   ],
+   "answer": 2,
+   "why": "The nucleus basalis of Meynert supplies the cortex, hippocampus and limbic system, and its cells and fibres degenerate.",
+   "whyNot": [
+    "The cortex receives acetylcholine from the nucleus basalis; its M1 receptors are mostly still there.",
+    "Amyloid in the walls of small vessels is cerebral amyloid angiopathy, linked to ARIA risk.",
+    "",
+    "These receive acetylcholine from the nucleus basalis rather than supplying the cortex."
+   ]
+  },
+  {
+   "id": "cg-c-ach-4",
+   "sec": "ach",
+   "kind": "choice",
+   "stem": "Which enzyme that makes acetylcholine falls in the cortex in Alzheimer disease?",
+   "options": [
+    "Choline acetyltransferase",
+    "Acetylcholinesterase",
+    "Butyrylcholinesterase",
+    "Gamma-secretase"
+   ],
+   "answer": 0,
+   "why": "Choline acetyltransferase makes acetylcholine in the nerve ending, and it falls in the cortex.",
+   "whyNot": [
+    "",
+    "Acetylcholinesterase breaks acetylcholine down; it is the enzyme the drugs mainly block.",
+    "Butyrylcholinesterase is a second enzyme that breaks acetylcholine down.",
+    "Gamma-secretase makes the second cut that produces amyloid-beta."
+   ]
+  },
+  {
+   "id": "cg-c-chei-how-1",
+   "sec": "chei-how",
+   "kind": "recall",
+   "q": "A family says the cholinesterase inhibitor \"is not working\" because she is still declining. What is the fair question to ask?",
+   "a": "**Would she be worse without it?** She declines on the drug too, from a slightly higher level."
+  },
+  {
+   "id": "cg-c-chei-how-2",
+   "sec": "chei-how",
+   "kind": "recall",
+   "q": "Why does the benefit of a cholinesterase inhibitor fade as Alzheimer disease advances?",
+   "a": "Fewer **nerve endings** are left to release acetylcholine, so there is less to protect. The drugs do not make acetylcholine."
+  },
+  {
+   "id": "cg-c-chei-how-3",
+   "sec": "chei-how",
+   "kind": "choice",
+   "stem": "Which cholinesterase inhibitor blocks butyrylcholinesterase as well as acetylcholinesterase?",
+   "options": [
+    "Donepezil",
+    "Rivastigmine",
+    "Galantamine",
+    "Memantine"
+   ],
+   "answer": 1,
+   "why": "Rivastigmine blocks both enzymes, with a slowly reversible grip.",
+   "whyNot": [
+    "Donepezil blocks mainly acetylcholinesterase, reversibly.",
+    "",
+    "Galantamine blocks mainly acetylcholinesterase, reversibly and competitively.",
+    "Memantine is an NMDA antagonist and is not a cholinesterase inhibitor."
+   ]
+  },
+  {
+   "id": "cg-c-chei-how-4",
+   "sec": "chei-how",
+   "kind": "choice",
+   "stem": "Which extra action, seen in laboratory work, sets galantamine apart from the other two cholinesterase inhibitors?",
+   "options": [
+    "Slowly reversible hold on the enzyme",
+    "Block of butyrylcholinesterase as well",
+    "Block of the open NMDA receptor channel",
+    "Stronger nicotinic receptor response"
+   ],
+   "answer": 3,
+   "why": "Galantamine may make nicotinic receptors respond more strongly; this is a laboratory finding and its clinical value is not proven.",
+   "whyNot": [
+    "This describes rivastigmine, often called pseudo-irreversible.",
+    "This is the second enzyme that rivastigmine blocks.",
+    "This is how memantine acts.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-chei-how-5",
+   "sec": "chei-how",
+   "kind": "choice",
+   "stem": "About how long after donepezil is stopped has its gain gone?",
+   "options": [
+    "About 6 weeks",
+    "About 9 hours",
+    "About 6 months",
+    "About 18 months"
+   ],
+   "answer": 0,
+   "why": "The guide states that the gain is gone within about 6 weeks of stopping donepezil.",
+   "whyNot": [
+    "",
+    "About 9 hours is how long rivastigmine inhibits the enzyme.",
+    "The gain is lost much sooner than this, within weeks.",
+    "18 months is when lecanemab has an option of a less intensive maintenance dose."
+   ]
+  },
+  {
+   "id": "cg-c-glutamate-1",
+   "sec": "glutamate",
+   "kind": "recall",
+   "q": "On the excitotoxicity hypothesis, how might memantine block background glutamate noise yet spare a real signal?",
+   "a": "It enters only an **open** channel, has **low to moderate affinity** with fast on and off, and is **voltage-dependent**: a strong signal pushes it out, a weak constant one does not. This is largely from laboratory work."
+  },
+  {
+   "id": "cg-c-glutamate-2",
+   "sec": "glutamate",
+   "kind": "recall",
+   "q": "Besides NMDA receptors, which other receptors does memantine block?",
+   "a": "**5-HT3** receptors, about as strongly as NMDA receptors, and **nicotinic** receptors more weakly"
+  },
+  {
+   "id": "cg-c-glutamate-3",
+   "sec": "glutamate",
+   "kind": "choice",
+   "stem": "Which term describes a drug that, like memantine, enters the NMDA channel only when the gate is already open?",
+   "options": [
+    "Competitive",
+    "Irreversible",
+    "Partial agonist",
+    "Uncompetitive"
+   ],
+   "answer": 3,
+   "why": "Memantine is an uncompetitive antagonist: it needs the channel to be open before it can enter.",
+   "whyNot": [
+    "Competitive is the word used for galantamine at acetylcholinesterase.",
+    "Memantine goes on and off the channel quickly and does not cling.",
+    "A partial agonist passes on some signal; memantine is an antagonist at the channel.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-glutamate-4",
+   "sec": "glutamate",
+   "kind": "choice",
+   "stem": "What does the US label of memantine say about the loss of nerve cells?",
+   "options": [
+    "It slows the loss in severe dementia",
+    "It stops the loss by blocking excitotoxicity",
+    "No evidence that it prevents or slows it",
+    "It delays the loss if started at an early stage"
+   ],
+   "answer": 2,
+   "why": "The label speaks only of a hypothesis and adds that there is no evidence that memantine prevents or slows nerve cell loss.",
+   "whyNot": [
+    "The label makes no claim of slowing cell loss at any stage.",
+    "Excitotoxicity is a hypothesis, and no protection of cells has been shown.",
+    "",
+    "The label claims no delay; its labelled dementia stage is moderate to severe."
+   ]
+  },
+  {
+   "id": "cg-c-glutamate-5",
+   "sec": "glutamate",
+   "kind": "choice",
+   "stem": "With which group of drugs does the memantine label ask for caution in combination?",
+   "options": [
+    "Donepezil, galantamine, rivastigmine",
+    "Ketamine, amantadine, dextromethorphan",
+    "Ketoconazole, quinidine, carbamazepine",
+    "Lecanemab, donanemab and other antibodies"
+   ],
+   "answer": 1,
+   "why": "These also act at the NMDA receptor, and the label names all three for caution.",
+   "whyNot": [
+    "Memantine is not a cholinesterase inhibitor, so it can be added to one.",
+    "",
+    "These change donepezil levels through liver enzyme inhibition or induction.",
+    "The antibodies are broken down like other proteins, with no enzyme interactions expected."
+   ]
+  },
+  {
+   "id": "cg-c-amyloid-1",
+   "sec": "amyloid",
+   "kind": "recall",
+   "q": "What happens when APP is cut first by alpha-secretase, compared with beta-secretase then gamma-secretase?",
+   "a": "**Alpha** cuts inside the amyloid piece, so amyloid-beta **cannot form**. **Beta then gamma** releases **amyloid-beta**."
+  },
+  {
+   "id": "cg-c-amyloid-2",
+   "sec": "amyloid",
+   "kind": "recall",
+   "q": "Give two arguments against amyloid being the whole explanation of Alzheimer disease.",
+   "a": "Any two: many older people with **normal thinking have plaques**; **tau and cell loss** match symptoms better; clearing plaque slowed decline only **slightly**; earlier antibodies and secretase drugs **failed**; **inherited cases are a small share**."
+  },
+  {
+   "id": "cg-c-amyloid-3",
+   "sec": "amyloid",
+   "kind": "choice",
+   "stem": "Which form of amyloid-beta is thought to be the most toxic?",
+   "options": [
+    "Insoluble plaques",
+    "Soluble oligomers",
+    "Single cut pieces",
+    "Intracellular tangles"
+   ],
+   "answer": 1,
+   "why": "Oligomers are small, soluble and thought to be the most toxic.",
+   "whyNot": [
+    "Plaques are the insoluble end stage; donanemab binds a modified form found there.",
+    "",
+    "These are amyloid-beta just cut from APP, before it clumps.",
+    "Tangles are made of tau, inside the cell, not of amyloid-beta."
+   ]
+  },
+  {
+   "id": "cg-c-amyloid-4",
+   "sec": "amyloid",
+   "kind": "choice",
+   "stem": "Why is ApoE4 testing done before the first dose of an anti-amyloid antibody?",
+   "options": [
+    "It confirms that plaque is present",
+    "It blocks the antibody from binding",
+    "It raises the risk of ARIA",
+    "It sets how fast the drug is cleared"
+   ],
+   "answer": 2,
+   "why": "Besides being the strongest common risk gene, ApoE4 raises the risk of ARIA from the antibodies.",
+   "whyNot": [
+    "ApoE4 is a risk gene; amyloid is proved by PET, spinal fluid or an accurate blood test.",
+    "The guide describes no effect of ApoE4 on antibody binding.",
+    "",
+    "The antibodies are broken down like other proteins, with no enzyme interactions expected."
+   ]
+  },
+  {
+   "id": "cg-c-amyloid-5",
+   "sec": "amyloid",
+   "kind": "choice",
+   "stem": "Which finding is used to support the amyloid cascade hypothesis?",
+   "options": [
+    "Many older people with normal thinking have plaques",
+    "Tau and cell loss match the symptoms more closely",
+    "Drugs against beta- and gamma-secretase have failed",
+    "Down syndrome brings Alzheimer changes early"
+   ],
+   "answer": 3,
+   "why": "Down syndrome gives a third copy of the APP gene, and most people with it show Alzheimer changes by age 40.",
+   "whyNot": [
+    "This counts against it: 30 to 40% of cognitively normal older people have plaques.",
+    "This counts against plaque being the main driver of symptoms.",
+    "These failures, some with harm, are listed against the hypothesis.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-biomarkers-1",
+   "sec": "biomarkers",
+   "kind": "recall",
+   "q": "In spinal fluid, what pattern of amyloid-beta 42 and phosphorylated tau points to Alzheimer pathology, and why is the first one so?",
+   "a": "**Amyloid-beta 42 low**, because it is stuck in the plaques; **phosphorylated tau high**"
+  },
+  {
+   "id": "cg-c-biomarkers-2",
+   "sec": "biomarkers",
+   "kind": "recall",
+   "q": "For a healthy person with a positive amyloid test, how do the 2024 Alzheimer's Association workgroup and International Working Group differ?",
+   "a": "**AA workgroup:** has the disease, at **stage 1**. **IWG:** is **at risk**, and most should not be given the label."
+  },
+  {
+   "id": "cg-c-biomarkers-3",
+   "sec": "biomarkers",
+   "kind": "choice",
+   "stem": "Under the July 2025 Alzheimer's Association guideline, what must a blood test reach to replace amyloid PET or spinal fluid testing when a specialist is assessing someone with impairment?",
+   "options": [
+    "90% sensitivity and 90% specificity",
+    "90% sensitivity and 75% specificity",
+    "75% sensitivity and 90% specificity",
+    "75% sensitivity and 75% specificity"
+   ],
+   "answer": 0,
+   "why": "A test with at least 90% for both can replace PET or spinal fluid; clinical assessment is still needed.",
+   "whyNot": [
+    "",
+    "At this level the test helps rule amyloid out, but does not replace PET or spinal fluid.",
+    "This pairing is not a threshold the guideline gives.",
+    "This is below both thresholds that the guideline sets."
+   ]
+  },
+  {
+   "id": "cg-c-biomarkers-4",
+   "sec": "biomarkers",
+   "kind": "choice",
+   "stem": "Which statement about the plasma p-tau217 to amyloid-beta 42 ratio cleared by the FDA in May 2025 is correct?",
+   "options": [
+    "For screening well people aged 55 or older",
+    "For use as the single test of diagnosis",
+    "For symptomatic people aged 55 or older",
+    "For people of any age with memory loss"
+   ],
+   "answer": 2,
+   "why": "It was cleared for people aged 55 or older with symptoms, in specialist care, and does not stand alone.",
+   "whyNot": [
+    "It is not a screening test, and both 2024 groups advise against clinic testing of healthy people.",
+    "It does not stand alone; the clinical assessment is still needed.",
+    "",
+    "The clearance has an age limit of 55 or older and is for specialist care."
+   ]
+  },
+  {
+   "id": "cg-c-biomarkers-5",
+   "sec": "biomarkers",
+   "kind": "choice",
+   "stem": "Which result on its own is NOT enough to define Alzheimer disease in the 2024 Alzheimer's Association workgroup criteria?",
+   "options": [
+    "Abnormal amyloid PET imaging",
+    "Accurate abnormal blood test",
+    "Accurate abnormal CSF test",
+    "Abnormal tau PET imaging"
+   ],
+   "answer": 3,
+   "why": "One abnormal early (Core 1) marker is enough, but tau PET alone is not; it helps with staging.",
+   "whyNot": [
+    "Amyloid PET is an example of a Core 1 marker that is enough on its own.",
+    "An accurate blood test counts as an early marker that is enough.",
+    "An accurate spinal fluid test counts as an early marker that is enough.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-antibody-how-1",
+   "sec": "antibody-how",
+   "kind": "recall",
+   "q": "What forms of amyloid-beta do lecanemab and donanemab each bind?",
+   "a": "**Lecanemab:** clumped amyloid-beta, soluble and insoluble, best known for **protofibrils**. **Donanemab:** a shortened **pyroglutamate** form found in plaque."
+  },
+  {
+   "id": "cg-c-antibody-how-2",
+   "sec": "antibody-how",
+   "kind": "recall",
+   "q": "Why is a \"cleared\" amyloid PET not the same as a healed brain, and what does this mean for who is treated?",
+   "a": "People **keep declining**, only more slowly: by the time memory fails, **tau has spread and cells are lost**, and other illnesses often share the brain. This is **one reason** treatment is limited to **early disease**."
+  },
+  {
+   "id": "cg-c-antibody-how-3",
+   "sec": "antibody-how",
+   "kind": "choice",
+   "stem": "For which antibody does the guide say to consider stopping once plaque has gone?",
+   "options": [
+    "Donanemab",
+    "Lecanemab",
+    "Both antibodies",
+    "Neither antibody"
+   ],
+   "answer": 0,
+   "why": "With donanemab, stopping is considered when plaque has cleared.",
+   "whyNot": [
+    "",
+    "Lecanemab goes on, with an option of less frequent or weekly small doses after 18 months.",
+    "Lecanemab treatment continues after plaque has gone.",
+    "Donanemab is one for which stopping is considered."
+   ]
+  },
+  {
+   "id": "cg-c-antibody-how-4",
+   "sec": "antibody-how",
+   "kind": "choice",
+   "stem": "People with which vessel disorder are at higher risk of ARIA from the antibodies?",
+   "options": [
+    "Atherosclerosis of the carotids",
+    "Cerebral amyloid angiopathy",
+    "Hypertensive small vessel disease",
+    "Giant cell arteritis of the scalp"
+   ],
+   "answer": 1,
+   "why": "Amyloid lies in small vessel walls, and people whose vessels are full of it are at higher risk.",
+   "whyNot": [
+    "The guide links ARIA to amyloid in small vessel walls, not to carotid disease.",
+    "",
+    "The disorder the guide names is defined by amyloid in the vessel walls.",
+    "The guide gives no link between arteritis and ARIA."
+   ]
+  },
+  {
+   "id": "cg-c-pk-1",
+   "sec": "pk",
+   "kind": "recall",
+   "q": "With many enzyme-active drugs on the chart, which cholinesterase inhibitor avoids the CYP system, and where does its trouble lie instead?",
+   "a": "**Rivastigmine** is cleared by esterases, not CYP. Watch **patches, skin, stomach** and **beta-blockers**."
+  },
+  {
+   "id": "cg-c-pk-3",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "A patient has a side effect on donepezil. What does its half-life of about 70 hours imply?",
+   "options": [
+    "The effect clears within a few hours",
+    "The effect is slow to go after stopping",
+    "The drug must be taken twice each day",
+    "The level cannot be changed by others"
+   ],
+   "answer": 1,
+   "why": "Donepezil leaves slowly, so a side effect takes just as long to go.",
+   "whyNot": [
+    "A few hours fits a short half-life, such as rivastigmine at about 1.5 hours by mouth.",
+    "",
+    "Donepezil is given once a day, or as a patch every 7 days.",
+    "CYP3A4 and 2D6 inhibitors raise the level and inducers lower it."
+   ]
+  },
+  {
+   "id": "cg-c-chei-3",
+   "sec": "chei",
+   "kind": "choice",
+   "stem": "Which finding in trials of galantamine concerns people with mild cognitive impairment?",
+   "options": [
+    "Prevention of later dementia",
+    "More deaths than on placebo",
+    "A clear gain in daily function",
+    "More liver failure than placebo"
+   ],
+   "answer": 1,
+   "why": "There were 13 deaths in 1,026 on galantamine against 1 in 1,022 on placebo, and it is not approved for that use.",
+   "whyNot": [
+    "Galantamine is labelled for mild to moderate dementia, not for impairment before it.",
+    "",
+    "Galantamine is not approved for mild cognitive impairment.",
+    "Liver impairment sets a dose cap for galantamine; the trial signal was deaths."
+   ]
+  },
+  {
+   "id": "cg-c-chei-4",
+   "sec": "chei",
+   "kind": "choice",
+   "stem": "How long do rivastigmine capsules wait, at least, between dose steps in Parkinson disease dementia?",
+   "options": [
+    "2 weeks",
+    "8 weeks",
+    "1 week",
+    "4 weeks"
+   ],
+   "answer": 3,
+   "why": "Capsules wait at least 2 weeks per step in Alzheimer disease and 4 in Parkinson disease dementia.",
+   "whyNot": [
+    "Two weeks is the minimum step for capsules in Alzheimer disease.",
+    "The minimum in Parkinson disease dementia is shorter, at 4 weeks.",
+    "Every recommended minimum step for these drugs is longer than one week.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-chei-5",
+   "sec": "chei",
+   "kind": "choice",
+   "stem": "What did the Cochrane pooling find for donepezil 23 mg compared with 10 mg?",
+   "options": [
+    "No clear gain and more dropouts",
+    "A clear gain and fewer dropouts",
+    "A clear gain with similar nausea",
+    "A gain on the overall rating"
+   ],
+   "answer": 0,
+   "why": "Cochrane found no significant advantage on any main measure, with about twice the odds of dropping out.",
+   "whyNot": [
+    "",
+    "The pooled result showed no significant advantage, and dropouts went up.",
+    "Nausea was 12% with 23 mg against 3% with 10 mg.",
+    "Even the company trial found no gain on the overall rating."
+   ]
+  },
+  {
+   "id": "cg-c-chei-evidence-1",
+   "sec": "chei-evidence",
+   "kind": "recall",
+   "q": "In the DOMINO-AD trial (moderate or severe disease, already on donepezil), what happened over a year to those who continued compared with those who stopped?",
+   "a": "**Higher MMSE** (by 1.9 points) and **better daily tasks** (by 3.0 points); only the MMSE difference passed the trial's own mark for being worth having"
+  },
+  {
+   "id": "cg-c-chei-evidence-2",
+   "sec": "chei-evidence",
+   "kind": "choice",
+   "stem": "For what did Cochrane (2018) find no significant difference between donepezil 10 mg and placebo at about 6 months?",
+   "options": [
+    "Thinking on the ADAS-Cog",
+    "The score on the MMSE",
+    "Behaviour of the patient",
+    "Clinician's overall rating"
+   ],
+   "answer": 2,
+   "why": "There was no significant difference in behaviour or quality of life, so families should not be promised calm.",
+   "whyNot": [
+    "ADAS-Cog was about 2.67 points better with donepezil.",
+    "MMSE was about 1.05 points better with donepezil.",
+    "",
+    "The odds of improvement on the clinician's rating were 1.92 times higher."
+   ]
+  },
+  {
+   "id": "cg-c-chei-evidence-3",
+   "sec": "chei-evidence",
+   "kind": "choice",
+   "stem": "How much better was thinking on the MMSE with donepezil 10 mg than with placebo at about 6 months?",
+   "options": [
+    "About 4 points",
+    "About 7 points",
+    "About 1 point",
+    "No difference"
+   ],
+   "answer": 2,
+   "why": "The difference was 1.05 points, about one question.",
+   "whyNot": [
+    "The gain was far smaller, about one question on the MMSE.",
+    "The gain was modest, and many families will not notice it.",
+    "",
+    "MMSE did differ; behaviour and quality of life did not."
+   ]
+  },
+  {
+   "id": "cg-c-chei-evidence-5",
+   "sec": "chei-evidence",
+   "kind": "choice",
+   "stem": "In the DOMINO-AD follow-up, how did stopping donepezil relate to moving to a nursing home?",
+   "options": [
+    "Risk doubled across four years",
+    "No difference in the first year",
+    "Risk halved in the first year",
+    "Risk doubled in the first year"
+   ],
+   "answer": 3,
+   "why": "The hazard ratio in the first year was 2.09, with no difference in the three years after. This was an exploratory analysis.",
+   "whyNot": [
+    "There was no difference in the three years after the first.",
+    "The first year is where the difference was seen.",
+    "Stopping raised the risk; it did not lower it.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-memantine-1",
+   "sec": "memantine",
+   "kind": "recall",
+   "q": "At a creatinine clearance of **5 to 29 mL/min**, what does the memantine target dose fall to?",
+   "a": "**5 mg twice a day** (immediate-release) or **14 mg** a day (extended-release)"
+  },
+  {
+   "id": "cg-c-memantine-2",
+   "sec": "memantine",
+   "kind": "recall",
+   "q": "How should extended-release memantine and the memantine–donepezil capsule be taken by someone who has trouble swallowing capsules?",
+   "a": "**Open onto applesauce**. Never crush or chew."
+  },
+  {
+   "id": "cg-c-memantine-3",
+   "sec": "memantine",
+   "kind": "choice",
+   "stem": "Who is the fixed capsule of memantine ER with donepezil meant for?",
+   "options": [
+    "People starting a first drug",
+    "People stable on donepezil 10 mg",
+    "People with mild disease",
+    "People who cannot take donepezil"
+   ],
+   "answer": 1,
+   "why": "It is for moderate to severe Alzheimer dementia in people already stable on donepezil 10 mg, whether or not they already take memantine.",
+   "whyNot": [
+    "The fixed capsule is not a first drug.",
+    "",
+    "Memantine is not labelled for mild disease and probably does not help there.",
+    "The capsule contains donepezil; memantine alone suits those who cannot take an inhibitor."
+   ]
+  },
+  {
+   "id": "cg-c-memantine-5",
+   "sec": "memantine",
+   "kind": "choice",
+   "stem": "According to Cochrane (2019), what can memantine be expected to do in mild Alzheimer disease?",
+   "options": [
+    "A small gain in daily function",
+    "A large gain in thinking",
+    "A clear effect on agitation",
+    "Probably no better than placebo"
+   ],
+   "answer": 3,
+   "why": "The small benefit was found in moderate to severe disease. In mild disease memantine is probably no better than placebo, and it is not labelled there.",
+   "whyNot": [
+    "That small benefit was found in moderate to severe disease.",
+    "No large gain was found at any stage.",
+    "Memantine did not treat agitation.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-combination-1",
+   "sec": "combination",
+   "kind": "recall",
+   "q": "How do you test whether adding memantine to a cholinesterase inhibitor is helping one patient?",
+   "a": "Choose **two or three targets** with the carer, write them down and review them; **withdraw the second drug** if nothing has changed"
+  },
+  {
+   "id": "cg-c-combination-2",
+   "sec": "combination",
+   "kind": "choice",
+   "stem": "For moderate Alzheimer disease, already on a cholinesterase inhibitor, what does NICE NG97 say about memantine?",
+   "options": [
+    "Consider adding it",
+    "Offer to add it",
+    "Do not add it",
+    "Switch over to it"
+   ],
+   "answer": 0,
+   "why": "NICE: consider adding memantine in moderate disease, and offer it in severe disease.",
+   "whyNot": [
+    "",
+    "Offering it is the wording for severe disease.",
+    "NICE supports adding it in moderate and severe disease.",
+    "NICE speaks of adding memantine to the inhibitor, not swapping."
+   ]
+  },
+  {
+   "id": "cg-c-combination-3",
+   "sec": "combination",
+   "kind": "choice",
+   "stem": "What did the DOMINO-AD comparison find when memantine was added for people staying on donepezil for 52 weeks?",
+   "options": [
+    "A large gain in daily tasks",
+    "Faster decline on the MMSE",
+    "No significant extra benefit",
+    "Fewer nursing home moves"
+   ],
+   "answer": 2,
+   "why": "The difference was 0.8 points on the MMSE and 0.5 on daily tasks, not a significant extra benefit.",
+   "whyNot": [
+    "The difference on daily tasks was 0.5, not significant.",
+    "The MMSE difference was 0.8 points and not significant.",
+    "",
+    "The nursing home finding came from stopping donepezil, not from adding memantine."
+   ]
+  },
+  {
+   "id": "cg-c-antibodies-3",
+   "sec": "antibodies",
+   "kind": "choice",
+   "stem": "For anticoagulated patients, what does the EU product information say about starting lecanemab or donanemab?",
+   "options": [
+    "Use great caution",
+    "Halve the infusion",
+    "Do not start",
+    "Start with more MRI"
+   ],
+   "answer": 2,
+   "why": "EU product information says do not start. US labels say use great caution, and expert groups say do not treat.",
+   "whyNot": [
+    "That is the wording of the US labels.",
+    "No reduced-dose route round the anticoagulant is given.",
+    "",
+    "Extra scanning is not offered as the answer in the EU product information."
+   ]
+  },
+  {
+   "id": "cg-c-antibodies-4",
+   "sec": "antibodies",
+   "kind": "choice",
+   "stem": "How recent an MRI does the EU product information ask for before lecanemab or donanemab?",
+   "options": [
+    "Within 6 months",
+    "Within 12 months",
+    "Within 18 months",
+    "Within 24 months"
+   ],
+   "answer": 0,
+   "why": "EU product information asks for a scan within 6 months before either drug.",
+   "whyNot": [
+    "",
+    "That is the older expert advice for lecanemab.",
+    "The EU window is shorter; 18 months is the longest EU course of donanemab.",
+    "The EU window is far shorter, at 6 months."
+   ]
+  },
+  {
+   "id": "cg-c-antibody-evidence-1",
+   "sec": "antibody-evidence",
+   "kind": "recall",
+   "q": "By about how much did lecanemab and donanemab each slow decline in their main trials?",
+   "a": "**Lecanemab 27%**, **donanemab 29%**; the trials differ, so do not compare them directly"
+  },
+  {
+   "id": "cg-c-antibody-evidence-2",
+   "sec": "antibody-evidence",
+   "kind": "recall",
+   "q": "In the EU, which ApoE4 group is left out of the authorisation for lecanemab and donanemab?",
+   "a": "People with **two copies**: the authorisation covers those with one or none"
+  },
+  {
+   "id": "cg-c-antibody-evidence-3",
+   "sec": "antibody-evidence",
+   "kind": "choice",
+   "stem": "What is the longest course of donanemab in the EU authorisation?",
+   "options": [
+    "6 months",
+    "18 months",
+    "12 months",
+    "36 months"
+   ],
+   "answer": 1,
+   "why": "In the EU, donanemab is for people with one or no ApoE4 copy, for at most 18 months.",
+   "whyNot": [
+    "Six months is the EU window for the MRI before treatment.",
+    "",
+    "Twelve months is the older expert advice on MRI age for lecanemab.",
+    "The EU limit is shorter than this."
+   ]
+  },
+  {
+   "id": "cg-c-antibody-evidence-4",
+   "sec": "antibody-evidence",
+   "kind": "choice",
+   "stem": "Where did NICE stand on lecanemab and donanemab as of 27 December 2026?",
+   "options": [
+    "Both finally approved",
+    "No final decision found",
+    "Lecanemab alone approved",
+    "Donanemab alone approved"
+   ],
+   "answer": 1,
+   "why": "Final guidance was held back in July 2026 during price talks, and no final decision was found by 27 December 2026.",
+   "whyNot": [
+    "The June 2025 final draft did not recommend them, and guidance is still pending.",
+    "",
+    "The position is the same for both antibodies.",
+    "The position is the same for both antibodies."
+   ]
+  },
+  {
+   "id": "cg-c-antibody-evidence-5",
+   "sec": "antibody-evidence",
+   "kind": "choice",
+   "stem": "What did the April 2026 Cochrane review of anti-amyloid antibodies conclude, and what was the main objection?",
+   "options": [
+    "Large effect; trials were too short",
+    "No ARIA risk; doses were too low",
+    "Clear benefit; price was ignored",
+    "Trivial effect; pooling hides newer drugs"
+   ],
+   "answer": 3,
+   "why": "Critics answered that pooling mostly failed older drugs with the two that work hides the result.",
+   "whyNot": [
+    "The review called the effect on thinking trivial.",
+    "The dispute was about the size of the effect on thinking.",
+    "Cost is what NICE weighs; the review called the effect trivial.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-boxed-1",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "What does the **US** boxed warning on lecanemab and donanemab cover, and which test does it call for?",
+   "a": "**ARIA** (brain oedema and haemorrhage), which can be fatal; **ApoE4** testing before treatment"
+  },
+  {
+   "id": "cg-c-boxed-3",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "A patient on a cholinesterase inhibitor has no boxed warning on that drug. Which serious risk still needs watching?",
+   "options": [
+    "Brain oedema on MRI",
+    "Liver injury like tacrine",
+    "Slow pulse with fainting",
+    "Microbleeds on MRI"
+   ],
+   "answer": 2,
+   "why": "No box is not a clean bill: these drugs can slow the heart enough to cause fainting and falls, and can cause GI bleeding.",
+   "whyNot": [
+    "That is ARIA, the boxed warning of the two antibodies.",
+    "Liver injury is what tacrine is remembered for.",
+    "",
+    "Microbleeds are part of ARIA with the antibodies."
+   ]
+  },
+  {
+   "id": "cg-c-boxed-4",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "If an antipsychotic is added for agitation in an older person with dementia, what does its own boxed warning concern?",
+   "options": [
+    "Severe liver injury",
+    "Brain oedema on MRI",
+    "A higher risk of death",
+    "Serious skin reactions"
+   ],
+   "answer": 2,
+   "why": "The antipsychotic brings its own box: a higher risk of death in older people with dementia.",
+   "whyNot": [
+    "The box in question concerns mortality, not the liver.",
+    "That is ARIA, boxed on the anti-amyloid antibodies.",
+    "",
+    "Serious skin reactions are a label warning on galantamine."
+   ]
+  },
+  {
+   "id": "cg-c-history-1",
+   "sec": "history",
+   "kind": "recall",
+   "q": "What did aducanumab's approval rest on, and what happened to it?",
+   "a": "**Plaque clearance** without proof of benefit; the maker stopped it and the FDA lists the approval as **withdrawn** (1 November 2024)"
+  },
+  {
+   "id": "cg-c-history-2",
+   "sec": "history",
+   "kind": "choice",
+   "stem": "Which early cholinesterase inhibitor is remembered for liver injury?",
+   "options": [
+    "Tacrine",
+    "Aducanumab",
+    "Physostigmine",
+    "Galantamine"
+   ],
+   "answer": 0,
+   "why": "About a quarter of patients on tacrine had liver enzymes above three times normal; it has been gone from the US market since 2013.",
+   "whyNot": [
+    "",
+    "Aducanumab was the first anti-amyloid antibody to be approved.",
+    "Physostigmine belongs to toxicology, for anticholinergic delirium.",
+    "Galantamine is still used for mild to moderate Alzheimer dementia."
+   ]
+  },
+  {
+   "id": "cg-c-history-3",
+   "sec": "history",
+   "kind": "choice",
+   "stem": "Which cholinesterase inhibitor belongs to toxicology, being used with great care for anticholinergic delirium?",
+   "options": [
+    "Rivastigmine",
+    "Tacrine",
+    "Donepezil",
+    "Physostigmine"
+   ],
+   "answer": 3,
+   "why": "Physostigmine is a cholinesterase inhibitor used, with great care, for anticholinergic delirium.",
+   "whyNot": [
+    "Rivastigmine is for Alzheimer and Parkinson disease dementia.",
+    "Tacrine was an early dementia drug, limited by liver injury.",
+    "Donepezil is the once-daily dementia drug for all stages.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-not-drugs-1",
+   "sec": "not-drugs",
+   "kind": "recall",
+   "q": "In the 2024 Lancet Commission list, which two modifiable risk factors for dementia weigh most?",
+   "a": "**High LDL cholesterol** in midlife and **hearing loss** (7% each); these are whole-population figures"
+  },
+  {
+   "id": "cg-c-not-drugs-2",
+   "sec": "not-drugs",
+   "kind": "choice",
+   "stem": "A patient on donepezil has been taking huperzine A bought as a supplement. What is the concern?",
+   "options": [
+    "A hidden anticoagulant in the bottle",
+    "A second cholinesterase inhibitor",
+    "A blocker of the action of donepezil",
+    "A sedating antihistamine in disguise"
+   ],
+   "answer": 1,
+   "why": "Huperzine A is a cholinesterase inhibitor sold as a supplement and should never be added to donepezil, galantamine or rivastigmine.",
+   "whyNot": [
+    "The bleeding reports in this section concern ginkgo.",
+    "",
+    "Huperzine A acts in the same direction, as an inhibitor.",
+    "Huperzine A is a cholinesterase inhibitor."
+   ]
+  },
+  {
+   "id": "cg-c-not-drugs-3",
+   "sec": "not-drugs",
+   "kind": "choice",
+   "stem": "What did the TEAM-AD trial find with high-dose vitamin E in mild to moderate Alzheimer disease?",
+   "options": [
+    "Better thinking, no change in function",
+    "Slower loss of function, no thinking gain",
+    "Prevention of dementia in healthy adults",
+    "No effect on function or on thinking"
+   ],
+   "answer": 1,
+   "why": "Daily function declined about 19% a year more slowly, with no gain in thinking; 42% did not finish, and NICE says do not offer it.",
+   "whyNot": [
+    "It was the other way round: function, not thinking, differed.",
+    "",
+    "TEAM-AD studied people who already had Alzheimer disease.",
+    "Functional decline was slower, though the trial has limits."
+   ]
+  },
+  {
+   "id": "cg-c-not-drugs-4",
+   "sec": "not-drugs",
+   "kind": "choice",
+   "stem": "For mild cognitive impairment, what does the American guideline recommend?",
+   "options": [
+    "Ginkgo biloba",
+    "Daily aspirin",
+    "Omega-3 capsules",
+    "Regular exercise"
+   ],
+   "answer": 3,
+   "why": "The American guideline recommends regular exercise, about twice a week.",
+   "whyNot": [
+    "The GEM trial found ginkgo did not prevent dementia.",
+    "NICE says aspirin is not to be used to slow Alzheimer disease.",
+    "Omega-3 fatty acids have shown no benefit in dementia.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-gi-weight-1",
+   "sec": "gi-weight",
+   "kind": "recall",
+   "q": "Below which body weights does the guide warn of **more vomiting and weight loss, or more toxicity**, with donepezil 23 mg and with rivastigmine, and what should be done before the first dose?",
+   "a": "**Under 55 kg** on donepezil 23 mg; **under 50 kg** on rivastigmine. **Weigh the patient** first, or nobody will notice the loss."
+  },
+  {
+   "id": "cg-c-gi-weight-2",
+   "sec": "gi-weight",
+   "kind": "recall",
+   "q": "A cholinesterase inhibitor is causing vomiting in a patient who also takes a diuretic. What is the danger to watch for?",
+   "a": "**Dehydration and a fall**, so watch fluid intake."
+  },
+  {
+   "id": "cg-c-gi-weight-3",
+   "sec": "gi-weight",
+   "kind": "choice",
+   "stem": "In the US label figures, which of these showed nausea closest to its own placebo rate?",
+   "options": [
+    "Rivastigmine capsules, 6 to 12 mg",
+    "Rivastigmine patch, 9.5 mg/24 h",
+    "Galantamine at its trial doses",
+    "Donepezil 10 mg raised after 1 week"
+   ],
+   "answer": 1,
+   "why": "The patch had 7% nausea against 5% on placebo. Compare each drug with its own placebo, not across trials.",
+   "whyNot": [
+    "The capsules had nausea in 47% against 12% on placebo, a wide gap.",
+    "",
+    "Galantamine had nausea in 20.7% against 5.5% on placebo.",
+    "Donepezil raised after 1 week had nausea in 19% against 6% on placebo."
+   ]
+  },
+  {
+   "id": "cg-c-gi-weight-4",
+   "sec": "gi-weight",
+   "kind": "choice",
+   "stem": "Which pair of cholinesterase inhibitors does the guide say to give with food, where their labels say so?",
+   "options": [
+    "Donepezil and rivastigmine patch",
+    "Donepezil and galantamine capsules",
+    "Galantamine and rivastigmine capsules",
+    "Rivastigmine patch and galantamine"
+   ],
+   "answer": 2,
+   "why": "The guide names galantamine and rivastigmine capsules as the ones to give with food.",
+   "whyNot": [
+    "The patch is the option to think of when capsules are not tolerated; it goes on the skin.",
+    "Galantamine is in the food group, but the guide does not put donepezil there.",
+    "",
+    "The patch goes on the skin; the food advice concerns the capsules."
+   ]
+  },
+  {
+   "id": "cg-c-gi-weight-5",
+   "sec": "gi-weight",
+   "kind": "choice",
+   "stem": "Rivastigmine capsules are causing troublesome nausea. Which change does the guide suggest considering?",
+   "options": [
+    "Raising the dose more quickly",
+    "Changing to donepezil 23 mg",
+    "Giving the doses before meals",
+    "Switching to the patch form"
+   ],
+   "answer": 3,
+   "why": "Think of the patch if capsules are not tolerated; stepping back a dose or stopping are the other options.",
+   "whyNot": [
+    "Fast dose steps are where the vomiting comes from, so the advice is to go slowly.",
+    "Donepezil 23 mg had more nausea than 10 mg in the same trial, 12% against 3%.",
+    "The advice is to give with food where the label says so.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-heart-1",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "Fainting, collapse or a very slow pulse **now** in a patient on a cholinesterase inhibitor **tablet or capsule**: what are the first steps?",
+   "a": "**Hold the next dose**, take an **ECG**, call for **senior help** and follow the hospital protocol."
+  },
+  {
+   "id": "cg-c-heart-2",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "How often does the NHS pharmacy service advise checking the pulse on a cholinesterase inhibitor?",
+   "a": "**Before the first dose** and after each dose change: **monthly** after a change, then **every 6 months**."
+  },
+  {
+   "id": "cg-c-heart-3",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "On CredibleMeds, which cholinesterase inhibitor is in the group with a **known** risk of torsade de pointes?",
+   "options": [
+    "Donepezil",
+    "Galantamine",
+    "Rivastigmine",
+    "Memantine"
+   ],
+   "answer": 0,
+   "why": "Donepezil is in the known-risk group; in the case reports reviewed, patients also had two or more other risks.",
+   "whyNot": [
+    "",
+    "Galantamine is in the group with a risk under certain conditions.",
+    "Rivastigmine is in none of the groups, for lack of data.",
+    "Memantine is not a cholinesterase inhibitor; it blocks NMDA receptors."
+   ]
+  },
+  {
+   "id": "cg-c-heart-4",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "What do the 2023 Beers Criteria say about cholinesterase inhibitors and fainting?",
+   "options": [
+    "Keep them on once a pacemaker is fitted",
+    "Halve the dose if the ECG looks normal",
+    "Avoid them if a slow pulse could be why",
+    "Avoid them just in known heart disease"
+   ],
+   "answer": 2,
+   "why": "The Beers Criteria say to avoid these drugs when fainting may be due to a slow pulse.",
+   "whyNot": [
+    "The guide warns against answering with a pacemaker before asking whether the tablet is needed.",
+    "A normal set of tests does not clear the drug; suspect it early and look for other causes.",
+    "",
+    "The labels say every patient should be considered at risk, not only those with heart disease."
+   ]
+  },
+  {
+   "id": "cg-c-heart-5",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "Which statement about an ECG and cholinesterase inhibitors matches the guide?",
+   "options": [
+    "It is needed for everyone, as a pulse check is",
+    "Consider it for QT risk, heart disease or slow pulse",
+    "It is needed just once a patient has fainted",
+    "It is not needed if the drug is rivastigmine"
+   ],
+   "answer": 1,
+   "why": "Pulse is for everyone; an ECG is considered when there is a particular QT risk, heart disease or a slow pulse.",
+   "whyNot": [
+    "The pulse is checked in everyone; an ECG is not needed for all.",
+    "",
+    "An ECG is also considered beforehand for QT risk, heart disease or a slow pulse.",
+    "Rivastigmine is unlisted on CredibleMeds for lack of data, which does not remove the pulse and heart checks."
+   ]
+  },
+  {
+   "id": "cg-c-cholinergic-1",
+   "sec": "cholinergic",
+   "kind": "recall",
+   "q": "How is **allergic contact dermatitis** from the rivastigmine patch told apart from ordinary redness under it?",
+   "a": "It **spreads beyond the edge**, gets **more intense**, or has **not clearly improved 48 hours** after the patch came off. Then the drug stops."
+  },
+  {
+   "id": "cg-c-cholinergic-2",
+   "sec": "cholinergic",
+   "kind": "recall",
+   "q": "A patient on donepezil develops stiffness, fever or dark urine but takes no antipsychotic. What should you do?",
+   "a": "**Stop the drug** and call for **senior help at once**, following the hospital protocol. NMS and rhabdomyolysis are rare reports."
+  },
+  {
+   "id": "cg-c-cholinergic-3",
+   "sec": "cholinergic",
+   "kind": "choice",
+   "stem": "Which of these medicines does the guide say not to use with rivastigmine?",
+   "options": [
+    "Paracetamol",
+    "Amantadine",
+    "Acetazolamide",
+    "Metoclopramide"
+   ],
+   "answer": 3,
+   "why": "Under movement effects (tremor, more so in Parkinson disease) the guide says no metoclopramide with rivastigmine.",
+   "whyNot": [
+    "Paracetamol is mentioned as possible premedication before later antibody infusions.",
+    "Amantadine is an NMDA blocker, named as a caution with memantine.",
+    "Acetazolamide is named because it can make urine alkaline and affect memantine.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-cholinergic-5",
+   "sec": "cholinergic",
+   "kind": "choice",
+   "stem": "Before surgery, why should the anaesthetist be told that a patient takes a cholinesterase inhibitor?",
+   "options": [
+    "Atropine stops working in theatre",
+    "Succinylcholine-type block is stronger",
+    "Local anaesthetics last far less long",
+    "Succinylcholine-type block is weaker"
+   ],
+   "answer": 1,
+   "why": "Cholinesterase inhibitors strengthen the block from succinylcholine-type relaxants.",
+   "whyNot": [
+    "Atropine is the named antidote in donepezil and galantamine overdose.",
+    "",
+    "The guide's anaesthetic concern is with muscle relaxants.",
+    "The effect is the opposite: the block is stronger."
+   ]
+  },
+  {
+   "id": "cg-c-patch-1",
+   "sec": "patch",
+   "kind": "recall",
+   "q": "What are the four daily steps for a rivastigmine patch?",
+   "a": "**Take off** the old patch; **look** over the whole body for a forgotten one; **put on** one new patch on clean, dry, hairless, healthy skin; **write down** place and time."
+  },
+  {
+   "id": "cg-c-patch-2",
+   "sec": "patch",
+   "kind": "recall",
+   "q": "What does the UK regulator say should be in place before a rivastigmine patch is started?",
+   "a": "A **carer who can put it on and check it**."
+  },
+  {
+   "id": "cg-c-patch-3",
+   "sec": "patch",
+   "kind": "choice",
+   "stem": "Which statement correctly compares how often the rivastigmine and donepezil patches are changed?",
+   "options": [
+    "Donepezil daily, rivastigmine every 7 days",
+    "Rivastigmine daily, donepezil every 3 days",
+    "Rivastigmine daily, donepezil every 7 days",
+    "Both are changed every day at the same time"
+   ],
+   "answer": 2,
+   "why": "The rivastigmine patch is changed every day and the donepezil patch every 7 days.",
+   "whyNot": [
+    "The two rhythms are the other way round.",
+    "Rivastigmine is daily, but the donepezil patch is changed weekly.",
+    "",
+    "Only the rivastigmine patch is a daily patch."
+   ]
+  },
+  {
+   "id": "cg-c-patch-5",
+   "sec": "patch",
+   "kind": "choice",
+   "stem": "A donepezil patch falls off. What does the US label advise?",
+   "options": [
+    "New patch at once, usual time next day",
+    "Wait for the next weekly changing day",
+    "Put the same patch back on with tape",
+    "New patch at once, then keep it 7 days"
+   ],
+   "answer": 3,
+   "why": "For donepezil a new patch goes on at once and then stays for 7 days.",
+   "whyNot": [
+    "That is the advice for a rivastigmine patch that falls off.",
+    "A new donepezil patch goes on straight away.",
+    "The label advice is a new patch at once.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-memantine-safety-1",
+   "sec": "memantine-safety",
+   "kind": "recall",
+   "q": "Name situations that make the urine **alkaline** and so sharply reduce memantine clearance.",
+   "a": "**Acetazolamide, topiramate, sodium bicarbonate, renal tubular acidosis, severe urinary infection** or a **sudden change of diet**."
+  },
+  {
+   "id": "cg-c-memantine-safety-2",
+   "sec": "memantine-safety",
+   "kind": "recall",
+   "q": "A patient on memantine is confused and has a urinary infection. What does the guide advise?",
+   "a": "It may be delirium, the illness and the drug together: **check creatinine**, **treat the infection**, and **ask a senior or pharmacist** whether to lower or pause memantine."
+  },
+  {
+   "id": "cg-c-memantine-safety-4",
+   "sec": "memantine-safety",
+   "kind": "choice",
+   "stem": "In severe kidney impairment (CrCl 5 to 29 mL/min), what happens to memantine exposure?",
+   "options": [
+    "It falls by about 80%",
+    "It rises by about 10%",
+    "It rises by about 115%",
+    "It stays about the same"
+   ],
+   "answer": 2,
+   "why": "Exposure rises by about 115%, so the dose target is halved.",
+   "whyNot": [
+    "About 80% is the fall in clearance at urine pH 8.",
+    "10.1% is the share who stopped memantine for side effects in trials.",
+    "",
+    "Memantine depends on the kidney, and the dose target is halved here."
+   ]
+  },
+  {
+   "id": "cg-c-aria-1",
+   "sec": "aria",
+   "kind": "recall",
+   "q": "Amyloid-related imaging abnormalities come in an **E** and an **H** form. What does each show?",
+   "a": "**ARIA-E:** oedema or fluid. **ARIA-H:** blood, as **microbleeds** or **superficial siderosis**."
+  },
+  {
+   "id": "cg-c-aria-2",
+   "sec": "aria",
+   "kind": "recall",
+   "q": "Under the **EU product information**, when should **either** anti-amyloid antibody be stopped for good because of bleeding?",
+   "a": "After a **brain bleed over 1 cm** or **severe ARIA-H**."
+  },
+  {
+   "id": "cg-c-aria-3",
+   "sec": "aria",
+   "kind": "choice",
+   "stem": "On the US lecanemab label grading, how many new microbleeds make ARIA-H **severe**?",
+   "options": [
+    "10 or more",
+    "5 or more",
+    "3 or more",
+    "20 or more"
+   ],
+   "answer": 0,
+   "why": "Mild is up to 4, moderate 5 to 9 and severe 10 or more new microbleeds.",
+   "whyNot": [
+    "",
+    "5 to 9 new microbleeds is the moderate grade.",
+    "Up to 4 new microbleeds is the mild grade.",
+    "The severe grade starts well below this, at 10."
+   ]
+  },
+  {
+   "id": "cg-c-aria-4",
+   "sec": "aria",
+   "kind": "choice",
+   "stem": "Under the US labels, a routine MRI shows **mild ARIA-H** and the patient has symptoms. What happens to the antibody?",
+   "options": [
+    "It is continued",
+    "It is halved",
+    "It is suspended",
+    "It is stopped for good"
+   ],
+   "answer": 2,
+   "why": "Mild ARIA-H with symptoms is suspended, and resumed only when stable and symptoms have gone.",
+   "whyNot": [
+    "Mild ARIA-H is continued only when there are no symptoms.",
+    "Dose halving is not one of the actions; the choices are continue, suspend or stop.",
+    "",
+    "Deciding on a permanent stop is for severe ARIA-H or a bleed over 1 cm."
+   ]
+  },
+  {
+   "id": "cg-c-aria-5",
+   "sec": "aria",
+   "kind": "choice",
+   "stem": "What do the **expert groups** advise about a thrombolytic for stroke-like symptoms in someone on an anti-amyloid antibody?",
+   "options": [
+    "Give it, but at a lower dose than usual",
+    "Give it once a plain CT has been reported",
+    "Give it after the first 14 weeks of therapy",
+    "Do not give it to these patients"
+   ],
+   "answer": 3,
+   "why": "The expert groups advise against thrombolytics altogether; clot-busting drugs have been followed by fatal brain bleeding. Call for senior help and the stroke team at once.",
+   "whyNot": [
+    "The expert groups advise against thrombolytics altogether, at any dose.",
+    "ARIA must be excluded with an urgent MRI, and the expert groups still advise against thrombolytics.",
+    "ARIA can happen at any time, not just early on.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-infusion-1",
+   "sec": "infusion",
+   "kind": "recall",
+   "q": "Swelling of the face or tongue, wheeze or collapse during an antibody infusion: what do you do, and what does it mean for later doses?",
+   "a": "Anaphylaxis: **stop the infusion**, call for **senior help** and follow the **anaphylaxis protocol**. The drug is **contraindicated** afterwards."
+  },
+  {
+   "id": "cg-c-infusion-2",
+   "sec": "infusion",
+   "kind": "recall",
+   "q": "What do the labels advise for an ordinary infusion reaction, and before later doses?",
+   "a": "**Slow or stop** the drip and treat. Before later doses consider an **antihistamine, paracetamol, anti-inflammatory or steroid**."
+  },
+  {
+   "id": "cg-c-infusion-3",
+   "sec": "infusion",
+   "kind": "choice",
+   "stem": "For at least how long should a patient be watched after a donanemab infusion?",
+   "options": [
+    "10 minutes",
+    "30 minutes",
+    "2 hours",
+    "24 hours"
+   ],
+   "answer": 1,
+   "why": "The guide says to watch for at least 30 minutes after donanemab.",
+   "whyNot": [
+    "The guide gives a longer minimum than this.",
+    "",
+    "The minimum stated for donanemab is shorter than this.",
+    "24 hours is the minimum wait before a new rivastigmine patch after overdose."
+   ]
+  },
+  {
+   "id": "cg-c-infusion-4",
+   "sec": "infusion",
+   "kind": "choice",
+   "stem": "A patient has a headache in the days after an antibody infusion. What is the right approach?",
+   "options": [
+    "Get urgent review and an MRI for ARIA",
+    "Record it as an infusion reaction and move on",
+    "Give premedication before the next infusion",
+    "Wait for the next planned scan to look at it"
+   ],
+   "answer": 0,
+   "why": "Headache and nausea can be an infusion reaction or ARIA. Do not write it off: it needs urgent senior review and MRI.",
+   "whyNot": [
+    "",
+    "Headache belongs to both a reaction and ARIA, so it should not be written off.",
+    "Premedication is for reactions and does not exclude ARIA.",
+    "Symptoms call for urgent review and MRI, not the routine schedule."
+   ]
+  },
+  {
+   "id": "cg-c-infusion-5",
+   "sec": "infusion",
+   "kind": "choice",
+   "stem": "In the donanemab trial the brain lost more volume than on placebo. What should a patient who asks be told?",
+   "options": [
+    "Its long-term meaning is unknown",
+    "It is proven to be harmless",
+    "It is proven to cause decline",
+    "It did not differ from placebo"
+   ],
+   "answer": 0,
+   "why": "One group calls it pseudo-atrophy from plaque leaving, but adds that the long-term meaning is unknown.",
+   "whyNot": [
+    "",
+    "Harmlessness has not been shown.",
+    "No such proof is reported.",
+    "Whole-brain loss was greater than on placebo."
+   ]
+  },
+  {
+   "id": "cg-c-overdose-1",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "In a cholinesterase inhibitor overdose, why must breathing be watched even after atropine has improved the pulse?",
+   "a": "Atropine dries the lungs and speeds the heart but **does not restore muscle strength**: respiratory muscles use **nicotinic** receptors."
+  },
+  {
+   "id": "cg-c-overdose-2",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "What are the first steps in a suspected cholinesterase inhibitor overdose?",
+   "a": "**Airway, breathing, circulation**; **remove every patch**; **ECG and monitor**; call for **senior help**, follow the protocol or **poison centre**, and ask what else was taken."
+  },
+  {
+   "id": "cg-c-overdose-3",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Which picture points to a **cholinergic** rather than an anticholinergic toxidrome?",
+   "options": [
+    "Dry, hot skin and big pupils",
+    "Raised pressure and ECG changes",
+    "Agitation and visual hallucinations",
+    "Wet, vomiting, slow pulse"
+   ],
+   "answer": 3,
+   "why": "Wet, vomiting and a slow pulse mean cholinergic; dry, hot, fast pulse and big pupils mean anticholinergic.",
+   "whyNot": [
+    "This is the anticholinergic picture.",
+    "These are listed under memantine overdose.",
+    "These are listed as early features of memantine overdose.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-overdose-4",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Which drug's overdose has **no named antidote**, so care is supportive?",
+   "options": [
+    "Donepezil",
+    "Memantine",
+    "Galantamine",
+    "Donepezil patch"
+   ],
+   "answer": 1,
+   "why": "Memantine has no named antidote. Acid urine speeds it out, which is a specialist decision.",
+   "whyNot": [
+    "Atropine is named on the donepezil label.",
+    "",
+    "Atropine is named on the galantamine label.",
+    "It contains donepezil, a cholinesterase inhibitor, and atropine is named for donepezil."
+   ]
+  },
+  {
+   "id": "cg-c-overdose-5",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Why can toxicity from a **donepezil patch** go on for days after it is removed?",
+   "options": [
+    "Its level falls with a long half-life",
+    "Dialysis puts the drug back in blood",
+    "It keeps releasing drug once removed",
+    "Its level halves in about 3 hours"
+   ],
+   "answer": 0,
+   "why": "After removal a donepezil patch leaves over days, with a half-life of about 91 hours.",
+   "whyNot": [
+    "",
+    "What the guide says about dialysis is that the rivastigmine label finds it not useful.",
+    "A patch releases until it is taken off; after that the body still has to clear the drug.",
+    "About every 3 hours is how fast rivastigmine falls after patch removal."
+   ]
+  },
+  {
+   "id": "cg-c-anticholinergic-burden-1",
+   "sec": "anticholinergic-burden",
+   "kind": "recall",
+   "q": "In the prescribing cascade with a cholinesterase inhibitor, what are the steps and why is the end result a problem?",
+   "a": "The inhibitor brings on **urgency and leaking**, someone adds a **bladder drug** that blocks acetylcholine, and the two drugs then **work against each other** in one old brain."
+  },
+  {
+   "id": "cg-c-anticholinergic-burden-2",
+   "sec": "anticholinergic-burden",
+   "kind": "recall",
+   "q": "Higher long-term exposure to anticholinergics has been linked with more dementia. Why is this not proof of cause?",
+   "a": "It is an **association**: early dementia itself brings on **symptoms that are treated** with these drugs."
+  },
+  {
+   "id": "cg-c-anticholinergic-burden-3",
+   "sec": "anticholinergic-burden",
+   "kind": "choice",
+   "stem": "What do the 2023 Beers Criteria say about strongly anticholinergic drugs?",
+   "options": [
+    "Allow one of them in dementia, with a regular medication review",
+    "Avoid them in dementia or delirium, and avoid two together",
+    "Allow them in dementia if a cholinesterase inhibitor is given",
+    "Avoid them in delirium, but allow two of them in stable dementia"
+   ],
+   "answer": 1,
+   "why": "Beers: avoid strongly anticholinergic drugs in people with dementia or delirium, and avoid giving two of them together.",
+   "whyNot": [
+    "Regular review is what NICE asks for antipsychotics in dementia; Beers says to avoid these drugs.",
+    "",
+    "An inhibitor raises acetylcholine while these drugs block it, so the two work against each other.",
+    "The criteria name dementia as well as delirium, and advise against giving two together."
+   ]
+  },
+  {
+   "id": "cg-c-anticholinergic-burden-4",
+   "sec": "anticholinergic-burden",
+   "kind": "choice",
+   "stem": "Which of these SSRIs is named as strongly anticholinergic and is on the Beers list?",
+   "options": [
+    "Sertraline",
+    "Citalopram",
+    "Paroxetine",
+    "Escitalopram"
+   ],
+   "answer": 2,
+   "why": "Paroxetine is the SSRI in the strongly anticholinergic group, and it is on the Beers list.",
+   "whyNot": [
+    "Sertraline is not in the strongly anticholinergic group; it was one of two antidepressants tried against placebo for depression in dementia.",
+    "Citalopram was tried for agitation, where 30 mg lengthened QTc and lowered the MMSE.",
+    "",
+    "Escitalopram gave no clear benefit for agitation, with QT prolongation and more falls."
+   ]
+  },
+  {
+   "id": "cg-c-anticholinergic-burden-5",
+   "sec": "anticholinergic-burden",
+   "kind": "recall",
+   "q": "At which two points does NICE say to consider cutting anticholinergic medicines?",
+   "a": "When deciding whether to **refer someone with suspected dementia**, and at **medication reviews**."
+  },
+  {
+   "id": "cg-c-stopping-1",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "A patient with dementia is worse a week after a cholinesterase inhibitor was stopped. In what order do you think of causes?",
+   "a": "**Delirium** first, then **withdrawal**, then **the illness itself**."
+  },
+  {
+   "id": "cg-c-stopping-2",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "In a planned trial of stopping, how does the Australian guideline (2018) step down a cholinesterase inhibitor or memantine?",
+   "a": "**Halve the dose**, or go down one strength, **every 4 weeks** to the lowest strength, then stop; review after about 4 weeks, sooner if worried."
+  },
+  {
+   "id": "cg-c-stopping-3",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "Galantamine has been missed for 5 days and is to be restarted. At what dose?",
+   "options": [
+    "At the lowest dose, then build up again",
+    "At the previous dose, with no build-up",
+    "At half the previous dose for four weeks",
+    "At the previous dose, doubled for one day"
+   ],
+   "answer": 0,
+   "why": "After more than 3 days off galantamine or rivastigmine, begin again at the lowest dose and build back up to the dose that worked.",
+   "whyNot": [
+    "",
+    "After more than 3 days off galantamine, the previous dose is not resumed: restart at the lowest dose.",
+    "Halving every 4 weeks is how the dose is stepped down in a planned stop.",
+    "The restart is at the lowest dose, never above the old one."
+   ]
+  },
+  {
+   "id": "cg-c-stopping-4",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "Which statement matches NICE on stopping a cholinesterase inhibitor?",
+   "options": [
+    "Severe dementia is a reason to try stopping",
+    "Stop it once twelve months have passed",
+    "Taper it even after a serious side effect",
+    "Do not stop it because of severity alone"
+   ],
+   "answer": 3,
+   "why": "NICE says not to stop a cholinesterase inhibitor because of severity alone.",
+   "whyNot": [
+    "This is the view of the Australian guideline group, not of NICE.",
+    "The Australian guideline suggests a trial after 12 months only if certain conditions are met.",
+    "For a serious side effect the advice is to stop at once, and the US labels give no taper.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-stopping-5",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "A patient has had no benefit from a cholinesterase inhibitor despite at least 6 months at an effective dose. What does the review cited allow when switching?",
+   "options": [
+    "Start the new drug next day, at the old drug's strength",
+    "Start the new drug next day, building from a low dose",
+    "Wait two weeks, then start the new drug at a full dose",
+    "Wait for one month, then add the new drug to the old one"
+   ],
+   "answer": 1,
+   "why": "For lack of benefit, the new drug may start the next day, but it is still built up from a low dose, though faster.",
+   "whyNot": [
+    "The new drug is still built up from a low dose, even though this can be faster.",
+    "",
+    "The review allows a next-day start, and the dose is still built up from low.",
+    "Never stack two cholinesterase inhibitors (too much acetylcholine); a switch replaces the old drug."
+   ]
+  },
+  {
+   "id": "cg-c-bpsd-1",
+   "sec": "bpsd",
+   "kind": "recall",
+   "q": "What are the four steps of the DICE approach?",
+   "a": "**Describe** what happened before and after; **Investigate** body, drugs, surroundings and carer; **Create** a plan with the carer; **Evaluate** whether it was done and helped."
+  },
+  {
+   "id": "cg-c-bpsd-2",
+   "sec": "bpsd",
+   "kind": "recall",
+   "q": "In the international definition of agitation in dementia, what three kinds of behaviour count, and for how long?",
+   "a": "**Too much movement, verbal aggression or physical aggression**, with signs of distress, lasting or returning for **at least 2 weeks**, or a dramatic change from usual behaviour. It must **not be due solely** to delirium or another illness, a drug or substance, or poor care."
+  },
+  {
+   "id": "cg-c-bpsd-3",
+   "sec": "bpsd",
+   "kind": "choice",
+   "stem": "Behaviour in a person with dementia changes suddenly. What should the brain cause be taken to be until shown otherwise?",
+   "options": [
+    "Progression",
+    "Depression",
+    "Delirium",
+    "Apathy"
+   ],
+   "answer": 2,
+   "why": "A sudden change is treated as delirium until shown otherwise.",
+   "whyNot": [
+    "A sudden change is not put down to progression until delirium has been ruled out.",
+    "Depression shows as sadness, hopelessness, guilt, no pleasure and poor sleep or appetite.",
+    "",
+    "Apathy is a lack of drive and interest without sadness."
+   ]
+  },
+  {
+   "id": "cg-c-bpsd-4",
+   "sec": "bpsd",
+   "kind": "choice",
+   "stem": "What order do NICE and the American psychiatric guideline give for behavioural symptoms in dementia?",
+   "options": [
+    "Assess, including pain, then offer non-drug care",
+    "Start a low-dose drug, then assess after a week",
+    "Offer non-drug care, then stop it once a drug starts",
+    "Give a sedative first, then look for a physical cause"
+   ],
+   "answer": 0,
+   "why": "Assess first, including pain; offer non-drug care to everybody and keep it going even when a drug is added.",
+   "whyNot": [
+    "",
+    "Both guidelines put assessment before any drug.",
+    "Non-drug care is kept going even when a drug is added.",
+    "A sudden change calls for a search for delirium, pain and other causes, not sedation first."
+   ]
+  },
+  {
+   "id": "cg-c-bpsd-5",
+   "sec": "bpsd",
+   "kind": "recall",
+   "q": "Someone with dementia is in immediate danger. Besides calling senior help and following protocol while the cause is sought, what must be said before any drug is chosen?",
+   "a": "Whether there is **Lewy body or Parkinson disease**."
+  },
+  {
+   "id": "cg-c-antipsychotics-dementia-1",
+   "sec": "antipsychotics-dementia",
+   "kind": "recall",
+   "q": "Under the American guideline (2016), what follows if there is no clear response to an antipsychotic in dementia after 4 weeks at an adequate dose?",
+   "a": "**Taper and stop** it."
+  },
+  {
+   "id": "cg-c-antipsychotics-dementia-2",
+   "sec": "antipsychotics-dementia",
+   "kind": "recall",
+   "q": "Before signing an antipsychotic order for a person with dementia, what three checks does the guide ask for?",
+   "a": "Is it **Lewy body disease**? Has the family heard about **death and stroke**? Is there a **stop date** on the chart?"
+  },
+  {
+   "id": "cg-c-antipsychotics-dementia-3",
+   "sec": "antipsychotics-dementia",
+   "kind": "choice",
+   "stem": "Under NICE, how often at least is an antipsychotic reviewed in a person with dementia?",
+   "options": [
+    "Every 4 weeks",
+    "Every 6 weeks",
+    "Every 4 months",
+    "Every 6 months"
+   ],
+   "answer": 1,
+   "why": "NICE asks for review at least every 6 weeks, and for stopping if there is no clear benefit.",
+   "whyNot": [
+    "Under the American guideline, 4 weeks without a clear response at an adequate dose means taper and stop.",
+    "",
+    "Under the American guideline, a taper is tried within 4 months when there has been a response.",
+    "At least 6 months at an effective dose is the figure used before switching a cholinesterase inhibitor."
+   ]
+  },
+  {
+   "id": "cg-c-antipsychotics-dementia-4",
+   "sec": "antipsychotics-dementia",
+   "kind": "choice",
+   "stem": "In the UK, for what may risperidone be used for up to 6 weeks in dementia?",
+   "options": [
+    "Night-time wandering in moderate to severe vascular dementia",
+    "Distressing hallucinations in advanced Lewy body dementia",
+    "Persistent aggression in moderate to severe Alzheimer dementia",
+    "Persistent low mood with apathy in any type of dementia"
+   ],
+   "answer": 2,
+   "why": "The UK licence covers persistent aggression in moderate to severe Alzheimer dementia, when other care failed and there is a risk of harm.",
+   "whyNot": [
+    "The label warns against using it in dementias other than Alzheimer disease.",
+    "In Lewy body disease, risperidone is to be avoided for psychosis.",
+    "",
+    "The licence is for aggression, not for mood or apathy."
+   ]
+  },
+  {
+   "id": "cg-c-antipsychotics-dementia-5",
+   "sec": "antipsychotics-dementia",
+   "kind": "choice",
+   "stem": "Which statement about antipsychotics in dementia matches the American guideline (2016)?",
+   "options": [
+    "Depot forms are preferred to help adherence",
+    "A response means the drug is continued long term",
+    "Frail people start on the younger adult dose",
+    "Haloperidol is not first in a non-emergency without delirium"
+   ],
+   "answer": 3,
+   "why": "In a non-emergency without delirium, haloperidol is not first choice.",
+   "whyNot": [
+    "No depot is advised unless needed for a long-standing psychotic illness.",
+    "With a response, a taper is tried within 4 months.",
+    "In frail people the text suggests a third to a half of the younger adult dose.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-agitation-new-1",
+   "sec": "agitation-new",
+   "kind": "recall",
+   "q": "An agitated patient with Alzheimer dementia has one bad evening. Can brexpiprazole or dextromethorphan-bupropion be written 'as needed'?",
+   "a": "**No.** Both US labels say **not as needed**. Tonight, keep him safe, tell a senior and **look for a cause**."
+  },
+  {
+   "id": "cg-c-agitation-new-2",
+   "sec": "agitation-new",
+   "kind": "choice",
+   "stem": "On the US label, which history rules out dextromethorphan-bupropion?",
+   "options": [
+    "A seizure disorder",
+    "Previous stroke",
+    "Diabetes mellitus",
+    "Frequent falls"
+   ],
+   "answer": 0,
+   "why": "Seizure disorder is on the do-not-give list for dextromethorphan-bupropion.",
+   "whyNot": [
+    "",
+    "Stroke is something to ask about before brexpiprazole.",
+    "Diabetes is something to ask about before brexpiprazole.",
+    "Falls are not on the do-not-give list, but falls and dizziness are typical with this drug, so weigh them carefully."
+   ]
+  },
+  {
+   "id": "cg-c-agitation-new-3",
+   "sec": "agitation-new",
+   "kind": "choice",
+   "stem": "On the US labels, which boxed warning does dextromethorphan-bupropion carry, compared with brexpiprazole?",
+   "options": [
+    "Death in dementia, with no box on suicidal thoughts",
+    "Suicidal thoughts, with no dementia mortality box",
+    "Suicidal thoughts, with a dementia mortality box too",
+    "Serious liver injury, with a box on blood counts too"
+   ],
+   "answer": 1,
+   "why": "Its box is about suicidal thoughts in young people; it has no dementia mortality box, whereas brexpiprazole carries both. No box is not the same as no risk: falls, dizziness and sleepiness are typical.",
+   "whyNot": [
+    "Brexpiprazole carries the dementia mortality box, together with one on suicidal thoughts.",
+    "",
+    "This pair of warnings belongs to brexpiprazole.",
+    "Neither labelled drug is described with a liver or blood count box."
+   ]
+  },
+  {
+   "id": "cg-c-agitation-new-4",
+   "sec": "agitation-new",
+   "kind": "choice",
+   "stem": "What did the CitAD trial find with citalopram 30 mg for agitation?",
+   "options": [
+    "No benefit, and seven deaths against one",
+    "No clear benefit, with QT change and more falls",
+    "Benefit, but a longer QTc and lower MMSE score",
+    "A small benefit, with more falls as the harm"
+   ],
+   "answer": 2,
+   "why": "It helped (40% clearly better against 26%), but QTc rose by 18 ms more and the MMSE fell by 1 point more than on placebo; the authors do not recommend 30 mg. The US limit over age 60 is 20 mg.",
+   "whyNot": [
+    "This describes the SYMBAD trial of mirtazapine, where the meaning of the deaths is uncertain.",
+    "This describes the S-CitAD trial of escitalopram.",
+    "",
+    "More falls with a positive result is what one small trial of dextromethorphan-quinidine reported."
+   ]
+  },
+  {
+   "id": "cg-c-agitation-new-5",
+   "sec": "agitation-new",
+   "kind": "choice",
+   "stem": "What does NICE say about valproate for agitation in dementia?",
+   "options": [
+    "Offer it when an antipsychotic has not worked",
+    "Offer it first in place of an antipsychotic",
+    "Offer it at a low dose for night-time agitation",
+    "Do not offer it unless there is another reason"
+   ],
+   "answer": 3,
+   "why": "NICE: do not offer valproate for agitation, unless there is another reason for it.",
+   "whyNot": [
+    "NICE does not offer valproate as a next step for agitation.",
+    "NICE advises against valproate for agitation itself.",
+    "No night-time exception is given; the exception is another reason for the drug.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-psychosis-pd-1",
+   "sec": "psychosis-pd",
+   "kind": "recall",
+   "q": "In Parkinson disease psychosis, in what order are the drugs that feed psychosis usually reduced?",
+   "a": "**Anticholinergics, amantadine, MAO-B inhibitors**, then **dopamine agonists**, then **COMT inhibitors**, with **levodopa last**; one at a time, tapered, with the neurologist."
+  },
+  {
+   "id": "cg-c-psychosis-pd-3",
+   "sec": "psychosis-pd",
+   "kind": "choice",
+   "stem": "A person with Parkinson disease sees a small dog by the door, is fond of it and is not troubled, nor is his family. What does NICE advise about treating the hallucination?",
+   "options": [
+    "Do not treat tolerated hallucinations",
+    "Start low-dose quetiapine at night",
+    "Start clozapine with blood counts",
+    "Stop levodopa before anything else"
+   ],
+   "answer": 0,
+   "why": "NICE: do not treat hallucinations that the patient and family tolerate well. If it is new or changes, still look for infection, fever, metabolic trouble or a new tablet.",
+   "whyNot": [
+    "",
+    "NICE says to consider quetiapine when treatment is needed and thinking is intact.",
+    "NICE offers clozapine if standard treatment fails.",
+    "Levodopa is reduced last, and drugs are tapered, not stopped suddenly."
+   ]
+  },
+  {
+   "id": "cg-c-psychosis-pd-4",
+   "sec": "psychosis-pd",
+   "kind": "choice",
+   "stem": "Which drug acts by blocking 5-HT2A rather than dopamine, has a US label for Parkinson disease psychosis and lengthens QT?",
+   "options": [
+    "Quetiapine",
+    "Pimavanserin",
+    "Clozapine",
+    "Olanzapine"
+   ],
+   "answer": 1,
+   "why": "Pimavanserin blocks 5-HT2A, not dopamine, is labelled in the US for Parkinson disease psychosis and lengthens QT. It still carries the boxed warning on deaths in dementia.",
+   "whyNot": [
+    "Quetiapine is much used at low dose, but trials do not prove that it works.",
+    "",
+    "Clozapine works without worsening movement, at a low dose with blood counts.",
+    "NICE advises not to offer olanzapine in Parkinson disease."
+   ]
+  },
+  {
+   "id": "cg-c-psychosis-pd-5",
+   "sec": "psychosis-pd",
+   "kind": "choice",
+   "stem": "Which of these is contraindicated in Parkinson disease and dementia with Lewy bodies?",
+   "options": [
+    "Rivastigmine",
+    "Quetiapine",
+    "Haloperidol",
+    "Clozapine"
+   ],
+   "answer": 2,
+   "why": "Haloperidol is contraindicated in Parkinson disease and in dementia with Lewy bodies. In Lewy body disease no antipsychotic has good trial evidence, and even low doses of quetiapine or clozapine can cause a severe reaction.",
+   "whyNot": [
+    "A cholinesterase inhibitor may ease hallucinations when there is dementia.",
+    "NICE says to consider quetiapine in Parkinson disease if thinking is intact.",
+    "",
+    "NICE offers clozapine in Parkinson disease if standard treatment fails."
+   ]
+  },
+  {
+   "id": "cg-c-depression-dementia-1",
+   "sec": "depression-dementia",
+   "kind": "recall",
+   "q": "How do depression, apathy and pseudobulbar affect differ at the bedside?",
+   "a": "**Depression:** sad, hopeless, guilty, and the patient suffers. **Apathy:** no drive but no sadness. **Pseudobulbar affect:** brief sudden laughing or crying that does not match the feeling."
+  },
+  {
+   "id": "cg-c-depression-dementia-2",
+   "sec": "depression-dementia",
+   "kind": "choice",
+   "stem": "What does NICE say about antidepressants for mild to moderate depression in mild to moderate dementia?",
+   "options": [
+    "Routine sertraline, with mirtazapine as second",
+    "Routine mirtazapine, as it helps sleep as well",
+    "Not to be given, however severe the illness",
+    "Not routine, unless there was prior severe mental illness"
+   ],
+   "answer": 3,
+   "why": "NICE: do not routinely offer an antidepressant, unless the person had a severe mental illness before; consider psychological treatment.",
+   "whyNot": [
+    "In HTA-SADD neither sertraline nor mirtazapine was better than placebo.",
+    "Mirtazapine was no better than placebo at 13 weeks and brought more side effects.",
+    "The advice concerns mild and moderate depression, so it does not mean never.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-depression-dementia-3",
+   "sec": "depression-dementia",
+   "kind": "choice",
+   "stem": "A person with dementia and low mood has started refusing food. What is needed?",
+   "options": [
+    "A senior today, following hospital protocol",
+    "Review again after 13 weeks of watching",
+    "Methylphenidate to restore drive and appetite",
+    "A psychological treatment at a later visit"
+   ],
+   "answer": 0,
+   "why": "Refusing food, psychosis or suicidal thoughts are severe and need a senior today.",
+   "whyNot": [
+    "",
+    "13 weeks was the time point at which antidepressants were compared in HTA-SADD.",
+    "Methylphenidate was studied for apathy, and more people on it lost weight.",
+    "Psychological treatment is for mild to moderate depression; refusing food is severe."
+   ]
+  },
+  {
+   "id": "cg-c-depression-dementia-4",
+   "sec": "depression-dementia",
+   "kind": "choice",
+   "stem": "Which of these needs checking before dextromethorphan-quinidine is used for pseudobulbar affect?",
+   "options": [
+    "Blood counts and risk of agranulocytosis",
+    "QT risk and drugs cleared by CYP2D6",
+    "PET plaque load and MRI before each dose",
+    "Amyloid status and ApoE4 genotype alone"
+   ],
+   "answer": 1,
+   "why": "It lengthens QT and blocks CYP2D6, which also clears donepezil and galantamine, so check the ECG risk, the heart and the drug list.",
+   "whyNot": [
+    "Blood counts are the check that goes with clozapine.",
+    "",
+    "PET plaque is used when deciding whether to stop donanemab.",
+    "Those checks go with the anti-amyloid antibodies."
+   ]
+  },
+  {
+   "id": "cg-c-depression-dementia-5",
+   "sec": "depression-dementia",
+   "kind": "recall",
+   "q": "What did the ADMET 2 trial show for methylphenidate in apathy, and what do you check first?",
+   "a": "A **slightly** greater fall in apathy score than placebo with **no gain in daily activities**, and more weight loss; off-label. Check **heart disease, pulse and blood pressure**."
+  },
+  {
+   "id": "cg-c-sleep-dementia-1",
+   "sec": "sleep-dementia",
+   "kind": "recall",
+   "q": "Donepezil is taken at bedtime and the person with dementia has vivid dreams or insomnia. What simple change can be tried?",
+   "a": "**Move it to the morning.**"
+  },
+  {
+   "id": "cg-c-sleep-dementia-2",
+   "sec": "sleep-dementia",
+   "kind": "recall",
+   "q": "A person with Lewy body disease acts out dreams. What comes first, and which two drugs does the guide discuss?",
+   "a": "**Make the bedroom safe** first. **Melatonin** is well tolerated and probably the safer of the two; **low-dose clonazepam** may prevent injuries but can worsen thinking and walking."
+  },
+  {
+   "id": "cg-c-sleep-dementia-3",
+   "sec": "sleep-dementia",
+   "kind": "choice",
+   "stem": "What does NICE say about melatonin for insomnia in Alzheimer disease?",
+   "options": [
+    "Offer it first",
+    "Offer it with trazodone",
+    "Do not offer it",
+    "Offer it for two weeks"
+   ],
+   "answer": 2,
+   "why": "NICE: do not offer melatonin for insomnia in Alzheimer disease; use a sleep plan instead.",
+   "whyNot": [
+    "NICE puts a personal sleep plan forward and advises against melatonin here.",
+    "Trazodone rests on one trial of 30 people and is off-label, with falls and low pressure.",
+    "",
+    "No short trial is advised; 2 weeks was the length of one small Z drug study."
+   ]
+  },
+  {
+   "id": "cg-c-sleep-dementia-4",
+   "sec": "sleep-dementia",
+   "kind": "choice",
+   "stem": "Among drugs for insomnia in Alzheimer disease, which group has the best trial evidence, though the effect is small?",
+   "options": [
+    "Benzodiazepines",
+    "Z drugs",
+    "Melatonin agents",
+    "Orexin blockers"
+   ],
+   "answer": 3,
+   "why": "Suvorexant and lemborexant have the best trial evidence, about 28 minutes more sleep, with next-day sleepiness and falls.",
+   "whyNot": [
+    "The 2020 review found no trials of them, and Beers says to avoid them.",
+    "There is one small trial, with daytime sedation, agitation, a fall and worse test scores.",
+    "Melatonin has little or no effect on insomnia in Alzheimer disease.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-sleep-dementia-5",
+   "sec": "sleep-dementia",
+   "kind": "recall",
+   "q": "Before any sleep drug in dementia, what do you check about tablets and the body?",
+   "a": "Move a **late diuretic or stimulant** to the morning (and **donepezil** if dreams or insomnia); look for **pain, bladder, noise, cold and sleep apnoea**."
+  },
+  {
+   "id": "cg-c-before-1",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Before the first dose of an antidementia drug, what goes first on the list of things to take off the drug chart?",
+   "a": "**Anticholinergics and sedatives** (taper long-term sedatives; do not stop them suddenly)"
+  },
+  {
+   "id": "cg-c-before-2",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Which three things from today should be written down so that benefit or harm can be judged in six months?",
+   "a": "**Pulse, weight and one score**"
+  },
+  {
+   "id": "cg-c-before-3",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Which of these is on the guide's check-first list for memantine?",
+   "options": [
+    "Resting pulse",
+    "Creatinine clearance",
+    "Liver function tests",
+    "Recent brain MRI"
+   ],
+   "answer": 1,
+   "why": "Before memantine, check creatinine clearance, seizures and anything that makes the urine alkaline.",
+   "whyNot": [
+    "Pulse is the first item to check before a cholinesterase inhibitor.",
+    "",
+    "Liver function matters for galantamine; a British pharmacy service also adds liver tests before a cholinesterase inhibitor.",
+    "A recent baseline MRI is required before the anti-amyloid antibodies."
+   ]
+  },
+  {
+   "id": "cg-c-before-5",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Which routine blood tests do the US labels require before a cholinesterase inhibitor or memantine?",
+   "options": [
+    "Liver function tests",
+    "Serum electrolytes",
+    "Kidney and liver tests",
+    "No routine blood test"
+   ],
+   "answer": 3,
+   "why": "The US labels require no routine laboratory test for cholinesterase inhibitors or memantine. Local practice may add some. Still check creatinine clearance before memantine, and kidney and liver function for galantamine.",
+   "whyNot": [
+    "A British pharmacy service adds these before a cholinesterase inhibitor, but the US labels do not require them.",
+    "A British pharmacy service adds electrolytes before a cholinesterase inhibitor, not the US labels.",
+    "These organs matter for galantamine dosing, but no routine test is required by the US labels.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-choose-1",
+   "sec": "choose",
+   "kind": "recall",
+   "q": "In mild cognitive impairment, what did the American neurology guideline find about cholinesterase inhibitors, and what must a doctor who offers one say first?",
+   "a": "**No benefit** on thinking or on progress to dementia; say first that the use is **off-label and unsupported**"
+  },
+  {
+   "id": "cg-c-choose-4",
+   "sec": "choose",
+   "kind": "choice",
+   "stem": "A patient has mild Alzheimer disease. Which option fits NICE advice?",
+   "options": [
+    "Memantine on its own",
+    "A cholinesterase inhibitor",
+    "Memantine plus an inhibitor",
+    "An anti-amyloid antibody"
+   ],
+   "answer": 1,
+   "why": "NICE advises a cholinesterase inhibitor in mild Alzheimer disease, and not memantine.",
+   "whyNot": [
+    "NICE says not memantine in mild disease; memantine alone is its choice in severe disease.",
+    "",
+    "NICE speaks of adding memantine in moderate and severe disease.",
+    "NICE's June 2025 final draft did not recommend the antibodies; no final decision was found by 27 December 2026."
+   ]
+  },
+  {
+   "id": "cg-c-interactions-2",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "Why is paroxetine a doubly poor antidepressant to add in a patient on galantamine?",
+   "a": "It **blocks CYP2D6** (galantamine exposure rises, bioavailability by about 40%) and it is **anticholinergic**"
+  },
+  {
+   "id": "cg-c-interactions-5",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient on donepezil starts carbamazepine. What effect on donepezil is expected?",
+   "options": [
+    "Levels can rise",
+    "Clearance falls",
+    "Levels can fall",
+    "QT risk is added"
+   ],
+   "answer": 2,
+   "why": "Carbamazepine, phenytoin and rifampin are inducers, so donepezil levels can fall.",
+   "whyNot": [
+    "Levels can rise with CYP3A or CYP2D6 inhibitors, such as ketoconazole.",
+    "Falling clearance is what alkaline urine does to memantine, or several CYP2D6 inhibitors to galantamine.",
+    "",
+    "Added QT risk is the concern with other QT drugs such as antipsychotics or citalopram."
+   ]
+  },
+  {
+   "id": "cg-c-special-1",
+   "sec": "special",
+   "kind": "recall",
+   "q": "What limits does galantamine have at a creatinine clearance of 9 to 59 mL/min, and below 9?",
+   "a": "**9 to 59:** maximum 16 mg a day; **below 9:** not recommended"
+  },
+  {
+   "id": "cg-c-special-2",
+   "sec": "special",
+   "kind": "recall",
+   "q": "Why should you not assume that the anti-amyloid antibody labels apply to a person with Down syndrome?",
+   "a": "People with Down syndrome were **left out of the trials** and may **bleed more** (amyloid angiopathy); get specialist advice"
+  },
+  {
+   "id": "cg-c-special-4",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Which drug is not recommended in severe liver disease?",
+   "options": [
+    "Donepezil",
+    "Memantine",
+    "Rivastigmine",
+    "Galantamine"
+   ],
+   "answer": 3,
+   "why": "Galantamine is not recommended in severe liver disease, and is capped at 16 mg a day in moderate disease.",
+   "whyNot": [
+    "The entry states no dose change for donepezil; clearance was 20% lower in alcoholic cirrhosis.",
+    "For memantine the advice in severe disease is to use caution.",
+    "For rivastigmine a lower dose is to be considered in mild to moderate disease, and there are no data in severe disease.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-compare-1",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "Name the way out of the body for donepezil, galantamine, rivastigmine and memantine.",
+   "a": "**Donepezil:** CYP2D6, CYP3A4; **galantamine:** CYP2D6, CYP3A4, kidney; **rivastigmine:** esterases; **memantine:** kidney"
+  },
+  {
+   "id": "cg-c-compare-3",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "Which anti-amyloid antibody is given every 4 weeks, with three dose increases?",
+   "options": [
+    "Lecanemab, intravenous",
+    "Donanemab, intravenous",
+    "Lecanemab, subcutaneous",
+    "Donanemab, subcutaneous"
+   ],
+   "answer": 1,
+   "why": "Donanemab is given every 4 weeks IV, with three increases and the full dose from infusion 4.",
+   "whyNot": [
+    "Intravenous lecanemab is given every 2 weeks, with no dose increases.",
+    "",
+    "Subcutaneous lecanemab is given weekly.",
+    "The guide gives donanemab as an intravenous drug only."
+   ]
+  },
+  {
+   "id": "cg-c-compare-4",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "Under the US label, before which infusions of donanemab are the follow-up MRI scans done?",
+   "options": [
+    "2, 3, 4 and 7",
+    "3, 5, 7 and 14",
+    "1, 2, 3 and 6",
+    "4, 8, 12 and 16"
+   ],
+   "answer": 0,
+   "why": "Donanemab MRI checks come before infusions 2, 3, 4 and 7. New symptoms need an urgent MRI at any time.",
+   "whyNot": [
+    "",
+    "These are the infusions before which lecanemab is scanned in the EU.",
+    "Months 1, 2, 3 and 6 are the lecanemab check points in the US table.",
+    "This is not a schedule in the guide; donanemab scans come before infusions 2, 3, 4 and 7."
+   ]
+  },
+  {
+   "id": "cg-c-cases-1",
+   "sec": "cases",
+   "kind": "recall",
+   "q": "A patient on donepezil and atenolol faints with a pulse of 44, and a pacemaker is being discussed. What should be asked first, and what happens to each drug?",
+   "a": "**Is it the drug?** Urgent: **ABC, ECG and senior review now**, on a monitor, per protocol; **hold donepezil**; the medical team decides on atenolol, **not stopped abruptly** without a senior decision"
+  },
+  {
+   "id": "cg-c-cases-2",
+   "sec": "cases",
+   "kind": "recall",
+   "q": "A man on donanemab has sudden arm weakness and no speech, and a thrombolytic is being prepared. What must be said and done now?",
+   "a": "Say **he is on an anti-amyloid antibody**; call senior stroke and neurology doctors **now**, follow the stroke protocol, get an **urgent MRI** and give **no thrombolytic while ARIA is not excluded** (the US wording: exclude ARIA first). **Expert groups** advise against thrombolytics altogether; **EU product information** says avoid unless the need is immediately life-threatening. The donanemab expert group: thrombectomy may be considered for a proved large vessel blockage."
+  },
+  {
+   "id": "cg-c-cases-3",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A man on rivastigmine is vomiting, sweating and drowsy, with three patches on his back. What is the first move?",
+   "options": [
+    "Remove all but the newest patch",
+    "Take off every patch and get help",
+    "Give the next patch at half strength",
+    "Recheck him after the next patch"
+   ],
+   "answer": 1,
+   "why": "This is patch overdose with cholinergic signs: remove every patch and look for more, check airway and pulse, do an ECG, call for senior help now and follow the protocol or poison centre.",
+   "whyNot": [
+    "Leaving one on keeps drug going in while he has symptoms of overdose.",
+    "",
+    "No new patch of any strength goes on while he has symptoms until a senior says so, and never within 24 hours.",
+    "Waiting is wrong: he has cholinergic signs now and needs senior help at once."
+   ]
+  },
+  {
+   "id": "cg-c-cases-4",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A woman on lecanemab has new headache, confusion and blurred vision after her third infusion. What is the right plan?",
+   "options": [
+    "Give paracetamol and review next week",
+    "Arrange an outpatient MRI in two weeks",
+    "Call a senior now, MRI today, hold the dose",
+    "Give the next dose, then arrange an MRI"
+   ],
+   "answer": 2,
+   "why": "Early treatment plus new symptoms is ARIA until MRI shows otherwise: call a senior and the stroke or neurology team now, assess and scan today, and hold the next dose.",
+   "whyNot": [
+    "This delays the diagnosis of possible ARIA, which needs assessment and MRI today.",
+    "A delayed scan is wrong for new symptoms on an antibody; the MRI is needed today.",
+    "",
+    "The next dose is held; it is not given while ARIA has not been excluded."
+   ]
+  },
+  {
+   "id": "cg-c-cases-5",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A man with Alzheimer disease, calm for months, has had two nights of shouting and hitting, pulling at his trousers. What comes first?",
+   "options": [
+    "Give a low-dose antipsychotic straight away",
+    "Give a benzodiazepine to settle him tonight",
+    "Restart or raise a dementia drug at once",
+    "Ensure safety, tell a senior, seek a cause"
+   ],
+   "answer": 3,
+   "why": "Keep him and the staff safe, tell a senior and look for a cause: sudden change means delirium until shown otherwise.",
+   "whyNot": [
+    "A drug comes only for severe distress or danger after the cause has been sought, with a review date.",
+    "Sedating him does not find the cause, such as retention, infection, constipation or pain.",
+    "The guide's first step is to look for a cause, not to change his dementia drugs.",
+    ""
+   ]
+  }
+ ]
+}
