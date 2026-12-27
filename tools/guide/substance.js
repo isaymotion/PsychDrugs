@@ -134,7 +134,7 @@ parts:[
  S('aud-drugs','Three medicines for alcohol use disorder',[
   p(`The storm is over and the patient is sober for a week. This is when the real treatment starts, and when most patients are sent home with nothing.`),
   tb('Match the drug to the goal',['Drug','Best for','When to start','How'],[
-   ['[[^acamprosate]]','Staying **abstinent**','As soon as withdrawal is over. Not shown to work in people who are still drinking. Continue through a relapse','Tablets three times a day'],
+   ['[[^acamprosate]]','Staying **abstinent**','As soon as withdrawal is over. Not shown to work in people who are still drinking. The label continues it through a relapse; NICE stops if drinking goes on for 4 to 6 weeks','Tablets three times a day'],
    ['[[^naltrexone]]','Fewer **heavy drinking** days, also abstinence','Opioid-free. The US label asks for sobriety only for the injection; NICE starts tablets after withdrawal','One tablet a day'],
    ['[[^naltrexone-er]]','The same, when daily tablets fail','Opioid-free and not drinking at the first dose','One injection in the buttock every 4 weeks'],
    ['[[^disulfiram]]','**Abstinence**, in a person who chooses a deterrent','Never while drunk; at least 12 hours dry (US label)','One tablet a day, best watched by someone']],'US labels.',true),
@@ -614,7 +614,7 @@ parts:[
    ['Organ','**Kidney**','**Liver**','**Liver**, heart'],
    ['Never with','Creatinine clearance 30 or below','Opioids','Alcohol, metronidazole, psychosis']]),
   tb('Three medicines for smoking',['','Nicotine','Varenicline','Bupropion'],[
-   ['Start','On the quit day','1 week before','Before the quit day'],
+   ['Start','On the quit day','1 week before','Low for some days, then the full dose'],
    ['Best trick','Patch **plus** a fast form','Works even if not ready','Also treats depression'],
    ['Look out for','Skin, dreams','Nausea, dreams, kidneys','**Seizures**, MAOIs']]),
   defs([['Naloxone or nalmefene?','Short, and works for hours less than many opioids. Long, with a longer withdrawal.'],['Lofexidine or clonidine?','Labelled for opioid withdrawal, watch the QT. Off-label, watch the pressure.'],['Sublocade or Brixadi?','Monthly only. Weekly or monthly.'],['Tramadol or morphine?','Seizures, serotonin, CYP2D6. Kidneys, no CYP2D6.'],['Wernicke or Korsakoff?','Acute and treatable. Chronic loss of new memory.'],['Hallucinosis or delirium tremens?','Clear mind. Clouded mind.'],['Physical dependence or addiction?','The body adapts. Life is taken over.']],'Classic exam pairs')],['suasamou','suwhopreg','suott','axasam','oabuprev'],ALL.concat(['bupropion'])),
