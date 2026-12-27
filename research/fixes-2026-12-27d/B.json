@@ -1,0 +1,258 @@
+[
+ {
+  "id": "zolpidem",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "The 2023 Beers Criteria advise **avoiding** Z-drugs (zolpidem, zaleplon, eszopiclone) in adults 65 and older, because of delirium, falls, fractures, more emergency visits and hospital admissions, and motor vehicle crashes, with only minimal gain in time to fall asleep or sleep length (strong recommendation, moderate-quality evidence).",
+  "why": "(c) Beers 2023 Z-drug criterion missing",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: eszopiclone, zaleplon, zolpidem. Adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, more emergency room visits and hospitalisations, motor vehicle crashes); minimal improvement in sleep latency and duration. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Same Table 2 row: avoid, moderate quality, strong."
+   }
+  ]
+ },
+ {
+  "id": "zolpidem",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+   "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: eszopiclone, zaleplon, zolpidem. Adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, more emergency room visits and hospitalisations, motor vehicle crashes); minimal improvement in sleep latency and duration. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "zaleplon",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "The 2023 Beers Criteria advise **avoiding** Z-drugs (zolpidem, zaleplon, eszopiclone) in adults 65 and older, because of delirium, falls, fractures, more emergency visits and hospital admissions, and motor vehicle crashes, with only minimal gain in time to fall asleep or sleep length (strong recommendation, moderate-quality evidence).",
+  "why": "(c) Beers 2023 Z-drug criterion missing",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: eszopiclone, zaleplon, zolpidem. Adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, more emergency room visits and hospitalisations, motor vehicle crashes); minimal improvement in sleep latency and duration. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Same Table 2 row: avoid, moderate quality, strong."
+   }
+  ]
+ },
+ {
+  "id": "zaleplon",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+   "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: eszopiclone, zaleplon, zolpidem. Adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, more emergency room visits and hospitalisations, motor vehicle crashes); minimal improvement in sleep latency and duration. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "eszopiclone",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "The 2023 Beers Criteria advise **avoiding** Z-drugs (zolpidem, zaleplon, eszopiclone) in adults 65 and older, because of delirium, falls, fractures, more emergency visits and hospital admissions, and motor vehicle crashes, with only minimal gain in time to fall asleep or sleep length (strong recommendation, moderate-quality evidence).",
+  "why": "(c) Beers 2023 Z-drug criterion missing",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: eszopiclone, zaleplon, zolpidem. Adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, more emergency room visits and hospitalisations, motor vehicle crashes); minimal improvement in sleep latency and duration. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Same Table 2 row: avoid, moderate quality, strong."
+   }
+  ]
+ },
+ {
+  "id": "eszopiclone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+   "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: eszopiclone, zaleplon, zolpidem. Adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, more emergency room visits and hospitalisations, motor vehicle crashes); minimal improvement in sleep latency and duration. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "zopiclone",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "The US 2023 Beers Criteria do not name zopiclone, but advise **avoiding** zolpidem, zaleplon and eszopiclone in adults 65 and older (delirium, falls, fractures, motor vehicle crashes); the same caution reasonably applies to zopiclone.",
+  "why": "(c) Zopiclone not named; same caution by class (our inference, stated as such)",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2 names only eszopiclone, zaleplon and zolpidem (avoid; delirium, falls, fractures, motor vehicle crashes). Zopiclone does not appear anywhere in the document, checked in both parts of the page."
+   }
+  ]
+ },
+ {
+  "id": "zopiclone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+   "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2 names only eszopiclone, zaleplon and zolpidem (avoid; delirium, falls, fractures, motor vehicle crashes). Zopiclone does not appear anywhere in the document, checked in both parts of the page."
+   }
+  ]
+ },
+ {
+  "id": "prazosin",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "For **blood pressure** treatment, the 2023 Beers Criteria advise avoiding prazosin in adults 65 and older, because of a high risk of orthostatic hypotension (strong recommendation, moderate-quality evidence). That advice does not address use for nightmares, but the hypotension risk still applies: check standing blood pressure. The criteria also advise avoiding it in older people with syncope and in older women with urinary incontinence.",
+  "why": "(c) Beers 2023 alpha-1 blocker criteria missing",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: doxazosin, prazosin, terazosin: high risk of orthostatic hypotension and associated harms, especially in older adults; not recommended as routine antihypertensive; avoid use as an antihypertensive; quality moderate, strength strong. The row does not mention nightmares or PTSD."
+   },
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 3: non-selective peripheral alpha-1 blockers (incl. prazosin): history of syncope, avoid; urinary incontinence in women, avoid."
+   }
+  ]
+ },
+ {
+  "id": "prazosin",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+   "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for the Beers sentences",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: doxazosin, prazosin, terazosin: high risk of orthostatic hypotension and associated harms, especially in older adults; not recommended as routine antihypertensive; avoid use as an antihypertensive; quality moderate, strength strong. The row does not mention nightmares or PTSD."
+   },
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 3: non-selective peripheral alpha-1 blockers (incl. prazosin): history of syncope, avoid; urinary incontinence in women, avoid."
+   }
+  ]
+ },
+ {
+  "id": "ramelteon",
+  "path": "forms",
+  "op": "replace",
+  "old": "Tablets 8 mg",
+  "new": "Tablets 8 mg. Not a controlled substance",
+  "why": "(d1) Entry never says it is not controlled",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/9de82310-70e8-47b9-b1fc-6c6848b99455/spl-doc",
+    "says": "Section 9: \"ROZEREM is not a controlled substance.\" Label effective 15 April 2026."
+   }
+  ]
+ },
+ {
+  "id": "ramelteon",
+  "path": "monitoring",
+  "op": "replace",
+  "old": "Not for severe sleep apnea",
+  "new": "Severe obstructive sleep apnoea: not studied and **not recommended**; ask about it before prescribing",
+  "why": "(d2) British spelling; match label wording",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/9de82310-70e8-47b9-b1fc-6c6848b99455/spl-doc",
+    "says": "Sections 5.6 and 8.7: not studied in severe (obstructive) sleep apnoea; use not recommended in such patients. 8.6: no demonstrable respiratory depression after a single dose in mild to severe COPD; no multiple-dose data; no 'not recommended' statement for COPD."
+   },
+   {
+    "url": "https://drugs.com/pro/rozerem.html",
+    "says": "Same: not-recommended wording applies to severe sleep apnoea, not COPD."
+   }
+  ]
+ },
+ {
+  "id": "tasimelteon",
+  "path": "profile.onset",
+  "op": "replace",
+  "old": "H",
+  "new": "L",
+  "why": "(e) Benefit can take weeks or months; H is for first-night drugs",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/205677Orig1s013lbl.pdf",
+    "says": "Section 2.2: because of individual differences in circadian rhythms, drug effect may not occur for weeks or months. No first-night or first-week efficacy results for non-24 or Smith-Magenis trials (SMS endpoints averaged over 4-week periods). L matches melatonin, agomelatine and prazosin in the class; M is used for the DORAs, which act from the first nights."
+   }
+  ]
+ },
+ {
+  "id": "melatonin",
+  "path": "profile.interact",
+  "op": "replace",
+  "old": "M",
+  "new": "H",
+  "why": "(e) 17-fold fluvoxamine rise with 'avoid', larger than tasimelteon (7-fold, H)",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/2809/smpc",
+    "says": "4.5: fluvoxamine raises melatonin 17-fold (AUC), 12-fold (Cmax); combination should be avoided. Also caution with cimetidine, oestrogens, quinolones; carbamazepine and rifampicin lower levels; alcohol not to be taken; added sedation with benzodiazepines and Z-drugs."
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/10023/smpc",
+    "says": "4.5: fluvoxamine avoid; thioridazine, imipramine, alcohol and sedatives not recommended; caution with several CYP1A2 inhibitors, inducers, smoking."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/205677Orig1s013lbl.pdf",
+    "says": "Tasimelteon (rated H): fluvoxamine AUC up 7-fold; avoid."
+   }
+  ]
+ },
+ {
+  "id": "melatonin",
+  "path": "interactions",
+  "op": "replace",
+  "old": "Evening NSAIDs may suppress natural melatonin by up to 75%. Give beta-blockers in the morning.",
+  "new": "Natural (own) melatonin: the Slenyto label says evening NSAIDs such as aspirin or ibuprofen may suppress it by up to 75% early in the night (avoid them in the evening if possible), and that beta-blockers may suppress its night-time release and should be taken in the morning.",
+  "why": "(k) Instruction reworded as what the label states",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/10023/smpc",
+    "says": "4.5: NSAIDs such as acetylsalicylic acid and ibuprofen given in the evening may suppress endogenous melatonin in the early night by up to 75%; if possible avoid in the evening. Beta-blockers may suppress night-time release of endogenous melatonin and thus should be administered in the morning."
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/2809/smpc",
+    "says": "Circadin 4.5 does not name NSAIDs or beta-blockers (only prostaglandin inhibitors and adrenergic agonists/antagonists as affecting endogenous melatonin), so the wording is attributed to Slenyto only."
+   }
+  ]
+ }
+]

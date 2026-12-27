@@ -1,0 +1,128 @@
+KAPLAN 21.6
+  Stimulants and wakefulness-promoting drugs
+  The sympathomimetics
+  Stimulant pharmacology
+  Correction: how methylphenidate works
+  Stimulant indications
+  Stimulant adverse effects
+  Growth: the MTA follow-up
+  Updated boxed warning for all prescription stimulants
+  Psychosis: amphetamine versus methylphenidate
+  Stimulant dosing and prescribing
+  Label dose checks
+  Regulation and access
+  Atomoxetine, newer drugs and choosing a treatment
+  Atomoxetine
+  Atomoxetine dosing
+  Label detail: suicidality warning
+  ADHD and wakefulness drugs the book does not cover
+  Viloxazine ER (Qelbree)
+  Serdexmethylphenidate–dexmethylphenidate (Azstarys)
+  Label detail: extended-release α2 agonists
+  Newer drugs for excessive daytime sleepiness
+  Putting it together: choosing an ADHD medicine
+  High-yield rules
+STAHL ch. 11
+  Symptoms, circuits and neurobiology
+  ADHD as a disorder of the prefrontal cortex
+  Symptoms cut across diagnoses
+  Four regions, four symptoms
+  Tonic and phasic NE and DA: receptor sensitivity
+  Tonic firing
+  Phasic firing
+  Moderation is the theme
+  Too little or too much: the inverted U
+  Figure 11-15: pyramidal cell function across the inverted U
+  The dimmer switch again
+  Signal and noise: α2A, D1 and HCN channels
+  NE at α2A: strengthens the signal
+  DA at D1: weakens the signal (reduces noise)
+  Figures 11-20 and 11-21: tuned versus mistuned
+  NE = signal, DA = noise
+  Commonly tested
+  Neurodevelopment and the lifespan
+  The delayed-maturation model
+  Adult ADHD is underdiagnosed
+  Preschool ADHD
+  Treatment principles
+  Which symptoms to treat first?
+  Figure 11-25: a typical order of treatment in adults
+  The pitfall in children
+  The pitfall in adults
+  Keep a high index of suspicion
+  ADHD and smoking
+  Stimulant principles: dialing NE and DA to the top of the curve
+  Figure 11-27: chronic stress in ADHD
+  Hard combinations
+  Stimulant plus serotonin–dopamine antagonist
+  Tonic activators for comorbid ADHD
+  Stimulants
+  Methylphenidate
+  Figure 11-29A: normal dopamine handling
+  Methylphenidate in one line
+  A methylphenidate prodrug combination
+  Amphetamine
+  Figure 11-32: amphetamine at the DA terminal (the yin and the yang)
+  D-amphetamine
+  D,L mixed amphetamine salts
+  Where lisdexamfetamine is activated
+  An amphetamine patch
+  Generic lisdexamfetamine
+  The mysterious DAT and the therapeutic threshold
+  Figure 11-34: getting the timing right
+  Questions to fit the formulation to the patient
+  Threshold numbers
+  Slow-dose versus pulsatile stimulants
+  Slow-dose stimulants (Figure 11-33)
+  Pulsatile stimulants (Figure 11-35)
+  Use both transporters
+  Abuse-resistant matrices
+  Stronger stimulant warnings
+  Noradrenergic treatments and the future
+  Atomoxetine and other NET inhibitors
+  NRI: atomoxetine
+  NDRI: bupropion
+  Figure 11-39: atomoxetine in stressed, comorbid ADHD
+  Stimulants
+  Selective NRIs
+  Too much NRI
+  α2A agonists: guanfacine and clonidine
+  Where is α2C?
+  Guanfacine
+  Clonidine
+  Figure 11-43: who might respond to α2A monotherapy?
+  Figure 11-44: ADHD with oppositional symptoms
+  Guanfacine vs clonidine
+  A liquid clonidine for ADHD
+  Future treatments
+  Viloxazine approved
+  Centanafadine approved
+  Summary and clinical vignettes
+  Take-home points
+  Clinical vignette: the afternoon crash
+  Clinical vignette: can’t fall asleep
+  Clinical vignette: ADHD, anxiety and drinking
+  Clinical vignette: partial response with defiance
+  Clinical vignette: ADHD with tics
+STAHL ch. 10 (sleepiness part)
+    γ-Hydroxybutyrate (sodium oxybate)
+  Neurobiology of sleep and wakefulness
+    Sleepiness = deficient arousal
+    The sleep/wake cycle and its switch
+    Circadian wake drive
+  Excessive daytime sleepiness
+    Sleepiness, OSA, idiopathic hypersomnia and narcolepsy
+    Hypersomnia in numbers
+      Figures 10-45 to 10-48: central disorders of hypersomnolence
+    Circadian rhythm disorders and melatonergic agents
+    Caffeine, amphetamine and methylphenidate
+    Figure 10-59: caffeine, the world’s most used psychoactive drug
+    Modafinil and armodafinil
+    Figures 10-62 and 10-63: how modafinil wakes you
+    Solriamfetol and pitolisant
+    [[drug:solriamfetol|Solriamfetol]]: a wake-promoting NDRI
+    [[drug:pitolisant|Pitolisant]]: an H3 antagonist
+    Sodium oxybate for narcolepsy and cataplexy
+    A once-nightly oxybate
+    Clinical vignette: the 4 a.m. awakener
+    Clinical vignette: the night-shift nurse

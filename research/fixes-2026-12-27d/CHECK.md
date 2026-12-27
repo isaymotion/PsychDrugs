@@ -1,0 +1,41 @@
+# Check of ALL.json (30 patches; numbered 0 to 29). ERROR 2, WEAK 4, STYLE 4
+
+zolpidem | effects.serious (#5, overdose) | ERROR | Missing action: label 10.2 says respiration, pulse and blood pressure should be monitored; the line never says to monitor them. The dialysis sentence also drops that its value in overdose is not established (the study was at therapeutic doses in renal failure). Opened FDALabel spl-doc 747949c5 and DailyMed setid 1584bad1. | **Overdose:** sleepiness to coma, heart or breathing compromise, deaths reported (alone or with other CNS depressants). Get poison centre advice; **monitor breathing, pulse and blood pressure**; give general supportive care; gastric lavage at once where appropriate; IV fluids as needed; treat low blood pressure and CNS depression; **no sedatives, even if excited**; think of mixed overdose. Flumazenil may be useful but **may contribute to convulsions**. The value of dialysis in overdose is not established; haemodialysis did not remove zolpidem in patients with renal failure.
+zopiclone | interactions (#14) | ERROR | Adding "after taking zopiclone" narrows the old, unqualified contraindication. It can be read as: a patient who sleep-drove on eszopiclone (its active isomer), zolpidem or zaleplon may have zopiclone. The words match UK SmPC 4.3 (emc 10590, opened), but FDA advice added elsewhere in this round goes the other way. Keep the old wording and add only hypersensitivity. | **Contraindicated conditions:** myasthenia gravis, respiratory failure, severe sleep apnoea, severe hepatic insufficiency, **hypersensitivity** to zopiclone or any excipient, previous complex sleep behaviour.
+zolpidem | effects.serious (#4) | WEAK | "arousals were fewer" reads like a benefit (less waking). In sleep apnoea the fall in Total Arousal Index came with worse oxygen saturation. The placebo comparison is also missing, and "weak breathing" is unclear. Figures and direction otherwise match label 5.7 (DailyMed 1584bad1); myasthenia gravis is named there. | **Respiratory depression:** weigh this risk before prescribing with impaired breathing, sleep apnoea, myasthenia gravis, opioids or other CNS depressants. In mild to moderate sleep apnoea, compared with placebo, it **lowered oxygen saturation** (lower minimum, more time below 90% and 80%) and reduced arousal from sleep (Total Arousal Index). Respiratory insufficiency has been reported with 10 mg, mostly with existing breathing impairment (studies of 10 mg in mild to moderate COPD showed no depressant effect). May precipitate hepatic encephalopathy
+zopiclone | special.elderly (#21) | WEAK | "Apply the same caution" is weaker and vaguer than the advice it extends, which is "avoid". A reader can take it as "use with care". | The US 2023 Beers Criteria do not name zopiclone (not sold in the US), but advise **avoiding** zolpidem, zaleplon and eszopiclone (the active isomer of zopiclone) in adults 65 and older (delirium, falls, fractures, motor vehicle crashes). Treat zopiclone the same way: **avoid it** at 65 and older.
+prazosin | special.elderly (#23) | WEAK | Beers Table 3 row is a history of syncope; "older people with syncope" can be read as current syncope only. The sentence follows the blood-pressure caveat, so it should also say it applies whatever the use. The Table 3 incontinence row does cover prazosin (Missouri and Hawaii copies, both opened). | For **blood pressure** treatment, the 2023 Beers Criteria advise avoiding prazosin in adults 65 and older, because of a high risk of orthostatic hypotension (strong recommendation, moderate-quality evidence). That advice does not address use for nightmares, but the hypotension risk still applies: check standing blood pressure. Whatever the reason for use, the criteria also advise **avoiding** it in older people with a **history of syncope** and in older women with urinary incontinence.
+zolpidem | sources (#8) | WEAK | An official source exists, so Drugs.com is not needed: the Federal Register notice of 13 Nov 2026 lists INTERMEZZO 1.75 and 3.5 mg (NDA 022328) among products determined not withdrawn from sale for safety or effectiveness reasons. Opened it. drugs.com also says the brand is discontinued, so the fact in #2 and #3 holds. | {"label":"FDA determination on Intermezzo, Federal Register, 13 November 2026","url":"https://www.federalregister.gov/documents/2026/11/13/2026-23141/determination-that-dibenzyline-phenoxybenzamine-hydrochloride-oral-capsule-10-milligrams-and-other","date":"2026-12"}
+zolpidem | brands.us (#2) | STYLE | "generic; formerly Intermezzo" suggests the generic used to be called Intermezzo, and does not say the brand is gone. | Zolpidem sublingual 1.75 and 3.5 mg (generic; Intermezzo brand discontinued)
+zolpidem | forms (#3) | STYLE | Same as #2. | Ambien: 5 mg (pink) and 10 mg (white) film-coated, not scored. Ambien CR: 6.25 mg (pink) and 12.5 mg (blue) bilayer, not scored; swallow whole. Edluar: 5 mg and 10 mg sublingual. Zolpidem sublingual tablets 1.75 and 3.5 mg (generic; Intermezzo brand discontinued)
+zolpidem | interactions (#1) | STYLE | The contraindication is appended last, after "No MAOI contraindication is listed"; the other entries lead with it. Text is correct (label 4 and 5.4). | Same text, placed as the first item (needs a hand edit, or a replace of the first item with "<this text>" followed by the alcohol item; apply_patches only appends at the end).
+zaleplon | dose.notes (#12) | STYLE | "(label)" is source commentary, and a tired reader may stop at "at least 4 hours". Facts confirmed: label says 7 to 8 hours and gives no 4-hour advice; FDA 2019 gives 4 hours for Sonata. | **Only with a full night (7 to 8 hours) available** before being active. FDA's 2019 notice says to stay in bed at least 4 hours; do not treat 4 hours as enough.
+
+## Patches with no problem
+0, 6, 7, 9, 10, 11, 13, 15, 16, 17, 18, 19, 20, 22, 24, 25, 26, 27, 28, 29
+
+Confirmed on the sources: mechanism hedge, alpha-1/2/3 affinity, urinary excretion and hepatic metabolism (0); FDA 2019 covers all three drugs after a behaviour on any of them (#9 to #11 say "who has had a complex sleep behaviour", slightly broader, on the safe side); Beers Z-drug row with every adverse event, Avoid, moderate, strong (15, 17, 19); ramelteon (25, 26); Slenyto NSAID and beta-blocker wording, and Circadin 4.5 naming neither (29). No em dashes, American "apnea/hemodialysis" or "synopsis" in any new text. `apply_patches.js --dry` reports that all 30 fit (batch06, 12, 13, 16, 18, 25).
+
+## Profile levels
+- tasimelteon onset H to L: **agree**. Label 2.2 says effect may not occur for weeks or months; section 14 as read gives no first-night or early-onset data.
+- melatonin interact M to H: **defensible**. Fluvoxamine raises AUC 17-fold (Cmax 12-fold), "should be avoided" (EMA Circadin and emc Slenyto), more than tasimelteon's 7-fold (H); CYP1A2 inducers, inhibitors and smoking add to it. Against: no contraindication beyond hypersensitivity, and the clinical harm of high melatonin levels is milder than for other H drugs. M would also be arguable.
+
+## Outside the patches
+- The Circadin copy on emc 2809 showed text revision 01/01/2021 (last updated on emc 11 Feb 2025), as writer B noted. Check the date in the melatonin source label.
+
+## Sources opened (WebFetch, a model's reading of the page, some stored copies)
+- FDALabel spl-doc 747949c5 (Ambien), both halves
+- DailyMed zolpidem setid 1584bad1 (equivalent label, used for exact 5.4, 5.7, 10.2)
+- drugs.com/pro/ambien.html
+- FDA Drug Safety Communication page; FDA media/123819; FDA safety alert page (certain prescription insomnia medicines)
+- DailyMed zaleplon 9c83b71e; DailyMed Lunesta 3821f4b7
+- drugs.com/intermezzo.html; drugs.com/history/intermezzo.html; Federal Register 2026-23141
+- emc 10590 (zopiclone), 3975 (zolpidem), 10023 (Slenyto), 2809 (Circadin); EMA Circadin product information (English)
+- Beers 2023: Missouri and Hawaii copies
+- drugs.com/pro/rozerem.html (equivalent to the FDALabel ramelteon page, which I did not open)
+- accessdata Hetlioz label 205677 s013
+
+## Sources not opened
+- FDALabel ramelteon spl-doc 9de82310 (used drugs.com/pro); its stated effective date of 15 April 2026 not checked
+- emc 2855 (Zimovane)
+- JAGS or PMC version of Beers 2023

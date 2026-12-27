@@ -1,0 +1,509 @@
+[
+ {
+  "id": "zolpidem",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "Z-drug hypnotic. The label do not describe its receptor action. It has inactive metabolites and is cleared by the kidneys. CYP3A4 inducers and inhibitors change its levels (see interactions). Women clear it more slowly than men, which is the basis of sex-specific dosing.",
+  "new": "Z-drug hypnotic. A **positive modulator of GABA-A receptors**, presumed to work at the benzodiazepine site of receptors with an α1 subunit (greater affinity for α1 than for α2 and α3); this opens chloride channels more often and inhibits neurons. The liver metabolises it to inactive metabolites that leave mainly in urine. CYP3A4 inducers and inhibitors change its levels (see interactions). Women clear it more slowly than men, which is the basis of sex-specific dosing.",
+  "why": "(a) Grammar and factual error; 'cleared by the kidneys' misleading.",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/747949c5-2c91-4909-8a07-71b6826f8e97/spl-doc",
+    "says": "12.1: GABA-A receptor positive modulator, presumed to act by binding the benzodiazepine site of alpha-1 subunit GABA-A receptors, increasing chloride channel opening frequency and inhibiting neuronal excitation. 12.2: greater affinity for alpha-1 than alpha-2 and alpha-3. 12.3: converted to inactive metabolites eliminated primarily by renal excretion."
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/3975/smpc",
+    "says": "5.2: metabolised by several hepatic CYP enzymes (mainly CYP3A4); all metabolites inactive; eliminated in urine (56%) and faeces (37%)."
+   }
+  ]
+ },
+ {
+  "id": "zolpidem",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Contraindicated:** previous complex sleep behaviour with zolpidem; hypersensitivity to zolpidem (anaphylaxis, angioedema; **never rechallenge** after angioedema). FDA (2019) advises not prescribing eszopiclone, zaleplon or zolpidem to anyone who has had a complex sleep behaviour.",
+  "why": "(b1, i) Hypersensitivity contraindication missing; FDA wider advice.",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/747949c5-2c91-4909-8a07-71b6826f8e97/spl-doc",
+    "says": "4: contraindicated after complex sleep behaviour with Ambien, and with known hypersensitivity to zolpidem (anaphylaxis, angioedema). 5.4: patients who develop angioedema should not be rechallenged."
+   },
+   {
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia",
+    "says": "Health care professionals should not prescribe eszopiclone, zaleplon, or zolpidem to patients who have previously experienced complex sleep behaviors."
+   }
+  ]
+ },
+ {
+  "id": "zolpidem",
+  "path": "brands.us",
+  "op": "replace",
+  "old": "Intermezzo-type sublingual 1.75 and 3.5 mg (generic)",
+  "new": "Zolpidem sublingual 1.75 and 3.5 mg (generic; Intermezzo brand discontinued)",
+  "why": "(b2) Intermezzo brand is discontinued.",
+  "evidence": [
+   {
+    "url": "https://drugs.com/intermezzo.html",
+    "says": "The Intermezzo brand name has been discontinued in the U.S."
+   }
+  ]
+ },
+ {
+  "id": "zolpidem",
+  "path": "forms",
+  "op": "replace",
+  "old": "Ambien: 5 mg (pink) and 10 mg (white) film-coated, not scored. Ambien CR: 6.25 mg (pink) and 12.5 mg (blue) bilayer, not scored; swallow whole. Edluar: 5 mg and 10 mg sublingual. Sublingual 1.75 mg and 3.5 mg",
+  "new": "Ambien: 5 mg (pink) and 10 mg (white) film-coated, not scored. Ambien CR: 6.25 mg (pink) and 12.5 mg (blue) bilayer, not scored; swallow whole. Edluar: 5 mg and 10 mg sublingual. Zolpidem sublingual tablets 1.75 and 3.5 mg (generic; Intermezzo brand discontinued)",
+  "why": "(b2) Name the low-dose sublingual product clearly.",
+  "evidence": [
+   {
+    "url": "https://drugs.com/intermezzo.html",
+    "says": "The Intermezzo brand name has been discontinued in the U.S."
+   }
+  ]
+ },
+ {
+  "id": "zolpidem",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Respiratory depression in susceptible patients; may precipitate hepatic encephalopathy",
+  "new": "**Respiratory depression:** weigh this risk before prescribing with impaired breathing, sleep apnoea, myasthenia gravis, opioids or other CNS depressants. In mild to moderate sleep apnoea, compared with placebo, it **lowered oxygen saturation** (lower minimum, more time below 90% and 80%) and reduced arousal from sleep (Total Arousal Index). Respiratory insufficiency has been reported with 10 mg, mostly with existing breathing impairment (studies of 10 mg in mild to moderate COPD showed no depressant effect). May precipitate hepatic encephalopathy",
+  "why": "(b4) Add label 5.7 detail.",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/747949c5-2c91-4909-8a07-71b6826f8e97/spl-doc",
+    "says": "5.7: 10 mg studies showed no respiratory depressant effect in healthy subjects or mild-moderate COPD; in mild-moderate sleep apnoea, reduced Total Arousal Index, lower lowest oxygen saturation, more time below 80% and 90%; precautions with compromised respiratory function, opioids or CNS depressants; postmarketing respiratory insufficiency with 10 mg, mostly pre-existing impairment; consider risk in respiratory impairment including sleep apnoea and myasthenia gravis."
+   }
+  ]
+ },
+ {
+  "id": "zolpidem",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Overdose:** sleepiness to coma, heart or breathing compromise, deaths reported (alone or with other CNS depressants). Get poison centre advice; **monitor breathing, pulse and blood pressure**; give general supportive care; gastric lavage at once where appropriate; IV fluids as needed; treat low blood pressure and CNS depression; **no sedatives, even if excited**; think of mixed overdose. Flumazenil may be useful but **may contribute to convulsions**. The value of dialysis in overdose is not established; haemodialysis did not remove zolpidem in patients with renal failure.",
+  "why": "(b3) Overdose line from label section 10.",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/747949c5-2c91-4909-8a07-71b6826f8e97/spl-doc",
+    "says": "10: impaired consciousness from somnolence to coma, cardiovascular and/or respiratory compromise, fatal outcomes; general supportive measures, immediate gastric lavage where appropriate, IV fluids, monitor and treat hypotension and CNS depression, withhold sedating drugs even if excitation, consider multiple ingestion and poison centre; flumazenil may be useful but may contribute to neurological symptoms (convulsions); not dialysable."
+   }
+  ]
+ },
+ {
+  "id": "zolpidem",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "FDA Drug Safety Communication: boxed warning for eszopiclone, zaleplon and zolpidem (April 2019)",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia",
+   "date": "2026-12"
+  },
+  "why": "New source for (i).",
+  "evidence": [
+   {
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia",
+    "says": "FDA 2019 communication on complex sleep behaviours."
+   }
+  ]
+ },
+ {
+  "id": "zolpidem",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Zolpidem tartrate 10 mg tablets SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/3975/smpc",
+   "date": "2026-12"
+  },
+  "why": "New source for (a).",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/3975/smpc",
+    "says": "5.2 hepatic metabolism, inactive metabolites."
+   }
+  ]
+ },
+ {
+  "id": "zolpidem",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "FDA determination on Intermezzo (not withdrawn for safety or effectiveness reasons), Federal Register, 13 November 2026",
+   "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23141/determination-that-dibenzyline-phenoxybenzamine-hydrochloride-oral-capsule-10-milligrams-and-other",
+   "date": "2026-12"
+  },
+  "why": "New source for (b2).",
+  "evidence": [
+   {
+    "url": "https://drugs.com/intermezzo.html",
+    "says": "Brand discontinued in the U.S."
+   }
+  ]
+ },
+ {
+  "id": "eszopiclone",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Contraindicated:** previous complex sleep behaviour with eszopiclone; hypersensitivity to eszopiclone (anaphylaxis, angioedema).",
+  "new": "**Contraindicated:** previous complex sleep behaviour with eszopiclone; hypersensitivity to eszopiclone (anaphylaxis, angioedema). FDA (2019) advises not prescribing eszopiclone, zaleplon or zolpidem to anyone who has had a complex sleep behaviour.",
+  "why": "(i) FDA wider advice; label contraindication kept.",
+  "evidence": [
+   {
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia",
+    "says": "Should not prescribe eszopiclone, zaleplon, or zolpidem to patients who have previously experienced complex sleep behaviors."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3821f4b7-a3c8-4920-ba80-18aa96532c09",
+    "says": "4: contraindicated after complex sleep behaviour after taking Lunesta; and known hypersensitivity to eszopiclone."
+   }
+  ]
+ },
+ {
+  "id": "eszopiclone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "FDA Drug Safety Communication: boxed warning for eszopiclone, zaleplon and zolpidem (April 2019)",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia",
+   "date": "2026-12"
+  },
+  "why": "New source for (i).",
+  "evidence": [
+   {
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia",
+    "says": "FDA 2019 communication on complex sleep behaviours."
+   }
+  ]
+ },
+ {
+  "id": "zaleplon",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Contraindicated:** **previous complex sleep behaviour** on zaleplon; hypersensitivity to zaleplon or any excipient.",
+  "new": "**Contraindicated:** **previous complex sleep behaviour** on zaleplon; hypersensitivity to zaleplon or any excipient. FDA (2019) advises not prescribing eszopiclone, zaleplon or zolpidem to anyone who has had a complex sleep behaviour.",
+  "why": "(i) FDA wider advice; label contraindication kept.",
+  "evidence": [
+   {
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia",
+    "says": "Should not prescribe eszopiclone, zaleplon, or zolpidem to patients who have previously experienced complex sleep behaviors."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c83b71e-8344-4c77-b7f6-a9c862f9e7dd",
+    "says": "4: contraindicated after complex sleep behaviour after taking zaleplon; hypersensitivity to zaleplon or excipients."
+   }
+  ]
+ },
+ {
+  "id": "zaleplon",
+  "path": "dose.notes",
+  "op": "replace",
+  "old": "**Only with a full night (7 to 8 hours) available** before being active.",
+  "new": "**Only with a full night (7 to 8 hours) available** before being active. The FDA 2019 notice says to stay in bed at least 4 hours; do not treat 4 hours as enough.",
+  "why": "(j) Two official sources differ; label first.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c83b71e-8344-4c77-b7f6-a9c862f9e7dd",
+    "says": "Warnings: a full night of sleep (7 to 8 hours) recommended; Medication Guide: do not take unless you can get a full night's sleep; no 4 hour figure."
+   },
+   {
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia",
+    "says": "Zaleplon (and Intermezzo): take in bed and remain in bed for at least 4 hours."
+   },
+   {
+    "url": "https://fda.gov/media/123819/download",
+    "says": "Zaleplon (Sonata): remain in bed for at least 4 hours."
+   }
+  ]
+ },
+ {
+  "id": "zaleplon",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "FDA Drug Safety Communication: boxed warning for eszopiclone, zaleplon and zolpidem (April 2019)",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia",
+   "date": "2026-12"
+  },
+  "why": "New source for (i) and (j).",
+  "evidence": [
+   {
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia",
+    "says": "FDA 2019 communication: complex sleep behaviours; time in bed."
+   }
+  ]
+ },
+ {
+  "id": "zopiclone",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Contraindicated conditions:** myasthenia gravis, respiratory failure, severe sleep apnoea, severe hepatic insufficiency, previous complex sleep behaviour.",
+  "new": "**Contraindicated conditions:** myasthenia gravis, respiratory failure, severe sleep apnoea, severe hepatic insufficiency, **hypersensitivity** to zopiclone or any excipient, previous complex sleep behaviour.",
+  "why": "(g) UK SmPC 4.3 includes hypersensitivity.",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/10590/smpc",
+    "says": "4.3 (revised 08/04/2026): myasthenia gravis; respiratory failure; severe sleep apnoea syndrome; severe hepatic insufficiency; hypersensitivity to zopiclone or excipients; previous complex sleep behaviours after taking zopiclone."
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/2855/smpc",
+    "says": "Zimovane 4.3 lists the same six."
+   }
+  ]
+ },
+ {
+  "id": "zolpidem",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "The 2023 Beers Criteria advise **avoiding** Z-drugs (zolpidem, zaleplon, eszopiclone) in adults 65 and older, because of delirium, falls, fractures, more emergency visits and hospital admissions, and motor vehicle crashes, with only minimal gain in time to fall asleep or sleep length (strong recommendation, moderate-quality evidence).",
+  "why": "(c) Beers 2023 Z-drug criterion missing",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: eszopiclone, zaleplon, zolpidem. Adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, more emergency room visits and hospitalisations, motor vehicle crashes); minimal improvement in sleep latency and duration. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Same Table 2 row: avoid, moderate quality, strong."
+   }
+  ]
+ },
+ {
+  "id": "zolpidem",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+   "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: eszopiclone, zaleplon, zolpidem. Adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, more emergency room visits and hospitalisations, motor vehicle crashes); minimal improvement in sleep latency and duration. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "zaleplon",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "The 2023 Beers Criteria advise **avoiding** Z-drugs (zolpidem, zaleplon, eszopiclone) in adults 65 and older, because of delirium, falls, fractures, more emergency visits and hospital admissions, and motor vehicle crashes, with only minimal gain in time to fall asleep or sleep length (strong recommendation, moderate-quality evidence).",
+  "why": "(c) Beers 2023 Z-drug criterion missing",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: eszopiclone, zaleplon, zolpidem. Adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, more emergency room visits and hospitalisations, motor vehicle crashes); minimal improvement in sleep latency and duration. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Same Table 2 row: avoid, moderate quality, strong."
+   }
+  ]
+ },
+ {
+  "id": "zaleplon",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+   "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: eszopiclone, zaleplon, zolpidem. Adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, more emergency room visits and hospitalisations, motor vehicle crashes); minimal improvement in sleep latency and duration. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "eszopiclone",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "The 2023 Beers Criteria advise **avoiding** Z-drugs (zolpidem, zaleplon, eszopiclone) in adults 65 and older, because of delirium, falls, fractures, more emergency visits and hospital admissions, and motor vehicle crashes, with only minimal gain in time to fall asleep or sleep length (strong recommendation, moderate-quality evidence).",
+  "why": "(c) Beers 2023 Z-drug criterion missing",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: eszopiclone, zaleplon, zolpidem. Adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, more emergency room visits and hospitalisations, motor vehicle crashes); minimal improvement in sleep latency and duration. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Same Table 2 row: avoid, moderate quality, strong."
+   }
+  ]
+ },
+ {
+  "id": "eszopiclone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+   "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: eszopiclone, zaleplon, zolpidem. Adverse events similar to benzodiazepines in older adults (delirium, falls, fractures, more emergency room visits and hospitalisations, motor vehicle crashes); minimal improvement in sleep latency and duration. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "zopiclone",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "The US 2023 Beers Criteria do not name zopiclone (not sold in the US), but advise **avoiding** zolpidem, zaleplon and eszopiclone (the active isomer of zopiclone) in adults 65 and older (delirium, falls, fractures, motor vehicle crashes). Treat zopiclone the same way: **avoid it** at 65 and older.",
+  "why": "(c) Zopiclone not named; same caution by class (our inference, stated as such)",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2 names only eszopiclone, zaleplon and zolpidem (avoid; delirium, falls, fractures, motor vehicle crashes). Zopiclone does not appear anywhere in the document, checked in both parts of the page."
+   }
+  ]
+ },
+ {
+  "id": "zopiclone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+   "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2 names only eszopiclone, zaleplon and zolpidem (avoid; delirium, falls, fractures, motor vehicle crashes). Zopiclone does not appear anywhere in the document, checked in both parts of the page."
+   }
+  ]
+ },
+ {
+  "id": "prazosin",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "For **blood pressure** treatment, the 2023 Beers Criteria advise avoiding prazosin in adults 65 and older, because of a high risk of orthostatic hypotension (strong recommendation, moderate-quality evidence). That advice does not address use for nightmares, but the hypotension risk still applies: check standing blood pressure. Whatever the reason for use, the criteria also advise **avoiding** it in older people with a **history of syncope** and in older women with urinary incontinence.",
+  "why": "(c) Beers 2023 alpha-1 blocker criteria missing",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: doxazosin, prazosin, terazosin: high risk of orthostatic hypotension and associated harms, especially in older adults; not recommended as routine antihypertensive; avoid use as an antihypertensive; quality moderate, strength strong. The row does not mention nightmares or PTSD."
+   },
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 3: non-selective peripheral alpha-1 blockers (incl. prazosin): history of syncope, avoid; urinary incontinence in women, avoid."
+   }
+  ]
+ },
+ {
+  "id": "prazosin",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+   "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for the Beers sentences",
+  "evidence": [
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 2: doxazosin, prazosin, terazosin: high risk of orthostatic hypotension and associated harms, especially in older adults; not recommended as routine antihypertensive; avoid use as an antihypertensive; quality moderate, strength strong. The row does not mention nightmares or PTSD."
+   },
+   {
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
+    "says": "Table 3: non-selective peripheral alpha-1 blockers (incl. prazosin): history of syncope, avoid; urinary incontinence in women, avoid."
+   }
+  ]
+ },
+ {
+  "id": "ramelteon",
+  "path": "forms",
+  "op": "replace",
+  "old": "Tablets 8 mg",
+  "new": "Tablets 8 mg. Not a controlled substance",
+  "why": "(d1) Entry never says it is not controlled",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/9de82310-70e8-47b9-b1fc-6c6848b99455/spl-doc",
+    "says": "Section 9: \"ROZEREM is not a controlled substance.\" Label effective 15 April 2026."
+   }
+  ]
+ },
+ {
+  "id": "ramelteon",
+  "path": "monitoring",
+  "op": "replace",
+  "old": "Not for severe sleep apnea",
+  "new": "Severe obstructive sleep apnoea: not studied and **not recommended**; ask about it before prescribing",
+  "why": "(d2) British spelling; match label wording",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/9de82310-70e8-47b9-b1fc-6c6848b99455/spl-doc",
+    "says": "Sections 5.6 and 8.7: not studied in severe (obstructive) sleep apnoea; use not recommended in such patients. 8.6: no demonstrable respiratory depression after a single dose in mild to severe COPD; no multiple-dose data; no 'not recommended' statement for COPD."
+   },
+   {
+    "url": "https://drugs.com/pro/rozerem.html",
+    "says": "Same: not-recommended wording applies to severe sleep apnoea, not COPD."
+   }
+  ]
+ },
+ {
+  "id": "tasimelteon",
+  "path": "profile.onset",
+  "op": "replace",
+  "old": "H",
+  "new": "L",
+  "why": "(e) Benefit can take weeks or months; H is for first-night drugs",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/205677Orig1s013lbl.pdf",
+    "says": "Section 2.2: because of individual differences in circadian rhythms, drug effect may not occur for weeks or months. No first-night or first-week efficacy results for non-24 or Smith-Magenis trials (SMS endpoints averaged over 4-week periods). L matches melatonin, agomelatine and prazosin in the class; M is used for the DORAs, which act from the first nights."
+   }
+  ]
+ },
+ {
+  "id": "melatonin",
+  "path": "profile.interact",
+  "op": "replace",
+  "old": "M",
+  "new": "H",
+  "why": "(e) 17-fold fluvoxamine rise with 'avoid', larger than tasimelteon (7-fold, H)",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/2809/smpc",
+    "says": "4.5: fluvoxamine raises melatonin 17-fold (AUC), 12-fold (Cmax); combination should be avoided. Also caution with cimetidine, oestrogens, quinolones; carbamazepine and rifampicin lower levels; alcohol not to be taken; added sedation with benzodiazepines and Z-drugs."
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/10023/smpc",
+    "says": "4.5: fluvoxamine avoid; thioridazine, imipramine, alcohol and sedatives not recommended; caution with several CYP1A2 inhibitors, inducers, smoking."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/205677Orig1s013lbl.pdf",
+    "says": "Tasimelteon (rated H): fluvoxamine AUC up 7-fold; avoid."
+   }
+  ]
+ },
+ {
+  "id": "melatonin",
+  "path": "interactions",
+  "op": "replace",
+  "old": "Evening NSAIDs may suppress natural melatonin by up to 75%. Give beta-blockers in the morning.",
+  "new": "Natural (own) melatonin: the Slenyto label says evening NSAIDs such as aspirin or ibuprofen may suppress it by up to 75% early in the night (avoid them in the evening if possible), and that beta-blockers may suppress its night-time release and should be taken in the morning.",
+  "why": "(k) Instruction reworded as what the label states",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/10023/smpc",
+    "says": "4.5: NSAIDs such as acetylsalicylic acid and ibuprofen given in the evening may suppress endogenous melatonin in the early night by up to 75%; if possible avoid in the evening. Beta-blockers may suppress night-time release of endogenous melatonin and thus should be administered in the morning."
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/2809/smpc",
+    "says": "Circadin 4.5 does not name NSAIDs or beta-blockers (only prostaglandin inhibitors and adrenergic agonists/antagonists as affecting endogenous melatonin), so the wording is attributed to Slenyto only."
+   }
+  ]
+ }
+]
