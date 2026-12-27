@@ -1,0 +1,10 @@
+Read `/home/claude/pd-dev/tools/cards/BRIEF.md` and follow it exactly.
+Lesson id `othermed`, card id prefix `om` (ids like `om-c-dxm-maoi-1`). Section texts: `/tmp/secs-othermed/<sec>.txt`.
+Differences from the brief for this chapter:
+- Run the checker in the private app copy, not in /home/claude/psychdrugs: `cd /tmp/om/app && node /home/claude/pd-dev/tools/cards/build_cards.js --check <your file>` until it prints CHECK PASSED.
+- Use only your own file (path in your task) and scratch files whose names start with your letter in /tmp/cards-om/. No git, no web.
+- A card may state a labelled ordinary dose limit that the section gives, but NO treatment doses for emergencies (serotonin syndrome, tricyclic-type overdose of cyclobenzaprine, dextromethorphan intoxication or overdose, local anaesthetic systemic toxicity, methaemoglobinaemia, torsade de pointes or collapse on dextromethorphan-quinidine, acute psychosis on a cannabinoid).
+- Safety: never write a card whose answer could be read as "this is safe" or as "wait and see" in an emergency. An emergency card says it is an emergency and keeps "senior help". Stop rules are never softened. Off-label and unproven uses are called so; negative trials are called negative. Where rules differ by country or source the card says whose rule it is. Nabiximols: not sold in the US.
+- Respectful wording about pain, misuse, ALS and multiple sclerosis.
+- Prefer cards on: why a psychiatrist meets the drug, a timing or threshold (14 days and MAOIs, 12 hours for the patch, the ECG timing, the liver test schedule, the 4-week review), the interaction to catch and what it does (CYP2D6, CYP1A2), the psychiatric symptom the drug can cause, the first step in an emergency picture, which guideline says what, what a trial showed, a named exception. Do not make cards from the automatic tables alone (drug fold-outs, monitoring tables) when the written text has better material. No cards for the sections families, grid, mustknow, mnemonics; at most one each for boxed, receptors, compare, cases, special, interactions, before. Thin sections may have fewer than 5 cards, or none.
+Report back as the brief says.

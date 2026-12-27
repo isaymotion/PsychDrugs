@@ -505,7 +505,7 @@
    "sec": "pde5",
    "kind": "recall",
    "q": "Which serious effects of PDE-5 inhibitors should every patient be warned about?",
-   "a": "**Erection over 4 hours** (emergency department now); **sudden loss of vision** (possible NAION) **or hearing** (stop the drug, same-day emergency care by an eye or ear specialist); **low blood pressure** or fainting; **chest pain** (emergency: say what was taken, no nitrates). Get **senior help**."
+   "a": "**Erection over 4 hours** (emergency department now); **sudden loss of vision** (possible NAION) **or hearing** (same-day emergency care by an eye or ear specialist; stop the drug, but in pulmonary hypertension use get urgent advice before stopping); **low blood pressure** or fainting; **chest pain** (emergency: say what was taken, no nitrates). Get **senior help**."
   },
   {
    "id": "sx-c-pde5-4",
@@ -849,7 +849,7 @@
    "sec": "pde5-risks",
    "kind": "recall",
    "q": "**Emergency:** sudden loss of vision in a man taking a PDE-5 inhibitor. What is done?",
-   "a": "**Stop** the drug and get **same-day emergency care (eye or ear specialist)** (possible **NAION**); call for **senior help** and follow the hospital protocol."
+   "a": "**Stop** the drug and get **same-day emergency care (eye or ear specialist)** (possible **NAION**); call for **senior help** and follow the hospital protocol. If the drug is for **pulmonary hypertension**, get urgent advice before stopping it."
   },
   {
    "id": "sx-c-pde5-risks-2",

@@ -1,0 +1,777 @@
+[
+ {
+  "id": "sildenafil",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Contraindicated:** nitrates or nitric oxide donors in any form, regular or intermittent. No safe interval after a dose is established.",
+  "new": "**Contraindicated:** nitrates or nitric oxide donors in any form, regular or intermittent, including nicorandil (EAU). US label: no safe interval established. Princeton IV: **no nitrate within 24 hours** of a dose; even later, only in a life-threatening emergency, by the emergency team with close monitoring. Chest pain: call emergency help and say when it was taken.",
+  "why": "Name nicorandil; add Princeton IV interval beside the label position",
+  "evidence": [
+   {
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652",
+    "says": "4.1: contraindicated with nitric oxide donors in any form; unknown when nitrates can safely be given after a dose."
+   },
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+    "says": "Concurrent use of nicorandil and PDE5 inhibitors is contraindicated because nicorandil donates nitric oxide."
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/7980/smpc",
+    "says": "4.5: nicorandil is a potassium channel activator and nitrate hybrid; its nitrate part can cause a serious interaction with sildenafil."
+   },
+   {
+    "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+    "says": "Nitrates remain contraindicated (class effect); they should not be administered within 24 hours after the last dose of sildenafil, avanafil or vardenafil, or 48 hours after tadalafil. The text read shows no emergency or monitoring wording."
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "path": "interactions",
+  "op": "replace",
+  "old": "Heart caution: heart attack, stroke or serious arrhythmia in the past 6 months; BP below 90/50 or above 170/110; heart failure; unstable angina.",
+  "new": "Heart: **do not use if sexual activity is inadvisable.** No controlled data (label: if prescribed, use caution) after heart attack, stroke or life-threatening arrhythmia within 6 months, resting BP below 90/50 or above 170/110, heart failure or unstable angina.",
+  "why": "Word the heart caution as label 5.1 does",
+  "evidence": [
+   {
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652",
+    "says": "5.1: no controlled data in MI, stroke or life-threatening arrhythmia within 6 months, resting BP below 90/50 or above 170/110, cardiac failure or unstable angina; if prescribed, use caution. ED treatments generally should not be used where sexual activity is inadvisable."
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "path": "monitoring",
+  "op": "replace",
+  "old": "Vision, hearing and prolonged erections",
+  "new": "Vision, hearing and prolonged erections; **caution** with sickle cell disease, myeloma, leukaemia, penile deformity (including Peyronie disease), past NAION, \"crowded\" optic disc or retinitis pigmentosa (no controlled data)",
+  "why": "Add the priapism and eye cautions the other PDE5 pages carry",
+  "evidence": [
+   {
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652",
+    "says": "5.2: caution with angulation, cavernosal fibrosis, Peyronie disease, sickle cell anaemia, multiple myeloma, leukaemia. 5.3: caution after previous NAION; crowded optic disc raises risk; retinitis pigmentosa has no controlled data, use caution if prescribed."
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "path": "monitoring",
+  "op": "append",
+  "new": "Bleeding disorder or active peptic ulcer: **safety unknown**; weigh the risk before prescribing and ask about bleeding",
+  "why": "Label bleeding caution missing",
+  "evidence": [
+   {
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652",
+    "says": "5.8: safety unknown in patients with bleeding disorders or active peptic ulceration; bleeding events reported after marketing, causality not established."
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "**Needs sexual stimulation** to work; it does not raise sexual desire.",
+  "why": "Counselling point missing from the page",
+  "evidence": [
+   {
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652",
+    "says": "12.1: at recommended doses sildenafil has no effect without sexual stimulation."
+   },
+   {
+    "url": "https://medlineplus.gov/druginfo/meds/a699015.html",
+    "says": "Sildenafil does not cure erectile dysfunction or increase sexual desire."
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Sudden hearing loss",
+  "new": "**Sudden decrease or loss of hearing** (may come with tinnitus and dizziness): stop the PDE5 inhibitor and seek prompt medical attention",
+  "why": "Add the label action to the hearing-loss line",
+  "evidence": [
+   {
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652",
+    "says": "5.4: stop PDE5 inhibitors and seek prompt medical attention for sudden decrease or loss of hearing; may be accompanied by tinnitus and dizziness; causation not determined."
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "path": "indications.other",
+  "op": "replace",
+  "old": "Women (8-week RCT): no improvement in 28% vs 73% on placebo.",
+  "new": "Women (8-week RCT, 98 women): sildenafil did better than placebo. **No improvement** was reported by 28% on sildenafil vs 73% on placebo.",
+  "why": "Make the direction of the result plain",
+  "evidence": [
+   {
+    "url": "https://www.sciencedaily.com/releases/2008/07/080722162119.htm",
+    "says": "98 women, 49 per arm, 8 weeks; no improvement reported by 73% on placebo and 28% on sildenafil."
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "path": "brands.us",
+  "op": "append",
+  "new": "Vybrique",
+  "why": "US oral film of sildenafil",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9213fec1-e0c0-4ef7-9718-d97922a3f4d8",
+    "says": "VYBRIQUE (sildenafil citrate) oral film 25, 50, 75, 100 mg, for erectile dysfunction, IBSA Pharma, label revised 12/2025."
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "path": "forms",
+  "op": "replace",
+  "old": "Viagra tablets 25, 50, 100 mg.",
+  "new": "Viagra tablets 25, 50, 100 mg. Vybrique oral film 25, 50, 75, 100 mg.",
+  "why": "Add the oral film strengths",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9213fec1-e0c0-4ef7-9718-d97922a3f4d8",
+    "says": "VYBRIQUE (sildenafil citrate) oral film 25, 50, 75, 100 mg, for erectile dysfunction, IBSA Pharma, label revised 12/2025."
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Viagra 50 mg SmPC, emc UK (revised 12/2025)",
+   "url": "https://www.medicines.org.uk/emc/product/7980/smpc",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/7980/smpc",
+    "says": "4.5 names nicorandil."
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "EAU Guidelines on Sexual and Reproductive Health, erectile dysfunction chapter",
+   "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+    "says": "Nicorandil with PDE5 inhibitors is contraindicated."
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Princeton IV consensus, PDE5 inhibitors and cardiac health (Kloner et al., J Sex Med, online 2023)",
+   "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+    "says": "24 and 48 hour nitrate intervals."
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Vybrique oral film label, IBSA, DailyMed (revised 12/2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9213fec1-e0c0-4ef7-9718-d97922a3f4d8",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9213fec1-e0c0-4ef7-9718-d97922a3f4d8",
+    "says": "Strengths and indication."
+   }
+  ]
+ },
+ {
+  "id": "sildenafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MedlinePlus, sildenafil",
+   "url": "https://medlineplus.gov/druginfo/meds/a699015.html",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://medlineplus.gov/druginfo/meds/a699015.html",
+    "says": "Does not increase sexual desire."
+   }
+  ]
+ },
+ {
+  "id": "tadalafil",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Contraindicated:** nitrates in any form, regular or intermittent. In a life-threatening emergency, **wait at least 48 hours** after the last dose and monitor closely.",
+  "new": "**Contraindicated:** nitrates in any form, regular or intermittent, and nicorandil (EAU). **No nitrate for at least 48 hours** after a dose (US label, Princeton IV); even then only in a life-threatening emergency, by the emergency team with close monitoring. Chest pain: call emergency help and say when it was taken.",
+  "why": "Name nicorandil; add Princeton IV beside the label interval",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a6aa912-9a5d-4614-a2ce-53afb212aa12",
+    "says": "4.1 and 7.1: nitrates contraindicated; in a life-threatening situation at least 48 hours should elapse before a nitrate is considered, only under close medical supervision with haemodynamic monitoring."
+   },
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+    "says": "Concurrent use of nicorandil and PDE5 inhibitors is contraindicated because nicorandil donates nitric oxide."
+   },
+   {
+    "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+    "says": "Nitrates remain contraindicated (class effect); they should not be administered within 24 hours after the last dose of sildenafil, avanafil or vardenafil, or 48 hours after tadalafil. The text read shows no emergency or monitoring wording."
+   }
+  ]
+ },
+ {
+  "id": "tadalafil",
+  "path": "interactions",
+  "op": "replace",
+  "old": "Heart: not recommended after heart attack within 90 days, stroke within 6 months, unstable angina or angina during sex, NYHA class 2 or higher heart failure within 6 months, uncontrolled arrhythmia or blood pressure, or BP below 90/50.",
+  "new": "Heart: not recommended after heart attack within 90 days, stroke within 6 months, unstable angina or angina during sex, NYHA class 2 or higher heart failure within 6 months, uncontrolled arrhythmias, BP below 90/50, or uncontrolled high blood pressure (the label gives no figure).",
+  "why": "Say that the label gives no upper blood pressure figure",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a6aa912-9a5d-4614-a2ce-53afb212aa12",
+    "says": "5.1: MI within 90 days; unstable angina or angina during intercourse; NYHA class 2 or greater heart failure in last 6 months; uncontrolled arrhythmias, hypotension below 90/50, or uncontrolled hypertension (no figure); stroke within 6 months."
+   }
+  ]
+ },
+ {
+  "id": "tadalafil",
+  "path": "boxed",
+  "op": "append",
+  "new": "Opsynvi (macitentan + tadalafil) only: **embryo-fetal toxicity** (animal data). **Contraindicated in pregnancy.** If pregnancy is possible: exclude it before starting; effective contraception before, during and for 1 month after. Pregnancy suspected: contact the doctor at once; stop as soon as it is confirmed.",
+  "why": "Boxed warning of the combination product was missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218490s002lbl.pdf",
+    "says": "Label revised 4/2025. Boxed warning embryo-fetal toxicity: contraindicated in pregnancy (fetal harm in animal data); exclude pregnancy before starting; effective contraception before, during and 1 month after; discontinue as soon as pregnancy is detected. No REMS in the label."
+   },
+   {
+    "url": "https://www.jnjmedicalconnect.com/products/opsumit/medical-content/macitentan-containing-products-rems-update",
+    "says": "FDA released Opsynvi and Opsumit from the macitentan REMS on 2 April 2025; boxed warning remains."
+   }
+  ]
+ },
+ {
+  "id": "tadalafil",
+  "path": "special.pregnancy",
+  "op": "replace",
+  "old": "(fetal harm; REMS)",
+  "new": "(fetal harm in animal data)",
+  "why": "The macitentan REMS ended in April 2025",
+  "evidence": [
+   {
+    "url": "https://www.jnjmedicalconnect.com/products/opsumit/medical-content/macitentan-containing-products-rems-update",
+    "says": "FDA released Opsynvi and Opsumit from the macitentan REMS on 2 April 2025; boxed warning remains."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218490s002lbl.pdf",
+    "says": "Label revised 4/2025. Boxed warning embryo-fetal toxicity: contraindicated in pregnancy (fetal harm in animal data); exclude pregnancy before starting; effective contraception before, during and 1 month after; discontinue as soon as pregnancy is detected. No REMS in the label."
+   }
+  ]
+ },
+ {
+  "id": "tadalafil",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "**Needs sexual stimulation** to work; it does not raise sexual desire.",
+  "why": "Counselling point missing from the page",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a6aa912-9a5d-4614-a2ce-53afb212aa12",
+    "says": "12.1: tadalafil has no effect without sexual stimulation. Patient information: Cialis does not increase sexual desire."
+   }
+  ]
+ },
+ {
+  "id": "tadalafil",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Sudden hearing loss",
+  "new": "**Sudden decrease or loss of hearing** (may come with tinnitus and dizziness): stop the PDE5 inhibitor and seek prompt medical attention",
+  "why": "Add the label action to the hearing-loss line",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a6aa912-9a5d-4614-a2ce-53afb212aa12",
+    "says": "5.5: stop PDE5 inhibitors including Cialis and seek prompt medical attention for sudden decrease or loss of hearing."
+   },
+   {
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652",
+    "says": "5.4: stop PDE5 inhibitors and seek prompt medical attention for sudden decrease or loss of hearing; may be accompanied by tinnitus and dizziness; causation not determined."
+   }
+  ]
+ },
+ {
+  "id": "tadalafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "EAU Guidelines on Sexual and Reproductive Health, erectile dysfunction chapter",
+   "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+    "says": "Nicorandil with PDE5 inhibitors is contraindicated."
+   }
+  ]
+ },
+ {
+  "id": "tadalafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Princeton IV consensus, PDE5 inhibitors and cardiac health (Kloner et al., J Sex Med, online 2023)",
+   "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+    "says": "48 hour nitrate interval for tadalafil."
+   }
+  ]
+ },
+ {
+  "id": "tadalafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Cialis label, Eli Lilly, DailyMed (copy revised 4/2016)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a6aa912-9a5d-4614-a2ce-53afb212aa12",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a6aa912-9a5d-4614-a2ce-53afb212aa12",
+    "says": "Sections 4.1, 5.1, 5.5, 7.1, 12.1 and patient information."
+   }
+  ]
+ },
+ {
+  "id": "tadalafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Opsynvi label, FDA (revised 4/2025)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218490s002lbl.pdf",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218490s002lbl.pdf",
+    "says": "Boxed warning."
+   }
+  ]
+ },
+ {
+  "id": "tadalafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Macitentan REMS removal, Johnson & Johnson Medical Connect",
+   "url": "https://www.jnjmedicalconnect.com/products/opsumit/medical-content/macitentan-containing-products-rems-update",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://www.jnjmedicalconnect.com/products/opsumit/medical-content/macitentan-containing-products-rems-update",
+    "says": "REMS ended 2 April 2025."
+   }
+  ]
+ },
+ {
+  "id": "vardenafil",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Contraindicated:** nitrates or nitric oxide donors in any form. No safe interval after a dose is established.",
+  "new": "**Contraindicated:** nitrates or nitric oxide donors in any form, including nicorandil (EAU). US label: no safe interval established. Princeton IV: **no nitrate within 24 hours** of a dose; even later, only in a life-threatening emergency, by the emergency team with close monitoring. Chest pain: call emergency help and say when it was taken.",
+  "why": "Name nicorandil; add Princeton IV interval beside the label position",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5876e062-e604-42a7-99c3-5da30b8dac06",
+    "says": "4.1: contraindicated with regular or intermittent nitrates and nitric oxide donors; a suitable time interval for safe nitrate use has not been determined."
+   },
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+    "says": "Concurrent use of nicorandil and PDE5 inhibitors is contraindicated because nicorandil donates nitric oxide."
+   },
+   {
+    "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+    "says": "Nitrates remain contraindicated (class effect); they should not be administered within 24 hours after the last dose of sildenafil, avanafil or vardenafil, or 48 hours after tadalafil. The text read shows no emergency or monitoring wording."
+   }
+  ]
+ },
+ {
+  "id": "vardenafil",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "**Needs sexual stimulation** to work; it does not raise sexual desire.",
+  "why": "Counselling point missing from the page",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5876e062-e604-42a7-99c3-5da30b8dac06",
+    "says": "12.1: PDE5 inhibition has no effect without sexual stimulation. Patient information: vardenafil does not increase sexual desire."
+   }
+  ]
+ },
+ {
+  "id": "vardenafil",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Sudden hearing loss",
+  "new": "**Sudden decrease or loss of hearing** (may come with tinnitus and dizziness): stop the PDE5 inhibitor and seek prompt medical attention",
+  "why": "Add the label action to the hearing-loss line",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5876e062-e604-42a7-99c3-5da30b8dac06",
+    "says": "Stop vardenafil and seek medical attention for sudden decrease or loss of hearing (label revised 1/2026)."
+   },
+   {
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652",
+    "says": "5.4: stop PDE5 inhibitors and seek prompt medical attention for sudden decrease or loss of hearing; may be accompanied by tinnitus and dizziness; causation not determined."
+   }
+  ]
+ },
+ {
+  "id": "vardenafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "EAU Guidelines on Sexual and Reproductive Health, erectile dysfunction chapter",
+   "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+    "says": "Nicorandil with PDE5 inhibitors is contraindicated."
+   }
+  ]
+ },
+ {
+  "id": "vardenafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Princeton IV consensus, PDE5 inhibitors and cardiac health (Kloner et al., J Sex Med, online 2023)",
+   "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+    "says": "24 hour nitrate interval for vardenafil."
+   }
+  ]
+ },
+ {
+  "id": "avanafil",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Contraindicated:** nitrates in any form. In a life-threatening emergency, **wait at least 12 hours** after the last dose and monitor closely.",
+  "new": "**Contraindicated:** nitrates in any form and nicorandil (EAU). **No nitrate within 24 hours** of a dose (Princeton IV; the US label says at least 12). Even later, only in a life-threatening emergency, by the emergency team with close monitoring. Chest pain: call emergency help and say when it was taken.",
+  "why": "Name nicorandil; show the longer Princeton IV interval beside the label 12 hours",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d04e17d-7399-430a-a8bb-fa1912b155e9",
+    "says": "4.1: in a life-threatening situation at least 12 hours should elapse before a nitrate is considered, only under close medical supervision with haemodynamic monitoring."
+   },
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+    "says": "Concurrent use of nicorandil and PDE5 inhibitors is contraindicated because nicorandil donates nitric oxide."
+   },
+   {
+    "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+    "says": "Nitrates remain contraindicated (class effect); they should not be administered within 24 hours after the last dose of sildenafil, avanafil or vardenafil, or 48 hours after tadalafil. The text read shows no emergency or monitoring wording."
+   }
+  ]
+ },
+ {
+  "id": "avanafil",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "**Needs sexual stimulation** to work; it does not raise sexual desire.",
+  "why": "Counselling point missing from the page",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d04e17d-7399-430a-a8bb-fa1912b155e9",
+    "says": "12.1: sexual stimulation is required to start local nitric oxide release."
+   },
+   {
+    "url": "https://medlineplus.gov/druginfo/meds/a614010.html",
+    "says": "Avanafil works during sexual stimulation and does not increase sexual desire."
+   }
+  ]
+ },
+ {
+  "id": "avanafil",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Sudden hearing loss",
+  "new": "**Sudden decrease or loss of hearing** (may come with tinnitus and dizziness): stop the PDE5 inhibitor and seek prompt medical attention",
+  "why": "Add the label action to the hearing-loss line",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d04e17d-7399-430a-a8bb-fa1912b155e9",
+    "says": "5.5: stop avanafil and seek prompt medical attention (label revised 11/2025)."
+   },
+   {
+    "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=652",
+    "says": "5.4: stop PDE5 inhibitors and seek prompt medical attention for sudden decrease or loss of hearing; may be accompanied by tinnitus and dizziness; causation not determined."
+   }
+  ]
+ },
+ {
+  "id": "avanafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "EAU Guidelines on Sexual and Reproductive Health, erectile dysfunction chapter",
+   "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+    "says": "Nicorandil with PDE5 inhibitors is contraindicated."
+   }
+  ]
+ },
+ {
+  "id": "avanafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Princeton IV consensus, PDE5 inhibitors and cardiac health (Kloner et al., J Sex Med, online 2023)",
+   "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+    "says": "24 hour nitrate interval for avanafil."
+   }
+  ]
+ },
+ {
+  "id": "avanafil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MedlinePlus, avanafil",
+   "url": "https://medlineplus.gov/druginfo/meds/a614010.html",
+   "date": "2026-12"
+  },
+  "why": "New source relied on",
+  "evidence": [
+   {
+    "url": "https://medlineplus.gov/druginfo/meds/a614010.html",
+    "says": "Does not increase sexual desire."
+   }
+  ]
+ },
+ {
+  "id": "flibanserin",
+  "path": "interactions",
+  "op": "replace",
+  "old": "Strong CYP2C19 inhibitors may raise levels; the label's examples include proton pump inhibitors, SSRIs, benzodiazepines and antifungals.",
+  "new": "**Strong CYP2C19 inhibitors** may raise levels (hypotension, syncope, CNS depression). The label names whole groups (proton pump inhibitors, SSRIs, benzodiazepines, antifungals), but **not every member is a strong inhibitor**. FDA's examples are **fluvoxamine, fluoxetine and fluconazole** (fluconazole is contraindicated here: it also inhibits CYP3A4).",
+  "why": "Item read as if every SSRI or benzodiazepine is a strong CYP2C19 inhibitor; label groups kept, caveat and FDA's named examples added. CNS depressants stay in their own existing item.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3819daf3-e935-2c53-c527-e1d57922f394&type=display",
+    "says": "Table 3, strong CYP2C19 inhibitors: examples are proton pump inhibitors, SSRIs, benzodiazepines, antifungals; may raise exposure and the risk of hypotension, syncope and CNS depression. Separate row, other CNS depressants: diphenhydramine, opioids, hypnotics, benzodiazepines (more CNS depression). Fluconazole is described as a moderate CYP3A4 and strong CYP2C19 inhibitor."
+   },
+   {
+    "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+    "says": "Strong CYP2C19 inhibitors listed: fluconazole, fluoxetine, fluvoxamine (page read was truncated after part of the table)."
+   },
+   {
+    "url": "https://www.fda.gov/drugs/drug-interactions-labeling/drug-development-and-drug-interactions-table-substrates-inhibitors-and-inducers",
+    "says": "Fluvoxamine is the strong CYP2C19 index inhibitor; footnotes name fluconazole and fluoxetine as strong CYP2C19 inhibitors."
+   }
+  ]
+ },
+ {
+  "id": "flibanserin",
+  "path": "boxed",
+  "op": "replace",
+  "old": "**Alcohol:** wait at least 2 hours after 1 to 2 standard drinks before the bedtime dose; **skip the dose after 3 or more**. No alcohol after the dose until the next day.",
+  "new": "**Alcohol** close to the dose can cause **severe low blood pressure and fainting**: wait at least 2 hours after 1 to 2 standard drinks before the bedtime dose, **skip the dose after 3 or more**, and drink no alcohol after the dose until the next day.",
+  "why": "Boxed item did not name the harm.",
+  "evidence": [
+   {
+    "url": "https://addyi.com/wp-content/uploads/2025/12/2025-12-11_PI_02.pdf",
+    "says": "Boxed warning (revised 12/2025): alcohol close in time raises the risk of severe hypotension and syncope; wait at least 2 hours after 1 or 2 standard drinks before the bedtime dose, skip the dose after 3 or more. Section 5.1: no alcohol after the dose until the following day."
+   }
+  ]
+ },
+ {
+  "id": "flibanserin",
+  "path": "boxed",
+  "op": "replace",
+  "old": "**Contraindicated with moderate or strong CYP3A4 inhibitors.**",
+  "new": "**Contraindicated with moderate or strong CYP3A4 inhibitors:** levels rise and can cause severe hypotension and syncope.",
+  "why": "Boxed item did not name the harm.",
+  "evidence": [
+   {
+    "url": "https://addyi.com/wp-content/uploads/2025/12/2025-12-11_PI_02.pdf",
+    "says": "Boxed warning: moderate or strong CYP3A4 inhibitors raise flibanserin concentrations, which can cause severe hypotension and syncope; contraindicated."
+   }
+  ]
+ },
+ {
+  "id": "flibanserin",
+  "path": "boxed",
+  "op": "replace",
+  "old": "**Contraindicated in hepatic impairment.**",
+  "new": "**Contraindicated in hepatic impairment:** levels rise and can cause severe hypotension and syncope.",
+  "why": "Boxed item did not name the harm.",
+  "evidence": [
+   {
+    "url": "https://addyi.com/wp-content/uploads/2025/12/2025-12-11_PI_02.pdf",
+    "says": "Boxed warning: hepatic impairment raises flibanserin concentrations, causing severe hypotension and syncope; contraindicated."
+   }
+  ]
+ },
+ {
+  "id": "flibanserin",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "FDA: examples of drugs that interact with CYP enzymes and transporters",
+   "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+   "date": "2026-12"
+  },
+  "why": "New source for the CYP2C19 examples",
+  "evidence": [
+   {
+    "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+    "says": "Lists fluconazole, fluoxetine, fluvoxamine as strong CYP2C19 inhibitors."
+   }
+  ]
+ },
+ {
+  "id": "yohimbine",
+  "path": "dose.notes",
+  "op": "replace",
+  "old": "The manufacturer's advice: avoid in older people, in people with a psychiatric diagnosis, and in heart or kidney patients with past gastric or duodenal ulcer; do not use in kidney disease.",
+  "new": "Old product labels: **contraindicated in kidney disease** or sensitivity to the drug. **Never in pregnancy.** Not meant for children, older people, psychiatric patients, or heart and kidney (cardio-renal) patients with a history of gastric or duodenal ulcer. Do not combine with antidepressants or other mood-modifying drugs. Generally not proposed for women.",
+  "why": "Garbled sentence ran two cautions together; replaced with the label's wording.",
+  "evidence": [
+   {
+    "url": "https://globalrph.com/rx-list/yocon-drug/",
+    "says": "Yocon label text: contraindicated in renal disease and in patients sensitive to the drug. Warnings: generally not proposed for females, must not be used in pregnancy; not proposed for paediatric, geriatric or cardio-renal patients with a history of gastric or duodenal ulcer; not with mood-modifying drugs such as antidepressants, or in psychiatric patients in general."
+   },
+   {
+    "url": "https://www.rxlist.com/aphrodyne-drug.htm",
+    "says": "Aphrodyne (yohimbine) label text gives the same contraindications and warnings."
+   }
+  ]
+ },
+ {
+  "id": "yohimbine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Yocon (yohimbine) product label text, GlobalRPh",
+   "url": "https://globalrph.com/rx-list/yocon-drug/",
+   "date": "2026-12"
+  },
+  "why": "Source for the label cautions",
+  "evidence": [
+   {
+    "url": "https://globalrph.com/rx-list/yocon-drug/",
+    "says": "Yocon label text: contraindicated in renal disease and in patients sensitive to the drug. Warnings: generally not proposed for females, must not be used in pregnancy; not proposed for paediatric, geriatric or cardio-renal patients with a history of gastric or duodenal ulcer; not with mood-modifying drugs such as antidepressants, or in psychiatric patients in general."
+   }
+  ]
+ },
+ {
+  "id": "yohimbine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Aphrodyne (yohimbine) product label text, RxList",
+   "url": "https://www.rxlist.com/aphrodyne-drug.htm",
+   "date": "2026-12"
+  },
+  "why": "Second copy of the label cautions",
+  "evidence": [
+   {
+    "url": "https://www.rxlist.com/aphrodyne-drug.htm",
+    "says": "Aphrodyne (yohimbine) label text gives the same contraindications and warnings."
+   }
+  ]
+ },
+ {
+  "id": "phenylephrine",
+  "path": "profile.cardiac",
+  "op": "replace",
+  "old": "M",
+  "new": "H",
+  "why": "Hypertensive crisis, severe reflex bradycardia and rhythm disturbance are direct pressor risks; with monitoring required, this is at least as high as any drug in the class.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=e1a7ab4b-0afe-4463-a039-5be0323cf2f7&type=pdf",
+    "says": "Warnings: severe bradycardia and fall in cardiac output; can precipitate angina, worsen heart failure and pulmonary arterial hypertension. Adverse reactions: hypertensive crisis, bradycardia, AV block, ventricular extrasystoles, myocardial ischaemia."
+   },
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/priapism",
+    "says": "Intracavernous phenylephrine: hypertension, reflex bradycardia, tachycardia, sporadic subarachnoid haemorrhage; check blood pressure and pulse every 15 minutes for an hour; contraindicated in cerebrovascular disease and significant, malignant or poorly controlled hypertension."
+   }
+  ]
+ },
+ {
+  "id": "phenylephrine",
+  "path": "profile.interact",
+  "op": "replace",
+  "old": "M",
+  "new": "H",
+  "why": "EAU says not to give it with MAOIs (hypertensive crisis) and the label lists many drugs that raise or block its pressor effect; comparable to the other H drugs in the class.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=e1a7ab4b-0afe-4463-a039-5be0323cf2f7&type=pdf",
+    "says": "Section 7: pressor effect increased by MAO inhibitors, tricyclics, noradrenaline reuptake inhibitors, beta-blockers, clonidine, steroids, ergot alkaloids, guanfacine/reserpine, atropine; blocked by alpha-blockers, phenothiazines and amiodarone. Not a formal contraindication (only hypersensitivity is)."
+   },
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/priapism",
+    "says": "Sympathomimetics can cause hypertensive crisis with monoamine oxidase inhibitors and should not be used together."
+   }
+  ]
+ }
+]
