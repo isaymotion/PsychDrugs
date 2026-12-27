@@ -1,0 +1,826 @@
+{
+ "cls": "supplement",
+ "cards": [
+  {
+   "id": "sp-c-huperzine-1",
+   "sec": "huperzine",
+   "kind": "choice",
+   "stem": "An older man on donepezil says he has also started huperzine A for his memory. What is the main problem?",
+   "options": [
+    "Huperzine A blocks the effect of donepezil",
+    "Huperzine A induces donepezil metabolism",
+    "Two cholinesterase inhibitors add up",
+    "Huperzine A adds anticholinergic burden"
+   ],
+   "answer": 2,
+   "why": "Huperzine A is a cholinesterase inhibitor, so adding it to donepezil risks nausea, slow pulse and fainting.",
+   "whyNot": [
+    "Huperzine A raises acetylcholine; it does not oppose donepezil.",
+    "The section gives no induction; the clash is a shared action on one enzyme.",
+    "",
+    "It is cholinergic, the opposite of an anticholinergic drug."
+   ]
+  },
+  {
+   "id": "sp-c-huperzine-2",
+   "sec": "huperzine",
+   "kind": "choice",
+   "stem": "Which statement about the evidence for huperzine A in dementia is correct?",
+   "options": [
+    "A US phase II trial missed its primary outcome",
+    "Cochrane 2008 found enough to recommend it",
+    "Large high-quality Chinese trials settle it",
+    "The FDA approved it after a US phase II trial"
+   ],
+   "answer": 0,
+   "why": "The meta-analyses are positive on weak trials, the US phase II trial was negative on its primary outcome, and Cochrane did not recommend it.",
+   "whyNot": [
+    "",
+    "Cochrane 2008 found not enough evidence to recommend it.",
+    "The mostly Chinese trials are positive but of moderate or poor quality.",
+    "It is sold in the US as a supplement and is not FDA-approved."
+   ]
+  },
+  {
+   "id": "sp-c-huperzine-3",
+   "sec": "huperzine",
+   "kind": "recall",
+   "q": "Someone taking a huperzine A memory supplement has drooling, tearing, a wet chest, tremor and a slow pulse. What is this and what do you do?",
+   "a": "**Cholinergic poisoning**, an emergency. **Stop it**, airway and breathing first, monitor the heart, **call for senior help** and follow the hospital protocol or poison centre advice."
+  },
+  {
+   "id": "sp-c-huperzine-4",
+   "sec": "huperzine",
+   "kind": "recall",
+   "q": "Why can you not trust the dose on a huperzine A supplement label?",
+   "a": "Of 22 US products **only 2** held the labelled amount within 10%. One bottle may give nothing and the next a full drug dose."
+  },
+  {
+   "id": "sp-c-memory-others-1",
+   "sec": "memory-others",
+   "kind": "choice",
+   "stem": "For people who already have dementia, what does NICE NG97 (UK) say about ginseng, vitamin E supplements and herbal formulations?",
+   "options": [
+    "Offer them as add-ons",
+    "Offer vitamin E alone",
+    "Offer them if asked",
+    "Do not offer them"
+   ],
+   "answer": 3,
+   "why": "NICE NG97 advises against offering ginseng, vitamin E supplements or herbal formulations for dementia.",
+   "whyNot": [
+    "NICE says not to offer them for dementia.",
+    "Vitamin E supplements are among the things NICE says not to offer.",
+    "A family's wish is met with a clear answer and other measures, not these products.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-memory-others-2",
+   "sec": "memory-others",
+   "kind": "choice",
+   "stem": "What is the WHO 2019 advice on vitamins B and E, polyunsaturated fatty acids and multi-complex supplements to lower the risk of dementia?",
+   "options": [
+    "Recommended for adults aged over 65 years",
+    "Not recommended, a strong recommendation",
+    "Recommended if memory complaints begin",
+    "No position, because no evidence was found"
+   ],
+   "answer": 1,
+   "why": "WHO 2019 gives a strong recommendation against them, on moderate evidence. A proven deficiency such as of vitamin B12 still needs treatment.",
+   "whyNot": [
+    "WHO does not recommend these supplements to lower risk.",
+    "",
+    "WHO does not recommend them for lowering the risk of cognitive decline.",
+    "WHO rated the evidence as moderate and did take a position."
+   ]
+  },
+  {
+   "id": "sp-c-memory-others-3",
+   "sec": "memory-others",
+   "kind": "recall",
+   "q": "A daughter has bought a memory supplement for her father. What can you suggest that is worth doing instead?",
+   "a": "Say that **no supplement has been shown to stop the illness**, then work on **hearing, blood pressure and activity**, and check his list for **anticholinergic drugs**."
+  },
+  {
+   "id": "sp-c-ginseng-1",
+   "sec": "ginseng",
+   "kind": "choice",
+   "stem": "A patient on phenelzine wants to take ginseng for tiredness. Which reported harm is the main concern?",
+   "options": [
+    "Dystonia",
+    "Mania",
+    "Hypothermia",
+    "Kidney failure"
+   ],
+   "answer": 1,
+   "why": "Mania has been reported with ginseng in people taking phenelzine; avoid ginseng with any MAOI.",
+   "whyNot": [
+    "Dystonia is not a harm reported for ginseng in this section.",
+    "",
+    "Hypothermia is not a harm reported for ginseng in this section.",
+    "Kidney failure is described with herbs containing aristolochic acid."
+   ]
+  },
+  {
+   "id": "sp-c-ginseng-2",
+   "sec": "ginseng",
+   "kind": "choice",
+   "stem": "Which statement about ginseng species is correct?",
+   "options": [
+    "American and Asian ginseng are one species",
+    "Doses of Asian and American ginseng match",
+    "Siberian ginseng is a form of Panax ginseng",
+    "Siberian ginseng belongs to another genus"
+   ],
+   "answer": 3,
+   "why": "Siberian ginseng is Eleutherococcus, not Panax, and it can hide in energy drinks and mixtures.",
+   "whyNot": [
+    "American ginseng is Panax quinquefolius, a different species from Panax ginseng.",
+    "Doses of the two species are not interchangeable.",
+    "It is Eleutherococcus and is not ginseng at all.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-ginseng-3",
+   "sec": "ginseng",
+   "kind": "choice",
+   "stem": "What does the guide say about the evidence for ginseng?",
+   "options": [
+    "Conflicting for fatigue; unsupported for depression",
+    "Established for fatigue; promising for depression",
+    "Negative for fatigue; established for dementia",
+    "Proven for fatigue on the basis of the EU monograph"
+   ],
+   "answer": 0,
+   "why": "Fatigue results conflict, depression is not supported, and NICE advises against it in dementia.",
+   "whyNot": [
+    "",
+    "One meta-analysis found a small benefit in illness fatigue and another none; depression is not supported.",
+    "NICE advises against ginseng in dementia.",
+    "The EU monograph of 2024 accepts it on traditional use only."
+   ]
+  },
+  {
+   "id": "sp-c-ginseng-4",
+   "sec": "ginseng",
+   "kind": "recall",
+   "q": "A patient on warfarin or insulin takes ginseng. What do you check?",
+   "a": "**INR** (results differ; one case had a falling INR) and **glucose** (it may fall further with insulin and tablets)."
+  },
+  {
+   "id": "sp-c-stimulant-herbs-1",
+   "sec": "stimulant-herbs",
+   "kind": "choice",
+   "stem": "A man with lithium treatment starts drinking large amounts of energy drinks, then cuts them out sharply. What is the risk when he cuts down?",
+   "options": [
+    "Lithium level falls",
+    "Lithium is unchanged",
+    "Lithium level rises",
+    "Lithium stops working"
+   ],
+   "answer": 2,
+   "why": "Cutting down caffeine sharply can raise lithium, even to toxic levels.",
+   "whyNot": [
+    "Starting heavy caffeine use can lower lithium; cutting down does the reverse.",
+    "Caffeine intake does change lithium levels.",
+    "",
+    "The concern is the level, which can rise even to toxic levels."
+   ]
+  },
+  {
+   "id": "sp-c-stimulant-herbs-2",
+   "sec": "stimulant-herbs",
+   "kind": "choice",
+   "stem": "Which product provoked panic in 37 of 68 people with panic disorder or agoraphobia, against 1 of 20 healthy people?",
+   "options": [
+    "Synephrine",
+    "Guarana",
+    "Yohimbine",
+    "Ephedra"
+   ],
+   "answer": 2,
+   "why": "Yohimbine, found in sexual and gym products, raises blood pressure and provokes panic; mania is also reported.",
+   "whyNot": [
+    "Bitter orange (synephrine) is linked to rhythm problems, heart attack and stroke reports.",
+    "Guarana is a caffeine source linked to anxiety and insomnia.",
+    "",
+    "Ephedra carries stroke, heart attack and seizure reports; these panic figures are not for it."
+   ]
+  },
+  {
+   "id": "sp-c-stimulant-herbs-3",
+   "sec": "stimulant-herbs",
+   "kind": "choice",
+   "stem": "A slimming product sold as herbal causes psychosis and a fast pulse. Which hidden drug is a leading suspect?",
+   "options": [
+    "Sibutramine",
+    "Sildenafil",
+    "Dapoxetine",
+    "Tianeptine"
+   ],
+   "answer": 0,
+   "why": "Withdrawn and undeclared sibutramine was in most adulterated weight-loss products in FDA warnings; it can cause psychosis and, with an MAOI, serotonin toxicity.",
+   "whyNot": [
+    "",
+    "Sildenafil and relatives are the usual hidden drugs in sexual enhancers.",
+    "Dapoxetine was found in a small share of sexual enhancers.",
+    "Tianeptine is sold as a drug dressed as a supplement with opioid effects, not as the usual slimming adulterant."
+   ]
+  },
+  {
+   "id": "sp-c-stimulant-herbs-4",
+   "sec": "stimulant-herbs",
+   "kind": "recall",
+   "q": "A patient on an MAOI who took yohimbine or another stimulant product has a sudden severe headache. What is the worry and the first step?",
+   "a": "A **hypertensive crisis**, an emergency: **call for senior help** and follow the hospital protocol. These products should not be combined with an MAOI."
+  },
+  {
+   "id": "sp-c-nac-1",
+   "sec": "nac",
+   "kind": "choice",
+   "stem": "What is the labelled use of prescription acetylcysteine that is relevant to psychiatry wards?",
+   "options": [
+    "Add-on for negative symptoms",
+    "Treatment of hair pulling in adults",
+    "Treatment of cannabis use disorder",
+    "Antidote for paracetamol overdose"
+   ],
+   "answer": 3,
+   "why": "The paracetamol antidote is the labelled use; psychiatric use is off-label.",
+   "whyNot": [
+    "Negative symptoms are an off-label, mixed-evidence use.",
+    "Trichotillomania is an off-label use resting on one small trial.",
+    "It is not supported for cannabis use disorder.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-nac-2",
+   "sec": "nac",
+   "kind": "choice",
+   "stem": "Which mechanism is proposed for N-acetylcysteine in disorders of urge and habit?",
+   "options": [
+    "Direct blockade of dopamine D2 receptors",
+    "Less glutamate release via cystine exchange",
+    "Inhibition of serotonin reuptake at the synapse",
+    "Partial agonism at the mu-opioid receptor"
+   ],
+   "answer": 1,
+   "why": "Cystine goes into support cells through the exchanger, glutamate comes out, and the nerve ending releases less glutamate. It is a model, not proof of benefit.",
+   "whyNot": [
+    "D2 blockade is not part of the NAC model.",
+    "",
+    "NAC is not described as a reuptake inhibitor.",
+    "Partial mu agonism describes kratom alkaloids."
+   ]
+  },
+  {
+   "id": "sp-c-nac-3",
+   "sec": "nac",
+   "kind": "recall",
+   "q": "A person looks well after a paracetamol overdose and offers to take their own NAC capsules. What is your response?",
+   "a": "**Never treat it with supplement capsules.** It is an emergency: **call for senior help** and follow the hospital protocol or poison centre **at once**. Do not withhold the antidote."
+  },
+  {
+   "id": "sp-c-nac-evidence-1",
+   "sec": "nac-evidence",
+   "kind": "choice",
+   "stem": "In adults with trichotillomania, what did the single 12-week NAC trial show?",
+   "options": [
+    "Response 25% against 21% on placebo",
+    "Response 56% against 16% on placebo",
+    "Much improved in 47% against 19%",
+    "No benefit over placebo at any time"
+   ],
+   "answer": 1,
+   "why": "One trial of 50 adults was positive (Cochrane: moderate certainty); the trial in ages 8 to 17 showed no clear benefit.",
+   "whyNot": [
+    "Those figures are from the trial in ages 8 to 17.",
+    "",
+    "Those figures are for skin picking among completers.",
+    "The adult trial was positive; the negative one was in children."
+   ]
+  },
+  {
+   "id": "sp-c-nac-evidence-2",
+   "sec": "nac-evidence",
+   "kind": "choice",
+   "stem": "For which disorder does the WFSBP/CANMAT 2022 taskforce grade NAC highest (++)?",
+   "options": [
+    "Trichotillomania in adult patients",
+    "Obsessive-compulsive disorder",
+    "Depressive episodes in bipolar disorder",
+    "Negative symptoms of schizophrenia"
+   ],
+   "answer": 3,
+   "why": "Negative symptoms get ++, although results are mixed and a 52-week trial in clozapine-resistant illness found no benefit.",
+   "whyNot": [
+    "The taskforce is neutral (+/-) on trichotillomania.",
+    "OCD is graded +, below the ++ grade.",
+    "Bipolar depression is +/- and not currently recommended.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-nac-evidence-3",
+   "sec": "nac-evidence",
+   "kind": "choice",
+   "stem": "What did a 52-week trial of NAC in clozapine-resistant schizophrenia find?",
+   "options": [
+    "No benefit",
+    "Large benefit",
+    "Fewer relapses",
+    "Early gain"
+   ],
+   "answer": 0,
+   "why": "The 52-week trial in clozapine-resistant illness showed no benefit.",
+   "whyNot": [
+    "",
+    "The long trial did not show benefit.",
+    "The section reports no benefit, not a relapse effect.",
+    "The result given for this trial is simply no benefit."
+   ]
+  },
+  {
+   "id": "sp-c-nac-evidence-4",
+   "sec": "nac-evidence",
+   "kind": "recall",
+   "q": "What did the trials of NAC for cannabis use disorder show in adults and in young people?",
+   "a": "**Adults: no effect** (302 people). **Youth:** a 2012 trial with contingency management was positive; a larger **2025 trial was not**."
+  },
+  {
+   "id": "sp-c-nac-evidence-5",
+   "sec": "nac-evidence",
+   "kind": "recall",
+   "q": "How should NAC be placed against habit reversal therapy in trichotillomania?",
+   "a": "**Habit reversal therapy is first line.** A NAC capsule does not replace it; the evidence is one small adult trial and a negative one in children."
+  },
+  {
+   "id": "sp-c-nac-safety-1",
+   "sec": "nac-safety",
+   "kind": "choice",
+   "stem": "During an intravenous acetylcysteine infusion a patient develops wheeze, flushing and low blood pressure. What fits the guide?",
+   "options": [
+    "Stop for good and record it as a contraindication",
+    "Carry on unchanged and review after the infusion",
+    "Pause, treat the reaction and get senior help",
+    "Switch to NAC supplement capsules by mouth"
+   ],
+   "answer": 2,
+   "why": "Pause, check airway, breathing and circulation, treat, call for senior help and follow protocol. The team and poison centre decide on a careful restart.",
+   "whyNot": [
+    "In overdose the antidote is not abandoned; a careful restart is decided with the poison centre.",
+    "This is an emergency that needs the infusion paused and ABC checked.",
+    "",
+    "Paracetamol overdose is never treated with supplement capsules."
+   ]
+  },
+  {
+   "id": "sp-c-nac-safety-2",
+   "sec": "nac-safety",
+   "kind": "choice",
+   "stem": "A patient on carbamazepine is about to start NAC. Which interaction should you check for?",
+   "options": [
+    "Carbamazepine level may double",
+    "Marked fall in blood pressure",
+    "Carbamazepine level may fall",
+    "Serotonin syndrome may develop"
+   ],
+   "answer": 2,
+   "why": "NAC may lower carbamazepine below the useful range, so check the level.",
+   "whyNot": [
+    "The concern is a fall below the useful range, not a rise.",
+    "That is the interaction described with nitroglycerin.",
+    "",
+    "No serotonergic interaction with carbamazepine is described."
+   ]
+  },
+  {
+   "id": "sp-c-nac-safety-3",
+   "sec": "nac-safety",
+   "kind": "choice",
+   "stem": "Which drug with NAC can cause a marked fall in blood pressure with headache?",
+   "options": [
+    "Nitroglycerin",
+    "Carbamazepine",
+    "Phenelzine",
+    "Lithium"
+   ],
+   "answer": 0,
+   "why": "Nitroglycerin with NAC can give a marked fall in blood pressure and headache.",
+   "whyNot": [
+    "",
+    "With carbamazepine the concern is a lower drug level.",
+    "The NAC section does not give a phenelzine interaction.",
+    "The NAC section does not give a lithium interaction."
+   ]
+  },
+  {
+   "id": "sp-c-nac-safety-4",
+   "sec": "nac-safety",
+   "kind": "recall",
+   "q": "What is the US regulatory position of NAC as a supplement, as described in late 2026?",
+   "a": "The FDA holds it was **approved as a drug first**, so the law excludes it, but uses **enforcement discretion** (final guidance 2022). A rule to allow it was **proposed, not final** (November 2026)."
+  },
+  {
+   "id": "sp-c-nac-safety-5",
+   "sec": "nac-safety",
+   "kind": "recall",
+   "q": "A patient had an allergic-type reaction to acetylcysteine before. What does this mean for the supplement and for a paracetamol overdose?",
+   "a": "**No supplement.** It is **not a reason to withhold the antidote** in overdose: that is an emergency, so call for senior help and discuss with a poison centre."
+  },
+  {
+   "id": "sp-c-kratom-1",
+   "sec": "kratom",
+   "kind": "choice",
+   "stem": "How do mitragynine and 7-hydroxymitragynine act at the mu-opioid receptor?",
+   "options": [
+    "Both are full antagonists",
+    "Both are inverse agonists",
+    "Neither one binds to it",
+    "Both are partial agonists"
+   ],
+   "answer": 3,
+   "why": "Both are partial mu agonists with adrenergic and serotonergic actions; 7-OH binds far more strongly, more than morphine.",
+   "whyNot": [
+    "They have opioid-like effects, so they are not antagonists.",
+    "Inverse agonism is not their action.",
+    "Both act on this receptor, and 7-OH binds very strongly.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-kratom-2",
+   "sec": "kratom",
+   "kind": "choice",
+   "stem": "A colleague says kratom cannot stop breathing because it is a partial agonist. What is the best correction?",
+   "options": [
+    "He is right: partial agonists have no such risk",
+    "It can, with depressants, 7-OH or heavy use",
+    "It can, but naloxone then has no role in it",
+    "It can, but the plain leaf alone carries the risk"
+   ],
+   "answer": 1,
+   "why": "Breathing depression is reported, mostly with 7-OH products, high use or other depressants. It is an emergency needing senior help.",
+   "whyNot": [
+    "Partial agonist does not mean it cannot stop breathing.",
+    "",
+    "Naloxone is given, although reversal may be only partial.",
+    "The risk is mostly with 7-OH products, high use or other depressants."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-3",
+   "sec": "kratom",
+   "kind": "recall",
+   "q": "What liver injury is seen with kratom, and when?",
+   "a": "Mainly **cholestatic** injury with **jaundice**, usually within **1 to 8 weeks**; rare, but liver transplants are reported."
+  },
+  {
+   "id": "sp-c-kratom-use-1",
+   "sec": "kratom-use",
+   "kind": "choice",
+   "stem": "A patient who uses kratom has a negative urine screen for opioids. What does this mean?",
+   "options": [
+    "It rules out recent kratom use",
+    "It does not exclude kratom use",
+    "It shows that withdrawal is over",
+    "It proves the product was fake"
+   ],
+   "answer": 1,
+   "why": "Ask by name and ask the laboratory what it can test.",
+   "whyNot": [
+    "Routine urine drug screens may miss kratom.",
+    "",
+    "A screen says nothing about whether withdrawal has ended.",
+    "A negative opioid screen does not test what was in the product."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-use-2",
+   "sec": "kratom-use",
+   "kind": "choice",
+   "stem": "A newborn whose mother used kratom is jittery and stiff with a high-pitched cry. What is the right action?",
+   "options": [
+    "Watch at home to see if it settles",
+    "Routine check at the next clinic visit",
+    "Reassure the mother that kratom is herbal",
+    "Urgent neonatal review and senior help"
+   ],
+   "answer": 3,
+   "why": "These are signs of newborn withdrawal: an urgent neonatal doctor, senior help and the hospital protocol.",
+   "whyNot": [
+    "The guide says not to wait to see whether it settles.",
+    "A newborn with these signs needs a neonatal doctor urgently.",
+    "Kratom can cause withdrawal in babies.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-kratom-use-3",
+   "sec": "kratom-use",
+   "kind": "recall",
+   "q": "A pregnant woman wants to stop kratom today on her own. What do you advise?",
+   "a": "Do **not** advise her to stop suddenly on her own: get **senior and addiction advice the same day**, and tell the obstetric and neonatal teams before the birth."
+  },
+  {
+   "id": "sp-c-kratom-use-4",
+   "sec": "kratom-use",
+   "kind": "recall",
+   "q": "What is the usual timing of kratom withdrawal, and what does it resemble?",
+   "a": "It resembles **opioid withdrawal**, starts about **12 to 24 hours** after last use and lasts about **a week**."
+  },
+  {
+   "id": "sp-c-kratom-emergency-1",
+   "sec": "kratom-emergency",
+   "kind": "choice",
+   "stem": "A man is drowsy with slow breathing after 7-OH tablets. This is an emergency and you have called for senior help. What applies to naloxone?",
+   "options": [
+    "Give it, although reversal may be partial",
+    "Withhold it, since 7-OH is a partial agonist",
+    "Withhold it until a urine screen is positive",
+    "Give it once, then monitoring can be stopped"
+   ],
+   "answer": 0,
+   "why": "Airway and breathing first, give naloxone, keep supporting breathing and watch for the effect returning.",
+   "whyNot": [
+    "",
+    "Naloxone is given for slow breathing or reduced consciousness.",
+    "Routine screens may miss kratom and treatment cannot wait.",
+    "The effect can return after naloxone wears off."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-emergency-2",
+   "sec": "kratom-emergency",
+   "kind": "choice",
+   "stem": "A kratom user develops jaundice and is now confused. What is the correct response?",
+   "options": [
+    "Stop kratom and recheck liver tests in one month",
+    "Give a sedative and review on the next ward round",
+    "Emergency: senior help and transplant centre referral",
+    "Refer to an outpatient liver clinic for follow-up"
+   ],
+   "answer": 2,
+   "why": "Confusion, drowsiness or bleeding with jaundice may be acute liver failure: senior help now, urgent transplant centre referral and the hospital protocol.",
+   "whyNot": [
+    "Jaundice needs liver tests and clotting the same day.",
+    "Confusion may signal acute liver failure and is an emergency.",
+    "",
+    "This needs urgent referral to a liver transplant centre."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-emergency-3",
+   "sec": "kratom-emergency",
+   "kind": "choice",
+   "stem": "In a seizure after kratom use, which causes should be checked first?",
+   "options": [
+    "Raised lithium or sodium",
+    "Liver injury with jaundice",
+    "Low oxygen or low glucose",
+    "QT prolongation on the ECG"
+   ],
+   "answer": 2,
+   "why": "Check low oxygen and low glucose first, then kratom itself, tramadol, bupropion and withdrawal states. It is an emergency: call for senior help.",
+   "whyNot": [
+    "These are not the first causes named for this picture.",
+    "Jaundice is a separate presentation, usually weeks after starting.",
+    "",
+    "QT problems belong with collapse and palpitations."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-emergency-4",
+   "sec": "kratom-emergency",
+   "kind": "recall",
+   "q": "A kratom user collapses and is unresponsive and not breathing normally. What do you do?",
+   "a": "**Call the resuscitation team and start CPR.** QT prolongation and cardiac arrest are reported."
+  },
+  {
+   "id": "sp-c-kratom-emergency-5",
+   "sec": "kratom-emergency",
+   "kind": "recall",
+   "q": "Besides kratom itself, what should you ask about and arrange after a kratom overdose has been treated?",
+   "a": "Ask about **other drugs** and **suicidal thoughts**, and offer **take-home naloxone** where it is available."
+  },
+  {
+   "id": "sp-c-kratom-7oh-1",
+   "sec": "kratom-7oh",
+   "kind": "choice",
+   "stem": "What did the US DEA temporary order effective from 9 December 2026 place in Schedule I?",
+   "options": [
+    "7-OH and pseudoindoxyl over set limits",
+    "Kratom leaf and products made from the leaf",
+    "Mitragynine in any amount or preparation",
+    "Tianeptine and phenibut sold as supplements"
+   ],
+   "answer": 0,
+   "why": "The order covers 7-OH and mitragynine pseudoindoxyl above a set concentration or ratio; the leaf is not federally scheduled.",
+   "whyNot": [
+    "",
+    "The leaf is not federally scheduled.",
+    "Mitragynine is not federally scheduled.",
+    "Tianeptine had only a proposal for Schedule I; this order is about 7-OH."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-7oh-2",
+   "sec": "kratom-7oh",
+   "kind": "choice",
+   "stem": "Kratom was not found on the Philippine Dangerous Drugs Board list of 20 July 2026. What follows?",
+   "options": [
+    "It is approved for sale as a supplement",
+    "It is legal and safe for adults to use",
+    "It is banned as a dangerous drug there",
+    "Neither legality nor safety is shown"
+   ],
+   "answer": 3,
+   "why": "Check the Board and the Philippine FDA; not being listed says nothing about safety.",
+   "whyNot": [
+    "Absence from the list is not an approval.",
+    "Absence from the list does not mean either.",
+    "It was not found on the list.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-kratom-7oh-3",
+   "sec": "kratom-7oh",
+   "kind": "recall",
+   "q": "Why does it matter clinically whether someone takes kratom leaf or concentrated 7-OH?",
+   "a": "Concentrated or lab-made 7-OH is a **different product, much nearer to a strong opioid**. Ask: \"The leaf, or 7-OH tablets and shots?\""
+  },
+  {
+   "id": "sp-c-kratom-7oh-4",
+   "sec": "kratom-7oh",
+   "kind": "recall",
+   "q": "When 7-OH is suddenly scheduled, what two things should you ask dependent patients about?",
+   "a": "**Withdrawal** and **switching to a street opioid**, without a lecture."
+  },
+  {
+   "id": "sp-c-kratom-treat-1",
+   "sec": "kratom-treat",
+   "kind": "choice",
+   "stem": "What is the evidence for treating kratom dependence with buprenorphine?",
+   "options": [
+    "Several large controlled trials",
+    "Case reports and surveys",
+    "A national clinical guideline",
+    "An FDA-approved indication"
+   ],
+   "answer": 1,
+   "why": "Buprenorphine is used on case reports and surveys; starting it is for an experienced prescriber.",
+   "whyNot": [
+    "There is no controlled trial.",
+    "",
+    "There is no guideline.",
+    "No treatment is approved for this."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-treat-2",
+   "sec": "kratom-treat",
+   "kind": "choice",
+   "stem": "Why is naltrexone a trap in someone who is still using kratom?",
+   "options": [
+    "It can be expected to raise kratom levels",
+    "It can be expected to bring on withdrawal",
+    "It adds sedation and slows the breathing",
+    "It causes cholestatic injury with kratom"
+   ],
+   "answer": 1,
+   "why": "Naltrexone blocks opioid receptors, so withdrawal can be expected in someone still using.",
+   "whyNot": [
+    "The problem is receptor blockade, not a level change.",
+    "",
+    "That warning is about sedating comfort drugs on top of hidden kratom.",
+    "The section gives blockade as the reason, not liver injury."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-treat-3",
+   "sec": "kratom-treat",
+   "kind": "recall",
+   "q": "Someone stopping kratom develops suicidal thoughts, confusion, a seizure or slow breathing. What is the response?",
+   "a": "This is an **emergency**: **call for senior help now** and follow the hospital protocol or poison centre advice."
+  },
+  {
+   "id": "sp-c-kratom-treat-4",
+   "sec": "kratom-treat",
+   "kind": "recall",
+   "q": "Why ask what kratom does for the person before helping them stop?",
+   "a": "It may be treating **pain, mood, sleep or opioid use**. Plan for that from day one, or the kratom comes back."
+  },
+  {
+   "id": "sp-c-not-supplements-1",
+   "sec": "not-supplements",
+   "kind": "choice",
+   "stem": "Which \"supplement\" is an antidepressant licensed in France that is also a mu-opioid agonist?",
+   "options": [
+    "Phenibut",
+    "Dapoxetine",
+    "Sibutramine",
+    "Tianeptine"
+   ],
+   "answer": 3,
+   "why": "Tianeptine, the so-called gas station heroin, can cause opioid-like overdose, seizures and withdrawal.",
+   "whyNot": [
+    "Phenibut is sold online for anxiety and causes sedation and severe withdrawal.",
+    "Dapoxetine is found hidden in some sexual enhancers.",
+    "Sibutramine is the hidden drug in slimming products.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-not-supplements-2",
+   "sec": "not-supplements",
+   "kind": "choice",
+   "stem": "A patient is agitated and psychotic two days after stopping an online anxiety \"supplement\". Which should you think of?",
+   "options": [
+    "Phenibut withdrawal",
+    "Sibutramine toxicity",
+    "Dapoxetine toxicity",
+    "Sildenafil withdrawal"
+   ],
+   "answer": 0,
+   "why": "Phenibut withdrawal causes anxiety, agitation and acute psychosis; consider it beside alcohol and benzodiazepines. It is an emergency: call for senior help.",
+   "whyNot": [
+    "",
+    "Sibutramine causes effects while it is being taken.",
+    "Dapoxetine is a concern for serotonin toxicity in sexual enhancers.",
+    "Sildenafil in enhancers is a concern for collapse with a nitrate."
+   ]
+  },
+  {
+   "id": "sp-c-not-supplements-3",
+   "sec": "not-supplements",
+   "kind": "recall",
+   "q": "A patient on nitrates collapses after taking a herbal sexual enhancer. What is the likely hidden cause?",
+   "a": "**Sildenafil or a relative** (found in 81.3% of listed enhancers). An emergency: call for senior help and follow the hospital protocol."
+  },
+  {
+   "id": "sp-c-not-supplements-4",
+   "sec": "not-supplements",
+   "kind": "recall",
+   "q": "Someone is drowsy with slow breathing after a \"supplement\". What are the first steps?",
+   "a": "**Airway and breathing first**, **naloxone** if an opioid effect is possible, **call for senior help**, follow the protocol or poison centre, and **keep the bottle**."
+  },
+  {
+   "id": "sp-c-toxic-herbs-1",
+   "sec": "toxic-herbs",
+   "kind": "choice",
+   "stem": "Which plant compound in some Chinese remedies and old slimming pills causes end-stage kidney failure and urinary tract cancer?",
+   "options": [
+    "Green tea extract",
+    "Garcinia cambogia",
+    "Aristolochic acid",
+    "Chinese skullcap"
+   ],
+   "answer": 2,
+   "why": "Herbs with aristolochic acid harmed more than 100 women in Belgium.",
+   "whyNot": [
+    "Green tea extract is listed for liver injury.",
+    "Garcinia is listed for liver injury.",
+    "",
+    "Chinese skullcap is listed for liver injury."
+   ]
+  },
+  {
+   "id": "sp-c-toxic-herbs-2",
+   "sec": "toxic-herbs",
+   "kind": "choice",
+   "stem": "Which pair of \"natural\" products are both listed as liver hazards?",
+   "options": [
+    "Yohimbine and bitter orange",
+    "Ephedra and bitter orange",
+    "Green tea extract and turmeric",
+    "Yohimbine and ephedra"
+   ],
+   "answer": 2,
+   "why": "Green tea extract and turmeric are both reported to injure the liver, sometimes to failure.",
+   "whyNot": [
+    "These are listed for heart and blood pressure harm.",
+    "These are listed under heart harm.",
+    "",
+    "These are listed under heart harm."
+   ]
+  },
+  {
+   "id": "sp-c-toxic-herbs-3",
+   "sec": "toxic-herbs",
+   "kind": "recall",
+   "q": "A herb is not in the guide's table of special risks. What can you conclude?",
+   "a": "**Nothing about safety.** The table is a memory aid, not a full list."
+  },
+  {
+   "id": "sp-c-toxic-herbs-4",
+   "sec": "toxic-herbs",
+   "kind": "recall",
+   "q": "A multi-ingredient slimming bottle is hard to judge. What practical step helps?",
+   "a": "**Photograph the whole label** and ask the **pharmacist or poison centre**."
+  }
+ ]
+}

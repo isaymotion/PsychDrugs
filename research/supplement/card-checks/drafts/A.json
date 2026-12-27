@@ -1,0 +1,933 @@
+{
+ "cls": "supplement",
+ "cards": [
+  {
+   "id": "sp-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "Name the three questions to ask about every supplement, herb or medical food.",
+   "a": "**Does it work** for this? **What does it do** to the other drugs? **What harm** would I see first?"
+  },
+  {
+   "id": "sp-c-what-2",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Which pair of products is singled out above all for liver harm?",
+   "options": [
+    "Ginkgo and omega-3",
+    "SAMe and ginseng",
+    "Kava and kratom",
+    "Valerian and 5-HTP"
+   ],
+   "answer": 2,
+   "why": "Liver is one of the six reasons to ask, and kava and kratom stand out above all.",
+   "whyNot": [
+    "Ginkgo and omega-3 are the pair flagged for bleeding.",
+    "SAMe and ginseng are among the products with reports of mania.",
+    "",
+    "Valerian adds to sedation, while 5-HTP can add to an antidepressant and has mania reports."
+   ]
+  },
+  {
+   "id": "sp-c-what-3",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Of L-methylfolate, n-acetylcysteine and omega-3 fatty acids, which is sold as a medical food?",
+   "options": [
+    "L-methylfolate alone",
+    "N-acetylcysteine alone",
+    "Omega-3 fats alone",
+    "Each of the three"
+   ],
+   "answer": 0,
+   "why": "Only L-methylfolate is sold as a medical food; the other two are also made as prescription products.",
+   "whyNot": [
+    "",
+    "N-acetylcysteine is grouped with it, but is also made as a prescription product.",
+    "Omega-3 fatty acids are also made as prescription products, not sold as the medical food here.",
+    "Only the first of the group is sold as a medical food."
+   ]
+  },
+  {
+   "id": "sp-c-law-1",
+   "sec": "law",
+   "kind": "choice",
+   "stem": "What does US law require before an ordinary dietary supplement is sold?",
+   "options": [
+    "Proof of safety and efficacy to the FDA",
+    "Published data on 10 years of use in the EU",
+    "Thirty years of use with a plausible effect",
+    "No FDA approval of safety or efficacy"
+   ],
+   "answer": 3,
+   "why": "A US supplement needs no FDA approval before sale; the company is responsible for safety.",
+   "whyNot": [
+    "Safety and efficacy shown to the FDA is the requirement for a drug.",
+    "Ten years of medicinal use in the EU belongs to the EU well-established use herbal route.",
+    "At least 30 years of use and a plausible effect is the EU traditional use route.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-law-2",
+   "sec": "law",
+   "kind": "recall",
+   "q": "What may a US dietary supplement claim, what may it not claim, and what must the label add?",
+   "a": "It may say how it affects **structure or function**, not that it **treats, prevents or cures** a disease; a disclaimer must say the **FDA has not evaluated** the claim."
+  },
+  {
+   "id": "sp-c-law-3",
+   "sec": "law",
+   "kind": "choice",
+   "stem": "A tub is labelled a US medical food for a psychiatric condition. Which statement is correct?",
+   "options": [
+    "It is labelled as a prescription item",
+    "The FDA may not have judged that it works",
+    "It has passed an FDA approval step for efficacy",
+    "It may be used without a physician's supervision"
+   ],
+   "answer": 1,
+   "why": "A product can call itself a medical food without the FDA having judged that it works for depression; the guidance describes no approval step.",
+   "whyNot": [
+    "'Rx only' is not allowed on a medical food; that phrase belongs to drugs.",
+    "",
+    "The medical food guidance describes no approval step, and the FDA keeps no full list.",
+    "A medical food is defined as food used under a physician's supervision."
+   ]
+  },
+  {
+   "id": "sp-c-law-4",
+   "sec": "law",
+   "kind": "choice",
+   "stem": "What does the EU 'traditional use' route for a herbal medicine require as to evidence of effect?",
+   "options": [
+    "Recognised efficacy from published data",
+    "A plausible effect, not clinical trials",
+    "Safety and efficacy shown to the US FDA",
+    "Two or more randomised trials of benefit"
+   ],
+   "answer": 1,
+   "why": "Traditional use needs no clinical trials: enough safety data, at least 30 years of use (15 in the EU) and a plausible effect.",
+   "whyNot": [
+    "Recognised efficacy in published literature is what well-established use requires.",
+    "",
+    "Showing safety and efficacy to the FDA is the US drug standard.",
+    "Two randomised trials or a meta-analysis is the bar for counting evidence in the 2022 nutrient taskforce."
+   ]
+  },
+  {
+   "id": "sp-c-law-5",
+   "sec": "law",
+   "kind": "recall",
+   "q": "In the Philippines, what does Administrative Order 2010-0008 require of advertisements for food and dietary supplements?",
+   "a": "They must say, **in Filipino**, that the product is **not a medicine** and should not be used to treat any illness."
+  },
+  {
+   "id": "sp-c-quality-1",
+   "sec": "quality",
+   "kind": "choice",
+   "stem": "A patient shows you a bottle marked USP Verified. What does that mark NOT tell you?",
+   "options": [
+    "That it holds the listed ingredient amounts",
+    "That named contaminants are below harm levels",
+    "That it was made to good manufacturing rules",
+    "That it is safe with their other drugs"
+   ],
+   "answer": 3,
+   "why": "The mark does not say the product works, or that it is safe with the patient's other drugs.",
+   "whyNot": [
+    "The USP mark does say the listed ingredients are present in the stated amounts.",
+    "The USP mark does say there is no harmful level of named contaminants.",
+    "The USP mark does say the product was made to good manufacturing rules.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-quality-2",
+   "sec": "quality",
+   "kind": "recall",
+   "q": "What was the 1989 lesson from L-tryptophan supplements?",
+   "a": "**Eosinophilia-myalgia syndrome** (severe muscle pain, very high eosinophils), with deaths, tied to **contaminated product**."
+  },
+  {
+   "id": "sp-c-quality-3",
+   "sec": "quality",
+   "kind": "choice",
+   "stem": "A patient on an MAOI drinks a slimming tea bought as a supplement. What is the specific concern?",
+   "options": [
+    "A hidden serotonergic drug such as fluoxetine",
+    "A hidden anticonvulsant such as phenytoin",
+    "A very high eosinophil count with muscle pain",
+    "An amount of melatonin far off its label"
+   ],
+   "answer": 0,
+   "why": "In the FDA list, some weight-loss products contained fluoxetine, so the patient may be taking a serotonergic drug without knowing.",
+   "whyNot": [
+    "",
+    "Phenytoin has been found in products sold as supplements, but the slimming-product concern here is serotonergic.",
+    "That is the eosinophilia-myalgia syndrome tied to contaminated tryptophan in 1989.",
+    "Mislabelled melatonin content was a finding about gummies."
+   ]
+  },
+  {
+   "id": "sp-c-quality-4",
+   "sec": "quality",
+   "kind": "choice",
+   "stem": "A maker prints 'standardised' and 'certified' on a herb in its own words. What does NCCIH say?",
+   "options": [
+    "These words mean the content was tested",
+    "These words mean the product is effective",
+    "These words do not guarantee quality",
+    "These words mean the FDA approved the lot"
+   ],
+   "answer": 2,
+   "why": "A maker's own 'standardised', 'verified' or 'certified' guarantees nothing certain about quality.",
+   "whyNot": [
+    "A maker's own wording is not an independent test; NCCIH says it guarantees nothing.",
+    "No quality word shows that a product works, and even USP Verified does not.",
+    "",
+    "Supplements need no FDA approval before sale."
+   ]
+  },
+  {
+   "id": "sp-c-quality-5",
+   "sec": "quality",
+   "kind": "recall",
+   "q": "What should you ask to see and record when a patient takes a supplement such as ginkgo?",
+   "a": "The **bottle, photo or web page**; record **brand, species or extract, and amount per serving**."
+  },
+  {
+   "id": "sp-c-who-uses-1",
+   "sec": "who-uses",
+   "kind": "choice",
+   "stem": "In a pooled analysis of 14 studies, about what share of herb and supplement users told their medical provider?",
+   "options": [
+    "About one tenth",
+    "About two thirds",
+    "About one third",
+    "About nine tenths"
+   ],
+   "answer": 2,
+   "why": "The pooled figure was 33%, so assume use until the patient says no.",
+   "whyNot": [
+    "The pooled figure was higher, at 33%.",
+    "The pooled figure was 33%; 57% came from a hand-picked Metro Cebu online sample.",
+    "",
+    "Most users did not tell their provider in the pooled studies."
+   ]
+  },
+  {
+   "id": "sp-c-who-uses-2",
+   "sec": "who-uses",
+   "kind": "recall",
+   "q": "Which two reasons for not disclosing supplement use lie in the clinician's hands?",
+   "a": "Patients **fear our disapproval**, and **we do not ask**."
+  },
+  {
+   "id": "sp-c-who-uses-3",
+   "sec": "who-uses",
+   "kind": "choice",
+   "stem": "In an older US telephone survey, how did supplement use by people with psychiatric problems differ?",
+   "options": [
+    "They took St. John's wort more often",
+    "They used far more supplements overall",
+    "They used far fewer supplements overall",
+    "They took St. John's wort less often"
+   ],
+   "answer": 0,
+   "why": "Overall use was about the same as in others, but St. John's wort was taken more often (3.3% against 0.8%).",
+   "whyNot": [
+    "",
+    "Overall use was about the same, 11.9% against 10.4%.",
+    "Overall use was similar to that of other people, not lower.",
+    "The direction was the reverse: 3.3% against 0.8%."
+   ]
+  },
+  {
+   "id": "sp-c-history-1",
+   "sec": "history",
+   "kind": "choice",
+   "stem": "Which question is the better way to open a supplement history?",
+   "options": [
+    "You are not taking any herbs or teas, are you?",
+    "You know those useless pills are a waste, right?",
+    "You just take what I have prescribed, correct?",
+    "Many people take something extra. What do you take?"
+   ],
+   "answer": 3,
+   "why": "This wording opens the door: it makes use sound ordinary and asks for the details.",
+   "whyNot": [
+    "This leading question invites a 'no' and is the wording to avoid.",
+    "Calling it useless shuts the door; offer to look at what it can and cannot do.",
+    "A closed question misses teas, powders and drinks that people do not count as medicine.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-history-2",
+   "sec": "history",
+   "kind": "recall",
+   "q": "Why should you record the date a patient **stops** a supplement, not only the start date?",
+   "a": "**Levels of other drugs may rise** after it is stopped."
+  },
+  {
+   "id": "sp-c-history-3",
+   "sec": "history",
+   "kind": "recall",
+   "q": "Name four changes that should make you ask again about supplements.",
+   "a": "A **level changes** for no reason, a stable patient **turns manic**, **sleep vanishes**, or **liver tests rise**."
+  },
+  {
+   "id": "sp-c-history-4",
+   "sec": "history",
+   "kind": "choice",
+   "stem": "Why is one open question about 'medicines' not enough?",
+   "options": [
+    "Patients are not allowed to name supplements",
+    "Teas and gummies are not counted as medicine",
+    "Supplements are recorded on the medicine list",
+    "Herbs rarely matter for prescribed medicines"
+   ],
+   "answer": 1,
+   "why": "People do not count tea, powder, a gummy or a drink from a kratom bar as medicine, so ask by purpose and by name.",
+   "whyNot": [
+    "Nothing stops patients naming them; the difficulty is that they do not think of them as medicine.",
+    "",
+    "Writing them on the list is what you should do once you have asked.",
+    "Herbs can matter greatly; some change the levels of prescribed drugs."
+   ]
+  },
+  {
+   "id": "sp-c-evidence-read-1",
+   "sec": "evidence-read",
+   "kind": "choice",
+   "stem": "In the 2022 WFSBP and CANMAT taskforce grading of nutrients and herbs, what does ++ mean?",
+   "options": [
+    "Recommended without reserve",
+    "Provisionally recommended",
+    "Weakly recommended for use",
+    "Not currently recommended"
+   ],
+   "answer": 1,
+   "why": "In that system ++ means provisionally recommended.",
+   "whyNot": [
+    "The top grade, recommended, is written +++.",
+    "",
+    "Weakly recommended is written as a single +.",
+    "Not currently recommended, for mixed or unclear evidence, is written +/-."
+   ]
+  },
+  {
+   "id": "sp-c-evidence-read-2",
+   "sec": "evidence-read",
+   "kind": "recall",
+   "q": "What did evidence need in order to count in the 2022 nutrient and herb taskforce, and what agreement was required?",
+   "a": "A **meta-analysis or at least two randomised trials**; **80%** of the group had to agree."
+  },
+  {
+   "id": "sp-c-evidence-read-3",
+   "sec": "evidence-read",
+   "kind": "choice",
+   "stem": "What does the CANMAT 2023 depression guideline take into account when ranking a treatment as third line?",
+   "options": [
+    "Length of traditional use of the herb",
+    "Certainty that the figure will not change",
+    "The number of randomised trials alone",
+    "Evidence plus safety and practicality"
+   ],
+   "answer": 3,
+   "why": "CANMAT lines combine strength of evidence with expert judgement on safety and practicality, and third line can rest on weak evidence.",
+   "whyNot": [
+    "Long use is the basis of the EU traditional use monograph.",
+    "Rating certainty as high to very low is the Cochrane approach.",
+    "CANMAT adds expert judgement on safety and practicality to the evidence.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-evidence-read-4",
+   "sec": "evidence-read",
+   "kind": "recall",
+   "q": "According to CANMAT 2023, where do complementary treatments stand by severity of depression?",
+   "a": "None matches first-line therapy or medication in **moderate to severe** depression. **Alone** for **mild** episodes; some may be **added on** in moderate ones. Never add **St. John's wort** to an antidepressant."
+  },
+  {
+   "id": "sp-c-evidence-read-5",
+   "sec": "evidence-read",
+   "kind": "choice",
+   "stem": "In the Cochrane review of St. John's wort, how did smaller placebo trials compare with larger ones?",
+   "options": [
+    "Smaller trials showed a larger effect",
+    "Larger trials showed a larger effect",
+    "Both sizes showed the same effect",
+    "Larger trials did not favour the herb"
+   ],
+   "answer": 0,
+   "why": "The response ratio was 1.87 in the smaller trials and 1.28 in the larger ones, so small positive trials are not a reason to prescribe.",
+   "whyNot": [
+    "",
+    "The larger trials gave the smaller ratio, 1.28 against 1.87.",
+    "The two sets differed clearly, 1.87 against 1.28.",
+    "The larger trials also favoured it, with a ratio of 1.28."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-1",
+   "sec": "sjw",
+   "kind": "choice",
+   "stem": "Which constituent of St. John's wort switches on drug metabolism?",
+   "options": [
+    "Hypericin",
+    "Quercetin",
+    "Hyperforin",
+    "Melatonin"
+   ],
+   "answer": 2,
+   "why": "Hyperforin binds the sensor that induces drug-handling enzymes, and products differ widely in how much they hold.",
+   "whyNot": [
+    "Hypericin is the constituent often used to standardise extracts.",
+    "The section names hyperforin and hypericin; induction is down to hyperforin.",
+    "",
+    "Melatonin is a separate product with its own page, not the inducing constituent."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-2",
+   "sec": "sjw",
+   "kind": "recall",
+   "q": "How is hyperforin thought to slow monoamine reuptake, and how does this differ from an SSRI?",
+   "a": "In the laboratory it seems to change the **sodium flow** the transporters run on, rather than **sitting on the transporter**. Whether this explains the clinical effect is unsettled."
+  },
+  {
+   "id": "sp-c-sjw-3",
+   "sec": "sjw",
+   "kind": "choice",
+   "stem": "What is the best working stance towards a patient's St. John's wort?",
+   "options": [
+    "A harmless tonic with little drug effect",
+    "A sedative that acts mainly on GABA alone",
+    "An antidepressant with strong interactions",
+    "An FDA-approved drug for mild depression"
+   ],
+   "answer": 2,
+   "why": "Treat it as an antidepressant with strong interactions that happens to be sold without a prescription.",
+   "whyNot": [
+    "It lowers the levels of many drugs and adds to serotonergic drugs.",
+    "It has several laboratory actions, and the key concern is interactions and serotonergic effect.",
+    "",
+    "It is a herbal dietary supplement and is not FDA-approved."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-evidence-1",
+   "sec": "sjw-evidence",
+   "kind": "choice",
+   "stem": "In the 2002 US trial of St. John's wort, sertraline and placebo, why is 'the herb fails' too simple a reading?",
+   "options": [
+    "Sertraline failed on the main measures too",
+    "The herb beat placebo on the main measures",
+    "The trial enrolled mild depression",
+    "The herb beat sertraline on response rate"
+   ],
+   "answer": 0,
+   "why": "Neither treatment beat placebo on the main measures, so the trial may not have been able to detect a working drug, though nothing hinted at benefit from the herb.",
+   "whyNot": [
+    "",
+    "Neither the herb nor sertraline beat placebo on the main measures.",
+    "It enrolled outpatients with moderately severe depression.",
+    "Full response was 23.9% with the herb and 24.8% with sertraline."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-evidence-2",
+   "sec": "sjw-evidence",
+   "kind": "choice",
+   "stem": "What is the NICE (UK) position on St. John's wort for less severe depression?",
+   "options": [
+    "First line for mild, second line for moderate",
+    "Recommended alone for mild to moderate illness",
+    "Weak suggestion for some who prefer a herb",
+    "It helps, but do not prescribe or advise it"
+   ],
+   "answer": 3,
+   "why": "NICE accepts that it could help but advises against prescribing or advising it because of uncertain doses, varying preparations and serious interactions.",
+   "whyNot": [
+    "That is the CANMAT 2023 position.",
+    "That is the 2022 WFSBP and CANMAT taskforce position.",
+    "That is close to the VA/DoD 2022 position.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-sjw-evidence-3",
+   "sec": "sjw-evidence",
+   "kind": "recall",
+   "q": "For which two situations are the data on St. John's wort too few to support its use?",
+   "a": "**Severe depression** and **maintenance** treatment."
+  },
+  {
+   "id": "sp-c-sjw-evidence-4",
+   "sec": "sjw-evidence",
+   "kind": "choice",
+   "stem": "Under VA/DoD 2022, for whom is St. John's wort on its own weakly suggested?",
+   "options": [
+    "Severe depression when SSRIs have failed",
+    "Mild depression, not pregnant, prefers a herb",
+    "Moderate depression added to an SSRI",
+    "Mild depression during breastfeeding"
+   ],
+   "answer": 1,
+   "why": "The weak suggestion is only for mild depression in people who are not pregnant or breastfeeding and who prefer a herbal treatment.",
+   "whyNot": [
+    "The data are too few to support it in severe depression.",
+    "",
+    "It should not be added to an antidepressant.",
+    "The suggestion excludes people who are pregnant or breastfeeding."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-evidence-5",
+   "sec": "sjw-evidence",
+   "kind": "recall",
+   "q": "How did St. John's wort compare with SSRIs in the Cochrane 2008 review?",
+   "a": "**Similar response** (ratio 1.00), with **fewer people stopping for side effects**."
+  },
+  {
+   "id": "sp-c-sjw-induction-1",
+   "sec": "sjw-induction",
+   "kind": "choice",
+   "stem": "By what mechanism does St. John's wort make many other drugs stop working?",
+   "options": [
+    "It blocks CYP3A4, so prodrugs stay inactive",
+    "It activates PXR, raising CYP3A4 and P-gp",
+    "It binds drugs in the gut and stops uptake",
+    "It displaces drugs from plasma proteins"
+   ],
+   "answer": 1,
+   "why": "Hyperforin binds the pregnane X receptor, so the cell makes more CYP3A4, P-glycoprotein and other enzymes.",
+   "whyNot": [
+    "The effect is induction, with more enzyme made, not blockade.",
+    "",
+    "The fall in levels comes from faster breakdown and pumping out.",
+    "The mechanism is induction through the pregnane X receptor."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-induction-2",
+   "sec": "sjw-induction",
+   "kind": "choice",
+   "stem": "A patient stops St. John's wort today. About how long, on average, until induced CYP3A activity is back to baseline?",
+   "options": [
+    "About one day",
+    "About one month",
+    "About three months",
+    "About one week"
+   ],
+   "answer": 3,
+   "why": "Induction wears off in about 1 week, varying between people, and other drug levels climb back over that time.",
+   "whyNot": [
+    "Clearance was still raised after 3 days.",
+    "Recovery took about a week on average; 28 days is the condom period after stopping.",
+    "Recovery is much quicker than this, at about 1 week on average.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-sjw-induction-3",
+   "sec": "sjw-induction",
+   "kind": "choice",
+   "stem": "A patient on methadone stops St. John's wort as advised. What should you now watch for?",
+   "options": [
+    "Sedation and breathing depression",
+    "Withdrawal and drug craving",
+    "Seizures from a falling level",
+    "Transplant organ rejection"
+   ],
+   "answer": 0,
+   "why": "While on the herb, levels are lower with withdrawal; when it stops, levels climb, so watch for sedation and breathing depression.",
+   "whyNot": [
+    "",
+    "Lower levels and withdrawal are the problem while the herb is being taken.",
+    "Falling levels with seizures is the concern for antiseizure medicines while the herb is taken.",
+    "Rejection comes from low immunosuppressant levels while the herb is taken."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-induction-4",
+   "sec": "sjw-induction",
+   "kind": "choice",
+   "stem": "A patient established on clozapine wants to start St. John's wort. What does the guide report?",
+   "options": [
+    "The label gives a dose rule to follow",
+    "A low-hyperforin brand makes it safe",
+    "The label says it is not recommended",
+    "Clozapine levels are expected to rise"
+   ],
+   "answer": 2,
+   "why": "The herb is a strong inducer and the clozapine label says the combination is not recommended.",
+   "whyNot": [
+    "A dose rule for potent inducers is what the quetiapine label gives.",
+    "Most labels do not state hyperforin content, so treat every product as interacting.",
+    "",
+    "Induction lowers levels; they rise again after the herb is stopped."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-induction-5",
+   "sec": "sjw-induction",
+   "kind": "recall",
+   "q": "Before surgery, how far ahead do UK product advice and SPAQI (US) say to stop St. John's wort?",
+   "a": "**UK product advice:** 10 days. **SPAQI:** 2 weeks. Tell the anaesthetist early."
+  },
+  {
+   "id": "sp-c-sjw-contraception-1",
+   "sec": "sjw-contraception",
+   "kind": "choice",
+   "stem": "Which contraceptive method is NOT affected by St. John's wort?",
+   "options": [
+    "Progestogen-only implant",
+    "Combined vaginal ring",
+    "Copper intrauterine device",
+    "Progestogen-only pill"
+   ],
+   "answer": 2,
+   "why": "The copper coil, hormonal coil and progestogen injection are not affected.",
+   "whyNot": [
+    "Implants are affected, and are included in the UK regulator's advice.",
+    "The combined pill, patch and ring are all affected.",
+    "",
+    "The progestogen-only pill is among the affected methods."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-contraception-2",
+   "sec": "sjw-contraception",
+   "kind": "choice",
+   "stem": "She needs emergency contraception and took St. John's wort within the last 4 weeks. What does MHRA advice favour?",
+   "options": [
+    "Urgent referral for a copper IUD",
+    "Ulipristal at the usual dose",
+    "Levonorgestrel at the usual dose",
+    "Condoms for the next 28 days"
+   ],
+   "answer": 0,
+   "why": "Send her urgently to a contraception service: a copper IUD is preferred, ulipristal is not recommended and usual levonorgestrel may not be enough.",
+   "whyNot": [
+    "",
+    "Ulipristal is not recommended after an enzyme inducer.",
+    "The usual levonorgestrel dose may not be enough.",
+    "Condoms do not provide emergency contraception; the 28 days applies to ongoing cover after stopping."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-contraception-3",
+   "sec": "sjw-contraception",
+   "kind": "recall",
+   "q": "Under the NHS Specialist Pharmacy Service, when may a woman keep her hormonal method and add condoms while on an inducer, and what if use is longer?",
+   "a": "Only for **short use, under 2 months**, with condoms for at least **28 days after**. Longer: change to an **intrauterine method** or the **medroxyprogesterone injection**."
+  },
+  {
+   "id": "sp-c-sjw-contraception-4",
+   "sec": "sjw-contraception",
+   "kind": "choice",
+   "stem": "Which drug's effect becomes stronger, with more bleeding, when St. John's wort is added?",
+   "options": [
+    "Warfarin",
+    "Apixaban",
+    "Rivaroxaban",
+    "Clopidogrel"
+   ],
+   "answer": 3,
+   "why": "Clopidogrel goes the other way from most interactions: its effect becomes stronger.",
+   "whyNot": [
+    "Warfarin has less effect with the herb, and the combination is contraindicated.",
+    "The apixaban label says to avoid it, with a risk of stroke and clots.",
+    "Rivaroxaban levels may fall, with a risk of clots.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-sjw-contraception-5",
+   "sec": "sjw-contraception",
+   "kind": "recall",
+   "q": "Name three groups of medicines, besides warfarin, that are contraindicated with St. John's wort and what can happen.",
+   "a": "**Transplant immunosuppressants** (rejection), **HIV protease and reverse transcriptase inhibitors** (loss of control), **irinotecan, imatinib and other affected cancer drugs** (weaker treatment)."
+  },
+  {
+   "id": "sp-c-sjw-serotonin-1",
+   "sec": "sjw-serotonin",
+   "kind": "choice",
+   "stem": "A patient on St. John's wort and sertraline is confused, sweating, febrile and has clonus. What is the right first response?",
+   "options": [
+    "Stop the herb and review next week",
+    "Stop both and call for senior help",
+    "Lower sertraline and keep watching",
+    "Halve both doses and recheck later"
+   ],
+   "answer": 1,
+   "why": "This is an emergency picture of serotonin syndrome: stop both, check temperature, clonus and rigidity, call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "This is an emergency; it needs both agents stopped and senior help now.",
+    "",
+    "Both are stopped, and senior help is called at once.",
+    "Halving doses delays care; stop both and get senior help."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-serotonin-2",
+   "sec": "sjw-serotonin",
+   "kind": "recall",
+   "q": "A patient develops new mania on St. John's wort. What are the steps?",
+   "a": "An **emergency**: stop the herb, keep the person safe, **ask directly about suicidal thoughts**, call for **senior help** and follow the hospital protocol or poison centre. Recheck drugs whose levels rise."
+  },
+  {
+   "id": "sp-c-sjw-serotonin-3",
+   "sec": "sjw-serotonin",
+   "kind": "choice",
+   "stem": "CANMAT calls the size of the serotonin risk with St. John's wort and SSRIs uncertain. What follows?",
+   "options": [
+    "Combine them at low doses",
+    "Do not combine the two",
+    "Combine them with monitoring",
+    "Combine them for mild illness"
+   ],
+   "answer": 1,
+   "why": "Uncertain is not a licence: the herb is not combined with SSRIs or other serotonergic drugs.",
+   "whyNot": [
+    "Uncertainty does not permit combining; the guide says do not.",
+    "",
+    "The herb is not combined with serotonergic drugs at all.",
+    "Severity of depression does not make the combination acceptable."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-serotonin-4",
+   "sec": "sjw-serotonin",
+   "kind": "choice",
+   "stem": "A fair-skinned patient has phototherapy booked and asks about St. John's wort. What does UK advice say?",
+   "options": [
+    "It may be used if sunscreen is applied",
+    "It may be used at a reduced daily amount",
+    "It matters after a large overdose",
+    "It should not be used with phototherapy"
+   ],
+   "answer": 3,
+   "why": "UK advice is not to use it with known photosensitivity or during phototherapy.",
+   "whyNot": [
+    "Sun protection is general advice, but UK advice excludes use with phototherapy.",
+    "No reduced amount is offered; the advice is not to use it.",
+    "Photosensitivity is a recognised effect in ordinary use; overdose adds seizures and confusion.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-sjw-serotonin-5",
+   "sec": "sjw-serotonin",
+   "kind": "recall",
+   "q": "What washout is agreed when switching between St. John's wort and an antidepressant?",
+   "a": "Advice is **thin**: one review asks a **14-day gap around tranylcypromine**; for others **no agreed washout**, so ask a senior or pharmacist and use the prescribed drug's rules."
+  },
+  {
+   "id": "sp-c-one-carbon-1",
+   "sec": "one-carbon",
+   "kind": "recall",
+   "q": "In the one-carbon cycle, what does L-methylfolate do, and which vitamin is needed there?",
+   "a": "It gives its **methyl group to homocysteine**, making methionine (then SAMe); **vitamin B12** is needed."
+  },
+  {
+   "id": "sp-c-one-carbon-2",
+   "sec": "one-carbon",
+   "kind": "choice",
+   "stem": "Which enzyme makes the last step in forming L-methylfolate?",
+   "options": [
+    "MTHFR",
+    "COMT",
+    "MAO-A",
+    "CYP3A4"
+   ],
+   "answer": 0,
+   "why": "MTHFR makes the last step in turning folate into L-methylfolate.",
+   "whyNot": [
+    "",
+    "COMT is not named in the cycle; the final folate step is by MTHFR.",
+    "Monoamine oxidase breaks down monoamines and is not part of the folate wheel.",
+    "CYP3A4 is the enzyme induced by St. John's wort, not a folate enzyme."
+   ]
+  },
+  {
+   "id": "sp-c-one-carbon-3",
+   "sec": "one-carbon",
+   "kind": "choice",
+   "stem": "A patient with depression says a bought test shows a 'faulty MTHFR gene'. Which response fits?",
+   "options": [
+    "It confirms the cause of the depression",
+    "It means folate will surely treat the illness",
+    "It is not a routine test and no cause for alarm",
+    "It should be repeated in her relatives"
+   ],
+   "answer": 2,
+   "why": "Professional colleges do not support routine MTHFR testing, and a link between the variants and depression was not confirmed.",
+   "whyNot": [
+    "A link between the variants and depression was not confirmed.",
+    "The methylation idea is a model and the folate trials are modest.",
+    "",
+    "The test is not recommended as a routine test."
+   ]
+  },
+  {
+   "id": "sp-c-one-carbon-4",
+   "sec": "one-carbon",
+   "kind": "recall",
+   "q": "Why does low folate in depression not prove that low folate causes it?",
+   "a": "The findings are **observational**: depression may lead to **poor eating** and then low folate."
+  },
+  {
+   "id": "sp-c-methylfolate-1",
+   "sec": "methylfolate",
+   "kind": "choice",
+   "stem": "In the two 2012 trials of L-methylfolate added to an SSRI, what was found?",
+   "options": [
+    "7.5 mg helped, while 15 mg did not",
+    "Both doses beat placebo clearly",
+    "15 mg helped, while 7.5 mg did not",
+    "Neither dose did better than placebo"
+   ],
+   "answer": 2,
+   "why": "The trial starting at 7.5 mg was no better than placebo; the 15 mg trial gave 32.3% against 14.6% response. Both were maker-funded.",
+   "whyNot": [
+    "The result was the reverse of this.",
+    "The first, mostly 7.5 mg trial was no better than placebo.",
+    "",
+    "The 15 mg trial did show a higher response rate."
+   ]
+  },
+  {
+   "id": "sp-c-methylfolate-2",
+   "sec": "methylfolate",
+   "kind": "choice",
+   "stem": "Which check comes first before starting L-methylfolate?",
+   "options": [
+    "Vitamin B12 status",
+    "MTHFR genotype",
+    "Plasma SAMe level",
+    "Liver enzyme panel"
+   ],
+   "answer": 0,
+   "why": "High-dose folate can correct the anaemia of B12 deficiency and hide it while nerve damage goes on.",
+   "whyNot": [
+    "",
+    "MTHFR testing is not a routine test.",
+    "The key concern is a hidden B12 deficiency, not the SAMe level.",
+    "The stated trap is hidden B12 deficiency rather than liver harm."
+   ]
+  },
+  {
+   "id": "sp-c-methylfolate-3",
+   "sec": "methylfolate",
+   "kind": "recall",
+   "q": "Why does a normal blood count not exclude B12 deficiency, and what should you ask about?",
+   "a": "**Fewer than 20%** of people with a low level have **large-cell anaemia**. Ask about **numb feet** and **unsteady gait**."
+  },
+  {
+   "id": "sp-c-methylfolate-4",
+   "sec": "methylfolate",
+   "kind": "choice",
+   "stem": "How does the 2022 taskforce rate plain folic acid, compared with L-methylfolate, in depression?",
+   "options": [
+    "Folic acid ++, methylfolate minus",
+    "Both are rated +++, recommended",
+    "Both are rated +/-, unclear data",
+    "Folic acid minus, methylfolate ++"
+   ],
+   "answer": 3,
+   "why": "The taskforce provisionally recommends L-methylfolate (++) at the studied 15 mg and gives plain folic acid a minus.",
+   "whyNot": [
+    "The ratings are the other way round.",
+    "L-methylfolate is rated ++, not +++.",
+    "+/- is the taskforce rating for SAMe used alone.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-methylfolate-5",
+   "sec": "methylfolate",
+   "kind": "recall",
+   "q": "Which antiseizure drugs' levels may folate lower, so that seizure control needs watching?",
+   "a": "**Carbamazepine, valproate (divalproex), phenytoin and phenobarbital**"
+  },
+  {
+   "id": "sp-c-same-1",
+   "sec": "same",
+   "kind": "choice",
+   "stem": "Where did CANMAT 2023 move SAMe for depression?",
+   "options": [
+    "To second line, as an add-on",
+    "To third line, as an add-on",
+    "To first line, used on its own",
+    "To second line, used on its own"
+   ],
+   "answer": 1,
+   "why": "CANMAT 2023 moved it from second to third line, as an add-on in mild to moderate depression.",
+   "whyNot": [
+    "Second line is where it was before; it moved down.",
+    "",
+    "The evidence is mixed and it is not first line.",
+    "It moved to third line, and as an add-on."
+   ]
+  },
+  {
+   "id": "sp-c-same-2",
+   "sec": "same",
+   "kind": "choice",
+   "stem": "A 40-year-old asks to start SAMe for low mood. Which history matters most for its main harm?",
+   "options": [
+    "Past episodes of kidney stones",
+    "Past episodes of high mood",
+    "Past reactions to sunlight",
+    "Past heavy bleeding after surgery"
+   ],
+   "answer": 1,
+   "why": "Mania or hypomania is the harm to remember, mainly in bipolar disorder, so ask about past highs first.",
+   "whyNot": [
+    "The harm to remember with SAMe is mania.",
+    "",
+    "Photosensitivity is a concern with St. John's wort.",
+    "Bleeding is flagged for ginkgo and omega-3."
+   ]
+  },
+  {
+   "id": "sp-c-same-3",
+   "sec": "same",
+   "kind": "choice",
+   "stem": "A patient on clomipramine has been buying SAMe. What is the correct view of serotonin syndrome risk?",
+   "options": [
+    "One case is too few to matter in practice",
+    "No case is on record, so no checks are needed",
+    "Risk applies to MAOIs and to no other drug",
+    "One case is on record, so monitor closely"
+   ],
+   "answer": 3,
+   "why": "A single case (on a clomipramine dose increase) is on record; that does not make the combination safe, so monitor closely with any serotonergic drug.",
+   "whyNot": [
+    "Rarity of reports does not make the combination safe.",
+    "One case is on record, with a clomipramine dose increase.",
+    "The advice covers any serotonergic drug, MAOIs included.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-same-4",
+   "sec": "same",
+   "kind": "recall",
+   "q": "A patient taking SAMe becomes manic. What do you do?",
+   "a": "An **emergency**: stop SAMe, keep the person safe, **ask directly about suicidal thoughts**, call for **senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "sp-c-same-5",
+   "sec": "same",
+   "kind": "recall",
+   "q": "Why can the milligrams on two SAMe labels not be compared directly?",
+   "a": "It is sold as **different salts**, so a label may count the **SAMe** or the **whole salt**."
+  }
+ ]
+}

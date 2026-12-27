@@ -1,0 +1,354 @@
+{
+ "cls": "supplement",
+ "cards": [
+  {
+   "id": "sp-c-boxed-1",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "Why does a supplement such as kava or kratom carry no boxed warning, and what does that absence tell you about its risk?",
+   "a": "A boxed warning belongs to a **US drug label**, and a supplement has none. The absence is **legal, not medical**: it does not mean no serious risk."
+  },
+  {
+   "id": "sp-c-sero-mania-1",
+   "sec": "sero-mania",
+   "kind": "choice",
+   "stem": "A patient wanting a \"natural antidepressant\" recalls days of very high energy, little sleep and big plans that worried others. What does the guide advise?",
+   "options": [
+    "Start at a low amount and review mood",
+    "Advise against it, and ask a senior",
+    "Choose SAMe in place of the herb",
+    "Start it and check again if sleep falls"
+   ],
+   "answer": 1,
+   "why": "That history suggests bipolar disorder: advise against starting the product, ask a senior, and go to the mood stabilizers guide.",
+   "whyNot": [
+    "Mood switching is something to watch during serotonergic products, but after this history the product should not be started.",
+    "",
+    "SAMe is itself reported to cause mania, mainly in bipolar disorder.",
+    "Loss of sleep is part of the picture of new mania, which is an emergency and not a point to wait for."
+   ]
+  },
+  {
+   "id": "sp-c-sero-mania-2",
+   "sec": "sero-mania",
+   "kind": "choice",
+   "stem": "A patient taking a serotonergic supplement has clonus, sweating and agitation. What is the right response?",
+   "options": [
+    "Halve the supplement and review it again in a week",
+    "Stop the supplement and keep the other medicines",
+    "Emergency: stop serotonergic agents, call a senior",
+    "Arrange routine blood tests and see after results"
+   ],
+   "answer": 2,
+   "why": "This is an emergency: stop every serotonergic product and medicine now, call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "Dose changes are a time to watch for toxicity, but once signs appear the product is stopped, not reduced.",
+    "Every serotonergic medicine must stop as well as the supplement, because the toxicity comes from their combined effect.",
+    "",
+    "Muscle pain with a high eosinophil count on 5-HTP calls for investigation, but clonus with sweating is an emergency now."
+   ]
+  },
+  {
+   "id": "sp-c-sero-mania-3",
+   "sec": "sero-mania",
+   "kind": "choice",
+   "stem": "With which product should muscle pain and a high eosinophil count make you stop and investigate?",
+   "options": [
+    "Kava kava",
+    "St. John's wort",
+    "Ginseng",
+    "5-HTP"
+   ],
+   "answer": 3,
+   "why": "This check belongs to 5-HTP alone among the three serotonergic products.",
+   "whyNot": [
+    "Kava kava is linked in this chapter with severe liver injury.",
+    "St. John's wort calls for watching serotonin toxicity and mood switching, and also has case reports of worse psychosis.",
+    "Ginseng has case reports of mania, including with phenelzine.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-sero-mania-4",
+   "sec": "sero-mania",
+   "kind": "recall",
+   "q": "Which three supplements form the guide's serotonergic group, and what must you ask about before any of them?",
+   "a": "**St. John's wort, 5-HTP and SAMe**. Ask about all serotonergic medicines and supplements, and for SAMe and St. John's wort about **bipolar disorder** too."
+  },
+  {
+   "id": "sp-c-sero-mania-5",
+   "sec": "sero-mania",
+   "kind": "recall",
+   "q": "After St. John's wort is stopped, what happens to the other drugs a patient takes, and what should you do?",
+   "a": "Their levels **climb back over one to two weeks**: recheck clozapine, methadone, warfarin and the rest."
+  },
+  {
+   "id": "sp-c-liver-all-1",
+   "sec": "liver-all",
+   "kind": "recall",
+   "q": "A patient on a herbal product has jaundice and confusion. What may this be, and what do you do?",
+   "a": "Possible **acute liver failure**, an emergency. Call for **senior help now** and follow the hospital protocol or poison centre; US guidance asks for **urgent referral to a transplant centre**. Do not put the confusion down to anxiety."
+  },
+  {
+   "id": "sp-c-liver-all-2",
+   "sec": "liver-all",
+   "kind": "choice",
+   "stem": "Which two products in this chapter carry a high risk of liver injury?",
+   "options": [
+    "Kava kava and kratom",
+    "Valerian and ginseng",
+    "Ginkgo and omega-3 oil",
+    "SAMe and huperzine A"
+   ],
+   "answer": 0,
+   "why": "The liver table rates kava kava and kratom as high risk.",
+   "whyNot": [
+    "",
+    "Valerian is rated as some risk, and ginseng as rare reports.",
+    "Ginkgo biloba and omega-3 are unknown or not graded, which is not proof of safety.",
+    "SAMe is unknown or not graded, and huperzine A has rare reports."
+   ]
+  },
+  {
+   "id": "sp-c-liver-all-3",
+   "sec": "liver-all",
+   "kind": "choice",
+   "stem": "What is the typical picture of kratom liver injury in the chapter's liver table?",
+   "options": [
+    "Within days, mainly hepatocellular",
+    "After 1 to 8 weeks, mainly cholestatic",
+    "After 2 to 5 years, mainly cirrhotic",
+    "After 6 months, without any jaundice"
+   ],
+   "answer": 1,
+   "why": "Kratom injury usually appears after 1 to 8 weeks and is mainly cholestatic with jaundice.",
+   "whyNot": [
+    "Kratom injury is usually measured in weeks, and its pattern is mainly cholestatic.",
+    "",
+    "Valerian injury is usually seen at 3 to 12 weeks, and no product in the table is timed in years.",
+    "Kratom injury comes with jaundice; the longest window in the table is kava at 2 to 24 weeks."
+   ]
+  },
+  {
+   "id": "sp-c-liver-all-4",
+   "sec": "liver-all",
+   "kind": "choice",
+   "stem": "Liver tests are raised with no clear cause. How far back should you ask about every product taken, with bottles?",
+   "options": [
+    "The last 7 days",
+    "The last 28 days",
+    "The last 180 days",
+    "The last 5 years"
+   ],
+   "answer": 2,
+   "why": "Ask about every product of the last 180 days, and about alcohol and paracetamol.",
+   "whyNot": [
+    "A week is too short: kratom injury usually takes 1 to 8 weeks to appear.",
+    "Kava injury can appear as late as 24 weeks, so four weeks would miss it.",
+    "",
+    "The guide sets the history at 180 days, not several years."
+   ]
+  },
+  {
+   "id": "sp-c-liver-all-5",
+   "sec": "liver-all",
+   "kind": "recall",
+   "q": "A supplement is judged to have injured a patient's liver and has been stopped. What about the future?",
+   "a": "It is **not restarted**. Write it in the notes as an **adverse reaction**."
+  },
+  {
+   "id": "sp-c-surgery-1",
+   "sec": "surgery",
+   "kind": "choice",
+   "stem": "By UK product advice, how long before an operation should St. John's wort be stopped?",
+   "options": [
+    "3 to 4 days",
+    "10 days",
+    "24 hours",
+    "4 weeks"
+   ],
+   "answer": 1,
+   "why": "UK product advice says 10 days ahead; SPAQI, a US perioperative society, says 2 weeks.",
+   "whyNot": [
+    "3 to 4 days is the EU monograph interval for ginkgo biloba.",
+    "",
+    "A day is far too short for either source on St. John's wort; tell the anaesthetist early.",
+    "Neither source asks for 4 weeks: the longer of the two intervals is 2 weeks."
+   ]
+  },
+  {
+   "id": "sp-c-surgery-2",
+   "sec": "surgery",
+   "kind": "recall",
+   "q": "How long before surgery should ginkgo be stopped, according to the EU monograph and according to SPAQI?",
+   "a": "**EU monograph:** 3 to 4 days. **SPAQI** (US perioperative society): 2 weeks. Tell the anaesthetist early; the anaesthetist decides."
+  },
+  {
+   "id": "sp-c-surgery-3",
+   "sec": "surgery",
+   "kind": "choice",
+   "stem": "What does SPAQI, a US perioperative society, advise about fish oil before surgery?",
+   "options": [
+    "Stop it 2 weeks ahead",
+    "Stop it 10 days ahead",
+    "Stop it 3 days ahead",
+    "Continue taking it"
+   ],
+   "answer": 3,
+   "why": "SPAQI advises continuing, as no substantial effect on bleeding has been shown. The entry still says to ask about surgery plans.",
+   "whyNot": [
+    "Two weeks is the SPAQI interval for ginkgo, ginseng, kava and St. John's wort.",
+    "Ten days is the UK product advice for St. John's wort.",
+    "Stopping 3 to 4 days ahead is the EU monograph advice for ginkgo.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-surgery-4",
+   "sec": "surgery",
+   "kind": "choice",
+   "stem": "A patient due for ECT takes a \"memory\" supplement that might add to succinylcholine and slow the heart. Which is it?",
+   "options": [
+    "Huperzine A",
+    "L-methylfolate",
+    "Omega-3 fatty acids",
+    "N-acetylcysteine"
+   ],
+   "answer": 0,
+   "why": "Huperzine A is a cholinesterase inhibitor, so it might add to succinylcholine and slow the heart. Tell the ECT team.",
+   "whyNot": [
+    "",
+    "L-methylfolate is a mood add-on; its main catches are antiseizure drugs and hidden B12 deficiency.",
+    "Omega-3 fatty acids raise a bleeding concern, more with antiplatelets and anticoagulants.",
+    "N-acetylcysteine makes platelets clump less, of unclear importance."
+   ]
+  },
+  {
+   "id": "sp-c-surgery-5",
+   "sec": "surgery",
+   "kind": "choice",
+   "stem": "A patient on long-term valerian is booked for surgery next month. What does the valerian entry advise?",
+   "options": [
+    "Stop it abruptly on the morning of surgery",
+    "Tell them early, do not stop overnight",
+    "Keep it quiet, as it is a mild herb",
+    "Double it the night before surgery to sleep"
+   ],
+   "answer": 1,
+   "why": "Valerian adds to propofol and other sedatives, and stopping suddenly after long use can cause withdrawal.",
+   "whyNot": [
+    "Stopping suddenly after long use risks withdrawal, so a last-minute stop is the wrong plan.",
+    "",
+    "Valerian adds to sedatives, so the anaesthetist needs to know.",
+    "Valerian already adds to anaesthetic sedation, so more of it would add risk."
+   ]
+  },
+  {
+   "id": "sp-c-special-1",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Valerian is \"not recommended under 12\". What does that mean for a 14-year-old?",
+   "options": [
+    "It is approved for that age",
+    "It is proven safe from age 12",
+    "It gives no approval at that age",
+    "It is the advised sleep aid then"
+   ],
+   "answer": 2,
+   "why": "A lower age limit on one group is not approval for older children; no adequate data means unknown.",
+   "whyNot": [
+    "The limit under 12 does not amount to an approval above that age.",
+    "No safety proof is given for older children; rare liver injury and sedation are still concerns.",
+    "",
+    "The evidence for valerian in sleep is weak, and the section names no preferred sleep aid."
+   ]
+  },
+  {
+   "id": "sp-c-interactions-1",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient on apixaban wants to start St. John's wort. What does the apixaban label say about the pair?",
+   "options": [
+    "Take it, and check the INR monthly",
+    "Take it, with the doses well apart",
+    "Take it, at a raised apixaban dose",
+    "Avoid it, because of stroke risk"
+   ],
+   "answer": 3,
+   "why": "St. John's wort can weaken apixaban, and the label says to avoid the pair because of stroke risk.",
+   "whyNot": [
+    "INR watching belongs to warfarin, and St. John's wort with warfarin is contraindicated.",
+    "Spacing doses does not undo enzyme induction, which makes the other drug work less well.",
+    "The label advice is to avoid the combination, not to adjust the dose around it.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-receptors-1",
+   "sec": "receptors",
+   "kind": "recall",
+   "q": "Which receptor does hyperforin in St. John's wort switch on, and what follows?",
+   "a": "The **pregnane X receptor**: **CYP3A4 and P-glycoprotein** are induced, so the levels of many other drugs fall."
+  },
+  {
+   "id": "sp-c-before-1",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "For a patient set on using which product does the guide's one-page plan NOT apply, the advice being not to take it?",
+   "options": [
+    "Kava kava",
+    "Valerian",
+    "Ginseng",
+    "Omega-3"
+   ],
+   "answer": 0,
+   "why": "The plan is not for kratom or kava: the advice is not to take them, and to get senior help with stopping.",
+   "whyNot": [
+    "",
+    "Valerian is not excluded by name; the plan applies if no check rules it out, with sedation in mind.",
+    "Ginseng is not excluded by name; check the rule-outs, such as MAOIs, first.",
+    "Omega-3 can follow the plan; ISNPR asks for at least 8 weeks before judging it."
+   ]
+  },
+  {
+   "id": "sp-c-compare-1",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "Which of these products has a negative result in generalised anxiety disorder in the one-table summary?",
+   "options": [
+    "Valerian",
+    "Kava kava",
+    "Ginseng",
+    "Huperzine A"
+   ],
+   "answer": 1,
+   "why": "Kava kava is summarised as negative in generalised anxiety disorder, and its main warning is liver failure.",
+   "whyNot": [
+    "Valerian is taken for sleep, with weak evidence.",
+    "",
+    "Ginseng is taken for energy, with weak and conflicting evidence.",
+    "Huperzine A is taken for memory, with weak and conflicting evidence."
+   ]
+  },
+  {
+   "id": "sp-c-cases-1",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "Emergency: a man on methadone, raised while he took St. John's wort, stopped the herb 10 days ago and now breathes 7 times a minute. Why?",
+   "options": [
+    "The herb is still inducing methadone",
+    "The herb itself depresses breathing",
+    "Induction wore off and levels rose",
+    "The herb and methadone set off mania"
+   ],
+   "answer": 2,
+   "why": "The dose was raised during induction; once induction wore off, the level rose. Airway and breathing first, naloxone, long observation, and call for senior help under the hospital protocol or poison centre.",
+   "whyNot": [
+    "Induction fades after the herb is stopped; while it lasted, methadone levels were low.",
+    "The problem here is the rise in methadone level after induction ended, not a direct action of the herb.",
+    "",
+    "Mania is reported with St. John's wort, but it does not explain slow breathing."
+   ]
+  }
+ ]
+}

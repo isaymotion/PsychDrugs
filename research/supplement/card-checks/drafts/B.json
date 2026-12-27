@@ -1,0 +1,893 @@
+{
+ "cls": "supplement",
+ "cards": [
+  {
+   "id": "sp-c-htp-1",
+   "sec": "htp",
+   "kind": "recall",
+   "q": "Why does 5-HTP act as a shortcut to serotonin, and what explains its nausea?",
+   "a": "It **skips the slow, rate-limiting first step** from tryptophan; much of its conversion to serotonin happens **outside the brain**."
+  },
+  {
+   "id": "sp-c-htp-2",
+   "sec": "htp",
+   "kind": "recall",
+   "q": "A patient on an MAOI has taken 5-HTP and is now agitated, sweating and febrile with clonus. How do you treat this picture?",
+   "a": "An emergency: **serotonin syndrome until ruled out**. Stop both, call for **senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "sp-c-htp-3",
+   "sec": "htp",
+   "kind": "choice",
+   "stem": "How strong is the evidence for 5-HTP in depression?",
+   "options": [
+    "Weak, with no guideline recommending it",
+    "Good, with several guidelines backing it",
+    "Negative, from one large controlled trial",
+    "Moderate, as a third-line add-on choice"
+   ],
+   "answer": 0,
+   "why": "Trials are small, old and mostly poorly controlled; the 2022 taskforce puts it in not currently recommended and no guideline recommends it.",
+   "whyNot": [
+    "",
+    "No guideline recommendation for 5-HTP was found, and the old trials were small and poorly controlled.",
+    "The trials of 5-HTP were small and old; a 2020 meta-analysis was even positive, with few placebo controls.",
+    "Third line for mild depression is where CANMAT 2023 puts saffron and lavender."
+   ]
+  },
+  {
+   "id": "sp-c-htp-4",
+   "sec": "htp",
+   "kind": "choice",
+   "stem": "Which serious illness was tied to contaminated L-tryptophan, and is why muscle pain with eosinophilia on 5-HTP needs investigating?",
+   "options": [
+    "Scleroderma-like illness",
+    "Eosinophilia-myalgia syndrome",
+    "Serotonin syndrome picture",
+    "Acute liver failure syndrome"
+   ],
+   "answer": 1,
+   "why": "Eosinophilia-myalgia syndrome is a serious, sometimes fatal illness tied to contaminated L-tryptophan; stop 5-HTP and investigate.",
+   "whyNot": [
+    "This was reported with carbidopa taken alongside, not tied to contaminated L-tryptophan.",
+    "",
+    "This is the risk of 5-HTP with serotonergic drugs such as MAOIs, not of the contaminant.",
+    "Liver failure is the warning attached to kava, not to contaminated tryptophan."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-1",
+   "sec": "omega3",
+   "kind": "recall",
+   "q": "A bottle says '1,000 mg fish oil'. What must you check before judging it for depression?",
+   "a": "The **EPA per capsule**, printed on the back: 1,000 mg of fish oil is not 1,000 mg of EPA."
+  },
+  {
+   "id": "sp-c-omega3-2",
+   "sec": "omega3",
+   "kind": "choice",
+   "stem": "Which omega-3 mixture did NOT work in depression trials?",
+   "options": [
+    "One dominated by EPA",
+    "Pure EPA, as an add-on",
+    "One dominated by DHA",
+    "EPA over DHA by 2 to 1"
+   ],
+   "answer": 2,
+   "why": "In depression trials the EPA matters; mixtures dominated by DHA did not work.",
+   "whyNot": [
+    "EPA is the acid that matters in the depression trials.",
+    "Pure EPA added to an antidepressant is what ISNPR 2019 supports.",
+    "",
+    "An EPA to DHA ratio above 2 to 1 is one of the forms ISNPR 2019 supports."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-3",
+   "sec": "omega3",
+   "kind": "choice",
+   "stem": "What are the prescription omega-3 products (Lovaza and generics, Vascepa) approved to treat?",
+   "options": [
+    "Major depressive disorder",
+    "Depression with high lipids",
+    "Bipolar depressive episodes",
+    "Very high triglycerides"
+   ],
+   "answer": 3,
+   "why": "Both are approved for very high triglycerides; Vascepa also lowers heart risk in selected adults on a statin.",
+   "whyNot": [
+    "Depression is an add-on use studied in trials, not an approved use of either product.",
+    "Neither product carries any psychiatric approval.",
+    "Add-on use in bipolar depression has weak support and no approval.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-omega3-4",
+   "sec": "omega3",
+   "kind": "choice",
+   "stem": "What daily amount did ISNPR 2019 give as the studied add-on dose in major depression?",
+   "options": [
+    "1 to 2 g of EPA, for 8 weeks or more",
+    "1 to 2 g of DHA, for 8 weeks or more",
+    "4 g of EPA, for 8 weeks or more",
+    "5 g of EPA plus DHA, for 2 weeks"
+   ],
+   "answer": 0,
+   "why": "ISNPR 2019: 1 to 2 g of EPA a day (pure EPA, or EPA to DHA above 2 to 1) for at least 8 weeks, as an add-on.",
+   "whyNot": [
+    "",
+    "Mixtures dominated by DHA did not work in depression trials.",
+    "4 g a day is the icosapent ethyl amount linked with admissions for atrial fibrillation.",
+    "5 g a day of EPA plus DHA is the supplement safety figure quoted by FDA, not a depression dose."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-evidence-1",
+   "sec": "omega3-evidence",
+   "kind": "choice",
+   "stem": "In major depression, how does the WFSBP and CANMAT taskforce (2022) grade omega-3 as an add-on and alone?",
+   "options": [
+    "Alone recommended; add-on not currently",
+    "Add-on recommended; alone not currently",
+    "Both recommended for any severity",
+    "Both rejected as not recommended"
+   ],
+   "answer": 1,
+   "why": "The taskforce gives add-on use +++ and use alone +/-.",
+   "whyNot": [
+    "This reverses the grades: the support is for adding it to an antidepressant.",
+    "",
+    "Alone it is graded not currently recommended.",
+    "VA/DoD 2022 recommends against; the taskforce supports add-on use."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-evidence-2",
+   "sec": "omega3-evidence",
+   "kind": "choice",
+   "stem": "Which position on omega-3 in major depression belongs to CANMAT 2023?",
+   "options": [
+    "Second line, for any severity",
+    "Recommended against outright",
+    "Third line, for mild depression",
+    "First line, added to any antidepressant"
+   ],
+   "answer": 2,
+   "why": "CANMAT 2023 moved omega-3 from second to third line, for mild depression only.",
+   "whyNot": [
+    "It was second line before; CANMAT 2023 moved it down.",
+    "This is the VA/DoD 2022 position.",
+    "",
+    "No source in the table places omega-3 first line."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-evidence-3",
+   "sec": "omega3-evidence",
+   "kind": "recall",
+   "q": "What did VITAL-DEP show about fish oil for preventing depression?",
+   "a": "**Prevention failed**: in adults 50 or over without depression, 1 g a day did not help mood; depression was slightly **more** common with omega-3."
+  },
+  {
+   "id": "sp-c-omega3-evidence-4",
+   "sec": "omega3-evidence",
+   "kind": "recall",
+   "q": "Cochrane 2021 found a pooled benefit of omega-3 in depression. Why is it not convincing?",
+   "a": "About **2.5 Hamilton points**, below the 3 set as worthwhile, with **very low certainty**."
+  },
+  {
+   "id": "sp-c-omega3-evidence-5",
+   "sec": "omega3-evidence",
+   "kind": "choice",
+   "stem": "What did the larger NEURAPRO trial find about omega-3 in young people at high risk of psychosis?",
+   "options": [
+    "It clearly prevented psychosis",
+    "It delayed onset by about a year",
+    "It raised the risk of psychosis",
+    "It did not prevent psychosis"
+   ],
+   "answer": 3,
+   "why": "NEURAPRO was negative: after a mean 3.4 years, 12% against 14% had become psychotic.",
+   "whyNot": [
+    "An early, smaller Vienna trial was positive; the larger trial was not.",
+    "No delay is reported; after a mean 3.4 years, 12% against 14% had become psychotic.",
+    "The rates were 12% against 14%, not an increase in risk with omega-3.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-omega3-risks-1",
+   "sec": "omega3-risks",
+   "kind": "choice",
+   "stem": "How does the risk of atrial fibrillation with omega-3 relate to dose?",
+   "options": [
+    "It is higher past 1 g a day",
+    "It is seen only below 1 g a day",
+    "It is the same at every daily dose",
+    "It falls as the dose goes up"
+   ],
+   "answer": 0,
+   "why": "Meta-analysis: hazard ratio 1.49 above 1 g a day and 1.12 at 1 g or less; highest at 4 g.",
+   "whyNot": [
+    "",
+    "The hazard ratio was 1.49 above 1 g a day against 1.12 at 1 g or less.",
+    "The risk rose with dose and was highest at 4 g a day.",
+    "The EMA committee noted the opposite: the risk rose with dose."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-risks-2",
+   "sec": "omega3-risks",
+   "kind": "choice",
+   "stem": "A patient on fish oil reports new palpitations and has fainted. What is the right response?",
+   "options": [
+    "Halve the dose; review in a month",
+    "Pulse and ECG same day; senior help",
+    "Reassure; fish oil is a food product",
+    "Check LDL cholesterol at next visit"
+   ],
+   "answer": 1,
+   "why": "New palpitations, breathlessness or fainting on fish oil: pulse and ECG the same day, and call for senior help.",
+   "whyNot": [
+    "New palpitations or fainting need checking the same day, not later.",
+    "",
+    "At high dose it is a drug with measurable harms, including atrial fibrillation.",
+    "LDL can rise with DHA products, but it does not explain or exclude a rhythm problem."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-risks-3",
+   "sec": "omega3-risks",
+   "kind": "recall",
+   "q": "What four things should you ask before any fish oil, and again during it?",
+   "a": "**Past AF or palpitations**; aspirin, clopidogrel or an **anticoagulant**; **fish or shellfish allergy**; a planned **operation**."
+  },
+  {
+   "id": "sp-c-omega3-risks-4",
+   "sec": "omega3-risks",
+   "kind": "recall",
+   "q": "Atrial fibrillation develops on a prescription omega-3-acid ethyl ester. What happens to the medicine?",
+   "a": "It is **stopped for good**."
+  },
+  {
+   "id": "sp-c-omega3-risks-5",
+   "sec": "omega3-risks",
+   "kind": "choice",
+   "stem": "What were the bleeding rates with icosapent ethyl compared with placebo?",
+   "options": [
+    "3% against 2%",
+    "14% against 12%",
+    "12% against 10%",
+    "30% against 10%"
+   ],
+   "answer": 2,
+   "why": "Bleeding was 12% with icosapent ethyl against 10% on placebo, higher with aspirin, clopidogrel or warfarin.",
+   "whyNot": [
+    "This is the rate of admission for atrial fibrillation or flutter.",
+    "In NEURAPRO, 12% against 14% became psychotic; that is not a bleeding rate.",
+    "",
+    "30% is the share of 2025 kava reports that also involved kratom."
+   ]
+  },
+  {
+   "id": "sp-c-mood-others-1",
+   "sec": "mood-others",
+   "kind": "choice",
+   "stem": "Which of these did the 2022 taskforce grade as NOT recommended for unipolar depression?",
+   "options": [
+    "Saffron",
+    "Curcumin",
+    "Vitamin D",
+    "Magnesium"
+   ],
+   "answer": 3,
+   "why": "Magnesium, inositol and folic acid are graded not recommended.",
+   "whyNot": [
+    "Saffron is provisionally recommended (++).",
+    "Curcumin is provisionally recommended (++), though US liver guidance lists it as harming the liver.",
+    "Vitamin D is weakly recommended (+).",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-mood-others-2",
+   "sec": "mood-others",
+   "kind": "choice",
+   "stem": "Which product graded for depression is listed by US liver guidance (2022) among those that injure the liver?",
+   "options": [
+    "Turmeric and curcumin",
+    "Zinc supplements",
+    "Probiotic strains",
+    "Lavender products"
+   ],
+   "answer": 0,
+   "why": "US liver guidance (2022) lists turmeric and curcumin among products that injure the liver.",
+   "whyNot": [
+    "",
+    "Zinc is graded ++ when added to an antidepressant.",
+    "The note on probiotics is that strains differ from trial to trial.",
+    "The note on lavender is its CANMAT third-line place for mild depression."
+   ]
+  },
+  {
+   "id": "sp-c-mood-others-3",
+   "sec": "mood-others",
+   "kind": "recall",
+   "q": "What does a taskforce grade of 'provisionally recommended' mean, and what does it not replace?",
+   "a": "Two or more trials, or a meta-analysis, **leaned the right way**: not proof, and no replacement for treating a **moderate or severe** episode."
+  },
+  {
+   "id": "sp-c-mood-others-4",
+   "sec": "mood-others",
+   "kind": "recall",
+   "q": "Tryptophan is graded for depression with no harm noted in the table. What risk must you still consider?",
+   "a": "It can add to serotonergic drugs and cause **serotonin syndrome**; a blank note does not mean no harm."
+  },
+  {
+   "id": "sp-c-kava-1",
+   "sec": "kava",
+   "kind": "choice",
+   "stem": "What is the most serious harm from kava, the reason it is not recommended?",
+   "options": [
+    "Severe kidney injury",
+    "Severe liver injury",
+    "Severe lung injury",
+    "Severe heart block"
+   ],
+   "answer": 1,
+   "why": "Kava can cause severe liver injury, including liver failure, transplant and death.",
+   "whyNot": [
+    "The warning on kava concerns the liver, including failure and transplant.",
+    "",
+    "Lung injury is not among the listed harms; liver injury is.",
+    "A fast heart rate is noted in overdose; the serious harm is to the liver."
+   ]
+  },
+  {
+   "id": "sp-c-kava-2",
+   "sec": "kava",
+   "kind": "recall",
+   "q": "A heavy kava user has dry scaly skin, red eyes and yellow skin. What skin effect is described, and what must you not assume?",
+   "a": "**Kava dermopathy** (reversible). Do not assume that is all: yellow skin may be **liver injury**. Stop kava, get urgent liver tests and clotting, and call for **senior help**."
+  },
+  {
+   "id": "sp-c-kava-3",
+   "sec": "kava",
+   "kind": "choice",
+   "stem": "In overdose, what may kratom-containing kava products add to the picture?",
+   "options": [
+    "Jaundice and low blood pressure",
+    "Clonus and a high temperature",
+    "Seizures and high blood pressure",
+    "Stiffness and a slow heart rate"
+   ],
+   "answer": 2,
+   "why": "Kava overdose gives vomiting, drowsiness, agitation and fast heart rate; with kratom-containing products also seizures and high blood pressure.",
+   "whyNot": [
+    "The additions named are seizures and high blood pressure.",
+    "These point to serotonin syndrome, which is not the addition named here.",
+    "",
+    "Kava overdose is described with a fast heart rate, not a slow one."
+   ]
+  },
+  {
+   "id": "sp-c-kava-4",
+   "sec": "kava",
+   "kind": "recall",
+   "q": "Which mood problem has been reported with kava, and what do you do if there is risk?",
+   "a": "**Depression**. Ask about mood and **suicidal thoughts**, and get **senior help the same day** if there is risk."
+  },
+  {
+   "id": "sp-c-kava-evidence-1",
+   "sec": "kava-evidence",
+   "kind": "choice",
+   "stem": "What did the 16-week trial of kava in generalised anxiety disorder find?",
+   "options": [
+    "Clearly better than placebo",
+    "Equal to an antidepressant",
+    "Better, but with more tremor",
+    "No better than placebo"
+   ],
+   "answer": 3,
+   "why": "In 171 adults with generalised anxiety disorder, kava was no better than placebo, with poorer memory, more tremor and more abnormal liver tests.",
+   "whyNot": [
+    "The trial was negative, with more memory, tremor and liver test problems on kava.",
+    "The comparison reported is with placebo, and kava did not beat it.",
+    "There was more tremor, but no benefit over placebo.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-kava-evidence-2",
+   "sec": "kava-evidence",
+   "kind": "choice",
+   "stem": "How did the Cochrane review (2003) describe the effect of kava on anxiety?",
+   "options": [
+    "Small and not robust",
+    "Large and consistent",
+    "Absent across the trials",
+    "Proven for long use"
+   ],
+   "answer": 0,
+   "why": "The pooled effect was 3.9 Hamilton points, with a true figure anywhere from 0.1 to 7.7; the authors call it small and not robust.",
+   "whyNot": [
+    "",
+    "The interval ran from 0.1 to 7.7 Hamilton points, so it was neither large nor firm.",
+    "The pooled result favoured kava over placebo by 3.9 points.",
+    "The review does not establish long-term treatment; a later 16-week trial was negative."
+   ]
+  },
+  {
+   "id": "sp-c-kava-evidence-3",
+   "sec": "kava-evidence",
+   "kind": "recall",
+   "q": "Why does a possible short-term benefit of kava for anxiety symptoms not make it a treatment for generalised anxiety disorder?",
+   "a": "Feeling tense for a few weeks is **not the disorder**, a short sedative effect is not treatment, and the **liver risk** outweighs it."
+  },
+  {
+   "id": "sp-c-kava-liver-1",
+   "sec": "kava-liver",
+   "kind": "recall",
+   "q": "Someone who has taken kava has jaundice and new confusion. What is this and what do you do?",
+   "a": "An emergency: possible **acute liver failure**. Stop all suspect products, urgent liver tests and clotting, call for **senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "sp-c-kava-liver-2",
+   "sec": "kava-liver",
+   "kind": "choice",
+   "stem": "What did the European Medicines Agency committee decide about a kava herbal monograph in 2017?",
+   "options": [
+    "One, for short-term anxiety use",
+    "None, as harm outweighs benefit",
+    "One, limited to water extracts",
+    "None, as no trials had been done"
+   ],
+   "answer": 1,
+   "why": "In 2017 the committee gave no herbal monograph because harm outweighs benefit.",
+   "whyNot": [
+    "The committee declined a monograph; possible short-term benefit is noted by NCCIH and the taskforce.",
+    "",
+    "No monograph was made, and water extracts are not cleared of liver injury.",
+    "Trials existed, including those pooled by Cochrane in 2003; the reason was harm against benefit."
+   ]
+  },
+  {
+   "id": "sp-c-kava-liver-3",
+   "sec": "kava-liver",
+   "kind": "choice",
+   "stem": "Does taking kava as the traditional water-based drink remove the liver risk?",
+   "options": [
+    "Yes, solvent extracts do the harm",
+    "Yes, if it is made in coconut milk",
+    "No, injury is reported with it too",
+    "Yes, unless the liver is diseased"
+   ],
+   "answer": 2,
+   "why": "Liver injury was also reported with traditional water extracts, in heavy drinkers of kava.",
+   "whyNot": [
+    "Reports were more frequent with solvent extracts, but water extracts are not cleared.",
+    "No preparation is shown to be safe; water extracts have caused injury in heavy drinkers.",
+    "",
+    "Liver disease is a reason never to take it, but healthy drinkers are not shown to be safe."
+   ]
+  },
+  {
+   "id": "sp-c-kava-liver-4",
+   "sec": "kava-liver",
+   "kind": "choice",
+   "stem": "A patient will not stop kava today despite advice to stop. What do you tell them?",
+   "options": [
+    "Small amounts are safe if not daily",
+    "Restart later if liver tests settle",
+    "Wait for jaundice before acting",
+    "No amount is proven safe; no alcohol"
+   ],
+   "answer": 3,
+   "why": "Still advise stopping; say no amount is proven safe, no alcohol or other sedatives, urgent care for warning signs, and arrange liver tests.",
+   "whyNot": [
+    "No amount is proven safe, and nobody can say beforehand who will be injured.",
+    "Kava is never restarted after liver injury.",
+    "They should stop at once and seek urgent care for nausea, dark urine or unusual tiredness as well.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-kava-liver-5",
+   "sec": "kava-liver",
+   "kind": "recall",
+   "q": "Name the warning signs on which a kava user should stop at once and seek urgent care.",
+   "a": "**Yellow eyes, dark urine, nausea or unusual tiredness**; do not restart."
+  },
+  {
+   "id": "sp-c-valerian-1",
+   "sec": "valerian",
+   "kind": "choice",
+   "stem": "What does the AASM (2017) say about valerian for chronic insomnia?",
+   "options": [
+    "Suggests not using it",
+    "Suggests using it first",
+    "Takes no position on it",
+    "Forbids it as dangerous"
+   ],
+   "answer": 0,
+   "why": "AASM 2017 suggests clinicians do not use valerian for chronic insomnia (weak recommendation).",
+   "whyNot": [
+    "",
+    "The academy's weak recommendation is against use.",
+    "It does give a position: a weak recommendation against.",
+    "It is a weak recommendation on evidence, not a ban for danger."
+   ]
+  },
+  {
+   "id": "sp-c-valerian-2",
+   "sec": "valerian",
+   "kind": "recall",
+   "q": "Why does one positive valerian trial tell you little about the product a patient buys?",
+   "a": "'Valerian' is **several products**: extracts vary in quality, so one extract's result does not carry to another."
+  },
+  {
+   "id": "sp-c-valerian-3",
+   "sec": "valerian",
+   "kind": "choice",
+   "stem": "What may follow sudden stopping of valerian after long use?",
+   "options": [
+    "Weight gain, thirst and tiredness",
+    "Anxiety, insomnia and fast heart",
+    "Stiffness, drooling and tremor",
+    "No effects, as it is an herb"
+   ],
+   "answer": 1,
+   "why": "Anxiety, insomnia, a racing heart and, rarely, delirium are reported, so do not stop suddenly after long use.",
+   "whyNot": [
+    "The withdrawal reports are of arousal: anxiety, insomnia and a racing heart.",
+    "",
+    "Hand tremor is reported in overdose; this cluster is not the withdrawal picture.",
+    "Withdrawal effects, rarely delirium, are reported after long use."
+   ]
+  },
+  {
+   "id": "sp-c-valerian-4",
+   "sec": "valerian",
+   "kind": "choice",
+   "stem": "How common is liver injury with valerian, and when does it tend to appear?",
+   "options": [
+    "Common, after 3 to 12 days",
+    "Common, after 2 to 24 weeks",
+    "Rare, after 3 to 12 weeks",
+    "Rare, after 3 to 12 years"
+   ],
+   "answer": 2,
+   "why": "Liver injury with valerian is rare, usually 3 to 12 weeks after starting, mostly with mixed herbal products.",
+   "whyNot": [
+    "It is rare, and the usual onset is in weeks.",
+    "2 to 24 weeks is the kava window, and valerian injury is rare.",
+    "",
+    "The usual onset is 3 to 12 weeks after starting."
+   ]
+  },
+  {
+   "id": "sp-c-sleep-others-1",
+   "sec": "sleep-others",
+   "kind": "recall",
+   "q": "A child has swallowed a melatonin gummy or other calming product. What is the first step?",
+   "a": "An emergency: **call the poison centre now**, whatever the label says; check breathing and wakefulness, find the bottle, and call for **senior help** and follow the hospital protocol."
+  },
+  {
+   "id": "sp-c-sleep-others-2",
+   "sec": "sleep-others",
+   "kind": "choice",
+   "stem": "Which sleep or calm product carries a liver warning and is advised against in pregnancy and thyroid disease?",
+   "options": [
+    "Chamomile",
+    "Galphimia",
+    "Lavender",
+    "Ashwagandha"
+   ],
+   "answer": 3,
+   "why": "Ashwagandha: rare liver injury; avoid in pregnancy, breastfeeding, thyroid or autoimmune disease, hormone-sensitive prostate cancer and before surgery.",
+   "whyNot": [
+    "Its listed harms are daisy or ragweed allergy and interactions with warfarin and ciclosporin.",
+    "No adequate safety data were gathered for it, so its safety is unknown.",
+    "Its listed harm is more sleepiness with sedatives.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-sleep-others-3",
+   "sec": "sleep-others",
+   "kind": "choice",
+   "stem": "Which antidepressant should not be combined with melatonin?",
+   "options": [
+    "Fluvoxamine",
+    "Sertraline",
+    "Mirtazapine",
+    "Venlafaxine"
+   ],
+   "answer": 0,
+   "why": "Avoid melatonin with fluvoxamine.",
+   "whyNot": [
+    "",
+    "The interaction the guide names for melatonin is with fluvoxamine.",
+    "The guide does not name it; the drug to avoid with melatonin is fluvoxamine.",
+    "The guide does not name it; the drug to avoid with melatonin is fluvoxamine."
+   ]
+  },
+  {
+   "id": "sp-c-sleep-others-4",
+   "sec": "sleep-others",
+   "kind": "choice",
+   "stem": "A patient allergic to ragweed asks about a calming tea. Which product calls for caution?",
+   "options": [
+    "Melatonin",
+    "Chamomile",
+    "Lavender",
+    "Galphimia"
+   ],
+   "answer": 1,
+   "why": "Chamomile can cause allergy in people sensitive to daisies or ragweed.",
+   "whyNot": [
+    "Its cautions are drowsiness, impaired driving and fluvoxamine.",
+    "",
+    "Its listed harm is more sleepiness with sedatives.",
+    "No adequate safety data are gathered for it; a daisy-family allergy is noted for chamomile."
+   ]
+  },
+  {
+   "id": "sp-c-sleep-others-5",
+   "sec": "sleep-others",
+   "kind": "recall",
+   "q": "How far does the taskforce's lavender grade for generalised anxiety disorder apply?",
+   "a": "Mainly to **one kind of oral lavender oil capsule**; it does not carry over to teas or other lavender oils."
+  },
+  {
+   "id": "sp-c-sedation-add-1",
+   "sec": "sedation-add",
+   "kind": "choice",
+   "stem": "A person who took kratom with a benzodiazepine is hard to wake and breathing slowly. What comes first?",
+   "options": [
+    "Let them sleep it off and recheck later",
+    "A full drug history before any action",
+    "Airway and breathing, with senior help",
+    "Liver tests and clotting before anything"
+   ],
+   "answer": 2,
+   "why": "Emergency: airway and breathing first, call for senior help, give naloxone if an opioid or kratom may be involved, and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "Slow or noisy breathing is an emergency and cannot wait.",
+    "History matters, but support of airway and breathing comes first.",
+    "",
+    "Those belong to suspected liver failure; here breathing is the threat."
+   ]
+  },
+  {
+   "id": "sp-c-sedation-add-2",
+   "sec": "sedation-add",
+   "kind": "recall",
+   "q": "Naloxone has woken a person who may have taken kratom with other sedatives. Why does the emergency continue?",
+   "a": "Reversal **may be partial or wear off**: keep watching breathing, with **senior help** and the hospital protocol or poison centre."
+  },
+  {
+   "id": "sp-c-sedation-add-3",
+   "sec": "sedation-add",
+   "kind": "choice",
+   "stem": "A patient on methadone stops St. John's wort. What do you watch for?",
+   "options": [
+    "Withdrawal and poor sleep",
+    "Fever, sweating and clonus",
+    "Jaundice and dark urine",
+    "Sedation and slow breathing"
+   ],
+   "answer": 3,
+   "why": "Stopping St. John's wort lets the methadone or buprenorphine level rise: sedation and slow breathing.",
+   "whyNot": [
+    "The opioid level rises when the herb is stopped, so withdrawal is not the expected problem.",
+    "That is serotonin toxicity; the change here is a higher opioid level.",
+    "These signal liver injury, not a rising opioid level.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-sedation-add-4",
+   "sec": "sedation-add",
+   "kind": "recall",
+   "q": "Why should kava be avoided in Parkinson disease?",
+   "a": "It may **worsen movement** and **weaken carbidopa-levodopa**."
+  },
+  {
+   "id": "sp-c-ginkgo-1",
+   "sec": "ginkgo",
+   "kind": "choice",
+   "stem": "Which part of the ginkgo tree is eaten as a nut and is a poison in excess?",
+   "options": [
+    "The seed",
+    "The leaf",
+    "The bark",
+    "The root"
+   ],
+   "answer": 0,
+   "why": "The leaf extract goes into tablets; the seed is eaten as a nut and is a poison in excess.",
+   "whyNot": [
+    "",
+    "The leaf is the source of the standardised extract in tablets.",
+    "Only the leaf extract and the seed are the parts people use.",
+    "Root products in this chapter are kava and valerian."
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-2",
+   "sec": "ginkgo",
+   "kind": "choice",
+   "stem": "Which action of ginkgo extract underlies the worry about bleeding?",
+   "options": [
+    "Less clotting factor made",
+    "Less clumping of platelets",
+    "Lower numbers of platelets",
+    "Thinner walls of vessels"
+   ],
+   "answer": 1,
+   "why": "The extract makes platelets clump less, which explains the interest in blood flow and the worry about bleeding.",
+   "whyNot": [
+    "The described action is on platelets, not clotting factor synthesis.",
+    "",
+    "The extract makes platelets clump less; it is not said to lower their number.",
+    "No effect on vessel walls is described."
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-3",
+   "sec": "ginkgo",
+   "kind": "recall",
+   "q": "Why can trial results for EGb 761 not be assumed for a shop product labelled 'ginkgo'?",
+   "a": "It may not be that extract: in one analysis **48 of 59 products were adulterated**."
+  },
+  {
+   "id": "sp-c-ginkgo-evidence-1",
+   "sec": "ginkgo-evidence",
+   "kind": "choice",
+   "stem": "What does the evidence say about ginkgo for preventing dementia?",
+   "options": [
+    "It prevents it at high dose",
+    "It halves the risk of it",
+    "It does not prevent it",
+    "It has not yet been tested"
+   ],
+   "answer": 2,
+   "why": "GEM and GuidAge were both negative.",
+   "whyNot": [
+    "Two large trials at 120 mg twice daily were negative.",
+    "GEM found no fewer cases (hazard ratio 1.12).",
+    "",
+    "It was tested in the GEM and GuidAge trials."
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-evidence-2",
+   "sec": "ginkgo-evidence",
+   "kind": "recall",
+   "q": "On ginkgo for someone who already has mild dementia, how do NICE and the EU monograph differ?",
+   "a": "**NICE**: do not offer herbal formulations. **EU monograph**: accepts well-established use in mild dementia."
+  },
+  {
+   "id": "sp-c-ginkgo-evidence-3",
+   "sec": "ginkgo-evidence",
+   "kind": "recall",
+   "q": "A family wants to try ginkgo for mild dementia. What review does the EU monograph advise?",
+   "a": "**Review after 3 months** and stop if nothing has changed; tell them the benefit is disputed."
+  },
+  {
+   "id": "sp-c-ginkgo-evidence-4",
+   "sec": "ginkgo-evidence",
+   "kind": "choice",
+   "stem": "Which use of ginkgo was tested in three placebo-controlled trials and showed no benefit?",
+   "options": [
+    "Schizophrenia negative symptoms",
+    "Tardive dyskinesia in psychosis",
+    "Mild dementia in older adults",
+    "Antidepressant sexual problems"
+   ],
+   "answer": 3,
+   "why": "For sexual dysfunction on an antidepressant, three placebo-controlled trials found no benefit.",
+   "whyNot": [
+    "The 2022 taskforce weakly recommends it as an add-on there.",
+    "Trials from China were positive, and the use is off-label.",
+    "The effect there is disputed: some meta-analyses are positive.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-evidence-5",
+   "sec": "ginkgo-evidence",
+   "kind": "choice",
+   "stem": "What is the standing of ginkgo for tardive dyskinesia?",
+   "options": [
+    "Off-label, probably useful",
+    "Labelled, proven effective",
+    "Off-label, proven useless",
+    "Labelled, for short courses"
+   ],
+   "answer": 0,
+   "why": "Off-label: positive trials in Chinese patients with schizophrenia; AAN 2013 says probably useful (level B), with better trials needed.",
+   "whyNot": [
+    "",
+    "No regulator label is given; the use is off-label.",
+    "Trials from China were positive, and the AAN rates it level B.",
+    "It is a supplement with no FDA approval."
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-risks-1",
+   "sec": "ginkgo-risks",
+   "kind": "choice",
+   "stem": "What effect does ginkgo have on efavirenz, and what follows?",
+   "options": [
+    "Levels rise; halve the dose",
+    "Levels fall; do not combine",
+    "Levels hold; no action needed",
+    "Levels rise; check an ECG"
+   ],
+   "answer": 1,
+   "why": "Efavirenz levels fall, with one case of HIV treatment failure.",
+   "whyNot": [
+    "Efavirenz levels fall, and there is a case of treatment failure.",
+    "",
+    "An interaction is described, with one case of HIV treatment failure.",
+    "The change reported is a fall in level."
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-risks-2",
+   "sec": "ginkgo-risks",
+   "kind": "recall",
+   "q": "How long before surgery should ginkgo be stopped, according to the EU monograph and to SPAQI?",
+   "a": "**EU monograph:** 3 to 4 days. **SPAQI**, a US perioperative society (as summarised in 2025): **2 weeks**. Tell the anaesthetist early."
+  },
+  {
+   "id": "sp-c-ginkgo-risks-3",
+   "sec": "ginkgo-risks",
+   "kind": "recall",
+   "q": "A child has eaten ginkgo seeds and seems well. What do you do?",
+   "a": "An emergency: **call the poison centre now**; observe, as seizures can come or recur; call for **senior help** and follow the hospital protocol. Cooking does not make seeds safe."
+  },
+  {
+   "id": "sp-c-ginkgo-risks-4",
+   "sec": "ginkgo-risks",
+   "kind": "choice",
+   "stem": "Which vitamin does ginkgotoxin work against, making it the main treatment in seed poisoning?",
+   "options": [
+    "Vitamin B1",
+    "Vitamin B12",
+    "Vitamin B6",
+    "Vitamin K"
+   ],
+   "answer": 2,
+   "why": "Ginkgotoxin works against vitamin B6; the proposed result is too little GABA, and seizures.",
+   "whyNot": [
+    "The toxin works against vitamin B6, not thiamine.",
+    "The toxin works against vitamin B6, not cobalamin.",
+    "",
+    "Vitamin K concerns clotting; the seed causes seizures through vitamin B6."
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-risks-5",
+   "sec": "ginkgo-risks",
+   "kind": "choice",
+   "stem": "Which antiseizure drug has reported seizure recurrence with ginkgo?",
+   "options": [
+    "Lamotrigine",
+    "Levetiracetam",
+    "Carbamazepine",
+    "Valproate"
+   ],
+   "answer": 3,
+   "why": "Seizures cannot be excluded in epilepsy, and recurrence on valproate (divalproex) is reported.",
+   "whyNot": [
+    "The reported recurrence is on valproate.",
+    "The reported recurrence is on valproate.",
+    "The reported recurrence is on valproate.",
+    ""
+   ]
+  }
+ ]
+}
