@@ -45105,12 +45105,20 @@ window.PD_LEARN = {
     {
      "label": "Antidepressants and other drugs",
      "ids": [
+      "citalopram",
+      "escitalopram",
+      "fluoxetine",
+      "fluvoxamine",
+      "paroxetine",
+      "sertraline",
+      "vilazodone",
+      "vortioxetine",
       "reboxetine",
       "buspirone",
       "ondansetron",
       "kava"
      ],
-     "note": "Not equally often: rare for buspirone and ondansetron. SSRIs can also cause akathisia."
+     "note": "Not equally often: rare for fluoxetine, paroxetine, sertraline, buspirone and ondansetron. With an SSRI it comes mostly in the first weeks; a dose rise can make it worse."
     },
     {
      "label": "Used for acute dystonia and parkinsonism",
@@ -45129,9 +45137,10 @@ window.PD_LEARN = {
       "propranolol",
       "metoprolol",
       "nadolol",
-      "biperiden"
+      "biperiden",
+      "mirtazapine"
      ],
-     "note": "Evidence is disputed (propranolol) or weak (metoprolol, nadolol). One Irish biperiden label includes akathisia, but APA says anticholinergics tend not to work. Low-dose mirtazapine is also used (see the study guide)."
+     "note": "Evidence is disputed (propranolol) or weak (metoprolol, nadolol; mirtazapine: two small short trials, off-label). One Irish biperiden label includes akathisia, but APA says anticholinergics tend not to work."
     }
    ],
    "contrast": {
@@ -45663,6 +45672,1434 @@ window.PD_LEARN = {
       {
        "label": "Haloperidol lactate injection, Fresenius Kabi (DailyMed)",
        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9970612-0ab3-4a8b-ae84-231738d913a4"
+      }
+     ]
+    }
+   ]
+  },
+  "td": {
+   "status": "reviewed",
+   "reviewed": "2026-12-28",
+   "title": "Tardive dyskinesia",
+   "lead": "Tardive dyskinesia is **late, involuntary movement**, mostly of the mouth and tongue, after months or years of **dopamine-blocking drugs**. It may not go away, so look for it early.",
+   "numbers": [
+    {
+     "label": "Time on the drug",
+     "text": "DSM-5: after at least a few months on the drug, less in older people. Older DSM-IV and research rules: 3 months, 1 month in older people. One review: cases have followed very few doses, so no period is risk-free.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Review of tardive syndromes: definition, risk factors, evidence levels",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7851276"
+      },
+      {
+       "label": "Debrey 2021: Tardive dyskinesia, current treatment",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8412148"
+      }
+     ]
+    },
+    {
+     "label": "New cases each year",
+     "text": "Carbon 2018 meta-analysis (probable, not confirmed persistent, cases): **6.5%** with first-generation and **2.6%** with second-generation drugs. A 2021 review gives 0.8 to 3% a year with second-generation and 5.4 to 7.7% with first-generation drugs.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Carbon 2018: tardive dyskinesia incidence, older against newer antipsychotics",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6127753"
+      },
+      {
+       "label": "Debrey 2021: Tardive dyskinesia, current treatment",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8412148"
+      }
+     ]
+    },
+    {
+     "label": "Affected at one time",
+     "text": "Carbon 2017 meta-analysis: **30.0%** on first-generation and **20.7%** on second-generation drugs; 7.2% if never on a first-generation drug (4 studies only).",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Carbon 2017: tardive dyskinesia prevalence, meta-analysis (abstract)",
+       "url": "https://www.psychiatrist.com/jcp/tardive-dyskinesia-prevalence"
+      }
+     ]
+    },
+    {
+     "label": "Older adults",
+     "text": "Woerner 1998, 261 people aged 55 or over, new to antipsychotics, on first-generation drugs, cumulative new cases: **25%** after 1 year, 34% by 2, 53% by 3.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Woerner 1998: tardive dyskinesia incidence in older patients (abstract)",
+       "url": "https://ajp.psychiatryonline.org/doi/10.1176/ajp.155.11.1521"
+      }
+     ]
+    },
+    {
+     "label": "AIMS how often",
+     "text": "APA 2020: at least every **6 months** in people at high risk, at least every **12 months** in others, and when movements are new or worse.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "APA 2020 schizophrenia guideline: executive summary and statements (open copy)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154"
+      },
+      {
+       "label": "APA schizophrenia guideline monitoring table",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154/table/T1"
+      }
+     ]
+    },
+    {
+     "label": "What treatment gained",
+     "text": "Fall in AIMS score, drug against placebo: valbenazine, higher dose, 3.2 against 0.1 (KINECT 3, 6 weeks); deutetrabenazine, highest fixed dose, 3.3 against 1.4 (AIM-TD, 12 weeks). A partial gain; separate trials, not a comparison.",
+     "drugs": [
+      "valbenazine",
+      "deutetrabenazine"
+     ],
+     "sources": [
+      {
+       "label": "Hauser 2017: KINECT 3 trial of valbenazine",
+       "url": "https://psychiatryonline.org/doi/10.1176/appi.ajp.2017.16091037"
+      },
+      {
+       "label": "HCPLive: AIM-TD trial of deutetrabenazine, results",
+       "url": "https://hcplive.com/view/aimtd-study-deutetrabenazine-fixed-doses-reduced-tardive-dyskinesia"
+      }
+     ]
+    },
+    {
+     "label": "Does it go away?",
+     "text": "Often not. Reported remission varies widely (1 to 62%). In one movement clinic study of 108 people with tardive syndromes (dyskinesia, dystonia and others; few had psychosis) whose drug was stopped for good, 13% reversed, only 2% from stopping alone.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Review of tardive syndromes: definition, risk factors, evidence levels",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7851276"
+      },
+      {
+       "label": "Debrey 2021: Tardive dyskinesia, current treatment",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8412148"
+      },
+      {
+       "label": "Zutshi, Cloud and Factor 2014: tardive syndromes are rarely reversible after stopping the drug",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4219112"
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "label": "Every dopamine-blocking antipsychotic can cause it",
+     "ids": [],
+     "note": "First- and second-generation alike. Risk rises with total dose and time, and is higher with first-generation drugs. A lower risk is not no risk."
+    },
+    {
+     "label": "Other dopamine blockers",
+     "ids": [
+      "prochlorperazine",
+      "amoxapine"
+     ],
+     "note": "Prochlorperazine is itself a first-generation antipsychotic, used mostly for nausea; amoxapine is an antidepressant. Metoclopramide causes it too (US boxed warning). Amitriptyline and doxepin labels also list it."
+    },
+    {
+     "label": "Approved for tardive dyskinesia",
+     "ids": [
+      "valbenazine",
+      "deutetrabenazine"
+     ],
+     "note": "US approval, adults. Check local supply."
+    },
+    {
+     "label": "Weaker evidence (not approved for it)",
+     "ids": [
+      "tetrabenazine",
+      "clonazepam",
+      "ginkgo",
+      "amantadine"
+     ],
+     "note": "Not equals of the approved two. A 2019 review discourages routine benzodiazepines, finds ginkgo evidence insufficient and keeps amantadine for when better drugs fail or cannot be used."
+    },
+    {
+     "label": "Do not help, or can make it worse",
+     "ids": [
+      "benztropine",
+      "trihexyphenidyl",
+      "biperiden"
+     ],
+     "note": "Anticholinergics. Do not add one for tardive dyskinesia (the trihexyphenidyl label allows it only if parkinsonism is also present). A Swedish biperiden label contraindicates it here. Tardive dystonia is a specialist exception."
+    }
+   ],
+   "contrast": {
+    "caption": "Tell them apart",
+    "head": [
+     "",
+     "When it starts",
+     "What you see"
+    ],
+    "rows": [
+     [
+      "Tardive dyskinesia",
+      "Months to years; may show on a dose cut",
+      "**Unwanted movements**: chewing, tongue, fingers"
+     ],
+     [
+      "Withdrawal dyskinesia",
+      "When the drug is cut or stopped",
+      "Similar movements; **usually fade** in 4 to 8 weeks (one review: under a month). If not, think tardive"
+     ],
+     [
+      "Tardive dystonia",
+      "Late",
+      "**Sustained twisting**, often the neck"
+     ],
+     [
+      "Acute dystonia",
+      "Hours to days; mostly the first 5 days",
+      "Sudden **held spasm**, often painful"
+     ],
+     [
+      "Parkinsonian tremor",
+      "Days to weeks",
+      "**Rhythmic shake** with slowness and stiffness"
+     ]
+    ]
+   },
+   "secTitles": {
+    "todo": "What to do first"
+   },
+   "sections": {
+    "recognise": [
+     "Involuntary, repetitive, purposeless movements, usually **mouth first**: lip smacking, puckering, chewing, tongue poking out or rolling.",
+     "Also look for grimacing and blinking, **piano-playing fingers**, foot tapping, rocking or twisting of the trunk.",
+     "**Breathing or swallowing muscles** can be involved: irregular breathing, grunting, trouble eating or speaking.",
+     "The person **may not notice**. It is often worse with stress or fatigue and may ease in sleep, so calm or sleep does not rule it out.",
+     "It comes after months or years, and may first appear or worsen when the dose is **lowered or stopped**.",
+     "Late relatives: **tardive dystonia** (held twisting) and **tardive akathisia** (restlessness).",
+     "Look-alikes: toothless or ill-fitting-denture mouth movements, Huntington and Wilson disease, rabbit syndrome (tongue spared)."
+    ],
+    "why": [
+     "It follows **long dopamine D2 blockade**. The exact cause is not known.",
+     "A **model**: blocked D2 receptors grow in number and sensitivity, so dopamine has too strong an effect.",
+     "One review says this supersensitivity **cannot explain it all**.",
+     "Anticholinergics can make it worse. A teaching model: they take away acetylcholine, tipping the balance further towards dopamine.",
+     "**VMAT2 inhibitors** load less dopamine into vesicles, so less is released onto those receptors.",
+     "They control the movements **only while taken**. They are not a cure."
+    ],
+    "risk": [
+     "**Older age** (a review: 2 to 5 times the incidence) and female sex.",
+     "**High total dose**, long exposure, stop-start treatment and first-generation drugs.",
+     "**Early parkinsonism or akathisia**: watch these people closely for years.",
+     "Mood disorder, brain damage, **intellectual disability**, diabetes (about 2 times in one review).",
+     "Smoking, alcohol or substance misuse, anticholinergic use.",
+     "The risk goes with the drug, not the diagnosis: also examine people who take a dopamine blocker for depression or nausea."
+    ],
+    "monitor": [
+     "**Examine before starting** an antipsychotic (score any movements), then look at every visit.",
+     "**AIMS** (Abnormal Involuntary Movement Scale): APA 2020 says at least every 6 months if high risk, every 12 months if not, and for new or worse movements.",
+     "Watch the walk; seat the person, hands on knees, then hanging; look at the tongue resting in the open mouth, then stuck out.",
+     "Ask them to remove chewing gum; note teeth and dentures. Then use **activation**: tap thumb to each finger and watch face and legs.",
+     "**Ask family or staff** what they have seen, since the person may be unaware.",
+     "Record the score, **body part, severity, bother** and what it stops the person doing.",
+     "**On a VMAT2 inhibitor:** ask about mood and suicidal thoughts each visit; watch for sleepiness, falls, new stiffness or restlessness."
+    ],
+    "todo": [
+     "**Confirm it:** timing and full drug list, including anti-nausea drugs. Rate it with the AIMS. Tell the patient and family.",
+     "**Anti-nausea dopamine blocker** (metoclopramide, prochlorperazine): tell the prescriber and stop it (metoclopramide label: at once).",
+     "With a senior: is the antipsychotic still needed, and at what dose? **Do not stop it suddenly**: psychosis can return and movements can worsen for a while.",
+     "**Anticholinergic** on the chart: review it and reduce gradually, watching for parkinsonism. Tardive dystonia is different: specialist decision.",
+     "A switch may be weighed: INTEGRATE names clozapine, olanzapine, quetiapine or a partial agonist. Evidence that switching helps is weak.",
+     "**Valbenazine or deutetrabenazine** (APA: moderate to severe or disabling; a milder form if it troubles the person). Check first: depression, suicidal thoughts, QT, liver disease (deutetrabenazine: contraindicated), strong CYP2D6 inhibitors (valbenazine: CYP3A4 inhibitors and inducers too), MAOIs, reserpine, another VMAT2 inhibitor.",
+     "Weak evidence: tetrabenazine (same mood risks), clonazepam, ginkgo, amantadine. Vitamin E: no evidence it improves movements; weak trials suggest it may slow worsening.",
+     "It may never go away, so **prevent it**: clear reason, lowest effective dose, regular checks."
+    ],
+    "emergency": [
+     "**Choking or struggling to breathe: emergency now.** Grunting, irregular breathing, swallowing trouble or weight loss: senior review the same day, and look for chest and heart causes too.",
+     "**Stridor or throat spasm:** airway emergency, get help now. Likely laryngeal dystonia, but with swelling or rash, or on valbenazine, think angioedema or anaphylaxis. See the EPS and akathisia page.",
+     "New **depression or suicidal thoughts** on a VMAT2 inhibitor: do not leave the person alone if at risk; call a senior now about stopping or lowering it.",
+     "All three VMAT2 inhibitors carry a boxed warning on this in Huntington disease; deutetrabenazine and tetrabenazine are contraindicated there if suicidal or depression is undertreated.",
+     "**Rigidity with fever or confusion:** NMS until proven otherwise. Stop the VMAT2 inhibitor and any dopamine blocker and call for senior help now. See the NMS page.",
+     "**Fainting or palpitations** on a VMAT2 inhibitor, above all with another QT-prolonging drug: get an ECG and senior review now.",
+     "**Swelling of the lips, eyelids or throat** on valbenazine: stop it and treat as an emergency (angioedema).",
+     "Trouble breathing or swallowing is an emergency: call for senior help and follow your hospital's protocol."
+    ]
+   },
+   "sectionSources": [
+    {
+     "label": "Review of tardive syndromes: definition, risk factors, evidence levels",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7851276"
+    },
+    {
+     "label": "StatPearls: Tardive dyskinesia",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK448207/"
+    },
+    {
+     "label": "StatPearls: Extrapyramidal side effects",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK534115/"
+    },
+    {
+     "label": "APA 2020 schizophrenia guideline: executive summary and statements (open copy)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154"
+    },
+    {
+     "label": "APA schizophrenia guideline monitoring table",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154/table/T1"
+    },
+    {
+     "label": "APA 2020 schizophrenia guideline: statements",
+     "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9780890424841.Schizophrenia02"
+    },
+    {
+     "label": "INTEGRATE 2025: international guidelines for the algorithmic treatment of schizophrenia",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40179920/"
+    },
+    {
+     "label": "Debrey 2021: Tardive dyskinesia, current treatment",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8412148"
+    },
+    {
+     "label": "Ricciardi 2019: treatment recommendations for tardive dyskinesia (Canadian Journal of Psychiatry)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6591749"
+    },
+    {
+     "label": "Cochrane 2018: vitamin E for tardive dyskinesia",
+     "url": "https://www.cochrane.org/CD000209/SCHIZ_vitamin-e-antipsychotic-induced-tardive-dyskinesia"
+    },
+    {
+     "label": "AAN 2013 guideline: treatment of tardive syndromes",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3899488"
+    },
+    {
+     "label": "DailyMed: metoclopramide tablets, US label",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=998f1782-bbfa-469b-9fe1-c612e8588f70"
+    },
+    {
+     "label": "MSD Manual: Abnormal Involuntary Movement Scale",
+     "url": "https://msdmanuals.com/professional/multimedia/table/abnormal-involuntary-movement-scale"
+    },
+    {
+     "label": "AIMS form (University of Washington copy)",
+     "url": "https://depts.washington.edu/dbpeds/Screening%20Tools/AIMS.pdf"
+    },
+    {
+     "label": "Crouse 2018: dysphagia with antipsychotics, case report and review",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6007670"
+    },
+    {
+     "label": "Testini and Factor 2023: treatment of tardive dystonia, review",
+     "url": "https://www.frontierspartnerships.org/articles/10.3389/dyst.2023.10957/full"
+    },
+    {
+     "label": "Rissardo 2024: rabbit syndrome, systematic review",
+     "url": "https://mdpi.com/1648-9144/60/8/1347"
+    },
+    {
+     "label": "Case report: withdrawal-emergent dyskinesia after stopping desvenlafaxine, with DSM-5 timing",
+     "url": "https://www.psychiatrist.com/pcc/withdrawal-emergent-dyskinesia-after-abruptly-stopping-desvenlafaxine/"
+    },
+    {
+     "label": "Carbon 2018: tardive dyskinesia incidence, older against newer antipsychotics",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6127753"
+    },
+    {
+     "label": "Carbon 2017: tardive dyskinesia prevalence, meta-analysis (abstract)",
+     "url": "https://www.psychiatrist.com/jcp/tardive-dyskinesia-prevalence"
+    },
+    {
+     "label": "Caroff: table of research criteria for tardive dyskinesia",
+     "url": "https://cdn.mdedge.com/files/s3fs-public/Document/September-2017/1010CP_Caroff.pdf"
+    },
+    {
+     "label": "Hauser 2017: KINECT 3 trial of valbenazine",
+     "url": "https://psychiatryonline.org/doi/10.1176/appi.ajp.2017.16091037"
+    },
+    {
+     "label": "Ingrezza prescribing information (Neurocrine, revised 04/2026)",
+     "url": "https://pi.neurocrine.com/ingrezza/INGREZZA-Full-Prescribing-Information.pdf"
+    },
+    {
+     "label": "Austedo and Austedo XR label, DailyMed (revised 2/2025)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ea3c60a-45c7-44cc-afc2-d87fa53993c0"
+    },
+    {
+     "label": "Xenazine label, reproduced by Drugs.com (revised 8/2026)",
+     "url": "https://drugs.com/pro/xenazine.html"
+    },
+    {
+     "label": "van Harten 1999: acute dystonia induced by drugs (BMJ)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1116493"
+    },
+    {
+     "label": "Shin and Chung 2012: drug-induced parkinsonism, review",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3325428/"
+    },
+    {
+     "label": "Amoxapine tablets label, Actavis, DailyMed (revised 10/2024)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a16297df-3158-48db-85e5-5cd506885556"
+    },
+    {
+     "label": "Prochlorperazine maleate tablets label, DailyMed (updated 10/2025)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86ac7223-b840-bc0c-e053-2991aa0a32f2"
+    },
+    {
+     "label": "Prochlorperazine edisylate injection label, DailyMed (rev. 11/2024)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e913d678-7a5d-4e74-9e9c-1b9a3affd265"
+    },
+    {
+     "label": "Ginkgo for tardive dyskinesia, meta-analysis (2016)",
+     "url": "https://thieme-connect.com/products/ejournals/abstract/10.1055/s-0042-102884"
+    },
+    {
+     "label": "Amitriptyline tablets, DailyMed (page updated 26 Aug 2026)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5dc3c2d7-60a2-4754-be33-1f9401c925a4"
+    },
+    {
+     "label": "Doxepin capsules label, DailyMed (revised 9/2025)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54616c93-2325-4719-e063-6394a90a3910"
+    },
+    {
+     "label": "Seroquel prescribing information (DailyMed)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0584dda8-bc3c-48fe-1a90-79608f78e8a0"
+    },
+    {
+     "label": "Benztropine mesylate injection (Zydus, DailyMed, revised October 2022)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ecaeaadf-0847-4605-a205-a674f75f8bb2"
+    },
+    {
+     "label": "Trihexyphenidyl tablets (NATCO / Bionpharma) professional label, Drugs.com page updated Jul 7, 2025",
+     "url": "https://www.drugs.com/pro/trihexyphenidyl.html"
+    },
+    {
+     "label": "INTEGRATE 2025, full text (open copy, University of North Carolina)",
+     "url": "https://www.med.unc.edu/psych/epi-nc/wp-content/uploads/sites/720/2026/02/INTEGRATE_-international-guidelines-for-the-algorithmic-treatment-of-schizophrenia-2.pdf"
+    }
+   ],
+   "questions": [
+    {
+     "id": "td-q-01",
+     "pool": "any",
+     "mk": null,
+     "topic": "TD: recognise",
+     "kind": "case",
+     "stem": "In a study case, a woman on an antipsychotic for four years has slow chewing movements and restless finger movements. What fits best?",
+     "options": [
+      {
+       "t": "Drug-induced parkinsonism"
+      },
+      {
+       "t": "Acute dystonic reaction"
+      },
+      {
+       "t": "Tardive dyskinesia"
+      },
+      {
+       "t": "Acute akathisia"
+      }
+     ],
+     "answer": 2,
+     "why": "Repeated mouth and finger movements after years of dopamine blockade fit tardive dyskinesia; other causes still need checking.",
+     "whyNot": [
+      "Parkinsonism is slowness, stiffness and tremor, building over days to weeks.",
+      "Acute dystonia is a held, often painful spasm within hours to days.",
+      "",
+      "Acute akathisia is an urge to move, usually within weeks of a start or rise."
+     ],
+     "sources": [
+      {
+       "label": "StatPearls: Tardive dyskinesia",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK448207/"
+      },
+      {
+       "label": "Review of tardive syndromes: definition, risk factors, evidence levels",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7851276"
+      }
+     ]
+    },
+    {
+     "id": "td-q-02",
+     "pool": "any",
+     "mk": null,
+     "topic": "TD: on lowering the dose",
+     "kind": "case",
+     "stem": "Two weeks after an antipsychotic is stopped, a study patient has new writhing movements of the tongue and fingers. Which is the best reading?",
+     "options": [
+      {
+       "t": "An acute dystonia caused by the stop"
+      },
+      {
+       "t": "Dyskinesia uncovered or set off by withdrawal"
+      },
+      {
+       "t": "Akathisia that first began with the stop"
+      },
+      {
+       "t": "Parkinsonism uncovered by the withdrawal"
+      }
+     ],
+     "answer": 1,
+     "why": "Dyskinesia can first show when a blocker is cut or stopped. Withdrawal forms fade, usually in weeks; if it lasts, think of tardive dyskinesia.",
+     "whyNot": [
+      "Acute dystonia is a held spasm that follows a start or a rise in dose.",
+      "",
+      "Akathisia is an inner urge to move, not writhing of the tongue and fingers.",
+      "Parkinsonism is slowness and stiffness, and usually eases when the blocker goes."
+     ],
+     "sources": [
+      {
+       "label": "Review of tardive syndromes: definition, risk factors, evidence levels",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7851276"
+      },
+      {
+       "label": "StatPearls: Tardive dyskinesia",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK448207/"
+      },
+      {
+       "label": "Case report: withdrawal-emergent dyskinesia after stopping desvenlafaxine, with DSM-5 timing",
+       "url": "https://www.psychiatrist.com/pcc/withdrawal-emergent-dyskinesia-after-abruptly-stopping-desvenlafaxine/"
+      }
+     ]
+    },
+    {
+     "id": "td-q-03",
+     "pool": "any",
+     "mk": null,
+     "topic": "TD: anticholinergics",
+     "kind": "case",
+     "stem": "A study patient with tardive dyskinesia and no dystonia has taken benztropine for years. What fits best?",
+     "options": [
+      {
+       "t": "Review it and reduce it gradually, watching for stiffness"
+      },
+      {
+       "t": "Keep it unchanged, as it protects against tardive movements"
+      },
+      {
+       "t": "Raise it, as it treats all movement side effects"
+      },
+      {
+       "t": "Stop it today together with the antipsychotic"
+      }
+     ],
+     "answer": 0,
+     "why": "Anticholinergics do not help classic tardive dyskinesia and may worsen it; they are reduced gradually.",
+     "whyNot": [
+      "",
+      "Anticholinergic use is linked with tardive dyskinesia, not protection from it.",
+      "Benztropine treats acute dystonia and parkinsonism, not tardive dyskinesia.",
+      "Sudden stopping of either can cause harm; changes are made one step at a time."
+     ],
+     "sources": [
+      {
+       "label": "Review of tardive syndromes: definition, risk factors, evidence levels",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7851276"
+      },
+      {
+       "label": "APA 2020 schizophrenia guideline: executive summary and statements (open copy)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154"
+      },
+      {
+       "label": "Ricciardi 2019: treatment recommendations for tardive dyskinesia (Canadian Journal of Psychiatry)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6591749"
+      }
+     ]
+    },
+    {
+     "id": "td-q-04",
+     "pool": "any",
+     "mk": null,
+     "topic": "TD: who is at risk",
+     "kind": "fact",
+     "stem": "Which person is at the highest risk of tardive dyskinesia?",
+     "options": [
+      {
+       "t": "A man of 20 who began a first antipsychotic this week"
+      },
+      {
+       "t": "A man of 30 on a low dose for two years"
+      },
+      {
+       "t": "A woman of 25 given one anti-nausea injection"
+      },
+      {
+       "t": "A woman of 68 with diabetes and years of treatment"
+      }
+     ],
+     "answer": 3,
+     "why": "Older age, female sex, diabetes and a high total exposure all add to the risk.",
+     "whyNot": [
+      "Young men in the first days are the group for acute dystonia.",
+      "Two years on a low dose carries real risk, but age, sex, diabetes and longer exposure add more.",
+      "A single dose more typically risks acute dystonia or akathisia, though rare late cases exist.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Review of tardive syndromes: definition, risk factors, evidence levels",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7851276"
+      },
+      {
+       "label": "van Harten 1999: acute dystonia induced by drugs (BMJ)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1116493"
+      }
+     ]
+    },
+    {
+     "id": "td-q-05",
+     "pool": "any",
+     "mk": null,
+     "topic": "TD: AIMS",
+     "kind": "fact",
+     "stem": "Under APA 2020, how often is a structured scale such as the AIMS used in a person at high risk?",
+     "options": [
+      {
+       "t": "At least every 6 months"
+      },
+      {
+       "t": "At least every 12 months"
+      },
+      {
+       "t": "Only when movements are obvious"
+      },
+      {
+       "t": "Once, before the first dose"
+      }
+     ],
+     "answer": 0,
+     "why": "At least every 6 months if at high risk, and when movements are new or worse.",
+     "whyNot": [
+      "",
+      "Every 12 months is the floor for people not at high risk.",
+      "New movements call for a repeat, but waiting for obvious ones misses early cases.",
+      "A baseline is needed, but examination continues through treatment."
+     ],
+     "sources": [
+      {
+       "label": "APA 2020 schizophrenia guideline: executive summary and statements (open copy)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154"
+      },
+      {
+       "label": "APA schizophrenia guideline monitoring table",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154/table/T1"
+      }
+     ]
+    },
+    {
+     "id": "td-q-06",
+     "pool": "any",
+     "mk": null,
+     "topic": "TD: first step",
+     "kind": "case",
+     "stem": "A study patient on a long-term antipsychotic for schizophrenia has new lip and tongue movements. What is the best first step?",
+     "options": [
+      {
+       "t": "Stop the antipsychotic at once"
+      },
+      {
+       "t": "Wait a year to see whether it settles"
+      },
+      {
+       "t": "Add an anticholinergic and recheck it next month"
+      },
+      {
+       "t": "Confirm and rate it, then review the drugs"
+      }
+     ],
+     "answer": 3,
+     "why": "Check timing and drug history, score it with the AIMS, tell the patient, then review the need and dose with a senior.",
+     "whyNot": [
+      "Sudden stopping can bring relapse and can worsen the movements for a while.",
+      "Early detection matters because it may not go away, so act now.",
+      "An anticholinergic suits acute dystonia or parkinsonism and can worsen dyskinesia.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Review of tardive syndromes: definition, risk factors, evidence levels",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7851276"
+      },
+      {
+       "label": "APA 2020 schizophrenia guideline: executive summary and statements (open copy)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154"
+      }
+     ]
+    },
+    {
+     "id": "td-q-07",
+     "pool": "any",
+     "mk": null,
+     "topic": "TD: before a VMAT2 inhibitor",
+     "kind": "case",
+     "stem": "A study patient is about to start deutetrabenazine for tardive dyskinesia. Which set of checks matters most?",
+     "options": [
+      {
+       "t": "Neutrophil count and weekly blood tests"
+      },
+      {
+       "t": "Mood, suicidal thoughts, liver, QT and other drugs"
+      },
+      {
+       "t": "Serum drug level, thyroid function and kidney tests"
+      },
+      {
+       "t": "Prolactin level and bone density scan"
+      }
+     ],
+     "answer": 1,
+     "why": "Ask about depression and suicidal thoughts, check liver disease, QT risk, CYP2D6 inhibitors, MAOIs, reserpine and other VMAT2 inhibitors.",
+     "whyNot": [
+      "Weekly neutrophil counts belong to early clozapine treatment.",
+      "",
+      "Drug levels and thyroid tests are part of lithium monitoring.",
+      "Prolactin is checked for symptoms; neither is a key check before this drug."
+     ],
+     "sources": [
+      {
+       "label": "Austedo and Austedo XR label, DailyMed (revised 2/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ea3c60a-45c7-44cc-afc2-d87fa53993c0"
+      }
+     ]
+    },
+    {
+     "id": "td-q-08",
+     "pool": "any",
+     "mk": null,
+     "topic": "TD: non-psychiatric cause",
+     "kind": "case",
+     "stem": "A study patient never given an antipsychotic has chewing movements after many months of treatment for stomach symptoms. Which drug should be sought?",
+     "options": [
+      {
+       "t": "Omeprazole"
+      },
+      {
+       "t": "Lactulose"
+      },
+      {
+       "t": "Calcium carbonate"
+      },
+      {
+       "t": "Metoclopramide"
+      }
+     ],
+     "answer": 3,
+     "why": "Metoclopramide blocks dopamine; its US label has a boxed warning for tardive dyskinesia.",
+     "whyNot": [
+      "Omeprazole lowers stomach acid and is not a dopamine blocker.",
+      "Lactulose is a laxative and does not block dopamine.",
+      "Calcium carbonate is an antacid, not a dopamine blocker.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "DailyMed: metoclopramide tablets, US label",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=998f1782-bbfa-469b-9fe1-c612e8588f70"
+      }
+     ]
+    }
+   ]
+  },
+  "weight": {
+   "status": "reviewed",
+   "reviewed": "2026-12-28",
+   "title": "Weight and metabolic effects",
+   "lead": "Several psychiatric drugs raise **weight, glucose and lipids**, often early. Measure before starting, act early, and remember that **ketoacidosis** can occur without weight gain.",
+   "numbers": [
+    {
+     "label": "When weight rises",
+     "text": "A review: in people never treated before, most gain comes in the first few months; it then slows but may go on for 1 to 4 years. A gain of more than 5% in the first month is the best predictor of long-term gain. Smaller early gains still need action.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Review: antipsychotic-induced weight gain (PMC8546772)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8546772"
+      }
+     ]
+    },
+    {
+     "label": "Olanzapine trials",
+     "text": "US label, adults: 22% on olanzapine against 3% on placebo gained 7% or more (median exposure 8 weeks). With 48 weeks or longer on olanzapine, 64% did.",
+     "drugs": [
+      "olanzapine"
+     ],
+     "sources": [
+      {
+       "label": "Zyprexa, Zyprexa Zydis and Zyprexa IntraMuscular prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/20592s079lbl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Time to act",
+     "text": "INTEGRATE 2025: act at 5% or more gain in 3 months, or BMI over 30 (over 27 with a metabolic problem; 2.5 lower for Asian people). The 2025 metformin guideline: start it above 3% gain in the first year.",
+     "drugs": [
+      "metformin"
+     ],
+     "sources": [
+      {
+       "label": "INTEGRATE 2025: international guidelines for the algorithmic treatment of schizophrenia",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40179920/"
+      },
+      {
+       "label": "Carolan and others: metformin to prevent antipsychotic weight gain, guideline (Schizophrenia Bulletin)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12414565"
+      },
+      {
+       "label": "INTEGRATE 2025, full text (open copy, University of North Carolina)",
+       "url": "https://www.med.unc.edu/psych/epi-nc/wp-content/uploads/sites/720/2026/02/INTEGRATE_-international-guidelines-for-the-algorithmic-treatment-of-schizophrenia-2.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Metabolic syndrome",
+     "text": "Any 3 of 5 (2009): large waist (population cut-off); triglycerides 150 or more; HDL under 40 (men), 50 (women); pressure 130/85 or more (either); fasting glucose 100 or more. Units mg/dL. Treatment for these counts.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Metabolic syndrome criteria table, after the 2009 joint interim statement (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2965027/table/T1"
+      }
+     ]
+    },
+    {
+     "label": "Glucose cut-offs",
+     "text": "ADA: diabetes is fasting glucose 126 mg/dL (7.0 mmol/L) or more, or HbA1c 6.5% or more; prediabetes 100 to 125 mg/dL, or 5.7 to 6.4%. Without clear symptoms, confirm with a second result.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "ADA Standards of Care: diagnosis and classification of diabetes (PMC12690183)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183"
+      }
+     ]
+    },
+    {
+     "label": "Asian cut-offs",
+     "text": "Asia-Pacific report (WHO Western Pacific and partners, 2000): BMI 23.0 to 24.9 overweight, 25 or more obese; waist 90 cm or more (men), 80 cm or more (women). WHO 2004 added public health action points at 23.0 and 27.5.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Study using the WHO Asia-Pacific BMI and waist cut-offs (PMC8666483)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8666483"
+      },
+      {
+       "label": "WHO expert consultation 2004: BMI for Asian populations (abstract record)",
+       "url": "https://research.monash.edu/en/publications/appropriate-body-mass-index-for-asian-populations-and-its-implica/"
+      },
+      {
+       "label": "World Obesity Federation: obesity classification (Asia-Pacific cut-offs)",
+       "url": "https://www.worldobesity.org/about/about-obesity/obesity-classification/"
+      }
+     ]
+    },
+    {
+     "label": "Without weight gain",
+     "text": "Big weight gain may play no part in up to 25% of new diabetes on antipsychotics (a review of case reports); another review of reports found no weight gain in 50% of new diabetes or ketoacidosis. A steady weight rules nothing out.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Review: antipsychotic-induced weight gain (PMC8546772)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8546772"
+      },
+      {
+       "label": "Review and case report: antipsychotic-associated diabetic ketoacidosis (PMC10910161)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10910161"
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "label": "Weight gain in classes without a level",
+     "ids": [
+      "cyproheptadine",
+      "alprazolam",
+      "agomelatine",
+      "memantine",
+      "memantine-donepezil"
+     ],
+     "note": "Their entries list weight gain or more appetite. Size and frequency differ."
+    },
+    {
+     "label": "Glucose or lipids can rise even where weight gain is low",
+     "ids": [
+      "amisulpride",
+      "aripiprazole",
+      "blonanserin",
+      "cariprazine",
+      "lumateperone",
+      "lurasidone",
+      "perospirone",
+      "ziprasidone"
+     ],
+     "note": "Check every antipsychotic, first-generation ones too. US labels give the glucose warning for second-generation antipsychotics as a class (olanzapine, ziprasidone labels); entries differ in wording."
+    },
+    {
+     "label": "Appetite or weight can fall",
+     "ids": [
+      "methylphenidate",
+      "dexmethylphenidate",
+      "serdexmethylphenidate",
+      "amphetamine",
+      "dextroamphetamine",
+      "lisdexamfetamine",
+      "methamphetamine",
+      "atomoxetine",
+      "centanafadine",
+      "bupropion",
+      "topiramate",
+      "zonisamide",
+      "cannabidiol",
+      "donepezil",
+      "rivastigmine",
+      "galantamine",
+      "sodium-oxybate"
+     ],
+     "note": "A side effect to watch (children's growth, eating disorders, frail older people). Never a reason to choose a drug for weight. SSRIs and SNRIs can cut appetite early; weight may rise later with SSRIs."
+    },
+    {
+     "label": "Used against drug-related weight gain",
+     "ids": [
+      "metformin",
+      "semaglutide",
+      "topiramate",
+      "olanzapine-samidorphan",
+      "phentermine-topiramate",
+      "orlistat",
+      "zonisamide"
+     ],
+     "note": "Mostly off-label; weak evidence for orlistat, zonisamide, phentermine-topiramate. Topiramate and phentermine-topiramate harm a fetus; phentermine can cause psychosis. Orlistat can weaken other medicines. Olanzapine-samidorphan still causes gain; never with opioids."
+    }
+   ],
+   "contrast": {
+    "caption": "What to check and when",
+    "head": [
+     "Check",
+     "Before starting",
+     "Early",
+     "Later"
+    ],
+    "rows": [
+     [
+      "Weight and BMI",
+      "Yes",
+      "Weekly to 6 wk; 3 mo",
+      "Yearly"
+     ],
+     [
+      "Waist",
+      "Yes",
+      "Weekly to 6 wk; 3 mo",
+      "Yearly"
+     ],
+     [
+      "Blood pressure",
+      "Yes",
+      "Weekly to 6 wk; 3 mo",
+      "Yearly"
+     ],
+     [
+      "Glucose or HbA1c",
+      "Yes",
+      "Glucose 4 wk; 3 mo",
+      "Yearly"
+     ],
+     [
+      "Lipids",
+      "Yes",
+      "3 mo",
+      "Yearly"
+     ]
+    ],
+    "chip": "What to check",
+    "note": "Adults on antipsychotics, INTEGRATE 2025. Check sooner if weight is rising; olanzapine asks for weight more often."
+   },
+   "secTitles": {
+    "todo": "What to do first"
+   },
+   "sections": {
+    "recognise": [
+     "**Weigh, do not guess.** Track weight, BMI and waist from before the first dose.",
+     "Gain is often fastest in the **first weeks and months**. Ask about appetite and clothes getting tight.",
+     "**High glucose:** thirst, passing much urine, tiredness, weakness, hunger, blurred vision, infections. It can also be silent.",
+     "**New thirst, much urine, vomiting, drowsiness or unplanned weight loss:** check glucose the same day, sooner if ill.",
+     "**Raised lipids** and high blood pressure usually cause no symptoms. Only tests find them.",
+     "Glucose can rise, even to **ketoacidosis**, without much weight gain.",
+     "**Metabolic syndrome** is a cluster: large waist, high triglycerides, low HDL, high blood pressure, high fasting glucose."
+    ],
+    "why": [
+     "**Appetite up, fullness down:** blocking histamine H1 and serotonin 5-HT2C receptors is the usual explanation. It is a model.",
+     "Some antipsychotics also seem to affect **insulin and glucose** directly: olanzapine changed metabolism within days in healthy volunteers, without a clear weight change (review).",
+     "**Sedation** (also from H1 blockade) can mean less movement through the day.",
+     "Illness, smoking, diet, poverty and little activity add to the risk, on top of the drug.",
+     "Weight gain here is a **drug effect**, not a failure of the person."
+    ],
+    "risk": [
+     "**Never treated before** or first episode: these people gain the most.",
+     "**Adolescents** gain more weight and have larger lipid rises than adults (olanzapine).",
+     "Younger age and female sex are linked with more gain; a low starting weight may be too (review, still debated).",
+     "Personal or family history of **diabetes**, obesity or heart disease. High blood pressure, high lipids or prediabetes.",
+     "**Asian people** may carry risk at a lower BMI. Use Asian cut-offs.",
+     "**Combinations** add up: an antipsychotic with lithium, valproate or mirtazapine.",
+     "**Valproate:** polycystic ovary disease has been reported; ask about periods (valproate)."
+    ],
+    "monitor": [
+     "**Baseline:** history, weight, BMI, waist, blood pressure, glucose or HbA1c, lipids, smoking.",
+     "INTEGRATE: weight, waist and blood pressure **weekly for 6 weeks**, fasting glucose at 4 weeks, all tests again at 3 months, then yearly. Same again after a switch.",
+     "Sources differ. NICE: weigh weekly to 6 weeks, at 12 weeks, at 1 year, then yearly. Olanzapine entry: monthly for 3 months, then every 3 months.",
+     "**Clozapine:** glucose and lipids at baseline and regularly. Olanzapine can push **triglycerides** above 500 mg/dL (olanzapine): check lipids as scheduled.",
+     "**Children and young people** (NICE): weight weekly for 6 weeks; weight, glucose and lipids at 12 weeks, then every 6 months. Plot weight on growth charts (aripiprazole).",
+     "**Valproate** (NICE): weight at start, 6 months, then yearly. **Lithium** (NHS): every 3 to 6 months once stable (NICE: 6 months). **Mirtazapine:** weigh before and after starting.",
+     "Ask at visits about **thirst and passing urine**. Check sooner if weight is rising."
+    ],
+    "todo": [
+     "**Act early**, do not wait for obesity. Check glucose, lipids and blood pressure.",
+     "Offer help with **food, activity, sleep, sugary drinks and smoking** (dietitian, exercise and stop-smoking support).",
+     "**Stopping smoking raises clozapine and olanzapine levels:** tell the prescriber before, watch for sedation, and check levels (clozapine, olanzapine).",
+     "**Review the drug list** for a second weight-raising drug.",
+     "**Weigh a switch** to a lower-level drug against relapse. Stopping **clozapine** is a senior decision.",
+     "**Prevent:** the 2025 guideline starts **metformin with** olanzapine or clozapine; also with quetiapine, risperidone or paliperidone if there is a risk factor or age 10 to 25 (metformin).",
+     "**Metformin** (off-label): check eGFR (do not start at 30 to 45; never below 30), liver and drinking; never in acidosis. Watch stomach upset and B12. Boxed lactic acidosis warning; low-certainty evidence.",
+     "**GLP-1 drugs** (semaglutide, liraglutide): not with medullary thyroid cancer or MEN 2, or in pregnancy (semaglutide: stop 2 months before). Treat constipation first on clozapine. Trials are few.",
+     "Treat blood pressure, lipids and diabetes **as in anyone else** and refer. Never stop the antipsychotic suddenly because of weight."
+    ],
+    "emergency": [
+     "**Ketoacidosis or hyperosmolar state:** great thirst, much urine, vomiting, belly pain, deep fast breathing, fruity breath, drowsiness or confusion.",
+     "**Check capillary glucose and ketones at once.** It can be the first sign of diabetes and can come early, without weight gain.",
+     "**Confused, drowsy or very thirsty on any antipsychotic, above all clozapine or olanzapine? Check glucose now.**",
+     "**High glucose or ketones: send for emergency medical care now.** Very high glucose is an emergency even without ketones. A senior reviews the drug.",
+     "**Pancreatitis:** belly pain, nausea, vomiting or loss of appetite on valproate. Get urgent medical review and check **serum lipase**. If confirmed, valproate is normally stopped (label).",
+     "**Belly pain on a GLP-1 drug:** stop it and get urgent review for pancreatitis (lipase).",
+     "**Ill patient on metformin** (failing kidneys, low oxygen, surgery, heavy drinking): suspect lactic acidosis. Stop metformin and send to hospital.",
+     "**Chest pain or stroke signs** are treated as in anyone else: call for emergency help now.",
+     "Suspected diabetic ketoacidosis is a medical emergency: call for senior help and follow your hospital's protocol."
+    ]
+   },
+   "sectionSources": [
+    {
+     "label": "NICE CG185: bipolar disorder, recommendations",
+     "url": "https://www.nice.org.uk/guidance/cg185/chapter/1-Guidance"
+    },
+    {
+     "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+    },
+    {
+     "label": "INTEGRATE 2025: international guidelines for the algorithmic treatment of schizophrenia",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40179920/"
+    },
+    {
+     "label": "Carolan and others: metformin to prevent antipsychotic weight gain, guideline (Schizophrenia Bulletin)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12414565"
+    },
+    {
+     "label": "NICE CG178: psychosis and schizophrenia in adults",
+     "url": "https://www.nice.org.uk/guidance/cg178/resources/psychosis-and-schizophrenia-in-adults-prevention-and-management-35109758952133"
+    },
+    {
+     "label": "NIMH 2011: CAMP trial of switching to aripiprazole",
+     "url": "https://www.nimh.nih.gov/news/science-updates/2011/switching-antipsychotics-may-reduce-metabolic-risks"
+    },
+    {
+     "label": "Network meta-analysis 2018: add-on drugs for antipsychotic weight gain",
+     "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2018.01393/full"
+    },
+    {
+     "label": "Larsen 2017: liraglutide with clozapine or olanzapine, randomised trial",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5710254"
+    },
+    {
+     "label": "CNS Drugs 2025: strategies for switching oral antipsychotics",
+     "url": "https://link.springer.com/article/10.1007/s40263-025-01206-3"
+    },
+    {
+     "label": "Review: antipsychotic-induced weight gain (PMC8546772)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8546772"
+    },
+    {
+     "label": "Metabolic syndrome criteria table, after the 2009 joint interim statement (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2965027/table/T1"
+    },
+    {
+     "label": "Study using the WHO Asia-Pacific BMI and waist cut-offs (PMC8666483)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8666483"
+    },
+    {
+     "label": "Review and case report: antipsychotic-associated diabetic ketoacidosis (PMC10910161)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10910161"
+    },
+    {
+     "label": "Zyprexa, Zyprexa Zydis and Zyprexa IntraMuscular prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/20592s079lbl.pdf"
+    },
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    },
+    {
+     "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+    },
+    {
+     "label": "Remeron / RemeronSolTab FDA label, effective 6 August 2025 (version 8), via FDALabel",
+     "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98ad1917-a094-44f5-a28f-a64a8cfcd887/spl-doc"
+    },
+    {
+     "label": "Metformin tablets label, DailyMed (revised 04/2026)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2387a618-24d8-4813-aa83-9114edb35374"
+    },
+    {
+     "label": "Wegovy injection and tablets label, DailyMed (revised 6/2026)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+    },
+    {
+     "label": "Orlistat 120 mg capsule label (revised 9/2026), Drugs.com",
+     "url": "https://drugs.com/pro/orlistat-capsules.html"
+    },
+    {
+     "label": "Abilify tablets prescribing information (Otsuka)",
+     "url": "https://otsuka-us.com/media/static/Abilify-PI.pdf"
+    },
+    {
+     "label": "INTEGRATE 2025, full text (open copy, University of North Carolina)",
+     "url": "https://www.med.unc.edu/psych/epi-nc/wp-content/uploads/sites/720/2026/02/INTEGRATE_-international-guidelines-for-the-algorithmic-treatment-of-schizophrenia-2.pdf"
+    },
+    {
+     "label": "ADA Standards of Care: diagnosis and classification of diabetes (PMC12690183)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183"
+    },
+    {
+     "label": "NHS: type 2 diabetes, symptoms",
+     "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/"
+    },
+    {
+     "label": "Wegovy prescribing information (FDA label, 2026)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s031lbl218316s003lbl.pdf"
+    },
+    {
+     "label": "American Family Physician 2022: acute pancreatitis",
+     "url": "https://www.aafp.org/pubs/afp/issues/2022/0700/acute-pancreatitis.html"
+    },
+    {
+     "label": "NICE CG155: psychosis and schizophrenia in children and young people, monitoring",
+     "url": "https://www.nice.org.uk/guidance/cg155/chapter/Supplementary-information-on-baseline-investigations-and-monitoring"
+    },
+    {
+     "label": "Geodon (ziprasidone) prescribing information (FDA label, 2025)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020825s065%2C020919s053lbl.pdf"
+    },
+    {
+     "label": "World Obesity Federation: obesity classification (Asia-Pacific cut-offs)",
+     "url": "https://www.worldobesity.org/about/about-obesity/obesity-classification/"
+    },
+    {
+     "label": "NHS Specialist Pharmacy Service: lithium monitoring",
+     "url": "https://www.sps.nhs.uk/monitorings/lithium-monitoring/"
+    }
+   ],
+   "questions": [
+    {
+     "id": "weight-q-01",
+     "pool": "any",
+     "mk": null,
+     "topic": "Weight: early warning",
+     "kind": "case",
+     "stem": "In a study case, a drug-naive young adult gains 6% of body weight in the first month on an antipsychotic. What does this suggest?",
+     "options": [
+      {
+       "t": "A passing effect that usually reverses by itself"
+      },
+      {
+       "t": "A high chance of further long-term weight gain"
+      },
+      {
+       "t": "A sign that the antipsychotic is not yet working"
+      },
+      {
+       "t": "A normal change that needs no extra blood tests"
+      }
+     ],
+     "answer": 1,
+     "why": "A gain of more than 5% in the first month is the best predictor of long-term gain.",
+     "whyNot": [
+      "Gain slows with time but may go on for 1 to 4 years.",
+      "",
+      "Weight change is not the test of response; symptoms are.",
+      "A rapid rise is a reason to check glucose and lipids now."
+     ],
+     "sources": [
+      {
+       "label": "Review: antipsychotic-induced weight gain (PMC8546772)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8546772"
+      }
+     ]
+    },
+    {
+     "id": "weight-q-02",
+     "pool": "any",
+     "mk": null,
+     "topic": "Weight: what to check",
+     "kind": "fact",
+     "stem": "On the INTEGRATE schedule, how often are weight, waist and blood pressure checked at the start of an antipsychotic?",
+     "options": [
+      {
+       "t": "Every week for the first 6 weeks"
+      },
+      {
+       "t": "Every month for the first 6 months"
+      },
+      {
+       "t": "Once at 12 weeks, then every year"
+      },
+      {
+       "t": "Every 3 months for the first year"
+      }
+     ],
+     "answer": 0,
+     "why": "INTEGRATE asks for weekly checks for 6 weeks, then tests again at 3 months and yearly.",
+     "whyNot": [
+      "",
+      "Monthly weight for 3 months, not 6, is what the olanzapine entry asks.",
+      "This leaves out the early weeks, when weight can rise fastest.",
+      "Every 3 months is the olanzapine entry's later weight schedule."
+     ],
+     "sources": [
+      {
+       "label": "INTEGRATE 2025: international guidelines for the algorithmic treatment of schizophrenia",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40179920/"
+      }
+     ]
+    },
+    {
+     "id": "weight-q-03",
+     "pool": "any",
+     "mk": null,
+     "topic": "Weight: ketoacidosis",
+     "kind": "case",
+     "stem": "In a study case, a patient on olanzapine whose weight is unchanged is drowsy, very thirsty and vomiting. What is the first check?",
+     "options": [
+      {
+       "t": "A fasting lipid profile today"
+      },
+      {
+       "t": "Capillary glucose and ketones"
+      },
+      {
+       "t": "A repeat weight and waist today"
+      },
+      {
+       "t": "An HbA1c sent to the laboratory"
+      }
+     ],
+     "answer": 1,
+     "why": "Ketoacidosis can occur without weight gain and can be the first sign of diabetes.",
+     "whyNot": [
+      "Lipids are part of routine monitoring and do not find ketoacidosis.",
+      "",
+      "A steady weight does not rule out high glucose.",
+      "HbA1c reflects past weeks and does not find ketoacidosis."
+     ],
+     "sources": [
+      {
+       "label": "Review and case report: antipsychotic-associated diabetic ketoacidosis (PMC10910161)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10910161"
+      },
+      {
+       "label": "Zyprexa, Zyprexa Zydis and Zyprexa IntraMuscular prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/20592s079lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "weight-q-04",
+     "pool": "any",
+     "mk": null,
+     "topic": "Weight: first action",
+     "kind": "case",
+     "stem": "In a study case, weight has risen 5% in the first 2 months on quetiapine and the person is well. What fits best?",
+     "options": [
+      {
+       "t": "Wait until the BMI reaches the obese range"
+      },
+      {
+       "t": "Stop quetiapine today and review in a month"
+      },
+      {
+       "t": "Act now: support, tests and a drug review"
+      },
+      {
+       "t": "Book the next weight check for a year's time"
+      }
+     ],
+     "answer": 2,
+     "why": "Early action is advised: lifestyle support, glucose and lipids, and a review of the drugs, including a switch or metformin.",
+     "whyNot": [
+      "Waiting for obesity loses the time when prevention works best.",
+      "Sudden stopping risks relapse and rebound.",
+      "",
+      "Weight can rise fast early; a year is too long to wait."
+     ],
+     "sources": [
+      {
+       "label": "INTEGRATE 2025: international guidelines for the algorithmic treatment of schizophrenia",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40179920/"
+      },
+      {
+       "label": "Carolan and others: metformin to prevent antipsychotic weight gain, guideline (Schizophrenia Bulletin)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12414565"
+      }
+     ]
+    },
+    {
+     "id": "weight-q-05",
+     "pool": "any",
+     "mk": null,
+     "topic": "Weight: metformin",
+     "kind": "fact",
+     "stem": "Which statement about metformin for antipsychotic weight gain is right?",
+     "options": [
+      {
+       "t": "It is licensed for this use and needs no blood tests"
+      },
+      {
+       "t": "It is off-label here, and kidney function is checked first"
+      },
+      {
+       "t": "It replaces advice on food, activity and sleep"
+      },
+      {
+       "t": "It is kept for people who have already become obese"
+      }
+     ],
+     "answer": 1,
+     "why": "Metformin is off-label for this; low kidney function (eGFR) limits it, and the evidence is of low certainty.",
+     "whyNot": [
+      "It is licensed for type 2 diabetes, and eGFR is needed before it.",
+      "",
+      "It is added to lifestyle support, not used instead of it.",
+      "The 2025 guideline starts it together with olanzapine or clozapine."
+     ],
+     "sources": [
+      {
+       "label": "Metformin tablets label, DailyMed (revised 04/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2387a618-24d8-4813-aa83-9114edb35374"
+      },
+      {
+       "label": "Carolan and others: metformin to prevent antipsychotic weight gain, guideline (Schizophrenia Bulletin)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12414565"
+      }
+     ]
+    },
+    {
+     "id": "weight-q-06",
+     "pool": "any",
+     "mk": null,
+     "topic": "Weight: switching",
+     "kind": "case",
+     "stem": "In a study case, a person whose psychosis finally settled on clozapine has gained much weight. Why is a switch weighed with great care?",
+     "options": [
+      {
+       "t": "Clozapine weight gain always reverses by itself"
+      },
+      {
+       "t": "Other antipsychotics cannot raise glucose or lipids"
+      },
+      {
+       "t": "Metformin cannot be given together with clozapine"
+      },
+      {
+       "t": "Stopping clozapine risks a return of the psychosis"
+      }
+     ],
+     "answer": 3,
+     "why": "Clozapine is often used when other drugs have failed, so stopping it risks relapse; it is a senior decision.",
+     "whyNot": [
+      "Gain may continue for years on treatment.",
+      "Lower-weight antipsychotics can still raise glucose or lipids.",
+      "The 2025 guideline advises metformin together with clozapine.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Carolan and others: metformin to prevent antipsychotic weight gain, guideline (Schizophrenia Bulletin)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12414565"
+      },
+      {
+       "label": "CNS Drugs 2025: strategies for switching oral antipsychotics",
+       "url": "https://link.springer.com/article/10.1007/s40263-025-01206-3"
+      },
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "weight-q-07",
+     "pool": "any",
+     "mk": null,
+     "topic": "Weight: combinations",
+     "kind": "fact",
+     "stem": "Adding which drug to an antipsychotic is most likely to add to weight gain?",
+     "options": [
+      {
+       "t": "Lamotrigine"
+      },
+      {
+       "t": "Topiramate"
+      },
+      {
+       "t": "Valproate"
+      },
+      {
+       "t": "Zonisamide"
+      }
+     ],
+     "answer": 2,
+     "why": "Valproate often raises weight itself, so adding it can add to the antipsychotic's effect.",
+     "whyNot": [
+      "Lamotrigine usually changes weight little.",
+      "Topiramate tends to lower weight.",
+      "",
+      "Zonisamide tends to lower weight and appetite."
+     ],
+     "sources": [
+      {
+       "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+      }
+     ]
+    },
+    {
+     "id": "weight-q-08",
+     "pool": "any",
+     "mk": null,
+     "topic": "Weight: lower weight instead",
+     "kind": "fact",
+     "stem": "Which antidepressant tends to lower weight rather than raise it?",
+     "options": [
+      {
+       "t": "Mirtazapine"
+      },
+      {
+       "t": "Amitriptyline"
+      },
+      {
+       "t": "Phenelzine"
+      },
+      {
+       "t": "Bupropion"
+      }
+     ],
+     "answer": 3,
+     "why": "Bupropion: weight loss was more common than on placebo. This is not a reason on its own to choose it; it is contraindicated in seizure disorder, bulimia and anorexia.",
+     "whyNot": [
+      "Mirtazapine increases appetite and weight.",
+      "Amitriptyline commonly causes weight gain.",
+      "Phenelzine is rated high for weight gain.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Wellbutrin XL FDA label, revised 11/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021515s049lbl.pdf"
       }
      ]
     }

@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.41',
+    date: '2026-12-28',
+    title: 'Weight and tardive dyskinesia pages; akathisia and parkinsonism lines',
+    items: [
+      { type: 'content', text: 'Two new side-effect pages in Learn: Weight and metabolic effects (levels by class, what to check and when, glucose cut-offs, first steps, ketoacidosis) and Tardive dyskinesia (tell-them-apart table, AIMS, first steps, VMAT2 inhibitors). Drug pages: akathisia line on eight SSRI-type antidepressants; parkinsonism on valproate and lithium; mirtazapine in akathisia (off-label); akathisia figures for lumateperone, quetiapine and olanzapine.', href: '#/learn' }
+    ]
+  },
+  {
     version: '0.12.40',
     date: '2026-12-27',
     title: 'EPS and akathisia',

@@ -352,7 +352,8 @@
     "**QT prolongation**, torsades de pointes, ventricular tachycardia, sudden death",
     "Serotonin syndrome (0.1%); mania or hypomania (0.1%)",
     "Bleeding; hyponatraemia; seizures (0.3%)",
-    "Angle-closure glaucoma"
+    "Angle-closure glaucoma",
+    "**Akathisia** (inner restlessness with an urge to move): reported with SSRIs; most likely in the first few weeks; raising the dose may be harmful (UK label). Also in US post-marketing reports. Do not mistake it for worse anxiety or agitation and raise the dose. Ask about suicidal thoughts and review urgently."
    ]
   },
   "profile": {
@@ -409,6 +410,11 @@
    {
     "label": "CANMAT 2023 depression guideline update (Can J Psychiatry 2024)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Citalopram 20 mg tablets (Sandoz) SmPC, emc (text of 06/2024)",
+    "url": "https://www.medicines.org.uk/emc/product/4955/smpc",
     "date": "2026-12"
    }
   ]
@@ -853,7 +859,8 @@
     "Low sodium (below 110 mmol/L reported)",
     "Angle-closure glaucoma",
     "Dose-related QTc rise: 4.5 ms at 10 mg, 10.7 ms at 30 mg",
-    "Cognitive and motor impairment; sexual dysfunction"
+    "Cognitive and motor impairment; sexual dysfunction",
+    "**Akathisia** (inner restlessness with an urge to move): reported with SSRIs; most likely in the first few weeks; raising the dose may be harmful (UK label). Also in US post-marketing reports. Do not mistake it for worse anxiety or agitation and raise the dose. Ask about suicidal thoughts and review urgently."
    ]
   },
   "profile": {
@@ -913,6 +920,11 @@
    {
     "label": "CPIC 2023 guideline: CYP2D6, CYP2C19 and serotonin reuptake inhibitors",
     "url": "https://files.cpicpgx.org/data/guideline/publication/serotonin_reuptake_inhibitor_antidepressants/2023/37032427.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cipralex (escitalopram) SmPC, emc product 7716 (Lundbeck, text of 05/2025)",
+    "url": "https://www.medicines.org.uk/emc/product/7716/smpc",
     "date": "2026-12"
    }
   ]
@@ -1169,7 +1181,8 @@
     "Angle-closure glaucoma",
     "Low sodium",
     "QT prolongation",
-    "Discontinuation symptoms (milder than with short half-life SSRIs because of the long half-life)"
+    "Discontinuation symptoms (milder than with short half-life SSRIs because of the long half-life)",
+    "**Akathisia** (inner restlessness with an urge to move): rare; most likely in the first few weeks; raising the dose may be harmful (UK label). The US label lists it among symptoms that may come before suicidal impulses. Do not mistake it for worse anxiety or agitation and raise the dose. Ask about suicidal thoughts and review urgently."
    ]
   },
   "profile": {
@@ -1245,6 +1258,11 @@
     "label": "Kelly 2010: SSRIs and breast cancer death in women on tamoxifen (BMJ)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817754",
     "date": "2026-12"
+   },
+   {
+    "label": "Fluoxetine 20 mg capsules (Strides) SmPC, emc (text of 11/2026)",
+    "url": "https://www.medicines.org.uk/emc/product/14304/smpc",
+    "date": "2026-12"
    }
   ]
  },
@@ -1319,7 +1337,8 @@
     "Discontinuation syndrome",
     "Abnormal bleeding; mania; seizures",
     "Low sodium",
-    "Sexual dysfunction"
+    "Sexual dysfunction",
+    "**Akathisia** (inner restlessness with an urge to move): reported; most likely in the first few weeks; raising the dose may be harmful (UK label). The US label lists it among symptoms that may come before suicidal impulses. Do not mistake it for worse anxiety or agitation and raise the dose. Ask about suicidal thoughts and review urgently."
    ]
   },
   "profile": {
@@ -1388,6 +1407,11 @@
    {
     "label": "NICE CG31: OCD and body dysmorphic disorder recommendations",
     "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+    "date": "2026-12"
+   },
+   {
+    "label": "Faverin (fluvoxamine) 100 mg SmPC, emc (Viatris, text of 11/2026)",
+    "url": "https://www.medicines.org.uk/emc/product/6603/smpc",
     "date": "2026-12"
    }
   ]

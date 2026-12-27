@@ -211,7 +211,7 @@
   }
   var EMERG = [['qt', 'QT prolongation and torsades', 'Fainting or palpitations on a QT-prolonging drug'], ['nms', 'Neuroleptic malignant syndrome', 'Fever and rigidity on a dopamine blocker'], ['serotonin', 'Serotonin syndrome', 'Clonus and agitation on a serotonergic drug'], ['clozapine-fever', 'Clozapine and fever', 'Fever on clozapine: infection and the neutrophil count'], ['lithium', 'Lithium toxicity', 'Signs, causes and what to check']];
   var EFFECTS = [['qt', 'QT prolongation'], ['eps', 'EPS and akathisia'], ['weight', 'Weight and metabolic effects'], ['td', 'Tardive dyskinesia'], ['ach', 'Anticholinergic burden'], ['sodium', 'Low sodium'], ['blood', 'Blood problems'], ['rash', 'Serious rash'], ['sexual', 'Sexual side effects and priapism'], ['prolactin', 'Raised prolactin'], ['sedation', 'Sedation and breathing'], ['withdrawal', 'Withdrawal and stopping'], ['pregnancy', 'Pregnancy risk'], ['liver', 'Liver'], ['ortho', 'Dizziness on standing'], ['seizures', 'Seizures']];
-  var EFF_DIM = { qt: 'qtc', eps: 'eps' }, EFF_RE = { qt: /QT|torsad/i };
+  var EFF_DIM = { qt: 'qtc', eps: 'eps', weight: 'weight' }, EFF_RE = { qt: /QT|torsad/i };
 
   /* ---------- class status ---------- */
   function essState(cls) {
@@ -471,17 +471,17 @@
   function effContrast(e) {
     var c = e.contrast; if (!c || !(c.rows || []).length) return '';
     return '<section class="lrcard" id="lr-contrast"><h2>' + esc(c.caption || 'Tell them apart') + '</h2><div class="table-wrap lrctr" tabindex="0" role="region" aria-label="' + esc(c.caption || 'Comparison') + '"><table><thead><tr>' + c.head.map(function (x) { return '<th scope="col">' + esc(x) + '</th>'; }).join('') + '</tr></thead><tbody>' +
-      c.rows.map(function (r) { return '<tr>' + r.map(function (x, i) { return i ? '<td>' + fmt(x) + '</td>' : '<th scope="row">' + fmt(x) + '</th>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div></section>';
+      c.rows.map(function (r) { return '<tr>' + r.map(function (x, i) { return i ? '<td>' + fmt(x) + '</td>' : '<th scope="row">' + fmt(x) + '</th>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>' + (c.note ? '<p class="dnote">' + fmt(c.note) + '</p>' : '') + '</section>';
   }
   var SECS = [['recognise', 'Recognise it'], ['why', 'Why it happens'], ['risk', 'Who is at risk'], ['monitor', 'What to monitor'], ['todo', 'What the labels ask'], ['emergency', 'When it is an emergency']];
   function viewEffect(id) {
     var e = L.effects[id], s = e.sections || {}, nums = (e.numbers || []).filter(function (x) { return !(x.drugs || []).length || x.drugs.some(function (d) { return BY[d]; }); }), srcs = (e.sectionSources || []).slice();
     nums.forEach(function (x) { (x.sources || []).forEach(function (y) { if (!srcs.some(function (z) { return z.url === y.url; })) srcs.push(y); }); });
     var st = e.secTitles || {}, lev = EFF_DIM[id] ? effDrugs(id) : '', grp = lev ? lev + effGroups(e, true) : effGroups(e), ctr = effContrast(e);
-    var jump = [['lr-num', 'Numbers', nums.length], ['lr-drugs', 'Which drugs', 1], ['lr-contrast', 'Tell them apart', ctr ? 1 : 0]].concat(SECS.map(function (x) { return ['lr-' + x[0], st[x[0]] || x[1], (s[x[0]] || []).length]; })).filter(function (x) { return x[2]; });
+    var jump = [['lr-num', 'Numbers', nums.length], ['lr-drugs', 'Which drugs', 1], ['lr-contrast', (e.contrast && e.contrast.chip) || 'Tell them apart', ctr ? 1 : 0]].concat(SECS.map(function (x) { return ['lr-' + x[0], st[x[0]] || x[1], (s[x[0]] || []).length]; })).filter(function (x) { return x[2]; });
     return '<div class="wrap page lr">' + head(e.title, fmt(e.lead || ''), '#/learn', 'Learn', e) +
       '<nav class="lrchips" aria-label="Jump to">' + jump.map(function (j) { return '<button type="button" class="filter" data-act="jump" data-to="' + j[0] + '">' + esc(j[1]) + '</button>'; }).join('') + '</nav>' +
-      (nums.length ? '<section class="lrcard lrcard--table" id="lr-num"><h2>Numbers to know</h2>' + nums.map(function (x) { return '<div class="lrrx"><span class="lrrx__a">' + esc(x.label) + '</span><span class="lrrx__b">' + fmt(x.text) + '</span></div>'; }).join('') + '</section>' : '') +
+      (nums.length ? '<section class="lrcard lrcard--table" id="lr-num"><h2>Numbers to know</h2>' + nums.map(function (x) { return '<div class="lrrx"><span class="lrrx__a">' + esc(x.label) + '</span><span class="lrrx__b"><span>' + fmt(x.text) + '</span></span></div>'; }).join('') + '</section>' : '') +
       (grp || effDrugs(id)) + ctr +
       SECS.map(function (x) { var a = s[x[0]] || []; return a.length ? '<section class="lrcard' + (x[0] === 'emergency' ? ' lrcard--red' : '') + '" id="lr-' + x[0] + '"><h2>' + esc(st[x[0]] || x[1]) + '</h2><ul class="dlist">' + a.map(function (t) { return '<li>' + fmt(t) + '</li>'; }).join('') + '</ul></section>' : ''; }).join('') +
       '<div class="lracts"><button type="button" class="btn btn--solid" data-act="start-eff" data-eff="' + esc(id) + '">Test yourself: 5 questions</button><a class="btn" href="#/learn/notes/eff:' + esc(id) + '">My notes</a></div>' + srcList(srcs) +

@@ -71,7 +71,8 @@
     "Thyroid abnormalities; hypercalcaemia and hyperparathyroidism",
     "Brugada syndrome: avoid if present or suspected; pseudotumor cerebri",
     "**Overdose, first actions (principles, not doses):** call for senior help and the poison centre; secure the airway; stop lithium; repeat levels; check kidneys, sodium and ECG; restore fluids with IV isotonic saline, watching sodium. **Charcoal does not bind lithium** (it may still matter for other drugs taken). The poison centre may advise whole bowel irrigation for sustained-release tablets.",
-    "**Dialysis (EXTRIP):** recommended for reduced consciousness, seizures or dangerous arrhythmia at any level, or impaired kidneys with a level above 4.0 mEq/L. Suggested above 5.0, with significant confusion, or if falling below 1.0 is expected to take over 36 hours. Lower figures do not rule it out. **Levels rebound: repeat them for at least 12 hours after dialysis.**"
+    "**Dialysis (EXTRIP):** recommended for reduced consciousness, seizures or dangerous arrhythmia at any level, or impaired kidneys with a level above 4.0 mEq/L. Suggested above 5.0, with significant confusion, or if falling below 1.0 is expected to take over 36 hours. Lower figures do not rule it out. **Levels rebound: repeat them for at least 12 hours after dialysis.**",
+    "**Parkinsonism or cogwheel rigidity**: can occur at a normal lithium level, so a normal result does not rule lithium out, and may not fully resolve. If suspected, **check a level** and get urgent prescriber review about stopping lithium; do not wait for the result. Confusion or fever, especially with an antipsychotic: stop lithium and treat as urgent."
    ]
   },
   "profile": {
@@ -173,6 +174,16 @@
     "label": "Review of lithium poisoning management (PMC4615994)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4615994",
     "date": "2026-12"
+   },
+   {
+    "label": "Lithium carbonate / citrate prescribing information (FDA label PDF, 2018 supplement)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/017812s033,018421s032,018558s027lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lithium-induced movement disorders: a review (PMC9336594, 2022)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9336594",
+    "date": "2026-12"
    }
   ]
  },
@@ -255,7 +266,8 @@
     "DRESS, serious skin reactions, angioedema",
     "Suicidality (relative risk 1.8, about 1 extra case per 530 patients)",
     "Urea cycle disorders (contraindicated); somnolence in elderly dementia patients",
-    "Polycystic ovary disease (reported after marketing)"
+    "Polycystic ovary disease (reported after marketing)",
+    "**Parkinsonism** (slowness, stiffness, tremor; US label: post-marketing): can appear after months or years, even at therapeutic levels. Usually improves over months after stopping, but look for Parkinson disease if it persists. Report it for a dose review; do not stop valproate suddenly (seizure risk)."
    ]
   },
   "profile": {
@@ -358,6 +370,16 @@
    {
     "label": "MHRA Drug Safety Update (2018): valproate contraindicated in women and girls of childbearing potential unless the Pregnancy Prevention Programme is met",
     "url": "https://www.gov.uk/drug-safety-update/valproate-medicines-epilim-depakote-contraindicated-in-women-and-girls-of-childbearing-potential-unless-conditions-of-pregnancy-prevention-programme-are-met",
+    "date": "2026-12"
+   },
+   {
+    "label": "Depakote (divalproex) prescribing information (AbbVie), revised 3/2026",
+    "url": "https://www.rxabbvie.com/pdf/depakote.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Valproate-induced parkinsonism unmasking Parkinson disease (case report with discussion, PMC12515390)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12515390/",
     "date": "2026-12"
    }
   ]

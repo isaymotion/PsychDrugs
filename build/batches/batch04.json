@@ -149,7 +149,8 @@
    ],
    "other": [
     "Anxiety disorders (panic, PTSD, OCD, GAD, social anxiety): small trials only",
-    "Insomnia (shorter sleep latency, better quality), depression with anxiety, depression in older adults, alcohol and methamphetamine use disorders: reviewed in small studies; larger trials needed"
+    "Insomnia (shorter sleep latency, better quality), depression with anxiety, depression in older adults, alcohol and methamphetamine use disorders: reviewed in small studies; larger trials needed",
+    "**Antipsychotic-induced acute akathisia** (off-label): two small trials against placebo (86 patients, 5 to 7 days, possible bias) used 15 mg daily; about 1 extra responder per 4 treated. Longer use and higher doses not tested there; sedation is common. Mirtazapine itself can cause akathisia or restless legs (uncommon, UK label)."
    ]
   },
   "boxed": [
@@ -243,6 +244,16 @@
    {
     "label": "Alam A, Voronovich Z, Carley JA. A review of therapeutic uses of mirtazapine in psychiatric and medical conditions. Prim Care Companion CNS Disord 2013",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3907331",
+    "date": "2026-12"
+   },
+   {
+    "label": "Praharaj et al. Mirtazapine for antipsychotic-induced acute akathisia: systematic review and meta-analysis (Ther Adv Psychopharmacol 2015)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4622124",
+    "date": "2026-12"
+   },
+   {
+    "label": "Mirtazapine 15 mg tablets SmPC, emc (text of 12/2026)",
+    "url": "https://www.medicines.org.uk/emc/product/531/smpc",
     "date": "2026-12"
    }
   ]
@@ -438,7 +449,8 @@
     "Hyponatraemia (sodium below 110 reported)",
     "Angle-closure glaucoma; bone fracture",
     "QTc prolongation reported; a causal relationship is not established (9/2026 label)",
-    "Reduced tamoxifen effect through CYP2D6 inhibition"
+    "Reduced tamoxifen effect through CYP2D6 inhibition",
+    "**Akathisia** (inner restlessness with an urge to move): rare; most likely in the first few weeks; raising the dose may be harmful (UK label). Also in US post-marketing reports. Do not mistake it for worse anxiety or agitation and raise the dose. Ask about suicidal thoughts and review urgently."
    ]
   },
   "profile": {
@@ -530,6 +542,11 @@
     "label": "Pexeva NDC directory listing (not a label)",
     "url": "https://ndclist.com/ndc/54766-202/label",
     "date": "2026-12"
+   },
+   {
+    "label": "Seroxat (paroxetine) 20 mg SmPC, emc (text of 04/2025)",
+    "url": "https://www.medicines.org.uk/emc/product/7593/smpc",
+    "date": "2026-12"
    }
   ]
  },
@@ -605,7 +622,8 @@
     "Hyponatraemia, especially in older adults, on diuretics or volume-depleted",
     "QTc prolongation: largest mean change 10 ms at twice the maximum dose",
     "Discontinuation syndrome if stopped abruptly",
-    "False-positive urine benzodiazepine screens"
+    "False-positive urine benzodiazepine screens",
+    "**Akathisia** (inner restlessness with an urge to move): rare; most likely in the first few weeks; raising the dose may be harmful (UK label). Also in US post-marketing reports. Do not mistake it for worse anxiety or agitation and raise the dose. Ask about suicidal thoughts and review urgently."
    ]
   },
   "profile": {
@@ -661,6 +679,11 @@
    {
     "label": "Zoloft tablets and oral concentrate (Viatris Specialty), DailyMed, revised 8/2023",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7",
+    "date": "2026-12"
+   },
+   {
+    "label": "Lustral (sertraline) 50 mg SmPC, emc (Viatris, text of 12/2025)",
+    "url": "https://www.medicines.org.uk/emc/product/1070/smpc",
     "date": "2026-12"
    }
   ]
@@ -1016,7 +1039,8 @@
     "Mania or hypomania",
     "Discontinuation syndrome",
     "Angle-closure glaucoma",
-    "Hyponatraemia"
+    "Hyponatraemia",
+    "**Akathisia** (inner restlessness with an urge to move): reported, frequency not known (UK label). Do not mistake it for worse anxiety or agitation. Ask about suicidal thoughts and review urgently."
    ]
   },
   "profile": {
@@ -1064,6 +1088,11 @@
    {
     "label": "Trintellix (RemedyRepack) label, DailyMed, revised 9/2025",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bd0107e5-1cb9-4b40-a6af-fa65fcbe6b4e",
+    "date": "2026-12"
+   },
+   {
+    "label": "Brintellix (vortioxetine) SmPC, emc product 7121 (text of 05/2026)",
+    "url": "https://www.medicines.org.uk/emc/product/7121/smpc",
     "date": "2026-12"
    }
   ]
