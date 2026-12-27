@@ -31,9 +31,9 @@
   "boxed": [],
   "forms": "Tablets 0.5, 1, 2 mg. Injection 1 mg/mL, 2 mg/2 mL vial",
   "dose": {
-   "start": "Parkinsonism: 0.5 to 1 mg at bedtime (postencephalitic: 2 mg a day; highly sensitive patients 0.5 mg at bedtime). Drug-induced EPS: 1 to 4 mg once or twice a day",
+   "start": "Parkinsonism: 0.5 to 1 mg at bedtime (postencephalitic: 2 mg a day; highly sensitive patients 0.5 mg at bedtime). Drug-induced EPS: 1 to 4 mg once or twice a day, **not above 6 mg a day in total**",
    "titration": "Parkinsonism: increase by 0.5 mg every 5 to 6 days. Early neuroleptic EPS: 1 to 2 mg two or three times a day; review after 1 to 2 weeks",
-   "range": "Parkinsonism 1 to 2 mg a day usual, 0.5 to 6 mg overall. Drug-induced EPS 1 to 4 mg once or twice a day",
+   "range": "Parkinsonism 1 to 2 mg a day usual, 0.5 to 6 mg overall. Drug-induced EPS 1 to 4 mg once or twice a day, not above 6 mg a day",
    "max": "6 mg a day",
    "notes": [
     "**Acute dystonic reaction**: 1 to 2 mg IM or IV usually relieves it quickly. IM and IV have similar onset, so IV is usually unnecessary (label). NHS guidance: repeat if no response after 30 minutes (IM) or 10 minutes (IV); effect can last 24 to 48 hours after 2 mg IM. Children 3 years and over: 20 to 50 micrograms/kg (maximum 2 mg).",
@@ -48,7 +48,7 @@
    "lactation": "Not addressed in the label.",
    "renal": "Not addressed in the label.",
    "hepatic": "Not addressed in the label.",
-   "elderly": "Start low; older and thin patients generally cannot tolerate large doses. No pharmacokinetic data.",
+   "elderly": "Start low; older and thin patients generally cannot tolerate large doses. No pharmacokinetic data. Beers Criteria 2023: avoid oral benztropine; not recommended to prevent or treat antipsychotic-induced extrapyramidal symptoms, and more effective drugs exist for Parkinson disease (strong recommendation, moderate-quality evidence).",
    "pediatric": "**Contraindicated under 3 years** (atropine-like effects); use caution in older children."
   },
   "effects": {
@@ -64,7 +64,8 @@
     "**Anhidrosis, hyperthermia and heat stroke**, which can be fatal",
     "**Toxic psychosis**: confusion, excitement, visual hallucinations at large doses",
     "Depression; worsening of angle-closure glaucoma; urinary retention",
-    "Overdose is atropine-like; physostigmine salicylate 1 to 2 mg SC or IV, repeated after 2 hours if needed, otherwise supportive care"
+    "**Anticholinergic overdose:** delirium, hallucinations, fits, coma, large pupils, hot dry skin, fever, fast pulse, retention, shock, respiratory arrest. **Call for senior help; follow hospital protocol or poison centre.** Support airway, breathing, circulation; cool. Physostigmine (label antidote): only with senior or poison centre, 12-lead ECG first, cardiac monitor, check contraindications; **never if tricyclic overdose or wide QRS possible**.",
+    "**Misuse** for euphoria or hallucinations is reported, though far fewer reports than for trihexyphenidyl. Watch for requests for more drug or higher doses. Do not stop abruptly after misuse; withdraw gradually with senior advice."
    ]
   },
   "profile": {
@@ -121,6 +122,31 @@
     "label": "StatPearls: Dystonic Reactions (page dated 11/19/2020)",
     "url": "https://www.statpearls.com/articlelibrary/viewarticle/30350",
     "date": "2026-12"
+   },
+   {
+    "label": "Benztropine mesylate tablets (Chartwell, DailyMed, updated December 2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c002005d-a478-48d4-b345-cb87edcb061f",
+    "date": "2026-12"
+   },
+   {
+    "label": "Missouri Poison Center: perils of physostigmine",
+    "url": "https://missouripoisoncenter.org/perils-of-physostigmine/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Utah Poison Control Center: physostigmine or rivastigmine (February 2024)",
+    "url": "https://poisoncontrol.utah.edu/news/2024/02/physostigmine-or-rivastigmine-anticholinergic-toxicity",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS Beers Criteria 2023 (full article, open copy)",
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Misuse of anticholinergic medications: a systematic review (Biomedicines 2022, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8962297",
+    "date": "2026-12"
    }
   ]
  },
@@ -165,7 +191,7 @@
    "range": "Injection adults 10 to 50 mg per dose (up to 100 mg). Children: 5 mg/kg/24 h or 150 mg/m2/24 h in 4 divided doses",
    "max": "Adults 400 mg a day. Children 300 mg a day",
    "notes": [
-    "**Acute dystonia**: response in 10 to 30 minutes. Then give oral doses every 6 hours for 1 to 2 days to prevent recurrence (StatPearls). Second-line: lorazepam IV or IM 0.05 to 0.10 mg/kg, or diazepam IV 0.1 mg/kg.",
+    "**Acute dystonia**: response in 10 to 30 minutes. Then give oral doses every 6 hours for 1 to 2 days to prevent recurrence (StatPearls). Second-line: lorazepam or diazepam, with senior advice; watch breathing and sedation.",
     "Injection is for IV or IM use only; **do not give subcutaneously or intradermally (local necrosis).**",
     "OTC sleep aid: one 50 mg tablet at bedtime for adults and children 12 and over; ask a doctor for children under 12.",
     "No taper or blood levels needed."
@@ -177,7 +203,7 @@
    "lactation": "**Injection is contraindicated in nursing mothers.**",
    "renal": "Not in the label.",
    "hepatic": "Not in the label.",
-   "elderly": "People about 60 and older are more prone to dizziness, sedation and hypotension.",
+   "elderly": "People about 60 and older are more prone to dizziness, sedation and hypotension. **Beers Criteria 2023: avoid** oral diphenhydramine (strongly anticholinergic, cleared more slowly); use for acute severe allergic reaction may be appropriate (strong, moderate-quality evidence). The injection label still names parkinsonism in older people when oral treatment is impossible and stronger drugs are not tolerated; watch for confusion, falls, retention.",
    "pediatric": "**Contraindicated in neonates and premature infants.** Overdose in children can cause hallucinations, convulsions and death; excitation is possible."
   },
   "effects": {
@@ -244,6 +270,11 @@
     "label": "StatPearls: Dystonic Reactions (page dated 11/19/2020)",
     "url": "https://www.statpearls.com/articlelibrary/viewarticle/30350",
     "date": "2026-12"
+   },
+   {
+    "label": "AGS Beers Criteria 2023 (full article, open copy)",
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "date": "2026-12"
    }
   ]
  },
@@ -293,7 +324,7 @@
    "lactation": "Excretion in milk unknown; may suppress lactation; use caution.",
    "renal": "Monitor closely in kidney disease.",
    "hepatic": "Monitor closely in liver disease.",
-   "elderly": "**Sensitivity rises with age, especially over 60.** Start low; cognitive impairment is seen.",
+   "elderly": "**Sensitivity rises with age, especially over 60.** Start low; cognitive impairment is seen. Beers Criteria 2023: avoid trihexyphenidyl; not recommended to prevent or treat antipsychotic-induced extrapyramidal symptoms, and more effective drugs exist for Parkinson disease (strong recommendation, moderate-quality evidence).",
    "pediatric": "Not established."
   },
   "effects": {
@@ -307,7 +338,8 @@
     "Heat intolerance, anhidrosis and hyperthermia in hot weather",
     "**Neuroleptic malignant syndrome** with dose reduction or stopping",
     "Psychiatric symptoms and cognitive dysfunction; ileus",
-    "Suppurative parotitis; rash"
+    "Suppurative parotitis; rash",
+    "**Misuse** for euphoria or hallucinations is reported, more than for other anticholinergics; schizophrenia is the commonest diagnosis in reports, often with other substance use. Watch for requests for higher doses or exaggerated stiffness. Do not stop abruptly; withdraw gradually with senior advice."
    ]
   },
   "profile": {
@@ -341,6 +373,16 @@
    {
     "label": "Trihexyphenidyl tablets (NATCO / Bionpharma) professional label, Drugs.com page updated Jul 7, 2025",
     "url": "https://www.drugs.com/pro/trihexyphenidyl.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS Beers Criteria 2023 (full article, open copy)",
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Misuse of anticholinergic medications: a systematic review (Biomedicines 2022, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8962297",
     "date": "2026-12"
    }
   ]

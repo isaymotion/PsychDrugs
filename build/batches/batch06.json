@@ -886,7 +886,7 @@
     "Atrial fibrillation rate control; reduction of cardiovascular mortality after myocardial infarction; essential tremor; adjunct in pheochromocytoma (tablets)"
    ],
    "other": [
-    "Antipsychotic-induced akathisia: 20 to 120 mg a day; 6 of 7 placebo-controlled trials (194 patients, 2 to 12 days) showed improvement (Thippaiah et al., 2021)",
+    "Antipsychotic-induced akathisia: 20 to 120 mg a day; 6 of 7 placebo-controlled trials (194 patients, 2 to 12 days) showed improvement (Thippaiah et al., 2021). **Evidence is disputed:** Cochrane 2004 (beta-blockers, 3 small trials, 51 people) found too little data; a 2024 network meta-analysis found benefit that did not hold up in sensitivity analyses.",
     "Performance anxiety: typically 40 mg about 1 hour before; the review concludes evidence is insufficient for routine use (Szeleszczuk and Fraczkowski, 2022). Anxiety itself is not an approved use"
    ]
   },
@@ -998,6 +998,16 @@
     "label": "Thioridazine label (Mylan, 8/2026), DailyMed",
     "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=56b3f4c2-52af-4947-b225-6808ae9f26f5&type=pdf",
     "date": "2026-12"
+   },
+   {
+    "label": "Cochrane 2004: beta-blockers for neuroleptic-induced akathisia (PMC6599862)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6599862",
+    "date": "2026-12"
+   },
+   {
+    "label": "Network meta-analysis 2024: akathisia treatments (PMC10921255)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10921255",
+    "date": "2026-12"
    }
   ]
  },
@@ -1028,10 +1038,10 @@
   "boxed": [],
   "forms": "HCl tablets 10, 25, 50 mg. Vistaril (pamoate) capsules 25 and 50 mg. Oral suspension 25 mg (as HCl) per 5 mL. An IM injection exists but was not reviewed",
   "dose": {
-   "start": "Anxiety, adults: 50 to 100 mg four times a day. Pruritus, adults: 25 mg three or four times a day. Sedation, adults: 50 to 100 mg",
+   "start": "Anxiety, adults (US label; **above the EU and UK limit of 100 mg a day**): 50 to 100 mg four times a day. Pruritus, adults: 25 mg three or four times a day. Sedation, adults: 50 to 100 mg",
    "titration": "No titration schedule on the label. Elderly: use the low end of the range and monitor",
    "range": "Children anxiety: under 6 years 50 mg a day divided; over 6 years 50 to 100 mg a day divided. Pruritus: same by age. Sedation in children 0.6 mg/kg",
-   "max": "No maximum stated on the labels",
+   "max": "US labels state no maximum. **EU and UK (2015): 100 mg a day in adults**; older people: avoid, or at most 50 mg a day if unavoidable; children up to 40 kg: 2 mg/kg a day. Lowest dose, shortest time. The US anxiety and child doses above can exceed these limits.",
    "notes": [
     "**Contraindicated** with prolonged QT interval, in early pregnancy, and with hypersensitivity to hydroxyzine, cetirizine or levocetirizine.",
     "Reduce the dose of narcotics and barbiturates given with it; it potentiates meperidine and barbiturates.",
@@ -1045,7 +1055,7 @@
    "lactation": "Should not be given to nursing mothers.",
    "renal": "Extent of excretion not determined; no dosing guidance.",
    "hepatic": "No dosing guidance.",
-   "elderly": "Start low and monitor for confusion and over-sedation.",
+   "elderly": "Start low and monitor for confusion and over-sedation. **EU and UK: avoid** (slower elimination, more anticholinergic and other adverse effects); if unavoidable, at most 50 mg a day. Beers Criteria 2023: avoid (first-generation antihistamine, strongly anticholinergic).",
    "pediatric": "Dosing by age as above."
   },
   "effects": {
@@ -1074,6 +1084,7 @@
    "Sedation and confusion, especially in older adults"
   ],
   "interactions": [
+   "**Contraindicated (EU, UK):** known QT prolongation (congenital or acquired) or any risk factor for it: cardiovascular disease, low potassium or magnesium, family history of sudden cardiac death, marked bradycardia, or another QT-prolonging drug.",
    "**QT-prolonging drugs**: class IA and III antiarrhythmics, antipsychotics, citalopram, fluoxetine, azithromycin, methadone, ondansetron, droperidol, pentamidine.",
    "CNS depressants (narcotics, non-narcotic analgesics, barbiturates): reduce their dose; effects of meperidine and barbiturates are potentiated.",
    "Does not interfere with the actions of atropine or digitalis."
@@ -1095,6 +1106,21 @@
    {
     "label": "Vistaril (hydroxyzine pamoate) label, Pfizer, revised May 2023",
     "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=672",
+    "date": "2026-12"
+   },
+   {
+    "label": "EMA: new restrictions on hydroxyzine and heart rhythm (2015)",
+    "url": "https://www.ema.europa.eu/en/news/new-restrictions-minimise-risks-effects-heart-rhythm-hydroxyzine-containing-medicines",
+    "date": "2026-12"
+   },
+   {
+    "label": "MHRA Drug Safety Update: hydroxyzine and QT prolongation (April 2015)",
+    "url": "https://gov.uk/drug-safety-update/hydroxyzine-atarax-ucerax-risk-of-qt-interval-prolongation-and-torsade-de-pointes",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS Beers Criteria 2023 (full article, open copy)",
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
     "date": "2026-12"
    }
   ]

@@ -286,7 +286,7 @@
     if (k === 'grid') return c.profile.length + ' side effects';
     if (k === 'monitoring') return src.monitoring.tracks.length + ' schedules';
     if (k === 'interactions') return src.interactions.pairs.length + ' pairs';
-    if (k === 'cases') return src.cases.questions.filter(valid).length + ' short cases';
+    if (k === 'cases') { var cn = src.cases.questions.filter(valid).length; return cn + (cn === 1 ? ' short case' : ' short cases'); }
     if (k === 'names') return 'Brand, generic, group';
     if (k === 'mnemonics') { var mine = (store.get('learnMine', {})[cls] || []).length; return mnOf(cls).length + (mine ? ' and ' + mine + ' of yours' : ' to learn'); }
     if (k === 'sheet') return CLS[cls].base ? 'All ' + among(cls) : 'Print or save as PDF';
@@ -514,8 +514,8 @@
   }
   function viewCases(cls) {
     var x = L.classes[cls].cases, n = x.questions.filter(valid).length;
-    return '<div class="wrap page lr lr--narrow">' + partHead(cls, 'cases', 'Which profile fits?', n + ' short cases. Each asks about one side effect only.') +
-      '<section class="lrcard"><p>Read the case, then choose the drug whose profile answers the question. The levels come from the comparison grid.</p><p class="dnote">' + esc(x.note) + '</p><div class="lracts"><button type="button" class="btn btn--solid" data-act="drill-part" data-part="cases" data-n="6">Start 6 cases</button><button type="button" class="btn" data-act="drill-part" data-part="cases" data-n="99">All ' + n + '</button></div></section></div>';
+    return '<div class="wrap page lr lr--narrow">' + partHead(cls, 'cases', 'Which profile fits?', n + (n === 1 ? ' short case. It asks' : ' short cases. Each asks') + ' about one column of the comparison grid only.') +
+      '<section class="lrcard"><p>Read the case, then choose the drug whose profile answers the question. The levels come from the comparison grid.</p><p class="dnote">' + esc(x.note) + '</p><div class="lracts">' + (n > 6 ? '<button type="button" class="btn btn--solid" data-act="drill-part" data-part="cases" data-n="6">Start 6 cases</button><button type="button" class="btn" data-act="drill-part" data-part="cases" data-n="99">All ' + n + '</button>' : '<button type="button" class="btn btn--solid" data-act="drill-part" data-part="cases" data-n="99">' + (n === 1 ? 'Start the case' : 'Start ' + n + ' cases') + '</button>') + '</div></section></div>';
   }
   function brandList(cls) {   // brands that name one drug: no "(generic)" lines, no combination products, no brand that repeats the generic name
     var out = [];

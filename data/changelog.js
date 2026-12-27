@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.35',
+    date: '2026-12-27',
+    title: 'Side-effect drugs in Learn, and corrections to twelve drug pages',
+    items: [
+      { type: 'content', text: 'New in Learn: drugs for psychotropic side effects, with a lesson (26 drugs, 45 questions), a study guide (55 sections), 192 flashcards and 15 mnemonics. Corrections to twelve drug pages: benztropine (overdose line, 6 mg a day maximum, Beers Criteria 2023, misuse), trihexyphenidyl (Beers 2023, misuse), biperiden (maximum by source), hydroxyzine (EU and UK limits and contraindications), diphenhydramine and cyproheptadine (older adults, contraindications), doxylamine, valbenazine (not with another VMAT2 inhibitor or reserpine), tetrabenazine, bromocriptine (taper; add-on only in NMS), naltrexone ER (liver), propranolol (akathisia evidence).', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.34',
     date: '2026-12-27',
     title: 'Corrections to nine addiction medicine pages',

@@ -35,7 +35,7 @@
    "start": "Parkinsonism, oral: 1 mg (half a 2 mg tablet) twice a day. Drug-induced EPS, oral: 1 to 2 mg, as an add-on to the antipsychotic. Acute dystonia: 2.5 to 5 mg IM or slow IV",
    "titration": "Parkinsonism: increase gradually to the individual best dose. Acute dystonia: stop injecting once symptoms clear; may repeat after 30 minutes",
    "range": "Parkinsonism, oral: usually 1 to 4 mg three or four times a day. Drug-induced EPS, oral: 1 to 2 mg (up to 4 mg) one to four times a day. Severe parkinsonism, parenteral: 10 mg (up to 20 mg) IM or slow IV, divided over the day. Prolonged-release: average 4 to 8 mg a day",
-   "max": "Prolonged-release tablet: 12 mg a day (3 tablets). Not stated for tablets or injection in the Swedish SmPC; MSF guidance gives 12 mg a day",
+   "max": "**Tablets: 16 mg a day** (Irish SmPC, Akineton 2 mg). Prolonged-release: 12 mg a day (Irish SmPC). MSF guidance, more cautious: 12 mg a day. The Swedish SmPC states no maximum for tablets or injection.",
    "notes": [
     "**Entry is based on European SmPCs (Sweden, Ireland) and MSF guidance; no current US label exists.** Brands: Akineton (Europe), Aketon 2 mg tablet (Philippines).",
     "**Acute dystonia:** inject slowly and stop as soon as symptoms resolve.",
@@ -51,7 +51,7 @@
    "renal": "No dose adjustment and no pharmacokinetic data given.",
    "hepatic": "No dose adjustment and no pharmacokinetic data given.",
    "elderly": "**More sensitive to anticholinergics.** Lowest possible dose, shortest treatment, reassess often. Exposure (AUC) about 4 to 5 times that of young volunteers.",
-   "pediatric": "No dosing in the Swedish SmPC. Irish SmPC: safety in children and adolescents not established."
+   "pediatric": "No dosing in the Swedish SmPC. The Irish tablet SmPC gives a dose for drug-induced movement disorders at 3 to 15 years (limited experience, mainly short-term). Prolonged-release: safety in children and adolescents not established."
   },
   "effects": {
    "common": [
@@ -118,6 +118,11 @@
    {
     "label": "Philippine FDA verification portal, drug products list (Aketon 2 mg tablet, DR-XY35222)",
     "url": "https://verification.fda.gov.ph/ALL_DrugProductslist.php?start=2221",
+    "date": "2026-12"
+   },
+   {
+    "label": "Akineton 2 mg tablets, Irish HPRA SmPC (PA1253/001/001, December 2020)",
+    "url": "https://assets.hpra.ie/products/Human/25753/Licence_PA1253-001-001_17122020173233.pdf",
     "date": "2026-12"
    }
   ]

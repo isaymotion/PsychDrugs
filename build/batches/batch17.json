@@ -744,7 +744,7 @@
    "lactation": "**Contraindicated** in nursing mothers.",
    "renal": "Elimination is reduced; no set dose.",
    "hepatic": "No label guidance.",
-   "elderly": "**Label lists elderly or debilitated patients as a contraindication**; if used, start low.",
+   "elderly": "**Contraindicated** on the US label in elderly, debilitated patients; Beers 2023: avoid first-generation antihistamines.",
    "pediatric": "Not for newborns or premature infants; not established under 2. Overdose can cause hallucinations, seizures and death."
   },
   "effects": {
@@ -778,7 +778,7 @@
    "**Contraindicated with MAOIs** (stronger, longer anticholinergic effects).",
    "**Alcohol and sedatives:** additive drowsiness.",
    "**Serotonergic antidepressants:** may oppose their effect; serotonin toxicity can appear when cyproheptadine is stopped.",
-   "Other contraindications: angle-closure glaucoma, stenosing peptic ulcer, symptomatic prostate enlargement, bladder neck or pyloroduodenal obstruction.",
+   "**Contraindicated:** newborn or premature infants; nursing mothers; **elderly, debilitated patients**; hypersensitivity; angle-closure glaucoma; stenosing peptic ulcer; symptomatic prostate enlargement; bladder neck or pyloroduodenal obstruction.",
    "Use with care in asthma, raised eye pressure, hyperthyroidism, heart disease or hypertension."
   ],
   "pk": {
@@ -852,6 +852,11 @@
    {
     "label": "Systematic review: cyproheptadine for appetite and weight",
     "url": "https://www.epistemonikos.org/en/documents/8c2351c02fa4979f7e31541be682e8a07af39133",
+    "date": "2026-12"
+   },
+   {
+    "label": "AGS 2023 Beers Criteria pocket card",
+    "url": "https://gwep.usc.edu/wp-content/uploads/2023/11/AGS-2023-BEERS-Pocket-PRINTABLE.pdf",
     "date": "2026-12"
    }
   ]

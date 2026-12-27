@@ -1078,15 +1078,16 @@
    "notes": [
     "**Sleep aid:** see a doctor if sleeplessness lasts **more than 2 weeks**. Take only with time for a full night's sleep.",
     "**Pregnancy products:** take daily (not as needed), on an empty stomach, swallow whole.",
-    "Do not combine two doxylamine products."
+    "Do not combine two doxylamine products.",
+    "**Sleep guideline:** AASM 2017 advises against diphenhydramine for insomnia (weak recommendation); the same anticholinergic concerns reasonably extend to doxylamine, a related drug."
    ]
   },
   "lai": null,
   "special": {
    "pregnancy": "**Doxylamine–pyridoxine is made for pregnancy**; studies show no increased risk of malformations. NICE notes the benefit evidence is low quality. OTC sleep aid: ask a clinician first.",
    "lactation": "Passes into milk; infants may be irritable, excitable or sedated. The pregnancy-nausea label advises **not to breastfeed** while taking it.",
-   "renal": "",
-   "hepatic": "",
+   "renal": " **Use with caution:** not studied; metabolites could build up, and the dose may need adjusting (Irish SmPC, doxylamine–pyridoxine).",
+   "hepatic": " **Use with caution:** not studied; metabolism could be slower, and the dose may need adjusting (Irish SmPC, doxylamine–pyridoxine).",
    "elderly": "**Avoid** (AGS Beers 2023): strongly anticholinergic; confusion, constipation, falls, delirium.",
    "pediatric": "OTC: **not under 12**. Fatal overdoses have been reported in children."
   },
@@ -1099,7 +1100,7 @@
    "serious": [
     "Falls and accidents, especially with alcohol or sedatives",
     "Confusion or delirium, mainly in older adults",
-    "**Overdose:** can cause seizures, **rhabdomyolysis** with kidney failure, and death"
+    "**Overdose:** restlessness, dry mouth, large pupils, sleepiness, confusion, fast pulse, **seizures, rhabdomyolysis, death**; signs may be delayed with modified-release tablets. **Call for senior help and follow the hospital protocol or poison centre**; check CK and kidney function."
    ]
   },
   "profile": {
@@ -1124,9 +1125,7 @@
   "pk": {
    "half": "About 12.6 hours (Diclegis data)",
    "notes": [
-    "Delayed-release Diclegis peaks about 7.2 to 7.8 hours after a dose; food delays it further.",
-    "**Sleep guideline:** AASM 2017 advises against diphenhydramine for insomnia (weak recommendation); the same anticholinergic concerns reasonably extend to doxylamine, a related drug.",
-    "**Overdose:** restlessness, dry mouth, large pupils, sleepiness, confusion, fast pulse, seizures; signs may be delayed with modified-release tablets. Check CK and kidney function; supportive care, activated charcoal where appropriate, poison centre."
+    "Delayed-release Diclegis peaks about 7.2 to 7.8 hours after a dose; food delays it further."
    ]
   },
   "notes": [],
@@ -1164,6 +1163,11 @@
    {
     "label": "Doxylamine overdose with rhabdomyolysis: case and review (PMC)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10423311",
+    "date": "2026-12"
+   },
+   {
+    "label": "Doxylamine/pyridoxine Exeltis 10 mg/10 mg SmPC, Irish HPRA (2026)",
+    "url": "https://assets.hpra.ie/products/Human/36868/Licence_PA22998-001-001_27032026114503.pdf",
     "date": "2026-12"
    }
   ]

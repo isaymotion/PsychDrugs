@@ -277,6 +277,30 @@ window.PD_MNEM = {
   "su-mn-6": {
    "topic": "interactions",
    "fact": "Stopping smoking raised clozapine levels by a mean of 72%; nicotine replacement does not keep levels down."
+  },
+  "se-mn-1": {
+   "topic": "sidefx",
+   "fact": "VMAT2 inhibitors can cause low mood and suicidal thoughts, sleepiness, parkinsonism and QT prolongation."
+  },
+  "se-mn-2": {
+   "topic": "emergency",
+   "fact": "Physostigmine needs an ECG first, a slow injection on a cardiac monitor and atropine at the bedside."
+  },
+  "se-mn-3": {
+   "topic": "monitoring",
+   "fact": "With dopamine agonists, ask about impulsive urges, sudden sleep, psychotic symptoms and dizziness on standing."
+  },
+  "se-mn-4": {
+   "topic": "interactions",
+   "fact": "Safinamide is contraindicated with certain opioids, dextromethorphan, several antidepressants and stimulants."
+  },
+  "se-mn-5": {
+   "topic": "monitoring",
+   "fact": "Metformin needs kidney function checks, carries a boxed warning for lactic acidosis and can lower vitamin B12."
+  },
+  "se-mn-6": {
+   "topic": "boxed",
+   "fact": "Semaglutide is contraindicated with medullary thyroid carcinoma or MEN 2 and needs watching for pancreas, anaesthesia and eye problems."
   }
  },
  "items": [
@@ -2607,6 +2631,234 @@ window.PD_MNEM = {
    "note": "These are examples, not every CYP3A4 inhibitor or inducer. The first three words keep levels up; the cars take them away.",
    "lib": [
     "target:cyp3a4"
+   ]
+  },
+  {
+   "id": "mnse-1",
+   "kind": "app",
+   "cls": "sideeffect",
+   "topic": "boxed",
+   "form": "rule",
+   "title": "Promethazine: the two boxed warnings",
+   "phrase": "Under two, never; injected, think gangrene",
+   "points": [
+    "Under 2 years: contraindicated, fatal respiratory depression",
+    "Injection by any route: severe tissue injury and gangrene",
+    "Deep IM is preferred; IV only if unavoidable, diluted",
+    "Contraindicated: subcutaneous, intra-arterial, or IV above 1 mg/mL"
+   ],
+   "fact": "Promethazine is boxed for fatal respiratory depression under 2 years and for severe tissue injury with injection.",
+   "note": "US label. At 2 years and over, caution still applies.",
+   "from": [
+    "promethazine"
+   ]
+  },
+  {
+   "id": "mnse-2",
+   "kind": "app",
+   "cls": "sideeffect",
+   "topic": "use",
+   "form": "rule",
+   "title": "Hydroxyzine: three contraindications",
+   "phrase": "Rhythm, Womb, Allergy",
+   "points": [
+    "Rhythm: prolonged QT interval",
+    "Womb: early pregnancy",
+    "Allergy: to hydroxyzine, cetirizine or levocetirizine"
+   ],
+   "fact": "Hydroxyzine is contraindicated with a prolonged QT interval, in early pregnancy and with allergy to it, cetirizine or levocetirizine.",
+   "note": "US labels. They also say it should not be given to nursing mothers. EU and UK also contraindicate it with any QT risk factor.",
+   "from": [
+    "hydroxyzine"
+   ]
+  },
+  {
+   "id": "mnse-3",
+   "kind": "app",
+   "cls": "sideeffect",
+   "topic": "interactions",
+   "form": "rule",
+   "title": "Rasagiline: washout gaps",
+   "phrase": "Two weeks going out, five weeks after fluoxetine",
+   "points": [
+    "After rasagiline, wait 14 days before another MAOI",
+    "Also 14 days before pethidine, tramadol, methadone or propoxyphene",
+    "Also 14 days before SSRIs, SNRIs, and tricyclic, tetracyclic or trazodone-type antidepressants",
+    "After fluoxetine, wait at least 5 weeks before rasagiline"
+   ],
+   "fact": "Wait 14 days after rasagiline before MAOIs, certain opioids or antidepressants, and at least 5 weeks after fluoxetine before rasagiline.",
+   "note": "US label. The opioids and MAOIs are contraindicated; the antidepressants are not recommended. Also contraindicated: St John's wort, cyclobenzaprine and dextromethorphan.",
+   "from": [
+    "rasagiline"
+   ]
+  },
+  {
+   "id": "mnse-4",
+   "kind": "app",
+   "cls": "sideeffect",
+   "topic": "sidefx",
+   "form": "acronym",
+   "title": "Dantrolene: main dangers",
+   "phrase": "LIMP",
+   "letters": [
+    [
+     "L",
+     "Liver injury, including fatal hepatitis (boxed for capsules)"
+    ],
+    [
+     "I",
+     "IV drug leaking from the vein causes tissue necrosis"
+    ],
+    [
+     "M",
+     "Muscle weakness, including breathing and swallowing"
+    ],
+    [
+     "P",
+     "Potassium rises and circulation collapses with IV dantrolene plus calcium channel blockers"
+    ]
+   ],
+   "fact": "Dantrolene can cause liver injury and breathing muscle weakness; IV drug can cause tissue necrosis if it leaks and, with calcium channel blockers, cardiovascular collapse.",
+   "note": "Use in neuroleptic malignant syndrome is off-label and never replaces stopping the antipsychotic and supportive care. In an emergency, call for senior help and follow the hospital protocol or poison centre.",
+   "from": [
+    "dantrolene"
+   ]
+  },
+  {
+   "id": "mnse-5",
+   "kind": "app",
+   "cls": "sideeffect",
+   "topic": "special",
+   "form": "rule",
+   "title": "Amantadine: three things to hold in mind",
+   "phrase": "Kidneys set the dose, stopping needs care, watch the mind",
+   "points": [
+    "Dose by creatinine clearance; it accumulates in kidney disease",
+    "Extended-release forms: contraindicated with clearance below 15",
+    "Do not stop abruptly: NMS-like syndrome or parkinsonian crisis",
+    "Watch for suicidal thoughts, psychosis and impulse urges"
+   ],
+   "fact": "Amantadine is dosed by kidney function, should not be stopped abruptly and can cause psychiatric harm.",
+   "from": [
+    "amantadine"
+   ]
+  },
+  {
+   "id": "mnse-6",
+   "kind": "app",
+   "cls": "sideeffect",
+   "topic": "monitoring",
+   "form": "acronym",
+   "title": "Bromocriptine: ergot safety checks",
+   "phrase": "ECHO",
+   "letters": [
+    [
+     "E",
+     "Echocardiogram before starting, then every 6 to 12 months"
+    ],
+    [
+     "C",
+     "Contraindicated with a history of heart valve disease or of fibrosis (pericardial, lung, pleural or retroperitoneal)"
+    ],
+    [
+     "H",
+     "Hypertension that is uncontrolled is a contraindication; fainting on standing can occur"
+    ],
+    [
+     "O",
+     "Other ergot alkaloids: allergy to them bars it; combining is not recommended"
+    ]
+   ],
+   "fact": "Bromocriptine is an ergot that needs an echocardiogram and is contraindicated with valve disease, fibrosis or uncontrolled hypertension.",
+   "note": "US label. It can also worsen psychosis. Not the full list of contraindications.",
+   "from": [
+    "bromocriptine"
+   ]
+  },
+  {
+   "id": "mnse-7",
+   "kind": "app",
+   "cls": "sideeffect",
+   "topic": "sidefx",
+   "form": "sentence",
+   "title": "Ondansetron: what to check",
+   "phrase": "Quell Sickness, But Ask",
+   "letters": [
+    [
+     "Q",
+     "QT prolongation and torsade, dose dependent"
+    ],
+    [
+     "S",
+     "Serotonin syndrome, mostly with other serotonergic drugs"
+    ],
+    [
+     "B",
+     "Bowels: constipation and hidden ileus, a particular concern on clozapine"
+    ],
+    [
+     "A",
+     "Apomorphine is contraindicated: profound low blood pressure"
+    ]
+   ],
+   "fact": "Ondansetron can prolong the QT interval, cause serotonin syndrome, hide ileus and must not be combined with apomorphine.",
+   "from": [
+    "ondansetron"
+   ]
+  },
+  {
+   "id": "mnse-8",
+   "kind": "app",
+   "cls": "sideeffect",
+   "topic": "special",
+   "form": "acronym",
+   "title": "Phentermine-topiramate: before and during",
+   "phrase": "TRIM",
+   "letters": [
+    [
+     "T",
+     "Teratogenic (oral clefts): contraindicated in pregnancy; test before and monthly"
+    ],
+    [
+     "R",
+     "REMS: dispensed only by certified pharmacies"
+    ],
+    [
+     "I",
+     "Intraocular risk: contraindicated in glaucoma; acute myopia and angle closure"
+    ],
+    [
+     "M",
+     "Mood and suicidal thoughts: the entry says to stop if they appear"
+    ]
+   ],
+   "fact": "Phentermine-topiramate is contraindicated in pregnancy and glaucoma, is under a REMS and needs mood monitoring.",
+   "note": "US label. Not the full list: also contraindicated with MAOIs (and within 14 days of one) and in hyperthyroidism; bicarbonate needs checking; the top dose is tapered because of seizure risk.",
+   "from": [
+    "phentermine-topiramate"
+   ]
+  },
+  {
+   "id": "mnse-9",
+   "kind": "app",
+   "cls": "sideeffect",
+   "topic": "names",
+   "form": "rule",
+   "title": "How valbenazine differs from the two tetrabenazines",
+   "phrase": "Tetrabenazines forbid, valbenazine mostly adjusts",
+   "points": [
+    "Deutetrabenazine and tetrabenazine: MAOIs and reserpine contraindicated",
+    "Both: contraindicated in liver impairment",
+    "Both: in Huntington disease, contraindicated if suicidal or depression is untreated or inadequately treated",
+    "Valbenazine: avoid MAOIs; not with reserpine or a tetrabenazine; 40 mg in moderate or severe liver impairment",
+    "Valbenazine: its Huntington box states no contraindication"
+   ],
+   "fact": "Deutetrabenazine and tetrabenazine carry contraindications that valbenazine does not list; valbenazine instead has cautions and dose limits.",
+   "note": "US labels. Tetrabenazine says actively suicidal. All three have a boxed warning about depression and suicidality in Huntington disease, and neuroleptic malignant syndrome is a serious effect of all three. Fewer listed contraindications for valbenazine does not mean no risk.",
+   "from": [
+    "deutetrabenazine",
+    "tetrabenazine",
+    "valbenazine"
    ]
   },
   {

@@ -29412,7 +29412,8 @@ window.PD_LEARN = {
          "buprenorphine-naloxone": "Avoid if severe; moderate: not for induction",
          "buprenorphine-er": "Not recommended if moderate or severe",
          "fentanyl": "Patch: half if mild or moderate; avoid if severe",
-         "naltrexone": "Not in acute hepatitis or liver failure; avoid in decompensated cirrhosis; tablet exposure rises 5 to 10-fold in cirrhosis"
+         "naltrexone": "Not in acute hepatitis or liver failure; avoid in decompensated cirrhosis; tablet exposure rises 5 to 10-fold in cirrhosis",
+         "naltrexone-er": "Not in acute hepatitis or liver failure; avoid in decompensated cirrhosis; unchanged levels in Child-Pugh A or B are not proof of safety"
         }
        },
        {
@@ -29436,7 +29437,6 @@ window.PD_LEARN = {
         "label": "No dose change stated (severe may be unstudied)",
         "drugs": {
          "acamprosate": "Child-Pugh A or B",
-         "naltrexone-er": "A or B; stop if acute hepatitis; guidelines: not in liver failure",
          "thiamine": "Not formally studied",
          "varenicline": ""
         }
@@ -30136,6 +30136,3460 @@ window.PD_LEARN = {
       "note": "Not the full list. Other medicines, such as theophylline, can be affected too.",
       "from": [
        "nicotine"
+      ]
+     }
+    ]
+   }
+  },
+  "sideeffect": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "rxActs": true,
+   "boxed": {
+    "sharedLabel": "No shared box",
+    "shared": "There is **no box for the whole class**. 7 of the 26 drugs here have a US boxed warning, about different dangers; only the three VMAT2 inhibitors share a theme, and even their boxes differ. **No box does not mean no serious risk**: physostigmine can cause slow pulse, seizures and asystole, hydroxyzine can prolong the QT interval, and phentermine-topiramate is contraindicated in pregnancy.",
+    "exceptions": [
+     {
+      "drugs": [
+       "deutetrabenazine",
+       "tetrabenazine"
+      ],
+      "text": "**Depression and suicidal thoughts and behaviour in Huntington disease.** Contraindicated in that disease if the patient is suicidal (tetrabenazine: actively suicidal) or depression is untreated or inadequately treated. Monitor closely."
+     },
+     {
+      "drugs": [
+       "valbenazine"
+      ],
+      "text": "**Huntington disease**: VMAT2 inhibitors can increase the risk of depression and suicidal thoughts. Weigh this against the need to treat chorea and monitor closely. This box states no contraindication."
+     },
+     {
+      "drugs": [
+       "dantrolene"
+      ],
+      "text": "**Capsules**: liver injury, including **fatal hepatitis**. Risk is much higher at 800 mg a day or more than at up to 400 mg, and in women, people over 35 and those on other medicines."
+     },
+     {
+      "drugs": [
+       "promethazine"
+      ],
+      "text": "Two warnings: **contraindicated under 2 years** (fatal respiratory depression; caution at 2 and over), and **severe tissue injury and gangrene** with injection by any route."
+     },
+     {
+      "drugs": [
+       "metformin"
+      ],
+      "text": "**Lactic acidosis**, sometimes fatal: kidney or liver impairment, age 65 or over, iodinated contrast, surgery, hypoxia, heavy alcohol use and some drugs raise the risk."
+     },
+     {
+      "drugs": [
+       "semaglutide"
+      ],
+      "text": "**Thyroid C-cell tumours** in rodents (human relevance unknown). Contraindicated with a personal or family history of medullary thyroid carcinoma or MEN 2."
+     }
+    ],
+    "none": [
+     "amantadine",
+     "benztropine",
+     "biperiden",
+     "bromocriptine",
+     "carbidopa-levodopa",
+     "cyproheptadine",
+     "diphenhydramine",
+     "doxylamine",
+     "dronabinol",
+     "hydroxyzine",
+     "ondansetron",
+     "orlistat",
+     "phentermine-topiramate",
+     "physostigmine",
+     "pramipexole",
+     "rasagiline",
+     "ropinirole",
+     "safinamide",
+     "trihexyphenidyl"
+    ],
+    "sources": [
+     {
+      "label": "Austedo and Austedo XR label, DailyMed (revised 2/2025)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ea3c60a-45c7-44cc-afc2-d87fa53993c0"
+     },
+     {
+      "label": "Xenazine label, reproduced by Drugs.com (revised 8/2026)",
+      "url": "https://drugs.com/pro/xenazine.html"
+     },
+     {
+      "label": "Ingrezza prescribing information (Neurocrine, revised 04/2026)",
+      "url": "https://pi.neurocrine.com/ingrezza/INGREZZA-Full-Prescribing-Information.pdf"
+     },
+     {
+      "label": "Dantrolene sodium capsules label, Amneal, DailyMed (revised 3/2026)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3c45b27-f786-456e-95d6-2e38ef36190a"
+     },
+     {
+      "label": "Promethazine injection label, DailyMed (revised 12/2023)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c525cb2c-9a01-4a9b-ad2c-08630719953d"
+     },
+     {
+      "label": "Metformin tablets label, DailyMed (revised 04/2026)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2387a618-24d8-4813-aa83-9114edb35374"
+     },
+     {
+      "label": "Wegovy injection and tablets label, DailyMed (revised 6/2026)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+     }
+    ]
+   },
+   "mustKnow": [
+    {
+     "id": "se-mk-01",
+     "title": "Movement problems and the drugs named for them",
+     "text": "**Acute dystonia**: an injected {{anticholinergic}} (benztropine, biperiden) or {{diphenhydramine}} (off-label). Laryngeal dystonia is an emergency: call for senior help and follow the hospital protocol. **Parkinsonism**: an anticholinergic or {{amantadine}}. **Akathisia**: no drug on this shelf is a proven answer. The Irish label of prolonged-release biperiden lists akathisia as a use; a network meta-analysis does {{not recommend}} cyproheptadine. **Tardive dyskinesia**: valbenazine or deutetrabenazine, which are {{VMAT2}} inhibitors. Anticholinergics are not for it: benztropine can {{worsen}} it.",
+     "drugs": [
+      "benztropine",
+      "biperiden",
+      "trihexyphenidyl",
+      "diphenhydramine",
+      "amantadine",
+      "cyproheptadine",
+      "valbenazine",
+      "deutetrabenazine"
+     ],
+     "sources": [
+      {
+       "label": "Benztropine mesylate injection (Zydus, DailyMed, revised October 2022)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ecaeaadf-0847-4605-a205-a674f75f8bb2"
+      },
+      {
+       "label": "Akineton 2 mg tablets and 5 mg/mL injection, Swedish MPA SmPC (revised 2018-08-24; machine-translated text)",
+       "url": "https://docetp.mpa.se/LMF/Akineton%20tablet,%20solution%20for%20injection%20SmPC_09001bee807a18b5.pdf"
+      },
+      {
+       "label": "Trihexyphenidyl tablets (NATCO / Bionpharma) professional label, Drugs.com page updated Jul 7, 2025",
+       "url": "https://www.drugs.com/pro/trihexyphenidyl.html"
+      },
+      {
+       "label": "Diphenhydramine HCl injection (Fresenius Kabi prefilled syringes, DailyMed, revised November 2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d1aa0e2-036d-4382-a458-fc0300dba7cb"
+      },
+      {
+       "label": "Amantadine hydrochloride capsules label, DailyMed (updated 7/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8e578f11-6112-4a1f-8de4-a76870bb62c7"
+      },
+      {
+       "label": "Cyproheptadine tablets label, DailyMed (revised 10/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c0b47c0-ecd2-450f-9dcb-c262db92866e"
+      },
+      {
+       "label": "Ingrezza prescribing information (Neurocrine, revised 04/2026)",
+       "url": "https://pi.neurocrine.com/ingrezza/INGREZZA-Full-Prescribing-Information.pdf"
+      },
+      {
+       "label": "Austedo and Austedo XR label, DailyMed (revised 2/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ea3c60a-45c7-44cc-afc2-d87fa53993c0"
+      },
+      {
+       "label": "Akineton Retard 4 mg prolonged-release tablets, Irish HPRA licence/SmPC (17 Dec 2020)",
+       "url": "https://assets.hpra.ie/products/Human/25754/Licence_PA1253-002-001_17122020173233.pdf"
+      },
+      {
+       "label": "Network meta-analysis: akathisia treatments",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10921255"
+      },
+      {
+       "label": "StatPearls: Dystonic Reactions (page dated 11/19/2020)",
+       "url": "https://www.statpearls.com/articlelibrary/viewarticle/30350"
+      }
+     ]
+    },
+    {
+     "id": "se-mk-02",
+     "title": "Anticholinergic harm and physostigmine",
+     "text": "Dry mouth, retention, {{ileus}}, confusion and {{heat stroke}}; more with other anticholinergics (clozapine counts). Beers 2023: avoid benztropine and trihexyphenidyl in older adults. Both can be {{misused}}. Narrow-angle {{glaucoma}} contraindicates biperiden and trihexyphenidyl; benztropine is contraindicated under 3 years. Do not stop trihexyphenidyl suddenly. **Physostigmine** reverses anticholinergic {{delirium}}, was never FDA-approved and can cause {{slow pulse}}, seizures and asystole: ECG first, give slowly on a cardiac monitor, atropine at the bedside, {{not}} with tricyclic overdose or wide QRS. Call for senior help; follow the hospital protocol or poison centre.",
+     "drugs": [
+      "benztropine",
+      "biperiden",
+      "trihexyphenidyl",
+      "physostigmine"
+     ],
+     "sources": [
+      {
+       "label": "Benztropine mesylate injection (Zydus, DailyMed, revised October 2022)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ecaeaadf-0847-4605-a205-a674f75f8bb2"
+      },
+      {
+       "label": "Akineton 2 mg tablets and 5 mg/mL injection, Swedish MPA SmPC (revised 2018-08-24; machine-translated text)",
+       "url": "https://docetp.mpa.se/LMF/Akineton%20tablet,%20solution%20for%20injection%20SmPC_09001bee807a18b5.pdf"
+      },
+      {
+       "label": "Trihexyphenidyl tablets (NATCO / Bionpharma) professional label, Drugs.com page updated Jul 7, 2025",
+       "url": "https://www.drugs.com/pro/trihexyphenidyl.html"
+      },
+      {
+       "label": "Philippine National Formulary Essential Medicines List, 8th ed. (as of 2 November 2022)",
+       "url": "https://www.philhealth.gov.ph/partners/providers/pdf/PNF-EML_11022022.pdf"
+      },
+      {
+       "label": "Physostigmine salicylate label, Akorn (unapproved drug, revised 9/2022)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=a7d04b2c-fe34-480d-8f7c-7cbcf447a70b&type=pdf"
+      },
+      {
+       "label": "Missouri Poison Center: anticholinergic delirium (updated March 2026)",
+       "url": "https://missouripoisoncenter.org/updated-treatment-for-anticholinergic-delirium-physostigmine-rivastigmine/"
+      },
+      {
+       "label": "ASHP shortage detail: physostigmine injection (updated 13 August 2026)",
+       "url": "https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=721&loginreturnUrl=SSOCheckOnly"
+      }
+     ]
+    },
+    {
+     "id": "se-mk-03",
+     "title": "Sedating antihistamines",
+     "text": "Beers 2023: {{avoid}} doxylamine, diphenhydramine, hydroxyzine and cyproheptadine in older adults. Diphenhydramine is strongly {{anticholinergic}}; overdose in children can cause {{convulsions}} and death. Hydroxyzine can prolong the {{QT interval}}; contraindicated with a prolonged QT and in {{early pregnancy}}. EU and UK: at most {{100 mg}} a day in adults; older people avoid, or at most 50 mg if unavoidable. Promethazine is boxed: never under {{2 years}}, and injection can cause {{gangrene}}.",
+     "drugs": [
+      "diphenhydramine",
+      "doxylamine",
+      "hydroxyzine",
+      "promethazine",
+      "cyproheptadine"
+     ],
+     "sources": [
+      {
+       "label": "Diphenhydramine HCl injection (Fresenius Kabi prefilled syringes, DailyMed, revised November 2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d1aa0e2-036d-4382-a458-fc0300dba7cb"
+      },
+      {
+       "label": "Unisom SleepTabs Drug Facts, DailyMed (updated 3/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ae32d74-76a0-47e2-9e5c-812426413c4e"
+      },
+      {
+       "label": "Hydroxyzine HCl tablets label, DailyMed (A-S Medication Solutions), updated Sept 2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d2e63c6-993c-42b9-91a0-616246789a7b"
+      },
+      {
+       "label": "Promethazine injection label, DailyMed (revised 12/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c525cb2c-9a01-4a9b-ad2c-08630719953d"
+      },
+      {
+       "label": "Cyproheptadine tablets label, DailyMed (revised 10/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c0b47c0-ecd2-450f-9dcb-c262db92866e"
+      },
+      {
+       "label": "AGS Beers Criteria 2023, pocket card",
+       "url": "https://gwep.usc.edu/wp-content/uploads/2023/11/AGS-2023-BEERS-Pocket-PRINTABLE.pdf"
+      },
+      {
+       "label": "EMA: new restrictions on hydroxyzine and heart rhythm (2015)",
+       "url": "https://www.ema.europa.eu/en/news/new-restrictions-minimise-risks-effects-heart-rhythm-hydroxyzine-containing-medicines"
+      },
+      {
+       "label": "AGS Beers Criteria 2023 (full article, open copy)",
+       "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf"
+      }
+     ]
+    },
+    {
+     "id": "se-mk-04",
+     "title": "Cyproheptadine",
+     "text": "An antihistamine that also blocks {{serotonin}} receptors. In serotonin syndrome it is {{off-label}}, an add-on to {{stopping}} serotonergic drugs and supportive care, and efficacy is {{not proven}}. It may undo an {{antidepressant}} effect. Contraindications include {{MAOIs}}, breastfeeding, angle-closure glaucoma and, on the label, elderly or debilitated patients. Serotonin syndrome is an emergency: call for senior help and follow the hospital protocol or poison centre.",
+     "drugs": [
+      "cyproheptadine"
+     ],
+     "sources": [
+      {
+       "label": "Cyproheptadine tablets label, DailyMed (revised 10/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c0b47c0-ecd2-450f-9dcb-c262db92866e"
+      },
+      {
+       "label": "Serotonin syndrome treated with cyproheptadine: retrospective series",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11142004"
+      },
+      {
+       "label": "Case report: reversal of fluoxetine effect by cyproheptadine",
+       "url": "https://pesquisa.bvsalud.org/bvsiec/resource/pt/mdl-2016249"
+      }
+     ]
+    },
+    {
+     "id": "se-mk-05",
+     "title": "Dopaminergic drugs",
+     "text": "Ask about {{hallucinations}}, {{impulse control}} problems, sudden {{sleep}} and dizziness on standing. Most entries warn against {{sudden stopping}}: fever and rigidity like NMS can follow, an emergency; call for senior help and follow the hospital protocol. **Amantadine** is dosed by {{kidney function}} and lists suicide attempts and psychosis. **Levodopa** and **safinamide** are generally avoided in major {{psychotic}} disorder, **rasagiline** should ordinarily not be used, and bromocriptine is not recommended in severe psychotic disorders.",
+     "drugs": [
+      "amantadine",
+      "bromocriptine",
+      "carbidopa-levodopa",
+      "pramipexole",
+      "rasagiline",
+      "ropinirole",
+      "safinamide"
+     ],
+     "sources": [
+      {
+       "label": "Amantadine hydrochloride capsules label, DailyMed (updated 7/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8e578f11-6112-4a1f-8de4-a76870bb62c7"
+      },
+      {
+       "label": "Parlodel prescribing information (revised 6/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017962s080s089lbl.pdf"
+      },
+      {
+       "label": "Sinemet tablets label, DailyMed (revised 7/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b17b028-964a-473c-823d-81423535bd66"
+      },
+      {
+       "label": "Pramipexole tablets label, Drugs.com copy (revised 3/2026)",
+       "url": "https://drugs.com/pro/pramipexole.html"
+      },
+      {
+       "label": "Azilect label, DailyMed (revised 6/2020)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60"
+      },
+      {
+       "label": "Ropinirole tablets label, DailyMed (revised 1/2022)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=febd4b37-6039-5522-e053-6394a90a855f"
+      },
+      {
+       "label": "Xadago prescribing information, Supernus (revised 8/2021)",
+       "url": "https://www.supernus.com/xadago-prescribing-information.pdf"
+      }
+     ]
+    },
+    {
+     "id": "se-mk-06",
+     "title": "MAO-B inhibitors",
+     "text": "Rasagiline and safinamide both contraindicate other MAOIs, {{tramadol}}, methadone, pethidine and {{dextromethorphan}}. **Safinamide** also contraindicates {{SNRIs}}, tricyclics, methylphenidate and {{amphetamine}}; SSRIs are not contraindicated: lowest effective dose, and watch for {{serotonin syndrome}}. **Rasagiline**: SSRIs, SNRIs and tricyclics are {{not recommended}}; wait at least {{5 weeks}} after fluoxetine. No tyramine diet, but avoid {{very high}}-tyramine foods.",
+     "drugs": [
+      "rasagiline",
+      "safinamide"
+     ],
+     "sources": [
+      {
+       "label": "Azilect label, DailyMed (revised 6/2020)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60"
+      },
+      {
+       "label": "Xadago prescribing information, Supernus (revised 8/2021)",
+       "url": "https://www.supernus.com/xadago-prescribing-information.pdf"
+      }
+     ]
+    },
+    {
+     "id": "se-mk-07",
+     "title": "VMAT2 inhibitors",
+     "text": "Boxed for depression and suicidality in {{Huntington}} disease. Watch {{sleepiness}}, parkinsonism and the {{QT interval}}. **CYP2D6** limits: deutetrabenazine {{36 mg}} and tetrabenazine {{50 mg}} a day with strong inhibitors; valbenazine {{40 mg}}. Deutetrabenazine and tetrabenazine contraindicate {{MAOIs}}, reserpine and a second VMAT2 inhibitor. Both are contraindicated in {{liver impairment}}. Valbenazine: avoid MAOIs; do not combine it with tetrabenazine or deutetrabenazine (their labels name it) or with reserpine.",
+     "drugs": [
+      "deutetrabenazine",
+      "tetrabenazine",
+      "valbenazine"
+     ],
+     "sources": [
+      {
+       "label": "Austedo and Austedo XR label, DailyMed (revised 2/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ea3c60a-45c7-44cc-afc2-d87fa53993c0"
+      },
+      {
+       "label": "Xenazine label, reproduced by Drugs.com (revised 8/2026)",
+       "url": "https://drugs.com/pro/xenazine.html"
+      },
+      {
+       "label": "Ingrezza prescribing information (Neurocrine, revised 04/2026)",
+       "url": "https://pi.neurocrine.com/ingrezza/INGREZZA-Full-Prescribing-Information.pdf"
+      }
+     ]
+    },
+    {
+     "id": "se-mk-08",
+     "title": "NMS: dantrolene and bromocriptine",
+     "text": "Both are {{off-label}} and go on top of {{stopping}} the antipsychotic and giving supportive care; they never replace it. Dantrolene evidence is {{case reports}} only; capsules are boxed for {{liver}} injury, and it causes {{weakness}}, including breathing muscles. Bromocriptine is an {{ergot}}: hypotension, valve disease, worse psychosis. NMS is an emergency: call for senior help and follow the hospital protocol.",
+     "drugs": [
+      "dantrolene",
+      "bromocriptine"
+     ],
+     "sources": [
+      {
+       "label": "Dantrolene sodium capsules label, Amneal, DailyMed (revised 3/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3c45b27-f786-456e-95d6-2e38ef36190a"
+      },
+      {
+       "label": "Parlodel prescribing information (revised 6/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017962s080s089lbl.pdf"
+      },
+      {
+       "label": "Reulbach 2007, dantrolene in NMS: reanalysis of case reports (Critical Care)",
+       "url": "https://link.springer.com/doi/10.1186/cc5148"
+      },
+      {
+       "label": "Ware et al. 2018: neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+       "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/"
+      }
+     ]
+    },
+    {
+     "id": "se-mk-09",
+     "title": "Drugs against weight gain",
+     "text": "**Metformin**: check {{eGFR}} (contraindicated below 30); boxed for {{lactic acidosis}}; watch B12. **Semaglutide**: boxed for {{thyroid}} C-cell tumours (not with a personal or family history of medullary thyroid carcinoma or MEN 2); pancreatitis, gallbladder disease, {{slower stomach emptying}} (tell the anaesthetist). **Phentermine-topiramate**: contraindicated in {{pregnancy}}, under a {{REMS}}; watch mood and suicidal thoughts. **Orlistat**: case reports of weaker effect of {{psychotropics}}.",
+     "drugs": [
+      "metformin",
+      "orlistat",
+      "phentermine-topiramate",
+      "semaglutide"
+     ],
+     "sources": [
+      {
+       "label": "Metformin tablets label, DailyMed (revised 04/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2387a618-24d8-4813-aa83-9114edb35374"
+      },
+      {
+       "label": "Orlistat 120 mg capsule label (revised 9/2026), Drugs.com",
+       "url": "https://drugs.com/pro/orlistat-capsules.html"
+      },
+      {
+       "label": "Qsymia prescribing information, FDA (revised 3/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022580s032lbl.pdf"
+      },
+      {
+       "label": "Wegovy injection and tablets label, DailyMed (revised 6/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+      },
+      {
+       "label": "Orlistat 120 mg SmPC, UK (EMC)",
+       "url": "https://www.medicines.org.uk/emc/product/2592/smpc"
+      }
+     ]
+    },
+    {
+     "id": "se-mk-10",
+     "title": "Ondansetron and dronabinol",
+     "text": "**Ondansetron** can prolong the {{QT interval}}, cause {{serotonin syndrome}} and hide ileus: ask about bowels on {{clozapine}}. Never with {{apomorphine}}. **Dronabinol** can worsen {{mania}}, depression or schizophrenia: its entry says to avoid it with a psychiatric history and, if it cannot be avoided, monitor closely. Its oral solution contains {{alcohol}}: not with disulfiram or metronidazole.",
+     "drugs": [
+      "dronabinol",
+      "ondansetron"
+     ],
+     "sources": [
+      {
+       "label": "Marinol label (revised 3/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/018651s036lbl.pdf"
+      },
+      {
+       "label": "Zofran tablets, ODT and oral solution label, FDA (revised 2/2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020103s039%2C020605s023%2C020781s023lbl.pdf"
+      },
+      {
+       "label": "FDA safety communication: clozapine and constipation (2020)",
+       "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "label": "US boxed warning",
+     "drugs": [
+      "deutetrabenazine",
+      "tetrabenazine",
+      "valbenazine",
+      "dantrolene",
+      "promethazine",
+      "metformin",
+      "semaglutide"
+     ]
+    },
+    {
+     "label": "Rated high for anticholinergic burden",
+     "drugs": [
+      "benztropine",
+      "biperiden",
+      "trihexyphenidyl",
+      "cyproheptadine",
+      "diphenhydramine",
+      "doxylamine",
+      "promethazine"
+     ]
+    },
+    {
+     "label": "Labelled for tardive dyskinesia",
+     "drugs": [
+      "deutetrabenazine",
+      "valbenazine"
+     ]
+    },
+    {
+     "label": "VMAT2 inhibitor",
+     "drugs": [
+      "deutetrabenazine",
+      "tetrabenazine",
+      "valbenazine"
+     ]
+    },
+    {
+     "label": "MAO-B inhibitor",
+     "drugs": [
+      "rasagiline",
+      "safinamide"
+     ]
+    },
+    {
+     "label": "Do not stop suddenly or cut fast",
+     "drugs": [
+      "trihexyphenidyl",
+      "amantadine",
+      "carbidopa-levodopa",
+      "phentermine-topiramate",
+      "pramipexole",
+      "rasagiline",
+      "ropinirole",
+      "safinamide",
+      "bromocriptine"
+     ]
+    }
+   ],
+   "familyRule": "**Which drug belongs to which problem in the entries**: anticholinergics and diphenhydramine for dystonia, anticholinergics or amantadine for parkinsonism, VMAT2 inhibitors for tardive dyskinesia. Each brings its own harm: **anticholinergics** confuse, constipate and overheat; **antihistamines** sedate; **dopaminergic drugs** can cause psychosis and urges; **MAO-B inhibitors** bring serious interactions; **VMAT2 inhibitors** can depress mood. Dantrolene, antiemetics and weight drugs each need their own checks.",
+   "receptors": [
+    {
+     "target": "Muscarinic acetylcholine receptors (antagonist)",
+     "effect": "Relief of dystonia and parkinsonism; dry mouth, retention, constipation, confusion and overheating",
+     "dim": null,
+     "note": "Benztropine, biperiden and trihexyphenidyl. Diphenhydramine, doxylamine, promethazine and cyproheptadine share this action strongly.",
+     "sources": [
+      {
+       "label": "Benztropine mesylate injection (Zydus, DailyMed, revised October 2022)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ecaeaadf-0847-4605-a205-a674f75f8bb2"
+      },
+      {
+       "label": "Akineton 2 mg tablets and 5 mg/mL injection, Swedish MPA SmPC (revised 2018-08-24; machine-translated text)",
+       "url": "https://docetp.mpa.se/LMF/Akineton%20tablet,%20solution%20for%20injection%20SmPC_09001bee807a18b5.pdf"
+      },
+      {
+       "label": "Trihexyphenidyl tablets (NATCO / Bionpharma) professional label, Drugs.com page updated Jul 7, 2025",
+       "url": "https://www.drugs.com/pro/trihexyphenidyl.html"
+      },
+      {
+       "label": "Diphenhydramine HCl injection (Fresenius Kabi prefilled syringes, DailyMed, revised November 2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d1aa0e2-036d-4382-a458-fc0300dba7cb"
+      },
+      {
+       "label": "Unisom SleepTabs Drug Facts, DailyMed (updated 3/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ae32d74-76a0-47e2-9e5c-812426413c4e"
+      },
+      {
+       "label": "Promethazine injection label, DailyMed (revised 12/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c525cb2c-9a01-4a9b-ad2c-08630719953d"
+      },
+      {
+       "label": "Cyproheptadine tablets label, DailyMed (revised 10/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c0b47c0-ecd2-450f-9dcb-c262db92866e"
+      }
+     ]
+    },
+    {
+     "target": "Cholinesterase (reversibly inhibited)",
+     "effect": "Raises acetylcholine and reverses anticholinergic delirium; slow pulse, secretions and seizures",
+     "dim": null,
+     "note": "Physostigmine.",
+     "sources": [
+      {
+       "label": "Philippine National Formulary Essential Medicines List, 8th ed. (as of 2 November 2022)",
+       "url": "https://www.philhealth.gov.ph/partners/providers/pdf/PNF-EML_11022022.pdf"
+      },
+      {
+       "label": "Physostigmine salicylate label, Akorn (unapproved drug, revised 9/2022)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=a7d04b2c-fe34-480d-8f7c-7cbcf447a70b&type=pdf"
+      },
+      {
+       "label": "Missouri Poison Center: anticholinergic delirium (updated March 2026)",
+       "url": "https://missouripoisoncenter.org/updated-treatment-for-anticholinergic-delirium-physostigmine-rivastigmine/"
+      },
+      {
+       "label": "ASHP shortage detail: physostigmine injection (updated 13 August 2026)",
+       "url": "https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=721&loginreturnUrl=SSOCheckOnly"
+      }
+     ]
+    },
+    {
+     "target": "Histamine H1 receptor (blocked)",
+     "effect": "Sedation; used for allergy, sleep, anxiety or nausea depending on the drug",
+     "dim": null,
+     "note": "Cyproheptadine, diphenhydramine, doxylamine, hydroxyzine and promethazine.",
+     "sources": [
+      {
+       "label": "Cyproheptadine tablets label, DailyMed (revised 10/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c0b47c0-ecd2-450f-9dcb-c262db92866e"
+      },
+      {
+       "label": "Diphenhydramine HCl injection (Fresenius Kabi prefilled syringes, DailyMed, revised November 2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d1aa0e2-036d-4382-a458-fc0300dba7cb"
+      },
+      {
+       "label": "Unisom SleepTabs Drug Facts, DailyMed (updated 3/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ae32d74-76a0-47e2-9e5c-812426413c4e"
+      },
+      {
+       "label": "Hydroxyzine HCl tablets label, DailyMed (A-S Medication Solutions), updated Sept 2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d2e63c6-993c-42b9-91a0-616246789a7b"
+      },
+      {
+       "label": "Promethazine injection label, DailyMed (revised 12/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c525cb2c-9a01-4a9b-ad2c-08630719953d"
+      }
+     ]
+    },
+    {
+     "target": "Serotonin receptors (blocked)",
+     "effect": "Off-label add-on in serotonin syndrome; may oppose serotonergic antidepressants",
+     "dim": null,
+     "note": "Cyproheptadine.",
+     "sources": [
+      {
+       "label": "Cyproheptadine tablets label, DailyMed (revised 10/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c0b47c0-ecd2-450f-9dcb-c262db92866e"
+      }
+     ]
+    },
+    {
+     "target": "Dopamine receptors and supply (increased dopamine action)",
+     "effect": "Better movement; psychosis, impulse control problems, sudden sleep and low standing blood pressure",
+     "dim": null,
+     "note": "Bromocriptine (D2 agonist), pramipexole and ropinirole (D2-family agonists), levodopa (precursor) and amantadine (promotes dopamine; also a weak NMDA antagonist).",
+     "sources": [
+      {
+       "label": "Amantadine hydrochloride capsules label, DailyMed (updated 7/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8e578f11-6112-4a1f-8de4-a76870bb62c7"
+      },
+      {
+       "label": "Parlodel prescribing information (revised 6/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017962s080s089lbl.pdf"
+      },
+      {
+       "label": "Sinemet tablets label, DailyMed (revised 7/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b17b028-964a-473c-823d-81423535bd66"
+      },
+      {
+       "label": "Pramipexole tablets label, Drugs.com copy (revised 3/2026)",
+       "url": "https://drugs.com/pro/pramipexole.html"
+      },
+      {
+       "label": "Ropinirole tablets label, DailyMed (revised 1/2022)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=febd4b37-6039-5522-e053-6394a90a855f"
+      }
+     ]
+    },
+    {
+     "target": "MAO-B (inhibited)",
+     "effect": "Slower dopamine breakdown; serotonin syndrome and interaction risk",
+     "dim": null,
+     "note": "Rasagiline and safinamide.",
+     "sources": [
+      {
+       "label": "Azilect label, DailyMed (revised 6/2020)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60"
+      },
+      {
+       "label": "Xadago prescribing information, Supernus (revised 8/2021)",
+       "url": "https://www.supernus.com/xadago-prescribing-information.pdf"
+      }
+     ]
+    },
+    {
+     "target": "VMAT2 (inhibited)",
+     "effect": "Less dopamine released; sleepiness, parkinsonism, depression risk",
+     "dim": null,
+     "note": "Deutetrabenazine, tetrabenazine and valbenazine.",
+     "sources": [
+      {
+       "label": "Austedo and Austedo XR label, DailyMed (revised 2/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ea3c60a-45c7-44cc-afc2-d87fa53993c0"
+      },
+      {
+       "label": "Xenazine label, reproduced by Drugs.com (revised 8/2026)",
+       "url": "https://drugs.com/pro/xenazine.html"
+      },
+      {
+       "label": "Ingrezza prescribing information (Neurocrine, revised 04/2026)",
+       "url": "https://pi.neurocrine.com/ingrezza/INGREZZA-Full-Prescribing-Information.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Ryanodine receptor in skeletal muscle (less calcium release)",
+     "effect": "Less contraction and heat; weakness",
+     "dim": null,
+     "note": "Dantrolene.",
+     "sources": [
+      {
+       "label": "Dantrolene sodium capsules label, Amneal, DailyMed (revised 3/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3c45b27-f786-456e-95d6-2e38ef36190a"
+      }
+     ]
+    },
+    {
+     "target": "Serotonin 5-HT3 receptor (antagonist)",
+     "effect": "Less nausea; constipation, QT prolongation",
+     "dim": null,
+     "note": "Ondansetron.",
+     "sources": [
+      {
+       "label": "Zofran tablets, ODT and oral solution label, FDA (revised 2/2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020103s039%2C020605s023%2C020781s023lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Cannabinoid receptors (acted on by synthetic THC)",
+     "effect": "Less nausea and more appetite; euphoria, paranoia, sedation",
+     "dim": null,
+     "note": "Dronabinol.",
+     "sources": [
+      {
+       "label": "Marinol label (revised 3/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/018651s036lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "GLP-1 receptor (agonist)",
+     "effect": "Less appetite, slower stomach emptying, more insulin when glucose is high",
+     "dim": null,
+     "note": "Semaglutide.",
+     "sources": [
+      {
+       "label": "Wegovy injection and tablets label, DailyMed (revised 6/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+      }
+     ]
+    },
+    {
+     "target": "Gut lipase (inhibited)",
+     "effect": "Less fat absorbed; oily stool and reduced absorption of some medicines",
+     "dim": null,
+     "note": "Orlistat.",
+     "sources": [
+      {
+       "label": "Orlistat 120 mg capsule label (revised 9/2026), Drugs.com",
+       "url": "https://drugs.com/pro/orlistat-capsules.html"
+      }
+     ]
+    },
+    {
+     "target": "Sympathomimetic action with carbonic anhydrase inhibition",
+     "effect": "Less appetite; faster pulse, acidosis, mood and cognitive problems",
+     "dim": null,
+     "note": "Phentermine-topiramate.",
+     "sources": [
+      {
+       "label": "Qsymia prescribing information, FDA (revised 3/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022580s032lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "No single receptor target: biguanide",
+     "effect": "Lowers glucose; used off-label against antipsychotic weight gain",
+     "dim": null,
+     "note": "Metformin.",
+     "sources": [
+      {
+       "label": "Metformin tablets label, DailyMed (revised 04/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2387a618-24d8-4813-aa83-9114edb35374"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "se-q-01",
+     "pool": "pre",
+     "topic": "Movement: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "Which of these is a VMAT2 inhibitor labelled for tardive dyskinesia?",
+     "options": [
+      {
+       "t": "Benztropine",
+       "drug": "benztropine"
+      },
+      {
+       "t": "Valbenazine",
+       "drug": "valbenazine"
+      },
+      {
+       "t": "Amantadine",
+       "drug": "amantadine"
+      },
+      {
+       "t": "Tetrabenazine",
+       "drug": "tetrabenazine"
+      }
+     ],
+     "answer": 1,
+     "why": "Deutetrabenazine carries this label too.",
+     "whyNot": [
+      "An anticholinergic, which can worsen tardive dyskinesia.",
+      "",
+      "A dopaminergic option for extrapyramidal symptoms.",
+      "A VMAT2 inhibitor labelled only for Huntington chorea."
+     ],
+     "from": [
+      "valbenazine",
+      "benztropine",
+      "amantadine",
+      "tetrabenazine"
+     ],
+     "mk": "se-mk-01"
+    },
+    {
+     "id": "se-q-02",
+     "pool": "pre",
+     "topic": "Anticholinergic effects: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "Which of these is a typical anticholinergic effect of benztropine?",
+     "options": [
+      {
+       "t": "Watery diarrhoea"
+      },
+      {
+       "t": "Excess salivation"
+      },
+      {
+       "t": "Urinary retention"
+      },
+      {
+       "t": "Heavy sweating"
+      }
+     ],
+     "answer": 2,
+     "why": "Dry mouth, blurred vision and confusion also occur.",
+     "whyNot": [
+      "It is common with metformin; benztropine constipates.",
+      "A common effect of physostigmine.",
+      "",
+      "Benztropine reduces sweating, so overheating is the risk."
+     ],
+     "from": [
+      "benztropine",
+      "physostigmine",
+      "metformin"
+     ],
+     "mk": "se-mk-02"
+    },
+    {
+     "id": "se-q-03",
+     "pool": "pre",
+     "topic": "Boxed warnings: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "Which of these antihistamines carries a US boxed warning?",
+     "options": [
+      {
+       "t": "Hydroxyzine",
+       "drug": "hydroxyzine"
+      },
+      {
+       "t": "Doxylamine",
+       "drug": "doxylamine"
+      },
+      {
+       "t": "Diphenhydramine",
+       "drug": "diphenhydramine"
+      },
+      {
+       "t": "Promethazine",
+       "drug": "promethazine"
+      }
+     ],
+     "answer": 3,
+     "why": "It covers children under 2 and injury from injection.",
+     "whyNot": [
+      "It can prolong the QT interval but has no box.",
+      "Beers advises avoiding it when older; it has no box.",
+      "Strongly anticholinergic, with no boxed warning.",
+      ""
+     ],
+     "from": [
+      "promethazine",
+      "hydroxyzine",
+      "doxylamine",
+      "diphenhydramine"
+     ],
+     "mk": "se-mk-03"
+    },
+    {
+     "id": "se-q-04",
+     "pool": "pre",
+     "topic": "MAO-B: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "Which of these is contraindicated with both rasagiline and safinamide?",
+     "options": [
+      {
+       "t": "Dextromethorphan"
+      },
+      {
+       "t": "Levodopa"
+      },
+      {
+       "t": "Paracetamol"
+      },
+      {
+       "t": "Metformin",
+       "drug": "metformin"
+      }
+     ],
+     "answer": 0,
+     "why": "Psychosis or bizarre behaviour is the concern.",
+     "whyNot": [
+      "",
+      "Both are used with levodopa.",
+      "Neither entry names it.",
+      "Neither entry names it."
+     ],
+     "from": [
+      "rasagiline",
+      "safinamide",
+      "carbidopa-levodopa",
+      "metformin"
+     ],
+     "mk": "se-mk-06"
+    },
+    {
+     "id": "se-q-05",
+     "pool": "pre",
+     "topic": "Kidney: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "Which drug used against weight gain is contraindicated when eGFR is below 30?",
+     "options": [
+      {
+       "t": "Orlistat",
+       "drug": "orlistat"
+      },
+      {
+       "t": "Metformin",
+       "drug": "metformin"
+      },
+      {
+       "t": "Semaglutide",
+       "drug": "semaglutide"
+      },
+      {
+       "t": "Phentermine-topiramate",
+       "drug": "phentermine-topiramate"
+      }
+     ],
+     "answer": 1,
+     "why": "Lactic acidosis is the danger.",
+     "whyNot": [
+      "Its kidney concern is oxalate stones; no eGFR cut-off is given.",
+      "",
+      "No significant change in levels down to eGFR 30.",
+      "Below CrCl 50 the dose is capped; it is avoided on dialysis."
+     ],
+     "from": [
+      "metformin",
+      "orlistat",
+      "semaglutide",
+      "phentermine-topiramate"
+     ],
+     "mk": "se-mk-09"
+    },
+    {
+     "id": "se-q-06",
+     "pool": "post",
+     "topic": "Movement: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "According to the benztropine entry, what may it do to tardive dyskinesia?",
+     "options": [
+      {
+       "t": "It usually cures it"
+      },
+      {
+       "t": "It is first choice"
+      },
+      {
+       "t": "It can worsen it"
+      },
+      {
+       "t": "It prevents it"
+      }
+     ],
+     "answer": 2,
+     "why": "Its labelled use covers other extrapyramidal disorders.",
+     "whyNot": [
+      "The label excludes tardive dyskinesia.",
+      "VMAT2 inhibitors are the labelled option among these drugs.",
+      "",
+      "The entry states no preventive effect."
+     ],
+     "from": [
+      "benztropine"
+     ],
+     "mk": "se-mk-01"
+    },
+    {
+     "id": "se-q-07",
+     "pool": "post",
+     "topic": "Physostigmine: Drugs for psychotropic side effects",
+     "kind": "case",
+     "stem": "A man has delirium after a tricyclic overdose with a wide QRS. What does the physostigmine entry say?",
+     "options": [
+      {
+       "t": "Give it quickly"
+      },
+      {
+       "t": "Halve the dose"
+      },
+      {
+       "t": "Add succinylcholine"
+      },
+      {
+       "t": "Do not give it"
+      }
+     ],
+     "answer": 3,
+     "why": "Asystole is reported. Call for senior help and follow the hospital protocol or poison centre.",
+     "whyNot": [
+      "Fast pushes add bradycardia and seizures.",
+      "The bar is complete, not a lower dose.",
+      "Succinylcholine is contraindicated with it.",
+      ""
+     ],
+     "from": [
+      "physostigmine"
+     ],
+     "mk": "se-mk-02"
+    },
+    {
+     "id": "se-q-08",
+     "pool": "post",
+     "topic": "Promethazine: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "Below which age is promethazine contraindicated?",
+     "options": [
+      {
+       "t": "2 years"
+      },
+      {
+       "t": "6 years"
+      },
+      {
+       "t": "12 years"
+      },
+      {
+       "t": "18 years"
+      }
+     ],
+     "answer": 0,
+     "why": "Fatal respiratory depression is the reason.",
+     "whyNot": [
+      "",
+      "6 marks an age band in hydroxyzine dosing.",
+      "Over-the-counter doxylamine is not for under 12.",
+      "Levodopa is not recommended under 18."
+     ],
+     "from": [
+      "promethazine",
+      "hydroxyzine",
+      "doxylamine",
+      "carbidopa-levodopa"
+     ],
+     "mk": "se-mk-03"
+    },
+    {
+     "id": "se-q-09",
+     "pool": "post",
+     "topic": "Serotonin: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "What does the cyproheptadine entry say about its place in serotonin syndrome?",
+     "options": [
+      {
+       "t": "Proven antidote"
+      },
+      {
+       "t": "Unproven add-on"
+      },
+      {
+       "t": "Labelled first line"
+      },
+      {
+       "t": "Contraindicated"
+      }
+     ],
+     "answer": 1,
+     "why": "Serotonergic drugs are stopped and supportive care given; call for senior help and follow the hospital protocol.",
+     "whyNot": [
+      "Efficacy is not proven.",
+      "",
+      "This use is off-label.",
+      "It is used off-label for this."
+     ],
+     "from": [
+      "cyproheptadine"
+     ],
+     "mk": "se-mk-04"
+    },
+    {
+     "id": "se-q-10",
+     "pool": "post",
+     "topic": "Urges: Drugs for psychotropic side effects",
+     "kind": "case",
+     "stem": "A woman on pramipexole has begun to gamble. Which known effect of the drug is this?",
+     "options": [
+      {
+       "t": "Restless legs augmentation"
+      },
+      {
+       "t": "Withdrawal apathy state"
+      },
+      {
+       "t": "Impulse control problem"
+      },
+      {
+       "t": "Abnormal trunk posture"
+      }
+     ],
+     "answer": 2,
+     "why": "Ask directly about gambling, sex, spending and eating.",
+     "whyNot": [
+      "Augmentation is earlier or stronger leg symptoms.",
+      "That follows reducing or stopping the drug.",
+      "",
+      "That is bending of the neck or trunk."
+     ],
+     "from": [
+      "pramipexole"
+     ],
+     "mk": "se-mk-05"
+    },
+    {
+     "id": "se-q-11",
+     "pool": "post",
+     "topic": "MAO-B: Drugs for psychotropic side effects",
+     "kind": "case",
+     "stem": "A man on safinamide is offered an SNRI. What does the safinamide entry say?",
+     "options": [
+      {
+       "t": "Use the lowest dose"
+      },
+      {
+       "t": "Wait one day, then start"
+      },
+      {
+       "t": "No limit applies"
+      },
+      {
+       "t": "It is contraindicated"
+      }
+     ],
+     "answer": 3,
+     "why": "Serotonin syndrome is the concern.",
+     "whyNot": [
+      "That is the advice for SSRIs.",
+      "The washout named is 14 days.",
+      "SNRIs are on the contraindicated list.",
+      ""
+     ],
+     "from": [
+      "safinamide"
+     ],
+     "mk": "se-mk-06"
+    },
+    {
+     "id": "se-q-12",
+     "pool": "post",
+     "topic": "CYP2D6: Drugs for psychotropic side effects",
+     "kind": "case",
+     "stem": "A woman on deutetrabenazine starts paroxetine. What is the labelled daily maximum?",
+     "options": [
+      {
+       "t": "36 mg"
+      },
+      {
+       "t": "48 mg"
+      },
+      {
+       "t": "40 mg"
+      },
+      {
+       "t": "50 mg"
+      }
+     ],
+     "answer": 0,
+     "why": "Strong CYP2D6 inhibitors raise metabolite exposure about 3-fold.",
+     "whyNot": [
+      "",
+      "48 mg is the maximum without this interaction.",
+      "40 mg is the valbenazine adjusted dose.",
+      "50 mg is the tetrabenazine cap."
+     ],
+     "from": [
+      "deutetrabenazine",
+      "valbenazine",
+      "tetrabenazine"
+     ],
+     "mk": "se-mk-07"
+    },
+    {
+     "id": "se-q-13",
+     "pool": "post",
+     "topic": "Dantrolene: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "How does the dantrolene entry describe the evidence for its use in NMS?",
+     "options": [
+      {
+       "t": "Large trials"
+      },
+      {
+       "t": "Case reports only"
+      },
+      {
+       "t": "A labelled use"
+      },
+      {
+       "t": "Proven first line"
+      }
+     ],
+     "answer": 1,
+     "why": "It goes on top of stopping the antipsychotic and supportive care.",
+     "whyNot": [
+      "No trial is cited.",
+      "",
+      "The NMS use is off-label.",
+      "A 2007 analysis did not support first choice."
+     ],
+     "from": [
+      "dantrolene"
+     ],
+     "mk": "se-mk-08"
+    },
+    {
+     "id": "se-q-14",
+     "pool": "post",
+     "topic": "Semaglutide: Drugs for psychotropic side effects",
+     "kind": "case",
+     "stem": "A man on semaglutide is booked for sedation. What does the entry say?",
+     "options": [
+      {
+       "t": "No action needed"
+      },
+      {
+       "t": "Double the dose"
+      },
+      {
+       "t": "Tell the anaesthetist"
+      },
+      {
+       "t": "Add an NSAID"
+      }
+     ],
+     "answer": 2,
+     "why": "Aspiration under anaesthesia or deep sedation is listed.",
+     "whyNot": [
+      "Slow stomach emptying brings an aspiration risk.",
+      "No dose rise is linked to surgery.",
+      "",
+      "The entry names no such step."
+     ],
+     "from": [
+      "semaglutide"
+     ],
+     "mk": "se-mk-09"
+    },
+    {
+     "id": "se-q-15",
+     "pool": "post",
+     "topic": "Ondansetron: Drugs for psychotropic side effects",
+     "kind": "case",
+     "stem": "A man on clozapine takes ondansetron. What should be asked about?",
+     "options": [
+      {
+       "t": "Hair loss"
+      },
+      {
+       "t": "Hearing loss"
+      },
+      {
+       "t": "Ankle swelling"
+      },
+      {
+       "t": "Bowel habit"
+      }
+     ],
+     "answer": 3,
+     "why": "Ondansetron can constipate and hide ileus; clozapine can cause fatal obstruction.",
+     "whyNot": [
+      "Neither effect list in the entry names it.",
+      "The entry names transient blindness, not hearing loss.",
+      "Oedema is listed for amantadine, not here.",
+      ""
+     ],
+     "from": [
+      "ondansetron",
+      "amantadine"
+     ],
+     "mk": "se-mk-10"
+    },
+    {
+     "id": "se-q-16",
+     "pool": "retest",
+     "topic": "Amantadine: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "What mainly sets the amantadine dose?",
+     "options": [
+      {
+       "t": "Kidney function"
+      },
+      {
+       "t": "Liver function"
+      },
+      {
+       "t": "Body weight"
+      },
+      {
+       "t": "QT interval"
+      }
+     ],
+     "answer": 0,
+     "why": "It accumulates when clearance falls.",
+     "whyNot": [
+      "",
+      "Liver use needs care, but no dose rule is given.",
+      "No weight rule is given for adults.",
+      "That is a concern with other drugs here."
+     ],
+     "from": [
+      "amantadine"
+     ],
+     "mk": "se-mk-05"
+    },
+    {
+     "id": "se-q-17",
+     "pool": "retest",
+     "topic": "Stopping: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "What has been reported after trihexyphenidyl is reduced or stopped?",
+     "options": [
+      {
+       "t": "Serotonin syndrome"
+      },
+      {
+       "t": "Neuroleptic malignant syndrome"
+      },
+      {
+       "t": "Lactic acidosis"
+      },
+      {
+       "t": "Liver injury"
+      }
+     ],
+     "answer": 1,
+     "why": "Do not stop it abruptly.",
+     "whyNot": [
+      "That is listed for drugs such as ondansetron and rasagiline.",
+      "",
+      "That is the metformin box.",
+      "That is the dantrolene capsule box."
+     ],
+     "from": [
+      "trihexyphenidyl",
+      "ondansetron",
+      "metformin",
+      "dantrolene"
+     ],
+     "mk": "se-mk-02"
+    },
+    {
+     "id": "se-q-18",
+     "pool": "retest",
+     "topic": "Pregnancy: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "Which of these needs a pregnancy test before starting and then monthly?",
+     "options": [
+      {
+       "t": "Semaglutide",
+       "drug": "semaglutide"
+      },
+      {
+       "t": "Metformin",
+       "drug": "metformin"
+      },
+      {
+       "t": "Phentermine-topiramate",
+       "drug": "phentermine-topiramate"
+      },
+      {
+       "t": "Orlistat",
+       "drug": "orlistat"
+      }
+     ],
+     "answer": 2,
+     "why": "It is contraindicated in pregnancy because of oral clefts.",
+     "whyNot": [
+      "Stopped in pregnancy; no monthly test is stated.",
+      "Human data are limited; no test is stated.",
+      "",
+      "Stopped once pregnancy is recognised."
+     ],
+     "from": [
+      "phentermine-topiramate",
+      "semaglutide",
+      "metformin",
+      "orlistat"
+     ],
+     "mk": "se-mk-09"
+    },
+    {
+     "id": "se-q-19",
+     "pool": "retest",
+     "topic": "QT: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "Which of these antihistamines is contraindicated with a prolonged QT interval?",
+     "options": [
+      {
+       "t": "Doxylamine",
+       "drug": "doxylamine"
+      },
+      {
+       "t": "Diphenhydramine",
+       "drug": "diphenhydramine"
+      },
+      {
+       "t": "Cyproheptadine",
+       "drug": "cyproheptadine"
+      },
+      {
+       "t": "Hydroxyzine",
+       "drug": "hydroxyzine"
+      }
+     ],
+     "answer": 3,
+     "why": "Torsade de pointes is the risk.",
+     "whyNot": [
+      "Its cautions include glaucoma and prostate, not QT.",
+      "Its cautions include glaucoma and prostate, not QT.",
+      "Its contraindications do not name the QT interval.",
+      ""
+     ],
+     "from": [
+      "hydroxyzine",
+      "doxylamine",
+      "diphenhydramine",
+      "cyproheptadine"
+     ],
+     "mk": "se-mk-03"
+    },
+    {
+     "id": "se-q-20",
+     "pool": "retest",
+     "topic": "Cyproheptadine: Drugs for psychotropic side effects",
+     "kind": "case",
+     "stem": "What may cyproheptadine do in a patient whose depression improved on an SSRI?",
+     "options": [
+      {
+       "t": "Bring it back"
+      },
+      {
+       "t": "Speed recovery"
+      },
+      {
+       "t": "Raise SSRI levels"
+      },
+      {
+       "t": "Nothing at all"
+      }
+     ],
+     "answer": 0,
+     "why": "It may oppose serotonergic antidepressants.",
+     "whyNot": [
+      "",
+      "The reports are of the reverse.",
+      "The effect described is opposing action.",
+      "Return of depression is listed."
+     ],
+     "from": [
+      "cyproheptadine"
+     ],
+     "mk": "se-mk-04"
+    },
+    {
+     "id": "se-q-21",
+     "pool": "retest",
+     "topic": "Dronabinol: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "Which drug is contraindicated with dronabinol oral solution?",
+     "options": [
+      {
+       "t": "Apomorphine"
+      },
+      {
+       "t": "Disulfiram"
+      },
+      {
+       "t": "Levothyroxine"
+      },
+      {
+       "t": "Ciclosporin"
+      }
+     ],
+     "answer": 1,
+     "why": "The solution is 50% alcohol.",
+     "whyNot": [
+      "That is contraindicated with ondansetron.",
+      "",
+      "Orlistat needs it given apart.",
+      "Never together with orlistat."
+     ],
+     "from": [
+      "dronabinol",
+      "ondansetron",
+      "orlistat"
+     ],
+     "mk": "se-mk-10"
+    },
+    {
+     "id": "se-q-22",
+     "pool": "retest",
+     "topic": "VMAT2: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "Which of these is contraindicated in any liver impairment?",
+     "options": [
+      {
+       "t": "Valbenazine",
+       "drug": "valbenazine"
+      },
+      {
+       "t": "Safinamide",
+       "drug": "safinamide"
+      },
+      {
+       "t": "Tetrabenazine",
+       "drug": "tetrabenazine"
+      },
+      {
+       "t": "Ondansetron",
+       "drug": "ondansetron"
+      }
+     ],
+     "answer": 2,
+     "why": "Deutetrabenazine is too.",
+     "whyNot": [
+      "The dose is lowered to 40 mg if moderate or severe.",
+      "Contraindicated only if severe.",
+      "",
+      "Severe impairment caps the daily dose."
+     ],
+     "from": [
+      "tetrabenazine",
+      "valbenazine",
+      "safinamide",
+      "ondansetron"
+     ],
+     "mk": "se-mk-07"
+    },
+    {
+     "id": "se-q-23",
+     "pool": "retest",
+     "topic": "Bromocriptine: Drugs for psychotropic side effects",
+     "kind": "fact",
+     "stem": "What does the bromocriptine entry ask for before starting?",
+     "options": [
+      {
+       "t": "A lung CT scan"
+      },
+      {
+       "t": "A CYP2D6 test"
+      },
+      {
+       "t": "An eye pressure test"
+      },
+      {
+       "t": "An echocardiogram"
+      }
+     ],
+     "answer": 3,
+     "why": "Ergot drugs can damage heart valves.",
+     "whyNot": [
+      "Fibrosis is a risk, but this scan is not named.",
+      "That applies to high-dose tetrabenazine.",
+      "That is listed for trihexyphenidyl.",
+      ""
+     ],
+     "from": [
+      "bromocriptine",
+      "tetrabenazine",
+      "trihexyphenidyl"
+     ],
+     "mk": "se-mk-08"
+    }
+   ],
+   "monitoring": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "tracks": [
+     {
+      "id": "achol",
+      "label": "Anticholinergics",
+      "title": "Benztropine, biperiden, trihexyphenidyl",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Glaucoma** (trihexyphenidyl: gonioscopy), prostate and bowel problems, heart disease, other anticholinergic drugs"
+       },
+       {
+        "when": "During treatment",
+        "what": "**Bowels and urine**, confusion and hallucinations, heart rate; eye pressure with trihexyphenidyl"
+       },
+       {
+        "when": "Hot weather",
+        "what": "**Temperature and sweating**: heat stroke can be fatal"
+       },
+       {
+        "when": "Drug-induced EPS",
+        "what": "**Review the need** after 1 to 2 weeks (benztropine)"
+       },
+       {
+        "when": "Stopping",
+        "what": "Do not stop **trihexyphenidyl** abruptly"
+       }
+      ],
+      "from": [
+       "benztropine",
+       "biperiden",
+       "trihexyphenidyl"
+      ]
+     },
+     {
+      "id": "phys",
+      "label": "Physostigmine",
+      "title": "Physostigmine: an emergency drug",
+      "steps": [
+       {
+        "when": "Before",
+        "what": "**12-lead ECG** (PR and QRS); not with tricyclic overdose or QRS over 100 ms; US label contraindications include asthma, diabetes and cardiovascular disease; check the **product concentration**"
+       },
+       {
+        "when": "During",
+        "what": "**Give slowly** on a cardiac monitor, airway support, **atropine** at the bedside; heart rate, secretions and seizures; **stop** if the heart rate falls below 70"
+       },
+       {
+        "when": "Too much",
+        "what": "**Stop** for excess salivation, vomiting, urination or defecation"
+       },
+       {
+        "when": "Afterwards",
+        "what": "**Delirium can return** as it wears off; call for senior help and follow the hospital protocol or poison centre"
+       }
+      ],
+      "from": [
+       "physostigmine"
+      ]
+     },
+     {
+      "id": "ah",
+      "label": "Antihistamines",
+      "title": "Sedating antihistamines",
+      "steps": [
+       {
+        "when": "Before",
+        "what": "**Age**, pregnancy and breastfeeding, glaucoma, prostate; QT risk factors for hydroxyzine"
+       },
+       {
+        "when": "During",
+        "what": "**Sedation**, falls, driving, confusion, bowels and urine"
+       },
+       {
+        "when": "After an injection",
+        "what": "**Breathing and blood pressure**; for promethazine also the injection site"
+       },
+       {
+        "when": "With an antidepressant",
+        "what": "Mood (**cyproheptadine** may undo its effect)"
+       },
+       {
+        "when": "Sleep use",
+        "what": "See a doctor if sleeplessness lasts **more than 2 weeks** (doxylamine)"
+       },
+       {
+        "when": "In serotonin syndrome",
+        "what": "Temperature, heart rate, blood pressure, clonus and mental state; call for senior help and follow the hospital protocol or poison centre"
+       }
+      ],
+      "from": [
+       "cyproheptadine",
+       "diphenhydramine",
+       "doxylamine",
+       "hydroxyzine",
+       "promethazine"
+      ]
+     },
+     {
+      "id": "da",
+      "label": "Dopamine agonists, levodopa",
+      "title": "Levodopa, pramipexole, ropinirole, bromocriptine",
+      "steps": [
+       {
+        "when": "Ask directly",
+        "what": "**Gambling, sexual, spending and eating urges**"
+       },
+       {
+        "when": "Throughout",
+        "what": "**Hallucinations, psychosis**, mood; daytime sleepiness and driving"
+       },
+       {
+        "when": "Blood pressure",
+        "what": "**Standing and lying**"
+       },
+       {
+        "when": "Levodopa",
+        "what": "Vitamin **B6**, skin checks for melanoma, liver function; eye pressure in wide-angle glaucoma"
+       },
+       {
+        "when": "Bromocriptine",
+        "what": "**Echocardiogram** before and every 6 to 12 months; visual fields in macroprolactinoma"
+       },
+       {
+        "when": "Pramipexole",
+        "what": "**Kidney function**"
+       },
+       {
+        "when": "Stopping",
+        "what": "Do not stop levodopa, pramipexole or ropinirole **suddenly**; taper bromocriptine where possible. Fever, rigidity or confusion: senior help and the hospital protocol"
+       }
+      ],
+      "from": [
+       "carbidopa-levodopa",
+       "pramipexole",
+       "ropinirole",
+       "bromocriptine"
+      ]
+     },
+     {
+      "id": "aman",
+      "label": "Amantadine",
+      "title": "Amantadine",
+      "steps": [
+       {
+        "when": "Before",
+        "what": "**Kidney function**; seizures, heart failure and oedema history"
+       },
+       {
+        "when": "During",
+        "what": "**Mood, suicidal thoughts**, hallucinations and urges; oedema, standing blood pressure, vision"
+       },
+       {
+        "when": "Stopping",
+        "what": "**Do not stop abruptly**"
+       }
+      ],
+      "from": [
+       "amantadine"
+      ]
+     },
+     {
+      "id": "maob",
+      "label": "MAO-B inhibitors",
+      "title": "Rasagiline and safinamide",
+      "steps": [
+       {
+        "when": "Before",
+        "what": "**Check every medicine** (opioids, antidepressants, cough remedies), liver function and psychosis"
+       },
+       {
+        "when": "During",
+        "what": "**Serotonin syndrome** signs, blood pressure, sleep attacks, urges, mood"
+       },
+       {
+        "when": "Eyes (safinamide)",
+        "what": "Vision if there is **retinal** disease"
+       },
+       {
+        "when": "Stopping",
+        "what": "Avoid sudden withdrawal (rasagiline); from safinamide 100 mg take 50 mg for 1 week first"
+       }
+      ],
+      "from": [
+       "rasagiline",
+       "safinamide"
+      ]
+     },
+     {
+      "id": "vmat",
+      "label": "VMAT2 inhibitors",
+      "title": "VMAT2 inhibitors",
+      "steps": [
+       {
+        "when": "Before",
+        "what": "**Depression and suicidality**, liver function, QT risk, MAOI, reserpine and other VMAT2 inhibitor use"
+       },
+       {
+        "when": "At visits",
+        "what": "**Mood and suicidal thoughts**; sleepiness, akathisia, parkinsonism"
+       },
+       {
+        "when": "Response",
+        "what": "AIMS or another movement rating (clinical practice)"
+       },
+       {
+        "when": "Tetrabenazine above 50 mg",
+        "what": "**CYP2D6 genotype** first"
+       }
+      ],
+      "from": [
+       "deutetrabenazine",
+       "tetrabenazine",
+       "valbenazine"
+      ]
+     },
+     {
+      "id": "nms",
+      "label": "Dantrolene",
+      "title": "Dantrolene",
+      "steps": [
+       {
+        "when": "Capsules: before and during",
+        "what": "**Liver tests**"
+       },
+       {
+        "when": "In NMS",
+        "what": "Temperature, rigidity, vital signs, CK, kidney function (usual practice)"
+       },
+       {
+        "when": "Throughout",
+        "what": "**Breathing, swallowing**, sedation; IV site"
+       },
+       {
+        "when": "Calcium channel blockers",
+        "what": "**Collapse and high potassium** can occur with IV dantrolene; do not give together in malignant hyperthermia"
+       },
+       {
+        "when": "Emergency",
+        "what": "Call for senior help and follow the hospital protocol"
+       }
+      ],
+      "from": [
+       "dantrolene"
+      ]
+     },
+     {
+      "id": "wt",
+      "label": "Weight drugs",
+      "title": "Metformin, semaglutide, orlistat, phentermine-topiramate",
+      "head": [
+       "Drug",
+       "What to follow"
+      ],
+      "steps": [
+       {
+        "when": "Metformin",
+        "what": "**eGFR**, yearly blood count, **B12** every 2 to 3 years, weight and glucose"
+       },
+       {
+        "when": "Semaglutide",
+        "what": "**Bowel habit**, hydration and kidneys, heart rate, vision, gallbladder and pancreas symptoms"
+       },
+       {
+        "when": "Orlistat",
+        "what": "Liver symptoms, effect or levels of **other medicines**, mental state on psychotropics"
+       },
+       {
+        "when": "Phentermine-topiramate",
+        "what": "**Pregnancy test** before starting and monthly, bicarbonate, creatinine, potassium, **depression and suicidal thoughts**, heart rate, eyes"
+       }
+      ],
+      "from": [
+       "metformin",
+       "orlistat",
+       "phentermine-topiramate",
+       "semaglutide"
+      ]
+     },
+     {
+      "id": "nau",
+      "label": "Antiemetics",
+      "title": "Ondansetron and dronabinol",
+      "head": [
+       "Drug",
+       "What to follow"
+      ],
+      "steps": [
+       {
+        "when": "Ondansetron",
+        "what": "**ECG** with low potassium or magnesium, heart failure, slow rhythm or QT drugs; **bowels**; serotonin syndrome signs"
+       },
+       {
+        "when": "Dronabinol",
+        "what": "**Psychiatric and substance history**; mood, psychosis, cognition; blood pressure and pulse; misuse"
+       }
+      ],
+      "from": [
+       "dronabinol",
+       "ondansetron"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "se-mon-1",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "A man on benztropine has not opened his bowels and his belly is swelling. Which serious effect fits?",
+      "options": [
+       {
+        "t": "Bile duct stone"
+       },
+       {
+        "t": "Paralytic ileus"
+       },
+       {
+        "t": "Lactic acidosis"
+       },
+       {
+        "t": "Gastric ulcer"
+       }
+      ],
+      "answer": 1,
+      "why": "Paralytic ileus is a serious effect of benztropine. Get senior help at once and follow the hospital protocol.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "benztropine"
+      ]
+     },
+     {
+      "id": "se-mon-2",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for psychotropic side effects",
+      "kind": "fact",
+      "stem": "What is kept at the bedside when physostigmine is given?",
+      "options": [
+       {
+        "t": "Adrenaline"
+       },
+       {
+        "t": "Flumazenil"
+       },
+       {
+        "t": "Atropine"
+       },
+       {
+        "t": "Calcium"
+       }
+      ],
+      "answer": 2,
+      "why": "Atropine reverses a cholinergic excess.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "physostigmine"
+      ]
+     },
+     {
+      "id": "se-mon-3",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for psychotropic side effects",
+      "kind": "fact",
+      "stem": "Which test does the trihexyphenidyl entry ask for before starting?",
+      "options": [
+       {
+        "t": "Spirometry"
+       },
+       {
+        "t": "Audiometry"
+       },
+       {
+        "t": "Endoscopy"
+       },
+       {
+        "t": "Gonioscopy"
+       }
+      ],
+      "answer": 3,
+      "why": "Intraocular pressure is then followed.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "trihexyphenidyl"
+      ]
+     },
+     {
+      "id": "se-mon-4",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for psychotropic side effects",
+      "kind": "fact",
+      "stem": "Which vitamin is checked during carbidopa-levodopa treatment?",
+      "options": [
+       {
+        "t": "Vitamin B6"
+       },
+       {
+        "t": "Vitamin B12"
+       },
+       {
+        "t": "Vitamin D"
+       },
+       {
+        "t": "Vitamin K"
+       }
+      ],
+      "answer": 0,
+      "why": "Deficiency can cause seizures that resist usual drugs.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "carbidopa-levodopa"
+      ]
+     },
+     {
+      "id": "se-mon-5",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for psychotropic side effects",
+      "kind": "fact",
+      "stem": "Before tetrabenazine goes above 50 mg a day, what is checked?",
+      "options": [
+       {
+        "t": "CYP3A4 genotype"
+       },
+       {
+        "t": "CYP2D6 genotype"
+       },
+       {
+        "t": "Serum prolactin"
+       },
+       {
+        "t": "Serum ferritin"
+       }
+      ],
+      "answer": 1,
+      "why": "Poor metabolisers stay at 50 mg.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "tetrabenazine"
+      ]
+     },
+     {
+      "id": "se-mon-6",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for psychotropic side effects",
+      "kind": "fact",
+      "stem": "Which blood tests go with dantrolene capsules?",
+      "options": [
+       {
+        "t": "Lipid tests"
+       },
+       {
+        "t": "Thyroid tests"
+       },
+       {
+        "t": "Liver tests"
+       },
+       {
+        "t": "Clotting tests"
+       }
+      ],
+      "answer": 2,
+      "why": "The box concerns liver injury.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "dantrolene"
+      ]
+     }
+    ]
+   },
+   "interactions": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "lead": "The pairs worth knowing by heart. Each drug page lists more.",
+    "pairs": [
+     {
+      "a": "Benztropine",
+      "b": "phenothiazines, haloperidol or tricyclics",
+      "text": "Added anticholinergic effect: **ileus, hyperthermia, heat stroke**.",
+      "dir": "risk",
+      "from": [
+       "benztropine"
+      ]
+     },
+     {
+      "a": "Trihexyphenidyl",
+      "b": "MAOIs and anticholinergic tricyclics",
+      "text": "**Anticholinergic effects intensify**.",
+      "dir": "up",
+      "from": [
+       "trihexyphenidyl"
+      ]
+     },
+     {
+      "a": "Diphenhydramine",
+      "b": "MAOIs",
+      "text": "Anticholinergic effect is **longer and stronger**.",
+      "dir": "up",
+      "from": [
+       "diphenhydramine"
+      ]
+     },
+     {
+      "a": "Cyproheptadine or doxylamine with pyridoxine",
+      "b": "MAOIs",
+      "text": "**Contraindicated**.",
+      "dir": "no",
+      "from": [
+       "cyproheptadine",
+       "doxylamine"
+      ]
+     },
+     {
+      "a": "Cyproheptadine",
+      "b": "serotonergic antidepressants",
+      "text": "May **oppose their effect**; serotonin toxicity can appear when it is stopped.",
+      "dir": "down",
+      "from": [
+       "cyproheptadine"
+      ]
+     },
+     {
+      "a": "Hydroxyzine",
+      "b": "QT-prolonging drugs, including antipsychotics, citalopram and methadone",
+      "text": "**QT and torsade risk** add up; EU and UK: **contraindicated**.",
+      "dir": "risk",
+      "from": [
+       "hydroxyzine"
+      ]
+     },
+     {
+      "a": "Promethazine",
+      "b": "alcohol, sedatives and opioids",
+      "text": "**More sedation**; cut barbiturates by at least half and opioids by 25 to 50%.",
+      "dir": "risk",
+      "from": [
+       "promethazine"
+      ]
+     },
+     {
+      "a": "Physostigmine",
+      "b": "succinylcholine, decamethonium or choline esters",
+      "text": "**Contraindicated**.",
+      "dir": "no",
+      "from": [
+       "physostigmine"
+      ]
+     },
+     {
+      "a": "Amantadine",
+      "b": "quinidine, quinine, triamterene with hydrochlorothiazide, urine alkalinisers",
+      "text": "Amantadine levels **rise**.",
+      "dir": "up",
+      "from": [
+       "amantadine"
+      ]
+     },
+     {
+      "a": "Carbidopa-levodopa",
+      "b": "nonselective MAOIs",
+      "text": "**Contraindicated**; stop the MAOI at least 2 weeks before.",
+      "dir": "no",
+      "from": [
+       "carbidopa-levodopa"
+      ]
+     },
+     {
+      "a": "Levodopa, bromocriptine, pramipexole or ropinirole",
+      "b": "antipsychotics and other dopamine antagonists",
+      "text": "The dopaminergic effect **may be reduced**.",
+      "dir": "down",
+      "from": [
+       "carbidopa-levodopa",
+       "bromocriptine",
+       "pramipexole",
+       "ropinirole"
+      ]
+     },
+     {
+      "a": "Bromocriptine",
+      "b": "CYP3A4 inhibitors",
+      "text": "**Avoid strong** ones; lower the maximum with moderate ones.",
+      "dir": "up",
+      "from": [
+       "bromocriptine"
+      ]
+     },
+     {
+      "a": "Ropinirole",
+      "b": "ciprofloxacin, or a change in smoking",
+      "text": "Ciprofloxacin **raises** levels; smoking **lowers** them.",
+      "dir": "risk",
+      "from": [
+       "ropinirole"
+      ]
+     },
+     {
+      "a": "Rasagiline",
+      "b": "pethidine, tramadol, methadone, other MAOIs, dextromethorphan, St John's wort, cyclobenzaprine",
+      "text": "**Contraindicated**; 14-day gap after rasagiline before the opioids or an MAOI.",
+      "dir": "no",
+      "from": [
+       "rasagiline"
+      ]
+     },
+     {
+      "a": "Rasagiline",
+      "b": "SSRIs, SNRIs, tricyclics and similar antidepressants",
+      "text": "**Not recommended**; wait 14 days after rasagiline before starting them, and at least 5 weeks after fluoxetine before rasagiline.",
+      "dir": "no",
+      "from": [
+       "rasagiline"
+      ]
+     },
+     {
+      "a": "Safinamide",
+      "b": "SNRIs, tricyclic, tetracyclic and trazodone-type antidepressants, St John's wort, cyclobenzaprine, methylphenidate, amphetamine, dextromethorphan, pethidine and related opioids, methadone, tramadol, propoxyphene, MAOIs including linezolid",
+      "text": "**Contraindicated**, with a 14-day gap for MAOIs, opioids and serotonergic drugs. SSRIs: lowest dose and watch.",
+      "dir": "no",
+      "from": [
+       "safinamide"
+      ]
+     },
+     {
+      "a": "Deutetrabenazine or tetrabenazine",
+      "b": "MAOIs, reserpine or another VMAT2 inhibitor",
+      "text": "**Contraindicated**; wait 20 days after reserpine.",
+      "dir": "no",
+      "from": [
+       "deutetrabenazine",
+       "tetrabenazine"
+      ]
+     },
+     {
+      "a": "Deutetrabenazine or tetrabenazine",
+      "b": "strong CYP2D6 inhibitors such as fluoxetine or paroxetine",
+      "text": "Metabolite levels **rise**: daily limit **36 mg** (deutetrabenazine) or **50 mg**, 25 mg a dose (tetrabenazine).",
+      "dir": "up",
+      "from": [
+       "deutetrabenazine",
+       "tetrabenazine"
+      ]
+     },
+     {
+      "a": "Deutetrabenazine or tetrabenazine",
+      "b": "antipsychotics and other dopamine blockers",
+      "text": "More **parkinsonism, akathisia and NMS**.",
+      "dir": "risk",
+      "from": [
+       "deutetrabenazine",
+       "tetrabenazine"
+      ]
+     },
+     {
+      "a": "Valbenazine",
+      "b": "MAOIs",
+      "text": "**Avoid**, also within 14 days of one.",
+      "dir": "no",
+      "from": [
+       "valbenazine"
+      ]
+     },
+     {
+      "a": "Valbenazine",
+      "b": "strong CYP3A4 or CYP2D6 inhibitors, or strong CYP3A4 inducers",
+      "text": "Inhibitor: **40 mg** a day. Inducer: **not recommended**.",
+      "dir": "risk",
+      "from": [
+       "valbenazine"
+      ]
+     },
+     {
+      "a": "Valbenazine",
+      "b": "tetrabenazine or deutetrabenazine",
+      "text": "**Contraindicated** (their US labels name valbenazine).",
+      "dir": "no",
+      "from": [
+       "valbenazine",
+       "tetrabenazine",
+       "deutetrabenazine"
+      ]
+     },
+     {
+      "a": "Valbenazine",
+      "b": "reserpine",
+      "text": "**Do not combine**: the Ingrezza label is silent; the Xenazine and Austedo labels contraindicate it and require 20 days after stopping reserpine.",
+      "dir": "no",
+      "from": [
+       "valbenazine",
+       "tetrabenazine",
+       "deutetrabenazine"
+      ]
+     },
+     {
+      "a": "Dantrolene IV",
+      "b": "verapamil and other calcium channel blockers",
+      "text": "**Cardiovascular collapse** with high potassium; not together in malignant hyperthermia.",
+      "dir": "no",
+      "from": [
+       "dantrolene"
+      ]
+     },
+     {
+      "a": "Orlistat",
+      "b": "antidepressants, antipsychotics, lithium, benzodiazepines",
+      "text": "**Reduced effect** reported (UK label); watch for relapse.",
+      "dir": "down",
+      "from": [
+       "orlistat"
+      ]
+     },
+     {
+      "a": "Ondansetron",
+      "b": "apomorphine",
+      "text": "**Contraindicated**: profound low blood pressure.",
+      "dir": "no",
+      "from": [
+       "ondansetron"
+      ]
+     },
+     {
+      "a": "Ondansetron",
+      "b": "serotonergic or QT-prolonging drugs, or clozapine",
+      "text": "**Serotonin syndrome**, QT risk, or constipation and hidden ileus.",
+      "dir": "risk",
+      "from": [
+       "ondansetron"
+      ]
+     },
+     {
+      "a": "Dronabinol oral solution",
+      "b": "disulfiram or metronidazole",
+      "text": "**Contraindicated** (alcohol in the solution).",
+      "dir": "no",
+      "from": [
+       "dronabinol"
+      ]
+     },
+     {
+      "a": "Metformin",
+      "b": "topiramate, iodinated contrast or alcohol",
+      "text": "More **lactic acidosis** risk; contrast has stopping rules.",
+      "dir": "risk",
+      "from": [
+       "metformin"
+      ]
+     },
+     {
+      "a": "Phentermine-topiramate",
+      "b": "MAOIs",
+      "text": "**Contraindicated**, also within 14 days.",
+      "dir": "no",
+      "from": [
+       "phentermine-topiramate"
+      ]
+     },
+     {
+      "a": "Phentermine-topiramate",
+      "b": "valproate",
+      "text": "**High ammonia and low body temperature** reported.",
+      "dir": "risk",
+      "from": [
+       "phentermine-topiramate"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "se-int-1",
+      "pool": "part",
+      "topic": "Interactions: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "A man takes orlistat and lithium. What does the orlistat entry say to check?",
+      "options": [
+       {
+        "t": "Liver biopsy"
+       },
+       {
+        "t": "Lithium levels"
+       },
+       {
+        "t": "Serum sodium"
+       },
+       {
+        "t": "Urine drug screen"
+       }
+      ],
+      "answer": 1,
+      "why": "Reduced effect of psychotropics is reported.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "orlistat"
+      ]
+     },
+     {
+      "id": "se-int-2",
+      "pool": "part",
+      "topic": "Interactions: Drugs for psychotropic side effects",
+      "kind": "fact",
+      "stem": "What does ciprofloxacin do to ropinirole exposure?",
+      "options": [
+       {
+        "t": "Lowers it"
+       },
+       {
+        "t": "Abolishes it"
+       },
+       {
+        "t": "Raises it"
+       },
+       {
+        "t": "Leaves it unchanged"
+       }
+      ],
+      "answer": 2,
+      "why": "By 84%, through CYP1A2.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "ropinirole"
+      ]
+     },
+     {
+      "id": "se-int-3",
+      "pool": "part",
+      "topic": "Interactions: Drugs for psychotropic side effects",
+      "kind": "fact",
+      "stem": "Which pair is contraindicated?",
+      "options": [
+       {
+        "t": "Ondansetron and metformin"
+       },
+       {
+        "t": "Metformin and cimetidine"
+       },
+       {
+        "t": "Hydroxyzine and atropine"
+       },
+       {
+        "t": "Ondansetron and apomorphine"
+       }
+      ],
+      "answer": 3,
+      "why": "Profound low blood pressure and loss of consciousness.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "ondansetron",
+       "metformin",
+       "hydroxyzine"
+      ]
+     },
+     {
+      "id": "se-int-4",
+      "pool": "part",
+      "topic": "Interactions: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "A woman finished fluoxetine 2 weeks ago and is to start rasagiline. What does the entry say?",
+      "options": [
+       {
+        "t": "Wait at least 5 weeks"
+       },
+       {
+        "t": "Start at half the dose"
+       },
+       {
+        "t": "Start it straight away"
+       },
+       {
+        "t": "Never start rasagiline"
+       }
+      ],
+      "answer": 0,
+      "why": "The gap after fluoxetine is at least 5 weeks.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "rasagiline"
+      ]
+     },
+     {
+      "id": "se-int-5",
+      "pool": "part",
+      "topic": "Interactions: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "A man on haloperidol starts carbidopa-levodopa. What can the antipsychotic do?",
+      "options": [
+       {
+        "t": "Double its effect"
+       },
+       {
+        "t": "Oppose its effect"
+       },
+       {
+        "t": "Raise its levels"
+       },
+       {
+        "t": "Cause lactic acid"
+       }
+      ],
+      "answer": 1,
+      "why": "Dopamine antagonists can oppose levodopa.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "carbidopa-levodopa"
+      ]
+     },
+     {
+      "id": "se-int-6",
+      "pool": "part",
+      "topic": "Interactions: Drugs for psychotropic side effects",
+      "kind": "fact",
+      "stem": "Which drug needs a 40 mg daily limit with a strong CYP3A4 inhibitor?",
+      "options": [
+       {
+        "t": "Tetrabenazine",
+        "drug": "tetrabenazine"
+       },
+       {
+        "t": "Deutetrabenazine",
+        "drug": "deutetrabenazine"
+       },
+       {
+        "t": "Valbenazine",
+        "drug": "valbenazine"
+       },
+       {
+        "t": "Amantadine",
+        "drug": "amantadine"
+       }
+      ],
+      "answer": 2,
+      "why": "The same limit applies with strong CYP2D6 inhibitors.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "valbenazine",
+       "tetrabenazine",
+       "deutetrabenazine",
+       "amantadine"
+      ]
+     }
+    ]
+   },
+   "special": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "cols": [
+     {
+      "id": "kidney",
+      "label": "Kidney",
+      "shared": "No specific advice does not mean no risk or no need to adjust. Read the entry.",
+      "cats": [
+       {
+        "label": "Contraindicated if severe (some products)",
+        "drugs": {
+         "metformin": "eGFR below 30; do not start at 30 to 45",
+         "amantadine": "Reduce by CrCl; extended-release forms contraindicated below 15"
+        }
+       },
+       {
+        "label": "Lower dose, lower maximum or some stages not recommended",
+        "drugs": {
+         "pramipexole": "Kidney function sets the dose; ER not under CrCl 30",
+         "ropinirole": "Lower maximum on dialysis",
+         "phentermine-topiramate": "Lower maximum below CrCl 50; avoid on dialysis"
+        }
+       },
+       {
+        "label": "Caution or monitoring; no dose given",
+        "drugs": {
+         "trihexyphenidyl": "Monitor closely",
+         "cyproheptadine": "Elimination is reduced",
+         "doxylamine": "Use with caution: not studied",
+         "carbidopa-levodopa": "Use with caution",
+         "orlistat": "Oxalate stones and kidney injury"
+        }
+       },
+       {
+        "label": "No dose change stated (some stages may be unstudied)",
+        "drugs": {
+         "biperiden": "No data given",
+         "physostigmine": "",
+         "promethazine": "",
+         "bromocriptine": "",
+         "rasagiline": "Severe: not studied",
+         "safinamide": "Moderate or severe: levels unchanged",
+         "valbenazine": "",
+         "dantrolene": "",
+         "ondansetron": "",
+         "semaglutide": "Watch kidneys if vomiting or diarrhoea"
+        }
+       },
+       {
+        "label": "Not studied or no specific advice",
+        "drugs": {
+         "benztropine": "",
+         "diphenhydramine": "",
+         "hydroxyzine": "",
+         "deutetrabenazine": "Not studied",
+         "tetrabenazine": "",
+         "dronabinol": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "shared": "No specific advice does not mean no risk or no need to adjust. Read the entry.",
+      "cats": [
+       {
+        "label": "Contraindicated (any, severe or a named liver condition)",
+        "drugs": {
+         "deutetrabenazine": "Any hepatic impairment",
+         "tetrabenazine": "Any hepatic impairment",
+         "safinamide": "Severe; moderate: maximum 50 mg",
+         "dantrolene": "Capsules: active liver disease",
+         "orlistat": "Cholestasis"
+        }
+       },
+       {
+        "label": "Not recommended or avoided at some stages",
+        "drugs": {
+         "rasagiline": "Moderate or severe; mild: maximum 0.5 mg",
+         "metformin": "Not recommended: lactic acidosis",
+         "phentermine-topiramate": "Severe: avoid; moderate: lower maximum"
+        }
+       },
+       {
+        "label": "Lower dose or daily limit",
+        "drugs": {
+         "valbenazine": "Moderate or severe: 40 mg",
+         "ondansetron": "Severe: 8 mg a day"
+        }
+       },
+       {
+        "label": "Caution or monitoring",
+        "drugs": {
+         "trihexyphenidyl": "Monitor closely",
+         "amantadine": "Use with care",
+         "doxylamine": "Use with caution: not studied",
+         "carbidopa-levodopa": "Use with caution"
+        }
+       },
+       {
+        "label": "No dose change stated",
+        "drugs": {
+         "biperiden": "No data given",
+         "physostigmine": "",
+         "promethazine": "Cleared by the liver",
+         "semaglutide": ""
+        }
+       },
+       {
+        "label": "Not studied or no specific advice",
+        "drugs": {
+         "benztropine": "",
+         "cyproheptadine": "",
+         "diphenhydramine": "",
+         "hydroxyzine": "",
+         "bromocriptine": "Not evaluated",
+         "pramipexole": "Not studied",
+         "ropinirole": "Not studied",
+         "dronabinol": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "older",
+      "label": "Older adults",
+      "shared": "The rows group what each entry says about age. A drug in a lower row is not thereby recommended.",
+      "cats": [
+       {
+        "label": "Avoid, or listed as a contraindication",
+        "drugs": {
+         "benztropine": "Beers 2023: avoid; if used, small doses only",
+         "trihexyphenidyl": "Beers 2023: avoid; sensitivity rises over 60",
+         "doxylamine": "Beers 2023: avoid",
+         "diphenhydramine": "Beers 2023: avoid by mouth",
+         "hydroxyzine": "Beers 2023, EU and UK: avoid; if unavoidable, at most 50 mg a day",
+         "cyproheptadine": "US label: contraindicated in elderly, debilitated patients; Beers 2023: avoid"
+        }
+       },
+       {
+        "label": "Lower dose, low start or cautious dosing",
+        "drugs": {
+         "biperiden": "Lowest dose, shortest time",
+         "promethazine": "Reduce from about age 60",
+         "amantadine": "Reduce at 65 and over",
+         "deutetrabenazine": "Start at the low end",
+         "dronabinol": "Start low; psychiatric effects and postural hypotension",
+         "metformin": "Dose cautiously; check kidneys",
+         "phentermine-topiramate": "Few studied; start low"
+        }
+       },
+       {
+        "label": "More adverse effects or extra attention",
+        "drugs": {
+         "physostigmine": "Look for heart disease and conduction block",
+         "carbidopa-levodopa": "Higher levels; hallucinations",
+         "pramipexole": "More hallucinations",
+         "safinamide": "Some may be more sensitive",
+         "semaglutide": "75 and over: more serious reactions and fractures"
+        }
+       },
+       {
+        "label": "Not studied or too few studied",
+        "drugs": {
+         "bromocriptine": "",
+         "orlistat": "",
+         "dantrolene": "Liver risk rises over 35",
+         "tetrabenazine": ""
+        }
+       },
+       {
+        "label": "No dose change stated or no important difference",
+        "drugs": {
+         "rasagiline": "",
+         "ropinirole": "",
+         "valbenazine": "",
+         "ondansetron": "Slower clearance over 75"
+        }
+       }
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "shared": "A labelled use at one age or for one purpose is not approval for another.",
+      "cats": [
+       {
+        "label": "Contraindicated at some ages",
+        "drugs": {
+         "benztropine": "Under 3 years",
+         "diphenhydramine": "Neonates and premature infants",
+         "promethazine": "Under 2 years"
+        }
+       },
+       {
+        "label": "Not recommended or not for some ages",
+        "drugs": {
+         "carbidopa-levodopa": "Under 18",
+         "doxylamine": "Sleep product not under 12; pregnancy product not established under 18"
+        }
+       },
+       {
+        "label": "Labelled use, dosing or dose limits from some ages",
+        "drugs": {
+         "physostigmine": "Weight-based dose with a rate limit; never FDA-approved",
+         "cyproheptadine": "Allergy from 2; not newborns",
+         "hydroxyzine": "Dosed by age",
+         "amantadine": "Not established under 1; dosing is for influenza",
+         "bromocriptine": "Adenoma only, from 11",
+         "dantrolene": "Malignant hyperthermia; capsules by weight",
+         "ondansetron": "Ages differ by route and use",
+         "metformin": "Diabetes from 10; XR not established",
+         "orlistat": "Prescription from 12",
+         "semaglutide": "Wegovy injection from 12",
+         "phentermine-topiramate": "From 12; slows growth"
+        }
+       },
+       {
+        "label": "Not established",
+        "drugs": {
+         "biperiden": "",
+         "trihexyphenidyl": "",
+         "pramipexole": "",
+         "rasagiline": "",
+         "ropinirole": "",
+         "safinamide": "",
+         "deutetrabenazine": "Tourette trials did not show efficacy",
+         "tetrabenazine": "",
+         "valbenazine": "",
+         "dronabinol": "May be more sensitive"
+        }
+       }
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "shared": "Read the full entry before drawing any conclusion. The rows group what each one says.",
+      "cats": [
+       {
+        "label": "Contraindicated, avoid or stop",
+        "drugs": {
+         "phentermine-topiramate": "Contraindicated: oral clefts",
+         "hydroxyzine": "Contraindicated in early pregnancy",
+         "dronabinol": "Avoid: may harm the fetus",
+         "semaglutide": "Stop if used for weight or heart risk; 2 months before a planned pregnancy",
+         "orlistat": "Stop once pregnancy is recognised",
+         "bromocriptine": "Generally stop when diagnosed (prolactin uses)"
+        }
+       },
+       {
+        "label": "Harm to the fetus is a stated concern",
+        "drugs": {
+         "valbenazine": "May cause fetal harm"
+        }
+       },
+       {
+        "label": "Only if needed, or weigh benefit against risk",
+        "drugs": {
+         "biperiden": "Irish label: only if essential",
+         "trihexyphenidyl": "Only if clearly needed",
+         "cyproheptadine": "Only if clearly needed",
+         "physostigmine": "Anticholium: only if absolutely necessary",
+         "carbidopa-levodopa": "Weigh benefit and risk",
+         "dantrolene": "Capsules only if clearly needed; do not withhold IV treatment of malignant hyperthermia"
+        }
+       },
+       {
+        "label": "One product is made for pregnancy nausea",
+        "drugs": {
+         "doxylamine": "With pyridoxine; the sleep product needs advice first"
+        }
+       },
+       {
+        "label": "Data conflict on a possible small risk",
+        "drugs": {
+         "ondansetron": "First trimester: oral clefts, septal defects"
+        }
+       },
+       {
+        "label": "No or too few human data; safety not established",
+        "drugs": {
+         "benztropine": "",
+         "diphenhydramine": "No harm in animals",
+         "promethazine": "Near delivery: newborn platelets",
+         "amantadine": "Fetal harm in animals",
+         "pramipexole": "Embryo loss in rats",
+         "rasagiline": "Lower pup survival in rats",
+         "ropinirole": "Birth defects in animals",
+         "safinamide": "Fetal abnormalities in animals",
+         "deutetrabenazine": "",
+         "tetrabenazine": "Stillbirths in rats",
+         "metformin": "No harm to development in animals"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "cases": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "note": "A study question about drug profiles. It is not a treatment recommendation.",
+    "questions": [
+     {
+      "id": "se-case-01",
+      "pool": "part",
+      "topic": "Profiles: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "Looking only at anticholinergic burden in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Amantadine",
+        "drug": "amantadine"
+       },
+       {
+        "t": "Pramipexole",
+        "drug": "pramipexole"
+       },
+       {
+        "t": "Valbenazine",
+        "drug": "valbenazine"
+       },
+       {
+        "t": "Trihexyphenidyl",
+        "drug": "trihexyphenidyl"
+       }
+      ],
+      "answer": 3,
+      "why": "**Trihexyphenidyl** is rated high for anticholinergic burden. Heat intolerance and angle-closure glaucoma are listed.",
+      "whyNot": [
+       "Rated low.",
+       "Rated none or minimal.",
+       "Rated low.",
+       ""
+      ],
+      "cmp": "anticholinergic",
+      "from": [
+       "amantadine",
+       "pramipexole",
+       "valbenazine",
+       "trihexyphenidyl"
+      ]
+     },
+     {
+      "id": "se-case-02",
+      "pool": "part",
+      "topic": "Profiles: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "Looking only at anticholinergic burden in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Benztropine",
+        "drug": "benztropine"
+       },
+       {
+        "t": "Diphenhydramine",
+        "drug": "diphenhydramine"
+       },
+       {
+        "t": "Ondansetron",
+        "drug": "ondansetron"
+       },
+       {
+        "t": "Hydroxyzine",
+        "drug": "hydroxyzine"
+       }
+      ],
+      "answer": 2,
+      "why": "**Ondansetron** is rated none or minimal for anticholinergic burden. It can still constipate and prolong the QT interval.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "",
+       "Rated moderate."
+      ],
+      "cmp": "anticholinergic",
+      "from": [
+       "benztropine",
+       "diphenhydramine",
+       "ondansetron",
+       "hydroxyzine"
+      ]
+     },
+     {
+      "id": "se-case-03",
+      "pool": "part",
+      "topic": "Profiles: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "Looking only at sedation in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Benztropine",
+        "drug": "benztropine"
+       },
+       {
+        "t": "Doxylamine",
+        "drug": "doxylamine"
+       },
+       {
+        "t": "Amantadine",
+        "drug": "amantadine"
+       },
+       {
+        "t": "Semaglutide",
+        "drug": "semaglutide"
+       }
+      ],
+      "answer": 1,
+      "why": "**Doxylamine** is rated high for sedation. Sleepiness can carry into the next day.",
+      "whyNot": [
+       "Rated low.",
+       "",
+       "Rated low.",
+       "Rated none or minimal."
+      ],
+      "cmp": "sedation",
+      "from": [
+       "benztropine",
+       "doxylamine",
+       "amantadine",
+       "semaglutide"
+      ]
+     },
+     {
+      "id": "se-case-04",
+      "pool": "part",
+      "topic": "Profiles: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "Looking only at sedation in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Physostigmine",
+        "drug": "physostigmine"
+       },
+       {
+        "t": "Diphenhydramine",
+        "drug": "diphenhydramine"
+       },
+       {
+        "t": "Dantrolene",
+        "drug": "dantrolene"
+       },
+       {
+        "t": "Pramipexole",
+        "drug": "pramipexole"
+       }
+      ],
+      "answer": 0,
+      "why": "**Physostigmine** is rated none or minimal for sedation. Its dangers are slow pulse, seizures and asystole.",
+      "whyNot": [
+       "",
+       "Rated high.",
+       "Rated moderate.",
+       "Rated moderate."
+      ],
+      "cmp": "sedation",
+      "from": [
+       "physostigmine",
+       "diphenhydramine",
+       "dantrolene",
+       "pramipexole"
+      ]
+     },
+     {
+      "id": "se-case-05",
+      "pool": "part",
+      "topic": "Profiles: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "Looking only at heart and blood pressure effects in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Trihexyphenidyl",
+        "drug": "trihexyphenidyl"
+       },
+       {
+        "t": "Rasagiline",
+        "drug": "rasagiline"
+       },
+       {
+        "t": "Semaglutide",
+        "drug": "semaglutide"
+       },
+       {
+        "t": "Bromocriptine",
+        "drug": "bromocriptine"
+       }
+      ],
+      "answer": 3,
+      "why": "**Bromocriptine** is rated high for heart and blood pressure effects. Valve disease and low blood pressure are listed.",
+      "whyNot": [
+       "Rated low.",
+       "Rated low.",
+       "Rated low.",
+       ""
+      ],
+      "cmp": "cardiac",
+      "from": [
+       "trihexyphenidyl",
+       "rasagiline",
+       "semaglutide",
+       "bromocriptine"
+      ]
+     },
+     {
+      "id": "se-case-06",
+      "pool": "part",
+      "topic": "Profiles: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "Looking only at heart and blood pressure effects in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Ondansetron",
+        "drug": "ondansetron"
+       },
+       {
+        "t": "Hydroxyzine",
+        "drug": "hydroxyzine"
+       },
+       {
+        "t": "Metformin",
+        "drug": "metformin"
+       },
+       {
+        "t": "Amantadine",
+        "drug": "amantadine"
+       }
+      ],
+      "answer": 2,
+      "why": "**Metformin** is rated none or minimal for heart and blood pressure effects. Its boxed warning is lactic acidosis.",
+      "whyNot": [
+       "Rated moderate.",
+       "Rated moderate.",
+       "",
+       "Rated moderate."
+      ],
+      "cmp": "cardiac",
+      "from": [
+       "ondansetron",
+       "hydroxyzine",
+       "metformin",
+       "amantadine"
+      ]
+     },
+     {
+      "id": "se-case-07",
+      "pool": "part",
+      "topic": "Profiles: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "Looking only at psychiatric effects in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Hydroxyzine",
+        "drug": "hydroxyzine"
+       },
+       {
+        "t": "Carbidopa–levodopa",
+        "drug": "carbidopa-levodopa"
+       },
+       {
+        "t": "Dantrolene",
+        "drug": "dantrolene"
+       },
+       {
+        "t": "Semaglutide",
+        "drug": "semaglutide"
+       }
+      ],
+      "answer": 1,
+      "why": "**Carbidopa–levodopa** is rated high for psychiatric effects. Hallucinations, delusions and impulse control problems are listed.",
+      "whyNot": [
+       "Rated low.",
+       "",
+       "Rated low.",
+       "Rated none or minimal."
+      ],
+      "cmp": "psych",
+      "from": [
+       "hydroxyzine",
+       "carbidopa-levodopa",
+       "dantrolene",
+       "semaglutide"
+      ]
+     },
+     {
+      "id": "se-case-08",
+      "pool": "part",
+      "topic": "Profiles: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "Looking only at psychiatric effects in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Orlistat",
+        "drug": "orlistat"
+       },
+       {
+        "t": "Tetrabenazine",
+        "drug": "tetrabenazine"
+       },
+       {
+        "t": "Dronabinol",
+        "drug": "dronabinol"
+       },
+       {
+        "t": "Pramipexole",
+        "drug": "pramipexole"
+       }
+      ],
+      "answer": 0,
+      "why": "**Orlistat** is rated none or minimal for psychiatric effects. It can still reduce the effect of psychiatric medicines.",
+      "whyNot": [
+       "",
+       "Rated high.",
+       "Rated high.",
+       "Rated high."
+      ],
+      "cmp": "psych",
+      "from": [
+       "orlistat",
+       "tetrabenazine",
+       "dronabinol",
+       "pramipexole"
+      ]
+     },
+     {
+      "id": "se-case-09",
+      "pool": "part",
+      "topic": "Profiles: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "Looking only at drug interactions in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Pramipexole",
+        "drug": "pramipexole"
+       },
+       {
+        "t": "Amantadine",
+        "drug": "amantadine"
+       },
+       {
+        "t": "Metformin",
+        "drug": "metformin"
+       },
+       {
+        "t": "Safinamide",
+        "drug": "safinamide"
+       }
+      ],
+      "answer": 3,
+      "why": "**Safinamide** is rated high for drug interactions. Its contraindicated list includes many psychiatric drugs.",
+      "whyNot": [
+       "Rated low.",
+       "Rated low.",
+       "Rated low.",
+       ""
+      ],
+      "cmp": "interact",
+      "from": [
+       "pramipexole",
+       "amantadine",
+       "metformin",
+       "safinamide"
+      ]
+     },
+     {
+      "id": "se-case-10",
+      "pool": "part",
+      "topic": "Profiles: Drugs for psychotropic side effects",
+      "kind": "case",
+      "stem": "Looking only at drug interactions in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Orlistat",
+        "drug": "orlistat"
+       },
+       {
+        "t": "Tetrabenazine",
+        "drug": "tetrabenazine"
+       },
+       {
+        "t": "Semaglutide",
+        "drug": "semaglutide"
+       },
+       {
+        "t": "Rasagiline",
+        "drug": "rasagiline"
+       }
+      ],
+      "answer": 2,
+      "why": "**Semaglutide** is rated low for drug interactions. Slower stomach emptying can still affect oral drugs.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "",
+       "Rated high."
+      ],
+      "cmp": "interact",
+      "from": [
+       "orlistat",
+       "tetrabenazine",
+       "semaglutide",
+       "rasagiline"
+      ]
+     }
+    ]
+   },
+   "mnemonics": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "items": [
+     {
+      "id": "se-mn-1",
+      "kind": "app",
+      "title": "VMAT2 inhibitors: what to watch",
+      "phrase": "Sad, Sleepy, Stiff, QT",
+      "letters": [
+       [
+        "S",
+        "Sad mood and suicidal thoughts (boxed for Huntington disease)"
+       ],
+       [
+        "S",
+        "Sleepiness: care with driving"
+       ],
+       [
+        "S",
+        "Stiffness and slowness (parkinsonism); akathisia can occur too"
+       ],
+       [
+        "Q",
+        "QT prolongation"
+       ]
+      ],
+      "note": "Not the full list. Liver limits, CYP2D6 dose limits and MAOI and reserpine rules are on the drug pages.",
+      "from": [
+       "deutetrabenazine",
+       "tetrabenazine",
+       "valbenazine"
+      ]
+     },
+     {
+      "id": "se-mn-2",
+      "kind": "app",
+      "title": "Physostigmine: three safeguards",
+      "phrase": "Trace, Trickle, Atropine",
+      "letters": [
+       [
+        "T",
+        "Trace first: 12-lead ECG; do not give with tricyclic overdose or a wide QRS"
+       ],
+       [
+        "T",
+        "Trickle it in: slowly, on a cardiac monitor"
+       ],
+       [
+        "A",
+        "Atropine at the bedside"
+       ]
+      ],
+      "note": "Not the full list. Contraindications include asthma and cardiovascular disease. Call for senior help and follow the hospital protocol or poison centre.",
+      "from": [
+       "physostigmine"
+      ]
+     },
+     {
+      "id": "se-mn-3",
+      "kind": "app",
+      "title": "Dopamine agonists: four things to ask",
+      "phrase": "Bets, Naps, Visions, Falls",
+      "letters": [
+       [
+        "B",
+        "Bets and other urges: gambling, sex, spending, eating"
+       ],
+       [
+        "N",
+        "Naps without warning, including while driving"
+       ],
+       [
+        "V",
+        "Visions and other psychotic symptoms"
+       ],
+       [
+        "F",
+        "Falls in blood pressure on standing"
+       ]
+      ],
+      "note": "Not the full list. Sudden stopping of pramipexole, ropinirole or bromocriptine can cause an NMS-like state or withdrawal symptoms.",
+      "from": [
+       "pramipexole",
+       "ropinirole",
+       "bromocriptine"
+      ]
+     },
+     {
+      "id": "se-mn-4",
+      "kind": "app",
+      "title": "Safinamide: contraindicated groups",
+      "phrase": "Pain, Cough, Mood, Focus",
+      "letters": [
+       [
+        "P",
+        "Pain drugs: pethidine and related opioids, methadone, tramadol, propoxyphene"
+       ],
+       [
+        "C",
+        "Cough remedy dextromethorphan"
+       ],
+       [
+        "M",
+        "Mood drugs: SNRIs, tricyclic, tetracyclic and trazodone-type antidepressants, St John's wort"
+       ],
+       [
+        "F",
+        "Focus drugs: methylphenidate, amphetamine and derivatives"
+       ]
+      ],
+      "note": "Not the full list. Other MAOIs including linezolid, cyclobenzaprine and severe liver impairment are contraindications too. SSRIs need caution.",
+      "from": [
+       "safinamide"
+      ]
+     },
+     {
+      "id": "se-mn-5",
+      "kind": "app",
+      "title": "Metformin: three things to check",
+      "phrase": "Kidneys, Acid, B12",
+      "letters": [
+       [
+        "K",
+        "Kidneys: eGFR before and during; not started at 30 to 45; contraindicated below 30"
+       ],
+       [
+        "A",
+        "Acidosis (lactic) is the boxed warning"
+       ],
+       [
+        "B",
+        "B12 deficiency: check every 2 to 3 years"
+       ]
+      ],
+      "note": "Not the full list. Liver impairment, contrast studies and alcohol matter too.",
+      "from": [
+       "metformin"
+      ]
+     },
+     {
+      "id": "se-mn-6",
+      "kind": "app",
+      "title": "Semaglutide: four stops and checks",
+      "phrase": "Neck, Pancreas, Theatre, Eyes",
+      "letters": [
+       [
+        "N",
+        "Neck: not with medullary thyroid carcinoma or MEN 2, personal or family"
+       ],
+       [
+        "P",
+        "Pancreas and gallbladder symptoms"
+       ],
+       [
+        "T",
+        "Theatre: tell the anaesthetist, as the stomach empties slowly"
+       ],
+       [
+        "E",
+        "Eyes: sudden painless vision loss (NAION) and retinopathy complications"
+       ]
+      ],
+      "note": "Not the full list. Bowels, especially on clozapine, and pregnancy also matter.",
+      "from": [
+       "semaglutide"
       ]
      }
     ]
@@ -31838,7 +35292,8 @@ window.PD_LEARN = {
       "amantadine",
       "trihexyphenidyl",
       "rasagiline",
-      "safinamide"
+      "safinamide",
+      "bromocriptine"
      ],
      "note": "Restart a withdrawn dopaminergic drug promptly. Trihexyphenidyl (anticholinergic): NMS reported on stopping it."
     },

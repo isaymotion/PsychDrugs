@@ -218,7 +218,8 @@
    "**Strong CYP3A4 or CYP2D6 inhibitors:** 40 mg once daily.",
    "**Strong CYP3A4 inducers:** not recommended.",
    "Digoxin: levels can rise; monitor.",
-   "Avoid in congenital long QT syndrome or arrhythmia with a long QT. QT effect may matter with strong 2D6 or 3A4 inhibitors or in 2D6 poor metabolisers."
+   "Avoid in congenital long QT syndrome or arrhythmia with a long QT. QT effect may matter with strong 2D6 or 3A4 inhibitors or in 2D6 poor metabolisers.",
+   "**Contraindicated with tetrabenazine or deutetrabenazine** (their US labels name valbenazine). **Do not combine with reserpine:** the Ingrezza label is silent; the Xenazine and Austedo labels contraindicate it and require 20 days after stopping reserpine."
   ],
   "pk": {
    "half": "About 15 to 22 hours (drug and active metabolite)",
@@ -249,6 +250,16 @@
    {
     "label": "Ingrezza Sprinkle approval label, FDA (2024)",
     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218390s000lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Xenazine label, Drugs.com copy (VMAT2 and reserpine contraindications)",
+    "url": "https://drugs.com/pro/xenazine.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Austedo / Austedo XR label, DailyMed (revised 2/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
     "date": "2026-12"
    }
   ]
@@ -529,7 +540,9 @@
     "**Moderate CYP3A4 inhibitor, maximum dose:** hyperprolactinaemia 3.75 mg a day; adenoma 2.5 mg a day; acromegaly 25 mg once a day; Parkinson disease 12.5 mg twice a day. Avoid strong inhibitors.",
     "Acromegaly: 1.25 to 2.5 mg at bedtime, usually 20 to 30 mg, max 100 mg. Parkinson disease: 1.25 mg twice a day, max 100 mg a day.",
     "NMS (off-label, published reviews): start 2.5 mg two or three times a day. Reviews give a maximum of **40 to 45 mg a day**; no formal guideline dose exists.",
-    "**Cycloset** (diabetes only): 0.8 mg within 2 hours of waking, with food; add one tablet a week to 1.6 to 4.8 mg a day."
+    "**Cycloset** (diabetes only): 0.8 mg within 2 hours of waking, with food; add one tablet a week to 1.6 to 4.8 mg a day.",
+    "**Taper rather than stop suddenly, where possible.** Rapid reduction or stopping can cause a picture like neuroleptic malignant syndrome (**fever, rigidity, altered consciousness**, autonomic instability) or withdrawal symptoms such as apathy. If fever, rigidity or confusion appears, call for senior help at once and follow the hospital protocol.",
+    "**In NMS it is only an add-on:** always stop the antipsychotic and give supportive care; never use it instead. Call for senior help. **Stopping early risks relapse:** reviews continue at least 10 days (some count from recovery; 2 to 3 weeks after a depot), then taper slowly."
    ]
   },
   "lai": null,
@@ -609,6 +622,16 @@
    {
     "label": "Cycloset prescribing information (revised 8/2020, Drugs.com copy)",
     "url": "https://www.drugs.com/pro/cycloset.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review: an approach to the pharmacotherapy of neuroleptic malignant syndrome (PMC6386430)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6386430/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Berman 2011: neuroleptic malignant syndrome review, Neurohospitalist (PMC3726098)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098",
     "date": "2026-12"
    }
   ]
