@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.30',
+    date: '2026-12-27',
+    title: 'Cognitive enhancers and anti-amyloid drugs in Learn',
+    items: [
+      { type: 'content', text: 'New chapter for the dementia drugs: a lesson on donepezil, galantamine, rivastigmine, memantine, the fixed capsule, lecanemab and donanemab (7 drugs, 43 questions), a study guide in 50 sections (the dementias, how the drugs act, ARIA and patch safety, overdose, behaviour, mood and sleep in dementia, seven short cases), 192 flashcards and 15 mnemonics, one of them the classic SLUDGE with its source. Rules that differ between the US, the EU and NICE are shown side by side.', href: '#/learn/class/cognitive' }
+    ]
+  },
+  {
     version: '0.12.29',
     date: '2026-12-27',
     title: 'Four emergency pages, and stimulant page corrections',

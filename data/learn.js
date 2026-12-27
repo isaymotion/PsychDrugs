@@ -24297,6 +24297,2598 @@ window.PD_LEARN = {
      }
     ]
    }
+  },
+  "cognitive": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "rxActs": true,
+   "boxed": {
+    "sharedLabel": "No shared box",
+    "shared": "There is **no box for the whole class**. 2 of the 7 drugs here have a US boxed warning: the two anti-amyloid antibodies. **No box does not mean no serious risk**: cholinesterase inhibitors can slow the heart and cause fainting and GI bleeding.",
+    "exceptions": [
+     {
+      "drugs": [
+       "lecanemab",
+       "donanemab"
+      ],
+      "text": "**ARIA** (brain oedema and haemorrhage on MRI), including haemorrhage over 1 cm, **can be fatal**. **ApoE4 homozygotes** have a higher risk: **test ApoE4 before treatment**. ARIA can look like a stroke: **exclude ARIA first** before giving a thrombolytic. Rules differ outside the US: see the study guide."
+     }
+    ],
+    "none": [
+     "donepezil",
+     "galantamine",
+     "memantine",
+     "memantine-donepezil",
+     "rivastigmine"
+    ],
+    "sources": [
+     {
+      "label": "Leqembi and Leqembi Iqlik prescribing information, FDA (revised 7/2026)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761375s001lbl.pdf"
+     },
+     {
+      "label": "Kisunla label, DailyMed (revised 8/2026)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa"
+     }
+    ]
+   },
+   "mustKnow": [
+    {
+     "id": "cg-mk-01",
+     "title": "What they do and which stages",
+     "text": "Cholinesterase inhibitors raise {{acetylcholine}} in the brain. Labelled stages of Alzheimer dementia: donepezil {{mild, moderate and severe}}; galantamine {{mild to moderate}}; rivastigmine capsules and solution mild to moderate, but its patch {{mild to severe}}. Rivastigmine is also labelled for mild to moderate {{Parkinson disease}} dementia. Galantamine is {{not approved}} for mild cognitive impairment: its trials there had more deaths than placebo.",
+     "drugs": [
+      "donepezil",
+      "galantamine",
+      "rivastigmine"
+     ],
+     "sources": [
+      {
+       "label": "Aricept / Aricept ODT prescribing information (Eisai, DailyMed, revised 12/2021)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975"
+      },
+      {
+       "label": "Galantamine tablets (Upsher-Smith, DailyMed, highlights revised 7/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10497273-d907-0514-e063-6294a90a1362"
+      },
+      {
+       "label": "Exelon Patch prescribing information (Novartis, DailyMed, revised 5/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c12e14-bbd5-4ec8-84e4-fbe7b5ba10e0"
+      }
+     ]
+    },
+    {
+     "id": "cg-mk-02",
+     "title": "Gut effects and slow steps",
+     "text": "{{Nausea}}, vomiting, diarrhoea or poor appetite are the usual problems; follow {{weight}}. Go up slowly: donepezil to 10 mg after {{4 to 6 weeks}}, galantamine after at least {{4 weeks}} per step, rivastigmine capsules at least {{2 weeks}} per step (4 in Parkinson dementia), patch after at least 4 weeks. The rivastigmine {{patch}} causes much less nausea than capsules.",
+     "drugs": [
+      "donepezil",
+      "galantamine",
+      "rivastigmine"
+     ],
+     "sources": [
+      {
+       "label": "Aricept / Aricept ODT prescribing information (Eisai, DailyMed, revised 12/2021)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975"
+      },
+      {
+       "label": "Galantamine tablets (Upsher-Smith, DailyMed, highlights revised 7/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10497273-d907-0514-e063-6294a90a1362"
+      },
+      {
+       "label": "Exelon Patch prescribing information (Novartis, DailyMed, revised 5/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c12e14-bbd5-4ec8-84e4-fbe7b5ba10e0"
+      }
+     ]
+    },
+    {
+     "id": "cg-mk-03",
+     "title": "Slow pulse, fainting and falls",
+     "text": "These drugs can cause {{bradycardia}}, {{heart block}} and {{syncope}}; the combination label says even without known conduction disease. Check {{pulse}} and ask about fainting and {{falls}}. With rivastigmine, {{beta-blockers}} (especially cardioselective ones) add to this and are not recommended when there are signs of bradycardia. Heart block was seen in one patient on galantamine and {{digoxin}}.",
+     "drugs": [
+      "donepezil",
+      "galantamine",
+      "rivastigmine",
+      "memantine-donepezil"
+     ],
+     "sources": [
+      {
+       "label": "Aricept / Aricept ODT prescribing information (Eisai, DailyMed, revised 12/2021)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975"
+      },
+      {
+       "label": "Galantamine tablets (Upsher-Smith, DailyMed, highlights revised 7/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10497273-d907-0514-e063-6294a90a1362"
+      },
+      {
+       "label": "Exelon Patch prescribing information (Novartis, DailyMed, revised 5/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c12e14-bbd5-4ec8-84e4-fbe7b5ba10e0"
+      },
+      {
+       "label": "Namzaric label, AbbVie (revised 3/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa"
+      }
+     ]
+    },
+    {
+     "id": "cg-mk-04",
+     "title": "Other cholinergic cautions",
+     "text": "Watch for {{peptic ulcer and GI bleeding}} (donepezil and the fixed capsule: especially with {{NSAIDs}}), worse {{asthma or COPD}} or other lung disease, {{seizures}} and {{urinary obstruction}}. Effects add up with {{succinylcholine}}-type relaxants: tell the anaesthetist. {{Anticholinergic}} drugs and these drugs work against each other.",
+     "drugs": [
+      "donepezil",
+      "galantamine",
+      "rivastigmine",
+      "memantine-donepezil"
+     ],
+     "sources": [
+      {
+       "label": "Aricept / Aricept ODT prescribing information (Eisai, DailyMed, revised 12/2021)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975"
+      },
+      {
+       "label": "Galantamine tablets (Upsher-Smith, DailyMed, highlights revised 7/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10497273-d907-0514-e063-6294a90a1362"
+      },
+      {
+       "label": "Exelon Patch prescribing information (Novartis, DailyMed, revised 5/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c12e14-bbd5-4ec8-84e4-fbe7b5ba10e0"
+      },
+      {
+       "label": "Namzaric label, AbbVie (revised 3/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa"
+      }
+     ]
+    },
+    {
+     "id": "cg-mk-05",
+     "title": "Donepezil",
+     "text": "Taken in the {{evening}}; half-life about {{70 hours}}. The {{23 mg}} tablet is only for moderate to severe disease after at least {{3 months}} on 10 mg; do not split, crush or chew it. It causes clearly more {{nausea}} than 10 mg, more so under {{55 kg}}. There is a weekly patch. The donepezil label also lists {{QTc prolongation}} and torsade de pointes.",
+     "drugs": [
+      "donepezil",
+      "memantine-donepezil"
+     ],
+     "sources": [
+      {
+       "label": "Aricept / Aricept ODT prescribing information (Eisai, DailyMed, revised 12/2021)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975"
+      },
+      {
+       "label": "Namzaric label, AbbVie (revised 3/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa"
+      }
+     ]
+    },
+    {
+     "id": "cg-mk-06",
+     "title": "Galantamine",
+     "text": "Maximum {{16 mg a day}} in moderate liver impairment or CrCl {{9 to 59}}; not recommended in {{severe}} liver impairment or CrCl under 9. {{Serious skin reactions}} are a label warning: stop and review if a rash appears. Stopped for more than {{3 days}}: restart at the lowest dose. {{CYP2D6}} inhibitors lower its clearance; ketoconazole (CYP3A4) raises exposure.",
+     "drugs": [
+      "galantamine"
+     ],
+     "sources": [
+      {
+       "label": "Galantamine tablets (Upsher-Smith, DailyMed, highlights revised 7/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10497273-d907-0514-e063-6294a90a1362"
+      }
+     ]
+    },
+    {
+     "id": "cg-mk-07",
+     "title": "Rivastigmine",
+     "text": "Broken down by {{esterases}}, not liver CYP enzymes. Wear {{one patch}} at a time; extra patches have caused overdose. After more than {{3 days}} off, restart at {{4.6 mg/24 h}} (patch) or {{1.5 mg twice a day}} (capsules). A past allergic-type {{patch-site reaction}} is a contraindication (oral label: unless allergy testing is negative), as is hypersensitivity to {{carbamates}}.",
+     "drugs": [
+      "rivastigmine"
+     ],
+     "sources": [
+      {
+       "label": "Exelon Patch prescribing information (Novartis, DailyMed, revised 5/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c12e14-bbd5-4ec8-84e4-fbe7b5ba10e0"
+      }
+     ]
+    },
+    {
+     "id": "cg-mk-08",
+     "title": "Memantine and the combination",
+     "text": "Memantine is an uncompetitive {{NMDA}} blocker for {{moderate to severe}} disease. In severe kidney impairment (CrCl 5 to 29) the target drops to {{5 mg twice a day}} (ER {{14 mg}}). {{Alkaline urine}} raises levels. The fixed capsule with donepezil is for moderate to severe disease in people already stable on {{donepezil 10 mg}}; donepezil cautions still apply.",
+     "drugs": [
+      "memantine",
+      "memantine-donepezil"
+     ],
+     "sources": [
+      {
+       "label": "Memantine tablets (Zydus/Viona, DailyMed, revised 5/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f05e381f-850d-42ea-9dd8-6d1f8dac4f62"
+      },
+      {
+       "label": "Namzaric label, AbbVie (revised 3/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa"
+      }
+     ]
+    },
+    {
+     "id": "cg-mk-09",
+     "title": "Anti-amyloid: who and the box",
+     "text": "Lecanemab and donanemab are for {{mild cognitive impairment or mild dementia}} with {{confirmed amyloid}}. Both are boxed for {{ARIA}}, which can be fatal. Test {{ApoE4}} before treatment: {{homozygotes}} have more ARIA. ARIA can mimic {{stroke}}: exclude ARIA first before a thrombolytic.",
+     "drugs": [
+      "lecanemab",
+      "donanemab"
+     ],
+     "sources": [
+      {
+       "label": "Leqembi and Leqembi Iqlik prescribing information, FDA (revised 7/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761375s001lbl.pdf"
+      },
+      {
+       "label": "Kisunla label, DailyMed (revised 8/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa"
+      }
+     ]
+    },
+    {
+     "id": "cg-mk-10",
+     "title": "Anti-amyloid: MRI, blood thinners and infusions",
+     "text": "Both need a recent baseline MRI, and more for symptoms. Lecanemab: MRI at {{1, 2, 3 and 6 months}}. Donanemab: before infusions {{2, 3, 4 and 7}}. US labels: great or extra caution with {{anticoagulants}} and other antithrombotics; fatal brain haemorrhage has followed {{thrombolytics}}. Watch for {{infusion reactions}} and allergy. Lecanemab is IV {{every 2 weeks}} or weekly SC at the start; donanemab is IV every {{4 weeks}} and can be stopped when plaque is minimal. Rules differ outside the US: see the study guide.",
+     "drugs": [
+      "lecanemab",
+      "donanemab"
+     ],
+     "sources": [
+      {
+       "label": "Leqembi and Leqembi Iqlik prescribing information, FDA (revised 7/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761375s001lbl.pdf"
+      },
+      {
+       "label": "Kisunla label, DailyMed (revised 8/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "label": "US box for ARIA",
+     "drugs": [
+      "lecanemab",
+      "donanemab"
+     ]
+    },
+    {
+     "label": "Contains a cholinesterase inhibitor",
+     "drugs": [
+      "donepezil",
+      "galantamine",
+      "rivastigmine",
+      "memantine-donepezil"
+     ]
+    },
+    {
+     "label": "Has a form labelled for severe dementia",
+     "drugs": [
+      "donepezil",
+      "memantine",
+      "memantine-donepezil",
+      "rivastigmine"
+     ]
+    },
+    {
+     "label": "Labelled for Parkinson disease dementia",
+     "drugs": [
+      "rivastigmine"
+     ]
+    },
+    {
+     "label": "Restart low after more than 3 days off",
+     "drugs": [
+      "galantamine",
+      "rivastigmine"
+     ]
+    },
+    {
+     "label": "Lower maximum or target in kidney impairment",
+     "drugs": [
+      "galantamine",
+      "memantine",
+      "memantine-donepezil"
+     ]
+    }
+   ],
+   "familyRule": "**Cholinesterase inhibitors** raise acetylcholine: expect gut upset, and watch for a slow pulse, fainting, bleeding and weight loss. **Memantine** blocks NMDA receptors, is for moderate to severe disease and depends on the kidneys and urine pH. **Anti-amyloid antibodies** are only for early disease with confirmed amyloid, and bring ARIA, ApoE4 testing and repeat MRI. For antipsychotics in dementia and Lewy body disease, see the study guide.",
+   "receptors": [
+    {
+     "target": "Cholinesterase enzyme (inhibited)",
+     "effect": "More acetylcholine, with gut upset, slow pulse and other cholinergic effects",
+     "dim": null,
+     "note": "Donepezil, galantamine and rivastigmine, and the donepezil part of the fixed capsule.",
+     "sources": [
+      {
+       "label": "Aricept / Aricept ODT prescribing information (Eisai, DailyMed, revised 12/2021)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975"
+      },
+      {
+       "label": "Galantamine tablets (Upsher-Smith, DailyMed, highlights revised 7/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10497273-d907-0514-e063-6294a90a1362"
+      },
+      {
+       "label": "Exelon Patch prescribing information (Novartis, DailyMed, revised 5/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c12e14-bbd5-4ec8-84e4-fbe7b5ba10e0"
+      },
+      {
+       "label": "Namzaric label, AbbVie (revised 3/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa"
+      }
+     ]
+    },
+    {
+     "target": "NMDA glutamate receptor (blocked)",
+     "effect": "Treats moderate to severe disease; dizziness, headache, confusion and constipation can occur",
+     "dim": null,
+     "note": "Memantine, an uncompetitive antagonist. It is not a cholinesterase inhibitor.",
+     "sources": [
+      {
+       "label": "Memantine tablets (Zydus/Viona, DailyMed, revised 5/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f05e381f-850d-42ea-9dd8-6d1f8dac4f62"
+      },
+      {
+       "label": "Namzaric label, AbbVie (revised 3/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa"
+      }
+     ]
+    },
+    {
+     "target": "Aggregated amyloid beta (antibody)",
+     "effect": "Less amyloid plaque, with ARIA and infusion reactions",
+     "dim": null,
+     "note": "Lecanemab.",
+     "sources": [
+      {
+       "label": "Leqembi and Leqembi Iqlik prescribing information, FDA (revised 7/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761375s001lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Modified amyloid beta in plaques (antibody)",
+     "effect": "Plaque clearance, with ARIA and infusion reactions",
+     "dim": null,
+     "note": "Donanemab.",
+     "sources": [
+      {
+       "label": "Kisunla label, DailyMed (revised 8/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "cg-q-01",
+     "pool": "pre",
+     "topic": "Boxed warnings: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "The boxed warning on lecanemab and donanemab is about which problem?",
+     "options": [
+      {
+       "t": "Slow pulse and heart block"
+      },
+      {
+       "t": "Brain swelling and bleeding"
+      },
+      {
+       "t": "Serious skin reactions"
+      },
+      {
+       "t": "Overdose from extra patches"
+      }
+     ],
+     "answer": 1,
+     "why": "This is ARIA, which can be fatal.",
+     "whyNot": [
+      "A cholinergic effect of the cholinesterase inhibitors.",
+      "",
+      "A label warning for galantamine.",
+      "A medication error listed for rivastigmine."
+     ],
+     "from": [
+      "lecanemab",
+      "donanemab"
+     ],
+     "mk": "cg-mk-09"
+    },
+    {
+     "id": "cg-q-02",
+     "pool": "pre",
+     "topic": "Uses: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "Which of these drugs is labelled for Parkinson disease dementia?",
+     "options": [
+      {
+       "t": "Donepezil",
+       "drug": "donepezil"
+      },
+      {
+       "t": "Galantamine",
+       "drug": "galantamine"
+      },
+      {
+       "t": "Rivastigmine",
+       "drug": "rivastigmine"
+      },
+      {
+       "t": "Memantine",
+       "drug": "memantine"
+      }
+     ],
+     "answer": 2,
+     "why": "The patch, capsules and solution are labelled for it, mild to moderate.",
+     "whyNot": [
+      "Labelled for Alzheimer dementia at all stages.",
+      "Labelled for mild to moderate Alzheimer dementia.",
+      "",
+      "Labelled for moderate to severe Alzheimer dementia."
+     ],
+     "from": [
+      "rivastigmine",
+      "donepezil",
+      "galantamine",
+      "memantine"
+     ],
+     "mk": "cg-mk-01"
+    },
+    {
+     "id": "cg-q-03",
+     "pool": "pre",
+     "topic": "Mechanism: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "How does memantine act?",
+     "options": [
+      {
+       "t": "Inhibits cholinesterase"
+      },
+      {
+       "t": "Clears amyloid plaque"
+      },
+      {
+       "t": "Activates NMDA receptors"
+      },
+      {
+       "t": "Blocks NMDA receptors"
+      }
+     ],
+     "answer": 3,
+     "why": "It is an uncompetitive NMDA-receptor antagonist.",
+     "whyNot": [
+      "That is donepezil, galantamine and rivastigmine.",
+      "That is lecanemab and donanemab.",
+      "It blocks this receptor; it does not switch it on.",
+      ""
+     ],
+     "from": [
+      "memantine",
+      "donepezil",
+      "lecanemab",
+      "memantine-donepezil"
+     ],
+     "mk": "cg-mk-08"
+    },
+    {
+     "id": "cg-q-04",
+     "pool": "pre",
+     "topic": "Interactions: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "Which of these is expected to raise memantine levels markedly?",
+     "options": [
+      {
+       "t": "Alkaline urine"
+      },
+      {
+       "t": "Taking it with food"
+      },
+      {
+       "t": "Mild kidney disease"
+      },
+      {
+       "t": "Adding donepezil"
+      }
+     ],
+     "answer": 0,
+     "why": "At urine pH 8 clearance falls about 80%.",
+     "whyNot": [
+      "",
+      "Food has no effect on the combination capsule.",
+      "Exposure rises only about 4%.",
+      "No pharmacokinetic interaction with donepezil."
+     ],
+     "from": [
+      "memantine",
+      "memantine-donepezil"
+     ],
+     "mk": "cg-mk-08"
+    },
+    {
+     "id": "cg-q-05",
+     "pool": "pre",
+     "topic": "Before starting: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "Which test do the labels call for before an anti-amyloid antibody?",
+     "options": [
+      {
+       "t": "Urine pH"
+      },
+      {
+       "t": "ApoE4 genotype"
+      },
+      {
+       "t": "Serum drug level"
+      },
+      {
+       "t": "Liver enzymes"
+      }
+     ],
+     "answer": 1,
+     "why": "Homozygotes have a higher risk of ARIA.",
+     "whyNot": [
+      "Urine pH risk factors matter for memantine.",
+      "",
+      "No drug-level test is listed for these antibodies.",
+      "No liver test is listed; the antibodies were not studied in liver disease."
+     ],
+     "from": [
+      "lecanemab",
+      "donanemab"
+     ],
+     "mk": "cg-mk-09"
+    },
+    {
+     "id": "cg-q-06",
+     "pool": "post",
+     "topic": "Stages: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "Which of these is labelled for mild to moderate Alzheimer dementia only, in all its forms?",
+     "options": [
+      {
+       "t": "Donepezil",
+       "drug": "donepezil"
+      },
+      {
+       "t": "Rivastigmine",
+       "drug": "rivastigmine"
+      },
+      {
+       "t": "Galantamine",
+       "drug": "galantamine"
+      },
+      {
+       "t": "Memantine ER–donepezil",
+       "drug": "memantine-donepezil"
+      }
+     ],
+     "answer": 2,
+     "why": "Galantamine tablets and ER capsules are labelled for mild to moderate.",
+     "whyNot": [
+      "Labelled for mild, moderate and severe.",
+      "Its patch is labelled up to severe.",
+      "",
+      "Labelled for moderate to severe."
+     ],
+     "from": [
+      "galantamine",
+      "donepezil",
+      "rivastigmine",
+      "memantine-donepezil"
+     ],
+     "mk": "cg-mk-01"
+    },
+    {
+     "id": "cg-q-07",
+     "pool": "post",
+     "topic": "Titration: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "case",
+     "stem": "A woman starts donepezil 5 mg. When may the dose go to 10 mg?",
+     "options": [
+      {
+       "t": "After 1 week"
+      },
+      {
+       "t": "After 3 months"
+      },
+      {
+       "t": "After 1 to 2 weeks"
+      },
+      {
+       "t": "After 4 to 6 weeks"
+      }
+     ],
+     "answer": 3,
+     "why": "Slow steps limit the gut effects.",
+     "whyNot": [
+      "A trial used a 1-week step; the label says 4 to 6 weeks.",
+      "3 months on 10 mg is the wait before 23 mg.",
+      "2 weeks is the minimum capsule step for rivastigmine in Alzheimer disease; donepezil needs 4 to 6.",
+      ""
+     ],
+     "from": [
+      "donepezil",
+      "rivastigmine"
+     ],
+     "mk": "cg-mk-02"
+    },
+    {
+     "id": "cg-q-08",
+     "pool": "post",
+     "topic": "Heart rate: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "case",
+     "stem": "A man on rivastigmine shows signs of bradycardia. What does the entry say about atenolol?",
+     "options": [
+      {
+       "t": "Not recommended"
+      },
+      {
+       "t": "Fine with the patch"
+      },
+      {
+       "t": "Preferred blocker"
+      },
+      {
+       "t": "Only levels change"
+      }
+     ],
+     "answer": 0,
+     "why": "Additive bradycardia and syncope.",
+     "whyNot": [
+      "",
+      "Bradycardia and heart block are listed for rivastigmine as a whole.",
+      "Atenolol and other cardioselective ones are named especially.",
+      "The concern is additive slowing of the heart."
+     ],
+     "from": [
+      "rivastigmine"
+     ],
+     "mk": "cg-mk-03"
+    },
+    {
+     "id": "cg-q-09",
+     "pool": "post",
+     "topic": "Anticholinergics: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "Which of these work against a cholinesterase inhibitor?",
+     "options": [
+      {
+       "t": "Neuromuscular blockers"
+      },
+      {
+       "t": "Anticholinergic drugs"
+      },
+      {
+       "t": "Cholinergic agonists"
+      },
+      {
+       "t": "Anti-inflammatory drugs"
+      }
+     ],
+     "answer": 1,
+     "why": "They act in opposite directions on acetylcholine.",
+     "whyNot": [
+      "Their effect adds up with these drugs.",
+      "",
+      "Bethanechol adds to the cholinergic effect.",
+      "NSAIDs add to the risk of GI bleeding."
+     ],
+     "from": [
+      "donepezil",
+      "galantamine",
+      "rivastigmine",
+      "memantine-donepezil"
+     ],
+     "mk": "cg-mk-04"
+    },
+    {
+     "id": "cg-q-10",
+     "pool": "post",
+     "topic": "Donepezil 23 mg: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "Which side effect is clearly more common with donepezil 23 mg than with 10 mg?",
+     "options": [
+      {
+       "t": "Headache"
+      },
+      {
+       "t": "Muscle cramps"
+      },
+      {
+       "t": "Nausea"
+      },
+      {
+       "t": "Constipation"
+      }
+     ],
+     "answer": 2,
+     "why": "Nausea was 12% with 23 mg and 3% with 10 mg.",
+     "whyNot": [
+      "Listed for the patch; not the main 23 mg difference.",
+      "Listed for 10 mg against placebo.",
+      "",
+      "Listed among memantine effects."
+     ],
+     "from": [
+      "donepezil",
+      "memantine"
+     ],
+     "mk": "cg-mk-05"
+    },
+    {
+     "id": "cg-q-11",
+     "pool": "post",
+     "topic": "Kidney limit: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "case",
+     "stem": "A man with CrCl 30 takes galantamine. What daily dose is generally not exceeded?",
+     "options": [
+      {
+       "t": "24 mg a day"
+      },
+      {
+       "t": "32 mg a day"
+      },
+      {
+       "t": "8 mg a day"
+      },
+      {
+       "t": "16 mg a day"
+      }
+     ],
+     "answer": 3,
+     "why": "CrCl 9 to 59 mL/min: generally not above 16 mg.",
+     "whyNot": [
+      "That is the usual extended-release maximum.",
+      "32 mg was less well tolerated and no more effective.",
+      "That is the extended-release starting dose.",
+      ""
+     ],
+     "from": [
+      "galantamine"
+     ],
+     "mk": "cg-mk-06"
+    },
+    {
+     "id": "cg-q-12",
+     "pool": "post",
+     "topic": "Restart rule: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "case",
+     "stem": "A woman has had no rivastigmine patch for 5 days. At what strength does she restart?",
+     "options": [
+      {
+       "t": "4.6 mg/24 h"
+      },
+      {
+       "t": "9.5 mg/24 h"
+      },
+      {
+       "t": "13.3 mg/24 h"
+      },
+      {
+       "t": "Two 4.6 patches"
+      }
+     ],
+     "answer": 0,
+     "why": "After more than 3 days off, restart at the lowest strength.",
+     "whyNot": [
+      "",
+      "That is the effective dose in mild to moderate disease, reached again by titration.",
+      "That is the top strength.",
+      "Only one patch is worn at a time."
+     ],
+     "from": [
+      "rivastigmine"
+     ],
+     "mk": "cg-mk-07"
+    },
+    {
+     "id": "cg-q-13",
+     "pool": "post",
+     "topic": "Combination: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "Who is the fixed memantine and donepezil capsule labelled for?",
+     "options": [
+      {
+       "t": "Mild to moderate, on no treatment"
+      },
+      {
+       "t": "Moderate to severe, on donepezil 10 mg"
+      },
+      {
+       "t": "Mild to moderate, on galantamine 16 mg"
+      },
+      {
+       "t": "Parkinson dementia, on rivastigmine"
+      }
+     ],
+     "answer": 1,
+     "why": "Patients must be stabilised on donepezil 10 mg once a day.",
+     "whyNot": [
+      "Cholinesterase inhibitors such as galantamine are labelled there.",
+      "",
+      "The label asks for stability on donepezil, not galantamine.",
+      "Rivastigmine is the drug labelled for Parkinson dementia."
+     ],
+     "from": [
+      "memantine-donepezil",
+      "galantamine",
+      "rivastigmine"
+     ],
+     "mk": "cg-mk-08"
+    },
+    {
+     "id": "cg-q-14",
+     "pool": "post",
+     "topic": "Who qualifies: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "For which patients are lecanemab and donanemab labelled?",
+     "options": [
+      {
+       "t": "Severe disease, amyloid confirmed"
+      },
+      {
+       "t": "Early disease, amyloid not tested"
+      },
+      {
+       "t": "Early disease, amyloid confirmed"
+      },
+      {
+       "t": "Any stage, if ApoE4 is positive"
+      }
+     ],
+     "answer": 2,
+     "why": "MCI or mild dementia with confirmed amyloid.",
+     "whyNot": [
+      "The labelled stages are MCI or mild dementia.",
+      "Amyloid pathology must be confirmed.",
+      "",
+      "ApoE4 is a risk test, not the entry ticket."
+     ],
+     "from": [
+      "lecanemab",
+      "donanemab"
+     ],
+     "mk": "cg-mk-09"
+    },
+    {
+     "id": "cg-q-15",
+     "pool": "post",
+     "topic": "Stroke mimic: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "case",
+     "stem": "A woman on lecanemab has stroke-like symptoms. What must be thought of before a thrombolytic?",
+     "options": [
+      {
+       "t": "Infusion reaction"
+      },
+      {
+       "t": "Alkaline urine"
+      },
+      {
+       "t": "Cholinergic crisis"
+      },
+      {
+       "t": "ARIA as the cause"
+      }
+     ],
+     "answer": 3,
+     "why": "A fatal brain haemorrhage followed a thrombolytic; exclude ARIA first.",
+     "whyNot": [
+      "An infusion reaction, mostly at the first infusion; it is not the stroke mimic warned about.",
+      "That matters for memantine levels.",
+      "That is overdose of a cholinesterase inhibitor.",
+      ""
+     ],
+     "from": [
+      "lecanemab"
+     ],
+     "mk": "cg-mk-10"
+    },
+    {
+     "id": "cg-q-16",
+     "pool": "retest",
+     "topic": "Nausea: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "What is true of the rivastigmine patch compared with the capsules?",
+     "options": [
+      {
+       "t": "Much less nausea"
+      },
+      {
+       "t": "Taken with meals"
+      },
+      {
+       "t": "Worn twice a day"
+      },
+      {
+       "t": "No skin problems"
+      }
+     ],
+     "answer": 0,
+     "why": "Capsules had nausea 47% against 12% on placebo; the 9.5 mg patch 7% against 5%.",
+     "whyNot": [
+      "",
+      "The capsules are taken with meals.",
+      "The patch is once a day; capsules are twice a day.",
+      "Skin reactions at the patch site are listed."
+     ],
+     "from": [
+      "rivastigmine"
+     ],
+     "mk": "cg-mk-02"
+    },
+    {
+     "id": "cg-q-17",
+     "pool": "retest",
+     "topic": "Fainting: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "case",
+     "stem": "A man on donepezil faints twice. Which of its effects must be checked for?",
+     "options": [
+      {
+       "t": "Brain oedema (ARIA)"
+      },
+      {
+       "t": "Slow pulse or block"
+      },
+      {
+       "t": "Kidney stone disease"
+      },
+      {
+       "t": "Alkaline urine"
+      }
+     ],
+     "answer": 1,
+     "why": "Bradycardia, heart block and syncope are listed.",
+     "whyNot": [
+      "ARIA goes with the anti-amyloid antibodies.",
+      "",
+      "Not listed for any drug in this lesson.",
+      "That raises memantine levels."
+     ],
+     "from": [
+      "donepezil",
+      "lecanemab",
+      "memantine"
+     ],
+     "mk": "cg-mk-03"
+    },
+    {
+     "id": "cg-q-18",
+     "pool": "retest",
+     "topic": "Surgery: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "case",
+     "stem": "A woman on donepezil needs surgery. With which drug may the effect add up?",
+     "options": [
+      {
+       "t": "Metoclopramide"
+      },
+      {
+       "t": "Ketamine"
+      },
+      {
+       "t": "Succinylcholine"
+      },
+      {
+       "t": "Digoxin"
+      }
+     ],
+     "answer": 2,
+     "why": "Tell the anaesthetist before surgery.",
+     "whyNot": [
+      "The listed concern is with rivastigmine: movement side effects.",
+      "An NMDA antagonist: caution with memantine.",
+      "",
+      "Heart block was seen with it and galantamine."
+     ],
+     "from": [
+      "donepezil",
+      "memantine-donepezil"
+     ],
+     "mk": "cg-mk-04"
+    },
+    {
+     "id": "cg-q-19",
+     "pool": "retest",
+     "topic": "Skin: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "Which of these lists serious skin reactions as a label warning?",
+     "options": [
+      {
+       "t": "Donepezil",
+       "drug": "donepezil"
+      },
+      {
+       "t": "Memantine",
+       "drug": "memantine"
+      },
+      {
+       "t": "Lecanemab",
+       "drug": "lecanemab"
+      },
+      {
+       "t": "Galantamine",
+       "drug": "galantamine"
+      }
+     ],
+     "answer": 3,
+     "why": "Stop and review if a rash appears.",
+     "whyNot": [
+      "Its skin item is application-site reactions with the patch.",
+      "Its listed serious items are seizures, urine pH and hypersensitivity.",
+      "Its listed reactions are infusion reactions and allergy; its box is about ARIA.",
+      ""
+     ],
+     "from": [
+      "galantamine",
+      "donepezil",
+      "memantine",
+      "lecanemab"
+     ],
+     "mk": "cg-mk-06"
+    },
+    {
+     "id": "cg-q-20",
+     "pool": "retest",
+     "topic": "Kidney: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "What is the immediate-release memantine target with CrCl 5 to 29?",
+     "options": [
+      {
+       "t": "5 mg twice a day"
+      },
+      {
+       "t": "10 mg twice a day"
+      },
+      {
+       "t": "14 mg twice a day"
+      },
+      {
+       "t": "28 mg once a day"
+      }
+     ],
+     "answer": 0,
+     "why": "Severe renal impairment lowers the target.",
+     "whyNot": [
+      "",
+      "That is the usual target.",
+      "14 mg is the ER target, once a day.",
+      "That is the usual ER target."
+     ],
+     "from": [
+      "memantine"
+     ],
+     "mk": "cg-mk-08"
+    },
+    {
+     "id": "cg-q-21",
+     "pool": "retest",
+     "topic": "Patch site: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "How long before the same rivastigmine patch spot is used again?",
+     "options": [
+      {
+       "t": "1 day"
+      },
+      {
+       "t": "14 days"
+      },
+      {
+       "t": "3 days"
+      },
+      {
+       "t": "7 days"
+      }
+     ],
+     "answer": 1,
+     "why": "Rotate sites.",
+     "whyNot": [
+      "A new patch goes on each day, but on another spot.",
+      "",
+      "3 days is the limit in the restart rule.",
+      "7 days is how often the donepezil patch is changed."
+     ],
+     "from": [
+      "rivastigmine",
+      "donepezil"
+     ],
+     "mk": "cg-mk-07"
+    },
+    {
+     "id": "cg-q-22",
+     "pool": "retest",
+     "topic": "MRI: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "Before which donanemab infusions is a routine MRI done, after the baseline?",
+     "options": [
+      {
+       "t": "1, 2, 3 and 6"
+      },
+      {
+       "t": "3 and 5 only"
+      },
+      {
+       "t": "2, 3, 4 and 7"
+      },
+      {
+       "t": "1, 2, 3 and 4"
+      }
+     ],
+     "answer": 2,
+     "why": "An MRI is also done for any symptoms.",
+     "whyNot": [
+      "These are the lecanemab months.",
+      "The lecanemab 1-month MRI is before the 3rd IV or 5th SC dose.",
+      "",
+      "Infusions 1 to 3 are the step-up doses; the routine MRIs are before 2, 3, 4 and 7."
+     ],
+     "from": [
+      "lecanemab",
+      "donanemab"
+     ],
+     "mk": "cg-mk-10"
+    },
+    {
+     "id": "cg-q-23",
+     "pool": "retest",
+     "topic": "Stopping: Cognitive enhancers and anti-amyloid drugs",
+     "kind": "fact",
+     "stem": "Which drug may be stopped once amyloid PET shows plaque is minimal?",
+     "options": [
+      {
+       "t": "Lecanemab",
+       "drug": "lecanemab"
+      },
+      {
+       "t": "Memantine",
+       "drug": "memantine"
+      },
+      {
+       "t": "Galantamine",
+       "drug": "galantamine"
+      },
+      {
+       "t": "Donanemab",
+       "drug": "donanemab"
+      }
+     ],
+     "answer": 3,
+     "why": "The label says to consider stopping.",
+     "whyNot": [
+      "After 18 months it is continued or moved to maintenance.",
+      "Not an amyloid-clearing drug; PET does not guide it.",
+      "Not an amyloid-clearing drug; PET does not guide it.",
+      ""
+     ],
+     "from": [
+      "donanemab",
+      "lecanemab",
+      "memantine",
+      "galantamine"
+     ],
+     "mk": "cg-mk-09"
+    }
+   ],
+   "monitoring": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "tracks": [
+     {
+      "id": "chei",
+      "label": "Cholinesterase inhibitors",
+      "title": "Cholinesterase inhibitors: gut, heart and bleeding",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "Heart rhythm problems, fainting, **beta-blockers** (rivastigmine) and digoxin (galantamine), **ulcer** history, NSAIDs, asthma or COPD, seizures, urinary obstruction; **anticholinergic** drugs; hypersensitivity (carbamates for rivastigmine; piperidine derivatives for donepezil); for galantamine, **kidney and liver** function"
+       },
+       {
+        "when": "During titration",
+        "what": "**Nausea, vomiting**, appetite, **weight** and fluid intake"
+       },
+       {
+        "when": "At each review",
+        "what": "**Pulse**; fainting, dizziness and **falls**; ECG if heart disease, QT risk or bradycardia (combination entry)"
+       },
+       {
+        "when": "Throughout",
+        "what": "**Black stools** or anaemia, especially with NSAIDs or past ulcer"
+       },
+       {
+        "when": "Rash on galantamine",
+        "what": "**Stop and review**"
+       },
+       {
+        "when": "Before surgery",
+        "what": "**Tell the anaesthetist**"
+       },
+       {
+        "when": "Laboratory tests",
+        "what": "No laboratory monitoring required by the donepezil, galantamine or rivastigmine labels"
+       }
+      ],
+      "from": [
+       "donepezil",
+       "galantamine",
+       "rivastigmine",
+       "memantine-donepezil"
+      ]
+     },
+     {
+      "id": "patch",
+      "label": "Rivastigmine patch",
+      "title": "Rivastigmine patch: one patch, healthy skin",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "Past **allergic-type patch reaction** or carbamate hypersensitivity (contraindications)"
+       },
+       {
+        "when": "Each day",
+        "what": "**Remove the old patch** first; only **one patch** on; a caregiver checks"
+       },
+       {
+        "when": "Skin",
+        "what": "Rotate sites; do not reuse a spot for **14 days**; watch for reactions"
+       },
+       {
+        "when": "Titration and 13.3 mg/24 h",
+        "what": "**Nausea, vomiting**, weight and hydration"
+       },
+       {
+        "when": "Mild to moderate liver impairment",
+        "what": "Consider **4.6 mg/24 h** to start and for maintenance; no data if severe"
+       },
+       {
+        "when": "Under 50 kg",
+        "what": "Titrate carefully; consider **4.6 mg/24 h** if toxicity appears"
+       },
+       {
+        "when": "Overdose",
+        "what": "**Remove every patch**. With symptoms it is an emergency: **call for senior help**. The label rule for overdose: no new patch for 24 hours"
+       }
+      ],
+      "from": [
+       "rivastigmine"
+      ]
+     },
+     {
+      "id": "mem",
+      "label": "Memantine",
+      "title": "Memantine: kidneys and urine pH",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Creatinine clearance** (Cockcroft-Gault) to choose the target dose"
+       },
+       {
+        "when": "At each review",
+        "what": "New **confusion**, dizziness or falls; **seizure** history"
+       },
+       {
+        "when": "Urine pH",
+        "what": "Severe UTI, renal tubular acidosis, diet change, **alkalinising drugs**"
+       },
+       {
+        "when": "Laboratory tests",
+        "what": "No laboratory monitoring required by the label"
+       }
+      ],
+      "from": [
+       "memantine"
+      ]
+     },
+     {
+      "id": "abstart",
+      "label": "Antibody: before the first dose",
+      "title": "Anti-amyloid antibodies: before the first dose",
+      "head": [
+       "Check",
+       "What is needed"
+      ],
+      "steps": [
+       {
+        "when": "Stage",
+        "what": "**MCI or mild dementia**"
+       },
+       {
+        "when": "Amyloid",
+        "what": "**Confirmed** amyloid pathology"
+       },
+       {
+        "when": "Gene test",
+        "what": "**ApoE4** status, with counselling"
+       },
+       {
+        "when": "Scan",
+        "what": "**Recent baseline MRI**"
+       },
+       {
+        "when": "Medicines",
+        "what": "**Anticoagulants** and other antithrombotics: great or extra caution (US labels). Rules differ outside the US: see the study guide"
+       },
+       {
+        "when": "Lecanemab trial exclusions",
+        "what": "More than 4 microhaemorrhages, prior haemorrhage over 1 cm, superficial siderosis, vasogenic oedema, aneurysm or vascular malformation"
+       },
+       {
+        "when": "Allergy",
+        "what": "**Contraindicated** after serious hypersensitivity to the drug or its excipients"
+       }
+      ],
+      "from": [
+       "lecanemab",
+       "donanemab"
+      ]
+     },
+     {
+      "id": "aria",
+      "label": "MRI and ARIA",
+      "title": "Anti-amyloid MRI schedule and ARIA",
+      "head": [
+       "When or what",
+       "What to do"
+      ],
+      "steps": [
+       {
+        "when": "Lecanemab (US label)",
+        "what": "MRI at **1, 2, 3 and 6 months** (1 month: before the 3rd IV or 5th SC dose), reviewed before the next dose; extra vigilance in the **first 14 weeks**"
+       },
+       {
+        "when": "Donanemab (US label)",
+        "what": "MRI before infusions **2, 3, 4 and 7**; extra vigilance in the **first 24 weeks**"
+       },
+       {
+        "when": "Headache, confusion, vision change, focal signs or seizure",
+        "what": "**Urgent review and MRI**"
+       },
+       {
+        "when": "ARIA-E",
+        "what": "Continue if asymptomatic and mild on MRI (mild symptoms: clinical judgment); **suspend** if MRI or symptoms are moderate or severe. Resume only after MRI resolution and symptoms gone"
+       },
+       {
+        "when": "ARIA-H",
+        "what": "Continue only if asymptomatic and mild; otherwise **suspend**. Resume only when stable and symptoms gone. Severe: also decide whether to stop for good"
+       },
+       {
+        "when": "Haemorrhage over 1 cm",
+        "what": "**Suspend**, then decide on stopping"
+       },
+       {
+        "when": "Infusion reaction",
+        "what": "**Slow or stop**; consider premedication"
+       },
+       {
+        "when": "Outside the US",
+        "what": "Rules differ, including MRI timing and stopping: see the study guide"
+       }
+      ],
+      "from": [
+       "lecanemab",
+       "donanemab"
+      ]
+     },
+     {
+      "id": "stop",
+      "label": "Interruptions and stopping",
+      "title": "Missed doses, restarts and stopping",
+      "head": [
+       "Drug",
+       "What the entry says"
+      ],
+      "steps": [
+       {
+        "when": "Galantamine",
+        "what": "Stopped for **more than 3 days**: restart at the lowest dose"
+       },
+       {
+        "when": "Rivastigmine",
+        "what": "3 days or fewer: same or lower dose. **More than 3 days**: 4.6 mg/24 h or 1.5 mg twice a day, then retitrate"
+       },
+       {
+        "when": "Donepezil patch",
+        "what": "Missed or fallen off: new patch at once, then change 7 days later"
+       },
+       {
+        "when": "Fixed combination",
+        "what": "Missed dose: next one as scheduled; **never double**"
+       },
+       {
+        "when": "Lecanemab",
+        "what": "Missed IV: as soon as possible. Missed SC: within 6 days, then the usual day"
+       },
+       {
+        "when": "Donanemab",
+        "what": "Missed: same dose as soon as possible, then every 4 weeks. **Consider stopping** when PET shows minimal plaque"
+       }
+      ],
+      "from": [
+       "galantamine",
+       "rivastigmine",
+       "donepezil",
+       "memantine-donepezil",
+       "lecanemab",
+       "donanemab"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "cg-mon-1",
+      "pool": "part",
+      "topic": "Monitoring: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "fact",
+      "stem": "After the baseline, when are lecanemab MRIs done?",
+      "options": [
+       {
+        "t": "Months 3, 6, 9 and 12"
+       },
+       {
+        "t": "Months 1, 2, 3 and 6"
+       },
+       {
+        "t": "Months 6, 12 and 18"
+       },
+       {
+        "t": "Only with new symptoms"
+       }
+      ],
+      "answer": 1,
+      "why": "At 1, 2, 3 and 6 months, and urgently for symptoms.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "lecanemab"
+      ]
+     },
+     {
+      "id": "cg-mon-2",
+      "pool": "part",
+      "topic": "Monitoring: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "fact",
+      "stem": "For how long does the donanemab entry ask for extra ARIA vigilance?",
+      "options": [
+       {
+        "t": "First 14 weeks"
+       },
+       {
+        "t": "First 4 weeks"
+       },
+       {
+        "t": "First 24 weeks"
+       },
+       {
+        "t": "First 18 months"
+       }
+      ],
+      "answer": 2,
+      "why": "24 weeks for donanemab; 14 weeks is the lecanemab figure.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "donanemab",
+       "lecanemab"
+      ]
+     },
+     {
+      "id": "cg-mon-3",
+      "pool": "part",
+      "topic": "Monitoring: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "case",
+      "stem": "A man on donepezil is seen for review. Which check is listed?",
+      "options": [
+       {
+        "t": "Urine pH and drug level"
+       },
+       {
+        "t": "ApoE4 and amyloid scan"
+       },
+       {
+        "t": "Weekly blood counts"
+       },
+       {
+        "t": "Pulse and fainting"
+       }
+      ],
+      "answer": 3,
+      "why": "Heart rate, and ask about fainting, dizziness or falls.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "donepezil"
+      ]
+     },
+     {
+      "id": "cg-mon-4",
+      "pool": "part",
+      "topic": "Monitoring: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "fact",
+      "stem": "What should a caregiver check with a rivastigmine patch?",
+      "options": [
+       {
+        "t": "Only one patch is on"
+       },
+       {
+        "t": "The patch site is shaved"
+       },
+       {
+        "t": "The patch is cut to size"
+       },
+       {
+        "t": "Lotion is under the patch"
+       }
+      ],
+      "answer": 0,
+      "why": "Extra patches have caused overdose.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "rivastigmine"
+      ]
+     },
+     {
+      "id": "cg-mon-5",
+      "pool": "part",
+      "topic": "Monitoring: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "fact",
+      "stem": "What is used to choose the memantine target dose?",
+      "options": [
+       {
+        "t": "Liver enzyme levels"
+       },
+       {
+        "t": "Creatinine clearance"
+       },
+       {
+        "t": "Serum memantine level"
+       },
+       {
+        "t": "ApoE4 genotype result"
+       }
+      ],
+      "answer": 1,
+      "why": "Severe renal impairment lowers the target.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "memantine"
+      ]
+     },
+     {
+      "id": "cg-mon-6",
+      "pool": "part",
+      "topic": "Monitoring: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "case",
+      "stem": "A woman on galantamine develops a rash. What does the entry advise?",
+      "options": [
+       {
+        "t": "Raise the dose"
+       },
+       {
+        "t": "Carry on as before"
+       },
+       {
+        "t": "Stop and review"
+       },
+       {
+        "t": "Add a second drug"
+       }
+      ],
+      "answer": 2,
+      "why": "Serious skin reactions are a label warning.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "galantamine"
+      ]
+     }
+    ]
+   },
+   "interactions": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "lead": "The pairs worth knowing by heart. Every drug page has the full list. For more heart-rhythm pairs, see the study guide.",
+    "pairs": [
+     {
+      "a": "Donepezil, galantamine or rivastigmine (also the fixed capsule)",
+      "b": "anticholinergic drugs",
+      "text": "They **work against each other**. With rivastigmine, not recommended unless necessary.",
+      "dir": "risk",
+      "from": [
+       "donepezil",
+       "galantamine",
+       "rivastigmine",
+       "memantine-donepezil"
+      ]
+     },
+     {
+      "a": "Cholinesterase inhibitors",
+      "b": "succinylcholine-type muscle relaxants",
+      "text": "Effects **add up**. Tell the anaesthetist before surgery.",
+      "dir": "risk",
+      "from": [
+       "donepezil",
+       "galantamine",
+       "rivastigmine",
+       "memantine-donepezil"
+      ]
+     },
+     {
+      "a": "Cholinesterase inhibitors",
+      "b": "bethanechol and other cholinergic drugs",
+      "text": "Cholinergic effects **add up**. With rivastigmine, not recommended unless necessary. The galantamine entry includes other cholinesterase inhibitors.",
+      "dir": "risk",
+      "from": [
+       "donepezil",
+       "galantamine",
+       "rivastigmine",
+       "memantine-donepezil"
+      ]
+     },
+     {
+      "a": "Donepezil or the fixed capsule",
+      "b": "NSAIDs",
+      "text": "More risk of **ulcer and GI bleeding**.",
+      "dir": "risk",
+      "from": [
+       "donepezil",
+       "memantine-donepezil"
+      ]
+     },
+     {
+      "a": "Rivastigmine",
+      "b": "beta-blockers, especially atenolol and other cardioselective ones",
+      "text": "**Bradycardia and syncope** add up. Not recommended when there are signs of bradycardia.",
+      "dir": "risk",
+      "from": [
+       "rivastigmine"
+      ]
+     },
+     {
+      "a": "Rivastigmine",
+      "b": "metoclopramide",
+      "text": "**Not recommended**: extrapyramidal effects add up.",
+      "dir": "no",
+      "from": [
+       "rivastigmine"
+      ]
+     },
+     {
+      "a": "Galantamine",
+      "b": "digoxin",
+      "text": "**Heart block** was seen in one patient on both. Levels showed no meaningful change.",
+      "dir": "risk",
+      "from": [
+       "galantamine"
+      ]
+     },
+     {
+      "a": "Galantamine",
+      "b": "CYP2D6 inhibitors such as fluoxetine or paroxetine",
+      "text": "Exposure **rises**: clearance falls 25 to 33% with several; paroxetine raised bioavailability about 40%.",
+      "dir": "up",
+      "from": [
+       "galantamine"
+      ]
+     },
+     {
+      "a": "Galantamine",
+      "b": "ketoconazole, erythromycin or cimetidine",
+      "text": "Exposure **rises**: about 30%, 10% and 16%.",
+      "dir": "up",
+      "from": [
+       "galantamine"
+      ]
+     },
+     {
+      "a": "Donepezil (also the fixed capsule)",
+      "b": "CYP3A or CYP2D6 inhibitors",
+      "text": "Levels **can rise**. Ketoconazole raised exposure 36%.",
+      "dir": "up",
+      "from": [
+       "donepezil",
+       "memantine-donepezil"
+      ]
+     },
+     {
+      "a": "Donepezil (also the fixed capsule)",
+      "b": "inducers such as carbamazepine, phenytoin or rifampin",
+      "text": "Levels **can fall**.",
+      "dir": "down",
+      "from": [
+       "donepezil",
+       "memantine-donepezil"
+      ]
+     },
+     {
+      "a": "Memantine",
+      "b": "urine alkalinisers (acetazolamide, sodium bicarbonate)",
+      "text": "Levels **rise**: clearance falls about 80% at urine pH 8.",
+      "dir": "up",
+      "from": [
+       "memantine",
+       "memantine-donepezil"
+      ]
+     },
+     {
+      "a": "Memantine",
+      "b": "amantadine, ketamine or dextromethorphan",
+      "text": "Other NMDA antagonists: **use caution**.",
+      "dir": "risk",
+      "from": [
+       "memantine",
+       "memantine-donepezil"
+      ]
+     },
+     {
+      "a": "Lecanemab or donanemab",
+      "b": "anticoagulants, antiplatelets or thrombolytics",
+      "text": "**Brain haemorrhage** risk. US labels: great or extra caution; fatal haemorrhage has followed thrombolytics. Rules differ outside the US: see the study guide.",
+      "dir": "risk",
+      "from": [
+       "lecanemab",
+       "donanemab"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "cg-int-1",
+      "pool": "part",
+      "topic": "Interactions: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "case",
+      "stem": "A man on memantine starts acetazolamide. What happens to memantine clearance?",
+      "options": [
+       {
+        "t": "It rises"
+       },
+       {
+        "t": "It falls"
+       },
+       {
+        "t": "It is unchanged"
+       },
+       {
+        "t": "It doubles"
+       }
+      ],
+      "answer": 1,
+      "why": "Alkaline urine cuts clearance, by about 80% at pH 8.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "memantine"
+      ]
+     },
+     {
+      "id": "cg-int-2",
+      "pool": "part",
+      "topic": "Interactions: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "case",
+      "stem": "A woman on galantamine starts paroxetine. What is expected?",
+      "options": [
+       {
+        "t": "Exposure falls"
+       },
+       {
+        "t": "No change at all"
+       },
+       {
+        "t": "Exposure rises"
+       },
+       {
+        "t": "Effect is blocked"
+       }
+      ],
+      "answer": 2,
+      "why": "Paroxetine raised bioavailability about 40%.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "galantamine"
+      ]
+     },
+     {
+      "id": "cg-int-3",
+      "pool": "part",
+      "topic": "Interactions: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "fact",
+      "stem": "What can carbamazepine do to donepezil levels?",
+      "options": [
+       {
+        "t": "Raise them"
+       },
+       {
+        "t": "Keep them"
+       },
+       {
+        "t": "Double them"
+       },
+       {
+        "t": "Lower them"
+       }
+      ],
+      "answer": 3,
+      "why": "CYP3A inducers can lower donepezil.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "donepezil"
+      ]
+     },
+     {
+      "id": "cg-int-4",
+      "pool": "part",
+      "topic": "Interactions: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "fact",
+      "stem": "What does the rivastigmine entry say about metoclopramide?",
+      "options": [
+       {
+        "t": "Not recommended"
+       },
+       {
+        "t": "No interaction"
+       },
+       {
+        "t": "Preferred choice"
+       },
+       {
+        "t": "Halve the patch"
+       }
+      ],
+      "answer": 0,
+      "why": "Movement side effects add up.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "rivastigmine"
+      ]
+     },
+     {
+      "id": "cg-int-5",
+      "pool": "part",
+      "topic": "Interactions: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "fact",
+      "stem": "Which of these is named as not recommended with rivastigmine unless necessary?",
+      "options": [
+       {
+        "t": "Warfarin"
+       },
+       {
+        "t": "Oxybutynin"
+       },
+       {
+        "t": "Diazepam"
+       },
+       {
+        "t": "Fluoxetine"
+       }
+      ],
+      "answer": 1,
+      "why": "It is anticholinergic. No pharmacokinetic interaction was seen with the other three.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "rivastigmine"
+      ]
+     },
+     {
+      "id": "cg-int-6",
+      "pool": "part",
+      "topic": "Interactions: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "case",
+      "stem": "A man on an anticoagulant is being considered for lecanemab. What does the US label (the entry) say?",
+      "options": [
+       {
+        "t": "Contraindicated"
+       },
+       {
+        "t": "No added risk"
+       },
+       {
+        "t": "Use great caution"
+       },
+       {
+        "t": "Halve the dose"
+       }
+      ],
+      "answer": 2,
+      "why": "Haemorrhage over 1 cm was seen in 2.5% of those on anticoagulants in the trial. Rules differ outside the US: see the study guide.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "lecanemab"
+      ]
+     }
+    ]
+   },
+   "special": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "cols": [
+     {
+      "id": "kidney",
+      "label": "Kidney",
+      "shared": "No specific advice does not mean no risk. Read the entry.",
+      "cats": [
+       {
+        "label": "Lower maximum or target; galantamine not recommended at very low clearance",
+        "drugs": {
+         "galantamine": "Maximum 16 mg a day at CrCl 9 to 59; not recommended under 9",
+         "memantine": "CrCl 5 to 29: target 5 mg twice a day or 14 mg ER",
+         "memantine-donepezil": "CrCl 5 to 29: maximum 14/10 mg"
+        }
+       },
+       {
+        "label": "Lower doses may be all that is tolerated",
+        "drugs": {
+         "rivastigmine": "Capsules, moderate to severe impairment; no patch study"
+        }
+       },
+       {
+        "label": "No dose change stated",
+        "drugs": {
+         "donepezil": "Clearance no different in 11 patients with CrCl under 18"
+        }
+       },
+       {
+        "label": "Not studied",
+        "drugs": {
+         "lecanemab": "Not expected to be cleared by the kidneys",
+         "donanemab": "Not renally cleared"
+        }
+       }
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "shared": "No specific advice does not mean no risk. Read the entry.",
+      "cats": [
+       {
+        "label": "Not recommended if severe",
+        "drugs": {
+         "galantamine": "Moderate: maximum 16 mg a day"
+        }
+       },
+       {
+        "label": "Lower dose to consider",
+        "drugs": {
+         "rivastigmine": "Mild to moderate: consider the 4.6 mg/24 h patch; severe: no data"
+        }
+       },
+       {
+        "label": "No change if mild or moderate; severe not studied",
+        "drugs": {
+         "memantine": "Severe: use caution",
+         "memantine-donepezil": ""
+        }
+       },
+       {
+        "label": "No dose change stated",
+        "drugs": {
+         "donepezil": "Clearance 20% lower in alcoholic cirrhosis"
+        }
+       },
+       {
+        "label": "Not studied",
+        "drugs": {
+         "lecanemab": "Not expected to be metabolised by the liver",
+         "donanemab": "Not hepatically cleared"
+        }
+       }
+      ]
+     },
+     {
+      "id": "older",
+      "label": "Older adults",
+      "shared": "The rows group what each entry says about age. No difference seen is not the same as no risk.",
+      "cats": [
+       {
+        "label": "Low body weight matters",
+        "drugs": {
+         "donepezil": "No important age difference; under 55 kg on 23 mg: more side effects and dropouts",
+         "rivastigmine": "No overall age difference; low weight raises exposure"
+        }
+       },
+       {
+        "label": "Trial ages given; no age advice stated",
+        "drugs": {
+         "galantamine": "Trial average 75",
+         "memantine": "Trial average about 76"
+        }
+       },
+       {
+        "label": "No age difference reported",
+        "drugs": {
+         "memantine-donepezil": "In most side effects",
+         "lecanemab": "Most trial patients 65 or older",
+         "donanemab": "Trial mean age 73"
+        }
+       }
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "cats": [
+       {
+        "label": "Not recommended",
+        "drugs": {
+         "rivastigmine": "Not established"
+        }
+       },
+       {
+        "label": "Not established",
+        "drugs": {
+         "donepezil": "",
+         "galantamine": "",
+         "memantine": "Autism trials showed no benefit",
+         "memantine-donepezil": "Memantine failed in autism trials",
+         "lecanemab": "",
+         "donanemab": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "shared": "Read the full entry before drawing any conclusion. None of these entries reports adequate human data.",
+      "cats": [
+       {
+        "label": "No or too few human data",
+        "drugs": {
+         "donepezil": "More rat stillbirths with late dosing",
+         "galantamine": "Animal developmental toxicity near or above the clinical dose",
+         "rivastigmine": "No adequate human data; no embryo-fetal effects in rats or rabbits, tested only to 2 and 4 times the human dose",
+         "memantine": "Rat fetal effects above the human dose",
+         "memantine-donepezil": "Some animal fetal effects above the human dose",
+         "lecanemab": "No data",
+         "donanemab": "No data"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "cases": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "note": "A study question about drug profiles. It is not a treatment recommendation.",
+    "questions": [
+     {
+      "id": "cg-case-01",
+      "pool": "part",
+      "topic": "Profiles: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "case",
+      "stem": "Looking only at GI effects in the app's profiles, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Memantine",
+        "drug": "memantine"
+       },
+       {
+        "t": "Lecanemab",
+        "drug": "lecanemab"
+       },
+       {
+        "t": "Donanemab",
+        "drug": "donanemab"
+       },
+       {
+        "t": "Donepezil",
+        "drug": "donepezil"
+       }
+      ],
+      "answer": 3,
+      "why": "**Donepezil** is rated high for GI effects. Weight and food intake are followed with it.",
+      "whyNot": [
+       "Rated low.",
+       "Rated none or minimal.",
+       "Rated none or minimal.",
+       ""
+      ],
+      "cmp": "gi",
+      "from": [
+       "memantine",
+       "lecanemab",
+       "donanemab",
+       "donepezil"
+      ]
+     },
+     {
+      "id": "cg-case-02",
+      "pool": "part",
+      "topic": "Profiles: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "case",
+      "stem": "Looking only at GI effects in the app's profiles, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Donepezil",
+        "drug": "donepezil"
+       },
+       {
+        "t": "Galantamine",
+        "drug": "galantamine"
+       },
+       {
+        "t": "Memantine",
+        "drug": "memantine"
+       },
+       {
+        "t": "Rivastigmine",
+        "drug": "rivastigmine"
+       }
+      ],
+      "answer": 2,
+      "why": "**Memantine** is rated low for GI effects. Low is not none: vomiting and constipation are still listed.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "",
+       "Rated high."
+      ],
+      "cmp": "gi",
+      "from": [
+       "donepezil",
+       "galantamine",
+       "memantine",
+       "rivastigmine"
+      ]
+     },
+     {
+      "id": "cg-case-03",
+      "pool": "part",
+      "topic": "Profiles: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "case",
+      "stem": "Looking only at GI effects in the app's profiles, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Memantine ER–donepezil",
+        "drug": "memantine-donepezil"
+       },
+       {
+        "t": "Lecanemab",
+        "drug": "lecanemab"
+       },
+       {
+        "t": "Donepezil",
+        "drug": "donepezil"
+       },
+       {
+        "t": "Rivastigmine",
+        "drug": "rivastigmine"
+       }
+      ],
+      "answer": 1,
+      "why": "**Lecanemab** is rated none or minimal for GI effects. It has its own boxed warning, for ARIA.",
+      "whyNot": [
+       "Rated moderate.",
+       "",
+       "Rated high.",
+       "Rated high."
+      ],
+      "cmp": "gi",
+      "from": [
+       "memantine-donepezil",
+       "lecanemab",
+       "donepezil",
+       "rivastigmine"
+      ]
+     },
+     {
+      "id": "cg-case-04",
+      "pool": "part",
+      "topic": "Profiles: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "case",
+      "stem": "Looking only at bradycardia or syncope in the app's profiles, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Donanemab",
+        "drug": "donanemab"
+       },
+       {
+        "t": "Donepezil",
+        "drug": "donepezil"
+       },
+       {
+        "t": "Galantamine",
+        "drug": "galantamine"
+       },
+       {
+        "t": "Rivastigmine",
+        "drug": "rivastigmine"
+       }
+      ],
+      "answer": 0,
+      "why": "**Donanemab** is rated none or minimal for bradycardia or syncope. This says nothing about its other dangers: it is boxed for ARIA.",
+      "whyNot": [
+       "",
+       "Rated moderate.",
+       "Rated moderate.",
+       "Rated moderate."
+      ],
+      "cmp": "cardiac",
+      "from": [
+       "donanemab",
+       "donepezil",
+       "galantamine",
+       "rivastigmine"
+      ]
+     },
+     {
+      "id": "cg-case-05",
+      "pool": "part",
+      "topic": "Profiles: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "case",
+      "stem": "Looking only at liver risk in the app's profiles, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Memantine ER–donepezil",
+        "drug": "memantine-donepezil"
+       },
+       {
+        "t": "Lecanemab",
+        "drug": "lecanemab"
+       },
+       {
+        "t": "Donanemab",
+        "drug": "donanemab"
+       },
+       {
+        "t": "Galantamine",
+        "drug": "galantamine"
+       }
+      ],
+      "answer": 3,
+      "why": "**Galantamine** is rated moderate for liver risk. A lower rating is not proof of safety: the antibodies were not studied in liver disease.",
+      "whyNot": [
+       "Rated none or minimal.",
+       "Rated none or minimal.",
+       "Rated none or minimal.",
+       ""
+      ],
+      "cmp": "liver",
+      "from": [
+       "memantine-donepezil",
+       "lecanemab",
+       "donanemab",
+       "galantamine"
+      ]
+     },
+     {
+      "id": "cg-case-06",
+      "pool": "part",
+      "topic": "Profiles: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "case",
+      "stem": "Looking only at monitoring burden in the app's profiles, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Donepezil",
+        "drug": "donepezil"
+       },
+       {
+        "t": "Memantine",
+        "drug": "memantine"
+       },
+       {
+        "t": "Lecanemab",
+        "drug": "lecanemab"
+       },
+       {
+        "t": "Rivastigmine",
+        "drug": "rivastigmine"
+       }
+      ],
+      "answer": 2,
+      "why": "**Lecanemab** is rated high for monitoring burden. It needs serial MRI.",
+      "whyNot": [
+       "Rated low.",
+       "Rated low.",
+       "",
+       "Rated low."
+      ],
+      "cmp": "burden",
+      "from": [
+       "donepezil",
+       "memantine",
+       "lecanemab",
+       "rivastigmine"
+      ]
+     },
+     {
+      "id": "cg-case-07",
+      "pool": "part",
+      "topic": "Profiles: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "case",
+      "stem": "Looking only at monitoring burden in the app's profiles, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Galantamine",
+        "drug": "galantamine"
+       },
+       {
+        "t": "Donanemab",
+        "drug": "donanemab"
+       },
+       {
+        "t": "Memantine ER–donepezil",
+        "drug": "memantine-donepezil"
+       },
+       {
+        "t": "Memantine",
+        "drug": "memantine"
+       }
+      ],
+      "answer": 1,
+      "why": "**Donanemab** is rated high for monitoring burden. It needs serial MRI.",
+      "whyNot": [
+       "Rated low.",
+       "",
+       "Rated low.",
+       "Rated low."
+      ],
+      "cmp": "burden",
+      "from": [
+       "galantamine",
+       "donanemab",
+       "memantine-donepezil",
+       "memantine"
+      ]
+     },
+     {
+      "id": "cg-case-08",
+      "pool": "part",
+      "topic": "Profiles: Cognitive enhancers and anti-amyloid drugs",
+      "kind": "case",
+      "stem": "Looking only at GI effects in the app's profiles, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Rivastigmine",
+        "drug": "rivastigmine"
+       },
+       {
+        "t": "Memantine",
+        "drug": "memantine"
+       },
+       {
+        "t": "Donanemab",
+        "drug": "donanemab"
+       },
+       {
+        "t": "Lecanemab",
+        "drug": "lecanemab"
+       }
+      ],
+      "answer": 0,
+      "why": "**Rivastigmine** is rated high for GI effects. The patch causes much less nausea than the capsules.",
+      "whyNot": [
+       "",
+       "Rated low.",
+       "Rated none or minimal.",
+       "Rated none or minimal."
+      ],
+      "cmp": "gi",
+      "from": [
+       "rivastigmine",
+       "memantine",
+       "donanemab",
+       "lecanemab"
+      ]
+     }
+    ]
+   },
+   "mnemonics": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "items": [
+     {
+      "id": "cg-mn-1",
+      "kind": "app",
+      "title": "Cholinesterase inhibitors: four effects to ask about",
+      "phrase": "Slow Pulse, Upset Gut",
+      "letters": [
+       [
+        "S",
+        "Syncope and falls"
+       ],
+       [
+        "P",
+        "Pulse slows; heart block can occur"
+       ],
+       [
+        "U",
+        "Ulcer and GI bleeding"
+       ],
+       [
+        "G",
+        "Gut upset and weight loss"
+       ]
+      ],
+      "note": "Not the full list. Seizures, urinary obstruction, lung disease and anaesthetic relaxants also matter.",
+      "from": [
+       "donepezil",
+       "galantamine",
+       "rivastigmine",
+       "memantine-donepezil"
+      ]
+     },
+     {
+      "id": "cg-mn-2",
+      "kind": "app",
+      "title": "Galantamine and rivastigmine after a break",
+      "phrase": "Over Three, Start Low",
+      "letters": [
+       [
+        "O",
+        "Over 3 days off either drug: go back to the lowest dose"
+       ],
+       [
+        "T",
+        "Three days or fewer off rivastigmine: the same or a lower dose"
+       ],
+       [
+        "S",
+        "Start again with the usual slow steps"
+       ],
+       [
+        "L",
+        "Lowest doses: rivastigmine patch 4.6 mg/24 h or capsule 1.5 mg twice a day; galantamine 4 mg twice a day or ER 8 mg"
+       ]
+      ],
+      "note": "The galantamine entry gives only the rule for more than 3 days off.",
+      "from": [
+       "galantamine",
+       "rivastigmine"
+      ]
+     },
+     {
+      "id": "cg-mn-3",
+      "kind": "app",
+      "title": "Rivastigmine patch rules",
+      "phrase": "One Clean Patch",
+      "letters": [
+       [
+        "O",
+        "Old patch comes off first; one at a time"
+       ],
+       [
+        "C",
+        "Clean, dry, hairless, intact skin with no lotion"
+       ],
+       [
+        "P",
+        "Pick a new spot: no reuse for 14 days"
+       ]
+      ],
+      "note": "Not the full list. The patch is changed every 24 hours; a past allergic-type patch-site reaction is a contraindication. Upper or lower back is preferred; upper arm or chest if the back cannot be reached.",
+      "from": [
+       "rivastigmine"
+      ]
+     },
+     {
+      "id": "cg-mn-4",
+      "kind": "app",
+      "title": "Memantine: three things to check",
+      "phrase": "Urine, Kidneys, NMDA",
+      "letters": [
+       [
+        "U",
+        "Urine made alkaline raises levels"
+       ],
+       [
+        "K",
+        "Kidneys: severe impairment needs a lower target"
+       ],
+       [
+        "N",
+        "NMDA antagonists such as amantadine and ketamine: caution"
+       ]
+      ],
+      "note": "Not the full list. Seizure history and new confusion or falls also matter.",
+      "from": [
+       "memantine"
+      ]
+     },
+     {
+      "id": "cg-mn-5",
+      "kind": "app",
+      "title": "Before an anti-amyloid antibody",
+      "phrase": "Prove Gene, Scan Thinners",
+      "letters": [
+       [
+        "P",
+        "Proof of amyloid, at MCI or mild dementia"
+       ],
+       [
+        "G",
+        "Genotype for ApoE4, with counselling"
+       ],
+       [
+        "S",
+        "Scan: a recent baseline MRI"
+       ],
+       [
+        "T",
+        "Thinners: anticoagulants, antiplatelets and clot busters call for great or extra care"
+       ]
+      ],
+      "note": "Not the full list. Allergy and past bleeding or siderosis on MRI also matter. Rules differ outside the US: see the study guide.",
+      "from": [
+       "lecanemab",
+       "donanemab"
+      ]
+     },
+     {
+      "id": "cg-mn-6",
+      "kind": "app",
+      "title": "Anti-amyloid MRI schedules",
+      "phrase": "Lecanemab months, Donanemab doses",
+      "letters": [
+       [
+        "L",
+        "Lecanemab counts months: 1, 2, 3 and 6"
+       ],
+       [
+        "D",
+        "Donanemab counts doses: before infusions 2, 3, 4 and 7"
+       ]
+      ],
+      "note": "These are US label timings. Both need a baseline MRI and an urgent MRI for new symptoms. Extra vigilance lasts 14 weeks with lecanemab and 24 weeks with donanemab.",
+      "from": [
+       "lecanemab",
+       "donanemab"
+      ]
+     }
+    ]
+   }
   }
  },
  "effects": {
