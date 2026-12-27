@@ -307,7 +307,7 @@ parts:[
   call('emergency',`**Very high blood pressure, chest pain, agitation, fever, tremor, seizures or psychosis after yohimbine:** an emergency. Airway, breathing, circulation, ECG, temperature and glucose. **There is no antidote; care is supportive.** Tell the team what else was taken, above all an MAOI. Call for senior help and follow the hospital protocol or poison centre.`),
   call('exam',`Alpha-2 **blocker**: yohimbine, more noradrenaline, panic. Alpha-2 **agonist**: clonidine, less noradrenaline, calm and low pressure.`)],['sxyoh'],['yohimbine','clonidine','paroxetine']),
  S('antidotes','"Antidotes" to antidepressant side effects',[
-  p(`The internet offers a long list. The trials shorten it to three names: **sildenafil, tadalafil and bupropion**. Placebo did well in nearly every study, so open reports are worth very little here.`),
+  p(`The internet offers a long list. The trials shorten it to three names: **sildenafil, tadalafil and bupropion**. Placebo did as well as the drug in several studies, so open reports are worth very little here.`),
   tb('The add-ons, by strength of evidence',['Add-on','Evidence','Cost'],[
    ['**[[^sildenafil]]**, men','Several placebo-controlled trials','Nitrates, heart, pressure. Treats erection above all'],
    ['**[[^tadalafil]]**, men','One trial, 54 men','The same'],
