@@ -1,0 +1,497 @@
+[
+ {
+  "id": "modafinil",
+  "path": "special.pregnancy",
+  "op": "replace",
+  "old": "Animal developmental toxicity; use only if the benefit justifies the risk. Pregnancy registry: 1-866-404-4106.",
+  "new": "**Do not use (UK, MHRA 2020).** US pregnancy registry, interim: major malformations about **15%** (14.75%, 95% CI 5.85 to 23.65) against 3% in the general population, and heart defects about 5% against 1% (9 of 61 live births affected). **Pregnancy test before starting** (MHRA advice for teratogenic medicines) and effective contraception during treatment and for **2 months** after stopping (MHRA). The US label (no registry figures) says use only if the benefit justifies the risk; for hormonal contraceptives it asks for backup for 1 month after stopping. If pregnancy occurs, review treatment urgently. Registry: 1-866-404-4106.",
+  "why": "Human registry signal and UK contraindication were missing",
+  "evidence": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Interim data from the US Nuvigil and Provigil registry (covers modafinil and armodafinil): major congenital malformations approximately 14.75% (95% CI 5.85 to 23.65) vs 3% general population; cardiac anomalies 4.92% (0 to 10.34) vs 1%; 61 live births, 9 infants with major anomalies"
+   },
+   {
+    "url": "https://gov.uk/drug-safety-update/modafinil-provigil-increased-risk-of-congenital-malformations-if-used-during-pregnancy",
+    "says": "Modafinil should not be used in pregnancy; effective contraception during treatment and for 2 months after stopping; may reduce effectiveness of steroidal contraceptives"
+   },
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "For medicines with teratogenic potential: pregnancy test before prescription, assess likelihood of pregnancy before each prescription"
+   },
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "8.1: no adequate studies; IUGR and spontaneous abortion reported; animal developmental toxicity; use only if benefit justifies risk; registry 1-866-404-4106. No registry figures"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "special.lactation",
+  "op": "replace",
+  "old": "Unknown; use caution.",
+  "new": "Not known whether it passes into human milk. The UK label says **do not use while breastfeeding** (it enters milk in animals). The US label advises caution.",
+  "why": "UK label says more than the current line",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
+    "says": "4.6: animal data show excretion in milk; modafinil should not be used during breast feeding"
+   },
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "8.3: unknown whether excreted in human milk; caution"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Hormonal contraceptives may be less effective** (CYP3A4/5 induction): use alternative or additional contraception during treatment and for 1 month after.",
+  "new": "**Hormonal contraceptives may fail** (CYP3A4/5 induction) and modafinil may harm the fetus: **test for pregnancy before starting**, and add or switch to a non-hormonal method during treatment and for **2 months** after stopping (UK, MHRA; the US label says 1 month). The MHRA suggests a copper IUD, levonorgestrel IUS or depot progestogen injection, and advises against combined pill, patch or ring, progestogen-only pill or implant. Emergency: copper IUD or double-dose levonorgestrel, not ulipristal.",
+  "why": "Add UK period, pregnancy test and what to do",
+  "evidence": [
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "7: steroidal contraceptives less effective; use alternative or concomitant method during treatment and for one month after stopping"
+   },
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Avoid combined hormonal contraception (pills, rings, patches), progestogen-only tablets and implants, and ulipristal emergency contraception; suitable long-term: copper IUD, levonorgestrel IUS, depot progestogen-only injection; emergency: copper IUD, or double dose oral levonorgestrel"
+   },
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "For medicines with teratogenic potential: pregnancy test before prescription, assess likelihood of pregnancy before each prescription"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "monitoring",
+  "op": "append",
+  "new": "**Pregnancy test before starting**; check contraception at each prescription",
+  "why": "Monitoring list had no pregnancy check",
+  "evidence": [
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "For medicines with teratogenic potential: pregnancy test before prescription, assess likelihood of pregnancy before each prescription"
+   },
+   {
+    "url": "https://gov.uk/drug-safety-update/modafinil-provigil-increased-risk-of-congenital-malformations-if-used-during-pregnancy",
+    "says": "Modafinil should not be used in pregnancy; effective contraception during treatment and for 2 months after stopping; may reduce effectiveness of steroidal contraceptives"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Psychiatric symptoms",
+  "new": "**Psychiatric symptoms**: mania, delusions, hallucinations, depression, aggression, suicidal ideation, some needing admission and not only with a psychiatric history. Consider stopping; assess suicide risk at once",
+  "why": "List what the label lists and what to do",
+  "evidence": [
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "5.5: postmarketing mania, delusions, hallucinations, suicidal ideation, aggression, some hospitalised; many but not all had psychiatric history; depression led to discontinuation in trials; caution with history of psychosis, depression or mania; consider discontinuing"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA Drug Safety Update: modafinil and congenital malformations (November 2020)",
+   "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for pregnancy and contraception",
+  "evidence": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Registry figures and UK advice on modafinil in pregnancy"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA Drug Safety Update: teratogenic medicines, contraception and pregnancy testing (March 2019)",
+   "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+   "date": "2026-12"
+  },
+  "why": "Source for pregnancy testing",
+  "evidence": [
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "Pregnancy test before prescribing a teratogenic medicine"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Modafinil 100 mg tablets SmPC, Milpharm (revised 2/2024)",
+   "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
+   "date": "2026-12"
+  },
+  "why": "Source for breastfeeding",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
+    "says": "4.6: not to be used in pregnancy or breastfeeding"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "special.pregnancy",
+  "op": "replace",
+  "old": "Human data are insufficient. Growth restriction and miscarriage have been reported with armodafinil or modafinil; animal studies show developmental toxicity. Registry: 1-866-404-4106.",
+  "new": "**Do not use.** The UK warning (MHRA 2020) names modafinil; armodafinil is its R-enantiomer and the registry behind the warning covers both, so apply the same advice. Interim registry figure: major malformations about **15%** against 3% in the general population. **Pregnancy test before starting** (MHRA advice for teratogenic medicines); effective contraception during treatment and for **2 months** after stopping (UK). The US label calls human data insufficient (growth restriction and miscarriage reported; animal developmental toxicity) and asks for contraceptive backup for 1 month after stopping. If pregnancy occurs, review treatment urgently. Registry: 1-866-404-4106.",
+  "why": "Human registry signal and UK advice were missing",
+  "evidence": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Interim data from the US Nuvigil and Provigil registry (covers modafinil and armodafinil): major congenital malformations approximately 14.75% (95% CI 5.85 to 23.65) vs 3% general population; cardiac anomalies 4.92% (0 to 10.34) vs 1%; 61 live births, 9 infants with major anomalies"
+   },
+   {
+    "url": "https://gov.uk/drug-safety-update/modafinil-provigil-increased-risk-of-congenital-malformations-if-used-during-pregnancy",
+    "says": "Modafinil should not be used in pregnancy; effective contraception during treatment and for 2 months after stopping; may reduce effectiveness of steroidal contraceptives"
+   },
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "For medicines with teratogenic potential: pregnancy test before prescription, assess likelihood of pregnancy before each prescription"
+   },
+   {
+    "url": "https://nuvigilpp.tevapharm.com/globalassets/nuvigil-consumer/prescribinginformation.pdf",
+    "says": "8.1: pregnancy registry; animal developmental toxicity; 8.3: additional or non-hormonal method during and for one month after"
+   },
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d878aed0-ddbf-8fa1-abf7-d3e480260845/spl-doc",
+    "says": "8.1: limited human data insufficient; IUGR and spontaneous abortion reported with armodafinil and modafinil"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "special.lactation",
+  "op": "replace",
+  "old": "No human data.",
+  "new": "No human data. The UK modafinil label says **do not use while breastfeeding** (it enters milk in animals); armodafinil is its R-enantiomer, so apply the same caution.",
+  "why": "UK modafinil label says more",
+  "evidence": [
+   {
+    "url": "https://nuvigilpp.tevapharm.com/globalassets/nuvigil-consumer/prescribinginformation.pdf",
+    "says": "8.2: no data on armodafinil in human milk"
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
+    "says": "Modafinil should not be used during breast feeding; excreted in animal milk"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Hormonal contraceptives:** less effective during treatment and for **1 month after**. Add a barrier or use a non-hormonal method.",
+  "new": "**Hormonal contraceptives may fail** (CYP3A4/5 induction) and the drug may harm the fetus: **test for pregnancy before starting**, and add or switch to a non-hormonal method during treatment and for **2 months** after stopping (UK advice for modafinil; the US label says 1 month). The MHRA suggests a copper IUD, levonorgestrel IUS or depot progestogen injection, and advises against combined pill, patch or ring, progestogen-only pill or implant. Emergency: copper IUD or double-dose levonorgestrel, not ulipristal.",
+  "why": "Add UK period, pregnancy test and method choice",
+  "evidence": [
+   {
+    "url": "https://nuvigilpp.tevapharm.com/globalassets/nuvigil-consumer/prescribinginformation.pdf",
+    "says": "7 and 8.3: hormonal contraceptives less effective; added or alternative method during treatment and for one month after"
+   },
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Avoid combined hormonal contraception (pills, rings, patches), progestogen-only tablets and implants, and ulipristal emergency contraception; suitable long-term: copper IUD, levonorgestrel IUS, depot progestogen-only injection; emergency: copper IUD, or double dose oral levonorgestrel"
+   },
+   {
+    "url": "https://gov.uk/drug-safety-update/modafinil-provigil-increased-risk-of-congenital-malformations-if-used-during-pregnancy",
+    "says": "Modafinil should not be used in pregnancy; effective contraception during treatment and for 2 months after stopping; may reduce effectiveness of steroidal contraceptives"
+   },
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "For medicines with teratogenic potential: pregnancy test before prescription, assess likelihood of pregnancy before each prescription"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "profile.insomnia",
+  "op": "replace",
+  "old": "M",
+  "new": "L",
+  "why": "Same label rate as modafinil (L): 5% vs 1%",
+  "evidence": [
+   {
+    "url": "https://nuvigilpp.tevapharm.com/globalassets/nuvigil-consumer/prescribinginformation.pdf",
+    "says": "Insomnia 5% (n=645) vs 1% (n=445); 6% at 250 mg, 4% at 150 mg"
+   },
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "Table 1: insomnia 5% (n=934) vs 1% (n=567)"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "profile.interact",
+  "op": "replace",
+  "old": "H",
+  "new": "M",
+  "why": "Section 7 matches modafinil (M); only contraindication is hypersensitivity",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d878aed0-ddbf-8fa1-abf7-d3e480260845/spl-doc",
+    "says": "7: CYP3A4/5 substrates incl. contraceptives and ciclosporin, CYP2C19 substrates, warfarin, MAOI caution"
+   },
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "7: same list for modafinil"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA Drug Safety Update: modafinil and congenital malformations (November 2020)",
+   "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for pregnancy and contraception",
+  "evidence": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Registry figures and UK advice; registry covers modafinil and armodafinil"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA Drug Safety Update: teratogenic medicines, contraception and pregnancy testing (March 2019)",
+   "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+   "date": "2026-12"
+  },
+  "why": "Source for pregnancy testing",
+  "evidence": [
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "Pregnancy test before prescribing a teratogenic medicine"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Modafinil 100 mg tablets SmPC, Milpharm (revised 2/2024)",
+   "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
+   "date": "2026-12"
+  },
+  "why": "Source for breastfeeding",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
+    "says": "4.6: not to be used while breastfeeding"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "forms",
+  "op": "append",
+  "new": "(Schedule IV controlled drug in the US)",
+  "why": "Schedule missing",
+  "evidence": [
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "9.1: modafinil is a Schedule IV controlled substance"
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "forms",
+  "op": "append",
+  "new": "(Schedule II controlled drug in the US)",
+  "why": "Schedule missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "9.1: CONCERTA contains methylphenidate, a Schedule II controlled substance"
+   }
+  ]
+ },
+ {
+  "id": "mazindol",
+  "path": "forms",
+  "op": "append",
+  "new": "(Schedule IV controlled drug in the US, where it is not sold)",
+  "why": "Schedule missing",
+  "evidence": [
+   {
+    "url": "https://www.law.cornell.edu/cfr/text/21/1308.14",
+    "says": "21 CFR 1308.14(f) Stimulants lists mazindol in Schedule IV"
+   }
+  ]
+ },
+ {
+  "id": "mazindol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "US 21 CFR 1308.14, Schedule IV (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/21/1308.14",
+   "date": "2026-12"
+  },
+  "why": "Source for schedule",
+  "evidence": [
+   {
+    "url": "https://www.law.cornell.edu/cfr/text/21/1308.14",
+    "says": "Mazindol listed in Schedule IV"
+   }
+  ]
+ },
+ {
+  "id": "viloxazine",
+  "path": "forms",
+  "op": "append",
+  "new": "(not a controlled substance in the US)",
+  "why": "Status missing",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a",
+    "says": "Drug information: DEA Schedule: None; label has no section 9"
+   },
+   {
+    "url": "https://www.supernus.com/sites/default/files/Qelbree-Prescribing-Info.pdf",
+    "says": "No section 9 on abuse or scheduling"
+   }
+  ]
+ },
+ {
+  "id": "viloxazine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "DailyMed: Qelbree label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a",
+   "date": "2026-12"
+  },
+  "why": "Source for schedule status",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a",
+    "says": "DEA Schedule: None"
+   }
+  ]
+ },
+ {
+  "id": "clonidine-er",
+  "path": "forms",
+  "op": "append",
+  "new": "(not a controlled substance in the US)",
+  "why": "Status missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/022331s015lbl.pdf",
+    "says": "9.1: KAPVAY is not a controlled substance and has no known potential for abuse or dependence"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a15c850-9da5-4bdc-a34d-7f740a6149b7",
+    "says": "Onyda XR: DEA Schedule: None"
+   }
+  ]
+ },
+ {
+  "id": "guanfacine-er",
+  "path": "forms",
+  "op": "append",
+  "new": "(not a controlled substance in the US)",
+  "why": "Status missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022037s021lbl.pdf",
+    "says": "9.1: INTUNIV is not a controlled substance and has no known potential for abuse or dependence"
+   }
+  ]
+ },
+ {
+  "id": "centanafadine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "**Noradrenaline, dopamine and serotonin reuptake inhibitor**. How this helps ADHD is not known.",
+  "new": "**Noradrenaline, dopamine and serotonin reuptake inhibitor**. The US label also classes it as a **central nervous system stimulant**. How this helps ADHD is not known.",
+  "why": "Label classes it as a CNS stimulant; the app lists it under non-stimulants",
+  "evidence": [
+   {
+    "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf",
+    "says": "Highlights, section 11 and 12.1: norepinephrine-dopamine-serotonin reuptake inhibitor and central nervous system stimulant; CIII; revised 10/2026"
+   },
+   {
+    "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22208/schedules-of-controlled-substances-placement-of-centanafadine-in-schedule-iii",
+    "says": "DEA classes centanafadine as a CNS stimulant because it is a triple reuptake inhibitor"
+   }
+  ]
+ },
+ {
+  "id": "centanafadine",
+  "path": "forms",
+  "op": "append",
+  "new": "(Schedule III controlled drug in the US)",
+  "why": "Schedule missing from forms",
+  "evidence": [
+   {
+    "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf",
+    "says": "9.1: Schedule III controlled substance"
+   },
+   {
+    "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22208/schedules-of-controlled-substances-placement-of-centanafadine-in-schedule-iii",
+    "says": "Placed in Schedule III, effective 30 October 2026, DEA code 1641"
+   }
+  ]
+ },
+ {
+  "id": "centanafadine",
+  "path": "profile.cardio",
+  "op": "replace",
+  "old": "L",
+  "new": "M",
+  "why": "Label carries the CNS stimulant heart rate and BP warning; BP rise is close to that of drugs rated M",
+  "evidence": [
+   {
+    "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf",
+    "says": "5.4: CNS stimulants including Simtriyo can raise heart rate and blood pressure. 6.1: placebo differences in mean SBP change +0.1 to +2.8 mmHg (ages 6-12), +0.5 to +2.1 (13-17); DBP up to +1.6 and +1.5; new hypertension 10.7% vs 8.9% (13-17); adults (other formulation) supine HR rise of 20 bpm or more 15% high dose, 12% low dose vs 11% placebo"
+   }
+  ]
+ },
+ {
+  "id": "centanafadine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "DEA interim final rule: centanafadine in Schedule III (30 October 2026)",
+   "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22208/schedules-of-controlled-substances-placement-of-centanafadine-in-schedule-iii",
+   "date": "2026-12"
+  },
+  "why": "Source for schedule",
+  "evidence": [
+   {
+    "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22208/schedules-of-controlled-substances-placement-of-centanafadine-in-schedule-iii",
+    "says": "Schedule III, effective 30 October 2026"
+   }
+  ]
+ }
+]

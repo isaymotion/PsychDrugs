@@ -117,7 +117,7 @@ parts:[
  S('grid','The class compared',[
   p(`Read one column at a time. The levels compare these drugs **with each other** only. "Low" is not "none".`),
   {type:'grid',caption:'Side-effect levels'},
-  li(['**Misuse:** high for all seven methylphenidate and amphetamine drugs. Moderate for [[centanafadine]], [[phentermine]] and [[mazindol]]. None for [[atomoxetine]], [[viloxazine]], [[pitolisant]] and the alpha-2 agonists.','**Appetite loss:** high for the same seven and for the two appetite suppressants, where it is the purpose.','**Insomnia:** high for all four amphetamines, [[dexmethylphenidate]], [[oveporexton]] and [[caffeine]].','**Pulse and pressure:** no drug is rated high. The alpha-2 agonists are rated none because they do not raise them. They **lower** both, and stopping suddenly can cause rebound hypertension.','**Interactions:** high for atomoxetine, viloxazine, pitolisant and [[armodafinil]]. [[^modafinil]], rated moderate, carries much the same list as armodafinil. A low rating does not remove a contraindication: methylphenidate must never be given with an MAOI.'],'What stands out'),
+  li(['**Misuse:** high for all seven methylphenidate and amphetamine drugs. Moderate for [[centanafadine]], [[phentermine]] and [[mazindol]]. None for [[atomoxetine]], [[viloxazine]], [[pitolisant]] and the alpha-2 agonists.','**Appetite loss:** high for the same seven and for the two appetite suppressants, where it is the purpose.','**Insomnia:** high for all four amphetamines, [[dexmethylphenidate]], [[oveporexton]] and [[caffeine]].','**Pulse and pressure:** no drug is rated high. The alpha-2 agonists are rated none because they do not raise them. They **lower** both, and stopping suddenly can cause rebound hypertension.','**Interactions:** high for atomoxetine, viloxazine and pitolisant. [[^modafinil]] and [[armodafinil]] are rated moderate and carry much the same list. A low rating does not remove a contraindication: methylphenidate must never be given with an MAOI.'],'What stands out'),
   call('caution',`The grid is for learning. It knows nothing about the patient's age, heart, other tablets or household.`)],[],ALL.concat(['modafinil','methylphenidate'])),
  S('mph','The methylphenidates',[
   p(`One active molecule, sold in more shapes than any other drug on this shelf. Methylphenidate is a mixture of two mirror images. One of them, **dexmethylphenidate**, does the binding: in brain imaging the other half bound far less or not at all.`),
@@ -286,7 +286,7 @@ parts:[
  S('growth','Appetite, weight and growth',[
   p(`The lunch box comes home full. Appetite loss is among the commonest effects on this shelf. It was seen in 39% of children on [[lisdexamfetamine]] against 4% on placebo.`),
   tb('How much height?',['Source','Figure'],[
-   ['Concerta label, ages 7 to 13','About **2 cm and 2.7 kg** less over 3 years'],
+   ['Methylphenidate 7 days a week from ages 7 to 10 (drug page)','About **2 cm and 2.7 kg** less over 3 years than with no medication; no rebound seen'],
    ['American paediatric guideline','About **1 to 2 cm** below the predicted adult height, mostly with higher, steadier doses'],
    ['MTA follow-up at about age 25','People who had taken medication were **2.55 cm** shorter than those who had taken almost none. Those who took it consistently were about 4 cm shorter than the comparison group without ADHD']],'The last study is an observational follow-up. Its authors ask readers to treat the result as a hypothesis. The consistent group had only 35 people.'),
   p(`**Different numbers, because they measure different things.** Together they suggest a small effect, larger with steady high doses.`),
@@ -325,7 +325,7 @@ parts:[
    ['**Liver injury**','[[^atomoxetine]]','Jaundice or other signs of liver injury. Most cases began within 120 days, some later. Stop and **never restart**'],
    ['**Severe rash** (Stevens-Johnson syndrome, DRESS)','[[^modafinil]], [[armodafinil]]','Mostly in weeks 1 to 5. **Stop at the first sign of rash**'],
    ['**Swollen face or throat, hives, wheeze**','[[^centanafadine]] (rash is also common with it), [[modafinil]], [[armodafinil]], [[pitolisant]]','Angioedema or anaphylaxis: stop the drug, call for emergency and senior help at once, follow the hospital protocol'],
-   ['**Priapism**','[[^methylphenidate]] drugs, [[atomoxetine]]','An erection of more than **4 hours** is an emergency at any age'],
+   ['**Priapism**','[[^methylphenidate]] drugs, [[atomoxetine]]; amphetamine labels report frequent or prolonged erections','An erection of more than **4 hours** is an emergency at any age'],
    ['**Cold, blue or sore fingers and toes**','All stimulants, [[centanafadine]]','Raynaud phenomenon, rarely ulcers. Often better after a lower dose or stopping'],
    ['**Seizures**','Amphetamines; Daytrana patch; caution with [[mazindol]]; epilepsy reported after marketing with [[pitolisant]]','Stop and look for other causes'],
    ['**Painful red eye, blurred vision**','Methylphenidate drugs. Atomoxetine is contraindicated in narrow-angle glaucoma','Acute angle closure is an eye emergency: call for senior help at once'],
@@ -356,7 +356,7 @@ parts:[
   p(`Do not swap to [[armodafinil]] to get round this. The UK advice is worded for modafinil, but armodafinil is its R-form, the same registry follows both, and growth restriction and miscarriage are reported with armodafinil or modafinil. Treating the two alike is the cautious reading.`),
   p(`**Later in pregnancy:** stimulants in the first half were linked to slightly more pre-eclampsia (relative risk 1.29), and carrying on past 20 weeks, compared with stopping, to more preterm birth (1.30). The authors call the absolute increase small and would not tell a woman with significant ADHD to stop on these grounds alone.`),
   tb('Contraception and milk',['Drug','Hormonal contraception','Breastfeeding and notes'],[
-   ['Modafinil, [[armodafinil]]','**May fail.** Other method during, and 1 month after (US). UK: 2 months for modafinil','Unknown'],
+   ['Modafinil, [[armodafinil]]','**May fail.** Other method during, and until 2 months after (UK modafinil advice; US label 1 month)','Not known if it passes into milk. UK modafinil label: **do not use**. US modafinil label: caution'],
    ['[[^pitolisant]]','**May fail.** Non-hormonal method during, and at least 21 days after','Very little passes into milk'],
    ['Methylphenidate drugs','None named in the entry','Small amounts. Watch the infant'],
    ['Amphetamine drugs','None named in the entry','**Not recommended**'],
@@ -533,7 +533,7 @@ parts:[
    ['QT','Not listed','Not listed','**Prolonged**','No relevant effect','Not listed (arrhythmia in overdose)'],
    ['With an MAOI','Caution','**Contraindicated**','Not listed','Not listed','Avoid excess (phenelzine diet advice)'],
    ['Typical complaint','Headache, nausea','Headache, less appetite','Headache, insomnia','**Insomnia, passing urine often**','Nerves, insomnia'],
-   ['Main trap','**Rash**','Pressure, kidneys','CYP2D6, severe liver disease','**CYP3A drugs**','Clozapine, lithium, fluvoxamine']],'From the drug pages and US labels; the schedule of modafinil from its label. "Not listed" is not proof of safety.',true),
+   ['Main trap','**Rash**','Pressure, kidneys','CYP2D6, severe liver disease','**CYP3A drugs**','Clozapine, lithium, fluvoxamine']],'From the drug pages and US labels. "Not listed" is not proof of safety.',true),
   p(`**How to use the table.** Uncontrolled blood pressure speaks against solriamfetol. A woman who wants to keep the pill has a problem with two of the columns. A patient on [[carbamazepine]] should not have oveporexton, because carbamazepine drives oveporexton levels down. A long QT rules out pitolisant.`),
   call('pearl',`"Which wake drug?" is often answered by the **other** lines of the drug chart, not by the sleepiness.`)],['stprovlbl'],WAKE.concat(['carbamazepine']).concat(['phenelzine']))]},
 {title:'Pull it together',sections:[
@@ -554,7 +554,6 @@ parts:[
  S('interactions','Interactions to know by heart',[
   p(`Most trouble comes from four ideas: drugs that add to **noradrenaline**, drugs that add to **serotonin**, drugs that slow or speed an **enzyme**, and drugs that push **blood pressure** the other way.`),
   {type:'interactions',caption:'The pairs to know by heart'},
-  p(`One addition to the list. **Modafinil** and hormonal contraception: the UK regulator says to add cover for **2 months** after stopping, not 1.`),
   tb('By mechanism',['Idea','Pairs','What happens'],[
    ['**MAOIs** ([[phenelzine]], [[tranylcypromine]], also linezolid and IV methylene blue)','Methylphenidates, amphetamines, atomoxetine, viloxazine, centanafadine, solriamfetol, phentermine, mazindol','Hypertensive crisis. **Contraindicated**, with a 14-day gap'],
    ['**Serotonin**','Amphetamines or centanafadine with SSRIs, SNRIs, triptans','Serotonin syndrome'],
@@ -569,7 +568,7 @@ parts:[
  S('special','Special groups',[
   p(`Tap a group. Each line is a short form of the drug entry.`),
   {type:'special'},
-  p(`**Pregnancy:** these rows follow US label wording. The UK regulator says modafinil should not be used (treat armodafinil alike), and methylphenidate may carry a small rise in heart defects. See the pregnancy section.`),
+  p(`**Pregnancy:** most of these rows follow US label wording; the modafinil and armodafinil row follows the UK advice not to use them. Methylphenidate may carry a small rise in heart defects. See the pregnancy section.`),
   li(['**Kidneys:** check especially for [[solriamfetol]], [[lisdexamfetamine]], amphetamine salts, [[viloxazine]], [[pitolisant]], [[phentermine]] and [[clonidine-er]]. [[^mazindol]] is contraindicated in severe impairment.','**Liver** matters most for [[atomoxetine]] (half dose in moderate, a quarter in severe disease), [[modafinil]] (half in severe disease), pitolisant and mazindol (contraindicated in severe disease). Avoid [[centanafadine]] and [[oveporexton]] in severe disease; reduce [[armodafinil]].','**CYP2D6 poor metabolisers** take the usual atomoxetine start but wait 4 weeks between steps. With pitolisant the maximum is lower.','**Older adults:** hardly studied with most of these drugs. Start low, watch pulse, pressure and sleep.','**Under 18:** the lowest labelled age differs by product, not only by drug. Under 6, long-acting stimulants are not recommended.','**Pregnancy and breastfeeding:** see part 3.'],'Points to add'),
   call('exam',`Lisdexamfetamine maximum: 70 mg. GFR 15 to under 30: **50 mg**. Under 15: **30 mg**.`)],['stmhra','sthuyb'],ALL),
  S('compare','Side by side, and the classic exam pairs',[
@@ -592,6 +591,6 @@ parts:[
   cs('A 27-year-old woman with narcolepsy takes modafinil and a combined contraceptive pill. She is two weeks late. What was missed, and what now?','**Modafinil speeds up CYP3A, and the pill may fail.** She needed another or an extra method during treatment and for 1 month after (UK: 2 months). Hold modafinil and do a pregnancy test. If it is positive, do not restart it, and get senior and obstetric advice at once: the UK regulator says modafinil should not be used in pregnancy. Registry and Danish data were worrying, Norwegian and Swedish data less so.'),
   cs('A 10-year-old on clonidine ER twice a day runs out on Friday evening. On Sunday he has a pounding headache, is agitated and his blood pressure is very high. What is going on?','**Rebound hypertension** after a sudden stop. This is an emergency: call for senior help and follow the hospital protocol or poison centre. The lesson comes before the event. Clonidine ER is reduced by no more than 0.1 mg every 3 to 7 days, and the family must know that running out is dangerous.'),
   cs('A 45-year-old man takes phenelzine for depression that resisted other drugs. He is referred with "adult ADHD" and a request for a stimulant. A friend has given him two of his own tablets, "to try". What do you say?','**He must not take them.** With an MAOI, methylphenidate, amphetamines, atomoxetine, viloxazine, centanafadine and solriamfetol are all contraindicated, also within 14 days of stopping. The danger is a hypertensive crisis. If he has taken **any**, treat it as urgent even if he feels well: call for senior help now and follow the hospital protocol or poison centre. Headache, stiff neck, sweating, a racing heart, agitation, fever or jerking can mean a **hypertensive crisis** or **serotonin syndrome**. Then ask the real question: did the trouble with attention begin before 12, or with the depression?')],['stnice87','statxlbl','stfda2023','stmhra','stdamkier','stcesta','stcdc','stmaoi'],['methylphenidate','atomoxetine','dextroamphetamine','modafinil','clonidine-er','phenelzine','viloxazine','centanafadine','solriamfetol','amphetamine']),
- S('mustknow','Ten points to keep',[p(`Read these the night before an exam. If one of them surprises you, go back to its section.`),p(`Before the point on wake agents: the US figure of 1 month for extra contraception is not the whole story. The UK regulator says **2 months** for modafinil, and that modafinil should not be used in pregnancy.`),{type:'mustknow'}],['stmhra'],ALL),
- S('mnemonics','Memory hooks',[p(`Made up for this app. Say each one aloud, then explain every letter to a colleague without looking.`),p(`Where a hook says 1 month of contraception cover, that is the US label. The UK regulator says **2 months** for modafinil, and that modafinil should not be used in pregnancy. Modafinil is also schedule IV in the US.`),{type:'mnemonics'}],['stmhra','stprovlbl'],ALL)]}
+ S('mustknow','Ten points to keep',[p(`Read these the night before an exam. If one of them surprises you, go back to its section.`),{type:'mustknow'}],['stmhra'],ALL),
+ S('mnemonics','Memory hooks',[p(`Made up for this app. Say each one aloud, then explain every letter to a colleague without looking.`),{type:'mnemonics'}],['stmhra','stprovlbl'],ALL)]}
 ]};

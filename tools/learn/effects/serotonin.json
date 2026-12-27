@@ -1,0 +1,718 @@
+{
+ "title": "Serotonin syndrome",
+ "lead": "Serotonin syndrome is **too much serotonergic effect**, usually soon after a new drug, a higher dose, an overdose or a combination: look for **clonus, agitation and sweating**.",
+ "numbers": [
+  {
+   "label": "Onset",
+   "text": "About 60% present within 6 hours of taking the drug (Scotton 2019 review; MSD: usually within 24 hours). After slow dose increases or cross-tapers it can start later than a day.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+    },
+    {
+     "label": "MSD Manual Professional: serotonin syndrome",
+     "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+    }
+   ]
+  },
+  {
+   "label": "Hunter temperature",
+   "text": "One Hunter rule: hypertonia with temperature above 38 °C plus ocular or inducible clonus",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Ables and Nagubilli, serotonin syndrome, American Family Physician 2010",
+     "url": "https://www.aafp.org/pubs/afp/issues/2010/0501/p1139.html"
+    }
+   ]
+  },
+  {
+   "label": "Extreme fever",
+   "text": "Above 41.1 °C: paralyse and intubate at once (Scotton 2019). Do not wait for this figure: a fast-rising temperature or severe rigidity needs intensive care now.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+    }
+   ]
+  },
+  {
+   "label": "After an MAOI",
+   "text": "Often at least 14 days after stopping an MAOI; some need longer (isocarboxazid: NHS advises 21 days before clomipramine or imipramine). Check both drugs.",
+   "drugs": [
+    "phenelzine",
+    "sertraline",
+    "clomipramine",
+    "isocarboxazid"
+   ],
+   "sources": [
+    {
+     "label": "Nardil prescribing information (Pfizer, revised 11/2026)",
+     "url": "https://labeling.pfizer.com/showlabeling.aspx?id=638"
+    },
+    {
+     "label": "Zoloft prescribing information, revised 8/2023 (FDA); page notes it may not be the latest",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf"
+    },
+    {
+     "label": "Anafranil (clomipramine) capsules, Mallinckrodt, FDA label revised 03/2019 (may not be latest)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/019906s043lbl.pdf"
+    },
+    {
+     "label": "NHS Specialist Pharmacy Service: switching from an MAOI",
+     "url": "https://sps.nhs.uk/articles/maoi-to-other-antidepressants-switching-in-adults/"
+    }
+   ]
+  },
+  {
+   "label": "Fluoxetine washout",
+   "text": "At least 5 weeks after stopping fluoxetine before an MAOI",
+   "drugs": [
+    "fluoxetine",
+    "phenelzine",
+    "tranylcypromine"
+   ],
+   "sources": [
+    {
+     "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+    },
+    {
+     "label": "PARNATE prescribing information, DailyMed (revised 11/2023; page updated 7/2025)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b72d8187-dfcc-4ea0-b5e9-c0be95b69a27"
+    }
+   ]
+  },
+  {
+   "label": "Vortioxetine washout",
+   "text": "At least 21 days after stopping vortioxetine before an MAOI",
+   "drugs": [
+    "vortioxetine"
+   ],
+   "sources": [
+    {
+     "label": "Trintellix (Takeda) label, DailyMed, revised 2/2025",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a5b68e2-14d0-419d-9ec6-1ca97145e838"
+    }
+   ]
+  },
+  {
+   "label": "Settling",
+   "text": "Often settles within 24 hours (MSD, Scotton); mild to moderate cases can take 1 to 3 days (Talton); longer with long half-life drugs or active metabolites.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "MSD Manual Professional: serotonin syndrome",
+     "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+    },
+    {
+     "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+    },
+    {
+     "label": "Talton 2020, Serotonin syndrome/serotonin toxicity, Federal Practitioner (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7592898"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "label": "MAOIs (the most dangerous partner)",
+   "ids": [
+    "phenelzine",
+    "tranylcypromine",
+    "isocarboxazid",
+    "moclobemide",
+    "selegiline-td",
+    "rasagiline",
+    "safinamide"
+   ],
+   "note": "Linezolid and methylene blue also act as MAOIs."
+  },
+  {
+   "label": "SSRIs, SNRIs and other antidepressants",
+   "ids": [
+    "citalopram",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "paroxetine",
+    "sertraline",
+    "vilazodone",
+    "vortioxetine",
+    "venlafaxine",
+    "desvenlafaxine",
+    "duloxetine",
+    "levomilnacipran",
+    "milnacipran",
+    "mirtazapine",
+    "trazodone",
+    "reboxetine",
+    "gepirone",
+    "dextromethorphan-bupropion",
+    "mianserin"
+   ],
+   "note": "Mianserin: in overdose."
+  },
+  {
+   "label": "Tricyclics and related",
+   "ids": [
+    "clomipramine",
+    "imipramine",
+    "amitriptyline",
+    "nortriptyline",
+    "desipramine",
+    "doxepin",
+    "dothiepin",
+    "lofepramine",
+    "trimipramine",
+    "cyclobenzaprine"
+   ],
+   "note": "Clomipramine and imipramine are dangerous with an MAOI."
+  },
+  {
+   "label": "Opioids and cough medicines",
+   "ids": [
+    "tramadol",
+    "fentanyl",
+    "methadone",
+    "morphine",
+    "buprenorphine",
+    "buprenorphine-naloxone",
+    "buprenorphine-er",
+    "dextromethorphan",
+    "dextromethorphan-quinidine"
+   ],
+   "note": "Pethidine (meperidine) is a high-risk opioid."
+  },
+  {
+   "label": "Stimulants and appetite suppressants",
+   "ids": [
+    "amphetamine",
+    "dextroamphetamine",
+    "lisdexamfetamine",
+    "methamphetamine",
+    "centanafadine",
+    "mazindol"
+   ],
+   "note": "MDMA (ecstasy) is a cause too."
+  },
+  {
+   "label": "Others",
+   "ids": [
+    "lithium",
+    "buspirone",
+    "ondansetron",
+    "ziprasidone",
+    "lumateperone"
+   ],
+   "note": "Triptans are also listed; the size of that risk is not known."
+  },
+  {
+   "label": "Supplements and herbs",
+   "ids": [
+    "st-johns-wort",
+    "hydroxytryptophan",
+    "s-adenosylmethionine"
+   ],
+   "note": "Ask about these: patients may not mention them."
+  }
+ ],
+ "contrast": {
+  "caption": "NMS or serotonin syndrome",
+  "head": [
+   "",
+   "NMS",
+   "Serotonin syndrome"
+  ],
+  "rows": [
+   [
+    "Trigger",
+    "Dopamine blocker, or a dopaminergic drug stopped suddenly",
+    "Serotonergic drug started or raised, overdose, or a combination"
+   ],
+   [
+    "Onset",
+    "Slower: over days",
+    "Often within 6 hours of a new drug, change or overdose; can be later than 24 hours after slow dose changes"
+   ],
+   [
+    "Muscles",
+    "**Lead-pipe rigidity** all over",
+    "Raised tone, mostly in the legs; tremor, myoclonus"
+   ],
+   [
+    "Reflexes",
+    "Often reduced; no clonus",
+    "**Brisk, with clonus** (rigidity can hide it)"
+   ],
+   [
+    "Pupils",
+    "Usually normal",
+    "Dilated"
+   ],
+   [
+    "Gut",
+    "Bowel sounds normal or reduced",
+    "Overactive bowel sounds; diarrhoea"
+   ],
+   [
+    "Blood tests",
+    "CK and white cells often raised",
+    "CK can be raised too, so it does not separate them; severe cases have rhabdomyolysis"
+   ],
+   [
+    "Named drug treatments",
+    "Benzodiazepine, bromocriptine, amantadine, dantrolene",
+    "Benzodiazepine, cyproheptadine (not bromocriptine: it can make it worse)"
+   ],
+   [
+    "Course after stopping",
+    "With early treatment often 2 to 14 days; can be weeks, longer with depots",
+    "Often within 24 hours; mild to moderate cases 1 to 3 days; longer with long-acting drugs"
+   ]
+  ]
+ },
+ "secTitles": {
+  "monitor": "What to check",
+  "todo": "What to do first"
+ },
+ "sections": {
+  "recognise": [
+   "**Clonus, brisk reflexes and tremor**, mostly in the legs; also myoclonus and raised tone.",
+   "**Agitation, restlessness or delirium**, with sweating, fast pulse, raised blood pressure, fever, shivering, diarrhoea and dilated pupils.",
+   "**Hunter criteria**: a serotonergic drug has been taken, **plus any one** of the next rules.",
+   "Spontaneous clonus; or inducible clonus with agitation or sweating; or ocular clonus with agitation or sweating.",
+   "Or tremor with brisk reflexes; or hypertonia, temperature above 38 °C, and ocular or inducible clonus.",
+   "**Do not wait to meet the rules**: they miss some cases, and severe rigidity can hide clonus.",
+   "Also consider NMS, anticholinergic toxicity, stimulant toxicity, withdrawal and infection."
+  ],
+  "why": [
+   "Excess serotonin activity, with **5-HT2A receptors** contributing substantially.",
+   "The heat comes from **muscle activity**, so fever medicines do not work.",
+   "**MAOIs** stop serotonin breaking down; with another serotonergic drug this causes the most severe cases.",
+   "**Linezolid and methylene blue** act as MAOIs and are contraindicated or need the other drug stopped (vortioxetine, sertraline)."
+  ],
+  "risk": [
+   "**MAOI plus an SSRI, SNRI, clomipramine, imipramine, pethidine or dextromethorphan**: the most dangerous mixes.",
+   "A new drug, a dose rise, an overdose, or two serotonergic drugs together, for example an SSRI with tramadol.",
+   "**Switching too fast**: allow the washout; fluoxetine needs 5 weeks before an MAOI (fluoxetine).",
+   "Drugs that block metabolism, such as fluoxetine or paroxetine with dextromethorphan (dextromethorphan).",
+   "Hidden sources: cough and cold products, opioids, St John's wort, MDMA."
+  ],
+  "monitor": [
+   "**Temperature, pulse, blood pressure** and oxygen, often: patients can worsen suddenly.",
+   "**Clonus, reflexes, muscle tone**, pupils, sweating, bowel sounds and mental state.",
+   "A full drug list: prescribed, over the counter, herbal and recreational, with times of last doses.",
+   "In severe illness: creatine kinase, kidney function, electrolytes and acid-base state."
+  ],
+  "todo": [
+   "**STOP all serotonergic drugs** and take advice from a senior or a poison centre.",
+   "Supportive care: fluids, oxygen and monitoring; **benzodiazepines** for agitation.",
+   "**Add nothing serotonergic** while treating, for example fentanyl, tramadol, ondansetron, linezolid or methylene blue (fentanyl, ondansetron, tramadol).",
+   "**Cyproheptadine** is the usual antidote, but its efficacy is not proven; its label lists MAOIs as a contraindication, so a specialist decides (cyproheptadine).",
+   "**Avoid physical restraint**: straining against it raises heat; use sedation.",
+   "**No antipyretics**: cool the body physically.",
+   "**Do not give bromocriptine**: it can make this worse. Dantrolene has not been shown to help."
+  ],
+  "emergency": [
+   "Severe signs: **high or rising temperature**, marked rigidity, unstable pulse or blood pressure, delirium, seizures. It can worsen quickly: call early, do not wait for tests.",
+   "Severe hyperthermia needs **intensive care, cooling, paralysis and ventilation**.",
+   "Watch for muscle breakdown, kidney injury and metabolic acidosis.",
+   "Longer-acting drugs (fluoxetine, irreversible MAOIs) can prolong it: keep observing.",
+   "This is a medical emergency: call for senior help and follow your hospital's protocol or the poison centre."
+  ]
+ },
+ "sectionSources": [
+  {
+   "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+  },
+  {
+   "label": "Wang et al. 2016, Serotonin syndrome: preventing, recognizing, and treating it, Cleve Clin J Med",
+   "url": "https://www.ccjm.org/content/83/11/810.full.pdf"
+  },
+  {
+   "label": "Tousi 2008, Movement disorder emergencies in the elderly, Cleve Clin J Med",
+   "url": "https://www.ccjm.org/content/ccjom/75/6/449.full.pdf"
+  },
+  {
+   "label": "StatPearls: serotonin syndrome",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482377/"
+  },
+  {
+   "label": "MSD Manual Professional: serotonin syndrome",
+   "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+  },
+  {
+   "label": "Ables and Nagubilli, serotonin syndrome, American Family Physician 2010",
+   "url": "https://www.aafp.org/pubs/afp/issues/2010/0501/p1139.html"
+  },
+  {
+   "label": "Talton 2020, Serotonin syndrome/serotonin toxicity, Federal Practitioner (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7592898"
+  },
+  {
+   "label": "American Headache Society position paper on triptans with SSRIs or SNRIs, 2010 (PubMed abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20618823/"
+  },
+  {
+   "label": "Trintellix (Takeda) label, DailyMed, revised 2/2025",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a5b68e2-14d0-419d-9ec6-1ca97145e838"
+  },
+  {
+   "label": "Zoloft prescribing information, revised 8/2023 (FDA); page notes it may not be the latest",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf"
+  },
+  {
+   "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+  },
+  {
+   "label": "StatPearls: dextromethorphan",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538216/"
+  },
+  {
+   "label": "Cyproheptadine tablets label, DailyMed (revised 10/2024)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c0b47c0-ecd2-450f-9dcb-c262db92866e"
+  },
+  {
+   "label": "Serotonin syndrome treated with cyproheptadine: retrospective series",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11142004"
+  }
+ ],
+ "questions": [
+  {
+   "id": "sero-q-01",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serotonin syndrome: recognise",
+   "kind": "case",
+   "stem": "Hours after tramadol is added to sertraline, a woman is agitated and sweating, with ankle clonus and diarrhoea. What is most likely?",
+   "options": [
+    {
+     "t": "Neuroleptic malignant syndrome"
+    },
+    {
+     "t": "Serotonin syndrome"
+    },
+    {
+     "t": "Sertraline withdrawal"
+    },
+    {
+     "t": "Acute akathisia"
+    }
+   ],
+   "answer": 1,
+   "why": "Two serotonergic drugs, fast onset, clonus and agitation point to serotonin syndrome.",
+   "whyNot": [
+    "NMS follows dopamine blockers, builds over days and causes lead-pipe rigidity.",
+    "",
+    "Withdrawal follows stopping or cutting a drug, not adding one.",
+    "Akathisia is restlessness without clonus or diarrhoea."
+   ],
+   "sources": [
+    {
+     "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+    },
+    {
+     "label": "Tousi 2008, Movement disorder emergencies in the elderly, Cleve Clin J Med",
+     "url": "https://www.ccjm.org/content/ccjom/75/6/449.full.pdf"
+    },
+    {
+     "label": "MSD Manual Professional: serotonin syndrome",
+     "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+    }
+   ]
+  },
+  {
+   "id": "sero-q-02",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serotonin syndrome: Hunter criteria",
+   "kind": "fact",
+   "stem": "With a serotonergic drug on board, which finding, on its own, meets the Hunter criteria?",
+   "options": [
+    {
+     "t": "Mild tremor"
+    },
+    {
+     "t": "Heavy sweating"
+    },
+    {
+     "t": "Spontaneous clonus"
+    },
+    {
+     "t": "Persistent nausea"
+    }
+   ],
+   "answer": 2,
+   "why": "Spontaneous clonus is enough on its own.",
+   "whyNot": [
+    "Tremor counts when there is also hyperreflexia.",
+    "Sweating counts alongside inducible or ocular clonus.",
+    "",
+    "Nausea is not part of the Hunter rules."
+   ],
+   "sources": [
+    {
+     "label": "Ables and Nagubilli, serotonin syndrome, American Family Physician 2010",
+     "url": "https://www.aafp.org/pubs/afp/issues/2010/0501/p1139.html"
+    }
+   ]
+  },
+  {
+   "id": "sero-q-03",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serotonin syndrome: interactions",
+   "kind": "fact",
+   "stem": "Which combination is among the most dangerous?",
+   "options": [
+    {
+     "t": "A statin with an SSRI"
+    },
+    {
+     "t": "A thyroid hormone with an SNRI"
+    },
+    {
+     "t": "An MAOI with an SSRI"
+    },
+    {
+     "t": "An antacid with an SSRI"
+    }
+   ],
+   "answer": 2,
+   "why": "MAOIs with other serotonergic drugs cause the most severe cases.",
+   "whyNot": [
+    "A statin is not a serotonergic drug.",
+    "Thyroid hormone is not the serotonergic partner of concern.",
+    "",
+    "An antacid is not a serotonergic drug."
+   ],
+   "sources": [
+    {
+     "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+    },
+    {
+     "label": "Talton 2020, Serotonin syndrome/serotonin toxicity, Federal Practitioner (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7592898"
+    }
+   ]
+  },
+  {
+   "id": "sero-q-04",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serotonin syndrome: washout",
+   "kind": "case",
+   "stem": "A patient has stopped fluoxetine and is due to start an MAOI. What is the minimum gap?",
+   "options": [
+    {
+     "t": "1 week"
+    },
+    {
+     "t": "2 weeks"
+    },
+    {
+     "t": "3 weeks"
+    },
+    {
+     "t": "5 weeks"
+    }
+   ],
+   "answer": 3,
+   "why": "Fluoxetine and its metabolite last a long time, so wait at least 5 weeks.",
+   "whyNot": [
+    "One week is far too short after fluoxetine.",
+    "Two weeks is the usual gap after stopping an MAOI, not after fluoxetine.",
+    "Three weeks (21 days) is the vortioxetine gap.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+    }
+   ]
+  },
+  {
+   "id": "sero-q-05",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serotonin syndrome: first step",
+   "kind": "case",
+   "stem": "A man on venlafaxine started linezolid today and now has clonus and agitation. What is the first action?",
+   "options": [
+    {
+     "t": "Add a second antidepressant to settle him"
+    },
+    {
+     "t": "Restrain him firmly until it wears off"
+    },
+    {
+     "t": "Give paracetamol and review next morning"
+    },
+    {
+     "t": "Stop serotonergic drugs and call for help"
+    }
+   ],
+   "answer": 3,
+   "why": "Stop both serotonergic drugs, including linezolid, get senior help and start supportive care; the team chooses another antibiotic.",
+   "whyNot": [
+    "Another antidepressant may add serotonergic effect.",
+    "Physical restraint adds muscle heat and is ill-advised.",
+    "He can worsen quickly, and antipyretics do not work here.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+    },
+    {
+     "label": "Wang et al. 2016, Serotonin syndrome: preventing, recognizing, and treating it, Cleve Clin J Med",
+     "url": "https://www.ccjm.org/content/83/11/810.full.pdf"
+    },
+    {
+     "label": "MSD Manual Professional: serotonin syndrome",
+     "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+    }
+   ]
+  },
+  {
+   "id": "sero-q-06",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serotonin syndrome: fever",
+   "kind": "fact",
+   "stem": "Why are antipyretics not used for the fever of serotonin syndrome?",
+   "options": [
+    {
+     "t": "The heat is made by muscle activity"
+    },
+    {
+     "t": "They always cause a severe skin rash"
+    },
+    {
+     "t": "The fever is a sign of bacterial infection"
+    },
+    {
+     "t": "They block the effect of benzodiazepines"
+    }
+   ],
+   "answer": 0,
+   "why": "The temperature rise comes from muscle activity, so antipyretics are not indicated.",
+   "whyNot": [
+    "",
+    "This is not the reason given.",
+    "The fever here is drug-related, not from infection.",
+    "This is not a recognised reason."
+   ],
+   "sources": [
+    {
+     "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+    },
+    {
+     "label": "Wang et al. 2016, Serotonin syndrome: preventing, recognizing, and treating it, Cleve Clin J Med",
+     "url": "https://www.ccjm.org/content/83/11/810.full.pdf"
+    },
+    {
+     "label": "StatPearls: serotonin syndrome",
+     "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482377/"
+    }
+   ]
+  },
+  {
+   "id": "sero-q-07",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serotonin syndrome: treatment",
+   "kind": "fact",
+   "stem": "Which drug is the usual named antidote, although its efficacy is not proven?",
+   "options": [
+    {
+     "t": "Bromocriptine"
+    },
+    {
+     "t": "Cyproheptadine"
+    },
+    {
+     "t": "Dantrolene"
+    },
+    {
+     "t": "Haloperidol"
+    }
+   ],
+   "answer": 1,
+   "why": "Cyproheptadine blocks serotonin receptors and is used off-label alongside supportive care.",
+   "whyNot": [
+    "Bromocriptine is used in NMS; it can make serotonin syndrome worse.",
+    "",
+    "Dantrolene acts on muscle and is used in malignant hyperthermia and sometimes NMS.",
+    "Haloperidol is an antipsychotic and not the antidote."
+   ],
+   "sources": [
+    {
+     "label": "Serotonin syndrome treated with cyproheptadine: retrospective series",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11142004"
+    },
+    {
+     "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+    }
+   ]
+  },
+  {
+   "id": "sero-q-08",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serotonin syndrome: course",
+   "kind": "case",
+   "stem": "A patient with mild serotonin syndrome stopped a short-acting drug this morning. Which course is typical?",
+   "options": [
+    {
+     "t": "Settles within seconds"
+    },
+    {
+     "t": "Often settles in one to three days"
+    },
+    {
+     "t": "Usually lasts for several months or more"
+    },
+    {
+     "t": "Usually leaves fixed rigidity"
+    }
+   ],
+   "answer": 1,
+   "why": "Mild cases usually settle in 1 to 3 days, often within 24 hours; keep observing.",
+   "whyNot": [
+    "Recovery takes hours at least.",
+    "",
+    "Months is not the expected course.",
+    "Lasting rigidity is not the typical outcome."
+   ],
+   "sources": [
+    {
+     "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+    },
+    {
+     "label": "MSD Manual Professional: serotonin syndrome",
+     "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+    },
+    {
+     "label": "Talton 2020, Serotonin syndrome/serotonin toxicity, Federal Practitioner (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7592898"
+    }
+   ]
+  }
+ ]
+}

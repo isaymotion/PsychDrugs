@@ -1,0 +1,977 @@
+[
+ {
+  "id": "modafinil",
+  "path": "special.pregnancy",
+  "op": "replace",
+  "old": "Animal developmental toxicity; use only if the benefit justifies the risk. Pregnancy registry: 1-866-404-4106.",
+  "new": "**Do not use (UK, MHRA 2020).** Interim US registry: major malformations about **15%** (9 of 61 live births; general population 3%), including heart defects about 5% (3 of 61; general 1%). **Pregnancy test before starting**; effective contraception until **2 months** after stopping (UK). US label: use only if benefit justifies risk; growth restriction and miscarriage reported. Registry: 1-866-404-4106. If pregnant, review urgently.",
+  "why": "Human registry signal and UK contraindication were missing",
+  "evidence": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Interim data from the US Nuvigil and Provigil registry (covers modafinil and armodafinil): major congenital malformations approximately 14.75% (95% CI 5.85 to 23.65) vs 3% general population; cardiac anomalies 4.92% (0 to 10.34) vs 1%; 61 live births, 9 infants with major anomalies"
+   },
+   {
+    "url": "https://gov.uk/drug-safety-update/modafinil-provigil-increased-risk-of-congenital-malformations-if-used-during-pregnancy",
+    "says": "Modafinil should not be used in pregnancy; effective contraception during treatment and for 2 months after stopping; may reduce effectiveness of steroidal contraceptives"
+   },
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "For medicines with teratogenic potential: pregnancy test before prescription, assess likelihood of pregnancy before each prescription"
+   },
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "8.1: no adequate studies; IUGR and spontaneous abortion reported; animal developmental toxicity; use only if benefit justifies risk; registry 1-866-404-4106. No registry figures"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "special.lactation",
+  "op": "replace",
+  "old": "Unknown; use caution.",
+  "new": "Not known whether it passes into human milk. The UK label says **do not use while breastfeeding** (it enters milk in animals). The US label advises caution.",
+  "why": "UK label says more than the current line",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
+    "says": "4.6: animal data show excretion in milk; modafinil should not be used during breast feeding"
+   },
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "8.3: unknown whether excreted in human milk; caution"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Hormonal contraceptives may be less effective** (CYP3A4/5 induction): use alternative or additional contraception during treatment and for 1 month after.",
+  "new": "**Hormonal contraceptives may fail** and modafinil may harm the fetus: **pregnancy test before starting**; contraception until **2 months** after stopping (UK; US label 1 month). Suitable: copper IUD, levonorgestrel IUS, depot progestogen injection. **Not reliable:** combined pill, patch, ring, progestogen-only pill or implant. Emergency: copper IUD (if unsuitable, double-dose levonorgestrel), not ulipristal.",
+  "why": "Add UK period, pregnancy test and what to do",
+  "evidence": [
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "7: steroidal contraceptives less effective; use alternative or concomitant method during treatment and for one month after stopping"
+   },
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Avoid combined hormonal contraception (pills, rings, patches), progestogen-only tablets and implants, and ulipristal emergency contraception; suitable long-term: copper IUD, levonorgestrel IUS, depot progestogen-only injection; emergency: copper IUD, or double dose oral levonorgestrel"
+   },
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "For medicines with teratogenic potential: pregnancy test before prescription, assess likelihood of pregnancy before each prescription"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "monitoring",
+  "op": "append",
+  "new": "**Pregnancy test before starting**; check contraception at each prescription",
+  "why": "Monitoring list had no pregnancy check",
+  "evidence": [
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "For medicines with teratogenic potential: pregnancy test before prescription, assess likelihood of pregnancy before each prescription"
+   },
+   {
+    "url": "https://gov.uk/drug-safety-update/modafinil-provigil-increased-risk-of-congenital-malformations-if-used-during-pregnancy",
+    "says": "Modafinil should not be used in pregnancy; effective contraception during treatment and for 2 months after stopping; may reduce effectiveness of steroidal contraceptives"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Psychiatric symptoms",
+  "new": "**Psychiatric symptoms**: mania, delusions, hallucinations, aggression, suicidal thoughts (some admitted; not only with a psychiatric history); depression in trials. **Consider stopping**, and check suicide risk",
+  "why": "List what the label lists and what to do",
+  "evidence": [
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "5.5: postmarketing mania, delusions, hallucinations, suicidal ideation, aggression, some hospitalised; many but not all had psychiatric history; depression led to discontinuation in trials; caution with history of psychosis, depression or mania; consider discontinuing"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA Drug Safety Update: modafinil and congenital malformations (November 2020)",
+   "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for pregnancy and contraception",
+  "evidence": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Registry figures and UK advice on modafinil in pregnancy"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA Drug Safety Update: teratogenic medicines, contraception and pregnancy testing (March 2019)",
+   "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+   "date": "2026-12"
+  },
+  "why": "Source for pregnancy testing",
+  "evidence": [
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "Pregnancy test before prescribing a teratogenic medicine"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Modafinil 100 mg tablets SmPC, Milpharm (revised 2/2024)",
+   "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
+   "date": "2026-12"
+  },
+  "why": "Source for breastfeeding",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
+    "says": "4.6: not to be used in pregnancy or breastfeeding"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "special.pregnancy",
+  "op": "replace",
+  "old": "Human data are insufficient. Growth restriction and miscarriage have been reported with armodafinil or modafinil; animal studies show developmental toxicity. Registry: 1-866-404-4106.",
+  "new": "**Do not use.** MHRA 2020 names modafinil; its registry covers armodafinil too. Interim, both drugs together: major malformations about **15%** (general 3%), heart defects about 5% (1%). **Pregnancy test before starting**; contraception until **2 months** after stopping (UK). US label: human data insufficient; growth restriction, miscarriage reported. Registry: 1-866-404-4106. If pregnant, review urgently.",
+  "why": "Human registry signal and UK advice were missing",
+  "evidence": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Interim data from the US Nuvigil and Provigil registry (covers modafinil and armodafinil): major congenital malformations approximately 14.75% (95% CI 5.85 to 23.65) vs 3% general population; cardiac anomalies 4.92% (0 to 10.34) vs 1%; 61 live births, 9 infants with major anomalies"
+   },
+   {
+    "url": "https://gov.uk/drug-safety-update/modafinil-provigil-increased-risk-of-congenital-malformations-if-used-during-pregnancy",
+    "says": "Modafinil should not be used in pregnancy; effective contraception during treatment and for 2 months after stopping; may reduce effectiveness of steroidal contraceptives"
+   },
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "For medicines with teratogenic potential: pregnancy test before prescription, assess likelihood of pregnancy before each prescription"
+   },
+   {
+    "url": "https://nuvigilpp.tevapharm.com/globalassets/nuvigil-consumer/prescribinginformation.pdf",
+    "says": "8.1: pregnancy registry; animal developmental toxicity; 8.3: additional or non-hormonal method during and for one month after"
+   },
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d878aed0-ddbf-8fa1-abf7-d3e480260845/spl-doc",
+    "says": "8.1: limited human data insufficient; IUGR and spontaneous abortion reported with armodafinil and modafinil"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "special.lactation",
+  "op": "replace",
+  "old": "No human data.",
+  "new": "No human data. The UK modafinil label says **do not use while breastfeeding** (it enters milk in animals); treat armodafinil (its R-enantiomer) the same way.",
+  "why": "UK modafinil label says more",
+  "evidence": [
+   {
+    "url": "https://nuvigilpp.tevapharm.com/globalassets/nuvigil-consumer/prescribinginformation.pdf",
+    "says": "8.2: no data on armodafinil in human milk"
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
+    "says": "Modafinil should not be used during breast feeding; excreted in animal milk"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Hormonal contraceptives:** less effective during treatment and for **1 month after**. Add a barrier or use a non-hormonal method.",
+  "new": "**Hormonal contraceptives may fail** and armodafinil may harm the fetus: **pregnancy test before starting**; contraception until **2 months** after stopping (UK modafinil advice; US label 1 month). Suitable: copper IUD, levonorgestrel IUS, depot progestogen injection. **Not reliable:** combined pill, patch, ring, progestogen-only pill or implant. Emergency: copper IUD (if unsuitable, double-dose levonorgestrel), not ulipristal.",
+  "why": "Add UK period, pregnancy test and method choice",
+  "evidence": [
+   {
+    "url": "https://nuvigilpp.tevapharm.com/globalassets/nuvigil-consumer/prescribinginformation.pdf",
+    "says": "7 and 8.3: hormonal contraceptives less effective; added or alternative method during treatment and for one month after"
+   },
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Avoid combined hormonal contraception (pills, rings, patches), progestogen-only tablets and implants, and ulipristal emergency contraception; suitable long-term: copper IUD, levonorgestrel IUS, depot progestogen-only injection; emergency: copper IUD, or double dose oral levonorgestrel"
+   },
+   {
+    "url": "https://gov.uk/drug-safety-update/modafinil-provigil-increased-risk-of-congenital-malformations-if-used-during-pregnancy",
+    "says": "Modafinil should not be used in pregnancy; effective contraception during treatment and for 2 months after stopping; may reduce effectiveness of steroidal contraceptives"
+   },
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "For medicines with teratogenic potential: pregnancy test before prescription, assess likelihood of pregnancy before each prescription"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "profile.insomnia",
+  "op": "replace",
+  "old": "M",
+  "new": "L",
+  "why": "Same label rate as modafinil (L): 5% vs 1%",
+  "evidence": [
+   {
+    "url": "https://nuvigilpp.tevapharm.com/globalassets/nuvigil-consumer/prescribinginformation.pdf",
+    "says": "Insomnia 5% (n=645) vs 1% (n=445); 6% at 250 mg, 4% at 150 mg"
+   },
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "Table 1: insomnia 5% (n=934) vs 1% (n=567)"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "profile.interact",
+  "op": "replace",
+  "old": "H",
+  "new": "M",
+  "why": "Section 7 matches modafinil (M); only contraindication is hypersensitivity",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d878aed0-ddbf-8fa1-abf7-d3e480260845/spl-doc",
+    "says": "7: CYP3A4/5 substrates incl. contraceptives and ciclosporin, CYP2C19 substrates, warfarin, MAOI caution"
+   },
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "7: same list for modafinil"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA Drug Safety Update: modafinil and congenital malformations (November 2020)",
+   "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for pregnancy and contraception",
+  "evidence": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Registry figures and UK advice; registry covers modafinil and armodafinil"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA Drug Safety Update: teratogenic medicines, contraception and pregnancy testing (March 2019)",
+   "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+   "date": "2026-12"
+  },
+  "why": "Source for pregnancy testing",
+  "evidence": [
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "Pregnancy test before prescribing a teratogenic medicine"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Modafinil 100 mg tablets SmPC, Milpharm (revised 2/2024)",
+   "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
+   "date": "2026-12"
+  },
+  "why": "Source for breastfeeding",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
+    "says": "4.6: not to be used while breastfeeding"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "forms",
+  "op": "append",
+  "new": "(Schedule IV controlled drug in the US)",
+  "why": "Schedule missing",
+  "evidence": [
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "9.1: modafinil is a Schedule IV controlled substance"
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "forms",
+  "op": "append",
+  "new": "(all forms are Schedule II controlled drugs in the US)",
+  "why": "Schedule missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "9.1: CONCERTA contains methylphenidate, a Schedule II controlled substance"
+   }
+  ]
+ },
+ {
+  "id": "mazindol",
+  "path": "forms",
+  "op": "append",
+  "new": "(Schedule IV controlled drug in the US, where it is not sold)",
+  "why": "Schedule missing",
+  "evidence": [
+   {
+    "url": "https://www.law.cornell.edu/cfr/text/21/1308.14",
+    "says": "21 CFR 1308.14(f) Stimulants lists mazindol in Schedule IV"
+   }
+  ]
+ },
+ {
+  "id": "mazindol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "US 21 CFR 1308.14, Schedule IV (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/21/1308.14",
+   "date": "2026-12"
+  },
+  "why": "Source for schedule",
+  "evidence": [
+   {
+    "url": "https://www.law.cornell.edu/cfr/text/21/1308.14",
+    "says": "Mazindol listed in Schedule IV"
+   }
+  ]
+ },
+ {
+  "id": "viloxazine",
+  "path": "forms",
+  "op": "append",
+  "new": "(not a controlled substance in the US)",
+  "why": "Status missing",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a",
+    "says": "Drug information: DEA Schedule: None; label has no section 9"
+   },
+   {
+    "url": "https://www.supernus.com/sites/default/files/Qelbree-Prescribing-Info.pdf",
+    "says": "No section 9 on abuse or scheduling"
+   }
+  ]
+ },
+ {
+  "id": "clonidine-er",
+  "path": "forms",
+  "op": "append",
+  "new": "(not a controlled substance in the US)",
+  "why": "Status missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/022331s015lbl.pdf",
+    "says": "9.1: KAPVAY is not a controlled substance and has no known potential for abuse or dependence"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a15c850-9da5-4bdc-a34d-7f740a6149b7",
+    "says": "Onyda XR: DEA Schedule: None"
+   }
+  ]
+ },
+ {
+  "id": "guanfacine-er",
+  "path": "forms",
+  "op": "append",
+  "new": "(not a controlled substance in the US)",
+  "why": "Status missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022037s021lbl.pdf",
+    "says": "9.1: INTUNIV is not a controlled substance and has no known potential for abuse or dependence"
+   }
+  ]
+ },
+ {
+  "id": "centanafadine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "**Noradrenaline, dopamine and serotonin reuptake inhibitor**. How this helps ADHD is not known.",
+  "new": "**Noradrenaline, dopamine and serotonin reuptake inhibitor**. The US label also classes it as a **central nervous system stimulant**. How this helps ADHD is not known.",
+  "why": "Label classes it as a CNS stimulant; the app lists it under non-stimulants",
+  "evidence": [
+   {
+    "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf",
+    "says": "Highlights, section 11 and 12.1: norepinephrine-dopamine-serotonin reuptake inhibitor and central nervous system stimulant; CIII; revised 10/2026"
+   },
+   {
+    "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22208/schedules-of-controlled-substances-placement-of-centanafadine-in-schedule-iii",
+    "says": "DEA classes centanafadine as a CNS stimulant because it is a triple reuptake inhibitor"
+   }
+  ]
+ },
+ {
+  "id": "centanafadine",
+  "path": "forms",
+  "op": "append",
+  "new": "(Schedule III controlled drug in the US)",
+  "why": "Schedule missing from forms",
+  "evidence": [
+   {
+    "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf",
+    "says": "9.1: Schedule III controlled substance"
+   },
+   {
+    "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22208/schedules-of-controlled-substances-placement-of-centanafadine-in-schedule-iii",
+    "says": "Placed in Schedule III, effective 30 October 2026, DEA code 1641"
+   }
+  ]
+ },
+ {
+  "id": "centanafadine",
+  "path": "profile.cardio",
+  "op": "replace",
+  "old": "L",
+  "new": "M",
+  "why": "Label carries the CNS stimulant heart rate and BP warning; BP rise is close to that of drugs rated M",
+  "evidence": [
+   {
+    "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf",
+    "says": "5.4: CNS stimulants including Simtriyo can raise heart rate and blood pressure. 6.1: placebo differences in mean SBP change +0.1 to +2.8 mmHg (ages 6-12), +0.5 to +2.1 (13-17); DBP up to +1.6 and +1.5; new hypertension 10.7% vs 8.9% (13-17); adults (other formulation) supine HR rise of 20 bpm or more 15% high dose, 12% low dose vs 11% placebo"
+   }
+  ]
+ },
+ {
+  "id": "centanafadine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "DEA interim final rule: centanafadine in Schedule III (30 October 2026)",
+   "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22208/schedules-of-controlled-substances-placement-of-centanafadine-in-schedule-iii",
+   "date": "2026-12"
+  },
+  "why": "Source for schedule",
+  "evidence": [
+   {
+    "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22208/schedules-of-controlled-substances-placement-of-centanafadine-in-schedule-iii",
+    "says": "Schedule III, effective 30 October 2026"
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "monitoring",
+  "op": "append",
+  "new": "**Before starting:** cardiac history, family history of sudden death or ventricular arrhythmia, physical exam; family history of tics or Tourette's and an assessment for tics; risk of abuse, misuse and addiction",
+  "why": "(c) no check before starting; place this item first",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Section 2.1: assess for cardiac disease (careful history, family history of sudden death or ventricular arrhythmia, physical exam); assess family history of tics or Tourette's and clinically evaluate for tics. Boxed warning: assess each patient's risk of abuse, misuse and addiction before prescribing, reassess throughout."
+   },
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d6fb2750-cdab-4749-ba0d-7534840a5892/spl-doc",
+    "says": "Ritalin 2.1 and 5.10 give the same cardiac and tic checks before starting."
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "dose.max",
+  "op": "replace",
+  "old": "Ritalin: 60 mg a day (not recommended above 60 mg in children). Ritalin LA: 60 mg. Concerta: 54 mg (6 to 12), 72 mg (12 to 65); adolescents also 2 mg/kg a day. Jornay PM: 100 mg. QuilliChew ER: 60 mg a day",
+  "new": "Ritalin: 60 mg a day (not recommended above 60 mg in children). Ritalin LA: 60 mg. Concerta: 54 mg (6 to 12), 72 mg (13 to 65); adolescents also 2 mg/kg a day. Jornay PM: 100 mg. QuilliChew ER: 60 mg a day",
+  "why": "(c) age bands overlapped at 12 (54 mg for 6 to 12 and 72 mg for 12 to 65)",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Table 1: 6 to 12 years 18 to 54 mg; 13 to 17 years 18 to 72 mg, not above 2 mg/kg/day; adults 18 to 65 years 18 to 72 mg. Section 1: patients aged 6 to 65."
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "dose.notes",
+  "op": "replace",
+  "old": "**Products are not mg-for-mg interchangeable.** Jornay PM and QuilliChew ER carry their own conversion advice; Concerta from immediate-release: 5 mg twice or three times a day to 18 mg, 10 mg to 36 mg, 15 mg to 54 mg, 20 mg to 72 mg (ages 12 to 65).",
+  "new": "**Products are not mg-for-mg interchangeable.** Jornay PM and QuilliChew ER carry their own conversion advice; Concerta from immediate-release: 5 mg twice or three times a day to 18 mg, 10 mg to 36 mg, 15 mg to 54 mg, 20 mg to 72 mg (the table allows 72 mg from age 12, but ages 6 to 12 are capped at 54 mg: use 72 mg from 13).",
+  "why": "(c) '(ages 12 to 65)' read as if it covered every conversion row",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Table 2 conversions; footnote on the 72 mg row: only for patients 12 to 65 years. Maximum in children 6 to 12 is 54 mg/day."
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "special.pediatric",
+  "op": "replace",
+  "old": "Not recommended under 6 (higher exposure, weight loss). Growth suppression: about 2 cm and 2.7 kg less over 3 years (Concerta, ages 7 to 13).",
+  "new": "Not recommended under 6 (higher exposure, weight loss). **Growth suppression:** methylphenidate 7 days a week from ages 7 to 10 slowed growth, about **2 cm** less height and **2.7 kg** less weight gain over 3 years than with no medication; no rebound seen. **Monitor height and weight**; interrupt if growth lags.",
+  "why": "(l) growth figures had no comparator",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d6fb2750-cdab-4749-ba0d-7534840a5892/spl-doc",
+    "says": "Ritalin 5.7: ages 7 to 10 randomised to methylphenidate or non-medication groups over 14 months, plus naturalistic subgroups of newly methylphenidate-treated and non-medication treated patients over 36 months (to ages 10 to 13); consistently medicated (7 days a week) had temporary slowing, about 2 cm and 2.7 kg less over 3 years, no rebound. Monitor growth."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Concerta 5.7 (current): ages 7 to 13 on methylphenidate 7 days a week for over 14 to over 36 months: about 2 cm and 2.7 kg less over 3 years; no comparator named; interrupt if not growing as expected."
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "New psychosis or mania (about 0.1% on Concerta)",
+  "new": "New psychosis or mania (about 0.1% on Concerta); **aggression** and anger also reported with Concerta in trials (under 2%)",
+  "why": "(k) aggression not listed",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Section 6 other adverse reactions (under 2%), psychiatric: affect lability, aggression, anger, bruxism and others. Section 9.2: hostility and aggression with stimulant abuse."
+   }
+  ]
+ },
+ {
+  "id": "serdexmethylphenidate",
+  "path": "profile.interact",
+  "op": "replace",
+  "old": "M",
+  "new": "L",
+  "why": "(f) same active drug and same label section 7 as methylphenidate and dexmethylphenidate, which are L",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663",
+    "says": "Section 7: MAOIs (contraindicated), antihypertensives, halogenated anaesthetics, risperidone. Nothing else."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Concerta section 7: the same four rows."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2016f5c2-95d2-4655-af65-c588c2bf5e6d",
+    "says": "Focalin section 7: the same four rows."
+   }
+  ]
+ },
+ {
+  "id": "amphetamine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "**CNS stimulant:** amphetamine salts, about 3 parts dextro- to 1 part levoamphetamine.",
+  "new": "**CNS stimulant:** amphetamine salts, about 3 parts dextro- to 1 part levoamphetamine. Blocks noradrenaline and dopamine reuptake and increases their release; how this helps in ADHD is not known.",
+  "why": "(g1) no transporter named",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021303s040lbl.pdf",
+    "says": "12.1: non-catecholamine sympathomimetic amines with CNS stimulant activity; mode of therapeutic action in ADHD not known. 12.2: amphetamines block reuptake of norepinephrine and dopamine and increase their release."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acd27181-a3f3-4c38-85d8-029a4a82e7c2",
+    "says": "Pharmacology: mode of action in ADHD not known; thought to block reuptake of norepinephrine and dopamine and increase release."
+   }
+  ]
+ },
+ {
+  "id": "amphetamine",
+  "path": "interactions",
+  "op": "append",
+  "new": "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease).",
+  "why": "(g2) serious cardiac disease line missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021303s040lbl.pdf",
+    "says": "5.2: avoid use in patients with known structural cardiac abnormalities, cardiomyopathy, serious arrhythmia, coronary artery disease or other serious cardiac disease; sudden death reported."
+   }
+  ]
+ },
+ {
+  "id": "amphetamine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Psychosis or mania",
+  "new": "Psychosis or mania; **aggression** and anger also reported after marketing",
+  "why": "(k) aggression not listed",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021303s040lbl.pdf",
+    "says": "6.2 postmarketing: aggression, anger (voluntary reports; causation not established)."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acd27181-a3f3-4c38-85d8-029a4a82e7c2",
+    "says": "Adverse reactions, CNS: aggression, anger."
+   }
+  ]
+ },
+ {
+  "id": "dextroamphetamine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "**CNS stimulant** (amphetamine, d-isomer).",
+  "new": "**CNS stimulant** (amphetamine, d-isomer). Amphetamines block noradrenaline and dopamine reuptake and increase their release; how this helps in ADHD is not fully known.",
+  "why": "(g1) no transporter named",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/0862f02a-72a8-41cc-8845-57cf4974bb6f/spl-doc",
+    "says": "12.1: exact mode of action in ADHD not known. 12.2: amphetamines block reuptake of norepinephrine and dopamine and increase their release."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6394df5-f2c9-47eb-b57e-f3e9cfd94f84",
+    "says": "Clinical pharmacology: no specific evidence clearly establishes how amphetamines produce mental and behavioural effects in children; no transporter sentence there."
+   }
+  ]
+ },
+ {
+  "id": "dextroamphetamine",
+  "path": "interactions",
+  "op": "append",
+  "new": "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease).",
+  "why": "(g2) serious cardiac disease line missing",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6394df5-f2c9-47eb-b57e-f3e9cfd94f84",
+    "says": "Warnings: avoid in known structural cardiac abnormalities, cardiomyopathy, serious cardiac arrhythmia, coronary artery disease or other serious cardiac disease."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=cc717b9b-22ea-4c60-a1d4-ee38a40bce78",
+    "says": "Dexedrine Spansule gives the same avoid list."
+   }
+  ]
+ },
+ {
+  "id": "dextroamphetamine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Psychotic or manic symptoms",
+  "new": "Psychotic or manic symptoms; **aggression** and anger also reported with the patch",
+  "why": "(k) aggression not listed",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/0862f02a-72a8-41cc-8845-57cf4974bb6f/spl-doc",
+    "says": "Xelstrym 6.2 postmarketing: aggression, anger. 6.1 (other amphetamine products): anger."
+   }
+  ]
+ },
+ {
+  "id": "lisdexamfetamine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "**Prodrug:** converted mainly in red blood cells to **dextroamphetamine** (a CNS stimulant) and l-lysine. No cytochrome P450 step in that conversion.",
+  "new": "**Prodrug:** converted mainly in red blood cells to **dextroamphetamine** (a CNS stimulant) and l-lysine. No cytochrome P450 step in that conversion. Amphetamines block noradrenaline and dopamine reuptake and increase their release; how this helps in ADHD and binge eating is not fully known.",
+  "why": "(g1) no transporter named",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf",
+    "says": "12.1: exact mode of action in ADHD and BED not known. 12.2: amphetamines block reuptake of norepinephrine and dopamine and increase their release; lisdexamfetamine itself does not bind the reuptake sites in vitro."
+   }
+  ]
+ },
+ {
+  "id": "lisdexamfetamine",
+  "path": "indications.approved",
+  "op": "replace",
+  "old": "Moderate to severe binge-eating disorder: adults",
+  "new": "Moderate to severe binge-eating disorder: adults. **Not indicated or recommended for weight loss**: other sympathomimetic drugs used for weight loss have been associated with serious cardiovascular adverse events; safety and effectiveness for obesity are not established",
+  "why": "(i) limitation of use missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf",
+    "says": "Section 1 limitations of use: not indicated or recommended for weight loss; use of other sympathomimetic drugs for weight loss has been associated with serious cardiovascular adverse events; safety and effectiveness for obesity not established."
+   }
+  ]
+ },
+ {
+  "id": "lisdexamfetamine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Psychosis or mania",
+  "new": "Psychosis or mania; **aggression** (after marketing) and anger (child trial) also reported",
+  "why": "(k) aggression not listed",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf",
+    "says": "6.1 Study 1 (ages 6 to 12): anger among adverse reactions; 6.2 postmarketing: aggression."
+   }
+  ]
+ },
+ {
+  "id": "methamphetamine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "**CNS stimulant** of the amphetamine family. How it helps in ADHD is not fully known.",
+  "new": "**CNS stimulant** of the amphetamine family. Amphetamines block noradrenaline and dopamine reuptake and increase their release. How it helps in ADHD is not fully known.",
+  "why": "(g1) no transporter named",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc",
+    "says": "Current generic label 12.1: exact mode of action in ADHD not known. 12.2: amphetamines block reuptake of norepinephrine and dopamine and increase their release."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81bfc45f-c345-47d0-9fc9-77abe553b541",
+    "says": "Desoxyn: mechanism of the behavioural effect in children unknown."
+   }
+  ]
+ },
+ {
+  "id": "methamphetamine",
+  "path": "interactions",
+  "op": "append",
+  "new": "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease).",
+  "why": "(g2) the entry has no 'avoid' line for structural heart disease (only contraindication wording for symptomatic heart disease)",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc",
+    "says": "5.2: avoid in known structural cardiac abnormalities, cardiomyopathy, serious arrhythmia, coronary artery disease or other serious heart problems."
+   }
+  ]
+ },
+ {
+  "id": "methamphetamine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "New or worse psychosis or mania (new symptoms 0.1% on stimulants vs 0% on placebo)",
+  "new": "New or worse psychosis or mania (new symptoms 0.1% on stimulants vs 0% on placebo); **aggression** and anger reported. **Watch for new or worse aggression or hostility** when treatment starts (Desoxyn label; no systematic evidence that stimulants cause it)",
+  "why": "(k) aggression not listed",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81bfc45f-c345-47d0-9fc9-77abe553b541",
+    "says": "Warnings, Aggression: often seen in children and adolescents with ADHD, reported in trials and after marketing; no systematic evidence stimulants cause it; monitor patients starting treatment for new or worsening aggressive behaviour or hostility."
+   },
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc",
+    "says": "Section 6 postmarketing: aggression, anger."
+   }
+  ]
+ },
+ {
+  "id": "atomoxetine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "**Suicidal ideation** in children and adolescents (boxed warning)",
+  "new": "**Suicidal ideation** in children and adolescents (boxed warning): 0.4% (5 of 1,357) vs 0 of 851 on placebo in short trials; one attempt, no suicides. Trial cases were aged 6 to 12, in month one, but the warning covers adolescents too. **Monitor closely** for suicidal thoughts and behaviour change",
+  "why": "(h) trial figures missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021411s053lbl.pdf",
+    "says": "5.1: pooled placebo-controlled short-term (6 to 18 week) studies: 0.4% (5/1,357) suicidal ideation on atomoxetine vs 0/851 placebo; one attempt; no suicides; all in ages 6 to 12, all in first month."
+   }
+  ]
+ },
+ {
+  "id": "viloxazine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Suicidal thoughts and behaviour",
+  "new": "**Suicidal thoughts and behaviour** (boxed warning). Short-term trials: ages 6 to 17, 0.9% (9 of 1,019) vs 0.4% (2 of 463) on placebo; adults, 1.6% (3 of 189) vs 0 of 183. No completed suicides. **Monitor closely** for new or worse suicidal thoughts and behaviour",
+  "why": "(h) trial figures missing",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a",
+    "says": "5.1: ages 6 to 17, 9 patients (0.9%) of 1019 had suicidal ideation (6), behaviour (1) or both (2); placebo 2 of 463 (0.4%); adults 3 (1.6%) of 189 vs 0 of 183; no completed suicides."
+   }
+  ]
+ },
+ {
+  "id": "viloxazine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "**Selective norepinephrine reuptake inhibitor**; not a CNS stimulant.",
+  "new": "**Selective norepinephrine reuptake inhibitor**; not a CNS stimulant. How it works in ADHD is unclear; it is thought to act through that reuptake block. It is also a partial agonist at serotonin 5-HT2C receptors.",
+  "why": "(h) label wording, hedge and 5-HT2C action missing; 'selective' is not the label's word",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a",
+    "says": "12.1: mechanism in ADHD unclear; thought to be through inhibiting the reuptake of norepinephrine. 12.2: binds and inhibits the norepinephrine transporter (Ki 0.13 uM); partial agonist at 5-HT2C (Ki 0.66 uM)."
+   }
+  ]
+ },
+ {
+  "id": "viloxazine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "QELBREE label, DailyMed (revised 1/2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a",
+   "date": "2026-12"
+  },
+  "why": "page used for suicidality figures and mechanism",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a",
+    "says": "Sections 5.1, 12.1, 12.2."
+   }
+  ]
+ },
+ {
+  "id": "phentermine",
+  "path": "profile.interact",
+  "op": "replace",
+  "old": "L",
+  "new": "M",
+  "why": "(f) MAOI contraindication plus label advice against SSRIs and other weight-loss drugs, and insulin, alcohol, adrenergic neuron blocker and topiramate effects: more than the methylphenidate group (L)",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f0e5a0c-9ae1-45ad-8e9f-47170a037c68",
+    "says": "Section 4 and 7.1: MAOIs contraindicated; 7.2 alcohol, 7.3 insulin and oral hypoglycaemics, 7.4 adrenergic neuron blockers; 5.1: coadministration with other weight-loss drugs or SSRIs not recommended; 12.3: topiramate raises phentermine AUC about 42%."
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "summary",
+  "op": "replace",
+  "old": "and it can weaken hormonal contraceptives.",
+  "new": "it can weaken hormonal contraceptives, and it is **not for use in pregnancy** (UK).",
+  "why": "Summary mentioned contraception but not pregnancy",
+  "evidence": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Modafinil should not be used during pregnancy"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "summary",
+  "op": "replace",
+  "old": "Weakens hormonal contraception.",
+  "new": "Weakens hormonal contraception. **Do not use in pregnancy** (UK modafinil advice; registry covers both).",
+  "why": "Same gap",
+  "evidence": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "says": "Should not be used during pregnancy; registry covers modafinil and armodafinil"
+   }
+  ]
+ },
+ {
+  "id": "armodafinil",
+  "path": "monitoring",
+  "op": "replace",
+  "old": "Misuse; pregnancy and contraception",
+  "new": "Misuse. **Pregnancy test before starting**; check contraception at each prescription",
+  "why": "Parity with #3; action missing",
+  "evidence": [
+   {
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "says": "Pregnancy test before prescription; assess likelihood of pregnancy before each prescription"
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "interactions",
+  "op": "append",
+  "new": "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease).",
+  "why": "Sibling gap: methylphenidate has no avoid line",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "5.2: avoid in structural cardiac abnormalities, cardiomyopathy, serious arrhythmia, coronary artery disease or other serious cardiac disease"
+   }
+  ]
+ },
+ {
+  "id": "serdexmethylphenidate",
+  "path": "interactions",
+  "op": "append",
+  "new": "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease).",
+  "why": "Same gap",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663",
+    "says": "5.2: avoid, same list"
+   }
+  ]
+ },
+ {
+  "id": "amphetamine",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Frequent or prolonged erections** reported; a prolonged or painful erection needs immediate medical attention",
+  "why": "Label-listed reaction missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021303s040lbl.pdf",
+    "says": "6.2 Endocrine: impotence, changes in libido, frequent or prolonged erections"
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Action wording only, from the methylphenidate priapism warning 5.5: seek immediate medical attention"
+   }
+  ]
+ },
+ {
+  "id": "dextroamphetamine",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Frequent or prolonged erections** reported; a prolonged or painful erection needs immediate medical attention",
+  "why": "Label-listed reaction missing",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6394df5-f2c9-47eb-b57e-f3e9cfd94f84",
+    "says": "Adverse reactions, Endocrine: frequent or prolonged erections (also Xelstrym 6.2)"
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Action wording only, from the methylphenidate priapism warning 5.5: seek immediate medical attention"
+   }
+  ]
+ },
+ {
+  "id": "lisdexamfetamine",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Frequent or prolonged erections** reported; a prolonged or painful erection needs immediate medical attention",
+  "why": "Label-listed reaction missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf",
+    "says": "6.2 postmarketing: frequent or prolonged erections"
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Action wording only, from the methylphenidate priapism warning 5.5: seek immediate medical attention"
+   }
+  ]
+ },
+ {
+  "id": "methamphetamine",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Frequent or prolonged erections** reported; a prolonged or painful erection needs immediate medical attention",
+  "why": "Label-listed reaction missing",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc",
+    "says": "Section 6: impotence, changes in libido, frequent or prolonged erections"
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Action wording only, from the methylphenidate priapism warning 5.5: seek immediate medical attention"
+   }
+  ]
+ }
+]

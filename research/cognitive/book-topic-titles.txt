@@ -1,0 +1,177 @@
+KAPLAN 21.8
+  Cholinesterase inhibitors
+  Cognitive enhancers at a glance
+  Pharmacokinetics
+  Pharmacokinetics of the cholinesterase inhibitors
+  How they work
+  Selectivity and its consequences
+  Therapeutic indications
+  What patients notice
+  Other uses
+  Adverse effects
+  Incidence of major adverse effects with cholinesterase inhibitors, % (Table 21-56)
+  Tacrine and liver monitoring
+  Tacrine liver monitoring (book protocol)
+  Tacrine withdrawn
+  Drug interactions and laboratory effects
+  Pharmacodynamic interactions
+  Pharmacokinetic interactions
+  Dosage and clinical guidelines
+  Dosing the cholinesterase inhibitors (book)
+  Correction: galantamine and rivastigmine label doses
+  Memantine
+  Memantine pharmacology
+  Pharmacokinetics
+  Indications and adverse effects
+  Renal dosing on the label
+  Interactions and urine pH
+  Memantine dosing and combination therapy
+  Dosing memantine (book)
+  Since the book
+  New forms, approvals and corrections
+  Correction: donepezil is approved for severe disease too
+  Rivastigmine: Parkinson disease dementia and the patch
+  Galantamine's US brand name is Razadyne
+  Memantine extended release and the memantine–donepezil capsule
+  Weekly donepezil patch
+  Anti-amyloid antibodies
+  Anti-amyloid antibodies (post-publication)
+  ARIA: amyloid-related imaging abnormalities
+  Aducanumab discontinued
+  Lecanemab and donanemab
+  Blood tests for amyloid
+  Mild cognitive impairment
+  Guideline: cholinesterase inhibitors in mild cognitive impairment
+  Agitation in Alzheimer dementia
+  Brexpiprazole for agitation in Alzheimer dementia
+  Putting it together
+  Matching the drug to the stage and the patient
+  Goal-based summary of section 21.8
+STAHL ch. 12
+
+  Dementia: diagnosis and causes
+  Dementia versus mild cognitive impairment
+  The four common subjective memory complaints of aging
+  How often MCI progresses (clinical grounds alone)
+  Look for the reversible
+  Alzheimer disease
+  The three pathological hallmarks of AD
+  FDG PET (glucose metabolism)
+  MRI (structure)
+  Too late by the time of symptoms
+  Vascular dementia
+  AD on FDG PET
+  “Pure” vascular dementia on FDG PET
+  AD and vascular disease feed each other
+  Lewy body dementias
+  Table 12-4: diagnosing DLB (dementia must be present)
+  Parkinson’s disease dementia
+  The 1-year rule (Figure 12-10)
+  PDD
+  DLB
+  The PD–AD spectrum
+  Neuroleptic sensitivity
+  Frontotemporal dementia and mixed dementia
+  Table 12-5: behavioral variant FTD
+  Reading the FTD prevalence figure
+  Table 12-3: imaging across the four dementias
+  Mixed dementia is the rule
+  Amyloid and the stages of Alzheimer disease
+  The amyloid cascade hypothesis
+  Figure 12-16: two ways to cut amyloid precursor protein (APP)
+  Non-amyloidogenic pathway
+  Amyloidogenic pathway
+  Figure 12-17: Aβ isoforms
+  Table 12-6: disease-modifying strategies tried
+  Figure 12-18: APOE and AD risk
+  α saves, β–γ makes
+  Is the amyloid hypothesis right?
+  Skeptics: Aβ is a “tombstone”
+  Proponents: treatment came too late
+  First anti-amyloid antibody approved, then withdrawn
+  Lecanemab: the first traditional approval
+  Donanemab approved
+  What the antibodies mean for the hypothesis
+  The three stages of Alzheimer disease and their biomarkers
+  Figure 12-19: three stages of AD
+  Stage 1: the fuse may be lit
+  Figure 12-22: how tau goes wrong
+  Stage 2 numbers
+  Biomarker direction
+  A blood test for amyloid
+  Revised criteria define AD biologically
+  Treating memory and cognition
+  Symptom networks in dementia
+  Figure 12-23: three treatable symptom networks
+  Nodes in a network
+  Acetylcholine: synthesis, receptors and pathways
+  Making and breaking acetylcholine (Figures 12-24, 12-25)
+  Acetylcholinesterase (AChE)
+  Butyrylcholinesterase (BuChE)
+  Cholinergic receptors
+  Cholinergic pathways (Figures 12-31, 12-32)
+  From the brainstem
+  From the basal forebrain
+  Commonly tested
+  Cholinesterase inhibitors
+  Figure 12-33: why cholinesterase inhibitors help early and fade later
+  The three cholinesterase inhibitors
+  Rivastigmine and BuChE
+  D-R-G
+  A weekly donepezil patch
+  Memantine and glutamate
+  Figure 12-37: glutamate at the NMDA receptor in AD
+  Artificial magnesium
+  Uncompetitive, not noncompetitive
+  Behavioral symptoms of dementia
+  Defining agitation and psychosis
+  Agitation (IPA definition)
+  Dementia-related psychosis
+  Why the distinction matters
+  Table 12-8 (selected): Cohen–Mansfield Agitation Inventory
+  Before any drug: look for reversible precipitants
+  Table 12-9: non-drug options
+  Dopamine blockers: the controversy
+  Against D2 blockers
+  For cautious use
+  The way out
+  Dementia-related psychosis and pimavanserin
+  Table 12-10: psychosis prevalence ranges (%)
+  Figure 12-40: psychosis in AD vs LBD
+  Alzheimer disease
+  Lewy body dementias
+  Parkinson’s disease psychosis
+  Persecution, not “misinformation”
+  Figure 12-42: the psychosis network in dementia
+  Psychosis worsens prognosis
+  Pimavanserin not approved for dementia psychosis
+  Networks and treatment of agitation
+  Figure 12-43: the simple model
+  Healthy
+  Alzheimer disease
+  A chapter cross-reference
+  Figures 12-45 and 12-46: the thalamic-filter model
+  Agitation treatments in the book (before approvals)
+  New multimodal agents
+  Brexpiprazole (Figure 12-47)
+  Dextromethorphan–bupropion (Figure 12-48)
+  Brexpiprazole approved for Alzheimer agitation
+  Dextromethorphan–bupropion approved for Alzheimer agitation
+  Deuterated dextromethorphan–quinidine failed
+  Depression in dementia
+  Figure 12-49: how depression and dementia may relate
+  Drug options for depression in dementia
+  Start low, monitor
+  Pseudobulbar affect, apathy and non-drug care
+  Figure 12-51: the ABC model of apathy
+  Apathy is not depression
+  Possible treatments (none approved, none robust)
+  Bupropion is not a dopamine agonist
+  Non-drug care first, always
+  Summary and clinical vignettes
+  Take-home points
+  Clinical vignette: forgetful but functioning
+  Clinical vignette: the man who sees children
+  Clinical vignette: the new disinhibition
+  Clinical vignette: night-time agitation
+  Clinical vignette: the stolen purse

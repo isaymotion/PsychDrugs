@@ -1,0 +1,523 @@
+{
+ "title": "Lithium toxicity",
+ "lead": "Lithium toxicity can start **close to the therapeutic level**, so treat the **patient, not the number**: hold lithium and check a level urgently when the signs appear.",
+ "numbers": [
+  {
+   "label": "Label targets",
+   "text": "Current US labels: acute 0.8 to 1.2 mEq/L, maintenance 0.8 to 1.0 mEq/L, sampled 12 hours after the last dose",
+   "drugs": [
+    "lithium"
+   ],
+   "sources": [
+    {
+     "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+    }
+   ]
+  },
+  {
+   "label": "NICE range",
+   "text": "NICE: 0.6 to 0.8 mmol/L as the usual optimum; above 0.8 carries more toxicity",
+   "drugs": [
+    "lithium"
+   ],
+   "sources": [
+    {
+     "label": "NICE QS95 quality statement 5: maintaining plasma lithium levels (from CG185)",
+     "url": "https://www.nice.org.uk/guidance/qs95/chapter/Quality-statement-5-Maintaining-plasma-lithium-levels"
+    }
+   ]
+  },
+  {
+   "label": "Toxic level",
+   "text": "Toxic from about 1.5 mEq/L (label), but sensitive patients can be toxic below 1.0 mEq/L",
+   "drugs": [
+    "lithium"
+   ],
+   "sources": [
+    {
+     "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+    },
+    {
+     "label": "Lithium carbonate ER tablets 450 mg (Hikma), DailyMed, older-format label, updated 11/2025",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d276da3c-9952-4674-a54d-b1258df71b8a"
+    }
+   ]
+  },
+  {
+   "label": "Brain damage",
+   "text": "Above 3 mEq/L seizures, coma and irreversible brain damage are possible (label); lower levels do not rule out lasting harm",
+   "drugs": [
+    "lithium"
+   ],
+   "sources": [
+    {
+     "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+    }
+   ]
+  },
+  {
+   "label": "Dialysis: recommended",
+   "text": "EXTRIP 2015: kidney function impaired and level over 4.0 mEq/L; or reduced consciousness, seizures or life-threatening arrhythmia at any level",
+   "drugs": [
+    "lithium"
+   ],
+   "sources": [
+    {
+     "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+    }
+   ]
+  },
+  {
+   "label": "Dialysis: suggested",
+   "text": "EXTRIP 2015: level over 5.0 mEq/L, significant confusion, or more than 36 hours expected to fall below 1.0 mEq/L",
+   "drugs": [
+    "lithium"
+   ],
+   "sources": [
+    {
+     "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+    }
+   ]
+  },
+  {
+   "label": "After dialysis",
+   "text": "EXTRIP: stop when clinically better or level below 1.0 mEq/L (at least 6 hours if levels are not readily available); then check levels serially over 12 hours for rebound",
+   "drugs": [
+    "lithium"
+   ],
+   "sources": [
+    {
+     "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "label": "The drug",
+   "ids": [
+    "lithium"
+   ]
+  },
+  {
+   "label": "Can change the lithium level",
+   "ids": [
+    "caffeine",
+    "topiramate",
+    "verapamil",
+    "orlistat"
+   ],
+   "note": "Topiramate can raise it; cutting caffeine can raise it; verapamil may raise or lower it; orlistat has been reported to weaken its effect. Also raised by NSAIDs, ACE inhibitors, ARBs, diuretics such as thiazides, and metronidazole."
+  },
+  {
+   "label": "Combination linked to brain toxicity in their entries",
+   "ids": [
+    "haloperidol",
+    "chlorpromazine",
+    "fluphenazine",
+    "flupenthixol",
+    "zuclopenthixol",
+    "trifluoperazine",
+    "prochlorperazine",
+    "sulpiride",
+    "carbamazepine",
+    "verapamil"
+   ],
+   "note": "Any antipsychotic may add risk. Watch for new confusion or movement signs even at an ordinary level."
+  }
+ ],
+ "secTitles": {
+  "why": "Why the level can mislead",
+  "monitor": "What to check",
+  "todo": "What to do first"
+ },
+ "sections": {
+  "recognise": [
+   "**Early**: diarrhoea, vomiting, drowsiness, muscle weakness, poor coordination and **coarse tremor** (lithium).",
+   "**Getting worse**: slurred speech, unsteadiness, muscle twitching, brisk reflexes, blurred vision, tinnitus (lithium).",
+   "**Severe**: confusion, myoclonus or clonus, seizures, coma, arrhythmia (lithium).",
+   "**Acute** overdose (no lithium before): stomach and bowel symptoms first; brain signs may come later.",
+   "**Chronic** toxicity: mainly brain signs, often with few gut symptoms. It is the most common form.",
+   "**Acute-on-chronic**: an extra large dose on top of long-term lithium; dangerous because the tissues already hold lithium.",
+   "Lasting brain damage, especially cerebellar, may follow; one name is **SILENT** (syndrome of irreversible lithium-effectuated neurotoxicity)."
+  ],
+  "why": [
+   "Lithium enters the brain slowly, so brain levels can lag blood levels by up to 24 hours (lithium).",
+   "In **acute** overdose there may be few signs at first despite a high level: **signs can appear up to 24 hours later**.",
+   "In **chronic** toxicity serious signs can occur at modest levels, even about 1.5 mEq/L.",
+   "A single level is not enough: **repeat it**, and note the time of the last dose and the preparation (lithium).",
+   "Signs can occur at a normal level, so do not let one reassure you (lithium)."
+  ],
+  "risk": [
+   "**Low fluid or salt**: dehydration, vomiting, diarrhoea, fever, heat or a low-salt diet.",
+   "**Kidney disease** or nephrogenic diabetes insipidus.",
+   "**NSAIDs, ACE inhibitors, ARBs, thiazides and other diuretics**, and metronidazole (lithium).",
+   "**Older age**, because kidney clearance falls (lithium).",
+   "Hypothyroidism, and any recent overdose."
+  ],
+  "monitor": [
+   "**Lithium level now, then repeated**, with time of last dose and whether it is sustained release.",
+   "**Creatinine, electrolytes** (watch sodium) and urine output.",
+   "**ECG and cardiac monitoring**: long QT, slow rhythms or a Brugada pattern.",
+   "**Thyroid function** and blood glucose.",
+   "The **whole drug list**, including painkillers bought over the counter.",
+   "In overdose, check for other drugs, including paracetamol.",
+   "If the overdose may be deliberate, keep close observation and **assess suicide risk** as soon as the patient is able."
+  ],
+  "todo": [
+   "**Check airway, breathing, circulation and conscious level**; from a psychiatric ward, transfer to emergency medical care now.",
+   "**Hold lithium** and the interacting drug, and take a level and electrolytes **at once; do not wait for the 12-hour time** (lithium).",
+   "Restore fluid with **isotonic saline** under close watch of sodium and fluid balance.",
+   "**Do not use thiazide or loop diuretics** to flush lithium out; forced diuresis is not recommended.",
+   "**Activated charcoal does not bind lithium**; ask the poison centre if other drugs may have been taken.",
+   "Large sustained-release overdose: consider **whole bowel irrigation**.",
+   "Speak early to kidney specialists and the poison centre about **haemodialysis**."
+  ],
+  "emergency": [
+   "**Reduced consciousness, seizures or dangerous arrhythmia**: arrange urgent haemodialysis, whatever the level (EXTRIP).",
+   "**Also call kidney specialists urgently** for significant confusion, level over 5.0 mEq/L, or over 4.0 with impaired kidneys (EXTRIP).",
+   "**Intermittent haemodialysis** is preferred; continuous therapy is an alternative. Peritoneal dialysis is not recommended.",
+   "**Levels can rebound** after dialysis, more so with sustained release: keep checking and repeat dialysis if needed.",
+   "Do not discharge or stop watching because the first level is modest or the patient looks well: repeat levels, especially with sustained release.",
+   "This is a medical emergency: call for senior help and follow your hospital's protocol or the poison centre."
+  ]
+ },
+ "sectionSources": [
+  {
+   "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+  },
+  {
+   "label": "Lithium carbonate ER tablets 450 mg (Hikma), DailyMed, older-format label, updated 11/2025",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d276da3c-9952-4674-a54d-b1258df71b8a"
+  },
+  {
+   "label": "NHS Specialist Pharmacy Service: lithium monitoring, Dec 2024",
+   "url": "https://www.sps.nhs.uk/monitorings/lithium-monitoring/"
+  },
+  {
+   "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+  },
+  {
+   "label": "Haussmann 2015: treatment of lithium intoxication (Int J Bipolar Disord)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4615994"
+  },
+  {
+   "label": "LITFL: lithium toxicity",
+   "url": "https://litfl.com/lithium-toxicity"
+  },
+  {
+   "label": "EMCrit Internet Book of Critical Care: lithium",
+   "url": "https://cmefix.emcrit.org/ibcc/lithium/"
+  }
+ ],
+ "questions": [
+  {
+   "id": "li-q-01",
+   "pool": "any",
+   "mk": null,
+   "topic": "Lithium toxicity: recognise",
+   "kind": "fact",
+   "stem": "Which tremor points towards lithium toxicity rather than a common side effect?",
+   "options": [
+    {
+     "t": "A fine tremor"
+    },
+    {
+     "t": "A coarse tremor"
+    },
+    {
+     "t": "A tremor only when anxious"
+    },
+    {
+     "t": "A tremor that stops on movement"
+    }
+   ],
+   "answer": 1,
+   "why": "A coarse or worsening tremor points to toxicity.",
+   "whyNot": [
+    "A fine tremor is also a common side effect at usual levels.",
+    "",
+    "Tremor with anxiety alone is not the toxicity sign described.",
+    "A rest tremor that eases on movement suggests parkinsonism."
+   ],
+   "sources": [
+    {
+     "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+    }
+   ]
+  },
+  {
+   "id": "li-q-02",
+   "pool": "any",
+   "mk": null,
+   "topic": "Lithium toxicity: level and patient",
+   "kind": "case",
+   "stem": "A woman on long-term lithium is confused and unsteady after days of diarrhoea. Her level is 1.6 mEq/L. What is the best reading?",
+   "options": [
+    {
+     "t": "The level is mild, so continue lithium"
+    },
+    {
+     "t": "The level excludes lithium as the cause"
+    },
+    {
+     "t": "This is a harmless absorption peak"
+    },
+    {
+     "t": "This may be serious chronic toxicity"
+    }
+   ],
+   "answer": 3,
+   "why": "In chronic toxicity, serious signs can occur at levels about 1.5 mEq/L.",
+   "whyNot": [
+    "Continuing lithium would add to toxicity in a symptomatic patient.",
+    "A modest level does not exclude toxicity.",
+    "An early high level with few signs is typical of acute overdose, not this picture.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+    },
+    {
+     "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+    }
+   ]
+  },
+  {
+   "id": "li-q-03",
+   "pool": "any",
+   "mk": null,
+   "topic": "Lithium toxicity: causes",
+   "kind": "case",
+   "stem": "A man stable on lithium starts a new painkiller for his knee and becomes toxic. Which is the most likely drug?",
+   "options": [
+    {
+     "t": "An NSAID"
+    },
+    {
+     "t": "Paracetamol"
+    },
+    {
+     "t": "Codeine"
+    },
+    {
+     "t": "A lidocaine patch"
+    }
+   ],
+   "answer": 0,
+   "why": "NSAIDs raise lithium levels.",
+   "whyNot": [
+    "",
+    "Paracetamol is not among the drugs that raise lithium levels here.",
+    "Codeine is not listed as raising lithium levels.",
+    "A topical local anaesthetic is not listed as raising lithium levels."
+   ],
+   "sources": [
+    {
+     "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+    }
+   ]
+  },
+  {
+   "id": "li-q-04",
+   "pool": "any",
+   "mk": null,
+   "topic": "Lithium toxicity: decontamination",
+   "kind": "fact",
+   "stem": "Which statement about activated charcoal in lithium overdose is correct?",
+   "options": [
+    {
+     "t": "It removes most of the lithium"
+    },
+    {
+     "t": "It replaces the need for dialysis"
+    },
+    {
+     "t": "It does not bind lithium"
+    },
+    {
+     "t": "It works only on sustained release"
+    }
+   ],
+   "answer": 2,
+   "why": "Charcoal does not adsorb lithium.",
+   "whyNot": [
+    "Little lithium is taken up by charcoal.",
+    "Severe poisoning still needs assessment for haemodialysis.",
+    "",
+    "Whole bowel irrigation is what is considered for sustained release."
+   ],
+   "sources": [
+    {
+     "label": "Haussmann 2015: treatment of lithium intoxication (Int J Bipolar Disord)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4615994"
+    },
+    {
+     "label": "LITFL: lithium toxicity",
+     "url": "https://litfl.com/lithium-toxicity"
+    }
+   ]
+  },
+  {
+   "id": "li-q-05",
+   "pool": "any",
+   "mk": null,
+   "topic": "Lithium toxicity: dialysis",
+   "kind": "fact",
+   "stem": "Under EXTRIP 2015, when is dialysis recommended whatever the lithium level?",
+   "options": [
+    {
+     "t": "Seizures or reduced consciousness"
+    },
+    {
+     "t": "Fine tremor with thirst"
+    },
+    {
+     "t": "Mild nausea after a dose"
+    },
+    {
+     "t": "A raised TSH without symptoms"
+    }
+   ],
+   "answer": 0,
+   "why": "Reduced consciousness, seizures or life-threatening arrhythmia are recommended indications at any level.",
+   "whyNot": [
+    "",
+    "These are common effects at usual levels.",
+    "Nausea alone is a common early effect.",
+    "A raised TSH is a thyroid effect managed separately."
+   ],
+   "sources": [
+    {
+     "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+    }
+   ]
+  },
+  {
+   "id": "li-q-06",
+   "pool": "any",
+   "mk": null,
+   "topic": "Lithium toxicity: dialysis threshold",
+   "kind": "fact",
+   "stem": "With impaired kidney function, above which level does EXTRIP recommend dialysis?",
+   "options": [
+    {
+     "t": "1.0 mEq/L"
+    },
+    {
+     "t": "1.5 mEq/L"
+    },
+    {
+     "t": "4.0 mEq/L"
+    },
+    {
+     "t": "8.0 mEq/L"
+    }
+   ],
+   "answer": 2,
+   "why": "Dialysis is recommended if kidney function is impaired and the level is over 4.0 mEq/L.",
+   "whyNot": [
+    "Below 1.0 mEq/L is a point at which dialysis may stop.",
+    "About 1.5 mEq/L is where toxicity is generally said to begin.",
+    "",
+    "This is far above the recommended threshold."
+   ],
+   "sources": [
+    {
+     "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+    }
+   ]
+  },
+  {
+   "id": "li-q-07",
+   "pool": "any",
+   "mk": null,
+   "topic": "Lithium toxicity: fluids and diuretics",
+   "kind": "case",
+   "stem": "A dehydrated patient with lithium toxicity has a falling urine output. Which plan fits?",
+   "options": [
+    {
+     "t": "Start a thiazide to flush the kidneys"
+    },
+    {
+     "t": "Restrict fluids and recheck next week"
+    },
+    {
+     "t": "Give a loop diuretic to force diuresis"
+    },
+    {
+     "t": "Give isotonic saline and watch sodium"
+    }
+   ],
+   "answer": 3,
+   "why": "Restore volume with isotonic saline and monitor sodium; diuretics are not used to force lithium out.",
+   "whyNot": [
+    "Thiazides raise lithium levels.",
+    "Fluid restriction worsens lithium retention.",
+    "Forced diuresis is not recommended and can deplete volume.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Haussmann 2015: treatment of lithium intoxication (Int J Bipolar Disord)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4615994"
+    },
+    {
+     "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+    }
+   ]
+  },
+  {
+   "id": "li-q-08",
+   "pool": "any",
+   "mk": null,
+   "topic": "Lithium toxicity: rebound",
+   "kind": "fact",
+   "stem": "Why are lithium levels checked again after haemodialysis stops?",
+   "options": [
+    {
+     "t": "The kidneys stop for good"
+    },
+    {
+     "t": "The level can rebound"
+    },
+    {
+     "t": "Dialysis removes no lithium"
+    },
+    {
+     "t": "The first sample is always wrong"
+    }
+   ],
+   "answer": 1,
+   "why": "Lithium moves back from tissues, and ongoing absorption can add more.",
+   "whyNot": [
+    "Dialysis does not cause permanent loss of kidney function here.",
+    "",
+    "Haemodialysis removes lithium well.",
+    "Earlier samples are not assumed wrong; the change afterwards matters."
+   ],
+   "sources": [
+    {
+     "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+    }
+   ]
+  }
+ ]
+}

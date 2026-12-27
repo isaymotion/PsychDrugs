@@ -1,0 +1,13 @@
+Apply an independent checker's findings to draft EMERGENCY pages of the PsychDrugs study app. Edit ONLY the page files named in your task (JSON; keep the shape exactly; if the writer left a generator script, ignore it and edit the JSON directly, for example with a small Python or Node script of your own whose name starts with your letter). No repository edits, no git.
+Read first: /tmp/emerg/TASK.md (rules of the pages), the checker report named in your task, the page files. Entry lookups: `node /tmp/mn/show.js <drug id> [field]`.
+
+Decisions by the reviewer (Claude)
+1. APPLY EVERY finding (ERROR, OVERSTATED, GAP, STYLE) with the checker's proposed wording, unless the proposal itself is inaccurate against the entry or source it cites (then follow the entry or source and say so in your record). Where a GAP needs a fact from a web page and the checker gives the page it opened, you may use that fact with that source (add it to `sectionSources`; you do not need to open it again). If a GAP gives no source and no entry supports it, add it only as a neutral prompt without a factual claim (for example "also think of sepsis and pulmonary embolism"), and say so.
+2. Page length: at most 8 lines per section and at most 8 numbers; a line at most about 40 words. When additions go over, merge or cut the least important NON-safety line, never a safety line.
+3. No treatment doses (no mg, mL, rates). Lab thresholds and temperatures stay. Never a line that can be read as "safe" or "wait".
+4. The `emergency` section must END with: "This is a medical emergency: call for senior help and follow your hospital's protocol or the poison centre."
+5. Questions: keep 8 per page and their ids; the keyed answer must be the only right one; options alike in length; right answer the single longest in at most 2 of 8; answer positions spread (no position more than 3 times). Fix why-not lines the checker faults.
+6. Sources: replace any link to a copy that may not be a licensed open copy (for example a university reading copy of a journal article) with the open source the checker names for the same fact; if no open source supports a fact, reword the fact to what an open source does say, or drop it. Never cite or name Maudsley; a public health-service page stays citable under its own name.
+7. British spelling, no em dashes, own plain words, no published mnemonics.
+8. When done, each file must still parse: `node -e 'JSON.parse(require("fs").readFileSync("<file>","utf8"))'`.
+Write a record (path in your task): one line per finding in report order: applied as proposed / applied with other wording (give it) / not applied (why). Final message: counts and the list of findings not applied as proposed.

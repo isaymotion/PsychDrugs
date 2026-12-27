@@ -1,0 +1,528 @@
+{
+ "title": "Clozapine and fever",
+ "lead": "Fever on clozapine is **never routine**: check the same day for **severe neutropenia and infection, myocarditis and neuroleptic malignant syndrome** before calling it harmless.",
+ "numbers": [
+  {
+   "label": "Fever limit",
+   "text": "At 38.5 °C or more the US label says interrupt clozapine and get an absolute neutrophil count (ANC)",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "ANC limits",
+   "text": "General population: 500 to 999/µL interrupt and get haematology advice; below 500/µL stop",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "ANC in BEN",
+   "text": "Benign ethnic neutropenia: 500 to 999/µL continue with haematology advice and test 3 times a week; below 500/µL stop",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Myocarditis timing",
+   "text": "Mostly in the first 2 months (label), but it can happen at any time",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Troponin and CRP",
+   "text": "Ronaldson protocol (not the US label): stop if troponin is over twice the upper limit or CRP over 100 mg/L; a smaller rise needs daily tests. If myocarditis is suspected clinically, stop whatever the figures (label)",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "Ronaldson 2011: monitoring protocol for clozapine-induced myocarditis (abstract)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21524186/"
+    },
+    {
+     "label": "Clozapine-induced myocarditis: two cases and review (Mental Health Clinician 2018)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6213891"
+    },
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Benign fever",
+   "text": "Usually in the first 3 weeks; WA Health says up to 20% of patients and generally self-limiting within 3 days. Exclude dangerous causes first",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    },
+    {
+     "label": "WA Health: common side effects related to clozapine",
+     "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/general%20documents/Quality/PDF/Common-side-effects-related-to-clozapine.pdf"
+    }
+   ]
+  },
+  {
+   "label": "After missed doses",
+   "text": "June 2025 label: 1 day missed, resume at 40 to 50% of the previous dose; 2 days, about 25%; longer, go back to the starting dose and re-titrate (not after a stop for myocarditis or severe neutropenia)",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "label": "The drug",
+   "ids": [
+    "clozapine"
+   ]
+  },
+  {
+   "label": "Can raise clozapine levels",
+   "ids": [
+    "fluvoxamine",
+    "fluoxetine",
+    "caffeine",
+    "centanafadine",
+    "paroxetine",
+    "sertraline",
+    "bupropion"
+   ],
+   "note": "Also ciprofloxacin. Ask what was started, stopped or changed, including smoking."
+  }
+ ],
+ "secTitles": {
+  "monitor": "What to check",
+  "todo": "What to do first"
+ },
+ "sections": {
+  "recognise": [
+   "**Infection or severe neutropenia**: fever, chills, mouth sores, flu-like feeling, or skin, throat, urine or chest infection (label).",
+   "**Myocarditis**: chest pain, fast pulse, palpitations, breathlessness, low blood pressure, ECG changes or flu-like illness (label).",
+   "**Neuroleptic malignant syndrome**: high fever, muscle rigidity, altered mental state and unstable pulse or blood pressure (label).",
+   "**Pneumonia**: cough or breathlessness; drooling, sedation and poor swallowing may raise the risk of aspiration.",
+   "**Bowel**: constipation, nausea, vomiting, abdominal pain or distension can mean ileus, obstruction or perforation, which can kill (label).",
+   "**Pulmonary embolism**: sudden breathlessness, chest pain or a swollen leg; consider it too (clozapine).",
+   "**Benign fever** is accepted only after neutropenia, infection, myocarditis and NMS are excluded. A normal white count does not prove it."
+  ],
+  "why": [
+   "Clozapine can cause **severe neutropenia**, so an infection can become fatal (clozapine).",
+   "It can cause **myocarditis** and cardiomyopathy (clozapine).",
+   "**Infection or inflammation can RAISE clozapine levels**, partly because CYP1A2 works less.",
+   "Watch for toxicity: drowsiness, confusion, low blood pressure, ileus and seizures. One case report suggests toxicity can blunt fever and the white cell rise.",
+   "Pneumonia is strongly linked with clozapine."
+  ],
+  "risk": [
+   "**The first weeks and months**: neutropenia risk is highest in the first 18 weeks; myocarditis is mostly in the first 2 months (clozapine).",
+   "**Sedation and drooling**, which may add to aspiration and pneumonia.",
+   "**Constipation** and other anticholinergic drugs, such as benztropine and diphenhydramine (clozapine).",
+   "**Stopping smoking** or adding a strong CYP1A2 inhibitor such as fluvoxamine or ciprofloxacin (clozapine).",
+   "Past clozapine myocarditis or cardiomyopathy: **generally do not rechallenge** (label)."
+  ],
+  "monitor": [
+   "**Examine now**: temperature, pulse, blood pressure, breathing, oxygen level, chest, mouth, abdomen, bowels, rigidity and mental state.",
+   "**Full blood count with ANC now** (same day at the latest) (clozapine).",
+   "In the first 2 months especially: **troponin, CRP and ECG**; echocardiogram if the heart is in question.",
+   "**CK** and kidney function if neuroleptic malignant syndrome is possible.",
+   "Look for infection: urine, chest X-ray and blood cultures as the picture suggests.",
+   "**Clozapine level** if infection, inflammation or toxicity is suspected."
+  ],
+  "todo": [
+   "**Do not just give an antipyretic and wait.** WA Health says no paracetamol until a doctor knows and agranulocytosis and myocarditis are excluded.",
+   "At 38.5 °C or more, **interrupt clozapine** and check ANC (clozapine).",
+   "**Below 38.5 °C is not an all-clear**: still examine and check blood count, troponin and CRP the same day (WA Health acts above 38 °C).",
+   "Suspected myocarditis or cardiomyopathy: **stop clozapine** and get cardiology (clozapine).",
+   "ANC below the label limits: follow them and call **haematology** (clozapine).",
+   "In pneumonia or other inflammation, ask a senior today about **lowering the dose, or holding it if toxic signs are present**, and check the level (de Leon 2020).",
+   "After a break, do not restart at the old dose without checking the restart rule (clozapine)."
+  ],
+  "emergency": [
+   "**Fever with ANC below 1,000/µL** (general population), or below 500 in benign ethnic neutropenia: interrupt clozapine (discontinue below 500), start infection work-up and treatment at once, and call haematology (label).",
+   "**Low blood pressure, low oxygen or new drowsiness with fever**: treat as possible sepsis and call the emergency team now.",
+   "**Suspected myocarditis** (chest pain, breathlessness, new or persisting fast pulse or flu-like illness, especially with raised troponin or CRP): stop clozapine and get urgent cardiac care (label).",
+   "**Rigidity and confusion with fever**: stop antipsychotics and treat as neuroleptic malignant syndrome with intensive supportive care (clozapine).",
+   "**Abdominal pain or distension with constipation**: get an urgent surgical or medical review.",
+   "This is a medical emergency: call for senior help and follow your hospital's protocol or the poison centre."
+  ]
+ },
+ "sectionSources": [
+  {
+   "label": "Clozaril prescribing information (FDA label)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+  },
+  {
+   "label": "Ronaldson 2011: monitoring protocol for clozapine-induced myocarditis (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21524186/"
+  },
+  {
+   "label": "Clozapine-induced myocarditis: two cases and review (Mental Health Clinician 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6213891"
+  },
+  {
+   "label": "WA Health: common side effects related to clozapine",
+   "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/general%20documents/Quality/PDF/Common-side-effects-related-to-clozapine.pdf"
+  },
+  {
+   "label": "Driver 2014: management of clozapine-induced fever (case and discussion)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6594396"
+  },
+  {
+   "label": "de Leon 2020: clozapine, pneumonia and inflammation",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199914"
+  },
+  {
+   "label": "Bebawi 2021: clozapine toxicity during infection (case report)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869193"
+  },
+  {
+   "label": "Clozapine, fever and low level cardiotoxicity (case report)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5354140"
+  }
+ ],
+ "questions": [
+  {
+   "id": "cf-q-01",
+   "pool": "any",
+   "mk": null,
+   "topic": "Clozapine fever: first step",
+   "kind": "case",
+   "stem": "In week 3 of clozapine a patient has a temperature of 38.7 °C. What should happen first?",
+   "options": [
+    {
+     "t": "Give an antipyretic and recheck tomorrow"
+    },
+    {
+     "t": "Continue clozapine and repeat the ANC next week"
+    },
+    {
+     "t": "Interrupt clozapine and check the ANC today"
+    },
+    {
+     "t": "Halve the dose and wait for it to settle"
+    }
+   ],
+   "answer": 2,
+   "why": "At 38.5 °C or more the label says interrupt clozapine and obtain an ANC.",
+   "whyNot": [
+    "An antipyretic treats the temperature only and can delay finding neutropenia or myocarditis.",
+    "Weekly counts are the routine early schedule for a well patient.",
+    "",
+    "A lower dose is one thing considered for raised levels, not a substitute for urgent checks."
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    },
+    {
+     "label": "WA Health: common side effects related to clozapine",
+     "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/general%20documents/Quality/PDF/Common-side-effects-related-to-clozapine.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cf-q-02",
+   "pool": "any",
+   "mk": null,
+   "topic": "Clozapine fever: ANC limits",
+   "kind": "fact",
+   "stem": "In a general-population patient, at which ANC does the label say to stop clozapine?",
+   "options": [
+    {
+     "t": "Below 500/µL"
+    },
+    {
+     "t": "Below 1,500/µL"
+    },
+    {
+     "t": "Below 1,000/µL"
+    },
+    {
+     "t": "Below 2,000/µL"
+    }
+   ],
+   "answer": 0,
+   "why": "An ANC below 500/µL is severe neutropenia: stop.",
+   "whyNot": [
+    "",
+    "1,500/µL is the baseline needed to start in the general population.",
+    "From 500 to 999/µL the label says interrupt and get haematology advice.",
+    "This is not a label stop limit."
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cf-q-03",
+   "pool": "any",
+   "mk": null,
+   "topic": "Clozapine fever: myocarditis",
+   "kind": "case",
+   "stem": "Two weeks into clozapine a man has fever, a fast pulse and chest pain. Which tests matter most with the blood count?",
+   "options": [
+    {
+     "t": "Prolactin and fasting lipids"
+    },
+    {
+     "t": "Troponin, CRP and an ECG"
+    },
+    {
+     "t": "Thyroid function and HbA1c"
+    },
+    {
+     "t": "Liver enzymes and vitamin B12"
+    }
+   ],
+   "answer": 1,
+   "why": "This picture in the early weeks suggests myocarditis.",
+   "whyNot": [
+    "These belong to metabolic and endocrine monitoring.",
+    "",
+    "These check thyroid and glucose, not heart injury.",
+    "These do not look for heart muscle inflammation."
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    },
+    {
+     "label": "Clozapine-induced myocarditis: two cases and review (Mental Health Clinician 2018)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6213891"
+    }
+   ]
+  },
+  {
+   "id": "cf-q-04",
+   "pool": "any",
+   "mk": null,
+   "topic": "Clozapine fever: troponin and CRP",
+   "kind": "fact",
+   "stem": "Under the Ronaldson protocol, which result says to stop clozapine?",
+   "options": [
+    {
+     "t": "CRP over 10 mg/L"
+    },
+    {
+     "t": "Any rise in heart rate"
+    },
+    {
+     "t": "Troponin just above normal"
+    },
+    {
+     "t": "CRP over 100 mg/L"
+    }
+   ],
+   "answer": 3,
+   "why": "Stop if CRP is over 100 mg/L or troponin is more than twice the upper limit of normal.",
+   "whyNot": [
+    "This is far below the protocol's stop figure.",
+    "A persistently fast pulse calls for daily testing, not stopping on its own.",
+    "A mild rise calls for daily troponin and CRP.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Ronaldson 2011: monitoring protocol for clozapine-induced myocarditis (abstract)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21524186/"
+    }
+   ]
+  },
+  {
+   "id": "cf-q-05",
+   "pool": "any",
+   "mk": null,
+   "topic": "Clozapine fever: benign fever",
+   "kind": "fact",
+   "stem": "Which statement about benign fever on clozapine is correct?",
+   "options": [
+    {
+     "t": "It can be assumed in any fever in month one"
+    },
+    {
+     "t": "It is proven by a high white cell count"
+    },
+    {
+     "t": "It usually begins after a year of treatment"
+    },
+    {
+     "t": "It is accepted only after other causes are excluded"
+    }
+   ],
+   "answer": 3,
+   "why": "Benign fever is a diagnosis of exclusion.",
+   "whyNot": [
+    "The first month is also when myocarditis and neutropenia occur.",
+    "The count may rise or fall, and a high count also occurs with infection.",
+    "It mostly occurs in the first 3 weeks.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    },
+    {
+     "label": "Driver 2014: management of clozapine-induced fever (case and discussion)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6594396"
+    }
+   ]
+  },
+  {
+   "id": "cf-q-06",
+   "pool": "any",
+   "mk": null,
+   "topic": "Clozapine fever: levels",
+   "kind": "case",
+   "stem": "A stable patient on clozapine gets pneumonia and becomes very drowsy. What is the best explanation to check?",
+   "options": [
+    {
+     "t": "Infection has lowered the clozapine level"
+    },
+    {
+     "t": "Inflammation has raised the clozapine level"
+    },
+    {
+     "t": "The clozapine has suddenly lost all its effect"
+    },
+    {
+     "t": "The drowsiness shows a relapse of the psychosis"
+    }
+   ],
+   "answer": 1,
+   "why": "Infection and inflammation can raise clozapine levels, so check the level and review the dose.",
+   "whyNot": [
+    "Inflammation tends to reduce clearance, not speed it.",
+    "",
+    "Sedation suggests more drug effect, not less.",
+    "Drowsiness with infection points to toxicity or illness first."
+   ],
+   "sources": [
+    {
+     "label": "de Leon 2020: clozapine, pneumonia and inflammation",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199914"
+    },
+    {
+     "label": "Bebawi 2021: clozapine toxicity during infection (case report)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869193"
+    }
+   ]
+  },
+  {
+   "id": "cf-q-07",
+   "pool": "any",
+   "mk": null,
+   "topic": "Clozapine fever: neuroleptic malignant syndrome",
+   "kind": "case",
+   "stem": "A patient on clozapine has fever, muscle rigidity, confusion and swinging blood pressure. What is most urgent to consider?",
+   "options": [
+    {
+     "t": "Benign clozapine fever"
+    },
+    {
+     "t": "Common hypersalivation"
+    },
+    {
+     "t": "Neuroleptic malignant syndrome"
+    },
+    {
+     "t": "Ordinary sedation from the dose"
+    }
+   ],
+   "answer": 2,
+   "why": "These are the signs of neuroleptic malignant syndrome: stop the antipsychotic and give intensive supportive care.",
+   "whyNot": [
+    "Benign fever does not cause rigidity or a changed mental state.",
+    "Drooling is common and does not cause fever with rigidity.",
+    "",
+    "Sedation does not cause rigidity or unstable blood pressure."
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    },
+    {
+     "label": "Driver 2014: management of clozapine-induced fever (case and discussion)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6594396"
+    }
+   ]
+  },
+  {
+   "id": "cf-q-08",
+   "pool": "any",
+   "mk": null,
+   "topic": "Clozapine fever: rechallenge",
+   "kind": "fact",
+   "stem": "After confirmed clozapine myocarditis, what does the US label say about rechallenge?",
+   "options": [
+    {
+     "t": "Generally do not rechallenge"
+    },
+    {
+     "t": "Rechallenge after two weeks"
+    },
+    {
+     "t": "Rechallenge at the old dose"
+    },
+    {
+     "t": "Rechallenge once fever has gone"
+    }
+   ],
+   "answer": 0,
+   "why": "The label says these patients should generally not be rechallenged; any exception needs a cardiologist and a clear benefit.",
+   "whyNot": [
+    "",
+    "No set waiting period makes it acceptable in the label.",
+    "Returning at the old dose is not allowed here or after long breaks.",
+    "Settled fever does not remove the risk of myocarditis returning."
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  }
+ ]
+}

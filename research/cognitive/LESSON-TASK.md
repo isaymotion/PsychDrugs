@@ -1,0 +1,31 @@
+# Task: draft the Learn lesson "Cognitive enhancers and anti-amyloid drugs" for the PsychDrugs app
+
+PsychDrugs is a study aid for psychiatry residents, students and nurses. You write ONE new file:
+`/home/claude/pd-dev/tools/learn/pass3_cognitive.js`, modelled line by line on
+`/home/claude/pd-dev/tools/learn/pass3_hypnotics.js` (read it whole first; this class is small, so lists are short: do not pad them).
+Do not edit any other file in /home/claude/pd-dev or /home/claude/psychdrugs. Do not use git. No web access is needed or allowed:
+**every fact must come from the 7 usable reviewed entries** in `/tmp/cog/entries.json` (class `cognitive`; groups chei: donepezil, galantamine, rivastigmine; nmda: memantine, memantine-donepezil; amyloid: lecanemab, donanemab). The file also holds tacrine and aducanumab: both are `historical`, so the lesson's drug filter leaves them out; do not build questions, rows or lists on them (one hedged mention in a must-know note is the most allowed, and only as their entries state).
+Helper: `node /tmp/mn/show.js <drug id> [field]` prints an entry; `node /tmp/mn/show.js list cognitive` lists the drugs with levels.
+
+Test by running, from `/tmp/cog/app` (a private copy of the app; never run the builder in /home/claude/psychdrugs):
+`cd /tmp/cog/app && node /home/claude/pd-dev/tools/learn/pass3_cognitive.js` until it prints `ok 7 drugs, N questions`.
+
+## What the lesson holds (same shapes and counts as the hypnotics builder)
+- ID `cognitive`, title TP `Cognitive enhancers and anti-amyloid drugs`, id prefix `cg-` (`cg-mk-01`, `cg-q-01`, `cg-case-01`, `cg-mn-1`, and the part-question prefixes of the model with `cg` in place of `hy`).
+- `boxed` card: which entries carry a US boxed warning and what each says (with a computed check `same('boxed', ...)`), which have none. Use `sharedLabel` honestly (a shared box only if every boxed entry says the same thing).
+- 10 must-know points with `{{hidden}}` key words (5 to 8 per point), each from named entries. Cover at least: what cholinesterase inhibitors do and which stages each is labelled for (donepezil all stages, galantamine and rivastigmine mild to moderate, rivastigmine also Parkinson disease dementia), as the entries state; their shared cholinergic effects (nausea, vomiting, diarrhoea, weight loss) and slow titration; slow pulse, heart block, syncope and falls; other cholinergic cautions the entries state (peptic ulcer and bleeding with NSAIDs, asthma and COPD, seizures, urinary obstruction, anaesthesia with succinylcholine-type relaxants); what sets each apart (donepezil evening dose, 23 mg, long half-life, QT line if stated; galantamine kidney and liver limits, serious skin reactions, CYP2D6 and CYP3A4; rivastigmine patch against capsules, restart low after an interruption, skin reactions, butyrylcholinesterase only if its entry says so); memantine (NMDA blocker, moderate to severe disease, kidney dose limit, urine pH); the fixed combination (who may get it); anti-amyloid antibodies: who qualifies (MCI or mild dementia with confirmed amyloid), the boxed ARIA warning, ApoE e4 testing, the MRI schedule each entry gives, anticoagulants and thrombolytics, infusion reactions, how lecanemab and donanemab differ. Interactions with anticholinergic drugs (opposing effects) and with beta-blockers or other pulse-slowing drugs. Choose the 10 that matter most.
+- 23 test questions: 5 `pre`, 10 `post` (every must-know point has at least one post question via `mk`), 8 `retest`. Four options, one right, a "why not" line for each wrong option that says what it IS true of. Options alike in length and form; the right answer must not be the longest option in more than about 30% of questions.
+- Parts with their own questions as in the model: `monitoring` (about 5 or 6 tracks, for example cholinesterase inhibitors, rivastigmine patch, memantine, anti-amyloid antibodies before the first dose, anti-amyloid MRI schedule and ARIA, stopping or interruptions; a track may carry `head:[a,b]`), `interactions` (about 10 to 14 pairs; only pairs the entries state), `special` (5 columns: kidney, liver, older adults, under 18, pregnancy; EVERY one of the 7 drugs appears exactly once per column; the heading follows the entry's own wording: a "benefit outweighs risk" line decides the heading, "safety not established" alone goes under too few data), `cases` (profile cases with a two-level gap, built with the K helper; dims gi, cardiac, liver, interact, burden; make as many as the levels honestly allow, at least 6), `mnemonics` (6 NEW ones written by you from the entries, kind `app`; the phrase's capital letters must match the letters, each line starts with its letter; no book or published mnemonics; nothing that equals a phrase already in data/learn.js or data/mnemonics.js: check with `node /tmp/mn/show.js grep`-style reading of those files), `receptors` rows (only targets the entries state; `rxActs:true`).
+- `tags`, `familyRule`, and the computed checks at the end (`same(...)` claims: group membership, counts, boxed list, and every claim that depends on profile levels such as "rated none for misuse"). Add a check for every list of drugs you state.
+- Keep the `--live`, `--force`, `--keep` handling and the banned-text check exactly as in the model.
+
+## Rules
+- Own plain words, short sentences, British spelling as in the entries, no em dashes, no textbook names. Numbers exactly as the entry gives them, with its hedge.
+- Study aid: questions ask what a label or entry says, never "what would you prescribe". Profile cases are worded as study questions.
+- Do not invent a fact to fill a gap. If the entries do not support a part (for example no two-level gap on a dimension), leave that item out and say so.
+- Safety wording must be complete: never leave a line that reads as "safe".
+
+## Also write `/home/claude/pd-dev/research/cognitive/lesson-notes.md`
+Sections: (a) points you were unsure of; (b) judgement calls in the special columns; (c) possible errors, gaps or contradictions you noticed in the ENTRIES (not changed; be specific: drug, field, quote); (d) for each of your 6 mnemonics a suggested topic (one of boxed, emergency, sidefx, interactions, monitoring, names, use, special, science, symptoms) and a one-sentence fact.
+
+Final message: the `ok` line, counts per part, and section (c) in short.

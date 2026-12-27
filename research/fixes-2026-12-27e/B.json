@@ -1,0 +1,380 @@
+[
+ {
+  "id": "methylphenidate",
+  "path": "monitoring",
+  "op": "append",
+  "new": "**Before starting:** cardiac history, family history of sudden death or ventricular arrhythmia, physical exam; family history of tics or Tourette's and an assessment for tics; risk of abuse, misuse and addiction",
+  "why": "(c) no check before starting; place this item first",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Section 2.1: assess for cardiac disease (careful history, family history of sudden death or ventricular arrhythmia, physical exam); assess family history of tics or Tourette's and clinically evaluate for tics. Boxed warning: assess each patient's risk of abuse, misuse and addiction before prescribing, reassess throughout."
+   },
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d6fb2750-cdab-4749-ba0d-7534840a5892/spl-doc",
+    "says": "Ritalin 2.1 and 5.10 give the same cardiac and tic checks before starting."
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "dose.max",
+  "op": "replace",
+  "old": "Ritalin: 60 mg a day (not recommended above 60 mg in children). Ritalin LA: 60 mg. Concerta: 54 mg (6 to 12), 72 mg (12 to 65); adolescents also 2 mg/kg a day. Jornay PM: 100 mg. QuilliChew ER: 60 mg a day",
+  "new": "Ritalin: 60 mg a day (not recommended above 60 mg in children). Ritalin LA: 60 mg. Concerta: 54 mg (6 to 12), 72 mg (13 to 65); adolescents also 2 mg/kg a day. Jornay PM: 100 mg. QuilliChew ER: 60 mg a day",
+  "why": "(c) age bands overlapped at 12 (54 mg for 6 to 12 and 72 mg for 12 to 65)",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Table 1: 6 to 12 years 18 to 54 mg; 13 to 17 years 18 to 72 mg, not above 2 mg/kg/day; adults 18 to 65 years 18 to 72 mg. Section 1: patients aged 6 to 65."
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "dose.notes",
+  "op": "replace",
+  "old": "**Products are not mg-for-mg interchangeable.** Jornay PM and QuilliChew ER carry their own conversion advice; Concerta from immediate-release: 5 mg twice or three times a day to 18 mg, 10 mg to 36 mg, 15 mg to 54 mg, 20 mg to 72 mg (ages 12 to 65).",
+  "new": "**Products are not mg-for-mg interchangeable.** Jornay PM and QuilliChew ER carry their own conversion advice; Concerta from immediate-release: 5 mg twice or three times a day to 18 mg, 10 mg to 36 mg, 15 mg to 54 mg, 20 mg to 72 mg (72 mg only for ages 12 to 65; children 6 to 12 have a 54 mg daily maximum).",
+  "why": "(c) '(ages 12 to 65)' read as if it covered every conversion row",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Table 2 conversions; footnote on the 72 mg row: only for patients 12 to 65 years. Maximum in children 6 to 12 is 54 mg/day."
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "special.pediatric",
+  "op": "replace",
+  "old": "Not recommended under 6 (higher exposure, weight loss). Growth suppression: about 2 cm and 2.7 kg less over 3 years (Concerta, ages 7 to 13).",
+  "new": "Not recommended under 6 (higher exposure, weight loss). Growth suppression with methylphenidate: children aged 7 to 10 were randomised to methylphenidate or no medication for 14 months, with follow-up of treated and untreated groups to 36 months (ages 10 to 13). Those treated 7 days a week had a temporary slowing, about **2 cm** less height and **2.7 kg** less weight gain over 3 years than untreated children; no growth rebound was seen. **Monitor height and weight**; interrupt treatment if growth lags.",
+  "why": "(l) growth figures had no comparator",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d6fb2750-cdab-4749-ba0d-7534840a5892/spl-doc",
+    "says": "Ritalin 5.7: ages 7 to 10 randomised to methylphenidate or non-medication groups over 14 months, plus naturalistic subgroups of newly methylphenidate-treated and non-medication treated patients over 36 months (to ages 10 to 13); consistently medicated (7 days a week) had temporary slowing, about 2 cm and 2.7 kg less over 3 years, no rebound. Monitor growth."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Concerta 5.7 (current): ages 7 to 13 on methylphenidate 7 days a week for over 14 to over 36 months: about 2 cm and 2.7 kg less over 3 years; no comparator named; interrupt if not growing as expected."
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "New psychosis or mania (about 0.1% on Concerta)",
+  "new": "New psychosis or mania (about 0.1% on Concerta); **aggression** and anger also reported with Concerta in trials (under 2%)",
+  "why": "(k) aggression not listed",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Section 6 other adverse reactions (under 2%), psychiatric: affect lability, aggression, anger, bruxism and others. Section 9.2: hostility and aggression with stimulant abuse."
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Ritalin tablets label, FDALabel (effective 5 Feb 2025)",
+   "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d6fb2750-cdab-4749-ba0d-7534840a5892/spl-doc",
+   "date": "2026-12"
+  },
+  "why": "page used for the growth comparator",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d6fb2750-cdab-4749-ba0d-7534840a5892/spl-doc",
+    "says": "Section 5.7 comparator wording"
+   }
+  ]
+ },
+ {
+  "id": "serdexmethylphenidate",
+  "path": "profile.interact",
+  "op": "replace",
+  "old": "M",
+  "new": "L",
+  "why": "(f) same active drug and same label section 7 as methylphenidate and dexmethylphenidate, which are L",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663",
+    "says": "Section 7: MAOIs (contraindicated), antihypertensives, halogenated anaesthetics, risperidone. Nothing else."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021121s34s40s45lbl.pdf",
+    "says": "Concerta section 7: the same four rows."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2016f5c2-95d2-4655-af65-c588c2bf5e6d",
+    "says": "Focalin section 7: the same four rows."
+   }
+  ]
+ },
+ {
+  "id": "amphetamine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "**CNS stimulant:** amphetamine salts, about 3 parts dextro- to 1 part levoamphetamine.",
+  "new": "**CNS stimulant:** amphetamine salts, about 3 parts dextro- to 1 part levoamphetamine. Blocks noradrenaline and dopamine reuptake and increases their release; how this helps in ADHD is not known.",
+  "why": "(g1) no transporter named",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021303s040lbl.pdf",
+    "says": "12.1: non-catecholamine sympathomimetic amines with CNS stimulant activity; mode of therapeutic action in ADHD not known. 12.2: amphetamines block reuptake of norepinephrine and dopamine and increase their release."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acd27181-a3f3-4c38-85d8-029a4a82e7c2",
+    "says": "Pharmacology: mode of action in ADHD not known; thought to block reuptake of norepinephrine and dopamine and increase release."
+   }
+  ]
+ },
+ {
+  "id": "amphetamine",
+  "path": "interactions",
+  "op": "append",
+  "new": "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease).",
+  "why": "(g2) serious cardiac disease line missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021303s040lbl.pdf",
+    "says": "5.2: avoid use in patients with known structural cardiac abnormalities, cardiomyopathy, serious arrhythmia, coronary artery disease or other serious cardiac disease; sudden death reported."
+   }
+  ]
+ },
+ {
+  "id": "amphetamine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Psychosis or mania",
+  "new": "Psychosis or mania; **aggression** and anger also reported after marketing",
+  "why": "(k) aggression not listed",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021303s040lbl.pdf",
+    "says": "6.2 postmarketing: aggression, anger (voluntary reports; causation not established)."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acd27181-a3f3-4c38-85d8-029a4a82e7c2",
+    "says": "Adverse reactions, CNS: aggression, anger."
+   }
+  ]
+ },
+ {
+  "id": "dextroamphetamine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "**CNS stimulant** (amphetamine, d-isomer).",
+  "new": "**CNS stimulant** (amphetamine, d-isomer). Amphetamines block noradrenaline and dopamine reuptake and increase their release; how this helps in ADHD is not fully known.",
+  "why": "(g1) no transporter named",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/0862f02a-72a8-41cc-8845-57cf4974bb6f/spl-doc",
+    "says": "12.1: exact mode of action in ADHD not known. 12.2: amphetamines block reuptake of norepinephrine and dopamine and increase their release."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6394df5-f2c9-47eb-b57e-f3e9cfd94f84",
+    "says": "Clinical pharmacology: no specific evidence clearly establishes how amphetamines produce mental and behavioural effects in children; no transporter sentence there."
+   }
+  ]
+ },
+ {
+  "id": "dextroamphetamine",
+  "path": "interactions",
+  "op": "append",
+  "new": "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease).",
+  "why": "(g2) serious cardiac disease line missing",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6394df5-f2c9-47eb-b57e-f3e9cfd94f84",
+    "says": "Warnings: avoid in known structural cardiac abnormalities, cardiomyopathy, serious cardiac arrhythmia, coronary artery disease or other serious cardiac disease."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=cc717b9b-22ea-4c60-a1d4-ee38a40bce78",
+    "says": "Dexedrine Spansule gives the same avoid list."
+   }
+  ]
+ },
+ {
+  "id": "dextroamphetamine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Psychotic or manic symptoms",
+  "new": "Psychotic or manic symptoms; **aggression** and anger also reported (patch label)",
+  "why": "(k) aggression not listed",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/0862f02a-72a8-41cc-8845-57cf4974bb6f/spl-doc",
+    "says": "Xelstrym 6.2 postmarketing: aggression, anger. 6.1 (other amphetamine products): anger."
+   }
+  ]
+ },
+ {
+  "id": "lisdexamfetamine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "**Prodrug:** converted mainly in red blood cells to **dextroamphetamine** (a CNS stimulant) and l-lysine. No cytochrome P450 step in that conversion.",
+  "new": "**Prodrug:** converted mainly in red blood cells to **dextroamphetamine** (a CNS stimulant) and l-lysine. No cytochrome P450 step in that conversion. Amphetamines block noradrenaline and dopamine reuptake and increase their release; how this helps in ADHD and binge eating is not fully known.",
+  "why": "(g1) no transporter named",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf",
+    "says": "12.1: exact mode of action in ADHD and BED not known. 12.2: amphetamines block reuptake of norepinephrine and dopamine and increase their release; lisdexamfetamine itself does not bind the reuptake sites in vitro."
+   }
+  ]
+ },
+ {
+  "id": "lisdexamfetamine",
+  "path": "indications.approved",
+  "op": "replace",
+  "old": "Moderate to severe binge-eating disorder: adults",
+  "new": "Moderate to severe binge-eating disorder: adults. **Not indicated or recommended for weight loss**: other sympathomimetic drugs used for weight loss have been associated with serious cardiovascular adverse events; safety and effectiveness for obesity are not established",
+  "why": "(i) limitation of use missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf",
+    "says": "Section 1 limitations of use: not indicated or recommended for weight loss; use of other sympathomimetic drugs for weight loss has been associated with serious cardiovascular adverse events; safety and effectiveness for obesity not established."
+   }
+  ]
+ },
+ {
+  "id": "lisdexamfetamine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Psychosis or mania",
+  "new": "Psychosis or mania; **aggression** (after marketing) and anger (child trial) also reported",
+  "why": "(k) aggression not listed",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf",
+    "says": "6.1 Study 1 (ages 6 to 12): anger among adverse reactions; 6.2 postmarketing: aggression."
+   }
+  ]
+ },
+ {
+  "id": "methamphetamine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "**CNS stimulant** of the amphetamine family. How it helps in ADHD is not fully known.",
+  "new": "**CNS stimulant** of the amphetamine family. Amphetamines block noradrenaline and dopamine reuptake and increase their release. How it helps in ADHD is not fully known.",
+  "why": "(g1) no transporter named",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc",
+    "says": "Current generic label 12.1: exact mode of action in ADHD not known. 12.2: amphetamines block reuptake of norepinephrine and dopamine and increase their release."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81bfc45f-c345-47d0-9fc9-77abe553b541",
+    "says": "Desoxyn: mechanism of the behavioural effect in children unknown."
+   }
+  ]
+ },
+ {
+  "id": "methamphetamine",
+  "path": "interactions",
+  "op": "append",
+  "new": "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease).",
+  "why": "(g2) the entry has no 'avoid' line for structural heart disease (only contraindication wording for symptomatic heart disease)",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc",
+    "says": "5.2: avoid in known structural cardiac abnormalities, cardiomyopathy, serious arrhythmia, coronary artery disease or other serious heart problems."
+   }
+  ]
+ },
+ {
+  "id": "methamphetamine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "New or worse psychosis or mania (new symptoms 0.1% on stimulants vs 0% on placebo)",
+  "new": "New or worse psychosis or mania (new symptoms 0.1% on stimulants vs 0% on placebo); **aggression** and anger reported. **Watch for new or worse aggression or hostility** when treatment starts (Desoxyn label; no systematic evidence that stimulants cause it)",
+  "why": "(k) aggression not listed",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81bfc45f-c345-47d0-9fc9-77abe553b541",
+    "says": "Warnings, Aggression: often seen in children and adolescents with ADHD, reported in trials and after marketing; no systematic evidence stimulants cause it; monitor patients starting treatment for new or worsening aggressive behaviour or hostility."
+   },
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc",
+    "says": "Section 6 postmarketing: aggression, anger."
+   }
+  ]
+ },
+ {
+  "id": "atomoxetine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "**Suicidal ideation** in children and adolescents (boxed warning)",
+  "new": "**Suicidal ideation** in children and adolescents (boxed warning): 0.4% (5 of 1,357) vs 0 of 851 on placebo in pooled short-term trials, with one suicide attempt and no suicides; all cases at ages 6 to 12, in the first month. **Monitor closely** for suicidal thoughts and behaviour change",
+  "why": "(h) trial figures missing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021411s053lbl.pdf",
+    "says": "5.1: pooled placebo-controlled short-term (6 to 18 week) studies: 0.4% (5/1,357) suicidal ideation on atomoxetine vs 0/851 placebo; one attempt; no suicides; all in ages 6 to 12, all in first month."
+   }
+  ]
+ },
+ {
+  "id": "viloxazine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Suicidal thoughts and behaviour",
+  "new": "**Suicidal thoughts and behaviour** (boxed warning). Short-term trials: ages 6 to 17, 0.9% (9 of 1,019) vs 0.4% (2 of 463) on placebo; adults, 1.6% (3 of 189) vs 0 of 183. No completed suicides. **Monitor closely** for new or worse suicidal thoughts and behaviour",
+  "why": "(h) trial figures missing",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a",
+    "says": "5.1: ages 6 to 17, 9 patients (0.9%) of 1019 had suicidal ideation (6), behaviour (1) or both (2); placebo 2 of 463 (0.4%); adults 3 (1.6%) of 189 vs 0 of 183; no completed suicides."
+   }
+  ]
+ },
+ {
+  "id": "viloxazine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "**Selective norepinephrine reuptake inhibitor**; not a CNS stimulant.",
+  "new": "**Norepinephrine reuptake inhibitor**; not a CNS stimulant. How it works in ADHD is unclear; it is thought to act through norepinephrine reuptake inhibition. It is also a partial agonist at serotonin 5-HT2C receptors.",
+  "why": "(h) label wording, hedge and 5-HT2C action missing; 'selective' is not the label's word",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a",
+    "says": "12.1: mechanism in ADHD unclear; thought to be through inhibiting the reuptake of norepinephrine. 12.2: binds and inhibits the norepinephrine transporter (Ki 0.13 uM); partial agonist at 5-HT2C (Ki 0.66 uM)."
+   }
+  ]
+ },
+ {
+  "id": "viloxazine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "QELBREE label, DailyMed (revised 1/2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a",
+   "date": "2026-12"
+  },
+  "why": "page used for suicidality figures and mechanism",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a",
+    "says": "Sections 5.1, 12.1, 12.2."
+   }
+  ]
+ },
+ {
+  "id": "phentermine",
+  "path": "profile.interact",
+  "op": "replace",
+  "old": "L",
+  "new": "M",
+  "why": "(f) MAOI contraindication plus label advice against SSRIs and other weight-loss drugs, and insulin, alcohol, adrenergic neuron blocker and topiramate effects: more than the methylphenidate group (L)",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f0e5a0c-9ae1-45ad-8e9f-47170a037c68",
+    "says": "Section 4 and 7.1: MAOIs contraindicated; 7.2 alcohol, 7.3 insulin and oral hypoglycaemics, 7.4 adrenergic neuron blockers; 5.1: coadministration with other weight-loss drugs or SSRIs not recommended; 12.3: topiramate raises phentermine AUC about 42%."
+   }
+  ]
+ }
+]

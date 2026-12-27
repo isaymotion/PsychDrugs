@@ -1,0 +1,689 @@
+{
+ "title": "Neuroleptic malignant syndrome",
+ "lead": "NMS is a rare, life-threatening reaction to **dopamine blockade** or to sudden loss of dopaminergic drugs, with **fever, rigidity, altered mental state and unstable vital signs**.",
+ "numbers": [
+  {
+   "label": "Onset",
+   "text": "Berman 2011 review: most cases start within 2 weeks of exposure and nearly all within 30 days",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+    }
+   ]
+  },
+  {
+   "label": "Temperature",
+   "text": "2011 international consensus criteria: above 38.0 °C by mouth on at least 2 occasions (an aid to diagnosis, not yet validated). A lower reading does not rule NMS out.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Gurrera et al. 2011, international consensus study of NMS diagnostic criteria, J Clin Psychiatry",
+     "url": "https://psychiatrist.com/PublishingImages/v72n0909.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Creatine kinase",
+   "text": "Same consensus criteria: at least 4 times the upper limit of normal. A lower level does not rule NMS out.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Gurrera et al. 2011, international consensus study of NMS diagnostic criteria, J Clin Psychiatry",
+     "url": "https://psychiatrist.com/PublishingImages/v72n0909.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Exposure window",
+   "text": "Consensus criteria: the person was exposed to a dopamine blocker, or lost a dopamine agonist, in the 72 hours before symptoms. A long-standing drug still counts; a depot keeps acting long after the injection.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Gurrera et al. 2011, international consensus study of NMS diagnostic criteria, J Clin Psychiatry",
+     "url": "https://psychiatrist.com/PublishingImages/v72n0909.pdf"
+    },
+    {
+     "label": "Ware et al. 2018, neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+     "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/"
+    }
+   ]
+  },
+  {
+   "label": "Recovery",
+   "text": "Berman 2011: with early recognition most recover in 2 to 14 days; delay can mean weeks or longer",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+    }
+   ]
+  },
+  {
+   "label": "Restarting",
+   "text": "Wait at least 2 weeks after NMS resolves (Ware 2018); Berman 2011 gives about 2 weeks for oral and at least 6 weeks for depot drugs",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Ware et al. 2018, neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+     "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/"
+    },
+    {
+     "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+    }
+   ]
+  },
+  {
+   "label": "Deaths",
+   "text": "Closer to 10% (Berman 2011); MSD Manual: about 5% at 30 days and 15% at 1 year in treated cases",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+    },
+    {
+     "label": "MSD Manual Professional: neuroleptic malignant syndrome",
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/neuroleptic-malignant-syndrome"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "label": "Antipsychotics (entries that list NMS)",
+   "ids": [
+    "haloperidol",
+    "fluphenazine",
+    "flupenthixol",
+    "zuclopenthixol",
+    "pipothiazine",
+    "trifluoperazine",
+    "thiothixene",
+    "pimozide",
+    "perphenazine",
+    "loxapine",
+    "molindone",
+    "chlorpromazine",
+    "levomepromazine",
+    "cyamemazine",
+    "thioridazine",
+    "sulpiride",
+    "risperidone",
+    "paliperidone",
+    "olanzapine",
+    "olanzapine-samidorphan",
+    "quetiapine",
+    "clozapine",
+    "aripiprazole",
+    "brexpiprazole",
+    "cariprazine",
+    "ziprasidone",
+    "lurasidone",
+    "iloperidone",
+    "lumateperone",
+    "asenapine",
+    "amisulpride",
+    "sertindole",
+    "zotepine",
+    "perospirone",
+    "blonanserin"
+   ],
+   "note": "First and second generation. A lower risk is still a risk."
+  },
+  {
+   "label": "Other dopamine blockers: antiemetics and sedation",
+   "ids": [
+    "prochlorperazine",
+    "promethazine",
+    "droperidol"
+   ],
+   "note": "Metoclopramide is also a cause."
+  },
+  {
+   "label": "Dopamine-depleting drugs for movement disorders",
+   "ids": [
+    "tetrabenazine",
+    "deutetrabenazine",
+    "valbenazine"
+   ]
+  },
+  {
+   "label": "When stopped or cut suddenly",
+   "ids": [
+    "carbidopa-levodopa",
+    "pramipexole",
+    "ropinirole",
+    "amantadine",
+    "trihexyphenidyl",
+    "rasagiline",
+    "safinamide"
+   ],
+   "note": "Restart a withdrawn dopaminergic drug promptly. Trihexyphenidyl (anticholinergic): NMS reported on stopping it."
+  },
+  {
+   "label": "Other entries that list NMS",
+   "ids": [
+    "amoxapine",
+    "clomipramine",
+    "donepezil",
+    "memantine-donepezil",
+    "lithium"
+   ],
+   "note": "Lithium: with antipsychotics."
+  }
+ ],
+ "contrast": {
+  "caption": "NMS or serotonin syndrome",
+  "head": [
+   "",
+   "NMS",
+   "Serotonin syndrome"
+  ],
+  "rows": [
+   [
+    "Trigger",
+    "Dopamine blocker, or a dopaminergic drug stopped suddenly",
+    "Serotonergic drug started or raised, overdose, or a combination"
+   ],
+   [
+    "Onset",
+    "Slower: over days",
+    "Often within 6 hours of a new drug, change or overdose; can be later than 24 hours after slow dose changes"
+   ],
+   [
+    "Muscles",
+    "**Lead-pipe rigidity** all over",
+    "Raised tone, mostly in the legs; tremor, myoclonus"
+   ],
+   [
+    "Reflexes",
+    "Often reduced; no clonus",
+    "**Brisk, with clonus** (rigidity can hide it)"
+   ],
+   [
+    "Pupils",
+    "Usually normal",
+    "Dilated"
+   ],
+   [
+    "Gut",
+    "Bowel sounds normal or reduced",
+    "Overactive bowel sounds; diarrhoea"
+   ],
+   [
+    "Blood tests",
+    "CK and white cells often raised",
+    "CK can be raised too, so it does not separate them; severe cases have rhabdomyolysis"
+   ],
+   [
+    "Named drug treatments",
+    "Benzodiazepine, bromocriptine, amantadine, dantrolene",
+    "Benzodiazepine, cyproheptadine (not bromocriptine: it can make it worse)"
+   ],
+   [
+    "Course after stopping",
+    "With early treatment often 2 to 14 days; can be weeks, longer with depots",
+    "Often within 24 hours; mild to moderate cases 1 to 3 days; longer with long-acting drugs"
+   ]
+  ]
+ },
+ "secTitles": {
+  "monitor": "What to check",
+  "todo": "What to do first"
+ },
+ "sections": {
+  "recognise": [
+   "**Fever, lead-pipe rigidity, altered mental state and autonomic instability** (fast pulse, fast breathing, sweating, swinging blood pressure).",
+   "Confusion or rigidity may appear first (sources differ) and fever follows. **Do not wait for the full picture**, which can take days.",
+   "Mental change ranges from drowsiness, agitation or confusion to mutism, stupor or coma.",
+   "**Raised creatine kinase** and white cells support it, but neither is specific or always present.",
+   "Exclude: infection (including of the brain), serotonin syndrome, anticholinergic toxicity, heat stroke, malignant catatonia, malignant hyperthermia, and alcohol or sedative withdrawal."
+  ],
+  "why": [
+   "A sudden fall in **dopamine D2 activity** in the brain, although the full mechanism is still debated.",
+   "Block in the nigrostriatal pathway is linked to rigidity, and in the hypothalamus to fever.",
+   "Loss of control over the sympathetic nervous system may drive the unstable vital signs.",
+   "The same happens when levodopa or a dopamine agonist is stopped or cut suddenly (carbidopa-levodopa, pramipexole, ropinirole)."
+  ],
+  "risk": [
+   "**High-potency** drugs, high doses and **rapid dose increases**.",
+   "**Intramuscular, intravenous or depot** drugs, and more than one antipsychotic or lithium with one.",
+   "**Dehydration**, exhaustion, malnutrition, heat, agitation, low sodium or low iron.",
+   "**Past NMS**: Ware 2018 reports recurrence in 17% to 30% on rechallenge.",
+   "Depot episodes may last about twice as long (Ware 2018).",
+   "It can happen at **ordinary doses** and with any antipsychotic."
+  ],
+  "monitor": [
+   "**Temperature, pulse, blood pressure, breathing, oxygen and consciousness**, repeatedly.",
+   "**Creatine kinase**, repeated, with full blood count.",
+   "**Kidney function and urine myoglobin**: muscle breakdown can injure the kidneys.",
+   "**Electrolytes**, calcium, magnesium and glucose.",
+   "Look for infection; cultures, brain imaging, lumbar puncture or EEG as the picture needs."
+  ],
+  "todo": [
+   "**STOP every dopamine blocker**, including antiemetics and as-needed antipsychotics. If a dopaminergic drug was withdrawn, restart it promptly.",
+   "**No antipsychotic for the agitation**, including as-needed doses.",
+   "**Call senior medical help and arrange intensive care.**",
+   "Cool actively, give fluids, protect the airway and correct electrolytes.",
+   "Benzodiazepines (for example lorazepam) for agitation and milder cases.",
+   "Specialist options: **bromocriptine, amantadine or dantrolene**, all off-label. Evidence for dantrolene is weak (dantrolene); bromocriptine can worsen psychosis (bromocriptine).",
+   "**ECT** is an option for cases that do not respond, or if malignant catatonia cannot be ruled out.",
+   "Afterwards: record NMS in the notes. A senior decides on any restart: after the waiting period, usually a different drug, slow titration and close checks."
+  ],
+  "emergency": [
+   "Suspected NMS is an emergency now: **do not wait** for the CK result to stop the drug and call for help.",
+   "Danger signs: very high or rising temperature, unstable pulse or blood pressure, falling consciousness, breathing or swallowing problems.",
+   "Watch for kidney failure, arrhythmia, clotting failure (DIC) and breathing failure.",
+   "Do not give the next depot or \"as needed\" antipsychotic dose: cross it off the chart.",
+   "This is a medical emergency: call for senior help and follow your hospital's protocol or the poison centre."
+  ]
+ },
+ "sectionSources": [
+  {
+   "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+  },
+  {
+   "label": "Ware et al. 2018, neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+   "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/"
+  },
+  {
+   "label": "MSD Manual Professional: neuroleptic malignant syndrome",
+   "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/neuroleptic-malignant-syndrome"
+  },
+  {
+   "label": "Gurrera et al. 2011, international consensus study of NMS diagnostic criteria, J Clin Psychiatry",
+   "url": "https://psychiatrist.com/PublishingImages/v72n0909.pdf"
+  },
+  {
+   "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+  },
+  {
+   "label": "Tousi 2008, Movement disorder emergencies in the elderly, Cleve Clin J Med",
+   "url": "https://www.ccjm.org/content/ccjom/75/6/449.full.pdf"
+  },
+  {
+   "label": "Wang et al. 2016, Serotonin syndrome: preventing, recognizing, and treating it, Cleve Clin J Med",
+   "url": "https://www.ccjm.org/content/83/11/810.full.pdf"
+  },
+  {
+   "label": "Talton 2020, Serotonin syndrome/serotonin toxicity, Federal Practitioner (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7592898"
+  },
+  {
+   "label": "StatPearls: serotonin syndrome",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482377/"
+  },
+  {
+   "label": "MSD Manual Professional: serotonin syndrome",
+   "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+  },
+  {
+   "label": "Ables and Nagubilli, serotonin syndrome, American Family Physician 2010",
+   "url": "https://www.aafp.org/pubs/afp/issues/2010/0501/p1139.html"
+  },
+  {
+   "label": "Reulbach 2007, dantrolene in NMS: reanalysis of case reports (Critical Care)",
+   "url": "https://link.springer.com/doi/10.1186/cc5148"
+  },
+  {
+   "label": "Parlodel prescribing information (revised 6/2026)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017962s080s089lbl.pdf"
+  },
+  {
+   "label": "Amantadine hydrochloride capsules label, DailyMed (updated 7/2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8e578f11-6112-4a1f-8de4-a76870bb62c7"
+  },
+  {
+   "label": "Sinemet tablets label, DailyMed (revised 7/2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b17b028-964a-473c-823d-81423535bd66"
+  },
+  {
+   "label": "Pramipexole tablets label, Drugs.com copy (revised 3/2026)",
+   "url": "https://drugs.com/pro/pramipexole.html"
+  },
+  {
+   "label": "Ropinirole tablets label, DailyMed (revised 1/2022)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=febd4b37-6039-5522-e053-6394a90a855f"
+  },
+  {
+   "label": "Trihexyphenidyl tablets (NATCO / Bionpharma) professional label, Drugs.com page updated Jul 7, 2025",
+   "url": "https://www.drugs.com/pro/trihexyphenidyl.html"
+  }
+ ],
+ "questions": [
+  {
+   "id": "nms-q-01",
+   "pool": "any",
+   "mk": null,
+   "topic": "NMS: recognise",
+   "kind": "case",
+   "stem": "A man started haloperidol injections 5 days ago. He now has fever, stiff limbs, confusion and a swinging blood pressure. Which is the most likely cause?",
+   "options": [
+    {
+     "t": "Serotonin syndrome"
+    },
+    {
+     "t": "Neuroleptic malignant syndrome"
+    },
+    {
+     "t": "Acute dystonic reaction"
+    },
+    {
+     "t": "Anticholinergic drug toxicity syndrome"
+    }
+   ],
+   "answer": 1,
+   "why": "A dopamine blocker followed by fever, rigidity, altered mental state and autonomic instability is the NMS picture.",
+   "whyNot": [
+    "Serotonin syndrome follows serotonergic drugs and shows brisk reflexes and clonus.",
+    "",
+    "Acute dystonia is sustained muscle spasm, without this fever and confusion.",
+    "Anticholinergic toxicity gives dry skin and large pupils without lead-pipe rigidity."
+   ],
+   "sources": [
+    {
+     "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+    },
+    {
+     "label": "Tousi 2008, Movement disorder emergencies in the elderly, Cleve Clin J Med",
+     "url": "https://www.ccjm.org/content/ccjom/75/6/449.full.pdf"
+    },
+    {
+     "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+    }
+   ]
+  },
+  {
+   "id": "nms-q-02",
+   "pool": "any",
+   "mk": null,
+   "topic": "NMS: first step",
+   "kind": "case",
+   "stem": "A patient on a depot antipsychotic has suspected NMS. What comes first?",
+   "options": [
+    {
+     "t": "Stop dopamine blockers and get urgent help"
+    },
+    {
+     "t": "Give the next depot dose a little early"
+    },
+    {
+     "t": "Give paracetamol and review next morning"
+    },
+    {
+     "t": "Wait for the creatine kinase result first"
+    }
+   ],
+   "answer": 0,
+   "why": "Stop the cause, call senior help and start supportive care at once.",
+   "whyNot": [
+    "",
+    "More dopamine blocker makes NMS worse.",
+    "Fever with rigidity on an antipsychotic cannot wait, and physical cooling is the main way to lower it.",
+    "CK helps the diagnosis but must not delay stopping the drug."
+   ],
+   "sources": [
+    {
+     "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+    },
+    {
+     "label": "MSD Manual Professional: neuroleptic malignant syndrome",
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/neuroleptic-malignant-syndrome"
+    }
+   ]
+  },
+  {
+   "id": "nms-q-03",
+   "pool": "any",
+   "mk": null,
+   "topic": "NMS: risk",
+   "kind": "fact",
+   "stem": "Which of these raises the risk of NMS?",
+   "options": [
+    {
+     "t": "A long-stable, low dose taken by mouth"
+    },
+    {
+     "t": "Good fluid and food intake"
+    },
+    {
+     "t": "Slow and careful dose titration"
+    },
+    {
+     "t": "A rapid rise in antipsychotic dose"
+    }
+   ],
+   "answer": 3,
+   "why": "Starting or rapidly increasing the dose is a recognised risk factor.",
+   "whyNot": [
+    "This is not a listed risk factor; NMS can still occur on it.",
+    "Dehydration and malnutrition are the risk factors, not good intake.",
+    "Slow titration is what is advised to lower the risk on restarting.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+    },
+    {
+     "label": "Ware et al. 2018, neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+     "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/"
+    }
+   ]
+  },
+  {
+   "id": "nms-q-04",
+   "pool": "any",
+   "mk": null,
+   "topic": "NMS: withdrawal",
+   "kind": "case",
+   "stem": "A woman with Parkinson disease has her levodopa stopped suddenly, then develops fever, rigidity and confusion. What has probably happened?",
+   "options": [
+    {
+     "t": "An NMS-like syndrome from withdrawal"
+    },
+    {
+     "t": "Serotonin syndrome from the levodopa"
+    },
+    {
+     "t": "Expected tremor of Parkinson disease"
+    },
+    {
+     "t": "Liver injury from the missed doses"
+    }
+   ],
+   "answer": 0,
+   "why": "Sudden withdrawal of dopaminergic drugs can cause an NMS-like syndrome.",
+   "whyNot": [
+    "",
+    "Serotonin syndrome comes from too much serotonergic effect.",
+    "Parkinson tremor alone does not bring fever and confusion.",
+    "Missed levodopa doses are not a cause of liver injury here."
+   ],
+   "sources": [
+    {
+     "label": "Sinemet tablets label, DailyMed (revised 7/2026)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b17b028-964a-473c-823d-81423535bd66"
+    },
+    {
+     "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+    }
+   ]
+  },
+  {
+   "id": "nms-q-05",
+   "pool": "any",
+   "mk": null,
+   "topic": "NMS: tests",
+   "kind": "fact",
+   "stem": "Which pair of tests looks for muscle breakdown and the harm it does to the kidneys?",
+   "options": [
+    {
+     "t": "Prolactin and thyroid function"
+    },
+    {
+     "t": "Amylase and lipase levels"
+    },
+    {
+     "t": "Creatine kinase and kidney function"
+    },
+    {
+     "t": "Lipid profile and glycated haemoglobin"
+    }
+   ],
+   "answer": 2,
+   "why": "Check CK, kidney function and urine myoglobin.",
+   "whyNot": [
+    "These are endocrine tests, not tests of muscle breakdown.",
+    "These look at the pancreas.",
+    "",
+    "These are long-term metabolic checks on antipsychotics."
+   ],
+   "sources": [
+    {
+     "label": "MSD Manual Professional: neuroleptic malignant syndrome",
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/neuroleptic-malignant-syndrome"
+    },
+    {
+     "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+    }
+   ]
+  },
+  {
+   "id": "nms-q-06",
+   "pool": "any",
+   "mk": null,
+   "topic": "NMS: compare",
+   "kind": "fact",
+   "stem": "Which finding points to serotonin syndrome more than NMS?",
+   "options": [
+    {
+     "t": "Lead-pipe rigidity in all limbs"
+    },
+    {
+     "t": "Onset over several days"
+    },
+    {
+     "t": "Reduced tendon reflexes"
+    },
+    {
+     "t": "Clonus with brisk reflexes"
+    }
+   ],
+   "answer": 3,
+   "why": "Clonus and hyperreflexia are typical of serotonin syndrome.",
+   "whyNot": [
+    "Lead-pipe rigidity all over is typical of NMS.",
+    "A build-up over days is typical of NMS.",
+    "Reduced reflexes are described in NMS.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Tousi 2008, Movement disorder emergencies in the elderly, Cleve Clin J Med",
+     "url": "https://www.ccjm.org/content/ccjom/75/6/449.full.pdf"
+    },
+    {
+     "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+    },
+    {
+     "label": "MSD Manual Professional: neuroleptic malignant syndrome",
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/neuroleptic-malignant-syndrome"
+    }
+   ]
+  },
+  {
+   "id": "nms-q-07",
+   "pool": "any",
+   "mk": null,
+   "topic": "NMS: restarting",
+   "kind": "fact",
+   "stem": "After NMS has resolved, how long should you wait at least before restarting an oral antipsychotic?",
+   "options": [
+    {
+     "t": "About 24 hours"
+    },
+    {
+     "t": "About 3 days"
+    },
+    {
+     "t": "About 2 weeks"
+    },
+    {
+     "t": "About 1 year"
+    }
+   ],
+   "answer": 2,
+   "why": "Ware 2018 and Berman 2011 give about 2 weeks; Berman gives at least 6 weeks for depot drugs.",
+   "whyNot": [
+    "This is far too soon and invites recurrence.",
+    "This is still shorter than the advised wait.",
+    "",
+    "A year is not the advised minimum; waiting about 2 weeks is."
+   ],
+   "sources": [
+    {
+     "label": "Ware et al. 2018, neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+     "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/"
+    },
+    {
+     "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+    }
+   ]
+  },
+  {
+   "id": "nms-q-08",
+   "pool": "any",
+   "mk": null,
+   "topic": "NMS: treatment",
+   "kind": "case",
+   "stem": "A patient with NMS stays very unwell despite stopping the drug and full supportive care. Which is a recognised further option?",
+   "options": [
+    {
+     "t": "A second antipsychotic"
+    },
+    {
+     "t": "Electroconvulsive therapy"
+    },
+    {
+     "t": "A serotonergic antidepressant"
+    },
+    {
+     "t": "An anticholinergic depot"
+    }
+   ],
+   "answer": 1,
+   "why": "ECT is reported to help cases that do not respond to standard care, and a team should decide.",
+   "whyNot": [
+    "Another dopamine blocker would worsen NMS.",
+    "",
+    "An antidepressant does not treat NMS.",
+    "This is not a treatment for NMS."
+   ],
+   "sources": [
+    {
+     "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+    },
+    {
+     "label": "Ware et al. 2018, neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+     "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/"
+    }
+   ]
+  }
+ ]
+}
