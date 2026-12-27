@@ -1,0 +1,511 @@
+[
+ {
+  "id": "alprazolam",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Clearance is lower and levels higher (half-life about 16 h). Start low.",
+  "new": "Clearance is lower and levels higher (half-life about 16 h). Start low. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "alprazolam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Start at 5 mg two to four times a day; confusion and ataxia are more likely.",
+  "new": "Start at 5 mg two to four times a day; confusion and ataxia are more likely. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "clonazepam",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Too few patients 65 and over were studied; start low.",
+  "new": "Too few patients 65 and over were studied; start low. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "clonazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "clorazepate",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "**Start low** (7.5 to 15 mg/day for anxiety), raise slowly and watch closely.",
+  "new": "**Start low** (7.5 to 15 mg/day for anxiety), raise slowly and watch closely. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "clorazepate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "diazepam",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Start at 2 to 2.5 mg; diazepam and desmethyldiazepam accumulate.",
+  "new": "Start at 2 to 2.5 mg; diazepam and desmethyldiazepam accumulate. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "diazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "estazolam",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "1 mg to start if healthy; **0.5 mg** if small or debilitated.",
+  "new": "1 mg to start if healthy; **0.5 mg** if small or debilitated. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "estazolam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Tablet start dose no more than 2 mg. Clearance is about 20% lower (IV study).",
+  "new": "Tablet start dose no more than 2 mg. Clearance is about 20% lower (IV study). Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "midazolam",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Use lower doses (see dosing); more sensitive to respiratory depression.",
+  "new": "Use lower doses (see dosing); more sensitive to respiratory depression. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "midazolam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "oxazepam",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "**Start low: 10 mg 3 times a day.** Take care if a fall in blood pressure could cause cardiac problems.",
+  "new": "**Start low: 10 mg 3 times a day.** Take care if a fall in blood pressure could cause cardiac problems. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "oxazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "temazepam",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "**Start 7.5 mg.** Oversedation, dizziness, confusion, ataxia and falls increase with larger doses.",
+  "new": "**Start 7.5 mg.** Oversedation, dizziness, confusion, ataxia and falls increase with larger doses. Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "temazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "triazolam",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Higher levels from slower clearance. **Start 0.125 mg; maximum 0.25 mg.**",
+  "new": "Higher levels from slower clearance. **Start 0.125 mg; maximum 0.25 mg.** Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "triazolam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "phenobarbital",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Reduce the dose. May cause excitement, depression or confusion.",
+  "new": "Reduce the dose. May cause excitement, depression or confusion. Beers Criteria 2023: **avoid** (physical dependence, tolerance to sleep benefit, overdose risk even at low doses).",
+  "why": "Beers-listed barbiturate",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Barbiturates (butalbital, phenobarbital, primidone): high rate of physical dependence, tolerance to sleep benefits, greater risk of overdose at low dosages. Avoid; quality high; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "phenobarbital",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Barbiturates (butalbital, phenobarbital, primidone): high rate of physical dependence, tolerance to sleep benefits, greater risk of overdose at low dosages. Avoid; quality high; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "flurazepam",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "**Limit to 15 mg.** The metabolite lasts far longer in older men (mean 160 vs 74 hours).",
+  "new": "**Limit to 15 mg.** The metabolite lasts far longer in older men (mean 160 vs 74 hours). Beers Criteria 2023: moved off the main list (low US use), but the panel still considers it **potentially inappropriate** in older adults.",
+  "why": "still potentially inappropriate per Beers",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 8 (removed since 2019): Flurazepam, low use; footnote: such drugs 'are still considered potentially inappropriate per recommendations in the 2019 AGS Beers Criteria update'."
+   }
+  ]
+ },
+ {
+  "id": "flurazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 8 (removed since 2019): Flurazepam, low use; footnote: such drugs 'are still considered potentially inappropriate per recommendations in the 2019 AGS Beers Criteria update'."
+   }
+  ]
+ },
+ {
+  "id": "quazepam",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "More sensitive: start low and watch closely. The longest-lasting metabolite stays about **twice as long**.",
+  "new": "More sensitive: start low and watch closely. The longest-lasting metabolite stays about **twice as long**. Beers Criteria 2023: moved off the main list (low US use), but the panel still considers it **potentially inappropriate** in older adults.",
+  "why": "still potentially inappropriate per Beers",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 8 (removed since 2019): Quazepam, low use; footnote: such drugs 'are still considered potentially inappropriate per recommendations in the 2019 AGS Beers Criteria update'."
+   }
+  ]
+ },
+ {
+  "id": "quazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 8 (removed since 2019): Quazepam, low use; footnote: such drugs 'are still considered potentially inappropriate per recommendations in the 2019 AGS Beers Criteria update'."
+   }
+  ]
+ },
+ {
+  "id": "pentobarbital",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Lower dose; start at the low end.",
+  "new": "Lower dose; start at the low end. Beers Criteria 2023: moved off the main list, but the panel still considers it **potentially inappropriate** in older adults.",
+  "why": "still potentially inappropriate per Beers",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 8 (removed since 2019): Pentobarbital, 'Not on the U.S. market'; footnote: such drugs 'are still considered potentially inappropriate per recommendations in the 2019 AGS Beers Criteria update'."
+   }
+  ]
+ },
+ {
+  "id": "pentobarbital",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 8 (removed since 2019): Pentobarbital, 'Not on the U.S. market'; footnote: such drugs 'are still considered potentially inappropriate per recommendations in the 2019 AGS Beers Criteria update'."
+   }
+  ]
+ }
+]

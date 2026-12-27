@@ -1,0 +1,1690 @@
+[
+ {
+  "id": "olanzapine",
+  "path": "summary",
+  "op": "replace",
+  "old": "Highly effective, sedating, and the most weight gain after clozapine; short-acting IM for agitation; pamoate depot every 2 or 4 weeks needs 3 hours of observation after each injection.",
+  "new": "Highly effective, sedating, and the most weight gain after clozapine; short-acting IM for agitation; pamoate depot (Relprevv) every 2 or 4 weeks needs 3 hours of observation after each injection; monthly subcutaneous Weltruza has no required observation period.",
+  "why": "Add the second long-acting product without blurring the observation rule",
+  "evidence": [
+   {
+    "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+    "says": "9 October 2026 FDA approval announcement; 'no loading doses, no oral supplementation and no post-injection monitoring required'; SOLARIS randomised 675 patients."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "5.2: PDSS reported with another extended-release olanzapine given IM; no cases in Weltruza premarketing trials, risk unknown; advise patients of the risk each time they receive an injection. No REMS or observation period stated."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "indications.approved",
+  "op": "replace",
+  "old": "Schizophrenia: adults and adolescents 13 to 17 (oral); adults (Relprevv)",
+  "new": "Schizophrenia: adults and adolescents 13 to 17 (oral); adults (Relprevv, Weltruza)",
+  "why": "Weltruza indication",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "1: 'WELTRUZA is indicated for the treatment of schizophrenia in adults.'"
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "brands.us",
+  "op": "append",
+  "new": "Weltruza",
+  "why": "New US brand",
+  "evidence": [
+   {
+    "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+    "says": "9 October 2026 FDA approval announcement; 'no loading doses, no oral supplementation and no post-injection monitoring required'; SOLARIS randomised 675 patients."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "forms",
+  "op": "replace",
+  "old": "Tablets 2.5, 5, 7.5, 10, 15, 20 mg; orally disintegrating (Zydis) 5, 10, 15, 20 mg; IM injection 10 mg vial (short-acting); Zyprexa Relprevv (olanzapine pamoate) 210, 300, 405 mg vials, gluteal IM only",
+  "new": "Tablets 2.5, 5, 7.5, 10, 15, 20 mg; orally disintegrating (Zydis) 5, 10, 15, 20 mg; IM injection 10 mg vial (short-acting); Zyprexa Relprevv (olanzapine pamoate) 210, 300, 405 mg vials, gluteal IM only; Weltruza (olanzapine extended-release) 318, 425, 531 mg single-dose vials for reconstitution, monthly subcutaneous abdominal injection only",
+  "why": "New presentation",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "3: 318, 425 and 531 mg of olanzapine as a yellow powder for reconstitution in a single-dose vial; SC into abdomen only."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "lai.product",
+  "op": "replace",
+  "old": "**Zyprexa Relprevv** (olanzapine pamoate), deep gluteal IM only with a 19-gauge 1.5 inch needle (2 inch in obesity); aspirate first and use a new kit if blood appears. Confirm tolerability with oral olanzapine first. **REMS program**: prescriber, facility and patient must be enrolled.",
+  "new": "**Zyprexa Relprevv** (olanzapine pamoate), deep gluteal IM only with a 19-gauge 1.5 inch needle (2 inch in obesity); aspirate first and use a new kit if blood appears. Confirm tolerability with oral olanzapine first. **REMS program**: prescriber, facility, patient and pharmacy must be enrolled. **Weltruza** (olanzapine extended-release), monthly **subcutaneous, abdomen only** (not within 2 inches of the navel), prepared and given by a healthcare professional. If tolerability is not already shown, establish it with oral olanzapine first.",
+  "why": "Add Weltruza; Relprevv REMS now also lists the pharmacy",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "2.1/2.3: establish oral tolerability first in patients not previously shown to tolerate olanzapine; prepared and given by a healthcare professional only; subcutaneous, abdomen only; not within 2 inches of the belly button."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022173s043lbl022173s040lbl.pdf",
+    "says": "Revised 05/2026: REMS requires prescriber, healthcare setting, patient and pharmacy to be enrolled; 3-hour observation after each injection."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "lai.start",
+  "op": "replace",
+  "old": "From the stable oral dose, for the first 8 weeks: **10 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 15 mg → 300 mg every 2 weeks; 20 mg → 300 mg every 2 weeks.** Debilitated or hypotension-prone patients: 150 mg every 4 weeks, raised cautiously.",
+  "new": "**Relprevv**, from the stable oral dose, for the first 8 weeks: **10 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 15 mg → 300 mg every 2 weeks; 20 mg → 300 mg every 2 weeks.** Debilitated or hypotension-prone patients: 150 mg every 4 weeks, raised cautiously. **Weltruza**, once a month: **oral 10 mg a day → 318 mg; 15 mg → 425 mg; 20 mg → 531 mg.** No loading dose. Switching from oral olanzapine, give the first injection the day after the last tablet.",
+  "why": "Add Weltruza conversion",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "2.2: once monthly; oral 10/15/20 mg a day = 318/425/531 mg; give on the next consecutive day after oral; 'No loading dose nor any supplemental oral olanzapine is required'."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "lai.maintenance",
+  "op": "replace",
+  "old": "After 8 weeks: **10 mg → 150 mg every 2 weeks or 300 mg every 4 weeks; 15 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 20 mg → 300 mg every 2 weeks.** Doses above 300 mg every 2 weeks or 405 mg every 4 weeks not studied.",
+  "new": "**Relprevv**, after 8 weeks: **10 mg → 150 mg every 2 weeks or 300 mg every 4 weeks; 15 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 20 mg → 300 mg every 2 weeks.** Doses above 300 mg every 2 weeks or 405 mg every 4 weeks not studied. **Weltruza**: same monthly dose as at the start (318, 425 or 531 mg).",
+  "why": "Add Weltruza maintenance",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "2.2: once monthly; oral 10/15/20 mg a day = 318/425/531 mg; give on the next consecutive day after oral; 'No loading dose nor any supplemental oral olanzapine is required'."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "lai.overlap",
+  "op": "replace",
+  "old": "No oral overlap is required; the higher first-8-week doses do the loading.",
+  "new": "**Relprevv**: no oral overlap is required; the higher first-8-week doses do the loading. **Weltruza**: no oral supplementation and no loading dose.",
+  "why": "Add Weltruza overlap rule",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "2.2: once monthly; oral 10/15/20 mg a day = 318/425/531 mg; give on the next consecutive day after oral; 'No loading dose nor any supplemental oral olanzapine is required'."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "lai.missed",
+  "op": "replace",
+  "old": "The label gives no missed-dose rule. **After every injection**: continuous observation for at least **3 hours** in a registered facility with emergency access; confirm the patient is alert before release, accompanied home, and does not drive for the rest of the day.",
+  "new": "**Relprevv**: the label gives no missed-dose rule. **After every injection**: continuous observation for at least **3 hours** in a registered facility with emergency access; confirm the patient is alert before release, accompanied home, and does not drive for the rest of the day. **Weltruza**: may be given up to **1 week early or late**; if more than 5 weeks have passed since the last dose, give it as soon as possible and time later doses from that date. No set observation period, but warn about post-injection delirium/sedation syndrome at every injection.",
+  "why": "Add Weltruza missed-dose rule; scope 3-hour rule to Relprevv",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "2.2: may be given one week before or after the scheduled monthly date; if not given within five weeks of the previous dose, give as soon as possible and time later doses from that date."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "5.2: PDSS reported with another extended-release olanzapine given IM; no cases in Weltruza premarketing trials, risk unknown; advise patients of the risk each time they receive an injection. No REMS or observation period stated."
+   },
+   {
+    "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+    "says": "9 October 2026 FDA approval announcement; 'no loading doses, no oral supplementation and no post-injection monitoring required'; SOLARIS randomised 675 patients."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022173s043lbl022173s040lbl.pdf",
+    "says": "Revised 05/2026: REMS requires prescriber, healthcare setting, patient and pharmacy to be enrolled; 3-hour observation after each injection."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "**Weltruza** with a strong CYP1A2 inhibitor (for example fluvoxamine): consider a lower dose; if 318 mg is not tolerated, use another olanzapine product at a lower dose or another treatment. With strong CYP1A2 or glucuronidation inducers: monitor and consider a higher dose.",
+  "why": "Product-specific interaction dosing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "7.1: strong CYP1A2 inhibitors: consider lower Weltruza doses; if 318 mg not tolerated use another olanzapine product at lower dose or another therapy."
+   },
+   {
+    "url": "https://www.weltruza.com/globalassets/weltruza/prescribing-information.pdf",
+    "says": "7.1: strong CYP1A2 or glucuronyl transferase inducers may lower exposure; monitor and consider a dose increase."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Start 5 mg (IM 5 mg); half-life about 1.5 times longer; orthostasis, falls and anticholinergic effects. Boxed dementia warning.",
+  "new": "Start 5 mg (IM 5 mg); half-life about 1.5 times longer; orthostasis, falls and anticholinergic effects. Boxed dementia warning. Weltruza trials had no one 65 or older; its lowest strength, 318 mg, matches 10 mg a day by mouth, so use another form if a lower dose is needed.",
+  "why": "Older-adult data for Weltruza",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "8.5: controlled Weltruza trials included no patients 65 or older; consider a lower starting dose for any geriatric patient."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "special.pediatric",
+  "op": "replace",
+  "old": "Oral for schizophrenia and mania from 13 years (with fluoxetine for bipolar depression from 10). Adolescents gain more weight and have larger rises in lipids, prolactin and liver enzymes than adults. Relprevv not studied under 18.",
+  "new": "Oral for schizophrenia and mania from 13 years (with fluoxetine for bipolar depression from 10). Adolescents gain more weight and have larger rises in lipids, prolactin and liver enzymes than adults. Relprevv not studied under 18; Weltruza safety and effectiveness not established under 18.",
+  "why": "Paediatric status of Weltruza",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "8.4: safety and effectiveness for schizophrenia in paediatric patients not established."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "effects.common",
+  "op": "append",
+  "new": "Injection-site reactions with **Weltruza**: 29% vs 8% on placebo over 8 weeks (pain 10% vs 4%)",
+  "why": "Product adverse reaction figure",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "Tables 5-6: injection site reactions 26/29/31% by dose, 29% total vs 8% placebo; pain 10% vs 4%, 8-week placebo-controlled period."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "**Post-injection delirium/sedation syndrome** (Relprevv): in under 0.1% of injections, about 2% of patients over time",
+  "new": "**Post-injection delirium/sedation syndrome** (Relprevv): in under 0.1% of injections, about 2% of patients over time; no cases in Weltruza premarketing trials, but its risk is unknown",
+  "why": "PDSS status for Weltruza",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "5.2: PDSS reported with another extended-release olanzapine given IM; no cases in Weltruza premarketing trials, risk unknown; advise patients of the risk each time they receive an injection. No REMS or observation period stated."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "monitoring",
+  "op": "append",
+  "new": "Weltruza: warn about post-injection delirium/sedation syndrome at every injection and watch for signs of olanzapine overdose; no set observation period",
+  "why": "Monitoring differs between the two products",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "5.2: PDSS reported with another extended-release olanzapine given IM; no cases in Weltruza premarketing trials, risk unknown; advise patients of the risk each time they receive an injection. No REMS or observation period stated."
+   },
+   {
+    "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+    "says": "9 October 2026 FDA approval announcement; 'no loading doses, no oral supplementation and no post-injection monitoring required'; SOLARIS randomised 675 patients."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "notes",
+  "op": "append",
+  "new": {
+   "year": "2026",
+   "title": "Monthly subcutaneous olanzapine",
+   "text": "On 9 October 2026 Teva announced FDA approval of **Weltruza** for schizophrenia in adults. Unlike Relprevv, its label has no boxed warning for post-injection delirium/sedation syndrome (the dementia boxed warning remains). The syndrome was not seen in premarketing trials, but the risk is unknown.",
+   "source": "Weltruza prescribing information, revised October 2026; Teva press release"
+  },
+  "why": "Record the approval",
+  "evidence": [
+   {
+    "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+    "says": "9 October 2026 FDA approval announcement; 'no loading doses, no oral supplementation and no post-injection monitoring required'; SOLARIS randomised 675 patients."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "Boxed warning is only increased mortality in elderly patients with dementia-related psychosis; revised 10/2026."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "5.2: PDSS reported with another extended-release olanzapine given IM; no cases in Weltruza premarketing trials, risk unknown; advise patients of the risk each time they receive an injection. No REMS or observation period stated."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Weltruza (olanzapine) prescribing information (FDA label), revised October 2026",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+   "date": "2026-12"
+  },
+  "why": "New source",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "Boxed warning is only increased mortality in elderly patients with dementia-related psychosis; revised 10/2026."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Teva press release: FDA approval of Weltruza, 9 October 2026",
+   "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+   "date": "2026-12"
+  },
+  "why": "New source",
+  "evidence": [
+   {
+    "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+    "says": "9 October 2026 FDA approval announcement; 'no loading doses, no oral supplementation and no post-injection monitoring required'; SOLARIS randomised 675 patients."
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "profile.overdose",
+  "op": "replace",
+  "old": "L",
+  "new": "H",
+  "why": "Most dangerous beta-blocker in overdose; current L is inverted",
+  "evidence": [
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "'Propranolol was the only beta blocker associated with death and seizures when taken in overdose'; it can rapidly damage the heart"
+   },
+   {
+    "url": "https://litfl.com/beta-blocker-toxicity/",
+    "says": "Increased risk with propranolol or sotalol; propranolol blocks sodium channels (QRS widening), is extremely lipophilic (delirium, coma, seizures)"
+   },
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "58 beta-blocker self-poisonings and 2 coroner deaths (Australia 1987-95): propranolol was the only beta-blocker linked to seizures and death"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526748",
+    "says": "More lipophilic than other beta-blockers, higher convulsion risk; deaths reported from 2000 mg; 184 deaths (62.0%) implicated propranolol as cause"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "Overdose: bradycardia, low blood pressure, **seizures**, coma, wide QRS, ventricular arrhythmias; **can be fatal** and can act fast. Propranolol is singled out among beta-blockers for this danger",
+  "why": "Entry had no overdose text",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526748",
+    "says": "Convulsions, coma; severe poisoning can cause VF, VT or asystole; fatalities reported"
+   },
+   {
+    "url": "https://litfl.com/beta-blocker-toxicity/",
+    "says": "Increased risk with propranolol or sotalol; propranolol blocks sodium channels (QRS widening), is extremely lipophilic (delirium, coma, seizures)"
+   },
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "'Propranolol was the only beta blocker associated with death and seizures when taken in overdose'; it can rapidly damage the heart"
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018553s048s052lbl.pdf",
+    "says": "Overdosage: hypotension and bradycardia; not significantly dialyzable"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "Prescribing for anxiety: **assess suicide and self-harm risk**, repeatedly, and **limit the quantity** (a 2024 British Journal of General Practice article suggests, for example, at most 2 weeks' supply).",
+  "why": "BJGP recommendation",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526748",
+    "says": "'Systematic and repeated assessment of suicidality should be carried out when prescribing propranolol for anxiety'; 'GPs should also limit the quantities prescribed (for example, maximum 2 weeks' prescription)'"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Thioridazine** levels rise 55 to 369% and chlorpromazine about 70% (thioridazine at 160 mg/day or more with the long-acting form).",
+  "new": "**Thioridazine: do not combine** (contraindicated in the thioridazine label). Long-acting propranolol at 160 mg a day or more raised thioridazine levels 55 to 369%. **Chlorpromazine** raises propranolol levels about 70%.",
+  "why": "Thioridazine label contraindicates the pair",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=56b3f4c2-52af-4947-b225-6808ae9f26f5&type=pdf",
+    "says": "Thioridazine label (Mylan, 8/2026): contraindicated with propranolol and pindolol; 'should not be given together'"
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018553s048s052lbl.pdf",
+    "says": "Long-acting propranolol 160 mg/day or more raised thioridazine concentrations 55% to 369%; no contraindication stated"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "BJGP 2024: propranolol, anxiety and overdose risk",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526748",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526748",
+    "says": "BJGP 2024: propranolol, anxiety and overdose risk"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "HSSIB investigation: harm from propranolol overdose",
+   "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "HSSIB investigation: harm from propranolol overdose"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "LITFL: beta-blocker toxicity",
+   "url": "https://litfl.com/beta-blocker-toxicity/",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://litfl.com/beta-blocker-toxicity/",
+    "says": "LITFL: beta-blocker toxicity"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Thioridazine label (Mylan, 8/2026), DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=56b3f4c2-52af-4947-b225-6808ae9f26f5&type=pdf",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=56b3f4c2-52af-4947-b225-6808ae9f26f5&type=pdf",
+    "says": "Thioridazine label (Mylan, 8/2026), DailyMed"
+   }
+  ]
+ },
+ {
+  "id": "atenolol",
+  "path": "profile.overdose",
+  "op": "replace",
+  "old": "H",
+  "new": "M",
+  "why": "Can still cause shock and heart block, but propranolol alone was linked to seizures and death in the comparative data",
+  "evidence": [
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "58 beta-blocker self-poisonings and 2 coroner deaths (Australia 1987-95): propranolol was the only beta-blocker linked to seizures and death"
+   },
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "'Propranolol was the only beta blocker associated with death and seizures when taken in overdose'; it can rapidly damage the heart"
+   },
+   {
+    "url": "https://litfl.com/beta-blocker-toxicity/",
+    "says": "Increased risk with propranolol or sotalol; propranolol blocks sodium channels (QRS widening), is extremely lipophilic (delirium, coma, seizures)"
+   },
+   {
+    "url": "https://link.springer.com/article/10.1186/s13054-021-03585-7",
+    "says": "Atenolol assessed as dialyzable"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7048c81-6769-436b-8397-fbaa7489fcdf",
+    "says": "Overdose: lethargy, respiratory drive disorder, wheeze, sinus pause, bradycardia; CHF, hypotension, hypoglycaemia may occur"
+   }
+  ]
+ },
+ {
+  "id": "atenolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)",
+   "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)"
+   }
+  ]
+ },
+ {
+  "id": "atenolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "HSSIB investigation: propranolol overdose, comparison with other beta-blockers",
+   "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "HSSIB investigation: propranolol overdose, comparison with other beta-blockers"
+   }
+  ]
+ },
+ {
+  "id": "metoprolol",
+  "path": "profile.overdose",
+  "op": "replace",
+  "old": "H",
+  "new": "M",
+  "why": "Can still cause shock and heart block, but propranolol alone was linked to seizures and death in the comparative data",
+  "evidence": [
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "58 beta-blocker self-poisonings and 2 coroner deaths (Australia 1987-95): propranolol was the only beta-blocker linked to seizures and death"
+   },
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "'Propranolol was the only beta blocker associated with death and seizures when taken in overdose'; it can rapidly damage the heart"
+   },
+   {
+    "url": "https://litfl.com/beta-blocker-toxicity/",
+    "says": "Increased risk with propranolol or sotalol; propranolol blocks sodium channels (QRS widening), is extremely lipophilic (delirium, coma, seizures)"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6399f2c3-7799-4f8b-b8b7-8d2137b1f852",
+    "says": "Overdose may lead to severe bradycardia, hypotension, cardiogenic shock; AV block, coma"
+   }
+  ]
+ },
+ {
+  "id": "metoprolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)",
+   "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)"
+   }
+  ]
+ },
+ {
+  "id": "metoprolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "HSSIB investigation: propranolol overdose, comparison with other beta-blockers",
+   "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "HSSIB investigation: propranolol overdose, comparison with other beta-blockers"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "profile.overdose",
+  "op": "replace",
+  "old": "H",
+  "new": "M",
+  "why": "Water-soluble and dialysable; no seizure or death signal in the comparative data; long action keeps it above L",
+  "evidence": [
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "58 beta-blocker self-poisonings and 2 coroner deaths (Australia 1987-95): propranolol was the only beta-blocker linked to seizures and death"
+   },
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "'Propranolol was the only beta blocker associated with death and seizures when taken in overdose'; it can rapidly damage the heart"
+   },
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/33dcfdb9-1741-71e1-e063-6294a90afdff/spl-doc",
+    "says": "Nadolol can be removed by haemodialysis; overdose section covers bradycardia, cardiac failure, hypotension, bronchospasm"
+   },
+   {
+    "url": "https://link.springer.com/article/10.1186/s13054-021-03585-7",
+    "says": "Nadolol assessed as dialyzable"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "Overdose: bradycardia, low blood pressure, heart failure, bronchospasm; action is long",
+  "why": "Label overdosage section names these effects",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/33dcfdb9-1741-71e1-e063-6294a90afdff/spl-doc",
+    "says": "Overdosage: measures for excessive bradycardia, cardiac failure, hypotension, bronchospasm"
+   },
+   {
+    "url": "https://drugcentral.org/label/bcae071c-bd67-4fa9-be40-3325ebf04119/view",
+    "says": "Long duration of effect should guide how long treatment continues"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Verapamil, diltiazem**: added slowing of the heart and AV conduction (heart block); verapamil can also further weaken contraction.",
+  "why": "Missing class interaction; nadolol labels are silent, taken from the verapamil and diltiazem labels",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+    "says": "Verapamil label: with beta-blockers, additive negative effects on heart rate, AV conduction and/or contractility"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+    "says": "Cardizem label (Rev 4/2025): with beta-blockers, additive effects on cardiac conduction, rarely abnormally slow heart rate"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Nadolol tablets label (GSMS, Rev. 11/2025), FDA label service",
+   "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/33dcfdb9-1741-71e1-e063-6294a90afdff/spl-doc",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/33dcfdb9-1741-71e1-e063-6294a90afdff/spl-doc",
+    "says": "Nadolol tablets label (GSMS, Rev. 11/2025), FDA label service"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)",
+   "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Verapamil tablets label, DailyMed (Rev. 11/2008)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+    "says": "Verapamil tablets label, DailyMed (Rev. 11/2008)"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Cardizem label, DailyMed (Rev. 4/2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+    "says": "Cardizem label, DailyMed (Rev. 4/2025)"
+   }
+  ]
+ },
+ {
+  "id": "pindolol",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "Overdose: bradycardia, heart failure, low blood pressure, bronchospasm. In one 500 mg case blood pressure rose and the patient recovered; 250 mg taken with diazepam and nitrazepam caused coma and hypotension",
+  "why": "Label overdosage section",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b331a73f-bf7b-4442-8901-36d016530279",
+    "says": "Measures for bradycardia, cardiac failure, hypotension, bronchospasm; 500 mg case: BP increased, HR 80 or more, uneventful recovery; 250 mg with diazepam 150 mg and nitrazepam 50 mg: coma and hypotension, recovered in 24 h"
+   }
+  ]
+ },
+ {
+  "id": "pindolol",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Verapamil, diltiazem**: added slowing of the heart and AV conduction (heart block); verapamil can also further weaken contraction.",
+  "why": "Missing class interaction; pindolol labels are silent, taken from the verapamil and diltiazem labels",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+    "says": "Verapamil label: with beta-blockers, additive negative effects on heart rate, AV conduction and/or contractility"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+    "says": "Cardizem label (Rev 4/2025): with beta-blockers, additive effects on cardiac conduction, rarely abnormally slow heart rate"
+   }
+  ]
+ },
+ {
+  "id": "pindolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Pindolol tablets label (Sun Pharma), DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b331a73f-bf7b-4442-8901-36d016530279",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b331a73f-bf7b-4442-8901-36d016530279",
+    "says": "Pindolol tablets label (Sun Pharma), DailyMed"
+   }
+  ]
+ },
+ {
+  "id": "pindolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Verapamil tablets label, DailyMed (Rev. 11/2008)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+    "says": "Verapamil tablets label, DailyMed (Rev. 11/2008)"
+   }
+  ]
+ },
+ {
+  "id": "pindolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Cardizem label, DailyMed (Rev. 4/2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+    "says": "Cardizem label, DailyMed (Rev. 4/2025)"
+   }
+  ]
+ },
+ {
+  "id": "phenobarbital",
+  "path": "monitoring",
+  "op": "replace",
+  "old": "Withdrawal signs: minor from 8 to 12 hours (anxiety, tremor, insomnia, orthostasis); convulsions or delirium may start within 16 hours",
+  "new": "Withdrawal signs: the tablet label times them for **barbiturates as a group** (minor from 8 to 12 hours: anxiety, tremor, insomnia, orthostasis; convulsions or delirium may occur within 16 hours). A barbiturate review says withdrawal may also develop 2 to 8 days after abrupt stopping; with long-acting phenobarbital, **a quiet first day does not rule it out**",
+  "why": "Label timing is about barbiturates generally; a later window is documented for barbiturates. The phenobarbital clause is a caution inferred from its long half-life, not a phenobarbital-specific source.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c7189e8-949e-4ecd-bfdf-5347d4f1a387",
+    "says": "'Minor withdrawal symptoms may appear 8 to 12 hours after the last dose of a barbiturate.' Convulsions and delirium 'may occur within 16 hours'."
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539731/",
+    "says": "Withdrawal 'potentially developing 2 to 8 days after the abrupt discontinuation of barbiturates'."
+   }
+  ]
+ },
+ {
+  "id": "phenobarbital",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Enzyme induction** (CYP3A, 2B6, 2C, UGT): lowers warfarin effect, corticosteroids, doxycycline and oestrogen contraceptives (consider another method).",
+  "new": "**Enzyme induction** (CYP3A, 2B6, 2C, UGT): lowers the effect of warfarin, corticosteroids, doxycycline and **steroid hormones, including oestradiol and progesterone**. Pregnancies have been reported on oral contraceptives: the label suggests **another contraceptive method**.",
+  "why": "Label speaks of estradiol and reported pregnancies on oral contraceptives, not 'oestrogen contraceptives'.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c7189e8-949e-4ecd-bfdf-5347d4f1a387",
+    "says": "Interaction item 'Estradiol, Estrone, Progesterone, and other Steroidal Hormones': phenobarbital may decrease the effect of estradiol by increasing its metabolism; pregnancies reported in patients on antiepileptics such as phenobarbital while taking oral contraceptives; an alternate contraceptive method might be suggested."
+   }
+  ]
+ },
+ {
+  "id": "phenobarbital",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "StatPearls: Barbiturates, NCBI Bookshelf",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539731/",
+   "date": "2026-12"
+  },
+  "why": "Source for the 2 to 8 day window.",
+  "evidence": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539731/",
+    "says": "Barbiturate withdrawal potentially developing 2 to 8 days after abrupt discontinuation."
+   }
+  ]
+ },
+ {
+  "id": "pentobarbital",
+  "path": "summary",
+  "op": "replace",
+  "old": "Short-acting barbiturate, now a **hospital injection** (generic only in the US) for sedation and emergency seizure control. Narrow margin of safety and strong enzyme induction.",
+  "new": "Barbiturate classed as **short-acting** by duration of effect, although its elimination half-life is 15 to 50 hours. Now a **hospital injection** (generic only in the US) for sedation and emergency seizure control. Narrow margin of safety and strong enzyme induction.",
+  "why": "Stops 'short-acting' and the half-life reading as a contradiction.",
+  "evidence": [
+   {
+    "url": "https://www.drugs.com/pro/nembutal.html",
+    "says": "'NEMBUTAL Sodium is a short-acting barbiturate'; plasma half-life in adults 15 to 50 hours, dose dependent; duration of action is related to the rate of redistribution through the body."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Start at 5 mg two to four times a day; confusion and ataxia are more likely.",
+  "new": "Start with **10 mg a day or less** (for example 5 mg twice a day) and raise gradually only as tolerated, within 5 mg two to four times a day; confusion and ataxia are more likely.",
+  "why": "Adds the label's initial cap so it agrees with dose.start.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68c7d8a7-08b3-4a1a-acbd-09bbe67b8d4a",
+    "says": "Elderly and debilitated: smallest effective amount, '10 mg or less per day initially, to be increased gradually'; dosage table 5 mg 2 to 4 times daily."
+   },
+   {
+    "url": "https://drugs.com/pro/chlordiazepoxide.html",
+    "says": "Same wording."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "pk.notes",
+  "op": "replace",
+  "old": "Active metabolite half-lives and protein binding were not established in the source.",
+  "new": "**Active metabolites**: desmethylchlordiazepoxide, demoxepam, desmethyldiazepam (nordiazepam) and oxazepam. Nordiazepam's half-life may be as long as **4 to 6 days**; in cirrhosis, clearance of the parent drug is about 3-fold lower.",
+  "why": "Fills the gap and removes meta text.",
+  "evidence": [
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/359214/",
+    "says": "Abstract names desmethylchlordiazepoxide, demoxepam, desmethyldiazepam and oxazepam as active metabolites; half-life longer in older adults and cirrhosis."
+   },
+   {
+    "url": "https://curis.ku.dk/ws/files/289974054/Active_chlordiazepoxide_metabolites_in_a_patient_needing_life_support_after_treatment_of_alcohol_abstinence_accepted_version_.pdf",
+    "says": "Same metabolite chain; 'elimination half-life of nordazepam may be as long as 4-6 days'; chlordiazepoxide clearance about 3-fold lower in cirrhosis."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Greenblatt et al., Clinical pharmacokinetics of chlordiazepoxide, Clin Pharmacokinet 1978 (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/359214/",
+   "date": "2026-12"
+  },
+  "why": "Metabolite names.",
+  "evidence": [
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/359214/",
+    "says": "Names the four active metabolites."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Pedersen et al., Active chlordiazepoxide metabolites in a patient needing life support, Basic Clin Pharmacol Toxicol 2020",
+   "url": "https://curis.ku.dk/ws/files/289974054/Active_chlordiazepoxide_metabolites_in_a_patient_needing_life_support_after_treatment_of_alcohol_abstinence_accepted_version_.pdf",
+   "date": "2026-12"
+  },
+  "why": "Metabolite half-life.",
+  "evidence": [
+   {
+    "url": "https://curis.ku.dk/ws/files/289974054/Active_chlordiazepoxide_metabolites_in_a_patient_needing_life_support_after_treatment_of_alcohol_abstinence_accepted_version_.pdf",
+    "says": "Nordazepam half-life may be 4 to 6 days."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Chlordiazepoxide HCl capsules, DailyMed label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68c7d8a7-08b3-4a1a-acbd-09bbe67b8d4a",
+   "date": "2026-12"
+  },
+  "why": "Elderly cap.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68c7d8a7-08b3-4a1a-acbd-09bbe67b8d4a",
+    "says": "10 mg or less per day initially in elderly or debilitated patients."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "indications.other",
+  "op": "append",
+  "new": "Alcohol withdrawal (off-label): with **significant liver disease**, ASAM 2020 advises a benzodiazepine that depends less on hepatic metabolism; a 2024 liver review gives lorazepam (or oxazepam) as such a choice. ASAM generally prefers longer-acting agents and names lorazepam or diazepam after a withdrawal seizure",
+  "why": "Adds where lorazepam fits in alcohol withdrawal.",
+  "evidence": [
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "Significant liver disease: use a benzodiazepine with less hepatic metabolisation (V.20; lorazepam not named there). Longer-acting agents preferred. VI.4: fast-acting agent such as lorazepam or diazepam preferred for seizure."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10805424/",
+    "says": "Severe liver disease: benzodiazepines less dependent on hepatic metabolism (eg lorazepam) advisable; lorazepam and oxazepam cleared by glucuronidation and may be preferred."
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8700792/",
+    "says": "1996 abstract: lorazepam appears the safest empiric choice in the elderly and in liver disease (supports older adults if the reviewer wants that wording)."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "ind",
+  "op": "append",
+  "new": "alcohol",
+  "why": "Matches the new off-label alcohol withdrawal line.",
+  "evidence": [
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "Lorazepam used in alcohol withdrawal."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "Catatonia: doses **above the licensed maximum** may be needed, raised in steps while watching sedation and breathing. A treatment trial may be judged complete when catatonia is adequately treated, side effects stop titration, or the dose has reached **at least 16 mg a day** (BAP 2023, grade C).",
+  "why": "BAP's trial dose statement, confirmed.",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10101189/",
+    "says": "Recommendations (C): high doses above the licensed maximum may be necessary; adequate trial complete when catatonia adequately treated, titration stopped for side effects, or dose reached at least 16 mg per day."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020",
+   "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+   "date": "2026-12"
+  },
+  "why": "Alcohol line.",
+  "evidence": [
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "Liver disease and seizure statements."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Ratner et al., Management of alcohol withdrawal syndrome in patients with alcohol-associated liver disease, Hepatol Commun 2024",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10805424/",
+   "date": "2026-12"
+  },
+  "why": "Alcohol line.",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10805424/",
+    "says": "Lorazepam/oxazepam in liver disease."
+   }
+  ]
+ },
+ {
+  "id": "thiamine",
+  "path": "summary",
+  "op": "replace",
+  "old": "Vitamin B1 replacement. In psychiatry its key use is preventing and treating Wernicke's encephalopathy in people with alcohol use disorder: **give it before or with glucose**. Rare but serious anaphylaxis with injections; do not let that stop treatment when Wernicke's is possible.",
+  "new": "Vitamin B1 replacement. In psychiatry its key use is preventing and treating Wernicke's encephalopathy in people with alcohol use disorder: **give it early to anyone at risk who gets glucose** (ASAM 2020: either order or together). Rare but serious anaphylaxis with injections; do not let that stop treatment when Wernicke's is possible.",
+  "why": "Shows that the order is disputed.",
+  "evidence": [
+   {
+    "url": "https://pesquisa.bvsalud.org/mtci/resource/pt/mdl-20642790",
+    "says": "EFNS recommendation 5: thiamine should be given before any carbohydrate, 200 mg three times daily, preferably IV."
+   },
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "'Patients also receiving glucose can be administered thiamine and glucose in any order or concurrently' (V.7 and discussion); committee concluded thiamine need not come before glucose."
+   }
+  ]
+ },
+ {
+  "id": "thiamine",
+  "path": "dose.notes",
+  "op": "replace",
+  "old": "**Give thiamine before or with glucose** in anyone at risk; carbohydrate first can precipitate Wernicke's. EFNS says the same.",
+  "new": "**Give thiamine to anyone at risk who receives glucose.** EFNS 2010 says to give it before any carbohydrate; ASAM 2020 (alcohol withdrawal) says thiamine and glucose can be given **in any order or together**. **Never hold back glucose from a hypoglycaemic patient while waiting for thiamine.**",
+  "why": "Attributes both positions.",
+  "evidence": [
+   {
+    "url": "https://pesquisa.bvsalud.org/mtci/resource/pt/mdl-20642790",
+    "says": "EFNS recommendation 5: thiamine should be given before any carbohydrate, 200 mg three times daily, preferably IV."
+   },
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "'Patients also receiving glucose can be administered thiamine and glucose in any order or concurrently' (V.7 and discussion); committee concluded thiamine need not come before glucose."
+   }
+  ]
+ },
+ {
+  "id": "thiamine",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Glucose:** give thiamine before or with IV glucose in at-risk patients.",
+  "new": "**Glucose:** at-risk patients need thiamine with it. EFNS 2010: thiamine before any carbohydrate; ASAM 2020: any order or together.",
+  "why": "Same.",
+  "evidence": [
+   {
+    "url": "https://pesquisa.bvsalud.org/mtci/resource/pt/mdl-20642790",
+    "says": "EFNS recommendation 5: thiamine should be given before any carbohydrate, 200 mg three times daily, preferably IV."
+   },
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "'Patients also receiving glucose can be administered thiamine and glucose in any order or concurrently' (V.7 and discussion); committee concluded thiamine need not come before glucose."
+   }
+  ]
+ },
+ {
+  "id": "thiamine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020",
+   "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+   "date": "2026-12"
+  },
+  "why": "Glucose order.",
+  "evidence": [
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "Any order or concurrently."
+   }
+  ]
+ },
+ {
+  "id": "diazepam",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Abuse, misuse, addiction; dependence and withdrawal",
+  "new": "Abuse, misuse, addiction; dependence and withdrawal reactions, **including seizures**, after abrupt stopping or rapid dose cuts",
+  "why": "Names seizures in label terms.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef1a2b14-13ee-5d01-e053-2995a90a48c7",
+    "says": "Abrupt discontinuation or rapid dosage reduction 'may precipitate acute withdrawal reactions, including seizures'; severe signs include convulsions and seizures; boxed warning: can be life-threatening."
+   }
+  ]
+ },
+ {
+  "id": "diazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Diazepam tablets label, DailyMed (revised 3/2021)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef1a2b14-13ee-5d01-e053-2995a90a48c7",
+   "date": "2026-12"
+  },
+  "why": "Seizure wording.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef1a2b14-13ee-5d01-e053-2995a90a48c7",
+    "says": "Withdrawal reactions including seizures."
+   }
+  ]
+ },
+ {
+  "id": "clonazepam",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Enzyme inducers** (phenytoin, carbamazepine, lamotrigine, phenobarbital) lower clonazepam levels by about 38%.",
+  "new": "**Enzyme inducers** (phenytoin, carbamazepine, phenobarbital; the label also lists lamotrigine) lower clonazepam levels by about 38%.",
+  "why": "Grouping and figure are the label's own; now attributed. Optional.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1",
+    "says": "'Cytochrome P-450 inducers, such as phenytoin, carbamazepine, lamotrigine, and phenobarbital induce clonazepam metabolism', about 38% decrease in plasma levels."
+   }
+  ]
+ },
+ {
+  "id": "clonazepam",
+  "path": "pk.notes",
+  "op": "replace",
+  "old": "Full clinical pharmacology section was not available to the source reader.",
+  "new": "Reduced at the 7-nitro group, then acetylated, hydroxylated or glucuronidated; CYP3A may play an important role.",
+  "why": "Removes meta text.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1",
+    "says": "Biotransformation mainly by reduction of the 7-nitro group to the amino derivative, which can be acetylated, hydroxylated or glucuronidated; CYP3A may play an important role."
+   },
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/cfa0d79a-843c-4b88-95a1-e9511d649ca1/spl-doc",
+    "says": "Same text; no statement on metabolite activity."
+   }
+  ]
+ },
+ {
+  "id": "triazolam",
+  "path": "pk.notes",
+  "op": "replace",
+  "old": "CYP3A hydroxylation, then glucuronides.",
+  "new": "CYP3A hydroxylation to 1-hydroxy- and 4-hydroxytriazolam, then glucuronides, **presumably inactive**, excreted mainly in urine.",
+  "why": "Adds the label's statement on metabolite activity.",
+  "evidence": [
+   {
+    "url": "https://labeling.pfizer.com/showlabeling.aspx?id=586",
+    "says": "Hydroxylation to 1-hydroxytriazolam and 4-hydroxytriazolam, then glucuronides; triazolam and metabolites, principally conjugated glucuronides which are presumably inactive, excreted primarily in urine."
+   }
+  ]
+ },
+ {
+  "id": "alprazolam",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "alprazolam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "clonazepam",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "clonazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "clorazepate",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "clorazepate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "diazepam",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "diazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "estazolam",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "estazolam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "midazolam",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "midazolam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "oxazepam",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "oxazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "temazepam",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "temazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "triazolam",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: **avoid** (dependence, delirium, falls, fractures, crashes); may be appropriate for seizures, REM sleep behaviour disorder, benzodiazepine or alcohol withdrawal, severe generalised anxiety, periprocedural anaesthesia.",
+  "why": "Beers-listed benzodiazepine",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   },
+   {
+    "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+    "says": "Table 2 drug list: alprazolam, chlordiazepoxide (alone or with amitriptyline or clidinium), clobazam, clonazepam, clorazepate, diazepam, estazolam, lorazepam, midazolam, oxazepam, temazepam, triazolam."
+   }
+  ]
+ },
+ {
+  "id": "triazolam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Benzodiazepines: older adults more sensitive; risk of abuse, dependence, cognitive impairment, delirium, falls, fractures, motor vehicle crashes. May be appropriate for seizure disorders, REM sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, severe generalized anxiety disorder, periprocedural anesthesia. Avoid; quality moderate; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "phenobarbital",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: **avoid** (physical dependence, tolerance to sleep benefit, overdose risk even at low doses).",
+  "why": "Beers-listed barbiturate",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Barbiturates (butalbital, phenobarbital, primidone): high rate of physical dependence, tolerance to sleep benefits, greater risk of overdose at low dosages. Avoid; quality high; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "phenobarbital",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 2 Barbiturates (butalbital, phenobarbital, primidone): high rate of physical dependence, tolerance to sleep benefits, greater risk of overdose at low dosages. Avoid; quality high; strength strong."
+   }
+  ]
+ },
+ {
+  "id": "flurazepam",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: moved off the main list (low US use), but the panel still considers it **potentially inappropriate** in older adults.",
+  "why": "still potentially inappropriate per Beers",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 8 (removed since 2019): Flurazepam, low use; footnote: such drugs 'are still considered potentially inappropriate per recommendations in the 2019 AGS Beers Criteria update'."
+   }
+  ]
+ },
+ {
+  "id": "flurazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 8 (removed since 2019): Flurazepam, low use; footnote: such drugs 'are still considered potentially inappropriate per recommendations in the 2019 AGS Beers Criteria update'."
+   }
+  ]
+ },
+ {
+  "id": "quazepam",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: moved off the main list (low US use), but the panel still considers it **potentially inappropriate** in older adults.",
+  "why": "still potentially inappropriate per Beers",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 8 (removed since 2019): Quazepam, low use; footnote: such drugs 'are still considered potentially inappropriate per recommendations in the 2019 AGS Beers Criteria update'."
+   }
+  ]
+ },
+ {
+  "id": "quazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 8 (removed since 2019): Quazepam, low use; footnote: such drugs 'are still considered potentially inappropriate per recommendations in the 2019 AGS Beers Criteria update'."
+   }
+  ]
+ },
+ {
+  "id": "pentobarbital",
+  "path": "special.elderly",
+  "op": "append",
+  "new": "Beers Criteria 2023: moved off the main list, but the panel still considers it **potentially inappropriate** in older adults.",
+  "why": "still potentially inappropriate per Beers",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 8 (removed since 2019): Pentobarbital, 'Not on the U.S. market'; footnote: such drugs 'are still considered potentially inappropriate per recommendations in the 2019 AGS Beers Criteria update'."
+   }
+  ]
+ },
+ {
+  "id": "pentobarbital",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "AGS 2023 updated Beers Criteria, J Am Geriatr Soc (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+   "date": "2026-12"
+  },
+  "why": "source for the Beers sentence",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568",
+    "says": "Table 8 (removed since 2019): Pentobarbital, 'Not on the U.S. market'; footnote: such drugs 'are still considered potentially inappropriate per recommendations in the 2019 AGS Beers Criteria update'."
+   }
+  ]
+ },
+ {
+  "id": "thiamine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Open article on glucose and thiamine order: hypoglycaemic patients need immediate glucose (PMC3556948)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3556948/",
+   "date": "2026-12"
+  },
+  "why": "checker source"
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "dose.start",
+  "op": "replace",
+  "old": "Elderly or debilitated: 5 mg two to four times a day, not above 10 mg/day at the start",
+  "new": "Elderly or debilitated: 10 mg a day or less at first (for example 5 mg twice a day), raised gradually as tolerated within 5 mg two to four times a day",
+  "why": "checker: same clash"
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "special.hepatic",
+  "op": "replace",
+  "old": "No specific adjustment; usual precautions. Check liver tests with long use.",
+  "new": "**Caution:** clearance is about 3-fold lower in cirrhosis and active metabolites accumulate. With significant liver disease, ASAM 2020 advises a benzodiazepine that depends less on hepatic metabolism. Check liver tests with long use.",
+  "why": "checker: contradiction with pk"
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020",
+   "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+   "date": "2026-12"
+  },
+  "why": "for the hepatic line"
+ }
+]

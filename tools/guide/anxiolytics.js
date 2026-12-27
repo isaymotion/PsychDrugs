@@ -87,7 +87,7 @@ parts:[
   p('Read one column at a time. The levels compare these drugs **with each other**, not with antidepressants or antipsychotics. "None" means none or minimal, not impossible. A beta-blocker and a benzodiazepine are judged on the same scale, although they harm in different ways.'),
   {type:'grid',caption:'Side-effect levels'},
   li(['**Dependence**, rated high: every benzodiazepine except [[midazolam]] (moderate), and also [[pentobarbital]], [[phenobarbital]] and [[meprobamate]]. Rated none: [[flumazenil]], [[buspirone]] and the beta-blockers.','**Sedation**, rated moderate, not high: [[chlordiazepoxide]], [[clonazepam]], [[clorazepate]], [[diazepam]], [[oxazepam]]. Buspirone and the beta-blockers are rated low.','**Memory**, rated high: [[alprazolam]], [[midazolam]], [[triazolam]], [[flurazepam]], [[quazepam]], phenobarbital.','**Drug interactions**, rated high: alprazolam, triazolam, midazolam, buspirone, [[propranolol]], pentobarbital, phenobarbital.','**Onset**, rated slow: [[oxazepam]], buspirone, phenobarbital.'],'What stands out'),
-  call('caution','An overdose rating describes one drug taken alone, and most dangerous overdoses are mixed. **Do not rely on this column for the beta-blockers.** Toxicology sources single out propranolol: in overdose it can widen the QRS, cause seizures and kill. Treat any propranolol overdose as an emergency. See the overdose section.')],['axlitbb','axbjgp'],ALL),
+  call('caution','An overdose rating describes one drug taken alone, and most dangerous overdoses are mixed. **Among the beta-blockers, propranolol is rated high**: toxicology sources single it out, because in overdose it can widen the QRS, cause seizures and kill. The others are rated moderate, which does not mean safe. Treat any beta-blocker overdose as an emergency. See the overdose section.')],['axlitbb','axbjgp'],ALL),
  S('bzd-anx','Benzodiazepines used mainly for anxiety',[
   p('Seven drugs, all with an anxiety label in the US. Their real differences are in the extra uses and in the kinetics.'),
   tb('What sets each one apart',['Drug','Other labelled uses','Remember'],[
@@ -146,7 +146,7 @@ parts:[
    ['[[^nadolol]]','Beta-1 and beta-2','About 20 to 24 hours. **Kidney**, unchanged','Aggression: weak and mixed. Akathisia: very limited'],
    ['[[^pindolol]]','Beta-1 and beta-2, with some agonist action','3 to 4 hours. Liver and kidney','Added to an SSRI: may **speed** the response. No benefit in SSRI-resistant depression']],'All psychiatric uses are off-label.',true),
   {type:'drugs',group:'beta'},
-  call('caution','**Propranolol is dangerous in overdose,** whatever a rating bar suggests: it can cause seizures and a wide QRS. Ask about self-harm and limit the supply. See the overdose section.'),
+  call('caution','**Propranolol is dangerous in overdose:** it can cause seizures and a wide QRS. Ask about self-harm and limit the supply. See the overdose section.'),
   call('exam','Which beta-blocker for akathisia? **Propranolol**: it has most of the trials. Check for asthma first.')],['axlitbb','axbjgp','axhssib'],BETA),
  S('barb','Barbiturates: what is left',[
   p('Barbiturates were once common sedatives. Benzodiazepines took their place because the margin between a useful and a deadly dose of a barbiturate is **narrow**. Dependence and enzyme induction add to the trouble.'),

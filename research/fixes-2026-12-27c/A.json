@@ -1,0 +1,296 @@
+[
+ {
+  "id": "olanzapine",
+  "path": "summary",
+  "op": "replace",
+  "old": "Highly effective, sedating, and the most weight gain after clozapine; short-acting IM for agitation; pamoate depot every 2 or 4 weeks needs 3 hours of observation after each injection.",
+  "new": "Highly effective, sedating, and the most weight gain after clozapine; short-acting IM for agitation; pamoate depot (Relprevv) every 2 or 4 weeks needs 3 hours of observation after each injection; monthly subcutaneous Weltruza needs none.",
+  "why": "Add the second long-acting product without blurring the observation rule",
+  "evidence": [
+   {
+    "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+    "says": "9 October 2026 FDA approval announcement; 'no loading doses, no oral supplementation and no post-injection monitoring required'; SOLARIS randomised 675 patients."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "5.2: PDSS reported with another extended-release olanzapine given IM; no cases in Weltruza premarketing trials, risk unknown; advise patients of the risk each time they receive an injection. No REMS or observation period stated."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "indications.approved",
+  "op": "replace",
+  "old": "Schizophrenia: adults and adolescents 13 to 17 (oral); adults (Relprevv)",
+  "new": "Schizophrenia: adults and adolescents 13 to 17 (oral); adults (Relprevv, Weltruza)",
+  "why": "Weltruza indication",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "1: 'WELTRUZA is indicated for the treatment of schizophrenia in adults.'"
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "brands.us",
+  "op": "append",
+  "new": "Weltruza",
+  "why": "New US brand",
+  "evidence": [
+   {
+    "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+    "says": "9 October 2026 FDA approval announcement; 'no loading doses, no oral supplementation and no post-injection monitoring required'; SOLARIS randomised 675 patients."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "forms",
+  "op": "replace",
+  "old": "Tablets 2.5, 5, 7.5, 10, 15, 20 mg; orally disintegrating (Zydis) 5, 10, 15, 20 mg; IM injection 10 mg vial (short-acting); Zyprexa Relprevv (olanzapine pamoate) 210, 300, 405 mg vials, gluteal IM only",
+  "new": "Tablets 2.5, 5, 7.5, 10, 15, 20 mg; orally disintegrating (Zydis) 5, 10, 15, 20 mg; IM injection 10 mg vial (short-acting); Zyprexa Relprevv (olanzapine pamoate) 210, 300, 405 mg vials, gluteal IM only; Weltruza (olanzapine extended-release) 318, 425, 531 mg single-dose vials for reconstitution, monthly subcutaneous abdominal injection only",
+  "why": "New presentation",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "3: 318, 425 and 531 mg of olanzapine as a yellow powder for reconstitution in a single-dose vial; SC into abdomen only."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "lai.product",
+  "op": "replace",
+  "old": "**Zyprexa Relprevv** (olanzapine pamoate), deep gluteal IM only with a 19-gauge 1.5 inch needle (2 inch in obesity); aspirate first and use a new kit if blood appears. Confirm tolerability with oral olanzapine first. **REMS program**: prescriber, facility and patient must be enrolled.",
+  "new": "**Zyprexa Relprevv** (olanzapine pamoate), deep gluteal IM only with a 19-gauge 1.5 inch needle (2 inch in obesity); aspirate first and use a new kit if blood appears. Confirm tolerability with oral olanzapine first. **REMS program**: prescriber, facility, patient and pharmacy must be enrolled. **Weltruza** (olanzapine extended-release), monthly **subcutaneous, abdomen only** (not within 2 inches of the navel), prepared and given by a healthcare professional. If tolerability is not already shown, establish it with oral olanzapine first.",
+  "why": "Add Weltruza; Relprevv REMS now also lists the pharmacy",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "2.1/2.3: establish oral tolerability first in patients not previously shown to tolerate olanzapine; prepared and given by a healthcare professional only; subcutaneous, abdomen only; not within 2 inches of the belly button."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022173s043lbl022173s040lbl.pdf",
+    "says": "Revised 05/2026: REMS requires prescriber, healthcare setting, patient and pharmacy to be enrolled; 3-hour observation after each injection."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "lai.start",
+  "op": "replace",
+  "old": "From the stable oral dose, for the first 8 weeks: **10 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 15 mg → 300 mg every 2 weeks; 20 mg → 300 mg every 2 weeks.** Debilitated or hypotension-prone patients: 150 mg every 4 weeks, raised cautiously.",
+  "new": "**Relprevv**, from the stable oral dose, for the first 8 weeks: **10 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 15 mg → 300 mg every 2 weeks; 20 mg → 300 mg every 2 weeks.** Debilitated or hypotension-prone patients: 150 mg every 4 weeks, raised cautiously. **Weltruza**, once a month: **oral 10 mg a day → 318 mg; 15 mg → 425 mg; 20 mg → 531 mg.** No loading dose. Coming from oral olanzapine, inject on the next day.",
+  "why": "Add Weltruza conversion",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "2.2: once monthly; oral 10/15/20 mg a day = 318/425/531 mg; give on the next consecutive day after oral; 'No loading dose nor any supplemental oral olanzapine is required'."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "lai.maintenance",
+  "op": "replace",
+  "old": "After 8 weeks: **10 mg → 150 mg every 2 weeks or 300 mg every 4 weeks; 15 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 20 mg → 300 mg every 2 weeks.** Doses above 300 mg every 2 weeks or 405 mg every 4 weeks not studied.",
+  "new": "**Relprevv**, after 8 weeks: **10 mg → 150 mg every 2 weeks or 300 mg every 4 weeks; 15 mg → 210 mg every 2 weeks or 405 mg every 4 weeks; 20 mg → 300 mg every 2 weeks.** Doses above 300 mg every 2 weeks or 405 mg every 4 weeks not studied. **Weltruza**: same monthly dose as at the start (318, 425 or 531 mg).",
+  "why": "Add Weltruza maintenance",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "2.2: once monthly; oral 10/15/20 mg a day = 318/425/531 mg; give on the next consecutive day after oral; 'No loading dose nor any supplemental oral olanzapine is required'."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "lai.overlap",
+  "op": "replace",
+  "old": "No oral overlap is required; the higher first-8-week doses do the loading.",
+  "new": "**Relprevv**: no oral overlap is required; the higher first-8-week doses do the loading. **Weltruza**: no oral supplementation and no loading dose.",
+  "why": "Add Weltruza overlap rule",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "2.2: once monthly; oral 10/15/20 mg a day = 318/425/531 mg; give on the next consecutive day after oral; 'No loading dose nor any supplemental oral olanzapine is required'."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "lai.missed",
+  "op": "replace",
+  "old": "The label gives no missed-dose rule. **After every injection**: continuous observation for at least **3 hours** in a registered facility with emergency access; confirm the patient is alert before release, accompanied home, and does not drive for the rest of the day.",
+  "new": "**Relprevv**: the label gives no missed-dose rule. **After every injection**: continuous observation for at least **3 hours** in a registered facility with emergency access; confirm the patient is alert before release, accompanied home, and does not drive for the rest of the day. **Weltruza**: may be given up to **1 week early or late**; if more than 5 weeks have passed since the last dose, give it as soon as possible and time later doses from that date. No set observation period.",
+  "why": "Add Weltruza missed-dose rule; scope 3-hour rule to Relprevv",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "2.2: may be given one week before or after the scheduled monthly date; if not given within five weeks of the previous dose, give as soon as possible and time later doses from that date."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "5.2: PDSS reported with another extended-release olanzapine given IM; no cases in Weltruza premarketing trials, risk unknown; advise patients of the risk each time they receive an injection. No REMS or observation period stated."
+   },
+   {
+    "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+    "says": "9 October 2026 FDA approval announcement; 'no loading doses, no oral supplementation and no post-injection monitoring required'; SOLARIS randomised 675 patients."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022173s043lbl022173s040lbl.pdf",
+    "says": "Revised 05/2026: REMS requires prescriber, healthcare setting, patient and pharmacy to be enrolled; 3-hour observation after each injection."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "**Weltruza** with a strong CYP1A2 inhibitor (for example fluvoxamine): consider a lower dose; if 318 mg is not tolerated, use another olanzapine product at a lower dose or another treatment. With strong CYP1A2 or glucuronidation inducers: monitor and consider a higher dose.",
+  "why": "Product-specific interaction dosing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "7.1: strong CYP1A2 inhibitors: consider lower Weltruza doses; if 318 mg not tolerated use another olanzapine product at lower dose or another therapy."
+   },
+   {
+    "url": "https://www.weltruza.com/globalassets/weltruza/prescribing-information.pdf",
+    "says": "7.1: strong CYP1A2 or glucuronyl transferase inducers may lower exposure; monitor and consider a dose increase."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Start 5 mg (IM 5 mg); half-life about 1.5 times longer; orthostasis, falls and anticholinergic effects. Boxed dementia warning.",
+  "new": "Start 5 mg (IM 5 mg); half-life about 1.5 times longer; orthostasis, falls and anticholinergic effects. Boxed dementia warning. Weltruza trials had no one 65 or older; consider a lower starting dose.",
+  "why": "Older-adult data for Weltruza",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "8.5: controlled Weltruza trials included no patients 65 or older; consider a lower starting dose for any geriatric patient."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "special.pediatric",
+  "op": "replace",
+  "old": "Oral for schizophrenia and mania from 13 years (with fluoxetine for bipolar depression from 10). Adolescents gain more weight and have larger rises in lipids, prolactin and liver enzymes than adults. Relprevv not studied under 18.",
+  "new": "Oral for schizophrenia and mania from 13 years (with fluoxetine for bipolar depression from 10). Adolescents gain more weight and have larger rises in lipids, prolactin and liver enzymes than adults. Relprevv not studied under 18; Weltruza safety and effectiveness not established under 18.",
+  "why": "Paediatric status of Weltruza",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "8.4: safety and effectiveness for schizophrenia in paediatric patients not established."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "effects.common",
+  "op": "append",
+  "new": "Injection-site reactions with **Weltruza**: 29% vs 8% on placebo over 8 weeks (pain 10% vs 4%)",
+  "why": "Product adverse reaction figure",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "Tables 5-6: injection site reactions 26/29/31% by dose, 29% total vs 8% placebo; pain 10% vs 4%, 8-week placebo-controlled period."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "**Post-injection delirium/sedation syndrome** (Relprevv): in under 0.1% of injections, about 2% of patients over time",
+  "new": "**Post-injection delirium/sedation syndrome** (Relprevv): in under 0.1% of injections, about 2% of patients over time; no cases in Weltruza premarketing trials, but its risk is unknown",
+  "why": "PDSS status for Weltruza",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "5.2: PDSS reported with another extended-release olanzapine given IM; no cases in Weltruza premarketing trials, risk unknown; advise patients of the risk each time they receive an injection. No REMS or observation period stated."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "monitoring",
+  "op": "append",
+  "new": "Weltruza: warn about post-injection delirium/sedation syndrome at every injection and watch for signs of olanzapine overdose; no set observation period",
+  "why": "Monitoring differs between the two products",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "5.2: PDSS reported with another extended-release olanzapine given IM; no cases in Weltruza premarketing trials, risk unknown; advise patients of the risk each time they receive an injection. No REMS or observation period stated."
+   },
+   {
+    "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+    "says": "9 October 2026 FDA approval announcement; 'no loading doses, no oral supplementation and no post-injection monitoring required'; SOLARIS randomised 675 patients."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "notes",
+  "op": "append",
+  "new": {
+   "year": "2026",
+   "title": "Monthly subcutaneous olanzapine",
+   "text": "On 9 October 2026 Teva announced FDA approval of **Weltruza** for schizophrenia in adults. Unlike Relprevv, its label has no boxed warning for post-injection delirium/sedation syndrome (the dementia boxed warning remains). The syndrome was not seen in premarketing trials, but the risk is unknown.",
+   "source": "Weltruza prescribing information, revised October 2026; Teva press release"
+  },
+  "why": "Record the approval",
+  "evidence": [
+   {
+    "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+    "says": "9 October 2026 FDA approval announcement; 'no loading doses, no oral supplementation and no post-injection monitoring required'; SOLARIS randomised 675 patients."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "Boxed warning is only increased mortality in elderly patients with dementia-related psychosis; revised 10/2026."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "5.2: PDSS reported with another extended-release olanzapine given IM; no cases in Weltruza premarketing trials, risk unknown; advise patients of the risk each time they receive an injection. No REMS or observation period stated."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Weltruza (olanzapine) prescribing information (FDA label), revised October 2026",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+   "date": "2026-12"
+  },
+  "why": "New source",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219007Orig1s000lbl.pdf",
+    "says": "Boxed warning is only increased mortality in elderly patients with dementia-related psychosis; revised 10/2026."
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Teva press release: FDA approval of Weltruza, 9 October 2026",
+   "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+   "date": "2026-12"
+  },
+  "why": "New source",
+  "evidence": [
+   {
+    "url": "https://www.tevapharm.com/news-and-media/latest-news/teva-announces-u.s.-food-and-drug-administration-fda-approval-of-weltruza-olanzapine-for-extended-re",
+    "says": "9 October 2026 FDA approval announcement; 'no loading doses, no oral supplementation and no post-injection monitoring required'; SOLARIS randomised 675 patients."
+   }
+  ]
+ }
+]

@@ -190,7 +190,8 @@ parts:[
  S('lai','Long-acting injections',[
   p('Offer them early and as a choice, not as a punishment. APA suggests them for people who prefer them or whose adherence is poor or uncertain. Show that the oral form is tolerated first.'),
   {type:'depots',caption:'Depots compared'},
-  call('emergency','After every olanzapine pamoate injection, watch the patient for **at least 3 hours**: post-injection delirium and sedation can follow.')],['apa','int'],['aripiprazole','flupenthixol','fluphenazine','haloperidol','olanzapine','paliperidone','risperidone','zuclopenthixol']),
+  p('[[^olanzapine]] has two long-acting products, and they must not be mixed up. **Zyprexa Relprevv** (olanzapine pamoate) goes into muscle every 2 or 4 weeks and keeps its 3-hour observation. **Weltruza**, with a US label since October 2026, goes under the skin of the abdomen once a month, with no loading dose and no set observation period. Its label still asks for a warning about post-injection delirium and sedation at every injection, because the risk is not known.'),
+  call('emergency','After every olanzapine pamoate (Relprevv) injection, watch the patient for **at least 3 hours**: post-injection delirium and sedation can follow.')],['apa','int'],['aripiprazole','flupenthixol','fluphenazine','haloperidol','olanzapine','paliperidone','risperidone','zuclopenthixol']),
  S('agitation','Acute agitation',[
   p('This section is about the injections. Calming the situation and offering oral medicine come first, as your ward protocol sets out.'),
   {type:'short'},

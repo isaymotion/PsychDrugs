@@ -1,0 +1,485 @@
+[
+ {
+  "id": "propranolol",
+  "path": "profile.overdose",
+  "op": "replace",
+  "old": "L",
+  "new": "H",
+  "why": "Most dangerous beta-blocker in overdose; current L is inverted",
+  "evidence": [
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "'Propranolol was the only beta blocker associated with death and seizures when taken in overdose'; it can rapidly damage the heart"
+   },
+   {
+    "url": "https://litfl.com/beta-blocker-toxicity/",
+    "says": "Increased risk with propranolol or sotalol; propranolol blocks sodium channels (QRS widening), is extremely lipophilic (delirium, coma, seizures)"
+   },
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "58 beta-blocker self-poisonings and 2 coroner deaths (Australia 1987-95): propranolol was the only beta-blocker linked to seizures and death"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526748",
+    "says": "More lipophilic than other beta-blockers, higher convulsion risk; deaths reported from 2000 mg; 184 deaths (62.0%) implicated propranolol as cause"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "Overdose: bradycardia, low blood pressure, **seizures**, coma, wide QRS, ventricular arrhythmias; **can be fatal** and can act fast. Propranolol is singled out among beta-blockers for this danger",
+  "why": "Entry had no overdose text",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526748",
+    "says": "Convulsions, coma; severe poisoning can cause VF, VT or asystole; fatalities reported"
+   },
+   {
+    "url": "https://litfl.com/beta-blocker-toxicity/",
+    "says": "Increased risk with propranolol or sotalol; propranolol blocks sodium channels (QRS widening), is extremely lipophilic (delirium, coma, seizures)"
+   },
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "'Propranolol was the only beta blocker associated with death and seizures when taken in overdose'; it can rapidly damage the heart"
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018553s048s052lbl.pdf",
+    "says": "Overdosage: hypotension and bradycardia; not significantly dialyzable"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "Prescribing for anxiety: **assess suicide and self-harm risk**, repeatedly, and **limit the quantity** (a 2024 UK review suggests at most 2 weeks' supply).",
+  "why": "BJGP recommendation",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526748",
+    "says": "'Systematic and repeated assessment of suicidality should be carried out when prescribing propranolol for anxiety'; 'GPs should also limit the quantities prescribed (for example, maximum 2 weeks' prescription)'"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Thioridazine** levels rise 55 to 369% and chlorpromazine about 70% (thioridazine at 160 mg/day or more with the long-acting form).",
+  "new": "**Thioridazine: do not combine** (contraindicated in the thioridazine label). Long-acting propranolol at 160 mg a day or more raised thioridazine levels 55 to 369%. Chlorpromazine levels rise about 70%.",
+  "why": "Thioridazine label contraindicates the pair",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=56b3f4c2-52af-4947-b225-6808ae9f26f5&type=pdf",
+    "says": "Thioridazine label (Mylan, 8/2026): contraindicated with propranolol and pindolol; 'should not be given together'"
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018553s048s052lbl.pdf",
+    "says": "Long-acting propranolol 160 mg/day or more raised thioridazine concentrations 55% to 369%; no contraindication stated"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "BJGP 2024: propranolol, anxiety and overdose risk",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526748",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526748",
+    "says": "BJGP 2024: propranolol, anxiety and overdose risk"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "HSSIB investigation: harm from propranolol overdose",
+   "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "HSSIB investigation: harm from propranolol overdose"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "LITFL: beta-blocker toxicity",
+   "url": "https://litfl.com/beta-blocker-toxicity/",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://litfl.com/beta-blocker-toxicity/",
+    "says": "LITFL: beta-blocker toxicity"
+   }
+  ]
+ },
+ {
+  "id": "propranolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Thioridazine label (Mylan, 8/2026), DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=56b3f4c2-52af-4947-b225-6808ae9f26f5&type=pdf",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=56b3f4c2-52af-4947-b225-6808ae9f26f5&type=pdf",
+    "says": "Thioridazine label (Mylan, 8/2026), DailyMed"
+   }
+  ]
+ },
+ {
+  "id": "atenolol",
+  "path": "profile.overdose",
+  "op": "replace",
+  "old": "H",
+  "new": "M",
+  "why": "Can still cause shock and heart block, but propranolol alone was linked to seizures and death in the comparative data",
+  "evidence": [
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "58 beta-blocker self-poisonings and 2 coroner deaths (Australia 1987-95): propranolol was the only beta-blocker linked to seizures and death"
+   },
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "'Propranolol was the only beta blocker associated with death and seizures when taken in overdose'; it can rapidly damage the heart"
+   },
+   {
+    "url": "https://litfl.com/beta-blocker-toxicity/",
+    "says": "Increased risk with propranolol or sotalol; propranolol blocks sodium channels (QRS widening), is extremely lipophilic (delirium, coma, seizures)"
+   },
+   {
+    "url": "https://link.springer.com/article/10.1186/s13054-021-03585-7",
+    "says": "Atenolol assessed as dialyzable"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7048c81-6769-436b-8397-fbaa7489fcdf",
+    "says": "Overdose: lethargy, respiratory drive disorder, wheeze, sinus pause, bradycardia; CHF, hypotension, hypoglycaemia may occur"
+   }
+  ]
+ },
+ {
+  "id": "atenolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)",
+   "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)"
+   }
+  ]
+ },
+ {
+  "id": "atenolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "HSSIB investigation: propranolol overdose, comparison with other beta-blockers",
+   "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "HSSIB investigation: propranolol overdose, comparison with other beta-blockers"
+   }
+  ]
+ },
+ {
+  "id": "metoprolol",
+  "path": "profile.overdose",
+  "op": "replace",
+  "old": "H",
+  "new": "M",
+  "why": "Can still cause shock and heart block, but propranolol alone was linked to seizures and death in the comparative data",
+  "evidence": [
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "58 beta-blocker self-poisonings and 2 coroner deaths (Australia 1987-95): propranolol was the only beta-blocker linked to seizures and death"
+   },
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "'Propranolol was the only beta blocker associated with death and seizures when taken in overdose'; it can rapidly damage the heart"
+   },
+   {
+    "url": "https://litfl.com/beta-blocker-toxicity/",
+    "says": "Increased risk with propranolol or sotalol; propranolol blocks sodium channels (QRS widening), is extremely lipophilic (delirium, coma, seizures)"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6399f2c3-7799-4f8b-b8b7-8d2137b1f852",
+    "says": "Overdose may lead to severe bradycardia, hypotension, cardiogenic shock; AV block, coma"
+   }
+  ]
+ },
+ {
+  "id": "metoprolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)",
+   "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)"
+   }
+  ]
+ },
+ {
+  "id": "metoprolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "HSSIB investigation: propranolol overdose, comparison with other beta-blockers",
+   "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "HSSIB investigation: propranolol overdose, comparison with other beta-blockers"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "profile.overdose",
+  "op": "replace",
+  "old": "H",
+  "new": "M",
+  "why": "Water-soluble and dialysable; no seizure or death signal in the comparative data; long action keeps it above L",
+  "evidence": [
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "58 beta-blocker self-poisonings and 2 coroner deaths (Australia 1987-95): propranolol was the only beta-blocker linked to seizures and death"
+   },
+   {
+    "url": "https://www.hssib.org.uk/patient-safety-investigations/potential-under-recognised-risk-of-harm-from-the-use-of-propranolol/investigation-report/",
+    "says": "'Propranolol was the only beta blocker associated with death and seizures when taken in overdose'; it can rapidly damage the heart"
+   },
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/33dcfdb9-1741-71e1-e063-6294a90afdff/spl-doc",
+    "says": "Nadolol can be removed by haemodialysis; overdose section covers bradycardia, cardiac failure, hypotension, bronchospasm"
+   },
+   {
+    "url": "https://link.springer.com/article/10.1186/s13054-021-03585-7",
+    "says": "Nadolol assessed as dialyzable"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "Overdose: bradycardia, low blood pressure, heart failure, bronchospasm; action is long",
+  "why": "Label overdosage section names these effects",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/33dcfdb9-1741-71e1-e063-6294a90afdff/spl-doc",
+    "says": "Overdosage: measures for excessive bradycardia, cardiac failure, hypotension, bronchospasm"
+   },
+   {
+    "url": "https://drugcentral.org/label/bcae071c-bd67-4fa9-be40-3325ebf04119/view",
+    "says": "Long duration of effect should guide how long treatment continues"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Verapamil, diltiazem:** added slowing of the heart and AV conduction (heart block); verapamil also adds to weaker contraction.",
+  "why": "Missing class interaction; nadolol labels are silent, taken from the verapamil and diltiazem labels",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+    "says": "Verapamil label: with beta-blockers, additive negative effects on heart rate, AV conduction and/or contractility"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+    "says": "Cardizem label (Rev 4/2025): with beta-blockers, additive effects on cardiac conduction, rarely abnormally slow heart rate"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Nadolol tablets label (GSMS, Rev. 11/2025), FDA label service",
+   "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/33dcfdb9-1741-71e1-e063-6294a90afdff/spl-doc",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/33dcfdb9-1741-71e1-e063-6294a90afdff/spl-doc",
+    "says": "Nadolol tablets label (GSMS, Rev. 11/2025), FDA label service"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)",
+   "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://scilit.com/publications/a6fda61515b2b29fdf60eba359db2752",
+    "says": "Reith 1996: relative toxicity of beta-blockers in overdose (abstract, Scilit)"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Verapamil tablets label, DailyMed (Rev. 11/2008)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+    "says": "Verapamil tablets label, DailyMed (Rev. 11/2008)"
+   }
+  ]
+ },
+ {
+  "id": "nadolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Cardizem label, DailyMed (Rev. 4/2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+    "says": "Cardizem label, DailyMed (Rev. 4/2025)"
+   }
+  ]
+ },
+ {
+  "id": "pindolol",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "Overdose: bradycardia, heart failure, low blood pressure, bronchospasm. One 500 mg overdose raised blood pressure and recovered; 250 mg with diazepam and nitrazepam caused coma and hypotension",
+  "why": "Label overdosage section",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b331a73f-bf7b-4442-8901-36d016530279",
+    "says": "Measures for bradycardia, cardiac failure, hypotension, bronchospasm; 500 mg case: BP increased, HR 80 or more, uneventful recovery; 250 mg with diazepam 150 mg and nitrazepam 50 mg: coma and hypotension, recovered in 24 h"
+   }
+  ]
+ },
+ {
+  "id": "pindolol",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Verapamil, diltiazem:** added slowing of the heart and AV conduction (heart block); verapamil also adds to weaker contraction.",
+  "why": "Missing class interaction; pindolol labels are silent, taken from the verapamil and diltiazem labels",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+    "says": "Verapamil label: with beta-blockers, additive negative effects on heart rate, AV conduction and/or contractility"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+    "says": "Cardizem label (Rev 4/2025): with beta-blockers, additive effects on cardiac conduction, rarely abnormally slow heart rate"
+   }
+  ]
+ },
+ {
+  "id": "pindolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Pindolol tablets label (Sun Pharma), DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b331a73f-bf7b-4442-8901-36d016530279",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b331a73f-bf7b-4442-8901-36d016530279",
+    "says": "Pindolol tablets label (Sun Pharma), DailyMed"
+   }
+  ]
+ },
+ {
+  "id": "pindolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Verapamil tablets label, DailyMed (Rev. 11/2008)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9d71191-b32a-44f9-bc5a-283a06884c82",
+    "says": "Verapamil tablets label, DailyMed (Rev. 11/2008)"
+   }
+  ]
+ },
+ {
+  "id": "pindolol",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Cardizem label, DailyMed (Rev. 4/2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+   "date": "2026-12"
+  },
+  "why": "source for the patches above",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3e7ecef-f360-4987-a4f5-933214130ab2",
+    "says": "Cardizem label, DailyMed (Rev. 4/2025)"
+   }
+  ]
+ }
+]

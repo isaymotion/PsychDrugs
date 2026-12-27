@@ -1,0 +1,381 @@
+[
+ {
+  "id": "phenobarbital",
+  "path": "monitoring",
+  "op": "replace",
+  "old": "Withdrawal signs: minor from 8 to 12 hours (anxiety, tremor, insomnia, orthostasis); convulsions or delirium may start within 16 hours",
+  "new": "Withdrawal signs: the tablet label times them for **barbiturates as a group** (minor from 8 to 12 hours: anxiety, tremor, insomnia, orthostasis; convulsions or delirium may occur within 16 hours). A barbiturate review says withdrawal may also develop 2 to 8 days after abrupt stopping; with long-acting phenobarbital, **a quiet first day does not rule it out**",
+  "why": "Label timing is about barbiturates generally; a later window is documented for barbiturates. The phenobarbital clause is a caution inferred from its long half-life, not a phenobarbital-specific source.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c7189e8-949e-4ecd-bfdf-5347d4f1a387",
+    "says": "'Minor withdrawal symptoms may appear 8 to 12 hours after the last dose of a barbiturate.' Convulsions and delirium 'may occur within 16 hours'."
+   },
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539731/",
+    "says": "Withdrawal 'potentially developing 2 to 8 days after the abrupt discontinuation of barbiturates'."
+   }
+  ]
+ },
+ {
+  "id": "phenobarbital",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Enzyme induction** (CYP3A, 2B6, 2C, UGT): lowers warfarin effect, corticosteroids, doxycycline and oestrogen contraceptives (consider another method).",
+  "new": "**Enzyme induction** (CYP3A, 2B6, 2C, UGT): lowers warfarin effect, corticosteroids, doxycycline and **estradiol**. Pregnancies have been reported on **oral contraceptives**; another contraceptive method may be advised.",
+  "why": "Label speaks of estradiol and reported pregnancies on oral contraceptives, not 'oestrogen contraceptives'.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c7189e8-949e-4ecd-bfdf-5347d4f1a387",
+    "says": "Interaction item 'Estradiol, Estrone, Progesterone, and other Steroidal Hormones': phenobarbital may decrease the effect of estradiol by increasing its metabolism; pregnancies reported in patients on antiepileptics such as phenobarbital while taking oral contraceptives; an alternate contraceptive method might be suggested."
+   }
+  ]
+ },
+ {
+  "id": "phenobarbital",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "StatPearls: Barbiturates, NCBI Bookshelf",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539731/",
+   "date": "2026-12"
+  },
+  "why": "Source for the 2 to 8 day window.",
+  "evidence": [
+   {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539731/",
+    "says": "Barbiturate withdrawal potentially developing 2 to 8 days after abrupt discontinuation."
+   }
+  ]
+ },
+ {
+  "id": "pentobarbital",
+  "path": "summary",
+  "op": "replace",
+  "old": "Short-acting barbiturate, now a **hospital injection** (generic only in the US) for sedation and emergency seizure control. Narrow margin of safety and strong enzyme induction.",
+  "new": "Barbiturate classed as **short-acting** by duration of effect, although its elimination half-life is 15 to 50 hours. Now a **hospital injection** (generic only in the US) for sedation and emergency seizure control. Narrow margin of safety and strong enzyme induction.",
+  "why": "Stops 'short-acting' and the half-life reading as a contradiction.",
+  "evidence": [
+   {
+    "url": "https://www.drugs.com/pro/nembutal.html",
+    "says": "'NEMBUTAL Sodium is a short-acting barbiturate'; plasma half-life in adults 15 to 50 hours, dose dependent; duration of action is related to the rate of redistribution through the body."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "Start at 5 mg two to four times a day; confusion and ataxia are more likely.",
+  "new": "Start at 5 mg two to four times a day, **10 mg/day or less at first**, raising gradually as tolerated; confusion and ataxia are more likely.",
+  "why": "Adds the label's initial cap so it agrees with dose.start.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68c7d8a7-08b3-4a1a-acbd-09bbe67b8d4a",
+    "says": "Elderly and debilitated: smallest effective amount, '10 mg or less per day initially, to be increased gradually'; dosage table 5 mg 2 to 4 times daily."
+   },
+   {
+    "url": "https://drugs.com/pro/chlordiazepoxide.html",
+    "says": "Same wording."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "pk.notes",
+  "op": "replace",
+  "old": "Active metabolite half-lives and protein binding were not established in the source.",
+  "new": "**Active metabolites**: desmethylchlordiazepoxide, demoxepam, desmethyldiazepam (nordiazepam) and oxazepam. Nordiazepam's half-life may be as long as **4 to 6 days**; in cirrhosis, clearance of the parent drug is about 3-fold lower.",
+  "why": "Fills the gap and removes meta text.",
+  "evidence": [
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/359214/",
+    "says": "Abstract names desmethylchlordiazepoxide, demoxepam, desmethyldiazepam and oxazepam as active metabolites; half-life longer in older adults and cirrhosis."
+   },
+   {
+    "url": "https://curis.ku.dk/ws/files/289974054/Active_chlordiazepoxide_metabolites_in_a_patient_needing_life_support_after_treatment_of_alcohol_abstinence_accepted_version_.pdf",
+    "says": "Same metabolite chain; 'elimination half-life of nordazepam may be as long as 4-6 days'; chlordiazepoxide clearance about 3-fold lower in cirrhosis."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Greenblatt et al., Clinical pharmacokinetics of chlordiazepoxide, Clin Pharmacokinet 1978 (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/359214/",
+   "date": "2026-12"
+  },
+  "why": "Metabolite names.",
+  "evidence": [
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/359214/",
+    "says": "Names the four active metabolites."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Pedersen et al., Active chlordiazepoxide metabolites in a patient needing life support, Basic Clin Pharmacol Toxicol 2020",
+   "url": "https://curis.ku.dk/ws/files/289974054/Active_chlordiazepoxide_metabolites_in_a_patient_needing_life_support_after_treatment_of_alcohol_abstinence_accepted_version_.pdf",
+   "date": "2026-12"
+  },
+  "why": "Metabolite half-life.",
+  "evidence": [
+   {
+    "url": "https://curis.ku.dk/ws/files/289974054/Active_chlordiazepoxide_metabolites_in_a_patient_needing_life_support_after_treatment_of_alcohol_abstinence_accepted_version_.pdf",
+    "says": "Nordazepam half-life may be 4 to 6 days."
+   }
+  ]
+ },
+ {
+  "id": "chlordiazepoxide",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Chlordiazepoxide HCl capsules, DailyMed label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68c7d8a7-08b3-4a1a-acbd-09bbe67b8d4a",
+   "date": "2026-12"
+  },
+  "why": "Elderly cap.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68c7d8a7-08b3-4a1a-acbd-09bbe67b8d4a",
+    "says": "10 mg or less per day initially in elderly or debilitated patients."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "indications.other",
+  "op": "append",
+  "new": "Alcohol withdrawal (off-label): with **significant liver disease**, ASAM 2020 advises a benzodiazepine that depends less on hepatic metabolism; a 2024 liver review gives lorazepam (or oxazepam) as such a choice. ASAM generally prefers longer-acting agents and names lorazepam or diazepam after a withdrawal seizure",
+  "why": "Adds where lorazepam fits in alcohol withdrawal.",
+  "evidence": [
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "Significant liver disease: use a benzodiazepine with less hepatic metabolisation (V.20; lorazepam not named there). Longer-acting agents preferred. VI.4: fast-acting agent such as lorazepam or diazepam preferred for seizure."
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10805424/",
+    "says": "Severe liver disease: benzodiazepines less dependent on hepatic metabolism (eg lorazepam) advisable; lorazepam and oxazepam cleared by glucuronidation and may be preferred."
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8700792/",
+    "says": "1996 abstract: lorazepam appears the safest empiric choice in the elderly and in liver disease (supports older adults if the reviewer wants that wording)."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "ind",
+  "op": "append",
+  "new": "alcohol",
+  "why": "Matches the new off-label alcohol withdrawal line.",
+  "evidence": [
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "Lorazepam used in alcohol withdrawal."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "dose.notes",
+  "op": "append",
+  "new": "Catatonia treatment trial: doses **above the licensed maximum** may be needed; a trial may be judged complete when catatonia is adequately treated, side effects stop titration, or the dose reaches **at least 16 mg a day** (BAP 2023, grade C).",
+  "why": "BAP's trial dose statement, confirmed.",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10101189/",
+    "says": "Recommendations (C): high doses above the licensed maximum may be necessary; adequate trial complete when catatonia adequately treated, titration stopped for side effects, or dose reached at least 16 mg per day."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020",
+   "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+   "date": "2026-12"
+  },
+  "why": "Alcohol line.",
+  "evidence": [
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "Liver disease and seizure statements."
+   }
+  ]
+ },
+ {
+  "id": "lorazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Ratner et al., Management of alcohol withdrawal syndrome in patients with alcohol-associated liver disease, Hepatol Commun 2024",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10805424/",
+   "date": "2026-12"
+  },
+  "why": "Alcohol line.",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10805424/",
+    "says": "Lorazepam/oxazepam in liver disease."
+   }
+  ]
+ },
+ {
+  "id": "thiamine",
+  "path": "summary",
+  "op": "replace",
+  "old": "Vitamin B1 replacement. In psychiatry its key use is preventing and treating Wernicke's encephalopathy in people with alcohol use disorder: **give it before or with glucose**. Rare but serious anaphylaxis with injections; do not let that stop treatment when Wernicke's is possible.",
+  "new": "Vitamin B1 replacement. In psychiatry its key use is preventing and treating Wernicke's encephalopathy in people with alcohol use disorder: **give it early to anyone at risk who gets glucose** (ASAM 2020: either order or together). Rare but serious anaphylaxis with injections; do not let that stop treatment when Wernicke's is possible.",
+  "why": "Shows that the order is disputed.",
+  "evidence": [
+   {
+    "url": "https://pesquisa.bvsalud.org/mtci/resource/pt/mdl-20642790",
+    "says": "EFNS recommendation 5: thiamine should be given before any carbohydrate, 200 mg three times daily, preferably IV."
+   },
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "'Patients also receiving glucose can be administered thiamine and glucose in any order or concurrently' (V.7 and discussion); committee concluded thiamine need not come before glucose."
+   }
+  ]
+ },
+ {
+  "id": "thiamine",
+  "path": "dose.notes",
+  "op": "replace",
+  "old": "**Give thiamine before or with glucose** in anyone at risk; carbohydrate first can precipitate Wernicke's. EFNS says the same.",
+  "new": "**Give thiamine to anyone at risk who receives glucose.** EFNS 2010 says to give it before any carbohydrate; ASAM 2020 (alcohol withdrawal) says thiamine and glucose can be given **in any order or together**.",
+  "why": "Attributes both positions.",
+  "evidence": [
+   {
+    "url": "https://pesquisa.bvsalud.org/mtci/resource/pt/mdl-20642790",
+    "says": "EFNS recommendation 5: thiamine should be given before any carbohydrate, 200 mg three times daily, preferably IV."
+   },
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "'Patients also receiving glucose can be administered thiamine and glucose in any order or concurrently' (V.7 and discussion); committee concluded thiamine need not come before glucose."
+   }
+  ]
+ },
+ {
+  "id": "thiamine",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Glucose:** give thiamine before or with IV glucose in at-risk patients.",
+  "new": "**Glucose:** at-risk patients need thiamine with it. EFNS 2010: thiamine before any carbohydrate; ASAM 2020: any order or together.",
+  "why": "Same.",
+  "evidence": [
+   {
+    "url": "https://pesquisa.bvsalud.org/mtci/resource/pt/mdl-20642790",
+    "says": "EFNS recommendation 5: thiamine should be given before any carbohydrate, 200 mg three times daily, preferably IV."
+   },
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "'Patients also receiving glucose can be administered thiamine and glucose in any order or concurrently' (V.7 and discussion); committee concluded thiamine need not come before glucose."
+   }
+  ]
+ },
+ {
+  "id": "thiamine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020",
+   "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+   "date": "2026-12"
+  },
+  "why": "Glucose order.",
+  "evidence": [
+   {
+    "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+    "says": "Any order or concurrently."
+   }
+  ]
+ },
+ {
+  "id": "diazepam",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Abuse, misuse, addiction; dependence and withdrawal",
+  "new": "Abuse, misuse, addiction; dependence and withdrawal reactions, **including seizures**, after abrupt stopping or rapid dose cuts",
+  "why": "Names seizures in label terms.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef1a2b14-13ee-5d01-e053-2995a90a48c7",
+    "says": "Abrupt discontinuation or rapid dosage reduction 'may precipitate acute withdrawal reactions, including seizures'; severe signs include convulsions and seizures; boxed warning: can be life-threatening."
+   }
+  ]
+ },
+ {
+  "id": "diazepam",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Diazepam tablets label, DailyMed (revised 3/2021)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef1a2b14-13ee-5d01-e053-2995a90a48c7",
+   "date": "2026-12"
+  },
+  "why": "Seizure wording.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef1a2b14-13ee-5d01-e053-2995a90a48c7",
+    "says": "Withdrawal reactions including seizures."
+   }
+  ]
+ },
+ {
+  "id": "clonazepam",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Enzyme inducers** (phenytoin, carbamazepine, lamotrigine, phenobarbital) lower clonazepam levels by about 38%.",
+  "new": "**Enzyme inducers**: the clonazepam label groups phenytoin, carbamazepine, lamotrigine and phenobarbital, with about 38% lower clonazepam levels.",
+  "why": "Grouping and figure are the label's own; now attributed. Optional.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1",
+    "says": "'Cytochrome P-450 inducers, such as phenytoin, carbamazepine, lamotrigine, and phenobarbital induce clonazepam metabolism', about 38% decrease in plasma levels."
+   }
+  ]
+ },
+ {
+  "id": "clonazepam",
+  "path": "pk.notes",
+  "op": "replace",
+  "old": "Full clinical pharmacology section was not available to the source reader.",
+  "new": "Reduced at the 7-nitro group, then acetylated, hydroxylated or glucuronidated; CYP3A may play an important role.",
+  "why": "Removes meta text.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1",
+    "says": "Biotransformation mainly by reduction of the 7-nitro group to the amino derivative, which can be acetylated, hydroxylated or glucuronidated; CYP3A may play an important role."
+   },
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/cfa0d79a-843c-4b88-95a1-e9511d649ca1/spl-doc",
+    "says": "Same text; no statement on metabolite activity."
+   }
+  ]
+ },
+ {
+  "id": "triazolam",
+  "path": "pk.notes",
+  "op": "replace",
+  "old": "CYP3A hydroxylation, then glucuronides.",
+  "new": "CYP3A hydroxylation to 1-hydroxy- and 4-hydroxytriazolam, then glucuronides, **presumably inactive**, excreted mainly in urine.",
+  "why": "Adds the label's statement on metabolite activity.",
+  "evidence": [
+   {
+    "url": "https://labeling.pfizer.com/showlabeling.aspx?id=586",
+    "says": "Hydroxylation to 1-hydroxytriazolam and 4-hydroxytriazolam, then glucuronides; triazolam and metabolites, principally conjugated glucuronides which are presumably inactive, excreted primarily in urine."
+   }
+  ]
+ }
+]
