@@ -206,5 +206,29 @@
  "cg-mn-6": {
   "topic": "monitoring",
   "fact": "Lecanemab needs MRI at 1, 2, 3 and 6 months, and donanemab before infusions 2, 3, 4 and 7."
+ },
+ "su-mn-1": {
+  "topic": "boxed",
+  "fact": "Methadone is boxed for, among other things, life-threatening QT prolongation and respiratory depression, made worse by benzodiazepines and other depressants."
+ },
+ "su-mn-2": {
+  "topic": "use",
+  "fact": "Buprenorphine given before objective withdrawal can precipitate withdrawal."
+ },
+ "su-mn-3": {
+  "topic": "special",
+  "fact": "Naltrexone needs an opioid-free patient, blocks opioid painkillers and leaves tolerance low, so a lapse can be fatal."
+ },
+ "su-mn-4": {
+  "topic": "monitoring",
+  "fact": "Disulfiram needs the patient's full knowledge, at least 12 hours without alcohol and liver tests."
+ },
+ "su-mn-5": {
+  "topic": "emergency",
+  "fact": "Naloxone can wear off before the opioid does, so the person must be watched and the dose repeated if breathing slows again."
+ },
+ "su-mn-6": {
+  "topic": "interactions",
+  "fact": "Stopping smoking raised clozapine levels by a mean of 72%; nicotine replacement does not keep levels down."
  }
 }
