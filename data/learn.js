@@ -38546,6 +38546,3500 @@ window.PD_LEARN = {
      }
     ]
    }
+  },
+  "supplement": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "rxActs": true,
+   "boxed": {
+    "sharedLabel": "No boxed warnings: these are not labelled drugs",
+    "shared": "The lines under 'Exceptions to remember' are warnings, **not boxed warnings**. **None of the 12 entries lists a boxed warning**, because none of these has a US drug label in its supplement form. **No box does not mean no serious risk.** The warnings that matter most are below, not the full lists.",
+    "exceptions": [
+     {
+      "drugs": [
+       "kava"
+      ],
+      "text": "**Severe liver injury**, including liver failure, transplant and death."
+     },
+     {
+      "drugs": [
+       "kratom"
+      ],
+      "text": "**Liver injury**, **dependence and withdrawal**, and seizures. **Breathing depression**, mostly with 7-OH products, high use or other depressants."
+     },
+     {
+      "drugs": [
+       "st-johns-wort"
+      ],
+      "text": "**Treatment failure of other drugs** (transplant rejection, unplanned pregnancy, loss of HIV control, clots) and **serotonin syndrome**, mainly with serotonergic drugs."
+     },
+     {
+      "drugs": [
+       "hydroxytryptophan"
+      ],
+      "text": "**Serotonin syndrome** with serotonergic drugs, especially MAOIs."
+     },
+     {
+      "drugs": [
+       "s-adenosylmethionine"
+      ],
+      "text": "**Mania or hypomania**, mainly in bipolar disorder."
+     },
+     {
+      "drugs": [
+       "ginkgo"
+      ],
+      "text": "**Bleeding**, including in the brain, eye and gut (case reports and monograph); large trials did not show more major bleeding than placebo."
+     },
+     {
+      "drugs": [
+       "omega-3"
+      ],
+      "text": "**Atrial fibrillation** or flutter, and **bleeding**."
+     },
+     {
+      "drugs": [
+       "huperzine-a"
+      ],
+      "text": "A **cholinesterase inhibitor**: do not add it to donepezil, rivastigmine or galantamine."
+     },
+     {
+      "drugs": [
+       "l-methylfolate"
+      ],
+      "text": "**Can hide vitamin B12 deficiency**: blood counts improve while nerve damage continues."
+     },
+     {
+      "drugs": [
+       "ginseng"
+      ],
+      "text": "**Mania and psychosis** (case reports), including with phenelzine."
+     },
+     {
+      "drugs": [
+       "valerian"
+      ],
+      "text": "**Adds to sedatives** and impairs driving."
+     },
+     {
+      "drugs": [
+       "n-acetylcysteine"
+      ],
+      "text": "**Anaphylactoid reactions** with intravenous use; do not use the supplement after a previous allergic-type reaction (this does not mean withholding the antidote in overdose)."
+     }
+    ],
+    "none": [
+     "ginkgo",
+     "ginseng",
+     "kava",
+     "kratom",
+     "st-johns-wort",
+     "valerian",
+     "hydroxytryptophan",
+     "huperzine-a",
+     "s-adenosylmethionine",
+     "l-methylfolate",
+     "n-acetylcysteine",
+     "omega-3"
+    ],
+    "sources": [
+     {
+      "label": "LiverTox, kava",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK548637/"
+     },
+     {
+      "label": "FDA and Kratom (December 2025)",
+      "url": "https://www.fda.gov/news-events/public-health-focus/fda-and-kratom"
+     },
+     {
+      "label": "EMA HMPC monograph, Hypericum perforatum, revision 1 (2022)",
+      "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hypericum-perforatum-l-herba-revision-1_en.pdf"
+     },
+     {
+      "label": "Cochrane: tryptophan and 5-HTP for depression (2002)",
+      "url": "https://www.cochrane.org/evidence/CD003198_tryptophan-and-5-hydroxytryptophan-depression"
+     },
+     {
+      "label": "NCCIH: SAMe in depth (updated 1/2017)",
+      "url": "https://www.nccih.nih.gov/health/sadenosylLmethionine-same-in-depth"
+     },
+     {
+      "label": "EMA HMPC monograph: Ginkgo folium (2015)",
+      "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-ginkgo-biloba-l-folium_en.pdf"
+     },
+     {
+      "label": "Lovaza label, DailyMed (revised 11/2024)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21cfa4ce-0b05-47ed-b268-339eb1b83b75"
+     },
+     {
+      "label": "US phase II trial of huperzine A (Neurology 2011)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3269774/"
+     },
+     {
+      "label": "CANMAT 2023 depression guideline update (Lam et al. 2024)",
+      "url": "https://equallywell.org.au/wp-content/uploads/2025/08/lam-et-al-2024-canadian-network-for-mood-and-anxiety-treatments-canmat-2023-update-on-clinical-guidelines-for.pdf"
+     },
+     {
+      "label": "EMA HMPC monograph: Panax ginseng, revision 1 (2024)",
+      "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-panax-ginseng-camey-radix-revision-1_en.pdf"
+     },
+     {
+      "label": "EMA HMPC monograph, valerian root, revision 1 (2016)",
+      "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-valeriana-officinalis-l-radix_en.pdf"
+     },
+     {
+      "label": "WFSBP/CANMAT nutraceutical guideline (2022), full article",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/15622975.2021.2013041"
+     }
+    ]
+   },
+   "mustKnow": [
+    {
+     "id": "sp-mk-01",
+     "title": "What these products are",
+     "text": "None of the 12 is an FDA-approved drug in supplement form. They are sold as {{dietary supplements}} or, for L-methylfolate, a {{medical food}}. Content and purity can {{vary}}. **Kratom** is {{not lawfully}} marketed as a supplement in the US. **Acetylcysteine** and **omega-3** also have {{prescription}} forms for other uses: paracetamol overdose; {{high triglycerides}}, and, for icosapent ethyl with a maximal statin, fewer cardiovascular events (adults with triglycerides of 150 mg/dL or more plus cardiovascular disease, or diabetes with 2 or more other risk factors).",
+     "drugs": [
+      "ginkgo",
+      "ginseng",
+      "kava",
+      "kratom",
+      "st-johns-wort",
+      "valerian",
+      "hydroxytryptophan",
+      "huperzine-a",
+      "s-adenosylmethionine",
+      "l-methylfolate",
+      "n-acetylcysteine",
+      "omega-3"
+     ],
+     "sources": [
+      {
+       "label": "EMA HMPC monograph: Ginkgo folium (2015)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-ginkgo-biloba-l-folium_en.pdf"
+      },
+      {
+       "label": "EMA HMPC monograph: Panax ginseng, revision 1 (2024)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-panax-ginseng-camey-radix-revision-1_en.pdf"
+      },
+      {
+       "label": "LiverTox, kava",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK548637/"
+      },
+      {
+       "label": "FDA and Kratom (December 2025)",
+       "url": "https://www.fda.gov/news-events/public-health-focus/fda-and-kratom"
+      },
+      {
+       "label": "EMA HMPC monograph, Hypericum perforatum, revision 1 (2022)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hypericum-perforatum-l-herba-revision-1_en.pdf"
+      },
+      {
+       "label": "EMA HMPC monograph, valerian root, revision 1 (2016)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-valeriana-officinalis-l-radix_en.pdf"
+      },
+      {
+       "label": "Cochrane: tryptophan and 5-HTP for depression (2002)",
+       "url": "https://www.cochrane.org/evidence/CD003198_tryptophan-and-5-hydroxytryptophan-depression"
+      },
+      {
+       "label": "US phase II trial of huperzine A (Neurology 2011)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3269774/"
+      },
+      {
+       "label": "NCCIH: SAMe in depth (updated 1/2017)",
+       "url": "https://www.nccih.nih.gov/health/sadenosylLmethionine-same-in-depth"
+      },
+      {
+       "label": "CANMAT 2023 depression guideline update (Lam et al. 2024)",
+       "url": "https://equallywell.org.au/wp-content/uploads/2025/08/lam-et-al-2024-canadian-network-for-mood-and-anxiety-treatments-canmat-2023-update-on-clinical-guidelines-for.pdf"
+      },
+      {
+       "label": "WFSBP/CANMAT nutraceutical guideline (2022), full article",
+       "url": "https://www.tandfonline.com/doi/full/10.1080/15622975.2021.2013041"
+      },
+      {
+       "label": "Lovaza label, DailyMed (revised 11/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21cfa4ce-0b05-47ed-b268-339eb1b83b75"
+      }
+     ]
+    },
+    {
+     "id": "sp-mk-02",
+     "title": "St. John's wort lowers other drugs",
+     "text": "It {{induces}} CYP3A4 and P-glycoprotein. **Contraindicated**: warfarin, {{ciclosporin}} and related drugs, HIV drugs, irinotecan, imatinib and other affected cancer drugs. Apixaban: avoid. Levels fall or may fall: clozapine, quetiapine, {{methadone}}, buprenorphine, some antiseizure drugs; benzodiazepines work less. Hormonal contraception may {{fail}}: advise against combining. If continued, use an {{intrauterine}} method, or add condoms to another hormonal method, during use and {{28 days}} after. Other advice differs: see the study guide.",
+     "drugs": [
+      "st-johns-wort"
+     ],
+     "sources": [
+      {
+       "label": "EMA HMPC monograph, Hypericum perforatum, revision 1 (2022)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hypericum-perforatum-l-herba-revision-1_en.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sp-mk-03",
+     "title": "Serotonin syndrome",
+     "text": "**St. John's wort**: do not combine with {{MAOIs}}, SSRIs, SNRIs, TCAs, buspirone, triptans, tramadol or dextromethorphan. **5-HTP**: {{avoid}} MAOIs; risk with SSRIs, SNRIs, {{clomipramine}}. **SAMe**: possible with serotonergic drugs, MAOIs included; monitor closely. **Kratom** also has {{serotonergic}} actions. **Ginseng, ginkgo, kava, valerian, huperzine A, L-methylfolate, NAC, omega-3**: no adequate data, so {{unknown}}. Serotonin syndrome is an emergency: call for senior help and follow the hospital protocol or poison centre advice.",
+     "drugs": [
+      "hydroxytryptophan",
+      "s-adenosylmethionine",
+      "st-johns-wort",
+      "kratom",
+      "ginseng",
+      "ginkgo",
+      "kava",
+      "valerian",
+      "huperzine-a",
+      "l-methylfolate",
+      "n-acetylcysteine",
+      "omega-3"
+     ],
+     "sources": [
+      {
+       "label": "Cochrane: tryptophan and 5-HTP for depression (2002)",
+       "url": "https://www.cochrane.org/evidence/CD003198_tryptophan-and-5-hydroxytryptophan-depression"
+      },
+      {
+       "label": "NCCIH: SAMe in depth (updated 1/2017)",
+       "url": "https://www.nccih.nih.gov/health/sadenosylLmethionine-same-in-depth"
+      },
+      {
+       "label": "EMA HMPC monograph, Hypericum perforatum, revision 1 (2022)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hypericum-perforatum-l-herba-revision-1_en.pdf"
+      },
+      {
+       "label": "FDA and Kratom (December 2025)",
+       "url": "https://www.fda.gov/news-events/public-health-focus/fda-and-kratom"
+      },
+      {
+       "label": "EMA HMPC monograph: Panax ginseng, revision 1 (2024)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-panax-ginseng-camey-radix-revision-1_en.pdf"
+      },
+      {
+       "label": "EMA HMPC monograph: Ginkgo folium (2015)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-ginkgo-biloba-l-folium_en.pdf"
+      },
+      {
+       "label": "LiverTox, kava",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK548637/"
+      },
+      {
+       "label": "EMA HMPC monograph, valerian root, revision 1 (2016)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-valeriana-officinalis-l-radix_en.pdf"
+      },
+      {
+       "label": "US phase II trial of huperzine A (Neurology 2011)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3269774/"
+      },
+      {
+       "label": "CANMAT 2023 depression guideline update (Lam et al. 2024)",
+       "url": "https://equallywell.org.au/wp-content/uploads/2025/08/lam-et-al-2024-canadian-network-for-mood-and-anxiety-treatments-canmat-2023-update-on-clinical-guidelines-for.pdf"
+      },
+      {
+       "label": "WFSBP/CANMAT nutraceutical guideline (2022), full article",
+       "url": "https://www.tandfonline.com/doi/full/10.1080/15622975.2021.2013041"
+      },
+      {
+       "label": "Lovaza label, DailyMed (revised 11/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21cfa4ce-0b05-47ed-b268-339eb1b83b75"
+      }
+     ]
+    },
+    {
+     "id": "sp-mk-04",
+     "title": "Mania: ask about bipolar disorder",
+     "text": "**SAMe**: mania, mainly in {{bipolar}} disorder; if used there at all, only with close supervision. **St. John's wort**: case reports of mania or worse {{psychosis}}. **Ginseng**: case reports of mania, including with {{phenelzine}}. **5-HTP**: mania reported when added to phenelzine. **L-methylfolate**: {{one}} trial patient withdrew with manic symptoms. Watch {{sleep}} and mood. New mania: call for senior help and follow the hospital protocol or poison centre advice.",
+     "drugs": [
+      "hydroxytryptophan",
+      "ginseng",
+      "l-methylfolate",
+      "s-adenosylmethionine",
+      "st-johns-wort"
+     ],
+     "sources": [
+      {
+       "label": "Cochrane: tryptophan and 5-HTP for depression (2002)",
+       "url": "https://www.cochrane.org/evidence/CD003198_tryptophan-and-5-hydroxytryptophan-depression"
+      },
+      {
+       "label": "EMA HMPC monograph: Panax ginseng, revision 1 (2024)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-panax-ginseng-camey-radix-revision-1_en.pdf"
+      },
+      {
+       "label": "CANMAT 2023 depression guideline update (Lam et al. 2024)",
+       "url": "https://equallywell.org.au/wp-content/uploads/2025/08/lam-et-al-2024-canadian-network-for-mood-and-anxiety-treatments-canmat-2023-update-on-clinical-guidelines-for.pdf"
+      },
+      {
+       "label": "NCCIH: SAMe in depth (updated 1/2017)",
+       "url": "https://www.nccih.nih.gov/health/sadenosylLmethionine-same-in-depth"
+      },
+      {
+       "label": "EMA HMPC monograph, Hypericum perforatum, revision 1 (2022)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hypericum-perforatum-l-herba-revision-1_en.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sp-mk-05",
+     "title": "Liver injury",
+     "text": "**Kava**: liver injury, usually {{2-24 weeks}} after starting; liver {{failure}}, transplant and death are reported. **Kratom**: usually {{1-8 weeks}}, mainly {{cholestatic}}. **Valerian**: rare, usually 3-12 weeks, mostly {{mixed}} products. **Ginseng** (rare), **huperzine A**: reported. **St. John's wort**: unlikely from the herb. **5-HTP, ginkgo, L-methylfolate, SAMe**: no adequate data, so unknown. Jaundice, or on kava nausea or unusual tiredness: stop at once; do not restart kava after injury. {{Urgent}}: call for senior help and follow the hospital protocol or poison centre advice.",
+     "drugs": [
+      "ginseng",
+      "huperzine-a",
+      "kava",
+      "kratom",
+      "valerian",
+      "st-johns-wort",
+      "hydroxytryptophan",
+      "ginkgo",
+      "l-methylfolate",
+      "s-adenosylmethionine"
+     ],
+     "sources": [
+      {
+       "label": "EMA HMPC monograph: Panax ginseng, revision 1 (2024)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-panax-ginseng-camey-radix-revision-1_en.pdf"
+      },
+      {
+       "label": "US phase II trial of huperzine A (Neurology 2011)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3269774/"
+      },
+      {
+       "label": "LiverTox, kava",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK548637/"
+      },
+      {
+       "label": "FDA and Kratom (December 2025)",
+       "url": "https://www.fda.gov/news-events/public-health-focus/fda-and-kratom"
+      },
+      {
+       "label": "EMA HMPC monograph, valerian root, revision 1 (2016)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-valeriana-officinalis-l-radix_en.pdf"
+      },
+      {
+       "label": "EMA HMPC monograph, Hypericum perforatum, revision 1 (2022)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hypericum-perforatum-l-herba-revision-1_en.pdf"
+      },
+      {
+       "label": "Cochrane: tryptophan and 5-HTP for depression (2002)",
+       "url": "https://www.cochrane.org/evidence/CD003198_tryptophan-and-5-hydroxytryptophan-depression"
+      },
+      {
+       "label": "EMA HMPC monograph: Ginkgo folium (2015)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-ginkgo-biloba-l-folium_en.pdf"
+      },
+      {
+       "label": "CANMAT 2023 depression guideline update (Lam et al. 2024)",
+       "url": "https://equallywell.org.au/wp-content/uploads/2025/08/lam-et-al-2024-canadian-network-for-mood-and-anxiety-treatments-canmat-2023-update-on-clinical-guidelines-for.pdf"
+      },
+      {
+       "label": "NCCIH: SAMe in depth (updated 1/2017)",
+       "url": "https://www.nccih.nih.gov/health/sadenosylLmethionine-same-in-depth"
+      }
+     ]
+    },
+    {
+     "id": "sp-mk-06",
+     "title": "Bleeding, surgery and heart rhythm",
+     "text": "**Ginkgo** and **omega-3** can cause {{bleeding}}; take care with anticoagulants and {{antiplatelets}}. Omega-3 also raises {{atrial fibrillation}} risk, more above {{1 g}} a day. Rated low for bleeding: **ginseng**, **NAC**, **St. John's wort**. **Surgery**: ginkgo, stop {{3 to 4 days}} before (EU monograph); St. John's wort, UK product advice is {{10 days}}; NAC, tell the {{surgeon}}; omega-3, ask about plans. Other bodies advise longer (the surgery section of the study guide shows both); tell the anaesthetist early.",
+     "drugs": [
+      "ginkgo",
+      "omega-3",
+      "ginseng",
+      "n-acetylcysteine",
+      "st-johns-wort"
+     ],
+     "sources": [
+      {
+       "label": "EMA HMPC monograph: Ginkgo folium (2015)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-ginkgo-biloba-l-folium_en.pdf"
+      },
+      {
+       "label": "Lovaza label, DailyMed (revised 11/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21cfa4ce-0b05-47ed-b268-339eb1b83b75"
+      },
+      {
+       "label": "EMA HMPC monograph: Panax ginseng, revision 1 (2024)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-panax-ginseng-camey-radix-revision-1_en.pdf"
+      },
+      {
+       "label": "WFSBP/CANMAT nutraceutical guideline (2022), full article",
+       "url": "https://www.tandfonline.com/doi/full/10.1080/15622975.2021.2013041"
+      },
+      {
+       "label": "EMA HMPC monograph, Hypericum perforatum, revision 1 (2022)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hypericum-perforatum-l-herba-revision-1_en.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sp-mk-07",
+     "title": "Kratom",
+     "text": "{{Opioid}}-like and stimulant effects. Dependence, {{withdrawal}}, seizures and liver injury. {{Breathing}} depression, mostly with {{7-OH}} products, high use or other depressants. Overdose is an emergency: airway and breathing first, give {{naloxone}} (reversal may be partial), call for senior help and follow the hospital protocol or poison centre advice. Ask why it is taken. US, from 9 December 2026: concentrated 7-OH is temporarily {{Schedule I}}; leaf and mitragynine are not federally scheduled, and state laws differ.",
+     "drugs": [
+      "kratom"
+     ],
+     "sources": [
+      {
+       "label": "FDA and Kratom (December 2025)",
+       "url": "https://www.fda.gov/news-events/public-health-focus/fda-and-kratom"
+      },
+      {
+       "label": "Federal Register page for the same order (state laws)",
+       "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24914/schedules-of-controlled-substances-temporary-placement-of-7-hydroxymitragynine-and-mitragynine"
+      }
+     ]
+    },
+    {
+     "id": "sp-mk-08",
+     "title": "What has some support",
+     "text": "**St. John's wort**: CANMAT 2023 {{first-line}} for mild, second-line for moderate depression (guidelines differ: see the study guide); no data for maintenance or severe depression. **L-methylfolate**: {{add-on}} only, second line (mild to moderate). **SAMe**: weak, mixed evidence; {{third-line}} add-on (mild to moderate). **Omega-3**: {{EPA}}-rich add-on; guidelines {{disagree}} on its strength. **NAC**: best evidence in adult {{trichotillomania}} (one small trial); elsewhere weak, mixed or not supported.",
+     "drugs": [
+      "st-johns-wort",
+      "l-methylfolate",
+      "s-adenosylmethionine",
+      "omega-3",
+      "n-acetylcysteine"
+     ],
+     "sources": [
+      {
+       "label": "EMA HMPC monograph, Hypericum perforatum, revision 1 (2022)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hypericum-perforatum-l-herba-revision-1_en.pdf"
+      },
+      {
+       "label": "CANMAT 2023 depression guideline update (Lam et al. 2024)",
+       "url": "https://equallywell.org.au/wp-content/uploads/2025/08/lam-et-al-2024-canadian-network-for-mood-and-anxiety-treatments-canmat-2023-update-on-clinical-guidelines-for.pdf"
+      },
+      {
+       "label": "NCCIH: SAMe in depth (updated 1/2017)",
+       "url": "https://www.nccih.nih.gov/health/sadenosylLmethionine-same-in-depth"
+      },
+      {
+       "label": "Lovaza label, DailyMed (revised 11/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21cfa4ce-0b05-47ed-b268-339eb1b83b75"
+      },
+      {
+       "label": "WFSBP/CANMAT nutraceutical guideline (2022), full article",
+       "url": "https://www.tandfonline.com/doi/full/10.1080/15622975.2021.2013041"
+      }
+     ]
+    },
+    {
+     "id": "sp-mk-09",
+     "title": "What is not supported",
+     "text": "**Kava** for {{generalised anxiety}} disorder. **Valerian** for chronic {{insomnia}} or anxiety disorders. **Ginkgo** to {{prevent}} dementia; NICE advises against {{herbal}} formulations for dementia. **Ginseng** for {{depression}}. **Huperzine A** for Alzheimer disease is not established, and it must not be added to {{donepezil}}, rivastigmine or galantamine.",
+     "drugs": [
+      "kava",
+      "valerian",
+      "ginkgo",
+      "ginseng",
+      "huperzine-a"
+     ],
+     "sources": [
+      {
+       "label": "LiverTox, kava",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK548637/"
+      },
+      {
+       "label": "EMA HMPC monograph, valerian root, revision 1 (2016)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-valeriana-officinalis-l-radix_en.pdf"
+      },
+      {
+       "label": "EMA HMPC monograph: Ginkgo folium (2015)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-ginkgo-biloba-l-folium_en.pdf"
+      },
+      {
+       "label": "EMA HMPC monograph: Panax ginseng, revision 1 (2024)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-panax-ginseng-camey-radix-revision-1_en.pdf"
+      },
+      {
+       "label": "US phase II trial of huperzine A (Neurology 2011)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3269774/"
+      },
+      {
+       "label": "NICE NG97 dementia guideline, recommendation 1.4.6",
+       "url": "https://www.nice.org.uk/guidance/ng97/resources/AD-assessment-management-and-support-for-people-living-with-AD-and-their-carers-pdf-1837760199109"
+      }
+     ]
+    },
+    {
+     "id": "sp-mk-10",
+     "title": "Sedating products",
+     "text": "**Kava**, **valerian** and **kratom** add to sedation: with {{alcohol}}, {{benzodiazepines}} and other depressants, avoid. With kratom the danger is {{breathing}} depression. Kava and valerian impair {{driving}}. Before anaesthesia, tell the {{anaesthetist}}. Valerian after long use: do not stop {{abruptly}}.",
+     "drugs": [
+      "kava",
+      "kratom",
+      "valerian"
+     ],
+     "sources": [
+      {
+       "label": "LiverTox, kava",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK548637/"
+      },
+      {
+       "label": "FDA and Kratom (December 2025)",
+       "url": "https://www.fda.gov/news-events/public-health-focus/fda-and-kratom"
+      },
+      {
+       "label": "EMA HMPC monograph, valerian root, revision 1 (2016)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-valeriana-officinalis-l-radix_en.pdf"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "label": "Serotonin syndrome warning",
+     "drugs": [
+      "hydroxytryptophan",
+      "s-adenosylmethionine",
+      "st-johns-wort"
+     ]
+    },
+    {
+     "label": "Mania or manic symptoms reported",
+     "drugs": [
+      "hydroxytryptophan",
+      "ginseng",
+      "l-methylfolate",
+      "s-adenosylmethionine",
+      "st-johns-wort"
+     ]
+    },
+    {
+     "label": "Liver injury warned of or reported",
+     "drugs": [
+      "ginseng",
+      "huperzine-a",
+      "kava",
+      "kratom",
+      "valerian"
+     ]
+    },
+    {
+     "label": "Rated moderate for bleeding",
+     "drugs": [
+      "ginkgo",
+      "omega-3"
+     ]
+    },
+    {
+     "label": "Sedating: avoid other sedatives",
+     "drugs": [
+      "kava",
+      "kratom",
+      "valerian"
+     ]
+    },
+    {
+     "label": "Also a prescription product, for another use",
+     "drugs": [
+      "n-acetylcysteine",
+      "omega-3"
+     ]
+    },
+    {
+     "label": "Rated high for drug interactions",
+     "drugs": [
+      "kava",
+      "kratom",
+      "st-johns-wort"
+     ]
+    }
+   ],
+   "familyRule": "These 12 do not share one action: learn each by its main risk and its evidence. **Herbs**: St. John's wort (interactions), kava (liver), kratom (opioid-like; dependence and breathing), ginkgo (bleeding), ginseng (insomnia, mania), valerian (sedation). **Other supplements**: 5-HTP (serotonin), SAMe (mania), huperzine A (cholinesterase). **Medical foods and adjuncts**: L-methylfolate (the one medical food; B12), N-acetylcysteine and omega-3 (supplements that also exist as prescription products). Natural does not mean safe.",
+   "receptors": [
+    {
+     "target": "Acetylcholinesterase enzyme (inhibited)",
+     "effect": "More acetylcholine; nausea and sweating, and cholinergic poisoning in overdose",
+     "dim": null,
+     "note": "Huperzine A.",
+     "sources": [
+      {
+       "label": "US phase II trial of huperzine A (Neurology 2011)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3269774/"
+      }
+     ]
+    },
+    {
+     "target": "Mu-opioid receptors (partial agonist)",
+     "effect": "Opioid-like effects, dependence and breathing depression",
+     "dim": null,
+     "note": "Mitragynine and 7-OH in kratom, which also has adrenergic and serotonergic actions.",
+     "sources": [
+      {
+       "label": "FDA and Kratom (December 2025)",
+       "url": "https://www.fda.gov/news-events/public-health-focus/fda-and-kratom"
+      }
+     ]
+    },
+    {
+     "target": "Serotonin synthesis (precursor supplied)",
+     "effect": "More serotonin in brain and body; serotonin syndrome risk with serotonergic drugs",
+     "dim": null,
+     "note": "5-HTP skips the rate-limiting step.",
+     "sources": [
+      {
+       "label": "Cochrane: tryptophan and 5-HTP for depression (2002)",
+       "url": "https://www.cochrane.org/evidence/CD003198_tryptophan-and-5-hydroxytryptophan-depression"
+      }
+     ]
+    },
+    {
+     "target": "Pregnane X receptor (switched on)",
+     "effect": "CYP3A4 and P-glycoprotein are induced, so many other drugs fall",
+     "dim": null,
+     "note": "Hyperforin in St. John's wort.",
+     "sources": [
+      {
+       "label": "EMA HMPC monograph, Hypericum perforatum, revision 1 (2022)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hypericum-perforatum-l-herba-revision-1_en.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Platelet aggregation (reduced)",
+     "effect": "Bleeding risk",
+     "dim": null,
+     "note": "Ginkgo extract; its overall mechanism is not established.",
+     "sources": [
+      {
+       "label": "EMA HMPC monograph: Ginkgo folium (2015)",
+       "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-ginkgo-biloba-l-folium_en.pdf"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "sp-q-01",
+     "pool": "pre",
+     "topic": "Legal status: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "Which of these is not lawfully marketed as a dietary supplement in the US?",
+     "options": [
+      {
+       "t": "Kava kava",
+       "drug": "kava"
+      },
+      {
+       "t": "Kratom",
+       "drug": "kratom"
+      },
+      {
+       "t": "Valerian",
+       "drug": "valerian"
+      },
+      {
+       "t": "Ginseng",
+       "drug": "ginseng"
+      }
+     ],
+     "answer": 1,
+     "why": "It is sold as a supplement but not lawfully marketed as one.",
+     "whyNot": [
+      "It is sold as a dietary supplement, despite FDA liver warnings.",
+      "",
+      "It is described as a herbal dietary supplement.",
+      "It is a root supplement, not an FDA-approved drug."
+     ],
+     "from": [
+      "kratom",
+      "kava",
+      "valerian",
+      "ginseng"
+     ],
+     "mk": "sp-mk-01"
+    },
+    {
+     "id": "sp-q-02",
+     "pool": "pre",
+     "topic": "Interactions: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "What does St. John's wort do to the levels of many other drugs?",
+     "options": [
+      {
+       "t": "Raises them"
+      },
+      {
+       "t": "Leaves them alone"
+      },
+      {
+       "t": "Lowers them"
+      },
+      {
+       "t": "Delays their peak"
+      }
+     ],
+     "answer": 2,
+     "why": "It induces CYP3A4 and P-glycoprotein, among others.",
+     "whyNot": [
+      "Levels rise again after it is stopped, not while it is taken.",
+      "Products with very little hyperforin showed no relevant interactions in one review, but content is often unknown.",
+      "",
+      "The entry describes enzyme induction, not delayed absorption."
+     ],
+     "from": [
+      "st-johns-wort"
+     ],
+     "mk": "sp-mk-02"
+    },
+    {
+     "id": "sp-q-03",
+     "pool": "pre",
+     "topic": "Evidence: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "Which of these is supported for mild to moderate depression?",
+     "options": [
+      {
+       "t": "Valerian",
+       "drug": "valerian"
+      },
+      {
+       "t": "Ginseng",
+       "drug": "ginseng"
+      },
+      {
+       "t": "Kava kava",
+       "drug": "kava"
+      },
+      {
+       "t": "St. John's wort",
+       "drug": "st-johns-wort"
+      }
+     ],
+     "answer": 3,
+     "why": "WFSBP/CANMAT 2022 and CANMAT 2023.",
+     "whyNot": [
+      "Its evidence is weak; it is not supported for insomnia or anxiety disorders.",
+      "It is not supported for depression.",
+      "It is not supported for generalised anxiety disorder.",
+      ""
+     ],
+     "from": [
+      "st-johns-wort",
+      "valerian",
+      "ginseng",
+      "kava"
+     ],
+     "mk": "sp-mk-08"
+    },
+    {
+     "id": "sp-q-04",
+     "pool": "pre",
+     "topic": "Trial dose units: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "The trial doses of which of these are counted in micrograms?",
+     "options": [
+      {
+       "t": "Huperzine A",
+       "drug": "huperzine-a"
+      },
+      {
+       "t": "Ginkgo biloba",
+       "drug": "ginkgo"
+      },
+      {
+       "t": "Ginseng",
+       "drug": "ginseng"
+      },
+      {
+       "t": "S-adenosyl-L-methionine",
+       "drug": "s-adenosylmethionine"
+      }
+     ],
+     "answer": 0,
+     "why": "0.2 mg is 200 micrograms; a mix-up of units matters.",
+     "whyNot": [
+      "",
+      "Its studied extract is 240 mg a day.",
+      "The EU monograph gives the white root powder in milligrams, 600 to 2000 a day.",
+      "Oral trials usually aimed at 1,600 mg a day."
+     ],
+     "from": [
+      "huperzine-a",
+      "ginkgo",
+      "ginseng",
+      "s-adenosylmethionine"
+     ],
+     "mk": "sp-mk-09"
+    },
+    {
+     "id": "sp-q-05",
+     "pool": "pre",
+     "topic": "Before starting: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "Before SAMe is used, what should be screened for?",
+     "options": [
+      {
+       "t": "Seizure history"
+      },
+      {
+       "t": "Bipolar disorder"
+      },
+      {
+       "t": "Shellfish allergy"
+      },
+      {
+       "t": "Peptic ulcer history"
+      }
+     ],
+     "answer": 1,
+     "why": "SAMe can trigger mania.",
+     "whyNot": [
+      "That is on the ginkgo monitoring list.",
+      "",
+      "That is a caution for omega-3.",
+      "That is on the acetylcysteine monitoring list."
+     ],
+     "from": [
+      "s-adenosylmethionine",
+      "ginkgo",
+      "omega-3",
+      "n-acetylcysteine"
+     ],
+     "mk": "sp-mk-04"
+    },
+    {
+     "id": "sp-q-06",
+     "pool": "post",
+     "topic": "Prescription forms: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "Which pair also exists as prescription products for other uses?",
+     "options": [
+      {
+       "t": "Kava and valerian"
+      },
+      {
+       "t": "Ginkgo and ginseng"
+      },
+      {
+       "t": "NAC and omega-3"
+      },
+      {
+       "t": "SAMe and 5-HTP"
+      }
+     ],
+     "answer": 2,
+     "why": "Acetylcysteine for paracetamol overdose; omega-3 products for high triglycerides, and icosapent ethyl also, with a maximal statin, to lower cardiovascular events in adults with triglycerides of 150 mg/dL or more plus cardiovascular disease, or diabetes with 2 or more other risk factors.",
+     "whyNot": [
+      "Both are herbal supplements; no prescription product is described.",
+      "Both are supplements; no prescription product is described.",
+      "",
+      "Both are dietary supplements; no prescription product is described."
+     ],
+     "from": [
+      "n-acetylcysteine",
+      "omega-3",
+      "kava",
+      "valerian",
+      "ginkgo",
+      "ginseng",
+      "s-adenosylmethionine",
+      "hydroxytryptophan"
+     ],
+     "mk": "sp-mk-01"
+    },
+    {
+     "id": "sp-q-07",
+     "pool": "post",
+     "topic": "Contraception: Supplements, medical foods and herbs",
+     "kind": "case",
+     "stem": "A woman on the combined pill wants to take St. John's wort. What does the entry advise?",
+     "options": [
+      {
+       "t": "Take the two hours apart"
+      },
+      {
+       "t": "Add condoms only while taking it"
+      },
+      {
+       "t": "Rely on an implant instead"
+      },
+      {
+       "t": "Advise against combining"
+      }
+     ],
+     "answer": 3,
+     "why": "Hormonal contraceptives may fail. If it is continued, use an intrauterine method, or add condoms to another hormonal method during use and for 28 days after.",
+     "whyNot": [
+      "Spacing does not undo enzyme induction; a 2-hour gap is the advice for oral antibiotics with acetylcysteine.",
+      "If it is continued with a hormonal method, condoms are needed during use and for 28 days after.",
+      "Unplanned pregnancies are reported with implants too.",
+      ""
+     ],
+     "from": [
+      "st-johns-wort",
+      "n-acetylcysteine"
+     ],
+     "mk": "sp-mk-02"
+    },
+    {
+     "id": "sp-q-08",
+     "pool": "post",
+     "topic": "Serotonin syndrome: Supplements, medical foods and herbs",
+     "kind": "case",
+     "stem": "A man on an MAOI asks about supplements. Which carries a serotonin syndrome warning with MAOIs?",
+     "options": [
+      {
+       "t": "5-Hydroxytryptophan",
+       "drug": "hydroxytryptophan"
+      },
+      {
+       "t": "Ginkgo biloba",
+       "drug": "ginkgo"
+      },
+      {
+       "t": "Omega-3 fatty acids",
+       "drug": "omega-3"
+      },
+      {
+       "t": "Huperzine A",
+       "drug": "huperzine-a"
+      }
+     ],
+     "answer": 0,
+     "why": "MAOIs: avoid, because of serotonin syndrome. If it occurs it is an emergency: call for senior help and follow the hospital protocol or poison centre advice.",
+     "whyNot": [
+      "",
+      "Its entry has no adequate data on serotonin syndrome: unknown, not safe.",
+      "Its entry has no adequate data on serotonin syndrome: unknown, not safe.",
+      "Its entry has no adequate data on serotonin syndrome: unknown, not safe."
+     ],
+     "from": [
+      "hydroxytryptophan",
+      "ginkgo",
+      "omega-3",
+      "huperzine-a"
+     ],
+     "mk": "sp-mk-03"
+    },
+    {
+     "id": "sp-q-09",
+     "pool": "post",
+     "topic": "Mania: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "Mania in people taking phenelzine is reported with which of these?",
+     "options": [
+      {
+       "t": "Ginkgo biloba",
+       "drug": "ginkgo"
+      },
+      {
+       "t": "Ginseng",
+       "drug": "ginseng"
+      },
+      {
+       "t": "Valerian",
+       "drug": "valerian"
+      },
+      {
+       "t": "Omega-3 fatty acids",
+       "drug": "omega-3"
+      }
+     ],
+     "answer": 1,
+     "why": "It is also reported with 5-HTP added to phenelzine.",
+     "whyNot": [
+      "Its entry has no adequate data on mania: unknown, not ruled out.",
+      "",
+      "Its entry has no adequate data on mania: unknown, not ruled out.",
+      "Its entry has no adequate data on mania either way: unknown, not ruled out."
+     ],
+     "from": [
+      "ginseng",
+      "ginkgo",
+      "valerian",
+      "omega-3",
+      "hydroxytryptophan"
+     ],
+     "mk": "sp-mk-04"
+    },
+    {
+     "id": "sp-q-10",
+     "pool": "post",
+     "topic": "Liver timing: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "When does liver injury from kava usually appear?",
+     "options": [
+      {
+       "t": "1-8 weeks"
+      },
+      {
+       "t": "3-12 weeks"
+      },
+      {
+       "t": "2-24 weeks"
+      },
+      {
+       "t": "1-2 years"
+      }
+     ],
+     "answer": 2,
+     "why": "Counted from starting.",
+     "whyNot": [
+      "That is the usual timing for kratom.",
+      "That is the usual timing for valerian.",
+      "",
+      "No entry gives this timing."
+     ],
+     "from": [
+      "kava",
+      "kratom",
+      "valerian"
+     ],
+     "mk": "sp-mk-05"
+    },
+    {
+     "id": "sp-q-11",
+     "pool": "post",
+     "topic": "Heart rhythm: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "Besides bleeding, which serious risk is raised by omega-3?",
+     "options": [
+      {
+       "t": "Eosinophilia-myalgia"
+      },
+      {
+       "t": "QT prolongation"
+      },
+      {
+       "t": "Slow heart rate"
+      },
+      {
+       "t": "Atrial fibrillation"
+      }
+     ],
+     "answer": 3,
+     "why": "Higher above 1 g a day than at 1 g or less.",
+     "whyNot": [
+      "That illness was tied to contaminated L-tryptophan; an impurity was also reported in some 5-HTP products.",
+      "That is in case reports with kratom.",
+      "That is reported with huperzine A.",
+      ""
+     ],
+     "from": [
+      "omega-3",
+      "hydroxytryptophan",
+      "kratom",
+      "huperzine-a"
+     ],
+     "mk": "sp-mk-06"
+    },
+    {
+     "id": "sp-q-12",
+     "pool": "post",
+     "topic": "Kratom overdose: Supplements, medical foods and herbs",
+     "kind": "case",
+     "stem": "A man who uses kratom is breathing very slowly. With airway support, what does the entry say to give?",
+     "options": [
+      {
+       "t": "Naloxone"
+      },
+      {
+       "t": "Vitamin B6"
+      },
+      {
+       "t": "Acetylcysteine"
+      },
+      {
+       "t": "No drug at all"
+      }
+     ],
+     "answer": 0,
+     "why": "Reversal may be partial. Call for senior help and follow the hospital protocol or poison centre advice.",
+     "whyNot": [
+      "",
+      "That is the main treatment for ginkgo seed poisoning.",
+      "That is the antidote for paracetamol overdose.",
+      "The entry says to give naloxone even though reversal may be partial."
+     ],
+     "from": [
+      "kratom",
+      "ginkgo",
+      "n-acetylcysteine"
+     ],
+     "mk": "sp-mk-07"
+    },
+    {
+     "id": "sp-q-13",
+     "pool": "post",
+     "topic": "NAC evidence: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "Where is the best psychiatric evidence for N-acetylcysteine?",
+     "options": [
+      {
+       "t": "Cannabis use disorder"
+      },
+      {
+       "t": "Trichotillomania"
+      },
+      {
+       "t": "Bipolar depression"
+      },
+      {
+       "t": "Obsessive-compulsive disorder"
+      }
+     ],
+     "answer": 1,
+     "why": "In adults, from one small trial; no clear benefit at ages 8 to 17.",
+     "whyNot": [
+      "Not supported; adults showed no effect.",
+      "",
+      "Not supported on balance.",
+      "The evidence is weak or mixed."
+     ],
+     "from": [
+      "n-acetylcysteine"
+     ],
+     "mk": "sp-mk-08"
+    },
+    {
+     "id": "sp-q-14",
+     "pool": "post",
+     "topic": "Combinations: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "Which of these should not have huperzine A added to it?",
+     "options": [
+      {
+       "t": "Warfarin"
+      },
+      {
+       "t": "Lithium"
+      },
+      {
+       "t": "Donepezil"
+      },
+      {
+       "t": "Clozapine"
+      }
+     ],
+     "answer": 2,
+     "why": "Same action: additive cholinergic effects are expected.",
+     "whyNot": [
+      "No adequate data with huperzine A: unknown, not safe.",
+      "No adequate data with huperzine A: unknown, not safe.",
+      "",
+      "No adequate data with huperzine A: unknown, not safe."
+     ],
+     "from": [
+      "huperzine-a"
+     ],
+     "mk": "sp-mk-09"
+    },
+    {
+     "id": "sp-q-15",
+     "pool": "post",
+     "topic": "Sedation: Supplements, medical foods and herbs",
+     "kind": "case",
+     "stem": "A man takes valerian at night. Which of these does the entry say to avoid with it?",
+     "options": [
+      {
+       "t": "Levodopa"
+      },
+      {
+       "t": "Carbidopa"
+      },
+      {
+       "t": "Methotrexate"
+      },
+      {
+       "t": "Benzodiazepines"
+      }
+     ],
+     "answer": 3,
+     "why": "Added sedation, as with alcohol, opioids and barbiturates.",
+     "whyNot": [
+      "It may work less well with kava or SAMe.",
+      "It raises 5-HTP levels.",
+      "Check before combining it with L-methylfolate.",
+      ""
+     ],
+     "from": [
+      "valerian",
+      "kava",
+      "s-adenosylmethionine",
+      "hydroxytryptophan",
+      "l-methylfolate"
+     ],
+     "mk": "sp-mk-10"
+    },
+    {
+     "id": "sp-q-16",
+     "pool": "retest",
+     "topic": "Guideline line: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "How does CANMAT 2023 place L-methylfolate in major depression?",
+     "options": [
+      {
+       "t": "Second-line add-on"
+      },
+      {
+       "t": "Third-line add-on"
+      },
+      {
+       "t": "First line by itself"
+      },
+      {
+       "t": "No guideline found"
+      }
+     ],
+     "answer": 0,
+     "why": "With an antidepressant, mild to moderate; the effect is small.",
+     "whyNot": [
+      "",
+      "That is SAMe; omega-3 is also third line, for mild depression only.",
+      "That is St. John's wort, for mild episodes.",
+      "That is the case for 5-HTP."
+     ],
+     "from": [
+      "l-methylfolate",
+      "s-adenosylmethionine",
+      "omega-3",
+      "st-johns-wort",
+      "hydroxytryptophan"
+     ],
+     "mk": "sp-mk-08"
+    },
+    {
+     "id": "sp-q-17",
+     "pool": "retest",
+     "topic": "Surgery: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "How long before surgery does the EU monograph stop ginkgo?",
+     "options": [
+      {
+       "t": "10 days"
+      },
+      {
+       "t": "3 to 4 days"
+      },
+      {
+       "t": "28 days"
+      },
+      {
+       "t": "2 hours"
+      }
+     ],
+     "answer": 1,
+     "why": "Because of bleeding. Other bodies advise longer (the surgery section of the study guide shows both); tell the anaesthetist early.",
+     "whyNot": [
+      "UK product advice for St. John's wort is 10 days.",
+      "",
+      "28 days is how long condoms continue after St. John's wort.",
+      "This is far too short; 2 hours is the antibiotic gap with acetylcysteine."
+     ],
+     "from": [
+      "ginkgo",
+      "st-johns-wort",
+      "n-acetylcysteine"
+     ],
+     "mk": "sp-mk-06"
+    },
+    {
+     "id": "sp-q-18",
+     "pool": "retest",
+     "topic": "US status: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "Under the US temporary order of December 2026, what is in Schedule I?",
+     "options": [
+      {
+       "t": "All kratom leaf"
+      },
+      {
+       "t": "Mitragynine itself"
+      },
+      {
+       "t": "Concentrated 7-OH"
+      },
+      {
+       "t": "No kratom product"
+      }
+     ],
+     "answer": 2,
+     "why": "Also mitragynine pseudoindoxyl, above the stated limits.",
+     "whyNot": [
+      "Leaf is not federally scheduled; state laws differ.",
+      "Mitragynine is not federally scheduled.",
+      "",
+      "Concentrated 7-hydroxymitragynine products are covered."
+     ],
+     "from": [
+      "kratom"
+     ],
+     "mk": "sp-mk-07"
+    },
+    {
+     "id": "sp-q-19",
+     "pool": "retest",
+     "topic": "Liver pattern: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "How is liver injury from kratom mainly described?",
+     "options": [
+      {
+       "t": "Mainly hepatocellular"
+      },
+      {
+       "t": "Mainly fatty liver"
+      },
+      {
+       "t": "Mainly vascular"
+      },
+      {
+       "t": "Mainly cholestatic"
+      }
+     ],
+     "answer": 3,
+     "why": "With jaundice; rare, but transplants are reported.",
+     "whyNot": [
+      "The entry describes a mainly cholestatic injury.",
+      "The entry describes a mainly cholestatic injury.",
+      "The entry describes a mainly cholestatic injury.",
+      ""
+     ],
+     "from": [
+      "kratom"
+     ],
+     "mk": "sp-mk-05"
+    },
+    {
+     "id": "sp-q-20",
+     "pool": "retest",
+     "topic": "Studied dose: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "For the depression add-on, what daily amount of EPA does ISNPR 2019 describe?",
+     "options": [
+      {
+       "t": "1 to 2 g"
+      },
+      {
+       "t": "4 to 6 g"
+      },
+      {
+       "t": "0.1 to 0.2 g"
+      },
+      {
+       "t": "5 to 10 g"
+      }
+     ],
+     "answer": 0,
+     "why": "Pure EPA, or EPA:DHA above 2:1, for at least 8 weeks.",
+     "whyNot": [
+      "",
+      "4 g of product a day is the prescription triglyceride dose, not a psychiatric one.",
+      "This is below the at least 1 g of EPA that ISNPR names.",
+      "FDA considers up to 5 g a day of EPA plus DHA safe when used as directed; this goes past it."
+     ],
+     "from": [
+      "omega-3"
+     ],
+     "mk": "sp-mk-08"
+    },
+    {
+     "id": "sp-q-21",
+     "pool": "retest",
+     "topic": "Stopping: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "About a week after St. John's wort is stopped, what happens to interacting drugs?",
+     "options": [
+      {
+       "t": "Their levels fall more"
+      },
+      {
+       "t": "Their levels rise"
+      },
+      {
+       "t": "Their levels stay put"
+      },
+      {
+       "t": "Their half-lives shorten"
+      }
+     ],
+     "answer": 1,
+     "why": "Recheck doses and levels.",
+     "whyNot": [
+      "Levels fall while the herb is inducing enzymes.",
+      "",
+      "Induction wears off, so levels change.",
+      "Induction shortens exposure during use; it wears off after stopping."
+     ],
+     "from": [
+      "st-johns-wort"
+     ],
+     "mk": "sp-mk-02"
+    },
+    {
+     "id": "sp-q-22",
+     "pool": "retest",
+     "topic": "Dementia: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "What does the ginkgo entry say about preventing dementia?",
+     "options": [
+      {
+       "t": "Weakly recommended"
+      },
+      {
+       "t": "Accepted in the EU"
+      },
+      {
+       "t": "Not supported"
+      },
+      {
+       "t": "Positive in two trials"
+      }
+     ],
+     "answer": 2,
+     "why": "GEM and GuidAge were negative.",
+     "whyNot": [
+      "That is ginkgo as an add-on for negative symptoms of schizophrenia.",
+      "The EU monograph accepts it in mild dementia, not for prevention.",
+      "",
+      "The two large prevention trials were negative."
+     ],
+     "from": [
+      "ginkgo"
+     ],
+     "mk": "sp-mk-09"
+    },
+    {
+     "id": "sp-q-23",
+     "pool": "retest",
+     "topic": "Pregnancy: Supplements, medical foods and herbs",
+     "kind": "fact",
+     "stem": "Which of these is contraindicated in pregnancy by its EU monograph?",
+     "options": [
+      {
+       "t": "Ginseng",
+       "drug": "ginseng"
+      },
+      {
+       "t": "Valerian",
+       "drug": "valerian"
+      },
+      {
+       "t": "Kava kava",
+       "drug": "kava"
+      },
+      {
+       "t": "Ginkgo biloba",
+       "drug": "ginkgo"
+      }
+     ],
+     "answer": 3,
+     "why": "Bleeding and early labour are concerns.",
+     "whyNot": [
+      "It is not recommended; safety is not established.",
+      "It is not recommended; safety is not established.",
+      "Its entry says avoid; there is no EU monograph.",
+      ""
+     ],
+     "from": [
+      "ginkgo",
+      "ginseng",
+      "valerian",
+      "kava"
+     ],
+     "mk": "sp-mk-06"
+    }
+   ],
+   "monitoring": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "tracks": [
+     {
+      "id": "ask",
+      "label": "Any supplement",
+      "title": "When a patient takes any supplement",
+      "steps": [
+       {
+        "when": "Ask by name",
+        "what": "**Supplements, teas, drinks and shots**, at intake and before any new prescription; kratom and 7-OH by name"
+       },
+       {
+        "when": "Product",
+        "what": "**Brand, species or extract and amount**: content varies. Watch for mixtures"
+       },
+       {
+        "when": "Why",
+        "what": "**Ask why** it is taken, and look for the problem behind it, such as insomnia or anxiety"
+       },
+       {
+        "when": "Mood",
+        "what": "**Ask about mood and suicidal thoughts** when a product is taken for low mood"
+       },
+       {
+        "when": "Medicines",
+        "what": "**Full list**, including contraception, anticoagulants and antidepressants"
+       },
+       {
+        "when": "History",
+        "what": "**Bipolar disorder**, bleeding risk, liver disease, seizures, pregnancy or breastfeeding"
+       },
+       {
+        "when": "Surgery",
+        "what": "**Ask about planned operations** and tell the surgeon or anaesthetist what is taken"
+       }
+      ],
+      "from": [
+       "ginkgo",
+       "ginseng",
+       "kava",
+       "kratom",
+       "st-johns-wort",
+       "valerian",
+       "hydroxytryptophan",
+       "huperzine-a",
+       "s-adenosylmethionine",
+       "l-methylfolate",
+       "n-acetylcysteine",
+       "omega-3"
+      ]
+     },
+     {
+      "id": "sjw",
+      "label": "St. John's wort",
+      "title": "St. John's wort: before, during and stopping",
+      "head": [
+       "When",
+       "What to do"
+      ],
+      "steps": [
+       {
+        "when": "Before",
+        "what": "**Check every medicine**, contraception included; never with a contraindicated drug or with serotonergic drugs. Bipolar disorder, schizophrenia, photosensitivity or phototherapy. Not recommended in pregnancy or under 18"
+       },
+       {
+        "when": "Starting",
+        "what": "Where an interacting drug that is not contraindicated is continued: **its levels or INR**"
+       },
+       {
+        "when": "During",
+        "what": "**Mood, suicide risk, switch to mania**; serotonin toxicity if another serotonergic drug was taken; photosensitivity"
+       },
+       {
+        "when": "New mania or serotonin syndrome",
+        "what": "An emergency: call for senior help and follow the hospital protocol or poison centre advice"
+       },
+       {
+        "when": "Before surgery",
+        "what": "Tell the anaesthetist early; UK product advice is to stop **10 days** ahead. Other bodies advise longer (the surgery section of the study guide shows both)"
+       },
+       {
+        "when": "Stopping",
+        "what": "Induction wears off in **about 1 week**: other drug levels **rise**. Recheck doses, levels or INR; with methadone or buprenorphine, watch for sedation and breathing depression"
+       }
+      ],
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "id": "sero",
+      "label": "Serotonin",
+      "title": "The serotonergic three: St. John's wort, 5-HTP and SAMe",
+      "steps": [
+       {
+        "when": "Before",
+        "what": "**Ask about all serotonergic medicines** and supplements; for SAMe and St. John's wort, bipolar disorder too"
+       },
+       {
+        "when": "During",
+        "what": "**Serotonin toxicity signs** (agitation or confusion, sweating, fast pulse, fever, clonus), especially after dose changes; mood switching"
+       },
+       {
+        "when": "5-HTP only",
+        "what": "Muscle pain with a high **eosinophil** count: stop and investigate"
+       },
+       {
+        "when": "Suspected toxicity",
+        "what": "An emergency: stop, call for senior help and follow the hospital protocol or poison centre advice"
+       },
+       {
+        "when": "New mania",
+        "what": "An emergency: call for senior help and follow the hospital protocol or poison centre advice"
+       }
+      ],
+      "from": [
+       "hydroxytryptophan",
+       "s-adenosylmethionine",
+       "st-johns-wort"
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "title": "Liver: kava, kratom and valerian",
+      "steps": [
+       {
+        "when": "Ask",
+        "what": "**Kava drinks and supplements**, and whether they also contain **kratom**; alcohol and other liver-toxic drugs"
+       },
+       {
+        "when": "Liver disease",
+        "what": "Kava: **do not use**. Kratom: **avoid**"
+       },
+       {
+        "when": "During",
+        "what": "**Liver tests** and symptoms for kava and kratom; with valerian, test if symptoms appear"
+       },
+       {
+        "when": "Jaundice, nausea or unusual tiredness on kava",
+        "what": "**Stop at once** and do not restart after liver injury"
+       },
+       {
+        "when": "Also",
+        "what": "**Ginseng** (rare, with imatinib and other CYP3A4 drugs) and **huperzine A**: liver injury reported; test if symptoms appear"
+       },
+       {
+        "when": "Suspected liver injury",
+        "what": "Stop the product; call for senior help and follow the hospital protocol or poison centre advice"
+       }
+      ],
+      "from": [
+       "kava",
+       "kratom",
+       "valerian",
+       "ginseng",
+       "huperzine-a"
+      ]
+     },
+     {
+      "id": "bleed",
+      "label": "Bleeding",
+      "title": "Ginkgo and omega-3: bleeding and rhythm",
+      "steps": [
+       {
+        "when": "Before",
+        "what": "**Anticoagulants, antiplatelets, NSAIDs**, bleeding risk and planned surgery; fish or shellfish allergy (omega-3); seizure history (ginkgo)"
+       },
+       {
+        "when": "Omega-3 heart check",
+        "what": "**Palpitations and past atrial fibrillation**, before and during"
+       },
+       {
+        "when": "With warfarin",
+        "what": "**Watch INR** with omega-3; monitor when ginkgo is started, changed or stopped"
+       },
+       {
+        "when": "Surgery",
+        "what": "Ginkgo: stop **3 to 4 days** before (EU monograph). Ask about surgery plans with omega-3. Other bodies advise longer (the surgery section of the study guide shows both); tell the anaesthetist early"
+       },
+       {
+        "when": "Higher omega-3 doses",
+        "what": "LDL cholesterol, liver enzymes, fasting glucose, haemoglobin (ISNPR)"
+       },
+       {
+        "when": "Major bleeding",
+        "what": "An emergency: call for senior help and follow the hospital protocol or poison centre advice"
+       },
+       {
+        "when": "Ginkgo seeds",
+        "what": "**Raw or roasted seeds are toxic** (vomiting, convulsions): seek urgent care; vitamin B6 is the main treatment. An emergency: call for senior help and follow the hospital protocol or poison centre advice"
+       }
+      ],
+      "from": [
+       "ginkgo",
+       "omega-3"
+      ]
+     },
+     {
+      "id": "kratom",
+      "label": "Kratom",
+      "title": "Kratom: use, withdrawal and pregnancy",
+      "steps": [
+       {
+        "when": "Ask",
+        "what": "**Pattern of use**, 7-OH products, opioid and other substance use, **why** it is taken"
+       },
+       {
+        "when": "Assess",
+        "what": "Withdrawal and use disorder; liver tests and jaundice; breathing, sedation, seizures"
+       },
+       {
+        "when": "Withdrawal",
+        "what": "**No approved treatment.** Starts about 12-24 hours after last use and lasts about a week. Reported approaches include gradual taper and comfort care; for dependence, buprenorphine rests on case reports and surveys. No guideline or controlled trial. Call for senior help and follow the hospital protocol or poison centre advice"
+       },
+       {
+        "when": "Pregnancy",
+        "what": "**Avoid**: newborn withdrawal is reported. Ask; routine drug screens may miss it"
+       },
+       {
+        "when": "Philippines",
+        "what": "Not on the Dangerous Drugs Board list of 20 July 2026, which **does not mean it is legal or safe**"
+       },
+       {
+        "when": "Overdose",
+        "what": "Airway and breathing first; naloxone, with partial reversal possible. An emergency: call for senior help and follow the hospital protocol or poison centre advice"
+       }
+      ],
+      "from": [
+       "kratom"
+      ]
+     },
+     {
+      "id": "chol",
+      "label": "Huperzine A",
+      "title": "Huperzine A: a cholinesterase inhibitor",
+      "steps": [
+       {
+        "when": "Ask",
+        "what": "**Memory supplements**, before starting any cholinesterase inhibitor"
+       },
+       {
+        "when": "Do not combine",
+        "what": "**Donepezil, rivastigmine, galantamine**"
+       },
+       {
+        "when": "Heart",
+        "what": "**Pulse, blood pressure and ECG** if heart disease, fainting or rate-slowing drugs"
+       },
+       {
+        "when": "During",
+        "what": "Nausea, weight, appetite; record the brand, as contents vary"
+       },
+       {
+        "when": "Before surgery",
+        "what": "Tell the anaesthetist: it adds to succinylcholine"
+       },
+       {
+        "when": "Cholinergic poisoning",
+        "what": "Tremor, drooling, tearing, excess airway secretions, incontinence. An emergency: stop it, give supportive care, watch breathing and pulse, call for senior help and follow the hospital protocol or poison centre advice"
+       },
+       {
+        "when": "Cautions",
+        "what": "Heart block, fainting, peptic ulcer or NSAID use, asthma or COPD, seizures, urinary obstruction"
+       }
+      ],
+      "from": [
+       "huperzine-a"
+      ]
+     },
+     {
+      "id": "mf",
+      "label": "Folate and NAC",
+      "title": "L-methylfolate and N-acetylcysteine",
+      "steps": [
+       {
+        "when": "L-methylfolate, before",
+        "what": "**Vitamin B12** status, before and during use: L-methylfolate can hide deficiency while nerve damage continues. Bipolar history"
+       },
+       {
+        "when": "L-methylfolate, during",
+        "what": "Mood switching (new mania is an emergency: call for senior help and follow the hospital protocol or poison centre advice); **seizure control and antiseizure drug levels**; stop if no benefit"
+       },
+       {
+        "when": "NAC, before",
+        "what": "**Previous allergic-type reaction to acetylcysteine: do not use the supplement.** This is not a reason to withhold the antidote in paracetamol overdose: discuss with a poison centre. Asthma, peptic ulcer history, bleeding risk"
+       },
+       {
+        "when": "NAC, during",
+        "what": "Stomach effects; carbamazepine level and blood pressure where those drugs are used; stop if no benefit after an agreed trial"
+       },
+       {
+        "when": "Reaction during the infusion",
+        "what": "Anaphylactoid reactions, mostly early; extra care in asthma. In paracetamol overdose, discuss with a poison centre rather than withholding the antidote. An emergency: call for senior help and follow the hospital protocol or poison centre advice"
+       },
+       {
+        "when": "Paracetamol overdose",
+        "what": "**Never treat it with supplement capsules**; an emergency: call for senior help and follow the hospital protocol or poison centre advice"
+       }
+      ],
+      "from": [
+       "l-methylfolate",
+       "n-acetylcysteine"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "sp-mon-1",
+      "pool": "part",
+      "topic": "Monitoring: Supplements, medical foods and herbs",
+      "kind": "fact",
+      "stem": "Which test does the entry ask for before and during L-methylfolate?",
+      "options": [
+       {
+        "t": "Serum lithium"
+       },
+       {
+        "t": "Vitamin B12"
+       },
+       {
+        "t": "Platelet count"
+       },
+       {
+        "t": "Thyroid tests"
+       }
+      ],
+      "answer": 1,
+      "why": "Folate can hide B12 deficiency while nerve damage continues.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "l-methylfolate"
+      ]
+     },
+     {
+      "id": "sp-mon-2",
+      "pool": "part",
+      "topic": "Monitoring: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "A woman on warfarin starts ginseng. What is checked?",
+      "options": [
+       {
+        "t": "QT interval"
+       },
+       {
+        "t": "Sodium level"
+       },
+       {
+        "t": "INR"
+       },
+       {
+        "t": "Neutrophils"
+       }
+      ],
+      "answer": 2,
+      "why": "Study results differ.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "ginseng"
+      ]
+     },
+     {
+      "id": "sp-mon-3",
+      "pool": "part",
+      "topic": "Monitoring: Supplements, medical foods and herbs",
+      "kind": "fact",
+      "stem": "On 5-HTP, muscle pain appears. Which finding means stop and investigate?",
+      "options": [
+       {
+        "t": "Low platelets"
+       },
+       {
+        "t": "Low neutrophils"
+       },
+       {
+        "t": "High triglycerides"
+       },
+       {
+        "t": "High eosinophils"
+       }
+      ],
+      "answer": 3,
+      "why": "Eosinophilia-myalgia syndrome is the concern.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "hydroxytryptophan"
+      ]
+     },
+     {
+      "id": "sp-mon-4",
+      "pool": "part",
+      "topic": "Monitoring: Supplements, medical foods and herbs",
+      "kind": "fact",
+      "stem": "When does kratom withdrawal start after the last use?",
+      "options": [
+       {
+        "t": "12 to 24 hours"
+       },
+       {
+        "t": "1 to 2 hours"
+       },
+       {
+        "t": "4 to 5 days"
+       },
+       {
+        "t": "2 to 3 weeks"
+       }
+      ],
+      "answer": 0,
+      "why": "It lasts about a week.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "kratom"
+      ]
+     },
+     {
+      "id": "sp-mon-5",
+      "pool": "part",
+      "topic": "Monitoring: Supplements, medical foods and herbs",
+      "kind": "fact",
+      "stem": "Before anaesthesia, huperzine A adds to the effect of which drug?",
+      "options": [
+       {
+        "t": "Propofol"
+       },
+       {
+        "t": "Succinylcholine"
+       },
+       {
+        "t": "Lidocaine"
+       },
+       {
+        "t": "Fentanyl"
+       }
+      ],
+      "answer": 1,
+      "why": "Tell the anaesthetist.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "huperzine-a"
+      ]
+     },
+     {
+      "id": "sp-mon-6",
+      "pool": "part",
+      "topic": "Monitoring: Supplements, medical foods and herbs",
+      "kind": "fact",
+      "stem": "Valerian has been used for a long time. What does the entry warn about?",
+      "options": [
+       {
+        "t": "Enzyme rebound"
+       },
+       {
+        "t": "Serotonin syndrome"
+       },
+       {
+        "t": "Withdrawal if abrupt"
+       },
+       {
+        "t": "Bleeding risk"
+       }
+      ],
+      "answer": 2,
+      "why": "Anxiety, irritability, insomnia and heart symptoms are reported.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "valerian"
+      ]
+     }
+    ]
+   },
+   "interactions": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "lead": "The pairs worth knowing by heart. Each entry lists more. A pair left out is not thereby safe.",
+    "pairs": [
+     {
+      "a": "St. John's wort",
+      "b": "SSRIs, SNRIs, TCAs, MAOIs, buspirone, triptans, tramadol or dextromethorphan",
+      "text": "**Serotonin syndrome**: do not combine.",
+      "dir": "no",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "a": "St. John's wort",
+      "b": "warfarin, ciclosporin, tacrolimus, sirolimus, everolimus, HIV protease and reverse transcriptase inhibitors, irinotecan, imatinib and other affected cancer drugs",
+      "text": "**Contraindicated**: they work less well (clots, rejection, loss of HIV control).",
+      "dir": "no",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "a": "St. John's wort",
+      "b": "hormonal contraceptives, implants included",
+      "text": "May **fail**: advise against combining. If continued, use an intrauterine method, or add condoms to another hormonal method during use and for 28 days after. Other advice differs: see the study guide.",
+      "dir": "down",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "a": "St. John's wort",
+      "b": "clozapine",
+      "text": "Strong inducer: the label says **not recommended**.",
+      "dir": "down",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "a": "St. John's wort",
+      "b": "quetiapine",
+      "text": "**Much lower levels.** The label allows dose increases with a potent inducer used for more than 7-14 days, reversed after stopping; avoiding St. John's wort is simpler.",
+      "dir": "down",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "a": "St. John's wort",
+      "b": "methadone or buprenorphine",
+      "text": "Levels **fall**, with **withdrawal**; sedation and breathing depression may follow when it is stopped.",
+      "dir": "down",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "a": "St. John's wort",
+      "b": "carbamazepine, phenytoin, phenobarbital or valproate",
+      "text": "Levels may **fall**: seizure risk.",
+      "dir": "down",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "a": "St. John's wort",
+      "b": "apixaban or rivaroxaban",
+      "text": "Apixaban label says **avoid** (stroke risk); rivaroxaban levels may also fall.",
+      "dir": "no",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "a": "St. John's wort",
+      "b": "alprazolam, diazepam or midazolam",
+      "text": "**Less effect**.",
+      "dir": "down",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "a": "5-Hydroxytryptophan",
+      "b": "MAOIs",
+      "text": "**Avoid**: serotonin syndrome; mania reported with phenelzine.",
+      "dir": "no",
+      "from": [
+       "hydroxytryptophan"
+      ]
+     },
+     {
+      "a": "5-Hydroxytryptophan",
+      "b": "SSRIs, SNRIs, clomipramine or other serotonergic drugs",
+      "text": "**Serotonin syndrome** risk; may add to their effect.",
+      "dir": "risk",
+      "from": [
+       "hydroxytryptophan"
+      ]
+     },
+     {
+      "a": "S-adenosyl-L-methionine",
+      "b": "serotonergic drugs, including MAOIs, SSRIs, clomipramine, linezolid and tramadol",
+      "text": "Possible **serotonin syndrome**: monitor closely.",
+      "dir": "risk",
+      "from": [
+       "s-adenosylmethionine"
+      ]
+     },
+     {
+      "a": "S-adenosyl-L-methionine",
+      "b": "levodopa",
+      "text": "SAMe may **reduce its effect**.",
+      "dir": "down",
+      "from": [
+       "s-adenosylmethionine"
+      ]
+     },
+     {
+      "a": "Ginseng",
+      "b": "phenelzine and other MAOIs",
+      "text": "Mania, insomnia, headache and tremor reported: **avoid**.",
+      "dir": "no",
+      "from": [
+       "ginseng"
+      ]
+     },
+     {
+      "a": "Ginseng",
+      "b": "warfarin",
+      "text": "Results differ; INR fell in a case and with American ginseng in volunteers. **Check INR**.",
+      "dir": "risk",
+      "from": [
+       "ginseng"
+      ]
+     },
+     {
+      "a": "Ginkgo biloba",
+      "b": "warfarin and other anticoagulants, antiplatelets or NSAIDs",
+      "text": "**Bleeding**: monitor when ginkgo is started, changed or stopped.",
+      "dir": "risk",
+      "from": [
+       "ginkgo"
+      ]
+     },
+     {
+      "a": "Ginkgo biloba",
+      "b": "efavirenz",
+      "text": "Lowers its levels, with a case of HIV treatment failure: **do not combine**.",
+      "dir": "no",
+      "from": [
+       "ginkgo"
+      ]
+     },
+     {
+      "a": "Kava kava",
+      "b": "alcohol, benzodiazepines, barbiturates or other sedatives",
+      "text": "Added sedation: **avoid**. Alcohol may also add to liver risk.",
+      "dir": "no",
+      "from": [
+       "kava"
+      ]
+     },
+     {
+      "a": "Kava kava",
+      "b": "levodopa",
+      "text": "Levodopa may **work less well**.",
+      "dir": "down",
+      "from": [
+       "kava"
+      ]
+     },
+     {
+      "a": "Kratom",
+      "b": "opioids, benzodiazepines, alcohol or other depressants",
+      "text": "**Breathing depression**: avoid.",
+      "dir": "no",
+      "from": [
+       "kratom"
+      ]
+     },
+     {
+      "a": "Valerian",
+      "b": "alcohol, benzodiazepines, barbiturates, opioids or propofol",
+      "text": "Added sedation: **avoid**.",
+      "dir": "no",
+      "from": [
+       "valerian"
+      ]
+     },
+     {
+      "a": "Omega-3 fatty acids",
+      "b": "warfarin, anticoagulants or antiplatelets, aspirin included",
+      "text": "**More bleeding**; watch INR with warfarin.",
+      "dir": "risk",
+      "from": [
+       "omega-3"
+      ]
+     },
+     {
+      "a": "Huperzine A",
+      "b": "donepezil, rivastigmine or galantamine",
+      "text": "Same action, additive cholinergic effects expected: **do not combine**.",
+      "dir": "no",
+      "from": [
+       "huperzine-a"
+      ]
+     },
+     {
+      "a": "L-methylfolate",
+      "b": "carbamazepine, valproate, phenytoin, fosphenytoin, phenobarbital or primidone",
+      "text": "These can lower folate, and folate may **lower their levels**. Watch seizure control. Drugs.com also lists lamotrigine.",
+      "dir": "down",
+      "from": [
+       "l-methylfolate"
+      ]
+     },
+     {
+      "a": "L-methylfolate",
+      "b": "raltitrexed or capecitabine",
+      "text": "Raltitrexed: **avoid** (methylfolate may weaken it). Capecitabine: listed as interacting; ask the oncologist first.",
+      "dir": "no",
+      "from": [
+       "l-methylfolate"
+      ]
+     },
+     {
+      "a": "N-acetylcysteine",
+      "b": "nitroglycerin",
+      "text": "**Significant hypotension** and headache: monitor.",
+      "dir": "risk",
+      "from": [
+       "n-acetylcysteine"
+      ]
+     },
+     {
+      "a": "N-acetylcysteine",
+      "b": "carbamazepine",
+      "text": "Levels may **fall** below the therapeutic range: check levels.",
+      "dir": "down",
+      "from": [
+       "n-acetylcysteine"
+      ]
+     },
+     {
+      "a": "5-Hydroxytryptophan",
+      "b": "carbidopa",
+      "text": "Raises 5-HTP levels about **tenfold**; Drugs.com says generally avoid.",
+      "dir": "up",
+      "from": [
+       "hydroxytryptophan"
+      ]
+     },
+     {
+      "a": "Huperzine A",
+      "b": "beta-blockers and other drugs that slow the heart",
+      "text": "**Extra slowing** of the heart is a concern.",
+      "dir": "risk",
+      "from": [
+       "huperzine-a"
+      ]
+     },
+     {
+      "a": "St. John's wort",
+      "b": "clopidogrel",
+      "text": "**Stronger effect**, more bleeding.",
+      "dir": "up",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "a": "St. John's wort",
+      "b": "digoxin",
+      "text": "**Lower levels**.",
+      "dir": "down",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "a": "St. John's wort",
+      "b": "lithium",
+      "text": "Lowers or may lower it, as **listed by a UK label**.",
+      "dir": "down",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "a": "St. John's wort",
+      "b": "aripiprazole or amitriptyline",
+      "text": "**Lowers or may lower** them.",
+      "dir": "down",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "a": "Kratom",
+      "b": "midazolam",
+      "text": "CYP3A inhibitor: **raised midazolam levels** in a study.",
+      "dir": "up",
+      "from": [
+       "kratom"
+      ]
+     },
+     {
+      "a": "Kratom",
+      "b": "other benzodiazepines, methadone, quetiapine or trazodone",
+      "text": "CYP3A inhibitor: **watch** these.",
+      "dir": "risk",
+      "from": [
+       "kratom"
+      ]
+     },
+     {
+      "a": "Kratom",
+      "b": "QT-prolonging or seizure-threshold-lowering drugs",
+      "text": "**Extra caution**, as both problems are reported with kratom.",
+      "dir": "risk",
+      "from": [
+       "kratom"
+      ]
+     },
+     {
+      "a": "Kava kava",
+      "b": "liver-toxic drugs",
+      "text": "**Avoid** the combination.",
+      "dir": "no",
+      "from": [
+       "kava"
+      ]
+     },
+     {
+      "a": "Kava kava",
+      "b": "anaesthetics",
+      "text": "Effect may **increase**; tell the anaesthetist.",
+      "dir": "up",
+      "from": [
+       "kava"
+      ]
+     },
+     {
+      "a": "Kava kava",
+      "b": "ropinirole",
+      "text": "**Higher levels**.",
+      "dir": "up",
+      "from": [
+       "kava"
+      ]
+     },
+     {
+      "a": "Kava kava",
+      "b": "antipsychotics and other dopamine drugs",
+      "text": "**Caution**.",
+      "dir": "risk",
+      "from": [
+       "kava"
+      ]
+     },
+     {
+      "a": "Ginkgo biloba",
+      "b": "dabigatran",
+      "text": "May **raise exposure** (P-glycoprotein).",
+      "dir": "up",
+      "from": [
+       "ginkgo"
+      ]
+     },
+     {
+      "a": "Ginkgo biloba",
+      "b": "nifedipine",
+      "text": "Peak levels may **rise**, up to double in some people.",
+      "dir": "up",
+      "from": [
+       "ginkgo"
+      ]
+     },
+     {
+      "a": "Ginkgo biloba",
+      "b": "drugs that lower the seizure threshold (some antipsychotics)",
+      "text": "**Caution**.",
+      "dir": "risk",
+      "from": [
+       "ginkgo"
+      ]
+     },
+     {
+      "a": "Ginseng",
+      "b": "insulin and glucose-lowering drugs",
+      "text": "Possible **extra lowering of glucose**.",
+      "dir": "risk",
+      "from": [
+       "ginseng"
+      ]
+     },
+     {
+      "a": "Ginseng",
+      "b": "CYP3A4 drugs such as imatinib, raltegravir or atorvastatin",
+      "text": "Ginseng can **inhibit CYP3A4**; liver injury reported with imatinib and raltegravir, possible with atorvastatin.",
+      "dir": "risk",
+      "from": [
+       "ginseng"
+      ]
+     },
+     {
+      "a": "L-methylfolate",
+      "b": "methotrexate (a folate antagonist), pyrimethamine, trimethoprim or triamterene",
+      "text": "**Check before combining**.",
+      "dir": "risk",
+      "from": [
+       "l-methylfolate"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "sp-int-1",
+      "pool": "part",
+      "topic": "Interactions: Supplements, medical foods and herbs",
+      "kind": "fact",
+      "stem": "What does carbidopa do to 5-HTP levels?",
+      "options": [
+       {
+        "t": "About tenfold lower"
+       },
+       {
+        "t": "About tenfold higher"
+       },
+       {
+        "t": "About half as high"
+       },
+       {
+        "t": "No change at all"
+       }
+      ],
+      "answer": 1,
+      "why": "Drugs.com says generally avoid.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "hydroxytryptophan"
+      ]
+     },
+     {
+      "id": "sp-int-2",
+      "pool": "part",
+      "topic": "Interactions: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "A serotonin syndrome case with SAMe followed a dose increase of which drug?",
+      "options": [
+       {
+        "t": "Levodopa"
+       },
+       {
+        "t": "Phenelzine"
+       },
+       {
+        "t": "Clomipramine"
+       },
+       {
+        "t": "Trazodone"
+       }
+      ],
+      "answer": 2,
+      "why": "One case is reported, in a 71-year-old.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "s-adenosylmethionine"
+      ]
+     },
+     {
+      "id": "sp-int-3",
+      "pool": "part",
+      "topic": "Interactions: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "A man on carbamazepine takes N-acetylcysteine. What can happen to the carbamazepine level?",
+      "options": [
+       {
+        "t": "It may rise"
+       },
+       {
+        "t": "It stays put"
+       },
+       {
+        "t": "It doubles"
+       },
+       {
+        "t": "It may fall"
+       }
+      ],
+      "answer": 3,
+      "why": "It may drop below the therapeutic range: check levels.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "n-acetylcysteine"
+      ]
+     },
+     {
+      "id": "sp-int-4",
+      "pool": "part",
+      "topic": "Interactions: Supplements, medical foods and herbs",
+      "kind": "fact",
+      "stem": "Which drug's levels may rise when ginkgo is added, up to double in some people?",
+      "options": [
+       {
+        "t": "Nifedipine"
+       },
+       {
+        "t": "Efavirenz"
+       },
+       {
+        "t": "Omeprazole"
+       },
+       {
+        "t": "Lithium"
+       }
+      ],
+      "answer": 0,
+      "why": "Peak levels of nifedipine.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "ginkgo"
+      ]
+     },
+     {
+      "id": "sp-int-5",
+      "pool": "part",
+      "topic": "Interactions: Supplements, medical foods and herbs",
+      "kind": "fact",
+      "stem": "Kratom raised the levels of which drug in a study?",
+      "options": [
+       {
+        "t": "Digoxin"
+       },
+       {
+        "t": "Midazolam"
+       },
+       {
+        "t": "Lithium"
+       },
+       {
+        "t": "Warfarin"
+       }
+      ],
+      "answer": 1,
+      "why": "A CYP3A effect: watch other benzodiazepines, methadone, quetiapine and trazodone too.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "kratom"
+      ]
+     },
+     {
+      "id": "sp-int-6",
+      "pool": "part",
+      "topic": "Interactions: Supplements, medical foods and herbs",
+      "kind": "fact",
+      "stem": "Which of these drugs may work less well with kava?",
+      "options": [
+       {
+        "t": "Warfarin"
+       },
+       {
+        "t": "Digoxin"
+       },
+       {
+        "t": "Levodopa"
+       },
+       {
+        "t": "Lithium"
+       }
+      ],
+      "answer": 2,
+      "why": "Ropinirole levels, in contrast, rise.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "kava"
+      ]
+     }
+    ]
+   },
+   "special": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "cols": [
+     {
+      "id": "kidney",
+      "label": "Kidney",
+      "shared": "No adequate data means unknown, not safe. Read the entry.",
+      "cats": [
+       {
+        "label": "Too few data; kidney injury reported",
+        "drugs": {
+         "kratom": ""
+        }
+       },
+       {
+        "label": "Too few data: unknown, not safe",
+        "drugs": {
+         "hydroxytryptophan": "",
+         "ginkgo": "",
+         "ginseng": "",
+         "huperzine-a": "",
+         "kava": "",
+         "l-methylfolate": "",
+         "n-acetylcysteine": "No adequate data for psychiatric dosing",
+         "omega-3": "Not studied with the prescription products",
+         "s-adenosylmethionine": "",
+         "st-johns-wort": "",
+         "valerian": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "shared": "No adequate data means unknown, not safe. A product in a lower row is not thereby safe for the liver.",
+      "cats": [
+       {
+        "label": "Do not use, or avoid",
+        "drugs": {
+         "kava": "Do not use with liver disease or other liver risk",
+         "kratom": "Avoid: liver injury reported"
+        }
+       },
+       {
+        "label": "Monitoring or slower clearance stated",
+        "drugs": {
+         "omega-3": "Prescription labels: monitor ALT and AST",
+         "n-acetylcysteine": "Half-life about 80% longer in severe liver damage; no psychiatric dosing data"
+        }
+       },
+       {
+        "label": "Too few data: unknown, not safe",
+        "drugs": {
+         "hydroxytryptophan": "",
+         "ginkgo": "",
+         "ginseng": "Rare liver injury reported",
+         "huperzine-a": "Liver injury has been reported",
+         "l-methylfolate": "",
+         "s-adenosylmethionine": "Studied in liver disease; no psychiatric dosing data",
+         "st-johns-wort": "Injury from the herb itself is unlikely",
+         "valerian": "Rare liver injury"
+        }
+       }
+      ]
+     },
+     {
+      "id": "older",
+      "label": "Older adults",
+      "shared": "The rows group what each entry says about age. A product in a lower row is not thereby safe.",
+      "cats": [
+       {
+        "label": "Avoid in one condition",
+        "drugs": {
+         "kava": "No adequate data; sedation; avoid in Parkinson disease"
+        }
+       },
+       {
+        "label": "Checks or caution stated",
+        "drugs": {
+         "ginkgo": "The usual studied group; watch for bleeding and interactions",
+         "ginseng": "Check diabetes and anticoagulant medicines",
+         "huperzine-a": "Check pulse, falls, fainting and other medicines",
+         "l-methylfolate": "No adequate data; check B12 before high-dose folate",
+         "st-johns-wort": "Review all other medicines",
+         "valerian": "No adequate data; watch sedation and falls"
+        }
+       },
+       {
+        "label": "No overall safety difference seen",
+        "drugs": {
+         "omega-3": "Seen with the prescription products"
+        }
+       },
+       {
+        "label": "Too few data: unknown, not safe",
+        "drugs": {
+         "hydroxytryptophan": "",
+         "kratom": "",
+         "n-acetylcysteine": "",
+         "s-adenosylmethionine": "A serotonin syndrome case involved a 71-year-old on clomipramine"
+        }
+       }
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "shared": "A study in children is not approval, and no adequate data means unknown.",
+      "cats": [
+       {
+        "label": "Do not use or not recommended",
+        "drugs": {
+         "ginkgo": "Not for use under 18",
+         "ginseng": "Not recommended under 18",
+         "kava": "Not recommended",
+         "kratom": "Do not use",
+         "st-johns-wort": "Not recommended under 18",
+         "valerian": "Not recommended under 12; that is no approval for older children"
+        }
+       },
+       {
+        "label": "Little or conflicting benefit data",
+        "drugs": {
+         "n-acetylcysteine": "No clear benefit in childhood trichotillomania; youth cannabis results conflict; safety is not settled by this: read the entry"
+        }
+       },
+       {
+        "label": "Not established or too few data",
+        "drugs": {
+         "omega-3": "Prescription products not established; too little evidence for depression",
+         "hydroxytryptophan": "Safety not established; agitation in 20% in one group of at-risk children",
+         "huperzine-a": "",
+         "l-methylfolate": "",
+         "s-adenosylmethionine": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "shared": "Read the full entry before drawing any conclusion. The rows group what each one says.",
+      "cats": [
+       {
+        "label": "Contraindicated",
+        "drugs": {
+         "ginkgo": "EU monograph: bleeding and early labour"
+        }
+       },
+       {
+        "label": "Avoid",
+        "drugs": {
+         "kava": "May raise uterine tone",
+         "kratom": "Newborn withdrawal reported",
+         "huperzine-a": "No adequate data; avoid unsupervised use"
+        }
+       },
+       {
+        "label": "Not recommended",
+        "drugs": {
+         "ginseng": "One constituent caused birth defects in animals",
+         "st-johns-wort": "Animal reproductive toxicity",
+         "valerian": "Safety not established"
+        }
+       },
+       {
+        "label": "Caution, or only if needed",
+        "drugs": {
+         "n-acetylcysteine": "US injection: only if clearly needed; UK oral: preferably avoid. Do not withhold the antidote on this basis",
+         "omega-3": "Insufficient data with prescription products; caution in perinatal depression"
+        }
+       },
+       {
+        "label": "Too few data: unknown, not safe",
+        "drugs": {
+         "hydroxytryptophan": "",
+         "l-methylfolate": "Ask the prescriber; dose needs differ in pregnancy",
+         "s-adenosylmethionine": "Safety not established for mood use"
+        }
+       }
+      ]
+     },
+     {
+      "id": "lactation",
+      "label": "Breastfeeding",
+      "shared": "Read the full entry before drawing any conclusion. The rows group what each one says.",
+      "cats": [
+       {
+        "label": "Avoid",
+        "drugs": {
+         "kava": "Harmful constituents may pass into milk",
+         "kratom": "Infant withdrawal is a concern"
+        }
+       },
+       {
+        "label": "Not recommended",
+        "drugs": {
+         "ginkgo": "Passage into milk unknown",
+         "ginseng": "Safety unknown",
+         "st-johns-wort": "Colic, drowsiness and lethargy reported in infants",
+         "valerian": "No data; laboratory toxicity concern"
+        }
+       },
+       {
+        "label": "Normal in milk; higher doses: limited, mixed data",
+        "drugs": {
+         "omega-3": "LactMed cites 250 to 375 mg a day of DHA plus EPA as usual advice for nursing mothers; infant data above this are limited and mixed"
+        }
+       },
+       {
+        "label": "Too few data: unknown, not safe",
+        "drugs": {
+         "hydroxytryptophan": "",
+         "huperzine-a": "",
+         "l-methylfolate": "",
+         "n-acetylcysteine": "Unknown whether it passes into milk; US injection label suggests nursing may resume 30 hours after a dose",
+         "s-adenosylmethionine": ""
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "cases": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "note": "A study question about product profiles. It is not a treatment recommendation. A low rating is not the same as safe: it can mean that little is known.",
+    "questions": [
+     {
+      "id": "sp-case-01",
+      "pool": "part",
+      "topic": "Profiles: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "Looking only at serotonin risk in the app's profiles, which of these four products is rated highest?",
+      "options": [
+       {
+        "t": "Ginkgo biloba",
+        "drug": "ginkgo"
+       },
+       {
+        "t": "Valerian",
+        "drug": "valerian"
+       },
+       {
+        "t": "Ginseng",
+        "drug": "ginseng"
+       },
+       {
+        "t": "5-Hydroxytryptophan",
+        "drug": "hydroxytryptophan"
+       }
+      ],
+      "answer": 3,
+      "why": "**5-Hydroxytryptophan** is rated high for serotonin risk. It is a direct precursor of serotonin.",
+      "whyNot": [
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe.",
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe.",
+       "Rated low, but its entry has no adequate data: unknown, not safe.",
+       ""
+      ],
+      "cmp": "serotonin",
+      "from": [
+       "ginkgo",
+       "valerian",
+       "ginseng",
+       "hydroxytryptophan"
+      ]
+     },
+     {
+      "id": "sp-case-02",
+      "pool": "part",
+      "topic": "Profiles: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "Looking only at liver risk in the app's profiles, which of these four products is rated highest?",
+      "options": [
+       {
+        "t": "Ginseng",
+        "drug": "ginseng"
+       },
+       {
+        "t": "Omega-3 fatty acids",
+        "drug": "omega-3"
+       },
+       {
+        "t": "Kava kava",
+        "drug": "kava"
+       },
+       {
+        "t": "St. John's wort",
+        "drug": "st-johns-wort"
+       }
+      ],
+      "answer": 2,
+      "why": "**Kava kava** is rated high for liver risk. Liver failure, transplant and death are reported.",
+      "whyNot": [
+       "Rated low: rare liver injury is reported. Low is not safe.",
+       "Rated none or minimal; its entry does not report on this, so it is not proof of safety.",
+       "",
+       "Rated none or minimal. Injury from the herb itself is unlikely."
+      ],
+      "cmp": "liver",
+      "from": [
+       "ginseng",
+       "omega-3",
+       "kava",
+       "st-johns-wort"
+      ]
+     },
+     {
+      "id": "sp-case-03",
+      "pool": "part",
+      "topic": "Profiles: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "Looking only at bleeding risk in the app's profiles, which of these four products is rated highest?",
+      "options": [
+       {
+        "t": "Valerian",
+        "drug": "valerian"
+       },
+       {
+        "t": "Ginkgo biloba",
+        "drug": "ginkgo"
+       },
+       {
+        "t": "Huperzine A",
+        "drug": "huperzine-a"
+       },
+       {
+        "t": "Kratom",
+        "drug": "kratom"
+       }
+      ],
+      "answer": 1,
+      "why": "**Ginkgo biloba** is rated moderate for bleeding risk. Ask about anticoagulants and surgery.",
+      "whyNot": [
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe.",
+       "",
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe.",
+       "Rated none or minimal; its entry does not report on this, so it is not proof of safety."
+      ],
+      "cmp": "bleed",
+      "from": [
+       "valerian",
+       "ginkgo",
+       "huperzine-a",
+       "kratom"
+      ]
+     },
+     {
+      "id": "sp-case-04",
+      "pool": "part",
+      "topic": "Profiles: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "Looking only at sedation in the app's profiles, which of these four products is rated highest?",
+      "options": [
+       {
+        "t": "Valerian",
+        "drug": "valerian"
+       },
+       {
+        "t": "Ginseng",
+        "drug": "ginseng"
+       },
+       {
+        "t": "S-adenosyl-L-methionine",
+        "drug": "s-adenosylmethionine"
+       },
+       {
+        "t": "N-acetylcysteine",
+        "drug": "n-acetylcysteine"
+       }
+      ],
+      "answer": 0,
+      "why": "**Valerian** is rated moderate for sedation. Care with driving, and avoid other sedatives.",
+      "whyNot": [
+       "",
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe.",
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe.",
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe."
+      ],
+      "cmp": "sedation",
+      "from": [
+       "valerian",
+       "ginseng",
+       "s-adenosylmethionine",
+       "n-acetylcysteine"
+      ]
+     },
+     {
+      "id": "sp-case-05",
+      "pool": "part",
+      "topic": "Profiles: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "Looking only at drug interactions in the app's profiles, which of these four products is rated highest?",
+      "options": [
+       {
+        "t": "L-methylfolate",
+        "drug": "l-methylfolate"
+       },
+       {
+        "t": "Valerian",
+        "drug": "valerian"
+       },
+       {
+        "t": "Omega-3 fatty acids",
+        "drug": "omega-3"
+       },
+       {
+        "t": "St. John's wort",
+        "drug": "st-johns-wort"
+       }
+      ],
+      "answer": 3,
+      "why": "**St. John's wort** is rated high for drug interactions. It induces enzymes that clear many drugs.",
+      "whyNot": [
+       "Rated low; low is not none.",
+       "Rated low; low is not none.",
+       "Rated low; low is not none.",
+       ""
+      ],
+      "cmp": "interact",
+      "from": [
+       "l-methylfolate",
+       "valerian",
+       "omega-3",
+       "st-johns-wort"
+      ]
+     },
+     {
+      "id": "sp-case-06",
+      "pool": "part",
+      "topic": "Profiles: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "Looking only at drug interactions in the app's profiles, which of these four products is rated lowest?",
+      "options": [
+       {
+        "t": "Kava kava",
+        "drug": "kava"
+       },
+       {
+        "t": "Kratom",
+        "drug": "kratom"
+       },
+       {
+        "t": "Valerian",
+        "drug": "valerian"
+       },
+       {
+        "t": "St. John's wort",
+        "drug": "st-johns-wort"
+       }
+      ],
+      "answer": 2,
+      "why": "**Valerian** is rated low for drug interactions. Low is not none: it adds to sedatives.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "",
+       "Rated high."
+      ],
+      "cmp": "interact",
+      "from": [
+       "kava",
+       "kratom",
+       "valerian",
+       "st-johns-wort"
+      ]
+     },
+     {
+      "id": "sp-case-07",
+      "pool": "part",
+      "topic": "Profiles: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "Looking only at liver risk in the app's profiles, which of these four products is rated highest?",
+      "options": [
+       {
+        "t": "L-methylfolate",
+        "drug": "l-methylfolate"
+       },
+       {
+        "t": "Kratom",
+        "drug": "kratom"
+       },
+       {
+        "t": "Huperzine A",
+        "drug": "huperzine-a"
+       },
+       {
+        "t": "Ginkgo biloba",
+        "drug": "ginkgo"
+       }
+      ],
+      "answer": 1,
+      "why": "**Kratom** is rated high for liver risk. The injury is mainly cholestatic.",
+      "whyNot": [
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe.",
+       "",
+       "Rated low, but liver injury has been reported.",
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe."
+      ],
+      "cmp": "liver",
+      "from": [
+       "l-methylfolate",
+       "kratom",
+       "huperzine-a",
+       "ginkgo"
+      ]
+     },
+     {
+      "id": "sp-case-08",
+      "pool": "part",
+      "topic": "Profiles: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "Looking only at drug interactions in the app's profiles, which of these four products is rated lowest?",
+      "options": [
+       {
+        "t": "N-acetylcysteine",
+        "drug": "n-acetylcysteine"
+       },
+       {
+        "t": "Kava kava",
+        "drug": "kava"
+       },
+       {
+        "t": "Kratom",
+        "drug": "kratom"
+       },
+       {
+        "t": "St. John's wort",
+        "drug": "st-johns-wort"
+       }
+      ],
+      "answer": 0,
+      "why": "**N-acetylcysteine** is rated low for drug interactions. Low is not none: it has interactions with nitroglycerin and carbamazepine.",
+      "whyNot": [
+       "",
+       "Rated high.",
+       "Rated high.",
+       "Rated high."
+      ],
+      "cmp": "interact",
+      "from": [
+       "n-acetylcysteine",
+       "kava",
+       "kratom",
+       "st-johns-wort"
+      ]
+     },
+     {
+      "id": "sp-case-09",
+      "pool": "part",
+      "topic": "Profiles: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "Looking only at liver risk in the app's profiles, which of these four products is rated lowest?",
+      "options": [
+       {
+        "t": "Valerian",
+        "drug": "valerian"
+       },
+       {
+        "t": "Kava kava",
+        "drug": "kava"
+       },
+       {
+        "t": "Kratom",
+        "drug": "kratom"
+       },
+       {
+        "t": "St. John's wort",
+        "drug": "st-johns-wort"
+       }
+      ],
+      "answer": 3,
+      "why": "**St. John's wort** is rated none or minimal for liver risk. Injury from the herb itself is unlikely. That says nothing about its interactions, and there are no adequate data in hepatic impairment.",
+      "whyNot": [
+       "Rated moderate.",
+       "Rated high.",
+       "Rated high.",
+       ""
+      ],
+      "cmp": "liver",
+      "from": [
+       "valerian",
+       "kava",
+       "kratom",
+       "st-johns-wort"
+      ]
+     },
+     {
+      "id": "sp-case-10",
+      "pool": "part",
+      "topic": "Profiles: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "Looking only at bleeding risk in the app's profiles, which of these four products is rated highest?",
+      "options": [
+       {
+        "t": "S-adenosyl-L-methionine",
+        "drug": "s-adenosylmethionine"
+       },
+       {
+        "t": "L-methylfolate",
+        "drug": "l-methylfolate"
+       },
+       {
+        "t": "Omega-3 fatty acids",
+        "drug": "omega-3"
+       },
+       {
+        "t": "5-Hydroxytryptophan",
+        "drug": "hydroxytryptophan"
+       }
+      ],
+      "answer": 2,
+      "why": "**Omega-3 fatty acids** are rated moderate for bleeding risk. Icosapent ethyl showed more bleeding than placebo.",
+      "whyNot": [
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe.",
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe.",
+       "",
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe."
+      ],
+      "cmp": "bleed",
+      "from": [
+       "s-adenosylmethionine",
+       "l-methylfolate",
+       "omega-3",
+       "hydroxytryptophan"
+      ]
+     },
+     {
+      "id": "sp-case-11",
+      "pool": "part",
+      "topic": "Profiles: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "Looking only at sedation in the app's profiles, which of these four products is rated lowest?",
+      "options": [
+       {
+        "t": "Kava kava",
+        "drug": "kava"
+       },
+       {
+        "t": "Omega-3 fatty acids",
+        "drug": "omega-3"
+       },
+       {
+        "t": "Kratom",
+        "drug": "kratom"
+       },
+       {
+        "t": "Valerian",
+        "drug": "valerian"
+       }
+      ],
+      "answer": 1,
+      "why": "**Omega-3 fatty acids** are rated none or minimal for sedation. Its entry identifies no concern.",
+      "whyNot": [
+       "Rated moderate.",
+       "",
+       "Rated moderate.",
+       "Rated moderate."
+      ],
+      "cmp": "sedation",
+      "from": [
+       "kava",
+       "omega-3",
+       "kratom",
+       "valerian"
+      ]
+     },
+     {
+      "id": "sp-case-12",
+      "pool": "part",
+      "topic": "Profiles: Supplements, medical foods and herbs",
+      "kind": "case",
+      "stem": "Looking only at serotonin risk in the app's profiles, which of these four products is rated highest?",
+      "options": [
+       {
+        "t": "St. John's wort",
+        "drug": "st-johns-wort"
+       },
+       {
+        "t": "Kava kava",
+        "drug": "kava"
+       },
+       {
+        "t": "Omega-3 fatty acids",
+        "drug": "omega-3"
+       },
+       {
+        "t": "Kratom",
+        "drug": "kratom"
+       }
+      ],
+      "answer": 0,
+      "why": "**St. John's wort** is rated high for serotonin risk. Do not combine it with serotonergic drugs.",
+      "whyNot": [
+       "",
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe.",
+       "Rated none or minimal, but its entry has no adequate data: unknown, not safe.",
+       "Rated low, but its entry notes serotonergic actions: low is not safe."
+      ],
+      "cmp": "serotonin",
+      "from": [
+       "st-johns-wort",
+       "kava",
+       "omega-3",
+       "kratom"
+      ]
+     }
+    ]
+   },
+   "mnemonics": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "items": [
+     {
+      "id": "sp-mn-1",
+      "kind": "app",
+      "title": "St. John's wort: what stops working",
+      "phrase": "Pills Go Weak",
+      "letters": [
+       [
+        "P",
+        "Pill and other hormonal contraceptives may fail: advise against combining"
+       ],
+       [
+        "G",
+        "Grafts: ciclosporin, tacrolimus, sirolimus and everolimus are contraindicated"
+       ],
+       [
+        "W",
+        "Warfarin and other coumarins: contraindicated"
+       ]
+      ],
+      "note": "Not the full list. HIV drugs and some cancer drugs are also contraindicated, and psychiatric drugs and many more are affected.",
+      "from": [
+       "st-johns-wort"
+      ]
+     },
+     {
+      "id": "sp-mn-2",
+      "kind": "app",
+      "title": "Serotonergic supplements",
+      "phrase": "Serotonin From Shelves",
+      "letters": [
+       [
+        "S",
+        "St. John's wort: do not combine with serotonergic drugs"
+       ],
+       [
+        "F",
+        "Five-hydroxytryptophan: avoid MAOIs; risk with other serotonergic drugs"
+       ],
+       [
+        "S",
+        "SAMe: possible serotonin syndrome with serotonergic drugs; monitor closely"
+       ]
+      ],
+      "note": "Not the only source of risk: kratom also has serotonergic actions, and no adequate data means unknown. Serotonin syndrome is an emergency: call for senior help and follow the hospital protocol or poison centre.",
+      "from": [
+       "hydroxytryptophan",
+       "s-adenosylmethionine",
+       "st-johns-wort"
+      ]
+     },
+     {
+      "id": "sp-mn-3",
+      "kind": "app",
+      "title": "Kratom dangers",
+      "phrase": "Do Stop, Look, Breathe",
+      "letters": [
+       [
+        "D",
+        "Dependence and withdrawal"
+       ],
+       [
+        "S",
+        "Seizures"
+       ],
+       [
+        "L",
+        "Liver injury, mainly cholestatic"
+       ],
+       [
+        "B",
+        "Breathing depression, mostly with 7-OH products, high use or other depressants; overdose is an emergency: airway and breathing first, naloxone (reversal may be partial), call for senior help and follow the hospital protocol or poison centre advice"
+       ]
+      ],
+      "note": "Not the full list: QT prolongation and cardiac arrest are also reported.",
+      "from": [
+       "kratom"
+      ]
+     },
+     {
+      "id": "sp-mn-4",
+      "kind": "app",
+      "title": "Before omega-3",
+      "phrase": "Fish Affect Blood",
+      "letters": [
+       [
+        "F",
+        "Fibrillation (atrial): higher risk, more above 1 g a day"
+       ],
+       [
+        "A",
+        "Allergy: caution with fish or shellfish allergy"
+       ],
+       [
+        "B",
+        "Bleeding: more with aspirin, clopidogrel or warfarin"
+       ]
+      ],
+      "note": "Not the full list. LDL cholesterol rises with DHA-containing products.",
+      "from": [
+       "omega-3"
+      ]
+     },
+     {
+      "id": "sp-mn-5",
+      "kind": "app",
+      "title": "Huperzine A",
+      "phrase": "Check Memory Pills",
+      "letters": [
+       [
+        "C",
+        "Cholinesterase inhibitor: do not add it to donepezil, rivastigmine or galantamine"
+       ],
+       [
+        "M",
+        "Micrograms, not milligrams, and product content is unreliable"
+       ],
+       [
+        "P",
+        "Pulse: slow heart rate is reported; take care with heart block and fainting"
+       ]
+      ],
+      "note": "Not the full list: peptic ulcer, asthma or COPD, seizures and urinary obstruction need care too.",
+      "from": [
+       "huperzine-a"
+      ]
+     },
+     {
+      "id": "sp-mn-6",
+      "kind": "app",
+      "title": "When a patient takes a supplement",
+      "phrase": "Bottle, Medicines, Reason",
+      "letters": [
+       [
+        "B",
+        "Bottle: which brand, species or extract; content varies"
+       ],
+       [
+        "M",
+        "Medicines: the full list, contraception included"
+       ],
+       [
+        "R",
+        "Reason: ask why it is taken, and look into that problem"
+       ]
+      ],
+      "note": "Not the full list: ask about bipolar disorder, bleeding, liver disease, pregnancy and surgery too.",
+      "from": [
+       "ginkgo",
+       "ginseng",
+       "kava",
+       "kratom",
+       "st-johns-wort",
+       "valerian",
+       "hydroxytryptophan",
+       "huperzine-a",
+       "s-adenosylmethionine",
+       "l-methylfolate",
+       "n-acetylcysteine",
+       "omega-3"
+      ]
+     }
+    ]
+   }
   }
  },
  "effects": {

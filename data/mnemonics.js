@@ -349,6 +349,30 @@ window.PD_MNEM = {
   "om-mn-6": {
    "topic": "special",
    "fact": "Nabiximols needs checks on psychiatric history, contraception and breastfeeding, and driving, and is stopped for hallucinations, paranoia, delusions or psychosis."
+  },
+  "sp-mn-1": {
+   "topic": "interactions",
+   "fact": "St. John's wort can make hormonal contraceptives fail and is contraindicated with several transplant drugs and with warfarin and other coumarins."
+  },
+  "sp-mn-2": {
+   "topic": "interactions",
+   "fact": "St. John's wort, 5-hydroxytryptophan and SAMe carry a serotonin syndrome risk with serotonergic drugs."
+  },
+  "sp-mn-3": {
+   "topic": "sidefx",
+   "fact": "Kratom can cause dependence and withdrawal, seizures, liver injury and breathing depression."
+  },
+  "sp-mn-4": {
+   "topic": "monitoring",
+   "fact": "Before omega-3, ask about atrial fibrillation, fish or shellfish allergy and medicines that add to bleeding."
+  },
+  "sp-mn-5": {
+   "topic": "special",
+   "fact": "Huperzine A is a cholinesterase inhibitor dosed in micrograms that can slow the heart and must not be added to other cholinesterase inhibitors."
+  },
+  "sp-mn-6": {
+   "topic": "use",
+   "fact": "When a patient takes a supplement, check the product, the full medicine list and the reason for taking it."
   }
  },
  "items": [
@@ -4031,6 +4055,226 @@ window.PD_MNEM = {
     "clonidine",
     "lofexidine",
     "guanfacine"
+   ]
+  },
+  {
+   "id": "mnsp-1",
+   "kind": "app",
+   "cls": "supplement",
+   "topic": "use",
+   "form": "rule",
+   "title": "CANMAT 2023 depression lines for four products",
+   "phrase": "Mild: wort first; add-ons methylfolate second, SAMe and fish third",
+   "points": [
+    "St. John's wort: first line for mild, second line for moderate depression",
+    "L-methylfolate: second-line add-on, mild to moderate",
+    "SAMe: third-line add-on, mild to moderate, on weak, mixed evidence",
+    "Omega-3: third line, mild depression only"
+   ],
+   "fact": "CANMAT 2023 rates St. John's wort first line (mild), L-methylfolate second-line add-on, and SAMe and omega-3 third line.",
+   "note": "CANMAT 2023 only; other guidelines differ, on omega-3 and St. John's wort especially: see the study guide. L-methylfolate and SAMe are add-ons. No data for St. John's wort in severe depression or maintenance. Plain folic acid is not recommended. None is FDA-approved as a supplement. Check St. John's wort interactions first.",
+   "from": [
+    "st-johns-wort",
+    "l-methylfolate",
+    "s-adenosylmethionine",
+    "omega-3"
+   ]
+  },
+  {
+   "id": "mnsp-2",
+   "kind": "app",
+   "cls": "supplement",
+   "topic": "use",
+   "form": "rule",
+   "title": "Four uses that are not supported",
+   "phrase": "Kava calm, valerian sleep, ginkgo prevention, ginseng mood: not supported",
+   "points": [
+    "Calm: kava for generalised anxiety disorder",
+    "Sleep: valerian for chronic insomnia",
+    "Memory: ginkgo to prevent dementia",
+    "Mood: ginseng for depression"
+   ],
+   "fact": "The entries do not support kava for generalised anxiety, valerian for chronic insomnia, ginkgo to prevent dementia or ginseng for depression.",
+   "note": "Not the full list. Ginkgo in mild dementia is a separate, disputed question.",
+   "from": [
+    "kava",
+    "valerian",
+    "ginkgo",
+    "ginseng"
+   ]
+  },
+  {
+   "id": "mnsp-3",
+   "kind": "app",
+   "cls": "supplement",
+   "topic": "sidefx",
+   "form": "rule",
+   "title": "Supplements with mania reports: ask about bipolar",
+   "phrase": "Ask about past mania before any supplement",
+   "points": [
+    "SAMe: mania or hypomania, mainly in bipolar disorder",
+    "St. John's wort: case reports of mania or worse psychosis",
+    "Ginseng: case reports of mania, including with phenelzine",
+    "5-HTP: mania reported when added to phenelzine",
+    "L-methylfolate: one trial patient withdrew with manic symptoms"
+   ],
+   "fact": "Mania or manic symptoms are reported with SAMe, St. John's wort, ginseng, 5-HTP and L-methylfolate, so ask about bipolar disorder.",
+   "note": "For the other products in this lesson, mania risk is unknown or not recorded. It is not ruled out.",
+   "from": [
+    "s-adenosylmethionine",
+    "st-johns-wort",
+    "ginseng",
+    "hydroxytryptophan",
+    "l-methylfolate"
+   ]
+  },
+  {
+   "id": "mnsp-4",
+   "kind": "app",
+   "cls": "supplement",
+   "topic": "sidefx",
+   "form": "rule",
+   "title": "Usual liver injury timing: three herbs",
+   "phrase": "Usual weeks, not limits: kratom 1-8, valerian 3-12, kava 2-24",
+   "points": [
+    "Kratom: usually within 1-8 weeks, mainly cholestatic; rare, but transplants reported",
+    "Valerian: rare, usually 3-12 weeks, mostly with mixed herbal products",
+    "Kava: usually 2-24 weeks; can end in liver failure; do not restart after injury",
+    "Jaundice, nausea or unusual tiredness: stop and get urgent medical review",
+    "Liver failure is an emergency: call for senior help and follow the hospital protocol or poison centre advice"
+   ],
+   "fact": "Liver injury usually appears within 1-8 weeks on kratom, 3-12 weeks on valerian and 2-24 weeks on kava.",
+   "note": "These are usual windows, not limits: injury outside them is not ruled out. Not the full list: liver injury is also reported with ginseng and huperzine A.",
+   "from": [
+    "kratom",
+    "valerian",
+    "kava"
+   ]
+  },
+  {
+   "id": "mnsp-5",
+   "kind": "app",
+   "cls": "supplement",
+   "topic": "interactions",
+   "form": "sentence",
+   "title": "St. John's wort: psychiatric drug levels that fall",
+   "phrase": "Calm Quiet Brains May Stir",
+   "letters": [
+    [
+     "C",
+     "Clozapine: strong inducer, label says not recommended"
+    ],
+    [
+     "Q",
+     "Quetiapine: much lower levels"
+    ],
+    [
+     "B",
+     "Benzodiazepines (alprazolam, diazepam, midazolam): less effect"
+    ],
+    [
+     "M",
+     "Methadone and buprenorphine: lower levels, withdrawal"
+    ],
+    [
+     "S",
+     "Seizure drugs (carbamazepine, phenytoin, phenobarbital, valproate): levels may fall"
+    ]
+   ],
+   "fact": "St. John's wort can lower clozapine, quetiapine, benzodiazepine, methadone, buprenorphine and antiseizure drug levels.",
+   "note": "Not the full list: it also lowers or may lower amitriptyline, aripiprazole, methylphenidate and lithium (listed by a UK label), among others.",
+   "from": [
+    "st-johns-wort"
+   ]
+  },
+  {
+   "id": "mnsp-6",
+   "kind": "app",
+   "cls": "supplement",
+   "topic": "special",
+   "form": "rule",
+   "title": "St. John's wort and contraception",
+   "phrase": "Best not combined; else intrauterine, or add condoms to 28 days after",
+   "points": [
+    "Advise against combining St. John's wort with hormonal contraception, implants included",
+    "If it is continued: use an intrauterine method",
+    "With any other hormonal method: add condoms during use",
+    "Keep the condoms for 28 days after stopping it"
+   ],
+   "fact": "Advise against combining; if St. John's wort is continued, use an intrauterine method, or add condoms to another hormonal method during use and for 28 days after.",
+   "note": "Other advice differs: see the study guide.",
+   "from": [
+    "st-johns-wort"
+   ]
+  },
+  {
+   "id": "mnsp-7",
+   "kind": "app",
+   "cls": "supplement",
+   "topic": "monitoring",
+   "form": "rule",
+   "title": "L-methylfolate can hide low vitamin B12",
+   "phrase": "Better blood, worse nerves: check B12",
+   "points": [
+    "Blood counts can improve on L-methylfolate",
+    "Nerve damage from B12 deficiency continues meanwhile",
+    "Check B12 status before and during use"
+   ],
+   "fact": "L-methylfolate can hide vitamin B12 deficiency: blood counts improve while nerve damage continues.",
+   "from": [
+    "l-methylfolate"
+   ]
+  },
+  {
+   "id": "mnsp-8",
+   "kind": "app",
+   "cls": "supplement",
+   "topic": "use",
+   "form": "rule",
+   "title": "N-acetylcysteine: how the psychiatric evidence ranks",
+   "phrase": "Adult hair pulling leads, the rest lags",
+   "points": [
+    "Best: adult trichotillomania, one small trial",
+    "Weak or mixed: OCD, skin picking, negative symptoms of schizophrenia",
+    "Not supported: cannabis use disorder and, on balance, bipolar depression",
+    "Children with trichotillomania: no clear benefit"
+   ],
+   "fact": "N-acetylcysteine has its best psychiatric evidence in adult trichotillomania; elsewhere it is weak, mixed or not supported.",
+   "note": "All psychiatric use is off-label. The labelled use of prescription acetylcysteine is paracetamol overdose.",
+   "from": [
+    "n-acetylcysteine"
+   ]
+  },
+  {
+   "id": "mnsp-9",
+   "kind": "app",
+   "cls": "supplement",
+   "topic": "sidefx",
+   "form": "acronym",
+   "title": "Ginkgo: four dangers to ask about",
+   "phrase": "BEES",
+   "letters": [
+    [
+     "B",
+     "Bleeding: more care with anticoagulants, antiplatelets and NSAIDs; stop 3 to 4 days before surgery (EU monograph); other bodies advise longer: see the study guide; tell the anaesthetist early"
+    ],
+    [
+     "E",
+     "Efavirenz: lowers its levels; do not combine"
+    ],
+    [
+     "E",
+     "Epilepsy: seizures cannot be excluded, with reports including recurrence on valproate"
+    ],
+    [
+     "S",
+     "Seeds, raw or roasted, are toxic: vomiting and convulsions are an emergency; call for senior help and follow the hospital protocol or poison centre advice"
+    ]
+   ],
+   "fact": "Ginkgo can cause bleeding, lowers efavirenz levels, may be linked to seizures, and its raw or roasted seeds are toxic.",
+   "note": "Not the full list of ginkgo cautions.",
+   "from": [
+    "ginkgo"
    ]
   },
   {

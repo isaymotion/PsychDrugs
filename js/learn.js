@@ -43,7 +43,7 @@
   function dimLabel(cls, k) { var p = (CLS[cls] && CLS[cls].profile) || []; for (var i = 0; i < p.length; i++) if (p[i][0] === k) return p[i][1].replace(' and metabolic', ''); return k; }
   function dlink(id, bold) { var n = esc(nm(id)); return BY[id] ? '<a href="#/drugs/d/' + esc(id) + '">' + (bold ? '<strong>' + n + '</strong>' : n) + '</a>' : n; }
   var LEVELS = ['H', 'M', 'L', 'N'], LNAME = { H: 'High', M: 'Moderate', L: 'Low', N: 'None or minimal' }, LV = { N: 0, L: 1, M: 2, H: 3 };
-  var ABBR = { weight: 'Wt', sedation: 'Sed', eps: 'EPS', prolactin: 'Prl', qtc: 'QT', ach: 'ACh', ortho: 'BP', sexual: 'Sex', overdose: 'OD', interact: 'Int', cognitive: 'Cog', rash: 'Rash', blood: 'Bld', liver: 'Liv', renal: 'Kid', teratogen: 'Preg', dependence: 'Dep', onset: 'Ons', complex: 'Cx', abuse: 'Abu', appetite: 'App', insomnia: 'Ins', cardio: 'CV', resp: 'Resp', gi: 'GI', cardiac: 'HR', burden: 'Mon' };
+  var ABBR = { weight: 'Wt', sedation: 'Sed', eps: 'EPS', prolactin: 'Prl', qtc: 'QT', ach: 'ACh', ortho: 'BP', sexual: 'Sex', overdose: 'OD', interact: 'Int', cognitive: 'Cog', rash: 'Rash', blood: 'Bld', liver: 'Liv', renal: 'Kid', teratogen: 'Preg', dependence: 'Dep', onset: 'Ons', complex: 'Cx', abuse: 'Abu', appetite: 'App', insomnia: 'Ins', cardio: 'CV', resp: 'Resp', gi: 'GI', cardiac: 'HR', burden: 'Mon', bleed: 'Ble', serotonin: 'Ser', psych: 'Psy', ae: 'AE', anticholinergic: 'ACh' };
   function abbr(k) { return ABBR[k] || k.slice(0, 3); }
 
   /* ---------- progress ---------- */
@@ -407,7 +407,7 @@
         return '<a class="lrdrug" href="#/drugs/d/' + esc(d.id) + '"><span class="lrdrug__n">' + esc(d.name) + '</span>' + strip(d, cls, dim) + '</a>';
       }).join('') + '</div>';
     });
-    return h + '<p class="dnote">' + c.profile.filter(function (p) { return p[0] !== dim; }).map(function (p) { return '<b>' + esc(abbr(p[0])) + '</b> ' + esc(lc(dimLabel(cls, p[0]))); }).join(', ') + '. H high, M moderate, L low, N none or minimal. Levels compare ' + esc(among(cls)) + ' with each other only.</p></div>';
+    return h + '<p class="dnote">' + c.profile.filter(function (p) { return p[0] !== dim; }).map(function (p) { return '<b>' + esc(abbr(p[0])) + '</b> ' + esc(lc(dimLabel(cls, p[0]))); }).join(', ') + '. H high, M moderate, L low, N none or minimal. Levels compare ' + esc(among(cls)) + ' with each other only.' + (cls === 'supplement' ? ' For these products "none or minimal" often means that there are no adequate data: unknown, not proven safe.' : '') + '</p></div>';
   }
 
   function viewFamily(cls) {

@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.39',
+    date: '2026-12-27',
+    title: 'Supplements, medical foods and herbs, in Learn',
+    items: [
+      { type: 'content', text: 'A new Learn chapter for twelve products that patients often take without saying so: St. John\'s wort, SAMe, 5-HTP, L-methylfolate, omega-3, N-acetylcysteine, kava, valerian, ginkgo, ginseng, huperzine A and kratom. It has a lesson (47 questions), a 56-section study guide, 184 flashcards and 15 mnemonics. It covers what the law does and does not require of a supplement, which guidelines support what, lowered drug levels and failed contraception with St. John\'s wort, serotonin syndrome and mania, liver injury, bleeding before surgery, and kratom emergencies. Study guide drug boxes for these products now say "Studied dose".', href: '#/learn/class/supplement' }
+    ]
+  },
+  {
     version: '0.12.38',
     date: '2026-12-27',
     title: 'Other medicines met in psychiatry, in Learn',
