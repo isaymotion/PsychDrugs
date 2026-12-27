@@ -11,6 +11,7 @@ with sync_playwright() as p:
         pg.goto(U+'#/learn/emergencies'); pg.wait_for_timeout(400)
         ids=pg.eval_on_selector_all('a.lrem','a=>a.map(x=>x.getAttribute("href"))'); soon=pg.locator('.lrem--soon').count()
         if w==390: print('emergency links',ids,'coming',soon); pg.screenshot(path=OUT+'/emerg-list.png',full_page=True)
+        ids=ids+['#/learn/effect/'+k for k in pg.evaluate('Object.keys(PD_LEARN.effects)') if '#/learn/effect/'+k not in ids]  # side-effect pages too
         for href in ids:
             pg.goto(U+href); pg.wait_for_timeout(400)
             ov=pg.evaluate('document.documentElement.scrollWidth-document.documentElement.clientWidth')
