@@ -1,0 +1,188 @@
+[
+ {
+  "id": "mnom-1",
+  "cls": "othermed",
+  "topic": "emergency",
+  "form": "rule",
+  "title": "Lidocaine toxicity: the warning order",
+  "phrase": "Mind first, then fits, then breathing",
+  "points": [
+   "Mind: agitation, confusion, hallucinations or psychosis, drowsiness or twitching",
+   "Fits: then seizures and coma",
+   "Breathing: breathing arrest; blue or grey skin points to methaemoglobinaemia",
+   "An emergency: call for senior help and follow the hospital protocol or poison centre advice"
+  ],
+  "fact": "Too much lidocaine can cause agitation, confusion and psychosis, then seizures, coma and breathing arrest, and it can also cause methaemoglobinaemia.",
+  "note": "A simplification: signs do not always come in this order, and low blood pressure, slow heart rate or heart block can also occur, mainly with IV use.",
+  "from": [
+   "lidocaine"
+  ],
+  "why": "effects.serious (CNS toxicity order, methaemoglobinaemia); pk.notes Toxicity; lesson must-know for call for senior help"
+ },
+ {
+  "id": "mnom-2",
+  "cls": "othermed",
+  "topic": "emergency",
+  "form": "rule",
+  "title": "Cyclobenzaprine overdose",
+  "phrase": "Overdose? Think tricyclic, watch the ECG",
+  "points": [
+   "Early picture: drowsiness and fast heart rate",
+   "Danger: arrhythmias, seizures, low blood pressure",
+   "ECG and cardiac monitoring, protect the airway",
+   "Call for senior help and a poison centre, and before any physostigmine"
+  ],
+  "fact": "Cyclobenzaprine overdose can cause drowsiness, fast heart rate, arrhythmias, seizures and low blood pressure, and needs ECG and cardiac monitoring, airway protection and poison centre advice.",
+  "from": [
+   "cyclobenzaprine"
+  ],
+  "why": "pk.notes Overdose; summary and mechanism (tricyclic-like)"
+ },
+ {
+  "id": "mnom-3",
+  "cls": "othermed",
+  "topic": "monitoring",
+  "form": "rule",
+  "title": "Two false-positive urine drug screens",
+  "phrase": "Cough mimics PCP, relaxant mimics tricyclic",
+  "points": [
+   "Dextromethorphan: can give a false-positive phencyclidine (PCP) result",
+   "Cyclobenzaprine: can give a false-positive tricyclic result",
+   "Confirm an unexpected screen result before acting on it"
+  ],
+  "fact": "Dextromethorphan can cause a false-positive PCP urine screen and cyclobenzaprine a false-positive tricyclic screen.",
+  "note": "The entry for dextromethorphan states that the result needs confirming; applying this to any unexpected screen is general practice.",
+  "from": [
+   "dextromethorphan",
+   "cyclobenzaprine"
+  ],
+  "why": "interactions Urine drug screen in both entries; dextromethorphan says confirm"
+ },
+ {
+  "id": "mnom-4",
+  "cls": "othermed",
+  "topic": "symptoms",
+  "form": "sentence",
+  "title": "Dextromethorphan misuse: signs to spot",
+  "phrase": "Syrup Sways Eyes and Time",
+  "letters": [
+   [
+    "S",
+    "Slurred speech, with sweating and raised blood pressure"
+   ],
+   [
+    "S",
+    "Swaying: unsteady gait"
+   ],
+   [
+    "E",
+    "Eyes: nystagmus and visual hallucinations"
+   ],
+   [
+    "T",
+    "Time sense altered, with excitement or lethargy"
+   ]
+  ],
+  "fact": "Dextromethorphan misuse can cause slurred speech, unsteady gait, nystagmus, visual hallucinations, an altered sense of time, sweating and raised blood pressure, and can resemble PCP or ketamine.",
+  "note": "Not the full list, and misuse is not only from syrups: capsules and combination products count too.",
+  "from": [
+   "dextromethorphan"
+  ],
+  "why": "pk.notes Misuse signs; forms"
+ },
+ {
+  "id": "mnom-5",
+  "cls": "othermed",
+  "topic": "interactions",
+  "form": "rule",
+  "title": "Quinidine blocks CYP2D6: other drugs",
+  "phrase": "Blocked 2D6: some pile up, some stall",
+  "points": [
+   "Pile up: desipramine and paroxetine levels rise, so lower limits apply",
+   "Pile up: aripiprazole label halves the usual dose, except as add-on for major depression",
+   "Stall: codeine and hydrocodone may work less well"
+  ],
+  "fact": "The quinidine in dextromethorphan-quinidine blocks CYP2D6, so drugs such as desipramine, paroxetine and aripiprazole can rise while codeine and hydrocodone may work less well.",
+  "note": "Not the full list: thioridazine, pimozide and other QT-prolonging CYP2D6 drugs are contraindicated.",
+  "from": [
+   "dextromethorphan-quinidine"
+  ],
+  "why": "mechanism; interactions Strong CYP2D6 inhibition, Desipramine, Paroxetine, Aripiprazole, Codeine"
+ },
+ {
+  "id": "mnom-6",
+  "cls": "othermed",
+  "topic": "sidefx",
+  "form": "rule",
+  "title": "Dextromethorphan-quinidine: warning signs",
+  "phrase": "Faint, bruise, yellow: act at once",
+  "points": [
+   "Faint or palpitations: QT risk, stop",
+   "Bruise: low platelets or another immune reaction, stop and do not give again",
+   "Yellow: hepatitis, check liver tests, usually a problem of the first weeks"
+  ],
+  "fact": "With dextromethorphan-quinidine, stop for fainting or palpitations, stop and never repeat it for thrombocytopenia or other immune reactions, and check the liver if jaundice appears.",
+  "note": "Not the full list: serotonin syndrome, falls and worsening of myasthenia gravis are also listed.",
+  "from": [
+   "dextromethorphan-quinidine"
+  ],
+  "why": "effects.serious QT, Thrombocytopenia, Hepatitis; monitoring Platelets and liver tests"
+ },
+ {
+  "id": "mnom-7",
+  "cls": "othermed",
+  "topic": "interactions",
+  "form": "rule",
+  "title": "Riluzole levels: CYP1A2",
+  "phrase": "Fluvoxamine lifts it, smoke lowers it",
+  "points": [
+   "CYP1A2 inhibitors (fluvoxamine, ciprofloxacin, oral contraceptives) may raise levels and adverse effects",
+   "CYP1A2 inducers may reduce benefit",
+   "Smokers clear it about 20% faster"
+  ],
+  "fact": "CYP1A2 inhibitors such as fluvoxamine may raise riluzole levels, while smoking and other inducers may lower its benefit.",
+  "from": [
+   "riluzole"
+  ],
+  "why": "interactions CYP1A2 inhibitors and inducers"
+ },
+ {
+  "id": "mnom-8",
+  "cls": "othermed",
+  "topic": "monitoring",
+  "form": "rule",
+  "title": "Nabiximols: the 4-week review",
+  "phrase": "Four weeks, twenty percent, or stop",
+  "points": [
+   "Review after 4 weeks",
+   "Continue only if spasticity improves by at least 20% on a 0 to 10 patient rating",
+   "Otherwise stop"
+  ],
+  "fact": "Nabiximols is continued after 4 weeks only if spasticity has improved by at least 20% on a 0 to 10 patient rating, and otherwise it is stopped.",
+  "note": "Nabiximols is not sold in the US; this rests on non-US product information. Psychotic symptoms mean stop at any time, without waiting for the review.",
+  "from": [
+   "nabiximols"
+  ],
+  "why": "dose.notes Review after 4 weeks"
+ },
+ {
+  "id": "mnom-9",
+  "cls": "othermed",
+  "topic": "names",
+  "form": "rule",
+  "title": "Dextromethorphan: plain or with quinidine",
+  "phrase": "Plain for cough, quinidine for laugh-cry spells",
+  "points": [
+   "Plain or in cold mixtures: over the counter, for cough",
+   "With quinidine: pseudobulbar affect, at most 2 capsules in 24 hours",
+   "With bupropion: a different product, not to be swapped with either"
+  ],
+  "fact": "Dextromethorphan alone is a cough suppressant, while dextromethorphan-quinidine is for pseudobulbar affect, and the bupropion combination is a different product.",
+  "note": "Pseudobulbar affect means sudden laughing or crying out of proportion to feeling, so laugh-cry spells is a shorthand.",
+  "from": [
+   "dextromethorphan",
+   "dextromethorphan-quinidine"
+  ],
+  "why": "summary and indications of both; dose.max; DXM-Q indications.other (Auvelity is a different combination)"
+ }
+]
