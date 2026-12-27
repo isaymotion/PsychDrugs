@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.38',
+    date: '2026-12-27',
+    title: 'Other medicines met in psychiatry, in Learn',
+    items: [
+      { type: 'content', text: "A new Learn chapter for six medicines that psychiatry meets on other clinics' lists: cyclobenzaprine, lidocaine, dextromethorphan, dextromethorphan with quinidine, riluzole and nabiximols. It has a lesson (37 questions), a 44-section study guide, 152 flashcards and 15 mnemonics. It covers MAOI and serotonin syndrome dangers, CYP2D6, cough medicine misuse that looks like psychosis, pseudobulbar affect, and lidocaine toxicity.", href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.37',
     date: '2026-12-27',
     title: 'Erection and low-desire drug pages corrected',

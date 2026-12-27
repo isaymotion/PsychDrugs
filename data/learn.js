@@ -36128,6 +36128,2424 @@ window.PD_LEARN = {
      }
     ]
    }
+  },
+  "othermed": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "rxActs": true,
+   "boxed": {
+    "sharedLabel": "No boxed warnings",
+    "shared": "**None of the 6 entries lists a boxed warning.** Nabiximols is not sold in the US, so its entry rests on non-US product information. **No box does not mean no serious risk**: several of these have contraindications or warnings that matter as much. The main ones are below, not the full lists.",
+    "exceptions": [
+     {
+      "drugs": [
+       "cyclobenzaprine"
+      ],
+      "text": "**No MAOI**, and none for 14 days after stopping one. **Serotonin syndrome**, tricyclic-like **arrhythmias and conduction delay**. Also contraindicated in recovery after a heart attack, arrhythmias, heart block or conduction disturbance, heart failure, hyperthyroidism and hypersensitivity."
+     },
+     {
+      "drugs": [
+       "dextromethorphan"
+      ],
+      "text": "**Do not use with any MAOI**, or within 2 weeks of stopping one. **Serotonin syndrome** with other serotonergic drugs. Dangerous with alcohol or other CNS depressants; deaths reported."
+     },
+     {
+      "drugs": [
+       "dextromethorphan-quinidine"
+      ],
+      "text": "**Contraindicated** with MAOIs (and within 14 days), with listed heart conditions such as prolonged QT and heart failure, and with QT-prolonging drugs cleared by CYP2D6. **QT prolongation** and torsades de pointes; **thrombocytopenia** and other immune reactions."
+     },
+     {
+      "drugs": [
+       "lidocaine"
+      ],
+      "text": "**CNS toxicity** at high levels: confusion, psychosis, seizures, breathing arrest. **FDA warning (2024)**: avoid over-the-counter skin pain products with more than 4% lidocaine."
+     },
+     {
+      "drugs": [
+       "nabiximols"
+      ],
+      "text": "**Contraindicated** with a personal or family history of schizophrenia or other psychosis, severe personality disorder or other significant psychiatric disorder (other than depression due to the underlying illness), and in breastfeeding."
+     },
+     {
+      "drugs": [
+       "riluzole"
+      ],
+      "text": "**Liver injury**, sometimes fatal; **severe neutropenia**; **interstitial lung disease**; **pancreatitis**, including fatal cases."
+     }
+    ],
+    "none": [
+     "cyclobenzaprine",
+     "lidocaine",
+     "dextromethorphan-quinidine",
+     "nabiximols",
+     "riluzole",
+     "dextromethorphan"
+    ],
+    "sources": [
+     {
+      "label": "Tonmya prescribing information (FDA, August 2025)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219428s000lbl.pdf"
+     },
+     {
+      "label": "DailyMed: Robitussin 12 Hour Cough Relief label (updated April 2024)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d12a1b8-f1fb-41ca-9a4f-0595a585cbb5"
+     },
+     {
+      "label": "Nuedexta prescribing information, Otsuka (revised 12/2022)",
+      "url": "https://www.otsuka-us.com/media/static/NUEDEXTA-PI.pdf"
+     },
+     {
+      "label": "DailyMed: lidocaine patch 5% label, Actavis (updated August 2025)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c18799cd-9e11-4196-9ab1-0a2a84585e56"
+     },
+     {
+      "label": "Sativex oromucosal spray SmPC, emc (revised April 2026)",
+      "url": "https://www.medicines.org.uk/emc/product/602/smpc"
+     },
+     {
+      "label": "Tiglutik label, DailyMed (revised 7/2026)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857"
+     },
+     {
+      "label": "HCPLive: FDA warning on high-strength lidocaine products (March 2024)",
+      "url": "https://www.hcplive.com/view/fda-issues-warning-topical-analgesics-high-levels-lidocaine"
+     }
+    ]
+   },
+   "mustKnow": [
+    {
+     "id": "om-mk-01",
+     "title": "Why these six are here",
+     "text": "**Cyclobenzaprine**: {{tricyclic}}-like muscle relaxant. **Dextromethorphan**: cough medicine whose misuse can look like {{psychosis}}. **Dextromethorphan–quinidine**: its quinidine blocks {{CYP2D6}}, so some other drugs rise or work less well. **Lidocaine**: too much can cause confusion, psychosis and {{seizures}}. **Nabiximols** (not sold in the US): cannabinoid spray with {{psychiatric}} effects. **Riluzole**: studied in psychiatry, {{not proven}} for OCD or depression; fluvoxamine may raise its levels.",
+     "drugs": [
+      "cyclobenzaprine",
+      "dextromethorphan",
+      "dextromethorphan-quinidine",
+      "lidocaine",
+      "nabiximols",
+      "riluzole"
+     ],
+     "sources": [
+      {
+       "label": "Tonmya prescribing information (FDA, August 2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219428s000lbl.pdf"
+      },
+      {
+       "label": "DailyMed: Robitussin 12 Hour Cough Relief label (updated April 2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d12a1b8-f1fb-41ca-9a4f-0595a585cbb5"
+      },
+      {
+       "label": "Nuedexta prescribing information, Otsuka (revised 12/2022)",
+       "url": "https://www.otsuka-us.com/media/static/NUEDEXTA-PI.pdf"
+      },
+      {
+       "label": "DailyMed: lidocaine patch 5% label, Actavis (updated August 2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c18799cd-9e11-4196-9ab1-0a2a84585e56"
+      },
+      {
+       "label": "Sativex oromucosal spray SmPC, emc (revised April 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/602/smpc"
+      },
+      {
+       "label": "Tiglutik label, DailyMed (revised 7/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857"
+      }
+     ]
+    },
+    {
+     "id": "om-mk-02",
+     "title": "Cyclobenzaprine acts like a tricyclic",
+     "text": "No {{MAOI}}, and none for 14 days after stopping one. {{Serotonin syndrome}} risk with SSRIs, SNRIs, tricyclics, tramadol, bupropion, pethidine and verapamil. {{Anticholinergic}} and sedating. Contraindicated with {{heart}} problems such as arrhythmia, block, failure or recovery after a heart attack, and in {{hyperthyroidism}}. Spasm: up to {{2 to 3 weeks}}. Older adults: {{generally avoid}} (Beers Criteria).",
+     "drugs": [
+      "cyclobenzaprine"
+     ],
+     "sources": [
+      {
+       "label": "Tonmya prescribing information (FDA, August 2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219428s000lbl.pdf"
+      },
+      {
+       "label": "DailyMed: cyclobenzaprine tablets label (revised December 2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43ce2c79-ec4a-5120-e063-6394a90af6e1"
+      },
+      {
+       "label": "University of Maryland emergency medicine pearl: muscle relaxants and the Beers Criteria",
+       "url": "https://www.medschool.umaryland.edu/em/cme/umem-educational-pearls/?id=4901"
+      }
+     ]
+    },
+    {
+     "id": "om-mk-03",
+     "title": "Dextromethorphan: MAOIs and serotonin",
+     "text": "**Do not use** with any {{MAOI}}, including selegiline, rasagiline and safinamide, or within {{2 weeks}} of stopping one. With other serotonergic drugs watch for {{serotonin syndrome}}. **Fluoxetine** and **paroxetine** also {{raise}} its levels. **Bupropion** raises them too. Alcohol, benzodiazepines and opioids add {{CNS depression}}. Serotonin syndrome is an emergency: call for senior help and follow the hospital protocol or poison centre advice.",
+     "drugs": [
+      "dextromethorphan"
+     ],
+     "sources": [
+      {
+       "label": "DailyMed: Robitussin 12 Hour Cough Relief label (updated April 2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d12a1b8-f1fb-41ca-9a4f-0595a585cbb5"
+      }
+     ]
+    },
+    {
+     "id": "om-mk-04",
+     "title": "Dextromethorphan misuse",
+     "text": "Misuse can look like {{psychosis}}: hallucinations, delusions, agitation; effects can resemble {{PCP}} or ketamine. Also {{nystagmus}}, unsteady gait, slurred speech, sweating, raised blood pressure. Combination products add harm: {{paracetamol}} (delayed liver injury), pseudoephedrine (raised blood pressure). A urine drug screen can be {{falsely positive}} for PCP, so confirm it. In unexplained psychosis or dissociation, {{ask}} about cough medicines.",
+     "drugs": [
+      "dextromethorphan"
+     ],
+     "sources": [
+      {
+       "label": "DailyMed: Robitussin 12 Hour Cough Relief label (updated April 2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d12a1b8-f1fb-41ca-9a4f-0595a585cbb5"
+      },
+      {
+       "label": "StatPearls: dextromethorphan",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK538216/"
+      },
+      {
+       "label": "PubMed: false-positive phencyclidine urine screens with common medicines",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/23697457/"
+      }
+     ]
+    },
+    {
+     "id": "om-mk-05",
+     "title": "CYP2D6: the point of quinidine",
+     "text": "Dextromethorphan is turned into dextrorphan by {{CYP2D6}}. Quinidine blocks it, raising dextromethorphan exposure about {{20-fold}}. Other drugs cleared by CYP2D6 also rise. **Desipramine** rose about {{8-fold}} (higher-dose combination): start much lower, no more than 40 mg a day. **Paroxetine** rose about {{1.7 to 2.3-fold}}: consider a lower start, no more than 35 mg a day. **Aripiprazole**: its label advises {{half}} the usual dose (no halving when it is an add-on for major depression). Codeine and hydrocodone may {{work less well}}.",
+     "drugs": [
+      "dextromethorphan",
+      "dextromethorphan-quinidine"
+     ],
+     "sources": [
+      {
+       "label": "DailyMed: Robitussin 12 Hour Cough Relief label (updated April 2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d12a1b8-f1fb-41ca-9a4f-0595a585cbb5"
+      },
+      {
+       "label": "Nuedexta prescribing information, Otsuka (revised 12/2022)",
+       "url": "https://www.otsuka-us.com/media/static/NUEDEXTA-PI.pdf"
+      },
+      {
+       "label": "DailyMed: Abilify (aripiprazole) label",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6875b848-8b13-45f8-ada5-69ef8aece6b6"
+      }
+     ]
+    },
+    {
+     "id": "om-mk-06",
+     "title": "Before dextromethorphan–quinidine",
+     "text": "For {{pseudobulbar affect}}. Contraindicated: MAOIs ({{14 days}} between them, in either direction); prolonged or congenital long {{QT}}, history suggesting torsades, {{heart failure}}, complete AV block without a pacemaker or high risk of it; quinidine, quinine or mefloquine, or a past low platelet count, hepatitis, bone marrow depression or lupus-like reaction to any of them; {{thioridazine}}, {{pimozide}} and other drugs that prolong QT and are cleared by CYP2D6; dextromethorphan hypersensitivity. {{ECG}} if at QT risk. Correct low potassium and magnesium.",
+     "drugs": [
+      "dextromethorphan-quinidine"
+     ],
+     "sources": [
+      {
+       "label": "Nuedexta prescribing information, Otsuka (revised 12/2022)",
+       "url": "https://www.otsuka-us.com/media/static/NUEDEXTA-PI.pdf"
+      }
+     ]
+    },
+    {
+     "id": "om-mk-07",
+     "title": "Three dextromethorphan products",
+     "text": "These products are not swapped for one another: check which one it is. **Cough products** (alone or in cold mixtures): {{over the counter}}, for {{cough}}. **With quinidine** (Nuedexta): for {{pseudobulbar affect}}, at most {{2 capsules}} in 24 hours. **With bupropion** (Auvelity): a different combination with its own page, which lists all its uses; one is FDA approval for agitation in {{Alzheimer}} dementia; dextromethorphan–quinidine is {{not approved}} for that.",
+     "drugs": [
+      "dextromethorphan",
+      "dextromethorphan-quinidine"
+     ],
+     "sources": [
+      {
+       "label": "DailyMed: Robitussin 12 Hour Cough Relief label (updated April 2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d12a1b8-f1fb-41ca-9a4f-0595a585cbb5"
+      },
+      {
+       "label": "Nuedexta prescribing information, Otsuka (revised 12/2022)",
+       "url": "https://www.otsuka-us.com/media/static/NUEDEXTA-PI.pdf"
+      },
+      {
+       "label": "DailyMed: Auvelity label (revised 8/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcefda7c-9a68-278e-e053-2995a90aec79"
+      }
+     ]
+    },
+    {
+     "id": "om-mk-08",
+     "title": "Lidocaine patch and toxicity",
+     "text": "Patch for post-herpetic neuralgia: up to {{3 patches}} on intact skin, at most {{12 hours}} in 24. No {{heat}} over it. Toxicity: agitation, confusion, {{psychosis}}, then seizures and breathing arrest. Blue or grey skin: {{methaemoglobinaemia}}. Either is an emergency: call for senior help and follow the hospital protocol or poison centre advice. FDA: avoid over-the-counter skin pain products with more than {{4%}} lidocaine (not the labelled 5% patch). {{Fluvoxamine}} and propranolol raise levels; severe {{liver}} disease raises the toxicity risk.",
+     "drugs": [
+      "lidocaine"
+     ],
+     "sources": [
+      {
+       "label": "DailyMed: lidocaine patch 5% label, Actavis (updated August 2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c18799cd-9e11-4196-9ab1-0a2a84585e56"
+      },
+      {
+       "label": "HCPLive: FDA warning on high-strength lidocaine products (March 2024)",
+       "url": "https://www.hcplive.com/view/fda-issues-warning-topical-analgesics-high-levels-lidocaine"
+      },
+      {
+       "label": "Review: local anaesthetic systemic toxicity in the emergency department (PMC, 2024)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11237253"
+      }
+     ]
+    },
+    {
+     "id": "om-mk-09",
+     "title": "Riluzole",
+     "text": "Approved for {{ALS}} only; not proven for OCD or depression. Liver tests before, {{monthly}} for 3 months, then periodically; do not use if transaminases are above {{5 times}} the upper limit; stop for signs of liver dysfunction. Fever: check {{neutrophils}}. New cough or breathlessness: look for {{interstitial lung disease}} and stop at once if it develops. Abdominal pain: check for {{pancreatitis}}; stop if suspected. {{Fluvoxamine}} may raise levels; smokers clear it faster.",
+     "drugs": [
+      "riluzole"
+     ],
+     "sources": [
+      {
+       "label": "Tiglutik label, DailyMed (revised 7/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857"
+      }
+     ]
+    },
+    {
+     "id": "om-mk-10",
+     "title": "Nabiximols",
+     "text": "{{THC}} plus CBD spray for MS spasticity; not sold in the US. {{Stop}} for hallucinations, paranoia, delusions or psychosis. Watch mood and suicidal thoughts (causal link not ruled out). Contraindicated with a personal or family history of schizophrenia or other {{psychosis}}, severe personality disorder or other significant psychiatric disorder (other than depression due to the underlying illness), and in {{breastfeeding}}. No {{driving}} until effects are known, or if drowsy or affected. Men and women: contraception during use and {{3 months}} after; add a {{barrier}} to hormonal methods.",
+     "drugs": [
+      "nabiximols"
+     ],
+     "sources": [
+      {
+       "label": "Sativex oromucosal spray SmPC, emc (revised April 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/602/smpc"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "label": "MAOI: contraindicated or do not use",
+     "drugs": [
+      "cyclobenzaprine",
+      "dextromethorphan",
+      "dextromethorphan-quinidine"
+     ]
+    },
+    {
+     "label": "Serotonin syndrome risk",
+     "drugs": [
+      "cyclobenzaprine",
+      "dextromethorphan",
+      "dextromethorphan-quinidine"
+     ]
+    },
+    {
+     "label": "Can cause hallucinations (misuse, toxicity or side effect)",
+     "drugs": [
+      "dextromethorphan",
+      "lidocaine",
+      "nabiximols"
+     ]
+    },
+    {
+     "label": "Scheduled liver tests",
+     "drugs": [
+      "riluzole"
+     ]
+    },
+    {
+     "label": "Not sold in the US",
+     "drugs": [
+      "nabiximols"
+     ]
+    },
+    {
+     "label": "Rated high for drug interactions",
+     "drugs": [
+      "cyclobenzaprine",
+      "dextromethorphan",
+      "dextromethorphan-quinidine"
+     ]
+    }
+   ],
+   "familyRule": "These six are not one family: learn each by why psychiatry meets it. **Pain**: cyclobenzaprine (think tricyclic) and lidocaine (at high levels it can cause confusion, psychosis and seizures). **Neurology**: dextromethorphan–quinidine (heart and CYP2D6 checks), riluzole (blood tests; not proven in psychiatry) and nabiximols (cannabinoid; psychosis history rules it out; not sold in the US). **Cough**: dextromethorphan (MAOIs, serotonin, misuse).",
+   "receptors": [
+    {
+     "target": "NMDA receptor (blocked) and sigma-1 receptor (stimulated)",
+     "effect": "Actions of a cough suppressant whose misuse can resemble PCP or ketamine",
+     "dim": null,
+     "note": "Dextromethorphan. Serotonin syndrome can also occur with MAOIs or other serotonergic drugs.",
+     "sources": [
+      {
+       "label": "DailyMed: Robitussin 12 Hour Cough Relief label (updated April 2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d12a1b8-f1fb-41ca-9a4f-0595a585cbb5"
+      }
+     ]
+    },
+    {
+     "target": "Acetylcholine action (anticholinergic)",
+     "effect": "Dry mouth and constipation; caution with urinary retention and angle-closure glaucoma",
+     "dim": null,
+     "note": "Cyclobenzaprine.",
+     "sources": [
+      {
+       "label": "Tonmya prescribing information (FDA, August 2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219428s000lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Sodium channels (blocked)",
+     "effect": "Nerves conduct less, giving local anaesthesia; at high levels, CNS toxicity and seizures",
+     "dim": null,
+     "note": "Lidocaine.",
+     "sources": [
+      {
+       "label": "DailyMed: lidocaine patch 5% label, Actavis (updated August 2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c18799cd-9e11-4196-9ab1-0a2a84585e56"
+      }
+     ]
+    },
+    {
+     "target": "CYP2D6 enzyme (inhibited)",
+     "effect": "Dextromethorphan stays in the blood and other drugs cleared by this enzyme rise",
+     "dim": null,
+     "note": "Quinidine, in dextromethorphan–quinidine.",
+     "sources": [
+      {
+       "label": "Nuedexta prescribing information, Otsuka (revised 12/2022)",
+       "url": "https://www.otsuka-us.com/media/static/NUEDEXTA-PI.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Glutamate signalling (thought to be reduced)",
+     "effect": "Used in ALS; the exact way it helps is not known",
+     "dim": null,
+     "note": "Riluzole.",
+     "sources": [
+      {
+       "label": "Tiglutik label, DailyMed (revised 7/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "om-q-01",
+     "pool": "pre",
+     "topic": "Structure: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "Which of these medicines has a tricyclic-like structure?",
+     "options": [
+      {
+       "t": "Riluzole",
+       "drug": "riluzole"
+      },
+      {
+       "t": "Cyclobenzaprine",
+       "drug": "cyclobenzaprine"
+      },
+      {
+       "t": "Lidocaine",
+       "drug": "lidocaine"
+      },
+      {
+       "t": "Dextromethorphan",
+       "drug": "dextromethorphan"
+      }
+     ],
+     "answer": 1,
+     "why": "This is why tricyclic-type cautions apply to it.",
+     "whyNot": [
+      "It is thought to reduce glutamate signalling; the entry describes no tricyclic structure.",
+      "",
+      "It is an amide local anaesthetic.",
+      "It is a cough suppressant that blocks NMDA receptors."
+     ],
+     "from": [
+      "cyclobenzaprine",
+      "riluzole",
+      "lidocaine",
+      "dextromethorphan"
+     ],
+     "mk": "om-mk-02"
+    },
+    {
+     "id": "om-q-02",
+     "pool": "pre",
+     "topic": "CYP2D6: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "In the capsule for pseudobulbar affect, which partner blocks CYP2D6 so dextromethorphan stays in the blood?",
+     "options": [
+      {
+       "t": "Bupropion"
+      },
+      {
+       "t": "Paracetamol"
+      },
+      {
+       "t": "Quinidine"
+      },
+      {
+       "t": "Pseudoephedrine"
+      }
+     ],
+     "answer": 2,
+     "why": "Quinidine raises dextromethorphan exposure about 20-fold.",
+     "whyNot": [
+      "It is paired with dextromethorphan in Auvelity, a different product.",
+      "It is found in some cold products and can cause delayed liver injury.",
+      "",
+      "It is found in some cold products and raises blood pressure."
+     ],
+     "from": [
+      "dextromethorphan",
+      "dextromethorphan-quinidine"
+     ],
+     "mk": "om-mk-05"
+    },
+    {
+     "id": "om-q-03",
+     "pool": "pre",
+     "topic": "Approval: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "What is riluzole approved for?",
+     "options": [
+      {
+       "t": "OCD"
+      },
+      {
+       "t": "PBA"
+      },
+      {
+       "t": "MS spasticity"
+      },
+      {
+       "t": "ALS"
+      }
+     ],
+     "answer": 3,
+     "why": "Amyotrophic lateral sclerosis in adults.",
+     "whyNot": [
+      "Studied, but not proven.",
+      "That is dextromethorphan–quinidine.",
+      "That is nabiximols, outside the US.",
+      ""
+     ],
+     "from": [
+      "riluzole",
+      "dextromethorphan-quinidine",
+      "nabiximols"
+     ],
+     "mk": "om-mk-09"
+    },
+    {
+     "id": "om-q-04",
+     "pool": "pre",
+     "topic": "Psychosis history: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "Which of these is contraindicated with a personal or family history of psychosis?",
+     "options": [
+      {
+       "t": "Nabiximols",
+       "drug": "nabiximols"
+      },
+      {
+       "t": "Riluzole",
+       "drug": "riluzole"
+      },
+      {
+       "t": "Lidocaine",
+       "drug": "lidocaine"
+      },
+      {
+       "t": "Cyclobenzaprine",
+       "drug": "cyclobenzaprine"
+      }
+     ],
+     "answer": 0,
+     "why": "It contains THC and CBD, and is not sold in the US.",
+     "whyNot": [
+      "",
+      "Its contraindication is past severe hypersensitivity to it.",
+      "Its listed contraindication is hypersensitivity to amide local anaesthetics.",
+      "Its contraindications include MAOIs, several heart conditions and hyperthyroidism."
+     ],
+     "from": [
+      "nabiximols",
+      "riluzole",
+      "lidocaine",
+      "cyclobenzaprine"
+     ],
+     "mk": "om-mk-10"
+    },
+    {
+     "id": "om-q-05",
+     "pool": "pre",
+     "topic": "Patch time: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "For how long at most is a lidocaine patch worn in any 24 hours?",
+     "options": [
+      {
+       "t": "6 hours"
+      },
+      {
+       "t": "12 hours"
+      },
+      {
+       "t": "18 hours"
+      },
+      {
+       "t": "24 hours"
+      }
+     ],
+     "answer": 1,
+     "why": "Up to 3 patches, up to 12 hours in any 24 hours.",
+     "whyNot": [
+      "6 to 8 hours is the gap between dextromethorphan 15 mg capsules, not a patch limit.",
+      "",
+      "This goes beyond the labelled limit.",
+      "Continuous wear goes beyond the labelled limit."
+     ],
+     "from": [
+      "lidocaine",
+      "dextromethorphan"
+     ],
+     "mk": "om-mk-08"
+    },
+    {
+     "id": "om-q-06",
+     "pool": "post",
+     "topic": "Evidence: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "Which of these is described as not proven for OCD or depression?",
+     "options": [
+      {
+       "t": "Lidocaine",
+       "drug": "lidocaine"
+      },
+      {
+       "t": "Nabiximols",
+       "drug": "nabiximols"
+      },
+      {
+       "t": "Riluzole",
+       "drug": "riluzole"
+      },
+      {
+       "t": "Dextromethorphan–quinidine",
+       "drug": "dextromethorphan-quinidine"
+      }
+     ],
+     "answer": 2,
+     "why": "The OCD pilot was negative on its main outcome, and a small bipolar depression pilot was negative.",
+     "whyNot": [
+      "Its off-label note concerns other localised neuropathic pain.",
+      "Its off-label note concerns cannabis use disorder.",
+      "",
+      "Its off-label note concerns agitation in Alzheimer dementia."
+     ],
+     "from": [
+      "riluzole",
+      "lidocaine",
+      "nabiximols",
+      "dextromethorphan-quinidine"
+     ],
+     "mk": "om-mk-01"
+    },
+    {
+     "id": "om-q-07",
+     "pool": "post",
+     "topic": "MAOI gap: Other medicines met in psychiatry",
+     "kind": "case",
+     "stem": "A patient has just stopped an MAOI. For how long is cyclobenzaprine still contraindicated?",
+     "options": [
+      {
+       "t": "4 weeks"
+      },
+      {
+       "t": "7 days"
+      },
+      {
+       "t": "3 months"
+      },
+      {
+       "t": "14 days"
+      }
+     ],
+     "answer": 3,
+     "why": "MAOIs are contraindicated, and for 14 days after stopping one.",
+     "whyNot": [
+      "That is the nabiximols review point.",
+      "That is how long dextromethorphan–quinidine is taken once a day at the start.",
+      "That is the contraception period after nabiximols.",
+      ""
+     ],
+     "from": [
+      "cyclobenzaprine",
+      "nabiximols",
+      "dextromethorphan-quinidine"
+     ],
+     "mk": "om-mk-02"
+    },
+    {
+     "id": "om-q-08",
+     "pool": "post",
+     "topic": "SSRIs: Other medicines met in psychiatry",
+     "kind": "case",
+     "stem": "A man on fluoxetine buys a dextromethorphan syrup. What does the entry warn of?",
+     "options": [
+      {
+       "t": "Higher levels, serotonin risk"
+      },
+      {
+       "t": "Lower levels, poor cough relief"
+      },
+      {
+       "t": "Low platelets, immune reaction"
+      },
+      {
+       "t": "Fast clearance, no added risk"
+      }
+     ],
+     "answer": 0,
+     "why": "Fluoxetine inhibits CYP2D6 and, as an SSRI, adds serotonin syndrome risk.",
+     "whyNot": [
+      "",
+      "Fluoxetine blocks CYP2D6, so levels go up, not down.",
+      "That is a warning for dextromethorphan–quinidine.",
+      "The pair raises levels and adds serotonin syndrome risk."
+     ],
+     "from": [
+      "dextromethorphan",
+      "dextromethorphan-quinidine"
+     ],
+     "mk": "om-mk-03"
+    },
+    {
+     "id": "om-q-09",
+     "pool": "post",
+     "topic": "Misuse: Other medicines met in psychiatry",
+     "kind": "case",
+     "stem": "A young man has hallucinations, nystagmus, slurred speech and an unsteady gait. Misuse of which drug is listed with these signs?",
+     "options": [
+      {
+       "t": "Cyclobenzaprine",
+       "drug": "cyclobenzaprine"
+      },
+      {
+       "t": "Dextromethorphan",
+       "drug": "dextromethorphan"
+      },
+      {
+       "t": "Lidocaine",
+       "drug": "lidocaine"
+      },
+      {
+       "t": "Riluzole",
+       "drug": "riluzole"
+      }
+     ],
+     "answer": 1,
+     "why": "Effects can resemble PCP or ketamine.",
+     "whyNot": [
+      "Its misuse note lists euphoria or relaxation, with sedation and fast heart rate.",
+      "",
+      "High levels give CNS toxicity; its profile rates misuse as none.",
+      "Its entry lists no misuse signs."
+     ],
+     "from": [
+      "dextromethorphan",
+      "cyclobenzaprine",
+      "lidocaine",
+      "riluzole"
+     ],
+     "mk": "om-mk-04"
+    },
+    {
+     "id": "om-q-10",
+     "pool": "post",
+     "topic": "Desipramine: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "With dextromethorphan–quinidine, what daily maximum does the entry give for desipramine?",
+     "options": [
+      {
+       "t": "10 mg"
+      },
+      {
+       "t": "20 mg"
+      },
+      {
+       "t": "40 mg"
+      },
+      {
+       "t": "35 mg"
+      }
+     ],
+     "answer": 2,
+     "why": "Start much lower: levels rose about 8-fold in a study with a higher-dose combination.",
+     "whyNot": [
+      "That is the quinidine in one capsule.",
+      "That is the dextromethorphan in one capsule.",
+      "",
+      "That is the paroxetine limit."
+     ],
+     "from": [
+      "dextromethorphan-quinidine"
+     ],
+     "mk": "om-mk-05"
+    },
+    {
+     "id": "om-q-11",
+     "pool": "post",
+     "topic": "Contraindications: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "Which of these rules out dextromethorphan–quinidine?",
+     "options": [
+      {
+       "t": "Mild liver impairment"
+      },
+      {
+       "t": "Mild kidney impairment"
+      },
+      {
+       "t": "Age over 75 years"
+      },
+      {
+       "t": "Heart failure"
+      }
+     ],
+     "answer": 3,
+     "why": "Heart failure is a listed contraindication, with QT problems and complete AV block without a pacemaker or high risk of it.",
+     "whyNot": [
+      "No dose change in mild impairment.",
+      "No dose change in mild impairment.",
+      "Few were studied: start low and watch for dizziness and falls.",
+      ""
+     ],
+     "from": [
+      "dextromethorphan-quinidine"
+     ],
+     "mk": "om-mk-06"
+    },
+    {
+     "id": "om-q-12",
+     "pool": "post",
+     "topic": "Products: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "Which form of dextromethorphan is approved for pseudobulbar affect?",
+     "options": [
+      {
+       "t": "With quinidine"
+      },
+      {
+       "t": "With bupropion"
+      },
+      {
+       "t": "Alone, as syrup"
+      },
+      {
+       "t": "In a cold mixture"
+      }
+     ],
+     "answer": 0,
+     "why": "The capsule is Nuedexta; generics are sold in the US.",
+     "whyNot": [
+      "",
+      "Auvelity is a different combination with its own page and uses, including agitation in Alzheimer dementia.",
+      "That is an over-the-counter cough product.",
+      "That is a cough and cold product, which may add other ingredients."
+     ],
+     "from": [
+      "dextromethorphan",
+      "dextromethorphan-quinidine"
+     ],
+     "mk": "om-mk-07"
+    },
+    {
+     "id": "om-q-13",
+     "pool": "post",
+     "topic": "Numbing creams: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "What did the 2024 FDA warning say to avoid?",
+     "options": [
+      {
+       "t": "Cutting a patch down"
+      },
+      {
+       "t": "OTC lidocaine over 4%"
+      },
+      {
+       "t": "Using three patches"
+      },
+      {
+       "t": "Patches in old age"
+      }
+     ],
+     "answer": 1,
+     "why": "Also do not apply them heavily over large or broken skin, and do not wrap the area.",
+     "whyNot": [
+      "Patches may be cut to size.",
+      "",
+      "Up to 3 patches is the labelled limit.",
+      "If debilitated, a smaller area is advised; no ban is stated."
+     ],
+     "from": [
+      "lidocaine"
+     ],
+     "mk": "om-mk-08"
+    },
+    {
+     "id": "om-q-14",
+     "pool": "post",
+     "topic": "Liver tests: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "How often are liver tests done in the first 3 months of riluzole?",
+     "options": [
+      {
+       "t": "Every week"
+      },
+      {
+       "t": "Only once"
+      },
+      {
+       "t": "Every month"
+      },
+      {
+       "t": "Only if ill"
+      }
+     ],
+     "answer": 2,
+     "why": "Before, monthly for 3 months, then periodically.",
+     "whyNot": [
+      "Weekly testing is not the schedule given.",
+      "There is a test before starting, then more during treatment.",
+      "",
+      "Testing is scheduled, whether or not there are symptoms."
+     ],
+     "from": [
+      "riluzole"
+     ],
+     "mk": "om-mk-09"
+    },
+    {
+     "id": "om-q-15",
+     "pool": "post",
+     "topic": "Psychosis: Other medicines met in psychiatry",
+     "kind": "case",
+     "stem": "A patient abroad on nabiximols (not sold in the US) develops paranoia and delusions. What does the entry say to do?",
+     "options": [
+      {
+       "t": "Cut one spray"
+      },
+      {
+       "t": "Wait for review"
+      },
+      {
+       "t": "Add a sedative"
+      },
+      {
+       "t": "Stop the spray"
+      }
+     ],
+     "answer": 3,
+     "why": "Stop for hallucinations, paranoia, delusions or transient psychosis. Call for senior help and follow the hospital protocol or poison centre advice.",
+     "whyNot": [
+      "The entry says stop, not reduce.",
+      "The 4-week review judges spasticity; do not wait for it.",
+      "Sedatives add sedation with this spray.",
+      ""
+     ],
+     "from": [
+      "nabiximols"
+     ],
+     "mk": "om-mk-10"
+    },
+    {
+     "id": "om-q-16",
+     "pool": "retest",
+     "topic": "Older adults: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "What does the entry say about cyclobenzaprine for older adults?",
+     "options": [
+      {
+       "t": "Generally avoid it"
+      },
+      {
+       "t": "Use the ER capsule"
+      },
+      {
+       "t": "Usual adult dosing"
+      },
+      {
+       "t": "Start at 10 mg"
+      }
+     ],
+     "answer": 0,
+     "why": "Beers Criteria: generally avoid.",
+     "whyNot": [
+      "",
+      "The ER capsule is not recommended for them.",
+      "Levels are higher in older adults.",
+      "Tablets start at 5 mg and go slowly."
+     ],
+     "from": [
+      "cyclobenzaprine"
+     ],
+     "mk": "om-mk-02"
+    },
+    {
+     "id": "om-q-17",
+     "pool": "retest",
+     "topic": "Children: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "Under what age must the 12-hour dextromethorphan suspension not be used?",
+     "options": [
+      {
+       "t": "6 years"
+      },
+      {
+       "t": "4 years"
+      },
+      {
+       "t": "12 years"
+      },
+      {
+       "t": "18 years"
+      }
+     ],
+     "answer": 1,
+     "why": "Age limits depend on the product.",
+     "whyNot": [
+      "Ages 4 to under 6 have their own smaller dose.",
+      "",
+      "That is the lower limit for the 15 mg capsules.",
+      "That is a sales ban in several US states, not the labelled use limit."
+     ],
+     "from": [
+      "dextromethorphan"
+     ],
+     "mk": "om-mk-07"
+    },
+    {
+     "id": "om-q-18",
+     "pool": "retest",
+     "topic": "Urine screen: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "Which false-positive urine drug screen can dextromethorphan cause?",
+     "options": [
+      {
+       "t": "Tricyclic"
+      },
+      {
+       "t": "Cannabinoid"
+      },
+      {
+       "t": "Phencyclidine"
+      },
+      {
+       "t": "Benzodiazepine"
+      }
+     ],
+     "answer": 2,
+     "why": "Confirm the result.",
+     "whyNot": [
+      "That is cyclobenzaprine.",
+      "No false positive of this kind is listed for any of the six.",
+      "",
+      "No false positive of this kind is listed for any of the six."
+     ],
+     "from": [
+      "dextromethorphan",
+      "cyclobenzaprine"
+     ],
+     "mk": "om-mk-04"
+    },
+    {
+     "id": "om-q-19",
+     "pool": "retest",
+     "topic": "Dosing: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "From day 8, how often is one dextromethorphan–quinidine capsule taken?",
+     "options": [
+      {
+       "t": "Once a day"
+      },
+      {
+       "t": "Every 6 to 8 hours"
+      },
+      {
+       "t": "Only when needed"
+      },
+      {
+       "t": "Every 12 hours"
+      }
+     ],
+     "answer": 3,
+     "why": "No more than 2 capsules in 24 hours.",
+     "whyNot": [
+      "That is days 1 to 7.",
+      "That is the 15 mg dextromethorphan cough capsule, at 30 mg.",
+      "It is a scheduled dose.",
+      ""
+     ],
+     "from": [
+      "dextromethorphan",
+      "dextromethorphan-quinidine"
+     ],
+     "mk": "om-mk-06"
+    },
+    {
+     "id": "om-q-20",
+     "pool": "retest",
+     "topic": "Toxicity: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "What is the main treatment named for severe local anaesthetic toxicity?",
+     "options": [
+      {
+       "t": "IV lipid emulsion"
+      },
+      {
+       "t": "Antipsychotic"
+      },
+      {
+       "t": "Naloxone"
+      },
+      {
+       "t": "Dialysis"
+      }
+     ],
+     "answer": 0,
+     "why": "Also stop or remove lidocaine and support the airway. This is an emergency: call for senior help and follow the hospital protocol or poison centre advice.",
+     "whyNot": [
+      "",
+      "The dextromethorphan overdose note says to avoid antipsychotics.",
+      "Given in dextromethorphan overdose if breathing is depressed and opioids may be involved.",
+      "The dextromethorphan–quinidine overdose note says dialysis does not remove quinidine."
+     ],
+     "from": [
+      "lidocaine",
+      "dextromethorphan",
+      "dextromethorphan-quinidine"
+     ],
+     "mk": "om-mk-08"
+    },
+    {
+     "id": "om-q-21",
+     "pool": "retest",
+     "topic": "Lungs: Other medicines met in psychiatry",
+     "kind": "case",
+     "stem": "A man on riluzole develops interstitial lung disease. What does the entry say?",
+     "options": [
+      {
+       "t": "Halve the dose"
+      },
+      {
+       "t": "Stop at once"
+      },
+      {
+       "t": "Take with food"
+      },
+      {
+       "t": "Test monthly"
+      }
+     ],
+     "answer": 1,
+     "why": "New cough or breathlessness: look for it. Call for senior help and follow the hospital protocol or poison centre advice.",
+     "whyNot": [
+      "The entry says stop, not reduce.",
+      "",
+      "Riluzole is taken on an empty stomach; food does not treat this.",
+      "Monthly is the early liver test schedule."
+     ],
+     "from": [
+      "riluzole"
+     ],
+     "mk": "om-mk-09"
+    },
+    {
+     "id": "om-q-22",
+     "pool": "retest",
+     "topic": "Trial response: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "At the 4-week review of nabiximols (not sold in the US), how much must spasticity improve to continue?",
+     "options": [
+      {
+       "t": "At least 10%"
+      },
+      {
+       "t": "At least 50%"
+      },
+      {
+       "t": "At least 20%"
+      },
+      {
+       "t": "At least 75%"
+      }
+     ],
+     "answer": 2,
+     "why": "Rated by the patient on a 0 to 10 scale; otherwise stop.",
+     "whyNot": [
+      "Below the stated bar.",
+      "Above the stated bar.",
+      "",
+      "Above the stated bar."
+     ],
+     "from": [
+      "nabiximols"
+     ],
+     "mk": "om-mk-10"
+    },
+    {
+     "id": "om-q-23",
+     "pool": "retest",
+     "topic": "CYP2D6 and QT: Other medicines met in psychiatry",
+     "kind": "fact",
+     "stem": "Which of these is contraindicated with dextromethorphan–quinidine?",
+     "options": [
+      {
+       "t": "Memantine"
+      },
+      {
+       "t": "Digoxin"
+      },
+      {
+       "t": "Codeine"
+      },
+      {
+       "t": "Thioridazine"
+      }
+     ],
+     "answer": 3,
+     "why": "It prolongs QT and is cleared by CYP2D6; pimozide is another.",
+     "whyNot": [
+      "It raises quinidine levels by 20% to 30%; not listed as contraindicated.",
+      "Its levels may double; not listed as contraindicated.",
+      "It may work less well; not listed as contraindicated.",
+      ""
+     ],
+     "from": [
+      "dextromethorphan-quinidine"
+     ],
+     "mk": "om-mk-05"
+    }
+   ],
+   "monitoring": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "tracks": [
+     {
+      "id": "cyclo",
+      "label": "Cyclobenzaprine",
+      "title": "Cyclobenzaprine: before and during",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Heart history**; **ECG** if any rhythm or conduction concern. Contraindicated: recovery after a heart attack, arrhythmias, heart block or conduction disturbance, heart failure, **hyperthyroidism**, hypersensitivity"
+       },
+       {
+        "when": "Medicines",
+        "what": "**MAOIs** (contraindicated, and for 14 days after stopping); **serotonergic drugs**; alcohol and CNS depressants; anticholinergic drugs"
+       },
+       {
+        "when": "Liver",
+        "what": "ER capsule: not with any liver impairment. Tablets and Tonmya: not if moderate or severe; lower dose if mild (details on the drug page)"
+       },
+       {
+        "when": "Age",
+        "what": "Older adults: generally avoid (Beers Criteria)"
+       },
+       {
+        "when": "Pregnancy",
+        "what": "**Tonmya**: pregnancy test advised before starting; contraception during treatment and for 2 weeks after"
+       },
+       {
+        "when": "During",
+        "what": "**Serotonin syndrome** signs, sedation, falls, confusion, urinary retention, constipation; Tonmya: mouth and gums"
+       },
+       {
+        "when": "Review",
+        "what": "**Is it still needed?** Spasm: stop by 2 to 3 weeks. Daily maximum 30 mg (tablets, ER capsules), 5.6 mg (Tonmya)"
+       },
+       {
+        "when": "Overdose",
+        "what": "Drowsiness, fast heart rate, arrhythmias, seizures, low blood pressure. ECG and cardiac monitoring, protect the airway, sodium bicarbonate for a wide QRS, benzodiazepines for seizures. Call a poison centre before any physostigmine. An emergency: call for senior help and follow the hospital protocol or poison centre advice"
+       }
+      ],
+      "from": [
+       "cyclobenzaprine"
+      ]
+     },
+     {
+      "id": "dxm",
+      "label": "Cough medicine",
+      "title": "When a patient takes or asks about dextromethorphan",
+      "steps": [
+       {
+        "when": "Ask",
+        "what": "**MAOIs** (do not use with one, or within 2 weeks of stopping), **antidepressants**, alcohol, benzodiazepines and opioids, other cold products (same ingredient twice)"
+       },
+       {
+        "when": "Age",
+        "what": "**Under 4: do not use**; 15 mg capsules not for under 12"
+       },
+       {
+        "when": "Cough",
+        "what": "Ask a doctor first if long-term or with much phlegm; see one if over 7 days, returns, or comes with fever, rash or persistent headache"
+       },
+       {
+        "when": "Unexplained psychosis",
+        "what": "**Ask about cough medicines**, in dissociation too"
+       },
+       {
+        "when": "Serotonin syndrome or overdose",
+        "what": "Supportive care; benzodiazepines for agitation or serotonin syndrome; cyproheptadine if needed; cooling and fluids; **avoid antipsychotics** (advice differs: see the study guide); naloxone if breathing is depressed and opioids may be involved; check paracetamol and give acetylcysteine if needed. An emergency: call for senior help and follow the hospital protocol or poison centre advice"
+       }
+      ],
+      "from": [
+       "dextromethorphan"
+      ]
+     },
+     {
+      "id": "dxq",
+      "label": "With quinidine",
+      "title": "Dextromethorphan–quinidine: before and during",
+      "head": [
+       "When",
+       "What to do"
+      ],
+      "steps": [
+       {
+        "when": "Before the first dose",
+        "what": "**Rule out the heart contraindications**; check the full drug list (**14 days** between this drug and an MAOI, in either direction); correct **potassium and magnesium**"
+       },
+       {
+        "when": "QT risk",
+        "what": "**ECG** at baseline and 3 to 4 hours after the first dose, including with QT-prolonging drugs or moderate or strong CYP3A4 inhibitors; repeat if risks change"
+       },
+       {
+        "when": "During",
+        "what": "**Potassium and magnesium**; dizziness and falls; serotonin syndrome with SSRIs or tricyclics; worsening of myasthenia gravis"
+       },
+       {
+        "when": "Fainting or palpitations",
+        "what": "**Stop**; an emergency: call for senior help and follow the hospital protocol or poison centre advice"
+       },
+       {
+        "when": "Bruising, jaundice, fever",
+        "what": "Low platelets or another immune reaction: **stop and do not give again**. Check **platelets and liver tests**"
+       },
+       {
+        "when": "From time to time",
+        "what": "**Reassess the need**: pseudobulbar affect can improve on its own"
+       }
+      ],
+      "from": [
+       "dextromethorphan-quinidine"
+      ]
+     },
+     {
+      "id": "lido",
+      "label": "Lidocaine",
+      "title": "Lidocaine patch and toxicity signs",
+      "steps": [
+       {
+        "when": "Each review",
+        "what": "**Skin**, number of patches and hours worn; no heat over the patch"
+       },
+       {
+        "when": "Used patches",
+        "what": "Still hold much drug: **fold away from children and pets**"
+       },
+       {
+        "when": "New confusion, agitation or drowsiness",
+        "what": "**Possible toxicity, an emergency**: stop or remove the lidocaine and check all sources, creams included; call for senior help and follow the hospital protocol or poison centre advice"
+       },
+       {
+        "when": "Blue or grey skin, breathlessness",
+        "what": "**Methaemoglobinaemia**, an emergency: call for senior help and follow the hospital protocol or poison centre advice"
+       },
+       {
+        "when": "Suspected toxicity",
+        "what": "Stop or remove lidocaine, support airway and oxygen, control seizures, ECG monitoring; **IV lipid emulsion** for severe toxicity. An emergency: call for senior help and follow the hospital protocol or poison centre advice"
+       },
+       {
+        "when": "IV use",
+        "what": "Monitored setting only: continuous ECG, blood pressure and mental state"
+       }
+      ],
+      "from": [
+       "lidocaine"
+      ]
+     },
+     {
+      "id": "ril",
+      "label": "Riluzole",
+      "title": "Riluzole: blood tests and warning signs",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Liver tests**; do not use if transaminases are above 5 times the upper limit"
+       },
+       {
+        "when": "First 3 months and after",
+        "what": "Liver tests **monthly**, then periodically; **stop** for signs of liver dysfunction such as raised bilirubin"
+       },
+       {
+        "when": "Fever",
+        "what": "Check the **neutrophil count**"
+       },
+       {
+        "when": "New cough or breathlessness",
+        "what": "Look for **interstitial lung disease**; stop at once if it develops"
+       },
+       {
+        "when": "Abdominal pain, nausea or vomiting",
+        "what": "Check for **pancreatitis**; stop if suspected"
+       }
+      ],
+      "from": [
+       "riluzole"
+      ]
+     },
+     {
+      "id": "nab",
+      "label": "Nabiximols",
+      "title": "Nabiximols (not sold in the US)",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Personal and family psychiatric history**; pregnancy and breastfeeding; substance use; serious heart disease (avoid); epilepsy (caution)"
+       },
+       {
+        "when": "Contraception",
+        "what": "Men and women: reliable contraception during use and for **3 months** after; add a barrier to hormonal methods"
+       },
+       {
+        "when": "During",
+        "what": "**Mood, psychotic symptoms and suicidality**; mouth lining; misuse"
+       },
+       {
+        "when": "Driving",
+        "what": "Not until effects are known, and not if drowsy or otherwise affected"
+       },
+       {
+        "when": "At 4 weeks",
+        "what": "Continue only if spasticity improves by **at least 20%**"
+       },
+       {
+        "when": "Psychosis, hallucinations or suicidal thoughts",
+        "what": "**Stop** for hallucinations, paranoia, delusions or psychosis. For these or suicidal thoughts: **urgent review**, call for senior help and follow the hospital protocol or poison centre advice"
+       }
+      ],
+      "from": [
+       "nabiximols"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "om-mon-1",
+      "pool": "part",
+      "topic": "Monitoring: Other medicines met in psychiatry",
+      "kind": "fact",
+      "stem": "By when should cyclobenzaprine for muscle spasm be stopped?",
+      "options": [
+       {
+        "t": "2 to 3 days"
+       },
+       {
+        "t": "2 to 3 weeks"
+       },
+       {
+        "t": "2 to 3 months"
+       },
+       {
+        "t": "2 to 3 years"
+       }
+      ],
+      "answer": 1,
+      "why": "Short courses only.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "cyclobenzaprine"
+      ]
+     },
+     {
+      "id": "om-mon-2",
+      "pool": "part",
+      "topic": "Monitoring: Other medicines met in psychiatry",
+      "kind": "fact",
+      "stem": "Someone taking dextromethorphan should see a doctor if the cough lasts longer than what?",
+      "options": [
+       {
+        "t": "2 days"
+       },
+       {
+        "t": "1 month"
+       },
+       {
+        "t": "7 days"
+       },
+       {
+        "t": "3 months"
+       }
+      ],
+      "answer": 2,
+      "why": "Also if it comes back, or with fever, rash or persistent headache.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "dextromethorphan"
+      ]
+     },
+     {
+      "id": "om-mon-3",
+      "pool": "part",
+      "topic": "Monitoring: Other medicines met in psychiatry",
+      "kind": "fact",
+      "stem": "With QT risk, when is the ECG repeated after the first dextromethorphan–quinidine dose?",
+      "options": [
+       {
+        "t": "At 30 to 60 minutes"
+       },
+       {
+        "t": "At 20 to 24 hours"
+       },
+       {
+        "t": "At 6 to 7 days"
+       },
+       {
+        "t": "At 3 to 4 hours"
+       }
+      ],
+      "answer": 3,
+      "why": "Also an ECG at baseline.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "dextromethorphan-quinidine"
+      ]
+     },
+     {
+      "id": "om-mon-4",
+      "pool": "part",
+      "topic": "Monitoring: Other medicines met in psychiatry",
+      "kind": "case",
+      "stem": "A man using a lidocaine product turns blue-grey and breathless. What is suspected?",
+      "options": [
+       {
+        "t": "Methaemoglobinaemia"
+       },
+       {
+        "t": "Thrombocytopenia"
+       },
+       {
+        "t": "Pancreatitis"
+       },
+       {
+        "t": "Neutropenia"
+       }
+      ],
+      "answer": 0,
+      "why": "Call for senior help and follow the hospital protocol or poison centre advice.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "lidocaine"
+      ]
+     },
+     {
+      "id": "om-mon-5",
+      "pool": "part",
+      "topic": "Monitoring: Other medicines met in psychiatry",
+      "kind": "case",
+      "stem": "A man on riluzole has a fever. Which test is needed?",
+      "options": [
+       {
+        "t": "Serum sodium"
+       },
+       {
+        "t": "Neutrophil count"
+       },
+       {
+        "t": "Thyroid tests"
+       },
+       {
+        "t": "Lipid profile"
+       }
+      ],
+      "answer": 1,
+      "why": "Severe neutropenia was reported in the first 2 months.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "riluzole"
+      ]
+     },
+     {
+      "id": "om-mon-6",
+      "pool": "part",
+      "topic": "Monitoring: Other medicines met in psychiatry",
+      "kind": "fact",
+      "stem": "When may someone starting nabiximols (not sold in the US) drive?",
+      "options": [
+       {
+        "t": "Straight away"
+       },
+       {
+        "t": "After one dose"
+       },
+       {
+        "t": "If known and unaffected"
+       },
+       {
+        "t": "Even if drowsy"
+       }
+      ],
+      "answer": 2,
+      "why": "And not if drowsy or otherwise affected.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "nabiximols"
+      ]
+     }
+    ]
+   },
+   "interactions": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "lead": "The pairs worth knowing by heart. Each drug page lists more. Nabiximols is not sold in the US.",
+    "pairs": [
+     {
+      "a": "Cyclobenzaprine",
+      "b": "MAOIs",
+      "text": "**Contraindicated**, and for 14 days after stopping one.",
+      "dir": "no",
+      "from": [
+       "cyclobenzaprine"
+      ]
+     },
+     {
+      "a": "Cyclobenzaprine",
+      "b": "SSRIs, SNRIs, tricyclics, tramadol, bupropion, pethidine or verapamil",
+      "text": "**Serotonin syndrome** risk. Tramadol may also raise seizure risk.",
+      "dir": "risk",
+      "from": [
+       "cyclobenzaprine"
+      ]
+     },
+     {
+      "a": "Cyclobenzaprine",
+      "b": "alcohol, other CNS depressants or anticholinergic drugs",
+      "text": "**More sedation** with depressants; **added anticholinergic effects**.",
+      "dir": "risk",
+      "from": [
+       "cyclobenzaprine"
+      ]
+     },
+     {
+      "a": "Dextromethorphan",
+      "b": "MAOIs, including selegiline, rasagiline and safinamide",
+      "text": "**Do not use**, or within 2 weeks of stopping one.",
+      "dir": "no",
+      "from": [
+       "dextromethorphan"
+      ]
+     },
+     {
+      "a": "Dextromethorphan",
+      "b": "fluoxetine, paroxetine or bupropion",
+      "text": "Levels **rise** through CYP2D6. Fluoxetine and paroxetine also add serotonin syndrome risk; watch for it with other serotonergic drugs. Auvelity, a fixed product, uses the bupropion effect on purpose; levels still rise when bupropion is taken with a cough product.",
+      "dir": "up",
+      "from": [
+       "dextromethorphan"
+      ]
+     },
+     {
+      "a": "Dextromethorphan",
+      "b": "alcohol, benzodiazepines or opioids",
+      "text": "**Added CNS depression**; deaths reported with CNS depressants.",
+      "dir": "risk",
+      "from": [
+       "dextromethorphan"
+      ]
+     },
+     {
+      "a": "Dextromethorphan–quinidine",
+      "b": "MAOIs",
+      "text": "**Contraindicated**: leave 14 days in either direction.",
+      "dir": "no",
+      "from": [
+       "dextromethorphan-quinidine"
+      ]
+     },
+     {
+      "a": "Dextromethorphan–quinidine",
+      "b": "thioridazine, pimozide and other QT-prolonging CYP2D6 drugs, or quinidine, quinine or mefloquine",
+      "text": "**Contraindicated**.",
+      "dir": "no",
+      "from": [
+       "dextromethorphan-quinidine"
+      ]
+     },
+     {
+      "a": "Dextromethorphan–quinidine",
+      "b": "QT-prolonging drugs (many antipsychotics) or moderate or strong CYP3A4 inhibitors",
+      "text": "**ECG** before and 3 to 4 hours after the first dose. QT-prolonging drugs that are also cleared by CYP2D6 are contraindicated.",
+      "dir": "risk",
+      "from": [
+       "dextromethorphan-quinidine"
+      ]
+     },
+     {
+      "a": "Dextromethorphan–quinidine",
+      "b": "desipramine or paroxetine",
+      "text": "Their levels **rise**. Desipramine about 8-fold (higher-dose combination): start much lower, at most 40 mg a day. Paroxetine about 1.7 to 2.3-fold: consider a lower start, at most 35 mg a day. With SSRIs and tricyclics watch for **serotonin syndrome**.",
+      "dir": "up",
+      "from": [
+       "dextromethorphan-quinidine"
+      ]
+     },
+     {
+      "a": "Dextromethorphan–quinidine",
+      "b": "aripiprazole",
+      "text": "The aripiprazole label advises **half the usual dose** (not when it is an add-on for major depression).",
+      "dir": "up",
+      "from": [
+       "dextromethorphan-quinidine"
+      ]
+     },
+     {
+      "a": "Lidocaine",
+      "b": "fluvoxamine (and other strong CYP1A2 inhibitors) or beta-blockers such as propranolol",
+      "text": "Lidocaine levels **rise**; this matters much more with IV use than with the patch.",
+      "dir": "up",
+      "from": [
+       "lidocaine"
+      ]
+     },
+     {
+      "a": "Lidocaine",
+      "b": "class I antiarrhythmics or other local anaesthetics",
+      "text": "**Toxicity adds up**.",
+      "dir": "risk",
+      "from": [
+       "lidocaine"
+      ]
+     },
+     {
+      "a": "Lidocaine",
+      "b": "nitrates, sulfonamides and other oxidising drugs",
+      "text": "More **methaemoglobinaemia**.",
+      "dir": "risk",
+      "from": [
+       "lidocaine"
+      ]
+     },
+     {
+      "a": "Riluzole",
+      "b": "other liver-toxic drugs",
+      "text": "**Added risk of liver injury**.",
+      "dir": "risk",
+      "from": [
+       "riluzole"
+      ]
+     },
+     {
+      "a": "Riluzole",
+      "b": "fluvoxamine, ciprofloxacin or oral contraceptives (CYP1A2 inhibitors)",
+      "text": "May **raise** riluzole levels and adverse effects.",
+      "dir": "up",
+      "from": [
+       "riluzole"
+      ]
+     },
+     {
+      "a": "Riluzole",
+      "b": "smoking and other CYP1A2 inducers",
+      "text": "May **reduce benefit**; smokers clear it about 20% faster.",
+      "dir": "down",
+      "from": [
+       "riluzole"
+      ]
+     },
+     {
+      "a": "Nabiximols",
+      "b": "alcohol, hypnotics or sedatives",
+      "text": "**More sedation**; avoid alcohol.",
+      "dir": "risk",
+      "from": [
+       "nabiximols"
+      ]
+     },
+     {
+      "a": "Nabiximols",
+      "b": "ketoconazole or fluconazole (CYP3A4 or CYP2C9 inhibitors)",
+      "text": "THC levels **rise**; starting or stopping one may need re-titration.",
+      "dir": "up",
+      "from": [
+       "nabiximols"
+      ]
+     },
+     {
+      "a": "Nabiximols",
+      "b": "carbamazepine and other strong inducers",
+      "text": "Levels **fall**: avoid if possible.",
+      "dir": "down",
+      "from": [
+       "nabiximols"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "om-int-1",
+      "pool": "part",
+      "topic": "Interactions: Other medicines met in psychiatry",
+      "kind": "case",
+      "stem": "A woman on aripiprazole for schizophrenia starts dextromethorphan–quinidine. What does the entry say the aripiprazole label advises?",
+      "options": [
+       {
+        "t": "Twice the usual dose"
+       },
+       {
+        "t": "Half the usual dose"
+       },
+       {
+        "t": "No change is needed"
+       },
+       {
+        "t": "A quarter of the dose"
+       }
+      ],
+      "answer": 1,
+      "why": "The exception is aripiprazole added for major depression.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "dextromethorphan-quinidine"
+      ]
+     },
+     {
+      "id": "om-int-2",
+      "pool": "part",
+      "topic": "Interactions: Other medicines met in psychiatry",
+      "kind": "fact",
+      "stem": "With dextromethorphan–quinidine, what is the daily paroxetine limit in the entry?",
+      "options": [
+       {
+        "t": "20 mg"
+       },
+       {
+        "t": "50 mg"
+       },
+       {
+        "t": "35 mg"
+       },
+       {
+        "t": "60 mg"
+       }
+      ],
+      "answer": 2,
+      "why": "Consider a lower start.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "dextromethorphan-quinidine"
+      ]
+     },
+     {
+      "id": "om-int-3",
+      "pool": "part",
+      "topic": "Interactions: Other medicines met in psychiatry",
+      "kind": "fact",
+      "stem": "What does carbamazepine do to nabiximols (not sold in the US)?",
+      "options": [
+       {
+        "t": "Raises its levels"
+       },
+       {
+        "t": "Leaves it unchanged"
+       },
+       {
+        "t": "Doubles its effect"
+       },
+       {
+        "t": "Lowers its levels"
+       }
+      ],
+      "answer": 3,
+      "why": "Avoid if possible.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "nabiximols"
+      ]
+     },
+     {
+      "id": "om-int-4",
+      "pool": "part",
+      "topic": "Interactions: Other medicines met in psychiatry",
+      "kind": "case",
+      "stem": "A man on riluzole starts smoking again. What can follow?",
+      "options": [
+       {
+        "t": "Less benefit"
+       },
+       {
+        "t": "More benefit"
+       },
+       {
+        "t": "Higher levels"
+       },
+       {
+        "t": "No change at all"
+       }
+      ],
+      "answer": 0,
+      "why": "Smokers clear it about 20% faster.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "riluzole"
+      ]
+     },
+     {
+      "id": "om-int-5",
+      "pool": "part",
+      "topic": "Interactions: Other medicines met in psychiatry",
+      "kind": "fact",
+      "stem": "What does propranolol do to lidocaine levels?",
+      "options": [
+       {
+        "t": "Lowers them"
+       },
+       {
+        "t": "Raises them"
+       },
+       {
+        "t": "Abolishes them"
+       },
+       {
+        "t": "Leaves them as they are"
+       }
+      ],
+      "answer": 1,
+      "why": "Propranolol cut clearance by 41% to 47%.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "lidocaine"
+      ]
+     },
+     {
+      "id": "om-int-6",
+      "pool": "part",
+      "topic": "Interactions: Other medicines met in psychiatry",
+      "kind": "fact",
+      "stem": "Cyclobenzaprine with tramadol: besides serotonin syndrome, what risk is named?",
+      "options": [
+       {
+        "t": "Neutropenia"
+       },
+       {
+        "t": "Pancreatitis"
+       },
+       {
+        "t": "Seizures"
+       },
+       {
+        "t": "Lupus-like illness"
+       }
+      ],
+      "answer": 2,
+      "why": "Both risks are in the entry.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "cyclobenzaprine"
+      ]
+     }
+    ]
+   },
+   "special": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "cols": [
+     {
+      "id": "kidney",
+      "label": "Kidney",
+      "shared": "No specific advice does not mean no risk or no need to adjust. Read the entry. Nabiximols is not sold in the US.",
+      "cats": [
+       {
+        "label": "Lower dose may be needed",
+        "drugs": {
+         "nabiximols": "Not sold in the US. Moderate or severe: lower doses may be needed; review often"
+        }
+       },
+       {
+        "label": "Caution in severe impairment",
+        "drugs": {
+         "dextromethorphan-quinidine": "No change if mild or moderate; severe not studied, higher levels likely",
+         "lidocaine": "No patch change listed; IV: slower clearance in severe impairment, metabolites can cause CNS toxicity"
+        }
+       },
+       {
+        "label": "No label dose adjustment",
+        "drugs": {
+         "cyclobenzaprine": "",
+         "dextromethorphan": ""
+        }
+       },
+       {
+        "label": "Not addressed in the entry",
+        "drugs": {
+         "riluzole": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "shared": "No specific advice does not mean no risk or no need to adjust. Read the entry. Nabiximols is not sold in the US.",
+      "cats": [
+       {
+        "label": "Not recommended or do not use at some level",
+        "drugs": {
+         "cyclobenzaprine": "ER capsule: not at any degree; tablets and Tonmya: not if moderate or severe; lower dose if mild",
+         "nabiximols": "Not sold in the US. Moderate or severe: not advised",
+         "riluzole": "Levels about 1.7 times higher in mild and 3 times in moderate impairment, severe not studied; do not use if transaminases are above 5 times the upper limit"
+        }
+       },
+       {
+        "label": "Caution: higher levels or toxicity risk",
+        "drugs": {
+         "lidocaine": "Severe disease raises the risk of toxic levels",
+         "dextromethorphan-quinidine": "No change if mild or moderate; severe not studied, higher levels likely"
+        }
+       },
+       {
+        "label": "No label dose adjustment",
+        "drugs": {
+         "dextromethorphan": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "older",
+      "label": "Older adults",
+      "shared": "The rows group what each entry says about age. A drug in a lower row is not thereby safe. Nabiximols is not sold in the US.",
+      "cats": [
+       {
+        "label": "Generally avoid",
+        "drugs": {
+         "cyclobenzaprine": "Beers Criteria; if used, lower doses, and not the ER capsule"
+        }
+       },
+       {
+        "label": "Caution, low start or smaller area",
+        "drugs": {
+         "dextromethorphan-quinidine": "Start low; watch for dizziness and falls",
+         "lidocaine": "If debilitated, smaller patch area",
+         "nabiximols": "Not sold in the US. May have more central nervous system effects"
+        }
+       },
+       {
+        "label": "No separate dose or difference stated",
+        "drugs": {
+         "dextromethorphan": "Check for serotonergic and sedating drugs",
+         "riluzole": "No overall differences in trials"
+        }
+       }
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "shared": "A labelled use at one age or for one purpose is not approval for another. Nabiximols is not sold in the US.",
+      "cats": [
+       {
+        "label": "Labelled by age, product by product",
+        "drugs": {
+         "dextromethorphan": "Under 4: do not use; 15 mg capsules not under 12"
+        }
+       },
+       {
+        "label": "Not recommended, or a form never to use",
+        "drugs": {
+         "nabiximols": "Not sold in the US. Not recommended under 18",
+         "lidocaine": "Patch use is labelled for adults; never use the solution for teething (deaths)"
+        }
+       },
+       {
+        "label": "Not established",
+        "drugs": {
+         "cyclobenzaprine": "Tablets: under 15; Tonmya: children",
+         "dextromethorphan-quinidine": "",
+         "riluzole": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "shared": "Read the full entry before drawing any conclusion. The rows group what each one says. Nabiximols is not sold in the US.",
+      "cats": [
+       {
+        "label": "Only if benefit outweighs risk, or clearly needed",
+        "drugs": {
+         "nabiximols": "Not sold in the US. Only if benefit outweighs fetal risk; contraception for men and women",
+         "lidocaine": "No adequate human studies; only if clearly needed"
+        }
+       },
+       {
+        "label": "Possible harm from animal data",
+        "drugs": {
+         "cyclobenzaprine": "Tonmya: possible neural tube defects, use contraception during treatment and 2 weeks after; older tablets: no harm in animals, no adequate human studies",
+         "dextromethorphan-quinidine": "Developmental harm in animals; no adequate human data",
+         "riluzole": "Possible fetal harm; no human studies"
+        }
+       },
+       {
+        "label": "Ask a health professional first",
+        "drugs": {
+         "dextromethorphan": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "lactation",
+      "label": "Breastfeeding",
+      "shared": "Read the full entry before drawing any conclusion. The rows group what each one says. Nabiximols is not sold in the US.",
+      "cats": [
+       {
+        "label": "Contraindicated",
+        "drugs": {
+         "nabiximols": "Not sold in the US. Contraindicated."
+        }
+       },
+       {
+        "label": "In milk: use caution",
+        "drugs": {
+         "cyclobenzaprine": "Low amounts pass into milk (Tonmya label)",
+         "lidocaine": "Passes into breast milk"
+        }
+       },
+       {
+        "label": "Ask a health professional first",
+        "drugs": {
+         "dextromethorphan": ""
+        }
+       },
+       {
+        "label": "In milk, or limited or no human milk data",
+        "drugs": {
+         "dextromethorphan-quinidine": "Quinidine passes into milk; not known for dextromethorphan",
+         "riluzole": "No human data; found in rat milk"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "cases": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "note": "A study question about drug profiles. It is not a treatment recommendation.",
+    "questions": [
+     {
+      "id": "om-case-01",
+      "pool": "part",
+      "topic": "Profiles: Other medicines met in psychiatry",
+      "kind": "case",
+      "stem": "Looking only at sedation in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Dextromethorphan",
+        "drug": "dextromethorphan"
+       },
+       {
+        "t": "Dextromethorphan–quinidine",
+        "drug": "dextromethorphan-quinidine"
+       },
+       {
+        "t": "Lidocaine",
+        "drug": "lidocaine"
+       },
+       {
+        "t": "Cyclobenzaprine",
+        "drug": "cyclobenzaprine"
+       }
+      ],
+      "answer": 3,
+      "why": "**Cyclobenzaprine** is rated high for sedation. Care with driving, and with alcohol and other depressants.",
+      "whyNot": [
+       "Rated low.",
+       "Rated low.",
+       "Rated low.",
+       ""
+      ],
+      "cmp": "sedation",
+      "from": [
+       "dextromethorphan",
+       "dextromethorphan-quinidine",
+       "lidocaine",
+       "cyclobenzaprine"
+      ]
+     },
+     {
+      "id": "om-case-02",
+      "pool": "part",
+      "topic": "Profiles: Other medicines met in psychiatry",
+      "kind": "case",
+      "stem": "Looking only at drug interactions in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Cyclobenzaprine",
+        "drug": "cyclobenzaprine"
+       },
+       {
+        "t": "Dextromethorphan",
+        "drug": "dextromethorphan"
+       },
+       {
+        "t": "Lidocaine",
+        "drug": "lidocaine"
+       },
+       {
+        "t": "Dextromethorphan–quinidine",
+        "drug": "dextromethorphan-quinidine"
+       }
+      ],
+      "answer": 2,
+      "why": "**Lidocaine** is rated low for drug interactions. Low is not none: fluvoxamine and propranolol raise its levels.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "",
+       "Rated high."
+      ],
+      "cmp": "interact",
+      "from": [
+       "cyclobenzaprine",
+       "dextromethorphan",
+       "lidocaine",
+       "dextromethorphan-quinidine"
+      ]
+     }
+    ]
+   },
+   "mnemonics": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "items": [
+     {
+      "id": "om-mn-1",
+      "kind": "app",
+      "title": "Before cyclobenzaprine",
+      "phrase": "Mind The Heart",
+      "letters": [
+       [
+        "M",
+        "MAOIs: contraindicated, and for 14 days after stopping one"
+       ],
+       [
+        "T",
+        "Tricyclic-like: serotonin syndrome, anticholinergic effects, sedation"
+       ],
+       [
+        "H",
+        "Heart: contraindicated with arrhythmia, heart block or conduction disturbance, heart failure, and in recovery after a heart attack"
+       ]
+      ],
+      "note": "Not the full list. Hyperthyroidism and hypersensitivity are also contraindications. In older adults, generally avoid it.",
+      "from": [
+       "cyclobenzaprine"
+      ]
+     },
+     {
+      "id": "om-mn-2",
+      "kind": "app",
+      "title": "Dextromethorphan: what psychiatry asks",
+      "phrase": "Cough Syrup Matters",
+      "letters": [
+       [
+        "C",
+        "Check for MAOIs: do not use with one, or within 2 weeks of stopping it"
+       ],
+       [
+        "S",
+        "Serotonin syndrome with serotonergic drugs"
+       ],
+       [
+        "M",
+        "Misuse can look like psychosis"
+       ]
+      ],
+      "note": "Not the full list. CNS depressants and other ingredients in cold products also matter.",
+      "from": [
+       "dextromethorphan"
+      ]
+     },
+     {
+      "id": "om-mn-3",
+      "kind": "app",
+      "title": "Before dextromethorphan–quinidine",
+      "phrase": "Heart, Drugs, Salts",
+      "letters": [
+       [
+        "H",
+        "Heart: contraindicated with prolonged or congenital long QT, history suggesting torsades de pointes, heart failure, or complete AV block without a pacemaker or high risk of it"
+       ],
+       [
+        "D",
+        "Drugs: contraindicated with MAOIs (14 days in either direction), quinidine, quinine, mefloquine, and QT-prolonging CYP2D6 drugs such as thioridazine and pimozide; other QT drugs and moderate or strong CYP3A4 inhibitors need an ECG"
+       ],
+       [
+        "S",
+        "Salts: correct low potassium and magnesium"
+       ]
+      ],
+      "note": "Not the full list. Past low platelets, hepatitis, bone marrow depression or lupus-like reaction to quinidine, quinine or mefloquine, and dextromethorphan hypersensitivity, are also contraindications.",
+      "from": [
+       "dextromethorphan-quinidine"
+      ]
+     },
+     {
+      "id": "om-mn-4",
+      "kind": "app",
+      "title": "Lidocaine patch",
+      "phrase": "Patch Half Day",
+      "letters": [
+       [
+        "P",
+        "Patches: up to 3, on intact skin, no heat over them"
+       ],
+       [
+        "H",
+        "Half the day at most: 12 hours in any 24"
+       ],
+       [
+        "D",
+        "Drowsy, confused or agitated: possible toxicity, an emergency: stop or remove the lidocaine, check all sources, call for senior help and follow the hospital protocol or poison centre advice"
+       ]
+      ],
+      "note": "Not the full list: methaemoglobinaemia too. Toxicity can go on to seizures and breathing arrest.",
+      "from": [
+       "lidocaine"
+      ]
+     },
+     {
+      "id": "om-mn-5",
+      "kind": "app",
+      "title": "Riluzole: what to watch",
+      "phrase": "Liver, Lungs, Count, Pancreas",
+      "letters": [
+       [
+        "L",
+        "Liver tests before, monthly for 3 months, then periodically; stop for signs of liver dysfunction"
+       ],
+       [
+        "L",
+        "Lungs: new cough or breathlessness; stop at once if it is interstitial lung disease"
+       ],
+       [
+        "C",
+        "Count of neutrophils if feverish"
+       ],
+       [
+        "P",
+        "Pancreas: abdominal pain, nausea or vomiting; stop if pancreatitis is suspected"
+       ]
+      ],
+      "note": "Not the full list. Anaphylaxis is also listed.",
+      "from": [
+       "riluzole"
+      ]
+     },
+     {
+      "id": "om-mn-6",
+      "kind": "app",
+      "title": "Nabiximols: three checks",
+      "phrase": "Minds, Babies, Driving",
+      "letters": [
+       [
+        "M",
+        "Minds: not with a personal or family history of psychosis, or severe personality or other significant psychiatric disorder (other than depression due to the illness); stop for hallucinations, paranoia, delusions or psychosis"
+       ],
+       [
+        "B",
+        "Babies: contraception for men and women during use and for 3 months after, adding a barrier to hormonal methods; not in breastfeeding; pregnancy only if benefit outweighs fetal risk"
+       ],
+       [
+        "D",
+        "Driving: not until effects are known, or if drowsy or otherwise affected"
+       ]
+      ],
+      "note": "Not the full list. Not sold in the US.",
+      "from": [
+       "nabiximols"
+      ]
+     }
+    ]
+   }
   }
  },
  "effects": {
