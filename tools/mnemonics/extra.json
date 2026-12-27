@@ -32,5 +32,11 @@
  "ax-mn-3": {"topic": "use", "fact": "Four benzodiazepines have a US label for alcohol withdrawal."},
  "ax-mn-4": {"topic": "special", "fact": "Nadolol, propranolol and pindolol block beta-2 receptors too and are contraindicated in bronchial asthma."},
  "ax-mn-5": {"topic": "sidefx", "fact": "Dexmedetomidine can cause sleepiness, low blood pressure, a slow heart rate and QT prolongation."},
- "ax-mn-6": {"topic": "emergency", "fact": "After flumazenil, seizures and returning sedation are the dangers, and breathing still needs support."}
+ "ax-mn-6": {"topic": "emergency", "fact": "After flumazenil, seizures and returning sedation are the dangers, and breathing still needs support."},
+ "hy-mn-1": {"topic": "interactions", "fact": "Fluvoxamine is contraindicated with ramelteon and agomelatine, and avoided with melatonin and tasimelteon."},
+ "hy-mn-2": {"topic": "boxed", "fact": "After a complex sleep behaviour the Z drug is stopped at once, and a past episode on it is a contraindication."},
+ "hy-mn-3": {"topic": "names", "fact": "Half-life rises from zaleplon (about 1 hour) through zolpidem and zopiclone to eszopiclone (about 6 hours)."},
+ "hy-mn-4": {"topic": "sidefx", "fact": "Orexin antagonists are contraindicated in narcolepsy and can cause sleep paralysis, cataplexy-like symptoms and hallucinations."},
+ "hy-mn-5": {"topic": "monitoring", "fact": "Agomelatine needs liver tests before starting, at about 3, 6, 12 and 24 weeks, and again after a dose increase."},
+ "hy-mn-6": {"topic": "boxed", "fact": "Sodium oxybate is boxed for breathing and CNS depression and for abuse, is contraindicated with alcohol and sedative hypnotics, carries a sodium load and is supplied only through a REMS programme."}
 }

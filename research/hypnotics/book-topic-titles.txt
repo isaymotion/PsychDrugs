@@ -1,0 +1,119 @@
+KAPLAN 21.5
+  Nonbenzodiazepine GABA agonists (Z drugs)
+    Z drugs: pharmacology
+      The Z drugs compared (from the book)
+    Z drugs: indications and adverse effects
+    Indications
+    Adverse effects
+    Boxed warning: complex sleep behaviors
+    Z drug dosing
+    Lower doses to prevent next-day impairment
+    γ-Hydroxybutyrate (sodium oxybate)
+    Oxybate mechanism and newer forms
+  Melatonin agonists, prazosin and newer hypnotics
+    Ramelteon
+    Label detail: fluvoxamine
+    Melatonin and agomelatine
+    Melatonin
+    What is in the bottle
+    Agomelatine (Valdoxan)
+    Hypnotics the book does not cover
+    Dual orexin receptor antagonists
+    Low-dose doxepin
+    Tasimelteon
+    Prazosin
+    Correction: forms
+    How strong is the evidence?
+    Putting it together: choosing a hypnotic
+      Hypnotics compared (book and post-publication drugs)
+    AASM pharmacologic insomnia guideline
+    Quick pairs
+STAHL ch. 10
+  Neurobiology of sleep and wakefulness
+    The arousal spectrum
+    Figure 10-1: from too little to too much arousal
+    Insomnia = excessive arousal
+    Sleepiness = deficient arousal
+    Histamine
+    Figures 10-2 and 10-3: making and ending histamine
+      Figures 10-4 to 10-7: histamine receptors
+    One source
+    Orexins/hypocretins
+      Figure 10-11: orexin receptors
+    Key facts
+    The sleep/wake cycle and its switch
+    Figure 10-18: two opposing drives
+    Homeostatic sleep drive
+    Circadian wake drive
+    A day in the switch
+    The sleep circuit (Figure 10-17)
+    Ultradian cycles and neurotransmitters
+    The ultradian sleep cycle
+      Figures 10-19 to 10-22: neurotransmitters across the night
+    Why do we sleep?
+  Insomnia
+    What is insomnia?
+    Facts and associations
+    Figure 10-30: from symptom to comorbidity
+    Old view
+    DSM-5 view
+      Figure 10-31: suggested criteria for insomnia
+    GABA-A PAMs: benzodiazepines and Z drugs
+    Figure 10-32: two ways to promote sleep
+    Enhance sleep drive
+    Reduce arousal
+      Figure 10-33: five benzodiazepines approved for insomnia in the US
+    Second line for insomnia
+      Figure 10-34: Z drugs
+      What each α subunit does
+    A brand name to check
+    Dual orexin receptor antagonists (DORAs)
+    [[drug:suvorexant|Suvorexant]] (Belsomra)
+    [[drug:lemborexant|Lemborexant]] (Dayvigo)
+    Shared features
+    A third DORA approved
+    Trazodone, antihistamines and α2δ ligands
+    Figures 10-38 to 10-40: not all antihistamines are alike
+    [[drug:diphenhydramine|Diphenhydramine]] (and [[drug:doxylamine|doxylamine]])
+    Low-dose [[drug:doxepin|doxepin]]
+    Your sleep is at the mercy of your drug levels
+      Figure 10-41A: occupancy thresholds for sleep
+      Figures 10-41A–D: Goldilocks and the hypnotics
+      Troubleshooting by threshold
+    Why DORAs are different
+    Behavioral treatments of insomnia
+      Figures 10-42 and 10-43
+  Excessive daytime sleepiness
+    Sleepiness, OSA, idiopathic hypersomnia and narcolepsy
+    Hypersomnia in numbers
+    Figure 10-49: obstructive sleep apnea
+    Clinical features
+    Pathophysiology
+      Figures 10-45 to 10-48: central disorders of hypersomnolence
+    Why orexin loss causes cataplexy
+    A drug approved for obstructive sleep apnea
+    Circadian rhythm disorders and melatonergic agents
+      Figures 10-50 to 10-54
+    A typo in the book
+      Figures 10-55 and 10-56: resetting the clock
+      Figure 10-57: melatonergic agents
+    Caffeine, amphetamine and methylphenidate
+    Figure 10-59: caffeine, the world’s most used psychoactive drug
+    Amphetamine and methylphenidate (Figure 10-60)
+    Modafinil and armodafinil
+    Figures 10-62 and 10-63: how modafinil wakes you
+    Clinical points
+    Solriamfetol and pitolisant
+    [[drug:solriamfetol|Solriamfetol]]: a wake-promoting NDRI
+    [[drug:pitolisant|Pitolisant]]: an H3 antagonist
+    Pitolisant approved for children
+    The first orexin receptor agonist
+    Sodium oxybate for narcolepsy and cataplexy
+    Clinical points
+    A once-nightly oxybate
+    Putting it together
+    Clinical vignette: the 4 a.m. awakener
+    Clinical vignette: groggy grandmother
+    Clinical vignette: laughing and falling
+    Clinical vignette: the night-shift nurse
+    Clinical vignette: the snoring husband
