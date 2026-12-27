@@ -312,7 +312,7 @@ window.PD_MNEM = {
   },
   "sx-mn-3": {
    "topic": "interactions",
-   "fact": "Nitrates are contraindicated with all four PDE-5 inhibitors; even in a life-threatening emergency US labels say at least 12 hours after avanafil and 48 after tadalafil, with no safe interval established for sildenafil or vardenafil, and no wait makes a nitrate safe."
+   "fact": "Nitrates are contraindicated with all four PDE-5 inhibitors; even in a life-threatening emergency US labels say at least 12 hours after avanafil (Princeton IV: 24) and 48 after tadalafil, with no safe interval established for sildenafil or vardenafil, and no wait makes a nitrate safe."
   },
   "sx-mn-4": {
    "topic": "boxed",
@@ -2727,7 +2727,7 @@ window.PD_MNEM = {
     "It is an emergency: call for senior help",
     "Find out which drug and when it was taken; tell the team",
     "Nitrates are contraindicated with all four",
-    "US label, life-threatening need only: not before 12 hours (avanafil) or 48 (tadalafil), then only with close monitoring",
+    "US label, life-threatening need only: not before 12 hours (avanafil; Princeton IV: 24) or 48 (tadalafil), then only with close monitoring",
     "Sildenafil and vardenafil: no safe interval established"
    ],
    "fact": "Chest pain after a PDE-5 inhibitor is an emergency in which the drug and the time of the last dose decide what can be said about nitrates.",

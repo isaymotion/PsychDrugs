@@ -33601,13 +33601,19 @@ window.PD_LEARN = {
    "rxActs": true,
    "boxed": {
     "sharedLabel": "No shared box",
-    "shared": "There is **no box for the whole class**. 1 of the 8 drugs here has a US boxed warning: flibanserin. A combination product is separate: **Opsynvi** (macitentan with tadalafil, for pulmonary arterial hypertension) carries a boxed warning for **fetal harm** and is contraindicated in pregnancy. **No box does not mean no serious risk**: PDE-5 inhibitors are contraindicated with nitrates, phenylephrine injection can cause hypertensive crisis, bremelanotide raises blood pressure, and yohimbine can provoke panic.",
+    "shared": "There is **no box for the whole class**. 1 of the 8 drugs here has a US boxed warning: flibanserin. A combination product is separate: **Opsynvi** (macitentan with tadalafil, for pulmonary arterial hypertension) carries a boxed warning for **embryo-fetal toxicity** (animal data) and is contraindicated in pregnancy; tadalafil's page lists it for Opsynvi only. **No box does not mean no serious risk**: PDE-5 inhibitors are contraindicated with nitrates, phenylephrine injection can cause hypertensive crisis, bremelanotide raises blood pressure, and yohimbine can provoke panic.",
     "exceptions": [
      {
       "drugs": [
        "flibanserin"
       ],
       "text": "**Low blood pressure and fainting.** **Alcohol:** wait at least 2 hours after 1 to 2 standard drinks before the bedtime dose, skip the dose after 3 or more, and take no alcohol after the dose until the next day. **Contraindicated with moderate or strong CYP3A4 inhibitors** and **in hepatic impairment**. FDA ended the REMS in January 2025; **the boxed warning and Medication Guide remain**. Fainting: call for senior help and follow the hospital protocol."
+     },
+     {
+      "drugs": [
+       "tadalafil"
+      ],
+      "text": "**Applies to the Opsynvi combination (macitentan with tadalafil) only**, not to tadalafil on its own: **embryo-fetal toxicity** (animal data). **Contraindicated in pregnancy.** If pregnancy is possible: exclude it before starting; effective contraception before, during and for 1 month after. Pregnancy suspected: contact the doctor at once; stop as soon as it is confirmed."
      }
     ],
     "none": [
@@ -33615,7 +33621,6 @@ window.PD_LEARN = {
      "bremelanotide",
      "phenylephrine",
      "sildenafil",
-     "tadalafil",
      "vardenafil",
      "yohimbine"
     ],
@@ -33638,7 +33643,7 @@ window.PD_LEARN = {
     {
      "id": "sx-mk-01",
      "title": "What PDE-5 inhibitors do",
-     "text": "They slow {{cGMP}} breakdown, which strengthens {{nitric oxide}}-driven {{smooth muscle}} relaxation. All four are labelled for {{erectile dysfunction}} in men. Sildenafil and tadalafil also have products for {{pulmonary arterial hypertension}}, and tadalafil (Cialis) for {{benign prostatic hyperplasia}}.",
+     "text": "They slow {{cGMP}} breakdown, which strengthens {{nitric oxide}}-driven {{smooth muscle}} relaxation. For erections the drug needs {{sexual stimulation}} to work; it does not raise sexual desire. All four are labelled for {{erectile dysfunction}} in men. Sildenafil and tadalafil also have products for {{pulmonary arterial hypertension}}, and tadalafil (Cialis) for {{benign prostatic hyperplasia}}.",
      "drugs": [
       "avanafil",
       "sildenafil",
@@ -33667,7 +33672,7 @@ window.PD_LEARN = {
     {
      "id": "sx-mk-02",
      "title": "Nitrates and riociguat: never together",
-     "text": "All four are contraindicated with {{nitrates}} and with {{riociguat}}. Ask before every prescription, including recreational {{nitrites}}. Life-threatening emergency needing a nitrate: wait at least {{12 hours}} after avanafil and {{48 hours}} after tadalafil, and monitor closely. Sildenafil and vardenafil: {{no safe interval}} is established. The sildenafil and vardenafil pages add nitric oxide donors in any form; guidelines name further medicines. The hour figures are US label figures; guidelines give others (see the study guide). No interval makes a nitrate safe: it is then given only under close medical supervision. Chest pain after one of these drugs is an emergency: say which drug and when, call for senior help and follow the hospital protocol.",
+     "text": "All four are contraindicated with {{nitrates}}, with {{nicorandil}} (EAU) and with {{riociguat}}; the sildenafil and vardenafil pages add nitric oxide donors in any form. Ask before every prescription, including recreational {{nitrites}}. Princeton IV: no nitrate within {{24 hours}} of sildenafil, vardenafil or avanafil, or within {{48 hours}} of tadalafil. US labels: {{no safe interval}} established for sildenafil and vardenafil; at least 48 hours for tadalafil and 12 hours for avanafil. **24 hours is not a safe mark:** any nitrate is for the emergency team only, under close monitoring. Chest pain after one of these drugs is an emergency: call emergency help, say which drug and when, call for senior help and follow the hospital protocol.",
      "drugs": [
       "avanafil",
       "sildenafil",
@@ -33783,7 +33788,7 @@ window.PD_LEARN = {
     {
      "id": "sx-mk-06",
      "title": "Warning signs on a PDE-5 inhibitor",
-     "text": "An erection lasting over {{4 hours}} ({{priapism}}) needs urgent care. Sudden loss of {{vision}} (possible {{NAION}}): stop and get same-day emergency care. Sudden {{hearing}} loss: stop the drug and get same-day emergency care. For either, call for senior help and follow the hospital protocol. For a lasting erection, call urology too. The avanafil, tadalafil and vardenafil pages list caution with {{sickle cell}} disease, myeloma, leukaemia, penile deformity or past NAION; treat sildenafil the same way: its page does not list them yet.",
+     "text": "An erection lasting over {{4 hours}} ({{priapism}}) needs urgent care. Sudden loss of {{vision}} (possible {{NAION}}): seek immediate medical attention. Sudden decrease or loss of {{hearing}}: seek prompt medical attention. Erectile or BPH use: stop the drug. Sildenafil or tadalafil for {{pulmonary}} arterial hypertension: get urgent advice before stopping. Call for senior help and follow the hospital protocol; for a lasting erection, call urology too. All four pages list caution with {{sickle cell}} disease, myeloma, leukaemia, penile deformity or past NAION; the sildenafil page also adds a bleeding disorder or active peptic ulcer (safety unknown).",
      "drugs": [
       "avanafil",
       "sildenafil",
@@ -33960,7 +33965,7 @@ window.PD_LEARN = {
      ]
     }
    ],
-   "familyRule": "**PDE-5 inhibitors** (the \"-afil\" drugs) are the erection drugs (some also treat lung or prostate conditions): never with nitrates, check the heart, and stop and get same-day care for sudden loss of sight or hearing. **Desire drugs** are different: flibanserin is daily with strict alcohol and CYP3A4 rules; bremelanotide is an as-needed injection that raises blood pressure briefly. **Phenylephrine** is here for priapism, an emergency. **Yohimbine** has no approved use and can raise blood pressure and provoke panic.",
+   "familyRule": "**PDE-5 inhibitors** (the \"-afil\" drugs) are the erection drugs (some also treat lung or prostate conditions): never with nitrates, check the heart, and get urgent medical care for sudden loss of sight or hearing (erectile use: stop the drug). **Desire drugs** are different: flibanserin is daily with strict alcohol and CYP3A4 rules; bremelanotide is an as-needed injection that raises blood pressure briefly. **Phenylephrine** is here for priapism, an emergency. **Yohimbine** has no approved use and can raise blood pressure and provoke panic.",
    "receptors": [
     {
      "target": "PDE5 enzyme (inhibited)",
@@ -34188,7 +34193,7 @@ window.PD_LEARN = {
      "whyNot": [
       "",
       "Injections for priapism may be repeated for up to 1 hour.",
-      "That is the wait before a nitrate after avanafil.",
+      "That is the US label nitrate figure for avanafil, not an erection limit.",
       "Beyond this, earlier surgery is considered."
      ],
      "from": [
@@ -34294,11 +34299,11 @@ window.PD_LEARN = {
       }
      ],
      "answer": 3,
-     "why": "A US label figure; guidelines give others (see the study guide). No interval makes a nitrate safe: it is given only under close medical supervision. Call for senior help and follow the hospital protocol.",
+     "why": "The US label and Princeton IV both give at least 48 hours. Even then a nitrate is only for a life-threatening emergency, by the emergency team with close monitoring. Call for senior help and follow the hospital protocol.",
      "whyNot": [
-      "That is the avanafil figure.",
+      "That is the US label figure for avanafil; Princeton IV gives 24 hours for it.",
       "4 hours is the priapism threshold.",
-      "That is the wording for sildenafil and vardenafil.",
+      "That is the US label wording for sildenafil and vardenafil.",
       ""
      ],
      "from": [
@@ -34430,7 +34435,7 @@ window.PD_LEARN = {
      "pool": "post",
      "topic": "Vision: Drugs for sexual disorders",
      "kind": "case",
-     "stem": "A man on sildenafil suddenly loses vision. What does the entry say to do?",
+     "stem": "A man taking sildenafil for erections suddenly loses vision. What does the entry say to do?",
      "options": [
       {
        "t": "Halve the next dose"
@@ -34446,11 +34451,11 @@ window.PD_LEARN = {
       }
      ],
      "answer": 3,
-     "why": "This may be NAION: emergency care the same day. Call for senior help and follow the hospital protocol.",
+     "why": "This may be NAION: seek immediate medical attention. With sildenafil for pulmonary arterial hypertension, get urgent advice before stopping. Call for senior help and follow the hospital protocol.",
      "whyNot": [
       "A lower dose is not the advice for this.",
       "4 hours applies to a lasting erection.",
-      "The entry says to stop and seek care; it sets no condition about pain.",
+      "For erectile use the entry says to stop the drug and seek immediate attention, painful or not.",
       ""
      ],
      "from": [
@@ -34880,7 +34885,7 @@ window.PD_LEARN = {
       "steps": [
        {
         "when": "Every prescription",
-        "what": "**Nitrates**, including recreational nitrites, and **riociguat** (contraindicated)"
+        "what": "**Nitrates**, including recreational nitrites, **nicorandil** (EAU) and **riociguat** (contraindicated)"
        },
        {
         "when": "Heart",
@@ -34896,7 +34901,11 @@ window.PD_LEARN = {
        },
        {
         "when": "Eyes, penis, blood",
-        "what": "The avanafil, tadalafil and vardenafil pages list caution with past **NAION**, penile deformity, sickle cell disease, myeloma and leukaemia, and do not recommend use in **retinitis pigmentosa**. Treat **sildenafil** the same way: its page does not list these yet"
+        "what": "All four: caution with penile deformity, sickle cell disease, myeloma and leukaemia. Past **NAION**: caution (sildenafil: only if benefit outweighs risk). **Retinitis pigmentosa**: avanafil, tadalafil and vardenafil not recommended; sildenafil has no controlled data, use caution"
+       },
+       {
+        "when": "Sildenafil",
+        "what": "**Bleeding disorder or active peptic ulcer**: safety unknown; weigh the risk and ask about bleeding"
        },
        {
         "when": "Vardenafil",
@@ -34929,15 +34938,15 @@ window.PD_LEARN = {
        },
        {
         "when": "Sudden loss of vision",
-        "what": "**Stop and get same-day emergency care** (possible NAION); call for senior help and follow the hospital protocol"
+        "what": "**Seek immediate medical attention** (possible NAION). Erectile or BPH use: stop the drug. Sildenafil or tadalafil for pulmonary arterial hypertension: get urgent advice before stopping. Call for senior help and follow the hospital protocol"
        },
        {
-        "when": "Sudden loss of hearing",
-        "what": "**Stop the drug and get same-day emergency care** (eye or ear specialist); call for senior help and follow the hospital protocol"
+        "when": "Sudden decrease or loss of hearing",
+        "what": "**Seek prompt medical attention** (may come with tinnitus and dizziness). Erectile or BPH use: stop the drug. Sildenafil or tadalafil for pulmonary arterial hypertension: get urgent advice before stopping. Call for senior help and follow the hospital protocol"
        },
        {
         "when": "Chest pain",
-        "what": "**Emergency**: say which drug and when it was taken; **nitrates are contraindicated**. Call for senior help and follow the hospital protocol"
+        "what": "**Emergency**: call emergency help and say which drug and when it was taken; **nitrates are contraindicated**. Call for senior help and follow the hospital protocol"
        },
        {
         "when": "Fainting or very low blood pressure",
@@ -35295,7 +35304,7 @@ window.PD_LEARN = {
      {
       "a": "Any PDE-5 inhibitor",
       "b": "nitrates in any form",
-      "text": "**Contraindicated**. Nitrate wait in a life-threatening emergency: avanafil at least **12 hours**, tadalafil at least **48 hours**; sildenafil and vardenafil: **no safe interval established**. These are US label figures; guidelines give other figures and name further medicines: see the study guide. No interval makes a nitrate safe: it is then given only under close medical supervision.",
+      "text": "**Contraindicated**, nicorandil included (EAU). Princeton IV: no nitrate within **24 hours** of sildenafil, vardenafil or avanafil, or within **48 hours** of tadalafil. US labels: **no safe interval established** for sildenafil and vardenafil; at least 48 hours for tadalafil, 12 for avanafil. **24 hours is not a safe mark:** any nitrate is for the emergency team only, under close monitoring.",
       "dir": "no",
       "from": [
        "avanafil",
@@ -35855,7 +35864,7 @@ window.PD_LEARN = {
         "label": "Limited data; no drug-linked risk shown",
         "drugs": {
          "sildenafil": "Data from Revatio; Viagra is not for women",
-         "tadalafil": "PAH data; Cialis is not for women; but Opsynvi (with macitentan) is contraindicated (fetal harm)",
+         "tadalafil": "PAH data; Cialis is not for women; but Opsynvi (with macitentan) is contraindicated (fetal harm in animal data)",
          "phenylephrine": "IV, caesarean data; none for first or second trimester"
         }
        },
@@ -35972,14 +35981,14 @@ window.PD_LEARN = {
        ],
        [
         "E",
-        "Eyes: vision, past NAION and retinitis pigmentosa; ask with all four, though the sildenafil page does not list them yet"
+        "Eyes: vision, past NAION and retinitis pigmentosa; ask with all four"
        ],
        [
         "P",
-        "Pills and sprays: nitrates (and recreational nitrites), riociguat, alpha-blockers, CYP3A4 inhibitors"
+        "Pills and sprays: nitrates (and recreational nitrites), nicorandil, riociguat, alpha-blockers, CYP3A4 inhibitors"
        ]
       ],
-      "note": "Not the full list. Kidney and liver function also matter. The avanafil, tadalafil and vardenafil pages also list penile deformity and blood disorders; treat sildenafil the same way: its page does not list them yet.",
+      "note": "Not the full list. Kidney and liver function also matter. All four pages also list penile deformity and blood disorders.",
       "from": [
        "avanafil",
        "sildenafil",
@@ -35995,18 +36004,18 @@ window.PD_LEARN = {
       "letters": [
        [
         "S",
-        "Sight suddenly lost: stop, emergency care the same day"
+        "Sight suddenly lost: immediate medical attention; erectile use: stop the drug"
        ],
        [
         "H",
-        "Hearing suddenly lost: stop, medical care the same day"
+        "Hearing suddenly lost: prompt medical attention; erectile use: stop the drug"
        ],
        [
         "C",
         "Clock past 4 hours of erection: urgent care, call urology"
        ]
       ],
-      "note": "Not the full list. Chest pain or fainting is also an emergency. For any of these, call for senior help and follow the hospital protocol.",
+      "note": "Not the full list. Pulmonary hypertension use of sildenafil or tadalafil: get urgent advice before stopping. Chest pain or fainting is also an emergency. For any of these, call for senior help and follow the hospital protocol.",
       "from": [
        "avanafil",
        "sildenafil",
@@ -36022,7 +36031,7 @@ window.PD_LEARN = {
       "letters": [
        [
         "S",
-        "Short wait: avanafil (not sildenafil), at least 12 hours"
+        "Short wait: avanafil (not sildenafil), at least 12 hours by the US label; Princeton IV says 24"
        ],
        [
         "L",

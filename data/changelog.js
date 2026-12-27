@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.37',
+    date: '2026-12-27',
+    title: 'Erection and low-desire drug pages corrected',
+    items: [
+      { type: 'content', text: 'Seven drug pages were corrected from their labels and guidelines: sildenafil, tadalafil, vardenafil, avanafil, flibanserin, yohimbine and phenylephrine. The four PDE-5 pages now say that sexual stimulation is needed, name nicorandil with the nitrates, give the Princeton IV intervals beside the label ones, and say what to do for sudden hearing loss. Sildenafil gained its missing cautions and the Vybrique oral film. The lesson, study guide, flashcards and mnemonics for sexual disorders follow these pages.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.36',
     date: '2026-12-27',
     title: 'Drugs for sexual disorders in Learn',

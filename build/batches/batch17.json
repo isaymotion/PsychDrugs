@@ -32,7 +32,9 @@
     "Antipsychotic-related erectile dysfunction (OFF-LABEL): one 6-week trial (16 patients) improved a global improvement rating and a sexual-function questionnaire, but not the IIEF erection scale."
    ]
   },
-  "boxed": [],
+  "boxed": [
+   "Opsynvi (macitentan + tadalafil) only: **embryo-fetal toxicity** (animal data). **Contraindicated in pregnancy.** If pregnancy is possible: exclude it before starting; effective contraception before, during and for 1 month after. Pregnancy suspected: contact the doctor at once; stop as soon as it is confirmed."
+  ],
   "forms": "Cialis tablets 5, 10, 20 mg (2.5 mg in earlier labels). Adcirca tablets 20 mg. Tadliq oral suspension 20 mg/5 mL",
   "dose": {
    "start": "ED as needed: 10 mg before sex. ED daily: 2.5 mg. BPH (with or without ED): 5 mg daily. PAH: 40 mg once daily",
@@ -45,12 +47,13 @@
     "**Kidneys, as needed:** CrCl 30 to 50: start 5 mg once a day, at most 10 mg in 48 hours. CrCl under 30 or haemodialysis: at most 5 mg in 72 hours.",
     "**Kidneys, daily:** CrCl under 30 or dialysis: not recommended. BPH with CrCl 30 to 50: start 2.5 mg.",
     "**Strong CYP3A4 inhibitors:** as needed at most 10 mg in 72 hours; daily at most 2.5 mg.",
-    "With finasteride to start BPH treatment: up to 26 weeks."
+    "With finasteride to start BPH treatment: up to 26 weeks.",
+    "**For erections:** needs sexual stimulation to work; it does not raise sexual desire."
    ]
   },
   "lai": null,
   "special": {
-   "pregnancy": "Cialis is not for use in women. In PAH, limited data show no drug-linked risk of major birth defects or miscarriage; untreated PAH carries high maternal and fetal risk. **Opsynvi (with macitentan) is contraindicated in pregnancy** (fetal harm; REMS).",
+   "pregnancy": "Cialis is not for use in women. In PAH, limited data show no drug-linked risk of major birth defects or miscarriage; untreated PAH carries high maternal and fetal risk. **Opsynvi (with macitentan) is contraindicated in pregnancy** (fetal harm in animal data).",
    "lactation": "No human milk data; present in rat milk. Weigh need against breastfeeding.",
    "renal": "Cialis: reduce or avoid by CrCl (see dose notes). Adcirca: CrCl 31 to 80 start 20 mg; under 30 or dialysis, avoid.",
    "hepatic": "Cialis as needed: Child-Pugh A or B at most 10 mg a day; daily use with caution. Adcirca: A or B consider 20 mg. Severe (C): not recommended or avoid.",
@@ -66,8 +69,8 @@
    ],
    "serious": [
     "**Priapism**: urgent care if an erection lasts over 4 hours",
-    "**Sudden vision loss** (possible NAION): stop and seek care",
-    "Sudden hearing loss",
+    "**Sudden vision loss** (possible NAION): seek immediate medical attention. Erectile or BPH use: stop the drug. PAH (Adcirca, Tadliq): get urgent advice from the PAH team before stopping",
+    "**Sudden decrease or loss of hearing** (may come with tinnitus and dizziness): seek prompt medical attention. Erectile or BPH use: stop the PDE5 inhibitor. PAH (Adcirca, Tadliq): get urgent advice from the PAH team before stopping",
     "Hypotension",
     "Serious skin reactions, including Stevens-Johnson syndrome",
     "PAH: not recommended in pulmonary veno-occlusive disease; suspect it if pulmonary oedema appears"
@@ -88,7 +91,7 @@
    "Before treating BPH: consider prostate cancer and other causes of the symptoms"
   ],
   "interactions": [
-   "**Contraindicated:** nitrates in any form, regular or intermittent. In a life-threatening emergency, **wait at least 48 hours** after the last dose and monitor closely.",
+   "**Contraindicated:** nitrates in any form, regular or intermittent, and nicorandil (EAU). **No nitrate for at least 48 hours** after a dose (US label, Princeton IV); even then only in a life-threatening emergency, by the emergency team with close monitoring. Chest pain: call emergency help and say what was taken and when.",
    "**Contraindicated:** riociguat and other guanylate cyclase stimulators; serious hypersensitivity to tadalafil.",
    "**Alpha-blockers:** additive hypotension. ED: be stable on the alpha-blocker first, then use the lowest dose. BPH: not recommended together; stop the alpha-blocker at least a day before daily tadalafil.",
    "Ketoconazole raises exposure (AUC up to 312% higher); ritonavir also raises it.",
@@ -96,7 +99,7 @@
    "Adcirca: **avoid potent CYP3A inhibitors and inducers**. On ritonavir for a week or more: start 20 mg. Starting ritonavir: stop Adcirca at least 24 hours before and resume at 20 mg after a week.",
    "Alcohol (about 5 units or more) adds dizziness and headache.",
    "Do not combine with another PDE5 inhibitor.",
-   "Heart: not recommended after heart attack within 90 days, stroke within 6 months, unstable angina or angina during sex, NYHA class 2 or higher heart failure within 6 months, uncontrolled arrhythmia or blood pressure, or BP below 90/50."
+   "Heart: not recommended after heart attack within 90 days, stroke within 6 months, unstable angina or angina during sex, NYHA class 2 or higher heart failure within 6 months, uncontrolled arrhythmias, BP below 90/50, or uncontrolled high blood pressure (the label gives no figure)."
   ],
   "pk": {
    "half": "About 17.5 hours (about 35 hours in PAH without bosentan)",
@@ -149,6 +152,31 @@
     "label": "Meta-analysis, PDE5 inhibitors with antipsychotics (Neuropsychiatric Disease and Treatment)",
     "url": "https://www.dovepress.com/efficacy-and-safety-of-phosphodiesterase-5-inhibitors-for-erectile-dys-peer-reviewed-fulltext-article-NDT",
     "date": "2026-12"
+   },
+   {
+    "label": "EAU Guidelines on Sexual and Reproductive Health, erectile dysfunction chapter",
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+    "date": "2026-12"
+   },
+   {
+    "label": "Princeton IV consensus, PDE5 inhibitors and cardiac health (Kloner et al., J Sex Med, online 2023)",
+    "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+    "date": "2026-12"
+   },
+   {
+    "label": "Cialis repackager label (Aphena), DailyMed (revised 4/2016)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a6aa912-9a5d-4614-a2ce-53afb212aa12",
+    "date": "2026-12"
+   },
+   {
+    "label": "Opsynvi label, FDA (revised 4/2025)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218490s002lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Macitentan REMS removal, Johnson & Johnson Medical Connect",
+    "url": "https://www.jnjmedicalconnect.com/products/opsumit/medical-content/macitentan-containing-products-rems-update",
+    "date": "2026-12"
    }
   ]
  },
@@ -190,7 +218,8 @@
     "**Ritonavir or cobicistat:** at most 2.5 mg in 72 hours.",
     "**2.5 mg in 24 hours:** indinavir, saquinavir, atazanavir, clarithromycin, or ketoconazole or itraconazole 400 mg a day.",
     "**5 mg in 24 hours:** erythromycin, or ketoconazole or itraconazole 200 mg a day.",
-    "Stable on an alpha-blocker: start 5 mg film-coated (2.5 mg with some CYP3A4 inhibitors)."
+    "Stable on an alpha-blocker: start 5 mg film-coated (2.5 mg with some CYP3A4 inhibitors).",
+    "**Needs sexual stimulation** to work; it does not raise sexual desire."
    ]
   },
   "lai": null,
@@ -213,7 +242,7 @@
     "**QT prolongation** (about 4 to 8 ms at 10 mg, depending on the correction used)",
     "**Priapism**: urgent care if an erection lasts over 4 hours",
     "**Sudden vision loss** (possible NAION): stop and seek care",
-    "Sudden hearing loss",
+    "**Sudden decrease or loss of hearing** (may come with tinnitus and dizziness): stop the PDE5 inhibitor and seek prompt medical attention",
     "Hypotension"
    ]
   },
@@ -231,7 +260,7 @@
    "Vision, hearing and prolonged erections; **caution** with sickle cell disease, myeloma, leukaemia, penile deformity, or past NAION. Not recommended in retinitis pigmentosa"
   ],
   "interactions": [
-   "**Contraindicated:** nitrates or nitric oxide donors in any form. No safe interval after a dose is established.",
+   "**Contraindicated:** nitrates or nitric oxide donors in any form, including nicorandil (EAU). **US label: no safe interval established.** Princeton IV: no nitrate within 24 hours of a dose. **24 hours is not a safe mark:** any nitrate is for the emergency team only, under close monitoring. Chest pain: call emergency help and say what was taken and when.",
    "**Contraindicated:** riociguat and other guanylate cyclase stimulators.",
    "**Avoid** in congenital long QT and with class IA (quinidine, procainamide) or class III (amiodarone, sotalol) antiarrhythmics.",
    "**CYP3A4 inhibitors** raise levels, ritonavir 49-fold (AUC). Follow the dose caps. **No ODT** with moderate or potent inhibitors.",
@@ -279,6 +308,16 @@
     "label": "Federal Register notice on Levitra discontinuation (May 2023)",
     "url": "https://www.govinfo.gov/content/pkg/FR-2023-05-03/html/2023-09365.htm",
     "date": "2026-12"
+   },
+   {
+    "label": "EAU Guidelines on Sexual and Reproductive Health, erectile dysfunction chapter",
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+    "date": "2026-12"
+   },
+   {
+    "label": "Princeton IV consensus, PDE5 inhibitors and cardiac health (Kloner et al., J Sex Med, online 2023)",
+    "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+    "date": "2026-12"
    }
   ]
  },
@@ -316,7 +355,8 @@
    "notes": [
     "Can be taken with or without food.",
     "**Alpha-blocker:** be stable on it first, then start 50 mg.",
-    "**Moderate CYP3A4 inhibitors** (e.g. erythromycin, diltiazem, fluconazole, verapamil): at most 50 mg in 24 hours."
+    "**Moderate CYP3A4 inhibitors** (e.g. erythromycin, diltiazem, fluconazole, verapamil): at most 50 mg in 24 hours.",
+    "**Needs sexual stimulation** to work; it does not raise sexual desire."
    ]
   },
   "lai": null,
@@ -337,7 +377,7 @@
    "serious": [
     "**Priapism**: urgent care if an erection lasts over 4 hours",
     "**Sudden vision loss** (possible NAION): stop and seek care",
-    "Sudden hearing loss",
+    "**Sudden decrease or loss of hearing** (may come with tinnitus and dizziness): stop the PDE5 inhibitor and seek prompt medical attention",
     "Hypotension",
     "Cardiac events linked to sexual activity"
    ]
@@ -355,7 +395,7 @@
    "Vision, hearing and prolonged erections; **caution** with sickle cell disease, myeloma, leukaemia, penile deformity, or past NAION. Not recommended in retinitis pigmentosa"
   ],
   "interactions": [
-   "**Contraindicated:** nitrates in any form. In a life-threatening emergency, **wait at least 12 hours** after the last dose and monitor closely.",
+   "**Contraindicated:** nitrates in any form and nicorandil (EAU). **No nitrate within 24 hours** of a dose (Princeton IV; the US label says at least 12). Even later, only in a life-threatening emergency, by the emergency team with close monitoring. Chest pain: call emergency help and say what was taken and when.",
    "**Contraindicated:** guanylate cyclase stimulators (riociguat, vericiguat); hypersensitivity to the tablet.",
    "**Strong CYP3A4 inhibitors** (e.g. ketoconazole, itraconazole, ritonavir, clarithromycin, **nefazodone**): **do not use**. Ketoconazole and ritonavir raise exposure about 13-fold.",
    "CYP inducers: not studied; not recommended. Grapefruit juice is likely to raise levels.",
@@ -381,6 +421,21 @@
    {
     "label": "Avanafil tablets label, Camber, DailyMed (revised 11/2025)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d04e17d-7399-430a-a8bb-fa1912b155e9",
+    "date": "2026-12"
+   },
+   {
+    "label": "EAU Guidelines on Sexual and Reproductive Health, erectile dysfunction chapter",
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+    "date": "2026-12"
+   },
+   {
+    "label": "Princeton IV consensus, PDE5 inhibitors and cardiac health (Kloner et al., J Sex Med, online 2023)",
+    "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+    "date": "2026-12"
+   },
+   {
+    "label": "MedlinePlus, avanafil",
+    "url": "https://medlineplus.gov/druginfo/meds/a614010.html",
     "date": "2026-12"
    }
   ]

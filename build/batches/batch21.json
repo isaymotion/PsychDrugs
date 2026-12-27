@@ -264,9 +264,9 @@
    "other": []
   },
   "boxed": [
-   "**Alcohol:** wait at least 2 hours after 1 to 2 standard drinks before the bedtime dose; **skip the dose after 3 or more**. No alcohol after the dose until the next day.",
-   "**Contraindicated with moderate or strong CYP3A4 inhibitors.**",
-   "**Contraindicated in hepatic impairment.**"
+   "**Alcohol** close to the dose can cause **severe low blood pressure and fainting**: wait at least 2 hours after 1 to 2 standard drinks before the bedtime dose, **skip the dose after 3 or more**, and drink no alcohol after the dose until the next day.",
+   "**Contraindicated with moderate or strong CYP3A4 inhibitors:** levels rise and can cause severe hypotension and syncope.",
+   "**Contraindicated in hepatic impairment:** levels rise and can cause severe hypotension and syncope."
   ],
   "forms": "Tablets 100 mg",
   "dose": {
@@ -325,7 +325,7 @@
    "Also contraindicated with known hypersensitivity to flibanserin or a tablet ingredient.",
    "**Contraindicated CYP3A4 inhibitors, for example:** **nefazodone**, atazanavir, ketoconazole, itraconazole, posaconazole, clarithromycin, ritonavir, ciprofloxacin, diltiazem, erythromycin, **fluconazole** (exposure up 7-fold), verapamil, grapefruit juice.",
    "Weak CYP3A4 inhibitors (oral contraceptives, **fluoxetine**, cimetidine, ginkgo): several together can add up.",
-   "Strong CYP2C19 inhibitors may raise levels; the label's examples include proton pump inhibitors, SSRIs, benzodiazepines and antifungals.",
+   "**Strong CYP2C19 inhibitors** may raise levels (hypotension, syncope, CNS depression): discuss before prescribing. The label names whole groups (proton pump inhibitors, SSRIs, benzodiazepines, antifungals), but **not every member is a strong inhibitor**. FDA's strong examples include **fluvoxamine, fluoxetine and fluconazole** (fluconazole is contraindicated: it also inhibits CYP3A4).",
    "**Other CNS depressants** (opioids, benzodiazepines, hypnotics, diphenhydramine): more sedation.",
    "CYP3A4 inducers (carbamazepine, phenytoin, rifampin, St John's wort): not recommended.",
    "**Digoxin**: level (AUC) doubles; monitor for toxicity.",
@@ -376,6 +376,11 @@
    {
     "label": "Safety of flibanserin in women treated with antidepressants, J Sex Med 2018",
     "url": "https://academic.oup.com/jsm/article/15/1/43/6980451",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA: examples of drugs that interact with CYP enzymes and transporters",
+    "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
     "date": "2026-12"
    }
   ]
@@ -447,7 +452,7 @@
    ]
   },
   "profile": {
-   "cardiac": "M",
+   "cardiac": "H",
    "interact": "M",
    "ae": "M",
    "burden": "H"
@@ -732,7 +737,7 @@
    "max": "Not established",
    "notes": [
     "These are doses used in trials or drug references, not an approved regimen.",
-    "The manufacturer's advice: avoid in older people, in people with a psychiatric diagnosis, and in heart or kidney patients with past gastric or duodenal ulcer; do not use in kidney disease.",
+    "Old product labels: **contraindicated in kidney disease** or sensitivity to the drug. **Never in pregnancy.** Not for children, older people, psychiatric patients, or cardio-renal patients with past gastric or duodenal ulcer (heart disease without ulcer is not safe either). Not with antidepressants or other mood-modifying drugs. Generally not for women.",
     "**Antidepressant sexual dysfunction:** a small open trial looked positive (8 of 9 improved), but in a placebo-controlled trial of several add-ons in 107 women on fluoxetine, 10.8 mg a day was **no better than placebo**."
    ]
   },
@@ -870,6 +875,16 @@
    {
     "label": "Yohimbine content of US supplements, Cohen 2016",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26391406/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Yocon (yohimbine) product label text, GlobalRPh",
+    "url": "https://globalrph.com/rx-list/yocon-drug/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Aphrodyne (yohimbine) product label text, RxList",
+    "url": "https://www.rxlist.com/aphrodyne-drug.htm",
     "date": "2026-12"
    }
   ]

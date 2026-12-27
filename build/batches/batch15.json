@@ -1064,7 +1064,8 @@
   "brands": {
    "us": [
     "Viagra",
-    "Revatio"
+    "Revatio",
+    "Vybrique"
    ],
    "ph": []
   },
@@ -1082,11 +1083,11 @@
    ],
    "other": [
     "**Antidepressant (SRI) sexual dysfunction (OFF-LABEL)**, depression in remission. Men (6-week RCT): much or very much improved in 54.5% vs 4.4% on placebo.",
-    "Women (8-week RCT): no improvement in 28% vs 73% on placebo."
+    "Women (8-week RCT, 98 women): sildenafil did better than placebo. **No improvement** was reported by 28% on sildenafil vs 73% on placebo."
    ]
   },
   "boxed": [],
-  "forms": "Viagra tablets 25, 50, 100 mg. Revatio tablets 20 mg, injection 10 mg/12.5 mL. An oral suspension 10 mg/mL is in earlier Revatio labels",
+  "forms": "Viagra tablets 25, 50, 100 mg. Vybrique oral film 25, 50, 75, 100 mg. Revatio tablets 20 mg, injection 10 mg/12.5 mL. An oral suspension 10 mg/mL is in earlier Revatio labels",
   "dose": {
    "start": "Viagra: 50 mg about 1 hour before sex. Revatio adults: 20 mg three times a day",
    "titration": "Viagra: raise to 100 mg or lower to 25 mg by response and tolerance",
@@ -1098,7 +1099,8 @@
     "**Ritonavir:** 25 mg, no more than 25 mg in 48 hours.",
     "SRI sexual dysfunction trials: 50 mg, adjustable to 100 mg.",
     "Revatio IV: 10 mg bolus three times a day.",
-    "Revatio children (oral, three times a day): 20 to 45 kg 20 mg; over 45 kg 20 mg, up to 40 mg. The current label gives no dose under 20 kg."
+    "Revatio children (oral, three times a day): 20 to 45 kg 20 mg; over 45 kg 20 mg, up to 40 mg. The current label gives no dose under 20 kg.",
+    "**For erections:** needs sexual stimulation to work; it does not raise sexual desire."
    ]
   },
   "lai": null,
@@ -1120,8 +1122,8 @@
    ],
    "serious": [
     "**Priapism**: urgent care if an erection lasts over 4 hours",
-    "**Sudden vision loss** (possible NAION): stop and seek care",
-    "Sudden hearing loss",
+    "**Sudden vision loss** (possible NAION): seek immediate medical attention. Erectile use: stop the drug. PAH (Revatio): get urgent advice before stopping",
+    "**Sudden decrease or loss of hearing** (may come with tinnitus and dizziness): seek prompt medical attention. Erectile use: stop the PDE5 inhibitor. PAH (Revatio): get urgent advice before stopping",
     "Hypotension",
     "Cardiac events linked to sexual activity"
    ]
@@ -1136,18 +1138,19 @@
    "**Ask about nitrates** (including recreational nitrites) and riociguat before every prescription",
    "Cardiac fitness for sexual activity",
    "Blood pressure with antihypertensives or alpha-blockers",
-   "Vision, hearing and prolonged erections"
+   "Vision, hearing and prolonged erections; **caution** with sickle cell disease, myeloma, leukaemia or penile deformity (including Peyronie disease). Past NAION: only if benefit outweighs risk; a \"crowded\" optic disc also raises the risk. Retinitis pigmentosa: no controlled data, use caution",
+   "Bleeding disorder or active peptic ulcer: **safety unknown**; weigh the risk before prescribing and ask about bleeding"
   ],
   "interactions": [
    "**Contraindicated:** hypersensitivity to sildenafil.",
-   "**Contraindicated:** nitrates or nitric oxide donors in any form, regular or intermittent. No safe interval after a dose is established.",
+   "**Contraindicated:** nitrates or nitric oxide donors in any form, regular or intermittent, including nicorandil (EAU). **US label: no safe interval established.** Princeton IV: no nitrate within 24 hours of a dose. **24 hours is not a safe mark:** any nitrate is for the emergency team only, under close monitoring. Chest pain: call emergency help and say what was taken and when.",
    "**Contraindicated:** riociguat and other guanylate cyclase stimulators.",
    "**Alpha-blockers:** additive hypotension. Be stable on the alpha-blocker first, then start 25 mg.",
    "**Ritonavir** raises exposure 11-fold. Other strong CYP3A inhibitors: start Viagra low; **not recommended with Revatio**.",
    "CYP3A inducers such as bosentan lower levels.",
    "Do not combine with another PDE5 inhibitor.",
    "Antihypertensives (e.g. amlodipine): extra blood pressure fall.",
-   "Heart caution: heart attack, stroke or serious arrhythmia in the past 6 months; BP below 90/50 or above 170/110; heart failure; unstable angina."
+   "Heart (Viagra): **generally not for men in whom sexual activity is inadvisable.** No controlled data after heart attack, stroke or life-threatening arrhythmia within 6 months, or with resting BP below 90/50 or above 170/110, heart failure or unstable angina: if prescribed, use caution."
   ],
   "pk": {
    "half": "About 4 hours (parent and active metabolite)",
@@ -1181,6 +1184,26 @@
    {
     "label": "Nurnberg et al., JAMA 2008 trial in women (summary)",
     "url": "https://www.sciencedaily.com/releases/2008/07/080722162119.htm",
+    "date": "2026-12"
+   },
+   {
+    "label": "EAU Guidelines on Sexual and Reproductive Health, erectile dysfunction chapter",
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+    "date": "2026-12"
+   },
+   {
+    "label": "Princeton IV consensus, PDE5 inhibitors and cardiac health (Kloner et al., J Sex Med, online 2023)",
+    "url": "https://soar.suny.edu/server/api/core/bitstreams/c9f3616f-d786-4683-89f6-66ca917feb28/content",
+    "date": "2026-12"
+   },
+   {
+    "label": "Vybrique oral film label, IBSA, DailyMed (revised 12/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9213fec1-e0c0-4ef7-9718-d97922a3f4d8",
+    "date": "2026-12"
+   },
+   {
+    "label": "MedlinePlus, sildenafil",
+    "url": "https://medlineplus.gov/druginfo/meds/a699015.html",
     "date": "2026-12"
    }
   ]
