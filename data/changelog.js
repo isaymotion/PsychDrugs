@@ -4,6 +4,17 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.23',
+    date: '2026-12-27',
+    title: 'Corrections to four pages',
+    items: [
+      { type: 'correction', text: 'Pimozide: the antidepressants that must not be combined with it are now listed with the reason for each (citalopram and escitalopram, sertraline, paroxetine, fluvoxamine), and fluoxetine is covered as a strong CYP2D6 inhibitor.', href: '#/drugs/d/pimozide' },
+      { type: 'correction', text: 'Phenelzine: the wait before starting now includes 21 days after vortioxetine.', href: '#/drugs/d/phenelzine' },
+      { type: 'correction', text: 'Antipsychotics lesson, weight and metabolic checks: only olanzapine has a monthly weight check; weight is also listed at 12 weeks and yearly.', href: '#/learn/class/antipsychotics/monitoring' },
+      { type: 'content', text: 'Library: the D2, muscarinic and serotonin transporter pages now list neuroleptic malignant syndrome, fast heart rate, overheating, angle-closure glaucoma, bleeding and serotonin syndrome.', href: '#/library/targets' }
+    ]
+  },
+  {
     version: '0.12.22',
     date: '2026-12-27',
     title: 'Mnemonics page',

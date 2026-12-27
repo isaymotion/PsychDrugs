@@ -419,9 +419,9 @@
   "interactions": [
    "**Contraindicated:** tics other than Tourette disorder; congenital long QT syndrome; history of arrhythmia; low potassium or magnesium; severe CNS depression or coma; hypersensitivity to pimozide.",
    "**Contraindicated with:** any other QT-prolonging drug; macrolides (clarithromycin, erythromycin, azithromycin, dirithromycin, troleandomycin); itraconazole, ketoconazole; ritonavir, saquinavir, indinavir, nelfinavir; nefazodone.",
-   "**Contraindicated with:** citalopram, escitalopram, sertraline, paroxetine and other strong CYP2D6 inhibitors. The label does not name **fluoxetine** here, but it is generally classed as a strong CYP2D6 inhibitor; rare bradycardia has also been reported with it.",
+   "**Contraindicated with these antidepressants, each for its own reason:** citalopram and escitalopram (QTc about 10 msec longer in the citalopram study, although pimozide levels did not change); sertraline (pimozide levels rose about 40% in the study on the sertraline label); paroxetine and other strong CYP2D6 inhibitors (pimozide AUC rose 151% with paroxetine); fluvoxamine (contraindicated on the fluvoxamine label). The pimozide label does not name **fluoxetine**, but it is a strong CYP2D6 inhibitor, so that contraindication applies to it; rare bradycardia has also been reported with the pair.",
    "**Contraindicated with:** drugs that can cause tics (pemoline, methylphenidate, amphetamines) until they have been withdrawn.",
-   "Avoid weaker CYP3A4 inhibitors (fluvoxamine, zileuton) and **grapefruit juice**.",
+   "Avoid weaker CYP3A4 inhibitors (zileuton, and fluvoxamine, which its own label contraindicates) and **grapefruit juice**.",
    "Caution with alcohol and other CNS depressants."
   ],
   "pk": {
@@ -441,6 +441,21 @@
    {
     "label": "Orap (Teva) prescribing information, DailyMed, revised 6/2019",
     "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=90c0086a-b62c-4cdd-a6af-2efed69cfd4d",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zoloft (sertraline) prescribing information, revised 8/2023 (Drugs.com copy): pimozide contraindication and study",
+    "url": "https://www.drugs.com/pro/zoloft.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Fluvoxamine prescribing information, revised 8/2023 (FDA): pimozide contraindicated",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021519s026lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA's examples of drugs that interact with CYP enzymes (updated 29 May 2026): fluoxetine, strong CYP2D6 inhibitor",
+    "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
     "date": "2026-12"
    }
   ]

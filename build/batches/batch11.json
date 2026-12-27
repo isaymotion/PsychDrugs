@@ -495,7 +495,7 @@
   "interactions": [
    "**Contraindicated:** other MAOIs (including tranylcypromine, isocarboxazid, procarbazine, furazolidone, pargyline); SSRIs, venlafaxine and other serotonergic agents (including fluoxetine, fluvoxamine, paroxetine, sertraline, citalopram, dexfenfluramine); bupropion; buspirone; meperidine; dextromethorphan; sympathomimetics (amphetamines, methylphenidate, cocaine, dopamine, epinephrine, norepinephrine); methyldopa, L-dopa, L-tryptophan, L-tyrosine, phenylalanine; guanethidine; alcohol, certain narcotics and other CNS depressants.",
    "**Contraindicated conditions:** pheochromocytoma, heart failure, severe renal disease, liver disease or abnormal liver tests, hypersensitivity.",
-   "**Washout before starting:** 14 days after another MAOI or an SSRI; **5 weeks after fluoxetine**. Other serotonergic drugs: allow time for the drug and its active metabolites to clear (the label gives no number).",
+   "**Washout before starting:** 14 days after another MAOI or an SSRI; **5 weeks after fluoxetine**; **21 days after vortioxetine** (from the vortioxetine label; the phenelzine label does not name it). Other serotonergic drugs: allow time for the drug and its active metabolites to clear (the label gives no number).",
    "**Washout after stopping:** 14 days before another MAOI, antidepressant (including fluoxetine), buspirone, bupropion or guanethidine.",
    "**Diet, during treatment and for 2 weeks after:** no aged or fermented protein foods, cheese (cottage and cream cheese allowed), yogurt, pickled herring, liver, dry sausages (salami, pepperoni, bologna), fava bean pods, sauerkraut, yeast or meat extracts, beer or wine (even alcohol-free), spoiled food; no excess chocolate or caffeine.",
    "Avoid cold, cough, decongestant, hay fever, asthma inhalant, appetite or weight-loss and \"pep\" products.",
@@ -531,6 +531,11 @@
    {
     "label": "Nardil datasheet, Medsafe New Zealand",
     "url": "https://www.medsafe.govt.nz/profs/Datasheet/n/nardiltab.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Trintellix (vortioxetine) prescribing information, DailyMed, revised 2/2025: 21 days before an MAOI",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a5b68e2-14d0-419d-9ec6-1ca97145e838",
     "date": "2026-12"
    }
   ]

@@ -1730,18 +1730,18 @@ window.PD_LEARN = {
        },
        {
         "when": "Months 1 to 3",
-        "what": "Olanzapine: weight every month. Others: weigh often"
+        "what": "Olanzapine: weight every month. Some other entries ask for weight often, without giving an interval"
        },
        {
         "when": "At 12 weeks",
-        "what": "Glucose or HbA1c, and lipids"
+        "what": "Weight, glucose or HbA1c, and lipids"
        },
        {
         "when": "After that",
-        "what": "Glucose and lipids every year, sooner if weight is rising. Olanzapine: weight every 3 months"
+        "what": "Weight, glucose and lipids every year, sooner if weight is rising. Olanzapine: weight every 3 months"
        }
       ],
-      "note": "The 12-week and yearly checks are the schedule in the olanzapine, quetiapine, risperidone, paliperidone and aripiprazole entries. Others say baseline, then periodically.",
+      "note": "The 12-week and yearly checks are the schedule in the olanzapine, quetiapine, risperidone, paliperidone and aripiprazole entries. Only the olanzapine entry asks for weight every month at first. Other entries differ: some say often or periodically, some give no timing and some do not mention weight.",
       "from": [
        "olanzapine",
        "quetiapine",
