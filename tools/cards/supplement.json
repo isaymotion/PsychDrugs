@@ -1,0 +1,2749 @@
+{
+ "cls": "supplement",
+ "cards": [
+  {
+   "id": "sp-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "Name the three questions to ask about every supplement, herb or medical food.",
+   "a": "**Does it work** for this? **What does it do** to the other drugs? **What harm** would I see first?"
+  },
+  {
+   "id": "sp-c-what-3",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Of L-methylfolate, n-acetylcysteine and omega-3 fatty acids, which is sold as a medical food?",
+   "options": [
+    "L-methylfolate alone",
+    "N-acetylcysteine alone",
+    "Omega-3 fats alone",
+    "Each of the three"
+   ],
+   "answer": 0,
+   "why": "Only L-methylfolate is sold as a medical food; the other two are also made as prescription products.",
+   "whyNot": [
+    "",
+    "N-acetylcysteine is grouped with it, but is also made as a prescription product.",
+    "Omega-3 fatty acids are also made as prescription products, not sold as the medical food here.",
+    "Only the first of the group is sold as a medical food."
+   ]
+  },
+  {
+   "id": "sp-c-law-1",
+   "sec": "law",
+   "kind": "choice",
+   "stem": "Under US law, what approval does an ordinary dietary supplement need before it is sold?",
+   "options": [
+    "Proof of safety and efficacy to the FDA",
+    "Published data on 10 years of use in the EU",
+    "Thirty years of use with a plausible effect",
+    "No FDA approval of safety or efficacy"
+   ],
+   "answer": 3,
+   "why": "A US supplement needs no FDA approval before sale; the company is responsible for safety.",
+   "whyNot": [
+    "Safety and efficacy shown to the FDA is the requirement for a drug.",
+    "Ten years of medicinal use in the EU belongs to the EU well-established use herbal route.",
+    "At least 30 years of use and a plausible effect is the EU traditional use route.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-law-2",
+   "sec": "law",
+   "kind": "recall",
+   "q": "What may a US dietary supplement claim, what may it not claim, and what must the label add?",
+   "a": "It may say how it affects **structure or function**, not that it **treats, prevents or cures** a disease; a disclaimer must say the **FDA has not evaluated** the claim."
+  },
+  {
+   "id": "sp-c-law-3",
+   "sec": "law",
+   "kind": "choice",
+   "stem": "A tub is labelled a US medical food for a psychiatric condition. Which statement is correct?",
+   "options": [
+    "It is labelled as a prescription item",
+    "The FDA may not have judged that it works",
+    "It has passed an FDA approval step for efficacy",
+    "It may be used without a physician's supervision"
+   ],
+   "answer": 1,
+   "why": "A product can call itself a medical food without the FDA having judged that it works for depression; the guidance describes no approval step.",
+   "whyNot": [
+    "'Rx only' is not allowed on a medical food; that phrase belongs to drugs.",
+    "",
+    "The medical food guidance describes no approval step, and the FDA keeps no full list.",
+    "A medical food is defined as food used under a physician's supervision."
+   ]
+  },
+  {
+   "id": "sp-c-law-4",
+   "sec": "law",
+   "kind": "choice",
+   "stem": "What does the EU 'traditional use' route for a herbal medicine require as to evidence of effect?",
+   "options": [
+    "Recognised efficacy from published data",
+    "A plausible effect, not clinical trials",
+    "Safety and efficacy shown to the US FDA",
+    "Two or more randomised trials of benefit"
+   ],
+   "answer": 1,
+   "why": "Traditional use needs no clinical trials: enough safety data, at least 30 years of use (15 in the EU) and a plausible effect.",
+   "whyNot": [
+    "Recognised efficacy in published literature is what well-established use requires.",
+    "",
+    "Showing safety and efficacy to the FDA is the US drug standard.",
+    "Two randomised trials or a meta-analysis is the bar for counting evidence in the 2022 nutrient taskforce."
+   ]
+  },
+  {
+   "id": "sp-c-law-5",
+   "sec": "law",
+   "kind": "recall",
+   "q": "In the Philippines, what does Administrative Order 2010-0008 require of advertisements for food and dietary supplements?",
+   "a": "They must say, **in Filipino**, that the product is **not a medicine** and should not be used to treat any illness."
+  },
+  {
+   "id": "sp-c-quality-1",
+   "sec": "quality",
+   "kind": "choice",
+   "stem": "A patient shows you a bottle marked USP Verified. What does that mark NOT tell you?",
+   "options": [
+    "That it holds the listed ingredient amounts",
+    "That named contaminants are below harm levels",
+    "That it was made to good manufacturing rules",
+    "That it is safe with their other drugs"
+   ],
+   "answer": 3,
+   "why": "The mark does not say the product works, or that it is safe with the patient's other drugs.",
+   "whyNot": [
+    "The USP mark does say the listed ingredients are present in the stated amounts.",
+    "The USP mark does say there is no harmful level of named contaminants.",
+    "The USP mark does say the product was made to good manufacturing rules.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-quality-2",
+   "sec": "quality",
+   "kind": "recall",
+   "q": "What was the 1989 lesson from L-tryptophan supplements?",
+   "a": "**Eosinophilia-myalgia syndrome** (severe muscle pain, very high eosinophils), with deaths, tied to **contaminated product**."
+  },
+  {
+   "id": "sp-c-quality-3",
+   "sec": "quality",
+   "kind": "choice",
+   "stem": "A patient on an MAOI drinks a slimming tea bought as a supplement. What is the specific concern?",
+   "options": [
+    "A hidden serotonergic drug such as fluoxetine",
+    "A hidden anticonvulsant such as phenytoin",
+    "A very high eosinophil count with muscle pain",
+    "An amount of melatonin far off its label"
+   ],
+   "answer": 0,
+   "why": "In the FDA list, some weight-loss products contained fluoxetine, so the patient may be taking a serotonergic drug without knowing.",
+   "whyNot": [
+    "",
+    "Phenytoin has been found in products sold as supplements, but the slimming-product concern here is serotonergic.",
+    "That is the eosinophilia-myalgia syndrome tied to contaminated tryptophan in 1989.",
+    "Mislabelled melatonin content was a finding about gummies."
+   ]
+  },
+  {
+   "id": "sp-c-quality-4",
+   "sec": "quality",
+   "kind": "choice",
+   "stem": "A maker prints 'standardised' and 'certified' on a herb in its own words. What does NCCIH say?",
+   "options": [
+    "These words mean the content was tested",
+    "These words mean the product is effective",
+    "These words do not guarantee quality",
+    "These words mean the FDA approved the lot"
+   ],
+   "answer": 2,
+   "why": "A maker's own 'standardised', 'verified' or 'certified' guarantees nothing certain about quality.",
+   "whyNot": [
+    "A maker's own wording is not an independent test; NCCIH says it guarantees nothing.",
+    "No quality word shows that a product works, and even USP Verified does not.",
+    "",
+    "Supplements need no FDA approval before sale."
+   ]
+  },
+  {
+   "id": "sp-c-quality-5",
+   "sec": "quality",
+   "kind": "recall",
+   "q": "What should you ask to see and record when a patient takes a supplement such as ginkgo?",
+   "a": "The **bottle, photo or web page**; record **brand, species or extract, and amount per serving**."
+  },
+  {
+   "id": "sp-c-who-uses-1",
+   "sec": "who-uses",
+   "kind": "choice",
+   "stem": "In a pooled analysis of 14 studies, about what share of herb and supplement users told their medical provider?",
+   "options": [
+    "About one tenth",
+    "About two thirds",
+    "About one third",
+    "About nine tenths"
+   ],
+   "answer": 2,
+   "why": "The pooled figure was 33%, so assume use until the patient says no.",
+   "whyNot": [
+    "The pooled figure was higher, at 33%.",
+    "The pooled figure was 33%; 57% came from a hand-picked Metro Cebu online sample.",
+    "",
+    "Most users did not tell their provider in the pooled studies."
+   ]
+  },
+  {
+   "id": "sp-c-who-uses-2",
+   "sec": "who-uses",
+   "kind": "recall",
+   "q": "Which two reasons for not disclosing supplement use lie in the clinician's hands?",
+   "a": "Patients **fear our disapproval**, and **we do not ask**."
+  },
+  {
+   "id": "sp-c-who-uses-3",
+   "sec": "who-uses",
+   "kind": "choice",
+   "stem": "In an older US telephone survey, how did supplement use by people with psychiatric problems differ?",
+   "options": [
+    "They took St. John's wort more often",
+    "They used far more supplements overall",
+    "They used far fewer supplements overall",
+    "They took St. John's wort less often"
+   ],
+   "answer": 0,
+   "why": "Overall use was about the same as in others, but St. John's wort was taken more often (3.3% against 0.8%).",
+   "whyNot": [
+    "",
+    "Overall use was about the same, 11.9% against 10.4%.",
+    "Overall use was similar to that of other people, not lower.",
+    "The direction was the reverse: 3.3% against 0.8%."
+   ]
+  },
+  {
+   "id": "sp-c-history-1",
+   "sec": "history",
+   "kind": "choice",
+   "stem": "Which question is the better way to open a supplement history?",
+   "options": [
+    "You are not taking any herbs or teas, are you?",
+    "You know those useless pills are a waste, right?",
+    "You just take what I have prescribed, correct?",
+    "Many people take something extra. What do you take?"
+   ],
+   "answer": 3,
+   "why": "This wording opens the door: it makes use sound ordinary and asks for the details.",
+   "whyNot": [
+    "This leading question invites a 'no' and is the wording to avoid.",
+    "Calling it useless shuts the door; offer to look at what it can and cannot do.",
+    "A closed question misses teas, powders and drinks that people do not count as medicine.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-history-2",
+   "sec": "history",
+   "kind": "recall",
+   "q": "Why should you record the date a patient **stops** a supplement, not only the start date?",
+   "a": "**Levels of other drugs may rise** after it is stopped."
+  },
+  {
+   "id": "sp-c-history-3",
+   "sec": "history",
+   "kind": "recall",
+   "q": "Name four changes that should make you ask again about supplements.",
+   "a": "A **level changes** for no reason, a stable patient **turns manic**, **sleep vanishes**, or **liver tests rise**."
+  },
+  {
+   "id": "sp-c-history-4",
+   "sec": "history",
+   "kind": "choice",
+   "stem": "Why is one open question about 'medicines' not enough?",
+   "options": [
+    "Patients are not allowed to name supplements",
+    "Teas and gummies are not counted as medicine",
+    "Supplements are recorded on the medicine list",
+    "Herbs rarely matter for prescribed medicines"
+   ],
+   "answer": 1,
+   "why": "People do not count tea, powder, a gummy or a drink from a kratom bar as medicine, so ask by purpose and by name.",
+   "whyNot": [
+    "Nothing stops patients naming them; the difficulty is that they do not think of them as medicine.",
+    "",
+    "Writing them on the list is what you should do once you have asked.",
+    "Herbs can matter greatly; some change the levels of prescribed drugs."
+   ]
+  },
+  {
+   "id": "sp-c-evidence-read-2",
+   "sec": "evidence-read",
+   "kind": "recall",
+   "q": "What did evidence need in order to count in the 2022 nutrient and herb taskforce, and what agreement was required?",
+   "a": "A **meta-analysis or at least two randomised trials**; **80%** of the group had to agree."
+  },
+  {
+   "id": "sp-c-evidence-read-3",
+   "sec": "evidence-read",
+   "kind": "choice",
+   "stem": "How does the CANMAT 2023 depression guideline decide a treatment's line?",
+   "options": [
+    "Length of traditional use of the herb",
+    "Certainty that the figure will not change",
+    "The number of randomised trials alone",
+    "Evidence plus safety and practicality"
+   ],
+   "answer": 3,
+   "why": "CANMAT lines combine strength of evidence with expert judgement on safety and practicality, and third line can rest on weak evidence.",
+   "whyNot": [
+    "Long use is the basis of the EU traditional use monograph.",
+    "Rating certainty as high to very low is the Cochrane approach.",
+    "CANMAT adds expert judgement on safety and practicality to the evidence.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-evidence-read-4",
+   "sec": "evidence-read",
+   "kind": "recall",
+   "q": "According to CANMAT 2023, where do complementary treatments stand by severity of depression?",
+   "a": "None has evidence comparable to first-line therapy or medication in **moderate to severe** depression. **Alone** for **mild** episodes; some may be **added on** in moderate ones. Never add **St. John's wort** to an antidepressant."
+  },
+  {
+   "id": "sp-c-evidence-read-5",
+   "sec": "evidence-read",
+   "kind": "choice",
+   "stem": "In the Cochrane review of St. John's wort, how did smaller placebo trials compare with larger ones?",
+   "options": [
+    "Smaller trials showed a larger effect",
+    "Larger trials showed a larger effect",
+    "Both sizes showed the same effect",
+    "Larger trials did not favour the herb"
+   ],
+   "answer": 0,
+   "why": "The response ratio was 1.87 in the smaller trials and 1.28 in the larger ones, so small positive trials are not a reason to prescribe.",
+   "whyNot": [
+    "",
+    "The larger trials gave the smaller ratio, 1.28 against 1.87.",
+    "The two sets differed clearly, 1.87 against 1.28.",
+    "The larger trials also favoured it, with a ratio of 1.28."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-1",
+   "sec": "sjw",
+   "kind": "choice",
+   "stem": "Which constituent of St. John's wort switches on drug metabolism?",
+   "options": [
+    "Hypericin",
+    "Quercetin",
+    "Hyperforin",
+    "Melatonin"
+   ],
+   "answer": 2,
+   "why": "Hyperforin binds the sensor that induces drug-handling enzymes, and products differ widely in how much they hold.",
+   "whyNot": [
+    "Hypericin is the constituent often used to standardise extracts.",
+    "Quercetin is not the inducer; induction is down to hyperforin.",
+    "",
+    "Melatonin is a separate product with its own page, not the inducing constituent."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-2",
+   "sec": "sjw",
+   "kind": "recall",
+   "q": "How is hyperforin thought to slow monoamine reuptake, and how does this differ from an SSRI?",
+   "a": "In the laboratory it seems to change the **sodium flow** the transporters run on, rather than **sitting on the transporter**. Whether this explains the clinical effect is unsettled."
+  },
+  {
+   "id": "sp-c-sjw-3",
+   "sec": "sjw",
+   "kind": "choice",
+   "stem": "What is the best working stance towards a patient's St. John's wort?",
+   "options": [
+    "A harmless tonic with little drug effect",
+    "A sedative that acts mainly on GABA alone",
+    "An antidepressant with strong interactions",
+    "An FDA-approved drug for mild depression"
+   ],
+   "answer": 2,
+   "why": "Treat it as an antidepressant with strong interactions that happens to be sold without a prescription.",
+   "whyNot": [
+    "It lowers the levels of many drugs and adds to serotonergic drugs.",
+    "It has several laboratory actions, and the key concern is interactions and serotonergic effect.",
+    "",
+    "It is a herbal dietary supplement and is not FDA-approved."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-evidence-1",
+   "sec": "sjw-evidence",
+   "kind": "choice",
+   "stem": "In the 2002 US trial of St. John's wort, sertraline and placebo, why is 'the herb fails' too simple a reading?",
+   "options": [
+    "Sertraline failed on the main measures too",
+    "The herb beat placebo on the main measures",
+    "The trial enrolled mild depression",
+    "The herb beat sertraline on response rate"
+   ],
+   "answer": 0,
+   "why": "Neither treatment beat placebo on the main measures, so the trial may not have been able to detect a working drug, though nothing hinted at benefit from the herb.",
+   "whyNot": [
+    "",
+    "Neither the herb nor sertraline beat placebo on the main measures.",
+    "It enrolled outpatients with moderately severe depression.",
+    "Full response was 23.9% with the herb and 24.8% with sertraline."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-evidence-2",
+   "sec": "sjw-evidence",
+   "kind": "choice",
+   "stem": "What is the NICE (UK) position on St. John's wort for less severe depression?",
+   "options": [
+    "First line for mild, second line for moderate",
+    "Recommended alone for mild to moderate illness",
+    "Weak suggestion for some who prefer a herb",
+    "Could help, but do not prescribe or advise it"
+   ],
+   "answer": 3,
+   "why": "NICE accepts that it could help but advises against prescribing or advising it because of uncertain doses, varying preparations and serious interactions.",
+   "whyNot": [
+    "That is the CANMAT 2023 position.",
+    "That is the 2022 WFSBP and CANMAT taskforce position.",
+    "That is close to the VA/DoD 2022 position.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-sjw-evidence-3",
+   "sec": "sjw-evidence",
+   "kind": "recall",
+   "q": "For which two situations are the data on St. John's wort too few to support its use?",
+   "a": "**Severe depression** and **maintenance** treatment."
+  },
+  {
+   "id": "sp-c-sjw-evidence-4",
+   "sec": "sjw-evidence",
+   "kind": "choice",
+   "stem": "Under VA/DoD 2022, for whom is St. John's wort on its own weakly suggested?",
+   "options": [
+    "Severe depression when SSRIs have failed",
+    "Mild, not pregnant or breastfeeding, wants a herb",
+    "Moderate depression added to an SSRI",
+    "Mild depression during breastfeeding"
+   ],
+   "answer": 1,
+   "why": "The weak suggestion is only for mild depression in people who are not pregnant or breastfeeding and who prefer a herbal treatment.",
+   "whyNot": [
+    "The data are too few to support it in severe depression.",
+    "",
+    "It should not be added to an antidepressant.",
+    "The suggestion excludes people who are pregnant or breastfeeding."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-evidence-5",
+   "sec": "sjw-evidence",
+   "kind": "recall",
+   "q": "How did St. John's wort compare with SSRIs in the Cochrane 2008 review?",
+   "a": "**Similar response** (ratio 1.00), with **fewer people stopping for side effects**."
+  },
+  {
+   "id": "sp-c-sjw-induction-1",
+   "sec": "sjw-induction",
+   "kind": "choice",
+   "stem": "By what mechanism does St. John's wort make many other drugs stop working?",
+   "options": [
+    "It blocks CYP3A4, so prodrugs stay inactive",
+    "It activates PXR, raising CYP3A4 and P-gp",
+    "It binds drugs in the gut and stops uptake",
+    "It displaces drugs from plasma proteins"
+   ],
+   "answer": 1,
+   "why": "Hyperforin binds the pregnane X receptor, so the cell makes more CYP3A4, P-glycoprotein and other enzymes.",
+   "whyNot": [
+    "The effect is induction, with more enzyme made, not blockade.",
+    "",
+    "The fall in levels comes from faster breakdown and pumping out.",
+    "The mechanism is induction through the pregnane X receptor."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-induction-2",
+   "sec": "sjw-induction",
+   "kind": "choice",
+   "stem": "A patient stops St. John's wort today. About how long, on average, until induced CYP3A activity is back to baseline?",
+   "options": [
+    "About one day",
+    "About one month",
+    "About three months",
+    "About one week"
+   ],
+   "answer": 3,
+   "why": "Induction wears off in about 1 week, varying between people, and other drug levels climb back over that time.",
+   "whyNot": [
+    "Clearance was still raised after 3 days.",
+    "Recovery took about a week on average; 28 days is the condom period after stopping.",
+    "Recovery is much quicker than this, at about 1 week on average.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-sjw-induction-3",
+   "sec": "sjw-induction",
+   "kind": "choice",
+   "stem": "A patient on methadone stops St. John's wort as advised. What should you now watch for?",
+   "options": [
+    "Sedation and breathing depression",
+    "Withdrawal and drug craving",
+    "Seizures from a falling level",
+    "Transplant organ rejection"
+   ],
+   "answer": 0,
+   "why": "While on the herb, levels are lower with withdrawal; when it stops, levels climb, so watch for sedation and breathing depression.",
+   "whyNot": [
+    "",
+    "Lower levels and withdrawal are the problem while the herb is being taken.",
+    "Falling levels with seizures is the concern for antiseizure medicines while the herb is taken.",
+    "Rejection comes from low immunosuppressant levels while the herb is taken."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-induction-4",
+   "sec": "sjw-induction",
+   "kind": "choice",
+   "stem": "A patient established on clozapine wants to start St. John's wort. What does the guide report?",
+   "options": [
+    "The label gives a dose rule to follow",
+    "A low-hyperforin brand makes it safe",
+    "The label says it is not recommended",
+    "Clozapine levels are expected to rise"
+   ],
+   "answer": 2,
+   "why": "The herb is a strong inducer and the clozapine label says the combination is not recommended.",
+   "whyNot": [
+    "A dose rule for potent inducers is what the quetiapine label gives.",
+    "Most labels do not state hyperforin content, so treat every product as interacting.",
+    "",
+    "Induction lowers levels; they rise again after the herb is stopped."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-induction-5",
+   "sec": "sjw-induction",
+   "kind": "recall",
+   "q": "Before surgery, how far ahead do UK product advice and SPAQI (US) say to stop St. John's wort?",
+   "a": "**UK product advice:** 10 days. **SPAQI:** 2 weeks. Tell the anaesthetist early."
+  },
+  {
+   "id": "sp-c-sjw-contraception-1",
+   "sec": "sjw-contraception",
+   "kind": "choice",
+   "stem": "Which contraceptive method is NOT affected by St. John's wort?",
+   "options": [
+    "Progestogen-only implant",
+    "Combined vaginal ring",
+    "Copper intrauterine device",
+    "Progestogen-only pill"
+   ],
+   "answer": 2,
+   "why": "The copper coil, hormonal coil and progestogen injection are not affected.",
+   "whyNot": [
+    "Implants are affected, and are included in the UK regulator's advice.",
+    "The combined pill, patch and ring are all affected.",
+    "",
+    "The progestogen-only pill is among the affected methods."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-contraception-2",
+   "sec": "sjw-contraception",
+   "kind": "choice",
+   "stem": "She needs emergency contraception and took St. John's wort within the last 4 weeks. What does MHRA advice favour?",
+   "options": [
+    "Urgent referral for a copper IUD",
+    "Ulipristal at the usual dose",
+    "Levonorgestrel at the usual dose",
+    "Condoms for the next 28 days"
+   ],
+   "answer": 0,
+   "why": "Send her urgently to a contraception service: a copper IUD is preferred, ulipristal is not recommended and usual levonorgestrel may not be enough.",
+   "whyNot": [
+    "",
+    "Ulipristal is not recommended after an enzyme inducer.",
+    "The usual levonorgestrel dose may not be enough.",
+    "Condoms do not provide emergency contraception; the 28 days applies to ongoing cover after stopping."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-contraception-3",
+   "sec": "sjw-contraception",
+   "kind": "recall",
+   "q": "Under the NHS Specialist Pharmacy Service, when may a woman keep her hormonal method and add condoms while on an inducer, and what if use is longer?",
+   "a": "Only for **short use, under 2 months**, with condoms for at least **28 days after**. Longer: change to an **intrauterine method** or the **medroxyprogesterone injection**. The UK regulator (MHRA) advises **not taking the herb** with hormonal contraception."
+  },
+  {
+   "id": "sp-c-sjw-contraception-4",
+   "sec": "sjw-contraception",
+   "kind": "choice",
+   "stem": "Which drug's effect becomes stronger, with more bleeding, when St. John's wort is added?",
+   "options": [
+    "Warfarin",
+    "Apixaban",
+    "Rivaroxaban",
+    "Clopidogrel"
+   ],
+   "answer": 3,
+   "why": "Clopidogrel goes the other way from most interactions: its effect becomes stronger.",
+   "whyNot": [
+    "Warfarin has less effect with the herb, and the combination is contraindicated.",
+    "The apixaban label says to avoid it, with a risk of stroke and clots.",
+    "Rivaroxaban levels may fall, with a risk of clots.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-sjw-contraception-5",
+   "sec": "sjw-contraception",
+   "kind": "recall",
+   "q": "Name three groups of medicines, besides warfarin, that are contraindicated with St. John's wort and what can happen.",
+   "a": "**Transplant immunosuppressants** (rejection), **HIV protease and reverse transcriptase inhibitors** (loss of control), **irinotecan, imatinib and other affected cancer drugs** (weaker treatment)."
+  },
+  {
+   "id": "sp-c-sjw-serotonin-1",
+   "sec": "sjw-serotonin",
+   "kind": "choice",
+   "stem": "A patient on St. John's wort and sertraline is confused, sweating, febrile and has clonus. What is the right first response?",
+   "options": [
+    "Stop the herb and review next week",
+    "Stop both and call for senior help",
+    "Lower sertraline and keep watching",
+    "Halve both doses and recheck later"
+   ],
+   "answer": 1,
+   "why": "This is an emergency picture of serotonin syndrome: stop both, check temperature, clonus and rigidity, call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "This is an emergency; it needs both agents stopped and senior help now.",
+    "",
+    "Both are stopped, and senior help is called at once.",
+    "Halving doses delays care; stop both and get senior help."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-serotonin-2",
+   "sec": "sjw-serotonin",
+   "kind": "recall",
+   "q": "A patient develops new mania on St. John's wort. What are the steps?",
+   "a": "An **emergency**: stop the herb, keep the person safe, **ask directly about suicidal thoughts**, call for **senior help** and follow the hospital protocol or poison centre. Recheck drugs whose levels rise."
+  },
+  {
+   "id": "sp-c-sjw-serotonin-3",
+   "sec": "sjw-serotonin",
+   "kind": "choice",
+   "stem": "CANMAT calls the size of the serotonin risk with St. John's wort and SSRIs uncertain. What follows?",
+   "options": [
+    "Combine them at low doses",
+    "Do not combine the two",
+    "Combine them with monitoring",
+    "Combine them for mild illness"
+   ],
+   "answer": 1,
+   "why": "Uncertain is not a licence: the herb is not combined with SSRIs or other serotonergic drugs.",
+   "whyNot": [
+    "Uncertainty does not permit combining; the guide says do not.",
+    "",
+    "The herb is not combined with serotonergic drugs at all.",
+    "Severity of depression does not make the combination acceptable."
+   ]
+  },
+  {
+   "id": "sp-c-sjw-serotonin-4",
+   "sec": "sjw-serotonin",
+   "kind": "choice",
+   "stem": "A fair-skinned patient has phototherapy booked and asks about St. John's wort. What does UK advice say?",
+   "options": [
+    "It may be used if sunscreen is applied",
+    "It may be used at a reduced daily amount",
+    "It matters after a large overdose",
+    "It should not be used with phototherapy"
+   ],
+   "answer": 3,
+   "why": "UK advice is not to use it with known photosensitivity or during phototherapy.",
+   "whyNot": [
+    "Sun protection is general advice, but UK advice excludes use with phototherapy.",
+    "No reduced amount is offered; the advice is not to use it.",
+    "Photosensitivity is a recognised effect in ordinary use; overdose adds seizures and confusion.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-sjw-serotonin-5",
+   "sec": "sjw-serotonin",
+   "kind": "recall",
+   "q": "What washout is agreed when switching between St. John's wort and an antidepressant?",
+   "a": "Advice is **thin**: one review asks a **14-day gap around tranylcypromine**; for others **no agreed washout**, so ask a senior or pharmacist and use the prescribed drug's rules."
+  },
+  {
+   "id": "sp-c-one-carbon-1",
+   "sec": "one-carbon",
+   "kind": "recall",
+   "q": "In the one-carbon cycle, what does L-methylfolate do, and which vitamin is needed there?",
+   "a": "It gives its **methyl group to homocysteine**, making methionine (then SAMe); **vitamin B12** is needed."
+  },
+  {
+   "id": "sp-c-one-carbon-2",
+   "sec": "one-carbon",
+   "kind": "choice",
+   "stem": "Which enzyme makes the last step in forming L-methylfolate?",
+   "options": [
+    "MTHFR",
+    "COMT",
+    "MAO-A",
+    "CYP3A4"
+   ],
+   "answer": 0,
+   "why": "MTHFR makes the last step in turning folate into L-methylfolate.",
+   "whyNot": [
+    "",
+    "COMT is not named in the cycle; the final folate step is by MTHFR.",
+    "Monoamine oxidase breaks down monoamines and is not part of the folate wheel.",
+    "CYP3A4 is the enzyme induced by St. John's wort, not a folate enzyme."
+   ]
+  },
+  {
+   "id": "sp-c-one-carbon-3",
+   "sec": "one-carbon",
+   "kind": "choice",
+   "stem": "A patient with depression says a bought test shows a 'faulty MTHFR gene'. Which response fits?",
+   "options": [
+    "It confirms the cause of the depression",
+    "It means folate will surely treat the illness",
+    "It is not a routine test and no cause for alarm",
+    "It should be repeated in her relatives"
+   ],
+   "answer": 2,
+   "why": "Professional colleges do not support routine MTHFR testing, and a link between the variants and depression was not confirmed.",
+   "whyNot": [
+    "A link between the variants and depression was not confirmed.",
+    "The methylation idea is a model and the folate trials are modest.",
+    "",
+    "The test is not recommended as a routine test."
+   ]
+  },
+  {
+   "id": "sp-c-one-carbon-4",
+   "sec": "one-carbon",
+   "kind": "recall",
+   "q": "Why does low folate in depression not prove that low folate causes it?",
+   "a": "The findings are **observational**: depression may lead to **poor eating** and then low folate."
+  },
+  {
+   "id": "sp-c-methylfolate-1",
+   "sec": "methylfolate",
+   "kind": "choice",
+   "stem": "In the two 2012 trials of L-methylfolate added to an SSRI, what was found?",
+   "options": [
+    "The 7.5 mg start helped; the 15 mg trial did not",
+    "Both trials beat placebo by a clear margin",
+    "The 15 mg trial helped; the 7.5 mg start did not",
+    "Neither trial did any better than placebo"
+   ],
+   "answer": 2,
+   "why": "The trial starting at 7.5 mg was no better than placebo; the 15 mg trial gave 32.3% against 14.6% response. Both were maker-funded.",
+   "whyNot": [
+    "The result was the reverse of this.",
+    "The first trial, starting at 7.5 mg, was no better than placebo.",
+    "",
+    "The 15 mg trial did show a higher response rate."
+   ]
+  },
+  {
+   "id": "sp-c-methylfolate-2",
+   "sec": "methylfolate",
+   "kind": "choice",
+   "stem": "Which check comes first before starting L-methylfolate?",
+   "options": [
+    "Vitamin B12 status",
+    "MTHFR genotype",
+    "Plasma SAMe level",
+    "Liver enzyme panel"
+   ],
+   "answer": 0,
+   "why": "High-dose folate can correct the anaemia of B12 deficiency and hide it while nerve damage goes on.",
+   "whyNot": [
+    "",
+    "MTHFR testing is not a routine test.",
+    "The key concern is a hidden B12 deficiency, not the SAMe level.",
+    "The stated trap is hidden B12 deficiency rather than liver harm."
+   ]
+  },
+  {
+   "id": "sp-c-methylfolate-3",
+   "sec": "methylfolate",
+   "kind": "recall",
+   "q": "Why does a normal blood count not exclude B12 deficiency, and what should you ask about?",
+   "a": "**Fewer than 20%** of people with a low level have **large-cell anaemia**. Ask about **numb feet** and **unsteady gait**."
+  },
+  {
+   "id": "sp-c-methylfolate-4",
+   "sec": "methylfolate",
+   "kind": "choice",
+   "stem": "How does the 2022 taskforce rate plain folic acid, compared with L-methylfolate, in depression?",
+   "options": [
+    "Folic acid ++, methylfolate minus",
+    "Both are rated +++, recommended",
+    "Both are rated +/-, unclear data",
+    "Folic acid minus, methylfolate ++"
+   ],
+   "answer": 3,
+   "why": "The taskforce provisionally recommends L-methylfolate (++) at the studied 15 mg and gives plain folic acid a minus.",
+   "whyNot": [
+    "The ratings are the other way round.",
+    "L-methylfolate is rated ++, not +++.",
+    "+/- is the taskforce rating for SAMe used alone.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-methylfolate-5",
+   "sec": "methylfolate",
+   "kind": "recall",
+   "q": "Which antiseizure drugs' levels may folate lower, so that seizure control needs watching?",
+   "a": "**Carbamazepine, valproate (divalproex), phenytoin and phenobarbital**"
+  },
+  {
+   "id": "sp-c-same-1",
+   "sec": "same",
+   "kind": "choice",
+   "stem": "Where did CANMAT 2023 move SAMe for depression?",
+   "options": [
+    "To second line, as an add-on",
+    "To third line, as an add-on",
+    "To first line, used on its own",
+    "To second line, used on its own"
+   ],
+   "answer": 1,
+   "why": "CANMAT 2023 moved it from second to third line, as an add-on in mild to moderate depression.",
+   "whyNot": [
+    "Second line is where it was before; it moved down.",
+    "",
+    "The evidence is mixed and it is not first line.",
+    "It moved to third line, and as an add-on."
+   ]
+  },
+  {
+   "id": "sp-c-same-2",
+   "sec": "same",
+   "kind": "choice",
+   "stem": "A 40-year-old asks to start SAMe for low mood. Which history matters most for its main harm?",
+   "options": [
+    "Past episodes of kidney stones",
+    "Past episodes of high mood",
+    "Past reactions to sunlight",
+    "Past heavy bleeding after surgery"
+   ],
+   "answer": 1,
+   "why": "Mania or hypomania is the harm to remember, mainly in bipolar disorder, so ask about past highs first.",
+   "whyNot": [
+    "The harm to remember with SAMe is mania.",
+    "",
+    "Photosensitivity is a concern with St. John's wort.",
+    "Bleeding is flagged for ginkgo and omega-3."
+   ]
+  },
+  {
+   "id": "sp-c-same-3",
+   "sec": "same",
+   "kind": "choice",
+   "stem": "A patient on clomipramine has been buying SAMe. What is the correct view of serotonin syndrome risk?",
+   "options": [
+    "One case is too few to matter in practice",
+    "No case is on record, so no checks are needed",
+    "Risk applies to MAOIs and to no other drug",
+    "One case is on record, so monitor closely"
+   ],
+   "answer": 3,
+   "why": "A single case (on a clomipramine dose increase) is on record; that does not make the combination safe, so monitor closely with any serotonergic drug.",
+   "whyNot": [
+    "Rarity of reports does not make the combination safe.",
+    "One case is on record, with a clomipramine dose increase.",
+    "The advice covers any serotonergic drug, MAOIs included.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-same-4",
+   "sec": "same",
+   "kind": "recall",
+   "q": "A patient taking SAMe becomes manic. What do you do?",
+   "a": "An **emergency**: stop SAMe, keep the person safe, **ask directly about suicidal thoughts**, call for **senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "sp-c-same-5",
+   "sec": "same",
+   "kind": "recall",
+   "q": "Why can the milligrams on two SAMe labels not be compared directly?",
+   "a": "It is sold as **different salts**, so a label may count the **SAMe** or the **whole salt**."
+  },
+  {
+   "id": "sp-c-htp-1",
+   "sec": "htp",
+   "kind": "recall",
+   "q": "Why does 5-HTP act as a shortcut to serotonin, and what explains its nausea?",
+   "a": "It **skips the slow, rate-limiting first step** from tryptophan; much of its conversion to serotonin happens **outside the brain**."
+  },
+  {
+   "id": "sp-c-htp-2",
+   "sec": "htp",
+   "kind": "recall",
+   "q": "A patient on an MAOI has taken 5-HTP and is now agitated, sweating and febrile with clonus. How do you treat this picture?",
+   "a": "An emergency: **serotonin syndrome until ruled out**. Stop both, call for **senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "sp-c-htp-3",
+   "sec": "htp",
+   "kind": "choice",
+   "stem": "How strong is the evidence for 5-HTP in depression?",
+   "options": [
+    "Weak, with no guideline recommending it",
+    "Good, with several guidelines backing it",
+    "Negative, from one large controlled trial",
+    "Moderate, as a third-line add-on choice"
+   ],
+   "answer": 0,
+   "why": "Trials are small, old and mostly poorly controlled; the 2022 taskforce puts it in not currently recommended and no guideline recommends it.",
+   "whyNot": [
+    "",
+    "No guideline recommendation for 5-HTP was found, and the old trials were small and poorly controlled.",
+    "The trials of 5-HTP were small and old; a 2020 meta-analysis was even positive, with few placebo controls.",
+    "Third line for mild depression is where CANMAT 2023 puts saffron and lavender."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-1",
+   "sec": "omega3",
+   "kind": "recall",
+   "q": "A bottle says '1,000 mg fish oil'. What must you check before judging it for depression?",
+   "a": "The **EPA per capsule**, printed on the back: 1,000 mg of fish oil is not 1,000 mg of EPA."
+  },
+  {
+   "id": "sp-c-omega3-2",
+   "sec": "omega3",
+   "kind": "choice",
+   "stem": "Which omega-3 mixture did NOT work in depression trials?",
+   "options": [
+    "One dominated by EPA",
+    "Pure EPA, as an add-on",
+    "One dominated by DHA",
+    "EPA over DHA by 2 to 1"
+   ],
+   "answer": 2,
+   "why": "In depression trials the EPA matters; mixtures dominated by DHA did not work.",
+   "whyNot": [
+    "EPA is the acid that matters in the depression trials.",
+    "Pure EPA added to an antidepressant is what ISNPR 2019 supports.",
+    "",
+    "An EPA to DHA ratio above 2 to 1 is one of the forms ISNPR 2019 supports."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-3",
+   "sec": "omega3",
+   "kind": "choice",
+   "stem": "What are the prescription omega-3 products (Lovaza and generics, Vascepa) approved to treat?",
+   "options": [
+    "Major depressive disorder",
+    "Depression with high lipids",
+    "Bipolar depressive episodes",
+    "Very high triglycerides"
+   ],
+   "answer": 3,
+   "why": "Both are approved for very high triglycerides; Vascepa also lowers heart risk in selected adults on a statin.",
+   "whyNot": [
+    "Depression is an add-on use studied in trials, not an approved use of either product.",
+    "Neither product carries any psychiatric approval.",
+    "Add-on use in bipolar depression has weak support and no approval.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-omega3-4",
+   "sec": "omega3",
+   "kind": "choice",
+   "stem": "What daily amount did ISNPR 2019 give as the studied add-on dose in major depression?",
+   "options": [
+    "1 to 2 g of EPA, for 8 weeks or more",
+    "1 to 2 g of DHA, for 8 weeks or more",
+    "4 g of EPA, for 8 weeks or more",
+    "5 g of EPA plus DHA, for 2 weeks"
+   ],
+   "answer": 0,
+   "why": "ISNPR 2019: 1 to 2 g of EPA a day (pure EPA, or EPA to DHA above 2 to 1) for at least 8 weeks, as an add-on.",
+   "whyNot": [
+    "",
+    "Mixtures dominated by DHA did not work in depression trials.",
+    "4 g a day is the icosapent ethyl amount linked with admissions for atrial fibrillation.",
+    "5 g a day of EPA plus DHA is the supplement safety figure quoted by FDA, not a depression dose."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-evidence-1",
+   "sec": "omega3-evidence",
+   "kind": "choice",
+   "stem": "In major depression, how does the WFSBP and CANMAT taskforce (2022) grade omega-3 as an add-on and alone?",
+   "options": [
+    "Alone recommended; add-on not currently",
+    "Add-on recommended; alone not currently",
+    "Both recommended for any severity",
+    "Both rejected as not recommended"
+   ],
+   "answer": 1,
+   "why": "The taskforce gives add-on use +++ and use alone +/-.",
+   "whyNot": [
+    "This reverses the grades: the support is for adding it to an antidepressant.",
+    "",
+    "Alone it is graded not currently recommended.",
+    "VA/DoD 2022 recommends against; the taskforce supports add-on use."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-evidence-2",
+   "sec": "omega3-evidence",
+   "kind": "choice",
+   "stem": "Which position on omega-3 in major depression belongs to CANMAT 2023?",
+   "options": [
+    "Second line, for any severity",
+    "Recommended against outright",
+    "Third line, for mild depression",
+    "First line, added to any antidepressant"
+   ],
+   "answer": 2,
+   "why": "CANMAT 2023 moved omega-3 from second to third line, for mild depression only.",
+   "whyNot": [
+    "It was second line before; CANMAT 2023 moved it down.",
+    "This is the VA/DoD 2022 position.",
+    "",
+    "No source in the table places omega-3 first line."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-evidence-3",
+   "sec": "omega3-evidence",
+   "kind": "recall",
+   "q": "What did VITAL-DEP show about fish oil for preventing depression?",
+   "a": "**Prevention failed**: in adults 50 or over without depression, 1 g a day did not help mood; depression was slightly **more** common with omega-3."
+  },
+  {
+   "id": "sp-c-omega3-evidence-4",
+   "sec": "omega3-evidence",
+   "kind": "recall",
+   "q": "Cochrane 2021 found a pooled benefit of omega-3 in depression. Why is it not convincing?",
+   "a": "About **2.5 Hamilton points**, below the 3 set as worthwhile, with **very low certainty**."
+  },
+  {
+   "id": "sp-c-omega3-evidence-5",
+   "sec": "omega3-evidence",
+   "kind": "choice",
+   "stem": "What did the larger NEURAPRO trial find about omega-3 in young people at high risk of psychosis?",
+   "options": [
+    "It clearly prevented psychosis",
+    "It delayed onset by about a year",
+    "It raised the risk of psychosis",
+    "It did not prevent psychosis"
+   ],
+   "answer": 3,
+   "why": "NEURAPRO was negative: after a mean 3.4 years, 12% against 14% had become psychotic.",
+   "whyNot": [
+    "An early, smaller Vienna trial was positive; the larger trial was not.",
+    "No delay is reported; after a mean 3.4 years, 12% against 14% had become psychotic.",
+    "The rates were 12% against 14%, not an increase in risk with omega-3.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-omega3-risks-1",
+   "sec": "omega3-risks",
+   "kind": "choice",
+   "stem": "How does the risk of atrial fibrillation with omega-3 relate to dose?",
+   "options": [
+    "It is higher past 1 g a day",
+    "It is seen only below 1 g a day",
+    "It is the same at every daily dose",
+    "It falls as the dose goes up"
+   ],
+   "answer": 0,
+   "why": "Meta-analysis: hazard ratio 1.49 above 1 g a day and 1.12 at 1 g or less; highest at 4 g.",
+   "whyNot": [
+    "",
+    "The hazard ratio was 1.49 above 1 g a day against 1.12 at 1 g or less.",
+    "The risk rose with dose and was highest at 4 g a day.",
+    "The EMA committee noted the opposite: the risk rose with dose."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-risks-2",
+   "sec": "omega3-risks",
+   "kind": "choice",
+   "stem": "A patient on fish oil reports new palpitations and has fainted. What is the right response?",
+   "options": [
+    "Halve the dose; review in a month",
+    "Pulse and ECG same day; senior help",
+    "Reassure; fish oil is a food product",
+    "Check LDL cholesterol at next visit"
+   ],
+   "answer": 1,
+   "why": "New palpitations, breathlessness or fainting on fish oil: pulse and ECG the same day, and call for senior help.",
+   "whyNot": [
+    "New palpitations or fainting need checking the same day, not later.",
+    "",
+    "At high dose it is a drug with measurable harms, including atrial fibrillation.",
+    "LDL can rise with DHA products, but it does not explain or exclude a rhythm problem."
+   ]
+  },
+  {
+   "id": "sp-c-omega3-risks-3",
+   "sec": "omega3-risks",
+   "kind": "recall",
+   "q": "What four things should you ask before any fish oil, and again during it?",
+   "a": "**Past AF or palpitations**; aspirin, clopidogrel or an **anticoagulant**; **fish or shellfish allergy**; a planned **operation**."
+  },
+  {
+   "id": "sp-c-omega3-risks-4",
+   "sec": "omega3-risks",
+   "kind": "recall",
+   "q": "Atrial fibrillation develops on a prescription omega-3-acid ethyl ester. What happens to the medicine?",
+   "a": "It is **stopped for good**."
+  },
+  {
+   "id": "sp-c-omega3-risks-5",
+   "sec": "omega3-risks",
+   "kind": "choice",
+   "stem": "What were the bleeding rates with icosapent ethyl compared with placebo?",
+   "options": [
+    "3% against 2%",
+    "14% against 12%",
+    "12% against 10%",
+    "30% against 10%"
+   ],
+   "answer": 2,
+   "why": "Bleeding was 12% with icosapent ethyl against 10% on placebo, higher with aspirin, clopidogrel or warfarin.",
+   "whyNot": [
+    "This is the rate of admission for atrial fibrillation or flutter.",
+    "In NEURAPRO, 12% against 14% became psychotic; that is not a bleeding rate.",
+    "",
+    "30% is the share of 2025 kava reports that also involved kratom."
+   ]
+  },
+  {
+   "id": "sp-c-mood-others-1",
+   "sec": "mood-others",
+   "kind": "choice",
+   "stem": "Which of these did the 2022 taskforce grade as NOT recommended for unipolar depression?",
+   "options": [
+    "Saffron",
+    "Curcumin",
+    "Vitamin D",
+    "Magnesium"
+   ],
+   "answer": 3,
+   "why": "Magnesium, inositol and folic acid are graded not recommended.",
+   "whyNot": [
+    "Saffron is provisionally recommended (++).",
+    "Curcumin is provisionally recommended (++), though US liver guidance lists it as harming the liver.",
+    "Vitamin D is weakly recommended (+).",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-mood-others-2",
+   "sec": "mood-others",
+   "kind": "choice",
+   "stem": "Which product graded for depression is listed by US liver guidance (2022) among those that injure the liver?",
+   "options": [
+    "Turmeric and curcumin",
+    "Zinc supplements",
+    "Probiotic strains",
+    "Lavender products"
+   ],
+   "answer": 0,
+   "why": "US liver guidance (2022) lists turmeric and curcumin among products that injure the liver.",
+   "whyNot": [
+    "",
+    "Zinc is graded ++ when added to an antidepressant.",
+    "The note on probiotics is that strains differ from trial to trial.",
+    "The note on lavender is its CANMAT third-line place for mild depression."
+   ]
+  },
+  {
+   "id": "sp-c-mood-others-3",
+   "sec": "mood-others",
+   "kind": "recall",
+   "q": "What does a taskforce grade of 'provisionally recommended' mean, and what does it not replace?",
+   "a": "Two or more trials, or a meta-analysis, **leaned the right way**: not proof, and no replacement for treating a **moderate or severe** episode."
+  },
+  {
+   "id": "sp-c-mood-others-4",
+   "sec": "mood-others",
+   "kind": "recall",
+   "q": "A patient asks about tryptophan for depression. What risk must you still consider?",
+   "a": "It can add to serotonergic drugs and cause **serotonin syndrome**; a blank note does not mean no harm."
+  },
+  {
+   "id": "sp-c-kava-1",
+   "sec": "kava",
+   "kind": "choice",
+   "stem": "What is the most serious harm from kava, the reason it is not recommended?",
+   "options": [
+    "Severe kidney injury",
+    "Severe liver injury",
+    "Severe lung injury",
+    "Severe heart block"
+   ],
+   "answer": 1,
+   "why": "Kava can cause severe liver injury, including liver failure, transplant and death.",
+   "whyNot": [
+    "The warning on kava concerns the liver, including failure and transplant.",
+    "",
+    "Lung injury is not among the listed harms; liver injury is.",
+    "A fast heart rate is noted in overdose; the serious harm is to the liver."
+   ]
+  },
+  {
+   "id": "sp-c-kava-liver-6",
+   "sec": "kava-liver",
+   "kind": "recall",
+   "q": "A heavy kava user has dry scaly skin, red eyes and yellow skin. What skin effect is described, and what must you not assume?",
+   "a": "**Kava dermopathy** (reversible). Do not assume that is all: yellow skin may be **liver injury**. Stop kava, get urgent liver tests and clotting, and call for **senior help**."
+  },
+  {
+   "id": "sp-c-kava-3",
+   "sec": "kava",
+   "kind": "choice",
+   "stem": "In overdose, what may kratom-containing kava products add to the picture?",
+   "options": [
+    "Jaundice and low blood pressure",
+    "Clonus and a high temperature",
+    "Seizures and high blood pressure",
+    "Stiffness and a slow heart rate"
+   ],
+   "answer": 2,
+   "why": "Kava overdose gives vomiting, drowsiness, agitation and fast heart rate; with kratom-containing products also seizures and high blood pressure.",
+   "whyNot": [
+    "The additions named are seizures and high blood pressure.",
+    "These point to serotonin syndrome, which is not the addition named here.",
+    "",
+    "Kava overdose is described with a fast heart rate, not a slow one."
+   ]
+  },
+  {
+   "id": "sp-c-kava-4",
+   "sec": "kava",
+   "kind": "recall",
+   "q": "Which mood problem has been reported with kava, and what do you do if there is risk?",
+   "a": "**Depression**. Ask about mood and **suicidal thoughts**, and get **senior help the same day** if there is risk."
+  },
+  {
+   "id": "sp-c-kava-evidence-1",
+   "sec": "kava-evidence",
+   "kind": "choice",
+   "stem": "What did the 16-week trial of kava in generalised anxiety disorder find?",
+   "options": [
+    "Clearly better than placebo",
+    "Equal to an antidepressant",
+    "Better, but with more tremor",
+    "No better than placebo"
+   ],
+   "answer": 3,
+   "why": "In 171 adults with generalised anxiety disorder, kava was no better than placebo, with poorer memory, more tremor and more abnormal liver tests.",
+   "whyNot": [
+    "The trial was negative, with poorer memory, more tremor and more abnormal liver tests on kava.",
+    "The comparison reported is with placebo, and kava did not beat it.",
+    "There was more tremor, but no benefit over placebo.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-kava-evidence-2",
+   "sec": "kava-evidence",
+   "kind": "choice",
+   "stem": "How did the Cochrane review (2003) describe the effect of kava on anxiety?",
+   "options": [
+    "Small and not robust",
+    "Large and consistent",
+    "Absent across the trials",
+    "Proven for long use"
+   ],
+   "answer": 0,
+   "why": "The pooled effect was 3.9 Hamilton points, with a true figure anywhere from 0.1 to 7.7; the authors call it small and not robust.",
+   "whyNot": [
+    "",
+    "The interval ran from 0.1 to 7.7 Hamilton points, so it was neither large nor firm.",
+    "The pooled result favoured kava over placebo by 3.9 points.",
+    "The review does not establish long-term treatment; a later 16-week trial was negative."
+   ]
+  },
+  {
+   "id": "sp-c-kava-evidence-3",
+   "sec": "kava-evidence",
+   "kind": "recall",
+   "q": "Why does a possible short-term benefit of kava for anxiety symptoms not make it a treatment for generalised anxiety disorder?",
+   "a": "Feeling tense for a few weeks is **not the disorder**, a short sedative effect is not treatment, and the **liver risk** outweighs it."
+  },
+  {
+   "id": "sp-c-kava-liver-2",
+   "sec": "kava-liver",
+   "kind": "choice",
+   "stem": "What did the European Medicines Agency committee decide about a kava herbal monograph in 2017?",
+   "options": [
+    "One, for short-term anxiety use",
+    "None, as harm outweighs benefit",
+    "One, limited to water extracts",
+    "None, as no trials had been done"
+   ],
+   "answer": 1,
+   "why": "In 2017 the committee gave no herbal monograph because harm outweighs benefit.",
+   "whyNot": [
+    "The committee declined a monograph; possible short-term benefit is noted by NCCIH and the taskforce.",
+    "",
+    "No monograph was made, and water extracts are not cleared of liver injury.",
+    "Trials existed, including those pooled by Cochrane in 2003; the reason was harm against benefit."
+   ]
+  },
+  {
+   "id": "sp-c-kava-liver-3",
+   "sec": "kava-liver",
+   "kind": "choice",
+   "stem": "Does taking kava as the traditional water-based drink remove the liver risk?",
+   "options": [
+    "Yes, solvent extracts do the harm",
+    "Yes, if it is made in coconut milk",
+    "No, injury is reported with it too",
+    "Yes, unless the liver is diseased"
+   ],
+   "answer": 2,
+   "why": "Liver injury was also reported with traditional water extracts, in heavy drinkers of kava.",
+   "whyNot": [
+    "Reports were more frequent with solvent extracts, but water extracts are not cleared.",
+    "No preparation is shown to be safe; water extracts have caused injury in heavy drinkers.",
+    "",
+    "Liver disease is a reason never to take it, but healthy drinkers are not shown to be safe."
+   ]
+  },
+  {
+   "id": "sp-c-kava-liver-4",
+   "sec": "kava-liver",
+   "kind": "choice",
+   "stem": "A patient will not stop kava today despite advice to stop. What do you tell them?",
+   "options": [
+    "Small amounts are safe if not daily",
+    "Restart later if liver tests settle",
+    "Wait for jaundice before acting",
+    "No amount is proven safe; no alcohol"
+   ],
+   "answer": 3,
+   "why": "Still advise stopping; say no amount is proven safe, no alcohol or other sedatives, urgent care for warning signs, and arrange liver tests.",
+   "whyNot": [
+    "No amount is proven safe, and nobody can say beforehand who will be injured.",
+    "Kava is never restarted after liver injury.",
+    "They should stop at once and seek urgent care for nausea, dark urine or unusual tiredness as well.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-kava-liver-5",
+   "sec": "kava-liver",
+   "kind": "recall",
+   "q": "Name the warning signs on which a kava user should stop at once and seek urgent care.",
+   "a": "**Yellow eyes, dark urine, nausea or unusual tiredness**; do not restart."
+  },
+  {
+   "id": "sp-c-valerian-1",
+   "sec": "valerian",
+   "kind": "choice",
+   "stem": "What does the AASM (2017) say about valerian for chronic insomnia?",
+   "options": [
+    "Suggests not using it",
+    "Suggests using it first",
+    "Takes no position on it",
+    "Forbids it as dangerous"
+   ],
+   "answer": 0,
+   "why": "AASM 2017 suggests clinicians do not use valerian for chronic insomnia (weak recommendation).",
+   "whyNot": [
+    "",
+    "The academy's weak recommendation is against use.",
+    "It does give a position: a weak recommendation against.",
+    "It is a weak recommendation on evidence, not a ban for danger."
+   ]
+  },
+  {
+   "id": "sp-c-valerian-2",
+   "sec": "valerian",
+   "kind": "recall",
+   "q": "Why does one positive valerian trial tell you little about the product a patient buys?",
+   "a": "'Valerian' is **several products**: extracts vary in quality, so one extract's result does not carry to another."
+  },
+  {
+   "id": "sp-c-valerian-3",
+   "sec": "valerian",
+   "kind": "choice",
+   "stem": "What may follow sudden stopping of valerian after long use?",
+   "options": [
+    "Weight gain, thirst and tiredness",
+    "Anxiety, insomnia and fast heart",
+    "Stiffness, drooling and tremor",
+    "No effects, as it is an herb"
+   ],
+   "answer": 1,
+   "why": "Anxiety, insomnia, a racing heart and, rarely, delirium are reported, so do not stop suddenly after long use.",
+   "whyNot": [
+    "The withdrawal reports are of arousal: anxiety, insomnia and a racing heart.",
+    "",
+    "Hand tremor is reported in overdose; this cluster is not the withdrawal picture.",
+    "Withdrawal effects, rarely delirium, are reported after long use."
+   ]
+  },
+  {
+   "id": "sp-c-valerian-4",
+   "sec": "valerian",
+   "kind": "choice",
+   "stem": "How common is liver injury with valerian, and when does it tend to appear?",
+   "options": [
+    "Common, after 3 to 12 days",
+    "Common, after 2 to 24 weeks",
+    "Rare, after 3 to 12 weeks",
+    "Rare, after 3 to 12 years"
+   ],
+   "answer": 2,
+   "why": "Liver injury with valerian is rare, usually 3 to 12 weeks after starting, mostly with mixed herbal products.",
+   "whyNot": [
+    "It is rare, and the usual onset is in weeks.",
+    "2 to 24 weeks is the kava window, and valerian injury is rare.",
+    "",
+    "The usual onset is 3 to 12 weeks after starting."
+   ]
+  },
+  {
+   "id": "sp-c-sleep-others-1",
+   "sec": "sleep-others",
+   "kind": "recall",
+   "q": "A child has swallowed a melatonin gummy or other calming product. What is the first step?",
+   "a": "An emergency: **call the poison centre now**, whatever the label says; check breathing and wakefulness, find the bottle, and call for **senior help** and follow the hospital protocol."
+  },
+  {
+   "id": "sp-c-sleep-others-2",
+   "sec": "sleep-others",
+   "kind": "choice",
+   "stem": "Which sleep or calm product carries a liver warning and is advised against in pregnancy and thyroid disease?",
+   "options": [
+    "Chamomile",
+    "Galphimia",
+    "Lavender",
+    "Ashwagandha"
+   ],
+   "answer": 3,
+   "why": "Ashwagandha: rare liver injury; avoid in pregnancy, breastfeeding, thyroid or autoimmune disease, hormone-sensitive prostate cancer and before surgery.",
+   "whyNot": [
+    "Its listed harms are daisy or ragweed allergy and interactions with warfarin and ciclosporin.",
+    "No adequate safety data were gathered for it, so its safety is unknown.",
+    "Its listed harm is more sleepiness with sedatives.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-sleep-others-3",
+   "sec": "sleep-others",
+   "kind": "choice",
+   "stem": "Which antidepressant should not be combined with melatonin?",
+   "options": [
+    "Fluvoxamine",
+    "Sertraline",
+    "Mirtazapine",
+    "Venlafaxine"
+   ],
+   "answer": 0,
+   "why": "Avoid melatonin with fluvoxamine.",
+   "whyNot": [
+    "",
+    "The interaction the guide names for melatonin is with fluvoxamine.",
+    "The guide does not name it; the drug to avoid with melatonin is fluvoxamine.",
+    "The guide does not name it; the drug to avoid with melatonin is fluvoxamine."
+   ]
+  },
+  {
+   "id": "sp-c-sleep-others-4",
+   "sec": "sleep-others",
+   "kind": "choice",
+   "stem": "A patient allergic to ragweed asks about a calming tea. Which product calls for caution?",
+   "options": [
+    "Melatonin",
+    "Chamomile",
+    "Lavender",
+    "Galphimia"
+   ],
+   "answer": 1,
+   "why": "Chamomile can cause allergy in people sensitive to daisies or ragweed.",
+   "whyNot": [
+    "Its cautions are drowsiness, impaired driving and fluvoxamine.",
+    "",
+    "Its listed harm is more sleepiness with sedatives.",
+    "No adequate safety data are gathered for it; a daisy-family allergy is noted for chamomile."
+   ]
+  },
+  {
+   "id": "sp-c-sleep-others-5",
+   "sec": "sleep-others",
+   "kind": "recall",
+   "q": "How far does the taskforce's lavender grade for generalised anxiety disorder apply?",
+   "a": "Mainly to **one kind of oral lavender oil capsule**; it does not carry over to teas or other lavender oils."
+  },
+  {
+   "id": "sp-c-sedation-add-1",
+   "sec": "sedation-add",
+   "kind": "choice",
+   "stem": "A person who took kratom with a benzodiazepine is hard to wake and breathing slowly. What comes first?",
+   "options": [
+    "Let them sleep it off and recheck later",
+    "A full drug history before any action",
+    "Airway and breathing, with senior help",
+    "Liver tests and clotting before anything"
+   ],
+   "answer": 2,
+   "why": "Emergency: airway and breathing first, call for senior help, give naloxone if an opioid or kratom may be involved (reversal may be partial or wear off), and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "Slow or noisy breathing is an emergency and cannot wait.",
+    "History matters, but support of airway and breathing comes first.",
+    "",
+    "Those belong to suspected liver failure; here breathing is the threat."
+   ]
+  },
+  {
+   "id": "sp-c-sedation-add-4",
+   "sec": "sedation-add",
+   "kind": "recall",
+   "q": "Why should kava be avoided in Parkinson disease?",
+   "a": "It may **worsen movement** and **weaken carbidopa-levodopa**."
+  },
+  {
+   "id": "sp-c-ginkgo-1",
+   "sec": "ginkgo",
+   "kind": "choice",
+   "stem": "Which part of the ginkgo tree is eaten as a nut and is a poison in excess?",
+   "options": [
+    "The seed",
+    "The leaf",
+    "The bark",
+    "The root"
+   ],
+   "answer": 0,
+   "why": "The leaf extract goes into tablets; the seed is eaten as a nut and is a poison in excess.",
+   "whyNot": [
+    "",
+    "The leaf is the source of the standardised extract in tablets.",
+    "Only the leaf extract and the seed are the parts people use.",
+    "The two parts people use from ginkgo are the leaf and the seed."
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-2",
+   "sec": "ginkgo",
+   "kind": "choice",
+   "stem": "Which action of ginkgo extract underlies the worry about bleeding?",
+   "options": [
+    "Less clotting factor made",
+    "Less clumping of platelets",
+    "Lower numbers of platelets",
+    "Thinner walls of vessels"
+   ],
+   "answer": 1,
+   "why": "The extract makes platelets clump less, which explains the interest in blood flow and the worry about bleeding.",
+   "whyNot": [
+    "The described action is on platelets, not clotting factor synthesis.",
+    "",
+    "The extract makes platelets clump less; it is not said to lower their number.",
+    "No effect on vessel walls is described."
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-3",
+   "sec": "ginkgo",
+   "kind": "recall",
+   "q": "Why can trial results for EGb 761 not be assumed for a shop product labelled 'ginkgo'?",
+   "a": "It may not be that extract: in one analysis **48 of 59 products were adulterated**."
+  },
+  {
+   "id": "sp-c-ginkgo-evidence-1",
+   "sec": "ginkgo-evidence",
+   "kind": "choice",
+   "stem": "What does the evidence say about ginkgo for preventing dementia?",
+   "options": [
+    "It prevents it at high dose",
+    "It halves the risk of it",
+    "It does not prevent it",
+    "It has not yet been tested"
+   ],
+   "answer": 2,
+   "why": "GEM and GuidAge were both negative.",
+   "whyNot": [
+    "Two large trials at 120 mg twice daily were negative.",
+    "GEM found no fewer cases (hazard ratio 1.12).",
+    "",
+    "It was tested in the GEM and GuidAge trials."
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-evidence-2",
+   "sec": "ginkgo-evidence",
+   "kind": "recall",
+   "q": "On ginkgo for someone who already has mild dementia, how do NICE and the EU monograph differ?",
+   "a": "**NICE**: do not offer herbal formulations. **EU monograph**: accepts well-established use in mild dementia."
+  },
+  {
+   "id": "sp-c-ginkgo-evidence-3",
+   "sec": "ginkgo-evidence",
+   "kind": "recall",
+   "q": "A family wants to try ginkgo for mild dementia. What review does the EU monograph advise?",
+   "a": "**Review after 3 months** and stop if nothing has changed; tell them the benefit is disputed."
+  },
+  {
+   "id": "sp-c-ginkgo-evidence-4",
+   "sec": "ginkgo-evidence",
+   "kind": "choice",
+   "stem": "Which use of ginkgo was tested in three placebo-controlled trials and showed no benefit?",
+   "options": [
+    "Schizophrenia negative symptoms",
+    "Tardive dyskinesia in psychosis",
+    "Mild dementia in older adults",
+    "Antidepressant sexual problems"
+   ],
+   "answer": 3,
+   "why": "For sexual dysfunction on an antidepressant, three placebo-controlled trials found no benefit.",
+   "whyNot": [
+    "The 2022 taskforce weakly recommends it as an add-on there.",
+    "Trials from China were positive, and the use is off-label.",
+    "The effect there is disputed: some meta-analyses are positive.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-evidence-5",
+   "sec": "ginkgo-evidence",
+   "kind": "choice",
+   "stem": "According to the American Academy of Neurology (2013) and the guide, what is the standing of ginkgo for tardive dyskinesia?",
+   "options": [
+    "Off-label, probably useful",
+    "Labelled, proven effective",
+    "Off-label, proven useless",
+    "Labelled, for short courses"
+   ],
+   "answer": 0,
+   "why": "Off-label: positive trials in Chinese patients with schizophrenia; AAN 2013 says probably useful (level B), with better trials needed.",
+   "whyNot": [
+    "",
+    "No regulator label is given; the use is off-label.",
+    "Trials from China were positive, and the AAN rates it level B.",
+    "It is a supplement with no FDA approval."
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-risks-1",
+   "sec": "ginkgo-risks",
+   "kind": "choice",
+   "stem": "What effect does ginkgo have on efavirenz, and what follows?",
+   "options": [
+    "Levels rise; halve the dose",
+    "Levels fall; do not combine",
+    "Levels hold; no action needed",
+    "Levels rise; check an ECG"
+   ],
+   "answer": 1,
+   "why": "Efavirenz levels fall, with one case of HIV treatment failure.",
+   "whyNot": [
+    "Efavirenz levels fall, and there is a case of treatment failure.",
+    "",
+    "An interaction is described, with one case of HIV treatment failure.",
+    "The change reported is a fall in level."
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-risks-2",
+   "sec": "ginkgo-risks",
+   "kind": "recall",
+   "q": "How long before surgery should ginkgo be stopped, according to the EU monograph and to SPAQI?",
+   "a": "**EU monograph:** 3 to 4 days. **SPAQI**, a US perioperative society (as summarised in 2025): **2 weeks**. Tell the anaesthetist early. The anaesthetist decides."
+  },
+  {
+   "id": "sp-c-ginkgo-risks-3",
+   "sec": "ginkgo-risks",
+   "kind": "recall",
+   "q": "A child has eaten ginkgo seeds and seems well. What do you do?",
+   "a": "An emergency: **call the poison centre now**; observe, as seizures can come or recur; call for **senior help** and follow the hospital protocol. Cooking does not make seeds safe."
+  },
+  {
+   "id": "sp-c-ginkgo-risks-4",
+   "sec": "ginkgo-risks",
+   "kind": "choice",
+   "stem": "Which vitamin does ginkgotoxin work against, making it the main treatment in seed poisoning?",
+   "options": [
+    "Vitamin B1",
+    "Vitamin B12",
+    "Vitamin B6",
+    "Vitamin K"
+   ],
+   "answer": 2,
+   "why": "Ginkgotoxin works against vitamin B6; the proposed result is too little GABA, and seizures.",
+   "whyNot": [
+    "The toxin works against vitamin B6, not thiamine.",
+    "The toxin works against vitamin B6, not cobalamin.",
+    "",
+    "Vitamin K concerns clotting; the seed causes seizures through vitamin B6."
+   ]
+  },
+  {
+   "id": "sp-c-ginkgo-risks-5",
+   "sec": "ginkgo-risks",
+   "kind": "choice",
+   "stem": "Which antiseizure drug has reported seizure recurrence with ginkgo?",
+   "options": [
+    "Lamotrigine",
+    "Levetiracetam",
+    "Carbamazepine",
+    "Valproate"
+   ],
+   "answer": 3,
+   "why": "Seizures cannot be excluded in epilepsy, and recurrence on valproate (divalproex) is reported.",
+   "whyNot": [
+    "The reported recurrence is on valproate.",
+    "The reported recurrence is on valproate.",
+    "The reported recurrence is on valproate.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-huperzine-1",
+   "sec": "huperzine",
+   "kind": "choice",
+   "stem": "An older man on donepezil says he has also started huperzine A for his memory. What is the main problem?",
+   "options": [
+    "Huperzine A blocks the effect of donepezil",
+    "Huperzine A induces donepezil metabolism",
+    "Two cholinesterase inhibitors add up",
+    "Huperzine A adds anticholinergic burden"
+   ],
+   "answer": 2,
+   "why": "Huperzine A is a cholinesterase inhibitor, so adding it to donepezil risks nausea, slow pulse and fainting.",
+   "whyNot": [
+    "Huperzine A raises acetylcholine; it does not oppose donepezil.",
+    "Induction is not the problem; both drugs act on the same enzyme.",
+    "",
+    "It is cholinergic, the opposite of an anticholinergic drug."
+   ]
+  },
+  {
+   "id": "sp-c-huperzine-2",
+   "sec": "huperzine",
+   "kind": "choice",
+   "stem": "Which statement about the evidence for huperzine A in dementia is correct?",
+   "options": [
+    "A US phase II trial missed its primary outcome",
+    "Cochrane 2008 found enough to recommend it",
+    "Large high-quality Chinese trials settle it",
+    "The FDA approved it after a US phase II trial"
+   ],
+   "answer": 0,
+   "why": "The meta-analyses are positive on weak trials, the US phase II trial was negative on its primary outcome, and Cochrane did not recommend it.",
+   "whyNot": [
+    "",
+    "Cochrane 2008 found not enough evidence to recommend it.",
+    "The mostly Chinese trials are positive but of moderate or poor quality.",
+    "It is sold in the US as a supplement and is not FDA-approved."
+   ]
+  },
+  {
+   "id": "sp-c-huperzine-3",
+   "sec": "huperzine",
+   "kind": "recall",
+   "q": "Someone taking a huperzine A memory supplement has drooling, tearing, a wet chest, tremor and a slow pulse. What is this and what do you do?",
+   "a": "**Cholinergic poisoning**, an emergency. **Stop it**, airway and breathing first, monitor the heart, **call for senior help** and follow the hospital protocol or poison centre advice."
+  },
+  {
+   "id": "sp-c-huperzine-4",
+   "sec": "huperzine",
+   "kind": "recall",
+   "q": "Why can you not trust the dose on a huperzine A supplement label?",
+   "a": "Of 22 US products **only 2** held the labelled amount within 10%. One bottle may give nothing and the next a full drug dose."
+  },
+  {
+   "id": "sp-c-memory-others-1",
+   "sec": "memory-others",
+   "kind": "choice",
+   "stem": "For people who already have dementia, what does NICE NG97 (UK) say about ginseng, vitamin E supplements and herbal formulations?",
+   "options": [
+    "Offer them as add-ons",
+    "Offer vitamin E alone",
+    "Offer them if asked",
+    "Do not offer them"
+   ],
+   "answer": 3,
+   "why": "NICE NG97 advises against offering ginseng, vitamin E supplements or herbal formulations for dementia.",
+   "whyNot": [
+    "NICE says not to offer them for dementia.",
+    "Vitamin E supplements are among the things NICE says not to offer.",
+    "A family's wish is met with a clear answer and other measures, not these products.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-memory-others-2",
+   "sec": "memory-others",
+   "kind": "choice",
+   "stem": "What is the WHO 2019 advice on vitamins B and E, polyunsaturated fatty acids and multi-complex supplements to lower the risk of dementia?",
+   "options": [
+    "Recommended for adults aged over 65 years",
+    "Not recommended, a strong recommendation",
+    "Recommended if memory complaints begin",
+    "No position, because no evidence was found"
+   ],
+   "answer": 1,
+   "why": "WHO 2019 gives a strong recommendation against them, on moderate evidence. A proven deficiency such as of vitamin B12 still needs treatment.",
+   "whyNot": [
+    "WHO does not recommend these supplements to lower risk.",
+    "",
+    "WHO does not recommend them for lowering the risk of cognitive decline.",
+    "WHO rated the evidence as moderate and did take a position."
+   ]
+  },
+  {
+   "id": "sp-c-memory-others-3",
+   "sec": "memory-others",
+   "kind": "recall",
+   "q": "A daughter has bought a memory supplement for her father. What can you suggest that is worth doing instead?",
+   "a": "Say that **no supplement has been shown to stop the illness**, **check the bottle for clashes** with his tablets, then work on **hearing, blood pressure and activity**, and check his list for **anticholinergic drugs**."
+  },
+  {
+   "id": "sp-c-ginseng-1",
+   "sec": "ginseng",
+   "kind": "choice",
+   "stem": "A patient on phenelzine wants to take ginseng for tiredness. Which reported harm is the main concern?",
+   "options": [
+    "Dystonia",
+    "Mania",
+    "Hypothermia",
+    "Kidney failure"
+   ],
+   "answer": 1,
+   "why": "Mania has been reported with ginseng in people taking phenelzine; avoid ginseng with any MAOI.",
+   "whyNot": [
+    "Dystonia is not a reported harm of ginseng.",
+    "",
+    "Hypothermia is not a reported harm of ginseng.",
+    "Kidney failure is described with herbs containing aristolochic acid."
+   ]
+  },
+  {
+   "id": "sp-c-ginseng-2",
+   "sec": "ginseng",
+   "kind": "choice",
+   "stem": "Which statement about ginseng species is correct?",
+   "options": [
+    "American and Asian ginseng are one species",
+    "Doses of Asian and American ginseng match",
+    "Siberian ginseng is a form of Panax ginseng",
+    "Siberian ginseng belongs to another genus"
+   ],
+   "answer": 3,
+   "why": "Siberian ginseng is Eleutherococcus, not Panax, and it can hide in energy drinks and mixtures.",
+   "whyNot": [
+    "American ginseng is Panax quinquefolius, a different species from Panax ginseng.",
+    "Doses of the two species are not interchangeable.",
+    "It is Eleutherococcus and is not ginseng at all.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-ginseng-3",
+   "sec": "ginseng",
+   "kind": "choice",
+   "stem": "What does the guide say about the evidence for ginseng?",
+   "options": [
+    "Conflicting for fatigue; unsupported for depression",
+    "Established for fatigue; promising for depression",
+    "Negative for fatigue; established for dementia",
+    "Proven for fatigue on the basis of the EU monograph"
+   ],
+   "answer": 0,
+   "why": "Fatigue results conflict, depression is not supported, and NICE advises against it in dementia.",
+   "whyNot": [
+    "",
+    "One meta-analysis found a small benefit in illness fatigue and another none; depression is not supported.",
+    "NICE advises against ginseng in dementia.",
+    "The EU monograph of 2024 accepts it on traditional use only."
+   ]
+  },
+  {
+   "id": "sp-c-ginseng-4",
+   "sec": "ginseng",
+   "kind": "recall",
+   "q": "A patient on warfarin or insulin takes ginseng. What do you check?",
+   "a": "**INR** (results differ; one case had a falling INR) and **glucose** (it may fall further with insulin and tablets)."
+  },
+  {
+   "id": "sp-c-stimulant-herbs-1",
+   "sec": "stimulant-herbs",
+   "kind": "choice",
+   "stem": "A man on lithium starts drinking many energy drinks, then cuts them out sharply. What is the risk when he cuts down?",
+   "options": [
+    "Lithium level falls",
+    "Lithium is unchanged",
+    "Lithium level rises",
+    "Lithium stops working"
+   ],
+   "answer": 2,
+   "why": "Cutting down caffeine sharply can raise lithium, even to toxic levels.",
+   "whyNot": [
+    "Starting heavy caffeine use can lower lithium; cutting down does the reverse.",
+    "Caffeine intake does change lithium levels.",
+    "",
+    "The concern is the level, which can rise even to toxic levels."
+   ]
+  },
+  {
+   "id": "sp-c-stimulant-herbs-2",
+   "sec": "stimulant-herbs",
+   "kind": "choice",
+   "stem": "Which ingredient in sexual and gym products raises blood pressure and has provoked panic in people with panic disorder?",
+   "options": [
+    "Synephrine",
+    "Guarana",
+    "Yohimbine",
+    "Ephedra"
+   ],
+   "answer": 2,
+   "why": "Yohimbine, found in sexual and gym products, raises blood pressure and provokes panic; mania is also reported.",
+   "whyNot": [
+    "Bitter orange (synephrine) is linked to rhythm problems, heart attack and stroke reports.",
+    "Guarana is a caffeine source linked to anxiety and insomnia.",
+    "",
+    "Ephedra carries stroke, heart attack and seizure reports; these panic figures are not for it."
+   ]
+  },
+  {
+   "id": "sp-c-stimulant-herbs-3",
+   "sec": "stimulant-herbs",
+   "kind": "choice",
+   "stem": "A slimming product sold as herbal causes psychosis and a fast pulse. Which hidden drug is a leading suspect?",
+   "options": [
+    "Sibutramine",
+    "Sildenafil",
+    "Dapoxetine",
+    "Tianeptine"
+   ],
+   "answer": 0,
+   "why": "Withdrawn and undeclared sibutramine was in most adulterated weight-loss products in FDA warnings; it can cause psychosis and, with an MAOI, serotonin toxicity.",
+   "whyNot": [
+    "",
+    "Sildenafil and relatives are the usual hidden drugs in sexual enhancers.",
+    "Dapoxetine was found in a small share of sexual enhancers.",
+    "Tianeptine is sold as a drug dressed as a supplement with opioid effects, not as the usual slimming adulterant."
+   ]
+  },
+  {
+   "id": "sp-c-stimulant-herbs-4",
+   "sec": "stimulant-herbs",
+   "kind": "recall",
+   "q": "A patient on an MAOI who took yohimbine or another stimulant product has a sudden severe headache. What is the worry and the first step?",
+   "a": "A **hypertensive crisis**, an emergency: **call for senior help** and follow the hospital protocol. These products should not be combined with an MAOI."
+  },
+  {
+   "id": "sp-c-nac-1",
+   "sec": "nac",
+   "kind": "choice",
+   "stem": "What is the labelled use of prescription acetylcysteine that is relevant to psychiatry wards?",
+   "options": [
+    "Add-on for negative symptoms",
+    "Treatment of hair pulling in adults",
+    "Treatment of cannabis use disorder",
+    "Antidote for paracetamol overdose"
+   ],
+   "answer": 3,
+   "why": "The paracetamol antidote is the labelled use; psychiatric use is off-label.",
+   "whyNot": [
+    "Negative symptoms are an off-label, mixed-evidence use.",
+    "Trichotillomania is an off-label use resting on one small trial.",
+    "It is not supported for cannabis use disorder.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-nac-2",
+   "sec": "nac",
+   "kind": "choice",
+   "stem": "Which mechanism is proposed for N-acetylcysteine in disorders of urge and habit?",
+   "options": [
+    "Direct blockade of dopamine D2 receptors",
+    "Less glutamate release via cystine exchange",
+    "Inhibition of serotonin reuptake at the synapse",
+    "Partial agonism at the mu-opioid receptor"
+   ],
+   "answer": 1,
+   "why": "Cystine goes into support cells through the exchanger, glutamate comes out, and the nerve ending releases less glutamate. It is a model, not proof of benefit.",
+   "whyNot": [
+    "D2 blockade is not part of the NAC model.",
+    "",
+    "NAC is not described as a reuptake inhibitor.",
+    "Partial mu agonism describes kratom alkaloids."
+   ]
+  },
+  {
+   "id": "sp-c-nac-3",
+   "sec": "nac",
+   "kind": "recall",
+   "q": "A person looks well after a paracetamol overdose and offers to take their own NAC capsules. What is your response?",
+   "a": "**Never treat it with supplement capsules.** It is an emergency: **call for senior help** and follow the hospital protocol or poison centre **at once**. Do not withhold the antidote."
+  },
+  {
+   "id": "sp-c-nac-evidence-1",
+   "sec": "nac-evidence",
+   "kind": "choice",
+   "stem": "In adults with trichotillomania, what did the single 12-week NAC trial show?",
+   "options": [
+    "Response 25% against 21% on placebo",
+    "Response 56% against 16% on placebo",
+    "Much improved in 47% against 19%",
+    "No benefit over placebo at any time"
+   ],
+   "answer": 1,
+   "why": "One trial of 50 adults was positive (Cochrane: moderate certainty); the trial in ages 8 to 17 showed no clear benefit.",
+   "whyNot": [
+    "Those figures are from the trial in ages 8 to 17.",
+    "",
+    "Those figures are for skin picking among completers.",
+    "The adult trial was positive; the negative one was in children."
+   ]
+  },
+  {
+   "id": "sp-c-nac-evidence-2",
+   "sec": "nac-evidence",
+   "kind": "choice",
+   "stem": "For which disorder does the WFSBP/CANMAT 2022 taskforce grade NAC highest (++)?",
+   "options": [
+    "Trichotillomania in adult patients",
+    "Obsessive-compulsive disorder",
+    "Depressive episodes in bipolar disorder",
+    "Negative symptoms of schizophrenia"
+   ],
+   "answer": 3,
+   "why": "Negative symptoms get ++, although results are mixed and a 52-week trial in clozapine-resistant illness found no benefit.",
+   "whyNot": [
+    "The taskforce is neutral (+/-) on trichotillomania.",
+    "OCD is graded +, below the ++ grade.",
+    "Bipolar depression is +/- and not currently recommended.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-nac-evidence-4",
+   "sec": "nac-evidence",
+   "kind": "recall",
+   "q": "What did the trials of NAC for cannabis use disorder show in adults and in young people?",
+   "a": "**Adults: no effect** (302 people). **Youth:** a 2012 trial with contingency management was positive; a **2025 trial of 192 people was not**."
+  },
+  {
+   "id": "sp-c-nac-evidence-5",
+   "sec": "nac-evidence",
+   "kind": "recall",
+   "q": "How should NAC be placed against habit reversal therapy in trichotillomania?",
+   "a": "**Habit reversal therapy is first line.** A NAC capsule does not replace it; the evidence is one small adult trial and a negative one in children."
+  },
+  {
+   "id": "sp-c-nac-safety-1",
+   "sec": "nac-safety",
+   "kind": "choice",
+   "stem": "During an intravenous acetylcysteine infusion a patient develops wheeze, flushing and low blood pressure. What fits the guide?",
+   "options": [
+    "Stop for good and record it as a contraindication",
+    "Carry on unchanged and review after the infusion",
+    "Pause, treat the reaction and get senior help",
+    "Switch to NAC supplement capsules by mouth"
+   ],
+   "answer": 2,
+   "why": "Pause, check airway, breathing and circulation, treat, call for senior help and follow protocol. The team and poison centre decide on a careful restart.",
+   "whyNot": [
+    "In overdose the antidote is not abandoned; a careful restart is decided with the poison centre.",
+    "This is an emergency that needs the infusion paused and ABC checked.",
+    "",
+    "Paracetamol overdose is never treated with supplement capsules."
+   ]
+  },
+  {
+   "id": "sp-c-nac-safety-2",
+   "sec": "nac-safety",
+   "kind": "choice",
+   "stem": "A patient on carbamazepine is about to start NAC. Which interaction should you check for?",
+   "options": [
+    "Carbamazepine level may double",
+    "Marked fall in blood pressure",
+    "Carbamazepine level may fall",
+    "Serotonin syndrome may develop"
+   ],
+   "answer": 2,
+   "why": "NAC may lower carbamazepine below the useful range, so check the level.",
+   "whyNot": [
+    "The concern is a fall below the useful range, not a rise.",
+    "That is the interaction described with nitroglycerin.",
+    "",
+    "No serotonergic interaction with carbamazepine is described."
+   ]
+  },
+  {
+   "id": "sp-c-nac-safety-3",
+   "sec": "nac-safety",
+   "kind": "choice",
+   "stem": "Which drug with NAC can cause a marked fall in blood pressure with headache?",
+   "options": [
+    "Nitroglycerin",
+    "Carbamazepine",
+    "Phenelzine",
+    "Lithium"
+   ],
+   "answer": 0,
+   "why": "Nitroglycerin with NAC can give a marked fall in blood pressure and headache.",
+   "whyNot": [
+    "",
+    "With carbamazepine the concern is a lower drug level.",
+    "No phenelzine interaction with NAC is listed here.",
+    "No lithium interaction with NAC is listed here."
+   ]
+  },
+  {
+   "id": "sp-c-nac-safety-5",
+   "sec": "nac-safety",
+   "kind": "recall",
+   "q": "A patient had an allergic-type reaction to acetylcysteine before. What does this mean for the supplement and for a paracetamol overdose?",
+   "a": "**No supplement.** It is **not a reason to withhold the antidote** in overdose: that is an emergency, so call for senior help and discuss with a poison centre."
+  },
+  {
+   "id": "sp-c-kratom-1",
+   "sec": "kratom",
+   "kind": "choice",
+   "stem": "How do mitragynine and 7-hydroxymitragynine act at the mu-opioid receptor?",
+   "options": [
+    "Both are full antagonists",
+    "Both are inverse agonists",
+    "Neither one binds to it",
+    "Both are partial agonists"
+   ],
+   "answer": 3,
+   "why": "Both are partial mu agonists with adrenergic and serotonergic actions; 7-OH binds far more strongly, more than morphine.",
+   "whyNot": [
+    "They have opioid-like effects, so they are not antagonists.",
+    "Inverse agonism is not their action.",
+    "Both act on this receptor, and 7-OH binds very strongly.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-kratom-2",
+   "sec": "kratom",
+   "kind": "choice",
+   "stem": "A colleague says kratom cannot stop breathing because it is a partial agonist. What is the best correction?",
+   "options": [
+    "He is right: partial agonists have no such risk",
+    "It can, mostly with 7-OH, depressants or heavy use",
+    "It can, but naloxone then has no role in it",
+    "It can, but the plain leaf alone carries the risk"
+   ],
+   "answer": 1,
+   "why": "Breathing depression is reported, mostly with 7-OH products, high use or other depressants. It is an emergency: airway and breathing first, call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "Partial agonist does not mean it cannot stop breathing.",
+    "",
+    "Naloxone is given, although reversal may be only partial.",
+    "The risk is mostly with 7-OH products, high use or other depressants."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-3",
+   "sec": "kratom",
+   "kind": "recall",
+   "q": "What liver injury is seen with kratom, and when?",
+   "a": "Mainly **cholestatic** injury with **jaundice**, usually within **1 to 8 weeks**; rare, but liver transplants are reported."
+  },
+  {
+   "id": "sp-c-kratom-use-1",
+   "sec": "kratom-use",
+   "kind": "choice",
+   "stem": "A patient who uses kratom has a negative urine screen for opioids. What does this mean?",
+   "options": [
+    "It rules out recent kratom use",
+    "It does not exclude kratom use",
+    "It shows that withdrawal is over",
+    "It proves the product was fake"
+   ],
+   "answer": 1,
+   "why": "Routine urine drug screens may miss kratom. Ask by name, and ask the laboratory what it can test.",
+   "whyNot": [
+    "Routine urine drug screens may miss kratom.",
+    "",
+    "A screen says nothing about whether withdrawal has ended.",
+    "A negative opioid screen does not test what was in the product."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-use-2",
+   "sec": "kratom-use",
+   "kind": "choice",
+   "stem": "A newborn whose mother used kratom is jittery and stiff with a high-pitched cry. What is the right action?",
+   "options": [
+    "Watch at home to see if it settles",
+    "Routine check at the next clinic visit",
+    "Reassure the mother that kratom is herbal",
+    "Urgent neonatal review and senior help"
+   ],
+   "answer": 3,
+   "why": "These are signs of newborn withdrawal: an urgent neonatal doctor, senior help and the hospital protocol.",
+   "whyNot": [
+    "The guide says not to wait to see whether it settles.",
+    "A newborn with these signs needs a neonatal doctor urgently.",
+    "Kratom can cause withdrawal in babies.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-kratom-use-3",
+   "sec": "kratom-use",
+   "kind": "recall",
+   "q": "A pregnant woman wants to stop kratom today on her own. What do you advise?",
+   "a": "Advise her **not to stop suddenly on her own**, and get **senior and addiction advice the same day** so that she can stop with help (kratom is to be avoided in pregnancy). Tell the obstetric and neonatal teams before the birth."
+  },
+  {
+   "id": "sp-c-kratom-use-4",
+   "sec": "kratom-use",
+   "kind": "recall",
+   "q": "What is the usual timing of kratom withdrawal, and what does it resemble?",
+   "a": "It resembles **opioid withdrawal**, starts about **12 to 24 hours** after last use and lasts about **a week**."
+  },
+  {
+   "id": "sp-c-kratom-emergency-1",
+   "sec": "kratom-emergency",
+   "kind": "choice",
+   "stem": "A man is drowsy with slow breathing after 7-OH tablets. This is an emergency and you have called for senior help. What applies to naloxone?",
+   "options": [
+    "Give it, although reversal may be partial",
+    "Withhold it, since 7-OH is a partial agonist",
+    "Withhold it until a urine screen is positive",
+    "Give it once, then monitoring can be stopped"
+   ],
+   "answer": 0,
+   "why": "Airway and breathing first, give naloxone even though reversal may be partial, keep supporting breathing and watch for the effect returning. Keep senior help involved and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "",
+    "Naloxone is given for slow breathing or reduced consciousness.",
+    "Routine screens may miss kratom and treatment cannot wait.",
+    "The effect can return after naloxone wears off."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-emergency-2",
+   "sec": "kratom-emergency",
+   "kind": "choice",
+   "stem": "A kratom user develops jaundice and is now confused. What is the correct response?",
+   "options": [
+    "Stop kratom and recheck liver tests in one month",
+    "Give a sedative and review on the next ward round",
+    "Senior help and transplant centre referral now",
+    "Refer to an outpatient liver clinic for follow-up"
+   ],
+   "answer": 2,
+   "why": "Stop kratom. Confusion, drowsiness or bleeding with jaundice may be acute liver failure: senior help now, urgent transplant centre referral and the hospital protocol or poison centre.",
+   "whyNot": [
+    "Jaundice needs liver tests and clotting the same day.",
+    "Confusion may signal acute liver failure and is an emergency.",
+    "",
+    "This needs urgent referral to a liver transplant centre."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-emergency-3",
+   "sec": "kratom-emergency",
+   "kind": "choice",
+   "stem": "In a seizure after kratom use, with airway and breathing being managed, which causes should be checked first?",
+   "options": [
+    "Raised lithium or sodium",
+    "Liver injury with jaundice",
+    "Low oxygen or low glucose",
+    "QT prolongation on the ECG"
+   ],
+   "answer": 2,
+   "why": "Airway and breathing come first. Then check low oxygen and low glucose, and think of kratom itself, tramadol, bupropion and withdrawal states. It is an emergency: call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "These are not the first causes named for this picture.",
+    "Jaundice is a separate presentation, usually weeks after starting.",
+    "",
+    "QT problems belong with collapse and palpitations."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-emergency-4",
+   "sec": "kratom-emergency",
+   "kind": "recall",
+   "q": "A kratom user collapses and is unresponsive and not breathing normally. What do you do?",
+   "a": "**Call the resuscitation team and senior help, and start CPR** (airway and breathing). QT prolongation and cardiac arrest are reported. Follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "sp-c-kratom-emergency-5",
+   "sec": "kratom-emergency",
+   "kind": "recall",
+   "q": "Besides kratom itself, what should you ask about and arrange after a kratom overdose has been treated?",
+   "a": "**Airway and breathing come first** (naloxone reversal may be partial), with **senior help** and the hospital protocol or poison centre. Then ask about **other drugs** and **suicidal thoughts** (if there is risk, **senior help the same day**), and offer **take-home naloxone** where it is available."
+  },
+  {
+   "id": "sp-c-kratom-7oh-2",
+   "sec": "kratom-7oh",
+   "kind": "choice",
+   "stem": "Kratom was not found on the Philippine Dangerous Drugs Board list of 20 July 2026. What follows?",
+   "options": [
+    "It is approved for sale as a supplement",
+    "It is legal and safe for adults to use",
+    "It is banned as a dangerous drug there",
+    "Neither legality nor safety is shown"
+   ],
+   "answer": 3,
+   "why": "Check the Board and the Philippine FDA; not being listed says nothing about safety.",
+   "whyNot": [
+    "Absence from the list is not an approval.",
+    "Absence from the list does not mean either.",
+    "It was not found on the list.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-kratom-7oh-3",
+   "sec": "kratom-7oh",
+   "kind": "recall",
+   "q": "Why does it matter clinically whether someone takes kratom leaf or concentrated 7-OH?",
+   "a": "Concentrated or lab-made 7-OH is a **different product, much nearer to a strong opioid**. Ask: \"The leaf, or 7-OH tablets and shots?\""
+  },
+  {
+   "id": "sp-c-kratom-7oh-4",
+   "sec": "kratom-7oh",
+   "kind": "recall",
+   "q": "When 7-OH is suddenly scheduled, what two things should you ask dependent patients about?",
+   "a": "**Withdrawal** and **switching to a street opioid**, without a lecture."
+  },
+  {
+   "id": "sp-c-kratom-treat-1",
+   "sec": "kratom-treat",
+   "kind": "choice",
+   "stem": "What is the evidence for treating kratom dependence with buprenorphine?",
+   "options": [
+    "Several large controlled trials",
+    "Case reports and surveys",
+    "A national clinical guideline",
+    "An FDA-approved indication"
+   ],
+   "answer": 1,
+   "why": "Buprenorphine is used on case reports and surveys; starting it is for an experienced prescriber.",
+   "whyNot": [
+    "There is no controlled trial.",
+    "",
+    "There is no guideline.",
+    "No treatment is approved for this."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-treat-2",
+   "sec": "kratom-treat",
+   "kind": "choice",
+   "stem": "Why is naltrexone a trap in someone who is still using kratom?",
+   "options": [
+    "It can be expected to raise kratom levels",
+    "It can be expected to bring on withdrawal",
+    "It adds sedation and slows the breathing",
+    "It causes cholestatic injury with kratom"
+   ],
+   "answer": 1,
+   "why": "Naltrexone blocks opioid receptors, so withdrawal can be expected in someone still using.",
+   "whyNot": [
+    "The problem is receptor blockade, not a level change.",
+    "",
+    "That warning is about sedating comfort drugs on top of hidden kratom.",
+    "The reason is receptor blockade, not liver injury."
+   ]
+  },
+  {
+   "id": "sp-c-kratom-treat-3",
+   "sec": "kratom-treat",
+   "kind": "recall",
+   "q": "Someone stopping kratom develops suicidal thoughts, confusion, a seizure or slow breathing. What is the response?",
+   "a": "This is an **emergency**: for slow breathing or a seizure, **airway and breathing first** (naloxone for slow breathing, though **reversal may be partial**); **call for senior help now** and follow the hospital protocol or poison centre advice."
+  },
+  {
+   "id": "sp-c-kratom-treat-4",
+   "sec": "kratom-treat",
+   "kind": "recall",
+   "q": "Why ask what kratom does for the person before helping them stop?",
+   "a": "It may be treating **pain, mood, sleep or opioid use**. Plan for that from day one, or the kratom comes back."
+  },
+  {
+   "id": "sp-c-not-supplements-1",
+   "sec": "not-supplements",
+   "kind": "choice",
+   "stem": "Which \"supplement\" is an antidepressant licensed in France that is also a mu-opioid agonist?",
+   "options": [
+    "Phenibut",
+    "Dapoxetine",
+    "Sibutramine",
+    "Tianeptine"
+   ],
+   "answer": 3,
+   "why": "Tianeptine, the so-called gas station heroin, can cause opioid-like overdose, seizures and withdrawal.",
+   "whyNot": [
+    "Phenibut is sold online for anxiety; it causes sedation, and withdrawal with agitation and psychosis.",
+    "Dapoxetine is found hidden in some sexual enhancers.",
+    "Sibutramine is the hidden drug in slimming products.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-not-supplements-2",
+   "sec": "not-supplements",
+   "kind": "choice",
+   "stem": "A patient is agitated and psychotic two days after stopping an online anxiety \"supplement\". Which should you think of?",
+   "options": [
+    "Phenibut withdrawal",
+    "Sibutramine toxicity",
+    "Dapoxetine toxicity",
+    "Sildenafil withdrawal"
+   ],
+   "answer": 0,
+   "why": "Phenibut withdrawal causes anxiety, agitation and acute psychosis; consider it beside alcohol and benzodiazepines. It is an emergency: call for senior help.",
+   "whyNot": [
+    "",
+    "Sibutramine causes effects while it is being taken.",
+    "Dapoxetine is a concern for serotonin toxicity in sexual enhancers.",
+    "Sildenafil in enhancers is a concern for collapse with a nitrate."
+   ]
+  },
+  {
+   "id": "sp-c-not-supplements-3",
+   "sec": "not-supplements",
+   "kind": "recall",
+   "q": "A patient on nitrates collapses after taking a herbal sexual enhancer. What is the likely hidden cause?",
+   "a": "**Sildenafil or a relative** (found in 81.3% of listed enhancers). An emergency: **airway and breathing first**, call for senior help and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "sp-c-not-supplements-4",
+   "sec": "not-supplements",
+   "kind": "recall",
+   "q": "Someone is drowsy with slow breathing after a \"supplement\". What are the first steps?",
+   "a": "**Airway and breathing first**, **naloxone** if an opioid effect is possible, **call for senior help**, follow the protocol or poison centre, and **keep the bottle**."
+  },
+  {
+   "id": "sp-c-toxic-herbs-1",
+   "sec": "toxic-herbs",
+   "kind": "choice",
+   "stem": "Which ingredient of some Chinese remedies and old slimming pills causes end-stage kidney failure and urinary tract cancer?",
+   "options": [
+    "Green tea extract",
+    "Garcinia cambogia",
+    "Aristolochic acid",
+    "Chinese skullcap"
+   ],
+   "answer": 2,
+   "why": "Herbs with aristolochic acid harmed more than 100 women in Belgium.",
+   "whyNot": [
+    "Green tea extract is listed for liver injury.",
+    "Garcinia is listed for liver injury.",
+    "",
+    "Chinese skullcap is listed for liver injury."
+   ]
+  },
+  {
+   "id": "sp-c-toxic-herbs-2",
+   "sec": "toxic-herbs",
+   "kind": "choice",
+   "stem": "Which pair of \"natural\" products are both listed as liver hazards?",
+   "options": [
+    "Yohimbine and caffeine",
+    "Guarana and bitter orange",
+    "Green tea extract and turmeric",
+    "Yohimbine and guarana"
+   ],
+   "answer": 2,
+   "why": "Green tea extract and turmeric are both reported to injure the liver, sometimes to failure.",
+   "whyNot": [
+    "These are stimulant products, listed for heart, blood pressure or mind effects.",
+    "These are stimulant products, listed for heart, blood pressure or mind effects.",
+    "",
+    "These are stimulant products, listed for heart, blood pressure or mind effects."
+   ]
+  },
+  {
+   "id": "sp-c-toxic-herbs-3",
+   "sec": "toxic-herbs",
+   "kind": "recall",
+   "q": "A herb is not in the guide's table of special risks. What can you conclude?",
+   "a": "**Nothing about safety.** The table is a memory aid, not a full list."
+  },
+  {
+   "id": "sp-c-toxic-herbs-4",
+   "sec": "toxic-herbs",
+   "kind": "recall",
+   "q": "A multi-ingredient slimming bottle is hard to judge. What practical step helps?",
+   "a": "**Photograph the whole label** and ask the **pharmacist or poison centre**."
+  },
+  {
+   "id": "sp-c-boxed-1",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "Why does a supplement such as kava or kratom carry no boxed warning, and what does that absence tell you about its risk?",
+   "a": "A boxed warning belongs to a **US drug label**, and a supplement has none. The absence is **legal, not medical**: it does not mean no serious risk."
+  },
+  {
+   "id": "sp-c-sero-mania-1",
+   "sec": "sero-mania",
+   "kind": "choice",
+   "stem": "A patient wanting a \"natural antidepressant\" recalls days of very high energy, little sleep and big plans that worried others. What does the guide advise?",
+   "options": [
+    "Start at a low amount and review mood",
+    "Advise against it, and ask a senior",
+    "Offer SAMe as the natural choice",
+    "Start it and check again if sleep falls"
+   ],
+   "answer": 1,
+   "why": "That history suggests bipolar disorder: advise against starting the product, ask a senior, and go to the mood stabilizers guide.",
+   "whyNot": [
+    "Mood switching is something to watch during serotonergic products, but after this history the product should not be started.",
+    "",
+    "SAMe is itself reported to cause mania, mainly in bipolar disorder.",
+    "Loss of sleep is part of the picture of new mania, which is an emergency and not a point to wait for."
+   ]
+  },
+  {
+   "id": "sp-c-sero-mania-3",
+   "sec": "sero-mania",
+   "kind": "choice",
+   "stem": "With which product should muscle pain and a high eosinophil count make you stop and investigate?",
+   "options": [
+    "Kava kava",
+    "St. John's wort",
+    "Ginseng",
+    "5-HTP"
+   ],
+   "answer": 3,
+   "why": "This check belongs to 5-HTP alone among the three serotonergic products.",
+   "whyNot": [
+    "Kava kava is linked in this chapter with severe liver injury.",
+    "St. John's wort calls for watching serotonin toxicity and mood switching, and also has case reports of worse psychosis.",
+    "Ginseng has case reports of mania, including with phenelzine.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-sero-mania-4",
+   "sec": "sero-mania",
+   "kind": "recall",
+   "q": "Which three supplements form the guide's serotonergic group, and what must you ask about before any of them?",
+   "a": "**St. John's wort, 5-HTP and SAMe**. Ask about all serotonergic medicines and supplements, and about **bipolar disorder** (past highs) before **any \"natural antidepressant\"**."
+  },
+  {
+   "id": "sp-c-liver-all-1",
+   "sec": "liver-all",
+   "kind": "recall",
+   "q": "A patient on a herbal product has jaundice and confusion. What may this be, and what do you do?",
+   "a": "Possible **acute liver failure**, an emergency. **Senior help now**, **stop the product**, check the **paracetamol level** (if overdose is possible, start the hospital paracetamol pathway without delay) and follow the hospital protocol or poison centre; US guidance asks for **urgent referral to a transplant centre**. Do not put the confusion down to anxiety."
+  },
+  {
+   "id": "sp-c-liver-all-2",
+   "sec": "liver-all",
+   "kind": "choice",
+   "stem": "Which two products in this chapter carry a high risk of liver injury?",
+   "options": [
+    "Kava kava and kratom",
+    "Valerian and ginseng",
+    "Ginkgo and omega-3 oil",
+    "SAMe and huperzine A"
+   ],
+   "answer": 0,
+   "why": "The liver table rates kava kava and kratom as high risk.",
+   "whyNot": [
+    "",
+    "Valerian is rated as some risk, and ginseng as rare reports.",
+    "Ginkgo biloba and omega-3 are unknown or not graded, which is not proof of safety.",
+    "SAMe is unknown or not graded, and huperzine A has rare reports."
+   ]
+  },
+  {
+   "id": "sp-c-liver-all-4",
+   "sec": "liver-all",
+   "kind": "choice",
+   "stem": "Liver tests are raised with no clear cause. How far back should you ask about every product taken, with bottles?",
+   "options": [
+    "The last 7 days",
+    "The last 28 days",
+    "The last 180 days",
+    "The last 5 years"
+   ],
+   "answer": 2,
+   "why": "Ask about every product of the last 180 days, and about alcohol and paracetamol.",
+   "whyNot": [
+    "A week is too short: kratom injury usually takes 1 to 8 weeks to appear.",
+    "Kava injury can appear as late as 24 weeks, so four weeks would miss it.",
+    "",
+    "The guide sets the history at 180 days, not several years."
+   ]
+  },
+  {
+   "id": "sp-c-liver-all-5",
+   "sec": "liver-all",
+   "kind": "recall",
+   "q": "A supplement is judged to have injured a patient's liver and has been stopped. What about the future?",
+   "a": "It is **not restarted**. Write it in the notes as an **adverse reaction**."
+  },
+  {
+   "id": "sp-c-surgery-3",
+   "sec": "surgery",
+   "kind": "choice",
+   "stem": "What does SPAQI, a US perioperative society, advise about fish oil before surgery?",
+   "options": [
+    "Stop it 2 weeks ahead",
+    "Stop it 10 days ahead",
+    "Stop it 3 days ahead",
+    "Continue taking it"
+   ],
+   "answer": 3,
+   "why": "SPAQI advises continuing, as no substantial effect on bleeding has been shown. Still ask about surgery plans and tell the anaesthetist, above all with antiplatelets or anticoagulants; the anaesthetist decides.",
+   "whyNot": [
+    "Two weeks is the SPAQI interval for ginkgo, ginseng, kava and St. John's wort.",
+    "Ten days is the UK product advice for St. John's wort.",
+    "Stopping 3 to 4 days ahead is the EU monograph advice for ginkgo.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-surgery-4",
+   "sec": "surgery",
+   "kind": "choice",
+   "stem": "A patient due for ECT takes several supplements. Which one might add to succinylcholine and slow the heart?",
+   "options": [
+    "Huperzine A",
+    "L-methylfolate",
+    "Omega-3 fatty acids",
+    "N-acetylcysteine"
+   ],
+   "answer": 0,
+   "why": "Huperzine A is a cholinesterase inhibitor, so it might add to succinylcholine and slow the heart. Tell the ECT team.",
+   "whyNot": [
+    "",
+    "L-methylfolate is a mood add-on; its main catches are antiseizure drugs and hidden B12 deficiency.",
+    "Omega-3 fatty acids raise a bleeding concern, more with antiplatelets and anticoagulants.",
+    "N-acetylcysteine makes platelets clump less, of unclear importance."
+   ]
+  },
+  {
+   "id": "sp-c-surgery-5",
+   "sec": "surgery",
+   "kind": "choice",
+   "stem": "A patient on long-term valerian is booked for surgery next month. What does the valerian entry advise?",
+   "options": [
+    "Stop it abruptly on the morning of surgery",
+    "Tell the anaesthetist early; no sudden stop",
+    "No need to mention a herb to the team",
+    "Stop it two weeks ahead, in one step"
+   ],
+   "answer": 1,
+   "why": "Valerian adds to propofol and other sedatives, and stopping suddenly after long use can cause withdrawal.",
+   "whyNot": [
+    "Stopping suddenly after long use risks withdrawal, so a last-minute stop is the wrong plan.",
+    "",
+    "Valerian adds to sedatives, so the anaesthetist needs to know.",
+    "Stopping suddenly after long use risks withdrawal."
+   ]
+  },
+  {
+   "id": "sp-c-special-1",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Valerian is \"not recommended under 12\". What does that mean for a 14-year-old?",
+   "options": [
+    "It is approved for that age",
+    "It is proven safe from age 12",
+    "Nothing about approval at 14",
+    "It is the advised sleep aid then"
+   ],
+   "answer": 2,
+   "why": "'Not recommended under 12' is not approval for older children; no adequate data means unknown.",
+   "whyNot": [
+    "The limit under 12 does not amount to an approval above that age.",
+    "No safety proof is given for older children; rare liver injury and sedation are still concerns.",
+    "",
+    "The evidence for valerian in sleep is weak, so it is not an advised sleep aid."
+   ]
+  },
+  {
+   "id": "sp-c-interactions-1",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient on apixaban wants to start St. John's wort. What does the apixaban label say about the pair?",
+   "options": [
+    "Take it, and check the INR monthly",
+    "Take it, with the doses well apart",
+    "Take it, at a raised apixaban dose",
+    "Avoid the pair, for stroke risk"
+   ],
+   "answer": 3,
+   "why": "St. John's wort can weaken apixaban, and the label says to avoid the pair because of stroke risk.",
+   "whyNot": [
+    "INR watching belongs to warfarin, and St. John's wort with warfarin is contraindicated.",
+    "Spacing doses does not undo enzyme induction, which makes the other drug work less well.",
+    "The label advice is to avoid the combination, not to adjust the dose around it.",
+    ""
+   ]
+  },
+  {
+   "id": "sp-c-before-1",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "A patient is set on taking a product. For which of these does the guide advise against taking it, rather than making a monitored plan?",
+   "options": [
+    "Kava kava",
+    "Valerian",
+    "Ginseng",
+    "Omega-3"
+   ],
+   "answer": 0,
+   "why": "The plan is not for kratom or kava: the advice is not to take them, and to get senior help with stopping.",
+   "whyNot": [
+    "",
+    "Valerian is not excluded by name; the plan applies if no check rules it out, with sedation in mind.",
+    "Ginseng is not excluded by name; check the rule-outs, such as MAOIs, first.",
+    "Omega-3 can follow the plan; ISNPR asks for at least 8 weeks before judging it."
+   ]
+  },
+  {
+   "id": "sp-c-cases-1",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "Emergency: a man's methadone dose was raised while he took St. John's wort. He stopped the herb 10 days ago and now breathes 7 times a minute. Why?",
+   "options": [
+    "The herb is still inducing methadone",
+    "The herb itself depresses breathing",
+    "Induction wore off and levels rose",
+    "The herb and methadone set off mania"
+   ],
+   "answer": 2,
+   "why": "The dose was raised during induction; once induction wore off, the level rose. Airway and breathing first, naloxone, long observation, and call for senior help under the hospital protocol or poison centre.",
+   "whyNot": [
+    "Induction fades after the herb is stopped; while it lasted, methadone levels were low.",
+    "The problem here is the rise in methadone level after induction ended, not a direct action of the herb.",
+    "",
+    "Mania is reported with St. John's wort, but it does not explain slow breathing."
+   ]
+  }
+ ]
+}
