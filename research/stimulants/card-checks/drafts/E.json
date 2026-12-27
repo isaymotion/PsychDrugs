@@ -1,0 +1,529 @@
+{
+ "cls": "stimulants",
+ "cards": [
+  {
+   "id": "st-c-adhd-dx-1",
+   "sec": "adhd-dx",
+   "kind": "recall",
+   "q": "In the DSM-5-TR outline of ADHD, how many symptoms from one list are needed up to age 16, and how many from age 17?",
+   "a": "**At least 6** up to age 16; **at least 5** from 17"
+  },
+  {
+   "id": "st-c-adhd-dx-2",
+   "sec": "adhd-dx",
+   "kind": "recall",
+   "q": "Name the DSM-5-TR requirements for ADHD on duration, age of onset and settings.",
+   "a": "At least **6 months**, several symptoms **before age 12**, and symptoms in **two or more settings**"
+  },
+  {
+   "id": "st-c-adhd-dx-3",
+   "sec": "adhd-dx",
+   "kind": "choice",
+   "stem": "A rating scale for ADHD comes back strongly positive. What does NICE say about this result?",
+   "options": [
+    "It helps, but does not by itself make the diagnosis",
+    "It makes the diagnosis if two parents complete it",
+    "It replaces the history when the score is very high",
+    "It has no place in the assessment of a child or adult"
+   ],
+   "answer": 0,
+   "why": "NICE: a rating scale helps, but the diagnosis needs the history, two settings, childhood onset and impairment.",
+   "whyNot": [
+    "",
+    "Two or more settings are needed, but a scale alone never makes the diagnosis.",
+    "A high score does not remove the need for history, childhood onset and impairment.",
+    "A scale is a helpful part of the assessment, though not enough on its own."
+   ]
+  },
+  {
+   "id": "st-c-adhd-dx-4",
+   "sec": "adhd-dx",
+   "kind": "choice",
+   "stem": "Why is ADHD in girls and women often missed or read as another disorder?",
+   "options": [
+    "Symptoms tend to begin after age 12",
+    "Impairment tends to stay within school",
+    "Hyperactivity tends to be less visible",
+    "Rating scales tend to settle it early"
+   ],
+   "answer": 2,
+   "why": "Girls and women often have less visible hyperactivity, work hard to hide problems and come with anxiety or low mood.",
+   "whyNot": [
+    "The criteria require several symptoms before age 12.",
+    "The criteria require symptoms in two or more settings and clear trouble in life.",
+    "",
+    "No questionnaire settles the diagnosis of ADHD."
+   ]
+  },
+  {
+   "id": "st-c-adhd-plan-1",
+   "sec": "adhd-plan",
+   "kind": "choice",
+   "stem": "A 4-year-old meets criteria for ADHD. What comes first in both the American paediatric and the NICE guidance?",
+   "options": [
+    "Methylphenidate",
+    "Parent training",
+    "Atomoxetine",
+    "Guanfacine ER"
+   ],
+   "answer": 1,
+   "why": "Both start with parent training in a preschool child.",
+   "whyNot": [
+    "The American guideline adds it only if behavioural measures fail and impairment is moderate to severe.",
+    "",
+    "NICE uses it in children if stimulants are not tolerated or two proper trials fail.",
+    "NICE names it, with atomoxetine, after stimulants are not tolerated or have failed."
+   ]
+  },
+  {
+   "id": "st-c-adhd-plan-2",
+   "sec": "adhd-plan",
+   "kind": "choice",
+   "stem": "For a school-age child with ADHD, how do the American paediatric and NICE approaches differ?",
+   "options": [
+    "US: change surroundings first; UK: medicine with therapy from age 6",
+    "US: lisdexamfetamine first; UK: atomoxetine before any stimulant",
+    "US: parent training alone; UK: medicine straight away at this age",
+    "US: medicine with therapy from age 6; UK: change surroundings first"
+   ],
+   "answer": 3,
+   "why": "The Americans start medicine and behavioural treatment side by side; NICE changes the surroundings first and offers medicine for what is left.",
+   "whyNot": [
+    "This reverses the two: side by side is American, surroundings first is British.",
+    "NICE's first medicine in children is methylphenidate, not atomoxetine.",
+    "Parent training alone first is the preschool step; NICE offers medicine only if clear impairment remains.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-adhd-plan-3",
+   "sec": "adhd-plan",
+   "kind": "recall",
+   "q": "Under NICE, a child has had 6 weeks of methylphenidate at a proper dose without enough benefit. What is considered next, and what if that works but lasts too long?",
+   "a": "Consider **lisdexamfetamine**; if it works but lasts too long, **dextroamphetamine**"
+  },
+  {
+   "id": "st-c-adhd-plan-4",
+   "sec": "adhd-plan",
+   "kind": "choice",
+   "stem": "For adults with ADHD who need medicine after changes to surroundings, what is NICE's first choice?",
+   "options": [
+    "Atomoxetine or guanfacine ER",
+    "Dextroamphetamine or bupropion",
+    "Lisdexamfetamine or methylphenidate",
+    "Clonidine ER or guanfacine ER"
+   ],
+   "answer": 2,
+   "why": "NICE: lisdexamfetamine or methylphenidate, then the other one, then atomoxetine.",
+   "whyNot": [
+    "Atomoxetine comes after both first-choice stimulants have been tried.",
+    "Dextroamphetamine is NICE's option in children when lisdexamfetamine works but lasts too long.",
+    "",
+    "The US labels of these two for ADHD cover only ages 6 to 17."
+   ]
+  },
+  {
+   "id": "st-c-adhd-titrate-1",
+   "sec": "adhd-titrate",
+   "kind": "choice",
+   "stem": "How does the American guideline view dosing stimulants by body weight in ADHD?",
+   "options": [
+    "It has not proved helpful",
+    "It sets the starting dose",
+    "It sets the maximum dose",
+    "It matters after 6 weeks"
+   ],
+   "answer": 0,
+   "why": "Weight-based dosing has not proved helpful for stimulants; the dose is found by trying and measuring.",
+   "whyNot": [
+    "",
+    "The starting dose is the one on the drug page, then raised in steps.",
+    "Raising stops at control, side effects or the labelled maximum.",
+    "About 6 weeks at an adequate dose is what NICE counts as a trial."
+   ]
+  },
+  {
+   "id": "st-c-adhd-titrate-2",
+   "sec": "adhd-titrate",
+   "kind": "recall",
+   "q": "During stimulant titration for ADHD, how often is the dose raised, and what ends the increases?",
+   "a": "About **every 7 days**; stop when problems are **controlled**, **side effects** appear, or the **labelled maximum** is reached"
+  },
+  {
+   "id": "st-c-adhd-titrate-3",
+   "sec": "adhd-titrate",
+   "kind": "choice",
+   "stem": "A child has only a partial response to a stimulant. What is the first thing to check?",
+   "options": [
+    "Whether the other stimulant family works",
+    "Whether clonidine ER should be added",
+    "Whether a second opinion is needed",
+    "Whether the medicine is actually taken"
+   ],
+   "answer": 3,
+   "why": "The list starts with adherence: every day, at the right hour, by the right person.",
+   "whyNot": [
+    "Switching family comes after checking adherence, dose, duration and diagnosis.",
+    "Adding an alpha-2 agonist comes near the end of the list.",
+    "NICE asks for a second opinion after one stimulant and one non-stimulant have failed.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-adhd-titrate-4",
+   "sec": "adhd-titrate",
+   "kind": "choice",
+   "stem": "Which drugs are labelled to be added to a stimulant for ADHD at ages 6 to 17?",
+   "options": [
+    "Atomoxetine or viloxazine ER",
+    "Clonidine ER or guanfacine ER",
+    "Bupropion or modafinil",
+    "Modafinil or armodafinil"
+   ],
+   "answer": 1,
+   "why": "Clonidine ER and guanfacine ER are labelled together with a stimulant at ages 6 to 17.",
+   "whyNot": [
+    "For atomoxetine added to a stimulant the evidence is thin.",
+    "",
+    "Modafinil is not approved for children, and serious rash has been seen.",
+    "Modafinil is not an ADHD drug in the US."
+   ]
+  },
+  {
+   "id": "st-c-adhd-nonstim-1",
+   "sec": "adhd-nonstim",
+   "kind": "choice",
+   "stem": "Misuse of stimulants is a concern in an ADHD patient's home. Which of these does the guide exclude from the non-stimulant choices for this reason?",
+   "options": [
+    "Atomoxetine",
+    "Centanafadine",
+    "Viloxazine ER",
+    "Guanfacine ER"
+   ],
+   "answer": 1,
+   "why": "The centanafadine label calls it a stimulant and warns of abuse.",
+   "whyNot": [
+    "Atomoxetine is listed for this situation, with no or low potential for misuse.",
+    "",
+    "Viloxazine ER is listed as an option when misuse or diversion is a concern.",
+    "Alpha-2 agonists are listed as options when misuse or diversion is a concern."
+   ]
+  },
+  {
+   "id": "st-c-adhd-nonstim-2",
+   "sec": "adhd-nonstim",
+   "kind": "choice",
+   "stem": "A child with ADHD has a high pulse and raised blood pressure. Which non-stimulant class lowers both?",
+   "options": [
+    "Noradrenaline reuptake blockers",
+    "Wake-promoting medicines",
+    "Aminoketone antidepressants",
+    "Alpha-2 adrenergic agonists"
+   ],
+   "answer": 3,
+   "why": "Alpha-2 agonists lower pulse and blood pressure; they still need monitoring and a taper.",
+   "whyNot": [
+    "Atomoxetine and viloxazine raise pulse and blood pressure.",
+    "Modafinil is not an ADHD drug in the US and is not approved for children.",
+    "Bupropion beat placebo in ADHD trials but is the class named for lowering pulse and pressure is the alpha-2 agonists.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-adhd-nonstim-3",
+   "sec": "adhd-nonstim",
+   "kind": "recall",
+   "q": "Which checks and cautions still apply to ADHD non-stimulants: atomoxetine, viloxazine ER, centanafadine and the alpha-2 agonists?",
+   "a": "Atomoxetine, viloxazine ER and centanafadine carry a **boxed warning for suicidal thoughts**; alpha-2 agonists need **pulse and blood pressure checks** and a **taper**"
+  },
+  {
+   "id": "st-c-adhd-nonstim-4",
+   "sec": "adhd-nonstim",
+   "kind": "recall",
+   "q": "What should a family be told on day one about how quickly atomoxetine works compared with a stimulant?",
+   "a": "It is slower: half the patients needed **3.7 weeks** for a modest gain, and more kept improving for **months**; a stimulant dose can be judged weekly"
+  },
+  {
+   "id": "st-c-adhd-comorbid-1",
+   "sec": "adhd-comorbid",
+   "kind": "choice",
+   "stem": "A patient with bipolar disorder also has ADHD. What should happen before a stimulant is considered?",
+   "options": [
+    "The mood is stabilised",
+    "An SSRI is established",
+    "A full year passes well",
+    "Atomoxetine has failed"
+   ],
+   "answer": 0,
+   "why": "Mood stabiliser before stimulant: in Swedish registers, methylphenidate alone was followed by more mania, with no rise when a mood stabiliser was given.",
+   "whyNot": [
+    "",
+    "The guide asks for mood stabilisation, not an antidepressant.",
+    "No set waiting period is given; the requirement is a stable mood.",
+    "A failed atomoxetine trial is not the condition set for a stimulant here."
+   ]
+  },
+  {
+   "id": "st-c-adhd-comorbid-2",
+   "sec": "adhd-comorbid",
+   "kind": "recall",
+   "q": "A patient on ADHD medicine develops acute mania or psychosis. What does the guide say to do?",
+   "a": "**Stop** the ADHD medicine and do not start it until the episode has **resolved**"
+  },
+  {
+   "id": "st-c-adhd-comorbid-3",
+   "sec": "adhd-comorbid",
+   "kind": "choice",
+   "stem": "A patient on atomoxetine needs an antidepressant. Which would raise atomoxetine levels?",
+   "options": [
+    "Citalopram",
+    "Sertraline",
+    "Paroxetine",
+    "Mirtazapine"
+   ],
+   "answer": 2,
+   "why": "Paroxetine, fluoxetine and bupropion raise atomoxetine levels.",
+   "whyNot": [
+    "Citalopram is not named as raising levels; in late-life depression it was studied with methylphenidate.",
+    "Sertraline is not among the three named, which are paroxetine, fluoxetine and bupropion.",
+    "",
+    "Mirtazapine is not among the three named, which are paroxetine, fluoxetine and bupropion."
+   ]
+  },
+  {
+   "id": "st-c-adhd-comorbid-4",
+   "sec": "adhd-comorbid",
+   "kind": "choice",
+   "stem": "A patient has ADHD and a substance use disorder. Which approach fits the international consensus?",
+   "options": [
+    "Withhold ADHD treatment until a year of abstinence",
+    "Treat ADHD alone and expect drug use to settle",
+    "Use short-acting stimulants without psychotherapy",
+    "Start with the substance problem, ADHD soon after"
+   ],
+   "answer": 3,
+   "why": "Do not withhold treatment: address the substance problem first and ADHD soon after, with long-acting stimulants or atomoxetine plus psychotherapy.",
+   "whyNot": [
+    "The consensus says not to withhold treatment.",
+    "The consensus starts with the substance problem and always includes psychotherapy.",
+    "It favours long-acting stimulants or atomoxetine, always with psychotherapy, and watching for diversion.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-adhd-comorbid-5",
+   "sec": "adhd-comorbid",
+   "kind": "choice",
+   "stem": "In the Canadian guidance on youth with defiance or aggression, which drug is advised strongly against?",
+   "options": [
+    "Risperidone",
+    "Haloperidol",
+    "Atomoxetine",
+    "Guanfacine ER"
+   ],
+   "answer": 1,
+   "why": "Haloperidol is advised strongly against.",
+   "whyNot": [
+    "Risperidone is advised only conditionally, because of its side effects.",
+    "",
+    "Atomoxetine has weaker support, after psychosocial help and a stimulant.",
+    "Alpha-2 agonists have weaker support, but are not advised against."
+   ]
+  },
+  {
+   "id": "st-c-adhd-adults-1",
+   "sec": "adhd-adults",
+   "kind": "choice",
+   "stem": "A 35-year-old has new poor concentration, and the history shows no symptoms at all in childhood. What follows?",
+   "options": [
+    "A stimulant trial will settle it",
+    "It is the inattentive type",
+    "The ADHD criteria are not met",
+    "A high scale score confirms it"
+   ],
+   "answer": 2,
+   "why": "Symptoms must have begun in childhood; with none, look for another cause.",
+   "whyNot": [
+    "Many people feel more awake on a stimulant, so a response does not show ADHD.",
+    "Every presentation requires several symptoms before age 12.",
+    "",
+    "A rating scale alone never makes the diagnosis."
+   ]
+  },
+  {
+   "id": "st-c-adhd-adults-2",
+   "sec": "adhd-adults",
+   "kind": "recall",
+   "q": "An adult asks whether they have ADHD. How can you gather evidence about the years before age 12?",
+   "a": "**School reports**, and an account from a **parent or sibling**"
+  },
+  {
+   "id": "st-c-adhd-adults-3",
+   "sec": "adhd-adults",
+   "kind": "recall",
+   "q": "What did a 2025 review find about ADHD medicines in adults at about one year, and what favoured taking them?",
+   "a": "**No drug clearly beat placebo** and long trials are few; but there were **fewer injuries and road accidents** in periods on medicine"
+  },
+  {
+   "id": "st-c-adhd-adults-4",
+   "sec": "adhd-adults",
+   "kind": "choice",
+   "stem": "A 70-year-old reports new trouble with concentration. Which response fits the guide?",
+   "options": [
+    "Look for memory, mood or drug causes",
+    "Diagnose it as late-onset ADHD",
+    "Try a stimulant as a diagnostic test",
+    "Offer guanfacine ER as first choice"
+   ],
+   "answer": 0,
+   "why": "New trouble with concentration at 70 is not new ADHD: think of memory disorders, depression and medicines.",
+   "whyNot": [
+    "",
+    "ADHD symptoms must have begun in childhood.",
+    "New stimulant users of 66 and over had more heart and vessel events in the first month.",
+    "NICE keeps guanfacine for adults behind specialist advice."
+   ]
+  },
+  {
+   "id": "st-c-bed-1",
+   "sec": "bed",
+   "kind": "choice",
+   "stem": "Which drug on the stimulant shelf has a US label for moderate to severe binge-eating disorder in adults?",
+   "options": [
+    "Methylphenidate",
+    "Dextroamphetamine",
+    "Lisdexamfetamine",
+    "Phentermine"
+   ],
+   "answer": 2,
+   "why": "Lisdexamfetamine is the labelled drug.",
+   "whyNot": [
+    "Methylphenidate is a first-choice ADHD drug, without this label here.",
+    "Dextroamphetamine is used in ADHD; the binge-eating label belongs to lisdexamfetamine.",
+    "",
+    "One drug on this shelf has the label, and it is not phentermine."
+   ]
+  },
+  {
+   "id": "st-c-bed-2",
+   "sec": "bed",
+   "kind": "recall",
+   "q": "What labelled starting dose and target range does lisdexamfetamine have in binge-eating disorder, and when does the label say to stop?",
+   "a": "Start **30 mg** each morning, add 20 mg at about weekly intervals to **50 to 70 mg** a day (lower maximum in severe kidney disease); **stop if binges do not improve**"
+  },
+  {
+   "id": "st-c-bed-3",
+   "sec": "bed",
+   "kind": "choice",
+   "stem": "What does the US label of lisdexamfetamine say about weight loss?",
+   "options": [
+    "Not indicated or recommended for it",
+    "Indicated once binges have stopped",
+    "Indicated when obesity is also present",
+    "Recommended at the higher dose range"
+   ],
+   "answer": 0,
+   "why": "The label says it is not indicated or recommended for weight loss, and safety and effectiveness in obesity are not established.",
+   "whyNot": [
+    "",
+    "The label gives no weight-loss indication at any stage.",
+    "Safety and effectiveness in obesity are not established.",
+    "The 50 to 70 mg range is for binge-eating disorder, not weight loss."
+   ]
+  },
+  {
+   "id": "st-c-bed-4",
+   "sec": "bed",
+   "kind": "choice",
+   "stem": "In the NICE public guidance on binge-eating disorder, what is offered first?",
+   "options": [
+    "Group or individual CBT",
+    "An antidepressant drug",
+    "Lisdexamfetamine daily",
+    "Guided self-help sessions"
+   ],
+   "answer": 3,
+   "why": "NICE starts with guided self-help, usually 4 to 9 short sessions.",
+   "whyNot": [
+    "CBT follows if guided self-help has not helped after 4 weeks.",
+    "Medicine is not mentioned in the public version; the American summary adds it when indicated.",
+    "The public NICE version does not mention medicine; the drug has a US label.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-bed-5",
+   "sec": "bed",
+   "kind": "recall",
+   "q": "Name the core frequency and duration for binges in binge-eating disorder, and what separates it from bulimia.",
+   "a": "On average **at least weekly for 3 months**, with **no regular compensation** such as vomiting or laxatives"
+  },
+  {
+   "id": "st-c-offlabel-1",
+   "sec": "offlabel",
+   "kind": "choice",
+   "stem": "Lisdexamfetamine was added to an antidepressant in two phase 3 depression trials. What happened?",
+   "options": [
+    "A small gain in remission",
+    "No difference from placebo",
+    "Faster onset of response",
+    "Benefit in one trial of two"
+   ],
+   "answer": 1,
+   "why": "Both trials showed no difference from placebo, and the programme was stopped.",
+   "whyNot": [
+    "Small benefit with more remission was the pooled modafinil result.",
+    "",
+    "Faster improvement was seen with methylphenidate plus citalopram in late life.",
+    "Two of three armodafinil trials failed in bipolar depression; here both failed."
+   ]
+  },
+  {
+   "id": "st-c-offlabel-2",
+   "sec": "offlabel",
+   "kind": "choice",
+   "stem": "What does the 2024 cancer fatigue guideline say about modafinil and armodafinil?",
+   "options": [
+    "Do not use them for this fatigue",
+    "Use them during active treatment",
+    "Use them once treatment has ended",
+    "Use them if methylphenidate fails"
+   ],
+   "answer": 0,
+   "why": "They should not be used, a strong recommendation during treatment and a weaker one after.",
+   "whyNot": [
+    "",
+    "The recommendation against is strong during treatment.",
+    "After treatment the advice is still against, though weaker.",
+    "Methylphenidate is itself not to be used routinely."
+   ]
+  },
+  {
+   "id": "st-c-offlabel-3",
+   "sec": "offlabel",
+   "kind": "choice",
+   "stem": "In a 6-month trial of methylphenidate for apathy in Alzheimer disease, what was the result?",
+   "options": [
+    "Gain in apathy and in daily living",
+    "Gain in daily living, none in apathy",
+    "Gain in apathy, none in daily living",
+    "No gain in apathy or in daily living"
+   ],
+   "answer": 2,
+   "why": "There was a small to medium gain in apathy, with none in daily living.",
+   "whyNot": [
+    "Daily living did not improve in the trial.",
+    "The gain was in apathy, not in daily living.",
+    "",
+    "Apathy did improve, by a small to medium amount."
+   ]
+  },
+  {
+   "id": "st-c-offlabel-4",
+   "sec": "offlabel",
+   "kind": "recall",
+   "q": "Before any off-label use of a stimulant or wake-promoting drug, what should be checked?",
+   "a": "**Suicidal thoughts, mania, psychosis, heart disease and misuse**"
+  }
+ ]
+}

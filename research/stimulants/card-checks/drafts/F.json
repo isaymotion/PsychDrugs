@@ -1,0 +1,523 @@
+{
+ "cls": "stimulants",
+ "cards": [
+  {
+   "id": "st-c-eds-1",
+   "sec": "eds",
+   "kind": "recall",
+   "q": "A patient complains of daytime exhaustion. How do you tell **sleepiness** from **tiredness**, and why does it matter?",
+   "a": "The **sleepy** person dozes off (waiting room, at the wheel); the **tired** person lies down and does not sleep. A wake-promoting drug is not the treatment for tiredness from pain, depression or illness."
+  },
+  {
+   "id": "st-c-eds-2",
+   "sec": "eds",
+   "kind": "recall",
+   "q": "What must you do about driving when you first see a sleepy patient?",
+   "a": "Ask about **driving and earlier accidents**. If they are dozing off, tell them **not to drive** until it is controlled, and **record** that you said so."
+  },
+  {
+   "id": "st-c-eds-3",
+   "sec": "eds",
+   "kind": "choice",
+   "stem": "By common convention, which Epworth Sleepiness Scale score starts to suggest excessive sleepiness?",
+   "options": [
+    "8 or more",
+    "11 or more",
+    "15 or more",
+    "18 or more"
+   ],
+   "answer": 1,
+   "why": "On the Epworth scale (0 to 24), 11 or more suggests excessive sleepiness. Repeat it before judging a drug.",
+   "whyNot": [
+    "A score of 8 is below the usual cut-off of 11 on a scale that runs from 0 to 24.",
+    "",
+    "A score of 15 is well past the usual cut-off, which is 11.",
+    "The scale runs to 24, but the conventional cut-off is 11."
+   ]
+  },
+  {
+   "id": "st-c-eds-4",
+   "sec": "eds",
+   "kind": "choice",
+   "stem": "Which test asks how long a sleepy person can stay awake?",
+   "options": [
+    "Multiple sleep latency test",
+    "Overnight sleep study",
+    "Epworth Sleepiness Scale",
+    "Maintenance of wakefulness test"
+   ],
+   "answer": 3,
+   "why": "The maintenance of wakefulness test measures the ability to stay awake.",
+   "whyNot": [
+    "This is a series of daytime naps that helps to diagnose narcolepsy.",
+    "This is the test that looks for sleep apnoea.",
+    "This is a score from 0 to 24 that puts a number on sleepiness.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-eds-5",
+   "sec": "eds",
+   "kind": "choice",
+   "stem": "A daytime nap test for possible narcolepsy is planned, but the patient takes a psychoactive drug. What does the guide advise?",
+   "options": [
+    "Plan any withdrawal with the sleep specialist",
+    "Stop the drug yourself on the day of the test",
+    "Skip the overnight study and go straight to naps",
+    "Use the Epworth score in place of the nap test"
+   ],
+   "answer": 0,
+   "why": "Psychoactive drugs can distort the test, so any withdrawal is planned with the sleep specialist.",
+   "whyNot": [
+    "",
+    "Drug withdrawal should be planned with the sleep specialist, never alone.",
+    "The daytime nap test follows an overnight study.",
+    "The Epworth score rates sleepiness; the nap test helps to diagnose narcolepsy."
+   ]
+  },
+  {
+   "id": "st-c-narcolepsy-rx-1",
+   "sec": "narcolepsy-rx",
+   "kind": "recall",
+   "q": "In the American guideline (AASM 2021) for adults with narcolepsy, which four drugs have a **strong** recommendation?",
+   "a": "**Modafinil, pitolisant, sodium oxybate and solriamfetol**"
+  },
+  {
+   "id": "st-c-narcolepsy-rx-2",
+   "sec": "narcolepsy-rx",
+   "kind": "recall",
+   "q": "A patient with narcolepsy already takes an antidepressant for cataplexy. Why must it not be stopped suddenly?",
+   "a": "Cataplexy can **rebound severely**. Plan any change with the sleep specialist."
+  },
+  {
+   "id": "st-c-narcolepsy-rx-3",
+   "sec": "narcolepsy-rx",
+   "kind": "choice",
+   "stem": "Which of these drugs improves sleepiness in narcolepsy but not cataplexy?",
+   "options": [
+    "Pitolisant",
+    "Sodium oxybate",
+    "Modafinil",
+    "Dextroamphetamine"
+   ],
+   "answer": 2,
+   "why": "Ask whether the problem is sleepiness, cataplexy or both. Modafinil helps the first and not the second.",
+   "whyNot": [
+    "Pitolisant improved sleepiness, cataplexy and severity in the guideline evidence.",
+    "Sodium oxybate treats both sleepiness and cataplexy.",
+    "",
+    "The guideline evidence shows dextroamphetamine improving sleepiness and cataplexy."
+   ]
+  },
+  {
+   "id": "st-c-narcolepsy-rx-4",
+   "sec": "narcolepsy-rx",
+   "kind": "choice",
+   "stem": "Which drug, approved in the US in August 2026, is the first to act in place of the lost orexin?",
+   "options": [
+    "Oveporexton",
+    "Pitolisant",
+    "Solriamfetol",
+    "Armodafinil"
+   ],
+   "answer": 0,
+   "why": "Oveporexton was approved for adults with narcolepsy type 1.",
+   "whyNot": [
+    "",
+    "Pitolisant gained approval for cataplexy from age 6 in February 2026; it is not an orexin replacement.",
+    "Solriamfetol is in the 2021 guideline for sleepiness in adults with narcolepsy.",
+    "Armodafinil has a conditional recommendation in the 2021 guideline."
+   ]
+  },
+  {
+   "id": "st-c-narcolepsy-rx-5",
+   "sec": "narcolepsy-rx",
+   "kind": "choice",
+   "stem": "What does the AASM 2021 guideline say about SSRIs and SNRIs for cataplexy?",
+   "options": [
+    "Strong recommendation for adults with cataplexy",
+    "Too little evidence to recommend either way",
+    "Conditional recommendation for use in children",
+    "Recommendation against them because of rebound"
+   ],
+   "answer": 1,
+   "why": "The guideline found the evidence too thin to recommend for or against them, although using them is an old habit.",
+   "whyNot": [
+    "Strong recommendations went to drugs such as pitolisant and sodium oxybate.",
+    "",
+    "The conditional recommendations for children are modafinil and sodium oxybate.",
+    "Rebound is the reason not to stop an antidepressant suddenly; the guideline did not advise against them."
+   ]
+  },
+  {
+   "id": "st-c-osa-shift-1",
+   "sec": "osa-shift",
+   "kind": "recall",
+   "q": "A patient with sleep apnoea is still sleepy and asks for a wake drug. What should you ask first?",
+   "a": "**How many hours the mask is worn.** CPAP comes first and continues after a wake drug starts; better use may be the treatment."
+  },
+  {
+   "id": "st-c-osa-shift-2",
+   "sec": "osa-shift",
+   "kind": "choice",
+   "stem": "Before solriamfetol is started for sleepiness in sleep apnoea, how long should the airway have been treated?",
+   "options": [
+    "At least 1 week",
+    "At least 2 weeks",
+    "At least 3 months",
+    "At least 1 month"
+   ],
+   "answer": 3,
+   "why": "Treat the airway for at least 1 month first. The guide gives a starting dose of 37.5 mg and flags blood pressure.",
+   "whyNot": [
+    "One week is shorter than the interval given, which is at least 1 month.",
+    "Two weeks is shorter than the interval given, which is at least 1 month.",
+    "Three months is the minimum duration of symptoms for shift work disorder.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-osa-shift-3",
+   "sec": "osa-shift",
+   "kind": "choice",
+   "stem": "When is modafinil 200 mg or armodafinil 150 mg taken for shift work disorder?",
+   "options": [
+    "About 4 hours into the shift",
+    "On waking from the day sleep",
+    "About 1 hour before the shift",
+    "At the end of the night shift"
+   ],
+   "answer": 2,
+   "why": "Either drug is taken about 1 hour before the shift. Warn about the drive home.",
+   "whyNot": [
+    "The dose is timed ahead of the shift, not part way through it.",
+    "The timing is tied to the start of the shift: about 1 hour before it.",
+    "",
+    "A dose then would come after the work it is meant to cover."
+   ]
+  },
+  {
+   "id": "st-c-osa-shift-4",
+   "sec": "osa-shift",
+   "kind": "choice",
+   "stem": "Which drug for sleepiness in sleep apnoea is labelled in the European Union but off-label in the US?",
+   "options": [
+    "Modafinil",
+    "Pitolisant",
+    "Armodafinil",
+    "Solriamfetol"
+   ],
+   "answer": 1,
+   "why": "For sleep apnoea, pitolisant is EU-labelled and off-label in the US. Watch the QT interval and contraception.",
+   "whyNot": [
+    "Modafinil has a US label for adults with sleep apnoea.",
+    "",
+    "Armodafinil has a US label for adults with sleep apnoea.",
+    "Solriamfetol has a US label for adults with sleep apnoea."
+   ]
+  },
+  {
+   "id": "st-c-osa-shift-5",
+   "sec": "osa-shift",
+   "kind": "recall",
+   "q": "In idiopathic hypersomnia, which drug has a **strong** guideline recommendation?",
+   "a": "**Modafinil.** Methylphenidate, pitolisant, sodium oxybate and clarithromycin are conditional."
+  },
+  {
+   "id": "st-c-wake-compare-1",
+   "sec": "wake-compare",
+   "kind": "choice",
+   "stem": "A sleepy patient takes carbamazepine. Which wake drug should be avoided because carbamazepine lowers its levels?",
+   "options": [
+    "Oveporexton",
+    "Solriamfetol",
+    "Pitolisant",
+    "Caffeine"
+   ],
+   "answer": 0,
+   "why": "Carbamazepine drives oveporexton levels down; its main trap is CYP3A drugs.",
+   "whyNot": [
+    "",
+    "The main traps with solriamfetol are blood pressure and the kidneys.",
+    "The main traps with pitolisant are CYP2D6 and severe liver disease.",
+    "The main traps with caffeine are clozapine, lithium and fluvoxamine."
+   ]
+  },
+  {
+   "id": "st-c-wake-compare-2",
+   "sec": "wake-compare",
+   "kind": "choice",
+   "stem": "Which wake drug is contraindicated with an MAOI?",
+   "options": [
+    "Modafinil",
+    "Pitolisant",
+    "Solriamfetol",
+    "Oveporexton"
+   ],
+   "answer": 2,
+   "why": "Solriamfetol, a dopamine and noradrenaline reuptake drug, is contraindicated with MAOIs.",
+   "whyNot": [
+    "With an MAOI, modafinil is listed as needing caution.",
+    "No MAOI entry is listed for pitolisant, which is not proof of safety.",
+    "",
+    "No MAOI entry is listed for oveporexton, which is not proof of safety."
+   ]
+  },
+  {
+   "id": "st-c-wake-compare-3",
+   "sec": "wake-compare",
+   "kind": "choice",
+   "stem": "A patient has a long QT interval. Which wake drug does this rule out?",
+   "options": [
+    "Oveporexton",
+    "Solriamfetol",
+    "Modafinil",
+    "Pitolisant"
+   ],
+   "answer": 3,
+   "why": "Pitolisant prolongs the QT interval.",
+   "whyNot": [
+    "Oveporexton has no relevant effect on QT in the table.",
+    "QT is not listed for solriamfetol; its usual barrier is uncontrolled blood pressure.",
+    "QT is not listed for modafinil, which is not proof of safety.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-wake-compare-4",
+   "sec": "wake-compare",
+   "kind": "recall",
+   "q": "A woman wants to keep relying on the pill. With which wake drugs in the side-by-side comparison may hormonal contraception **fail**?",
+   "a": "**Modafinil or armodafinil**, and **pitolisant**"
+  },
+  {
+   "id": "st-c-wake-compare-5",
+   "sec": "wake-compare",
+   "kind": "recall",
+   "q": "Name the main target of each: pitolisant, oveporexton and caffeine.",
+   "a": "**Pitolisant:** H3 receptor; **oveporexton:** orexin receptor 2; **caffeine:** adenosine receptors"
+  },
+  {
+   "id": "st-c-special-1",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Under US label wording, which pair of drugs is **contraindicated** in pregnancy?",
+   "options": [
+    "Modafinil and viloxazine ER",
+    "Mazindol and phentermine",
+    "Methylphenidate and clonidine ER",
+    "Atomoxetine and solriamfetol"
+   ],
+   "answer": 1,
+   "why": "Mazindol and phentermine are contraindicated in pregnancy.",
+   "whyNot": [
+    "These sit in the group to use only if the benefit justifies the risk, though the UK regulator says modafinil should not be used.",
+    "",
+    "No drug-linked major birth defects are shown for these, which is not the same as no risk.",
+    "These have no or too few human data, with animal findings."
+   ]
+  },
+  {
+   "id": "st-c-special-2",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "What is the maximum daily dose of lisdexamfetamine when GFR is 15 to under 30?",
+   "options": [
+    "50 mg",
+    "70 mg",
+    "30 mg",
+    "15 mg"
+   ],
+   "answer": 0,
+   "why": "Lisdexamfetamine maximum: 70 mg; 50 mg at GFR 15 to under 30; 30 mg under 15.",
+   "whyNot": [
+    "",
+    "70 mg is the usual maximum, without severe kidney impairment.",
+    "30 mg is the maximum when GFR is under 15.",
+    "15 mg is the phentermine maximum at eGFR 15 to 29."
+   ]
+  },
+  {
+   "id": "st-c-special-3",
+   "sec": "special",
+   "kind": "recall",
+   "q": "How is atomoxetine adjusted in moderate and in severe liver disease (Child-Pugh B and C)?",
+   "a": "**Moderate (B):** 50% of the dose; **severe (C):** 25%"
+  },
+  {
+   "id": "st-c-special-4",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "In a CYP2D6 poor metaboliser starting atomoxetine, how does dosing differ?",
+   "options": [
+    "Half the start, then weekly steps",
+    "Double the start, with weekly steps",
+    "Lower maximum, with usual steps",
+    "Usual start, then 4 weeks between steps"
+   ],
+   "answer": 3,
+   "why": "Poor metabolisers take the usual atomoxetine start but wait 4 weeks between steps.",
+   "whyNot": [
+    "The starting dose is the usual one; it is the steps that slow down.",
+    "Poor metabolisers do not need more drug, and the steps are spaced further apart.",
+    "A lower maximum in poor metabolisers is the rule given for pitolisant.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-special-5",
+   "sec": "special",
+   "kind": "recall",
+   "q": "What does the guide say about long-acting stimulants under age 6, and why check the lowest labelled age by product?",
+   "a": "Long-acting stimulants are **not recommended under 6**. The lowest labelled age differs **by product**, not only by drug."
+  },
+  {
+   "id": "st-c-compare-1",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "In the 2018 network meta-analysis figures for children, which ADHD treatment had an effect against placebo of 1.02?",
+   "options": [
+    "Methylphenidate",
+    "Atomoxetine",
+    "Amphetamine",
+    "Viloxazine"
+   ],
+   "answer": 2,
+   "why": "Clinicians' ratings in children: amphetamine 1.02, methylphenidate 0.78, atomoxetine 0.56.",
+   "whyNot": [
+    "The figure for methylphenidate was 0.78.",
+    "The figure for atomoxetine was 0.56.",
+    "",
+    "Viloxazine was not in the 2018 analysis."
+   ]
+  },
+  {
+   "id": "st-c-compare-2",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "Which description fits lisdexamfetamine rather than dextroamphetamine in the classic exam pair?",
+   "options": [
+    "A tablet, liquid, capsule or patch",
+    "A prodrug, also for binge eating",
+    "A non-stimulant boxed for suicide",
+    "The longer-lasting half of a mixture"
+   ],
+   "answer": 1,
+   "why": "Lisdexamfetamine is the prodrug, taken once each morning and also used for binge eating.",
+   "whyNot": [
+    "These are the forms of dextroamphetamine, the active drug.",
+    "",
+    "That describes drugs such as atomoxetine and viloxazine.",
+    "That describes armodafinil in the pair with modafinil."
+   ]
+  },
+  {
+   "id": "st-c-compare-3",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "How does centanafadine's US label class it, and what are its schedule and boxed warnings?",
+   "a": "Labelled a **CNS stimulant** (the app files it with non-stimulants). **Schedule III**, boxed for **suicidal thoughts and abuse**."
+  },
+  {
+   "id": "st-c-compare-4",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "What separates guanfacine ER from clonidine ER in receptor action and sedation?",
+   "a": "**Guanfacine** acts at **alpha-2A**; **clonidine** acts at **all alpha-2 subtypes** and is **more sedating**."
+  },
+  {
+   "id": "st-c-compare-5",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "Whose blood levels does viloxazine chiefly raise or set, in the comparison with atomoxetine?",
+   "options": [
+    "Drugs handled by CYP1A2",
+    "Drugs handled by CYP2D6",
+    "Drugs handled by CYP3A4",
+    "Drugs cleared by the kidney"
+   ],
+   "answer": 0,
+   "why": "CYP2D6 decides atomoxetine's level, while viloxazine decides the level of CYP1A2 drugs.",
+   "whyNot": [
+    "",
+    "CYP2D6 is the enzyme that decides the level of atomoxetine itself.",
+    "CYP3A4 is the enzyme noted for guanfacine ER.",
+    "The comparison concerns liver enzymes: viloxazine acts on CYP1A2 drugs."
+   ]
+  },
+  {
+   "id": "st-c-cases-1",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "An 8-year-old on long-acting methylphenidate leaves his lunch and has slipped in height centile. What does NICE start with?",
+   "options": [
+    "A switch to another medicine",
+    "A planned break in school holidays",
+    "Food timing and calorie-rich food",
+    "Stopping medicine straight away"
+   ],
+   "answer": 2,
+   "why": "NICE starts with medicine with or after food, extra meals early or late, and calorie-rich food. Plot growth and look for other causes.",
+   "whyNot": [
+    "Changing the medicine is listed for weight loss that matters, not as the first step.",
+    "A break is suggested if height is clearly held back.",
+    "",
+    "The case does not advise stopping; school is going well and simple food measures come first."
+   ]
+  },
+  {
+   "id": "st-c-cases-2",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A 14-year-old, three weeks on atomoxetine, is irritable and wrote that she wished she were gone. What comes first?",
+   "options": [
+    "Raise the dose, as focus is unchanged",
+    "Taper slowly over several weeks",
+    "Review again after six weeks of use",
+    "Assess suicide risk now with a senior"
+   ],
+   "answer": 3,
+   "why": "Safety today, attention later: assess now with a senior, do not leave her alone, and consider stopping the drug.",
+   "whyNot": [
+    "Lack of effect at three weeks proves nothing, and safety comes before attention.",
+    "No taper is needed if atomoxetine is stopped.",
+    "Atomoxetine is slow to work, but a risk of suicide cannot wait.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-cases-3",
+   "sec": "cases",
+   "kind": "recall",
+   "q": "A student on immediate-release dextroamphetamine asks for an early refill for the second time. What does this suggest, and what do you ask?",
+   "a": "**Misuse or diversion** until shown otherwise. Ask without accusing: is he taking more, sharing, or being pressed to sell? Look for a substance use disorder."
+  },
+  {
+   "id": "st-c-cases-4",
+   "sec": "cases",
+   "kind": "recall",
+   "q": "A woman on modafinil and the combined pill is two weeks late. What are the immediate steps?",
+   "a": "**Hold modafinil** and do a **pregnancy test**. If positive, do not restart, and get senior and obstetric advice at once. The UK regulator says modafinil should not be used in pregnancy."
+  },
+  {
+   "id": "st-c-cases-5",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A 10-year-old runs out of clonidine ER and two days later has headache, agitation and very high blood pressure. What is this?",
+   "options": [
+    "Rebound hypertension",
+    "Serotonin syndrome",
+    "Stimulant overdose",
+    "Clonidine toxicity"
+   ],
+   "answer": 0,
+   "why": "A sudden stop causes rebound hypertension, an emergency. Call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "",
+    "The guide raises this as a danger for drugs such as stimulants taken with an MAOI.",
+    "The child ran out of clonidine; no stimulant was taken.",
+    "The problem is too little drug after a sudden stop, not too much."
+   ]
+  }
+ ]
+}

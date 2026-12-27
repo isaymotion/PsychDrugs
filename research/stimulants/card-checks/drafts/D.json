@@ -1,0 +1,623 @@
+{
+ "cls": "stimulants",
+ "cards": [
+  {
+   "id": "st-c-suicidality-1",
+   "sec": "suicidality",
+   "kind": "recall",
+   "q": "Which three ADHD drugs carry a boxed warning for suicidal thoughts?",
+   "a": "**Atomoxetine**, **viloxazine ER** and **centanafadine**"
+  },
+  {
+   "id": "st-c-suicidality-2",
+   "sec": "suicidality",
+   "kind": "recall",
+   "q": "With the drugs boxed for suicidal thoughts, when in treatment should you look hardest for them?",
+   "a": "In the **early weeks** and at **every dose change**"
+  },
+  {
+   "id": "st-c-suicidality-3",
+   "sec": "suicidality",
+   "kind": "choice",
+   "stem": "In the atomoxetine label trials in children and adolescents, when did the cases of suicidal thoughts or behaviour occur?",
+   "options": [
+    "In the first month",
+    "After six months",
+    "After stopping it",
+    "Evenly over a year"
+   ],
+   "answer": 0,
+   "why": "All the atomoxetine cases came in the first month, in children aged 6 to 12. The warning covers adolescents as well.",
+   "whyNot": [
+    "",
+    "The liver section, not these trials, notes that some injury began later than 120 days.",
+    "Withdrawal after long amphetamine use can bring depression with suicidal thoughts.",
+    "A yearly interval is what NICE uses for reviewing whether a drug is still needed."
+   ]
+  },
+  {
+   "id": "st-c-suicidality-4",
+   "sec": "suicidality",
+   "kind": "choice",
+   "stem": "What does the atomoxetine label want for a child or adolescent, as protection against suicidal behaviour?",
+   "options": [
+    "Weekly liver blood tests",
+    "Routine ECG each month",
+    "Daily observation at home",
+    "A school report each term"
+   ],
+   "answer": 2,
+   "why": "The label wants someone at home to watch every day. The family should be told what to look for and whom to call.",
+   "whyNot": [
+    "No routine liver tests are needed with atomoxetine; test when symptoms appear.",
+    "ECG with atomoxetine is named for overdose, not as monthly suicide monitoring.",
+    "",
+    "A teacher helps to measure symptoms when a drug is stopped."
+   ]
+  },
+  {
+   "id": "st-c-suicidality-5",
+   "sec": "suicidality",
+   "kind": "choice",
+   "stem": "A patient on viloxazine ER has a suicidal plan. Which statement about the response matches the guide?",
+   "options": [
+    "Stop the drug and review at the next visit",
+    "Lower the dose and ask the family to report",
+    "Wait to see whether sleep and mood settle",
+    "Keep them safe; stopping is not the whole plan"
+   ],
+   "answer": 3,
+   "why": "Keep the person safe and with someone, remove means, call for senior help, follow the hospital protocol, and ask whether the drug should be stopped.",
+   "whyNot": [
+    "Stopping should be considered, but safety and senior help are needed at once.",
+    "Dose changes are a time of extra risk, and a plan needs action at once.",
+    "Poor sleep and agitation are warning signs to act on, not to wait out.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-liver-skin-1",
+   "sec": "liver-skin",
+   "kind": "recall",
+   "q": "Atomoxetine causes jaundice. What happens to the drug, and in what period did most cases of liver injury begin?",
+   "a": "**Stop and never restart.** Most cases began **within 120 days**, some later."
+  },
+  {
+   "id": "st-c-liver-skin-2",
+   "sec": "liver-skin",
+   "kind": "choice",
+   "stem": "In which period of treatment does severe rash with modafinil or armodafinil mostly appear?",
+   "options": [
+    "Days 1 to 3",
+    "Weeks 1 to 5",
+    "Months 2 to 4",
+    "After one year"
+   ],
+   "answer": 1,
+   "why": "Severe rash such as Stevens-Johnson syndrome or DRESS comes mostly in weeks 1 to 5. Stop at the first sign of rash.",
+   "whyNot": [
+    "Serotonin syndrome usually appears within 24 hours of a drug change.",
+    "",
+    "Liver injury with atomoxetine mostly began within 120 days.",
+    "The NICE yearly review asks whether a drug is still needed."
+   ]
+  },
+  {
+   "id": "st-c-liver-skin-3",
+   "sec": "liver-skin",
+   "kind": "choice",
+   "stem": "A patient on oveporexton has muscle pain and dark urine. Which blood test does this picture point to?",
+   "options": [
+    "Creatine kinase",
+    "Liver enzymes",
+    "Serum potassium",
+    "Blood glucose"
+   ],
+   "answer": 0,
+   "why": "Creatine kinase above 5 times normal occurred in 11% on oveporexton against 5% on placebo.",
+   "whyNot": [
+    "",
+    "Liver tests are for symptoms of liver injury, such as jaundice with atomoxetine.",
+    "Potassium is watched with pitolisant and in caffeine overdose.",
+    "Glucose is followed in diabetes with phentermine or mazindol."
+   ]
+  },
+  {
+   "id": "st-c-liver-skin-4",
+   "sec": "liver-skin",
+   "kind": "choice",
+   "stem": "A patient on phentermine develops breathlessness and swollen legs. Which danger should you think of first?",
+   "options": [
+    "Raynaud phenomenon",
+    "Anaphylactic reaction",
+    "Pulmonary hypertension",
+    "Drug-induced long QT"
+   ],
+   "answer": 2,
+   "why": "With phentermine or mazindol, breathlessness and leg swelling mean possible pulmonary hypertension: stop the drug.",
+   "whyNot": [
+    "Raynaud causes cold, blue or sore fingers and toes.",
+    "Anaphylaxis shows as swelling of face or throat, hives or wheeze.",
+    "",
+    "Long QT is the named concern with pitolisant."
+   ]
+  },
+  {
+   "id": "st-c-liver-skin-5",
+   "sec": "liver-skin",
+   "kind": "recall",
+   "q": "When can priapism occur with methylphenidate, and what should boys be told?",
+   "a": "Not just at the start: **after a dose increase**, **during a break** or **after stopping**. Tell them beforehand, and that an erection over **4 hours** is an emergency."
+  },
+  {
+   "id": "st-c-alpha2-safety-1",
+   "sec": "alpha2-safety",
+   "kind": "recall",
+   "q": "What is the largest downward step for clonidine ER and for guanfacine ER, and how often may it be made?",
+   "a": "**Clonidine ER: 0.1 mg**; **guanfacine ER: 1 mg**; in each case **every 3 to 7 days** at most"
+  },
+  {
+   "id": "st-c-alpha2-safety-2",
+   "sec": "alpha2-safety",
+   "kind": "choice",
+   "stem": "A patient takes clonidine ER and a beta-blocker, and clonidine is to be tapered. What does the guide say?",
+   "options": [
+    "Taper the two drugs together, step by step",
+    "Stop the beta-blocker several days first",
+    "Stop clonidine first, then the beta-blocker",
+    "Raise the beta-blocker during the taper"
+   ],
+   "answer": 1,
+   "why": "Get senior advice. The beta-blocker is stopped several days before clonidine is tapered.",
+   "whyNot": [
+    "The two are not withdrawn together; senior advice is needed on the order.",
+    "",
+    "The order is the reverse: the beta-blocker goes before the clonidine taper.",
+    "Beta-blockers slow conduction too, and the label says to avoid the pairing."
+   ]
+  },
+  {
+   "id": "st-c-alpha2-safety-3",
+   "sec": "alpha2-safety",
+   "kind": "choice",
+   "stem": "A patient on guanfacine ER has missed two or more doses in a row. What does the guide say to consider?",
+   "options": [
+    "Taking the missed tablets",
+    "Stopping the drug for good",
+    "Skipping and carrying on",
+    "Building the dose up again"
+   ],
+   "answer": 3,
+   "why": "After 2 or more missed doses in a row with guanfacine ER, consider building the dose up again.",
+   "whyNot": [
+    "Sleepiness and low pressure come from too much drug; missed doses are not doubled up.",
+    "A run of missed doses is not itself a reason to stop permanently.",
+    "Skip and take the next on time is the advice given for clonidine ER.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-alpha2-safety-4",
+   "sec": "alpha2-safety",
+   "kind": "choice",
+   "stem": "According to the American neurology guideline on tics, who needs QT monitoring on guanfacine ER?",
+   "options": [
+    "Those with heart disease or a QT risk",
+    "Children before their first dose of it",
+    "Those who report sleepiness at school",
+    "Those who also take a stimulant drug"
+   ],
+   "answer": 0,
+   "why": "The guideline names heart disease, other QT-prolonging drugs or a family history of long QT.",
+   "whyNot": [
+    "",
+    "NICE asks for no ECG before guanfacine unless there is a cardiac reason.",
+    "Sleepiness is common and calls for care with school, bicycles and cars.",
+    "A stimulant taken as well can make rebound pressure larger."
+   ]
+  },
+  {
+   "id": "st-c-alpha2-safety-5",
+   "sec": "alpha2-safety",
+   "kind": "choice",
+   "stem": "Severe headache and confusion appear some days after a child's guanfacine tablets ran out. What is the first measurement?",
+   "options": [
+    "Blood glucose",
+    "Body temperature",
+    "Blood pressure",
+    "Oxygen saturation"
+   ],
+   "answer": 2,
+   "why": "Think of rebound hypertension: measure blood pressure, call for senior help and follow the hypertensive emergency protocol.",
+   "whyNot": [
+    "Glucose is checked in overdose, but the danger here is rebound.",
+    "Temperature matters in stimulant overdose and serotonin syndrome.",
+    "",
+    "Slow breathing is a concern in severe alpha-2 overdose, not rebound."
+   ]
+  },
+  {
+   "id": "st-c-pregnancy-1",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "For a woman on modafinil who relies on hormonal contraception, how long after stopping is other cover advised in the US and in the UK?",
+   "a": "**US: 1 month.** **UK: 2 months.** Other cover is also needed during treatment."
+  },
+  {
+   "id": "st-c-pregnancy-2",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "How does the UK regulator's advice on modafinil in pregnancy read?",
+   "options": [
+    "Weigh benefit against risk",
+    "Swap to armodafinil instead",
+    "Continue at a lower dose",
+    "It should not be used"
+   ],
+   "answer": 3,
+   "why": "The MHRA says modafinil should not be used in pregnancy. Armodafinil should not be used to get round this.",
+   "whyNot": [
+    "This is the softer wording of the US label.",
+    "Armodafinil is the R-form, and the cautious reading treats the two alike.",
+    "The guide reports no UK advice that a lower dose is acceptable.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-pregnancy-3",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "Large studies found no rise in malformations with amphetamines in early pregnancy. What do the labels still warn of?",
+   "options": [
+    "A rise of about 3 heart defects per 1,000",
+    "Preterm birth, low weight and withdrawal",
+    "Failure of the mother's contraceptive pill",
+    "Contraindication throughout the pregnancy"
+   ],
+   "answer": 1,
+   "why": "A lack of malformation signal is not a clean bill: premature birth, low birth weight and newborn withdrawal are still warned of.",
+   "whyNot": [
+    "That is the possible small rise reported for methylphenidate.",
+    "",
+    "Pill failure is warned of with modafinil, armodafinil and pitolisant.",
+    "Phentermine and mazindol are the ones contraindicated in pregnancy."
+   ]
+  },
+  {
+   "id": "st-c-pregnancy-4",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "Which drug's large studies of early pregnancy suggested a possible small rise in heart defects?",
+   "options": [
+    "Amphetamines",
+    "Atomoxetine",
+    "Methylphenidate",
+    "Guanfacine ER"
+   ],
+   "answer": 2,
+   "why": "Methylphenidate had a relative risk of 1.28 for heart defects, about 3 more per 1,000 exposed.",
+   "whyNot": [
+    "For amphetamines the heart figure was 0.96, with no rise in malformations.",
+    "No overall increase was found, and its heart result was uncertain.",
+    "",
+    "With guanfacine ER the guide notes no human milk data: watch for sedation and poor feeding."
+   ]
+  },
+  {
+   "id": "st-c-pregnancy-5",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "What must be said about contraception with pitolisant?",
+   "a": "Hormonal contraception **may fail**: use a **non-hormonal** method during treatment and for **at least 21 days** after."
+  },
+  {
+   "id": "st-c-overdose-1",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "Why can clonidine overdose be mistaken for opioid poisoning, and what is the limit of naloxone here?",
+   "a": "It gives **sleepiness, small pupils and slow breathing**. Naloxone may wake the patient **briefly**; if breathing fails, a tube is more reliable than repeated doses."
+  },
+  {
+   "id": "st-c-overdose-2",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Which drug class comes first for agitation and high pulse and pressure in stimulant overdose?",
+   "options": [
+    "Benzodiazepines",
+    "Beta-blockers",
+    "Antihistamines",
+    "Opioid blockers"
+   ],
+   "answer": 0,
+   "why": "Benzodiazepines come first for agitation, seizures, pulse and pressure, with active cooling.",
+   "whyNot": [
+    "",
+    "Sources differ on them, and the choice is left to a senior.",
+    "Cyproheptadine is an add-on in serotonin syndrome, not first-line here.",
+    "Naloxone is discussed for the sleepy picture of clonidine overdose."
+   ]
+  },
+  {
+   "id": "st-c-overdose-3",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "A drowsy child has swallowed guanfacine ER tablets and now looks stable. Why should discharge not be early?",
+   "options": [
+    "Liver injury can come late",
+    "Severe rash can come late",
+    "Low pressure can come late",
+    "Muscle damage can come late"
+   ],
+   "answer": 2,
+   "why": "The guanfacine ER label says to observe a drowsy child for up to 24 hours, because low pressure can come late.",
+   "whyNot": [
+    "Liver injury is the named danger with atomoxetine treatment.",
+    "Severe rash is the danger with modafinil and armodafinil.",
+    "",
+    "Muscle breakdown is a feature of stimulant overdose."
+   ]
+  },
+  {
+   "id": "st-c-overdose-4",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Which overdose is linked with headache, seizures and visual loss from posterior reversible encephalopathy?",
+   "options": [
+    "Atomoxetine",
+    "Guanfacine ER",
+    "Caffeine powder",
+    "Centanafadine"
+   ],
+   "answer": 3,
+   "why": "With centanafadine overdose, watch for headache, confusion, seizures and visual loss.",
+   "whyNot": [
+    "Atomoxetine gives sleepiness or agitation, fast pulse and dilated pupils.",
+    "Guanfacine gives deep but rousable sleep, small pupils and slow pulse.",
+    "Caffeine gives vomiting, arrhythmia, low potassium and seizures.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-overdose-5",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Seizures follow a large intake of caffeine powder. Which plan matches the guide?",
+   "options": [
+    "Phenytoin, not benzodiazepines",
+    "Benzodiazepines, not phenytoin",
+    "Naloxone, then watch breathing",
+    "Cyproheptadine, then cooling"
+   ],
+   "answer": 1,
+   "why": "Use benzodiazepines for the seizures, check ECG and potassium, and consider dialysis if severe.",
+   "whyNot": [
+    "This reverses the advice: phenytoin is the one to leave out.",
+    "",
+    "Naloxone belongs to the opioid-like picture of clonidine overdose.",
+    "Cyproheptadine is the named add-on for serotonin syndrome."
+   ]
+  },
+  {
+   "id": "st-c-stopping-1",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "What does NICE advise about reviewing whether ADHD medicine is still needed?",
+   "a": "Review **at least once a year**, and consider a **trial of stopping** or a lower dose when the balance is in doubt."
+  },
+  {
+   "id": "st-c-stopping-2",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "For which of these drugs does the label say that no taper is needed?",
+   "options": [
+    "Atomoxetine",
+    "Clonidine ER",
+    "Guanfacine ER",
+    "Caffeine"
+   ],
+   "answer": 0,
+   "why": "The atomoxetine label says that no taper is needed. The alpha-2 agonists must be tapered because of blood pressure.",
+   "whyNot": [
+    "",
+    "Clonidine ER is tapered by no more than 0.1 mg every 3 to 7 days.",
+    "Guanfacine ER is tapered by no more than 1 mg every 3 to 7 days.",
+    "Caffeine intake should be cut down gradually."
+   ]
+  },
+  {
+   "id": "st-c-stopping-3",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "A child's height is clearly affected by ADHD medicine. What does NICE suggest?",
+   "options": [
+    "Permanent end of treatment",
+    "A taper over 3 to 7 days",
+    "A break in school holidays",
+    "A yearly review and no change"
+   ],
+   "answer": 2,
+   "why": "NICE suggests a planned break over the school holidays if height is clearly affected.",
+   "whyNot": [
+    "A stop rather than a break is for harms such as psychosis or liver injury.",
+    "The 3 to 7 day steps apply to the alpha-2 agonists.",
+    "",
+    "A yearly review asks about need; clear growth effect calls for action."
+   ]
+  },
+  {
+   "id": "st-c-stopping-4",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "The first week after stopping a stimulant goes badly. What is the best reading?",
+   "options": [
+    "It proves the drug is still needed",
+    "Rebound or withdrawal could explain it",
+    "It shows the diagnosis was mistaken",
+    "It means a taper is required by label"
+   ],
+   "answer": 1,
+   "why": "Rebound or withdrawal can look like ADHD returning. Agree beforehand what to measure, who measures it and for how long.",
+   "whyNot": [
+    "A worse first week is not proof of need.",
+    "",
+    "Nothing about a bad first week speaks against the diagnosis.",
+    "No taper is stated for methylphenidate, and none is inferred from one bad week."
+   ]
+  },
+  {
+   "id": "st-c-stopping-5",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "What can follow a sudden stop of misused amphetamines, and what risk must you watch for?",
+   "a": "Withdrawal, usually **within 24 hours**, the worst settling in about a week; poor sleep can last longer, and **depression with suicidal thoughts** can follow."
+  },
+  {
+   "id": "st-c-before-1",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Which starting numbers should be written down before the first dose of an ADHD medicine?",
+   "a": "**Pulse, blood pressure, weight, height** (in a child) and a **scale score**"
+  },
+  {
+   "id": "st-c-before-2",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "What does the guide say about an ECG before starting a stimulant?",
+   "options": [
+    "As a routine test before the first dose",
+    "For children but not for adults, as routine",
+    "After the first dose increase, in everyone",
+    "If history or examination raises concern"
+   ],
+   "answer": 3,
+   "why": "No routine ECG: get one, or a cardiology opinion, if history or examination raises a heart concern.",
+   "whyNot": [
+    "No routine ECG is asked for before a stimulant.",
+    "The guide draws no age line for a routine ECG.",
+    "Pulse and pressure are followed; a routine ECG is not.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-before-3",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Which of these belongs to the checks before centanafadine but not to the general stimulant checks?",
+   "options": [
+    "Clozapine or olanzapine use",
+    "Heart history and examination",
+    "Tics in patient or family",
+    "Risk of the drug being misused"
+   ],
+   "answer": 0,
+   "why": "Centanafadine adds suicidal thoughts, pheochromocytoma, age and weight limits, clozapine or olanzapine and alcohol to the stimulant checks.",
+   "whyNot": [
+    "",
+    "This is part of the stimulant checks, which centanafadine also needs.",
+    "Tics are asked of everyone and are a stimulant check.",
+    "Misuse risk is one of the stimulant checks."
+   ]
+  },
+  {
+   "id": "st-c-before-4",
+   "sec": "before",
+   "kind": "recall",
+   "q": "What minimum age and body weight does the guide check before centanafadine?",
+   "a": "**Age 6 or more** and **at least 20 kg**"
+  },
+  {
+   "id": "st-c-before-5",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Which two drugs or dyes, easily forgotten as MAOIs, should you ask about before the first dose?",
+   "a": "**Linezolid** and **methylene blue**, within the last **14 days**"
+  },
+  {
+   "id": "st-c-interactions-1",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "Which SSRI pair raises atomoxetine exposure several-fold in extensive metabolisers?",
+   "options": [
+    "Sertraline and citalopram",
+    "Paroxetine and fluoxetine",
+    "Fluvoxamine and sertraline",
+    "Escitalopram and citalopram"
+   ],
+   "answer": 1,
+   "why": "Paroxetine raises exposure about 6.5-fold and fluoxetine 6 to 8-fold through CYP2D6.",
+   "whyNot": [
+    "These are not the pair named for the large CYP2D6 effect.",
+    "",
+    "Fluvoxamine is named for making caffeine accumulate.",
+    "Neither is named as raising atomoxetine exposure."
+   ]
+  },
+  {
+   "id": "st-c-interactions-2",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "Which of these is contraindicated with viloxazine ER because of CYP1A2 inhibition?",
+   "options": [
+    "Itraconazole",
+    "Triazolam",
+    "Carbamazepine",
+    "Tizanidine"
+   ],
+   "answer": 3,
+   "why": "Tizanidine is a flagged CYP1A2 substrate, along with theophylline, duloxetine and others.",
+   "whyNot": [
+    "Itraconazole is a strong CYP3A inhibitor, contraindicated with oveporexton.",
+    "Triazolam is a CYP3A substrate that modafinil can make less effective.",
+    "Carbamazepine is a CYP3A inducer to avoid with oveporexton.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-interactions-3",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient on guanfacine ER is started on a strong CYP3A4 inhibitor. What does the guide give for the guanfacine dose?",
+   "options": [
+    "Halve it",
+    "Double it",
+    "Keep it",
+    "Taper it"
+   ],
+   "answer": 0,
+   "why": "Strong or moderate CYP3A4 inhibitor: half dose. Strong or moderate inducer: consider up to double.",
+   "whyNot": [
+    "",
+    "Up to double is considered with a strong or moderate inducer.",
+    "Exposure rises with an inhibitor, so the dose does not stay the same.",
+    "Tapering is for coming off; this interaction calls for a set reduction."
+   ]
+  },
+  {
+   "id": "st-c-interactions-4",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "What do urine alkalinisers and acidifiers do to amphetamine levels?",
+   "a": "**Alkalinisers** (sodium bicarbonate) **raise** levels, so avoid them; **acidifiers** (ascorbic acid) **lower** them."
+  },
+  {
+   "id": "st-c-interactions-5",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "What is the guide's instruction for methylphenidate drugs and halogenated anaesthetics?",
+   "options": [
+    "Halve on the day of surgery",
+    "Stop two weeks before surgery",
+    "Omit on the day of surgery",
+    "Watch for movement side effects"
+   ],
+   "answer": 2,
+   "why": "Methylphenidate is not taken on the day of surgery with halogenated anaesthetics.",
+   "whyNot": [
+    "The label advice is not a dose reduction.",
+    "A 14-day gap is the rule for MAOIs.",
+    "",
+    "Extrapyramidal symptoms are the concern with risperidone."
+   ]
+  }
+ ]
+}

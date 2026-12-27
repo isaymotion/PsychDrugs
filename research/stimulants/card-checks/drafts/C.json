@@ -1,0 +1,570 @@
+{
+ "cls": "stimulants",
+ "cards": [
+  {
+   "id": "st-c-anorectics-1",
+   "sec": "anorectics",
+   "kind": "recall",
+   "q": "What body-weight thresholds do the phentermine label and the Japanese use of mazindol set for treating obesity?",
+   "a": "**Phentermine:** BMI 30 or higher, or 27 or higher with risk factors. **Mazindol:** BMI 35 or higher, or at least 70% above standard weight."
+  },
+  {
+   "id": "st-c-anorectics-2",
+   "sec": "anorectics",
+   "kind": "recall",
+   "q": "What limits how long mazindol is given in Japan, and when is it stopped early?",
+   "a": "**3 months at most**, and stop if there is **no effect after 1 month**."
+  },
+  {
+   "id": "st-c-anorectics-3",
+   "sec": "anorectics",
+   "kind": "choice",
+   "stem": "A man with obesity is already taking phentermine-topiramate ER. What does the guide say about adding plain phentermine?",
+   "options": [
+    "Add it once the effect fades",
+    "Do not add it to this product",
+    "Add it at half the usual dose",
+    "Add it for the first few weeks"
+   ],
+   "answer": 1,
+   "why": "The combination product already contains phentermine, so plain phentermine is never added to it.",
+   "whyNot": [
+    "When tolerance to phentermine develops, it is stopped and the dose is not raised.",
+    "",
+    "Halving applies to Lomaira tablets for people who do not need the full dose.",
+    "A few weeks is how long phentermine itself is labelled to be used for weight loss."
+   ]
+  },
+  {
+   "id": "st-c-anorectics-4",
+   "sec": "anorectics",
+   "kind": "choice",
+   "stem": "A patient on an SSRI shows you phentermine bought for antipsychotic weight gain. What does the phentermine label advise?",
+   "options": [
+    "A lower dose of the SSRI",
+    "Taking the two hours apart",
+    "Halving the phentermine",
+    "Against combining the two"
+   ],
+   "answer": 3,
+   "why": "The guide records that the phentermine label advises against combining it with SSRIs.",
+   "whyNot": [
+    "The guide gives no dose change for this pair; a 15 mg limit applies to phentermine in severe renal impairment.",
+    "Timing advice in the entry concerns breakfast, for example 1 to 2 hours after it.",
+    "Lomaira tablets can be halved for people who do not need the full dose.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-anorectics-5",
+   "sec": "anorectics",
+   "kind": "choice",
+   "stem": "Which statement about the standing of mazindol in the United States is correct?",
+   "options": [
+    "Sold as a schedule IV appetite drug",
+    "Withdrawn because of lung pressure",
+    "Sale stopped, not for safety reasons",
+    "Sold with a boxed misuse warning"
+   ],
+   "answer": 2,
+   "why": "US sale stopped in 1999, and not for safety or effectiveness. It is still sold in Japan.",
+   "whyNot": [
+    "Phentermine is the schedule IV appetite suppressant sold in the US.",
+    "Pulmonary hypertension is a grave risk of both drugs, but it was not why US sale stopped.",
+    "",
+    "Mazindol has no US box; its Japanese label opens with a dependence warning."
+   ]
+  },
+  {
+   "id": "st-c-other-shelves-1",
+   "sec": "other-shelves",
+   "kind": "recall",
+   "q": "NICE: what is needed before using an ADHD medicine that is outside its short list?",
+   "a": "**Advice from a tertiary ADHD service.**"
+  },
+  {
+   "id": "st-c-other-shelves-2",
+   "sec": "other-shelves",
+   "kind": "choice",
+   "stem": "A parent asks about desipramine for a child with ADHD. What is the main reason the guide gives against it in children?",
+   "options": [
+    "Sudden death has been reported",
+    "No short-term benefit was found",
+    "It has a boxed misuse warning",
+    "It is not sold in the US"
+   ],
+   "answer": 0,
+   "why": "Sudden death has been reported in children and it is not recommended for them, despite some short-term benefit. Overdose is especially dangerous.",
+   "whyNot": [
+    "",
+    "A Cochrane review did find short-term benefit, on low-quality evidence.",
+    "The misuse box in the borrowed-drug table belongs to sodium oxybate.",
+    "The drug described as not sold in the US is reboxetine."
+   ]
+  },
+  {
+   "id": "st-c-other-shelves-3",
+   "sec": "other-shelves",
+   "kind": "choice",
+   "stem": "An exam patient has adult ADHD and depression and wants to stop smoking. Which drug is the examiner likely to have in mind, and which risk should you name?",
+   "options": [
+    "Desipramine, with sudden death",
+    "Reboxetine, with weak evidence",
+    "Bupropion, with seizure risk",
+    "Sodium oxybate, with misuse"
+   ],
+   "answer": 2,
+   "why": "Bupropion is the expected answer, and the seizure risk should then be named. It is not FDA approved for ADHD.",
+   "whyNot": [
+    "Sudden death with desipramine is the concern reported in children with ADHD.",
+    "Reboxetine was studied for ADHD mostly without controls and is not sold in the US.",
+    "",
+    "Sodium oxybate is used for narcolepsy, with a box for breathing depression and misuse."
+   ]
+  },
+  {
+   "id": "st-c-other-shelves-4",
+   "sec": "other-shelves",
+   "kind": "choice",
+   "stem": "For cataplexy, what did the American sleep guideline say about venlafaxine, other SNRIs and SSRIs?",
+   "options": [
+    "Strong recommendation for use",
+    "No recommendation either way",
+    "Recommendation against use",
+    "Support from five case reports"
+   ],
+   "answer": 1,
+   "why": "It made no recommendation because there was too little evidence. Their use for cataplexy is off-label.",
+   "whyNot": [
+    "The strong recommendation in adults was for sodium oxybate.",
+    "",
+    "The guideline did not advise against them; it judged the evidence too thin.",
+    "Five case reports is the evidence listed for protriptyline."
+   ]
+  },
+  {
+   "id": "st-c-other-shelves-5",
+   "sec": "other-shelves",
+   "kind": "recall",
+   "q": "Which borrowed drug for narcolepsy carries a boxed warning, for what, and what must it never be taken with?",
+   "a": "**Sodium oxybate (GHB):** breathing depression and misuse; never with **alcohol or sedative hypnotics**."
+  },
+  {
+   "id": "st-c-boxed-1",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "What three things did the May 2023 FDA stimulant boxed warning ask prescribers to do?",
+   "a": "**Assess the risk** before prescribing, **teach** patient and family about safe storage and disposal, and **keep reassessing** during treatment."
+  },
+  {
+   "id": "st-c-boxed-2",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which drug's US boxed warning covers both suicidal thoughts and abuse, misuse and addiction?",
+   "options": [
+    "Centanafadine",
+    "Atomoxetine",
+    "Viloxazine ER",
+    "Lisdexamfetamine"
+   ],
+   "answer": 0,
+   "why": "Centanafadine carries both themes in its boxed warning.",
+   "whyNot": [
+    "",
+    "The atomoxetine box is about suicidal thoughts in children and adolescents.",
+    "The viloxazine ER box covers suicidal thoughts and behaviours.",
+    "The lisdexamfetamine box is about abuse, misuse and addiction."
+   ]
+  },
+  {
+   "id": "st-c-boxed-3",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which of these drugs has no US boxed warning but is barred in heart disease?",
+   "options": [
+    "Atomoxetine",
+    "Methamphetamine",
+    "Centanafadine",
+    "Phentermine"
+   ],
+   "answer": 3,
+   "why": "Phentermine has no box, yet it is contraindicated in heart disease.",
+   "whyNot": [
+    "Atomoxetine has a box, for suicidal thoughts in children and adolescents.",
+    "Methamphetamine has a box for abuse, misuse and addiction.",
+    "Centanafadine has a box covering suicidal thoughts and misuse.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-boxed-4",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which of these drugs carries a US boxed warning about suicidal thoughts?",
+   "options": [
+    "Solriamfetol",
+    "Modafinil",
+    "Viloxazine ER",
+    "Guanfacine ER"
+   ],
+   "answer": 2,
+   "why": "Viloxazine ER is boxed for suicidal thoughts and behaviours, seen at higher rates than with placebo in ADHD trials.",
+   "whyNot": [
+    "Solriamfetol has no box; it raises blood pressure.",
+    "Modafinil has no box; it can cause severe skin reactions.",
+    "",
+    "Guanfacine ER is among the drugs with no boxed warning listed."
+   ]
+  },
+  {
+   "id": "st-c-misuse-1",
+   "sec": "misuse",
+   "kind": "recall",
+   "q": "What does NICE say about immediate-release stimulants when there is a risk of misuse or diversion?",
+   "a": "**Do not offer** them, or forms that are easy to snort or inject; prefer a **once-daily long-acting** form."
+  },
+  {
+   "id": "st-c-misuse-2",
+   "sec": "misuse",
+   "kind": "recall",
+   "q": "Which three warning signs of stimulant misuse or diversion should a prescriber watch for?",
+   "a": "**Early refill requests, lost prescriptions,** and **doses above the plan**."
+  },
+  {
+   "id": "st-c-misuse-3",
+   "sec": "misuse",
+   "kind": "choice",
+   "stem": "Under US control, which of these drugs sits in schedule III?",
+   "options": [
+    "Methylphenidate",
+    "Centanafadine",
+    "Modafinil",
+    "Atomoxetine"
+   ],
+   "answer": 1,
+   "why": "Centanafadine is in schedule III.",
+   "whyNot": [
+    "Methylphenidate and the amphetamines are in schedule II, a stricter level.",
+    "",
+    "Modafinil is in schedule IV, with armodafinil, solriamfetol and others.",
+    "Atomoxetine is not a controlled substance."
+   ]
+  },
+  {
+   "id": "st-c-misuse-4",
+   "sec": "misuse",
+   "kind": "choice",
+   "stem": "A medical student says treating a child's ADHD with stimulants will make an addict. What is the best summary of the studies?",
+   "options": [
+    "They show a clearly higher risk",
+    "They prove that it protects",
+    "They show the drug is not misusable",
+    "They do not show that it does"
+   ],
+   "answer": 3,
+   "why": "Studies do not show that treatment leads to addiction, although the drug itself can still be misused.",
+   "whyNot": [
+    "Swedish registers found fewer serious drug problems, not more, although the strictest result was uncertain.",
+    "The strictest Swedish analysis was uncertain, and the MTA study found no protection by adolescence.",
+    "Stimulants can be misused; that is a separate question from whether treatment causes addiction.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-misuse-5",
+   "sec": "misuse",
+   "kind": "choice",
+   "stem": "According to the FDA, where do most people who use these drugs without a prescription get them?",
+   "options": [
+    "From friends or family",
+    "From street dealers",
+    "From online pharmacies",
+    "From several prescribers"
+   ],
+   "answer": 0,
+   "why": "About 56 to 80% get them from friends or family, usually free.",
+   "whyNot": [
+    "",
+    "Dealers are a danger because illegal pills may contain other dangerous drugs, but they are not the main source.",
+    "People are warned never to buy from unlicensed websites, but these are not the main source.",
+    "Early requests and lost prescriptions are warning signs, but this is not the main source named."
+   ]
+  },
+  {
+   "id": "st-c-heart-1",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "NICE: when are pulse and blood pressure checked during ADHD treatment, and what findings, seen twice, lead to a lower dose and referral?",
+   "a": "Before and after **every dose change** and **every 6 months**. Found twice: resting pulse **above 120**, arrhythmia, or systolic pressure **above the 95th percentile** or clearly risen."
+  },
+  {
+   "id": "st-c-heart-2",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "A patient develops chest pain on effort, fainting or a new irregular beat on a stimulant. What is the first step?",
+   "a": "**Hold the drug** and get a **prompt cardiac assessment**."
+  },
+  {
+   "id": "st-c-heart-3",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "Before a first stimulant dose, a child has no symptoms, a normal examination and no worrying family history. What does NICE say about an ECG?",
+   "options": [
+    "Required before the first dose",
+    "Required at every dose change",
+    "Not routine without a reason",
+    "Required every 6 months"
+   ],
+   "answer": 2,
+   "why": "NICE says a routine ECG is not needed without a reason. History, examination, pulse and pressure are still done.",
+   "whyNot": [
+    "NICE does not require one; further tests are tied to reasons or risk factors.",
+    "Pulse and blood pressure are what NICE checks around every dose change.",
+    "",
+    "Every 6 months is the NICE interval for pulse and blood pressure checks."
+   ]
+  },
+  {
+   "id": "st-c-heart-4",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "Which finding in the history leads NICE to ask for a cardiology opinion before starting an ADHD medicine?",
+   "options": [
+    "A past operation on the heart",
+    "A past history of motor tics",
+    "An MAOI stopped last month",
+    "A relative who died aged 70"
+   ],
+   "answer": 0,
+   "why": "Congenital heart disease or past heart surgery calls for a cardiology opinion first, as do a murmur, cardiac symptoms and certain family histories.",
+   "whyNot": [
+    "",
+    "Tics are asked about before starting, but they are not a reason for a cardiology opinion.",
+    "MAOI use in the last 14 days is the window asked about, and it is not a cardiology referral.",
+    "The family trigger is a first-degree relative dying under 40 in a way suggesting heart disease."
+   ]
+  },
+  {
+   "id": "st-c-heart-5",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "How did the Swedish study of 278,027 people differ from the earlier studies that found no clear rise in serious events?",
+   "options": [
+    "It randomised the patients",
+    "It counted years of use",
+    "It studied only older adults",
+    "It counted only sudden deaths"
+   ],
+   "answer": 1,
+   "why": "It counted years of use and any recorded heart or vessel disease, above all high blood pressure, with about 4% more for each year. It was observational.",
+   "whyNot": [
+    "All four large studies were observational, so none proves cause.",
+    "",
+    "The study of new users aged 66 and over was from Ontario.",
+    "Rare disasters during current use were what the earlier studies counted."
+   ]
+  },
+  {
+   "id": "st-c-psych-1",
+   "sec": "psych",
+   "kind": "recall",
+   "q": "A patient on an ADHD medicine has an acute psychotic or manic episode. How do the US labels and NICE differ?",
+   "a": "Labels say to **consider stopping**; NICE says **stop** the ADHD medicine and weigh a restart after recovery."
+  },
+  {
+   "id": "st-c-psych-2",
+   "sec": "psych",
+   "kind": "recall",
+   "q": "What should be screened for before starting an ADHD medicine, given the risk of psychosis or mania?",
+   "a": "**Bipolar disorder**, and the **family history**."
+  },
+  {
+   "id": "st-c-psych-3",
+   "sec": "psych",
+   "kind": "choice",
+   "stem": "In the insurance records study of people aged 13 to 25, how did new psychosis compare between the two stimulant families?",
+   "options": [
+    "More frequent on methylphenidate",
+    "About the same on each drug",
+    "Not seen with either drug",
+    "More frequent on amphetamine"
+   ],
+   "answer": 3,
+   "why": "New psychosis occurred in 0.21% on amphetamine and 0.10% on methylphenidate (hazard ratio 1.65). The data are observational.",
+   "whyNot": [
+    "The rate on methylphenidate was about half that on amphetamine.",
+    "The hazard ratio was 1.65, so the two rates were not alike.",
+    "Psychosis was uncommon but did occur with both drugs.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-psych-4",
+   "sec": "psych",
+   "kind": "choice",
+   "stem": "In the 2024 hospital study of first psychosis or mania, what was found about amphetamine dose?",
+   "options": [
+    "No link existed below 30 mg",
+    "Risk rose as the dose went up",
+    "The link did not vary with dose",
+    "Methylphenidate had a like link"
+   ],
+   "answer": 1,
+   "why": "The odds ratio was strongest, 5.28, above 30 mg a day of dextroamphetamine or its equivalent, and the link was still present at 15 mg or less (1.79).",
+   "whyNot": [
+    "A link was present even at 15 mg a day or less.",
+    "",
+    "The odds rose from 1.79 at low doses to 5.28 at high doses.",
+    "The study found no link with methylphenidate."
+   ]
+  },
+  {
+   "id": "st-c-psych-5",
+   "sec": "psych",
+   "kind": "choice",
+   "stem": "A child's tics worsen on a stimulant. What does NICE ask you to weigh first?",
+   "options": [
+    "Whether the drug is truly to blame",
+    "Whether to double the dose",
+    "Whether tics rule out treatment",
+    "Whether the labels are mistaken"
+   ],
+   "answer": 0,
+   "why": "Tics come and go by nature, so NICE asks whether the drug is really responsible and whether the harm outweighs the benefit. Then: lower dose, another drug or stopping.",
+   "whyNot": [
+    "",
+    "High-dose dextroamphetamine made tics worse in one small trial.",
+    "US labels ask you to check for tics; the guide describes dose changes or another drug, not a ban.",
+    "US labels warn of new or worse tics and ask you to check for them, even though trials disagree."
+   ]
+  },
+  {
+   "id": "st-c-growth-1",
+   "sec": "growth",
+   "kind": "recall",
+   "q": "What simple steps does NICE list first when a child loses weight on ADHD medication?",
+   "a": "Give the medicine **with or after food**, add a meal **early or late** in the day, and choose **calorie-rich** foods. Then consider a planned break or another drug."
+  },
+  {
+   "id": "st-c-growth-2",
+   "sec": "growth",
+   "kind": "recall",
+   "q": "How often does NICE ask for weight to be measured in a child on ADHD medication?",
+   "a": "**Up to age 10:** every 3 months. **Over 10:** at 3 and 6 months, then every 6 months. Plot on a growth chart."
+  },
+  {
+   "id": "st-c-growth-3",
+   "sec": "growth",
+   "kind": "choice",
+   "stem": "Why are extended-release stimulants not recommended under the age of 6 in the US?",
+   "options": [
+    "Poor absorption and no effect",
+    "Seizures and severe rashes",
+    "Higher exposure and weight loss",
+    "New tics and lasting anxiety"
+   ],
+   "answer": 2,
+   "why": "Children under 6 reach higher drug levels and lose more weight (FDA, June 2025).",
+   "whyNot": [
+    "The problem is the opposite of poor absorption: drug levels are higher.",
+    "Seizures are listed for some stimulants, but they are not the reason for this age limit.",
+    "",
+    "Tics are a label warning, but they are not the reason for this age limit."
+   ]
+  },
+  {
+   "id": "st-c-growth-4",
+   "sec": "growth",
+   "kind": "choice",
+   "stem": "A boy's height is clearly held back on a stimulant. What does NICE suggest?",
+   "options": [
+    "A higher and steadier daily dose",
+    "Waiting for a promised growth spurt",
+    "A switch to extended-release form",
+    "A break over the school holidays"
+   ],
+   "answer": 3,
+   "why": "NICE suggests a break over the school holidays to allow catch-up. Lost height should not be promised back.",
+   "whyNot": [
+    "Steady higher doses are linked with a larger effect on height.",
+    "The American guideline reports no catch-up spurt in the studies it cites.",
+    "Extended-release forms are a concern under age 6, and are not the step NICE gives for height.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-growth-5",
+   "sec": "growth",
+   "kind": "choice",
+   "stem": "How does the guide describe the effect of atomoxetine on a child's growth?",
+   "options": [
+    "No effect on growth at any stage",
+    "Slowing, with usual catch-up later",
+    "Lasting loss, with no catch-up seen",
+    "Faster growth in the first two years"
+   ],
+   "answer": 1,
+   "why": "Atomoxetine slows growth in the first one to two years, usually with catch-up by two to three years.",
+   "whyNot": [
+    "Atomoxetine does slow growth in the first one to two years.",
+    "",
+    "No catch-up spurt is what the American guideline reports for the stimulant studies it cites.",
+    "The first one to two years bring slower growth, not faster."
+   ]
+  },
+  {
+   "id": "st-c-sleep-effects-1",
+   "sec": "sleep-effects",
+   "kind": "recall",
+   "q": "A child is tearful for about an hour in the afternoon after a morning stimulant dose. What is this, and what may help?",
+   "a": "A wear-off **crash (rebound)**. A snack, a quiet hour, another release form, or a small late dose set by the prescriber."
+  },
+  {
+   "id": "st-c-sleep-effects-2",
+   "sec": "sleep-effects",
+   "kind": "choice",
+   "stem": "A boy on a stimulant lies awake until midnight because the drug is still active. Which change fits this?",
+   "options": [
+    "An earlier or lower dose",
+    "A small late booster dose",
+    "A longer-acting release form",
+    "A bedtime dose of zolpidem"
+   ],
+   "answer": 0,
+   "why": "If the drug is still active at bedtime, an earlier dose, a lower dose or a shorter form may help.",
+   "whyNot": [
+    "",
+    "A small late dose set by the prescriber is an option for the wear-off crash.",
+    "A drug still active at bedtime calls for a shorter form, not a longer one.",
+    "Zolpidem did not work in children and caused hallucinations in 7%."
+   ]
+  },
+  {
+   "id": "st-c-sleep-effects-3",
+   "sec": "sleep-effects",
+   "kind": "choice",
+   "stem": "What does NICE say about giving clonidine for sleep problems to a child with ADHD?",
+   "options": [
+    "First choice before behaviour work",
+    "Licensed for ages 6 to 17",
+    "Not without tertiary ADHD advice",
+    "Preferred over melatonin use"
+   ],
+   "answer": 2,
+   "why": "NICE says not to give it for sleep, an off-label use, without advice from a tertiary ADHD service.",
+   "whyNot": [
+    "Earlier guidance puts behavioural therapy first for insomnia.",
+    "The UK product licensed for ages 6 to 17 with ADHD is a melatonin, Slenyto.",
+    "",
+    "Melatonin brought sleep forward in two short trials; NICE does not prefer clonidine."
+   ]
+  },
+  {
+   "id": "st-c-sleep-effects-4",
+   "sec": "sleep-effects",
+   "kind": "recall",
+   "q": "Besides the medicine, what other causes of poor sleep are common in children with ADHD?",
+   "a": "**Late body clock, restless legs, worries at night,** and **no fixed bedtime**."
+  }
+ ]
+}

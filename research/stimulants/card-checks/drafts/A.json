@@ -1,0 +1,523 @@
+{
+ "cls": "stimulants",
+ "cards": [
+  {
+   "id": "st-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "In the US, which schedule holds the methylphenidates and amphetamines, and which schedule holds centanafadine?",
+   "a": "Methylphenidates and amphetamines: **schedule II**, the strictest class for a medicine. Centanafadine: **schedule III**."
+  },
+  {
+   "id": "st-c-what-2",
+   "sec": "what",
+   "kind": "recall",
+   "q": "Which ADHD non-stimulant does its US label nevertheless call a central nervous system stimulant?",
+   "a": "**Centanafadine**"
+  },
+  {
+   "id": "st-c-what-3",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "According to the guide, which of these drugs is NOT a controlled substance in the US?",
+   "options": [
+    "Modafinil",
+    "Phentermine",
+    "Pitolisant",
+    "Centanafadine"
+   ],
+   "answer": 2,
+   "why": "Pitolisant is not controlled, unlike several other wake agents.",
+   "whyNot": [
+    "Modafinil is a wake agent in schedule IV.",
+    "Phentermine is an appetite suppressant in schedule IV.",
+    "",
+    "Centanafadine is an ADHD non-stimulant placed in schedule III."
+   ]
+  },
+  {
+   "id": "st-c-what-4",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Besides ADHD, which US-labelled use does the guide give lisdexamfetamine in adults?",
+   "options": [
+    "Binge-eating disorder",
+    "Obesity, short term",
+    "Shift work sleepiness",
+    "Apnoea of prematurity"
+   ],
+   "answer": 0,
+   "why": "Lisdexamfetamine treats ADHD and also binge-eating disorder in adults.",
+   "whyNot": [
+    "",
+    "Short-term obesity treatment is the job of phentermine and mazindol.",
+    "Sleepiness from shift work belongs to some of the wake agents.",
+    "Apnoea of prematurity is a use of caffeine citrate."
+   ]
+  },
+  {
+   "id": "st-c-pfc-1",
+   "sec": "pfc",
+   "kind": "recall",
+   "q": "In Arnsten's model, what does a moderate amount of noradrenaline do, and a moderate amount of dopamine?",
+   "a": "Noradrenaline at **alpha-2A**: more signal (wanted inputs grow stronger). Dopamine at **D1**: less noise (unwanted inputs weaken)."
+  },
+  {
+   "id": "st-c-pfc-2",
+   "sec": "pfc",
+   "kind": "recall",
+   "q": "What shape is the link between noradrenaline and dopamine levels and prefrontal function, and what follows from it?",
+   "a": "An **inverted U**: too little (as in fatigue) or too much (as in heavy stress) both impair prefrontal networks, so more is not better."
+  },
+  {
+   "id": "st-c-pfc-3",
+   "sec": "pfc",
+   "kind": "choice",
+   "stem": "In the prefrontal model, too much noradrenaline reduces control by reaching which receptors?",
+   "options": [
+    "Alpha-2A receptors",
+    "Dopamine D1 receptors",
+    "Adenosine receptors",
+    "Alpha-1 receptors"
+   ],
+   "answer": 3,
+   "why": "At high levels noradrenaline reaches alpha-1 receptors, which bind it less tightly, and prefrontal control drops.",
+   "whyNot": [
+    "Moderate noradrenaline at alpha-2A strengthens wanted signals.",
+    "D1 is where dopamine acts to weaken unwanted inputs.",
+    "Adenosine receptors are what caffeine blocks.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-pfc-4",
+   "sec": "pfc",
+   "kind": "choice",
+   "stem": "A parent asks whether a good response to a stimulant proves that the child has ADHD. What does the guide say?",
+   "options": [
+    "It proves low dopamine levels",
+    "It does not prove the diagnosis",
+    "It confirms the diagnosis",
+    "It rules out other causes"
+   ],
+   "answer": 1,
+   "why": "The prefrontal account is a model, not a test.",
+   "whyNot": [
+    "No scan or blood level shows that a person has too little dopamine.",
+    "",
+    "The guide warns that the model is not a test and response is not proof.",
+    "The guide gives no such power to a treatment response."
+   ]
+  },
+  {
+   "id": "st-c-transporters-1",
+   "sec": "transporters",
+   "kind": "recall",
+   "q": "In one line each, how do methylphenidate and amphetamine differ at the nerve ending?",
+   "a": "Methylphenidate **blocks** DAT and NET. Amphetamine **blocks and releases**: it enters through DAT, blocks VMAT2 and drives DAT in reverse."
+  },
+  {
+   "id": "st-c-transporters-2",
+   "sec": "transporters",
+   "kind": "choice",
+   "stem": "Why can a drug that blocks only NET raise dopamine as well as noradrenaline in the prefrontal cortex?",
+   "options": [
+    "NET also clears dopamine there",
+    "It also reverses DAT in that area",
+    "It empties the dopamine vesicles",
+    "It strongly inhibits monoamine oxidase"
+   ],
+   "answer": 0,
+   "why": "Dopamine transporters are sparse in the prefrontal cortex, so NET clears dopamine too (shown in rats for atomoxetine).",
+   "whyNot": [
+    "",
+    "Running DAT in reverse is an action of amphetamine.",
+    "Emptying the stores is what amphetamine does, by blocking VMAT2.",
+    "Weak slowing of monoamine oxidase is a laboratory finding for amphetamine."
+   ]
+  },
+  {
+   "id": "st-c-transporters-3",
+   "sec": "transporters",
+   "kind": "choice",
+   "stem": "Which action belongs to amphetamine but not to methylphenidate?",
+   "options": [
+    "Blocking the DAT pump",
+    "Blocking the NET pump",
+    "Running DAT in reverse",
+    "Acting at 5-HT1A sites"
+   ],
+   "answer": 2,
+   "why": "Methylphenidate has little or no releasing action; amphetamine pushes dopamine out through DAT running backwards.",
+   "whyNot": [
+    "Both stimulant families block DAT.",
+    "Both stimulant families block NET.",
+    "",
+    "Action at 5-HT1A is a laboratory finding listed for methylphenidate."
+   ]
+  },
+  {
+   "id": "st-c-transporters-4",
+   "sec": "transporters",
+   "kind": "choice",
+   "stem": "What did the review of these mechanisms conclude about using them to choose a stimulant for a patient?",
+   "options": [
+    "Release should be preferred in most patients",
+    "Blockade should be preferred in most patients",
+    "The labels explain fully which to choose",
+    "No conclusive evidence they should decide"
+   ],
+   "answer": 3,
+   "why": "The mechanisms differ, but the evidence does not show they should decide which drug a patient gets.",
+   "whyNot": [
+    "The review did not rank release above blockade for patients.",
+    "The review did not rank blockade above release for patients.",
+    "Labels are modest: one says the exact way it helps in ADHD is unknown.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-delivery-1",
+   "sec": "delivery",
+   "kind": "recall",
+   "q": "Why do snorting or injecting methylphenidate carry more risk of a high than swallowing it, even when total dopamine rise is similar?",
+   "a": "**Speed**: a fast rise in dopamine gives a reliable high and switches on a network for \"this matters\"; a slow oral rise does so much less."
+  },
+  {
+   "id": "st-c-delivery-2",
+   "sec": "delivery",
+   "kind": "recall",
+   "q": "A child on a once-daily stimulant falls apart at 3 p.m. What question does the guide suggest, and what might the answer point to?",
+   "a": "Ask **\"at what hour does it stop working?\"** The child may have the right drug in the **wrong release form**."
+  },
+  {
+   "id": "st-c-delivery-3",
+   "sec": "delivery",
+   "kind": "choice",
+   "stem": "Which methylphenidate product is taken in the evening to work the next day?",
+   "options": [
+    "Focalin XR",
+    "Jornay PM",
+    "Ritalin LA",
+    "Concerta"
+   ],
+   "answer": 1,
+   "why": "Jornay PM is taken between 6:30 and 9:30 pm and hardly releases any drug in the first 10 hours.",
+   "whyNot": [
+    "Focalin XR is a two-step capsule with peaks at about 1.5 and 6.5 hours.",
+    "",
+    "Ritalin LA is a two-step capsule with two peaks about 4 hours apart.",
+    "Concerta is taken once each morning, peaking at about 6.8 hours for 18 mg."
+   ]
+  },
+  {
+   "id": "st-c-delivery-4",
+   "sec": "delivery",
+   "kind": "choice",
+   "stem": "Where is the prodrug lisdexamfetamine mainly turned into dextroamphetamine?",
+   "options": [
+    "In red blood cells",
+    "In the lower gut",
+    "In the liver by CYP2D6",
+    "In the skin under a patch"
+   ],
+   "answer": 0,
+   "why": "Lisdexamfetamine is converted mainly in red blood cells, with the active drug peaking at about 3.5 hours.",
+   "whyNot": [
+    "",
+    "The lower gut is where serdexmethylphenidate is mainly converted.",
+    "CYP2D6 is what mainly clears drugs such as atomoxetine.",
+    "Patches such as Xelstrym deliver dextroamphetamine through the skin."
+   ]
+  },
+  {
+   "id": "st-c-delivery-5",
+   "sec": "delivery",
+   "kind": "choice",
+   "stem": "A patch is being worn during hot weather. What does the guide say about heat?",
+   "options": [
+    "It lowers absorption",
+    "It delays absorption",
+    "It raises absorption",
+    "It has no real effect"
+   ],
+   "answer": 2,
+   "why": "Heat raises absorption from the methylphenidate and dextroamphetamine patches.",
+   "whyNot": [
+    "The guide states the opposite: heat increases uptake from a patch.",
+    "Delay is described for food with some oral forms, not heat on a patch.",
+    "",
+    "Heat is named on the patch row as a factor that changes uptake."
+   ]
+  },
+  {
+   "id": "st-c-nonstim-how-1",
+   "sec": "nonstim-how",
+   "kind": "recall",
+   "q": "How do guanfacine ER and clonidine ER differ in receptor selectivity and side effects?",
+   "a": "**Guanfacine ER:** selective for alpha-2A, thought to sedate less. **Clonidine ER:** alpha-2A, 2B, 2C and imidazoline sites; more sedation and a stronger fall in blood pressure."
+  },
+  {
+   "id": "st-c-nonstim-how-2",
+   "sec": "nonstim-how",
+   "kind": "recall",
+   "q": "What effect sizes does the American paediatric guideline give for stimulants and for non-stimulants in ADHD?",
+   "a": "Stimulants **about 1.0**; non-stimulants **about 0.7**"
+  },
+  {
+   "id": "st-c-nonstim-how-3",
+   "sec": "nonstim-how",
+   "kind": "choice",
+   "stem": "Which non-stimulant blocks the reuptake of noradrenaline, dopamine and serotonin?",
+   "options": [
+    "Atomoxetine",
+    "Viloxazine ER",
+    "Guanfacine ER",
+    "Centanafadine"
+   ],
+   "answer": 3,
+   "why": "Centanafadine blocks three transporters; it can be misused and is in schedule III.",
+   "whyNot": [
+    "Atomoxetine blocks the noradrenaline transporter selectively.",
+    "Viloxazine ER blocks NET, with partial agonism at 5-HT2C on the label.",
+    "Guanfacine ER is a selective alpha-2A agonist.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-nonstim-how-4",
+   "sec": "nonstim-how",
+   "kind": "choice",
+   "stem": "In practice, how does the guide say to treat viloxazine ER?",
+   "options": [
+    "As a serotonin drug that spares the liver",
+    "As a noradrenaline drug that hits CYP1A2",
+    "As a triple blocker with misuse potential",
+    "As an alpha-2 drug that lowers the pulse"
+   ],
+   "answer": 1,
+   "why": "Despite serotonin findings in a maker-funded laboratory study, treat it as a noradrenaline drug with a strong grip on CYP1A2.",
+   "whyNot": [
+    "The serotonin findings are partly a hypothesis, and it strongly inhibits CYP1A2.",
+    "",
+    "That description fits centanafadine.",
+    "Lowering pulse and pressure is what the alpha-2 agonists do."
+   ]
+  },
+  {
+   "id": "st-c-wake-how-1",
+   "sec": "wake-how",
+   "kind": "recall",
+   "q": "How does pitolisant raise wakefulness?",
+   "a": "It blocks the **H3 receptor**, the brake on histamine cells, so **more histamine** is released."
+  },
+  {
+   "id": "st-c-wake-how-2",
+   "sec": "wake-how",
+   "kind": "recall",
+   "q": "Why might a centrally acting H1 antihistamine matter in a patient taking pitolisant?",
+   "a": "It may **cancel part of the effect**, because it blocks a receptor that the extra histamine needs."
+  },
+  {
+   "id": "st-c-wake-how-3",
+   "sec": "wake-how",
+   "kind": "choice",
+   "stem": "Which wake drug replaces the signal that is lost in narcolepsy type 1?",
+   "options": [
+    "Oveporexton",
+    "Pitolisant",
+    "Solriamfetol",
+    "Armodafinil"
+   ],
+   "answer": 0,
+   "why": "Oveporexton switches on orexin receptor 2, standing in for the lost orexin signal.",
+   "whyNot": [
+    "",
+    "Pitolisant blocks H3 and so raises histamine release.",
+    "Solriamfetol probably blocks dopamine and noradrenaline reuptake.",
+    "Armodafinil binds the dopamine transporter."
+   ]
+  },
+  {
+   "id": "st-c-wake-how-4",
+   "sec": "wake-how",
+   "kind": "choice",
+   "stem": "A night worker says coffee \"removes\" his tiredness. Which explanation matches the guide?",
+   "options": [
+    "It breaks down the adenosine that built up",
+    "It switches on orexin receptors in the brain",
+    "It blocks adenosine, hiding sleep pressure",
+    "It blocks H3 receptors, releasing histamine"
+   ],
+   "answer": 2,
+   "why": "Caffeine blocks A1 and A2A adenosine receptors, so less of the built-up tiredness is felt.",
+   "whyNot": [
+    "Caffeine blocks the receptors; it does not remove sleep pressure.",
+    "Switching on orexin receptor 2 is the action of oveporexton.",
+    "",
+    "Blocking H3 is how pitolisant works."
+   ]
+  },
+  {
+   "id": "st-c-pk-1",
+   "sec": "pk",
+   "kind": "recall",
+   "q": "What does urine pH do to amphetamine levels?",
+   "a": "**Acid urine** speeds amphetamine out; **alkaline urine** keeps it in. Fruit juice and vitamin C lower the level; sodium bicarbonate raises it and is best avoided."
+  },
+  {
+   "id": "st-c-pk-2",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Atomoxetine has a half-life of about 5.2 hours. About what is it in a CYP2D6 poor metaboliser?",
+   "options": [
+    "7 hours",
+    "12.7 hours",
+    "41 hours",
+    "21.6 hours"
+   ],
+   "answer": 3,
+   "why": "Poor metabolisers have a half-life of about 21.6 hours; paroxetine and fluoxetine also change the level.",
+   "whyNot": [
+    "About 7 hours is the figure for viloxazine ER.",
+    "About 12.7 hours is the figure for clonidine ER.",
+    "Up to 41 hours is clonidine ER in severe kidney disease.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-pk-3",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Which wake agent leaves through the kidneys almost unchanged, so that kidney disease changes its level?",
+   "options": [
+    "Modafinil",
+    "Solriamfetol",
+    "Pitolisant",
+    "Oveporexton"
+   ],
+   "answer": 1,
+   "why": "Solriamfetol is excreted by the kidneys almost unchanged.",
+   "whyNot": [
+    "Modafinil is cleared by the liver and induces CYP3A.",
+    "",
+    "Pitolisant is cleared mainly by CYP2D6, less by CYP3A4.",
+    "Oveporexton is cleared by CYP3A4."
+   ]
+  },
+  {
+   "id": "st-c-pk-4",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Which of these drugs induces CYP3A and so lowers the levels of other drugs?",
+   "options": [
+    "Modafinil",
+    "Solriamfetol",
+    "Guanfacine ER",
+    "Viloxazine ER"
+   ],
+   "answer": 0,
+   "why": "Modafinil (and armodafinil) induce CYP3A, lowering other drugs.",
+   "whyNot": [
+    "",
+    "Solriamfetol leaves through the kidneys almost unchanged.",
+    "Guanfacine ER is a drug cleared by CYP3A4, so others change its level.",
+    "Viloxazine ER inhibits CYP1A2."
+   ]
+  },
+  {
+   "id": "st-c-pk-5",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Within how many days of an MAOI does the guide say centanafadine must never be given?",
+   "options": [
+    "7 days",
+    "21 days",
+    "14 days",
+    "28 days"
+   ],
+   "answer": 2,
+   "why": "Centanafadine is cleared by MAO-A: never with an MAOI, or within 14 days of one.",
+   "whyNot": [
+    "The interval the guide gives for centanafadine is longer than one week.",
+    "The guide gives a two-week window, not three weeks.",
+    "",
+    "The guide gives a two-week window, not four weeks."
+   ]
+  },
+  {
+   "id": "st-c-mph-1",
+   "sec": "mph",
+   "kind": "recall",
+   "q": "A patient is switching from racemic methylphenidate to dexmethylphenidate. What starting dose does the label give?",
+   "a": "**Half** the total daily dose of methylphenidate"
+  },
+  {
+   "id": "st-c-mph-2",
+   "sec": "mph",
+   "kind": "recall",
+   "q": "After how long without improvement, despite dose adjustment, do the methylphenidate labels say to stop?",
+   "a": "**A month**"
+  },
+  {
+   "id": "st-c-mph-3",
+   "sec": "mph",
+   "kind": "choice",
+   "stem": "A patient on a methylphenidate is due for surgery with a halogenated anaesthetic. What does the guide say?",
+   "options": [
+    "Give half the dose on the day of surgery",
+    "Stop the drug 14 days before the surgery",
+    "Give the usual dose and watch the pulse",
+    "Give no dose on the day of surgery"
+   ],
+   "answer": 3,
+   "why": "With halogenated anaesthetics, no dose is given on the day of surgery.",
+   "whyNot": [
+    "Halving is the rule for switching to dexmethylphenidate, not for surgery.",
+    "The 14-day interval applies to MAOIs.",
+    "The guide advises leaving the dose out when such an anaesthetic is planned.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-mph-4",
+   "sec": "mph",
+   "kind": "choice",
+   "stem": "A child stable on a methylphenidate also takes risperidone. What does the guide warn may follow a dose change in either drug?",
+   "options": [
+    "Serotonin toxicity",
+    "Extrapyramidal symptoms",
+    "Angle-closure glaucoma",
+    "Priapism and Raynaud"
+   ],
+   "answer": 1,
+   "why": "With risperidone, a dose change in either drug may bring on extrapyramidal symptoms.",
+   "whyNot": [
+    "The guide names a movement-related problem for this pair.",
+    "",
+    "Glaucoma is listed as a serious effect of methylphenidate itself.",
+    "These are serious effects of the stimulant, not the named risperidone warning."
+   ]
+  },
+  {
+   "id": "st-c-mph-5",
+   "sec": "mph",
+   "kind": "choice",
+   "stem": "A patient forgot the evening dose of Jornay PM and remembers it the next morning. What does the guide say?",
+   "options": [
+    "Take it at once",
+    "Take half of it",
+    "Skip that dose",
+    "Take it at midday"
+   ],
+   "answer": 2,
+   "why": "Jornay PM is taken in the evening to work next morning, so a dose forgotten until morning is skipped.",
+   "whyNot": [
+    "Jornay PM is an evening capsule; a morning catch-up is not advised.",
+    "Halving the dose is the rule when switching to dexmethylphenidate.",
+    "",
+    "The guide says a dose forgotten until morning is not taken later."
+   ]
+  }
+ ]
+}

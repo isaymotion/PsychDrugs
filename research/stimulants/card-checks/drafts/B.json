@@ -1,0 +1,544 @@
+{
+ "cls": "stimulants",
+ "cards": [
+  {
+   "id": "st-c-amph-1",
+   "sec": "amph",
+   "kind": "choice",
+   "stem": "Which amphetamine is a prodrug that is converted to its active form mainly in red blood cells?",
+   "options": [
+    "Lisdexamfetamine",
+    "Dextroamphetamine",
+    "Methamphetamine",
+    "Levoamphetamine"
+   ],
+   "answer": 0,
+   "why": "Lisdexamfetamine is split, mainly in red blood cells, into dextroamphetamine and l-lysine, with no cytochrome P450 step.",
+   "whyNot": [
+    "",
+    "Dextroamphetamine is the active form, given as tablets, liquid, capsules or a patch.",
+    "Methamphetamine is a 5 mg prescription tablet of the amphetamine family, for ADHD from age 6.",
+    "Levoamphetamine is the smaller part, about one in four, of mixed amphetamine salts."
+   ]
+  },
+  {
+   "id": "st-c-amph-2",
+   "sec": "amph",
+   "kind": "recall",
+   "q": "From what ages are the three mixed amphetamine salts products labelled for ADHD?",
+   "a": "Immediate-release from **3**, Adderall XR from **6**, Mydayis from **13** (US labels)"
+  },
+  {
+   "id": "st-c-amph-3",
+   "sec": "amph",
+   "kind": "choice",
+   "stem": "Lisdexamfetamine has a US label for ADHD. What else is it labelled for?",
+   "options": [
+    "Weight loss in adults",
+    "Binge eating in adults",
+    "Narcolepsy from age 6",
+    "Binge eating from age 12"
+   ],
+   "answer": 1,
+   "why": "It is labelled for moderate to severe binge-eating disorder in adults, and not for weight loss.",
+   "whyNot": [
+    "The guide says it is for binge-eating disorder and expressly not for weight loss.",
+    "",
+    "Dextroamphetamine and immediate-release mixed amphetamine salts are the ones labelled for narcolepsy.",
+    "The binge-eating label covers adults; age 6 and older is its ADHD range."
+   ]
+  },
+  {
+   "id": "st-c-amph-4",
+   "sec": "amph",
+   "kind": "recall",
+   "q": "Which points does the amphetamine family share that the guide says methylphenidate does not?",
+   "a": "**Serotonin syndrome** is listed, **CYP2D6 inhibitors** call for a lower start, **urine pH** moves the level, and **breastfeeding is not recommended**"
+  },
+  {
+   "id": "st-c-amph-5",
+   "sec": "amph",
+   "kind": "choice",
+   "stem": "A patient has severe kidney disease with a GFR under 15. What is the labelled maximum daily dose of lisdexamfetamine?",
+   "options": [
+    "50 mg",
+    "70 mg",
+    "30 mg",
+    "20 mg"
+   ],
+   "answer": 2,
+   "why": "The maximum is 70 mg, falling to 50 mg for GFR 15 to under 30 and 30 mg for GFR under 15.",
+   "whyNot": [
+    "50 mg is the maximum when GFR is 15 to under 30.",
+    "70 mg is the usual maximum, lowered in severe kidney disease.",
+    "",
+    "20 mg is the adult Adderall XR dose, not a lisdexamfetamine renal ceiling."
+   ]
+  },
+  {
+   "id": "st-c-mph-vs-amph-1",
+   "sec": "mph-vs-amph",
+   "kind": "recall",
+   "q": "Which stimulant family do NICE and the 2018 network meta-analysis point to first in children and in adults?",
+   "a": "**Children:** methylphenidate in both. **Adults:** NICE accepts lisdexamfetamine or methylphenidate; the 2018 analysis preferred **amphetamines**"
+  },
+  {
+   "id": "st-c-mph-vs-amph-2",
+   "sec": "mph-vs-amph",
+   "kind": "choice",
+   "stem": "A child has not responded to a first stimulant family. About what share of children does the American paediatric guideline say respond to only one of the two families?",
+   "options": [
+    "About 10%",
+    "About 20%",
+    "About 80%",
+    "About 40%"
+   ],
+   "answer": 3,
+   "why": "It says about 40% respond to both families and about 40% to only one, so the second family deserves a trial.",
+   "whyNot": [
+    "The guide gives no such figure; a second trial is advised because the share is much larger.",
+    "The guideline figure for responding to only one family is twice this.",
+    "About 40% respond to both and about 40% to one; the two groups together make about 80%.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-mph-vs-amph-3",
+   "sec": "mph-vs-amph",
+   "kind": "choice",
+   "stem": "In insurance records of patients aged 13 to 25, how did new psychosis compare between the two stimulant families?",
+   "options": [
+    "About twice as frequent on amphetamine",
+    "About twice as frequent on methylphenidate",
+    "About the same on each of the two families",
+    "About ten times as frequent on amphetamine"
+   ],
+   "answer": 0,
+   "why": "New psychosis was seen in 0.21% on amphetamine and 0.10% on methylphenidate.",
+   "whyNot": [
+    "",
+    "It is the reverse: methylphenidate had the lower figure, 0.10%.",
+    "The records showed 0.21% on one and 0.10% on the other, not equal rates.",
+    "The gap was about twofold: 0.21% against 0.10%."
+   ]
+  },
+  {
+   "id": "st-c-mph-vs-amph-4",
+   "sec": "mph-vs-amph",
+   "kind": "recall",
+   "q": "What can the 2018 network meta-analysis of ADHD medicines tell us about long-term treatment?",
+   "a": "**Nothing**: its conclusions are about the short term (about 12 weeks), as too few trials reached 26 or 52 weeks"
+  },
+  {
+   "id": "st-c-atomoxetine-1",
+   "sec": "atomoxetine",
+   "kind": "choice",
+   "stem": "How long must separate atomoxetine from an MAOI, according to the guide?",
+   "options": [
+    "2 hours",
+    "14 days",
+    "5 days",
+    "21 days"
+   ],
+   "answer": 1,
+   "why": "Atomoxetine is not given with MAOIs, with a 14-day interval.",
+   "whyNot": [
+    "Two hours is the no-alcohol period after a centanafadine dose.",
+    "",
+    "Five days is how long the patients in the clozapine study gave up caffeine.",
+    "The guide gives a shorter interval than this for atomoxetine and MAOIs."
+   ]
+  },
+  {
+   "id": "st-c-atomoxetine-2",
+   "sec": "atomoxetine",
+   "kind": "choice",
+   "stem": "A patient taking atomoxetine is started on paroxetine. What happens to the atomoxetine level?",
+   "options": [
+    "It falls by about half",
+    "It rises about 1.5-fold",
+    "It rises about 6.5-fold",
+    "It stays about the same"
+   ],
+   "answer": 2,
+   "why": "Paroxetine strongly inhibits CYP2D6, which clears atomoxetine, and raises the level about 6.5-fold.",
+   "whyNot": [
+    "Strong CYP2D6 inhibitors raise atomoxetine levels; they do not lower them.",
+    "The rise is far larger than this, about 6.5-fold with paroxetine.",
+    "",
+    "CYP2D6 decides the level, so a strong inhibitor changes it greatly."
+   ]
+  },
+  {
+   "id": "st-c-atomoxetine-3",
+   "sec": "atomoxetine",
+   "kind": "recall",
+   "q": "How is the atomoxetine dosing system chosen?",
+   "a": "By weight and age: children and adolescents **under 70 kg** are dosed per kg; those **70 kg or more**, and adults, take fixed doses"
+  },
+  {
+   "id": "st-c-atomoxetine-4",
+   "sec": "atomoxetine",
+   "kind": "choice",
+   "stem": "Which adult side effects of atomoxetine does the guide advise asking about, as patients may not mention them?",
+   "options": [
+    "Rash and muscle pain",
+    "Tics and finger colour change",
+    "Hair loss and hives",
+    "Erectile and urinary problems"
+   ],
+   "answer": 3,
+   "why": "Erectile dysfunction (8%) and trouble starting to pass urine (6%) may not be raised unless you ask.",
+   "whyNot": [
+    "Muscle pain is worth asking about with oveporexton, which raises creatine kinase.",
+    "These are listed for stimulants: new tics and Raynaud phenomenon.",
+    "Hair loss and hives are listed among methamphetamine's common effects.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-atomoxetine-5",
+   "sec": "atomoxetine",
+   "kind": "recall",
+   "q": "By the pooled open trials in children aged 6 to 11, how quickly does atomoxetine work?",
+   "a": "**Slowly**: half had a modest improvement by about 3.7 weeks; a larger one was reached by about 47% at 4 weeks and 76% at 12 weeks (no placebo group)"
+  },
+  {
+   "id": "st-c-newer-nonstim-1",
+   "sec": "newer-nonstim",
+   "kind": "choice",
+   "stem": "A patient taking viloxazine has an eGFR under 30. What is the maximum daily dose?",
+   "options": [
+    "200 mg",
+    "600 mg",
+    "400 mg",
+    "100 mg"
+   ],
+   "answer": 0,
+   "why": "With an eGFR under 30, the viloxazine maximum is 200 mg.",
+   "whyNot": [
+    "",
+    "600 mg is the usual adult maximum for viloxazine.",
+    "400 mg is the maximum for ages 6 to 17.",
+    "100 mg is the starting dose at ages 6 to 11."
+   ]
+  },
+  {
+   "id": "st-c-newer-nonstim-2",
+   "sec": "newer-nonstim",
+   "kind": "choice",
+   "stem": "What does centanafadine's boxed warning cover that viloxazine's does not?",
+   "options": [
+    "Severe liver injury",
+    "Abuse and addiction",
+    "Suicidal thoughts",
+    "Serious skin rash"
+   ],
+   "answer": 1,
+   "why": "Both warn of suicidal thoughts; centanafadine adds abuse, misuse and addiction, and is in schedule III.",
+   "whyNot": [
+    "Severe liver injury is a serious effect listed for atomoxetine.",
+    "",
+    "Suicidal thoughts appear in the boxed warnings of both drugs.",
+    "Stop-at-first-rash advice belongs to modafinil and armodafinil."
+   ]
+  },
+  {
+   "id": "st-c-newer-nonstim-3",
+   "sec": "newer-nonstim",
+   "kind": "recall",
+   "q": "What is the alcohol rule with centanafadine?",
+   "a": "**No alcohol** with the dose or for at least **2 hours** after it"
+  },
+  {
+   "id": "st-c-newer-nonstim-4",
+   "sec": "newer-nonstim",
+   "kind": "recall",
+   "q": "Which monoamines does viloxazine block the reuptake of, compared with centanafadine?",
+   "a": "**Viloxazine:** noradrenaline (it also acts at 5-HT2C). **Centanafadine:** noradrenaline, dopamine and serotonin"
+  },
+  {
+   "id": "st-c-alpha2-1",
+   "sec": "alpha2",
+   "kind": "choice",
+   "stem": "A child is to come off guanfacine ER. What is the labelled taper step?",
+   "options": [
+    "At most 0.1 mg every 3 to 7 days",
+    "At most 1 mg every 1 to 2 days",
+    "At most 1 mg every 3 to 7 days",
+    "No taper is needed at these doses"
+   ],
+   "answer": 2,
+   "why": "Guanfacine ER is tapered by no more than 1 mg every 3 to 7 days, because sudden stopping can cause rebound hypertension.",
+   "whyNot": [
+    "This is the taper step for clonidine ER, not guanfacine ER.",
+    "The step size is right but the interval is 3 to 7 days.",
+    "",
+    "Rebound hypertension follows sudden stopping, so a taper is required."
+   ]
+  },
+  {
+   "id": "st-c-alpha2-2",
+   "sec": "alpha2",
+   "kind": "recall",
+   "q": "How do clonidine ER and guanfacine ER differ in receptor action?",
+   "a": "**Clonidine ER:** alpha-2A, 2B and 2C. **Guanfacine ER:** selective for **alpha-2A**"
+  },
+  {
+   "id": "st-c-alpha2-3",
+   "sec": "alpha2",
+   "kind": "choice",
+   "stem": "Under NICE, what is needed before clonidine is used for ADHD in a child?",
+   "options": [
+    "A failed trial of guanfacine alone",
+    "Nothing beyond a routine prescription",
+    "A child aged at least 12 years",
+    "Advice from a tertiary ADHD service"
+   ],
+   "answer": 3,
+   "why": "NICE has clonidine only with advice from a specialist (tertiary) ADHD service; guanfacine is an option from age 5 after stimulants.",
+   "whyNot": [
+    "The guide gives specialist advice as the condition, not a failed guanfacine trial.",
+    "NICE places clonidine further down and asks for specialist input.",
+    "The guide sets no such age; 6 to 17 is the US label range.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-alpha2-4",
+   "sec": "alpha2",
+   "kind": "recall",
+   "q": "Can immediate-release clonidine or guanfacine tablets be swapped for the ER forms mg for mg?",
+   "a": "**No.** They are different products, labelled for high blood pressure and not for ADHD"
+  },
+  {
+   "id": "st-c-alpha2-5",
+   "sec": "alpha2",
+   "kind": "choice",
+   "stem": "Which of the two ER alpha-2 drugs should not be taken with a high-fat meal, and is affected by CYP3A4 drugs?",
+   "options": [
+    "Guanfacine ER",
+    "Clonidine ER",
+    "Viloxazine ER",
+    "Atomoxetine"
+   ],
+   "answer": 0,
+   "why": "Guanfacine ER interacts through CYP3A4 and should not be taken with a high-fat meal.",
+   "whyNot": [
+    "",
+    "Clonidine ER's listed cautions are other sedatives and drugs that slow the heart.",
+    "Viloxazine ER is not an alpha-2 drug; its issue is CYP1A2 inhibition.",
+    "Atomoxetine is not an alpha-2 drug; its level depends on CYP2D6."
+   ]
+  },
+  {
+   "id": "st-c-modafinils-1",
+   "sec": "modafinils",
+   "kind": "choice",
+   "stem": "According to the UK regulator, for how long after stopping modafinil is extra or other contraception needed?",
+   "options": [
+    "1 month",
+    "2 months",
+    "2 weeks",
+    "3 months"
+   ],
+   "answer": 1,
+   "why": "The UK regulator says 2 months after modafinil; US labels say 1 month.",
+   "whyNot": [
+    "One month after treatment is the figure on the US labels.",
+    "",
+    "The guide gives 14 days as the MAOI interval for atomoxetine, not this.",
+    "Neither the US labels nor the UK regulator gives a period this long."
+   ]
+  },
+  {
+   "id": "st-c-modafinils-2",
+   "sec": "modafinils",
+   "kind": "recall",
+   "q": "A patient on modafinil or armodafinil develops a rash. What is the first step?",
+   "a": "**Stop at the first sign of rash**: Stevens-Johnson syndrome and DRESS are rare but real"
+  },
+  {
+   "id": "st-c-modafinils-3",
+   "sec": "modafinils",
+   "kind": "choice",
+   "stem": "Why can hormonal contraception fail during modafinil or armodafinil treatment?",
+   "options": [
+    "The drugs inhibit CYP3A",
+    "The drugs induce CYP2C19",
+    "The drugs induce CYP3A",
+    "The drugs block gut uptake"
+   ],
+   "answer": 2,
+   "why": "Both speed up CYP3A, so extra or other contraception is needed during treatment and afterwards (1 month on US labels; 2 months for modafinil per the UK regulator).",
+   "whyNot": [
+    "Inhibition would raise levels; these drugs speed CYP3A up.",
+    "Their CYP2C19 effect can raise levels of drugs such as phenytoin.",
+    "",
+    "The guide gives enzyme induction as the reason, not absorption."
+   ]
+  },
+  {
+   "id": "st-c-modafinils-4",
+   "sec": "modafinils",
+   "kind": "recall",
+   "q": "What heart findings are reasons to avoid modafinil and armodafinil?",
+   "a": "**Left ventricular hypertrophy**, and **mitral valve prolapse** with earlier trouble on stimulants"
+  },
+  {
+   "id": "st-c-modafinils-5",
+   "sec": "modafinils",
+   "kind": "choice",
+   "stem": "Which change does the guide ask for when modafinil is used in severe liver disease?",
+   "options": [
+    "Keep the dose",
+    "Double the dose",
+    "Split the dose",
+    "Halve the dose"
+   ],
+   "answer": 3,
+   "why": "Modafinil is metabolised mainly in the liver, and the dose is halved in severe disease.",
+   "whyNot": [
+    "Severe liver disease does call for a change with modafinil.",
+    "Liver disease reduces clearance, so a higher dose would be the wrong way.",
+    "The guide asks for a lower total dose, not the same amount divided.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-newer-wake-1",
+   "sec": "newer-wake",
+   "kind": "choice",
+   "stem": "Which wake-promoting drug is not a controlled drug, treats cataplexy and calls for watching the QT interval?",
+   "options": [
+    "Pitolisant",
+    "Solriamfetol",
+    "Oveporexton",
+    "Armodafinil"
+   ],
+   "answer": 0,
+   "why": "Pitolisant, an H3 receptor antagonist/inverse agonist, is non-controlled and prolongs QT.",
+   "whyNot": [
+    "",
+    "Solriamfetol is schedule IV and its trap is blood pressure.",
+    "Oveporexton is schedule IV, with CYP3A interactions, insomnia and urinary frequency.",
+    "Armodafinil is labelled for sleepiness; watch for rash and failed contraception."
+   ]
+  },
+  {
+   "id": "st-c-newer-wake-2",
+   "sec": "newer-wake",
+   "kind": "choice",
+   "stem": "Which of these drugs must not be given with an MAOI and needs blood pressure watched, being a dopamine and noradrenaline reuptake drug?",
+   "options": [
+    "Pitolisant",
+    "Solriamfetol",
+    "Oveporexton",
+    "Modafinil"
+   ],
+   "answer": 1,
+   "why": "Solriamfetol is never combined with an MAOI and raises blood pressure and heart rate in a dose-related way.",
+   "whyNot": [
+    "Pitolisant acts at the histamine H3 receptor, and its trap is the QT interval.",
+    "",
+    "Oveporexton is an orexin receptor 2 agonist, not a reuptake blocker.",
+    "Modafinil's headline warnings are rash, contraception, mind and heart."
+   ]
+  },
+  {
+   "id": "st-c-newer-wake-3",
+   "sec": "newer-wake",
+   "kind": "recall",
+   "q": "What is oveporexton's mechanism and labelled use?",
+   "a": "An **orexin receptor 2 agonist**, for **narcolepsy type 1** (with cataplexy) in adults"
+  },
+  {
+   "id": "st-c-newer-wake-4",
+   "sec": "newer-wake",
+   "kind": "recall",
+   "q": "Which two side effects affect more than half of patients on oveporexton?",
+   "a": "**Insomnia** and **urinary frequency**"
+  },
+  {
+   "id": "st-c-newer-wake-5",
+   "sec": "newer-wake",
+   "kind": "choice",
+   "stem": "A patient with narcolepsy has severe liver disease. What does the US labelling in the guide say about pitolisant?",
+   "options": [
+    "No change is needed",
+    "The dose is halved",
+    "It is contraindicated",
+    "It is the preferred drug"
+   ],
+   "answer": 2,
+   "why": "Pitolisant is contraindicated in severe liver disease.",
+   "whyNot": [
+    "Severe liver disease is a contraindication for pitolisant.",
+    "Halving in severe liver disease is the advice for modafinil.",
+    "",
+    "The guide lists severe liver disease as a contraindication, not a reason to choose it."
+   ]
+  },
+  {
+   "id": "st-c-caffeine-1",
+   "sec": "caffeine",
+   "kind": "choice",
+   "stem": "A newly admitted patient has headache and irritability on the second day, with no coffee on the ward. Before blaming caffeine withdrawal, what should be checked?",
+   "options": [
+    "Response to a new sleeping tablet",
+    "A serum caffeine level on admission",
+    "Stimulant intoxication and nothing else",
+    "Sedative withdrawal and medical causes"
+   ],
+   "answer": 3,
+   "why": "Think of caffeine before adding a drug, but after checking for alcohol or sedative withdrawal and medical causes.",
+   "whyNot": [
+    "The guide warns against adding a drug first.",
+    "The guide asks for other causes to be excluded and gives no blood test.",
+    "The picture to exclude is alcohol or sedative withdrawal and medical illness.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-caffeine-2",
+   "sec": "caffeine",
+   "kind": "recall",
+   "q": "Within what time of stopping or cutting daily caffeine does DSM-5 withdrawal begin, and how many symptoms are needed?",
+   "a": "Within **24 hours**, with **3 or more** of headache, fatigue, low or irritable mood, poor concentration, flu-like symptoms"
+  },
+  {
+   "id": "st-c-caffeine-3",
+   "sec": "caffeine",
+   "kind": "choice",
+   "stem": "Which drug greatly lengthens the half-life of caffeine, from about 5 hours to about 56?",
+   "options": [
+    "Fluvoxamine",
+    "Clozapine",
+    "Lithium",
+    "Paroxetine"
+   ],
+   "answer": 0,
+   "why": "Fluvoxamine stretches caffeine's half-life from about 5 to 56 hours.",
+   "whyNot": [
+    "",
+    "The effect runs the other way: caffeine raises clozapine levels.",
+    "Cutting caffeine sharply can raise lithium levels.",
+    "Paroxetine is noted for raising atomoxetine levels through CYP2D6."
+   ]
+  },
+  {
+   "id": "st-c-caffeine-4",
+   "sec": "caffeine",
+   "kind": "recall",
+   "q": "A patient on clozapine gives up caffeine, and another on lithium cuts it sharply. What can happen to each level?",
+   "a": "**Clozapine falls** (caffeine raises it); **lithium can rise**"
+  },
+  {
+   "id": "st-c-caffeine-5",
+   "sec": "caffeine",
+   "kind": "recall",
+   "q": "What daily caffeine limit does the European Food Safety Authority advise in pregnancy?",
+   "a": "**No more than 200 mg** a day"
+  }
+ ]
+}
