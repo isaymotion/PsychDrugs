@@ -21000,6 +21000,3282 @@ window.PD_LEARN = {
      }
     ]
    }
+  },
+  "stimulants": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "rxActs": true,
+   "boxed": {
+    "sharedLabel": "No shared box",
+    "shared": "There is **no box for the whole class**. 10 of the 20 drugs here have a US boxed warning, and not all of them say the same thing. **No box does not mean no serious risk**: phentermine, solriamfetol, modafinil and others with no box still have contraindications or serious warnings, and mazindol is not sold in the US; its Japanese label opens with a dependence warning.",
+    "exceptions": [
+     {
+      "drugs": [
+       "methylphenidate",
+       "dexmethylphenidate",
+       "serdexmethylphenidate",
+       "amphetamine",
+       "dextroamphetamine",
+       "lisdexamfetamine",
+       "methamphetamine"
+      ],
+      "text": "**Abuse, misuse and addiction**: high potential for abuse and misuse. Misuse can cause **overdose and death**, with more risk at higher doses or if snorted or injected. Assess risk before prescribing and keep reassessing."
+     },
+     {
+      "drugs": [
+       "centanafadine"
+      ],
+      "text": "Two warnings: **suicidal thoughts and behaviour** (more frequent than with placebo in children aged 6 to 12 in a 6-week study), and **abuse, misuse and addiction**, which can lead to overdose and death."
+     },
+     {
+      "drugs": [
+       "atomoxetine"
+      ],
+      "text": "**Suicidal thoughts in children and adolescents**: monitor closely, especially at the start or with a dose change."
+     },
+     {
+      "drugs": [
+       "viloxazine"
+      ],
+      "text": "**Suicidal thoughts and behaviours**: higher rates than with placebo in ADHD trials. Monitor closely."
+     }
+    ],
+    "none": [
+     "armodafinil",
+     "caffeine",
+     "clonidine-er",
+     "guanfacine-er",
+     "mazindol",
+     "modafinil",
+     "oveporexton",
+     "phentermine",
+     "pitolisant",
+     "solriamfetol"
+    ],
+    "sources": [
+     {
+      "label": "Ritalin tablets (Sandoz/Novartis), DailyMed, revised 2/2025",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6fb2750-cdab-4749-ba0d-7534840a5892"
+     },
+     {
+      "label": "FOCALIN XR label, DailyMed (revised 9/2025)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a1da905-42a0-4748-9c39-67eca45deccc"
+     },
+     {
+      "label": "Azstarys label (revised 9/2025), DailyMed",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663"
+     },
+     {
+      "label": "Mixed amphetamine salts tablets (generic IR) label, DailyMed (revised 07/2026)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acd27181-a3f3-4c38-85d8-029a4a82e7c2"
+     },
+     {
+      "label": "DEXEDRINE Spansule label, DailyMed (updated 9/2025)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc717b9b-22ea-4c60-a1d4-ee38a40bce78"
+     },
+     {
+      "label": "VYVANSE prescribing information, FDA (revised 09/2025)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf"
+     },
+     {
+      "label": "Methamphetamine hydrochloride tablets label (Hikma, revised 9/2024), FDALabel",
+      "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc"
+     },
+     {
+      "label": "Strattera prescribing information (Lilly, FDA label PDF, revised 6/2026)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021411s053lbl.pdf"
+     },
+     {
+      "label": "Simtriyo prescribing information, Otsuka (revised 10/2026)",
+      "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf"
+     },
+     {
+      "label": "QELBREE prescribing information, Supernus (revised 1/2025)",
+      "url": "https://www.supernus.com/sites/default/files/Qelbree-Prescribing-Info.pdf"
+     }
+    ]
+   },
+   "mustKnow": [
+    {
+     "id": "st-mk-01",
+     "title": "The stimulant boxed warning",
+     "text": "Methylphenidate and amphetamine drugs carry a box for {{abuse, misuse and addiction}}. Misuse can cause {{overdose and death}}. Risk is higher with higher doses and with {{snorting or injection}}. Assess risk {{before prescribing}}, teach safe {{storage and disposal}}, and keep {{reassessing}}. Centanafadine carries an abuse box too.",
+     "drugs": [
+      "methylphenidate",
+      "dexmethylphenidate",
+      "serdexmethylphenidate",
+      "amphetamine",
+      "dextroamphetamine",
+      "lisdexamfetamine",
+      "methamphetamine",
+      "centanafadine"
+     ],
+     "sources": [
+      {
+       "label": "Ritalin tablets (Sandoz/Novartis), DailyMed, revised 2/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6fb2750-cdab-4749-ba0d-7534840a5892"
+      },
+      {
+       "label": "FOCALIN XR label, DailyMed (revised 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a1da905-42a0-4748-9c39-67eca45deccc"
+      },
+      {
+       "label": "Azstarys label (revised 9/2025), DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663"
+      },
+      {
+       "label": "Mixed amphetamine salts tablets (generic IR) label, DailyMed (revised 07/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acd27181-a3f3-4c38-85d8-029a4a82e7c2"
+      },
+      {
+       "label": "DEXEDRINE Spansule label, DailyMed (updated 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc717b9b-22ea-4c60-a1d4-ee38a40bce78"
+      },
+      {
+       "label": "VYVANSE prescribing information, FDA (revised 09/2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf"
+      },
+      {
+       "label": "Methamphetamine hydrochloride tablets label (Hikma, revised 9/2024), FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc"
+      },
+      {
+       "label": "Simtriyo prescribing information, Otsuka (revised 10/2026)",
+       "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf"
+      }
+     ]
+    },
+    {
+     "id": "st-mk-02",
+     "title": "Heart and blood pressure",
+     "text": "Stimulant entries ask before starting about cardiac history, family {{sudden death}} or ventricular arrhythmia, and an exam. Average rises: about {{2 to 4 mm Hg}} and {{3 to 6 bpm}}, some much more; follow both. Deaths are reported with {{serious heart disease}}. Dexmethylphenidate, lisdexamfetamine and centanafadine say {{avoid}} them with structural heart abnormality, cardiomyopathy, serious arrhythmia or coronary disease. Some methamphetamine labels contraindicate symptomatic heart disease, moderate to severe hypertension, glaucoma, hyperthyroidism, agitated states and past drug abuse; generic immediate-release amphetamine adds {{pheochromocytoma}}. Atomoxetine and viloxazine also raise pulse or pressure; atomoxetine is contraindicated in severe cardiac or vascular disorders.",
+     "drugs": [
+      "methylphenidate",
+      "dexmethylphenidate",
+      "serdexmethylphenidate",
+      "amphetamine",
+      "dextroamphetamine",
+      "lisdexamfetamine",
+      "methamphetamine",
+      "centanafadine",
+      "atomoxetine",
+      "viloxazine"
+     ],
+     "sources": [
+      {
+       "label": "Ritalin tablets (Sandoz/Novartis), DailyMed, revised 2/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6fb2750-cdab-4749-ba0d-7534840a5892"
+      },
+      {
+       "label": "FOCALIN XR label, DailyMed (revised 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a1da905-42a0-4748-9c39-67eca45deccc"
+      },
+      {
+       "label": "Azstarys label (revised 9/2025), DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663"
+      },
+      {
+       "label": "Mixed amphetamine salts tablets (generic IR) label, DailyMed (revised 07/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acd27181-a3f3-4c38-85d8-029a4a82e7c2"
+      },
+      {
+       "label": "DEXEDRINE Spansule label, DailyMed (updated 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc717b9b-22ea-4c60-a1d4-ee38a40bce78"
+      },
+      {
+       "label": "VYVANSE prescribing information, FDA (revised 09/2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf"
+      },
+      {
+       "label": "Methamphetamine hydrochloride tablets label (Hikma, revised 9/2024), FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc"
+      },
+      {
+       "label": "Simtriyo prescribing information, Otsuka (revised 10/2026)",
+       "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf"
+      },
+      {
+       "label": "Strattera prescribing information (Lilly, FDA label PDF, revised 6/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021411s053lbl.pdf"
+      },
+      {
+       "label": "QELBREE prescribing information, Supernus (revised 1/2025)",
+       "url": "https://www.supernus.com/sites/default/files/Qelbree-Prescribing-Info.pdf"
+      }
+     ]
+    },
+    {
+     "id": "st-mk-03",
+     "title": "Mind, tics and growth",
+     "text": "Stimulants can cause new or worse {{psychosis or mania}} and worsen {{tics}} and Tourette syndrome. Atomoxetine lists psychosis, mania, {{aggression}} and hostility; centanafadine psychosis, mania and tics; viloxazine mania. Screen for {{bipolar disorder}} before atomoxetine or viloxazine. Children lose appetite and growth: with Concerta about {{2 cm}} and 2.7 kg less over 3 years. Follow height and weight. Extended-release stimulants are not recommended under {{6}}. Ritalin tablets and methamphetamine are not established then either; centanafadine is not for under 6 or under 20 kg.",
+     "drugs": [
+      "methylphenidate",
+      "dexmethylphenidate",
+      "serdexmethylphenidate",
+      "amphetamine",
+      "dextroamphetamine",
+      "lisdexamfetamine",
+      "methamphetamine",
+      "atomoxetine",
+      "centanafadine",
+      "viloxazine"
+     ],
+     "sources": [
+      {
+       "label": "Ritalin tablets (Sandoz/Novartis), DailyMed, revised 2/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6fb2750-cdab-4749-ba0d-7534840a5892"
+      },
+      {
+       "label": "FOCALIN XR label, DailyMed (revised 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a1da905-42a0-4748-9c39-67eca45deccc"
+      },
+      {
+       "label": "Azstarys label (revised 9/2025), DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663"
+      },
+      {
+       "label": "Mixed amphetamine salts tablets (generic IR) label, DailyMed (revised 07/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acd27181-a3f3-4c38-85d8-029a4a82e7c2"
+      },
+      {
+       "label": "DEXEDRINE Spansule label, DailyMed (updated 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc717b9b-22ea-4c60-a1d4-ee38a40bce78"
+      },
+      {
+       "label": "VYVANSE prescribing information, FDA (revised 09/2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf"
+      },
+      {
+       "label": "Methamphetamine hydrochloride tablets label (Hikma, revised 9/2024), FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc"
+      },
+      {
+       "label": "Strattera prescribing information (Lilly, FDA label PDF, revised 6/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021411s053lbl.pdf"
+      },
+      {
+       "label": "Simtriyo prescribing information, Otsuka (revised 10/2026)",
+       "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf"
+      },
+      {
+       "label": "QELBREE prescribing information, Supernus (revised 1/2025)",
+       "url": "https://www.supernus.com/sites/default/files/Qelbree-Prescribing-Info.pdf"
+      }
+     ]
+    },
+    {
+     "id": "st-mk-04",
+     "title": "MAOIs and serotonin syndrome",
+     "text": "MAOIs are {{contraindicated}} with the methylphenidate and amphetamine drugs, atomoxetine, viloxazine, centanafadine, solriamfetol, phentermine and mazindol, and also within {{14 days}} of stopping one. Several entries name {{linezolid}} and IV methylene blue. Modafinil and armodafinil list {{caution}}. The amphetamines and centanafadine list {{serotonin syndrome}}, as does the former Canadian label for mazindol. With amphetamines, {{CYP2D6 inhibitors}} and serotonergic drugs call for a lower start and monitoring.",
+     "drugs": [
+      "methylphenidate",
+      "dexmethylphenidate",
+      "serdexmethylphenidate",
+      "amphetamine",
+      "dextroamphetamine",
+      "lisdexamfetamine",
+      "methamphetamine",
+      "atomoxetine",
+      "viloxazine",
+      "centanafadine",
+      "solriamfetol",
+      "phentermine",
+      "mazindol"
+     ],
+     "sources": [
+      {
+       "label": "Ritalin tablets (Sandoz/Novartis), DailyMed, revised 2/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6fb2750-cdab-4749-ba0d-7534840a5892"
+      },
+      {
+       "label": "FOCALIN XR label, DailyMed (revised 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a1da905-42a0-4748-9c39-67eca45deccc"
+      },
+      {
+       "label": "Azstarys label (revised 9/2025), DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663"
+      },
+      {
+       "label": "Mixed amphetamine salts tablets (generic IR) label, DailyMed (revised 07/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acd27181-a3f3-4c38-85d8-029a4a82e7c2"
+      },
+      {
+       "label": "DEXEDRINE Spansule label, DailyMed (updated 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc717b9b-22ea-4c60-a1d4-ee38a40bce78"
+      },
+      {
+       "label": "VYVANSE prescribing information, FDA (revised 09/2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf"
+      },
+      {
+       "label": "Methamphetamine hydrochloride tablets label (Hikma, revised 9/2024), FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc"
+      },
+      {
+       "label": "Strattera prescribing information (Lilly, FDA label PDF, revised 6/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021411s053lbl.pdf"
+      },
+      {
+       "label": "QELBREE prescribing information, Supernus (revised 1/2025)",
+       "url": "https://www.supernus.com/sites/default/files/Qelbree-Prescribing-Info.pdf"
+      },
+      {
+       "label": "Simtriyo prescribing information, Otsuka (revised 10/2026)",
+       "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf"
+      },
+      {
+       "label": "Sunosi label, DailyMed (revised 5/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=362f206b-73e7-4009-8c34-5a9df55679ab"
+      },
+      {
+       "label": "Adipex-P label (Teva, PD-Rx repackager; Rev. 3/2024), FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/cf6e2aa5-e8e1-4478-93b9-47632a924482/spl-doc"
+      },
+      {
+       "label": "Sanorex 0.5 mg, Japanese product information (KEGG MEDICUS, revised August 2024)",
+       "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00007131"
+      }
+     ]
+    },
+    {
+     "id": "st-mk-05",
+     "title": "Methylphenidate, amphetamine and the prodrugs",
+     "text": "Urine {{alkalinisers}} raise amphetamine levels; acidifiers lower them. {{Breastfeeding}} is not recommended with the amphetamine entries, while the methylphenidate ones say to monitor the infant. {{Lisdexamfetamine}} is a prodrug of dextroamphetamine, converted mainly in {{red blood cells}}. Serdexmethylphenidate is converted to {{dexmethylphenidate}}, mainly in the lower gut, and its capsule also holds active drug. Methylphenidate products are {{not mg-for-mg}} interchangeable, and neither are Mydayis or the dextroamphetamine patch with other amphetamine products.",
+     "drugs": [
+      "amphetamine",
+      "dextroamphetamine",
+      "lisdexamfetamine",
+      "methamphetamine",
+      "methylphenidate",
+      "dexmethylphenidate",
+      "serdexmethylphenidate"
+     ],
+     "sources": [
+      {
+       "label": "Mixed amphetamine salts tablets (generic IR) label, DailyMed (revised 07/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acd27181-a3f3-4c38-85d8-029a4a82e7c2"
+      },
+      {
+       "label": "DEXEDRINE Spansule label, DailyMed (updated 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc717b9b-22ea-4c60-a1d4-ee38a40bce78"
+      },
+      {
+       "label": "VYVANSE prescribing information, FDA (revised 09/2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf"
+      },
+      {
+       "label": "Methamphetamine hydrochloride tablets label (Hikma, revised 9/2024), FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc"
+      },
+      {
+       "label": "Ritalin tablets (Sandoz/Novartis), DailyMed, revised 2/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6fb2750-cdab-4749-ba0d-7534840a5892"
+      },
+      {
+       "label": "FOCALIN XR label, DailyMed (revised 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a1da905-42a0-4748-9c39-67eca45deccc"
+      },
+      {
+       "label": "Azstarys label (revised 9/2025), DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663"
+      }
+     ]
+    },
+    {
+     "id": "st-mk-06",
+     "title": "The capsule nonstimulants",
+     "text": "Atomoxetine has a box for {{suicidal thoughts}} in children and adolescents. After {{liver injury}}, stop it and do not restart. It is cleared mainly by {{CYP2D6}}: paroxetine and fluoxetine raise levels sharply. Viloxazine has a suicidality box and is contraindicated with sensitive or narrow-therapeutic-index {{CYP1A2}} substrates. Centanafadine has boxes for suicidality and {{abuse}}, is {{Schedule III}}, can raise {{clozapine}}, and is not taken with {{alcohol}} around the dose.",
+     "drugs": [
+      "atomoxetine",
+      "viloxazine",
+      "centanafadine"
+     ],
+     "sources": [
+      {
+       "label": "Strattera prescribing information (Lilly, FDA label PDF, revised 6/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021411s053lbl.pdf"
+      },
+      {
+       "label": "QELBREE prescribing information, Supernus (revised 1/2025)",
+       "url": "https://www.supernus.com/sites/default/files/Qelbree-Prescribing-Info.pdf"
+      },
+      {
+       "label": "Simtriyo prescribing information, Otsuka (revised 10/2026)",
+       "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf"
+      }
+     ]
+    },
+    {
+     "id": "st-mk-07",
+     "title": "Clonidine ER and guanfacine ER",
+     "text": "Alpha-2 agonists for ADHD at ages {{6 to 17}}, alone or added to stimulants. Watch for {{sleepiness}}, {{low blood pressure}} and slow heart rate. Sudden stopping can cause {{rebound hypertension}}. Taper clonidine by no more than {{0.1 mg}} and guanfacine by no more than {{1 mg}}, every 3 to 7 days. With a strong or moderate CYP3A4 inhibitor, give {{half}} the usual guanfacine dose.",
+     "drugs": [
+      "clonidine-er",
+      "guanfacine-er"
+     ],
+     "sources": [
+      {
+       "label": "ONYDA XR label, DailyMed (revised 4/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a15c850-9da5-4bdc-a34d-7f740a6149b7"
+      },
+      {
+       "label": "INTUNIV prescribing information, FDA (revised 11/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022037s021lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "st-mk-08",
+     "title": "Wake agents",
+     "text": "Modafinil and armodafinil: stop at the first sign of {{rash}}. Hormonal contraception may fail, during treatment and for {{1 month}} after. With pitolisant use a non-hormonal method during treatment and for at least {{21 days}} after stopping; watch the {{QT interval}}. Solriamfetol raises {{blood pressure}} and heart rate. Oveporexton is contraindicated with strong {{CYP3A inhibitors}} and often causes {{insomnia}} and urinary frequency.",
+     "drugs": [
+      "modafinil",
+      "armodafinil",
+      "pitolisant",
+      "solriamfetol",
+      "oveporexton"
+     ],
+     "sources": [
+      {
+       "label": "Provigil prescribing information, DailyMed (Cephalon/Teva, revised 12/2022)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e16c26ad-7bc2-d155-3a5d-da83ad6492c8"
+      },
+      {
+       "label": "Nuvigil prescribing information, Teva (revised 12/2022)",
+       "url": "https://nuvigilpp.tevapharm.com/globalassets/nuvigil-consumer/prescribinginformation.pdf"
+      },
+      {
+       "label": "Wakix prescribing information, FDA (revised 2/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211150s006lbl.pdf"
+      },
+      {
+       "label": "Sunosi label, DailyMed (revised 5/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=362f206b-73e7-4009-8c34-5a9df55679ab"
+      },
+      {
+       "label": "Orzeyful prescribing information, Takeda (revised 11/2026)",
+       "url": "https://content.takeda.com/?contenttype=PI&product=ORZ&language=ENG&country=USA&documentnumber=1"
+      }
+     ]
+    },
+    {
+     "id": "st-mk-09",
+     "title": "Appetite suppressants",
+     "text": "Phentermine is for {{short-term}} weight loss. When tolerance develops, {{stop}}; do not raise the dose. It is contraindicated in {{cardiovascular disease}}, pregnancy, breastfeeding, past drug abuse and more. Both anorectics list {{pulmonary hypertension}}. Mazindol is {{not sold in the US}}; in Japan it is limited to {{3 months}} and is contraindicated in {{psychiatric disorders}} and with past drug or alcohol misuse.",
+     "drugs": [
+      "mazindol",
+      "phentermine"
+     ],
+     "sources": [
+      {
+       "label": "Sanorex 0.5 mg, Japanese product information (KEGG MEDICUS, revised August 2024)",
+       "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00007131"
+      },
+      {
+       "label": "Adipex-P label (Teva, PD-Rx repackager; Rev. 3/2024), FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/cf6e2aa5-e8e1-4478-93b9-47632a924482/spl-doc"
+      }
+     ]
+    },
+    {
+     "id": "st-mk-10",
+     "title": "Caffeine: always ask",
+     "text": "Caffeine blocks {{adenosine}} receptors. For healthy adults the FDA and EFSA figure is up to {{400 mg}} a day from all sources; in pregnancy EFSA advises no more than {{200 mg}} a day. It raises {{clozapine}} levels. Cutting it sharply can raise {{lithium}} levels (case reports). {{Fluvoxamine}} lets it build up. Stopping can bring {{headache}}, fatigue and low mood.",
+     "drugs": [
+      "caffeine"
+     ],
+     "sources": [
+      {
+       "label": "Vivarin (caffeine) OTC label, DailyMed (updated 5/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4537a56b-e875-4961-9fff-3f778746f126"
+      },
+      {
+       "label": "Pharmacy Times, caffeine and clozapine (2013)",
+       "url": "https://www.pharmacytimes.com/view/caffeine-and-clozapine"
+      },
+      {
+       "label": "Case report, caffeine reduction and lithium level (2024)",
+       "url": "https://www.psychiatrist.com/pcc/sudden-reduction-in-caffeine-intake-increases-serum-lithium-concentration-to-supratherapeutic-level-a-case-report"
+      },
+      {
+       "label": "EFSA explains caffeine safety (2015)",
+       "url": "https://www.efsa.europa.eu/sites/default/files/corporate_publications/files/efsaexplainscaffeine150527.pdf"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "label": "US box for abuse, misuse and addiction",
+     "drugs": [
+      "methylphenidate",
+      "dexmethylphenidate",
+      "serdexmethylphenidate",
+      "amphetamine",
+      "dextroamphetamine",
+      "lisdexamfetamine",
+      "methamphetamine",
+      "centanafadine"
+     ]
+    },
+    {
+     "label": "US box for suicidality",
+     "drugs": [
+      "atomoxetine",
+      "centanafadine",
+      "viloxazine"
+     ]
+    },
+    {
+     "label": "Contraindicated with MAOIs",
+     "drugs": [
+      "methylphenidate",
+      "dexmethylphenidate",
+      "serdexmethylphenidate",
+      "amphetamine",
+      "dextroamphetamine",
+      "lisdexamfetamine",
+      "methamphetamine",
+      "atomoxetine",
+      "viloxazine",
+      "centanafadine",
+      "solriamfetol",
+      "phentermine",
+      "mazindol"
+     ]
+    },
+    {
+     "label": "Prodrug",
+     "drugs": [
+      "lisdexamfetamine",
+      "serdexmethylphenidate"
+     ]
+    },
+    {
+     "label": "Can weaken hormonal contraception",
+     "drugs": [
+      "armodafinil",
+      "modafinil",
+      "pitolisant"
+     ]
+    },
+    {
+     "label": "Rated none or minimal for misuse",
+     "drugs": [
+      "atomoxetine",
+      "clonidine-er",
+      "guanfacine-er",
+      "pitolisant",
+      "viloxazine"
+     ]
+    },
+    {
+     "label": "Not sold in the US",
+     "drugs": [
+      "mazindol"
+     ]
+    }
+   ],
+   "familyRule": "**Methylphenidate and amphetamine drugs** carry the abuse box and raise pulse and pressure, cut appetite and can disturb sleep, mood and tics. **Nonstimulants** are not all the same: atomoxetine, viloxazine and centanafadine have suicidality boxes, and centanafadine an abuse box too; clonidine ER and guanfacine ER sedate, lower pressure and must be tapered. **Wake agents** each have their own trap: rash and contraception, blood pressure, QT, or CYP3A. **Anorectics** are short-course drugs with heart, lung and misuse limits; mazindol is also contraindicated in psychiatric disorders.",
+   "receptors": [
+    {
+     "target": "Noradrenaline and dopamine reuptake (blocked)",
+     "effect": "Stimulant action for attention and wake",
+     "dim": null,
+     "note": "Methylphenidate; dexmethylphenidate and serdexmethylphenidate are methylphenidate-type. Solriamfetol probably acts this way, but its mechanism is not fully known. The amphetamine entries here name no target.",
+     "sources": [
+      {
+       "label": "Ritalin tablets (Sandoz/Novartis), DailyMed, revised 2/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6fb2750-cdab-4749-ba0d-7534840a5892"
+      },
+      {
+       "label": "FOCALIN XR label, DailyMed (revised 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a1da905-42a0-4748-9c39-67eca45deccc"
+      },
+      {
+       "label": "Azstarys label (revised 9/2025), DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663"
+      },
+      {
+       "label": "Sunosi label, DailyMed (revised 5/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=362f206b-73e7-4009-8c34-5a9df55679ab"
+      }
+     ]
+    },
+    {
+     "target": "Noradrenaline reuptake (selective blocker)",
+     "effect": "ADHD treatment that is not a CNS stimulant",
+     "dim": null,
+     "note": "Atomoxetine and viloxazine. Both have a suicidality box.",
+     "sources": [
+      {
+       "label": "Strattera prescribing information (Lilly, FDA label PDF, revised 6/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021411s053lbl.pdf"
+      },
+      {
+       "label": "QELBREE prescribing information, Supernus (revised 1/2025)",
+       "url": "https://www.supernus.com/sites/default/files/Qelbree-Prescribing-Info.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Noradrenaline, dopamine and serotonin reuptake (blocked)",
+     "effect": "Used for ADHD (centanafadine) or appetite suppression (mazindol); both warn of misuse or dependence",
+     "dim": null,
+     "note": "Centanafadine (for ADHD) and mazindol (appetite suppressant).",
+     "sources": [
+      {
+       "label": "Simtriyo prescribing information, Otsuka (revised 10/2026)",
+       "url": "https://otsuka-us.com/media/static/Simtriyo-PI.pdf"
+      },
+      {
+       "label": "Sanorex 0.5 mg, Japanese product information (KEGG MEDICUS, revised August 2024)",
+       "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00007131"
+      }
+     ]
+    },
+    {
+     "target": "Alpha-2 adrenergic receptor (agonist)",
+     "effect": "Sleepiness, low blood pressure and slow heart rate",
+     "dim": null,
+     "note": "Clonidine ER, and guanfacine ER at the alpha-2A subtype.",
+     "sources": [
+      {
+       "label": "ONYDA XR label, DailyMed (revised 4/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a15c850-9da5-4bdc-a34d-7f740a6149b7"
+      },
+      {
+       "label": "INTUNIV prescribing information, FDA (revised 11/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022037s021lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Dopamine transporter (bound)",
+     "effect": "Wakefulness without being an amphetamine",
+     "dim": null,
+     "note": "Modafinil binds it, but the exact mechanism is unknown. Armodafinil is the R-enantiomer of modafinil.",
+     "sources": [
+      {
+       "label": "Provigil prescribing information, DailyMed (Cephalon/Teva, revised 12/2022)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e16c26ad-7bc2-d155-3a5d-da83ad6492c8"
+      },
+      {
+       "label": "Nuvigil prescribing information, Teva (revised 12/2022)",
+       "url": "https://nuvigilpp.tevapharm.com/globalassets/nuvigil-consumer/prescribinginformation.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Histamine H3 receptor (antagonist or inverse agonist)",
+     "effect": "A stronger histamine wake signal",
+     "dim": null,
+     "note": "Pitolisant. Centrally acting H1 antihistamines may block its effect.",
+     "sources": [
+      {
+       "label": "Wakix prescribing information, FDA (revised 2/2026)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211150s006lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Orexin OX2 receptor (agonist)",
+     "effect": "Replaces a lost orexin wake signal",
+     "dim": null,
+     "note": "Oveporexton, for narcolepsy type 1.",
+     "sources": [
+      {
+       "label": "Orzeyful prescribing information, Takeda (revised 11/2026)",
+       "url": "https://content.takeda.com/?contenttype=PI&product=ORZ&language=ENG&country=USA&documentnumber=1"
+      }
+     ]
+    },
+    {
+     "target": "Adenosine receptors (blocked)",
+     "effect": "Alertness, with withdrawal after regular use",
+     "dim": null,
+     "note": "Caffeine, also a weak phosphodiesterase inhibitor.",
+     "sources": [
+      {
+       "label": "Vivarin (caffeine) OTC label, DailyMed (updated 5/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4537a56b-e875-4961-9fff-3f778746f126"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "st-q-01",
+     "pool": "pre",
+     "topic": "Boxed warnings: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "The boxed warning on methylphenidate and amphetamine products is about which problem?",
+     "options": [
+      {
+       "t": "Suicidal thoughts and behaviour"
+      },
+      {
+       "t": "Abuse, misuse and addiction"
+      },
+      {
+       "t": "Severe injury to the liver cells"
+      },
+      {
+       "t": "Rebound rise in blood pressure"
+      }
+     ],
+     "answer": 1,
+     "why": "Misuse can cause overdose and death.",
+     "whyNot": [
+      "That is in the atomoxetine, viloxazine and centanafadine boxes.",
+      "",
+      "Liver injury is a serious warning for atomoxetine.",
+      "That follows sudden stopping of clonidine ER or guanfacine ER."
+     ],
+     "from": [
+      "methylphenidate",
+      "dexmethylphenidate",
+      "serdexmethylphenidate",
+      "amphetamine",
+      "dextroamphetamine",
+      "lisdexamfetamine",
+      "methamphetamine"
+     ],
+     "mk": "st-mk-01"
+    },
+    {
+     "id": "st-q-02",
+     "pool": "pre",
+     "topic": "Contraindications: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "Which of these is contraindicated with strong CYP3A inhibitors?",
+     "options": [
+      {
+       "t": "Pitolisant",
+       "drug": "pitolisant"
+      },
+      {
+       "t": "Guanfacine ER",
+       "drug": "guanfacine-er"
+      },
+      {
+       "t": "Oveporexton",
+       "drug": "oveporexton"
+      },
+      {
+       "t": "Modafinil",
+       "drug": "modafinil"
+      }
+     ],
+     "answer": 2,
+     "why": "Itraconazole raised oveporexton exposure 7.4-fold.",
+     "whyNot": [
+      "Its contraindications are severe liver impairment and hypersensitivity; it is cleared mainly by CYP2D6.",
+      "With these the dose is halved.",
+      "",
+      "Strong CYP3A inducers or inhibitors may change its levels."
+     ],
+     "from": [
+      "oveporexton",
+      "pitolisant",
+      "guanfacine-er",
+      "modafinil"
+     ],
+     "mk": "st-mk-08"
+    },
+    {
+     "id": "st-q-03",
+     "pool": "pre",
+     "topic": "Boxed warnings: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "Which of these ADHD drugs has no boxed warning?",
+     "options": [
+      {
+       "t": "Atomoxetine",
+       "drug": "atomoxetine"
+      },
+      {
+       "t": "Viloxazine ER",
+       "drug": "viloxazine"
+      },
+      {
+       "t": "Lisdexamfetamine",
+       "drug": "lisdexamfetamine"
+      },
+      {
+       "t": "Guanfacine ER",
+       "drug": "guanfacine-er"
+      }
+     ],
+     "answer": 3,
+     "why": "It still needs pulse and blood pressure checks and a taper.",
+     "whyNot": [
+      "Boxed for suicidality in children and adolescents.",
+      "Boxed for suicidal thoughts and behaviours.",
+      "Boxed for abuse, misuse and addiction.",
+      ""
+     ],
+     "from": [
+      "guanfacine-er",
+      "atomoxetine",
+      "viloxazine",
+      "lisdexamfetamine"
+     ],
+     "mk": "st-mk-07"
+    },
+    {
+     "id": "st-q-04",
+     "pool": "pre",
+     "topic": "Contraception: Stimulants and wake-promoting drugs",
+     "kind": "case",
+     "stem": "A woman on a hormonal pill starts modafinil. What does the entry advise?",
+     "options": [
+      {
+       "t": "Extra cover until 1 month after stopping"
+      },
+      {
+       "t": "Extra cover until 21 days after stopping"
+      },
+      {
+       "t": "Extra cover for the first week only"
+      },
+      {
+       "t": "No extra cover is needed at all"
+      }
+     ],
+     "answer": 0,
+     "why": "Use alternative or added contraception during treatment and for 1 month after.",
+     "whyNot": [
+      "",
+      "21 days is the figure for pitolisant.",
+      "The risk lasts through treatment and after it.",
+      "Induction of CYP3A4/5 may weaken the pill."
+     ],
+     "from": [
+      "modafinil",
+      "pitolisant"
+     ],
+     "mk": "st-mk-08"
+    },
+    {
+     "id": "st-q-05",
+     "pool": "pre",
+     "topic": "Monitoring: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "What is followed over time in a child on a stimulant?",
+     "options": [
+      {
+       "t": "Serum drug levels"
+      },
+      {
+       "t": "Height and weight"
+      },
+      {
+       "t": "Liver enzyme tests"
+      },
+      {
+       "t": "QT and potassium"
+      }
+     ],
+     "answer": 1,
+     "why": "Long-term growth suppression is listed.",
+     "whyNot": [
+      "Levels are followed for clozapine or lithium after a big change in caffeine intake.",
+      "",
+      "Atomoxetine calls for these only if symptoms of injury appear.",
+      "These are checks for pitolisant."
+     ],
+     "from": [
+      "methylphenidate",
+      "lisdexamfetamine",
+      "atomoxetine",
+      "pitolisant",
+      "caffeine"
+     ],
+     "mk": "st-mk-03"
+    },
+    {
+     "id": "st-q-06",
+     "pool": "post",
+     "topic": "Boxed warnings: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "What does the stimulant box say happens with snorting or injection?",
+     "options": [
+      {
+       "t": "The drug effect wears off"
+      },
+      {
+       "t": "Liver injury becomes likely"
+      },
+      {
+       "t": "Overdose and death risk rises"
+      },
+      {
+       "t": "Only the patch is affected"
+      }
+     ],
+     "answer": 2,
+     "why": "Risk also rises with higher doses.",
+     "whyNot": [
+      "The box speaks of higher risk, not loss of effect.",
+      "Liver injury is an atomoxetine warning.",
+      "",
+      "The box covers the oral products too."
+     ],
+     "from": [
+      "methylphenidate",
+      "dexmethylphenidate",
+      "serdexmethylphenidate",
+      "amphetamine",
+      "dextroamphetamine",
+      "lisdexamfetamine",
+      "methamphetamine"
+     ],
+     "mk": "st-mk-01"
+    },
+    {
+     "id": "st-q-07",
+     "pool": "post",
+     "topic": "Before starting: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "Which item do several stimulant entries ask about before the first dose?",
+     "options": [
+      {
+       "t": "Rashes from past medicines"
+      },
+      {
+       "t": "Urinary symptoms at present"
+      },
+      {
+       "t": "Low potassium or magnesium"
+      },
+      {
+       "t": "Sudden death in the family"
+      }
+     ],
+     "answer": 3,
+     "why": "Family history of sudden death or ventricular arrhythmia, cardiac history and an exam.",
+     "whyNot": [
+      "Rash is the stop sign for modafinil and armodafinil.",
+      "These are screened before oveporexton.",
+      "These are checked before pitolisant.",
+      ""
+     ],
+     "from": [
+      "dexmethylphenidate",
+      "lisdexamfetamine",
+      "amphetamine"
+     ],
+     "mk": "st-mk-02"
+    },
+    {
+     "id": "st-q-08",
+     "pool": "post",
+     "topic": "Growth: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "Over 3 years on Concerta, about how much less did children grow and gain?",
+     "options": [
+      {
+       "t": "2 cm and 2.7 kg"
+      },
+      {
+       "t": "0.2 cm and 0.3 kg"
+      },
+      {
+       "t": "8 cm and 9.5 kg"
+      },
+      {
+       "t": "No difference at all"
+      }
+     ],
+     "answer": 0,
+     "why": "The figure is for ages 7 to 13.",
+     "whyNot": [
+      "",
+      "This is far smaller than the entry figure.",
+      "This is far larger than the entry figure.",
+      "The entry reports growth suppression."
+     ],
+     "from": [
+      "methylphenidate"
+     ],
+     "mk": "st-mk-03"
+    },
+    {
+     "id": "st-q-09",
+     "pool": "post",
+     "topic": "MAOIs: Stimulants and wake-promoting drugs",
+     "kind": "case",
+     "stem": "A man stopped an MAOI 5 days ago. What do the stimulant entries say about starting one now?",
+     "options": [
+      {
+       "t": "Start at half the dose"
+      },
+      {
+       "t": "It is contraindicated"
+      },
+      {
+       "t": "No wait is needed now"
+      },
+      {
+       "t": "Start with BP checks"
+      }
+     ],
+     "answer": 1,
+     "why": "They are contraindicated within 14 days of an MAOI.",
+     "whyNot": [
+      "A lower start is advised with serotonergic drugs on amphetamines, not with an MAOI.",
+      "",
+      "The bar lasts for 14 days after the MAOI.",
+      "BP monitoring is the advice with antihypertensives."
+     ],
+     "from": [
+      "methylphenidate",
+      "dexmethylphenidate",
+      "serdexmethylphenidate",
+      "amphetamine",
+      "dextroamphetamine",
+      "lisdexamfetamine",
+      "methamphetamine"
+     ],
+     "mk": "st-mk-04"
+    },
+    {
+     "id": "st-q-10",
+     "pool": "post",
+     "topic": "Prodrugs: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "Which of these is a prodrug that becomes dextroamphetamine?",
+     "options": [
+      {
+       "t": "Methamphetamine",
+       "drug": "methamphetamine"
+      },
+      {
+       "t": "Dextroamphetamine",
+       "drug": "dextroamphetamine"
+      },
+      {
+       "t": "Lisdexamfetamine",
+       "drug": "lisdexamfetamine"
+      },
+      {
+       "t": "Dexmethylphenidate",
+       "drug": "dexmethylphenidate"
+      }
+     ],
+     "answer": 2,
+     "why": "It is converted mainly in red blood cells.",
+     "whyNot": [
+      "An amphetamine-family stimulant, not listed as a prodrug.",
+      "This is the active drug itself.",
+      "",
+      "This is the d-isomer of methylphenidate."
+     ],
+     "from": [
+      "lisdexamfetamine",
+      "methamphetamine",
+      "dextroamphetamine",
+      "dexmethylphenidate"
+     ],
+     "mk": "st-mk-05"
+    },
+    {
+     "id": "st-q-11",
+     "pool": "post",
+     "topic": "Liver: Stimulants and wake-promoting drugs",
+     "kind": "case",
+     "stem": "A woman on atomoxetine develops jaundice. What does the entry say?",
+     "options": [
+      {
+       "t": "Halve the daily dose now"
+      },
+      {
+       "t": "Repeat tests in 4 weeks"
+      },
+      {
+       "t": "Split it into two doses"
+      },
+      {
+       "t": "Stop and do not restart"
+      }
+     ],
+     "answer": 3,
+     "why": "Jaundice or laboratory evidence of liver injury ends atomoxetine for good.",
+     "whyNot": [
+      "Half doses are for Child-Pugh B hepatic impairment.",
+      "4 weeks is the wait between dose steps for poor metabolisers.",
+      "Splitting is a dosing option, not a response to liver injury.",
+      ""
+     ],
+     "from": [
+      "atomoxetine"
+     ],
+     "mk": "st-mk-06"
+    },
+    {
+     "id": "st-q-12",
+     "pool": "post",
+     "topic": "Stopping: Stimulants and wake-promoting drugs",
+     "kind": "case",
+     "stem": "A girl is coming off clonidine ER. What does the entry say?",
+     "options": [
+      {
+       "t": "Taper it in small steps"
+      },
+      {
+       "t": "Stop it all at one time"
+      },
+      {
+       "t": "Skip it on alternate days"
+      },
+      {
+       "t": "Stop after one half dose"
+      }
+     ],
+     "answer": 0,
+     "why": "No more than 0.1 mg every 3 to 7 days, to avoid rebound hypertension.",
+     "whyNot": [
+      "",
+      "Atomoxetine needs no taper; clonidine ER does.",
+      "The advice is a weekly-scale step down, not skipped days.",
+      "One half dose is too short a taper."
+     ],
+     "from": [
+      "clonidine-er",
+      "atomoxetine"
+     ],
+     "mk": "st-mk-07"
+    },
+    {
+     "id": "st-q-13",
+     "pool": "post",
+     "topic": "Rash: Stimulants and wake-promoting drugs",
+     "kind": "case",
+     "stem": "A man on modafinil notices a new rash in week 3. What does the entry say?",
+     "options": [
+      {
+       "t": "Halve the daily dose"
+      },
+      {
+       "t": "Stop at the first sign"
+      },
+      {
+       "t": "Add an antihistamine"
+      },
+      {
+       "t": "Wait until week 5"
+      }
+     ],
+     "answer": 1,
+     "why": "Serious rash including Stevens-Johnson syndrome is the concern.",
+     "whyNot": [
+      "Halving is for severe hepatic impairment.",
+      "",
+      "Antihistamines come up with pitolisant, where centrally acting H1 ones are avoided.",
+      "Serious rash mostly starts in weeks 1 to 5; waiting is not advised."
+     ],
+     "from": [
+      "modafinil"
+     ],
+     "mk": "st-mk-08"
+    },
+    {
+     "id": "st-q-14",
+     "pool": "post",
+     "topic": "Tolerance: Stimulants and wake-promoting drugs",
+     "kind": "case",
+     "stem": "The appetite effect of phentermine has faded after some weeks. What does the entry say?",
+     "options": [
+      {
+       "t": "Raise it to the next dose"
+      },
+      {
+       "t": "Add fluoxetine to the drug"
+      },
+      {
+       "t": "Stop it; do not raise it"
+      },
+      {
+       "t": "Change to two doses a day"
+      }
+     ],
+     "answer": 2,
+     "why": "Tolerance develops within a few weeks.",
+     "whyNot": [
+      "The dose is not to be raised for tolerance.",
+      "The label advises against SSRIs with it.",
+      "",
+      "Changing the schedule is not the advice for tolerance."
+     ],
+     "from": [
+      "phentermine"
+     ],
+     "mk": "st-mk-09"
+    },
+    {
+     "id": "st-q-15",
+     "pool": "post",
+     "topic": "Caffeine: Stimulants and wake-promoting drugs",
+     "kind": "case",
+     "stem": "A man on clozapine suddenly stops heavy coffee drinking. What may happen to clozapine levels?",
+     "options": [
+      {
+       "t": "They may rise"
+      },
+      {
+       "t": "They stay put"
+      },
+      {
+       "t": "They double"
+      },
+      {
+       "t": "They may fall"
+      }
+     ],
+     "answer": 3,
+     "why": "Check clozapine levels after any big change in intake.",
+     "whyNot": [
+      "Caffeine raises clozapine levels, so removing it lowers them.",
+      "In 7 patients, stopping caffeine lowered levels by 47%.",
+      "Doubling is what centanafadine did to caffeine exposure.",
+      ""
+     ],
+     "from": [
+      "caffeine",
+      "centanafadine"
+     ],
+     "mk": "st-mk-10"
+    },
+    {
+     "id": "st-q-16",
+     "pool": "retest",
+     "topic": "Misuse: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "Which of these four is rated lowest for misuse potential?",
+     "options": [
+      {
+       "t": "Viloxazine ER",
+       "drug": "viloxazine"
+      },
+      {
+       "t": "Methylphenidate",
+       "drug": "methylphenidate"
+      },
+      {
+       "t": "Lisdexamfetamine",
+       "drug": "lisdexamfetamine"
+      },
+      {
+       "t": "Centanafadine",
+       "drug": "centanafadine"
+      }
+     ],
+     "answer": 0,
+     "why": "Viloxazine is rated none or minimal for misuse potential.",
+     "whyNot": [
+      "",
+      "Rated high.",
+      "Rated high.",
+      "Rated moderate."
+     ],
+     "from": [
+      "viloxazine",
+      "methylphenidate",
+      "lisdexamfetamine",
+      "centanafadine"
+     ],
+     "mk": "st-mk-06",
+     "cmp": "abuse"
+    },
+    {
+     "id": "st-q-17",
+     "pool": "retest",
+     "topic": "Heart rate: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "About what average heart rate rise do the methylphenidate and lisdexamfetamine entries give?",
+     "options": [
+      {
+       "t": "About 2 to 4 bpm"
+      },
+      {
+       "t": "About 3 to 6 bpm"
+      },
+      {
+       "t": "About 15 to 30 bpm"
+      },
+      {
+       "t": "No change at all"
+      }
+     ],
+     "answer": 1,
+     "why": "Some people rise much more.",
+     "whyNot": [
+      "2 to 4 is the blood pressure rise in mm Hg.",
+      "",
+      "Far above the average. A rise over 15 bpm was the day-1 threshold counted for oveporexton.",
+      "A rise is listed."
+     ],
+     "from": [
+      "methylphenidate",
+      "lisdexamfetamine",
+      "oveporexton"
+     ],
+     "mk": "st-mk-02"
+    },
+    {
+     "id": "st-q-18",
+     "pool": "retest",
+     "topic": "Serotonin: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "Which of these lists serotonin syndrome with CYP2D6 inhibitors?",
+     "options": [
+      {
+       "t": "Dexmethylphenidate",
+       "drug": "dexmethylphenidate"
+      },
+      {
+       "t": "Clonidine ER",
+       "drug": "clonidine-er"
+      },
+      {
+       "t": "Lisdexamfetamine",
+       "drug": "lisdexamfetamine"
+      },
+      {
+       "t": "Modafinil",
+       "drug": "modafinil"
+      }
+     ],
+     "answer": 2,
+     "why": "The amphetamine entries advise a lower start and monitoring.",
+     "whyNot": [
+      "Its list includes antihypertensives, anaesthetics and risperidone.",
+      "Its list is about sedation, conduction and blood pressure.",
+      "",
+      "Its list is about CYP3A induction and CYP2C19."
+     ],
+     "from": [
+      "lisdexamfetamine",
+      "dexmethylphenidate",
+      "clonidine-er",
+      "modafinil"
+     ],
+     "mk": "st-mk-04"
+    },
+    {
+     "id": "st-q-19",
+     "pool": "retest",
+     "topic": "CYP1A2: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "Which of these is contraindicated with sensitive CYP1A2 substrates?",
+     "options": [
+      {
+       "t": "Atomoxetine",
+       "drug": "atomoxetine"
+      },
+      {
+       "t": "Centanafadine",
+       "drug": "centanafadine"
+      },
+      {
+       "t": "Guanfacine ER",
+       "drug": "guanfacine-er"
+      },
+      {
+       "t": "Viloxazine ER",
+       "drug": "viloxazine"
+      }
+     ],
+     "answer": 3,
+     "why": "Viloxazine is a strong CYP1A2 inhibitor.",
+     "whyNot": [
+      "It is itself cleared by CYP2D6.",
+      "A moderate CYP1A2 inhibitor: monitor and consider lower doses.",
+      "Its dose changes are for CYP3A4 drugs.",
+      ""
+     ],
+     "from": [
+      "viloxazine",
+      "atomoxetine",
+      "centanafadine",
+      "guanfacine-er"
+     ],
+     "mk": "st-mk-06"
+    },
+    {
+     "id": "st-q-20",
+     "pool": "retest",
+     "topic": "Contraception: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "Which of these calls for non-hormonal contraception until at least 21 days after stopping?",
+     "options": [
+      {
+       "t": "Pitolisant",
+       "drug": "pitolisant"
+      },
+      {
+       "t": "Modafinil",
+       "drug": "modafinil"
+      },
+      {
+       "t": "Solriamfetol",
+       "drug": "solriamfetol"
+      },
+      {
+       "t": "Oveporexton",
+       "drug": "oveporexton"
+      }
+     ],
+     "answer": 0,
+     "why": "Pitolisant is a weak CYP3A4 inducer.",
+     "whyNot": [
+      "",
+      "Extra contraception lasts 1 month after.",
+      "Its entry lists no contraception interaction.",
+      "Its entry lists no contraception interaction."
+     ],
+     "from": [
+      "pitolisant",
+      "modafinil",
+      "solriamfetol",
+      "oveporexton"
+     ],
+     "mk": "st-mk-08"
+    },
+    {
+     "id": "st-q-21",
+     "pool": "retest",
+     "topic": "Anorectics: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "Which of these is contraindicated in psychiatric disorders generally?",
+     "options": [
+      {
+       "t": "Phentermine",
+       "drug": "phentermine"
+      },
+      {
+       "t": "Mazindol",
+       "drug": "mazindol"
+      },
+      {
+       "t": "Solriamfetol",
+       "drug": "solriamfetol"
+      },
+      {
+       "t": "Atomoxetine",
+       "drug": "atomoxetine"
+      }
+     ],
+     "answer": 1,
+     "why": "The mazindol entry names depression, schizophrenia and anxiety among them.",
+     "whyNot": [
+      "Contraindicated in agitated states and past drug abuse.",
+      "",
+      "Care is advised with psychosis or bipolar disorder.",
+      "Screen for bipolar disorder before starting."
+     ],
+     "from": [
+      "mazindol",
+      "phentermine",
+      "solriamfetol",
+      "atomoxetine"
+     ],
+     "mk": "st-mk-09"
+    },
+    {
+     "id": "st-q-22",
+     "pool": "retest",
+     "topic": "Stopping: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "What can sudden stopping of guanfacine ER cause?",
+     "options": [
+      {
+       "t": "Serotonin syndrome"
+      },
+      {
+       "t": "Severe liver injury"
+      },
+      {
+       "t": "Rebound hypertension"
+      },
+      {
+       "t": "Long QT interval"
+      }
+     ],
+     "answer": 2,
+     "why": "It can include hypertensive encephalopathy, so taper.",
+     "whyNot": [
+      "That is listed for drugs such as amphetamines and centanafadine.",
+      "That is an atomoxetine warning.",
+      "",
+      "That is the pitolisant caution."
+     ],
+     "from": [
+      "guanfacine-er"
+     ],
+     "mk": "st-mk-07"
+    },
+    {
+     "id": "st-q-23",
+     "pool": "retest",
+     "topic": "Pregnancy: Stimulants and wake-promoting drugs",
+     "kind": "fact",
+     "stem": "What daily caffeine limit does EFSA advise in pregnancy?",
+     "options": [
+      {
+       "t": "400 mg a day"
+      },
+      {
+       "t": "100 mg a day"
+      },
+      {
+       "t": "600 mg a day"
+      },
+      {
+       "t": "200 mg a day"
+      }
+     ],
+     "answer": 3,
+     "why": "Count all sources.",
+     "whyNot": [
+      "That is the figure for healthy adults, from all sources.",
+      "100 mg is a dose that may disturb sleep if taken near bedtime.",
+      "This is above both advised figures.",
+      ""
+     ],
+     "from": [
+      "caffeine"
+     ],
+     "mk": "st-mk-10"
+    }
+   ],
+   "monitoring": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "tracks": [
+     {
+      "id": "stim",
+      "label": "Stimulants",
+      "title": "Methylphenidate and amphetamine drugs",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Misuse risk**; cardiac history, family history of sudden death or ventricular arrhythmia, exam; **tics** and Tourette syndrome; MAOI use in the last 14 days"
+       },
+       {
+        "when": "During treatment",
+        "what": "**Blood pressure and pulse**; new psychosis or mania; tics"
+       },
+       {
+        "when": "Throughout",
+        "what": "**Misuse and diversion**; safe storage and disposal"
+       },
+       {
+        "when": "Fingers and toes",
+        "what": "Colour change or ulcers (**vasculopathy**, including Raynaud)"
+       },
+       {
+        "when": "Eyes, if at risk",
+        "what": "**Eye pressure** and angle-closure glaucoma"
+       },
+       {
+        "when": "Patches",
+        "what": "**Skin** at the application site"
+       },
+       {
+        "when": "Any time",
+        "what": "**Priapism** (listed for methylphenidate, dexmethylphenidate and serdexmethylphenidate; atomoxetine lists it too)"
+       },
+       {
+        "when": "If a seizure happens",
+        "what": "**Seizures** are listed for amphetamine, dextroamphetamine, methamphetamine and the Daytrana patch; the methamphetamine entry says to stop the drug"
+       }
+      ],
+      "from": [
+       "methylphenidate",
+       "dexmethylphenidate",
+       "serdexmethylphenidate",
+       "amphetamine",
+       "dextroamphetamine",
+       "lisdexamfetamine",
+       "methamphetamine",
+       "atomoxetine"
+      ]
+     },
+     {
+      "id": "growth",
+      "label": "Growth",
+      "title": "Children: growth and appetite",
+      "steps": [
+       {
+        "when": "During treatment",
+        "what": "**Height and weight** (centanafadine: BMI too)"
+       },
+       {
+        "when": "Growth lags",
+        "what": "Consider or make a **break** in treatment"
+       },
+       {
+        "when": "Under 6",
+        "what": "Extended-release stimulants are **not recommended**: higher exposure and weight loss"
+       },
+       {
+        "when": "Over 3 years (Concerta, ages 7 to 13)",
+        "what": "About **2 cm and 2.7 kg** less"
+       }
+      ],
+      "from": [
+       "methylphenidate",
+       "dexmethylphenidate",
+       "serdexmethylphenidate",
+       "amphetamine",
+       "dextroamphetamine",
+       "lisdexamfetamine",
+       "methamphetamine",
+       "atomoxetine",
+       "centanafadine"
+      ]
+     },
+     {
+      "id": "atx",
+      "label": "Atomoxetine",
+      "title": "Atomoxetine: mood, liver and heart",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "Screen for **bipolar disorder**; no MAOI in the last 14 days; narrow-angle glaucoma, pheochromocytoma and severe cardiac or vascular disorders are contraindications"
+       },
+       {
+        "when": "Early and at dose changes",
+        "what": "**Suicidal thoughts**, mood and behaviour, with daily observation by a caregiver for children and adolescents"
+       },
+       {
+        "when": "Baseline, after increases, then periodically",
+        "what": "**Blood pressure and heart rate**"
+       },
+       {
+        "when": "Symptoms of liver injury",
+        "what": "**Liver tests**; stop and do not restart after jaundice or laboratory evidence of injury"
+       },
+       {
+        "when": "Throughout",
+        "what": "Height and weight in children; urinary symptoms and priapism; new psychosis, mania or aggression"
+       }
+      ],
+      "from": [
+       "atomoxetine"
+      ]
+     },
+     {
+      "id": "newer",
+      "label": "Viloxazine, centanafadine",
+      "title": "Viloxazine and centanafadine",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Bipolar or mania risk**; no MAOI in the last 14 days; with viloxazine no sensitive or narrow-therapeutic-index CYP1A2 substrate; with centanafadine also misuse risk, heart disease, pheochromocytoma, pulse, blood pressure and family history of tics"
+       },
+       {
+        "when": "First months and dose changes",
+        "what": "**Suicidal thoughts**; with viloxazine insomnia, irritability and agitation may be early signs"
+       },
+       {
+        "when": "Before, after increases, then periodically",
+        "what": "**Pulse and blood pressure**; weight with viloxazine"
+       },
+       {
+        "when": "Viloxazine sleepiness",
+        "what": "No driving or hazardous tasks until effects are known"
+       },
+       {
+        "when": "Centanafadine",
+        "what": "Misuse, psychosis, tics, growth, fingers and toes; rash and allergy"
+       }
+      ],
+      "from": [
+       "viloxazine",
+       "centanafadine"
+      ]
+     },
+     {
+      "id": "a2",
+      "label": "Alpha-2 agonists",
+      "title": "Clonidine ER and guanfacine ER",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Heart rate and blood pressure**; conduction disease, syncope"
+       },
+       {
+        "when": "After each increase and periodically",
+        "what": "**Heart rate and blood pressure**"
+       },
+       {
+        "when": "Throughout",
+        "what": "**Sleepiness**; care with driving and machinery"
+       },
+       {
+        "when": "Adherence",
+        "what": "Avoid **abrupt stopping** and missed runs of doses"
+       },
+       {
+        "when": "Tapering and after",
+        "what": "**Blood pressure and pulse** (guanfacine)"
+       }
+      ],
+      "from": [
+       "clonidine-er",
+       "guanfacine-er"
+      ]
+     },
+     {
+      "id": "wake",
+      "label": "Wake agents",
+      "title": "Wake agents: what to watch",
+      "head": [
+       "Drug",
+       "What to follow"
+      ],
+      "steps": [
+       {
+        "when": "Modafinil, armodafinil",
+        "what": "**Rash**; mood, psychosis, mania and suicidal thoughts; blood pressure; sleepiness and driving; contraception; INR with warfarin; ciclosporin levels"
+       },
+       {
+        "when": "Solriamfetol",
+        "what": "**Blood pressure and heart rate** before and during; anxiety, sleep, irritability, psychosis or mania; kidney function; misuse"
+       },
+       {
+        "when": "Pitolisant",
+        "what": "**QT history**, potassium and magnesium; mood and suicidal thoughts; contraception"
+       },
+       {
+        "when": "Oveporexton",
+        "what": "**Insomnia**, urinary symptoms, muscle pain or dark urine, blood pressure and pulse, CYP3A drugs, misuse"
+       },
+       {
+        "when": "Caffeine",
+        "what": "**Daily intake** from all sources; clozapine or lithium levels after a big change"
+       }
+      ],
+      "from": [
+       "armodafinil",
+       "caffeine",
+       "modafinil",
+       "oveporexton",
+       "pitolisant",
+       "solriamfetol"
+      ]
+     },
+     {
+      "id": "ano",
+      "label": "Anorectics",
+      "title": "Phentermine and mazindol",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Cardiac history**, blood pressure and pulse, psychiatric and substance use history, pregnancy status"
+       },
+       {
+        "when": "New breathlessness, chest pain, fainting or leg swelling",
+        "what": "**Stop** and investigate (pulmonary hypertension, valve disease)"
+       },
+       {
+        "when": "Mazindol, first 3 months",
+        "what": "Blood pressure and pulse at least every **2 weeks** (former Canadian label)"
+       },
+       {
+        "when": "Mazindol at 1 month",
+        "what": "**Stop if there is no effect**"
+       },
+       {
+        "when": "Throughout",
+        "what": "Mood, sleep, **misuse**; glucose in diabetes; kidney function with phentermine"
+       }
+      ],
+      "from": [
+       "mazindol",
+       "phentermine"
+      ]
+     },
+     {
+      "id": "stop",
+      "label": "Stopping",
+      "title": "Stopping and breaks",
+      "head": [
+       "Drug",
+       "What the entry says"
+      ],
+      "steps": [
+       {
+        "when": "Clonidine ER",
+        "what": "Taper by **no more than 0.1 mg** every 3 to 7 days"
+       },
+       {
+        "when": "Guanfacine ER",
+        "what": "Taper by **no more than 1 mg** every 3 to 7 days"
+       },
+       {
+        "when": "Atomoxetine",
+        "what": "**No taper** needed"
+       },
+       {
+        "when": "Methylphenidate",
+        "what": "**No taper is stated**. This does not show that stopping suddenly is free of effects."
+       },
+       {
+        "when": "Methamphetamine",
+        "what": "Interrupt now and then to see whether **symptoms return** (Desoxyn label)"
+       },
+       {
+        "when": "Caffeine",
+        "what": "Cut down **gradually**"
+       },
+       {
+        "when": "Phentermine",
+        "what": "Extreme fatigue and depression can follow **abrupt stopping** of prolonged high doses"
+       }
+      ],
+      "from": [
+       "clonidine-er",
+       "guanfacine-er",
+       "atomoxetine",
+       "methylphenidate",
+       "methamphetamine",
+       "caffeine",
+       "phentermine"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "st-mon-1",
+      "pool": "part",
+      "topic": "Monitoring: Stimulants and wake-promoting drugs",
+      "kind": "fact",
+      "stem": "When does the atomoxetine entry call for liver tests?",
+      "options": [
+       {
+        "t": "Every month without fail"
+       },
+       {
+        "t": "Only if symptoms appear"
+       },
+       {
+        "t": "Before every dose step"
+       },
+       {
+        "t": "Once a year for all"
+       }
+      ],
+      "answer": 1,
+      "why": "Liver tests are needed only if symptoms of liver injury appear.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "atomoxetine"
+      ]
+     },
+     {
+      "id": "st-mon-2",
+      "pool": "part",
+      "topic": "Monitoring: Stimulants and wake-promoting drugs",
+      "kind": "fact",
+      "stem": "What is the largest taper step for guanfacine ER, every 3 to 7 days?",
+      "options": [
+       {
+        "t": "0.1 mg"
+       },
+       {
+        "t": "2 mg"
+       },
+       {
+        "t": "1 mg"
+       },
+       {
+        "t": "4 mg"
+       }
+      ],
+      "answer": 2,
+      "why": "No more than 1 mg every 3 to 7 days; 0.1 mg is the clonidine step.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "guanfacine-er",
+       "clonidine-er"
+      ]
+     },
+     {
+      "id": "st-mon-3",
+      "pool": "part",
+      "topic": "Monitoring: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "Insomnia on oveporexton lasts more than 7 days and impairs daytime life. What does the entry say?",
+      "options": [
+       {
+        "t": "Add a sleeping tablet"
+       },
+       {
+        "t": "Wait for three months"
+       },
+       {
+        "t": "Raise the morning dose"
+       },
+       {
+        "t": "Lower the dose or stop"
+       }
+      ],
+      "answer": 3,
+      "why": "The entry says to lower the dose or stop.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "oveporexton"
+      ]
+     },
+     {
+      "id": "st-mon-4",
+      "pool": "part",
+      "topic": "Monitoring: Stimulants and wake-promoting drugs",
+      "kind": "fact",
+      "stem": "What is reviewed before starting pitolisant?",
+      "options": [
+       {
+        "t": "QT history and electrolytes"
+       },
+       {
+        "t": "Creatine kinase and lipids"
+       },
+       {
+        "t": "Height, weight and BMI"
+       },
+       {
+        "t": "Eye pressure and skin"
+       }
+      ],
+      "answer": 0,
+      "why": "QT history, potassium and magnesium.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "pitolisant"
+      ]
+     },
+     {
+      "id": "st-mon-5",
+      "pool": "part",
+      "topic": "Monitoring: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "A man on phentermine has new breathlessness. What does the entry say?",
+      "options": [
+       {
+        "t": "Lower the dose a little"
+       },
+       {
+        "t": "Stop and investigate"
+       },
+       {
+        "t": "Review in three months"
+       },
+       {
+        "t": "Take it after meals"
+       }
+      ],
+      "answer": 1,
+      "why": "Primary pulmonary hypertension and valve disease are the concerns.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "phentermine"
+      ]
+     },
+     {
+      "id": "st-mon-6",
+      "pool": "part",
+      "topic": "Monitoring: Stimulants and wake-promoting drugs",
+      "kind": "fact",
+      "stem": "For mazindol, how often did the former Canadian label ask for blood pressure in the first 3 months?",
+      "options": [
+       {
+        "t": "At least every 6 weeks"
+       },
+       {
+        "t": "Only at the 3 month visit"
+       },
+       {
+        "t": "At least every 2 weeks"
+       },
+       {
+        "t": "Only if headache starts"
+       }
+      ],
+      "answer": 2,
+      "why": "Before starting, then at least every 2 weeks for the first 3 months.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "mazindol"
+      ]
+     }
+    ]
+   },
+   "interactions": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "lead": "The pairs worth knowing by heart. Each drug page lists more.",
+    "pairs": [
+     {
+      "a": "Methylphenidate or amphetamine drugs",
+      "b": "MAOIs",
+      "text": "**Contraindicated**, also within 14 days of one.",
+      "dir": "no",
+      "from": [
+       "methylphenidate",
+       "dexmethylphenidate",
+       "serdexmethylphenidate",
+       "amphetamine",
+       "dextroamphetamine",
+       "lisdexamfetamine",
+       "methamphetamine"
+      ]
+     },
+     {
+      "a": "Atomoxetine, viloxazine or centanafadine",
+      "b": "MAOIs",
+      "text": "**Contraindicated**, with a 14-day gap.",
+      "dir": "no",
+      "from": [
+       "atomoxetine",
+       "viloxazine",
+       "centanafadine"
+      ]
+     },
+     {
+      "a": "Solriamfetol, phentermine or mazindol",
+      "b": "MAOIs",
+      "text": "**Contraindicated**, also within 14 days (2 weeks) of stopping one.",
+      "dir": "no",
+      "from": [
+       "solriamfetol",
+       "phentermine",
+       "mazindol"
+      ]
+     },
+     {
+      "a": "Amphetamine drugs",
+      "b": "serotonergic drugs or CYP2D6 inhibitors",
+      "text": "**Serotonin syndrome** risk: start lower and monitor.",
+      "dir": "risk",
+      "from": [
+       "amphetamine",
+       "dextroamphetamine",
+       "lisdexamfetamine",
+       "methamphetamine"
+      ]
+     },
+     {
+      "a": "Amphetamine drugs",
+      "b": "urine alkalinisers such as sodium bicarbonate",
+      "text": "Levels **rise**: avoid. Acidifiers such as ascorbic acid lower them.",
+      "dir": "up",
+      "from": [
+       "amphetamine",
+       "dextroamphetamine",
+       "lisdexamfetamine",
+       "methamphetamine"
+      ]
+     },
+     {
+      "a": "Methylphenidate drugs",
+      "b": "halogenated anaesthetics",
+      "text": "**Do not take** on the day of surgery.",
+      "dir": "no",
+      "from": [
+       "methylphenidate",
+       "dexmethylphenidate",
+       "serdexmethylphenidate"
+      ]
+     },
+     {
+      "a": "Methylphenidate drugs",
+      "b": "risperidone",
+      "text": "Watch for **extrapyramidal symptoms**.",
+      "dir": "risk",
+      "from": [
+       "methylphenidate",
+       "dexmethylphenidate",
+       "serdexmethylphenidate"
+      ]
+     },
+     {
+      "a": "Atomoxetine",
+      "b": "paroxetine or fluoxetine",
+      "text": "Exposure **rises** about 6.5-fold with paroxetine and 6 to 8-fold with fluoxetine in extensive metabolisers.",
+      "dir": "up",
+      "from": [
+       "atomoxetine"
+      ]
+     },
+     {
+      "a": "Viloxazine",
+      "b": "sensitive or narrow-therapeutic-index CYP1A2 substrates",
+      "text": "**Contraindicated**. The patient guide flags alosetron, duloxetine, ramelteon, tasimelteon, tizanidine and theophylline.",
+      "dir": "no",
+      "from": [
+       "viloxazine"
+      ]
+     },
+     {
+      "a": "Viloxazine",
+      "b": "moderately sensitive CYP1A2 substrates",
+      "text": "**Not recommended**; if used, a lower dose of the other drug may be needed.",
+      "dir": "no",
+      "from": [
+       "viloxazine"
+      ]
+     },
+     {
+      "a": "Centanafadine",
+      "b": "clozapine, olanzapine or theophylline",
+      "text": "Their levels can **rise**: monitor and consider lowering their dose.",
+      "dir": "up",
+      "from": [
+       "centanafadine"
+      ]
+     },
+     {
+      "a": "Centanafadine",
+      "b": "alcohol",
+      "text": "**None with the dose or for at least 2 hours after**: the drug can be released too fast.",
+      "dir": "no",
+      "from": [
+       "centanafadine"
+      ]
+     },
+     {
+      "a": "Guanfacine ER",
+      "b": "CYP3A4 inhibitors or inducers",
+      "text": "Strong or moderate inhibitor: **half dose**. Strong or moderate inducer: consider up to double.",
+      "dir": "risk",
+      "from": [
+       "guanfacine-er"
+      ]
+     },
+     {
+      "a": "Clonidine ER or guanfacine ER",
+      "b": "alcohol and other CNS depressants",
+      "text": "**Sedation adds up**. The clonidine entry says to avoid them.",
+      "dir": "risk",
+      "from": [
+       "clonidine-er",
+       "guanfacine-er"
+      ]
+     },
+     {
+      "a": "Modafinil or armodafinil",
+      "b": "hormonal contraceptives",
+      "text": "The contraceptive **may fail**: add cover during treatment and for 1 month after.",
+      "dir": "down",
+      "from": [
+       "modafinil",
+       "armodafinil"
+      ]
+     },
+     {
+      "a": "Pitolisant",
+      "b": "hormonal contraceptives",
+      "text": "The contraceptive **may fail**: non-hormonal method during treatment and at least 21 days after.",
+      "dir": "down",
+      "from": [
+       "pitolisant"
+      ]
+     },
+     {
+      "a": "Pitolisant",
+      "b": "QT-prolonging drugs",
+      "text": "**Avoid**.",
+      "dir": "no",
+      "from": [
+       "pitolisant"
+      ]
+     },
+     {
+      "a": "Oveporexton",
+      "b": "strong CYP3A inhibitors such as itraconazole",
+      "text": "**Contraindicated**. With a moderate inhibitor, reduce to 1 mg a day.",
+      "dir": "no",
+      "from": [
+       "oveporexton"
+      ]
+     },
+     {
+      "a": "Oveporexton",
+      "b": "strong or moderate CYP3A inducers such as carbamazepine",
+      "text": "Exposure **falls**: avoid.",
+      "dir": "down",
+      "from": [
+       "oveporexton"
+      ]
+     },
+     {
+      "a": "Caffeine",
+      "b": "fluvoxamine",
+      "text": "Caffeine **accumulates**: half-life rose from about 5 to 56 hours in healthy volunteers.",
+      "dir": "up",
+      "from": [
+       "caffeine"
+      ]
+     },
+     {
+      "a": "Caffeine",
+      "b": "clozapine or lithium",
+      "text": "A change in intake changes their levels: caffeine **raises clozapine**; cutting it sharply can **raise lithium** (case reports).",
+      "dir": "risk",
+      "from": [
+       "caffeine"
+      ]
+     },
+     {
+      "a": "Phentermine",
+      "b": "SSRIs",
+      "text": "The label **advises against** combining (safety not established).",
+      "dir": "no",
+      "from": [
+       "phentermine"
+      ]
+     },
+     {
+      "a": "Mazindol",
+      "b": "antidepressants and other centrally acting psychiatric drugs",
+      "text": "The former Canadian label **barred** them, with a 14-day gap (5 weeks after fluoxetine).",
+      "dir": "no",
+      "from": [
+       "mazindol"
+      ]
+     },
+     {
+      "a": "Clonidine ER",
+      "b": "digitalis, calcium channel blockers or beta-blockers",
+      "text": "**Avoid**: they slow sinus or AV node conduction.",
+      "dir": "no",
+      "from": [
+       "clonidine-er"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "st-int-1",
+      "pool": "part",
+      "topic": "Interactions: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "A man on ciclosporin starts modafinil. What may happen to the ciclosporin level?",
+      "options": [
+       {
+        "t": "It may rise"
+       },
+       {
+        "t": "It may fall"
+       },
+       {
+        "t": "It stays the same"
+       },
+       {
+        "t": "It doubles"
+       }
+      ],
+      "answer": 1,
+      "why": "Modafinil induces CYP3A4/5.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "modafinil"
+      ]
+     },
+     {
+      "id": "st-int-2",
+      "pool": "part",
+      "topic": "Interactions: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "A girl on guanfacine ER needs a strong CYP3A4 inhibitor. What does the entry say?",
+      "options": [
+       {
+        "t": "Give twice the usual dose"
+       },
+       {
+        "t": "Keep the usual dose as is"
+       },
+       {
+        "t": "Give half the usual dose"
+       },
+       {
+        "t": "Stop it with no taper"
+       }
+      ],
+      "answer": 2,
+      "why": "Half the usual dose, and return to it when the inhibitor stops.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "guanfacine-er"
+      ]
+     },
+     {
+      "id": "st-int-3",
+      "pool": "part",
+      "topic": "Interactions: Stimulants and wake-promoting drugs",
+      "kind": "fact",
+      "stem": "What does sodium bicarbonate do to amphetamine levels?",
+      "options": [
+       {
+        "t": "Lowers them"
+       },
+       {
+        "t": "No effect"
+       },
+       {
+        "t": "Blocks them"
+       },
+       {
+        "t": "Raises them"
+       }
+      ],
+      "answer": 3,
+      "why": "Alkalinisers raise levels: avoid.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "dextroamphetamine",
+       "lisdexamfetamine"
+      ]
+     },
+     {
+      "id": "st-int-4",
+      "pool": "part",
+      "topic": "Interactions: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "A man on methylphenidate is booked for surgery with a halogenated anaesthetic. What does the entry say?",
+      "options": [
+       {
+        "t": "Omit it on the day"
+       },
+       {
+        "t": "Double it that day"
+       },
+       {
+        "t": "Take it as usual"
+       },
+       {
+        "t": "Add a second dose"
+       }
+      ],
+      "answer": 0,
+      "why": "Avoid methylphenidate on the day of surgery.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "methylphenidate"
+      ]
+     },
+     {
+      "id": "st-int-5",
+      "pool": "part",
+      "topic": "Interactions: Stimulants and wake-promoting drugs",
+      "kind": "fact",
+      "stem": "What does fluoxetine do to atomoxetine exposure in extensive metabolisers?",
+      "options": [
+       {
+        "t": "Raises it 1.2-fold only"
+       },
+       {
+        "t": "Raises it 6 to 8-fold"
+       },
+       {
+        "t": "Lowers it 6 to 8-fold"
+       },
+       {
+        "t": "Leaves it unchanged"
+       }
+      ],
+      "answer": 1,
+      "why": "Fluoxetine is a strong CYP2D6 inhibitor.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "atomoxetine"
+      ]
+     },
+     {
+      "id": "st-int-6",
+      "pool": "part",
+      "topic": "Interactions: Stimulants and wake-promoting drugs",
+      "kind": "fact",
+      "stem": "Which of these pairs is contraindicated?",
+      "options": [
+       {
+        "t": "Caffeine and fluvoxamine"
+       },
+       {
+        "t": "Modafinil and warfarin"
+       },
+       {
+        "t": "Oveporexton and itraconazole"
+       },
+       {
+        "t": "Clonidine ER and alcohol"
+       }
+      ],
+      "answer": 2,
+      "why": "Itraconazole is a strong CYP3A inhibitor.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "oveporexton",
+       "caffeine",
+       "modafinil",
+       "clonidine-er"
+      ]
+     }
+    ]
+   },
+   "special": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "cols": [
+     {
+      "id": "kidney",
+      "label": "Kidney",
+      "shared": "No specific advice does not mean no risk or no need to adjust. Read the entry.",
+      "cats": [
+       {
+        "label": "Contraindicated if severe",
+        "drugs": {
+         "mazindol": "Severe impairment"
+        }
+       },
+       {
+        "label": "Lower dose, lower maximum or adjustment; some stages not recommended",
+        "drugs": {
+         "amphetamine": "XR and Mydayis: lower under GFR 30; not under 15. IR: exposure may last longer",
+         "caffeine": "Caffeine citrate: caution and adjust",
+         "clonidine-er": "Start dose set by degree of impairment",
+         "dextroamphetamine": "Patch: lower maximum under GFR 30; no guidance for oral forms",
+         "guanfacine-er": "Significant impairment: may need less",
+         "lisdexamfetamine": "Maximum 50 mg (GFR 15 to under 30), 30 mg (under 15)",
+         "phentermine": "Maximum 15 mg at eGFR 15 to 29; avoid below 15",
+         "pitolisant": "Lower maximum under eGFR 60; not under 15",
+         "solriamfetol": "Caps under eGFR 60; not under 15",
+         "viloxazine": "eGFR under 30: start 100 mg, maximum 200 mg"
+        }
+       },
+       {
+        "label": "Avoid on dialysis; no change otherwise",
+        "drugs": {
+         "oveporexton": "eGFR below 15"
+        }
+       },
+       {
+        "label": "No specific dose advice",
+        "drugs": {
+         "armodafinil": "An acid metabolite rose about 9-fold in severe failure",
+         "atomoxetine": "Not stated",
+         "centanafadine": "Severe: exposure slightly lower",
+         "dexmethylphenidate": "",
+         "methamphetamine": "",
+         "methylphenidate": "Not stated",
+         "modafinil": "Not stated",
+         "serdexmethylphenidate": "Not studied"
+        }
+       }
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "shared": "No specific advice does not mean no risk or no need to adjust. Read the entry.",
+      "cats": [
+       {
+        "label": "Contraindicated if severe",
+        "drugs": {
+         "mazindol": "Severe impairment",
+         "pitolisant": "Child-Pugh C; moderate: slower steps, lower maximum"
+        }
+       },
+       {
+        "label": "Not recommended or avoided if severe",
+        "drugs": {
+         "centanafadine": "Moderate: similar or lower exposure",
+         "oveporexton": "Mild or moderate: no change"
+        }
+       },
+       {
+        "label": "Lower dose or adjustment",
+        "drugs": {
+         "armodafinil": "Severe: reduce",
+         "atomoxetine": "Child-Pugh B: 50%; C: 25%",
+         "caffeine": "Caffeine citrate: caution and adjust",
+         "guanfacine-er": "Significant impairment: may need less",
+         "modafinil": "Severe: halve"
+        }
+       },
+       {
+        "label": "No specific dose advice",
+        "drugs": {
+         "amphetamine": "Exposure may last longer",
+         "clonidine-er": "",
+         "dexmethylphenidate": "",
+         "dextroamphetamine": "",
+         "lisdexamfetamine": "",
+         "methamphetamine": "",
+         "methylphenidate": "Not stated",
+         "phentermine": "",
+         "serdexmethylphenidate": "Not studied",
+         "solriamfetol": "Very little is metabolised",
+         "viloxazine": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "older",
+      "label": "Older adults",
+      "shared": "The rows group what each entry says about age. A drug in a lower row is not thereby recommended.",
+      "cats": [
+       {
+        "label": "Lower dose or low start advised",
+        "drugs": {
+         "armodafinil": "Lower dose and monitor",
+         "lisdexamfetamine": "Start at the low end",
+         "modafinil": "Consider lower doses",
+         "phentermine": "Start low; check kidneys",
+         "pitolisant": "Start at the low end",
+         "solriamfetol": "Consider lower; monitor"
+        }
+       },
+       {
+        "label": "More adverse effects or extra attention",
+        "drugs": {
+         "mazindol": "More adverse reactions",
+         "caffeine": "Attend to sleep and palpitations"
+        }
+       },
+       {
+        "label": "Not studied, too few studied or not established",
+        "drugs": {
+         "amphetamine": "XR not studied",
+         "atomoxetine": "",
+         "centanafadine": "Not studied at 65 or older",
+         "dexmethylphenidate": "",
+         "dextroamphetamine": "Patch not studied over 65",
+         "guanfacine-er": "",
+         "methamphetamine": "",
+         "methylphenidate": "Concerta is not indicated over 65",
+         "oveporexton": "",
+         "serdexmethylphenidate": "",
+         "viloxazine": ""
+        }
+       },
+       {
+        "label": "No specific dose guidance",
+        "drugs": {
+         "clonidine-er": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "shared": "A labelled use at one age or for one purpose is not approval for another.",
+      "cats": [
+       {
+        "label": "Contraindicated",
+        "drugs": {
+         "mazindol": "Children"
+        }
+       },
+       {
+        "label": "Not recommended",
+        "drugs": {
+         "phentermine": "At 16 or younger"
+        }
+       },
+       {
+        "label": "Labelled for ADHD from a set age; not below it",
+        "drugs": {
+         "amphetamine": "IR 3, XR 6, Mydayis 13",
+         "atomoxetine": "From 6; suicidality box",
+         "centanafadine": "From 6 and at least 20 kg; suicidality box",
+         "clonidine-er": "6 to 17",
+         "dexmethylphenidate": "From 6; XR not under 6",
+         "dextroamphetamine": "Tablets and liquid from 3; ER and patch from 6",
+         "guanfacine-er": "6 to 17",
+         "lisdexamfetamine": "From 6; binge eating adults only",
+         "methamphetamine": "From 6",
+         "methylphenidate": "Not under 6",
+         "serdexmethylphenidate": "From 6",
+         "viloxazine": "From 6; suicidality box"
+        }
+       },
+       {
+        "label": "Labelled for another use from a set age",
+        "drugs": {
+         "caffeine": "OTC from 12; citrate for premature infants under specialist care",
+         "pitolisant": "Narcolepsy from 6"
+        }
+       },
+       {
+        "label": "Not approved or not established",
+        "drugs": {
+         "armodafinil": "Serious rash seen with modafinil in children",
+         "modafinil": "Not approved",
+         "oveporexton": "",
+         "solriamfetol": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "shared": "Read the full entry before drawing any conclusion. The rows group what each one says.",
+      "cats": [
+       {
+        "label": "Contraindicated",
+        "drugs": {
+         "mazindol": "Includes possible pregnancy",
+         "phentermine": "No benefit; may harm the fetus"
+        }
+       },
+       {
+        "label": "Only if benefit justifies the risk",
+        "drugs": {
+         "dextroamphetamine": "Premature delivery and low birth weight",
+         "modafinil": "Animal developmental toxicity",
+         "viloxazine": "Stop when pregnancy is recognised unless benefit outweighs risk"
+        }
+       },
+       {
+        "label": "Harm to the pregnancy or newborn is a stated concern",
+        "drugs": {
+         "amphetamine": "Premature delivery, low birth weight; withdrawal if the mother is dependent",
+         "lisdexamfetamine": "Premature delivery, low birth weight",
+         "methamphetamine": "Premature birth, low birth weight, neonatal withdrawal",
+         "armodafinil": "Growth restriction and miscarriage reported"
+        }
+       },
+       {
+        "label": "Limit the daily amount",
+        "drugs": {
+         "caffeine": "EFSA: 200 mg a day"
+        }
+       },
+       {
+        "label": "No drug-linked major birth defects shown; not the same as no risk",
+        "drugs": {
+         "methylphenidate": "Spina bifida in rabbits at a high dose",
+         "dexmethylphenidate": "Vasoconstriction may reduce placental flow",
+         "clonidine-er": "Fetal loss in animals",
+         "guanfacine-er": "Experience is limited"
+        }
+       },
+       {
+        "label": "No or too few human data",
+        "drugs": {
+         "atomoxetine": "Animal developmental effects",
+         "centanafadine": "Skeletal changes in rats",
+         "oveporexton": "No harm seen in animals",
+         "pitolisant": "Animal toxicity above human exposure",
+         "serdexmethylphenidate": "Delayed bone formation in rats",
+         "solriamfetol": "Animal malformations at high doses"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "cases": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "note": "A study question about drug profiles. It is not a treatment recommendation.",
+    "questions": [
+     {
+      "id": "st-case-01",
+      "pool": "part",
+      "topic": "Profiles: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "Looking only at misuse potential in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Methylphenidate",
+        "drug": "methylphenidate"
+       },
+       {
+        "t": "Lisdexamfetamine",
+        "drug": "lisdexamfetamine"
+       },
+       {
+        "t": "Centanafadine",
+        "drug": "centanafadine"
+       },
+       {
+        "t": "Atomoxetine",
+        "drug": "atomoxetine"
+       }
+      ],
+      "answer": 3,
+      "why": "**Atomoxetine** is rated none or minimal for misuse potential. It has its own boxed warning, for suicidality in children and adolescents.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "Rated moderate.",
+       ""
+      ],
+      "cmp": "abuse",
+      "from": [
+       "methylphenidate",
+       "lisdexamfetamine",
+       "centanafadine",
+       "atomoxetine"
+      ]
+     },
+     {
+      "id": "st-case-02",
+      "pool": "part",
+      "topic": "Profiles: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "Looking only at misuse potential in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Modafinil",
+        "drug": "modafinil"
+       },
+       {
+        "t": "Atomoxetine",
+        "drug": "atomoxetine"
+       },
+       {
+        "t": "Methamphetamine",
+        "drug": "methamphetamine"
+       },
+       {
+        "t": "Solriamfetol",
+        "drug": "solriamfetol"
+       }
+      ],
+      "answer": 2,
+      "why": "**Methamphetamine** is rated high for misuse potential. It carries the abuse, misuse and addiction box.",
+      "whyNot": [
+       "Rated low.",
+       "Rated none or minimal.",
+       "",
+       "Rated low."
+      ],
+      "cmp": "abuse",
+      "from": [
+       "modafinil",
+       "atomoxetine",
+       "methamphetamine",
+       "solriamfetol"
+      ]
+     },
+     {
+      "id": "st-case-03",
+      "pool": "part",
+      "topic": "Profiles: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "Looking only at appetite loss in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Atomoxetine",
+        "drug": "atomoxetine"
+       },
+       {
+        "t": "Guanfacine ER",
+        "drug": "guanfacine-er"
+       },
+       {
+        "t": "Phentermine",
+        "drug": "phentermine"
+       },
+       {
+        "t": "Lisdexamfetamine",
+        "drug": "lisdexamfetamine"
+       }
+      ],
+      "answer": 1,
+      "why": "**Guanfacine ER** is rated none or minimal for appetite loss.",
+      "whyNot": [
+       "Rated moderate.",
+       "",
+       "Rated high.",
+       "Rated high."
+      ],
+      "cmp": "appetite",
+      "from": [
+       "atomoxetine",
+       "guanfacine-er",
+       "phentermine",
+       "lisdexamfetamine"
+      ]
+     },
+     {
+      "id": "st-case-04",
+      "pool": "part",
+      "topic": "Profiles: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "Looking only at insomnia in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Caffeine",
+        "drug": "caffeine"
+       },
+       {
+        "t": "Modafinil",
+        "drug": "modafinil"
+       },
+       {
+        "t": "Solriamfetol",
+        "drug": "solriamfetol"
+       },
+       {
+        "t": "Pitolisant",
+        "drug": "pitolisant"
+       }
+      ],
+      "answer": 0,
+      "why": "**Caffeine** is rated high for insomnia. Even 100 mg near bedtime may disturb sleep.",
+      "whyNot": [
+       "",
+       "Rated low.",
+       "Rated low.",
+       "Rated low."
+      ],
+      "cmp": "insomnia",
+      "from": [
+       "caffeine",
+       "modafinil",
+       "solriamfetol",
+       "pitolisant"
+      ]
+     },
+     {
+      "id": "st-case-05",
+      "pool": "part",
+      "topic": "Profiles: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "Looking only at insomnia in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Dexmethylphenidate",
+        "drug": "dexmethylphenidate"
+       },
+       {
+        "t": "Mixed amphetamine salts",
+        "drug": "amphetamine"
+       },
+       {
+        "t": "Lisdexamfetamine",
+        "drug": "lisdexamfetamine"
+       },
+       {
+        "t": "Modafinil",
+        "drug": "modafinil"
+       }
+      ],
+      "answer": 3,
+      "why": "**Modafinil** is rated low for insomnia.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "Rated high.",
+       ""
+      ],
+      "cmp": "insomnia",
+      "from": [
+       "dexmethylphenidate",
+       "amphetamine",
+       "lisdexamfetamine",
+       "modafinil"
+      ]
+     },
+     {
+      "id": "st-case-06",
+      "pool": "part",
+      "topic": "Profiles: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "Looking only at heart rate and blood pressure rise in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Methylphenidate",
+        "drug": "methylphenidate"
+       },
+       {
+        "t": "Phentermine",
+        "drug": "phentermine"
+       },
+       {
+        "t": "Pitolisant",
+        "drug": "pitolisant"
+       },
+       {
+        "t": "Solriamfetol",
+        "drug": "solriamfetol"
+       }
+      ],
+      "answer": 2,
+      "why": "**Pitolisant** is rated none or minimal for heart rate and blood pressure rise. Its own concern is the QT interval: avoid it in congenital long QT, arrhythmia or symptomatic bradycardia.",
+      "whyNot": [
+       "Rated moderate.",
+       "Rated moderate.",
+       "",
+       "Rated moderate."
+      ],
+      "cmp": "cardio",
+      "from": [
+       "methylphenidate",
+       "phentermine",
+       "pitolisant",
+       "solriamfetol"
+      ]
+     },
+     {
+      "id": "st-case-07",
+      "pool": "part",
+      "topic": "Profiles: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "Looking only at heart rate and blood pressure rise in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Clonidine ER",
+        "drug": "clonidine-er"
+       },
+       {
+        "t": "Solriamfetol",
+        "drug": "solriamfetol"
+       },
+       {
+        "t": "Guanfacine ER",
+        "drug": "guanfacine-er"
+       },
+       {
+        "t": "Pitolisant",
+        "drug": "pitolisant"
+       }
+      ],
+      "answer": 1,
+      "why": "**Solriamfetol** is rated moderate for heart rate and blood pressure rise. The rise is dose related.",
+      "whyNot": [
+       "Rated none or minimal.",
+       "",
+       "Rated none or minimal.",
+       "Rated none or minimal."
+      ],
+      "cmp": "cardio",
+      "from": [
+       "clonidine-er",
+       "solriamfetol",
+       "guanfacine-er",
+       "pitolisant"
+      ]
+     },
+     {
+      "id": "st-case-08",
+      "pool": "part",
+      "topic": "Profiles: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "Looking only at drug interactions in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Viloxazine ER",
+        "drug": "viloxazine"
+       },
+       {
+        "t": "Methylphenidate",
+        "drug": "methylphenidate"
+       },
+       {
+        "t": "Phentermine",
+        "drug": "phentermine"
+       },
+       {
+        "t": "Solriamfetol",
+        "drug": "solriamfetol"
+       }
+      ],
+      "answer": 0,
+      "why": "**Viloxazine ER** is rated high for drug interactions. It is a strong CYP1A2 inhibitor.",
+      "whyNot": [
+       "",
+       "Rated low.",
+       "Rated low.",
+       "Rated low."
+      ],
+      "cmp": "interact",
+      "from": [
+       "viloxazine",
+       "methylphenidate",
+       "phentermine",
+       "solriamfetol"
+      ]
+     },
+     {
+      "id": "st-case-09",
+      "pool": "part",
+      "topic": "Profiles: Stimulants and wake-promoting drugs",
+      "kind": "case",
+      "stem": "Looking only at drug interactions in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Atomoxetine",
+        "drug": "atomoxetine"
+       },
+       {
+        "t": "Pitolisant",
+        "drug": "pitolisant"
+       },
+       {
+        "t": "Armodafinil",
+        "drug": "armodafinil"
+       },
+       {
+        "t": "Methylphenidate",
+        "drug": "methylphenidate"
+       }
+      ],
+      "answer": 3,
+      "why": "**Methylphenidate** is rated low for drug interactions. MAOIs are still contraindicated.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "Rated high.",
+       ""
+      ],
+      "cmp": "interact",
+      "from": [
+       "atomoxetine",
+       "pitolisant",
+       "armodafinil",
+       "methylphenidate"
+      ]
+     }
+    ]
+   },
+   "mnemonics": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "items": [
+     {
+      "id": "st-mn-1",
+      "kind": "app",
+      "title": "Before a stimulant: four checks",
+      "phrase": "Check Family, Pulse, Tics",
+      "letters": [
+       [
+        "C",
+        "Cardiac history and physical exam"
+       ],
+       [
+        "F",
+        "Family history of sudden death or ventricular arrhythmia"
+       ],
+       [
+        "P",
+        "Pulse and blood pressure"
+       ],
+       [
+        "T",
+        "Tics and Tourette syndrome"
+       ]
+      ],
+      "note": "Not the full list: misuse risk and MAOI use matter too.",
+      "from": [
+       "methylphenidate",
+       "dexmethylphenidate",
+       "serdexmethylphenidate",
+       "amphetamine",
+       "dextroamphetamine",
+       "lisdexamfetamine",
+       "methamphetamine"
+      ]
+     },
+     {
+      "id": "st-mn-2",
+      "kind": "app",
+      "title": "Atomoxetine: four dangers",
+      "phrase": "SLIM",
+      "letters": [
+       [
+        "S",
+        "Suicidal thoughts in children and adolescents (boxed)"
+       ],
+       [
+        "L",
+        "Liver injury: stop and do not restart"
+       ],
+       [
+        "I",
+        "Inhibitors of CYP2D6 raise levels sharply"
+       ],
+       [
+        "M",
+        "MAOIs are contraindicated"
+       ]
+      ],
+      "note": "Not the full list. Also contraindicated in narrow-angle glaucoma, pheochromocytoma and severe heart or vascular disease. Screen for bipolar disorder first. Heart rate, blood pressure, psychosis and priapism are on the drug page.",
+      "from": [
+       "atomoxetine"
+      ]
+     },
+     {
+      "id": "st-mn-3",
+      "kind": "app",
+      "title": "Clonidine ER and guanfacine ER",
+      "phrase": "Slow Down Slowly",
+      "letters": [
+       [
+        "S",
+        "Sleepiness"
+       ],
+       [
+        "D",
+        "Drop in blood pressure and pulse"
+       ],
+       [
+        "S",
+        "Stop only by tapering"
+       ]
+      ],
+      "note": "Not the full list. Sudden stopping can cause rebound hypertension.",
+      "from": [
+       "clonidine-er",
+       "guanfacine-er"
+      ]
+     },
+     {
+      "id": "st-mn-4",
+      "kind": "app",
+      "title": "Modafinil and armodafinil",
+      "phrase": "Rash, Pill, Mind",
+      "letters": [
+       [
+        "R",
+        "Rash: stop at the first sign"
+       ],
+       [
+        "P",
+        "Pill and other hormonal contraception can fail"
+       ],
+       [
+        "M",
+        "Mind: psychiatric symptoms"
+       ]
+      ],
+      "note": "Not the full list. Contraception cover applies during treatment and for 1 month after. The armodafinil entry names mania, psychosis, depression and suicidal thoughts; the modafinil entry says psychiatric symptoms.",
+      "from": [
+       "modafinil",
+       "armodafinil"
+      ]
+     },
+     {
+      "id": "st-mn-5",
+      "kind": "app",
+      "title": "Phentermine limits",
+      "phrase": "Short Term Only",
+      "letters": [
+       [
+        "S",
+        "Short term: a few weeks"
+       ],
+       [
+        "T",
+        "Tolerance: stop, do not raise the dose"
+       ],
+       [
+        "O",
+        "Off limits in heart disease, pregnancy, breastfeeding, past drug abuse, and with or within 14 days of MAOIs"
+       ]
+      ],
+      "note": "Not the full list. Glaucoma, hyperthyroidism, agitated states and other contraindications are on the drug page.",
+      "from": [
+       "phentermine"
+      ]
+     },
+     {
+      "id": "st-mn-6",
+      "kind": "app",
+      "title": "Caffeine: three interactions to ask about",
+      "phrase": "Cups Leave Footprints",
+      "letters": [
+       [
+        "C",
+        "Clozapine levels rise with caffeine"
+       ],
+       [
+        "L",
+        "Lithium levels can rise when caffeine is cut sharply (case reports)"
+       ],
+       [
+        "F",
+        "Fluvoxamine lets caffeine build up"
+       ]
+      ],
+      "note": "Not the full list. Intake includes coffee, tea, cola, energy drinks and medicines.",
+      "from": [
+       "caffeine"
+      ]
+     }
+    ]
+   }
   }
  },
  "effects": {

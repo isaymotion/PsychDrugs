@@ -205,6 +205,30 @@ window.PD_MNEM = {
   "hy-mn-6": {
    "topic": "boxed",
    "fact": "Sodium oxybate is boxed for breathing and CNS depression and for abuse, is contraindicated with alcohol and sedative hypnotics, carries a sodium load and is supplied only through a REMS programme."
+  },
+  "st-mn-1": {
+   "topic": "monitoring",
+   "fact": "Stimulant entries ask before starting about cardiac history, a family history of sudden death or ventricular arrhythmia, an exam, and tics."
+  },
+  "st-mn-2": {
+   "topic": "boxed",
+   "fact": "Atomoxetine carries a boxed warning for suicidal thoughts in children and adolescents, and is stopped for good after liver injury."
+  },
+  "st-mn-3": {
+   "topic": "sidefx",
+   "fact": "Clonidine ER and guanfacine ER cause sleepiness and lower pulse and pressure, and sudden stopping can cause rebound hypertension."
+  },
+  "st-mn-4": {
+   "topic": "emergency",
+   "fact": "A new rash on modafinil or armodafinil means stop at the first sign."
+  },
+  "st-mn-5": {
+   "topic": "use",
+   "fact": "Phentermine is for short-term weight loss, a few weeks, and is stopped when tolerance develops."
+  },
+  "st-mn-6": {
+   "topic": "interactions",
+   "fact": "Caffeine raises clozapine levels, cutting it sharply can raise lithium levels (case reports), and fluvoxamine lets caffeine build up."
   }
  },
  "items": [
@@ -2553,6 +2577,228 @@ window.PD_MNEM = {
    "note": "From 15 or 20 mg a day, the label recommends 10 mg for 1 week before stopping.",
    "from": [
     "vortioxetine"
+   ]
+  },
+  {
+   "id": "mnst-1",
+   "kind": "app",
+   "cls": "stimulants",
+   "topic": "boxed",
+   "form": "rule",
+   "title": "What the stimulant boxed warning asks for",
+   "phrase": "Assess first, store it safely, keep asking",
+   "points": [
+    "Box: abuse, misuse and addiction; misuse can cause overdose and death",
+    "More risk at higher doses, or if snorted or injected",
+    "Assess each patient before prescribing",
+    "Teach safe storage and disposal",
+    "Keep reassessing throughout treatment"
+   ],
+   "fact": "Methylphenidate and amphetamine drugs carry a box for abuse, misuse and addiction, with assessment before and during treatment and counselling on safe storage.",
+   "note": "US labels. Centanafadine also has an abuse, misuse and addiction box.",
+   "from": [
+    "methylphenidate",
+    "dexmethylphenidate",
+    "serdexmethylphenidate",
+    "amphetamine",
+    "dextroamphetamine",
+    "lisdexamfetamine",
+    "methamphetamine",
+    "centanafadine"
+   ]
+  },
+  {
+   "id": "mnst-2",
+   "kind": "app",
+   "cls": "stimulants",
+   "topic": "boxed",
+   "form": "sentence",
+   "title": "ADHD drugs with a suicidality boxed warning",
+   "phrase": "Capsules Ask for Vigilance",
+   "letters": [
+    [
+     "C",
+     "Centanafadine"
+    ],
+    [
+     "A",
+     "Atomoxetine"
+    ],
+    [
+     "V",
+     "Viloxazine"
+    ]
+   ],
+   "fact": "Centanafadine, atomoxetine and viloxazine have a boxed warning for suicidal thoughts.",
+   "note": "US labels. All three are capsules in this lesson's non-stimulant group, but centanafadine also has an abuse box and is Schedule III. Atomoxetine's box names children and adolescents; centanafadine's cites a study at ages 6 to 12.",
+   "from": [
+    "centanafadine",
+    "atomoxetine",
+    "viloxazine"
+   ]
+  },
+  {
+   "id": "mnst-3",
+   "kind": "app",
+   "cls": "stimulants",
+   "topic": "interactions",
+   "form": "rule",
+   "title": "Which drugs here are contraindicated with MAOIs",
+   "phrase": "Focus, hunger or solriamfetol: fourteen days clear",
+   "points": [
+    "Focus: methylphenidate and amphetamine drugs, atomoxetine, viloxazine, centanafadine",
+    "Hunger: phentermine, mazindol",
+    "And solriamfetol",
+    "No MAOI with them, or within 14 days of stopping an MAOI",
+    "Modafinil and armodafinil: caution"
+   ],
+   "fact": "The methylphenidate and amphetamine drugs, atomoxetine, viloxazine, centanafadine, solriamfetol, phentermine and mazindol are contraindicated with MAOIs, also within 14 days of one.",
+   "note": "Focus and hunger are memory shortcuts. The clonidine ER, guanfacine ER, pitolisant, oveporexton and caffeine entries state no MAOI contraindication; that does not show a combination is safe. Mazindol is not sold in the US.",
+   "from": [
+    "methylphenidate",
+    "dexmethylphenidate",
+    "serdexmethylphenidate",
+    "amphetamine",
+    "dextroamphetamine",
+    "lisdexamfetamine",
+    "methamphetamine",
+    "atomoxetine",
+    "viloxazine",
+    "centanafadine",
+    "solriamfetol",
+    "phentermine",
+    "mazindol",
+    "modafinil",
+    "armodafinil"
+   ]
+  },
+  {
+   "id": "mnst-4",
+   "kind": "app",
+   "cls": "stimulants",
+   "topic": "interactions",
+   "form": "rule",
+   "title": "Urine pH and amphetamine levels",
+   "phrase": "Alkali holds it in, acid lets go",
+   "points": [
+    "Urine alkalinisers such as sodium bicarbonate raise levels: avoid",
+    "Acidifiers such as ascorbic acid lower levels"
+   ],
+   "fact": "Alkalinisers raise amphetamine levels and acidifiers lower them.",
+   "from": [
+    "amphetamine",
+    "dextroamphetamine",
+    "lisdexamfetamine",
+    "methamphetamine"
+   ]
+  },
+  {
+   "id": "mnst-5",
+   "kind": "app",
+   "cls": "stimulants",
+   "topic": "special",
+   "form": "rule",
+   "title": "Wake drugs that can make hormonal contraception fail",
+   "phrase": "A month for finils, three weeks for pitolisant",
+   "points": [
+    "Modafinil and armodafinil: add a barrier or use a non-hormonal method, during and for 1 month after",
+    "Pitolisant: non-hormonal method during and for at least 21 days after"
+   ],
+   "fact": "Modafinil, armodafinil and pitolisant can make hormonal contraceptives fail, with cover continued for 1 month or at least 21 days after stopping.",
+   "from": [
+    "modafinil",
+    "armodafinil",
+    "pitolisant"
+   ]
+  },
+  {
+   "id": "mnst-6",
+   "kind": "app",
+   "cls": "stimulants",
+   "topic": "names",
+   "form": "rule",
+   "title": "The two stimulant prodrugs",
+   "phrase": "Lis waits for blood, Serdex for bowel",
+   "points": [
+    "Lisdexamfetamine becomes dextroamphetamine, mainly in red blood cells",
+    "Serdexmethylphenidate becomes dexmethylphenidate, mainly in the lower gut"
+   ],
+   "fact": "Lisdexamfetamine is converted mainly in red blood cells and serdexmethylphenidate mainly in the lower gut.",
+   "note": "The serdexmethylphenidate capsule also contains immediately active dexmethylphenidate.",
+   "from": [
+    "lisdexamfetamine",
+    "serdexmethylphenidate"
+   ]
+  },
+  {
+   "id": "mnst-7",
+   "kind": "app",
+   "cls": "stimulants",
+   "topic": "names",
+   "form": "rule",
+   "title": "US controlled-drug schedules on this shelf",
+   "phrase": "Two for classics, three for centanafadine",
+   "points": [
+    "Schedule II: methylphenidate family and amphetamine family",
+    "Schedule III: centanafadine",
+    "Schedule IV: armodafinil, solriamfetol, oveporexton, phentermine",
+    "Not controlled: atomoxetine, pitolisant"
+   ],
+   "fact": "The classic stimulants are Schedule II, centanafadine is Schedule III, and armodafinil, solriamfetol, oveporexton and phentermine are Schedule IV in the US.",
+   "note": "Not the full list. US schedules; other countries differ. No schedule is stated on the pages of modafinil, viloxazine, clonidine ER, guanfacine ER, caffeine or mazindol, which does not mean they are uncontrolled: the study guide gives modafinil as Schedule IV, like armodafinil.",
+   "from": [
+    "dexmethylphenidate",
+    "serdexmethylphenidate",
+    "amphetamine",
+    "dextroamphetamine",
+    "lisdexamfetamine",
+    "methamphetamine",
+    "centanafadine",
+    "armodafinil",
+    "solriamfetol",
+    "oveporexton",
+    "phentermine",
+    "atomoxetine",
+    "pitolisant"
+   ]
+  },
+  {
+   "id": "mnst-8",
+   "kind": "app",
+   "cls": "stimulants",
+   "topic": "use",
+   "form": "rule",
+   "title": "Largest taper step: clonidine ER vs guanfacine ER",
+   "phrase": "Clonidine steps in tenths, guanfacine in ones",
+   "points": [
+    "Clonidine ER: no more than 0.1 mg every 3 to 7 days",
+    "Guanfacine ER: no more than 1 mg every 3 to 7 days",
+    "Sudden stopping can cause rebound hypertension"
+   ],
+   "fact": "The taper step is at most 0.1 mg for clonidine ER and 1 mg for guanfacine ER, every 3 to 7 days.",
+   "from": [
+    "clonidine-er",
+    "guanfacine-er"
+   ]
+  },
+  {
+   "id": "mnst-9",
+   "kind": "app",
+   "cls": "stimulants",
+   "topic": "monitoring",
+   "form": "rule",
+   "title": "Growth on long-term methylphenidate",
+   "phrase": "About two centimetres and nearly three kilos less",
+   "points": [
+    "About 2 cm less height",
+    "About 2.7 kg less weight",
+    "Over 3 years, ages 7 to 13 (Concerta)",
+    "Follow height and weight in children"
+   ],
+   "fact": "Children on Concerta grew about 2 cm and 2.7 kg less over 3 years.",
+   "note": "Figures are from Concerta only. Other stimulant entries also warn about slowed growth.",
+   "from": [
+    "methylphenidate"
    ]
   },
   {
