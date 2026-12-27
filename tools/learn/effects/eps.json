@@ -115,12 +115,20 @@
   {
    "label": "Antidepressants and other drugs",
    "ids": [
+    "citalopram",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "paroxetine",
+    "sertraline",
+    "vilazodone",
+    "vortioxetine",
     "reboxetine",
     "buspirone",
     "ondansetron",
     "kava"
    ],
-   "note": "Not equally often: rare for buspirone and ondansetron. SSRIs can also cause akathisia."
+   "note": "Not equally often: rare for fluoxetine, paroxetine, sertraline, buspirone and ondansetron. With an SSRI it comes mostly in the first weeks; a dose rise can make it worse."
   },
   {
    "label": "Used for acute dystonia and parkinsonism",
@@ -139,9 +147,10 @@
     "propranolol",
     "metoprolol",
     "nadolol",
-    "biperiden"
+    "biperiden",
+    "mirtazapine"
    ],
-   "note": "Evidence is disputed (propranolol) or weak (metoprolol, nadolol). One Irish biperiden label includes akathisia, but APA says anticholinergics tend not to work. Low-dose mirtazapine is also used (see the study guide)."
+   "note": "Evidence is disputed (propranolol) or weak (metoprolol, nadolol; mirtazapine: two small short trials, off-label). One Irish biperiden label includes akathisia, but APA says anticholinergics tend not to work."
   }
  ],
  "contrast": {

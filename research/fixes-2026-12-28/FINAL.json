@@ -1,0 +1,512 @@
+[
+ {
+  "id": "citalopram",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Akathisia** (inner restlessness with an urge to move): reported with SSRIs; most likely in the first few weeks; raising the dose may be harmful (UK label). Also in US post-marketing reports. Do not mistake it for worse anxiety or agitation and raise the dose. Ask about suicidal thoughts and review urgently.",
+  "why": "No SSRI page mentions akathisia",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/4955/smpc",
+    "says": "Citalopram 20 mg (Sandoz, 20/06/2024) SmPC 4.4: associated with akathisia (unpleasant or distressing restlessness, need to move); most likely within the first few weeks; 'increasing the dose may be detrimental'. 4.8: akathisia, frequency not known."
+   },
+   {
+    "url": "https://www.rxabbvie.com/pdf/celexa_pi.pdf",
+    "says": "Celexa 6.2 postmarketing nervous system disorders include akathisia"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6299189/",
+    "says": "Review: akathisia often goes unrecognised or is misdiagnosed as psychotic agitation, restless legs or anxiety (written about antipsychotic-induced akathisia)"
+   }
+  ]
+ },
+ {
+  "id": "citalopram",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Citalopram 20 mg tablets (Sandoz) SmPC, emc (text of 06/2024)",
+   "url": "https://www.medicines.org.uk/emc/product/4955/smpc",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/4955/smpc",
+    "says": "Citalopram 20 mg tablets (Sandoz) SmPC, emc (text of 06/2024) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "escitalopram",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Akathisia** (inner restlessness with an urge to move): reported with SSRIs; most likely in the first few weeks; raising the dose may be harmful (UK label). Also in US post-marketing reports. Do not mistake it for worse anxiety or agitation and raise the dose. Ask about suicidal thoughts and review urgently.",
+  "why": "No SSRI page mentions akathisia",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/7716/smpc",
+    "says": "Cipralex (Lundbeck, 05/2025) SmPC 4.4: associated with akathisia (unpleasant or distressing restlessness, need to move); most likely within the first few weeks; 'increasing the dose may be detrimental'. 4.8: akathisia, not known, a class-reported event."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/021365s041lbl.pdf",
+    "says": "Lexapro 6.2 postmarketing nervous system disorders include akathisia"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6299189/",
+    "says": "Review: akathisia often goes unrecognised or is misdiagnosed as psychotic agitation, restless legs or anxiety (written about antipsychotic-induced akathisia)"
+   }
+  ]
+ },
+ {
+  "id": "escitalopram",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Cipralex (escitalopram) SmPC, emc product 7716 (Lundbeck, text of 05/2025)",
+   "url": "https://www.medicines.org.uk/emc/product/7716/smpc",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/7716/smpc",
+    "says": "Cipralex (escitalopram) SmPC, emc product 7716 (Lundbeck, text of 05/2025) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "fluoxetine",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Akathisia** (inner restlessness with an urge to move): rare; most likely in the first few weeks; raising the dose may be harmful (UK label). The US label lists it among symptoms that may come before suicidal impulses. Do not mistake it for worse anxiety or agitation and raise the dose. Ask about suicidal thoughts and review urgently.",
+  "why": "No SSRI page mentions akathisia",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/14304/smpc",
+    "says": "Fluoxetine 20 mg capsules (Strides, 12/11/2026) SmPC 4.4: associated with akathisia (unpleasant or distressing restlessness, need to move); most likely within the first few weeks; 'increasing the dose may be detrimental'. 4.8: akathisia, rare."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf",
+    "says": "Prozac 5.1: akathisia (psychomotor restlessness) reported in adults and children on antidepressants; concern that such symptoms may be precursors to emerging suicidality (causal link not established); consider changing or stopping the drug if severe, abrupt or new"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6299189/",
+    "says": "Review: akathisia often goes unrecognised or is misdiagnosed as psychotic agitation, restless legs or anxiety (written about antipsychotic-induced akathisia)"
+   }
+  ]
+ },
+ {
+  "id": "fluoxetine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Fluoxetine 20 mg capsules (Strides) SmPC, emc (text of 11/2026)",
+   "url": "https://www.medicines.org.uk/emc/product/14304/smpc",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/14304/smpc",
+    "says": "Fluoxetine 20 mg capsules (Strides) SmPC, emc (text of 11/2026) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "fluvoxamine",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Akathisia** (inner restlessness with an urge to move): reported; most likely in the first few weeks; raising the dose may be harmful (UK label). The US label lists it among symptoms that may come before suicidal impulses. Do not mistake it for worse anxiety or agitation and raise the dose. Ask about suicidal thoughts and review urgently.",
+  "why": "No SSRI page mentions akathisia",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/6603/smpc",
+    "says": "Faverin 100 mg (Viatris, 11/2026) SmPC 4.4: associated with akathisia (unpleasant or distressing restlessness, need to move); most likely within the first few weeks; 'increasing the dose may be detrimental'. 4.8: psychomotor restlessness/akathisia, frequency not known."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4e0212a-ce68-4466-a0e4-f87d5d9ff0b3",
+    "says": "Fluvoxamine tablets 5.1 (Clinical Worsening and Suicide Risk): akathisia (psychomotor restlessness) among symptoms reported in antidepressant-treated patients; 6.8 lists akathisia as infrequent"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6299189/",
+    "says": "Review: akathisia often goes unrecognised or is misdiagnosed as psychotic agitation, restless legs or anxiety (written about antipsychotic-induced akathisia)"
+   }
+  ]
+ },
+ {
+  "id": "fluvoxamine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Faverin (fluvoxamine) 100 mg SmPC, emc (Viatris, text of 11/2026)",
+   "url": "https://www.medicines.org.uk/emc/product/6603/smpc",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/6603/smpc",
+    "says": "Faverin (fluvoxamine) 100 mg SmPC, emc (Viatris, text of 11/2026) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "paroxetine",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Akathisia** (inner restlessness with an urge to move): rare; most likely in the first few weeks; raising the dose may be harmful (UK label). Also in US post-marketing reports. Do not mistake it for worse anxiety or agitation and raise the dose. Ask about suicidal thoughts and review urgently.",
+  "why": "No SSRI page mentions akathisia",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/7593/smpc",
+    "says": "Seroxat 20 mg (GSK, 04/04/2025) SmPC 4.4: associated with akathisia (unpleasant or distressing restlessness, need to move); most likely within the first few weeks; 'increasing the dose may be detrimental'. 4.8: akathisia, rare."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e",
+    "says": "Paxil 6.2 postmarketing: extrapyramidal symptoms which have included akathisia, bradykinesia, cogwheel rigidity"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6299189/",
+    "says": "Review: akathisia often goes unrecognised or is misdiagnosed as psychotic agitation, restless legs or anxiety (written about antipsychotic-induced akathisia)"
+   }
+  ]
+ },
+ {
+  "id": "paroxetine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Seroxat (paroxetine) 20 mg SmPC, emc (text of 04/2025)",
+   "url": "https://www.medicines.org.uk/emc/product/7593/smpc",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/7593/smpc",
+    "says": "Seroxat (paroxetine) 20 mg SmPC, emc (text of 04/2025) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "sertraline",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Akathisia** (inner restlessness with an urge to move): rare; most likely in the first few weeks; raising the dose may be harmful (UK label). Also in US post-marketing reports. Do not mistake it for worse anxiety or agitation and raise the dose. Ask about suicidal thoughts and review urgently.",
+  "why": "No SSRI page mentions akathisia",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/1070/smpc",
+    "says": "Lustral 50 mg (Viatris, 12/2025) SmPC 4.4: associated with akathisia (unpleasant or distressing restlessness, need to move); most likely within the first few weeks; 'increasing the dose may be detrimental'. 4.8: akathisia, rare."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf",
+    "says": "Zoloft 6.2 postmarketing: extrapyramidal symptoms (including akathisia and dystonia)"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6299189/",
+    "says": "Review: akathisia often goes unrecognised or is misdiagnosed as psychotic agitation, restless legs or anxiety (written about antipsychotic-induced akathisia)"
+   }
+  ]
+ },
+ {
+  "id": "sertraline",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Lustral (sertraline) 50 mg SmPC, emc (Viatris, text of 12/2025)",
+   "url": "https://www.medicines.org.uk/emc/product/1070/smpc",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/1070/smpc",
+    "says": "Lustral (sertraline) 50 mg SmPC, emc (Viatris, text of 12/2025) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "vilazodone",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Akathisia** (inner restlessness with an urge to move): in depression trials, restlessness (a term that counted akathisia and restless legs) occurred in 2% on 20 mg and 3% on 40 mg vs 1% on placebo (US label). Do not mistake it for worse anxiety or agitation. Ask about suicidal thoughts and review urgently.",
+  "why": "Label gives an akathisia-containing restlessness rate; page has none",
+  "evidence": [
+   {
+    "url": "https://www.rxabbvie.com/pdf/viibryd_pi.pdf",
+    "says": "Viibryd Table 2 (MDD): restlessness 1% placebo (N=967), 2% 20 mg (N=288), 3% 40 mg (N=978); footnote: includes akathisia and restless legs syndrome"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6299189/",
+    "says": "Review: akathisia often goes unrecognised or is misdiagnosed as psychotic agitation, restless legs or anxiety (written about antipsychotic-induced akathisia)"
+   }
+  ]
+ },
+ {
+  "id": "vortioxetine",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Akathisia** (inner restlessness with an urge to move): reported, frequency not known (UK label). Do not mistake it for worse anxiety or agitation. Ask about suicidal thoughts and review urgently.",
+  "why": "UK label lists akathisia; page has none",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/7121/smpc",
+    "says": "Brintellix SmPC 4.8 nervous system, frequency not known: akathisia (with restless legs syndrome); revised 05/2026"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6299189/",
+    "says": "Review: akathisia often goes unrecognised or is misdiagnosed as psychotic agitation, restless legs or anxiety (written about antipsychotic-induced akathisia)"
+   }
+  ]
+ },
+ {
+  "id": "vortioxetine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Brintellix (vortioxetine) SmPC, emc product 7121 (text of 05/2026)",
+   "url": "https://www.medicines.org.uk/emc/product/7121/smpc",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/7121/smpc",
+    "says": "Brintellix (vortioxetine) SmPC, emc product 7121 (text of 05/2026) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Parkinsonism** (slowness, stiffness, tremor; US label: post-marketing): can appear after months or years, even at therapeutic levels. Usually improves over months after stopping, but look for Parkinson disease if it persists. Report it for a dose review; do not stop valproate suddenly (seizure risk).",
+  "why": "Page does not mention parkinsonism",
+  "evidence": [
+   {
+    "url": "https://www.rxabbvie.com/pdf/depakote.pdf",
+    "says": "Depakote 6.4 postmarketing, Neurologic: paradoxical convulsion, parkinsonism (rev 3/2026)"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12515390/",
+    "says": "Valproate parkinsonism is rare but recognised; usually after months to years, often despite therapeutic levels; stopping led to improvement over days to months, usually within a few months; persistence for months after stopping raises concern for Parkinson disease; can closely mimic it; tremor, shoulder stiffness in the case"
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Depakote (divalproex) prescribing information (AbbVie), revised 3/2026",
+   "url": "https://www.rxabbvie.com/pdf/depakote.pdf",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://www.rxabbvie.com/pdf/depakote.pdf",
+    "says": "Depakote (divalproex) prescribing information (AbbVie), revised 3/2026 (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "valproate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Valproate-induced parkinsonism unmasking Parkinson disease (case report with discussion, PMC12515390)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12515390/",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12515390/",
+    "says": "Idiopathic Parkinson disease unmasked by valproate-induced parkinsonism (case report and review, PMC12515390) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "lithium",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Parkinsonism or cogwheel rigidity**: can occur at a normal lithium level, so a normal result does not rule lithium out, and may not fully resolve. If suspected, **check a level** and get urgent prescriber review about stopping lithium; do not wait for the result. Confusion or fever, especially with an antipsychotic: stop lithium and treat as urgent.",
+  "why": "Label lists extrapyramidal effects and cogwheel rigidity; page has no parkinsonism line",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/017812s033,018421s032,018558s027lbl.pdf",
+    "says": "Lithium label 6.1 CNS: extrapyramidal symptoms including acute dystonia, cogwheel rigidity; 5.5 encephalopathic syndrome (weakness, fever, confusion, extrapyramidal symptoms) with antipsychotics; 7.1 neurotoxic reactions from extrapyramidal symptoms to NMS"
+   },
+   {
+    "url": "https://cambridge.org/core/journals/bjpsych-open/article/lithium-induced-parkinsonism-a-case-report/2305B9502CEDAA80C2EC02ECABEFC37C",
+    "says": "Abstract (one case, 78-year-old): lithium rarely linked to drug-induced parkinsonism; risk factors older age, longer duration, higher serum levels; can develop with or without frank toxicity; levels in the case stayed therapeutic; stopping improved, some signs persisted"
+   }
+  ]
+ },
+ {
+  "id": "lithium",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Lithium carbonate / citrate prescribing information (FDA label PDF, 2018 supplement)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/017812s033,018421s032,018558s027lbl.pdf",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/017812s033,018421s032,018558s027lbl.pdf",
+    "says": "Lithium carbonate / citrate prescribing information (FDA label PDF, 2018 supplement) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "lithium",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Lithium-induced movement disorders: a review (PMC9336594, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9336594",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://cambridge.org/core/journals/bjpsych-open/article/lithium-induced-parkinsonism-a-case-report/2305B9502CEDAA80C2EC02ECABEFC37C",
+    "says": "Lithium-induced parkinsonism: a case report (BJPsych Open, conference abstract) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "mirtazapine",
+  "path": "indications.other",
+  "op": "append",
+  "new": "**Antipsychotic-induced acute akathisia** (off-label): two small trials against placebo (86 patients, 5 to 7 days, possible bias) used 15 mg daily; about 1 extra responder per 4 treated. Longer use and higher doses not tested there; sedation is common. Mirtazapine itself can cause akathisia or restless legs (uncommon, UK label).",
+  "why": "App guides name low-dose mirtazapine for akathisia; page has no line",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4622124",
+    "says": "Praharaj 2015 meta-analysis: two Poyurovsky RCTs (N=86), 15 mg daily for 5 or 7 days; response (2+ points on Barnes) RR 6.67, NNT 4; remission NNT 5; sedation most common adverse effect; longer-term effects unknown; likely moderate risk of bias; case reports of mirtazapine causing akathisia"
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/531/smpc",
+    "says": "Mirtazapine 15 mg SmPC 4.8: psychomotor restlessness (incl. akathisia) uncommon; restless legs uncommon (02/12/2026)"
+   }
+  ]
+ },
+ {
+  "id": "mirtazapine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Praharaj et al. Mirtazapine for antipsychotic-induced acute akathisia: systematic review and meta-analysis (Ther Adv Psychopharmacol 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4622124",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4622124",
+    "says": "Praharaj et al. Mirtazapine for antipsychotic-induced acute akathisia: systematic review and meta-analysis (Ther Adv Psychopharmacol 2015) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "mirtazapine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Mirtazapine 15 mg tablets SmPC, emc (text of 12/2026)",
+   "url": "https://www.medicines.org.uk/emc/product/531/smpc",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/531/smpc",
+    "says": "Mirtazapine 15 mg tablets SmPC, emc (text of 12/2026) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "lumateperone",
+  "path": "effects.common",
+  "op": "append",
+  "new": "**Akathisia** (lumateperone vs placebo): MDD add-on, akathisia or restlessness 1% vs 0.8% (other EPS 5% vs 0.8%). Elsewhere no separate figure; all EPS, akathisia included: schizophrenia 6.7% vs 6.3%; bipolar depression 1.3% vs 1.1% alone, 4% vs 2.3% with lithium or valproate.",
+  "why": "Page gave no akathisia figure",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209500s017lbl.pdf",
+    "says": "Caplyta 6.1: schizophrenia EPS incl. akathisia 6.7% vs 6.3%; bipolar depression mono 1.3% vs 1.1%, adjunct 4% vs 2.3%; MDD adjunct akathisia and restlessness 1% vs 0.8%, EPS excluding these 5% vs 0.8%"
+   }
+  ]
+ },
+ {
+  "id": "quetiapine",
+  "path": "effects.common",
+  "op": "append",
+  "new": "**Akathisia** occurs with quetiapine (vs placebo). XR: schizophrenia 2% vs 1%; mania 1.3% vs 0.6%; bipolar depression 2% vs 0%; MDD add-on 2.1% vs 1%. IR: bipolar depression 4% vs 1%; adolescent schizophrenia 4.8% vs 4%; child mania 1% vs 0%. One small adult schizophrenia trial had unusually high placebo akathisia (7.8%; quetiapine 0 to 2.1%): not proof of protection.",
+  "why": "Page gave no akathisia figure",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/022047s040lbl.pdf",
+    "says": "Seroquel XR Section 6: schizophrenia 2% vs 1% (Table 12); bipolar mania 1.3% vs 0.6% (Table 17); bipolar depression 2% vs 0% (Table 14); MDD adjunct 2.1% vs 1.0% (Table 19)"
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/020639s066lbl.pdf",
+    "says": "Seroquel IR: bipolar depression 4% vs 1% (Table 11); adult schizophrenia fixed-dose 0-2.1% across 75-750 mg vs 7.8% placebo (Table 12); adolescents 4.8% pooled vs 4.0% (Table 15)"
+   }
+  ]
+ },
+ {
+  "id": "quetiapine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Seroquel prescribing information (FDA label PDF, 2020 supplement 69)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020639s069lbl.pdf",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/020639s066lbl.pdf",
+    "says": "Seroquel prescribing information (FDA label PDF, 2019 supplement 66) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "quetiapine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Seroquel XR prescribing information (FDA label PDF, 2019 supplement 40)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/022047s040lbl.pdf",
+   "date": "2026-12"
+  },
+  "why": "new source used for the added item",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/022047s040lbl.pdf",
+    "says": "Seroquel XR prescribing information (FDA label PDF, 2019 supplement 40) (opened this session)"
+   }
+  ]
+ },
+ {
+  "id": "olanzapine",
+  "path": "effects.common",
+  "op": "replace",
+  "old": "Asthenia, tremor, akathisia",
+  "new": "Asthenia, tremor; **akathisia** (vs placebo): adult schizophrenia 5% vs 1% (6 weeks); adolescents (schizophrenia or mania) 6% vs 4%. Fixed-dose schizophrenia trial, about 5, 10, 15 mg: patient reports 5, 11, 10% vs 1%; rating scale 16, 19, 27% vs 23% (placebo also high).",
+  "why": "Akathisia was listed without a rate",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020592Orig1s081lbl.pdf",
+    "says": "Zyprexa 6.1: Table 9 akathisia 5% vs 1%; Table 16 (Barnes global 2+) placebo 23%, 5/10/15 (±2.5) mg 16/19/27%; Table 17 spontaneous 1% vs 5/11/10%; Table 18 adolescents 6% vs 4%"
+   }
+  ]
+ }
+]
