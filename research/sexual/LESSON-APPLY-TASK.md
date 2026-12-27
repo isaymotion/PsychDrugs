@@ -1,0 +1,16 @@
+Apply the checker's findings to the draft lesson builder `/home/claude/pd-dev/tools/learn/pass3_sexual.js` (PsychDrugs study app, lesson "Drugs for sexual disorders").
+Read: `/home/claude/pd-dev/research/sexual/lesson-check.md` (46 findings, each with proposed wording), `/home/claude/pd-dev/research/sexual/LESSON-TASK.md` (the rules of the lesson), the builder, and for each finding the entry it quotes (`PD_APP=/tmp/sx/app node /tmp/mn/show.js <drug id> [field]`; entries in /tmp/sx/entries.json). No web, no git. Edit ONLY the builder; write `/home/claude/pd-dev/research/sexual/lesson-applied.md`.
+
+Decisions by the reviewer (Claude): APPLY ALL findings, using the proposed wording unless the entry shows the proposal itself is inaccurate (then follow the entry and say so). In particular:
+- Emergencies: every emergency line (erection over 4 hours, chest pain or collapse after a PDE-5 inhibitor, fainting with flibanserin, sudden loss of vision or hearing, very high blood pressure after phenylephrine or yohimbine) says to call for senior help and follow the hospital protocol; no treatment doses.
+- Priapism track `priap`: add the "Check first" step from the phenylephrine entry (EAU: contraindicated after stroke or with cerebrovascular disease and with malignant, poorly controlled or significant hypertension; advice against MAOIs), worded as whose rule it is; never a line that reads as safe.
+- Flibanserin and bremelanotide: say who the label covers and excludes, the liver contraindication (flibanserin) and the uncontrolled hypertension or cardiovascular disease contraindication (bremelanotide), exactly as the entries give them.
+- Sildenafil: name the brand when a rule belongs to one brand (Viagra against Revatio). Where the sildenafil entry lacks cautions the other three PDE-5 entries list, do NOT claim they apply to sildenafil and do NOT imply they do not: say "the avanafil, tadalafil and vardenafil entries list ..." and nothing about sildenafil.
+- Sudden hearing loss: keep "stop and seek care at once".
+- The fact that PDE-5 inhibitors need sexual stimulation stays OUT of the lesson (no entry states it; the study guide teaches it from an open source).
+- Cases: keep the single profile case; do not invent others.
+- Must-know points stay readable: 5 to 8 `{{hidden}}` words each and at most about 85 words; when an addition makes a point too long, cut the least important non-safety phrase, never a safety one.
+- Keep ALL ids unchanged (the monitoring track ids pdebefore, pdeon, flib, brem, yoh, priap are already used by the study guide); keep counts 5 pre / 10 post / 8 retest and every computed `same(...)` check; add a check for any new drug list you state.
+- British spelling, no em dashes, no textbook names, numbers exactly as the entries give them. Respectful, clinical wording about sex and gender.
+Then run until it prints ok: `cd /tmp/sx/app && node /home/claude/pd-dev/tools/learn/pass3_sexual.js --force` (never run it in /home/claude/psychdrugs or /tmp/se/app).
+lesson-applied.md: one line per finding: applied as proposed / applied with other wording (give it) / not applied (why). Final message: the ok line and the list of findings not applied as proposed.
