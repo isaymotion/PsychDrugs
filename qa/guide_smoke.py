@@ -14,7 +14,9 @@ with sync_playwright() as p:
         ok(not pg.evaluate("document.documentElement.scrollWidth>innerWidth+1"),f'{w} no sideways scroll')
         side=pg.locator('.jumpnav--side').is_visible(); bar=pg.locator('.gread .jump').is_visible(); ok(side!=bar and side==(w>=1195),f'{w} one section list, side={side}')
         pg.evaluate("document.querySelectorAll('.gprof,.gcase,.gsrc').forEach(d=>d.open=false)"); pg.evaluate("scrollTo(0,0)"); pg.wait_for_timeout(100); pg.screenshot(path=f'{OUT}/top_{w}_{s}.png')
-        if w==390 and s=='light': pg.screenshot(path=OUT+'/full.png',full_page=True)
+        if w==390 and s=='light':
+            try: pg.screenshot(path=OUT+'/full.png',full_page=True,timeout=20000)
+            except Exception: print('note full-page picture skipped (page too tall)')
         if not side:
             pg.click('.jump summary'); pg.locator('.jump a').nth(14).click()
         else: pg.locator('.jumpnav--side a').nth(14).click()

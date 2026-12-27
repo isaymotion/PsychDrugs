@@ -1,0 +1,2870 @@
+{
+ "cls": "anxiolytics",
+ "note": "Cards for the anxiolytics and sedatives study guide",
+ "cards": [
+  {
+   "id": "ax-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "What three questions does the guide ask before you prescribe an anxiolytic or sedative?",
+   "a": "**What is the job**, **how long** will it last, and **how will it stop**?"
+  },
+  {
+   "id": "ax-c-what-2",
+   "sec": "what",
+   "kind": "recall",
+   "q": "What did the UK regulator's new wording (reported January 2026) say about how long benzodiazepines should be used for anxiety or insomnia, and what is excepted?",
+   "a": "**No more than 4 weeks, including the taper**; exceptions are **epilepsy** and **end-of-life care**"
+  },
+  {
+   "id": "ax-c-what-3",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Which treatments do NICE, the Canadian guideline and the WFSBP agree should come first for anxiety disorders?",
+   "options": [
+    "A benzodiazepine or buspirone",
+    "Propranolol or a hypnotic",
+    "Therapy, an SSRI or an SNRI",
+    "Meprobamate or a barbiturate"
+   ],
+   "answer": 2,
+   "why": "All three put psychological therapy, an SSRI or an SNRI first. For panic disorder, NICE names an SSRI, not an SNRI.",
+   "whyNot": [
+    "Benzodiazepines are for short-term relief, and buspirone is a slow option for ongoing anxiety.",
+    "Propranolol is used off-label for performance anxiety, and benzodiazepine hypnotics are for short-term insomnia.",
+    "",
+    "Meprobamate has little place now, and barbiturates are for jobs such as seizures and ECT anaesthesia."
+   ]
+  },
+  {
+   "id": "ax-c-what-4",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Which drug class does NICE name as the first drug for panic disorder?",
+   "options": [
+    "An SSRI",
+    "An SNRI",
+    "A barbiturate",
+    "An azapirone"
+   ],
+   "answer": 0,
+   "why": "For panic disorder NICE names an SSRI, not an SNRI.",
+   "whyNot": [
+    "",
+    "SNRIs are among the first treatments for anxiety disorders generally, but NICE does not name one for panic disorder.",
+    "Barbiturates are used for seizures, anaesthesia for ECT and barbiturate withdrawal.",
+    "The azapirone here is buspirone, whose job is slow relief of ongoing anxiety."
+   ]
+  },
+  {
+   "id": "ax-c-circuits-1",
+   "sec": "circuits",
+   "kind": "recall",
+   "q": "In the simple model of fear and worry, how do fear and worry differ?",
+   "a": "**Fear** is the alarm: sudden, bodily, about a danger that is **here**. **Worry** is about what **might happen**."
+  },
+  {
+   "id": "ax-c-circuits-2",
+   "sec": "circuits",
+   "kind": "recall",
+   "q": "What does most evidence say extinction (the basis of exposure therapy) does to a fear memory, and what follows from this?",
+   "a": "It is **new learning laid over** the old memory, not erasure, so fear can **return** with time, in a new place or after another fright."
+  },
+  {
+   "id": "ax-c-circuits-3",
+   "sec": "circuits",
+   "kind": "choice",
+   "stem": "In the fear model, which target of the amygdala's alarm gives a surge of noradrenaline?",
+   "options": [
+    "Parabrachial nucleus",
+    "Periaqueductal grey",
+    "Lateral hypothalamus",
+    "Locus coeruleus"
+   ],
+   "answer": 3,
+   "why": "In the model, the signal to the locus coeruleus produces a surge of noradrenaline. The map comes from animal work.",
+   "whyNot": [
+    "A signal to the parabrachial nucleus is seen as faster breathing.",
+    "A signal to the periaqueductal grey is seen as freezing or escape.",
+    "The lateral hypothalamus, with the vagal nucleus, is linked to faster pulse and higher blood pressure.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-circuits-4",
+   "sec": "circuits",
+   "kind": "recall",
+   "q": "Why does calming the alarm with a sedative not do the job of exposure therapy?",
+   "a": "A sedative turns the alarm **down for some hours**; it **does not teach the brain** that the place is safe."
+  },
+  {
+   "id": "ax-c-gaba-1",
+   "sec": "gaba",
+   "kind": "recall",
+   "q": "Describe the GABA-A receptor: what kind of channel is it, how many subunits has it, and where do benzodiazepines bind?",
+   "a": "A **chloride channel** of **five subunits**; benzodiazepines bind in the pocket **between alpha and gamma**, not where GABA binds"
+  },
+  {
+   "id": "ax-c-gaba-2",
+   "sec": "gaba",
+   "kind": "choice",
+   "stem": "How do benzodiazepines and barbiturates differ in their effect on the GABA-A chloride channel?",
+   "options": [
+    "Benzodiazepines lengthen each opening",
+    "Benzodiazepines raise frequency of opening",
+    "Barbiturates raise frequency of opening",
+    "Barbiturates act at the alpha-gamma site"
+   ],
+   "answer": 1,
+   "why": "Benzodiazepines open the channel more often; barbiturates keep it open longer.",
+   "whyNot": [
+    "Staying open longer is the barbiturate action.",
+    "",
+    "Barbiturates make the channel stay open longer; opening more often is the benzodiazepine action.",
+    "The pocket between alpha and gamma is the benzodiazepine site."
+   ]
+  },
+  {
+   "id": "ax-c-gaba-3",
+   "sec": "gaba",
+   "kind": "choice",
+   "stem": "Why can a barbiturate stop breathing when a benzodiazepine taken alone usually causes only mild sedation?",
+   "options": [
+    "It acts through the benzodiazepine site",
+    "It is a competitive antagonist of GABA",
+    "It acts on the alpha-2 adrenoceptor",
+    "It opens the channel without GABA"
+   ],
+   "answer": 3,
+   "why": "Barbiturates can open the channel by themselves, whereas at their usual site benzodiazepines do almost nothing without GABA.",
+   "whyNot": [
+    "Barbiturates do not use the benzodiazepine site, so flumazenil does not block them.",
+    "Flumazenil is a competitive antagonist, and it acts at the benzodiazepine site.",
+    "Alpha-2 agonism describes dexmedetomidine, which calms without GABA-A action.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-gaba-4",
+   "sec": "gaba",
+   "kind": "choice",
+   "stem": "In the subunit model, which GABA-A alpha subunit is linked mainly to sedation?",
+   "options": [
+    "Alpha-1",
+    "Alpha-2",
+    "Alpha-4",
+    "Alpha-5"
+   ],
+   "answer": 0,
+   "why": "Alpha-1 carries sedation, and probably amnesia and the effect on seizures. Much of this comes from mice with altered receptors.",
+   "whyNot": [
+    "",
+    "Alpha-2, perhaps with alpha-3, is linked to relief of anxiety and muscle relaxation.",
+    "Alpha-4 and alpha-6 receptors do not respond to benzodiazepines.",
+    "Alpha-5 is linked to learning and memory."
+   ]
+  },
+  {
+   "id": "ax-c-others-how-1",
+   "sec": "others-how",
+   "kind": "recall",
+   "q": "How does buspirone act, and when does anxiety relief come?",
+   "a": "A **partial agonist at 5-HT1A** receptors, with no GABA action; relief comes **weeks later**"
+  },
+  {
+   "id": "ax-c-others-how-2",
+   "sec": "others-how",
+   "kind": "recall",
+   "q": "Why is a calm patient with a slow pulse on a beta-blocker not necessarily free of fear?",
+   "a": "A beta-blocker blocks adrenaline at the heart and muscles: it **hides the body's signs**, not the thought."
+  },
+  {
+   "id": "ax-c-others-how-3",
+   "sec": "others-how",
+   "kind": "choice",
+   "stem": "Which statement describes sedation with dexmedetomidine at usual levels?",
+   "options": [
+    "A deep coma that cannot be interrupted",
+    "Reversed promptly by giving flumazenil",
+    "Like natural sleep, and still rousable",
+    "Delayed until several weeks of dosing"
+   ],
+   "answer": 2,
+   "why": "It is an alpha-2 agonist acting in the locus coeruleus; the patient can still be woken and can cooperate.",
+   "whyNot": [
+    "Sedation at usual levels looks like natural sleep, and the patient can still be woken.",
+    "Flumazenil is no antidote to drugs that do not use the benzodiazepine site.",
+    "",
+    "Relief that comes weeks later is a feature of buspirone."
+   ]
+  },
+  {
+   "id": "ax-c-others-how-4",
+   "sec": "others-how",
+   "kind": "choice",
+   "stem": "Which beta-blocker is fat-soluble and enters the brain more than the others?",
+   "options": [
+    "Propranolol",
+    "Atenolol",
+    "Nadolol",
+    "Metoprolol"
+   ],
+   "answer": 0,
+   "why": "Propranolol is fat-soluble and reaches the brain more than the others; atenolol and nadolol are water-soluble.",
+   "whyNot": [
+    "",
+    "Atenolol is water-soluble.",
+    "Nadolol is water-soluble.",
+    "The guide says propranolol enters the brain more than the others."
+   ]
+  },
+  {
+   "id": "ax-c-others-how-5",
+   "sec": "others-how",
+   "kind": "choice",
+   "stem": "Which of these strengthens GABA and, at high concentrations in the laboratory, opens the GABA-A channel without it?",
+   "options": [
+    "Buspirone",
+    "Meprobamate",
+    "Flumazenil",
+    "Hydroxyzine"
+   ],
+   "answer": 1,
+   "why": "Meprobamate behaves in a barbiturate-like way, although the two probably do not share a binding site.",
+   "whyNot": [
+    "Buspirone has no GABA action; it is a 5-HT1A partial agonist.",
+    "",
+    "Flumazenil is a competitive antagonist at the benzodiazepine site.",
+    "Hydroxyzine's target is the histamine H1 receptor."
+   ]
+  },
+  {
+   "id": "ax-c-pk-1",
+   "sec": "pk",
+   "kind": "recall",
+   "q": "Which three benzodiazepines go straight to conjugation, leaving no active product behind?",
+   "a": "**Lorazepam, oxazepam and temazepam**"
+  },
+  {
+   "id": "ax-c-pk-2",
+   "sec": "pk",
+   "kind": "recall",
+   "q": "After a single dose, why can diazepam wear off sooner than lorazepam despite a far longer half-life? What changes with repeated doses?",
+   "a": "Very fat-soluble diazepam **moves out of the brain into fat**. With repeated doses the **half-life takes over** and diazepam **builds up**."
+  },
+  {
+   "id": "ax-c-pk-3",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Which active metabolite is formed from diazepam, clorazepate and chlordiazepoxide alike?",
+   "options": [
+    "Oxazepam glucuronide",
+    "Desalkylflurazepam",
+    "Nordiazepam",
+    "1-Hydroxymidazolam"
+   ],
+   "answer": 2,
+   "why": "Nordiazepam (also called desmethyldiazepam) is a main reason these three build up over days, above all in older people.",
+   "whyNot": [
+    "Glucuronidation is the route out for oxazepam, which has no active metabolite.",
+    "Desalkylflurazepam is the long-lasting metabolite of flurazepam.",
+    "",
+    "1-Hydroxymidazolam is the metabolite of midazolam."
+   ]
+  },
+  {
+   "id": "ax-c-pk-4",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Which property makes a benzodiazepine reach the brain faster?",
+   "options": [
+    "A longer elimination half-life",
+    "Clearance by glucuronidation",
+    "Having an active metabolite",
+    "Greater solubility in fat"
+   ],
+   "answer": 3,
+   "why": "The more a benzodiazepine dissolves in fat, the faster it reaches the brain.",
+   "whyNot": [
+    "Half-life governs how long a drug stays, and with repeated doses how much it builds up.",
+    "Glucuronidation is a route out that leaves no active metabolite behind.",
+    "Active metabolites prolong the effect and add to build-up.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-equiv-1",
+   "sec": "equiv",
+   "kind": "recall",
+   "q": "What practical steps does the guide advise when you use a benzodiazepine equivalence table?",
+   "a": "**Use one table**, **name it** in the notes, **check with a pharmacist**, then **watch the patient**, not the arithmetic"
+  },
+  {
+   "id": "ax-c-equiv-2",
+   "sec": "equiv",
+   "kind": "choice",
+   "stem": "On the NHS pharmacy table, which dose of lorazepam is printed as about equal to diazepam 5 mg?",
+   "options": [
+    "500 micrograms",
+    "250 micrograms",
+    "10 milligrams",
+    "12.5 milligrams"
+   ],
+   "answer": 0,
+   "why": "The NHS table prints lorazepam 500 micrograms as about equal to diazepam 5 mg. Other tables give different figures.",
+   "whyNot": [
+    "",
+    "On that table 250 micrograms is the figure for alprazolam and for clonazepam.",
+    "On that table 10 mg is the figure for oxazepam and for temazepam.",
+    "On that table 12.5 mg is the figure for chlordiazepoxide."
+   ]
+  },
+  {
+   "id": "ax-c-equiv-3",
+   "sec": "equiv",
+   "kind": "recall",
+   "q": "What can a benzodiazepine equivalence table not tell you?",
+   "a": "About **the person** (age, liver, kidneys, other sedatives, response), **how long** each dose lasts, and whether the **liver** makes the new drug a poor choice"
+  },
+  {
+   "id": "ax-c-families-1",
+   "sec": "families",
+   "kind": "recall",
+   "q": "Do the 'anxiolytic' and 'hypnotic' benzodiazepines differ in mechanism?",
+   "a": "**No**: the **label** differs, not the mechanism. Any benzodiazepine can make a person sleep."
+  },
+  {
+   "id": "ax-c-bzd-anx-1",
+   "sec": "bzd-anx",
+   "kind": "recall",
+   "q": "Which four benzodiazepines in the anxiety group carry a label for alcohol withdrawal, and which one is widely used for it without such a label?",
+   "a": "**Chlordiazepoxide, diazepam, clorazepate and oxazepam** are labelled; **lorazepam** is widely used but has no such label."
+  },
+  {
+   "id": "ax-c-bzd-anx-2",
+   "sec": "bzd-anx",
+   "kind": "recall",
+   "q": "Why is lorazepam less affected by CYP inhibitors and liver disease than many benzodiazepines?",
+   "a": "It is cleared by **glucuronidation**, not by CYP enzymes, to an **inactive** metabolite."
+  },
+  {
+   "id": "ax-c-bzd-anx-3",
+   "sec": "bzd-anx",
+   "kind": "choice",
+   "stem": "Which benzodiazepine is a prodrug, converted quickly to nordiazepam?",
+   "options": [
+    "Oxazepam",
+    "Clorazepate",
+    "Alprazolam",
+    "Clonazepam"
+   ],
+   "answer": 1,
+   "why": "Clorazepate is a prodrug, and nordiazepam, its main active metabolite, lasts about 2 days.",
+   "whyNot": [
+    "Oxazepam is turned into a single inactive glucuronide, with no active metabolite.",
+    "",
+    "Alprazolam is cleared through CYP3A4 and its active metabolites stay at very low levels.",
+    "Clonazepam is reduced to a 7-amino metabolite, with CYP3A involved."
+   ]
+  },
+  {
+   "id": "ax-c-bzd-anx-4",
+   "sec": "bzd-anx",
+   "kind": "choice",
+   "stem": "Which statement about clonazepam's labelled uses is correct?",
+   "options": [
+    "It is labelled for alcohol withdrawal",
+    "Its one anxiety label is for panic",
+    "Its panic label extends to children",
+    "It is labelled for muscle spasm"
+   ],
+   "answer": 1,
+   "why": "Clonazepam is labelled for panic disorder and several seizure types, so its only anxiety label is panic.",
+   "whyNot": [
+    "Alcohol withdrawal labels belong to chlordiazepoxide, diazepam, clorazepate and oxazepam.",
+    "",
+    "Clonazepam's safety and effect in panic disorder are not established under 18.",
+    "Muscle spasm is a labelled use of diazepam."
+   ]
+  },
+  {
+   "id": "ax-c-bzd-anx-5",
+   "sec": "bzd-anx",
+   "kind": "choice",
+   "stem": "What does the guide give as the trade-off with alprazolam compared with the other anxiety benzodiazepines?",
+   "options": [
+    "Quite sedating and hard to stop",
+    "Slow to start and weakly sedating",
+    "Very long-lived and self-tapering",
+    "Fast to start and very slow to leave"
+   ],
+   "answer": 0,
+   "why": "Alprazolam works fast for panic and generalised anxiety, but it is sedating and hard to stop.",
+   "whyNot": [
+    "",
+    "A slow start is the feature listed for oxazepam.",
+    "A smooth, self-tapering effect with accumulation describes chlordiazepoxide.",
+    "Fast in and very slow out is how diazepam is described."
+   ]
+  },
+  {
+   "id": "ax-c-midazolam-1",
+   "sec": "midazolam",
+   "kind": "choice",
+   "stem": "Under what condition does the midazolam boxed warning say the drug should be given?",
+   "options": [
+    "A recent liver panel and drug level on file",
+    "A second sedative drawn up and ready to give",
+    "A patient who is already intubated and ventilated",
+    "Continuous cardiac and breathing monitoring"
+   ],
+   "answer": 3,
+   "why": "Midazolam is for settings with staff and equipment for continuous respiratory and cardiac monitoring and resuscitation.",
+   "whyNot": [
+    "The boxed warning is about monitoring and resuscitation, not about blood tests before giving it.",
+    "Opioids and other CNS depressants add to the sedation and respiratory depression.",
+    "Ventilated patients are one labelled group, but procedural sedation is also labelled.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-midazolam-2",
+   "sec": "midazolam",
+   "kind": "choice",
+   "stem": "A patient on erythromycin is due to have midazolam. What does the guide lead you to expect?",
+   "options": [
+    "A weaker effect through CYP3A4 induction",
+    "No change, as it leaves by glucuronidation",
+    "A shorter effect from faster kidney loss",
+    "A longer effect through CYP3A4 block"
+   ],
+   "answer": 3,
+   "why": "Midazolam leaves by CYP3A4, so inhibitors such as erythromycin and diltiazem prolong its effect.",
+   "whyNot": [
+    "Erythromycin is named as an inhibitor of CYP3A4, not an inducer.",
+    "Glucuronidation is how lorazepam leaves the body.",
+    "Kidney failure is listed among the things that prolong midazolam.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-midazolam-3",
+   "sec": "midazolam",
+   "kind": "choice",
+   "stem": "Which injected benzodiazepine has erratic absorption when given into muscle?",
+   "options": [
+    "Midazolam",
+    "Lorazepam",
+    "Diazepam",
+    "Flumazenil"
+   ],
+   "answer": 2,
+   "why": "Intramuscular diazepam is labelled, but its absorption is erratic.",
+   "whyNot": [
+    "Midazolam is well absorbed from muscle, over 90%, with a peak at half an hour.",
+    "Intramuscular lorazepam peaks within 3 hours and is not preferred in status epilepticus.",
+    "",
+    "Flumazenil is an intravenous benzodiazepine antagonist, not a sedative."
+   ]
+  },
+  {
+   "id": "ax-c-midazolam-4",
+   "sec": "midazolam",
+   "kind": "recall",
+   "q": "For which jobs is injected midazolam labelled?",
+   "a": "Sedation before and during **procedures**, **induction** of anaesthesia, and sedation of **ventilated** patients. Acute agitation is **not** a labelled use."
+  },
+  {
+   "id": "ax-c-midazolam-5",
+   "sec": "midazolam",
+   "kind": "recall",
+   "q": "What can build up with high or repeated doses of injected lorazepam?",
+   "a": "Its **solvents**, such as **propylene glycol**."
+  },
+  {
+   "id": "ax-c-bzd-hyp-1",
+   "sec": "bzd-hyp",
+   "kind": "recall",
+   "q": "How does the half-life of a benzodiazepine hypnotic decide which price is paid?",
+   "a": "A **long** half-life brings a **hangover**; a **short** one can bring **daytime anxiety** and a harder withdrawal."
+  },
+  {
+   "id": "ax-c-bzd-hyp-2",
+   "sec": "bzd-hyp",
+   "kind": "recall",
+   "q": "Insomnia has not cleared after 7 to 10 days of temazepam. What should you do instead of raising the dose?",
+   "a": "Look for a **psychiatric or medical cause**."
+  },
+  {
+   "id": "ax-c-bzd-hyp-3",
+   "sec": "bzd-hyp",
+   "kind": "choice",
+   "stem": "Which benzodiazepine hypnotic does the guide list as contraindicated in sleep apnoea and pulmonary insufficiency?",
+   "options": [
+    "Triazolam",
+    "Quazepam",
+    "Estazolam",
+    "Temazepam"
+   ],
+   "answer": 1,
+   "why": "Quazepam is long-acting and contraindicated in sleep apnoea and pulmonary insufficiency. This does not make the others safe: sedatives add to breathing risk.",
+   "whyNot": [
+    "The contraindication listed for triazolam is use with strong CYP3A inhibitors.",
+    "",
+    "The contraindication listed for estazolam is use with ketoconazole or itraconazole.",
+    "Temazepam is noted for having no active metabolite and few interactions."
+   ]
+  },
+  {
+   "id": "ax-c-bzd-hyp-4",
+   "sec": "bzd-hyp",
+   "kind": "recall",
+   "q": "Sleep-driving is on all five benzodiazepine hypnotic labels. Why is it worth asking the partner about it?",
+   "a": "The person **usually remembers nothing** of the episode."
+  },
+  {
+   "id": "ax-c-bzd-hyp-5",
+   "sec": "bzd-hyp",
+   "kind": "choice",
+   "stem": "An older man is still sleepy and unsteady days into a course of flurazepam. What best explains this?",
+   "options": [
+    "A parent drug that lasts for several days",
+    "Rebound anxiety from a very short action",
+    "Block of its clearance by itraconazole",
+    "A very long-lived active metabolite"
+   ],
+   "answer": 3,
+   "why": "Desalkylflurazepam lasts 47 to 100 hours and even longer in older men, so it builds up.",
+   "whyNot": [
+    "The parent drug is short-lived, with a half-life of about 2.3 hours.",
+    "Daytime anxiety is the problem expected with a short-acting drug such as triazolam.",
+    "Nothing says he takes itraconazole; the long-lived metabolite explains this without any interaction.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-flumazenil-1",
+   "sec": "flumazenil",
+   "kind": "choice",
+   "stem": "Which of these does flumazenil reverse?",
+   "options": [
+    "Sedation from alcohol",
+    "Sedation from opioids",
+    "Sedation from zopiclone",
+    "Sedation from barbiturates"
+   ],
+   "answer": 2,
+   "why": "Flumazenil blocks the benzodiazepine site, which also reverses Z-drugs such as zopiclone.",
+   "whyNot": [
+    "Flumazenil acts at the benzodiazepine site and does not reverse alcohol.",
+    "Opioid sedation is not reversed by flumazenil; naloxone is a different antagonist.",
+    "",
+    "Barbiturate sedation is among the things flumazenil leaves unreversed."
+   ]
+  },
+  {
+   "id": "ax-c-flumazenil-2",
+   "sec": "flumazenil",
+   "kind": "choice",
+   "stem": "In which situation is flumazenil contraindicated because it may release seizures?",
+   "options": [
+    "With a benzodiazepine taken on its own",
+    "With a Z-drug such as zopiclone alone",
+    "With signs of serious tricyclic toxicity",
+    "With recent sedation for a procedure"
+   ],
+   "answer": 2,
+   "why": "With serious cyclic antidepressant poisoning, the benzodiazepine may be what is holding seizures back.",
+   "whyNot": [
+    "Suspected benzodiazepine overdose is a labelled use, though routine use is not advised.",
+    "Flumazenil also blocks non-benzodiazepine agonists such as zopiclone.",
+    "",
+    "Reversing sedation after a procedure is a labelled use."
+   ]
+  },
+  {
+   "id": "ax-c-flumazenil-3",
+   "sec": "flumazenil",
+   "kind": "recall",
+   "q": "A seizure follows flumazenil. Why is rescue harder than usual, and what should you do?",
+   "a": "The usual rescue drug, a **benzodiazepine**, is partly blocked. The **label** says higher than usual doses may be needed; **some toxicologists** do not rely on them at all. **Call for senior help.**"
+  },
+  {
+   "id": "ax-c-flumazenil-4",
+   "sec": "flumazenil",
+   "kind": "choice",
+   "stem": "A patient on long-term benzodiazepines is given flumazenil. What is the main danger?",
+   "options": [
+    "Deeper sedation and coma",
+    "Sudden withdrawal and seizures",
+    "Hypertensive reaction",
+    "Agranulocytosis and fever"
+   ],
+   "answer": 1,
+   "why": "In long-term users flumazenil can bring on sudden withdrawal and seizures.",
+   "whyNot": [
+    "Flumazenil is an antagonist that wakes an over-sedated patient.",
+    "",
+    "A hypertensive reaction is listed for buspirone with MAOIs.",
+    "Blood dyscrasias are listed for drugs such as chlordiazepoxide and meprobamate."
+   ]
+  },
+  {
+   "id": "ax-c-buspirone-1",
+   "sec": "buspirone",
+   "kind": "choice",
+   "stem": "A patient is stopping a long-term benzodiazepine. What should you know about buspirone here?",
+   "options": [
+    "It does not cover the withdrawal",
+    "It stands in for the benzodiazepine",
+    "It works within the first hour",
+    "It needs its own slow taper"
+   ],
+   "answer": 0,
+   "why": "Buspirone has no benzodiazepine or GABA action and does not cover benzodiazepine withdrawal.",
+   "whyNot": [
+    "",
+    "Buspirone has no action at the benzodiazepine site, so it cannot substitute.",
+    "Buspirone works slowly, over weeks, and is no use as needed.",
+    "Buspirone does not cause dependence and needs no taper."
+   ]
+  },
+  {
+   "id": "ax-c-buspirone-2",
+   "sec": "buspirone",
+   "kind": "choice",
+   "stem": "For which problem might buspirone suit a patient, going by the guide?",
+   "options": [
+    "Ongoing anxiety where alertness matters",
+    "As-needed relief of sudden anxiety",
+    "Panic disorder treated with one drug",
+    "Social anxiety treated with one drug"
+   ],
+   "answer": 0,
+   "why": "It may suit ongoing anxiety in someone who must stay alert or in whom dependence is a worry.",
+   "whyNot": [
+    "",
+    "Buspirone does not work at once and is no use as an as-needed tablet.",
+    "The Canadian guideline lists it as not recommended on its own in panic disorder.",
+    "The Canadian guideline lists it as not recommended on its own in social anxiety disorder."
+   ]
+  },
+  {
+   "id": "ax-c-buspirone-3",
+   "sec": "buspirone",
+   "kind": "recall",
+   "q": "Why do people who have just come off a benzodiazepine tend to do worse on buspirone, and what should you do first?",
+   "a": "They may be in **mild withdrawal**, or miss a drug that works within an hour. **Explain the delay** first."
+  },
+  {
+   "id": "ax-c-beta-1",
+   "sec": "beta",
+   "kind": "choice",
+   "stem": "Which beta-blocker has most of the trials for antipsychotic akathisia?",
+   "options": [
+    "Metoprolol",
+    "Propranolol",
+    "Nadolol",
+    "Atenolol"
+   ],
+   "answer": 1,
+   "why": "Propranolol has most of the trials: 6 of 7 small placebo-controlled trials were positive.",
+   "whyNot": [
+    "Metoprolol has only small studies in akathisia.",
+    "",
+    "Evidence for nadolol in akathisia is very limited.",
+    "Atenolol's psychiatric evidence is weak; it failed in social anxiety disorder."
+   ]
+  },
+  {
+   "id": "ax-c-beta-2",
+   "sec": "beta",
+   "kind": "recall",
+   "q": "Which lung condition must you check for before starting propranolol for akathisia, and why?",
+   "a": "**Asthma**: propranolol blocks beta-2 as well as beta-1 and can cause **bronchospasm**."
+  },
+  {
+   "id": "ax-c-beta-3",
+   "sec": "beta",
+   "kind": "choice",
+   "stem": "Which beta-blockers in this group leave mainly through the kidneys, not the liver?",
+   "options": [
+    "Propranolol and metoprolol",
+    "Metoprolol and pindolol",
+    "Propranolol and pindolol",
+    "Atenolol and nadolol"
+   ],
+   "answer": 3,
+   "why": "Atenolol and nadolol are cleared by the kidneys, nadolol unchanged.",
+   "whyNot": [
+    "Propranolol and metoprolol are cleared by the liver, including CYP2D6.",
+    "Metoprolol goes through the liver and pindolol through liver and kidney.",
+    "Propranolol goes through the liver and pindolol through liver and kidney.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-beta-4",
+   "sec": "beta",
+   "kind": "choice",
+   "stem": "What can propranolol cause in overdose?",
+   "options": [
+    "Serotonin syndrome",
+    "Acute porphyria attack",
+    "Thyroid storm and fever",
+    "Seizures and a wide QRS"
+   ],
+   "answer": 3,
+   "why": "Propranolol is dangerous in overdose, with seizures and a wide QRS, so ask about self-harm and limit supply.",
+   "whyNot": [
+    "Serotonin syndrome is listed for buspirone, especially with other serotonergic drugs.",
+    "Porphyria attacks are a concern with phenobarbital.",
+    "Thyroid storm is listed with abrupt stopping of pindolol, not as a propranolol overdose effect.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-beta-5",
+   "sec": "beta",
+   "kind": "recall",
+   "q": "Why should a beta-blocker not be stopped suddenly?",
+   "a": "It can cause **rebound angina or myocardial infarction**; taper it."
+  },
+  {
+   "id": "ax-c-barb-1",
+   "sec": "barb",
+   "kind": "choice",
+   "stem": "Why did benzodiazepines take the place of barbiturates as sedatives?",
+   "options": [
+    "Barbiturates carry no anticonvulsant action",
+    "Barbiturates are too slow to reach the brain",
+    "Barbiturates have a narrow safety margin",
+    "Barbiturates block the metabolism of others"
+   ],
+   "answer": 2,
+   "why": "The margin between a useful and a deadly barbiturate dose is narrow; dependence and enzyme induction add to it.",
+   "whyNot": [
+    "Phenobarbital and pentobarbital are still used to control seizures.",
+    "Methohexital reaches the brain within 30 seconds.",
+    "",
+    "Barbiturates induce liver enzymes, which lowers many other drugs."
+   ]
+  },
+  {
+   "id": "ax-c-barb-2",
+   "sec": "barb",
+   "kind": "choice",
+   "stem": "Why is the action of a single dose of methohexital so short?",
+   "options": [
+    "It is cleared unchanged by the kidney",
+    "It redistributes out of the brain",
+    "It is a prodrug that stays inactive",
+    "It is reversed by its own metabolite"
+   ],
+   "answer": 1,
+   "why": "Methohexital reaches the brain within 30 seconds, and the effect of one dose ends by redistribution.",
+   "whyNot": [
+    "Unchanged kidney clearance is noted for nadolol, not for methohexital.",
+    "",
+    "Clorazepate is the prodrug described, and it is converted to an active metabolite.",
+    "The guide gives redistribution as the reason, not a reversing metabolite."
+   ]
+  },
+  {
+   "id": "ax-c-barb-3",
+   "sec": "barb",
+   "kind": "recall",
+   "q": "Which two hidden sources of barbiturate exposure should you look for in a drug list?",
+   "a": "**Butalbital** in some headache combinations, and **primidone**, which is partly turned into phenobarbital."
+  },
+  {
+   "id": "ax-c-oldsed-1",
+   "sec": "oldsed",
+   "kind": "choice",
+   "stem": "Which muscle relaxant is turned into meprobamate in the body?",
+   "options": [
+    "Carisoprodol",
+    "Diazepam",
+    "Primidone",
+    "Butalbital"
+   ],
+   "answer": 0,
+   "why": "Carisoprodol becomes meprobamate, so taking both adds up.",
+   "whyNot": [
+    "",
+    "Diazepam is used for muscle spasm but is metabolised to desmethyldiazepam.",
+    "Primidone is an antiepileptic that is partly turned into phenobarbital.",
+    "Butalbital is a barbiturate found in some headache combinations."
+   ]
+  },
+  {
+   "id": "ax-c-oldsed-2",
+   "sec": "oldsed",
+   "kind": "recall",
+   "q": "Why does meprobamate appear in Beers Criteria advice to avoid it in older adults?",
+   "a": "Because of **dependence** and **marked sedation**."
+  },
+  {
+   "id": "ax-c-oldsed-3",
+   "sec": "oldsed",
+   "kind": "choice",
+   "stem": "In which condition is meprobamate contraindicated?",
+   "options": [
+    "Pulmonary insufficiency",
+    "Panic disorder with agoraphobia",
+    "Acute intermittent porphyria",
+    "Significant liver disease"
+   ],
+   "answer": 2,
+   "why": "Meprobamate is contraindicated in acute intermittent porphyria and can worsen porphyria.",
+   "whyNot": [
+    "Pulmonary insufficiency is a listed contraindication for quazepam.",
+    "Panic disorder is a caution with flumazenil, as panic attacks have been reported.",
+    "",
+    "Significant liver disease is a listed contraindication for clonazepam."
+   ]
+  },
+  {
+   "id": "ax-c-dexmed-1",
+   "sec": "dexmed",
+   "kind": "recall",
+   "q": "How does dexmedetomidine sedate, and what does this mean for breathing?",
+   "a": "It is a **selective alpha-2 agonist** and does not act on GABA. On its own it **depresses breathing little**, but that changes with other sedatives or opioids."
+  },
+  {
+   "id": "ax-c-dexmed-2",
+   "sec": "dexmed",
+   "kind": "recall",
+   "q": "What price does the circulation pay for dexmedetomidine?",
+   "a": "**Slow pulse**, **low blood pressure on standing** and a **longer QT**"
+  },
+  {
+   "id": "ax-c-dexmed-3",
+   "sec": "dexmed",
+   "kind": "choice",
+   "stem": "In an adult with agitation from schizophrenia or bipolar disorder, which situation suits the dexmedetomidine film?",
+   "options": [
+    "The patient is refusing any medicine",
+    "The patient accepts your help",
+    "The patient needs daily long-term dosing",
+    "The patient is ventilated in the ICU"
+   ],
+   "answer": 1,
+   "why": "The film goes under the tongue or inside the cheek and must not be chewed or swallowed, so the patient has to cooperate.",
+   "whyNot": [
+    "The film needs the patient to cooperate, so it cannot be given to someone who refuses it.",
+    "",
+    "Daily long-term use of the film has not been studied.",
+    "The infusion, not the film, is used for sedation in intensive care."
+   ]
+  },
+  {
+   "id": "ax-c-dexmed-4",
+   "sec": "dexmed",
+   "kind": "choice",
+   "stem": "On the label, what is the time limit for a dexmedetomidine infusion?",
+   "options": [
+    "Not beyond 8 hours",
+    "Not beyond 72 hours",
+    "Not beyond 24 hours",
+    "Not beyond 7 days"
+   ],
+   "answer": 2,
+   "why": "The controlled infusion is not to run beyond 24 hours on the label.",
+   "whyNot": [
+    "Eight hours is the minimum time that sleepiness can impair driving and machinery use.",
+    "The label limit is shorter, and tolerance is listed as appearing past one day.",
+    "",
+    "A week of dosing is when volunteers who stopped abruptly had withdrawal signs."
+   ]
+  },
+  {
+   "id": "ax-c-dexmed-5",
+   "sec": "dexmed",
+   "kind": "recall",
+   "q": "What does the dexmedetomidine film not do in schizophrenia or bipolar disorder, and what kind of use has not been studied?",
+   "a": "It **does not treat the underlying illness**; **daily long-term use** has not been studied."
+  },
+  {
+   "id": "ax-c-boxed-1",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "What are the three boxed warnings shared by 12 of the 13 benzodiazepines in the guide?",
+   "a": "**With opioids:** profound sedation, respiratory depression, coma and death; **abuse, misuse and addiction**; **dependence and withdrawal** reactions"
+  },
+  {
+   "id": "ax-c-boxed-2",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "How was the benzodiazepine boxed warning built up over time?",
+   "a": "**2016:** the FDA added the warning about **opioids**. **2020:** it added **abuse, misuse, addiction, physical dependence and withdrawal**."
+  },
+  {
+   "id": "ax-c-boxed-3",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "According to the guide's drug entries, which pair of beta-blockers carries a boxed warning against stopping abruptly, though not on every current label?",
+   "options": [
+    "Atenolol and nadolol",
+    "Propranolol and pindolol",
+    "Metoprolol and pindolol",
+    "Propranolol and metoprolol"
+   ],
+   "answer": 0,
+   "why": "Atenolol and nadolol carry the box, which is not on every current label.",
+   "whyNot": [
+    "",
+    "These two have no box, but must not be stopped abruptly either.",
+    "These two have no box, but must not be stopped abruptly either.",
+    "These two have no box, but must not be stopped abruptly either."
+   ]
+  },
+  {
+   "id": "ax-c-boxed-4",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "A beta-blocker entry shows no boxed warning. What does this tell you about stopping propranolol or pindolol?",
+   "a": "**Nothing reassuring:** they **must not be stopped abruptly** even without a box. A missing box does not mean a safe drug."
+  },
+  {
+   "id": "ax-c-boxed-5",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which of these drugs has no boxed warning listed, yet can kill in overdose?",
+   "options": [
+    "Methohexital",
+    "Meprobamate",
+    "Midazolam",
+    "Flumazenil"
+   ],
+   "answer": 1,
+   "why": "Meprobamate and pentobarbital have no box, and both can kill in overdose. A missing box does not mean a safe drug.",
+   "whyNot": [
+    "Methohexital has a box requiring continuous monitoring, airway equipment and trained staff.",
+    "",
+    "Midazolam has its own boxed warning about monitoring and respiratory events.",
+    "Flumazenil has a boxed warning about seizures."
+   ]
+  },
+  {
+   "id": "ax-c-sedation-1",
+   "sec": "sedation",
+   "kind": "recall",
+   "q": "What is anterograde amnesia with a sedative, and which drug property raises the risk?",
+   "a": "The person **cannot recall what happened after the dose**, while older memories stay. Drugs that **dissolve well in fat**, such as midazolam, carry more risk."
+  },
+  {
+   "id": "ax-c-sedation-2",
+   "sec": "sedation",
+   "kind": "recall",
+   "q": "A long-term benzodiazepine user says she is now used to her tablet. Which unwanted effect is likely to have faded, and which is not?",
+   "a": "**Sleepiness** tends to lessen with tolerance; **memory problems** mostly do not, even though the patient feels used to the drug."
+  },
+  {
+   "id": "ax-c-sedation-3",
+   "sec": "sedation",
+   "kind": "choice",
+   "stem": "Which pair of benzodiazepines is worst for next-day effects, and why?",
+   "options": [
+    "Midazolam and triazolam: they dissolve poorly in fat",
+    "Lorazepam and oxazepam: metabolites last for days",
+    "Temazepam and triazolam: metabolites last for days",
+    "Flurazepam and quazepam: metabolites last for days"
+   ],
+   "answer": 3,
+   "why": "Their metabolites last for days, and the person may not notice the next-day effects.",
+   "whyNot": [
+    "Midazolam dissolves well in fat, which goes with more risk of amnesia.",
+    "The long-lasting metabolites named for next-day effects belong to two other drugs.",
+    "Temazepam has no active metabolite, and triazolam is short-acting.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-sedation-4",
+   "sec": "sedation",
+   "kind": "choice",
+   "stem": "What should a patient starting a benzodiazepine be told about driving?",
+   "options": [
+    "Drive as usual, since collision risk has not been shown to rise",
+    "Wait until you know its effect; do not drive sleepy",
+    "Drive once sleepiness fades, since memory and reactions follow",
+    "Drive short trips, as long as you have had no alcohol that day"
+   ],
+   "answer": 1,
+   "why": "The advice is not to drive or use machines until the person knows how the drug affects them, and not at all while sleepy.",
+   "whyNot": [
+    "A meta-analysis of case-control studies found more collisions in benzodiazepine users.",
+    "",
+    "Memory problems mostly did not fade with long-term use, unlike sleepiness.",
+    "Alcohol adds to the effects, but the drug alone already slows reactions."
+   ]
+  },
+  {
+   "id": "ax-c-breathing-1",
+   "sec": "breathing",
+   "kind": "recall",
+   "q": "If an opioid and a benzodiazepine cannot be avoided together, what do the FDA and MHRA advise, and what does the 2025 tapering guideline add?",
+   "a": "**Lowest dose, shortest time**, and tell the patient and family what to watch for. The 2025 guideline adds: **offer naloxone**."
+  },
+  {
+   "id": "ax-c-breathing-2",
+   "sec": "breathing",
+   "kind": "recall",
+   "q": "A patient on an opioid and a benzodiazepine is hard to wake and breathing slowly. What are the first steps?",
+   "a": "**Call for help**, **support the airway**, give **oxygen** by protocol; give **naloxone** by protocol and **do not leave the patient alone**."
+  },
+  {
+   "id": "ax-c-breathing-3",
+   "sec": "breathing",
+   "kind": "choice",
+   "stem": "Why must a patient still be watched after naloxone for a mixed opioid and benzodiazepine overdose?",
+   "options": [
+    "It lowers the breathing drive as it wears off",
+    "It reverses the benzodiazepine but not opioid",
+    "It acts on the opioid alone and then wears off",
+    "It makes seizures likely in long-term users"
+   ],
+   "answer": 2,
+   "why": "Naloxone does not reverse the benzodiazepine, and its effect on the opioid can wear off.",
+   "whyNot": [
+    "Naloxone is given to reverse opioid effects, not to depress breathing.",
+    "Naloxone acts on the opioid; flumazenil is the benzodiazepine antagonist.",
+    "",
+    "The boxed seizure warning belongs to flumazenil."
+   ]
+  },
+  {
+   "id": "ax-c-breathing-4",
+   "sec": "breathing",
+   "kind": "choice",
+   "stem": "What do the studies behind the 2016 opioid and benzodiazepine warning establish, according to the FDA?",
+   "options": [
+    "A link, but not proof of cause",
+    "Proof that one drug causes the deaths",
+    "No link once the opioid dose is known",
+    "Risk that does not change with dose"
+   ],
+   "answer": 0,
+   "why": "The figures show an association between combined use and overdose death; they do not prove cause.",
+   "whyNot": [
+    "",
+    "The FDA cautions that these studies cannot prove cause.",
+    "In North Carolina, deaths were far higher on both drugs than on an opioid alone.",
+    "In US veterans on opioids, the risk rose with the daily benzodiazepine dose."
+   ]
+  },
+  {
+   "id": "ax-c-breathing-5",
+   "sec": "breathing",
+   "kind": "recall",
+   "q": "A patient wakes after flumazenil. What must still be watched, and for how long?",
+   "a": "**Resedation and breathing**: watch for up to **120 minutes**, and after an **overdose until stable**."
+  },
+  {
+   "id": "ax-c-paradox-1",
+   "sec": "paradox",
+   "kind": "recall",
+   "q": "A patient becomes more agitated after a benzodiazepine. What should you consider before calling it under-sedation?",
+   "a": "A **paradoxical reaction**, and other causes: **pain, low oxygen, low sugar, delirium, withdrawal, akathisia**"
+  },
+  {
+   "id": "ax-c-paradox-2",
+   "sec": "paradox",
+   "kind": "choice",
+   "stem": "A patient grows aggressive soon after a benzodiazepine, and a paradoxical reaction is the leading explanation. What should be done with the drug?",
+   "options": [
+    "Repeat it to reach fuller sedation",
+    "Hold it and do not repeat the dose",
+    "Double it and watch for drowsiness",
+    "Swap to another drug of the class"
+   ],
+   "answer": 1,
+   "why": "Worse after the dose means thinking of the dose: hold the benzodiazepine, check the body, call a senior and record the reaction.",
+   "whyNot": [
+    "Reading the reaction as too little sedation is the trap the guide warns about.",
+    "",
+    "More of the same drug is what the guide advises against here.",
+    "The advice is to hold the benzodiazepine and agree another way to keep people safe."
+   ]
+  },
+  {
+   "id": "ax-c-paradox-3",
+   "sec": "paradox",
+   "kind": "choice",
+   "stem": "In which patients are paradoxical reactions to benzodiazepines more likely?",
+   "options": [
+    "Those aged 30 to 50 years",
+    "Those with no psychiatric past",
+    "Those under 18 or over 65",
+    "Those with calm temperaments"
+   ],
+   "answer": 2,
+   "why": "They are more likely under 18, over 65 and in cognitively impaired people.",
+   "whyNot": [
+    "The ages with higher risk are the young and the old, not the middle years.",
+    "Psychiatric or neurological illness is linked to a higher risk.",
+    "",
+    "Marked hostility or impulsivity is linked to these reactions."
+   ]
+  },
+  {
+   "id": "ax-c-paradox-4",
+   "sec": "paradox",
+   "kind": "choice",
+   "stem": "About how often do two reviews say paradoxical reactions to benzodiazepines occur?",
+   "options": [
+    "In about 5% of patients",
+    "In about 10% of patients",
+    "In about 20% of patients",
+    "In less than 1% of patients"
+   ],
+   "answer": 3,
+   "why": "Both reviews give a figure of less than 1% of patients.",
+   "whyNot": [
+    "The reviews give a much smaller figure than this.",
+    "The reviews describe this as an uncommon reaction, well below this.",
+    "Both reviews put the frequency far below this level.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-dependence-1",
+   "sec": "dependence",
+   "kind": "recall",
+   "q": "Distinguish tolerance, physical dependence and addiction.",
+   "a": "**Tolerance:** the same dose does less. **Physical dependence:** the body has adapted, so stopping causes withdrawal. **Addiction:** loss of control and use despite harm."
+  },
+  {
+   "id": "ax-c-dependence-2",
+   "sec": "dependence",
+   "kind": "recall",
+   "q": "How common is a use disorder among benzodiazepine users, compared with dependence?",
+   "a": "Dependence is **common**; addiction is not. The 2025 guideline quotes **about 1.5%** of users with a use disorder in one national survey."
+  },
+  {
+   "id": "ax-c-dependence-3",
+   "sec": "dependence",
+   "kind": "choice",
+   "stem": "Which benzodiazepine does the 2025 tapering guideline warn can cause physical dependence faster?",
+   "options": [
+    "Diazepam",
+    "Clonazepam",
+    "Chlordiazepoxide",
+    "Alprazolam"
+   ],
+   "answer": 3,
+   "why": "The guideline says dependence comes within weeks and warns that alprazolam can do it faster.",
+   "whyNot": [
+    "Diazepam is one of the drugs the guideline advises against in marked liver impairment.",
+    "Clonazepam has label tapering steps for panic, but is not the drug named here.",
+    "Chlordiazepoxide is another drug to avoid in marked liver impairment.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-dependence-4",
+   "sec": "dependence",
+   "kind": "choice",
+   "stem": "What did a review find about tolerance to the anxiety-relieving effect of benzodiazepines?",
+   "options": [
+    "No solid evidence that it fades",
+    "It is gone within the first week",
+    "It fades as fast as sleep effect",
+    "It fades faster with high doses"
+   ],
+   "answer": 0,
+   "why": "Tolerance to the sleep effect can come quickly, but for anxiety a review found no solid evidence that the effect fades.",
+   "whyNot": [
+    "",
+    "The review did not find solid evidence of fading for anxiety.",
+    "Quick tolerance is described for the sleep effect, not for anxiety.",
+    "Long use and high dose are linked to dependence, not to this finding."
+   ]
+  },
+  {
+   "id": "ax-c-withdrawal-1",
+   "sec": "withdrawal",
+   "kind": "recall",
+   "q": "Which perceptual symptoms of benzodiazepine withdrawal are typical but often missed?",
+   "a": "**Sounds too loud, light too bright, tingling, ringing in the ears, feeling unreal**"
+  },
+  {
+   "id": "ax-c-withdrawal-2",
+   "sec": "withdrawal",
+   "kind": "recall",
+   "q": "When does withdrawal start with short-acting and with long-acting benzodiazepines?",
+   "a": "**Short-acting:** within 1 to 2 days of the last dose. **Long-acting:** from several days to a week, when nobody is expecting it."
+  },
+  {
+   "id": "ax-c-withdrawal-3",
+   "sec": "withdrawal",
+   "kind": "choice",
+   "stem": "After a dose cut, a patient has anxiety with new sensory symptoms that ease when the dose goes back up. What is the most likely pattern?",
+   "options": [
+    "Rebound",
+    "Recurrence",
+    "Withdrawal",
+    "Tolerance"
+   ],
+   "answer": 2,
+   "why": "New bodily and sensory signs starting within days of a cut, and easing when the dose goes back up, point to withdrawal.",
+   "whyNot": [
+    "Rebound is the old symptom coming back stronger for a short time.",
+    "Recurrence is the original disorder returning, with the old symptoms staying until treated.",
+    "",
+    "Tolerance means the same dose does less over time."
+   ]
+  },
+  {
+   "id": "ax-c-withdrawal-4",
+   "sec": "withdrawal",
+   "kind": "choice",
+   "stem": "A patient is confused and hallucinating after a benzodiazepine was stopped. What is the standard treatment?",
+   "options": [
+    "A monitored benzodiazepine, then a taper",
+    "Flumazenil, then observation on the ward",
+    "Buspirone, then review in the morning",
+    "Valproate, then a psychiatric referral"
+   ],
+   "answer": 0,
+   "why": "This is an emergency: the standard treatment is a benzodiazepine under monitoring, followed by a planned taper.",
+   "whyNot": [
+    "",
+    "Flumazenil has no place in benzodiazepine withdrawal.",
+    "NICE says not to offer buspirone to ease benzodiazepine withdrawal.",
+    "NICE says not to offer valproate to ease benzodiazepine withdrawal."
+   ]
+  },
+  {
+   "id": "ax-c-taper-1",
+   "sec": "taper",
+   "kind": "choice",
+   "stem": "What starting pace of benzodiazepine taper does the 2025 joint guideline (ASAM and other societies) suggest considering?",
+   "options": [
+    "25 to 50% every 2 to 4 weeks",
+    "5 to 10% every 2 to 4 weeks",
+    "5 to 10% every 2 to 4 days",
+    "25 to 50% every 2 to 4 days"
+   ],
+   "answer": 1,
+   "why": "It suggests steps of 5 to 10% every 2 to 4 weeks, then adjusting to the response, usually not more than 25% every 2 weeks.",
+   "whyNot": [
+    "The guideline says usually not more than 25% every 2 weeks.",
+    "",
+    "Changes every few days resemble label schedules, which can be much faster.",
+    "This is far faster than the guideline, which is measured in weeks."
+   ]
+  },
+  {
+   "id": "ax-c-taper-2",
+   "sec": "taper",
+   "kind": "recall",
+   "q": "How does the NICE NG215 approach to taper steps differ from a fixed percentage schedule?",
+   "a": "It uses **slow steps in proportion to the current dose**, so the cuts get **smaller as the dose falls**. It gives no fixed percentage."
+  },
+  {
+   "id": "ax-c-taper-3",
+   "sec": "taper",
+   "kind": "choice",
+   "stem": "What does NICE say about buspirone or valproate for easing benzodiazepine withdrawal?",
+   "options": [
+    "Offer them routinely",
+    "Offer buspirone first",
+    "Offer them if CBT fails",
+    "Do not offer them"
+   ],
+   "answer": 3,
+   "why": "NICE says not to offer buspirone or valproate to ease benzodiazepine withdrawal.",
+   "whyNot": [
+    "NICE advises against these drugs for withdrawal.",
+    "Neither of the two is to be offered for this purpose.",
+    "CBT is offered alongside the taper; these drugs are not offered.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-taper-4",
+   "sec": "taper",
+   "kind": "choice",
+   "stem": "A switch of benzodiazepine before a taper is being weighed in a patient with marked liver impairment. Which drug does the joint guideline prefer?",
+   "options": [
+    "Diazepam",
+    "Clonazepam",
+    "Lorazepam",
+    "Chlordiazepoxide"
+   ],
+   "answer": 2,
+   "why": "It advises against the long-acting diazepam, clonazepam and chlordiazepoxide in marked liver impairment, and prefers lorazepam, which is not one of the long-acting drugs.",
+   "whyNot": [
+    "The joint guideline advises against diazepam in marked liver impairment.",
+    "The joint guideline advises against clonazepam in marked liver impairment.",
+    "",
+    "The joint guideline advises against chlordiazepoxide in marked liver impairment."
+   ]
+  },
+  {
+   "id": "ax-c-taper-5",
+   "sec": "taper",
+   "kind": "recall",
+   "q": "During a taper, symptoms begin to disturb daily life. What are the options?",
+   "a": "**Pause**, make **smaller cuts**, or **go back one step**"
+  },
+  {
+   "id": "ax-c-older-1",
+   "sec": "older",
+   "kind": "recall",
+   "q": "What two age-related changes make benzodiazepines riskier in older adults?",
+   "a": "The older **brain is more sensitive** to them, and the older **liver clears the oxidised ones more slowly**."
+  },
+  {
+   "id": "ax-c-older-2",
+   "sec": "older",
+   "kind": "recall",
+   "q": "Several meta-analyses found more dementia among benzodiazepine users. Why does this not settle that they cause it?",
+   "a": "Early dementia brings **anxiety and poor sleep**, so the tablet may be a **sign and not the cause**. Studies that allow for this disagree."
+  },
+  {
+   "id": "ax-c-older-3",
+   "sec": "older",
+   "kind": "choice",
+   "stem": "Which of these does Beers 2023 list as an exception where a benzodiazepine may be right for an older adult?",
+   "options": [
+    "Delirium in a medical ward",
+    "REM sleep behaviour disorder",
+    "Poor sleep in a person with dementia",
+    "Anxiety after a recent fall"
+   ],
+   "answer": 1,
+   "why": "The listed exceptions are seizures, REM sleep behaviour disorder, withdrawal states, severe generalised anxiety and anaesthesia.",
+   "whyNot": [
+    "Delirium is a problem that Beers gives as a reason to avoid benzodiazepines.",
+    "",
+    "Dementia is listed as a reason to avoid benzodiazepines.",
+    "After falls, a benzodiazepine is for use only if there is no safer alternative."
+   ]
+  },
+  {
+   "id": "ax-c-older-4",
+   "sec": "older",
+   "kind": "choice",
+   "stem": "An older person on a long-used benzodiazepine has new confusion and a fall. What does the guide advise?",
+   "options": [
+    "Stop the benzodiazepine that same day",
+    "Add an opioid for any pain from the fall",
+    "Check the last dose and plan with a senior",
+    "Switch at once to a barbiturate instead"
+   ],
+   "answer": 2,
+   "why": "Both the drug and its withdrawal can cause confusion, so check when the last dose was and plan the change with a senior. Read the medicine list the same day.",
+   "whyNot": [
+    "A sudden stop is warned against, because withdrawal also causes confusion.",
+    "Beers 2023 says to avoid the pair of an opioid and a benzodiazepine.",
+    "",
+    "Beers 2023 says to avoid barbiturates and meprobamate in older adults."
+   ]
+  },
+  {
+   "id": "ax-c-pregnancy-1",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "What did the South Korean cohort of about 3.1 million pregnancies find about first-trimester benzodiazepines?",
+   "options": [
+    "A small rise in malformations",
+    "No link to malformations at any dose",
+    "A doubling of heart defects",
+    "More risk at low doses than high"
+   ],
+   "answer": 0,
+   "why": "Relative risk was 1.09 overall and 1.15 for heart defects, with more risk at higher doses.",
+   "whyNot": [
+    "",
+    "Most current US labels see no clear link in human data, but this cohort found a rise.",
+    "The relative risk for heart defects was 1.15, far short of a doubling.",
+    "The cohort found more risk at higher doses, not at low ones."
+   ]
+  },
+  {
+   "id": "ax-c-pregnancy-2",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "What does the 2025 joint guideline say about breastfeeding while a mother takes a benzodiazepine?",
+   "options": [
+    "Not recommended with any of them",
+    "Stop feeding if exposed in the womb",
+    "Prefer a long-acting drug for it",
+    "Generally not contraindicated"
+   ],
+   "answer": 3,
+   "why": "It is encouraged when the baby was exposed in the womb, and lorazepam is generally preferred. Premature or unwell babies need specialist advice.",
+   "whyNot": [
+    "This is what many US labels say, rather than the joint guideline.",
+    "The joint guideline encourages breastfeeding in that situation.",
+    "The NHS pharmacy service avoids long use of the longer-acting drugs.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-pregnancy-3",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "A newborn was exposed to a benzodiazepine late in pregnancy. What two pictures should you look for?",
+   "a": "**Sedation:** floppy, sleepy, poor breathing and feeding. **Withdrawal:** tremor and irritability."
+  },
+  {
+   "id": "ax-c-pregnancy-4",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "What does the guide say atenolol can do in pregnancy, and what should you watch for in the newborn with most beta-blockers?",
+   "a": "Atenolol **can harm the fetus** and is linked to **small babies**. With most beta-blockers, watch the newborn for a **slow pulse** and **low blood sugar**."
+  },
+  {
+   "id": "ax-c-pregnancy-5",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "What concern does the guide raise about phenobarbital and about meprobamate in breastfeeding?",
+   "a": "**Phenobarbital** can build up in the baby and has caused sedation and slowed breathing. **Meprobamate** reaches milk at 2 to 4 times the mother's blood level."
+  },
+  {
+   "id": "ax-c-overdose-1",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "Which basic checks does the guide ask for in every deliberate overdose?",
+   "a": "**Airway, breathing, circulation, glucose, ECG** and a **paracetamol level**, with early senior help and the poison centre."
+  },
+  {
+   "id": "ax-c-overdose-2",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "After an overdose a patient is in deepening coma with poor breathing, low blood pressure and low temperature. Which drug class fits best?",
+   "options": [
+    "Benzodiazepine",
+    "Beta-blocker",
+    "Barbiturate",
+    "Buspirone"
+   ],
+   "answer": 2,
+   "why": "This is the barbiturate picture. The coma can look like brain death, and after phenobarbital it can last days.",
+   "whyNot": [
+    "A benzodiazepine taken alone is usually mild: sleepy, slurred and unsteady.",
+    "A beta-blocker gives a slow pulse, low blood pressure and heart block.",
+    "",
+    "Buspirone alone is rated low for overdose danger."
+   ]
+  },
+  {
+   "id": "ax-c-overdose-3",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "For which patient do toxicologists mainly keep flumazenil?",
+   "options": [
+    "Over-sedation caused by treatment",
+    "Coma after an unknown mixture of drugs",
+    "A person with epilepsy who took extra",
+    "A long-term user who is very drowsy"
+   ],
+   "answer": 0,
+   "why": "It is mainly for over-sedation caused by treatment and for young children who swallowed one drug. It wears off quickly.",
+   "whyNot": [
+    "",
+    "An unknown mixture is a reason not to give flumazenil.",
+    "Epilepsy is a reason not to give flumazenil.",
+    "Long-term benzodiazepine use is a reason not to give flumazenil."
+   ]
+  },
+  {
+   "id": "ax-c-overdose-4",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "What does a British safety report say about propranolol in overdose?",
+   "options": [
+    "It is benign when taken on its own",
+    "It is removed well by haemodialysis",
+    "It is reversed reliably by glucagon",
+    "It is one of the hardest to treat"
+   ],
+   "answer": 3,
+   "why": "It enters the brain and blocks sodium channels in the heart, so watch for wide QRS, seizures and coma.",
+   "whyNot": [
+    "One toxicology reference says a beta-blocker overdose taken alone is usually benign, but excepts propranolol and sotalol.",
+    "Propranolol is not usefully removed by dialysis.",
+    "No antidote is reliable, and experts disagree about glucagon.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-overdose-5",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "After a beta-blocker overdose, how long should cardiac monitoring with repeated ECGs continue?",
+   "a": "**At least 4 hours**, and **much longer** after a modified-release product or sotalol."
+  },
+  {
+   "id": "ax-c-bus-practice-1",
+   "sec": "bus-practice",
+   "kind": "recall",
+   "q": "A patient starting buspirone asks when and how it will work. What should you explain?",
+   "a": "It takes about **2 to 4 weeks** (review at 3 to 4), must be taken **every day**, and does **nothing at once**, so an extra dose will not stop panic."
+  },
+  {
+   "id": "ax-c-bus-practice-2",
+   "sec": "bus-practice",
+   "kind": "choice",
+   "stem": "How should buspirone be taken with regard to food?",
+   "options": [
+    "Fasting, because food blocks uptake",
+    "Consistently with or without it",
+    "With food for the morning dose alone",
+    "With grapefruit juice to aid uptake"
+   ],
+   "answer": 1,
+   "why": "Food raises the level, so it should be taken always with food or always without.",
+   "whyNot": [
+    "Food raises the buspirone level; it does not block it, and dosing with food every time is also fine.",
+    "",
+    "Mixing fed and fasting doses would make the level vary.",
+    "Grapefruit juice is to be avoided, as it can raise the level about 9-fold."
+   ]
+  },
+  {
+   "id": "ax-c-bus-practice-3",
+   "sec": "bus-practice",
+   "kind": "choice",
+   "stem": "Which of these lowers the buspirone level by about 90%?",
+   "options": [
+    "Itraconazole",
+    "Erythromycin",
+    "Rifampin",
+    "Verapamil"
+   ],
+   "answer": 2,
+   "why": "Rifampin lowers the level by about 90%, as CYP3A4 rules this drug.",
+   "whyNot": [
+    "Itraconazole raises the buspirone level.",
+    "Erythromycin raises the buspirone level.",
+    "",
+    "Verapamil raises the buspirone level."
+   ]
+  },
+  {
+   "id": "ax-c-bus-practice-4",
+   "sec": "bus-practice",
+   "kind": "choice",
+   "stem": "During a switch from a benzodiazepine to buspirone, the patient develops shaking and cannot sleep. What does this point to?",
+   "options": [
+    "Buspirone failing to work",
+    "A hypertensive reaction",
+    "Grapefruit raising levels",
+    "Benzodiazepine withdrawal"
+   ],
+   "answer": 3,
+   "why": "Buspirone does not stop withdrawal, so the benzodiazepine is tapered while buspirone has time to work, or before.",
+   "whyNot": [
+    "The guide warns against reading these symptoms as failure of buspirone.",
+    "That is a danger of buspirone with an MAOI.",
+    "Grapefruit raises the buspirone level but does not explain a switch off a benzodiazepine.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-bus-practice-5",
+   "sec": "bus-practice",
+   "kind": "recall",
+   "q": "Which laboratory test can buspirone upset, and what does the label advise?",
+   "a": "It can give a **false positive for urine metanephrine**; stop it **at least 48 hours** before the test."
+  },
+  {
+   "id": "ax-c-bus-practice-6",
+   "sec": "bus-practice",
+   "kind": "recall",
+   "q": "What should you remember about buspirone with MAOIs and with CYP3A4 drugs?",
+   "a": "**MAOIs**: **contraindicated**, including for 14 days after stopping one (hypertensive reaction). **CYP3A4**: watch for interactions."
+  },
+  {
+   "id": "ax-c-beta-safety-1",
+   "sec": "beta-safety",
+   "kind": "recall",
+   "q": "What four questions should you ask before giving even a small dose of a beta-blocker for stage fright?",
+   "a": "**Asthma? Slow pulse? Diabetes? Any thoughts of overdose?**"
+  },
+  {
+   "id": "ax-c-beta-safety-2",
+   "sec": "beta-safety",
+   "kind": "choice",
+   "stem": "Why is extra care needed with a beta-blocker in a person with diabetes?",
+   "options": [
+    "It hides signs of low sugar",
+    "It closes the small airways",
+    "It is cleared slowly by weak kidneys",
+    "It triggers a thyroid storm"
+   ],
+   "answer": 0,
+   "why": "The warning signs of low sugar are masked, so check glucose more often.",
+   "whyNot": [
+    "",
+    "This is the effect of beta-2 blockade that matters in asthma.",
+    "Kidney function sets the dose of atenolol and nadolol; it is not the diabetes concern given.",
+    "A thyroid storm can follow a sudden stop in an overactive thyroid."
+   ]
+  },
+  {
+   "id": "ax-c-beta-safety-3",
+   "sec": "beta-safety",
+   "kind": "choice",
+   "stem": "Why should a beta-blocker be tapered even when it was given for something other than the heart?",
+   "options": [
+    "Depression follows a sudden stop",
+    "Silent coronary disease is a risk",
+    "Seizures follow a sudden stop",
+    "The kidneys clear it very slowly"
+   ],
+   "answer": 1,
+   "why": "Angina and heart attacks have followed a sudden stop, and the person may have coronary disease that nobody knows about.",
+   "whyNot": [
+    "Pooled trials found no excess of depression with beta-blockers, and this is not the reason given.",
+    "",
+    "Seizures are a feature of withdrawal from barbiturates, not the reason for this taper.",
+    "Kidney function sets the dose of atenolol and nadolol, not the need to taper."
+   ]
+  },
+  {
+   "id": "ax-c-beta-safety-4",
+   "sec": "beta-safety",
+   "kind": "choice",
+   "stem": "What did a 2021 meta-analysis of double-blind trials find about beta-blockers and depression?",
+   "options": [
+    "Twice as often as on placebo",
+    "Less often than on placebo",
+    "No more often than on placebo",
+    "More often with a small dose"
+   ],
+   "answer": 2,
+   "why": "The odds ratio was 1.02. The trials seldom diagnosed depression formally, so still assess it when a patient reports it.",
+   "whyNot": [
+    "The odds ratio was 1.02, which is close to no difference.",
+    "The pooled result showed no protective effect either.",
+    "",
+    "No dose pattern of this kind is reported; depression was not raised overall."
+   ]
+  },
+  {
+   "id": "ax-c-beta-safety-5",
+   "sec": "beta-safety",
+   "kind": "recall",
+   "q": "Two weeks after starting a beta-blocker a patient says they feel depressed. What should you check before adding an antidepressant?",
+   "a": "The **pulse**, and ask about **dreams** and sleep: it may mean tired, slow and sleeping badly. Still assess mood and suicide risk."
+  },
+  {
+   "id": "ax-c-beta-safety-6",
+   "sec": "beta-safety",
+   "kind": "recall",
+   "q": "Which beta-blockers are contraindicated in asthma, and are the beta-1 selective ones safe instead?",
+   "a": "**Propranolol, nadolol and pindolol** are contraindicated. Selective is **not safe**: generally avoid **atenolol** too, and **metoprolol** can cause bronchospasm."
+  },
+  {
+   "id": "ax-c-barb-risk-1",
+   "sec": "barb-risk",
+   "kind": "recall",
+   "q": "Name the four things that make barbiturates hard to use safely.",
+   "a": "A **narrow margin**, **breathing** depression, **enzyme induction** and **withdrawal**"
+  },
+  {
+   "id": "ax-c-barb-risk-2",
+   "sec": "barb-risk",
+   "kind": "choice",
+   "stem": "A woman starting phenobarbital relies on the combined pill. What does the guide advise about contraception?",
+   "options": [
+    "Change to a pure progestin pill instead",
+    "Change to a progestin implant instead",
+    "Keep the pill, as phenobarbital spares it",
+    "Use a method induction does not affect"
+   ],
+   "answer": 3,
+   "why": "Induction weakens both oestrogen and progestin, so arrange a method that enzyme induction does not affect.",
+   "whyNot": [
+    "Progestin is weakened too, so this is not a safe substitute.",
+    "Implants rely on progestin, which induction also weakens.",
+    "Phenobarbital weakens hormonal contraceptives.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-barb-risk-3",
+   "sec": "barb-risk",
+   "kind": "choice",
+   "stem": "A patient on long-term phenobarbital missed it since yesterday and feels well today. How should you read this?",
+   "options": [
+    "Withdrawal is still possible for days",
+    "The risk has passed after a quiet day",
+    "Withdrawal would have begun by 8 hours",
+    "Stopping it needs no further planning"
+   ],
+   "answer": 0,
+   "why": "Phenobarbital leaves the body slowly, so withdrawal can be delayed by days. Do not be reassured by a quiet first day.",
+   "whyNot": [
+    "",
+    "A quiet first day does not exclude delayed withdrawal.",
+    "The 8 to 12 hour figure is for minor signs with barbiturates as a group, not a limit for phenobarbital.",
+    "An old phenobarbital prescription should never be tidied up in one day."
+   ]
+  },
+  {
+   "id": "ax-c-barb-risk-4",
+   "sec": "barb-risk",
+   "kind": "choice",
+   "stem": "Which of these is a contraindication to phenobarbital, pentobarbital and methohexital?",
+   "options": [
+    "Epilepsy",
+    "Porphyria",
+    "Diabetes",
+    "Asthma"
+   ],
+   "answer": 1,
+   "why": "All three are contraindicated in porphyria.",
+   "whyNot": [
+    "Phenobarbital is used to treat seizures.",
+    "",
+    "Diabetes is a caution for beta-blockers, which hide low sugar.",
+    "Asthma is a contraindication for several beta-blockers, such as propranolol."
+   ]
+  },
+  {
+   "id": "ax-c-barb-risk-5",
+   "sec": "barb-risk",
+   "kind": "recall",
+   "q": "What does phenobarbital's long half-life (53 to 118 hours in adults) mean in practice?",
+   "a": "A new dose **takes long to settle**, and an overdose **takes long to clear**."
+  },
+  {
+   "id": "ax-c-barb-risk-6",
+   "sec": "barb-risk",
+   "kind": "recall",
+   "q": "Which drugs does phenobarbital weaken by enzyme induction?",
+   "a": "**Warfarin, corticosteroids, doxycycline** and **hormonal contraceptives**, both oestrogen and progestin."
+  },
+  {
+   "id": "ax-c-dex-safety-1",
+   "sec": "dex-safety",
+   "kind": "choice",
+   "stem": "Before a repeat dose of dexmedetomidine film, which finding means the dose should be skipped?",
+   "options": [
+    "Systolic of 100",
+    "Diastolic of 70",
+    "Pulse of 56",
+    "Pulse of 72"
+   ],
+   "answer": 2,
+   "why": "Skip if systolic is below 90, diastolic below 60, pulse below 60, or standing drops are 20 systolic or 10 diastolic or more.",
+   "whyNot": [
+    "The systolic limit is below 90.",
+    "The diastolic limit is below 60.",
+    "",
+    "A pulse of 72 is above the limit of 60."
+   ]
+  },
+  {
+   "id": "ax-c-dex-safety-2",
+   "sec": "dex-safety",
+   "kind": "choice",
+   "stem": "A patient given a film for agitation is sedated but rousable, with pulse 46 and systolic 88. What does the guide say to do?",
+   "options": [
+    "Blame a benzodiazepine and give flumazenil",
+    "Give a repeat dose if agitation comes back",
+    "Walk the patient to help the pressure rise",
+    "Suspect the film, but check ECG and glucose"
+   ],
+   "answer": 3,
+   "why": "Think of dexmedetomidine, but get an ECG and glucose and rule out other causes. A benzodiazepine seldom slows the pulse.",
+   "whyNot": [
+    "A benzodiazepine seldom slows the pulse, so this picture points elsewhere.",
+    "These readings are below the limits for giving a repeat dose.",
+    "Nobody should stand and walk until alert and not dizzy.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-dex-safety-3",
+   "sec": "dex-safety",
+   "kind": "recall",
+   "q": "What can happen if a dexmedetomidine infusion runs past the label's time limit and is then stopped?",
+   "a": "**Tolerance** can develop, and stopping can cause a **clonidine-like withdrawal** with rising pulse and blood pressure."
+  },
+  {
+   "id": "ax-c-dex-safety-4",
+   "sec": "dex-safety",
+   "kind": "recall",
+   "q": "What heart and electrolyte problems are reasons to avoid the dexmedetomidine film (Igalmi)?",
+   "a": "Low blood pressure, advanced heart block, severe ventricular dysfunction, previous fainting, known **QT prolongation**, arrhythmia, symptomatic slow pulse, and **low potassium or magnesium**"
+  },
+  {
+   "id": "ax-c-dex-safety-5",
+   "sec": "dex-safety",
+   "kind": "choice",
+   "stem": "Which person should receive a lower dose of dexmedetomidine and not use it at home?",
+   "options": [
+    "Someone with mild liver disease",
+    "Someone with earlier fainting",
+    "Someone aged 50 with good health",
+    "Someone with a known long QT"
+   ],
+   "answer": 0,
+   "why": "Liver disease, even mild, and age 65 or over both call for lower doses and no home use.",
+   "whyNot": [
+    "",
+    "Earlier fainting is a reason to avoid the film, not just to lower the dose.",
+    "The age cut-off given is 65 or over.",
+    "Known QT prolongation is a reason to avoid it, not just to lower the dose."
+   ]
+  },
+  {
+   "id": "ax-c-gad-1",
+   "sec": "gad",
+   "kind": "recall",
+   "q": "NICE CG113 and the Canadian guideline 2014 differ on benzodiazepines in generalised anxiety disorder. What does each advise, and why the difference?",
+   "a": "NICE: **do not offer**, except short-term in a crisis. Canada: **second line, short-term**. Both agree the drugs work; they **weigh dependence differently**."
+  },
+  {
+   "id": "ax-c-gad-2",
+   "sec": "gad",
+   "kind": "recall",
+   "q": "When NICE CG113 offers an SSRI for generalised anxiety disorder, which one comes first?",
+   "a": "**Sertraline**"
+  },
+  {
+   "id": "ax-c-gad-3",
+   "sec": "gad",
+   "kind": "choice",
+   "stem": "What does NICE CG113 say about pregabalin in generalised anxiety disorder?",
+   "options": [
+    "First line, alongside several SSRIs",
+    "As a short-term measure in a crisis",
+    "If an SSRI and an SNRI are not tolerated",
+    "It makes no recommendation about it"
+   ],
+   "answer": 2,
+   "why": "NICE keeps pregabalin for people who cannot tolerate an SSRI and an SNRI, whereas the Canadian guideline makes it first line.",
+   "whyNot": [
+    "First line is where the Canadian guideline 2014 places pregabalin.",
+    "Short-term use in a crisis is the NICE exception for benzodiazepines.",
+    "",
+    "NICE makes no recommendation on buspirone, hydroxyzine or propranolol."
+   ]
+  },
+  {
+   "id": "ax-c-gad-4",
+   "sec": "gad",
+   "kind": "choice",
+   "stem": "Which drug does the Canadian guideline 2014 NOT recommend for generalised anxiety disorder, finding no benefit in trials?",
+   "options": [
+    "Propranolol",
+    "Buspirone",
+    "Hydroxyzine",
+    "Diazepam"
+   ],
+   "answer": 0,
+   "why": "The Canadian guideline does not recommend propranolol, because trials showed no benefit.",
+   "whyNot": [
+    "",
+    "Buspirone is second line in the Canadian guideline.",
+    "Hydroxyzine is second line: it works in trials, but experience is limited.",
+    "Diazepam is second line in the Canadian guideline, for short-term use."
+   ]
+  },
+  {
+   "id": "ax-c-gad-5",
+   "sec": "gad",
+   "kind": "choice",
+   "stem": "Alprazolam and clonazepam are often spoken of together. Which statement about their US labels is correct?",
+   "options": [
+    "Clonazepam alone is labelled for generalised anxiety",
+    "Alprazolam alone is labelled for panic disorder",
+    "Clonazepam alone is labelled for panic disorder",
+    "Alprazolam alone is labelled for generalised anxiety"
+   ],
+   "answer": 3,
+   "why": "Only alprazolam has a US label for generalised anxiety; both are labelled for panic disorder.",
+   "whyNot": [
+    "Of the two, it is alprazolam that has the US label for generalised anxiety.",
+    "Both alprazolam and clonazepam have a US label for panic disorder.",
+    "Panic disorder is on the US label of alprazolam as well as clonazepam.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-panic-1",
+   "sec": "panic",
+   "kind": "choice",
+   "stem": "What does NICE CG113 say about benzodiazepines in panic disorder?",
+   "options": [
+    "Second line, for short-term use",
+    "Should not be prescribed",
+    "First line, together with an SSRI",
+    "Offer short-term, during a crisis"
+   ],
+   "answer": 1,
+   "why": "NICE says benzodiazepines should not be prescribed in panic disorder, and says the same of sedating antihistamines and antipsychotics.",
+   "whyNot": [
+    "This is the position of the Canadian guideline 2014.",
+    "",
+    "NICE names CBT and an SSRI first, and says benzodiazepines should not be prescribed in panic disorder.",
+    "Short-term use in a crisis is the NICE exception for generalised anxiety disorder."
+   ]
+  },
+  {
+   "id": "ax-c-panic-2",
+   "sec": "panic",
+   "kind": "choice",
+   "stem": "Which pair does the Canadian guideline 2014 list as not recommended for panic disorder?",
+   "options": [
+    "Alprazolam and clonazepam",
+    "Buspirone and propranolol",
+    "Lorazepam and diazepam",
+    "Clonazepam with an SSRI"
+   ],
+   "answer": 1,
+   "why": "Buspirone and propranolol are listed as not recommended for panic disorder.",
+   "whyNot": [
+    "These are second line in the Canadian guideline and are labelled for panic disorder in the US.",
+    "",
+    "These are second line in the Canadian guideline, generally for short-term use.",
+    "The Canadian guideline notes a faster response when clonazepam is added to an SSRI."
+   ]
+  },
+  {
+   "id": "ax-c-panic-3",
+   "sec": "panic",
+   "kind": "choice",
+   "stem": "A patient feels more jittery on starting an antidepressant. What did a systematic review find about starting low or adding a benzodiazepine?",
+   "options": [
+    "Starting at a low dose is proven to prevent it",
+    "A short benzodiazepine is proven to prevent it",
+    "Starting low is proven better than a bridge",
+    "Neither is conclusively proven to prevent it"
+   ],
+   "answer": 3,
+   "why": "Both approaches are commonly used, but a systematic review found no conclusive proof that either prevents the jitters.",
+   "whyNot": [
+    "Starting lower and going slower is a common answer, but without conclusive proof.",
+    "A short benzodiazepine is a common answer, but without conclusive proof.",
+    "The review did not show that either approach prevents the jitters.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-panic-4",
+   "sec": "panic",
+   "kind": "recall",
+   "q": "In Cochrane's comparison of benzodiazepines with placebo for panic disorder, what was the benefit, and what limits it?",
+   "a": "About **1 extra responder for every 4 treated**; but all trials were **short**, quality was **low** and **dependence was not studied**."
+  },
+  {
+   "id": "ax-c-panic-5",
+   "sec": "panic",
+   "kind": "recall",
+   "q": "A benzodiazepine bridge is added while an SSRI takes effect in panic disorder. What is the main risk, and how large was it with alprazolam in long-term studies?",
+   "a": "**The bridge stays up.** Up to **a third** of people could not stop alprazolam."
+  },
+  {
+   "id": "ax-c-social-1",
+   "sec": "social",
+   "kind": "recall",
+   "q": "By NICE, what is the first treatment for social anxiety disorder, and which drugs if the person prefers medicine?",
+   "a": "**Individual CBT**; if a drug is preferred, **escitalopram or sertraline**"
+  },
+  {
+   "id": "ax-c-social-2",
+   "sec": "social",
+   "kind": "choice",
+   "stem": "In NICE's drug steps for social anxiety disorder, which drug follows another SSRI and venlafaxine?",
+   "options": [
+    "Phenelzine",
+    "Atenolol",
+    "Propranolol",
+    "Diazepam"
+   ],
+   "answer": 0,
+   "why": "After another SSRI and venlafaxine, NICE lists an MAOI such as phenelzine.",
+   "whyNot": [
+    "",
+    "Atenolol was negative against placebo, and beta-blockers are not recommended.",
+    "A single dose of propranolol is used off-label for performance anxiety.",
+    "NICE says not to offer benzodiazepines routinely in social anxiety disorder."
+   ]
+  },
+  {
+   "id": "ax-c-social-3",
+   "sec": "social",
+   "kind": "recall",
+   "q": "Before off-label propranolol for a single speech, which three things should you ask about?",
+   "a": "**Asthma, pulse and self-harm**"
+  },
+  {
+   "id": "ax-c-social-4",
+   "sec": "social",
+   "kind": "choice",
+   "stem": "What did a 2025 meta-analysis of beta-blockers in anxiety disorders, mainly social phobia and panic, find?",
+   "options": [
+    "A clear benefit over placebo",
+    "A benefit over benzodiazepines",
+    "No sign of benefit over placebo",
+    "Benefit in social phobia alone"
+   ],
+   "answer": 2,
+   "why": "The analysis found no sign of benefit over placebo or benzodiazepines, although the evidence is weak and small.",
+   "whyNot": [
+    "It found no sign of benefit, though it could pool few people.",
+    "It found no sign of benefit over benzodiazepines.",
+    "",
+    "It found no sign of benefit; social anxiety disorder is not a use for beta-blockers."
+   ]
+  },
+  {
+   "id": "ax-c-social-5",
+   "sec": "social",
+   "kind": "choice",
+   "stem": "What do authors teaching the BAP child course advise about propranolol for anxiety disorders in children and adolescents?",
+   "options": [
+    "Use it first, before trying an SSRI",
+    "Use it when CBT cannot be arranged",
+    "Do not use it for these disorders",
+    "Use it routinely for autistic children"
+   ],
+   "answer": 2,
+   "why": "It does not treat anxiety disorders and is dangerous in overdose. This is expert opinion, not a formal guideline.",
+   "whyNot": [
+    "They say it does not treat anxiety disorders and is dangerous in overdose.",
+    "They advise against it because it does not treat these disorders.",
+    "",
+    "Autism is raised as a possible exception, but they find no clear evidence for it."
+   ]
+  },
+  {
+   "id": "ax-c-ptsd-1",
+   "sec": "ptsd",
+   "kind": "choice",
+   "stem": "What is the VA/DoD 2023 advice on benzodiazepines for PTSD?",
+   "options": [
+    "A strong recommendation against",
+    "A weak recommendation against",
+    "A weak recommendation for use",
+    "Evidence too thin to judge them"
+   ],
+   "answer": 0,
+   "why": "VA/DoD strongly recommends against benzodiazepines; a review found they neither treated nor prevented PTSD and were linked to worse outcomes.",
+   "whyNot": [
+    "",
+    "The weak recommendation against is the one for prazosin in PTSD as a whole.",
+    "The weak recommendation in favour is the one for prazosin in nightmares.",
+    "VA/DoD judged the evidence insufficient for MDMA-assisted therapy."
+   ]
+  },
+  {
+   "id": "ax-c-ptsd-2",
+   "sec": "ptsd",
+   "kind": "recall",
+   "q": "In VA/DoD 2023, what comes before drugs for PTSD, and which three drugs are named if medicine is used?",
+   "a": "**Trauma-focused psychotherapy** first; if a drug: **sertraline, paroxetine or venlafaxine**"
+  },
+  {
+   "id": "ax-c-ptsd-3",
+   "sec": "ptsd",
+   "kind": "choice",
+   "stem": "What is the VA/DoD 2023 position on prazosin?",
+   "options": [
+    "Strongly for nightmares, weakly for PTSD",
+    "Weakly for PTSD, weakly against for nightmares",
+    "Strongly against for nightmares and for PTSD",
+    "Weakly for nightmares, weakly against for PTSD"
+   ],
+   "answer": 3,
+   "why": "Prazosin, off-label, has a weak recommendation for nightmares and a weak one against for PTSD as a whole.",
+   "whyNot": [
+    "The backing for nightmares is weak, and for PTSD as a whole it is against.",
+    "This is reversed: the weak support is for nightmares.",
+    "The strong recommendation against in this guideline is for benzodiazepines.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-ptsd-4",
+   "sec": "ptsd",
+   "kind": "choice",
+   "stem": "What does NICE NG116 advise about drugs for PTSD in people under 18?",
+   "options": [
+    "An SSRI for treatment, not prevention",
+    "No drugs for prevention or treatment",
+    "Venlafaxine if the young person asks",
+    "A benzodiazepine to prevent symptoms"
+   ],
+   "answer": 1,
+   "why": "For under-18s, NICE advises no drugs either to prevent or to treat PTSD.",
+   "whyNot": [
+    "Considering an SSRI if the person prefers a drug is the advice for adults.",
+    "",
+    "Considering venlafaxine if the person prefers a drug is the advice for adults.",
+    "NICE says not to offer benzodiazepines, or other drugs, to prevent PTSD."
+   ]
+  },
+  {
+   "id": "ax-c-ptsd-5",
+   "sec": "ptsd",
+   "kind": "recall",
+   "q": "A patient already on a benzodiazepine is newly diagnosed with PTSD. What do you do about the benzodiazepine?",
+   "a": "**Do not stop it that day.** Plan a **taper alongside the therapy**; specialist advice can help."
+  },
+  {
+   "id": "ax-c-agitation-1",
+   "sec": "agitation",
+   "kind": "choice",
+   "stem": "In acute agitation, which of these does the British guideline 2018 NOT recommend, because of breathing?",
+   "options": [
+    "Lorazepam by muscle alone",
+    "Midazolam by muscle alone",
+    "Midazolam given in the cheek",
+    "Lorazepam given by mouth"
+   ],
+   "answer": 1,
+   "why": "Because of its effect on breathing, the British guideline does not recommend midazolam by muscle on its own.",
+   "whyNot": [
+    "The British guideline calls lorazepam by muscle effective alone.",
+    "",
+    "Midazolam in the cheek is an option, on weak evidence.",
+    "Lorazepam by mouth may help, although there are no trials of it alone."
+   ]
+  },
+  {
+   "id": "ax-c-agitation-2",
+   "sec": "agitation",
+   "kind": "choice",
+   "stem": "What gap does the British guideline ask for between injected olanzapine and an injected benzodiazepine?",
+   "options": [
+    "At least 5 minutes",
+    "At least 15 minutes",
+    "At least 30 minutes",
+    "At least 60 minutes"
+   ],
+   "answer": 3,
+   "why": "The pair can cause excess sedation, low blood pressure and poor breathing. The olanzapine entry says avoid the pair; the British guideline asks for at least 1 hour between them.",
+   "whyNot": [
+    "About 5 minutes is the wait before reading a lorazepam challenge given by vein.",
+    "15 minutes is how often observations are taken after an injection into muscle.",
+    "About 30 minutes is the wait before reading a lorazepam challenge given by mouth.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-agitation-3",
+   "sec": "agitation",
+   "kind": "recall",
+   "q": "After an injection into muscle for agitation, what does the British guideline ask you to monitor, how often and for how long?",
+   "a": "**Pulse, blood pressure, breathing, oxygen, temperature and alertness**, every **15 minutes** for at least **1 hour**"
+  },
+  {
+   "id": "ax-c-agitation-4",
+   "sec": "agitation",
+   "kind": "choice",
+   "stem": "After sedation for acute agitation, which situation calls for continuous monitoring with resuscitation equipment?",
+   "options": [
+    "Any drug given into a vein",
+    "Any tablet taken by mouth",
+    "Any supervised use of the film",
+    "Any dose placed in the cheek"
+   ],
+   "answer": 0,
+   "why": "Monitor continuously after any drug into a vein, or if the person is unconscious.",
+   "whyNot": [
+    "",
+    "The continuous monitoring rule is for drugs by vein or an unconscious person.",
+    "Supervised use of the dexmedetomidine film needs blood pressure and pulse checks.",
+    "Midazolam in the cheek is an option on weak evidence; the rule names the vein route."
+   ]
+  },
+  {
+   "id": "ax-c-agitation-5",
+   "sec": "agitation",
+   "kind": "recall",
+   "q": "Before you sedate an agitated patient, which causes might you be hiding?",
+   "a": "**Low sugar, low oxygen, head injury, infection, alcohol withdrawal**"
+  },
+  {
+   "id": "ax-c-catatonia-1",
+   "sec": "catatonia",
+   "kind": "recall",
+   "q": "In the lorazepam challenge for catatonia, what counts as a positive result, and what does a negative result lead to?",
+   "a": "**Positive:** a fall of about **50%** in the rating score (supports, does not prove). **Negative:** a **second try**, best by injection."
+  },
+  {
+   "id": "ax-c-catatonia-2",
+   "sec": "catatonia",
+   "kind": "choice",
+   "stem": "Lorazepam is given into muscle as a challenge for catatonia. When do you look again, by the British guideline?",
+   "options": [
+    "After about 5 minutes",
+    "After about 30 minutes",
+    "After about 15 minutes",
+    "After about 60 minutes"
+   ],
+   "answer": 2,
+   "why": "Look again after about 5 minutes by vein, 15 minutes by muscle and 30 minutes by mouth.",
+   "whyNot": [
+    "About 5 minutes is the wait when the challenge is given by vein.",
+    "About 30 minutes is the wait when the challenge is given by mouth.",
+    "",
+    "An hour is not a challenge wait; at least 1 hour is the minimum monitoring after an injection into muscle for agitation."
+   ]
+  },
+  {
+   "id": "ax-c-catatonia-3",
+   "sec": "catatonia",
+   "kind": "recall",
+   "q": "What marks out malignant catatonia, and what are the first principles of managing it?",
+   "a": "Catatonia with **fever and a fast or unstable pulse**. **Stop all dopamine-blocking drugs**, call for senior help and intensive care, start **lorazepam** by protocol."
+  },
+  {
+   "id": "ax-c-catatonia-4",
+   "sec": "catatonia",
+   "kind": "choice",
+   "stem": "In malignant catatonia, the response to lorazepam is still partial after 48 to 72 hours. What is the next step?",
+   "options": [
+    "Add an antipsychotic",
+    "Restart clozapine",
+    "Proceed to ECT",
+    "Repeat the challenge"
+   ],
+   "answer": 2,
+   "why": "A partial or absent response within 48 to 72 hours is the point to go to ECT.",
+   "whyNot": [
+    "In malignant catatonia all dopamine-blocking drugs are stopped.",
+    "Restarting clozapine is for catatonia caused by its withdrawal.",
+    "",
+    "A second challenge is suggested when the first test is negative."
+   ]
+  },
+  {
+   "id": "ax-c-catatonia-5",
+   "sec": "catatonia",
+   "kind": "choice",
+   "stem": "Catatonia appears after clozapine is stopped. What does the British guideline advise?",
+   "options": [
+    "Restart clozapine, or use ECT",
+    "Start a different antipsychotic",
+    "Restart it and then taper slowly",
+    "Stop the dopamine-blocking drugs"
+   ],
+   "answer": 0,
+   "why": "Clozapine withdrawal can cause catatonia: restart clozapine if possible, or use ECT.",
+   "whyNot": [
+    "",
+    "For clozapine withdrawal the guideline's answer is clozapine itself, or ECT, not a different antipsychotic.",
+    "Restarting and tapering more slowly is the advice for benzodiazepine withdrawal.",
+    "Stopping dopamine blockers is the step for malignant catatonia."
+   ]
+  },
+  {
+   "id": "ax-c-alcohol-1",
+   "sec": "alcohol",
+   "kind": "choice",
+   "stem": "In alcohol withdrawal, for which patient is lorazepam or oxazepam preferred over a long-acting drug?",
+   "options": [
+    "One with no added risk factors",
+    "One whom nobody is able to score",
+    "One whom trained staff are able to score",
+    "One with severe liver disease"
+   ],
+   "answer": 3,
+   "why": "In severe liver disease, older age, lung failure or head injury there is less build-up with lorazepam or oxazepam.",
+   "whyNot": [
+    "Long-acting drugs are preferred for most people.",
+    "This decides the schedule, a fixed taper, rather than the drug.",
+    "This favours symptom-triggered dosing, which is about the schedule.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-alcohol-2",
+   "sec": "alcohol",
+   "kind": "recall",
+   "q": "After the last drink, when do withdrawal seizures and delirium typically appear?",
+   "a": "**Seizures:** 8 to 48 hours, most around **24**. **Delirium:** about **72 to 96 hours**, though it can start earlier or as late as about day 5."
+  },
+  {
+   "id": "ax-c-alcohol-3",
+   "sec": "alcohol",
+   "kind": "recall",
+   "q": "In alcohol withdrawal, does it matter whether thiamine or glucose is given first?",
+   "a": "Some guidance, including the **European advice** in the thiamine entry, says thiamine **before or with** glucose; **ASAM 2020** found **no evidence the order matters**. Give **both without delay**; **never hold back glucose**."
+  },
+  {
+   "id": "ax-c-alcohol-4",
+   "sec": "alcohol",
+   "kind": "choice",
+   "stem": "Withdrawal delirium persists despite enough benzodiazepine. What may be done?",
+   "options": [
+    "Replace the benzodiazepine with an antipsychotic",
+    "Add an antipsychotic to the benzodiazepine",
+    "Add phenytoin to the benzodiazepine",
+    "Change the benzodiazepine to a beta-blocker"
+   ],
+   "answer": 1,
+   "why": "If delirium or hallucinations persist, an antipsychotic may be added, never as the only drug.",
+   "whyNot": [
+    "An antipsychotic may be added but is never the only drug.",
+    "",
+    "Phenytoin is not used unless there is another seizure disorder.",
+    "Beta-blockers are an add-on for pulse and pressure, never used alone."
+   ]
+  },
+  {
+   "id": "ax-c-alcohol-5",
+   "sec": "alcohol",
+   "kind": "choice",
+   "stem": "What place do beta-blockers and alpha-2 agonists have in alcohol withdrawal?",
+   "options": [
+    "First-line drugs in mild withdrawal",
+    "An add-on for pulse and pressure",
+    "A substitute in severe liver disease",
+    "Prevention of withdrawal seizures"
+   ],
+   "answer": 1,
+   "why": "They are used only alongside, for pulse and blood pressure, never alone and not for seizures or delirium.",
+   "whyNot": [
+    "Benzodiazepines are the first-line drugs in alcohol withdrawal.",
+    "",
+    "In severe liver disease the choice is lorazepam or oxazepam.",
+    "They are not for seizures or delirium; benzodiazepines lower that risk."
+   ]
+  },
+  {
+   "id": "ax-c-sedwd-1",
+   "sec": "sedwd",
+   "kind": "recall",
+   "q": "What is the general principle of treating sedative withdrawal, and why is a long-acting substitute easier?",
+   "a": "**Give back a drug of the same family, then take it away slowly.** A long-acting drug's level **falls smoothly**."
+  },
+  {
+   "id": "ax-c-sedwd-2",
+   "sec": "sedwd",
+   "kind": "choice",
+   "stem": "Which drug does the job of long-acting substitute for barbiturate withdrawal?",
+   "options": [
+    "Meprobamate",
+    "Chlordiazepoxide",
+    "Flumazenil",
+    "Phenobarbital"
+   ],
+   "answer": 3,
+   "why": "Phenobarbital is the long-acting substitute for barbiturates.",
+   "whyNot": [
+    "Meprobamate has its own taper, over 1 to 2 weeks after heavy long use.",
+    "Chlordiazepoxide is a long-acting choice for alcohol withdrawal.",
+    "Flumazenil is kept at hand where injected benzodiazepines are used.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-sedwd-3",
+   "sec": "sedwd",
+   "kind": "recall",
+   "q": "Which three conditions should be excluded before giving phenobarbital?",
+   "a": "**Porphyria, marked liver disease and serious breathing disease**"
+  },
+  {
+   "id": "ax-c-sedwd-4",
+   "sec": "sedwd",
+   "kind": "choice",
+   "stem": "A patient has been taking unknown street tablets and the urine test is negative for benzodiazepines. What should you keep in mind?",
+   "options": [
+    "Unusual benzodiazepines could slip past it",
+    "A negative result rules out benzodiazepine use",
+    "A negative result shows there is no fentanyl",
+    "A negative result means no taper will be needed"
+   ],
+   "answer": 0,
+   "why": "Unknown street tablets may contain unusual benzodiazepines that a urine test misses, or fentanyl.",
+   "whyNot": [
+    "",
+    "Street tablets may hold unusual benzodiazepines that the test does not pick up.",
+    "Street tablets may contain fentanyl; a benzodiazepine result does not settle that.",
+    "Unusual benzodiazepines may be missed, so dependence is not excluded."
+   ]
+  },
+  {
+   "id": "ax-c-sedwd-5",
+   "sec": "sedwd",
+   "kind": "choice",
+   "stem": "How does the 2025 tapering guideline regard phenobarbital in benzodiazepine dependence?",
+   "options": [
+    "As the usual first choice for tapering",
+    "For routine use in outpatient clinics",
+    "For special cases, managed as inpatients",
+    "It is ruled out, since it acts so long"
+   ],
+   "answer": 2,
+   "why": "Benzodiazepine dependence is normally tapered with a benzodiazepine; phenobarbital is for hospital use in special cases with experienced staff.",
+   "whyNot": [
+    "The normal approach is a benzodiazepine taper.",
+    "The guideline allows it in hospital, with experienced staff.",
+    "",
+    "A long action makes tapering smoother; it is allowed in special cases."
+   ]
+  },
+  {
+   "id": "ax-c-movement-1",
+   "sec": "movement",
+   "kind": "recall",
+   "q": "A patient has akathisia from an antipsychotic. What is tried **before** adding propranolol?",
+   "a": "**Lower the dose or change the antipsychotic**, if it is safe to do so."
+  },
+  {
+   "id": "ax-c-movement-2",
+   "sec": "movement",
+   "kind": "choice",
+   "stem": "A patient with antipsychotic akathisia cannot take propranolol. What does the guide give as the main alternative?",
+   "options": [
+    "Mirtazapine",
+    "Clonazepam",
+    "Diazepam",
+    "Pindolol"
+   ],
+   "answer": 0,
+   "why": "Mirtazapine is the main alternative; a short course of clonazepam can also be considered.",
+   "whyNot": [
+    "",
+    "Clonazepam can be considered as a short course, on very small trials, but it is not the main alternative.",
+    "For benzodiazepines other than clonazepam, the evidence in akathisia is not enough.",
+    "Pindolol is named, with propranolol, for aggression after brain injury."
+   ]
+  },
+  {
+   "id": "ax-c-movement-3",
+   "sec": "movement",
+   "kind": "choice",
+   "stem": "A patient on lithium has developed a coarse tremor. What should be on your mind first?",
+   "options": [
+    "Harmless cosmetic tremor",
+    "Possible lithium toxicity",
+    "Antipsychotic-induced akathisia",
+    "Benzodiazepine withdrawal"
+   ],
+   "answer": 1,
+   "why": "A coarse tremor on lithium is not cosmetic: it can be toxicity, so check the level.",
+   "whyNot": [
+    "The guide warns that a coarse tremor on lithium is not a cosmetic problem.",
+    "",
+    "Akathisia is an inability to sit still after a new or higher antipsychotic dose.",
+    "Withdrawal follows stopping a benzodiazepine, for example with seizures after abrupt cessation."
+   ]
+  },
+  {
+   "id": "ax-c-movement-4",
+   "sec": "movement",
+   "kind": "choice",
+   "stem": "After a higher antipsychotic dose, a patient says \"I want to jump out of my skin\". Which response is a step in the wrong direction?",
+   "options": [
+    "Lowering the antipsychotic",
+    "Changing the antipsychotic",
+    "Raising the antipsychotic",
+    "Trying propranolol"
+   ],
+   "answer": 2,
+   "why": "This is akathisia, not anxiety, and raising the causative drug makes matters worse.",
+   "whyNot": [
+    "Lowering the dose is the first step for akathisia, if it is safe.",
+    "Changing the antipsychotic is part of the first step, if it is safe.",
+    "",
+    "Propranolol is the next step after reviewing the antipsychotic."
+   ]
+  },
+  {
+   "id": "ax-c-ect-1",
+   "sec": "ect",
+   "kind": "choice",
+   "stem": "Why can a benzodiazepine be a problem for a patient having ECT?",
+   "options": [
+    "It lengthens the seizure",
+    "It causes a very slow pulse",
+    "It blunts the rise in pressure",
+    "It raises the seizure threshold"
+   ],
+   "answer": 3,
+   "why": "ECT needs a seizure; benzodiazepines raise the threshold, shorten the seizure and may weaken the benefit.",
+   "whyNot": [
+    "Benzodiazepines shorten the ECT seizure rather than lengthening it.",
+    "A very slow pulse is a risk with beta-blockers when a stimulus gives no seizure.",
+    "Blunting the surge in pulse and pressure is what beta-blockers do at ECT.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-ect-2",
+   "sec": "ect",
+   "kind": "recall",
+   "q": "A benzodiazepine **cannot be stopped** before ECT. What two options may the ECT team use?",
+   "a": "A **higher stimulus**, or **flumazenil** just before the treatment (off-label)."
+  },
+  {
+   "id": "ax-c-ect-3",
+   "sec": "ect",
+   "kind": "choice",
+   "stem": "A patient on a long-term benzodiazepine is listed for ECT next morning. Which action does the guide warn against?",
+   "options": [
+    "Stopping the drug suddenly",
+    "Telling the ECT team",
+    "Planning a safe reduction",
+    "Allowing extra days' notice"
+   ],
+   "answer": 0,
+   "why": "A sudden stop could cause a seizure outside the treatment room. Reduce beforehand only if safe.",
+   "whyNot": [
+    "",
+    "The ECT team manages options such as timing, stimulus and flumazenil.",
+    "Reducing or stopping beforehand is advised if it is safe.",
+    "Long-acting drugs may indeed need days to be reduced or stopped."
+   ]
+  },
+  {
+   "id": "ax-c-ect-4",
+   "sec": "ect",
+   "kind": "recall",
+   "q": "What risk matters when a patient on a **beta-blocker** has an ECT stimulus that does **not** produce a seizure?",
+   "a": "A **very slow pulse**. The beta-blocker is usually continued, and it blunts the surge in pulse and pressure."
+  },
+  {
+   "id": "ax-c-ect-5",
+   "sec": "ect",
+   "kind": "choice",
+   "stem": "How does methohexital compare with propofol as an ECT anaesthetic in the meta-analysis the guide describes?",
+   "options": [
+    "Longer seizures, better response",
+    "Longer seizures, similar response",
+    "Shorter seizures, similar response",
+    "Shorter seizures, worse response"
+   ],
+   "answer": 1,
+   "why": "Methohexital gave longer seizures, but response rates did not differ (few, very mixed trials).",
+   "whyNot": [
+    "Seizures were longer with methohexital, but response rates did not differ.",
+    "",
+    "Shorter seizures are what propofol gives in comparison with methohexital.",
+    "A shorter seizure has not clearly meant a worse result between anaesthetics."
+   ]
+  },
+  {
+   "id": "ax-c-insomnia-1",
+   "sec": "insomnia",
+   "kind": "recall",
+   "q": "What is the **first** treatment for chronic insomnia, and when is a tablet added?",
+   "a": "**CBT for insomnia**. A tablet is an extra for people who cannot do it, still sleep badly after it, or need it for a short while."
+  },
+  {
+   "id": "ax-c-insomnia-2",
+   "sec": "insomnia",
+   "kind": "recall",
+   "q": "What should a patient be warned about on the **first day** of a benzodiazepine hypnotic, regarding stopping it?",
+   "a": "**Rebound insomnia**: for 1 to 4 days after stopping, sleep can be worse than before. It is not proof that they need the tablet."
+  },
+  {
+   "id": "ax-c-insomnia-3",
+   "sec": "insomnia",
+   "kind": "choice",
+   "stem": "The American sleep guideline (AASM 2017) gives a weak recommendation for which drug for both falling and staying asleep?",
+   "options": [
+    "Triazolam",
+    "Flurazepam",
+    "Temazepam",
+    "Quazepam"
+   ],
+   "answer": 2,
+   "why": "Temazepam may be used for trouble falling and staying asleep (weak recommendation).",
+   "whyNot": [
+    "Triazolam's weak recommendation is for trouble falling asleep.",
+    "Flurazepam has no recommendation because trials could not be combined.",
+    "",
+    "Quazepam has no recommendation because trials could not be combined."
+   ]
+  },
+  {
+   "id": "ax-c-insomnia-4",
+   "sec": "insomnia",
+   "kind": "choice",
+   "stem": "What is the maximum duration of benzodiazepine hypnotic treatment in the UK wording, including the taper?",
+   "options": [
+    "7 days",
+    "10 days",
+    "8 weeks",
+    "4 weeks"
+   ],
+   "answer": 3,
+   "why": "The UK wording allows no more than 4 weeks, with the taper inside that time.",
+   "whyNot": [
+    "About 7 to 10 days is the US label figure for temazepam and triazolam.",
+    "About 7 to 10 days is the US label figure for temazepam and triazolam.",
+    "The UK limit is half of this, with the taper included.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-before-1",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Before any anxiolytic or sedative, which **other substances** matter most to ask about?",
+   "a": "Every other sedative, **above all opioids and alcohol**."
+  },
+  {
+   "id": "ax-c-before-2",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Which follow-up does the guide describe for a patient newly started on buspirone?",
+   "options": [
+    "Check blood levels weekly",
+    "Check liver tests monthly",
+    "Reassess after 3 to 4 weeks",
+    "Count the tablets dispensed"
+   ],
+   "answer": 2,
+   "why": "Buspirone needs no routine monitoring; reassess after 3 to 4 weeks and watch for serotonin syndrome with SSRIs, SNRIs or triptans.",
+   "whyNot": [
+    "Levels are followed with phenobarbital, not buspirone.",
+    "Periodic liver tests are listed for some benzodiazepines and in long phenobarbital use.",
+    "",
+    "Watching quantity dispensed and dose escalation is listed for meprobamate."
+   ]
+  },
+  {
+   "id": "ax-c-before-3",
+   "sec": "before",
+   "kind": "recall",
+   "q": "A barbiturate or meprobamate is proposed. Beyond porphyria, breathing and the liver, what else should you check or ask?",
+   "a": "**Contraception and warfarin**, and whether there is really **no better drug**."
+  },
+  {
+   "id": "ax-c-interactions-1",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A woman on alprazolam for panic disorder is given clarithromycin and two days later is unsteady and drowsy. What is the mechanism?",
+   "options": [
+    "CYP3A induction",
+    "CYP2D6 inhibition",
+    "Additive sedation",
+    "CYP3A inhibition"
+   ],
+   "answer": 3,
+   "why": "Clarithromycin blocks CYP3A, so alprazolam climbs; the pair is contraindicated.",
+   "whyNot": [
+    "Induction lowers levels; carbamazepine can lower alprazolam in this way.",
+    "CYP2D6 inhibitors such as fluoxetine raise metoprolol and propranolol levels.",
+    "Sedatives add up with opioids or alcohol, but clarithromycin is not a sedative.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-interactions-2",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "Which three benzodiazepines **escape CYP interactions**, and which one of them still has an important interaction?",
+   "a": "**Lorazepam, oxazepam, temazepam**. Lorazepam still rises with **valproate and probenecid** (cut its dose by about 50%)."
+  },
+  {
+   "id": "ax-c-interactions-3",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "Atenolol or metoprolol and clonidine are both to be stopped. Which is withdrawn first, and why?",
+   "a": "The **beta-blocker**, gradually, several days before clonidine is tapered. Otherwise the blood pressure can shoot up."
+  },
+  {
+   "id": "ax-c-special-1",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "A man with cirrhosis is starting alcohol withdrawal. Why does the choice between lorazepam and diazepam matter?",
+   "options": [
+    "Lorazepam leaves a long-lasting active metabolite",
+    "Diazepam leaves the body unchanged in the urine",
+    "Diazepam leaves a long-lasting active metabolite",
+    "Lorazepam needs no caution in liver disease"
+   ],
+   "answer": 2,
+   "why": "Diazepam is oxidised and leaves an active metabolite lasting days; lorazepam is only conjugated.",
+   "whyNot": [
+    "Lorazepam is only conjugated and has no active metabolite.",
+    "Diazepam is oxidised in the liver; its metabolites then leave by the kidneys.",
+    "",
+    "Even lorazepam needs caution and a low dose in severe liver disease."
+   ]
+  },
+  {
+   "id": "ax-c-special-2",
+   "sec": "special",
+   "kind": "recall",
+   "q": "Which two benzodiazepines are marked **contraindicated** in liver disease, and at what degree of it?",
+   "a": "**Diazepam** in severe insufficiency; **clonazepam** in significant liver disease."
+  },
+  {
+   "id": "ax-c-special-3",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Buspirone exposure rises in kidney disease. What is the advice if the impairment is severe?",
+   "options": [
+    "No dose change is needed",
+    "Lengthen the dose interval",
+    "Cap the dose below CrCl 35",
+    "It is not recommended"
+   ],
+   "answer": 3,
+   "why": "Buspirone is not recommended in severe kidney disease (or severe liver disease, where exposure is about 13-fold higher).",
+   "whyNot": [
+    "No dose change applies to metoprolol and, for levels, flumazenil and dexmedetomidine.",
+    "Lengthening the interval is the advice for nadolol.",
+    "Capping the dose below CrCl 35 is the advice for atenolol.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-special-4",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Which of these drugs does the guide list under Beers criteria as a drug to avoid in older adults?",
+   "options": [
+    "Meprobamate",
+    "Buspirone",
+    "Flumazenil",
+    "Pindolol"
+   ],
+   "answer": 0,
+   "why": "Meprobamate is the one of these listed as a drug to avoid. A drug outside that list is not thereby recommended for older adults: sedatives add to falls, confusion and breathing risk.",
+   "whyNot": [
+    "",
+    "Buspirone has similar safety at 65 and over, with no lower dose given.",
+    "Flumazenil is listed with usual doses in older adults.",
+    "Pindolol is noted to have a longer half-life, with no lower dose given."
+   ]
+  },
+  {
+   "id": "ax-c-special-5",
+   "sec": "special",
+   "kind": "recall",
+   "q": "Which anxiety drug did **not work in trials** in ages 6 to 17, and which barbiturate can excite children instead of calming them?",
+   "a": "**Buspirone** did not work in trials; **phenobarbital** can excite children."
+  },
+  {
+   "id": "ax-c-choose-1",
+   "sec": "choose",
+   "kind": "recall",
+   "q": "Triazolam or flurazepam: what is the typical problem of each?",
+   "a": "**Triazolam:** amnesia and daytime anxiety. **Flurazepam:** hangover and build-up."
+  },
+  {
+   "id": "ax-c-choose-2",
+   "sec": "choose",
+   "kind": "choice",
+   "stem": "Which statement about atenolol, compared with propranolol, is correct?",
+   "options": [
+    "Fat-soluble and cleared by the liver",
+    "Safe for people who have asthma",
+    "Water-soluble and cleared by the kidneys",
+    "Enters the brain more readily"
+   ],
+   "answer": 2,
+   "why": "Atenolol is water-soluble, kidney-cleared and mainly beta-1; propranolol is fat-soluble, liver-cleared and enters the brain.",
+   "whyNot": [
+    "Fat solubility and liver clearance describe propranolol.",
+    "Atenolol is still generally avoided in asthma.",
+    "",
+    "Propranolol is the one that enters the brain."
+   ]
+  },
+  {
+   "id": "ax-c-choose-3",
+   "sec": "choose",
+   "kind": "recall",
+   "q": "Flumazenil and naloxone: what does each reverse, and what risk do they **share**?",
+   "a": "**Flumazenil:** benzodiazepines; **naloxone:** opioids. Both can **wear off too soon**."
+  },
+  {
+   "id": "ax-c-choose-4",
+   "sec": "choose",
+   "kind": "choice",
+   "stem": "Which group covers withdrawal and catatonia and gives relief within minutes to hours, at the price of dependence?",
+   "options": [
+    "Buspirone",
+    "Beta-blockers",
+    "Barbiturates",
+    "Benzodiazepines"
+   ],
+   "answer": 3,
+   "why": "Benzodiazepines act in minutes to hours, cover alcohol withdrawal, seizures and catatonia, and cause dependence.",
+   "whyNot": [
+    "Buspirone takes weeks, causes no dependence and does not cover withdrawal.",
+    "Beta-blockers help akathisia and perhaps one performance, not catatonia.",
+    "Barbiturates serve ECT anaesthesia, seizures and barbiturate withdrawal.",
+    ""
+   ]
+  },
+  {
+   "id": "ax-c-cases-1",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A man stops alprazolam abruptly after two years. He then cannot sleep and lights hurt his eyes, and 4 days later he has a seizure. Which feature of the drug explains why withdrawal comes on early?",
+   "options": [
+    "Its half-life is short",
+    "Its half-life is long",
+    "It has no dependence risk",
+    "It was holding back a tricyclic"
+   ],
+   "answer": 0,
+   "why": "Alprazolam's short half-life means withdrawal starts early, and an abrupt stop after long use can cause seizures.",
+   "whyNot": [
+    "",
+    "A long half-life delays withdrawal, as with diazepam, where it can start about day 7.",
+    "Alprazolam does cause dependence; having no dependence is true of buspirone.",
+    "Masking tricyclic seizures is the problem in the flumazenil case."
+   ]
+  },
+  {
+   "id": "ax-c-cases-2",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A 78-year-old on the same dose of diazepam for a month grows steadily more confused and falls. What explains this?",
+   "options": [
+    "The drug is wearing off",
+    "The drug is accumulating",
+    "A paradoxical reaction",
+    "Rebound insomnia"
+   ],
+   "answer": 1,
+   "why": "Diazepam and its active metabolite build up over weeks, more so in older people: the level rose though the dose did not.",
+   "whyNot": [
+    "Falling levels would bring withdrawal, the danger of a sudden stop.",
+    "",
+    "A paradoxical reaction is agitation such as shouting and climbing soon after a dose.",
+    "Rebound is worse sleep for 1 to 4 days after the tablet stops."
+   ]
+  },
+  {
+   "id": "ax-c-cases-3",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "An agitated man with a past head injury becomes wilder 20 minutes after a benzodiazepine. A colleague suggests a second dose. What is the best response?",
+   "options": [
+    "Repeat it at the same dose",
+    "Give a larger second dose",
+    "Withhold it and reassess him",
+    "Give flumazenil and discharge"
+   ],
+   "answer": 2,
+   "why": "Think of a paradoxical reaction: more may worsen it. Check oxygen, glucose, pain and head injury, call a senior and record it.",
+   "whyNot": [
+    "More of the same may make a paradoxical reaction worse.",
+    "A larger dose of the same drug may make a paradoxical reaction worse.",
+    "",
+    "He needs checks for causes and a new head injury, with a senior, not discharge."
+   ]
+  },
+  {
+   "id": "ax-c-cases-4",
+   "sec": "cases",
+   "kind": "recall",
+   "q": "After lorazepam plus amitriptyline overdose, flumazenil is followed by a seizure. Why, and what should have been looked for first?",
+   "a": "The benzodiazepine was probably **holding back tricyclic seizures**. An **ECG for a wide QRS** should come before any thought of reversal."
+  }
+ ]
+}

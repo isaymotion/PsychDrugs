@@ -1,0 +1,24 @@
+ax-c-cases-1 | ERROR | "Why did signs start so early?" follows only "a seizure 4 days later". The section's early signs (no sleep, light hurting) are left out, and withdrawal.txt puts short-acting onset at 1 to 2 days, so a resident could learn that a first sign on day 4 is "early" for a short half-life. | Stem: "A man stops alprazolam abruptly after two years. He then cannot sleep and lights hurt his eyes, and 4 days later he has a seizure. Which feature of the drug explains why withdrawal comes on early?"
+ax-c-special-2 | ERROR | Duplicates ax-c-interactions-2 in the same file: same answer (lorazepam, oxazepam, temazepam), and both rest on these being conjugated. | Replace with a recall card. q: "Which two benzodiazepines are marked **contraindicated** in liver disease, and at what degree of it?" a: "**Diazepam** in severe insufficiency; **clonazepam** in significant liver disease."
+ax-c-panic-1 | WEAK | In a question on NICE, the whyNot for "First line, together with an SSRI" says "adding a benzodiazepine is at most a short bridge", which can be read as NICE allowing a bridge. NICE says do not prescribe. | whyNot[2]: "NICE names CBT and an SSRI first, and says benzodiazepines should not be prescribed in panic disorder."
+ax-c-social-5 | WEAK | The correct option "Advise against using it for them" repeats the verb of the stem and is worded unlike the other three, which cues the answer. | options[2]: "Do not use it for these disorders"
+ax-c-agitation-2 | WEAK | Safety: the card teaches only the 1-hour gap and leaves out that the olanzapine entry says avoid the pair, so a resident may think the pair is fine after an hour. | why: "The pair can cause excess sedation, low blood pressure and poor breathing. The olanzapine entry says avoid the pair; the British guideline asks for at least 1 hour between them."
+ax-c-agitation-4 | WEAK | The stem has no clinical context and does not say whose rule this is. | stem: "After sedation for acute agitation, which situation calls for continuous monitoring with resuscitation equipment?"
+ax-c-catatonia-5 | WEAK | (outside knowledge) Matches the section, but "restart clozapine" can be read as resuming the old dose; after a break of about 48 hours or more clozapine must be re-titrated from a low dose. Also, whyNot[1] brings in the "no psychotic illness" rule, which does not fit a patient who was on clozapine. | why: "Clozapine withdrawal can cause catatonia: restart clozapine if possible, or use ECT. Follow the clozapine restart rules before any dose; do not simply resume the old dose." (the last sentence is outside the section) whyNot[1]: "For clozapine withdrawal the guideline's answer is clozapine itself, or ECT, not a different antipsychotic."
+ax-c-alcohol-3 | WEAK | The two sources disagree, and only ASAM is named; the other is "Some guidance". | a: "Some guidance, including the **European advice** in the thiamine entry, says thiamine **before or with** glucose; **ASAM 2020** found **no evidence the order matters**. Give **both without delay**; **never hold back glucose**."
+ax-c-sedwd-3 | WEAK | Overlaps ax-c-before-5: porphyria, liver and breathing before a barbiturate are tested in both. Keep this one and change before-5 (next line). | No change to this card.
+ax-c-before-5 | WEAK | Three of its five items are the answer to ax-c-sedwd-3. | q: "A barbiturate or meprobamate is proposed. Beyond porphyria, breathing and the liver, what else should you check or ask?" a: "**Contraception and warfarin**, and whether there is really **no better drug**."
+ax-c-interactions-2 | WEAK | Pair of ax-c-special-2 (see that line). No fault in the card itself. | Keep; replace special-2.
+ax-c-special-4 | WEAK | A resident could conclude that meprobamate is the only drug here on Beers; insomnia.txt says Beers says avoid benzodiazepine hypnotics for older adults (outside knowledge: Beers covers all benzodiazepines and barbiturates). | why: "Meprobamate is the one of these listed as a drug to avoid. It is not the only Beers drug in this chapter: for sleep, Beers says to avoid benzodiazepines too."
+
+Notes outside the two files (not counted above): duplicates with cards in a.json to d.json, by question and answer text only (those cards were not verified):
+- ax-c-interactions-2 / ax-c-special-2 with ax-c-pk-1 (conjugated trio)
+- ax-c-before-2 with ax-c-bzd-hyp-3 and ax-c-breathing-4 (quazepam, sleep apnoea)
+- ax-c-interactions-3 with ax-c-bus-practice-3 (rifampin, buspirone)
+- ax-c-interactions-5 with ax-c-barb-risk-2 (phenobarbital and contraception)
+- ax-c-choose-1 with ax-c-gaba-2 (barbiturate against benzodiazepine at GABA-A)
+- ax-c-cases-4 with ax-c-flumazenil-3 (flumazenil, tricyclic)
+- ax-c-social-3 with ax-c-beta-safety-1 (checks before propranolol for a performance)
+- ax-c-special-4 with ax-c-oldsed-2 (meprobamate, Beers)
+
+Cards checked: 77 (e.json 40, f.json 37). No problem: 65.

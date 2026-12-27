@@ -22,7 +22,7 @@ with sync_playwright() as p:
     n=pg.evaluate("PDLearn.mnCount()"); ok(n>=60,f'{n} mnemonics'); ok(str(n) in pg.inner_text('.page__head'),'count in the heading')
     ids=pg.evaluate("(()=>{const a=[];Object.values(PD_LEARN.classes).forEach(c=>c.mnemonics.items.forEach(m=>a.push(m.id)));PD_MNEM.items.forEach(m=>a.push(m.id));return a})()")
     ok(len(ids)==len(set(ids)),'ids unique')
-    rows=pg.locator('#mn-browse a.lrrow').count(); ok(rows==6,f'by class: {rows} rows (5 lessons + across)')
+    rows=pg.locator('#mn-browse a.lrrow').count(); n_les=pg.evaluate("Object.values(PD_LEARN.classes).filter(c=>c.mnemonics&&c.status==='reviewed').length"); ok(rows==n_les+1,f'by class: {rows} rows ({n_les} lessons + across)')
     # search
     pg.fill('#mn-q','clozapine'); pg.wait_for_timeout(150); vis=pg.locator('#mn-hits .mn:not([hidden])').count(); ok(vis>=3,f'search clozapine: {vis}'); ok(pg.locator('#mn-browse').is_hidden(),'rows hidden while searching'); pg.screenshot(path=OUT+'/mn_search.png')
     pg.fill('#mn-q','zzzz'); pg.wait_for_timeout(100); ok('Nothing found' in pg.inner_text('#mn-n'),'empty search says so')

@@ -26,5 +26,11 @@
  "ms-mn-3": {"topic": "boxed", "fact": "The US valproate label carries three boxed warnings."},
  "ms-mn-4": {"topic": "monitoring", "fact": "Three related anticonvulsants can lower the blood sodium."},
  "ms-mn-5": {"topic": "sidefx", "fact": "Three things raise the risk of a serious rash with lamotrigine."},
- "ms-mn-6": {"topic": "sidefx", "fact": "Three drugs in this class are rated high for serious rash."}
+ "ms-mn-6": {"topic": "sidefx", "fact": "Three drugs in this class are rated high for serious rash."},
+ "ax-mn-1": {"topic": "boxed", "fact": "Twelve of the thirteen benzodiazepines here carry the same three-part US boxed warning."},
+ "ax-mn-2": {"topic": "interactions", "fact": "Alprazolam, triazolam and estazolam are contraindicated with ketoconazole and itraconazole."},
+ "ax-mn-3": {"topic": "use", "fact": "Four benzodiazepines have a US label for alcohol withdrawal."},
+ "ax-mn-4": {"topic": "special", "fact": "Nadolol, propranolol and pindolol block beta-2 receptors too and are contraindicated in bronchial asthma."},
+ "ax-mn-5": {"topic": "sidefx", "fact": "Dexmedetomidine can cause sleepiness, low blood pressure, a slow heart rate and QT prolongation."},
+ "ax-mn-6": {"topic": "emergency", "fact": "After flumazenil, seizures and returning sedation are the dangers, and breathing still needs support."}
 }

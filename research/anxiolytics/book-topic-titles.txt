@@ -1,0 +1,117 @@
+KAPLAN 21.4
+  Benzodiazepines and flumazenil
+  The benzodiazepines
+    Benzodiazepine-receptor drugs in the United States (Table 21-43)
+  Potency
+  Boxed warning for the whole class
+  Benzodiazepine pharmacokinetics
+  LOT drugs
+  Benzodiazepine indications
+  Flumazenil for benzodiazepine overdose
+  Flumazenil dosing for suspected benzodiazepine overdose
+  Correction: flumazenil half-life
+  Benzodiazepine adverse effects
+  Tolerance, dependence and withdrawal
+    Benzodiazepine withdrawal (Table 21-44)
+  Stopping a benzodiazepine (book)
+  Slower tapers: the 2025 joint guideline
+  Benzodiazepine interactions and prescribing
+  Interactions
+  Opioids plus benzodiazepines
+  Prescribing a benzodiazepine
+  Older adults: the Beers Criteria
+  Buspirone and β-blockers
+  Buspirone
+  Dosing and switching from a benzodiazepine
+  β-adrenergic receptor antagonists
+    β-blockers used in psychiatry (Table 21-45)
+  Pharmacology
+  Indications
+    Psychiatric uses of β-blockers (Table 21-46)
+  β-blocker safety and dosing
+  Contraindications
+    Adverse effects of β-blockers (Table 21-47)
+  Barbiturates and similar drugs
+  Barbiturates
+  Pentobarbital tolerance test for sedative-hypnotic withdrawal
+    Barbiturate doses in adults (Table 21-48)
+  Barbiturate toxicity and interactions
+  Paraldehyde, meprobamate, chloral hydrate, propofol and etomidate
+  Paraldehyde
+  Meprobamate (Miltown)
+  Chloral hydrate
+  Anesthetic agents
+  Putting it together: choosing an anxiolytic
+    Anxiolytics compared (compiled from section 21.4)
+  High-yield contrasts
+STAHL ch. 8
+  Symptoms and the spectrum
+  When is anxiety an anxiety disorder?
+  Figure 8-1: two puzzles that share pieces
+  Core symptoms differ
+  Shared symptoms
+  Why the boundaries blur
+  The brain is not organized by the DSM
+  The four disorders as symptom sets
+    Figures 8-2 to 8-5
+  Panic: expected or not?
+  Fear and worry: two symptoms, two circuits
+  Figures 8-6 and 8-7: deconstruct the syndrome
+  The circuits of fear and worry
+  The amygdala and the neurobiology of fear
+    Figures 8-8 to 8-13: the amygdala’s outputs
+  “Scared to death”
+  CSTC loops and the neurobiology of worry
+  Figures 8-14 and 8-15: regulators of each circuit
+  Fear (amygdala-centered)
+  Worry (CSTC “worry loop”)
+  Heavy overlap
+  How the drugs work
+  Benzodiazepines
+  Fear (Figure 8-17B)
+  Worry (Figure 8-18B)
+  Immediate, not delayed
+  α2δ ligands
+  Clinical points
+  Serotonin and anxiety; buspirone
+  Delayed like an antidepressant
+  Noradrenergic hyperactivity
+    Figures 8-19 and 8-20: two ways to calm noradrenergic overdrive
+  Worse before better
+  Spelling
+  Fear learning and novel treatments
+  Fear conditioning
+  Conditioned fear in each disorder
+  Figure 8-21: how the amygdala learns fear
+  Why current drugs are not cures
+  Fear extinction and renewal
+  Figure 8-21: the amygdala gate
+  Why fear tends to come back
+  Conditioning
+  Extinction
+  Novel approaches: boosting extinction, blocking reconsolidation
+  Facilitating extinction (Figure 8-22)
+  The problem
+  The drug idea
+    Figure 8-23: blocking consolidation and reconsolidation
+  Early days
+  MDMA-assisted therapy for PTSD not approved
+  An LSD formulation for generalized anxiety disorder
+  Treating each disorder
+  Generalized anxiety disorder
+  Options in the book
+    Three good uses of benzodiazepines in GAD (non-substance-abusers)
+  Not with substance abuse
+  Panic disorder
+  Don’t forget MAOIs
+  Social anxiety disorder
+  A nasal-spray approach did not pass phase 3
+  PTSD
+  Key points
+  Brexpiprazole with sertraline not approved for PTSD
+  Clinical vignette: the 3 a.m. firefight
+  Putting it together
+  Clinical vignette: the first two weeks
+  Clinical vignette: the bridge
+  Clinical vignette: the recital
+  Clinical vignette: fear that comes home

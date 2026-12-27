@@ -1,0 +1,299 @@
+[
+ {
+  "id": "mnax-1",
+  "cls": "anxiolytics",
+  "topic": "names",
+  "form": "sentence",
+  "title": "The long-acting benzodiazepines",
+  "phrase": "Quiet Dozy Cats Can Cuddle Forever",
+  "letters": [
+   [
+    "Q",
+    "Quazepam"
+   ],
+   [
+    "D",
+    "Diazepam"
+   ],
+   [
+    "C",
+    "Chlordiazepoxide"
+   ],
+   [
+    "C",
+    "Clonazepam"
+   ],
+   [
+    "C",
+    "Clorazepate"
+   ],
+   [
+    "F",
+    "Flurazepam"
+   ]
+  ],
+  "fact": "Quazepam, diazepam, chlordiazepoxide, clonazepam, clorazepate and flurazepam are long-acting benzodiazepines.",
+  "from": [
+   "quazepam",
+   "diazepam",
+   "chlordiazepoxide",
+   "clonazepam",
+   "clorazepate",
+   "flurazepam"
+  ],
+  "why": "summary of each: Long-acting (flurazepam: Very long-acting)",
+  "note": "The three C's are chlordiazepoxide, clonazepam and clorazepate. Flurazepam is long because of its metabolite; the parent drug is short-lived."
+ },
+ {
+  "id": "mnax-2",
+  "cls": "anxiolytics",
+  "topic": "names",
+  "form": "sentence",
+  "title": "Three benzodiazepines described as short-acting",
+  "phrase": "Time Moves Away",
+  "letters": [
+   [
+    "T",
+    "Triazolam"
+   ],
+   [
+    "M",
+    "Midazolam (very short, injection)"
+   ],
+   [
+    "A",
+    "Alprazolam"
+   ]
+  ],
+  "fact": "Triazolam, midazolam and alprazolam are the benzodiazepines described here as short-acting.",
+  "note": "Not the full list. Oxazepam (about 8 hours) and temazepam (mean about 9 hours) have shorter half-lives than alprazolam (about 11 hours), though their entries do not call them short-acting.",
+  "from": [
+   "triazolam",
+   "midazolam",
+   "alprazolam"
+  ],
+  "why": "summary: alprazolam Short-acting; midazolam Very short-acting; triazolam Short-half-life; pk.half"
+ },
+ {
+  "id": "mnax-3",
+  "cls": "anxiolytics",
+  "topic": "sidefx",
+  "form": "rule",
+  "title": "Benzodiazepine sleeping pills and sleep-driving",
+  "phrase": "Asleep at the wheel: lean to stopping",
+  "points": [
+   "All five benzodiazepine hypnotics here warn of complex sleep behaviours",
+   "They are estazolam, flurazepam, quazepam, temazepam and triazolam",
+   "After sleep-driving: stop (flurazepam, quazepam) or strongly consider stopping (the other three)",
+   "Alcohol and other sedatives can raise the risk"
+  ],
+  "fact": "The benzodiazepine hypnotics warn of sleep-driving and other complex sleep behaviours, after which stopping is advised or strongly considered.",
+  "note": "Only the benzodiazepine hypnotics. Other sleeping pills can have stricter rules, such as stopping at once. The entries for estazolam and temazepam state the added risk with alcohol and other sedatives.",
+  "from": [
+   "estazolam",
+   "flurazepam",
+   "quazepam",
+   "temazepam",
+   "triazolam"
+  ],
+  "why": "effects.serious and monitoring of all five; alcohol: estazolam and temazepam interactions"
+ },
+ {
+  "id": "mnax-4",
+  "cls": "anxiolytics",
+  "topic": "use",
+  "form": "acronym",
+  "title": "Buspirone, the bus that runs late: four points",
+  "phrase": "LATE",
+  "letters": [
+   [
+    "L",
+    "Lag of weeks before it works"
+   ],
+   [
+    "A",
+    "Absolutely not with MAOIs (contraindicated)"
+   ],
+   [
+    "T",
+    "Tapering the old benzodiazepine is still needed: buspirone does not cover its withdrawal"
+   ],
+   [
+    "E",
+    "Enzyme CYP3A4 blockers (strong ones) raise its level sharply"
+   ]
+  ],
+  "fact": "Buspirone is not habit-forming but works slowly, is contraindicated with MAOIs, does not block benzodiazepine withdrawal, and its level rises sharply with strong CYP3A4 inhibitors.",
+  "from": [
+   "buspirone"
+  ],
+  "why": "summary; interactions (MAOI, CYP3A4); dose.notes (withdrawal); monitoring (response takes weeks)",
+  "note": "The MAOI contraindication includes the 14 days after stopping one."
+ },
+ {
+  "id": "mnax-5",
+  "cls": "anxiolytics",
+  "topic": "sidefx",
+  "form": "acronym",
+  "title": "Beta-blockers: what they hide and what to watch",
+  "phrase": "HATS",
+  "letters": [
+   [
+    "H",
+    "Hypoglycaemia signs can be hidden"
+   ],
+   [
+    "A",
+    "Abrupt stop can bring rebound angina or heart attack"
+   ],
+   [
+    "T",
+    "Thyrotoxicosis signs can be hidden"
+   ],
+   [
+    "S",
+    "Slow pulse and heart block"
+   ]
+  ],
+  "fact": "All five beta-blockers here can hide hypoglycaemia and thyrotoxicosis, can slow the heart and are not to be stopped suddenly.",
+  "note": "Not the full list. Wheeze (asthma) and heart failure also matter.",
+  "from": [
+   "atenolol",
+   "metoprolol",
+   "nadolol",
+   "pindolol",
+   "propranolol"
+  ],
+  "why": "effects.serious (masking, rebound, heart block), effects.common/serious bradycardia, dose.notes and boxed (abrupt stop)"
+ },
+ {
+  "id": "mnax-6",
+  "cls": "anxiolytics",
+  "topic": "special",
+  "form": "sentence",
+  "title": "Four drugs in this lesson contraindicated in porphyria",
+  "phrase": "Purple Means Prohibited, Mate",
+  "letters": [
+   [
+    "P",
+    "Phenobarbital"
+   ],
+   [
+    "M",
+    "Methohexital"
+   ],
+   [
+    "P",
+    "Pentobarbital"
+   ],
+   [
+    "M",
+    "Meprobamate"
+   ]
+  ],
+  "fact": "Phenobarbital, methohexital, pentobarbital and meprobamate are contraindicated in porphyria.",
+  "note": "Not the full list for the whole app: sulpiride is also contraindicated in acute porphyria. Purple stands for porphyria. The meprobamate entry names acute intermittent porphyria.",
+  "from": [
+   "phenobarbital",
+   "methohexital",
+   "pentobarbital",
+   "meprobamate"
+  ],
+  "why": "interactions field of each (Contraindicated / Contraindications: porphyria)"
+ },
+ {
+  "id": "mnax-7",
+  "cls": "anxiolytics",
+  "topic": "emergency",
+  "form": "sentence",
+  "title": "Phenobarbital withdrawal: the minor signs",
+  "phrase": "Alert: Trouble Is Oncoming",
+  "letters": [
+   [
+    "A",
+    "Anxiety"
+   ],
+   [
+    "T",
+    "Tremor"
+   ],
+   [
+    "I",
+    "Insomnia"
+   ],
+   [
+    "O",
+    "Orthostasis (dizzy or low pressure on standing)"
+   ]
+  ],
+  "fact": "Anxiety, tremor, insomnia and orthostasis are minor signs of phenobarbital withdrawal, and convulsions or delirium can follow.",
+  "from": [
+   "phenobarbital"
+  ],
+  "why": "monitoring: Withdrawal signs line; effects.serious",
+  "note": "Minor signs can lead to convulsions or delirium, and withdrawal can be fatal. A quiet start does not rule them out."
+ },
+ {
+  "id": "mnax-8",
+  "cls": "anxiolytics",
+  "topic": "monitoring",
+  "form": "sentence",
+  "title": "Dexmedetomidine film: when a repeat dose is skipped",
+  "phrase": "Skip Dose: Patient Swaying",
+  "letters": [
+   [
+    "S",
+    "Systolic below 90"
+   ],
+   [
+    "D",
+    "Diastolic below 60"
+   ],
+   [
+    "P",
+    "Pulse below 60"
+   ],
+   [
+    "S",
+    "Standing drop of 20 systolic or 10 diastolic, or more"
+   ]
+  ],
+  "fact": "A repeat dose of the film is skipped for systolic below 90, diastolic below 60, pulse below 60, or a standing drop of 20 systolic or 10 diastolic mmHg or more.",
+  "note": "These thresholds are for supervised repeat doses. At home there is never more than one dose in 12 hours.",
+  "from": [
+   "dexmedetomidine"
+  ],
+  "why": "dose.notes: Skip half-doses if..."
+ },
+ {
+  "id": "mnax-9",
+  "cls": "anxiolytics",
+  "topic": "boxed",
+  "form": "sentence",
+  "title": "Midazolam: its own boxed warning",
+  "phrase": "Monitors On, Rescue Near",
+  "letters": [
+   [
+    "M",
+    "Monitoring of breathing and heart, continuous, with resuscitation ready"
+   ],
+   [
+    "O",
+    "Opioids and other depressants: deep sedation, coma, death"
+   ],
+   [
+    "R",
+    "Respiratory adverse events, including death or permanent neurological injury"
+   ],
+   [
+    "N",
+    "Neonates: never a rapid IV injection"
+   ]
+  ],
+  "fact": "Midazolam is boxed for monitoring needs, use with opioids or other depressants, respiratory events and rapid injection in neonates.",
+  "from": [
+   "midazolam"
+  ],
+  "why": "boxed: all four lines"
+ }
+]
