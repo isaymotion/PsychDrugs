@@ -69,7 +69,9 @@
     "Hyponatraemia; correct sodium no faster than 10 to 12 mEq/L per 24 hours",
     "Encephalopathic syndrome (risk with antipsychotics); serotonin syndrome",
     "Thyroid abnormalities; hypercalcaemia and hyperparathyroidism",
-    "Brugada syndrome: avoid if present or suspected; pseudotumor cerebri"
+    "Brugada syndrome: avoid if present or suspected; pseudotumor cerebri",
+    "**Overdose, first actions (principles, not doses):** call for senior help and the poison centre; secure the airway; stop lithium; repeat levels; check kidneys, sodium and ECG; restore fluids with IV isotonic saline, watching sodium. **Charcoal does not bind lithium** (it may still matter for other drugs taken). The poison centre may advise whole bowel irrigation for sustained-release tablets.",
+    "**Dialysis (EXTRIP):** recommended for reduced consciousness, seizures or dangerous arrhythmia at any level, or impaired kidneys with a level above 4.0 mEq/L. Suggested above 5.0, with significant confusion, or if falling below 1.0 is expected to take over 36 hours. Lower figures do not rule it out. **Levels rebound: repeat them for at least 12 hours after dialysis.**"
    ]
   },
   "profile": {
@@ -160,6 +162,16 @@
    {
     "label": "NHS Greater Glasgow and Clyde: early identification and management of lithium toxicity",
     "url": "https://www.rightdecisions.scot.nhs.uk/mypsych-app/working-in-greater-glasgow-clyde/medicines-companion/antidepressants-mood-stabilisers/early-identification-and-management-of-lithium-toxicity/",
+    "date": "2026-12"
+   },
+   {
+    "label": "EXTRIP workgroup: extracorporeal treatment for lithium poisoning (Decker et al., CJASN 2015)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246",
+    "date": "2026-12"
+   },
+   {
+    "label": "Review of lithium poisoning management (PMC4615994)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4615994",
     "date": "2026-12"
    }
   ]

@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.31',
+    date: '2026-12-27',
+    title: 'Dementia drug page corrections',
+    items: [
+      { type: 'content', text: 'Drug pages corrected. Donepezil: QT prolongation and torsade de pointes, rhabdomyolysis, when to think of an ECG, beta-blockers and QT-prolonging drugs (UK label), contraindication, and an overdose line without a treatment dose. Galantamine: serious skin reactions named, NSAIDs, heart-slowing drugs, overdose, contraindications. Rivastigmine: acts on both cholinesterases, NSAIDs, overdose. Memantine: kidney doses (US and UK), rare serious reports, overdose. Lecanemab and donanemab: clearer ARIA and infusion-reaction figures, more warning symptoms, and the stricter EU rules. Also suvorexant and lemborexant trials in Alzheimer disease, clozapine in serious infection and pneumonia, lithium overdose care and dialysis criteria, modafinil in children, and Ritalin dosing. The cognitive and stimulant lessons, guides and cards follow the pages.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.30',
     date: '2026-12-27',
     title: 'Cognitive enhancers and anti-amyloid drugs in Learn',

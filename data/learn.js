@@ -22838,7 +22838,7 @@ window.PD_LEARN = {
        },
        {
         "when": "Methylphenidate",
-        "what": "**No taper is stated**. This does not show that stopping suddenly is free of effects."
+        "what": "No taper schedule is given, but stopping suddenly after long use can cause **withdrawal** (low mood, fatigue, sleep changes)"
        },
        {
         "when": "Methamphetamine",
@@ -23693,7 +23693,7 @@ window.PD_LEARN = {
         "label": "Not approved or not established",
         "drugs": {
          "armodafinil": "Serious rash seen with modafinil in children",
-         "modafinil": "Not approved",
+         "modafinil": "Not approved; serious rash seen in children",
          "oveporexton": "",
          "solriamfetol": ""
         }
@@ -24311,7 +24311,7 @@ window.PD_LEARN = {
        "lecanemab",
        "donanemab"
       ],
-      "text": "**ARIA** (brain oedema and haemorrhage on MRI), including haemorrhage over 1 cm, **can be fatal**. **ApoE4 homozygotes** have a higher risk: **test ApoE4 before treatment**. ARIA can look like a stroke: **exclude ARIA first** before giving a thrombolytic. Rules differ outside the US: see the study guide."
+      "text": "**ARIA** (brain oedema and haemorrhage on MRI), including haemorrhage over 1 cm, **can be fatal**. **ApoE4 homozygotes** have a higher risk: **test ApoE4 before treatment**. ARIA can look like a stroke: **exclude ARIA first** before giving a thrombolytic. **In the EU** they are not used with two ApoE4 copies, and are not started in anyone on an anticoagulant."
      }
     ],
     "none": [
@@ -24384,7 +24384,7 @@ window.PD_LEARN = {
     {
      "id": "cg-mk-03",
      "title": "Slow pulse, fainting and falls",
-     "text": "These drugs can cause {{bradycardia}}, {{heart block}} and {{syncope}}; the combination label says even without known conduction disease. Check {{pulse}} and ask about fainting and {{falls}}. With rivastigmine, {{beta-blockers}} (especially cardioselective ones) add to this and are not recommended when there are signs of bradycardia. Heart block was seen in one patient on galantamine and {{digoxin}}.",
+     "text": "These drugs can cause {{bradycardia}}, {{heart block}} and {{syncope}}; the combination label says even without known conduction disease. Check {{pulse}} and ask about fainting and {{falls}}. With rivastigmine, {{beta-blockers}} (especially cardioselective ones) add to this and are not recommended when there are signs of bradycardia. UK labels warn of added slowing with donepezil and galantamine too. Heart block was seen in one patient on galantamine and {{digoxin}}.",
      "drugs": [
       "donepezil",
       "galantamine",
@@ -24413,7 +24413,7 @@ window.PD_LEARN = {
     {
      "id": "cg-mk-04",
      "title": "Other cholinergic cautions",
-     "text": "Watch for {{peptic ulcer and GI bleeding}} (donepezil and the fixed capsule: especially with {{NSAIDs}}), worse {{asthma or COPD}} or other lung disease, {{seizures}} and {{urinary obstruction}}. Effects add up with {{succinylcholine}}-type relaxants: tell the anaesthetist. {{Anticholinergic}} drugs and these drugs work against each other.",
+     "text": "Watch for {{peptic ulcer and GI bleeding}} (especially with {{NSAIDs}} or a past ulcer), worse {{asthma or COPD}} or other lung disease, {{seizures}} and {{urinary obstruction}}. Effects add up with {{succinylcholine}}-type relaxants: tell the anaesthetist. {{Anticholinergic}} drugs and these drugs work against each other.",
      "drugs": [
       "donepezil",
       "galantamine",
@@ -24442,7 +24442,7 @@ window.PD_LEARN = {
     {
      "id": "cg-mk-05",
      "title": "Donepezil",
-     "text": "Taken in the {{evening}}; half-life about {{70 hours}}. The {{23 mg}} tablet is only for moderate to severe disease after at least {{3 months}} on 10 mg; do not split, crush or chew it. It causes clearly more {{nausea}} than 10 mg, more so under {{55 kg}}. There is a weekly patch. The donepezil label also lists {{QTc prolongation}} and torsade de pointes.",
+     "text": "Taken in the {{evening}}; half-life about {{70 hours}}. The {{23 mg}} tablet is only for moderate to severe disease after at least {{3 months}} on 10 mg; do not split, crush or chew it. It causes clearly more {{nausea}} than 10 mg, more so under {{55 kg}}. There is a weekly patch. {{QT prolongation}} and torsade de pointes have been reported with donepezil: consider an ECG if there is QT risk.",
      "drugs": [
       "donepezil",
       "memantine-donepezil"
@@ -24461,7 +24461,7 @@ window.PD_LEARN = {
     {
      "id": "cg-mk-06",
      "title": "Galantamine",
-     "text": "Maximum {{16 mg a day}} in moderate liver impairment or CrCl {{9 to 59}}; not recommended in {{severe}} liver impairment or CrCl under 9. {{Serious skin reactions}} are a label warning: stop and review if a rash appears. Stopped for more than {{3 days}}: restart at the lowest dose. {{CYP2D6}} inhibitors lower its clearance; ketoconazole (CYP3A4) raises exposure.",
+     "text": "Maximum {{16 mg a day}} in moderate liver impairment or CrCl {{9 to 59}}; not recommended in {{severe}} liver impairment or CrCl under 9. {{Serious skin reactions}} are a label warning: stop at the first sign of rash unless it is clearly not from the drug. Stopped for more than {{3 days}}: restart at the lowest dose. {{CYP2D6}} inhibitors lower its clearance; ketoconazole (CYP3A4) raises exposure.",
      "drugs": [
       "galantamine"
      ],
@@ -24489,7 +24489,7 @@ window.PD_LEARN = {
     {
      "id": "cg-mk-08",
      "title": "Memantine and the combination",
-     "text": "Memantine is an uncompetitive {{NMDA}} blocker for {{moderate to severe}} disease. In severe kidney impairment (CrCl 5 to 29) the target drops to {{5 mg twice a day}} (ER {{14 mg}}). {{Alkaline urine}} raises levels. The fixed capsule with donepezil is for moderate to severe disease in people already stable on {{donepezil 10 mg}}; donepezil cautions still apply.",
+     "text": "Memantine is an uncompetitive {{NMDA}} blocker for {{moderate to severe}} disease. In severe kidney impairment (CrCl 5 to 29) the target drops to {{5 mg twice a day}} (ER {{14 mg}}); UK labels also lower it at CrCl 30 to 49. {{Alkaline urine}} raises levels. The fixed capsule with donepezil is for moderate to severe disease in people already stable on {{donepezil 10 mg}}; donepezil cautions still apply.",
      "drugs": [
       "memantine",
       "memantine-donepezil"
@@ -24527,7 +24527,7 @@ window.PD_LEARN = {
     {
      "id": "cg-mk-10",
      "title": "Anti-amyloid: MRI, blood thinners and infusions",
-     "text": "Both need a recent baseline MRI, and more for symptoms. Lecanemab: MRI at {{1, 2, 3 and 6 months}}. Donanemab: before infusions {{2, 3, 4 and 7}}. US labels: great or extra caution with {{anticoagulants}} and other antithrombotics; fatal brain haemorrhage has followed {{thrombolytics}}. Watch for {{infusion reactions}} and allergy. Lecanemab is IV {{every 2 weeks}} or weekly SC at the start; donanemab is IV every {{4 weeks}} and can be stopped when plaque is minimal. Rules differ outside the US: see the study guide.",
+     "text": "Both need a recent baseline MRI, and more for symptoms. Lecanemab: MRI at {{1, 2, 3 and 6 months}}. Donanemab: before infusions {{2, 3, 4 and 7}}. US labels: great or extra caution with {{anticoagulants}} and other antithrombotics; fatal brain haemorrhage has followed {{thrombolytics}}. Watch for {{infusion reactions}} and allergy. Lecanemab is IV {{every 2 weeks}} or weekly SC at the start; donanemab is IV every {{4 weeks}} and can be stopped when plaque is minimal. The EU is stricter: no start on an anticoagulant, none with two ApoE4 copies, and different lecanemab MRI timing.",
      "drugs": [
       "lecanemab",
       "donanemab"
@@ -24598,7 +24598,7 @@ window.PD_LEARN = {
      "target": "Cholinesterase enzyme (inhibited)",
      "effect": "More acetylcholine, with gut upset, slow pulse and other cholinergic effects",
      "dim": null,
-     "note": "Donepezil, galantamine and rivastigmine, and the donepezil part of the fixed capsule.",
+     "note": "Donepezil, galantamine and rivastigmine, and the donepezil part of the fixed capsule. Rivastigmine also blocks butyrylcholinesterase.",
      "sources": [
       {
        "label": "Aricept / Aricept ODT prescribing information (Eisai, DailyMed, revised 12/2021)",
@@ -25310,10 +25310,10 @@ window.PD_LEARN = {
       }
      ],
      "answer": 3,
-     "why": "Stop and review if a rash appears.",
+     "why": "Stop at the first sign of a rash, unless it is clearly not from the drug.",
      "whyNot": [
       "Its skin item is application-site reactions with the patch.",
-      "Its listed serious items are seizures, urine pH and hypersensitivity.",
+      "It lists Stevens-Johnson syndrome among post-marketing reports, not as a label warning.",
       "Its listed reactions are infusion reactions and allergy; its box is about ARIA.",
       ""
      ],
@@ -25478,7 +25478,7 @@ window.PD_LEARN = {
       "steps": [
        {
         "when": "Before starting",
-        "what": "Heart rhythm problems, fainting, **beta-blockers** (rivastigmine) and digoxin (galantamine), **ulcer** history, NSAIDs, asthma or COPD, seizures, urinary obstruction; **anticholinergic** drugs; hypersensitivity (carbamates for rivastigmine; piperidine derivatives for donepezil); for galantamine, **kidney and liver** function"
+        "what": "Heart rhythm problems, fainting, **beta-blockers** and other drugs that slow the heart (such as digoxin), QT risk and QT-prolonging drugs (donepezil, galantamine), **ulcer** history, NSAIDs, asthma or COPD, seizures, urinary obstruction; **anticholinergic** drugs; hypersensitivity (carbamates for rivastigmine; piperidine derivatives for donepezil); for galantamine, **kidney and liver** function"
        },
        {
         "when": "During titration",
@@ -25486,7 +25486,7 @@ window.PD_LEARN = {
        },
        {
         "when": "At each review",
-        "what": "**Pulse**; fainting, dizziness and **falls**; ECG if heart disease, QT risk or bradycardia (combination entry)"
+        "what": "**Pulse**; fainting, dizziness and **falls**; **ECG** if heart disease, QT risk or bradycardia"
        },
        {
         "when": "Throughout",
@@ -25494,7 +25494,7 @@ window.PD_LEARN = {
        },
        {
         "when": "Rash on galantamine",
-        "what": "**Stop and review**"
+        "what": "**Stop at the first sign** unless clearly not from the drug. Suspected serious reaction: do not restart; urgent senior review"
        },
        {
         "when": "Before surgery",
@@ -25543,7 +25543,7 @@ window.PD_LEARN = {
        },
        {
         "when": "Overdose",
-        "what": "**Remove every patch**. With symptoms it is an emergency: **call for senior help**. The label rule for overdose: no new patch for 24 hours"
+        "what": "**Remove every patch**. With symptoms it is an emergency: **call for senior help**. No new patch for at least 24 hours, even if well"
        }
       ],
       "from": [
@@ -25558,6 +25558,14 @@ window.PD_LEARN = {
        {
         "when": "Before starting",
         "what": "**Creatinine clearance** (Cockcroft-Gault) to choose the target dose"
+       },
+       {
+        "when": "CrCl 30 to 49",
+        "what": "US: no change. UK: 10 mg a day, up to 20 mg after at least 7 days if tolerated"
+       },
+       {
+        "when": "CrCl under 5 or on dialysis",
+        "what": "No labelled dose: get **senior advice**"
        },
        {
         "when": "At each review",
@@ -25595,7 +25603,7 @@ window.PD_LEARN = {
        },
        {
         "when": "Gene test",
-        "what": "**ApoE4** status, with counselling"
+        "what": "**ApoE4** status, with counselling. EU: not used with two copies"
        },
        {
         "when": "Scan",
@@ -25603,11 +25611,11 @@ window.PD_LEARN = {
        },
        {
         "when": "Medicines",
-        "what": "**Anticoagulants** and other antithrombotics: great or extra caution (US labels). Rules differ outside the US: see the study guide"
+        "what": "**Anticoagulants** and other antithrombotics: great or extra caution (US labels). **EU: do not start** on an anticoagulant"
        },
        {
         "when": "Lecanemab trial exclusions",
-        "what": "More than 4 microhaemorrhages, prior haemorrhage over 1 cm, superficial siderosis, vasogenic oedema, aneurysm or vascular malformation"
+        "what": "More than 4 microhaemorrhages, prior haemorrhage over 1 cm, superficial siderosis, vasogenic oedema, aneurysm or vascular malformation. The EU contraindicates several of these MRI findings"
        },
        {
         "when": "Allergy",
@@ -25637,8 +25645,8 @@ window.PD_LEARN = {
         "what": "MRI before infusions **2, 3, 4 and 7**; extra vigilance in the **first 24 weeks**"
        },
        {
-        "when": "Headache, confusion, vision change, focal signs or seizure",
-        "what": "**Urgent review and MRI**"
+        "when": "Headache, confusion, vision change, dizziness, nausea, gait difficulty, focal signs or seizure",
+        "what": "**Urgent review and MRI**. Seizure or status epilepticus is an emergency: call for senior help"
        },
        {
         "when": "ARIA-E",
@@ -25657,8 +25665,12 @@ window.PD_LEARN = {
         "what": "**Slow or stop**; consider premedication"
        },
        {
-        "when": "Outside the US",
-        "what": "Rules differ, including MRI timing and stopping: see the study guide"
+        "when": "EU rules: MRI",
+        "what": "Lecanemab: before the 3rd, 5th, 7th and 14th infusions. Donanemab: before 2, 3, 4 and 7, plus before the 12th in ApoE4 heterozygotes or after earlier ARIA"
+       },
+       {
+        "when": "EU rules: stopping",
+        "what": "Lecanemab: at moderate Alzheimer disease. Donanemab: once plaque is cleared, never beyond 18 months. EU rules for stopping after ARIA are also stricter: see the study guide"
        }
       ],
       "from": [
@@ -25909,7 +25921,7 @@ window.PD_LEARN = {
    "interactions": {
     "status": "reviewed",
     "reviewed": "2026-12-27",
-    "lead": "The pairs worth knowing by heart. Every drug page has the full list. For more heart-rhythm pairs, see the study guide.",
+    "lead": "The pairs worth knowing by heart. Every drug page has its own list.",
     "pairs": [
      {
       "a": "Donepezil, galantamine or rivastigmine (also the fixed capsule)",
@@ -25948,12 +25960,14 @@ window.PD_LEARN = {
       ]
      },
      {
-      "a": "Donepezil or the fixed capsule",
+      "a": "Cholinesterase inhibitors",
       "b": "NSAIDs",
       "text": "More risk of **ulcer and GI bleeding**.",
       "dir": "risk",
       "from": [
        "donepezil",
+       "galantamine",
+       "rivastigmine",
        "memantine-donepezil"
       ]
      },
@@ -25964,6 +25978,28 @@ window.PD_LEARN = {
       "dir": "risk",
       "from": [
        "rivastigmine"
+      ]
+     },
+     {
+      "a": "Donepezil, galantamine or the fixed capsule",
+      "b": "beta-blockers",
+      "text": "**Slowing of the heart** can add up (UK labels). Check the pulse and ask about fainting. Galantamine: also digoxin, some calcium channel blockers and amiodarone.",
+      "dir": "risk",
+      "from": [
+       "donepezil",
+       "galantamine",
+       "memantine-donepezil"
+      ]
+     },
+     {
+      "a": "Donepezil (also the fixed capsule) or galantamine",
+      "b": "drugs that can cause torsade de pointes, such as some antiarrhythmics, antipsychotics and macrolides",
+      "text": "**QT risk** (UK labels): caution, and consider an ECG.",
+      "dir": "risk",
+      "from": [
+       "donepezil",
+       "galantamine",
+       "memantine-donepezil"
       ]
      },
      {
@@ -26045,7 +26081,7 @@ window.PD_LEARN = {
      {
       "a": "Lecanemab or donanemab",
       "b": "anticoagulants, antiplatelets or thrombolytics",
-      "text": "**Brain haemorrhage** risk. US labels: great or extra caution; fatal haemorrhage has followed thrombolytics. Rules differ outside the US: see the study guide.",
+      "text": "**Brain haemorrhage** risk. US labels: great or extra caution; fatal haemorrhage has followed thrombolytics. **EU: do not start on an anticoagulant**, and avoid thrombolytics unless the need is immediately life-threatening with no alternative.",
       "dir": "risk",
       "from": [
        "lecanemab",
@@ -26219,7 +26255,7 @@ window.PD_LEARN = {
       "pool": "part",
       "topic": "Interactions: Cognitive enhancers and anti-amyloid drugs",
       "kind": "case",
-      "stem": "A man on an anticoagulant is being considered for lecanemab. What does the US label (the entry) say?",
+      "stem": "A man on an anticoagulant is being considered for lecanemab. What does the US label say?",
       "options": [
        {
         "t": "Contraindicated"
@@ -26235,7 +26271,7 @@ window.PD_LEARN = {
        }
       ],
       "answer": 2,
-      "why": "Haemorrhage over 1 cm was seen in 2.5% of those on anticoagulants in the trial. Rules differ outside the US: see the study guide.",
+      "why": "Haemorrhage over 1 cm was seen in 2.5% of those on anticoagulants in the trial. The EU is stricter: starting it in someone on an anticoagulant is contraindicated.",
       "whyNot": [
        "",
        "",
@@ -26261,7 +26297,7 @@ window.PD_LEARN = {
         "label": "Lower maximum or target; galantamine not recommended at very low clearance",
         "drugs": {
          "galantamine": "Maximum 16 mg a day at CrCl 9 to 59; not recommended under 9",
-         "memantine": "CrCl 5 to 29: target 5 mg twice a day or 14 mg ER",
+         "memantine": "CrCl 5 to 29: target 5 mg twice a day or 14 mg ER; UK also lowers it at 30 to 49",
          "memantine-donepezil": "CrCl 5 to 29: maximum 14/10 mg"
         }
        },
@@ -26568,8 +26604,16 @@ window.PD_LEARN = {
       "pool": "part",
       "topic": "Profiles: Cognitive enhancers and anti-amyloid drugs",
       "kind": "case",
-      "stem": "Looking only at liver risk in the app's profiles, which of these four is rated highest?",
+      "stem": "Looking only at bradycardia or syncope in the app's profiles, which of these four is rated lowest?",
       "options": [
+       {
+        "t": "Donepezil",
+        "drug": "donepezil"
+       },
+       {
+        "t": "Rivastigmine",
+        "drug": "rivastigmine"
+       },
        {
         "t": "Memantine ER–donepezil",
         "drug": "memantine-donepezil"
@@ -26577,30 +26621,22 @@ window.PD_LEARN = {
        {
         "t": "Lecanemab",
         "drug": "lecanemab"
-       },
-       {
-        "t": "Donanemab",
-        "drug": "donanemab"
-       },
-       {
-        "t": "Galantamine",
-        "drug": "galantamine"
        }
       ],
       "answer": 3,
-      "why": "**Galantamine** is rated moderate for liver risk. A lower rating is not proof of safety: the antibodies were not studied in liver disease.",
+      "why": "**Lecanemab** is rated none or minimal for bradycardia or syncope. The fixed capsule counts because it contains donepezil. The antibody is not safe for that: it is boxed for ARIA.",
       "whyNot": [
-       "Rated none or minimal.",
-       "Rated none or minimal.",
-       "Rated none or minimal.",
+       "Rated moderate.",
+       "Rated moderate.",
+       "Rated moderate.",
        ""
       ],
-      "cmp": "liver",
+      "cmp": "cardiac",
       "from": [
+       "donepezil",
+       "rivastigmine",
        "memantine-donepezil",
-       "lecanemab",
-       "donanemab",
-       "galantamine"
+       "lecanemab"
       ]
      },
      {
@@ -26860,7 +26896,7 @@ window.PD_LEARN = {
         "Thinners: anticoagulants, antiplatelets and clot busters call for great or extra care"
        ]
       ],
-      "note": "Not the full list. Allergy and past bleeding or siderosis on MRI also matter. Rules differ outside the US: see the study guide.",
+      "note": "Not the full list. Allergy and past bleeding or siderosis on MRI also matter. The thinners line is the US wording: the EU does not allow a start on an anticoagulant, or use with two ApoE4 copies.",
       "from": [
        "lecanemab",
        "donanemab"

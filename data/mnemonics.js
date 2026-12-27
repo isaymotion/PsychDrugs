@@ -1566,7 +1566,7 @@ window.PD_MNEM = {
     ]
    ],
    "fact": "Headache, confusion, vision change, focal signs or seizure on lecanemab call for urgent review and MRI.",
-   "note": "Not the full list. These signs are from the lecanemab entry; other new neurological symptoms also need review. Donanemab needs MRI for any symptoms. ARIA can mimic a stroke. No symptoms does not rule out ARIA, so scheduled MRIs still apply.",
+   "note": "Not the full list. These signs are from the lecanemab entry, which also names dizziness, nausea and gait difficulty; other new neurological symptoms need review too. Donanemab needs MRI for any symptoms. ARIA can mimic a stroke. No symptoms does not rule out ARIA, so scheduled MRIs still apply.",
    "from": [
     "lecanemab"
    ]

@@ -1281,7 +1281,8 @@
     "Seizures (about 5% by 1 year, dose-related)",
     "QTc prolongation (stop if over 500 ms)",
     "Hyperglycaemia, diabetes, hypertriglyceridaemia",
-    "Eosinophilia, hepatotoxicity, pulmonary embolism, NMS, anticholinergic toxicity"
+    "Eosinophilia, hepatotoxicity, pulmonary embolism, NMS, anticholinergic toxicity",
+    "**Pneumonia**, including from aspiration (sedation and hypersalivation may add to it): linked to clozapine in observational and reporting data, and can be fatal. Assess fever, cough or breathlessness urgently."
    ]
   },
   "profile": {
@@ -1301,7 +1302,8 @@
    "Myocarditis watch in the first 2 months: chest pain, tachycardia, fever, dyspnoea, flu-like illness; many services also check troponin and CRP weekly for the first 4 weeks (local protocol; not in the US label).",
    "Bowel habit before starting and at every visit; laxatives if at risk.",
    "Baseline ECG and electrolytes; weight, glucose or HbA1c and lipids at baseline and regularly.",
-   "Smoking status (levels rise when a patient stops)."
+   "Smoking status (levels rise when a patient stops).",
+   "**Serious infection or marked inflammation** (such as pneumonia): clozapine levels can rise. Watch for sedation, confusion, hypersalivation, low blood pressure, constipation or ileus, and seizures. Check a level where available, ask a senior promptly about lowering or holding the dose, and review again as the illness settles. Follow the fever and ANC rule as well."
   ],
   "interactions": [
    "**Strong CYP1A2 inhibitors** (fluvoxamine, ciprofloxacin, enoxacin): give **one third** of the clozapine dose; fluvoxamine can triple levels.",
@@ -1363,6 +1365,21 @@
     "label": "FDA officially eliminates clozapine REMS (Psychiatric Times)",
     "url": "https://www.psychiatrictimes.com/view/fda-officially-eliminates-clozapine-rems",
     "date": "2025-06"
+   },
+   {
+    "label": "MHRA Drug Safety Update: clozapine blood concentrations for toxicity (August 2020)",
+    "url": "https://www.gov.uk/drug-safety-update/clozapine-and-other-antipsychotics-monitoring-blood-concentrations-for-toxicity",
+    "date": "2026-12"
+   },
+   {
+    "label": "de Leon et al., clozapine, pneumonia and inflammation, Gen Psychiatr 2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199914",
+    "date": "2026-12"
+   },
+   {
+    "label": "Bebawi et al., clozapine intoxication during infection, case report (PMC7869193)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869193",
+    "date": "2026-12"
    }
   ]
  },

@@ -1080,7 +1080,7 @@
   "effects": {
    "common": [
     "**Infusion reactions** (26% vs 7% placebo), mostly at the first infusion",
-    "ARIA-H (14% vs 8%) and ARIA-E (13% vs 2%)",
+    "ARIA-H (**17% vs 9%** placebo; microhaemorrhage alone 14% vs 8%) and ARIA-E (13% vs 2%)",
     "Headache (11% vs 8%)",
     "SC: injection-site reactions, mostly with the first dose"
    ],
@@ -1099,12 +1099,13 @@
   },
   "monitoring": [
    "**MRI:** recent baseline, then at 1, 2, 3 and 6 months (1 month: before 3rd IV or 5th SC dose), reviewed before the next dose",
-   "Extra vigilance in the first 14 weeks; urgent review and MRI for headache, confusion, vision change, focal signs or seizure",
+   "Extra vigilance in the first 14 weeks. **Urgent review and MRI** for headache, confusion, vision change, dizziness, nausea, gait difficulty, focal neurological signs or seizure. Seizure or status epilepticus is an emergency: call for senior help and follow the hospital protocol.",
    "ApoE4 status and amyloid confirmation before starting",
    "Watch for infusion and allergic reactions"
   ],
   "interactions": [
    "**Contraindicated:** serious hypersensitivity to lecanemab or its excipients.",
+   "**Contraindicated (EU):** starting lecanemab in a patient on an anticoagulant; uncontrolled bleeding disorder; baseline MRI with prior brain haemorrhage, more than 4 microhaemorrhages, superficial siderosis, vasogenic oedema or other signs of amyloid angiopathy. See the note on EU rules.",
    "**Anticoagulants:** haemorrhage over 1 cm in 2.5% of those on them in the trial; use great caution. All antithrombotics: 0.9% vs 0.6% without.",
    "**Thrombolytics:** a fatal brain haemorrhage occurred; exclude ARIA first.",
    "Trials excluded: more than 4 microhaemorrhages, prior haemorrhage over 1 cm, superficial siderosis, vasogenic oedema, aneurysm or vascular malformation.",
@@ -1131,6 +1132,12 @@
     "title": "SC initiation",
     "text": "Weekly 500 mg subcutaneous initiation was approved on 14 July 2026, so treatment can start without IV infusions.",
     "source": "https://www.eisai.com/news/2026/news202640.html"
+   },
+   {
+    "year": "2025",
+    "title": "EU rules differ",
+    "text": "In the EU: only for ApoE4 non-carriers or heterozygotes (not homozygotes); IV only; MRI before the 3rd, 5th, 7th and 14th infusions (the US label words this as 1, 2, 3 and 6 months); stop at moderate Alzheimer disease. Do not start on anticoagulants; if one becomes necessary, pause lecanemab. Avoid thrombolytics unless the need is immediately life-threatening with no alternative. Start only through a controlled access registry.",
+    "source": "https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf"
    }
   ],
   "sources": [
@@ -1142,6 +1149,16 @@
    {
     "label": "Eisai announcement, 14 July 2026",
     "url": "https://www.eisai.com/news/2026/news202640.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "Leqembi EU product information (SmPC), EMA",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Comparison table of anti-amyloid trial ARIA rates (PMC12047478)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12047478/table/tbl4",
     "date": "2026-12"
    }
   ]
@@ -1200,9 +1217,9 @@
   "effects": {
    "common": [
     "ARIA-H microhaemorrhage (25% vs 11% placebo), superficial siderosis (15% vs 3%)",
-    "**ARIA-E** (24% vs 2%) with the original titration",
+    "**ARIA-E** 24% vs 2% placebo over 18 months with the original titration; 16% at 52 weeks with the recommended titration (no placebo group, so not directly comparable)",
     "Headache (13% vs 10%)",
-    "Infusion reactions (9% vs 0.5%): chills, flushing, rash, nausea, breathlessness, blood pressure change, chest pain"
+    "Infusion reactions: **16% with the recommended titration** (no placebo group); 9% vs 0.5% placebo in the first trial, with the original titration. Signs include chills, flushing, rash, nausea, breathlessness, blood pressure change, chest pain"
    ],
    "serious": [
     "**ARIA**: by ApoE4, homozygotes 55%, heterozygotes 36%, noncarriers 25% (original titration)",
@@ -1226,6 +1243,7 @@
   ],
   "interactions": [
    "**Contraindicated:** serious hypersensitivity to donanemab or its excipients.",
+   "**Contraindicated (EU):** starting donanemab on an anticoagulant; uncontrolled bleeding disorder or hypertension; severe white matter disease; baseline MRI with haemorrhage, more than 4 microhaemorrhages, siderosis, oedema or amyloid angiopathy; unable to have MRI. See the note on EU rules.",
    "**Anticoagulants, antiplatelets, thrombolytics:** use extra caution; data beyond aspirin are limited; two fatal haemorrhages followed thrombolytics.",
    "**ARIA-E:** continue if asymptomatic and mild (mild symptoms with mild MRI: clinical judgment); suspend if moderate or severe. Resume after MRI resolution and symptoms gone.",
    "**ARIA-H:** continue only if asymptomatic and mild; otherwise suspend until stable. **Severe ARIA-H: also decide whether to stop for good.**",
@@ -1244,6 +1262,12 @@
     "title": "Slower titration",
     "text": "A July 2025 label change moved one vial from the first dose to the third. ARIA-E at 24 weeks was 14% vs 24% with the old schedule.",
     "source": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-updated-label-lillys-kisunla-donanemab-azbt-new"
+   },
+   {
+    "year": "2025",
+    "title": "EU rules differ",
+    "text": "In the EU: only for ApoE4 non-carriers or heterozygotes (not homozygotes). Same titration as the current US one. MRI before infusions 2, 3, 4 and 7, plus before the 12th in ApoE4 heterozygotes or after earlier ARIA. Stop once plaque is cleared, never beyond 18 months. If anticoagulation becomes necessary, pause donanemab. Avoid thrombolytics unless immediately life-threatening with no alternative. Start only through a controlled access registry.",
+    "source": "https://www.ema.europa.eu/en/documents/product-information/kisunla-epar-product-information_en.pdf"
    }
   ],
   "sources": [
@@ -1255,6 +1279,11 @@
    {
     "label": "Lilly announcement, 9 July 2025",
     "url": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-updated-label-lillys-kisunla-donanemab-azbt-new",
+    "date": "2026-12"
+   },
+   {
+    "label": "Kisunla EU product information (SmPC), EMA",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/kisunla-epar-product-information_en.pdf",
     "date": "2026-12"
    }
   ]

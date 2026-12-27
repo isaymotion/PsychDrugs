@@ -978,7 +978,7 @@
    "approved": [
     "Ritalin tablets: ADHD in children 6 and older and adults; narcolepsy. Not established under 6",
     "Concerta: ADHD, ages 6 to 65 (not recommended under 6; not indicated over 65)",
-    "Ritalin LA: ADHD, ages 6 to 12 (the only label found was from 2021)",
+    "Ritalin LA: ADHD, ages 6 to 12 (not recommended under 6)",
     "Daytrana patch: ADHD, ages 6 to 17",
     "Jornay PM: ADHD, ages 6 and older",
     "QuilliChew ER: ADHD, ages 6 to 17"
@@ -1002,7 +1002,7 @@
     "Concerta: every morning, swallow whole. Ritalin LA: may be sprinkled on cool applesauce.",
     "**Jornay PM**: take between 6:30 and 9:30 pm; skip a missed dose if it is already the next morning. Alcohol may speed its release.",
     "**Daytrana**: apply to a hip about 2 hours before effect is needed; remove after 9 hours; alternate hips. Heat raises absorption more than 2-fold.",
-    "Ritalin tablet narcolepsy dosing was not in the extract reviewed. No taper is stated."
+    "Ritalin tablets: the label gives **no separate narcolepsy dose**; the adult schedule is an average of 20 to 30 mg a day in 2 or 3 divided doses, maximum 60 mg. No taper schedule is given, but **stopping suddenly after long use can cause withdrawal** (low mood, fatigue, sleep changes)."
    ]
   },
   "lai": null,
@@ -1075,9 +1075,9 @@
    },
    {
     "year": "2025",
-    "title": "Concerta label changes",
-    "text": "The Concerta label changed its indication (September 2025) and growth-suppression warning (September 2025); the current label is dated February 2026 (dosing sections 2.3 and 2.4 revised). Ritalin LA's available label (2021) still shows the old boxed-warning wording and may be out of date.",
-    "source": "Concerta prescribing information, revised 2/2026; Ritalin LA label, revised 6/2021"
+    "title": "Concerta and Ritalin LA label changes",
+    "text": "The Concerta label changed its indication (September 2025) and growth-suppression warning (September 2025); the current label is dated February 2026 (dosing sections 2.3 and 2.4 revised). The Ritalin LA label revised September 2025 carries the **abuse, misuse and addiction** boxed warning.",
+    "source": "Concerta prescribing information, revised 2/2026; Ritalin LA label, revised 9/2025"
    }
   ],
   "sources": [
@@ -1092,8 +1092,8 @@
     "date": "2026-12"
    },
    {
-    "label": "Ritalin LA prescribing information (Novartis, revised 6/2021; may be superseded)",
-    "url": "https://www.novartis.com/us-en/sites/novartis_us/files/ritalin_la.pdf",
+    "label": "Ritalin LA prescribing information, FDA (revised 9/2025)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021284s050lbl.pdf",
     "date": "2026-12"
    },
    {
@@ -1119,6 +1119,11 @@
    {
     "label": "Lavretsky et al., methylphenidate with citalopram in late-life depression, Am J Psychiatry 2015",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4451432",
+    "date": "2026-12"
+   },
+   {
+    "label": "Ritalin tablets prescribing information, FDA (revised 2/2025)",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/010187s094lbl.pdf",
     "date": "2026-12"
    }
   ]
@@ -1172,7 +1177,7 @@
    "renal": "Not stated in the label.",
    "hepatic": "**Halve the dose in severe impairment.** In cirrhosis clearance falls by about 60% and steady-state levels double.",
    "elderly": "Clearance may be lower; consider lower doses.",
-   "pediatric": "Not approved."
+   "pediatric": "**Not approved**; safety and effectiveness not established. **Serious rash, including Stevens-Johnson syndrome, in children**: rash leading to stopping in about 0.8% under 17 (13 of 1,585; none of 380 on placebo). Psychiatric and nervous system effects reported, including Tourette's syndrome, hostility and suicidal ideation. A 6-week narcolepsy trial (ages 5 to 17) showed no significant benefit over placebo."
   },
   "effects": {
    "common": [
@@ -1245,6 +1250,11 @@
     "label": "Modafinil 100 mg tablets SmPC, Milpharm (revised 2/2024)",
     "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
     "date": "2026-12"
+   },
+   {
+    "label": "Modafinil tablets US label, DailyMed (rev 1/2023), paediatric section",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=457662d8-b95c-d3af-e063-6294a90a883e",
+    "date": "2026-12"
    }
   ]
  },
@@ -1313,8 +1323,9 @@
     "GI bleeding and peptic ulcer, especially with NSAIDs or a history of ulcer; weight loss",
     "Seizures; urinary outflow obstruction; worsening asthma or COPD",
     "Patch: application-site skin reactions",
-    "Postmarketing: neuroleptic malignant syndrome, hyponatraemia, pancreatitis, hepatitis",
-    "Overdose causes cholinergic crisis; atropine 1 to 2 mg IV is the initial treatment"
+    "Postmarketing: neuroleptic malignant syndrome, **rhabdomyolysis**, heart block, hyponatraemia, pancreatitis, hepatitis",
+    "**Overdose causes cholinergic crisis:** severe nausea, vomiting, salivation, sweating, slow pulse, low blood pressure, slowed breathing, collapse, fits and worsening muscle weakness, which can kill if the breathing muscles are involved. Support airway and breathing, call for senior help and follow the hospital protocol or poison centre; the label names atropine as the antidote.",
+    "**QT prolongation and torsade de pointes** (post-marketing reports). Take care with a personal or family history of long QT, significant heart disease, a slow heart rate, low potassium, magnesium or calcium, or other QT-prolonging drugs. Fainting needs an ECG."
    ]
   },
   "profile": {
@@ -1329,13 +1340,17 @@
    "Heart rate; ask about fainting, dizziness or falls",
    "Black stools or other signs of GI bleeding, especially if also taking an NSAID",
    "Application-site skin (patch)",
-   "No laboratory monitoring or REMS required by the label"
+   "No laboratory monitoring or REMS required by the label",
+   "**ECG:** consider one if there is QT risk (long QT in the person or family, heart disease, slow rhythm, low potassium or magnesium, QT-prolonging drugs)."
   ],
   "interactions": [
+   "**Contraindicated:** hypersensitivity to donepezil or to piperidine derivatives.",
    "**CYP3A and CYP2D6 inhibitors** (ketoconazole raised donepezil exposure 36%) can raise levels.",
    "**CYP3A inducers** (phenytoin, carbamazepine, rifampin, phenobarbital, dexamethasone) can lower levels.",
    "**Anticholinergic drugs** (including benztropine, trihexyphenidyl, diphenhydramine) work against it.",
-   "Additive effect with succinylcholine and other neuromuscular blockers, bethanechol and other cholinergic drugs."
+   "Additive effect with succinylcholine and other neuromuscular blockers, bethanechol and other cholinergic drugs.",
+   "**QT-prolonging drugs** (UK label): caution, and ECG may be needed. Examples: amiodarone, sotalol, quinidine, citalopram, escitalopram, amitriptyline, pimozide, ziprasidone, phenothiazines, clarithromycin, erythromycin, levofloxacin, moxifloxacin.",
+   "**Beta-blockers** (UK label): synergistic effects on heart conduction are possible. Check the pulse and ask about fainting."
   ],
   "pk": {
    "half": "About 70 hours (tablet); about 91 hours (patch)",
@@ -1366,6 +1381,21 @@
    {
     "label": "Adlarity (donepezil transdermal) FDA label, revised 3/2022",
     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/212304Orig1s000lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Donepezil tablets SmPC (Milpharm, UK emc, revised 11/09/2026)",
+    "url": "https://www.medicines.org.uk/emc/product/5320/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "HSA Singapore: QT prolongation and torsades with donepezil (30/8/2022)",
+    "url": "https://www.hsa.gov.sg/announcements/qt-prolongation-and-torsades-de-pointes-with-donepezil/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Health Canada summary safety review: cholinesterase inhibitors and QT (19/7/2022)",
+    "url": "https://dhpp.hpfb-dgpsa.ca/review-documents/resource/SSR00285",
     "date": "2026-12"
    }
   ]
@@ -1429,10 +1459,11 @@
     "Most frequent reasons to stop: nausea 6.2%, vomiting 3.3%, decreased appetite 1.5%, dizziness 1.3%"
    ],
    "serious": [
-    "**Serious skin reactions** (section 5.1 of the label)",
+    "**Serious skin reactions:** Stevens-Johnson syndrome and acute generalised exanthematous pustulosis. **Stop at the first sign of rash** unless it is clearly not drug-related. If a serious reaction is suspected, do not restart and get urgent senior review.",
     "Bradycardia (1.0% vs 0.3%), syncope (1.4% vs 0.6%); heart block reported, including one patient also taking digoxin",
-    "GI bleeding and ulcer risk; urinary outflow obstruction; seizures; worsening of lung disease",
-    "**Higher deaths in mild cognitive impairment trials** (13 of 1026 vs 1 of 1022 on placebo); not approved for that use"
+    "GI bleeding and ulcer: watch for obvious or hidden bleeding, especially with **NSAIDs** or a past ulcer; urinary outflow obstruction; seizures; worsening of lung disease",
+    "**Higher deaths in mild cognitive impairment trials** (13 of 1026 vs 1 of 1022 on placebo); not approved for that use",
+    "**Overdose causes cholinergic crisis:** vomiting, salivation, sweating, slow pulse, low blood pressure, slowed breathing, fits and muscle weakness that can kill if it reaches the breathing muscles. QT prolongation and torsade are reported in overdose: check an ECG. Call for senior help and follow the hospital protocol or poison centre; the label names atropine as the antidote."
    ]
   },
   "profile": {
@@ -1450,10 +1481,13 @@
    "No laboratory monitoring or REMS required by the label"
   ],
   "interactions": [
+   "**Contraindicated:** hypersensitivity to galantamine or an ingredient. The UK label also contraindicates it in severe liver impairment, CrCl under 9 mL/min, or significant kidney and liver impairment together.",
    "**CYP2D6 inhibitors** (amitriptyline, fluoxetine, fluvoxamine, quinidine) lower galantamine clearance by 25 to 33%; paroxetine raised bioavailability by about 40%.",
    "Ketoconazole raised exposure about 30%; erythromycin about 10%; cimetidine about 16%.",
    "**Anticholinergic drugs** are antagonised. Additive effect with succinylcholine, other cholinesterase inhibitors and bethanechol.",
-   "Heart block was seen in one patient also given digoxin; no meaningful PK effect of memantine, warfarin or digoxin."
+   "Heart block was seen in one patient also given digoxin; no meaningful PK effect of memantine, warfarin or digoxin.",
+   "**Drugs that slow the heart** (UK label): additive slowing with beta-blockers, digoxin, some calcium channel blockers and amiodarone. Check the pulse and ask about fainting.",
+   "**Drugs that can cause torsade de pointes** (UK label): use caution and consider an ECG."
   ],
   "pk": {
    "half": "About 7 hours (tablet)",
@@ -1473,6 +1507,11 @@
    {
     "label": "Galantamine extended-release capsules (Sun Pharma, DailyMed, revised 10/2023)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1697161-ebe8-42b0-83e7-c9de4412546c",
+    "date": "2026-12"
+   },
+   {
+    "label": "Gatalin XL (galantamine) SmPC (Aspire, UK emc, revised 11/01/2023)",
+    "url": "https://www.medicines.org.uk/emc/product/1272/smpc",
     "date": "2026-12"
    }
   ]
@@ -1524,7 +1563,7 @@
   "special": {
    "pregnancy": "No adequate human data; rat studies showed fetal skeletal and body-weight effects above the human maximum dose.",
    "lactation": "No data on human milk.",
-   "renal": "Exposure (AUC) rises 4% in mild, 60% in moderate and 115% in severe impairment. **Reduce the target dose in severe impairment**; no change for mild or moderate.",
+   "renal": "Exposure (AUC) rises 4% in mild, 60% in moderate and 115% in severe impairment. **Severe (CrCl 5 to 29): target 5 mg twice a day (immediate-release) or 14 mg once a day (extended-release).** Mild: no change. Moderate (CrCl 30 to 49): US no change; UK 10 mg a day, up to 20 mg after at least 7 days if tolerated. No labelled dose below CrCl 5 or on dialysis: get senior advice.",
    "hepatic": "No adjustment in mild or moderate impairment (moderate: half-life 16% longer, exposure unchanged). Severe: not studied, use caution.",
    "elderly": "Trial patients averaged about 76 years; over 90% were 65 or older.",
    "pediatric": "Not established. It failed to show benefit in two 12-week autism trials in ages 6 to 12."
@@ -1539,7 +1578,8 @@
    "serious": [
     "Seizures (0.3% vs 0.6% on placebo in immediate-release trials); use caution if seizure history",
     "Genitourinary: conditions that raise urine pH reduce elimination and may raise levels",
-    "Hypersensitivity is a contraindication"
+    "Post-marketing: Stevens-Johnson syndrome (stop and get urgent review for a blistering or peeling rash), low blood counts including agranulocytosis and thrombotic thrombocytopenic purpura, acute kidney failure, heart failure, hepatitis, pancreatitis, suicidal ideation",
+    "**Overdose:** agitation, confusion, psychosis, hallucinations, drowsiness to coma, slow pulse, raised blood pressure, ECG changes, vomiting, weakness. Check pulse, blood pressure and ECG, call for senior help and follow the hospital protocol or poison centre."
    ]
   },
   "profile": {
@@ -1556,6 +1596,7 @@
    "No laboratory monitoring or REMS required by the label"
   ],
   "interactions": [
+   "**Contraindicated:** hypersensitivity to memantine or an ingredient.",
    "**Urine alkalinisers** (carbonic anhydrase inhibitors such as acetazolamide, sodium bicarbonate): clearance falls about 80% at urine pH 8; use caution.",
    "**Other NMDA antagonists** (amantadine, ketamine, dextromethorphan): use caution.",
    "Little CYP effect; no PK interaction with donepezil or bupropion.",
@@ -1592,6 +1633,11 @@
     "label": "Namzaric (memantine ER/donepezil) prescribing information, DailyMed, revised 3/2026",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa",
     "date": "2026-12"
+   },
+   {
+    "label": "Ebixa (memantine) SmPC (UK emc, revised 1/2021)",
+    "url": "https://www.medicines.org.uk/emc/product/8220/smpc",
+    "date": "2026-12"
    }
   ]
  },
@@ -1611,7 +1657,7 @@
    "ph": []
   },
   "summary": "Cholinesterase inhibitor for Alzheimer dementia and Parkinson disease dementia, as a 24-hour patch or capsules. The patch causes much less nausea than capsules. **If doses are missed for more than 3 days, restart at the lowest dose.** Never wear more than one patch.",
-  "mechanism": "**Cholinesterase inhibitor** that is broken down by esterases rather than liver CYP enzymes, so few CYP interactions. Protein binding about 40%.",
+  "mechanism": "**Cholinesterase inhibitor** that blocks both acetylcholinesterase and butyrylcholinesterase. The block is only slowly reversible (“pseudo-irreversible”) and lasts about 8 to 10 hours, outlasting the drug in blood. Rivastigmine is broken down by esterases rather than liver CYP enzymes, so few CYP interactions. Protein binding about 40%.",
   "ind": [
    "mild",
    "severe",
@@ -1661,10 +1707,10 @@
    "serious": [
     "**Medication errors causing overdose** (patch not removed, several patches at once)",
     "Severe GI effects with weight loss and dehydration; skin reactions at the patch site",
-    "Other cholinergic effects: bradycardia and heart block, GI bleeding, seizures, urinary obstruction, worsening of asthma or COPD",
+    "Other cholinergic effects: bradycardia and heart block, GI bleeding (watch for it, especially with **NSAIDs** or a past ulcer), seizures, urinary obstruction, worsening of asthma or COPD",
     "Can impair driving or machinery use",
     "Postmarketing (capsules): hepatitis, aggression, Stevens-Johnson syndrome, disseminated allergic dermatitis",
-    "Overdose: remove the patch and give no new patch for 24 hours; dialysis not indicated"
+    "**Overdose can cause cholinergic crisis** (vomiting, salivation, sweating, slow pulse, low blood pressure, slowed breathing, fits, muscle weakness that can stop breathing): remove all patches, call for senior help and follow the hospital protocol or poison centre. No new patch for at least 24 hours, even if well. Dialysis not indicated."
    ]
   },
   "profile": {
@@ -1706,6 +1752,11 @@
    {
     "label": "Exelon capsules and oral solution label (FDA PDF, revised 1/2015; older)",
     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/020823s032,021025s022lbl.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "Rivastigmine: dual inhibition of acetyl- and butyrylcholinesterase (review, Clin Interv Aging 2017, PMC5402908)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5402908/",
     "date": "2026-12"
    }
   ]
