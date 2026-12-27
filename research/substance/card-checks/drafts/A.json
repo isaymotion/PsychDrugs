@@ -1,0 +1,623 @@
+{
+ "cls": "substance",
+ "cards": [
+  {
+   "id": "su-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "Morphine, fentanyl and tramadol are opioids on the substance shelf. What are they in the US, and why does a clinician treating addiction need to know them?",
+   "a": "They are **painkillers**, none of them a US treatment for addiction. You need to know them for their **dangers**."
+  },
+  {
+   "id": "su-c-what-2",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "In the EU and UK, which medicine is also a tablet to reduce drinking?",
+   "options": [
+    "Naloxone",
+    "Lofexidine",
+    "Nalmefene",
+    "Guanfacine"
+   ],
+   "answer": 2,
+   "why": "In the EU and UK, the opioid antagonist nalmefene is also a tablet to reduce drinking.",
+   "whyNot": [
+    "Naloxone is an opioid antagonist used to reverse an overdose.",
+    "Lofexidine is an alpha-2 agonist that calms opioid withdrawal.",
+    "",
+    "Guanfacine is an alpha-2 agonist that calms opioid withdrawal."
+   ]
+  },
+  {
+   "id": "su-c-what-3",
+   "sec": "what",
+   "kind": "recall",
+   "q": "In a review of 19 cohorts, what were the death rates from any cause on methadone and after leaving it?",
+   "a": "**11.3** per 1,000 person-years on methadone and **36.1** after leaving it"
+  },
+  {
+   "id": "su-c-terms-1",
+   "sec": "terms",
+   "kind": "recall",
+   "q": "How many DSM-5-TR criteria diagnose a substance use disorder, over what period, and what are the severity bands?",
+   "a": "**2 or more** (of 11 for most substances) within **12 months**, with real impairment or distress. **Mild** 2 to 3, **moderate** 4 to 5, **severe** 6 or more."
+  },
+  {
+   "id": "su-c-terms-2",
+   "sec": "terms",
+   "kind": "choice",
+   "stem": "A cancer patient takes morphine as prescribed under medical supervision. He has tolerance and withdrawal but no other criterion. How is this best described?",
+   "options": [
+    "Mild opioid use disorder, 2 criteria",
+    "Physical dependence, not addiction",
+    "Early remission of opioid use disorder",
+    "Moderate opioid use disorder, 4 of 11"
+   ],
+   "answer": 1,
+   "why": "Tolerance and withdrawal do not count when the medicine is taken as prescribed under medical supervision.",
+   "whyNot": [
+    "Mild disorder means 2 to 3 criteria, but these two do not count in supervised prescribed use.",
+    "",
+    "Early remission is no criterion except craving for at least 3 months but less than 12.",
+    "Moderate disorder needs 4 to 5 criteria within 12 months."
+   ]
+  },
+  {
+   "id": "su-c-terms-3",
+   "sec": "terms",
+   "kind": "choice",
+   "stem": "A man with past alcohol use disorder still has craving but has met no other criterion for 8 months. Which term fits?",
+   "options": [
+    "Early remission",
+    "Sustained remission",
+    "Mild use disorder",
+    "Physical dependence"
+   ],
+   "answer": 0,
+   "why": "Early remission is no criterion except craving for at least 3 months but less than 12.",
+   "whyNot": [
+    "",
+    "Sustained remission needs the same picture for 12 months or longer.",
+    "Mild disorder needs 2 to 3 criteria, and craving is only one.",
+    "Physical dependence means the body has adapted, so stopping causes withdrawal."
+   ]
+  },
+  {
+   "id": "su-c-terms-4",
+   "sec": "terms",
+   "kind": "recall",
+   "q": "What wording does the US National Institute on Drug Abuse advise instead of a label naming the person by the illness, a \"dirty\" urine test and \"opioid substitution\"?",
+   "a": "**\"Person with a substance use disorder\"**; a **\"positive\"** test; and drop \"substitution\", because the medicine is a **treatment**"
+  },
+  {
+   "id": "su-c-reward-1",
+   "sec": "reward",
+   "kind": "recall",
+   "q": "How are opioids thought to raise dopamine in the reward circuit?",
+   "a": "Mu receptors sit on **GABA cells** that hold dopamine cells back. The opioid quietens them, so **the brake comes off**."
+  },
+  {
+   "id": "su-c-reward-2",
+   "sec": "reward",
+   "kind": "choice",
+   "stem": "Why can nicotine in a patch treat an addiction that nicotine in smoke feeds?",
+   "options": [
+    "The patch acts on other receptors",
+    "The patch blocks nicotinic receptors",
+    "The patch releases no dopamine",
+    "The patch raises the level slowly"
+   ],
+   "answer": 3,
+   "why": "Speed matters: smoke reaches the brain within seconds, while a patch gives a slow, steady level instead of a hit.",
+   "whyNot": [
+    "Nicotine from any source is the same molecule, which acts at alpha4beta2 nicotinic receptors.",
+    "Blocking a receptor is what an antagonist does, as naloxone does at opioid receptors.",
+    "Nicotine releases dopamine; what differs between forms is the speed of delivery.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-reward-3",
+   "sec": "reward",
+   "kind": "choice",
+   "stem": "Which substance is thought to reach the reward circuit by entering through the dopamine transporter?",
+   "options": [
+    "Nicotine",
+    "Amphetamine",
+    "Alcohol",
+    "Heroin"
+   ],
+   "answer": 1,
+   "why": "Amphetamines enter through the dopamine transporter and push dopamine out.",
+   "whyNot": [
+    "Nicotine acts at alpha4beta2 nicotinic receptors and so releases dopamine.",
+    "",
+    "Alcohol has several targets at once: GABA-A, NMDA and the body's own opioids.",
+    "Opioids act at mu receptors on GABA cells and take the brake off dopamine cells."
+   ]
+  },
+  {
+   "id": "su-c-reward-4",
+   "sec": "reward",
+   "kind": "choice",
+   "stem": "After many repeats of drug use, the dopamine cells of the reward circuit begin to fire to what?",
+   "options": [
+    "The first signs of withdrawal",
+    "Natural rewards such as food",
+    "Cues that go with the drug",
+    "The drug alone, not its setting"
+   ],
+   "answer": 2,
+   "why": "After many repeats the cells fire to the cue, such as the street, the lighter or the friend, and not only to the drug.",
+   "whyNot": [
+    "Withdrawal brings unease and stress signals; the learned firing described is to cues.",
+    "Food raises dopamine and then the signal settles, unlike a drug.",
+    "",
+    "The firing spreads beyond the drug itself to the street, the lighter or the friend."
+   ]
+  },
+  {
+   "id": "su-c-cycle-1",
+   "sec": "cycle",
+   "kind": "choice",
+   "stem": "In the three-stage cycle, which brain area goes with the stage of withdrawal and negative affect?",
+   "options": [
+    "Extended amygdala",
+    "Basal ganglia",
+    "Prefrontal cortex",
+    "Insular cortex"
+   ],
+   "answer": 0,
+   "why": "Unease, irritability and loss of pleasure are linked to the extended amygdala and stress systems.",
+   "whyNot": [
+    "",
+    "The basal ganglia go with binge and intoxication, where cues gain power.",
+    "The prefrontal cortex goes with preoccupation, craving and weak control.",
+    "The insula goes with preoccupation and anticipation, the craving stage."
+   ]
+  },
+  {
+   "id": "su-c-cycle-2",
+   "sec": "cycle",
+   "kind": "choice",
+   "stem": "Which pair of stress signals becomes overactive as use shifts from seeking pleasure to escaping pain?",
+   "options": [
+    "GABA and endorphin",
+    "Dopamine and GABA",
+    "Glutamate and GABA",
+    "CRF and dynorphin"
+   ],
+   "answer": 3,
+   "why": "Corticotropin-releasing factor (CRF) and dynorphin become overactive, and the low mood after each use drives the next.",
+   "whyNot": [
+    "Endorphins are the body's own opioid for the mu receptor, linked with reward and pain relief.",
+    "Dopamine is the sharp rise of the reward stage; GABA cells normally hold dopamine cells back.",
+    "These are the two sides that alcohol tilts: GABA for calm and glutamate for excitement.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-cycle-3",
+   "sec": "cycle",
+   "kind": "recall",
+   "q": "Why can relapse happen long after withdrawal is over?",
+   "a": "The brain changes **do not reverse** once the drug has gone: **cues** still trigger craving and a weakened **prefrontal cortex** struggles to refuse."
+  },
+  {
+   "id": "su-c-cycle-4",
+   "sec": "cycle",
+   "kind": "choice",
+   "stem": "What time limit does American guidance set for methadone, buprenorphine or naltrexone in opioid use disorder?",
+   "options": [
+    "A limit of 6 months",
+    "A limit of 12 months",
+    "No set time limit",
+    "Until detox is done"
+   ],
+   "answer": 2,
+   "why": "American guidance sets no time limit: if the illness is long, the treatment should be long.",
+   "whyNot": [
+    "A long illness calls for long treatment; no 6-month stop is set.",
+    "12 months is the mark for sustained remission, not a stop date for treatment.",
+    "",
+    "A week of detoxification treats the withdrawal, not the illness."
+   ]
+  },
+  {
+   "id": "su-c-opioid-system-1",
+   "sec": "opioid-system",
+   "kind": "recall",
+   "q": "At an opioid receptor, what is the difference between affinity and intrinsic activity?",
+   "a": "**Affinity** is how tightly a drug holds the receptor; **intrinsic activity** is how strongly it switches it on."
+  },
+  {
+   "id": "su-c-opioid-system-2",
+   "sec": "opioid-system",
+   "kind": "choice",
+   "stem": "A person takes buprenorphine while heroin is still on the receptors and suddenly goes into withdrawal. Why?",
+   "options": [
+    "It blocks the receptor with no activity",
+    "It displaces heroin but activates less",
+    "It speeds up the breakdown of heroin",
+    "It binds loosely and switches fully on"
+   ],
+   "answer": 1,
+   "why": "High affinity and low intrinsic activity: it pushes heroin off and replaces a strong signal with a weak one.",
+   "whyNot": [
+    "That describes an antagonist such as naloxone; buprenorphine is a partial agonist.",
+    "",
+    "The effect is at the receptor, where buprenorphine pushes heroin off.",
+    "Buprenorphine does the reverse: it holds very tightly and switches on only partly."
+   ]
+  },
+  {
+   "id": "su-c-opioid-system-3",
+   "sec": "opioid-system",
+   "kind": "recall",
+   "q": "Why may naloxone not fully reverse buprenorphine?",
+   "a": "Buprenorphine binds the mu receptor **very tightly** and **lets go slowly**, so naloxone may not displace all of it."
+  },
+  {
+   "id": "su-c-opioid-system-4",
+   "sec": "opioid-system",
+   "kind": "choice",
+   "stem": "How do alpha-2 agonists ease opioid withdrawal?",
+   "options": [
+    "By calming the locus coeruleus",
+    "By partly switching on mu receptors",
+    "By fully switching on mu receptors",
+    "By holding mu receptors, inactive"
+   ],
+   "answer": 0,
+   "why": "Noradrenaline rebounds from the locus coeruleus in withdrawal, and alpha-2 agonists turn that centre down.",
+   "whyNot": [
+    "",
+    "Partial mu agonism is how buprenorphine works; alpha-2 agonists touch no opioid receptor.",
+    "Full mu agonism describes methadone, morphine and fentanyl.",
+    "Holding the receptor and doing nothing with it describes an antagonist."
+   ]
+  },
+  {
+   "id": "su-c-opioid-system-5",
+   "sec": "opioid-system",
+   "kind": "choice",
+   "stem": "Which of the body's own opioids is matched with the kappa receptor, linked in animal work with stress and unease?",
+   "options": [
+    "Endorphins",
+    "Enkephalins",
+    "Endocannabinoids",
+    "Dynorphins"
+   ],
+   "answer": 3,
+   "why": "Dynorphins act at the kappa receptor.",
+   "whyNot": [
+    "Endorphins are matched with the mu receptor.",
+    "Enkephalins are matched with the delta receptor and also act at mu.",
+    "They are not one of the opioid peptides; kappa is matched with dynorphins.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-assess-1",
+   "sec": "assess",
+   "kind": "choice",
+   "stem": "A patient in alcohol withdrawal scores 15 on the CIWA-Ar. Which ASAM 2020 band is this?",
+   "options": [
+    "Mild",
+    "Severe",
+    "Moderate",
+    "Very mild"
+   ],
+   "answer": 2,
+   "why": "Moderate withdrawal is 10 to 18.",
+   "whyNot": [
+    "Mild is a CIWA-Ar score below 10.",
+    "Severe is a CIWA-Ar score of 19 or more.",
+    "",
+    "The bands given start with mild, which covers every score below 10."
+   ]
+  },
+  {
+   "id": "su-c-assess-2",
+   "sec": "assess",
+   "kind": "choice",
+   "stem": "A patient in opioid withdrawal scores 28 on the COWS. How severe is this?",
+   "options": [
+    "Moderate grade",
+    "Moderately severe",
+    "Severe grade",
+    "Mild grade"
+   ],
+   "answer": 1,
+   "why": "A COWS score of 25 to 36 is moderately severe.",
+   "whyNot": [
+    "Moderate is a COWS score of 13 to 24.",
+    "",
+    "Severe is a COWS score over 36.",
+    "Mild is a COWS score of 5 to 12."
+   ]
+  },
+  {
+   "id": "su-c-assess-3",
+   "sec": "assess",
+   "kind": "recall",
+   "q": "Which opioids does a basic urine opiate screen find, and which must you order by name?",
+   "a": "It finds **morphine and codeine**. Order **methadone, buprenorphine, oxycodone and fentanyl** by name."
+  },
+  {
+   "id": "su-c-assess-4",
+   "sec": "assess",
+   "kind": "recall",
+   "q": "For about how long after stopping drinking can PEth (phosphatidylethanol) be found in blood?",
+   "a": "About **2 weeks**, and **3 to 4 weeks** after weeks of daily drinking"
+  },
+  {
+   "id": "su-c-assess-5",
+   "sec": "assess",
+   "kind": "choice",
+   "stem": "A drowsy patient has tiny pupils and slow breathing. The urine opiate screen is negative. What is the right step?",
+   "options": [
+    "Treat the breathing now",
+    "Rule out an opioid cause",
+    "Wait for a reference lab",
+    "Repeat the urine screen"
+   ],
+   "answer": 0,
+   "why": "A negative opiate screen means nothing in this picture: treat the breathing, not the test.",
+   "whyNot": [
+    "",
+    "The basic screen can miss methadone, buprenorphine, oxycodone and fentanyl.",
+    "A reference laboratory confirms unexpected results, but breathing cannot wait for it.",
+    "A repeat of the same narrow screen can miss the same drugs and delays care."
+   ]
+  },
+  {
+   "id": "su-c-stages-1",
+   "sec": "stages",
+   "kind": "recall",
+   "q": "Name the five steps of the stages of change model. How does it treat relapse?",
+   "a": "**Precontemplation, contemplation, preparing, acting, maintaining**. Relapse is **part of the process**, not failure."
+  },
+  {
+   "id": "su-c-stages-2",
+   "sec": "stages",
+   "kind": "choice",
+   "stem": "A smoker says she is not yet ready to quit. What does the American tobacco guideline of 2020 advise?",
+   "options": [
+    "Wait until a quit date is set",
+    "Give advice but no medicine",
+    "Require counselling first",
+    "Start varenicline anyway"
+   ],
+   "answer": 3,
+   "why": "The 2020 guideline advises starting varenicline even in people who are not yet ready to quit.",
+   "whyNot": [
+    "Medicine does not have to wait for readiness under this guideline.",
+    "The guideline advises a medicine even before the person is ready.",
+    "Counselling should not be a gate to medicine; the guideline does not ask for it first.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-stages-3",
+   "sec": "stages",
+   "kind": "choice",
+   "stem": "Contingency management, with rewards for negative tests, carries a strong 2024 recommendation above all for which problem?",
+   "options": [
+    "Risky alcohol drinking",
+    "Tobacco use disorder",
+    "Stimulant use disorder",
+    "Sedative use disorder"
+   ],
+   "answer": 2,
+   "why": "It was strongly recommended in 2024 for stimulant use disorder.",
+   "whyNot": [
+    "For risky drinkers in ordinary clinics, brief intervention is recommended.",
+    "The tobacco advice described is about medicines, such as varenicline.",
+    "",
+    "No recommendation on sedatives is part of this evidence on rewards."
+   ]
+  },
+  {
+   "id": "su-c-stages-4",
+   "sec": "stages",
+   "kind": "choice",
+   "stem": "In motivational interviewing, which clinician manner goes with MORE drinking?",
+   "options": [
+    "Confrontation",
+    "Showing empathy",
+    "Open listening",
+    "Asking for views"
+   ],
+   "answer": 0,
+   "why": "Empathy goes with less drinking, confrontation with more.",
+   "whyNot": [
+    "",
+    "Empathy goes with less drinking.",
+    "Listening at length is advised after asking what the person likes and dislikes about use.",
+    "Asking what the person likes and does not like about use is the advised approach."
+   ]
+  },
+  {
+   "id": "su-c-stages-5",
+   "sec": "stages",
+   "kind": "choice",
+   "stem": "A man starting an opioid medicine declines counselling. What does the guide advise?",
+   "options": [
+    "Delay until he agrees to attend",
+    "Give the medicine without it",
+    "Stop after a short trial period",
+    "Offer rewards for tests instead"
+   ],
+   "answer": 1,
+   "why": "Offer counselling, but do not hold back the medicine if the person declines or none is available.",
+   "whyNot": [
+    "Medicine should not be held back when counselling is declined.",
+    "",
+    "No trial period tied to counselling is advised.",
+    "Rewards can be added for stimulant use, but they do not replace the opioid medicine."
+   ]
+  },
+  {
+   "id": "su-c-alcohol-how-1",
+   "sec": "alcohol-how",
+   "kind": "choice",
+   "stem": "Which enzyme does disulfiram block?",
+   "options": [
+    "Alcohol dehydrogenase",
+    "Monoamine oxidase",
+    "Aldehyde dehydrogenase",
+    "Glutamate decarboxylase"
+   ],
+   "answer": 2,
+   "why": "Aldehyde dehydrogenase turns acetaldehyde into acetate; blocking it lets acetaldehyde build up.",
+   "whyNot": [
+    "Alcohol dehydrogenase does step 1, turning alcohol into acetaldehyde.",
+    "Monoamine oxidase is not one of the two steps that clear alcohol.",
+    "",
+    "It is not part of alcohol clearance, which uses the two dehydrogenases."
+   ]
+  },
+  {
+   "id": "su-c-alcohol-how-2",
+   "sec": "alcohol-how",
+   "kind": "recall",
+   "q": "In the usual model, why does stopping heavy daily drinking cause tremor, seizures and delirium?",
+   "a": "The brain has **pushed back** against more GABA calm and less NMDA glutamate excitement. Without alcohol, **only the push remains**."
+  },
+  {
+   "id": "su-c-alcohol-how-3",
+   "sec": "alcohol-how",
+   "kind": "choice",
+   "stem": "A patient flushes when he drinks because he carries a slow ALDH2 variant. Which risk should you tell him about?",
+   "options": [
+    "Wernicke encephalopathy",
+    "Respiratory depression",
+    "Precipitated withdrawal",
+    "Oesophageal cancer"
+   ],
+   "answer": 3,
+   "why": "Drinking with this variant raises the risk of oesophageal cancer several-fold.",
+   "whyNot": [
+    "The flush reflects acetaldehyde build-up, not a lack of thiamine.",
+    "Slowed breathing is linked with opioid action at the mu receptor.",
+    "Precipitated withdrawal is linked with buprenorphine given while an opioid is on the receptor.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-alcohol-how-4",
+   "sec": "alcohol-how",
+   "kind": "recall",
+   "q": "About how much alcohol does an average adult liver clear in an hour?",
+   "a": "About **7 g**, roughly half a US standard drink; people differ **three- to four-fold**"
+  },
+  {
+   "id": "su-c-alcohol-how-5",
+   "sec": "alcohol-how",
+   "kind": "choice",
+   "stem": "What do the UK Chief Medical Officers advise on weekly drinking?",
+   "options": [
+    "Up to 14 units for women, 21 for men",
+    "Up to 14 units, for both sexes",
+    "No level is safe, because of cancer",
+    "Under 15 US drinks a week for men"
+   ],
+   "answer": 1,
+   "why": "It is safest not to pass 14 units a week, men and women alike, spread over 3 days or more.",
+   "whyNot": [
+    "The UK advice is the same for men and women alike.",
+    "",
+    "That is the WHO statement of 2023.",
+    "15 or more a week is the US (NIAAA) mark of heavy drinking for men."
+   ]
+  },
+  {
+   "id": "su-c-alcohol-withdrawal-1",
+   "sec": "alcohol-withdrawal",
+   "kind": "choice",
+   "stem": "After the last drink, when are withdrawal seizures most likely?",
+   "options": [
+    "At about 24 hours",
+    "In the first 4 hours",
+    "At about 72 hours",
+    "After 5 to 7 days"
+   ],
+   "answer": 0,
+   "why": "Seizures fall between 8 and 48 hours, most often at about 24 hours.",
+   "whyNot": [
+    "",
+    "Even the early tremor and sweating are timed from 6 hours.",
+    "48 to 72 hours is when AFP 2021 places the usual start of delirium tremens.",
+    "5 days is the latest start given for delirium tremens."
+   ]
+  },
+  {
+   "id": "su-c-alcohol-withdrawal-2",
+   "sec": "alcohol-withdrawal",
+   "kind": "recall",
+   "q": "When does delirium tremens usually start after the last drink, and how late can it begin?",
+   "a": "Usually from **24 to 48 hours** (ASAM) or **48 to 72 hours** (AFP 2021); it can start as late as **5 days**"
+  },
+  {
+   "id": "su-c-alcohol-withdrawal-3",
+   "sec": "alcohol-withdrawal",
+   "kind": "choice",
+   "stem": "Two days after his last drink an inpatient is confused, agitated and febrile with a fast pulse. What should you do?",
+   "options": [
+    "Reassess him in the morning",
+    "Score him again in 4 hours",
+    "Get senior help at once",
+    "Put it down to poor sleep"
+   ],
+   "answer": 2,
+   "why": "Delirium in withdrawal is an emergency: call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "Delirium in withdrawal is an emergency and must not wait.",
+    "A delirious person may not be able to answer, and the emergency cannot wait for a score.",
+    "",
+    "Poor sleep is an early symptom; confusion and fever point to delirium tremens."
+   ]
+  },
+  {
+   "id": "su-c-alcohol-withdrawal-4",
+   "sec": "alcohol-withdrawal",
+   "kind": "choice",
+   "stem": "Which is the most useful question for spotting a risk of severe alcohol withdrawal?",
+   "options": [
+    "What is your favourite drink?",
+    "Did you sleep well last week?",
+    "Do you flush when you drink?",
+    "Past fits or delirium tremens?"
+   ],
+   "answer": 3,
+   "why": "Past delirium tremens or withdrawal seizures is the most useful question.",
+   "whyNot": [
+    "The kind of drink is not among the risk factors; past severe withdrawal is.",
+    "Poor sleep is a withdrawal symptom, not the key predictor of severe forms.",
+    "Flushing points to a slow ALDH2 variant and a higher cancer risk.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-alcohol-withdrawal-5",
+   "sec": "alcohol-withdrawal",
+   "kind": "choice",
+   "stem": "Under NICE, which finding on its own makes a bed worth considering for a planned alcohol withdrawal?",
+   "options": [
+    "SADQ score of about 20",
+    "SADQ score over 30",
+    "10 units of drink a day",
+    "18 units a day, no illness"
+   ],
+   "answer": 1,
+   "why": "Any one of these applies: over 30 units a day, SADQ over 30, past seizures or delirium tremens in assisted withdrawal, or benzodiazepines to withdraw too.",
+   "whyNot": [
+    "The SADQ mark NICE uses is a score over 30.",
+    "",
+    "The daily amount that counts on its own is more than 30 units.",
+    "15 to 20 units a day counts when there is significant illness, learning disability or cognitive impairment."
+   ]
+  }
+ ]
+}

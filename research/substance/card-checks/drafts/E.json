@@ -1,0 +1,624 @@
+{
+ "cls": "substance",
+ "cards": [
+  {
+   "id": "su-c-resp-1",
+   "sec": "resp",
+   "kind": "recall",
+   "q": "Why does methadone fool people into stacking one dose on the next?",
+   "a": "Relief wears off after **4 to 8 hours** while the **drug stays for days**, so a patient who takes more for pain or craving stacks doses."
+  },
+  {
+   "id": "su-c-resp-2",
+   "sec": "resp",
+   "kind": "recall",
+   "q": "A patient cannot be roused and is breathing slowly. What are the first actions, and what must follow naloxone?",
+   "a": "**Open the airway, ventilate, give naloxone** (CPR if no pulse or no normal breathing), and call for senior help. Naloxone can wear off before the opioid: **keep watching** and be ready to repeat."
+  },
+  {
+   "id": "su-c-resp-3",
+   "sec": "resp",
+   "kind": "choice",
+   "stem": "A patient on methadone maintenance is also taking a benzodiazepine. What did the FDA advise in September 2017?",
+   "options": [
+    "Withhold methadone until the sedative is stopped",
+    "Do not withhold methadone, but manage the risk",
+    "Stop the benzodiazepine abruptly before methadone",
+    "Continue both as before, as the pair is low risk"
+   ],
+   "answer": 1,
+   "why": "The FDA advised that methadone and buprenorphine should not be withheld from people on benzodiazepines or other sedatives. The pair can still kill: explain the risk, review and slowly taper the sedative if possible, see the patient more often and give naloxone.",
+   "whyNot": [
+    "The FDA advised against withholding it, because untreated opioid use disorder can do more harm.",
+    "",
+    "The guide advises checking the need for the sedative and tapering it slowly if possible, not stopping abruptly.",
+    "The two together can kill, and the labels say so; the risk has to be explained and managed."
+   ]
+  },
+  {
+   "id": "su-c-resp-4",
+   "sec": "resp",
+   "kind": "choice",
+   "stem": "You suspect that a patient is oversedated on an opioid and is dozing. What should you do before waking him?",
+   "options": [
+    "Ask his pain score",
+    "Talk to him first",
+    "Count his breaths",
+    "Let him sleep it off"
+   ],
+   "answer": 2,
+   "why": "Sleepiness comes before silence. Count the breaths before waking him, because talking to him makes them look better than they are.",
+   "whyNot": [
+    "A pain score needs him awake, and talking to him makes his breathing look better than it is.",
+    "Talking to him makes him look better than he is, so the count comes before it.",
+    "",
+    "Falling asleep mid-sentence is already a danger sign, so leaving him unassessed is unsafe."
+   ]
+  },
+  {
+   "id": "su-c-resp-5",
+   "sec": "resp",
+   "kind": "choice",
+   "stem": "With a fentanyl patch, which period and circumstance carry particular risk of slow breathing?",
+   "options": [
+    "First 4 to 8 hours, and after any meal",
+    "First 2 weeks, and any cold exposure",
+    "After a month, once tolerance has built",
+    "First 72 hours, and any heat or fever"
+   ],
+   "answer": 3,
+   "why": "For a fentanyl patch the risk is highest in the first 72 hours, and with any heat or fever.",
+   "whyNot": [
+    "Four to 8 hours is how long pain relief from methadone lasts, while that drug stays for days.",
+    "Two weeks is the window in which a newborn exposed to methadone can begin to withdraw.",
+    "The dangerous times are the first days and after every increase, not after a month of steady use.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-qt-1",
+   "sec": "qt",
+   "kind": "recall",
+   "q": "An ECG for a patient starting methadone is hard to obtain. What does the guide advise?",
+   "a": "**Never let a missing ECG become a refusal.** Ask everyone about **fainting, heart disease and family history**, since many people with torsade had a normal QTc before."
+  },
+  {
+   "id": "su-c-qt-2",
+   "sec": "qt",
+   "kind": "recall",
+   "q": "A patient on methadone reports fainting or palpitations. What is needed, and when?",
+   "a": "**ECG and electrolytes today, with cardiac monitoring**; call for senior help and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "su-c-qt-3",
+   "sec": "qt",
+   "kind": "choice",
+   "stem": "Under the American Pain Society 2014 guidance, what should be done if the QTc before methadone is over 500 ms?",
+   "options": [
+    "Do not start methadone",
+    "Start at half the dose",
+    "Start and repeat ECG",
+    "Start if asymptomatic"
+   ],
+   "answer": 0,
+   "why": "American Pain Society 2014: over 500 ms, do not start. If 500 ms or more during treatment, change or lower at once.",
+   "whyNot": [
+    "",
+    "A lower dose or another opioid is what it suggests to consider at 450 to under 500 ms during treatment.",
+    "Repeating the ECG after correcting causes belongs to the 450 to under 500 ms band.",
+    "The guidance gives no such exception for a QTc over 500 ms before starting."
+   ]
+  },
+  {
+   "id": "su-c-qt-4",
+   "sec": "qt",
+   "kind": "choice",
+   "stem": "Which opioid treatment has only a small effect on the QT interval and is an option when QT is a problem?",
+   "options": [
+    "Lofexidine",
+    "Methadone",
+    "Buprenorphine",
+    "Ondansetron"
+   ],
+   "answer": 2,
+   "why": "Buprenorphine has a small effect, 15 ms or less in studies.",
+   "whyNot": [
+    "Lofexidine prolongs the QT and has rare torsade; it is to be avoided in congenital long QT.",
+    "Methadone blocks a cardiac potassium channel and can lengthen the QT, ending in torsade.",
+    "",
+    "Ondansetron, used for the nausea of withdrawal, is itself on the list of QT drugs, and it is not an opioid treatment."
+   ]
+  },
+  {
+   "id": "su-c-qt-5",
+   "sec": "qt",
+   "kind": "choice",
+   "stem": "Which statement about methadone dose and QT risk matches the guide?",
+   "options": [
+    "Cases do not arise below 200 mg a day",
+    "Cases cluster past 200 mg, but occur lower",
+    "Risk is unrelated to the methadone dose",
+    "Risk starts at 120 mg, not lower down"
+   ],
+   "answer": 1,
+   "why": "Labelled cases were mostly above 200 mg a day, but other studies found long intervals at far lower doses.",
+   "whyNot": [
+    "Labelled cases were mostly above 200 mg a day, but other studies found long intervals at far lower doses.",
+    "",
+    "Labelled cases were mostly above 200 mg a day, and several schedules add ECGs at higher doses.",
+    "120 mg a day is the level above which ASAM says to consider an ECG, not a floor for risk."
+   ]
+  },
+  {
+   "id": "su-c-liver-1",
+   "sec": "liver",
+   "kind": "recall",
+   "q": "What does the liver advice for disulfiram say, and when are liver tests done?",
+   "a": "It **can cause liver failure by itself** and is not advised at any stage of alcohol-related liver disease. Test **at the start, again after 10 to 14 days**, then as follow-up."
+  },
+  {
+   "id": "su-c-liver-2",
+   "sec": "liver",
+   "kind": "recall",
+   "q": "Is hepatitis C a reason to withhold treatment for opioid use disorder?",
+   "a": "**No.** Test liver enzymes and for hepatitis B, hepatitis C and HIV at the start. Opioid agonist treatment goes with **about half the risk** of catching hepatitis C."
+  },
+  {
+   "id": "su-c-liver-3",
+   "sec": "liver",
+   "kind": "choice",
+   "stem": "Which drug for alcohol use disorder needs no dose change in mild or moderate liver disease because the liver does not handle it?",
+   "options": [
+    "Naltrexone",
+    "Disulfiram",
+    "Baclofen",
+    "Acamprosate"
+   ],
+   "answer": 3,
+   "why": "Acamprosate never touches the liver; check the kidneys instead.",
+   "whyNot": [
+    "Naltrexone tablet exposure rises about 5-fold in compensated and 10-fold in decompensated cirrhosis.",
+    "Disulfiram can itself cause liver failure and is not advised in alcohol-related liver disease.",
+    "Baclofen (off-label) is recommended by the ACG in compensated disease, but that is not the reason given for no change.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-liver-4",
+   "sec": "liver",
+   "kind": "choice",
+   "stem": "What is the position on naltrexone in cirrhosis in American liver guidance (ACG 2023)?",
+   "options": [
+    "Accept if compensated, avoid if decompensated",
+    "Avoid if compensated, accept if decompensated",
+    "Accept at either stage, with no monitoring",
+    "Avoid at either stage because of the old box"
+   ],
+   "answer": 0,
+   "why": "It is accepted with monitoring in compensated cirrhosis and avoided in decompensated cirrhosis or liver failure.",
+   "whyNot": [
+    "",
+    "This reverses it: exposure rises far more in decompensated cirrhosis, where it should be avoided.",
+    "Even in compensated cirrhosis it is accepted only with monitoring.",
+    "The US boxed warning was removed in 2013, and compensated cirrhosis is accepted with monitoring."
+   ]
+  },
+  {
+   "id": "su-c-liver-5",
+   "sec": "liver",
+   "kind": "choice",
+   "stem": "Why is buprenorphine with naloxone avoided in severe liver disease?",
+   "options": [
+    "Buprenorphine stops working",
+    "Naloxone damages liver cells",
+    "Naloxone levels rise far more",
+    "It causes hepatic QT block"
+   ],
+   "answer": 2,
+   "why": "In severe disease naloxone rises far more than buprenorphine. In moderate disease it is not for starting treatment.",
+   "whyNot": [
+    "The concern is unequal rise in levels, not loss of effect.",
+    "The guide gives a change in exposure as the reason, not direct liver damage by naloxone.",
+    "",
+    "QT effects of buprenorphine are small and are not the liver concern."
+   ]
+  },
+  {
+   "id": "su-c-precipitated-1",
+   "sec": "precipitated",
+   "kind": "recall",
+   "q": "How does the time course of precipitated withdrawal differ from that of ordinary withdrawal?",
+   "a": "Ordinary withdrawal **climbs over hours**; precipitated withdrawal falls on the patient **within minutes to a couple of hours**."
+  },
+  {
+   "id": "su-c-precipitated-2",
+   "sec": "precipitated",
+   "kind": "recall",
+   "q": "Name the drug exposures to check for before giving naltrexone, and the checks that help prevent precipitated withdrawal.",
+   "a": "History, a urine test that **includes fentanyl, methadone and buprenorphine by name**, and **enough opioid-free days**. A naloxone challenge can help but is not perfect and is not used in pregnancy."
+  },
+  {
+   "id": "su-c-precipitated-3",
+   "sec": "precipitated",
+   "kind": "choice",
+   "stem": "A patient develops severe withdrawal after a first buprenorphine dose. What does ASAM (2023) give as the usual first step?",
+   "options": [
+    "Give a dose of naloxone",
+    "Give more buprenorphine",
+    "Give a naltrexone tablet",
+    "Wait and review next day"
+   ],
+   "answer": 1,
+   "why": "ASAM (2023): more buprenorphine is the usual first step, with an alpha-2 agonist and drugs for symptoms. Severe cases need senior help.",
+   "whyNot": [
+    "Naloxone is an antagonist and is itself one of the ways to cause precipitated withdrawal.",
+    "",
+    "Naltrexone in a dependent person causes precipitated withdrawal, and its block cannot be taken back.",
+    "Precipitated withdrawal can last days, and severe cases need emergency care now with senior help."
+   ]
+  },
+  {
+   "id": "su-c-precipitated-4",
+   "sec": "precipitated",
+   "kind": "choice",
+   "stem": "A man on a naltrexone block is in severe withdrawal. Why must large amounts of opioid not be used to overcome it?",
+   "options": [
+    "Opioids would deepen the withdrawal",
+    "Naltrexone turns opioids into toxins",
+    "The liver would fail within minutes",
+    "Breathing stops as the block fades"
+   ],
+   "answer": 3,
+   "why": "When the block fades, the large opioid dose takes effect and breathing can stop. This is emergency care: treat symptoms and get senior help.",
+   "whyNot": [
+    "It is antagonists that push opioids off the receptor and cause the withdrawal.",
+    "Naltrexone blocks the receptor; it does not convert opioids into toxins.",
+    "The high-dose liver effect concerns naltrexone itself, not the combination.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-precipitated-5",
+   "sec": "precipitated",
+   "kind": "choice",
+   "stem": "What rise on COWS after buprenorphine does ASAM (2023) use to define precipitated withdrawal?",
+   "options": [
+    "More than 5 points",
+    "More than 2 points",
+    "More than 12 points",
+    "More than 20 points"
+   ],
+   "answer": 0,
+   "why": "ASAM (2023) defines it as a rise of more than 5 points on COWS.",
+   "whyNot": [
+    "",
+    "ASAM (2023) sets the threshold higher than this.",
+    "The stated threshold is a smaller rise than this.",
+    "The stated threshold is far smaller than this."
+   ]
+  },
+  {
+   "id": "su-c-serotonin-1",
+   "sec": "serotonin",
+   "kind": "recall",
+   "q": "A patient on paroxetine gets little pain relief from tramadol. Why, and what is the danger?",
+   "a": "**CYP2D6 is blocked**, so little M1 (the painkilling product) is made and more serotonergic parent drug remains; taking more tablets moves the patient **closer to a seizure** and serotonin syndrome."
+  },
+  {
+   "id": "su-c-serotonin-2",
+   "sec": "serotonin",
+   "kind": "recall",
+   "q": "What are the three problems tramadol combines in one tablet?",
+   "a": "It is an **opioid**, it **slows serotonin and noradrenaline reuptake**, and it **lowers the seizure threshold**."
+  },
+  {
+   "id": "su-c-serotonin-3",
+   "sec": "serotonin",
+   "kind": "choice",
+   "stem": "Which feature helps to tell serotonin syndrome from opioid withdrawal?",
+   "options": [
+    "Sweating",
+    "Agitation",
+    "Clonus",
+    "Tremor"
+   ],
+   "answer": 2,
+   "why": "Opioid withdrawal can look a little like serotonin syndrome, but it has no clonus.",
+   "whyNot": [
+    "Sweating occurs in serotonin syndrome and in withdrawal.",
+    "Agitation occurs in serotonin syndrome and in withdrawal.",
+    "",
+    "Tremor is listed for serotonin syndrome, and withdrawal can look a little like it; clonus is the separator given."
+   ]
+  },
+  {
+   "id": "su-c-serotonin-4",
+   "sec": "serotonin",
+   "kind": "choice",
+   "stem": "A patient on a tricyclic and an opioid develops jerking, stiff legs, sweating and fever. What is the first move?",
+   "options": [
+    "Give more of the opioid and reassess later",
+    "Stop the drugs and call for senior help",
+    "Treat it as withdrawal and add tramadol",
+    "Add methylene blue and watch overnight"
+   ],
+   "answer": 1,
+   "why": "Think serotonin syndrome: stop the drugs, call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "More of a serotonergic opioid can worsen the toxicity, and this needs action now.",
+    "",
+    "Tramadol is strongly serotonergic and lowers the seizure threshold.",
+    "Intravenous methylene blue is an MAOI and would add to the serotonin load."
+   ]
+  },
+  {
+   "id": "su-c-serotonin-5",
+   "sec": "serotonin",
+   "kind": "choice",
+   "stem": "Under the US labels, which opioid is contraindicated with an MAOI, including within 14 days of one?",
+   "options": [
+    "Morphine",
+    "Fentanyl",
+    "Methadone",
+    "Buprenorphine"
+   ],
+   "answer": 0,
+   "why": "Morphine and tramadol are contraindicated with MAOIs, also within 14 days.",
+   "whyNot": [
+    "",
+    "Fentanyl is labelled not recommended with an MAOI, also within 14 days.",
+    "Methadone is labelled avoid with an MAOI, also within 14 days of stopping one.",
+    "Buprenorphine is labelled not recommended with an MAOI, also within 14 days."
+   ]
+  },
+  {
+   "id": "su-c-pregnancy-1",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "What is the guidance on opioid withdrawal in pregnancy, and why?",
+   "a": "**Do not withdraw**: methadone or buprenorphine is standard (ACOG, ASAM, WHO). After withdrawal, relapse was seen in **59% to more than 90%**."
+  },
+  {
+   "id": "su-c-pregnancy-2",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "When does withdrawal usually appear in a newborn exposed to methadone or buprenorphine, and what is the exception for methadone?",
+   "a": "Usually **within 3 days**, but with methadone at any time in the **first 2 weeks**. It is expected and treatable."
+  },
+  {
+   "id": "su-c-pregnancy-3",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "In the MOTHER trial, which outcome favoured buprenorphine over methadone for the babies of completers?",
+   "options": [
+    "Fewer babies needing any treatment",
+    "Fewer mothers leaving the trial",
+    "Less morphine and a shorter stay",
+    "No withdrawal in any of the babies"
+   ],
+   "answer": 2,
+   "why": "Buprenorphine-exposed babies needed less morphine (1.1 mg against 10.4 mg) and stayed fewer days (10 against 17.5).",
+   "whyNot": [
+    "The share needing any treatment did not differ significantly (57% and 47%).",
+    "More mothers left the buprenorphine arm (33%) than the methadone arm (18%).",
+    "",
+    "Withdrawal still occurred and was treated with morphine in both arms."
+   ]
+  },
+  {
+   "id": "su-c-pregnancy-4",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "A pregnant woman is stable on methadone. What does the guide advise?",
+   "options": [
+    "Change to buprenorphine",
+    "Taper off before birth",
+    "Change to naltrexone",
+    "Stay on methadone"
+   ],
+   "answer": 3,
+   "why": "If already stable, stay on it. The level falls late in pregnancy, so higher or split doses are often needed.",
+   "whyNot": [
+    "WHO warns against changing over a woman who is already stable.",
+    "Withdrawal in pregnancy is not advised, as relapse is very common.",
+    "WHO discourages naltrexone for opioid use disorder in pregnancy.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-pregnancy-5",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "For smoking in pregnancy, after counselling, what does NICE say?",
+   "options": [
+    "Offer varenicline ahead of nicotine replacement",
+    "Consider nicotine replacement, not varenicline",
+    "Offer bupropion if nicotine replacement fails",
+    "Avoid any medicine, nicotine included"
+   ],
+   "answer": 1,
+   "why": "NICE: consider nicotine replacement; do not offer varenicline, bupropion or cytisinicline.",
+   "whyNot": [
+    "NICE says not to offer varenicline, bupropion or cytisinicline in pregnancy.",
+    "",
+    "NICE says not to offer bupropion; it is the CDC that finds the evidence insufficient.",
+    "NICE says to consider nicotine replacement."
+   ]
+  },
+  {
+   "id": "su-c-special-1",
+   "sec": "special",
+   "kind": "recall",
+   "q": "As a rule of thumb, which substance-use drugs are decided mainly by the kidneys and which by the liver?",
+   "a": "**Kidney:** acamprosate, morphine, varenicline, lofexidine. **Liver:** naltrexone, disulfiram, the buprenorphines."
+  },
+  {
+   "id": "su-c-special-2",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Which drug is contraindicated in severe kidney impairment?",
+   "options": [
+    "Naltrexone",
+    "Disulfiram",
+    "Acamprosate",
+    "Methadone"
+   ],
+   "answer": 2,
+   "why": "Acamprosate is contraindicated at CrCl 30 or below, with a lower dose at 30 to 50.",
+   "whyNot": [
+    "Naltrexone tablets carry a caution in kidney impairment, with no dose given.",
+    "Disulfiram carries a caution (nephritis), with no dose given.",
+    "",
+    "Methadone is started lower and titrated slowly, not contraindicated."
+   ]
+  },
+  {
+   "id": "su-c-young-old-1",
+   "sec": "young-old",
+   "kind": "recall",
+   "q": "An older patient develops new confusion on day 3 of an admission. What must you think of, and what must not be missed?",
+   "a": "**Alcohol withdrawal delirium and Wernicke encephalopathy**, an emergency until proved otherwise: call for senior help, and **thiamine** must not be missed. Ask the family about alcohol in private."
+  },
+  {
+   "id": "su-c-young-old-2",
+   "sec": "young-old",
+   "kind": "recall",
+   "q": "Do the Beers Criteria cautions about opioids mean stopping maintenance treatment for opioid use disorder in an older adult?",
+   "a": "**No.** They are about **opioids for pain** (avoid with falls or fractures, except severe acute pain, and with delirium); they are not a reason to stop maintenance without review."
+  },
+  {
+   "id": "su-c-young-old-3",
+   "sec": "young-old",
+   "kind": "choice",
+   "stem": "Under the US approval, from what age is methadone approved for opioid use disorder?",
+   "options": [
+    "From 12 years",
+    "From 16 years",
+    "From 21 years",
+    "From 18 years"
+   ],
+   "answer": 3,
+   "why": "US approval is from 18; under 18 it may still be considered in an opioid treatment programme with legally required consent.",
+   "whyNot": [
+    "Twelve years is the age from which NICE says to consider nicotine replacement.",
+    "ASAM notes that sublingual buprenorphine is approved in the US from 16 years.",
+    "US approval of methadone begins earlier than this.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-young-old-4",
+   "sec": "young-old",
+   "kind": "choice",
+   "stem": "What did the American Academy of Pediatrics say in 2016 about adolescents with opioid use disorder?",
+   "options": [
+    "Offer them medicine, naming buprenorphine",
+    "Offer counselling alone until they are 18",
+    "Offer methadone first, ahead of other drugs",
+    "Offer naltrexone, as it is approved for them"
+   ],
+   "answer": 0,
+   "why": "The Academy said adolescents should be offered medicine too, naming buprenorphine; ASAM agrees the full range should be considered.",
+   "whyNot": [
+    "",
+    "The Academy supported offering medicine to adolescents.",
+    "The drug it named was buprenorphine.",
+    "Naltrexone is labelled as not established under 18."
+   ]
+  },
+  {
+   "id": "su-c-young-old-5",
+   "sec": "young-old",
+   "kind": "choice",
+   "stem": "Which medicine is NOT recommended by its label for smokers aged 16 and under, having shown no benefit in them?",
+   "options": [
+    "Nicotine gum",
+    "Varenicline",
+    "Buprenorphine",
+    "Methadone"
+   ],
+   "answer": 1,
+   "why": "Varenicline did not help smokers of 16 and under, although a 2025 trial in people aged 16 to 25 who vaped was positive.",
+   "whyNot": [
+    "Nicotine replacement is for under-18s on medical advice (US), and NICE says to consider it from 12.",
+    "",
+    "Buprenorphine is a treatment for opioid use disorder, not a smoking medicine.",
+    "Methadone is a treatment for opioid use disorder, not a smoking medicine."
+   ]
+  },
+  {
+   "id": "su-c-comorbid-1",
+   "sec": "comorbid",
+   "kind": "recall",
+   "q": "What does NICE say about access to care for people with psychosis and substance misuse?",
+   "a": "Nobody should be shut out of **mental health care** because of substance use, or out of **addiction care** because of psychosis, and nobody discharged from a ward **only for using**."
+  },
+  {
+   "id": "su-c-comorbid-2",
+   "sec": "comorbid",
+   "kind": "recall",
+   "q": "First-episode psychosis with drugs in the urine: what should you avoid on day 1?",
+   "a": "**Deciding which came first.** Keep both questions open and see him again when he has been without the drug."
+  },
+  {
+   "id": "su-c-comorbid-3",
+   "sec": "comorbid",
+   "kind": "choice",
+   "stem": "Under the NICE alcohol guideline, when should mood be reassessed in someone with depression and a drinking problem?",
+   "options": [
+    "After 3 to 4 days without alcohol",
+    "After 3 to 4 months without alcohol",
+    "After 3 to 4 weeks without alcohol",
+    "Before any change in the drinking"
+   ],
+   "answer": 2,
+   "why": "Treat the drinking first and reassess after 3 to 4 weeks without alcohol. Ask about suicide risk now and do not wait if it is present.",
+   "whyNot": [
+    "The interval is measured in weeks, not days.",
+    "The guideline asks for reassessment much sooner.",
+    "",
+    "NICE says treat the drinking first, though suicide risk is asked about now."
+   ]
+  },
+  {
+   "id": "su-c-comorbid-4",
+   "sec": "comorbid",
+   "kind": "choice",
+   "stem": "Which statement about antidepressants in alcohol use disorder with real depression matches the guide?",
+   "options": [
+    "They treat the alcohol disorder itself",
+    "They have no effect on mood or use",
+    "They replace treating the drinking",
+    "Small gains in mood and abstinence"
+   ],
+   "answer": 3,
+   "why": "They may help a little: Cochrane found small mood effects (low certainty) and more abstinence during treatment.",
+   "whyNot": [
+    "Antidepressants do not treat alcohol use disorder itself.",
+    "Cochrane found small effects on mood, with low certainty.",
+    "NICE says treat the drinking problem first.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-comorbid-5",
+   "sec": "comorbid",
+   "kind": "choice",
+   "stem": "A patient with alcohol use disorder is already dependent on a benzodiazepine and takes methadone. What is right?",
+   "options": [
+    "Taper slowly and keep the methadone",
+    "Stop both and review in one month",
+    "Stop the benzodiazepine suddenly",
+    "Withhold methadone until it is gone"
+   ],
+   "answer": 0,
+   "why": "Slow taper, not a sudden stop, and no loss of methadone or buprenorphine because of it.",
+   "whyNot": [
+    "",
+    "A sudden stop is unsafe, and methadone must not be withdrawn because of the benzodiazepine.",
+    "A person already dependent needs a slow taper, not a sudden stop.",
+    "The patient must not lose methadone or buprenorphine because of the benzodiazepine."
+   ]
+  }
+ ]
+}

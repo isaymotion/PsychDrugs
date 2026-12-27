@@ -1,0 +1,496 @@
+{
+ "cls": "substance",
+ "cards": [
+  {
+   "id": "su-c-no-drug-1",
+   "sec": "no-drug",
+   "kind": "recall",
+   "q": "What has the best support for cocaine or methamphetamine use disorder, and what is the status of the medicines tried?",
+   "a": "**Contingency management**; the medicines tried are all **off-label**"
+  },
+  {
+   "id": "su-c-no-drug-2",
+   "sec": "no-drug",
+   "kind": "recall",
+   "q": "Kratom or tianeptine toxicity with failing breathing: what does the guide say to do?",
+   "a": "**Give naloxone** (it may work only in part with kratom), **call emergency services or senior help**, keep watching the breathing, and follow the hospital protocol or poison centre"
+  },
+  {
+   "id": "su-c-no-drug-3",
+   "sec": "no-drug",
+   "kind": "choice",
+   "stem": "A man with methamphetamine use disorder asks about bupropion with extended-release naltrexone. Which finding rules out the bupropion part?",
+   "options": [
+    "Use on under 18 days a month",
+    "Past use of cocaine as well",
+    "A history of seizures",
+    "Negative recent urine tests"
+   ],
+   "answer": 2,
+   "why": "The guide says no bupropion with seizures or an eating disorder.",
+   "whyNot": [
+    "Low-frequency use is where bupropion alone is listed as an option.",
+    "The guide names no such bar; bupropion is also a conditional option in cocaine use disorder.",
+    "",
+    "Mostly negative urine tests were the outcome counted in the ADAPT-2 trial, not a bar."
+   ]
+  },
+  {
+   "id": "su-c-no-drug-4",
+   "sec": "no-drug",
+   "kind": "choice",
+   "stem": "What did the 2025 Cochrane review conclude about medicines for cannabis use disorder?",
+   "options": [
+    "No medicine is proven to work",
+    "THC medicines help people to stop",
+    "N-acetylcysteine cuts use clearly",
+    "Gabapentin is the proven choice"
+   ],
+   "answer": 0,
+   "why": "Cochrane 2025 found none proven; the guide puts psychological treatment first.",
+   "whyNot": [
+    "",
+    "THC medicines did not help people to stop.",
+    "N-acetylcysteine made no difference.",
+    "There is too little evidence on gabapentin."
+   ]
+  },
+  {
+   "id": "su-c-no-drug-5",
+   "sec": "no-drug",
+   "kind": "choice",
+   "stem": "According to NICE (January 2025), what may a specialist consider for gambling disorder if CBT is not enough?",
+   "options": [
+    "Bupropion, if there are no seizures",
+    "Topiramate, built up by a specialist",
+    "Long-acting amphetamine, off-label",
+    "Naltrexone, with no opioids alongside"
+   ],
+   "answer": 3,
+   "why": "No medicine is approved; NICE says a specialist may consider naltrexone if CBT is not enough, with no opioids.",
+   "whyNot": [
+    "Bupropion is among the off-label options for stimulant use disorders.",
+    "Topiramate is among the off-label options for cocaine and methamphetamine.",
+    "Long-acting amphetamine is a conditional off-label option for cocaine use disorder.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-harm-reduction-1",
+   "sec": "harm-reduction",
+   "kind": "recall",
+   "q": "A patient says his fentanyl test strip was negative. What can the strip not tell him?",
+   "a": "**How much** fentanyl there is, anything about the **rest of the powder**, or about **other drugs** such as nitazenes or xylazine. A negative strip **does not mean safe**."
+  },
+  {
+   "id": "su-c-harm-reduction-2",
+   "sec": "harm-reduction",
+   "kind": "recall",
+   "q": "Why might an ordinary urine strip and naloxone each fall short with today's illegal supply?",
+   "a": "Strips **miss nitazenes** (strong opioids); naloxone **does not reverse xylazine or medetomidine**, though it is still given"
+  },
+  {
+   "id": "su-c-harm-reduction-3",
+   "sec": "harm-reduction",
+   "kind": "choice",
+   "stem": "A suspected fentanyl overdose may also involve xylazine. What does the guide advise about naloxone?",
+   "options": [
+    "Hold it, since xylazine is not an opioid drug",
+    "Give it, call for help and keep watching breathing",
+    "Give it, then leave once the person responds",
+    "Wait for a urine result before you give it"
+   ],
+   "answer": 1,
+   "why": "Naloxone does not reverse xylazine, but it is still given; call emergency services or senior help, keep watching the breathing and follow the protocol or poison centre.",
+   "whyNot": [
+    "Xylazine is not reversed by naloxone, but the fentanyl with it is an opioid, so naloxone is still given.",
+    "",
+    "Naloxone can wear off first and does not reverse xylazine, so the breathing must still be watched.",
+    "An overdose does not wait for a test, and ordinary strips can miss strong opioids."
+   ]
+  },
+  {
+   "id": "su-c-harm-reduction-4",
+   "sec": "harm-reduction",
+   "kind": "choice",
+   "stem": "Which combination is linked to about 74% less hepatitis C?",
+   "options": [
+    "Test strips plus supervised consumption",
+    "Take-home naloxone plus safety planning",
+    "Vaccination plus testing at the start",
+    "Needle programmes plus agonist treatment"
+   ],
+   "answer": 3,
+   "why": "The figure is for needle and syringe programmes with high coverage together with opioid agonist treatment.",
+   "whyNot": [
+    "Test strips detect fentanyl, and supervised sites were studied mainly for overdoses.",
+    "Take-home naloxone is aimed at preventing overdose deaths.",
+    "Vaccines cover hepatitis A and B, and tests at the start include hepatitis C.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-harm-reduction-5",
+   "sec": "harm-reduction",
+   "kind": "choice",
+   "stem": "What did the 2021 review of supervised consumption sites find?",
+   "options": [
+    "No study found more crime",
+    "Deaths fell at each study site",
+    "Randomised trials proved it",
+    "Nearby overdoses went up"
+   ],
+   "answer": 0,
+   "why": "The two strongest studies linked sites to fewer overdoses nearby, others found no clear change, and none found more crime.",
+   "whyNot": [
+    "",
+    "Some studies found no clear change in overdoses.",
+    "No such proof is given; 16 of the 22 studies came from a single site.",
+    "The two strongest studies linked the sites to fewer overdoses nearby."
+   ]
+  },
+  {
+   "id": "su-c-before-1",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Before the first dose of buprenorphine, what two things about opioid withdrawal and use must you establish?",
+   "a": "**Withdrawal you can see now**, and the **time and type of the last opioid**"
+  },
+  {
+   "id": "su-c-before-2",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Which medicines should you check in anyone who stops smoking?",
+   "a": "**Clozapine, olanzapine, theophylline and warfarin**"
+  },
+  {
+   "id": "su-c-before-3",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "How long should a person be opioid-free before the first dose of naltrexone, after ordinary dependence not involving buprenorphine or methadone?",
+   "options": [
+    "At least 12 to 24 hours",
+    "At least 7 to 10 days",
+    "At least 2 to 3 days",
+    "At least 4 to 6 weeks"
+   ],
+   "answer": 1,
+   "why": "Naltrexone needs at least 7 to 10 days opioid-free, and up to 2 weeks after buprenorphine or methadone.",
+   "whyNot": [
+    "Twelve hours is the US label minimum without alcohol before disulfiram.",
+    "",
+    "Three missed days is when methadone or buprenorphine needs review, not a naltrexone interval.",
+    "The first 4 weeks after stopping are the deadliest; it is not the required interval."
+   ]
+  },
+  {
+   "id": "su-c-before-4",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Which check does the guide list before starting an alpha-2 agonist for opioid withdrawal?",
+   "options": [
+    "Creatinine clearance and drinking",
+    "Blood count and liver function",
+    "Lying and standing blood pressure",
+    "Kidneys, seizures and mood state"
+   ],
+   "answer": 2,
+   "why": "Check pulse and pressure lying and standing, ask about recent heart attack or stroke, and take an ECG for lofexidine if at risk.",
+   "whyNot": [
+    "These are checks before acamprosate.",
+    "These are among the checks before disulfiram.",
+    "",
+    "These are the checks before varenicline."
+   ]
+  },
+  {
+   "id": "su-c-before-5",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Besides being sober and willing, what should a person be able to do before the first dose of disulfiram?",
+   "options": [
+    "Explain the risk back to you",
+    "Name a relative who will dose",
+    "Show visible signs of withdrawal",
+    "Keep the tablets in a locked box"
+   ],
+   "answer": 0,
+   "why": "The guide asks that the person is sober, willing and able to explain the risk back, with no alcohol for at least 12 hours (US label; NICE 24).",
+   "whyNot": [
+    "",
+    "No such requirement is listed for disulfiram.",
+    "Visible withdrawal is what is needed before buprenorphine.",
+    "A locked box at home is listed for methadone and buprenorphine."
+   ]
+  },
+  {
+   "id": "su-c-interactions-1",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "Name the sedatives that add to one another in the guide's first interaction mechanism.",
+   "a": "**Opioids** with **benzodiazepines, alcohol, gabapentinoids** and **alpha-2 agonists**"
+  },
+  {
+   "id": "su-c-interactions-2",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "A patient on tramadol stops long-term paroxetine or fluoxetine. What is the risk, and why?",
+   "a": "**Opioid toxicity**: these CYP2D6 inhibitors were holding down formation of the opioid metabolite **M1**"
+  },
+  {
+   "id": "su-c-interactions-3",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient on the nalmefene tablet for drinking has planned surgery needing opioids. When should nalmefene stop?",
+   "options": [
+    "2 hours before the opioid use",
+    "12 hours before the opioid use",
+    "On the morning of the opioid use",
+    "1 week before the opioid use"
+   ],
+   "answer": 3,
+   "why": "Nalmefene tablets are contraindicated with opioids; stop 1 week before planned opioid use.",
+   "whyNot": [
+    "Two hours is the window in which lofexidine may make oral naltrexone work less well.",
+    "Twelve hours is the US label minimum without alcohol before disulfiram.",
+    "The block is not gone in time; the guide asks for 1 week.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-interactions-4",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "Which of these opioids does the guide name as the main serotonin risk?",
+   "options": [
+    "Morphine",
+    "Methadone",
+    "Tramadol",
+    "Fentanyl"
+   ],
+   "answer": 2,
+   "why": "Serotonin: tramadol above all, then methadone and fentanyl.",
+   "whyNot": [
+    "Morphine's listed concerns include MAOIs and P-gp inhibitors; it is not named as the main serotonin risk.",
+    "Methadone carries serotonin risk, but comes after tramadol.",
+    "",
+    "Fentanyl carries serotonin risk, but comes after tramadol."
+   ]
+  },
+  {
+   "id": "su-c-interactions-5",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "Which problem should you monitor for when clonidine is given with a beta-blocker, digoxin, diltiazem or verapamil?",
+   "options": [
+    "QT prolongation on ECG",
+    "Bradycardia and AV block",
+    "Serotonin syndrome signs",
+    "Raised phenytoin levels"
+   ],
+   "answer": 1,
+   "why": "These pairs can cause bradycardia and AV block, so heart rate is monitored.",
+   "whyNot": [
+    "QT effects add up with methadone and drugs such as lofexidine, citalopram or haloperidol.",
+    "",
+    "Serotonin syndrome is the concern with opioids such as tramadol and serotonergic drugs.",
+    "Raised phenytoin levels are the concern with disulfiram."
+   ]
+  },
+  {
+   "id": "su-c-stopping-1",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "Under UK 2017 guidance, what happens after 3 missed days of methadone in a row, and after 5?",
+   "a": "**3 days:** the prescriber reviews before the next dose, because tolerance may have fallen. **5 days:** reassess and restart as a **new induction**. Local protocols differ."
+  },
+  {
+   "id": "su-c-stopping-2",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "There is no withdrawal from naltrexone itself. What is the danger when it stops, and what must be true before restarting?",
+   "a": "Opioid tolerance is **low or lost**, so warn about **overdose**; the person must be **opioid-free again** before restarting"
+  },
+  {
+   "id": "su-c-stopping-3",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "A patient on buprenorphine missed 4 days and used other opioids meanwhile. What does the guide advise?",
+   "options": [
+    "Look for withdrawal and restart as at induction",
+    "Give the usual full dose at once and review later",
+    "End treatment, since he has used other opioids",
+    "Give double the dose to cover the missed days"
+   ],
+   "answer": 0,
+   "why": "After 3 or more missed days he is reviewed first; if other opioids were used, a full dose can precipitate withdrawal.",
+   "whyNot": [
+    "",
+    "A full dose after other opioids can precipitate withdrawal.",
+    "Relapse is a reason to strengthen treatment, not to end it.",
+    "A larger dose adds to the risk of precipitated withdrawal."
+   ]
+  },
+  {
+   "id": "su-c-stopping-4",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "What pace does the US label give for a planned methadone taper?",
+   "options": [
+    "About 25% at a time, 3 to 4 days apart",
+    "Over 2 to 4 days, then stop altogether",
+    "Under 10% at a time, 10 to 14 days apart",
+    "No taper is needed, so stop it outright"
+   ],
+   "answer": 2,
+   "why": "The US label gives steps of under 10% at a time, 10 to 14 days apart.",
+   "whyNot": [
+    "This is much faster than the labelled taper.",
+    "A taper over 2 to 4 days is for clonidine and lofexidine.",
+    "",
+    "No taper is given in the labels for acamprosate and varenicline, not for methadone."
+   ]
+  },
+  {
+   "id": "su-c-stopping-5",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "What did a Canadian cohort find about people discharged from treatment against their will?",
+   "options": [
+    "Discharge was shown to cause their harms",
+    "They went on to do better without care",
+    "They were less likely to inject daily",
+    "More of them had recently overdosed"
+   ],
+   "answer": 3,
+   "why": "They were more often homeless, injecting daily and recently overdosed; the study cannot say which came first.",
+   "whyNot": [
+    "The study cannot tell which came first.",
+    "They were more often homeless and injecting daily.",
+    "They were more often injecting daily.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-compare-1",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "Hallucinosis or delirium tremens: which single feature separates them?",
+   "a": "**Hallucinosis:** clear mind. **Delirium tremens:** clouded mind."
+  },
+  {
+   "id": "su-c-compare-2",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "Naloxone or nalmefene: how does their length of action change what you watch for?",
+   "a": "**Naloxone** is short and **can wear off before the opioid**, so keep watching. **Nalmefene** is long, so **withdrawal lasts longer**."
+  },
+  {
+   "id": "su-c-compare-3",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "Which statement correctly separates Sublocade from Brixadi?",
+   "options": [
+    "Brixadi is monthly only",
+    "Sublocade is weekly only",
+    "Sublocade is monthly only",
+    "Brixadi is weekly only"
+   ],
+   "answer": 2,
+   "why": "Sublocade is monthly only; Brixadi comes weekly or monthly.",
+   "whyNot": [
+    "Brixadi comes weekly or monthly.",
+    "Sublocade is given monthly.",
+    "",
+    "Brixadi also has a monthly form."
+   ]
+  },
+  {
+   "id": "su-c-compare-4",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "Which smoking medicine is started 1 week before the quit day and works even if the person is not ready?",
+   "options": [
+    "Nicotine patch",
+    "Varenicline",
+    "Nicotine gum",
+    "Bupropion"
+   ],
+   "answer": 1,
+   "why": "Varenicline starts 1 week before and works even if the person is not ready.",
+   "whyNot": [
+    "Nicotine starts on the quit day in this comparison, best as a patch plus a fast form.",
+    "",
+    "Gum is a fast form of nicotine, which starts on the quit day in this comparison.",
+    "Bupropion starts about 1 week before, and its noted extra is treating depression."
+   ]
+  },
+  {
+   "id": "su-c-compare-5",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "How does overdose risk behave during treatment with the naltrexone injection?",
+   "options": [
+    "Low while blocked, rising at month end",
+    "Highest at the start and with sedatives",
+    "Lower than with methadone but not nil",
+    "Nil until a year after the last dose"
+   ],
+   "answer": 0,
+   "why": "The block keeps risk low, and it rises at the end of the month; after stopping there is no tolerance.",
+   "whyNot": [
+    "",
+    "This describes methadone.",
+    "This describes buprenorphine.",
+    "Risk rises at the end of the month and is high after stopping."
+   ]
+  },
+  {
+   "id": "su-c-cases-1",
+   "sec": "cases",
+   "kind": "recall",
+   "q": "A woman is stable on methadone while also taking carbamazepine. The carbamazepine is then stopped. What is the danger?",
+   "a": "Her methadone level **climbs**, and she may **stop breathing on the same dose**"
+  },
+  {
+   "id": "su-c-cases-2",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A man stable on clozapine moves to a smoke-free ward with a nicotine patch and becomes drowsy and drooling. Why did the patch not protect him?",
+   "options": [
+    "The patch gave too little nicotine for him",
+    "Nicotine blocks the clearance of clozapine",
+    "The patch and clozapine share sedation",
+    "The smoke, not the nicotine, drove CYP1A2"
+   ],
+   "answer": 3,
+   "why": "Stopping smoke slows CYP1A2 and clozapine rises; replacing nicotine does not change this. Get senior advice the same day and follow the protocol.",
+   "whyNot": [
+    "The nicotine dose is not what sets the clozapine level; the smoke is.",
+    "Nicotine is not the cause; CYP1A2 slows because the smoke stopped.",
+    "The clozapine level had doubled because the smoke stopped.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-cases-3",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A woman 16 weeks pregnant who uses heroin daily asks to be detoxified. What is the standard approach?",
+   "options": [
+    "Rapid detoxification before the third trimester",
+    "Methadone or buprenorphine, started early",
+    "Naltrexone once she is opioid-free for 10 days",
+    "Clonidine alone until after the delivery date"
+   ],
+   "answer": 1,
+   "why": "Do not detoxify: relapse after withdrawal in pregnancy is very common. Agonist treatment with obstetric care is the standard.",
+   "whyNot": [
+    "The guide says not to detoxify her; relapse is very common.",
+    "",
+    "This requires withdrawal first; agonist treatment is the standard.",
+    "Alpha-2 agonists ease withdrawal; they are not the standard in pregnancy."
+   ]
+  }
+ ]
+}

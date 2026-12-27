@@ -1,0 +1,530 @@
+{
+ "cls": "substance",
+ "cards": [
+  {
+   "id": "su-c-analgesics-1",
+   "sec": "analgesics",
+   "kind": "recall",
+   "q": "A patient who had tablet or injectable naltrexone needs planned surgery. How long before it is each form stopped, and when may naltrexone restart?",
+   "a": "**Tablets:** 72 hours before; **injection:** about 30 days before. Tell the anaesthetist early. Restart only after **3 to 7 days off opioids**, confirmed opioid-free, with the addiction clinician."
+  },
+  {
+   "id": "su-c-analgesics-2",
+   "sec": "analgesics",
+   "kind": "recall",
+   "q": "A patient on a fentanyl patch is on your ward. Which two kinds of change to their other drugs, and which physical factor, can push fentanyl to a dangerous level?",
+   "a": "**Adding a CYP3A4 inhibitor** or **stopping an inducer** (such as carbamazepine), and **heat** (electric blanket, hot bath, fever)."
+  },
+  {
+   "id": "su-c-analgesics-3",
+   "sec": "analgesics",
+   "kind": "choice",
+   "stem": "A patient on methadone asks for pain relief after surgery. What does ASAM 2020 advise?",
+   "options": [
+    "Continue methadone as the sole analgesic",
+    "Continue methadone and add pain relief",
+    "Stop methadone and use a full agonist",
+    "Withhold opioids and record drug seeking"
+   ],
+   "answer": 1,
+   "why": "Methadone does not cover acute pain by itself: continue it, with split doses or a short-acting opioid on top. The patient is in pain, so treat it.",
+   "whyNot": [
+    "Methadone is continued, but by itself it does not cover acute pain.",
+    "",
+    "A full opioid may be added on top, but methadone is continued.",
+    "A methadone patient asking for pain relief after surgery is in pain, and it should be treated."
+   ]
+  },
+  {
+   "id": "su-c-analgesics-4",
+   "sec": "analgesics",
+   "kind": "choice",
+   "stem": "Which analgesic carries the warning not to prescribe it to suicidal or addiction-prone patients?",
+   "options": [
+    "Morphine",
+    "Fentanyl",
+    "Tramadol",
+    "Gabapentin"
+   ],
+   "answer": 2,
+   "why": "Tramadol is not for people who are suicidal or prone to addiction; it also brings seizures and serotonin syndrome.",
+   "whyNot": [
+    "The trap with morphine includes active metabolites piling up in kidney failure.",
+    "The fentanyl patch is for opioid-tolerant patients, and heat speeds its absorption.",
+    "",
+    "The FDA warning on gabapentin concerns slowed breathing, above all with opioids, lung disease and old age."
+   ]
+  },
+  {
+   "id": "su-c-analgesics-5",
+   "sec": "analgesics",
+   "kind": "choice",
+   "stem": "A long-term opioid is to be reduced and there is no immediate danger. What is the FDA's 2019 general advice on pace?",
+   "options": [
+    "About 25% to 50% every 3 to 5 days",
+    "Half the dose at once, then stop in a week",
+    "No more than 1% to 2% every 6 to 12 months",
+    "No more than 10% to 25% every 2 to 4 weeks"
+   ],
+   "answer": 3,
+   "why": "The FDA described harm from abrupt stops and advises cuts of no more than 10% to 25% every 2 to 4 weeks, pausing if things go badly.",
+   "whyNot": [
+    "This is far faster than the FDA advice, and abrupt reduction is linked to severe withdrawal and suicide.",
+    "Sudden stopping is what the FDA warned against, unless there is an immediate danger.",
+    "The slower figure in the guide is the CDC one: about 10% a month or less after a year or more on opioids.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-boxed-1",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "Sublingual buprenorphine, naltrexone and lofexidine have no US boxed warning. What serious danger does each still carry?",
+   "a": "**Buprenorphine:** can depress breathing. **Naltrexone:** fatal overdose when the block fades. **Lofexidine:** QT prolongation."
+  },
+  {
+   "id": "su-c-boxed-2",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "What is the US boxed warning on the extended-release buprenorphine injections about?",
+   "options": [
+    "Harm or death if injected into a vein",
+    "Life-threatening prolongation of the QT",
+    "Fatal overdose in children after surgery",
+    "Greater absorption with external heat"
+   ],
+   "answer": 0,
+   "why": "The boxes on Sublocade and Brixadi warn of serious harm or death with intravenous injection, and they are available only through a REMS.",
+   "whyNot": [
+    "",
+    "QT prolongation is in the methadone box.",
+    "The warning on children after tonsil or adenoid surgery belongs to tramadol.",
+    "External heat raising absorption is in the fentanyl patch box."
+   ]
+  },
+  {
+   "id": "su-c-nicotine-how-1",
+   "sec": "nicotine-how",
+   "kind": "recall",
+   "q": "Why does the first cigarette of the day seem to work so well, on the receptor model?",
+   "a": "Overnight nicotine falls and the extra, previously **desensitised** receptors wake up, causing craving. The cigarette mostly **ends a small withdrawal**."
+  },
+  {
+   "id": "su-c-nicotine-how-2",
+   "sec": "nicotine-how",
+   "kind": "recall",
+   "q": "Why is cotinine, rather than nicotine, useful as a test for tobacco or nicotine use?",
+   "a": "Nicotine leaves fast (half-life about **1 to 2 hours**); its product cotinine stays for **15 to 20 hours**."
+  },
+  {
+   "id": "su-c-nicotine-how-3",
+   "sec": "nicotine-how",
+   "kind": "choice",
+   "stem": "At which receptor does nicotine act to release dopamine?",
+   "options": [
+    "Alpha-2A adrenergic",
+    "Mu opioid receptor",
+    "Alpha4beta2 nicotinic",
+    "Muscarinic receptor"
+   ],
+   "answer": 2,
+   "why": "Nicotine reaches the brain within seconds of smoking and acts at the alpha4beta2 nicotinic receptor, releasing dopamine.",
+   "whyNot": [
+    "Alpha-2A agonists such as guanfacine calm autonomic withdrawal signs.",
+    "The mu receptor is where methadone, morphine and buprenorphine act.",
+    "",
+    "Nicotine's receptor is nicotinic, not muscarinic."
+   ]
+  },
+  {
+   "id": "su-c-nicotine-how-4",
+   "sec": "nicotine-how",
+   "kind": "choice",
+   "stem": "Which statement about the course of nicotine withdrawal fits the guide?",
+   "options": [
+    "Starts after a week; it then lasts a few days",
+    "Starts within hours; cue craving lasts for months",
+    "Starts within hours; it ends fully by day 3",
+    "Starts within days; cue craving ends first"
+   ],
+   "answer": 1,
+   "why": "It starts within hours, is classically taught to settle within about 2 weeks (some studies say longer), and cue-driven craving can last months.",
+   "whyNot": [
+    "Onset is within hours, not after a week.",
+    "",
+    "The classic peak and settling takes about 2 weeks, and some studies find longer.",
+    "Onset is within hours, and the pull of cues can outlast the rest by months."
+   ]
+  },
+  {
+   "id": "su-c-smoking-induction-1",
+   "sec": "smoking-induction",
+   "kind": "recall",
+   "q": "Which part of tobacco smoke induces CYP1A2, and what does this mean for a smoker on clozapine who swaps to a nicotine patch?",
+   "a": "**Tar products (polycyclic hydrocarbons)**, not nicotine. The patch does not keep the enzyme induced, so the **clozapine level rises**."
+  },
+  {
+   "id": "su-c-smoking-induction-2",
+   "sec": "smoking-induction",
+   "kind": "recall",
+   "q": "A patient on clozapine stops smoking on admission, then starts again after discharge. What happens to the level and the risk at each point?",
+   "a": "**On stopping:** level rises, with toxicity (drowsiness, drooling, fast pulse, constipation, seizures). **On restarting:** level falls and **psychosis may return**."
+  },
+  {
+   "id": "su-c-smoking-induction-3",
+   "sec": "smoking-induction",
+   "kind": "choice",
+   "stem": "A smoker on clozapine is admitted for a brief stay to a smoke-free ward. Which advice applies?",
+   "options": [
+    "Keep the dose, as a short stay needs no change",
+    "Raise the dose until the patient resumes smoking",
+    "Recheck the level at the next yearly review",
+    "Check levels and reduce dose under specialist care"
+   ],
+   "answer": 3,
+   "why": "The NHS Specialist Pharmacy Service advises levels and dose reduction under specialist supervision, including on admission, with a repeat level about a week later.",
+   "whyNot": [
+    "The UK regulator said this in 2009 of brief stops in general, but it should not be applied to clozapine.",
+    "Stopping smoking raises the clozapine level, so a higher dose would add toxicity.",
+    "The level is checked on admission and again in about a week.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-smoking-induction-4",
+   "sec": "smoking-induction",
+   "kind": "choice",
+   "stem": "Over about what period does CYP1A2 activity slow down after tobacco smoke is stopped?",
+   "options": [
+    "About a week",
+    "About an hour",
+    "About a month",
+    "About 6 months"
+   ],
+   "answer": 0,
+   "why": "Without smoke the enzyme slows over about a week, although changes in levels may show within 3 to 5 days.",
+   "whyNot": [
+    "",
+    "An hour or two is the half-life of nicotine, not the time for the enzyme to slow.",
+    "The guide gives about a week, with a repeat level at that point.",
+    "Changes may show within days, so waiting months would miss toxicity."
+   ]
+  },
+  {
+   "id": "su-c-smoking-induction-5",
+   "sec": "smoking-induction",
+   "kind": "choice",
+   "stem": "A smoker on clozapine cuts down before a planned quit date, but has not stopped. What should you expect?",
+   "options": [
+    "No change until the last one",
+    "The level rises already",
+    "The level falls at this stage",
+    "A change once on patches"
+   ],
+   "answer": 1,
+   "why": "Induction counts by the cigarette: fewer cigarettes mean less induction, so cutting down can already raise the level.",
+   "whyNot": [
+    "Induction depends on how much is smoked, so it falls before the last cigarette.",
+    "",
+    "Less smoke means less induction and a higher level, not a lower one.",
+    "Patches contain no smoke and do not induce the enzyme either way."
+   ]
+  },
+  {
+   "id": "su-c-nrt-1",
+   "sec": "nrt",
+   "kind": "recall",
+   "q": "How do you choose the starting strength of a nicotine patch, and of nicotine gum or lozenge?",
+   "a": "**Patch:** over 10 cigarettes a day, 21 mg; 10 or fewer, 14 mg. **Gum or lozenge:** 4 mg if the first cigarette is within 30 minutes of waking, otherwise 2 mg."
+  },
+  {
+   "id": "su-c-nrt-2",
+   "sec": "nrt",
+   "kind": "recall",
+   "q": "A patient says nicotine gum does not work. What errors in use and dosing should you check?",
+   "a": "Chewing it like sweets instead of **parking it in the cheek**; food or drink within **15 minutes** before or during; **too low a dose**; stopping too early."
+  },
+  {
+   "id": "su-c-nrt-3",
+   "sec": "nrt",
+   "kind": "choice",
+   "stem": "In a Cochrane review, which way of using nicotine replacement beat a single form?",
+   "options": [
+    "Two patches worn at once, daily",
+    "A patch started after quit day",
+    "A patch plus a fast-acting form",
+    "Gum alternated with the lozenge"
+   ],
+   "answer": 2,
+   "why": "Combining a patch with a fast form beat one form alone (risk ratio 1.27, high certainty).",
+   "whyNot": [
+    "The label maximum is one patch at a time.",
+    "Starting the patch before the quit day seems to help, and this is not a combination.",
+    "",
+    "Both are fast forms; the combination studied adds the steady patch."
+   ]
+  },
+  {
+   "id": "su-c-nrt-4",
+   "sec": "nrt",
+   "kind": "choice",
+   "stem": "A patient on a nicotine patch is troubled by bad dreams. What does the guide suggest?",
+   "options": [
+    "Take the patch off at bedtime",
+    "Add a second patch at night",
+    "Put it on the same spot daily",
+    "Stop nicotine replacement now"
+   ],
+   "answer": 0,
+   "why": "Removing the patch at bedtime helps if dreams are bad.",
+   "whyNot": [
+    "",
+    "One patch at a time is the maximum, and sleep disturbance is a patch side effect.",
+    "A new hairless place is used each day.",
+    "A simple change of timing addresses the dreams; stopping early is a common error."
+   ]
+  },
+  {
+   "id": "su-c-nrt-5",
+   "sec": "nrt",
+   "kind": "choice",
+   "stem": "How do NICE and the CDC differ on nicotine replacement in pregnancy?",
+   "options": [
+    "NICE: contraindicated; CDC: first-line at once",
+    "NICE: after birth; CDC: in each trimester",
+    "NICE: evidence insufficient; CDC: offer early",
+    "NICE: consider early; CDC: evidence insufficient"
+   ],
+   "answer": 3,
+   "why": "NICE says consider it early with behavioural support; the CDC finds the evidence insufficient and advises counselling first, then case by case.",
+   "whyNot": [
+    "Neither says this: NICE supports considering it early and the CDC puts counselling first.",
+    "NICE says to consider it early in pregnancy, with patches off at bedtime.",
+    "This reverses the two positions.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-varenicline-1",
+   "sec": "varenicline",
+   "kind": "recall",
+   "q": "How does varenicline's receptor action explain both softer withdrawal and less reward from a cigarette?",
+   "a": "It is a **partial agonist at alpha4beta2**: it gives a little of nicotine's effect, and **occupies the receptor** so a cigarette does less."
+  },
+  {
+   "id": "su-c-varenicline-2",
+   "sec": "varenicline",
+   "kind": "recall",
+   "q": "What did EAGLES (2016) show about varenicline and neuropsychiatric events, and what limits the result for psychiatric patients?",
+   "a": "**No significant rise** over placebo; the FDA removed the box. But the psychiatric group was **stable** (and the makers paid), so watch mood, behaviour and suicidal thoughts, more closely if unstable."
+  },
+  {
+   "id": "su-c-varenicline-3",
+   "sec": "varenicline",
+   "kind": "choice",
+   "stem": "For the US label's fixed quit date method, when is varenicline started?",
+   "options": [
+    "On the morning of the quit date",
+    "1 week before the quit date",
+    "4 weeks after the quit date",
+    "35 days before the quit date"
+   ],
+   "answer": 1,
+   "why": "With a fixed date, varenicline starts one week before quitting; the usual course is 12 weeks.",
+   "whyNot": [
+    "Starting on the quit day is the advice given for nicotine replacement.",
+    "",
+    "Week 4 is when cigarettes are halved in the gradual method.",
+    "Day 35 is the latest stop day in the flexible method."
+   ]
+  },
+  {
+   "id": "su-c-varenicline-4",
+   "sec": "varenicline",
+   "kind": "choice",
+   "stem": "Which patient factor calls for a lower maximum dose of varenicline?",
+   "options": [
+    "Severe liver disease",
+    "Use of a CYP inhibitor",
+    "Severe renal disease",
+    "Past seizure disorder"
+   ],
+   "answer": 2,
+   "why": "About 92% leaves unchanged in the urine, so the maximum is lower in severe renal impairment.",
+   "whyNot": [
+    "Little varenicline is metabolised, so the listed limit concerns the kidneys.",
+    "Drug interactions are minimal because little is metabolised.",
+    "",
+    "Seizures are a label warning, but the lower maximum is for severe kidney disease."
+   ]
+  },
+  {
+   "id": "su-c-varenicline-5",
+   "sec": "varenicline",
+   "kind": "choice",
+   "stem": "A man starting varenicline drinks regularly. What does the US label advise about alcohol?",
+   "options": [
+    "Drink as usual, as it does not react",
+    "Expect a disulfiram-like flushing",
+    "Stop alcohol suddenly from that very day",
+    "Drink less until the effect is known"
+   ],
+   "answer": 3,
+   "why": "Alcohol may hit harder on varenicline, sometimes with aggression and memory loss.",
+   "whyNot": [
+    "The label warns of an interaction with alcohol.",
+    "A severe reaction with alcohol from blocked acetaldehyde dehydrogenase is disulfiram's action.",
+    "The advice is to drink less; a sudden stop of alcohol is a hazard the guide flags with bupropion.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-smoking-other-1",
+   "sec": "smoking-other",
+   "kind": "recall",
+   "q": "What is cytisine's mechanism, and in which groups does UK advice say not to use it or not to advise it?",
+   "a": "**Partial agonist** at the same receptor as varenicline. Not in **pregnancy or breastfeeding**, unstable angina, significant arrhythmia, recent MI or stroke; not advised **under 18, over 65**, or in kidney or liver impairment."
+  },
+  {
+   "id": "su-c-smoking-other-2",
+   "sec": "smoking-other",
+   "kind": "choice",
+   "stem": "For which of these patients is bupropion SR ruled out for stopping smoking?",
+   "options": [
+    "One with a past history of bulimia",
+    "One with major depression now",
+    "One who is using a nicotine patch",
+    "One who has failed to quit before"
+   ],
+   "answer": 0,
+   "why": "Bupropion is never given with a seizure disorder, bulimia or anorexia, a sudden stop of alcohol or sedatives, or an MAOI.",
+   "whyNot": [
+    "",
+    "Depression is not a listed bar; whether bupropion helps more or less there is not clear.",
+    "A nicotine patch is not among the listed contraindications.",
+    "A failed attempt is not among the listed contraindications."
+   ]
+  },
+  {
+   "id": "su-c-smoking-other-3",
+   "sec": "smoking-other",
+   "kind": "choice",
+   "stem": "Which body concluded in December 2023 that e-cigarettes had not been shown to work for quitting at population level?",
+   "options": [
+    "NICE",
+    "Cochrane",
+    "WHO",
+    "ATS"
+   ],
+   "answer": 2,
+   "why": "WHO took this cautious view and also noted danger for the young.",
+   "whyNot": [
+    "NICE (2025) lists e-cigarettes among the options most likely to help.",
+    "Cochrane (November 2025) found more people quit with nicotine e-cigarettes than with nicotine replacement.",
+    "",
+    "The American Thoracic Society (2020) gave conditional advice to use varenicline rather than e-cigarettes."
+   ]
+  },
+  {
+   "id": "su-c-smoking-other-4",
+   "sec": "smoking-other",
+   "kind": "choice",
+   "stem": "What did Cochrane (November 2025) find for nicotine e-cigarettes against nicotine replacement?",
+   "options": [
+    "Fewer people quit with e-cigarettes",
+    "More people quit with e-cigarettes",
+    "The two gave the same quit rates",
+    "The evidence was too weak to say"
+   ],
+   "answer": 1,
+   "why": "Risk ratio 1.55, high certainty: about 3 more quitters in every 100. Long-term harm is not yet known.",
+   "whyNot": [
+    "The direction was in favour of e-cigarettes.",
+    "",
+    "There was a difference, rated high certainty.",
+    "Insufficient evidence was the US task force view of 2021."
+   ]
+  },
+  {
+   "id": "su-c-smoking-other-5",
+   "sec": "smoking-other",
+   "kind": "choice",
+   "stem": "A patient has already switched from cigarettes to vaping and takes clozapine. What is the sensible stance?",
+   "options": [
+    "Treat it as still smoking; keep the dose",
+    "Advise a return to cigarettes for now",
+    "Raise clozapine to cover the nicotine",
+    "Treat it as stopping smoking; check levels"
+   ],
+   "answer": 3,
+   "why": "On clozapine the change counts as stopping smoking. Do not push the patient back to cigarettes: aim for no smoke first, then no nicotine.",
+   "whyNot": [
+    "Vaping has no tobacco smoke, so CYP1A2 induction is lost and the level rises.",
+    "The guide says not to push the patient back to cigarettes.",
+    "Nicotine does not induce CYP1A2; a higher dose would add toxicity.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-smoking-evidence-1",
+   "sec": "smoking-evidence",
+   "kind": "recall",
+   "q": "A patient says smoking calms them. What can you say, and what caveat goes with the evidence?",
+   "a": "It calms the **withdrawal smoking created**. Quitters had **less anxiety, depression and stress**, but the studies were observational, and some individuals get worse: watch."
+  },
+  {
+   "id": "su-c-smoking-evidence-2",
+   "sec": "smoking-evidence",
+   "kind": "recall",
+   "q": "When a patient stops smoking, which medicines besides clozapine may need checking or cause more sedation?",
+   "a": "**Olanzapine, theophylline, warfarin (INR), insulin, propranolol, methadone**; **benzodiazepines** may sedate more."
+  },
+  {
+   "id": "su-c-smoking-evidence-3",
+   "sec": "smoking-evidence",
+   "kind": "choice",
+   "stem": "According to ATS 2020, what should be offered to an adult smoker who is not yet ready to quit?",
+   "options": [
+    "Start drug treatment anyway",
+    "Wait until a quit date is set",
+    "Give written leaflets and no drug",
+    "Offer a short course after quitting"
+   ],
+   "answer": 0,
+   "why": "ATS 2020 recommends starting treatment even if the person is not ready to quit.",
+   "whyNot": [
+    "",
+    "ATS advises against waiting for readiness.",
+    "ATS recommends medicines, with varenicline preferred.",
+    "ATS favours more than 12 weeks and starting before readiness."
+   ]
+  },
+  {
+   "id": "su-c-smoking-evidence-4",
+   "sec": "smoking-evidence",
+   "kind": "choice",
+   "stem": "Which single treatment does ATS 2020 recommend over the nicotine patch or bupropion, including in psychiatric illness?",
+   "options": [
+    "Nortriptyline",
+    "Clonidine",
+    "Varenicline",
+    "Nicotine gum"
+   ],
+   "answer": 2,
+   "why": "ATS 2020 recommends varenicline over a patch or bupropion, and the same choice for people with psychiatric illness.",
+   "whyNot": [
+    "Nortriptyline has some evidence but carries a tricyclic's overdose risk.",
+    "Clonidine is second line and off-label.",
+    "",
+    "Gum alone is among the weaker single options."
+   ]
+  },
+  {
+   "id": "su-c-receptors-1",
+   "sec": "receptors",
+   "kind": "recall",
+   "q": "Name the two partial agonists in substance use treatment worth knowing for exams, with the receptor each acts on.",
+   "a": "**Buprenorphine** (mu opioid; breathing can still fail, especially with other depressants) and **varenicline** (alpha4beta2 nicotinic)."
+  }
+ ]
+}

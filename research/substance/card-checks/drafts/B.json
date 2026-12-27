@@ -1,0 +1,671 @@
+{
+ "cls": "substance",
+ "cards": [
+  {
+   "id": "su-c-alcohol-withdrawal-care-1",
+   "sec": "alcohol-withdrawal-care",
+   "kind": "recall",
+   "q": "Why are antipsychotics, beta-blockers and alpha-2 agonists not enough on their own in alcohol withdrawal?",
+   "a": "They can make the patient **look better while the brain is still at risk**; beta-blockers and alpha-2 agonists **do not prevent seizures**. ASAM keeps all three as add-ons only."
+  },
+  {
+   "id": "su-c-alcohol-withdrawal-care-2",
+   "sec": "alcohol-withdrawal-care",
+   "kind": "recall",
+   "q": "Carbamazepine or gabapentin in alcohol withdrawal: where do they fit, and when are they not used on their own?",
+   "a": "Alternatives or add-ons for **mild or moderate** withdrawal. **Not on their own** if withdrawal is severe or there has been a **seizure or delirium**."
+  },
+  {
+   "id": "su-c-alcohol-withdrawal-care-3",
+   "sec": "alcohol-withdrawal-care",
+   "kind": "choice",
+   "stem": "Staff on your ward can score withdrawal round the clock. Which way of giving benzodiazepines is preferred?",
+   "options": [
+    "Fixed-schedule tapering",
+    "Front-loading for everyone",
+    "Symptom-triggered dosing",
+    "Phenobarbital-led dosing"
+   ],
+   "answer": 2,
+   "why": "With round-the-clock scoring, a dose is given only when the score is high.",
+   "whyNot": [
+    "A fixed schedule fits where nobody can score, and at home.",
+    "Front-loading is for severe withdrawal, with close watching.",
+    "",
+    "Phenobarbital is only for clinicians experienced with it."
+   ]
+  },
+  {
+   "id": "su-c-alcohol-withdrawal-care-4",
+   "sec": "alcohol-withdrawal-care",
+   "kind": "choice",
+   "stem": "A patient in alcohol withdrawal has significant liver disease. Which benzodiazepine choice fits best?",
+   "options": [
+    "Lorazepam or oxazepam",
+    "Diazepam or chlordiazepoxide",
+    "Carbamazepine on its own",
+    "Phenobarbital on its own"
+   ],
+   "answer": 0,
+   "why": "With significant liver disease, choose a drug that depends less on the liver.",
+   "whyNot": [
+    "",
+    "These long-acting drugs are smoother and preferred in general, not when the liver is significantly diseased.",
+    "Carbamazepine is an alternative or add-on for mild or moderate withdrawal.",
+    "Phenobarbital is only for clinicians experienced with it."
+   ]
+  },
+  {
+   "id": "su-c-alcohol-withdrawal-care-5",
+   "sec": "alcohol-withdrawal-care",
+   "kind": "choice",
+   "stem": "A patient in alcohol withdrawal is agitated and an antipsychotic is proposed. What does ASAM say?",
+   "options": [
+    "Give it first, then add a benzodiazepine",
+    "Use it alone once the pulse has settled",
+    "Give it in place of the benzodiazepine",
+    "Not without a benzodiazepine alongside"
+   ],
+   "answer": 3,
+   "why": "An antipsychotic lowers the seizure threshold, and the core treatment is a benzodiazepine in a monitored bed with thiamine.",
+   "whyNot": [
+    "The benzodiazepine comes first; antipsychotics are add-ons only.",
+    "Antipsychotics can make the patient look better while the brain is still at risk.",
+    "ASAM keeps antipsychotics as add-ons, not as replacements.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-wernicke-1",
+   "sec": "wernicke",
+   "kind": "recall",
+   "q": "What are the four Caine criteria for Wernicke encephalopathy in heavy drinkers, and how many are needed?",
+   "a": "**Two of four:** poor nutrition; eye signs; cerebellar signs (unsteady gait); confusion or mild memory impairment"
+  },
+  {
+   "id": "su-c-wernicke-2",
+   "sec": "wernicke",
+   "kind": "recall",
+   "q": "Besides heavy drinking, in which situations should you think of Wernicke encephalopathy?",
+   "a": "After **bariatric surgery**, with **severe vomiting in pregnancy**, in **wasting illness** and in **malabsorption**"
+  },
+  {
+   "id": "su-c-wernicke-3",
+   "sec": "wernicke",
+   "kind": "choice",
+   "stem": "A heavy drinker is confused, but has no eye signs and walks steadily. What is the right approach to Wernicke encephalopathy?",
+   "options": [
+    "Exclude it, as the triad is absent",
+    "Do not wait for the full triad",
+    "Treat if eye signs appear later on",
+    "Give oral thiamine and reassess"
+   ],
+   "answer": 1,
+   "why": "All three features were recorded in only 16% of people whose brains later showed the disease. Suspected Wernicke is treated with thiamine by injection, now.",
+   "whyNot": [
+    "The full triad was recorded in only a small minority of proven cases.",
+    "",
+    "Suspected Wernicke is an emergency; the treatment is thiamine by injection, now.",
+    "Oral thiamine is for prevention, and follows the injections after suspected Wernicke."
+   ]
+  },
+  {
+   "id": "su-c-wernicke-4",
+   "sec": "wernicke",
+   "kind": "choice",
+   "stem": "According to NICE CG100, how is suspected Wernicke encephalopathy treated unless it is excluded?",
+   "options": [
+    "Oral thiamine from the first day onwards",
+    "Injections for at least 5 days, then oral",
+    "One injection, then oral from the next day",
+    "Injections when the triad becomes complete"
+   ],
+   "answer": 1,
+   "why": "NICE gives thiamine by injection for at least 5 days unless Wernicke is excluded, then by mouth.",
+   "whyNot": [
+    "Oral thiamine is prevention, for example in a drinker who is malnourished or in withdrawal.",
+    "",
+    "A single injection is not the NICE course for suspected Wernicke, which runs for at least 5 days.",
+    "Waiting for the triad is the error: it is recorded in only a minority of proven cases."
+   ]
+  },
+  {
+   "id": "su-c-wernicke-5",
+   "sec": "wernicke",
+   "kind": "choice",
+   "stem": "A hypoglycaemic patient is at risk of Wernicke encephalopathy and thiamine is not yet at the bedside. What matters most?",
+   "options": [
+    "Hold glucose until thiamine arrives",
+    "Replace the glucose with magnesium",
+    "Give oral thiamine and then recheck",
+    "Give the glucose without delay"
+   ],
+   "answer": 3,
+   "why": "The guidance agrees on the main point: never hold back glucose from a hypoglycaemic patient while waiting for thiamine. Then give the thiamine.",
+   "whyNot": [
+    "Glucose is never held back in hypoglycaemia; the European advice on order does not change that.",
+    "Low magnesium can blunt thiamine's effect, but magnesium does not treat hypoglycaemia.",
+    "Oral thiamine is for prevention and is no reason to delay glucose.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-aud-drugs-1",
+   "sec": "aud-drugs",
+   "kind": "recall",
+   "q": "What question should you ask first when choosing a medicine for alcohol use disorder?",
+   "a": "**\"Do you want to stop, or to drink less?\"** The goal chooses the drug more often than any trial does."
+  },
+  {
+   "id": "su-c-aud-drugs-2",
+   "sec": "aud-drugs",
+   "kind": "recall",
+   "q": "A patient on acamprosate starts drinking again. What do the US label and NICE each say about continuing it?",
+   "a": "**US label:** continue it through a relapse. **NICE:** stop if drinking goes on for **4 to 6 weeks**."
+  },
+  {
+   "id": "su-c-aud-drugs-3",
+   "sec": "aud-drugs",
+   "kind": "choice",
+   "stem": "Which medicine for alcohol use disorder does nothing for craving and works by making drinking dangerous?",
+   "options": [
+    "Disulfiram",
+    "Acamprosate",
+    "Naltrexone",
+    "Thiamine"
+   ],
+   "answer": 0,
+   "why": "Disulfiram is a deterrent: it makes drinking dangerous and does nothing for craving.",
+   "whyNot": [
+    "",
+    "Acamprosate is thought to settle a disturbed balance of glutamate and GABA.",
+    "Naltrexone blunts the reward from drinking.",
+    "Thiamine replaces vitamin B1, to prevent and treat Wernicke encephalopathy."
+   ]
+  },
+  {
+   "id": "su-c-aud-drugs-4",
+   "sec": "aud-drugs",
+   "kind": "choice",
+   "stem": "A patient with alcohol use disorder has a creatinine clearance of 40 mL/min. What acamprosate dose does the label give?",
+   "options": [
+    "666 mg three times a day",
+    "666 mg once each morning",
+    "333 mg three times a day",
+    "No dose, as it is barred"
+   ],
+   "answer": 2,
+   "why": "The dose is 333 mg three times a day if creatinine clearance is 30 to 50 mL/min.",
+   "whyNot": [
+    "666 mg three times a day is the usual and maximum dose with adequate kidney function.",
+    "The labelled schedule is three times a day; once a day is not given.",
+    "",
+    "Acamprosate is contraindicated at a creatinine clearance of 30 mL/min or less."
+   ]
+  },
+  {
+   "id": "su-c-aud-drugs-5",
+   "sec": "aud-drugs",
+   "kind": "choice",
+   "stem": "Which statement about starting extended-release naltrexone for alcohol use disorder matches the US label?",
+   "options": [
+    "Still drinking is fine if opioid-free",
+    "Recent opioid use is fine if sober",
+    "Start it as the step after disulfiram",
+    "Opioid-free and not drinking at first dose"
+   ],
+   "answer": 3,
+   "why": "The injection is for patients who are opioid-free and not actively drinking at the first dose.",
+   "whyNot": [
+    "The label asks for no active drinking at the first dose of the injection.",
+    "Naltrexone precipitates withdrawal in someone who is not opioid-free.",
+    "It is described for use when daily tablets fail, not as a step after disulfiram.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-aud-evidence-1",
+   "sec": "aud-evidence",
+   "kind": "recall",
+   "q": "By NICE CG115, what is offered first for alcohol dependence, and what comes next?",
+   "a": "**First:** acamprosate or oral naltrexone, **with psychological treatment**. **Next:** disulfiram if the first two do not suit."
+  },
+  {
+   "id": "su-c-aud-evidence-2",
+   "sec": "aud-evidence",
+   "kind": "recall",
+   "q": "For alcohol use disorder itself, which drug groups do APA and NICE say not to use, and what does NICE add?",
+   "a": "**Antidepressants** and **benzodiazepines**; NICE adds **GHB**. (Benzodiazepines still treat withdrawal.)"
+  },
+  {
+   "id": "su-c-aud-evidence-3",
+   "sec": "aud-evidence",
+   "kind": "choice",
+   "stem": "Which medicine had no clear effect on preventing a return to heavy drinking in the 2014 review?",
+   "options": [
+    "Naltrexone tablets",
+    "Topiramate tablets",
+    "Acamprosate",
+    "Oral baclofen"
+   ],
+   "answer": 2,
+   "why": "Acamprosate helped prevent a return to any drinking (number needed to treat 12), with no clear effect on heavy drinking.",
+   "whyNot": [
+    "Naltrexone tablets had a number needed to treat of 12 for return to heavy drinking.",
+    "Topiramate cut heavy drinking days in the 2023 review, though side effects were common.",
+    "",
+    "Baclofen was judged in a separate Cochrane review: probably less relapse and more abstinent days."
+   ]
+  },
+  {
+   "id": "su-c-aud-evidence-4",
+   "sec": "aud-evidence",
+   "kind": "choice",
+   "stem": "In the 2023 review, about how many people need naltrexone tablets to prevent one return to heavy drinking?",
+   "options": [
+    "About 18",
+    "About 11",
+    "About 20",
+    "About 5"
+   ],
+   "answer": 1,
+   "why": "The 2023 review gave a number needed to treat of 11 for heavy drinking with naltrexone tablets.",
+   "whyNot": [
+    "18 is the 2023 figure for preventing a return to any drinking with naltrexone tablets.",
+    "",
+    "20 is the 2014 figure for preventing a return to any drinking with naltrexone tablets.",
+    "5 is about the number of fewer drinking days a month with the naltrexone injection."
+   ]
+  },
+  {
+   "id": "su-c-aud-evidence-5",
+   "sec": "aud-evidence",
+   "kind": "choice",
+   "stem": "Which statement about baclofen for alcohol use disorder is correct?",
+   "options": [
+    "France licensed it after other treatments fail",
+    "APA 2018 lists it as a first-line treatment",
+    "NICE CG115 names it next after acamprosate",
+    "Cochrane 2023 found it probably raises relapse"
+   ],
+   "answer": 0,
+   "why": "France licensed it in October 2018, only after other treatments fail and up to 80 mg a day.",
+   "whyNot": [
+    "",
+    "APA 2018 puts naltrexone or acamprosate first and does not list baclofen.",
+    "NICE names disulfiram next, and does not list baclofen.",
+    "Cochrane 2023 found it probably lowers relapse and adds abstinent days."
+   ]
+  },
+  {
+   "id": "su-c-disulfiram-1",
+   "sec": "disulfiram",
+   "kind": "recall",
+   "q": "How long must a person be alcohol-free before the first disulfiram dose, by the US label and by NICE?",
+   "a": "**US label:** at least **12 hours**. **NICE:** **24 hours** after the last drink."
+  },
+  {
+   "id": "su-c-disulfiram-2",
+   "sec": "disulfiram",
+   "kind": "recall",
+   "q": "A family asks you to prescribe disulfiram so they can slip it into the patient's food. What is the answer?",
+   "a": "**No.** Boxed warning: never give it to a person who is intoxicated or **without their full knowledge**. The reaction can kill."
+  },
+  {
+   "id": "su-c-disulfiram-3",
+   "sec": "disulfiram",
+   "kind": "choice",
+   "stem": "A patient stopped disulfiram 10 days ago and asks about drinking tonight. What should they be told?",
+   "options": [
+    "The risk lasts up to 14 days after stopping",
+    "The risk ends about 24 hours afterwards",
+    "The risk ends about 12 hours afterwards",
+    "The risk ends once craving has settled"
+   ],
+   "answer": 0,
+   "why": "The risk lasts up to 14 days after the last tablet.",
+   "whyNot": [
+    "",
+    "24 hours is NICE's wait after the last drink before starting disulfiram.",
+    "12 hours is the US label's minimum alcohol-free time before starting.",
+    "Disulfiram does nothing for craving; the risk depends on time since the last tablet."
+   ]
+  },
+  {
+   "id": "su-c-disulfiram-4",
+   "sec": "disulfiram",
+   "kind": "choice",
+   "stem": "Which of these is a US label contraindication to disulfiram?",
+   "options": [
+    "A raised creatinine level",
+    "Coronary artery occlusion",
+    "Current opioid treatment",
+    "Treated high blood pressure"
+   ],
+   "answer": 1,
+   "why": "Psychosis, severe heart muscle disease and coronary artery occlusion are contraindications.",
+   "whyNot": [
+    "Kidney function limits acamprosate, which is cleared by the kidneys.",
+    "",
+    "Opioids rule out naltrexone, which blocks them and can precipitate withdrawal.",
+    "NICE asks you to check for high blood pressure before starting; it is not listed as a US label contraindication."
+   ]
+  },
+  {
+   "id": "su-c-disulfiram-5",
+   "sec": "disulfiram",
+   "kind": "choice",
+   "stem": "What did trials of disulfiram show?",
+   "options": [
+    "Better than control mainly in blinded trials",
+    "No better than control in either kind of trial",
+    "Better than control mainly in open trials",
+    "Better when the dose was taken unwatched"
+   ],
+   "answer": 2,
+   "why": "Blinded trials showed no advantage, as a drug that works through fear cannot be hidden. Open trials did better, above all with supervised doses.",
+   "whyNot": [
+    "In blinded trials it did no better than control.",
+    "Open trials did show it doing better than control.",
+    "",
+    "It did better when another person watched the dose being taken."
+   ]
+  },
+  {
+   "id": "su-c-acamprosate-naltrexone-1",
+   "sec": "acamprosate-naltrexone",
+   "kind": "recall",
+   "q": "How are acamprosate and naltrexone cleared, and what does cirrhosis do to naltrexone exposure?",
+   "a": "**Acamprosate:** kidneys, unchanged. **Naltrexone:** liver; exposure rises **5 to 10 times** in cirrhosis."
+  },
+  {
+   "id": "su-c-acamprosate-naltrexone-2",
+   "sec": "acamprosate-naltrexone",
+   "kind": "recall",
+   "q": "Who may take nalmefene tablets (EU and UK) for drinking, and how are they taken?",
+   "a": "Adults still drinking at a **high risk level 2 weeks** after assessment, **without physical withdrawal**, with counselling: **1 to 2 hours before** likely drinking, at most one a day. Never with opioids."
+  },
+  {
+   "id": "su-c-acamprosate-naltrexone-3",
+   "sec": "acamprosate-naltrexone",
+   "kind": "choice",
+   "stem": "A patient with alcohol dependence has cirrhosis and normal kidney function. Which medicine fits best of these two?",
+   "options": [
+    "Naltrexone, as the liver clears it",
+    "Disulfiram, as it deters drinking",
+    "Naltrexone, given by monthly injection",
+    "Acamprosate, as the kidneys clear it"
+   ],
+   "answer": 3,
+   "why": "Acamprosate is cleared unchanged by the kidneys; naltrexone exposure rises greatly in cirrhosis.",
+   "whyNot": [
+    "Liver clearance is the problem: exposure to naltrexone rises 5 to 10 times in cirrhosis.",
+    "Disulfiram is not advised at any stage of alcohol-related liver disease.",
+    "The injection is still naltrexone; APA says not to use it in acute hepatitis or liver failure.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-acamprosate-naltrexone-4",
+   "sec": "acamprosate-naltrexone",
+   "kind": "choice",
+   "stem": "A patient will soon need opioid analgesia for planned surgery. Which of these medicines for drinking does not block it?",
+   "options": [
+    "Naltrexone",
+    "Nalmefene",
+    "Acamprosate",
+    "XR-naltrexone"
+   ],
+   "answer": 2,
+   "why": "Acamprosate does not affect opioids used for pain.",
+   "whyNot": [
+    "Naltrexone blocks opioids and is not used if they are needed soon.",
+    "Nalmefene tablets must never meet an opioid.",
+    "",
+    "The monthly injection blocks opioids for the length of its action."
+   ]
+  },
+  {
+   "id": "su-c-acamprosate-naltrexone-5",
+   "sec": "acamprosate-naltrexone",
+   "kind": "choice",
+   "stem": "What does APA 2018 advise about medicines for alcohol use disorder in pregnancy and breastfeeding?",
+   "options": [
+    "Use acamprosate as the preferred medicine",
+    "Use naltrexone, as human data are reassuring",
+    "Use disulfiram if abstinence is the aim",
+    "Avoid, barring withdrawal or other illness"
+   ],
+   "answer": 3,
+   "why": "APA advises against them, except for acute withdrawal or another illness that needs treatment.",
+   "whyNot": [
+    "Acamprosate has shown harm in animals; its label allows it only if benefit justifies the risk.",
+    "Human data on naltrexone in pregnancy are insufficient.",
+    "Disulfiram for people wanting abstinence is APA's general second step, not a pregnancy choice.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-alcohol-other-1",
+   "sec": "alcohol-other",
+   "kind": "recall",
+   "q": "How do alcoholic hallucinosis and delirium tremens differ in awareness, vital signs and timing?",
+   "a": "**Hallucinosis:** clear awareness, pulse and pressure not prominent, **12 to 24 hours**. **DT:** clouded and fluctuating, **high** pulse, pressure and fever, **later**."
+  },
+  {
+   "id": "su-c-alcohol-other-2",
+   "sec": "alcohol-other",
+   "kind": "recall",
+   "q": "A heavy drinker has low mood. By NICE, when do you reassess, and when do you not wait?",
+   "a": "Treat the drinking first and reassess after **3 to 4 weeks** of abstinence. **Do not wait** if depression came first, is severe, or there is **suicidal risk**: get senior review."
+  },
+  {
+   "id": "su-c-alcohol-other-3",
+   "sec": "alcohol-other",
+   "kind": "choice",
+   "stem": "Early in withdrawal you cannot tell whether a patient's hallucinations are hallucinosis or delirium tremens. What does ASAM advise?",
+   "options": [
+    "Treat it as possible delirium tremens",
+    "Decide by how long it goes on lasting",
+    "Treat it as hallucinosis until feverish",
+    "Start an antipsychotic and reassess"
+   ],
+   "answer": 0,
+   "why": "If you cannot tell, treat it as possible delirium tremens, an emergency: call for senior help and follow the protocol.",
+   "whyNot": [
+    "",
+    "72 hours is when lasting hallucinosis suggests an alcohol-induced psychotic disorder.",
+    "Waiting for clear signs risks missing delirium tremens, which is an emergency.",
+    "ASAM says never to give an antipsychotic without a benzodiazepine in withdrawal."
+   ]
+  },
+  {
+   "id": "su-c-alcohol-other-4",
+   "sec": "alcohol-other",
+   "kind": "choice",
+   "stem": "Alcoholic hallucinosis is still present well beyond 72 hours. What should you think of?",
+   "options": [
+    "Ordinary early alcohol withdrawal",
+    "Alcohol-induced psychotic disorder",
+    "Another cause of a clouded delirium",
+    "Acute Korsakoff memory syndrome"
+   ],
+   "answer": 1,
+   "why": "Hallucinosis lasting beyond 72 hours suggests an alcohol-induced psychotic disorder.",
+   "whyNot": [
+    "Early withdrawal hallucinosis appears at about 12 to 24 hours and should not last this long.",
+    "",
+    "Looking for another cause applies to delirium that lasts beyond 72 hours.",
+    "Korsakoff syndrome is a lasting loss of the ability to lay down new memories."
+   ]
+  },
+  {
+   "id": "su-c-alcohol-other-5",
+   "sec": "alcohol-other",
+   "kind": "choice",
+   "stem": "A patient with alcohol-related liver disease on a benzodiazepine for withdrawal becomes newly drowsy with a flap. What is the first step?",
+   "options": [
+    "Give the next dose and recheck later",
+    "Call a senior now and check glucose",
+    "Switch to a long-acting benzodiazepine",
+    "Add disulfiram to stop further drinking"
+   ],
+   "answer": 1,
+   "why": "This may be encephalopathy or too much sedative, and needs a senior at once and a glucose check.",
+   "whyNot": [
+    "More sedative can bring on or deepen hepatic encephalopathy.",
+    "",
+    "Long-acting benzodiazepines build up when the liver is poor.",
+    "Disulfiram is not advised at any stage of alcohol-related liver disease."
+   ]
+  },
+  {
+   "id": "su-c-opioid-effects-1",
+   "sec": "opioid-effects",
+   "kind": "recall",
+   "q": "To which opioid effects does tolerance come quickly, slowly and hardly at all?",
+   "a": "**Quickly:** pain relief. **Slowly:** slowing of breathing. **Hardly at all:** constipation."
+  },
+  {
+   "id": "su-c-opioid-effects-2",
+   "sec": "opioid-effects",
+   "kind": "recall",
+   "q": "Name three problems of long-term opioid use beyond tolerance and dependence.",
+   "a": "Any three: **low sex hormones**, **adrenal insufficiency** (rare), **opioid-induced hyperalgesia**, **central sleep apnoea** with fentanyl"
+  },
+  {
+   "id": "su-c-opioid-effects-3",
+   "sec": "opioid-effects",
+   "kind": "choice",
+   "stem": "A patient is starting a long-term opioid. What should be prescribed alongside it from the start?",
+   "options": [
+    "A laxative",
+    "A sedative",
+    "A stimulant",
+    "An antidiarrhoeal"
+   ],
+   "answer": 0,
+   "why": "The colon hardly adapts, so a laxative is needed from the start and for as long as the opioid lasts.",
+   "whyNot": [
+    "",
+    "Sleepiness is itself an opioid effect, and benzodiazepines add to the slowing of breathing.",
+    "No stimulant is advised; the standing problem with long-term opioids is the bowel.",
+    "Diarrhoea belongs to withdrawal; while on the opioid the problem is constipation."
+   ]
+  },
+  {
+   "id": "su-c-opioid-effects-4",
+   "sec": "opioid-effects",
+   "kind": "choice",
+   "stem": "Which set of findings points to opioid withdrawal rather than opioid effect?",
+   "options": [
+    "Small pupils, itching, slow pulse",
+    "Small pupils, drowsiness, euphoria",
+    "Slow breathing, constipation, warmth",
+    "Large pupils, yawning, diarrhoea"
+   ],
+   "answer": 3,
+   "why": "Withdrawal mirrors the opioid effects: large pupils, restlessness and yawning, cramps and diarrhoea.",
+   "whyNot": [
+    "These are opioid effects.",
+    "Sleepiness, euphoria and small pupils are opioid effects.",
+    "Slow breathing, constipation and warmth are opioid effects.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-opioid-effects-5",
+   "sec": "opioid-effects",
+   "kind": "choice",
+   "stem": "Which of these opioids is semi-synthetic, made by altering a natural opiate?",
+   "options": [
+    "Codeine",
+    "Tramadol",
+    "Oxycodone",
+    "Methadone"
+   ],
+   "answer": 2,
+   "why": "Semi-synthetic opioids include heroin, oxycodone, hydromorphone and buprenorphine.",
+   "whyNot": [
+    "Codeine is natural, from the poppy.",
+    "Tramadol is synthetic, made in a laboratory.",
+    "",
+    "Methadone is synthetic, made in a laboratory."
+   ]
+  },
+  {
+   "id": "su-c-overdose-1",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "Why must you keep watching a patient who has woken after naloxone, and how long after a fentanyl patch overdose?",
+   "a": "**Naloxone wears off**, often before the opioid does. After a patch overdose watch **at least 72 to 96 hours**, with all patches removed."
+  },
+  {
+   "id": "su-c-overdose-2",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "Which people are at the highest risk of opioid overdose because their tolerance has fallen?",
+   "a": "After **detoxification**, after **leaving prison** (first 4 weeks), after **stopping treatment**, or **late in the month** after an extended-release naltrexone injection"
+  },
+  {
+   "id": "su-c-overdose-3",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "An unresponsive person has a pulse but is breathing very slowly, and naloxone is still being fetched. What do you do now?",
+   "options": [
+    "Find and remove any patches first",
+    "Place in the recovery position",
+    "Search first for other substances",
+    "Open the airway and ventilate"
+   ],
+   "answer": 3,
+   "why": "Lack of oxygen is what kills: call for help, ventilate, and give naloxone as soon as it is in your hand.",
+   "whyNot": [
+    "Every fentanyl patch is removed, but breathing for the patient comes first.",
+    "The recovery position is for once breathing is back.",
+    "Another cause is sought if repeated doses fail, while ventilation goes on.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-overdose-4",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "An overdose with illegal fentanyl is suspected to contain xylazine. What is the right approach?",
+   "options": [
+    "Withhold naloxone as it is a sedative",
+    "Give naloxone and support breathing",
+    "Repeat naloxone until fully awake",
+    "Give naloxone if pupils are tiny"
+   ],
+   "answer": 1,
+   "why": "An opioid is almost always there too. Sedation may go on, so aim for breathing, not for waking.",
+   "whyNot": [
+    "Naloxone is still given, because an opioid is almost always present as well.",
+    "",
+    "Xylazine sedation may persist after naloxone; the target is breathing, not waking.",
+    "Pupils can widen when oxygen is very low, and naloxone is given for the slow or absent breathing."
+   ]
+  },
+  {
+   "id": "su-c-overdose-5",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "In which overdose may naloxone raise the risk of seizures, though breathing still comes first?",
+   "options": [
+    "Methadone",
+    "Buprenorphine",
+    "Tramadol",
+    "Nitazenes"
+   ],
+   "answer": 2,
+   "why": "Tramadol overdose can itself cause seizures and naloxone may raise that risk: call senior help early and follow the protocol.",
+   "whyNot": [
+    "Methadone is the case where the opioid outlasts naloxone by a long way, so watching is longer.",
+    "With buprenorphine the concern is that reversal may be incomplete.",
+    "",
+    "With nitazenes the effects may last long, needing repeat doses and longer watching."
+   ]
+  }
+ ]
+}

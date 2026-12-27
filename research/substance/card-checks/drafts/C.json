@@ -1,0 +1,598 @@
+{
+ "cls": "substance",
+ "cards": [
+  {
+   "id": "su-c-reversal-drugs-1",
+   "sec": "reversal-drugs",
+   "kind": "recall",
+   "q": "Naloxone has woken a person after an opioid overdose. Why must someone still call emergency services and keep watching?",
+   "a": "Naloxone is **short-acting** and can **wear off before the opioid does**, so respiratory depression can return."
+  },
+  {
+   "id": "su-c-reversal-drugs-2",
+   "sec": "reversal-drugs",
+   "kind": "recall",
+   "q": "In 2023, what did two American toxicology colleges say about nalmefene replacing naloxone as the first antidote, and why?",
+   "a": "**Not for now.** Approval rested on **volunteers**, not overdose patients; the long block may mean many hours of **withdrawal** and a **false sense** that the danger has passed."
+  },
+  {
+   "id": "su-c-reversal-drugs-3",
+   "sec": "reversal-drugs",
+   "kind": "choice",
+   "stem": "In New York State, how did an 8 mg naloxone spray given by police compare with a 4 mg spray?",
+   "options": [
+    "Better survival, more withdrawal signs",
+    "Similar survival, fewer withdrawal signs",
+    "Similar survival, more withdrawal signs",
+    "Better survival, similar withdrawal signs"
+   ],
+   "answer": 2,
+   "why": "Survival was 99.0% and 99.2%, while withdrawal signs including vomiting were commoner with 8 mg.",
+   "whyNot": [
+    "Withdrawal signs were commoner with 8 mg, but survival was no better with it.",
+    "Survival was similar, but withdrawal signs were more frequent with the 8 mg spray.",
+    "",
+    "Survival was about the same with both sprays, and withdrawal signs differed."
+   ]
+  },
+  {
+   "id": "su-c-reversal-drugs-4",
+   "sec": "reversal-drugs",
+   "kind": "choice",
+   "stem": "Which statement about naloxone's action is correct?",
+   "options": [
+    "Non-opioid causes are not reversed",
+    "It also reverses benzodiazepine effects",
+    "It acts as a partial opioid agonist",
+    "It spares dependent people withdrawal"
+   ],
+   "answer": 0,
+   "why": "Naloxone is a competitive opioid antagonist: it reverses opioid respiratory depression and does nothing for non-opioid causes.",
+   "whyNot": [
+    "",
+    "Naloxone acts at the opioid receptor and does nothing for non-opioid causes.",
+    "Naloxone is a competitive antagonist; buprenorphine is the partial agonist.",
+    "In opioid-dependent people naloxone can set off sudden withdrawal."
+   ]
+  },
+  {
+   "id": "su-c-reversal-drugs-5",
+   "sec": "reversal-drugs",
+   "kind": "choice",
+   "stem": "Which opioid antagonist product does the guide say is sold without prescription in the US?",
+   "options": [
+    "Nalmefene 1.5 mg auto-injector",
+    "Nalmefene 18 mg reducing tablet",
+    "Nalmefene overdose nasal spray",
+    "Naloxone 4 mg nasal spray"
+   ],
+   "answer": 3,
+   "why": "The 4 mg naloxone nasal spray was approved for sale without prescription in March 2023.",
+   "whyNot": [
+    "The nalmefene auto-injector is for people from 12 years and is not sold without prescription.",
+    "This is the EU and UK tablet taken as needed to reduce drinking.",
+    "The nalmefene nasal spray is a US product that is not sold without prescription.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-opioid-withdrawal-1",
+   "sec": "opioid-withdrawal",
+   "kind": "recall",
+   "q": "A patient thought to be in opioid withdrawal is confused. What does this suggest?",
+   "a": "Opioid withdrawal leaves the patient **awake and clear**. Look for something else: **alcohol or benzodiazepine withdrawal**, or **infection**."
+  },
+  {
+   "id": "su-c-opioid-withdrawal-2",
+   "sec": "opioid-withdrawal",
+   "kind": "recall",
+   "q": "Why is \"nobody dies of opioid withdrawal\" only a half-truth?",
+   "a": "Vomiting and diarrhoea can **dehydrate** a weak person, withdrawal is avoided in **pregnancy**, and afterwards **tolerance has gone** while craving has not, so the old dose can kill."
+  },
+  {
+   "id": "su-c-opioid-withdrawal-3",
+   "sec": "opioid-withdrawal",
+   "kind": "choice",
+   "stem": "Heroin withdrawal usually begins within about 12 hours. When does it peak?",
+   "options": [
+    "At 12 to 18 hours",
+    "At 24 to 48 hours",
+    "At 3 to 5 days",
+    "At 8 to 10 days"
+   ],
+   "answer": 1,
+   "why": "Short-acting opioid withdrawal peaks at 24 to 48 hours and fades over 3 to 5 days.",
+   "whyNot": [
+    "It begins within about 12 hours, but the peak comes later than this.",
+    "",
+    "Over 3 to 5 days is when heroin withdrawal fades.",
+    "Up to 10 days is how long methadone withdrawal can last."
+   ]
+  },
+  {
+   "id": "su-c-opioid-withdrawal-4",
+   "sec": "opioid-withdrawal",
+   "kind": "choice",
+   "stem": "After which of these should a patient be watched for withdrawal for several months?",
+   "options": [
+    "Short-acting heroin use",
+    "Buprenorphine injections",
+    "Reversal with naloxone",
+    "Daily methadone tablets"
+   ],
+   "answer": 1,
+   "why": "The depot empties slowly, so withdrawal comes late.",
+   "whyNot": [
+    "Heroin withdrawal begins within about 12 hours and fades over 3 to 5 days.",
+    "",
+    "Withdrawal after naloxone starts within minutes and lasts 30 to 60 minutes as a rule.",
+    "Methadone withdrawal begins within about 30 hours and lasts up to 10 days, sometimes longer."
+   ]
+  },
+  {
+   "id": "su-c-withdrawal-care-1",
+   "sec": "withdrawal-care",
+   "kind": "choice",
+   "stem": "Which approach to opioid withdrawal do ASAM and WHO advise against because of a high risk of harm and death?",
+   "options": [
+    "Buprenorphine as the first step",
+    "Lofexidine as a naltrexone bridge",
+    "Methadone in a treatment programme",
+    "Detoxification under anaesthesia"
+   ],
+   "answer": 3,
+   "why": "Ultra-rapid detoxification with an antagonist under anaesthesia or heavy sedation carries a high risk and gains nothing lasting.",
+   "whyNot": [
+    "Buprenorphine is best used as the first step of long-term treatment.",
+    "A non-opioid drug is well placed as a bridge to naltrexone.",
+    "Methadone in an opioid treatment programme is one of the opioid routes.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-withdrawal-care-2",
+   "sec": "withdrawal-care",
+   "kind": "recall",
+   "q": "Why do ASAM (2020) and the CDC (2022) advise against detoxification without continuing medicine?",
+   "a": "Because of **relapse, overdose and death**. Detoxification alone is not a treatment."
+  },
+  {
+   "id": "su-c-withdrawal-care-3",
+   "sec": "withdrawal-care",
+   "kind": "choice",
+   "stem": "Before lofexidine, which of these is a reason to avoid it, not just to record an ECG first?",
+   "options": [
+    "Congenital long QT",
+    "Heart failure",
+    "Any liver impairment",
+    "Methadone therapy"
+   ],
+   "answer": 0,
+   "why": "Congenital long QT is on the list of conditions in which lofexidine is avoided.",
+   "whyNot": [
+    "",
+    "With heart failure the advice is to record an ECG before starting.",
+    "With liver impairment the advice is to record an ECG before starting.",
+    "With methadone or other QT drugs the advice is to record an ECG before starting."
+   ]
+  },
+  {
+   "id": "su-c-withdrawal-care-4",
+   "sec": "withdrawal-care",
+   "kind": "recall",
+   "q": "Before discharging a patient after opioid withdrawal, which three questions should be answered?",
+   "a": "**Which medicine** continues? **Who prescribes** it next week? Does the family have **naloxone**?"
+  },
+  {
+   "id": "su-c-withdrawal-care-5",
+   "sec": "withdrawal-care",
+   "kind": "choice",
+   "stem": "A patient wearing a clonidine patch is booked for an MRI scan. What should be done?",
+   "options": [
+    "Scan with patch in place",
+    "Add a second patch first",
+    "Remove the patch first",
+    "Cover the patch with tape"
+   ],
+   "answer": 2,
+   "why": "The clonidine patch is removed before MRI, cardioversion or defibrillation.",
+   "whyNot": [
+    "The patch is one to take off before MRI, cardioversion or defibrillation.",
+    "Patch doses above 0.3 mg a day usually add nothing, and it is removed for MRI.",
+    "",
+    "The guidance is to remove the patch, not to cover it."
+   ]
+  },
+  {
+   "id": "su-c-a2-1",
+   "sec": "a2",
+   "kind": "choice",
+   "stem": "Which opioid withdrawal symptoms do alpha-2 agonists help?",
+   "options": [
+    "Craving for the opioid drug",
+    "Aching in the muscles",
+    "Poor sleep at night",
+    "Sweating and fast pulse"
+   ],
+   "answer": 3,
+   "why": "They damp the noradrenaline storm: sweating, fast pulse, high pressure and restlessness.",
+   "whyNot": [
+    "Craving is helped little or not at all by alpha-2 agonists.",
+    "Muscle aches are helped little or not at all by alpha-2 agonists.",
+    "Poor sleep is helped little or not at all by alpha-2 agonists.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-a2-2",
+   "sec": "a2",
+   "kind": "choice",
+   "stem": "For opioid withdrawal, what is the most clonidine a day that ASAM (2020) allows?",
+   "options": [
+    "0.6 mg",
+    "2.4 mg",
+    "1.2 mg",
+    "2.9 mg"
+   ],
+   "answer": 2,
+   "why": "ASAM allows no more than 1.2 mg a day, half the blood pressure maximum.",
+   "whyNot": [
+    "0.6 mg a day is the upper end of the usual blood pressure range.",
+    "2.4 mg a day is the blood pressure maximum for the tablets.",
+    "",
+    "About 2.9 mg (2.88) a day is the maximum for lofexidine."
+   ]
+  },
+  {
+   "id": "su-c-a2-3",
+   "sec": "a2",
+   "kind": "recall",
+   "q": "Clonidine is to be stopped in a patient who also takes a beta-blocker. What does the clonidine label say, and what is the danger of stopping suddenly?",
+   "a": "Stop the **beta-blocker first**, several days earlier. Sudden stopping gives a **noradrenaline surge**: headache, agitation, very high blood pressure."
+  },
+  {
+   "id": "su-c-a2-4",
+   "sec": "a2",
+   "kind": "recall",
+   "q": "Name the particular trap of each: lofexidine, clonidine and guanfacine.",
+   "a": "**Lofexidine:** QT prolongation and fainting. **Clonidine:** more sedation and lower pressure. **Guanfacine:** rebound that may come **2 to 4 days late**."
+  },
+  {
+   "id": "su-c-a2-5",
+   "sec": "a2",
+   "kind": "recall",
+   "q": "A patient feels much better on an alpha-2 agonist. What problem remains, and what new danger is there?",
+   "a": "They **still have opioid use disorder**, which the drug does not treat, and now have **less tolerance**."
+  },
+  {
+   "id": "su-c-methadone-1",
+   "sec": "methadone",
+   "kind": "choice",
+   "stem": "In opioid agonist treatment with methadone, when is the risk of death highest?",
+   "options": [
+    "The first 2 days",
+    "The first 2 weeks",
+    "The third month",
+    "The second year"
+   ],
+   "answer": 1,
+   "why": "The drug piles up before steady state, so start low and go slow.",
+   "whyNot": [
+    "Steady state takes 3 to 5 days or more, so the danger builds beyond the first 2 days.",
+    "",
+    "NICE asks for supervised daily doses for at least the first 3 months.",
+    "The period of highest risk is near the start, while the dose is being built up."
+   ]
+  },
+  {
+   "id": "su-c-methadone-2",
+   "sec": "methadone",
+   "kind": "recall",
+   "q": "Why can a methadone dose that feels too small on Monday be too much by Thursday?",
+   "a": "It has a **long, variable half-life** (8 to 59 hours), so it **accumulates**; steady state takes 3 to 5 days or more."
+  },
+  {
+   "id": "su-c-methadone-3",
+   "sec": "methadone",
+   "kind": "choice",
+   "stem": "Under ASAM (2020), what first methadone dose is given if tolerance is low or lost?",
+   "options": [
+    "2.5 to 10 mg",
+    "20 to 30 mg",
+    "40 to 50 mg",
+    "60 to 90 mg"
+   ],
+   "answer": 0,
+   "why": "ASAM gives 10 to 30 mg as the first dose, but only 2.5 to 10 mg if tolerance is low.",
+   "whyNot": [
+    "",
+    "20 to 30 mg is the single first dose on the US tablet label.",
+    "40 mg is the usual first-day ceiling on the label, and 50 mg that of the US federal rule.",
+    "Doses of this size fall in the later maintenance range, not the first dose."
+   ]
+  },
+  {
+   "id": "su-c-methadone-4",
+   "sec": "methadone",
+   "kind": "choice",
+   "stem": "A patient stable on methadone stops taking carbamazepine. What is to be expected?",
+   "options": [
+    "Lower level: withdrawal symptoms",
+    "Same level: no change in effects",
+    "Higher level: sedation and QT risk",
+    "Lower level: a shorter QT interval"
+   ],
+   "answer": 2,
+   "why": "Carbamazepine lowers the methadone level, so stopping it raises the level.",
+   "whyNot": [
+    "This is what starting carbamazepine or another inducer such as rifampicin does.",
+    "Carbamazepine changes methadone levels, so stopping it matters.",
+    "",
+    "Removing an inducer raises the level, and a higher level adds QT risk."
+   ]
+  },
+  {
+   "id": "su-c-methadone-5",
+   "sec": "methadone",
+   "kind": "recall",
+   "q": "How do the US label and ASAM (2020) differ on ECGs with methadone?",
+   "a": "The **label sets no schedule**. **ASAM** advises an ECG with QT risk factors or an earlier **QTc above 450 ms**, and says to consider one **above 120 mg a day**."
+  },
+  {
+   "id": "su-c-buprenorphine-1",
+   "sec": "buprenorphine",
+   "kind": "choice",
+   "stem": "Which statement about buprenorphine's ceiling effect on breathing is correct?",
+   "options": [
+    "Deaths still occur with benzodiazepines",
+    "It protects a child who sucks a tablet",
+    "It still holds when alcohol is added",
+    "It makes 2 mg harmless in non-users"
+   ],
+   "answer": 0,
+   "why": "The ceiling is no guarantee: people die with benzodiazepines or alcohol, and a child who sucks one tablet can stop breathing.",
+   "whyNot": [
+    "",
+    "A child who sucks one tablet can stop breathing.",
+    "With alcohol or benzodiazepines people die despite the ceiling.",
+    "A person not used to opioids has died after 2 mg."
+   ]
+  },
+  {
+   "id": "su-c-buprenorphine-2",
+   "sec": "buprenorphine",
+   "kind": "recall",
+   "q": "Why is naloxone added to sublingual buprenorphine?",
+   "a": "To **deter injecting**: it is hardly absorbed under the tongue but brings on withdrawal if injected by a dependent person. It does **not** protect from overdose."
+  },
+  {
+   "id": "su-c-buprenorphine-3",
+   "sec": "buprenorphine",
+   "kind": "choice",
+   "stem": "How long after the last methadone dose does ASAM advise waiting before buprenorphine, besides seeing withdrawal?",
+   "options": [
+    "6 to 12 hours",
+    "2 to 4 hours",
+    "7 to 10 days",
+    "24 to 72 hours"
+   ],
+   "answer": 3,
+   "why": "ASAM gives 24 to 72 hours after methadone, with a COWS score of about 11 to 12 or more.",
+   "whyNot": [
+    "6 to 12 hours is ASAM's wait after other, shorter-acting opioids.",
+    "2 to 4 mg is the size of the small first dose; this is not the wait.",
+    "7 to 10 days is the minimum opioid-free time before naltrexone injection.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-buprenorphine-4",
+   "sec": "buprenorphine",
+   "kind": "choice",
+   "stem": "What mouth care is advised after a buprenorphine dose has dissolved?",
+   "options": [
+    "Brush at once, then rinse with water",
+    "Rinse, swallow, brush an hour later",
+    "Spit, then brush straight afterwards",
+    "Avoid brushing while on the treatment"
+   ],
+   "answer": 1,
+   "why": "Rinse with water, swallow and wait at least 1 hour before brushing, to lower the risk of decay.",
+   "whyNot": [
+    "Brushing should wait at least 1 hour after the dose dissolves.",
+    "",
+    "The advice is to rinse and swallow, then delay brushing.",
+    "Brushing continues, after a wait of at least 1 hour, with dental check-ups."
+   ]
+  },
+  {
+   "id": "su-c-buprenorphine-5",
+   "sec": "buprenorphine",
+   "kind": "recall",
+   "q": "What is advised about the buprenorphine-naloxone combination in severe and in moderate liver impairment?",
+   "a": "**Severe:** avoid the combination. **Moderate:** not for induction."
+  },
+  {
+   "id": "su-c-fentanyl-induction-1",
+   "sec": "fentanyl-induction",
+   "kind": "recall",
+   "q": "What is one explanation for precipitated withdrawal in fentanyl users who had waited, and how certain is it?",
+   "a": "Fentanyl is **very fat soluble**: with daily use it soaks into fat and leaks out for days. It is a **model**; ASAM (2023) says the risk factors are **unknown**."
+  },
+  {
+   "id": "su-c-fentanyl-induction-2",
+   "sec": "fentanyl-induction",
+   "kind": "choice",
+   "stem": "What is the idea of a low-dose (\"micro\") buprenorphine start?",
+   "options": [
+    "A full dose within hours of withdrawal onset",
+    "Tiny rising doses while the opioid continues",
+    "A small first dose once withdrawal is clear",
+    "A depot injection before any withdrawal shows"
+   ],
+   "answer": 1,
+   "why": "Tiny rising doses are given over days while the full opioid continues; the evidence is mostly case reports.",
+   "whyNot": [
+    "This is the high-dose (\"macro\") way, begun once withdrawal has started.",
+    "",
+    "This is the standard labelled way, which is still the default.",
+    "In the emergency department trial, patients already had at least some withdrawal."
+   ]
+  },
+  {
+   "id": "su-c-fentanyl-induction-3",
+   "sec": "fentanyl-induction",
+   "kind": "recall",
+   "q": "In the large emergency department trial with much fentanyl use, how common was precipitated withdrawal, and what limits the result?",
+   "a": "**Under 1%**. But patients already had **at least some withdrawal** and were seen **in hospital**, and the way the injection was given is **not the labelled one**."
+  },
+  {
+   "id": "su-c-depots-1",
+   "sec": "depots",
+   "kind": "choice",
+   "stem": "By the US label, how long must a patient be opioid-free before the first naltrexone injection?",
+   "options": [
+    "At least 24 hours",
+    "At least 2 to 3 days",
+    "At least 4 to 6 weeks",
+    "At least 7 to 10 days"
+   ],
+   "answer": 3,
+   "why": "The label asks for at least 7 to 10 days opioid-free, up to 2 weeks after methadone or buprenorphine.",
+   "whyNot": [
+    "24 hours is the labelled wait after a long-acting opioid before buprenorphine.",
+    "This is shorter than both the label and ASAM, which gives about 6 days after short-acting opioids.",
+    "Every 4 weeks is how often the injection is repeated.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-depots-2",
+   "sec": "depots",
+   "kind": "choice",
+   "stem": "By the February 2025 label, what does a patient not yet on buprenorphine need before the first Sublocade injection?",
+   "options": [
+    "A sublingual dose, then 1 hour of watching",
+    "A sublingual dose daily for at least 7 days",
+    "A naloxone challenge, then a urine screen",
+    "A small injected test dose of the other depot"
+   ],
+   "answer": 0,
+   "why": "One dose under the tongue and 1 hour of observation come before the first injection.",
+   "whyNot": [
+    "",
+    "The older label asked for 7 days; the February 2025 label does not.",
+    "These are ways to confirm a patient is opioid-free before naltrexone.",
+    "A small test dose is how Brixadi is begun in people new to buprenorphine."
+   ]
+  },
+  {
+   "id": "su-c-depots-3",
+   "sec": "depots",
+   "kind": "choice",
+   "stem": "How much leeway does the US label give the timing of a weekly Brixadi dose?",
+   "options": [
+    "1 day either way",
+    "1 week either way",
+    "2 days either way",
+    "2 weeks either way"
+   ],
+   "answer": 2,
+   "why": "A weekly dose has 2 days either way, a monthly dose 1 week.",
+   "whyNot": [
+    "The weekly window is wider than a single day.",
+    "1 week either way is the window for monthly Brixadi.",
+    "",
+    "Up to 2 weeks late rarely matters for Sublocade, the monthly depot."
+   ]
+  },
+  {
+   "id": "su-c-depots-4",
+   "sec": "depots",
+   "kind": "recall",
+   "q": "Why must a buprenorphine depot never be injected into a vein?",
+   "a": "It **sets solid (Sublocade) or turns to gel (Brixadi)** in body fluid, and can **block the vein and send clots to the lungs**. Hence the REMS, and no take-home supply."
+  },
+  {
+   "id": "su-c-depots-5",
+   "sec": "depots",
+   "kind": "recall",
+   "q": "With extended-release naltrexone, which times carry the highest overdose risk, and why?",
+   "a": "The **end of the month**, a **missed injection** and the **weeks after stopping**: there is no withdrawal, but **tolerance has gone**. Offer naloxone."
+  },
+  {
+   "id": "su-c-oud-evidence-1",
+   "sec": "oud-evidence",
+   "kind": "choice",
+   "stem": "In the mortality data on methadone and buprenorphine, which period is clearly dangerous for either drug?",
+   "options": [
+    "The second year while still taking it",
+    "Months 6 to 12 while still on it",
+    "Months 3 to 6 after leaving it",
+    "The first 4 weeks after leaving it"
+   ],
+   "answer": 3,
+   "why": "The first 4 weeks after leaving either drug are dangerous and, less certainly, the first 4 on methadone.",
+   "whyNot": [
+    "Deaths were lower in treatment than after leaving; the danger clusters in early weeks.",
+    "The flagged periods are the first 4 weeks, not later months of treatment.",
+    "The period singled out after leaving is the first 4 weeks.",
+    ""
+   ]
+  },
+  {
+   "id": "su-c-oud-evidence-2",
+   "sec": "oud-evidence",
+   "kind": "choice",
+   "stem": "In X:BOT, what was the main drawback of naltrexone injection compared with buprenorphine-naloxone?",
+   "options": [
+    "It did far worse once it was begun",
+    "It failed in the Norwegian trial too",
+    "Fewer people managed to start it",
+    "It led to less relapse but more deaths"
+   ],
+   "answer": 2,
+   "why": "Only 72% started naltrexone against 94%; among those who started, results were much the same.",
+   "whyNot": [
+    "Among those who started either drug, results were much the same.",
+    "In Norway naltrexone was not inferior at 12 weeks in detoxified people.",
+    "",
+    "Relapse by 24 weeks was higher with naltrexone, 65% against 57%."
+   ]
+  },
+  {
+   "id": "su-c-oud-evidence-3",
+   "sec": "oud-evidence",
+   "kind": "choice",
+   "stem": "Which guidance says to choose methadone if methadone and buprenorphine suit a patient equally?",
+   "options": [
+    "ASAM 2020 (US)",
+    "NICE (UK)",
+    "WHO April 2026",
+    "Canada (2024)"
+   ],
+   "answer": 1,
+   "why": "NICE TA114 chooses methadone if both suit equally.",
+   "whyNot": [
+    "ASAM offers methadone, buprenorphine or naltrexone injection, chosen with the patient.",
+    "",
+    "The April 2026 summary recommends methadone and oral buprenorphine, both strongly.",
+    "The Canadian point given is that slow-release oral morphine is second line."
+   ]
+  },
+  {
+   "id": "su-c-oud-evidence-4",
+   "sec": "oud-evidence",
+   "kind": "recall",
+   "q": "In the Cochrane comparison, how do methadone and buprenorphine differ in retention and in opioid use?",
+   "a": "With flexible doses, **methadone keeps more people** in treatment. Among those who stay, **opioid use does not clearly differ**."
+  },
+  {
+   "id": "su-c-oud-evidence-5",
+   "sec": "oud-evidence",
+   "kind": "recall",
+   "q": "Why should the death rates for methadone and buprenorphine in the Sordo table not be compared with each other?",
+   "a": "The data are **cohorts, not trials**, and **the patients differed**."
+  }
+ ]
+}
