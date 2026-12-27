@@ -1,0 +1,175 @@
+Topic titles only (no text) from the owner's two study apps, used as a coverage list.
+
+KAPLAN 21.10 guide
+Anticholinergic agents
+  Anticholinergic drugs at a glance
+    Pharmacology
+    Anticholinergic drugs (Table 21-57)
+  Indications: parkinsonism, dystonia and akathisia
+    Movement disorders and anticholinergics
+  Adverse effects, intoxication and interactions
+    Anticholinergic intoxication
+    Correction: physostigmine is a cholinesterase inhibitor
+    Drug interactions
+  Dosing anticholinergics
+    Neuroleptic-induced parkinsonism
+    Acute dystonia
+Antihistamines
+  Antihistamines: pharmacology and uses
+    Antihistamines commonly used in psychiatry (Table 21-58)
+    Indications
+    Ranitidine withdrawn
+  Antihistamines: adverse effects, interactions and laboratory effects
+    Interactions and laboratory effects
+    Hydroxyzine and the QT interval
+  Antihistamines: dosing
+    Dosage of common antihistamines (after Table 21-60)
+    Clinical use
+    Promethazine safety and dose corrections
+Dopamine agonists, precursors and amantadine
+  Dopamine agonists and precursors
+    Pharmacology of the dopaminergic drugs
+    History of the class
+  Indications
+    Restless legs: dopamine agonists no longer first line
+  Adverse effects, interactions and laboratory effects
+    Adverse effects
+    Interactions
+    Impulse control disorders
+  Dosing the dopamine agonists
+    Dosing (text and Table 21-61)
+  Amantadine
+    Pharmacology
+    Uses
+    Adverse effects and interactions
+    Correction: amantadine is no longer used for influenza
+    Dosing amantadine
+Drugs for psychotropic-induced weight gain
+  Why weight management matters
+  FDA-approved weight-loss drugs in the book
+    Approved weight-loss drugs (book)
+  Off-label weight-loss drugs: topiramate, zonisamide, metformin and amphetamine
+    Drugs approved for other conditions that cause weight loss
+  Since the book: GLP-1 drugs and other weight-loss options
+    Newer weight-loss drugs (post-publication)
+    Liraglutide for antipsychotic-induced weight gain
+    Semaglutide in schizophrenia
+    Tirzepatide approved for weight management
+    Naltrexone–bupropion
+    Which drug works best for antipsychotic weight gain?
+    GLP-1 drugs and suicidality; olanzapine–samidorphan
+Putting it together
+  Matching the drug to the side effect
+    Goal-based summary of section 21.10
+
+KAPLAN 21.0 guide (parts: Side effects; Medication-induced movement disorders)
+Side effects
+  Thinking about side effects
+    Two kinds of cause
+    Time course of side effects
+    Why product information underestimates late effects
+    Serious side effects to remember
+  Antidepressants and suicidality
+    The 2004 black box warning
+    Evidence that cuts the other way
+    The warning extends to young adults
+  Side effects of newer drugs
+  Idiosyncratic reactions, therapeutic index and overdose
+    Overdose and suicide prevention
+    Dialysis in overdose
+    Pharmacogenetic dosing guidance for antidepressants
+Medication-induced movement disorders
+  Overview and receptor profiles
+    Receptor blockade of drugs associated with movement disorders
+    Reading the table
+  Parkinsonism, acute dystonia and akathisia
+    The three early neuroleptic movement disorders
+    Drugs for extrapyramidal disorders
+  Neuroleptic malignant syndrome and hyperthermic syndromes
+    Treating neuroleptic malignant syndrome
+    Drug-induced central hyperthermic syndromes
+    All movement disorders can run hot
+  Tardive dyskinesia and late syndromes
+    Prevention, detection and management
+    AIMS examination (rate each 0 none to 4 severe)
+    VMAT2 inhibitors are now standard treatment
+  Tremor, nocturnal myoclonus and restless legs
+
+STAHL ch05 guide (movement side effects, prolactin, VMAT2, anticholinergic parts)
+Targeting D2 receptors
+  So-called antipsychotics: naming and scope
+    Figure 5-1: four therapeutic mechanisms for psychosis
+      D2 antagonism
+      5HT2A/D2 antagonism
+      D2/5HT1A partial agonism
+      5HT2A antagonism alone
+  How D2 blockade was discovered
+    A cost of doing business
+  Secondary negative symptoms
+    Managing secondary negative symptoms
+  Tuberoinfundibular D2 blockade: hyperprolactinemia
+    Consequences of hyperprolactinemia
+  Nigrostriatal D2 blockade: acute motor side effects
+    D2 blocker motor syndromes
+    DIP and TD are opposites
+    Figure 5-7: why anticholinergics treat DIP
+    Total anticholinergic burden
+    Match the motor syndrome to its fix
+  Tardive dyskinesia: how the brain “learns” it
+    How common is TD?
+    Who gets TD, and why
+    Don’t mess with your motor striatum
+    Figures 5-9A to 5-9C: from “go” to “stop” to “go, go, go”
+    The flip
+    Monitor movements in everyone
+    Options once TD has appeared
+  Treating TD with VMAT2 inhibitors
+      VMAT1
+      VMAT2
+    Figure 5-11: three forms of tetrabenazine
+    A clever trick
+    Figure 5-12: VMAT2 inhibition “trims” go in both pathways
+      Indirect pathway (where TD lives)
+      Direct pathway (normal)
+Three classes of drugs for psychosis
+  D2 antagonists: the so-called first generation
+    Table 5-1: earliest agents used to treat psychosis
+    Off-target actions of D2 antagonists drive side effects (Figures 5-8, 5-13, 5-14)
+    Sedation from three directions
+    Built-in anticholinergic
+  Adding 5HT2A antagonism
+    What 5HT2A antagonism adds
+    The short answer
+    Figure 5-15: where drugs for psychosis lie on the agonist spectrum
+  5HT2A receptors and three downstream dopamine pathways
+    Figures 5-16 and 5-17
+    Why the benefit is inconsistent
+  How 5HT2A antagonism lowers prolactin
+    Theory versus practice
+  D2 partial agonism
+    Goldilocks drugs
+    Almost antagonists
+    Darts thrown along the D2 partial agonist spectrum
+    Partial agonists lower prolactin
+  5HT1A partial agonism
+    Accelerator and brake
+      Nigrostriatal (Figure 5-22A)
+      Mesocortical (Figure 5-22B)
+Beyond psychosis: other actions and side effects
+  Mania and depression
+    Mania treatment for free
+    Other binding properties that may be antidepressant (detailed in Chapters 6–7)
+    Why one works and another doesn’t
+  Anxiety, PTSD, dementia agitation and sedation
+    Brexpiprazole: approved for Alzheimer agitation, not for PTSD
+  Cardiometabolic actions
+    Metabolic risk tiers (p. 198)
+    Figure 5-23: the metabolic highway
+    Two mechanisms of metabolic harm
+      Appetite and weight gain
+      Immediate insulin resistance
+    DKA and HHS
+    The metabolic monitoring tool kit (Figure 5-25): four parameters
+    Same drug, same monitoring
+    Figure 5-26: what can the psychopharmacologist manage?
+    Olanzapine–samidorphan approved

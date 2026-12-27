@@ -1,0 +1,297 @@
+[
+ {
+  "id": "disulfiram",
+  "path": "interactions",
+  "op": "replace",
+  "old": "**Contraindicated with metronidazole, paraldehyde, and alcohol or alcohol-containing products** (cough syrups, tonics).",
+  "new": "**Contraindicated:** current or recent metronidazole, paraldehyde, alcohol or alcohol-containing preparations (such as cough syrups, tonics); **severe myocardial disease or coronary occlusion**; **psychoses**; hypersensitivity to disulfiram or other thiuram derivatives.",
+  "why": "Complete contraindication list; adds coronary occlusion and hypersensitivity",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f5497f-fe84-43b2-8ff4-32d59edf3917",
+    "says": "Contraindications: patients receiving or recently receiving metronidazole, paraldehyde, alcohol or alcohol-containing preparations, e.g. cough syrups, tonics; also severe myocardial disease or coronary occlusion, psychoses, hypersensitivity to disulfiram or other thiuram derivatives."
+   }
+  ]
+ },
+ {
+  "id": "disulfiram",
+  "path": "interactions",
+  "op": "replace",
+  "old": "Contraindicated in severe myocardial disease and psychoses.",
+  "new": "**Hidden alcohol:** warn the patient to avoid alcohol in disguised forms, including sauces, vinegars, cough mixtures, tonics, aftershave lotions and back rubs.",
+  "why": "Old item (myocardial disease, psychoses) is now inside the full list; slot holds the fuller hidden-alcohol warning",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f5497f-fe84-43b2-8ff4-32d59edf3917",
+    "says": "Warnings: warn to avoid alcohol in disguised forms, i.e. in sauces, vinegars, cough mixtures, and aftershave lotions and back rubs."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f5497f-fe84-43b2-8ff4-32d59edf3917",
+    "says": "Contraindications: patients receiving or recently receiving metronidazole, paraldehyde, alcohol or alcohol-containing preparations, e.g. cough syrups, tonics; also severe myocardial disease or coronary occlusion, psychoses, hypersensitivity to disulfiram or other thiuram derivatives."
+   }
+  ]
+ },
+ {
+  "id": "disulfiram",
+  "path": "monitoring",
+  "op": "replace",
+  "old": "Give the patient an identification card about the alcohol reaction; advise avoiding hidden alcohol (cough syrups, tonics)",
+  "new": "Give the patient an identification card about the alcohol reaction; advise avoiding hidden alcohol (sauces, vinegars, cough mixtures, tonics, aftershave lotions, back rubs)",
+  "why": "Hidden alcohol sources were incomplete",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f5497f-fe84-43b2-8ff4-32d59edf3917",
+    "says": "Warnings: warn to avoid alcohol in disguised forms, i.e. in sauces, vinegars, cough mixtures, and aftershave lotions and back rubs."
+   }
+  ]
+ },
+ {
+  "id": "disulfiram",
+  "path": "dose.notes",
+  "op": "replace",
+  "old": "The old alcohol-test reaction is largely abandoned. The label says never to give it to patients over 50, and only under supervision in hospital or similar if used.",
+  "new": "The old supervised alcohol **test reaction** is largely abandoned. The label says that test should never be given to a patient over 50; the age limit is for the test, not for disulfiram itself. If a test is used, only in hospital or with comparable supervision, with oxygen available.",
+  "why": "Old wording could be read as disulfiram being barred over 50",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f5497f-fe84-43b2-8ff4-32d59edf3917",
+    "says": "Trial with alcohol: 'More recently, the test reaction has been largely abandoned. Furthermore, such a test reaction should never be administered to a patient over 50 years of age.' Tests only when hospitalised or with comparable supervision, with facilities including oxygen."
+   }
+  ]
+ },
+ {
+  "id": "disulfiram",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Disulfiram tablets USP, DailyMed (updated 20 Aug 2024)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f5497f-fe84-43b2-8ff4-32d59edf3917",
+   "date": "2026-12"
+  },
+  "why": "Source for contraindications, hidden alcohol and test reaction",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f5497f-fe84-43b2-8ff4-32d59edf3917",
+    "says": "Contraindications: patients receiving or recently receiving metronidazole, paraldehyde, alcohol or alcohol-containing preparations, e.g. cough syrups, tonics; also severe myocardial disease or coronary occlusion, psychoses, hypersensitivity to disulfiram or other thiuram derivatives."
+   }
+  ]
+ },
+ {
+  "id": "naltrexone",
+  "path": "notes",
+  "op": "append",
+  "new": {
+   "year": "2013",
+   "title": "Liver boxed warning removed",
+   "text": "The FDA boxed warning on liver injury was removed from oral and injectable naltrexone in 2013. **The liver warning remains:** stop if symptoms or signs of acute hepatitis appear, and tell the patient to report them at once.",
+   "source": "Stoddard and Zummo, J Clin Psychiatry 2015;76(12):1695; Vivitrol label, July 2013"
+  },
+  "why": "Entry did not say the boxed warning was removed",
+  "evidence": [
+   {
+    "url": "https://www.psychiatrist.com/jcp/oral-long-acting-injectable-naltrexone-removal-boxed/",
+    "says": "Stoddard and Zummo, J Clin Psychiatry 2015;76(12):1695: prescribing information for oral and long-acting injectable naltrexone was revised in 2013 and the boxed warning removed; a hepatotoxicity warning remains for both."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021897s020s023lbl.pdf",
+    "says": "Vivitrol label revised July 2013, Recent Major Changes: 'Boxed Warning Removed 7/2013'. Discontinue for symptoms or signs of acute hepatitis."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cbd0cad-7c56-ac0a-e063-6294a90a80e4",
+    "says": "Current tablet label: no boxed warning; discontinue for symptoms or signs of acute hepatitis; patients to notify their physician of signs of liver disease."
+   }
+  ]
+ },
+ {
+  "id": "naltrexone",
+  "path": "special.hepatic",
+  "op": "replace",
+  "old": "Vivitrol: no change in Child-Pugh A or B; severe not studied. Tablet exposure rises about 5-fold in compensated and 10-fold in decompensated cirrhosis.",
+  "new": "**Do not use in acute hepatitis or liver failure** (APA 2018). ACG 2024 liver guideline: **avoid in decompensated cirrhosis** or liver failure; may be used in compensated cirrhosis. Label: stop if acute hepatitis appears. Tablet exposure rises about 5-fold in compensated and 10-fold in decompensated cirrhosis. Vivitrol: kinetics unchanged in Child-Pugh A or B (not proof of safety); severe not studied.",
+  "why": "No avoid line for acute hepatitis, liver failure or decompensated cirrhosis",
+  "evidence": [
+   {
+    "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+    "says": "'APA recommends (1C) that naltrexone not be used by patients who have acute hepatitis or hepatic failure.'"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545",
+    "says": "ACG guideline (Am J Gastroenterol 2024;119:30-54): naltrexone may be used in early ALD and compensated cirrhosis but should be avoided in decompensated cirrhosis or liver failure."
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cbd0cad-7c56-ac0a-e063-6294a90a80e4",
+    "says": "Tablet label: discontinue for acute hepatitis; much higher exposure in cirrhosis."
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021897s020s023lbl.pdf",
+    "says": "Pharmacokinetics not altered in Child-Pugh A and B; severe not evaluated."
+   }
+  ]
+ },
+ {
+  "id": "naltrexone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Stoddard and Zummo, Oral and long-acting injectable naltrexone: removal of boxed warning for hepatotoxicity, J Clin Psychiatry 2015",
+   "url": "https://www.psychiatrist.com/jcp/oral-long-acting-injectable-naltrexone-removal-boxed/",
+   "date": "2026-12"
+  },
+  "why": "Source for new liver text",
+  "evidence": [
+   {
+    "url": "https://www.psychiatrist.com/jcp/oral-long-acting-injectable-naltrexone-removal-boxed/",
+    "says": "Stoddard and Zummo, J Clin Psychiatry 2015;76(12):1695: prescribing information for oral and long-acting injectable naltrexone was revised in 2013 and the boxed warning removed; a hepatotoxicity warning remains for both."
+   }
+  ]
+ },
+ {
+  "id": "naltrexone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Vivitrol label, revised July 2013 (FDA)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021897s020s023lbl.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for new liver text",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021897s020s023lbl.pdf",
+    "says": "Vivitrol label revised July 2013, Recent Major Changes: 'Boxed Warning Removed 7/2013'. Discontinue for symptoms or signs of acute hepatitis."
+   }
+  ]
+ },
+ {
+  "id": "naltrexone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "APA Practice Guideline for Alcohol Use Disorder, 2018",
+   "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+   "date": "2026-12"
+  },
+  "why": "Source for new liver text",
+  "evidence": [
+   {
+    "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615371969.alcohol03",
+    "says": "Naltrexone not to be used with acute hepatitis or hepatic failure (1C)."
+   }
+  ]
+ },
+ {
+  "id": "naltrexone",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "ACG Clinical Guideline: Alcohol-Associated Liver Disease, Am J Gastroenterol 2024 (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545",
+   "date": "2026-12"
+  },
+  "why": "Source for new liver text",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545",
+    "says": "Avoid naltrexone in decompensated cirrhosis or liver failure."
+   }
+  ]
+ },
+ {
+  "id": "naltrexone-er",
+  "path": "notes",
+  "op": "append",
+  "new": {
+   "year": "2013",
+   "title": "Liver boxed warning removed",
+   "text": "The FDA boxed warning on liver injury was removed from injectable and oral naltrexone in 2013. **The liver warning remains:** stop if symptoms or signs of acute hepatitis appear, and tell the patient to report them at once.",
+   "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021897s020s023lbl.pdf"
+  },
+  "why": "Same gap as the tablet entry",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021897s020s023lbl.pdf",
+    "says": "Vivitrol label revised July 2013, Recent Major Changes: 'Boxed Warning Removed 7/2013'. Discontinue for symptoms or signs of acute hepatitis."
+   },
+   {
+    "url": "https://www.psychiatrist.com/jcp/oral-long-acting-injectable-naltrexone-removal-boxed/",
+    "says": "Stoddard and Zummo, J Clin Psychiatry 2015;76(12):1695: prescribing information for oral and long-acting injectable naltrexone was revised in 2013 and the boxed warning removed; a hepatotoxicity warning remains for both."
+   }
+  ]
+ },
+ {
+  "id": "naltrexone-er",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Vivitrol label, revised July 2013 (FDA)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021897s020s023lbl.pdf",
+   "date": "2026-12"
+  },
+  "why": "Source for the 2013 note",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021897s020s023lbl.pdf",
+    "says": "Vivitrol label revised July 2013, Recent Major Changes: 'Boxed Warning Removed 7/2013'. Discontinue for symptoms or signs of acute hepatitis."
+   }
+  ]
+ },
+ {
+  "id": "varenicline",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Alcohol interaction (section 5.3)",
+  "new": "**Alcohol**: stronger intoxication reported, sometimes with unusual or aggressive behaviour, often with amnesia for it",
+  "why": "Item did not say what happens",
+  "evidence": [
+   {
+    "url": "https://labeling.pfizer.com/showlabeling.aspx?id=557",
+    "says": "Section 5.3: postmarketing reports of increased intoxicating effects of alcohol; some cases had unusual, sometimes aggressive behaviour, often with amnesia for the events; advise patients to reduce alcohol until they know whether the drug affects their tolerance. Revised 6/2025."
+   }
+  ]
+ },
+ {
+  "id": "varenicline",
+  "path": "interactions",
+  "op": "replace",
+  "old": "Alcohol: the label has a warning on alcohol interaction (section 5.3).",
+  "new": "**Alcohol:** reports of **increased intoxication**, sometimes with unusual or aggressive behaviour and often amnesia for the events. Advise drinking less until the patient knows whether varenicline changes their alcohol tolerance.",
+  "why": "Item did not say what happens or what to do",
+  "evidence": [
+   {
+    "url": "https://labeling.pfizer.com/showlabeling.aspx?id=557",
+    "says": "Section 5.3: postmarketing reports of increased intoxicating effects of alcohol; some cases had unusual, sometimes aggressive behaviour, often with amnesia for the events; advise patients to reduce alcohol until they know whether the drug affects their tolerance. Revised 6/2025."
+   }
+  ]
+ },
+ {
+  "id": "nicotine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "Supplies **nicotine** without tobacco smoke, to ease withdrawal and craving.",
+  "new": "Supplies **nicotine** without tobacco smoke. Nicotine is an **agonist at nicotinic acetylcholine receptors** (including alpha-4 beta-2) and raises **dopamine** in the reward pathway. Replacing it during abstinence eases withdrawal and craving.",
+  "why": "Mechanism named no receptor",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3312005",
+    "says": "Paolini and De Biasi, Biochem Pharmacol 2011: nicotine binds nicotinic acetylcholine receptors (alpha4beta2 and alpha7 main brain subtypes), activates VTA dopamine neurons and raises accumbens dopamine; the fall in dopamine in withdrawal is likely the main trigger; NRT supplies nicotine during abstinence and lowers withdrawal scores."
+   }
+  ]
+ },
+ {
+  "id": "nicotine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Paolini and De Biasi, Mechanistic insights into nicotine withdrawal, Biochem Pharmacol 2011 (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3312005",
+   "date": "2026-12"
+  },
+  "why": "Source for mechanism",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3312005",
+    "says": "Paolini and De Biasi, Biochem Pharmacol 2011: nicotine binds nicotinic acetylcholine receptors (alpha4beta2 and alpha7 main brain subtypes), activates VTA dopamine neurons and raises accumbens dopamine; the fall in dopamine in withdrawal is likely the main trigger; NRT supplies nicotine during abstinence and lowers withdrawal scores."
+   }
+  ]
+ }
+]
