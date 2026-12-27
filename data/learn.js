@@ -26925,6 +26925,3182 @@ window.PD_LEARN = {
      }
     ]
    }
+  },
+  "substance": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "rxActs": true,
+   "boxed": {
+    "sharedLabel": "No shared box",
+    "shared": "There is **no box for the whole class**. 7 of the 19 entries here have a US boxed warning. The four mu-agonist opioids overlap (**addiction, abuse and misuse**, **life-threatening respiratory depression**, **benzodiazepines and other depressants**) but their boxes are not the same, the buprenorphine injections have a different one, and disulfiram has its own. **No box does not mean no serious risk**: sublingual buprenorphine can depress breathing, naltrexone leaves a risk of fatal overdose when the block fades, and lofexidine can prolong the QT interval.",
+    "exceptions": [
+     {
+      "drugs": [
+       "methadone"
+      ],
+      "text": "Addiction, abuse and misuse; life-threatening respiratory depression; accidental ingestion; benzodiazepines and other depressants; neonatal opioid withdrawal syndrome; **life-threatening QT prolongation**; CYP450 interactions; and the conditions for giving it for opioid addiction (opioid treatment programme)."
+     },
+     {
+      "drugs": [
+       "morphine"
+      ],
+      "text": "Addiction, respiratory depression, depressants, accidental ingestion, neonatal withdrawal. Also: **swallow extended-release tablets whole**, **mg and mL mix-ups** with oral solution, and delayed respiratory depression after epidural or intrathecal use."
+     },
+     {
+      "drugs": [
+       "fentanyl"
+      ],
+      "text": "Addiction, respiratory depression, depressants and **CYP3A4** (adding an inhibitor or stopping an inducer can cause fatal overdose). Patch: **accidental exposure can kill**, **external heat** raises absorption, neonatal withdrawal."
+     },
+     {
+      "drugs": [
+       "tramadol"
+      ],
+      "text": "Addiction, respiratory depression, depressants, accidental ingestion, neonatal withdrawal, CYP450 interactions. **Children**: ultra-rapid metabolism can be fatal; contraindicated under 12, and under 18 after tonsil or adenoid surgery."
+     },
+     {
+      "drugs": [
+       "buprenorphine",
+       "buprenorphine-er"
+      ],
+      "text": "**The injections only** (Sublocade, Brixadi): **serious harm or death if injected into a vein**; available only through a REMS. The sublingual tablets and film have no box."
+     },
+     {
+      "drugs": [
+       "disulfiram"
+      ],
+      "text": "**Never give it to a patient who is intoxicated, or without the patient's full knowledge.** The physician should instruct relatives."
+     }
+    ],
+    "none": [
+     "acamprosate",
+     "buprenorphine-naloxone",
+     "clonidine",
+     "naltrexone-er",
+     "guanfacine",
+     "lofexidine",
+     "nalmefene",
+     "naloxone",
+     "naltrexone",
+     "nicotine",
+     "thiamine",
+     "varenicline"
+    ],
+    "sources": [
+     {
+      "label": "Methadone HCl tablets 5/10 mg, SpecGx, DailyMed (revised 4/2026)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eddf7077-02fb-4771-9823-31984f4ff2bb"
+     },
+     {
+      "label": "SUBOXONE film, Indivior, FDA label revised 05/2025",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022410s056lbl.pdf"
+     },
+     {
+      "label": "SUBLOCADE prescribing information, Indivior (revised 12/2025)",
+      "url": "https://www.indivior.com/dam/documents/our-products/country-medicines/us/Sublocade_PI.pdf"
+     },
+     {
+      "label": "Morphine sulfate tablets label, DailyMed (revised 12/2025)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c847554-3b4b-4d24-a145-2ef7e9b83699"
+     },
+     {
+      "label": "Fentanyl transdermal system label, DailyMed (revised 10/2025)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73897c38-e4ec-40bc-9f41-3359ee23a5a8"
+     },
+     {
+      "label": "Tramadol tablets prescribing information (generic), DailyMed (revised 6/2026)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=855905c7-1481-4b2d-a318-3254ad8ed73c"
+     },
+     {
+      "label": "Disulfiram tablets USP, Sigmapharm Laboratories, label effective Aug 20, 2024 (FDALabel mirror)",
+      "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/40f5497f-fe84-43b2-8ff4-32d59edf3917/spl-doc"
+     }
+    ]
+   },
+   "mustKnow": [
+    {
+     "id": "su-mk-01",
+     "title": "Three actions at the mu receptor",
+     "text": "**Mu agonists** switch the receptor on: methadone (a full agonist) treats {{opioid use disorder}} and severe pain; morphine (also full), fentanyl and tramadol are labelled for {{pain}}. Fentanyl is not a treatment for opioid use disorder, and in the US nor is morphine. **Buprenorphine** is a {{partial agonist}} for opioid use disorder. **Antagonists** block it: naloxone and nalmefene {{reverse overdose}}, and naltrexone helps {{prevent relapse}} after detoxification and treats alcohol dependence.",
+     "drugs": [
+      "methadone",
+      "morphine",
+      "fentanyl",
+      "tramadol",
+      "buprenorphine",
+      "naloxone",
+      "nalmefene",
+      "naltrexone"
+     ],
+     "sources": [
+      {
+       "label": "Methadone HCl tablets 5/10 mg, SpecGx, DailyMed (revised 4/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eddf7077-02fb-4771-9823-31984f4ff2bb"
+      },
+      {
+       "label": "Morphine sulfate tablets label, DailyMed (revised 12/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c847554-3b4b-4d24-a145-2ef7e9b83699"
+      },
+      {
+       "label": "Fentanyl transdermal system label, DailyMed (revised 10/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73897c38-e4ec-40bc-9f41-3359ee23a5a8"
+      },
+      {
+       "label": "Tramadol tablets prescribing information (generic), DailyMed (revised 6/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=855905c7-1481-4b2d-a318-3254ad8ed73c"
+      },
+      {
+       "label": "SUBOXONE film, Indivior, FDA label revised 05/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022410s056lbl.pdf"
+      },
+      {
+       "label": "Naloxone hydrochloride injection label (Pfizer/Hospira, revised 3/2023)",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4543"
+      },
+      {
+       "label": "Nalmefene hydrochloride injection label, DailyMed (revised 05/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3abfbffc-9e52-4fc6-ae92-6e0a97f4afe7"
+      },
+      {
+       "label": "Vivitrol prescribing information (Alkermes, revised 05/2026)",
+       "url": "https://labeling.alkermes.com/uspi_vivitrol.pdf"
+      }
+     ]
+    },
+    {
+     "id": "su-mk-02",
+     "title": "Methadone",
+     "text": "In the US, treatment of opioid addiction is dispensed only by certified {{opioid treatment programmes}}, by mouth (some exceptions). First dose a single 20 to 30 mg, supervised, not above {{30 mg}}; label: day 1 should not ordinarily exceed {{40 mg}} (2024 federal cap 50 mg unless a reason is documented; guidelines start lower when tolerance is low or lost: see the study guide). **Start low, titrate slowly**: respiratory depression can be fatal. Half-life {{8 to 59 hours}}. {{QT prolongation}}, mostly, not only, above 200 mg a day. {{CYP inhibitors}}, or stopping an inducer, raise levels. {{Benzodiazepines}} and other depressants can kill.",
+     "drugs": [
+      "methadone"
+     ],
+     "sources": [
+      {
+       "label": "Methadone HCl tablets 5/10 mg, SpecGx, DailyMed (revised 4/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eddf7077-02fb-4771-9823-31984f4ff2bb"
+      }
+     ]
+    },
+    {
+     "id": "su-mk-03",
+     "title": "Buprenorphine: the first dose",
+     "text": "Wait for objective {{moderate withdrawal}} (combination labels: at least {{6 hours}} after a short-acting opioid; that figure is not for methadone or other {{long-acting}} opioids, where buprenorphine alone is used on days 1 and 2). Given too early it can cause {{precipitated withdrawal}}. It has a {{ceiling}} on its effects, but breathing can still fail, especially with {{benzodiazepines or alcohol}}; people not used to opioids have died, and accidental ingestion by a {{child}} can be fatal.",
+     "drugs": [
+      "buprenorphine",
+      "buprenorphine-naloxone"
+     ],
+     "sources": [
+      {
+       "label": "SUBOXONE film, Indivior, FDA label revised 05/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022410s056lbl.pdf"
+      },
+      {
+       "label": "Suboxone sublingual film prescribing information (revised 5/2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022410s056lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "su-mk-04",
+     "title": "Naloxone in the combination, and the injections",
+     "text": "Naloxone is poorly absorbed {{under the tongue}} and is there to deter {{injection}}. Sublocade and Brixadi are subcutaneous depots, given by a {{healthcare provider}} under a {{REMS}} and never dispensed to the patient. The box: {{intravenous}} injection can cause serious harm or death. Both need a {{transmucosal}} buprenorphine dose first, or existing buprenorphine treatment.",
+     "drugs": [
+      "buprenorphine",
+      "buprenorphine-naloxone",
+      "buprenorphine-er"
+     ],
+     "sources": [
+      {
+       "label": "SUBOXONE film, Indivior, FDA label revised 05/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022410s056lbl.pdf"
+      },
+      {
+       "label": "Suboxone sublingual film prescribing information (revised 5/2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022410s056lbl.pdf"
+      },
+      {
+       "label": "SUBLOCADE prescribing information, Indivior (revised 12/2025)",
+       "url": "https://www.indivior.com/dam/documents/our-products/country-medicines/us/Sublocade_PI.pdf"
+      }
+     ]
+    },
+    {
+     "id": "su-mk-05",
+     "title": "Naltrexone",
+     "text": "The patient must be {{opioid-free}} first: at least {{7 to 10 days}} after short-acting opioids, and up to {{2 weeks}} after buprenorphine or methadone. Tolerance falls, so a lapse after stopping or a {{missed injection}} can be fatal. Stop if {{acute hepatitis}} appears. Tablets are daily; the injection is every {{4 weeks}}.",
+     "drugs": [
+      "naltrexone",
+      "naltrexone-er"
+     ],
+     "sources": [
+      {
+       "label": "Vivitrol prescribing information (Alkermes, revised 05/2026)",
+       "url": "https://labeling.alkermes.com/uspi_vivitrol.pdf"
+      },
+      {
+       "label": "Vivitrol prescribing information (Alkermes, revised 5/2026)",
+       "url": "https://labeling.alkermes.com/uspi_vivitrol.pdf"
+      }
+     ]
+    },
+    {
+     "id": "su-mk-06",
+     "title": "Naloxone and nalmefene",
+     "text": "Both can cause {{precipitated withdrawal}}. Support airway and breathing, {{call emergency services}} or senior help, and follow the hospital protocol or poison centre. Naloxone can {{wear off}} before the opioid does, so {{repeat}} it if drowsiness or slow breathing returns and keep the person {{under observation}}. Nalmefene is {{longer-acting}}, but breathing can still fail again. With {{buprenorphine}}, reversal may be incomplete.",
+     "drugs": [
+      "naloxone",
+      "nalmefene"
+     ],
+     "sources": [
+      {
+       "label": "Naloxone hydrochloride injection label (Pfizer/Hospira, revised 3/2023)",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4543"
+      },
+      {
+       "label": "Nalmefene hydrochloride injection label, DailyMed (revised 05/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3abfbffc-9e52-4fc6-ae92-6e0a97f4afe7"
+      }
+     ]
+    },
+    {
+     "id": "su-mk-07",
+     "title": "Opioid painkillers",
+     "text": "Morphine, fentanyl and tramadol are boxed for addiction and {{respiratory depression}}, made worse by {{benzodiazepines}} and other depressants. Fentanyl patches are only for {{opioid-tolerant}} patients, never near external {{heat}}, and a used or unused patch stuck to or mouthed by a child can kill. All three can cause {{serotonin syndrome}} with serotonergic drugs. Tramadol adds {{seizures}}, even at recommended doses, and its effect and toxicity depend on {{CYP2D6}}; it is contraindicated under 12.",
+     "drugs": [
+      "morphine",
+      "fentanyl",
+      "tramadol"
+     ],
+     "sources": [
+      {
+       "label": "Morphine sulfate tablets label, DailyMed (revised 12/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c847554-3b4b-4d24-a145-2ef7e9b83699"
+      },
+      {
+       "label": "Fentanyl transdermal system label, DailyMed (revised 10/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73897c38-e4ec-40bc-9f41-3359ee23a5a8"
+      },
+      {
+       "label": "Tramadol tablets prescribing information (generic), DailyMed (revised 6/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=855905c7-1481-4b2d-a318-3254ad8ed73c"
+      }
+     ]
+    },
+    {
+     "id": "su-mk-08",
+     "title": "Alcohol: acamprosate, disulfiram, thiamine",
+     "text": "Acamprosate needs a lower dose at CrCl 30 to 50 and is contraindicated at {{30}} or below. Disulfiram: never if intoxicated or without {{full knowledge}}; wait at least {{12 hours}} (US label) after alcohol. Its reaction with alcohol can be fatal, up to 14 days after the last dose; it can cause {{liver failure}}. Thiamine: anyone at risk who gets {{glucose}} needs it (ASAM 2020: either order or together; EFNS: before); {{never hold back glucose}} in hypoglycaemia. Suspected Wernicke: {{parenteral}} first, then oral; for this or hypoglycaemia, call for senior help and follow the hospital protocol.",
+     "drugs": [
+      "acamprosate",
+      "disulfiram",
+      "thiamine"
+     ],
+     "sources": [
+      {
+       "label": "Acamprosate calcium delayed-release tablets 333 mg, Major Pharmaceuticals/Glenmark, DailyMed (updated Feb 11, 2026; highlights revised 5/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ae6e79c0-a307-4888-b647-1b7be4cb9127"
+      },
+      {
+       "label": "Disulfiram tablets USP, Sigmapharm Laboratories, label effective Aug 20, 2024 (FDALabel mirror)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/40f5497f-fe84-43b2-8ff4-32d59edf3917/spl-doc"
+      },
+      {
+       "label": "Thiamine HCl injection 100 mg/mL (Mylan Institutional), DailyMed, updated 2025-09-26",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c006eca3-137a-493f-bbc4-f04e463d66f9"
+      }
+     ]
+    },
+    {
+     "id": "su-mk-09",
+     "title": "Alpha-2 agonists in opioid withdrawal",
+     "text": "{{Lofexidine}} is the one labelled for it; clonidine and guanfacine are {{off-label}}, with weak evidence for guanfacine. Watch for {{low blood pressure}} and {{slow pulse}}. Do not stop suddenly: {{rebound}} hypertension can follow. Lofexidine also prolongs the {{QT interval}}, and it does not treat opioid use disorder. Tolerance falls during withdrawal, so going back to opioids can cause fatal overdose.",
+     "drugs": [
+      "clonidine",
+      "lofexidine",
+      "guanfacine"
+     ],
+     "sources": [
+      {
+       "label": "Clonidine hydrochloride tablets label, DailyMed (updated 1/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22fbd302-46b5-4bdc-87e2-fda94cb22530"
+      },
+      {
+       "label": "LUCEMYRA label, FDALabel (July 2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/b748f308-ba71-4fd9-84ec-ec7e0f210885/spl-doc"
+      },
+      {
+       "label": "Guanfacine tablets label, DailyMed (updated 5/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=400be431-ad6c-4783-a513-ca8b47bf43ee"
+      }
+     ]
+    },
+    {
+     "id": "su-mk-10",
+     "title": "Stopping smoking",
+     "text": "A patch plus a {{fast-acting}} form beats one form. Varenicline can start {{a week before}} the quit date (or the quit day can fall between days 8 and 35); {{nausea}} is its main side effect. Its neuropsychiatric box was removed in 2016, but {{mood and behaviour}} still need watching. Lower the dose in severe {{kidney}} impairment. Stopping smoking raises {{clozapine}} and olanzapine levels, because {{tobacco smoke}}, not nicotine, lowers them.",
+     "drugs": [
+      "nicotine",
+      "varenicline"
+     ],
+     "sources": [
+      {
+       "label": "NicoDerm CQ patch Drug Facts (updated 7/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93b2d1b9-83c1-40b5-b6af-90c38c8d6cef"
+      },
+      {
+       "label": "Chantix prescribing information (Pfizer, revised 9/2025; Medication Guide 6/2025)",
+       "url": "https://labeling.pfizer.com/showlabeling.aspx?id=557"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "label": "US boxed warning (buprenorphine: injections only)",
+     "drugs": [
+      "methadone",
+      "buprenorphine",
+      "buprenorphine-er",
+      "morphine",
+      "fentanyl",
+      "tramadol",
+      "disulfiram"
+     ]
+    },
+    {
+     "label": "Mu-opioid agonist (not partial)",
+     "drugs": [
+      "methadone",
+      "morphine",
+      "fentanyl",
+      "tramadol"
+     ]
+    },
+    {
+     "label": "Partial mu-opioid agonist",
+     "drugs": [
+      "buprenorphine",
+      "buprenorphine-naloxone",
+      "buprenorphine-er"
+     ]
+    },
+    {
+     "label": "Opioid antagonist",
+     "drugs": [
+      "naloxone",
+      "nalmefene",
+      "naltrexone",
+      "naltrexone-er"
+     ]
+    },
+    {
+     "label": "Labelled for alcohol dependence (nalmefene tablet: EU and UK)",
+     "drugs": [
+      "acamprosate",
+      "disulfiram",
+      "naltrexone",
+      "naltrexone-er",
+      "nalmefene"
+     ]
+    },
+    {
+     "label": "Alpha-2 agonist, not an opioid",
+     "drugs": [
+      "clonidine",
+      "lofexidine",
+      "guanfacine"
+     ]
+    },
+    {
+     "label": "Rated none or minimal for misuse",
+     "drugs": [
+      "acamprosate",
+      "disulfiram",
+      "naltrexone-er",
+      "guanfacine",
+      "lofexidine",
+      "nalmefene",
+      "naloxone",
+      "naltrexone",
+      "thiamine",
+      "varenicline"
+     ]
+    }
+   ],
+   "familyRule": "**Mu agonists** (methadone, morphine, fentanyl, tramadol) treat pain (methadone also opioid dependence) and can stop breathing. **Buprenorphine** is a partial agonist: a ceiling, but not safety with sedatives, and it can precipitate withdrawal. **Antagonists** reverse or block opioids: naloxone and nalmefene rescue, naltrexone needs an opioid-free patient and leaves lower tolerance. **Alcohol medicines** differ completely: acamprosate (kidney), disulfiram (consent and liver), thiamine (for deficiency, including Wernicke); naltrexone and nalmefene also have alcohol uses. **Alpha-2 agonists** ease withdrawal but lower pressure and pulse. **Stopping smoking** changes other drug levels.",
+   "receptors": [
+    {
+     "target": "Mu opioid receptor (agonist)",
+     "effect": "Pain relief and, with methadone, treatment of opioid dependence; breathing depression and dependence",
+     "dim": null,
+     "note": "Methadone and morphine (full agonists), fentanyl, and tramadol (whose M1 product binds much more strongly).",
+     "sources": [
+      {
+       "label": "Methadone HCl tablets 5/10 mg, SpecGx, DailyMed (revised 4/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eddf7077-02fb-4771-9823-31984f4ff2bb"
+      },
+      {
+       "label": "Morphine sulfate tablets label, DailyMed (revised 12/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c847554-3b4b-4d24-a145-2ef7e9b83699"
+      },
+      {
+       "label": "Fentanyl transdermal system label, DailyMed (revised 10/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73897c38-e4ec-40bc-9f41-3359ee23a5a8"
+      },
+      {
+       "label": "Tramadol tablets prescribing information (generic), DailyMed (revised 6/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=855905c7-1481-4b2d-a318-3254ad8ed73c"
+      }
+     ]
+    },
+    {
+     "target": "Mu opioid receptor (partial agonist)",
+     "effect": "Less withdrawal and craving, with a ceiling on effects; breathing can still fail, especially with other depressants or in people not used to opioids",
+     "dim": null,
+     "note": "Buprenorphine, alone, with naloxone or as a depot. It can precipitate withdrawal if started too early.",
+     "sources": [
+      {
+       "label": "SUBOXONE film, Indivior, FDA label revised 05/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022410s056lbl.pdf"
+      },
+      {
+       "label": "Suboxone sublingual film prescribing information (revised 5/2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022410s056lbl.pdf"
+      },
+      {
+       "label": "SUBLOCADE prescribing information, Indivior (revised 12/2025)",
+       "url": "https://www.indivior.com/dam/documents/our-products/country-medicines/us/Sublocade_PI.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Opioid receptors (antagonist)",
+     "effect": "Opioid effects are blocked or reversed; withdrawal can be precipitated",
+     "dim": null,
+     "note": "Naloxone and nalmefene (overdose), naltrexone tablets and injection (relapse prevention and alcohol dependence); nalmefene 18 mg tablets (EU and UK, to reduce drinking).",
+     "sources": [
+      {
+       "label": "Naloxone hydrochloride injection label (Pfizer/Hospira, revised 3/2023)",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4543"
+      },
+      {
+       "label": "Nalmefene hydrochloride injection label, DailyMed (revised 05/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3abfbffc-9e52-4fc6-ae92-6e0a97f4afe7"
+      },
+      {
+       "label": "Vivitrol prescribing information (Alkermes, revised 05/2026)",
+       "url": "https://labeling.alkermes.com/uspi_vivitrol.pdf"
+      },
+      {
+       "label": "Vivitrol prescribing information (Alkermes, revised 5/2026)",
+       "url": "https://labeling.alkermes.com/uspi_vivitrol.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Noradrenaline and serotonin reuptake (weakly inhibited)",
+     "effect": "Serotonin syndrome risk with other serotonergic drugs",
+     "dim": null,
+     "note": "Tramadol, which is also a mu agonist.",
+     "sources": [
+      {
+       "label": "Tramadol tablets prescribing information (generic), DailyMed (revised 6/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=855905c7-1481-4b2d-a318-3254ad8ed73c"
+      }
+     ]
+    },
+    {
+     "target": "Alpha-2 adrenergic receptor (agonist)",
+     "effect": "Calmer autonomic signs of withdrawal, with low blood pressure and slow pulse",
+     "dim": null,
+     "note": "Clonidine, lofexidine and guanfacine (alpha-2A). They are not opioids.",
+     "sources": [
+      {
+       "label": "Clonidine hydrochloride tablets label, DailyMed (updated 1/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22fbd302-46b5-4bdc-87e2-fda94cb22530"
+      },
+      {
+       "label": "LUCEMYRA label, FDALabel (July 2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/b748f308-ba71-4fd9-84ec-ec7e0f210885/spl-doc"
+      },
+      {
+       "label": "Guanfacine tablets label, DailyMed (updated 5/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=400be431-ad6c-4783-a513-ca8b47bf43ee"
+      }
+     ]
+    },
+    {
+     "target": "Nicotinic acetylcholine receptor (partial agonist)",
+     "effect": "Aid to stopping smoking; nausea and abnormal dreams",
+     "dim": null,
+     "note": "Varenicline.",
+     "sources": [
+      {
+       "label": "Chantix prescribing information (Pfizer, revised 9/2025; Medication Guide 6/2025)",
+       "url": "https://labeling.pfizer.com/showlabeling.aspx?id=557"
+      }
+     ]
+    },
+    {
+     "target": "Acetaldehyde dehydrogenase (blocked)",
+     "effect": "A severe, unpleasant reaction if alcohol is drunk",
+     "dim": null,
+     "note": "Disulfiram.",
+     "sources": [
+      {
+       "label": "Disulfiram tablets USP, Sigmapharm Laboratories, label effective Aug 20, 2024 (FDALabel mirror)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/40f5497f-fe84-43b2-8ff4-32d59edf3917/spl-doc"
+      }
+     ]
+    },
+    {
+     "target": "No receptor target: cofactor for carbohydrate metabolism",
+     "effect": "Replaces thiamine and corrects the deficiency behind Wernicke disease and beriberi",
+     "dim": null,
+     "note": "Thiamine.",
+     "sources": [
+      {
+       "label": "Thiamine HCl injection 100 mg/mL (Mylan Institutional), DailyMed, updated 2025-09-26",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c006eca3-137a-493f-bbc4-f04e463d66f9"
+      }
+     ]
+    },
+    {
+     "target": "Glutamate and GABA signalling (modulated)",
+     "effect": "Helps keep abstinence after drinking has stopped",
+     "dim": null,
+     "note": "Acamprosate. The mechanism is not fully understood.",
+     "sources": [
+      {
+       "label": "Acamprosate calcium delayed-release tablets 333 mg, Major Pharmaceuticals/Glenmark, DailyMed (updated Feb 11, 2026; highlights revised 5/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ae6e79c0-a307-4888-b647-1b7be4cb9127"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "su-q-01",
+     "pool": "pre",
+     "topic": "Mechanism: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "Which of these is a partial agonist at the mu opioid receptor?",
+     "options": [
+      {
+       "t": "Methadone",
+       "drug": "methadone"
+      },
+      {
+       "t": "Buprenorphine",
+       "drug": "buprenorphine"
+      },
+      {
+       "t": "Naltrexone",
+       "drug": "naltrexone"
+      },
+      {
+       "t": "Morphine",
+       "drug": "morphine"
+      }
+     ],
+     "answer": 1,
+     "why": "It relieves withdrawal and craving with a ceiling on its effects, but can still depress breathing.",
+     "whyNot": [
+      "A full mu agonist.",
+      "",
+      "An opioid antagonist.",
+      "A full agonist, mainly at the mu receptor."
+     ],
+     "from": [
+      "buprenorphine",
+      "methadone",
+      "naltrexone",
+      "morphine"
+     ],
+     "mk": "su-mk-01"
+    },
+    {
+     "id": "su-q-02",
+     "pool": "pre",
+     "topic": "Before starting: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "Which of these needs the patient to be opioid-free before the first dose?",
+     "options": [
+      {
+       "t": "Methadone",
+       "drug": "methadone"
+      },
+      {
+       "t": "Acamprosate",
+       "drug": "acamprosate"
+      },
+      {
+       "t": "Naltrexone",
+       "drug": "naltrexone"
+      },
+      {
+       "t": "Lofexidine",
+       "drug": "lofexidine"
+      }
+     ],
+     "answer": 2,
+     "why": "Otherwise withdrawal can be precipitated.",
+     "whyNot": [
+      "A full agonist used for opioid addiction maintenance and detoxification.",
+      "It needs abstinence from alcohol; its entry asks for no opioid-free period.",
+      "",
+      "It eases withdrawal while opioids are stopped abruptly."
+     ],
+     "from": [
+      "naltrexone",
+      "methadone",
+      "acamprosate",
+      "lofexidine"
+     ],
+     "mk": "su-mk-05"
+    },
+    {
+     "id": "su-q-03",
+     "pool": "pre",
+     "topic": "Boxed warnings: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "The box on the buprenorphine injections is about which danger?",
+     "options": [
+      {
+       "t": "QT prolongation"
+      },
+      {
+       "t": "Heat on the skin"
+      },
+      {
+       "t": "Use while drunk"
+      },
+      {
+       "t": "Injection into a vein"
+      }
+     ],
+     "answer": 3,
+     "why": "Both injections can block vessels if given IV.",
+     "whyNot": [
+      "That is in the methadone tablet box.",
+      "That is in the fentanyl patch box.",
+      "That is the disulfiram box.",
+      ""
+     ],
+     "from": [
+      "buprenorphine-er",
+      "methadone",
+      "fentanyl",
+      "disulfiram"
+     ],
+     "mk": "su-mk-04"
+    },
+    {
+     "id": "su-q-04",
+     "pool": "pre",
+     "topic": "Kidney: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "Which alcohol medicine is contraindicated at a creatinine clearance of 30 or below?",
+     "options": [
+      {
+       "t": "Acamprosate",
+       "drug": "acamprosate"
+      },
+      {
+       "t": "Disulfiram",
+       "drug": "disulfiram"
+      },
+      {
+       "t": "Naltrexone",
+       "drug": "naltrexone"
+      },
+      {
+       "t": "Thiamine",
+       "drug": "thiamine"
+      }
+     ],
+     "answer": 0,
+     "why": "It is cleared by the kidneys unchanged.",
+     "whyNot": [
+      "",
+      "Its entry advises caution in nephritis, with no numbers.",
+      "Its tablets carry a caution in kidney impairment.",
+      "The UK injection entry gives no dose change."
+     ],
+     "from": [
+      "acamprosate",
+      "disulfiram",
+      "naltrexone",
+      "thiamine"
+     ],
+     "mk": "su-mk-08"
+    },
+    {
+     "id": "su-q-05",
+     "pool": "pre",
+     "topic": "Smoking: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "What lowers clozapine levels in someone who smokes?",
+     "options": [
+      {
+       "t": "The nicotine"
+      },
+      {
+       "t": "Tobacco smoke"
+      },
+      {
+       "t": "Stopping smoking"
+      },
+      {
+       "t": "Varenicline",
+       "drug": "varenicline"
+      }
+     ],
+     "answer": 1,
+     "why": "Smoke induces CYP1A2, so levels rise after quitting.",
+     "whyNot": [
+      "Nicotine replacement does not keep levels down.",
+      "",
+      "That raises the levels.",
+      "It helps people stop smoking; no entry here says it lowers clozapine."
+     ],
+     "from": [
+      "nicotine",
+      "varenicline"
+     ],
+     "mk": "su-mk-10"
+    },
+    {
+     "id": "su-q-06",
+     "pool": "post",
+     "topic": "Mechanism: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "Which drug blocks opioid receptors and is used for alcohol dependence and opioid relapse prevention?",
+     "options": [
+      {
+       "t": "Methadone",
+       "drug": "methadone"
+      },
+      {
+       "t": "Buprenorphine",
+       "drug": "buprenorphine"
+      },
+      {
+       "t": "Naltrexone",
+       "drug": "naltrexone"
+      },
+      {
+       "t": "Acamprosate",
+       "drug": "acamprosate"
+      }
+     ],
+     "answer": 2,
+     "why": "It gives no opioid effect of its own.",
+     "whyNot": [
+      "A full agonist: it switches the receptor on.",
+      "A partial agonist, not a blocker alone.",
+      "",
+      "A glutamate and GABA modulator for alcohol abstinence."
+     ],
+     "from": [
+      "naltrexone",
+      "methadone",
+      "buprenorphine",
+      "acamprosate"
+     ],
+     "mk": "su-mk-01"
+    },
+    {
+     "id": "su-q-07",
+     "pool": "post",
+     "topic": "Methadone: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "What does the methadone label say the first day should not ordinarily exceed?",
+     "options": [
+      {
+       "t": "20 mg"
+      },
+      {
+       "t": "80 mg"
+      },
+      {
+       "t": "200 mg"
+      },
+      {
+       "t": "40 mg"
+      }
+     ],
+     "answer": 3,
+     "why": "The 2024 federal rule caps day 1 at 50 mg, with more only with a documented reason.",
+     "whyNot": [
+      "20 to 30 mg is the single first dose.",
+      "80 to 120 mg a day is where maintenance stability is most often reached.",
+      "QT cases were mostly above 200 mg a day.",
+      ""
+     ],
+     "from": [
+      "methadone"
+     ],
+     "mk": "su-mk-02"
+    },
+    {
+     "id": "su-q-08",
+     "pool": "post",
+     "topic": "First dose: Drugs for substance use disorders",
+     "kind": "case",
+     "stem": "A man used a short-acting opioid 2 hours ago and asks to start buprenorphine-naloxone. What does the entry say?",
+     "options": [
+      {
+       "t": "Wait for moderate withdrawal"
+      },
+      {
+       "t": "Give a half dose now"
+      },
+      {
+       "t": "Give naloxone first"
+      },
+      {
+       "t": "Start the full dose right away"
+      }
+     ],
+     "answer": 0,
+     "why": "Objective moderate withdrawal, at least 6 hours after the last use.",
+     "whyNot": [
+      "",
+      "Even a smaller early dose does not meet the wait.",
+      "The entry asks for waiting, not an antagonist.",
+      "Given too early it can precipitate withdrawal."
+     ],
+     "from": [
+      "buprenorphine-naloxone"
+     ],
+     "mk": "su-mk-03"
+    },
+    {
+     "id": "su-q-09",
+     "pool": "post",
+     "topic": "Injections: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "Who gives the extended-release buprenorphine injections?",
+     "options": [
+      {
+       "t": "The patient, at home"
+      },
+      {
+       "t": "A healthcare provider"
+      },
+      {
+       "t": "A relative who is trained"
+      },
+      {
+       "t": "The patient, while watched"
+      }
+     ],
+     "answer": 1,
+     "why": "They are dispensed under a REMS.",
+     "whyNot": [
+      "They are never dispensed to the patient.",
+      "",
+      "The entry names a healthcare provider.",
+      "Self-injection is not how they are given."
+     ],
+     "from": [
+      "buprenorphine-er"
+     ],
+     "mk": "su-mk-04"
+    },
+    {
+     "id": "su-q-10",
+     "pool": "post",
+     "topic": "Missed dose: Drugs for substance use disorders",
+     "kind": "case",
+     "stem": "A woman misses her monthly naltrexone injection and uses her old heroin dose. What risk does the entry stress?",
+     "options": [
+      {
+       "t": "Liver failure"
+      },
+      {
+       "t": "A strong high only"
+      },
+      {
+       "t": "Fatal overdose"
+      },
+      {
+       "t": "Rebound pressure"
+      }
+     ],
+     "answer": 2,
+     "why": "Tolerance is low after a missed dose.",
+     "whyNot": [
+      "Hepatitis is a naltrexone warning, but not the risk of a lapse.",
+      "The risk is not limited to a stronger effect.",
+      "",
+      "Rebound hypertension follows stopping alpha-2 agonists."
+     ],
+     "from": [
+      "naltrexone-er"
+     ],
+     "mk": "su-mk-05"
+    },
+    {
+     "id": "su-q-11",
+     "pool": "post",
+     "topic": "Overdose: Drugs for substance use disorders",
+     "kind": "case",
+     "stem": "A man wakes after naloxone for a methadone overdose. What does the entry say?",
+     "options": [
+      {
+       "t": "He can now go home"
+      },
+      {
+       "t": "Give naltrexone now"
+      },
+      {
+       "t": "Start disulfiram"
+      },
+      {
+       "t": "Keep watching him"
+      }
+     ],
+     "answer": 3,
+     "why": "Breathing depression can return; repeat naloxone as needed, call for senior help and follow the hospital protocol or poison centre.",
+     "whyNot": [
+      "Long-acting opioids outlast naloxone.",
+      "Naltrexone is not an overdose rescue drug.",
+      "Disulfiram is for alcohol dependence.",
+      ""
+     ],
+     "from": [
+      "naloxone",
+      "methadone"
+     ],
+     "mk": "su-mk-06"
+    },
+    {
+     "id": "su-q-12",
+     "pool": "post",
+     "topic": "Patch: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "What can raise the amount of fentanyl absorbed from a patch?",
+     "options": [
+      {
+       "t": "External heat"
+      },
+      {
+       "t": "A CYP3A4 inducer"
+      },
+      {
+       "t": "A full stomach"
+      },
+      {
+       "t": "Stopping smoking"
+      }
+     ],
+     "answer": 0,
+     "why": "No heating pads, saunas, hot baths or sunbathing.",
+     "whyNot": [
+      "",
+      "Inducers lower fentanyl levels.",
+      "A patch does not go through the stomach.",
+      "That raises clozapine and olanzapine levels."
+     ],
+     "from": [
+      "fentanyl",
+      "nicotine"
+     ],
+     "mk": "su-mk-07"
+    },
+    {
+     "id": "su-q-13",
+     "pool": "post",
+     "topic": "Disulfiram: Drugs for substance use disorders",
+     "kind": "case",
+     "stem": "A man arrives intoxicated and his family asks to start disulfiram. What does the label say?",
+     "options": [
+      {
+       "t": "Start at half dose"
+      },
+      {
+       "t": "Do not give it"
+      },
+      {
+       "t": "Give it at bedtime"
+      },
+      {
+       "t": "Wait for withdrawal"
+      }
+     ],
+     "answer": 1,
+     "why": "It also needs at least 12 hours without alcohol.",
+     "whyNot": [
+      "The box bars it at any dose while intoxicated.",
+      "",
+      "Bedtime is a timing choice after the alcohol-free wait.",
+      "That is the rule before buprenorphine, not the disulfiram rule."
+     ],
+     "from": [
+      "disulfiram",
+      "buprenorphine"
+     ],
+     "mk": "su-mk-08"
+    },
+    {
+     "id": "su-q-14",
+     "pool": "post",
+     "topic": "Withdrawal: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "Which drug is labelled to ease opioid withdrawal and allow abrupt stopping?",
+     "options": [
+      {
+       "t": "Clonidine",
+       "drug": "clonidine"
+      },
+      {
+       "t": "Guanfacine",
+       "drug": "guanfacine"
+      },
+      {
+       "t": "Lofexidine",
+       "drug": "lofexidine"
+      },
+      {
+       "t": "Varenicline",
+       "drug": "varenicline"
+      }
+     ],
+     "answer": 2,
+     "why": "It is used for up to 14 days; watch blood pressure, pulse and QT.",
+     "whyNot": [
+      "Its opioid withdrawal use is off-label.",
+      "Off-label for withdrawal, on weak evidence.",
+      "",
+      "It is for stopping smoking."
+     ],
+     "from": [
+      "lofexidine",
+      "clonidine",
+      "guanfacine",
+      "varenicline"
+     ],
+     "mk": "su-mk-09"
+    },
+    {
+     "id": "su-q-15",
+     "pool": "post",
+     "topic": "Clozapine: Drugs for substance use disorders",
+     "kind": "case",
+     "stem": "A man on clozapine stops smoking and uses a nicotine patch. What happens to clozapine levels?",
+     "options": [
+      {
+       "t": "They fall"
+      },
+      {
+       "t": "They stay the same"
+      },
+      {
+       "t": "Only olanzapine rises"
+      },
+      {
+       "t": "They rise"
+      }
+     ],
+     "answer": 3,
+     "why": "Watch levels and side effects in the first week.",
+     "whyNot": [
+      "Smoking lowers levels, so stopping raises them.",
+      "The patch does not keep levels down.",
+      "Clozapine rises too.",
+      ""
+     ],
+     "from": [
+      "nicotine"
+     ],
+     "mk": "su-mk-10"
+    },
+    {
+     "id": "su-q-16",
+     "pool": "retest",
+     "topic": "Breathing: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "In the app's profiles, which of these four is rated lowest for breathing depression?",
+     "options": [
+      {
+       "t": "Naltrexone",
+       "drug": "naltrexone"
+      },
+      {
+       "t": "Methadone",
+       "drug": "methadone"
+      },
+      {
+       "t": "Buprenorphine",
+       "drug": "buprenorphine"
+      },
+      {
+       "t": "Tramadol",
+       "drug": "tramadol"
+      }
+     ],
+     "answer": 0,
+     "why": "Low rating is not safety: after the block fades, opioid overdose can be fatal.",
+     "whyNot": [
+      "",
+      "Rated high.",
+      "Rated moderate.",
+      "Rated moderate."
+     ],
+     "from": [
+      "naltrexone",
+      "methadone",
+      "buprenorphine",
+      "tramadol"
+     ],
+     "mk": "su-mk-05",
+     "cmp": "resp"
+    },
+    {
+     "id": "su-q-17",
+     "pool": "retest",
+     "topic": "CYP2D6: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "Which painkiller is changed by CYP2D6 into a much stronger mu binder?",
+     "options": [
+      {
+       "t": "Morphine",
+       "drug": "morphine"
+      },
+      {
+       "t": "Tramadol",
+       "drug": "tramadol"
+      },
+      {
+       "t": "Fentanyl",
+       "drug": "fentanyl"
+      },
+      {
+       "t": "Methadone",
+       "drug": "methadone"
+      }
+     ],
+     "answer": 1,
+     "why": "The product is M1.",
+     "whyNot": [
+      "Mainly glucuronidated, not CYP dependent.",
+      "",
+      "Metabolised mainly by CYP3A4.",
+      "Several CYPs break it down; no stronger binder is named."
+     ],
+     "from": [
+      "tramadol",
+      "morphine",
+      "fentanyl",
+      "methadone"
+     ],
+     "mk": "su-mk-07"
+    },
+    {
+     "id": "su-q-18",
+     "pool": "retest",
+     "topic": "QT: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "Which of these carries a boxed warning for QT prolongation?",
+     "options": [
+      {
+       "t": "Morphine",
+       "drug": "morphine"
+      },
+      {
+       "t": "Lofexidine",
+       "drug": "lofexidine"
+      },
+      {
+       "t": "Methadone",
+       "drug": "methadone"
+      },
+      {
+       "t": "Fentanyl",
+       "drug": "fentanyl"
+      }
+     ],
+     "answer": 2,
+     "why": "Cases were mostly above 200 mg a day.",
+     "whyNot": [
+      "Its box does not name QT.",
+      "It prolongs QT but has no box.",
+      "",
+      "Its box does not name QT."
+     ],
+     "from": [
+      "methadone",
+      "morphine",
+      "lofexidine",
+      "fentanyl"
+     ],
+     "mk": "su-mk-02"
+    },
+    {
+     "id": "su-q-19",
+     "pool": "retest",
+     "topic": "Thiamine: Drugs for substance use disorders",
+     "kind": "case",
+     "stem": "An at-risk drinker is hypoglycaemic and thiamine is not yet at hand. What does the entry say?",
+     "options": [
+      {
+       "t": "Wait for the thiamine"
+      },
+      {
+       "t": "Give oral thiamine, then wait"
+      },
+      {
+       "t": "Withhold glucose today"
+      },
+      {
+       "t": "Do not delay the glucose"
+      }
+     ],
+     "answer": 3,
+     "why": "Give thiamine as well; ASAM 2020 allows either order or together. Call for senior help and follow the hospital protocol.",
+     "whyNot": [
+      "Glucose is never held back in hypoglycaemia.",
+      "Oral thiamine is not a reason to delay glucose.",
+      "This would leave hypoglycaemia untreated.",
+      ""
+     ],
+     "from": [
+      "thiamine"
+     ],
+     "mk": "su-mk-08"
+    },
+    {
+     "id": "su-q-20",
+     "pool": "retest",
+     "topic": "Stopping: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "What can sudden stopping of clonidine cause?",
+     "options": [
+      {
+       "t": "Rebound hypertension"
+      },
+      {
+       "t": "Precipitated withdrawal"
+      },
+      {
+       "t": "Serotonin syndrome"
+      },
+      {
+       "t": "QT prolongation"
+      }
+     ],
+     "answer": 0,
+     "why": "Taper over 2 to 4 days.",
+     "whyNot": [
+      "",
+      "That follows antagonists or early buprenorphine.",
+      "That is listed for serotonergic opioids and drugs.",
+      "That is listed for methadone and lofexidine, not for stopping clonidine."
+     ],
+     "from": [
+      "clonidine",
+      "methadone",
+      "lofexidine"
+     ],
+     "mk": "su-mk-09"
+    },
+    {
+     "id": "su-q-21",
+     "pool": "retest",
+     "topic": "Varenicline: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "Which is the main side effect of varenicline?",
+     "options": [
+      {
+       "t": "Bradycardia"
+      },
+      {
+       "t": "Nausea"
+      },
+      {
+       "t": "Constipation"
+      },
+      {
+       "t": "Liver failure"
+      }
+     ],
+     "answer": 1,
+     "why": "30% on 1 mg twice a day against 10% on placebo.",
+     "whyNot": [
+      "That is listed for alpha-2 agonists.",
+      "",
+      "Listed, but less often than the main one.",
+      "That is a disulfiram warning."
+     ],
+     "from": [
+      "varenicline",
+      "disulfiram",
+      "clonidine"
+     ],
+     "mk": "su-mk-10"
+    },
+    {
+     "id": "su-q-22",
+     "pool": "retest",
+     "topic": "Reversal: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "Reversal with naloxone may be incomplete for which opioid?",
+     "options": [
+      {
+       "t": "Morphine",
+       "drug": "morphine"
+      },
+      {
+       "t": "Methadone",
+       "drug": "methadone"
+      },
+      {
+       "t": "Buprenorphine",
+       "drug": "buprenorphine"
+      },
+      {
+       "t": "Fentanyl",
+       "drug": "fentanyl"
+      }
+     ],
+     "answer": 2,
+     "why": "Larger or repeated doses and ventilatory support may be needed: call for senior help and follow the hospital protocol or poison centre.",
+     "whyNot": [
+      "Naloxone reverses it, though it may wear off first.",
+      "The concern is that methadone outlasts naloxone.",
+      "",
+      "Repeat doses may be needed; the entry names partial agonists for incomplete reversal."
+     ],
+     "from": [
+      "buprenorphine",
+      "naloxone",
+      "morphine",
+      "methadone",
+      "fentanyl"
+     ],
+     "mk": "su-mk-06"
+    },
+    {
+     "id": "su-q-23",
+     "pool": "retest",
+     "topic": "Morphine: Drugs for substance use disorders",
+     "kind": "fact",
+     "stem": "What does the morphine entry say about treating opioid use disorder?",
+     "options": [
+      {
+       "t": "It is first-line"
+      },
+      {
+       "t": "It is boxed for it"
+      },
+      {
+       "t": "Only in certified programmes"
+      },
+      {
+       "t": "Not so used in the US"
+      }
+     ],
+     "answer": 3,
+     "why": "In the US it is not a treatment for this. A 2024 Canadian guideline offers slow-release oral morphine second-line; low-certainty data suggest higher mortality.",
+     "whyNot": [
+      "The entry says it is not a treatment for this in the US.",
+      "The box does not concern this use.",
+      "That is the US rule for methadone for opioid addiction.",
+      ""
+     ],
+     "from": [
+      "morphine",
+      "methadone"
+     ],
+     "mk": "su-mk-01"
+    }
+   ],
+   "monitoring": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "tracks": [
+     {
+      "id": "mtd",
+      "label": "Methadone",
+      "title": "Methadone: start, then maintain",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Benzodiazepines and other CNS depressants**; QT risk factors (low potassium or magnesium, cardiac hypertrophy, diuretics, conduction abnormalities, other **QT drugs**); **breathing**, severe asthma, bowel obstruction; other medicines for CYP and serotonin interactions"
+       },
+       {
+        "when": "Day 1",
+        "what": "**Supervised** single first dose of 20 to 30 mg, not above **30 mg**; look again at 2 to 4 hours; label: the day should not ordinarily exceed **40 mg**; lower if tolerance is low or lost (see the study guide)"
+       },
+       {
+        "when": "Start and titration",
+        "what": "Close watch for **sedation and breathing**; steady state takes 3 to 5 days"
+       },
+       {
+        "when": "ECG",
+        "what": "The entry states **no schedule**; watch closely if there are QT risk factors; guidelines differ: see the study guide"
+       },
+       {
+        "when": "Every change of medicines",
+        "what": "Check **CYP and QT** interactions, including stopping an inducer"
+       },
+       {
+        "when": "Safety at home",
+        "what": "**Safe storage**; tell patient and carers about naloxone or nalmefene and strongly consider prescribing it; naloxone wears off sooner than methadone, so the person still needs emergency care and watching"
+       }
+      ],
+      "from": [
+       "methadone"
+      ]
+     },
+     {
+      "id": "bup",
+      "label": "Sublingual buprenorphine",
+      "title": "Buprenorphine: start and maintenance",
+      "steps": [
+       {
+        "when": "Before the first dose",
+        "what": "**Objective moderate withdrawal**; time and type of the last opioid; on methadone or other long-acting opioids, buprenorphine alone for induction"
+       },
+       {
+        "when": "Before and periodically",
+        "what": "**Liver tests**"
+       },
+       {
+        "when": "Throughout",
+        "what": "**Sedation and breathing**, benzodiazepines and alcohol; QTc risk factors"
+       },
+       {
+        "when": "Visits",
+        "what": "Weekly in the first month (monthly may do once stable); **urine drug testing**"
+       },
+       {
+        "when": "Mouth",
+        "what": "**Dental check-ups**; after the dose dissolves, rinse, swallow and wait at least 1 hour before brushing"
+       },
+       {
+        "when": "Liver impairment",
+        "what": "Severe: **avoid the combination**; moderate: not for induction"
+       },
+       {
+        "when": "Overdose rescue",
+        "what": "Offer **naloxone**"
+       }
+      ],
+      "from": [
+       "buprenorphine",
+       "buprenorphine-naloxone"
+      ]
+     },
+     {
+      "id": "inj",
+      "label": "Injections",
+      "title": "Buprenorphine and naltrexone injections",
+      "head": [
+       "When or what",
+       "What to do"
+      ],
+      "steps": [
+       {
+        "when": "Buprenorphine: before",
+        "what": "Transmucosal dose first (or existing treatment); **liver tests**; QT risk factors; Brixadi: latex allergy"
+       },
+       {
+        "when": "Buprenorphine: after",
+        "what": "Watch **breathing**, **withdrawal and sedation**; liver tests at baseline, then monthly on Sublocade and periodically on Brixadi; injection site for infection or tampering"
+       },
+       {
+        "when": "Buprenorphine: never",
+        "what": "**Never IV**; a healthcare provider gives it under the REMS"
+       },
+       {
+        "when": "Buprenorphine: after stopping",
+        "what": "Watch for **withdrawal for several months**"
+       },
+       {
+        "when": "Naltrexone: before each start or restart",
+        "what": "Confirm **opioid-free** (history, urine screen, naloxone challenge if needed)"
+       },
+       {
+        "when": "Naltrexone: follow-up",
+        "what": "**Injection site** (severe reactions may need surgery); liver tests and hepatitis signs; **mood and suicidal thoughts**"
+       },
+       {
+        "when": "Naltrexone: every injection",
+        "what": "Teach **overdose risk** and how to get naloxone or nalmefene"
+       }
+      ],
+      "from": [
+       "buprenorphine",
+       "buprenorphine-er",
+       "naltrexone-er"
+      ]
+     },
+     {
+      "id": "ntx",
+      "label": "Naltrexone tablets",
+      "title": "Naltrexone tablets",
+      "steps": [
+       {
+        "when": "Before the first dose",
+        "what": "**Opioid-free** at least 7 to 10 days (up to 2 weeks after buprenorphine or methadone); urine screen or naloxone challenge if in doubt"
+       },
+       {
+        "when": "Liver",
+        "what": "Stop and investigate for **dark urine, jaundice, abdominal pain**; single doses above 50 mg carry more liver risk"
+       },
+       {
+        "when": "At every visit",
+        "what": "**Mood and suicidal thoughts**"
+       },
+       {
+        "when": "Pain or surgery",
+        "what": "**Opioid painkillers may not work** and are contraindicated with it; trying to override the block is dangerous. Use regional or non-opioid pain relief."
+       },
+       {
+        "when": "After stopping or missed doses",
+        "what": "**Overdose risk**: counsel on it and on reversal drugs"
+       }
+      ],
+      "from": [
+       "naltrexone",
+       "naltrexone-er"
+      ]
+     },
+     {
+      "id": "dis",
+      "label": "Disulfiram",
+      "title": "Disulfiram: consent, liver and hidden alcohol",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Full knowledge**, not intoxicated, at least **12 hours** without alcohol (US label); severe heart muscle disease and psychoses are contraindications"
+       },
+       {
+        "when": "Liver",
+        "what": "**Liver tests** at baseline and follow-up (label suggests 10 to 14 days); blood count and chemistry"
+       },
+       {
+        "when": "During treatment",
+        "what": "Watch for **psychosis, neuritis** and signs of hepatitis"
+       },
+       {
+        "when": "Daily life",
+        "what": "Identification card; avoid **hidden alcohol** (cough syrups, tonics)"
+       },
+       {
+        "when": "After the last dose",
+        "what": "Reactions can still happen for up to **14 days**"
+       }
+      ],
+      "from": [
+       "disulfiram"
+      ]
+     },
+     {
+      "id": "aca",
+      "label": "Acamprosate, thiamine",
+      "title": "Acamprosate and thiamine",
+      "head": [
+       "Drug and when",
+       "What to follow"
+      ],
+      "steps": [
+       {
+        "when": "Acamprosate: before and during",
+        "what": "**Kidney function**, especially in older patients; abstinent at the start"
+       },
+       {
+        "when": "Acamprosate: throughout",
+        "what": "**Mood and suicidal thoughts**; tell family and carers"
+       },
+       {
+        "when": "Thiamine: at risk and getting glucose",
+        "what": "**Give thiamine** (EFNS: before carbohydrate; ASAM 2020: either order or together). **Never hold back glucose** in hypoglycaemia"
+       },
+       {
+        "when": "Thiamine: by injection",
+        "what": "**Anaphylaxis** is rare but can be fatal: have resuscitation facilities and watch for sneezing, wheeze or collapse. Do not withhold it over this fear when Wernicke is possible. If anaphylaxis happens, call for senior help and follow the hospital protocol"
+       },
+       {
+        "when": "Thiamine: Pabrinex",
+        "what": "IV product **IV only**, IM product **IM only**"
+       }
+      ],
+      "from": [
+       "acamprosate",
+       "thiamine"
+      ]
+     },
+     {
+      "id": "a2",
+      "label": "Alpha-2 agonists",
+      "title": "Alpha-2 agonists in opioid withdrawal",
+      "steps": [
+       {
+        "when": "Before starting (lofexidine)",
+        "what": "**Avoid** with congenital long QT, severe coronary insufficiency, recent MI, cerebrovascular disease, chronic renal failure or marked bradycardia; **ECG** with heart failure, bradyarrhythmia, liver or kidney impairment, methadone or other QT drugs; correct electrolytes first"
+       },
+       {
+        "when": "Clonidine patch",
+        "what": "**Remove the patch** before MRI, cardioversion or defibrillation"
+       },
+       {
+        "when": "Before doses and with changes",
+        "what": "**Blood pressure and pulse**; dizziness, fainting"
+       },
+       {
+        "when": "Throughout",
+        "what": "**Sleepiness**; rise slowly; care with driving; keep hydrated"
+       },
+       {
+        "when": "Stopping",
+        "what": "**Taper** (clonidine and lofexidine over 2 to 4 days); guanfacine rebound can come 2 to 4 days later"
+       },
+       {
+        "when": "At discharge",
+        "what": "**Overdose education**: tolerance has fallen, and restarting opioids can be fatal"
+       }
+      ],
+      "from": [
+       "clonidine",
+       "lofexidine",
+       "guanfacine"
+      ]
+     },
+     {
+      "id": "smo",
+      "label": "Stopping smoking",
+      "title": "Smoking cessation",
+      "steps": [
+       {
+        "when": "Nicotine: before",
+        "what": "Heart disease, recent heart attack, arrhythmia, angina, high blood pressure, ulcer, diabetes, seizures, overactive thyroid, pheochromocytoma: **get medical advice**"
+       },
+       {
+        "when": "Nicotine: during",
+        "what": "Cigarettes used, craving and technique; add a **fast-acting form** if craving persists"
+       },
+       {
+        "when": "Varenicline: during and on stopping",
+        "what": "**Mood, behaviour and suicidal thoughts**: stop and call at once; rash or face swelling: stop"
+       },
+       {
+        "when": "Varenicline: kidneys",
+        "what": "Renal function in older patients and kidney disease; lower dose if severe"
+       },
+       {
+        "when": "On clozapine",
+        "what": "**Levels and side effects** in the first week after quitting, and again if smoking restarts"
+       },
+       {
+        "when": "Other medicines",
+        "what": "Olanzapine, theophylline, warfarin (INR), insulin, propranolol and methadone may need checking; benzodiazepines may sedate more"
+       }
+      ],
+      "from": [
+       "nicotine",
+       "varenicline"
+      ]
+     },
+     {
+      "id": "od",
+      "label": "Overdose reversal",
+      "title": "Opioid overdose: recognise, reverse, keep watching",
+      "head": [
+       "Step",
+       "What to do"
+      ],
+      "steps": [
+       {
+        "when": "Signs",
+        "what": "**Slow or stopped breathing**, unresponsiveness or coma, pinpoint pupils (may widen with low oxygen)"
+       },
+       {
+        "when": "First actions",
+        "what": "No pulse or no normal breathing: start CPR and call the resuscitation team. Otherwise **airway and breathing**; **naloxone** (or nalmefene), which must not delay CPR or ventilation; call for senior help and follow the hospital protocol or poison centre"
+       },
+       {
+        "when": "No response or drowsiness returns",
+        "what": "**Repeat** the antagonist; with no response after repeated doses, question the diagnosis; call for senior help and follow the hospital protocol or poison centre"
+       },
+       {
+        "when": "Afterwards",
+        "what": "**Stay and observe**: the opioid can outlast the antagonist; after a fentanyl patch overdose monitor at least 72 to 96 hours"
+       },
+       {
+        "when": "Patches",
+        "what": "**Remove all patches**"
+       },
+       {
+        "when": "Waking up",
+        "what": "**Withdrawal** can be precipitated in dependent people; check blood pressure and heart rhythm; in newborns of dependent mothers it can be life-threatening"
+       },
+       {
+        "when": "Tramadol or buprenorphine",
+        "what": "Tramadol: the overdose can cause **seizures**, and naloxone may raise that risk: call senior help early and follow the hospital protocol or poison centre. Buprenorphine: reversal may be **incomplete** and breathing support may be needed: call for senior help and follow the hospital protocol or poison centre"
+       }
+      ],
+      "from": [
+       "naloxone",
+       "nalmefene",
+       "fentanyl",
+       "morphine",
+       "tramadol"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "su-mon-1",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for substance use disorders",
+      "kind": "fact",
+      "stem": "What does the methadone entry say about an ECG schedule?",
+      "options": [
+       {
+        "t": "Every week"
+       },
+       {
+        "t": "None is stated"
+       },
+       {
+        "t": "Before each dose"
+       },
+       {
+        "t": "Once a year only"
+       }
+      ],
+      "answer": 1,
+      "why": "It asks for close monitoring during start and titration, especially with QT risk factors.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "methadone"
+      ]
+     },
+     {
+      "id": "su-mon-2",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for substance use disorders",
+      "kind": "fact",
+      "stem": "Which test does the entry ask for before buprenorphine and again periodically?",
+      "options": [
+       {
+        "t": "Serum drug levels"
+       },
+       {
+        "t": "Serum lipid tests"
+       },
+       {
+        "t": "Liver function tests"
+       },
+       {
+        "t": "Thyroid function"
+       }
+      ],
+      "answer": 2,
+      "why": "Sublocade: baseline and monthly.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "buprenorphine"
+      ]
+     },
+     {
+      "id": "su-mon-3",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "A woman is due her next naltrexone injection after missing one. What is checked first?",
+      "options": [
+       {
+        "t": "That her ECG is normal"
+       },
+       {
+        "t": "That her sodium is normal"
+       },
+       {
+        "t": "That she has had glucose"
+       },
+       {
+        "t": "That she is opioid-free"
+       }
+      ],
+      "answer": 3,
+      "why": "Opioid-free status is confirmed before every start or restart.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "naltrexone-er"
+      ]
+     },
+     {
+      "id": "su-mon-4",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for substance use disorders",
+      "kind": "fact",
+      "stem": "Which function is checked before and during acamprosate?",
+      "options": [
+       {
+        "t": "Kidney function"
+       },
+       {
+        "t": "Liver function"
+       },
+       {
+        "t": "Thyroid function"
+       },
+       {
+        "t": "Lung function"
+       }
+      ],
+      "answer": 0,
+      "why": "It is cleared by the kidneys.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "acamprosate"
+      ]
+     },
+     {
+      "id": "su-mon-5",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "A man on lofexidine feels faint. What is checked before the next dose?",
+      "options": [
+       {
+        "t": "Liver and kidney tests"
+       },
+       {
+        "t": "Blood pressure and pulse"
+       },
+       {
+        "t": "Urine pH and volume"
+       },
+       {
+        "t": "Weight and height"
+       }
+      ],
+      "answer": 1,
+      "why": "Reduce, delay or skip the next dose and call the prescriber.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "lofexidine"
+      ]
+     },
+     {
+      "id": "su-mon-6",
+      "pool": "part",
+      "topic": "Monitoring: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "A man on varenicline becomes agitated and low. What does the entry say?",
+      "options": [
+       {
+        "t": "Add a nicotine patch"
+       },
+       {
+        "t": "Finish the 12 weeks"
+       },
+       {
+        "t": "Stop and call at once"
+       },
+       {
+        "t": "Take it with a meal"
+       }
+      ],
+      "answer": 2,
+      "why": "Neuropsychiatric events need the drug stopped and the prescriber called.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "varenicline"
+      ]
+     }
+    ]
+   },
+   "interactions": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "lead": "The pairs worth knowing by heart. Each drug page lists more.",
+    "pairs": [
+     {
+      "a": "Opioid agonists, including buprenorphine",
+      "b": "benzodiazepines, alcohol and other CNS depressants",
+      "text": "**Sedation, respiratory depression, coma and death**.",
+      "dir": "risk",
+      "from": [
+       "methadone",
+       "buprenorphine",
+       "buprenorphine-naloxone",
+       "buprenorphine-er",
+       "morphine",
+       "fentanyl",
+       "tramadol"
+      ]
+     },
+     {
+      "a": "Morphine or tramadol",
+      "b": "MAOIs",
+      "text": "**Contraindicated**, also within 14 days of one.",
+      "dir": "no",
+      "from": [
+       "morphine",
+       "tramadol"
+      ]
+     },
+     {
+      "a": "Buprenorphine products or fentanyl",
+      "b": "MAOIs",
+      "text": "**Not recommended**, also within 14 days of stopping one.",
+      "dir": "no",
+      "from": [
+       "buprenorphine",
+       "buprenorphine-naloxone",
+       "buprenorphine-er",
+       "fentanyl"
+      ]
+     },
+     {
+      "a": "Methadone, morphine, fentanyl, tramadol or buprenorphine products",
+      "b": "SSRIs, SNRIs, tricyclics and other serotonergic drugs",
+      "text": "**Serotonin syndrome** (methadone: avoid MAOIs within 14 days). With tramadol, SSRIs and tricyclics also add **seizure** risk.",
+      "dir": "risk",
+      "from": [
+       "methadone",
+       "morphine",
+       "fentanyl",
+       "tramadol",
+       "buprenorphine",
+       "buprenorphine-naloxone",
+       "buprenorphine-er"
+      ]
+     },
+     {
+      "a": "Methadone",
+      "b": "inhibitors of CYP3A4, 2B6, 2C19, 2C9 or 2D6",
+      "text": "Levels **rise**. **Stopping** a CYP3A4, 2B6, 2C19 or 2C9 inducer can also raise them.",
+      "dir": "up",
+      "from": [
+       "methadone"
+      ]
+     },
+     {
+      "a": "Buprenorphine products",
+      "b": "CYP3A4 inhibitors or inducers",
+      "text": "Inhibitors **raise** levels; inducers such as rifampicin or carbamazepine **lower** them. Monitor and adjust.",
+      "dir": "risk",
+      "from": [
+       "buprenorphine",
+       "buprenorphine-naloxone",
+       "buprenorphine-er"
+      ]
+     },
+     {
+      "a": "Fentanyl",
+      "b": "CYP3A4 inhibitors, including grapefruit juice",
+      "text": "Levels **rise**, which can be fatal. Inducers lower them, and **stopping an inducer raises** them.",
+      "dir": "up",
+      "from": [
+       "fentanyl"
+      ]
+     },
+     {
+      "a": "Tramadol",
+      "b": "fluoxetine, paroxetine or bupropion (CYP2D6 inhibitors)",
+      "text": "More tramadol and **less M1**; stopping the inhibitor can cause opioid toxicity.",
+      "dir": "risk",
+      "from": [
+       "tramadol"
+      ]
+     },
+     {
+      "a": "Tramadol",
+      "b": "carbamazepine",
+      "text": "**Not recommended**: inducers lower levels.",
+      "dir": "no",
+      "from": [
+       "tramadol"
+      ]
+     },
+     {
+      "a": "Methadone, morphine, fentanyl or tramadol",
+      "b": "buprenorphine or other partial or mixed opioids",
+      "text": "**Avoid**. Risk of less pain relief or **precipitated withdrawal**.",
+      "dir": "no",
+      "from": [
+       "methadone",
+       "morphine",
+       "fentanyl",
+       "tramadol"
+      ]
+     },
+     {
+      "a": "Naloxone or nalmefene",
+      "b": "buprenorphine",
+      "text": "Reversal **may be incomplete**; larger or repeated doses and breathing support may be needed. Call for senior help and follow the hospital protocol or poison centre.",
+      "dir": "risk",
+      "from": [
+       "naloxone",
+       "nalmefene"
+      ]
+     },
+     {
+      "a": "Naltrexone",
+      "b": "opioid medicines, including some cough and diarrhoea remedies",
+      "text": "**Contraindicated** with opioid painkillers; they are blocked, and trying to override the block is dangerous.",
+      "dir": "no",
+      "from": [
+       "naltrexone",
+       "naltrexone-er"
+      ]
+     },
+     {
+      "a": "Nalmefene tablet (Selincro)",
+      "b": "opioids, including methadone and buprenorphine",
+      "text": "**Contraindicated**. Stop it 1 week before planned opioid use.",
+      "dir": "no",
+      "from": [
+       "nalmefene"
+      ]
+     },
+     {
+      "a": "Methadone",
+      "b": "other QT-prolonging drugs, including lofexidine",
+      "text": "**QT effects add up**: caution and ECG.",
+      "dir": "risk",
+      "from": [
+       "methadone",
+       "lofexidine"
+      ]
+     },
+     {
+      "a": "Lofexidine",
+      "b": "oral naltrexone",
+      "text": "Naltrexone may **work less well** if taken within 2 hours of lofexidine.",
+      "dir": "down",
+      "from": [
+       "lofexidine"
+      ]
+     },
+     {
+      "a": "Lofexidine",
+      "b": "paroxetine and other CYP2D6 inhibitors",
+      "text": "Lofexidine exposure **rises** (about 28% with paroxetine).",
+      "dir": "up",
+      "from": [
+       "lofexidine"
+      ]
+     },
+     {
+      "a": "Clonidine",
+      "b": "beta-blockers, digoxin, diltiazem or verapamil",
+      "text": "**Bradycardia and AV block**: monitor heart rate.",
+      "dir": "risk",
+      "from": [
+       "clonidine"
+      ]
+     },
+     {
+      "a": "Clonidine, lofexidine or guanfacine",
+      "b": "alcohol and other sedatives",
+      "text": "**Sedation adds up**.",
+      "dir": "risk",
+      "from": [
+       "clonidine",
+       "lofexidine",
+       "guanfacine"
+      ]
+     },
+     {
+      "a": "Disulfiram",
+      "b": "alcohol (also in cough syrups and tonics), metronidazole or paraldehyde",
+      "text": "**Contraindicated**.",
+      "dir": "no",
+      "from": [
+       "disulfiram"
+      ]
+     },
+     {
+      "a": "Disulfiram",
+      "b": "phenytoin or warfarin",
+      "text": "Phenytoin levels or clotting time **may rise**: check and adjust.",
+      "dir": "up",
+      "from": [
+       "disulfiram"
+      ]
+     },
+     {
+      "a": "Disulfiram",
+      "b": "isoniazid",
+      "text": "Watch for unsteady gait or mental change; **stop disulfiram** if they occur.",
+      "dir": "risk",
+      "from": [
+       "disulfiram"
+      ]
+     },
+     {
+      "a": "Stopping smoking, with or without nicotine replacement",
+      "b": "clozapine or olanzapine",
+      "text": "Levels **rise** (clozapine a mean of 72%).",
+      "dir": "up",
+      "from": [
+       "nicotine"
+      ]
+     },
+     {
+      "a": "Morphine",
+      "b": "P-gp inhibitors such as quinidine or verapamil",
+      "text": "Exposure can **about double**.",
+      "dir": "up",
+      "from": [
+       "morphine"
+      ]
+     },
+     {
+      "a": "Varenicline",
+      "b": "nicotine patch",
+      "text": "**More side effects** (36% stopped against 6% with patch plus placebo).",
+      "dir": "risk",
+      "from": [
+       "varenicline"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "su-int-1",
+      "pool": "part",
+      "topic": "Interactions: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "A man on methadone stops carbamazepine. What may happen to his methadone level?",
+      "options": [
+       {
+        "t": "It may fall"
+       },
+       {
+        "t": "It may rise"
+       },
+       {
+        "t": "It stays the same"
+       },
+       {
+        "t": "It halves"
+       }
+      ],
+      "answer": 1,
+      "why": "Stopping an inducer can raise levels.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "methadone"
+      ]
+     },
+     {
+      "id": "su-int-2",
+      "pool": "part",
+      "topic": "Interactions: Drugs for substance use disorders",
+      "kind": "fact",
+      "stem": "Which pair is contraindicated?",
+      "options": [
+       {
+        "t": "Fentanyl and grapefruit juice"
+       },
+       {
+        "t": "Varenicline and nicotine patch"
+       },
+       {
+        "t": "Disulfiram and metronidazole"
+       },
+       {
+        "t": "Acamprosate and naltrexone"
+       }
+      ],
+      "answer": 2,
+      "why": "The disulfiram label bars it.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "disulfiram",
+       "fentanyl",
+       "varenicline",
+       "acamprosate"
+      ]
+     },
+     {
+      "id": "su-int-3",
+      "pool": "part",
+      "topic": "Interactions: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "A woman takes naltrexone and needs pain relief. What will opioid painkillers do?",
+      "options": [
+       {
+        "t": "Work as usual"
+       },
+       {
+        "t": "Work doubly"
+       },
+       {
+        "t": "Clear faster"
+       },
+       {
+        "t": "Be blocked"
+       }
+      ],
+      "answer": 3,
+      "why": "Use regional or non-opioid analgesia; opioids only with anaesthesia-level monitoring.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "naltrexone-er"
+      ]
+     },
+     {
+      "id": "su-int-4",
+      "pool": "part",
+      "topic": "Interactions: Drugs for substance use disorders",
+      "kind": "fact",
+      "stem": "What can fluoxetine do to tramadol?",
+      "options": [
+       {
+        "t": "Cut its M1 product"
+       },
+       {
+        "t": "Raise its M1 product"
+       },
+       {
+        "t": "Block its serotonin"
+       },
+       {
+        "t": "Remove all its risk"
+       }
+      ],
+      "answer": 0,
+      "why": "Serotonin syndrome and seizure risk also rise with SSRIs.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "tramadol"
+      ]
+     },
+     {
+      "id": "su-int-5",
+      "pool": "part",
+      "topic": "Interactions: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "A man on methadone is offered buprenorphine as an extra. What does the methadone entry warn of?",
+      "options": [
+       {
+        "t": "Rebound hypertension"
+       },
+       {
+        "t": "Precipitated withdrawal"
+       },
+       {
+        "t": "Disulfiram reaction"
+       },
+       {
+        "t": "Wernicke disease"
+       }
+      ],
+      "answer": 1,
+      "why": "Partial and mixed opioids are to be avoided.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "methadone"
+      ]
+     },
+     {
+      "id": "su-int-6",
+      "pool": "part",
+      "topic": "Interactions: Drugs for substance use disorders",
+      "kind": "fact",
+      "stem": "Which drug may make oral naltrexone work less well if taken within 2 hours of it?",
+      "options": [
+       {
+        "t": "Clonidine",
+        "drug": "clonidine"
+       },
+       {
+        "t": "Guanfacine",
+        "drug": "guanfacine"
+       },
+       {
+        "t": "Lofexidine",
+        "drug": "lofexidine"
+       },
+       {
+        "t": "Varenicline",
+        "drug": "varenicline"
+       }
+      ],
+      "answer": 2,
+      "why": "The lofexidine entry names this.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "lofexidine",
+       "clonidine",
+       "guanfacine",
+       "varenicline"
+      ]
+     }
+    ]
+   },
+   "special": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "cols": [
+     {
+      "id": "kidney",
+      "label": "Kidney",
+      "shared": "No specific advice does not mean no risk or no need to adjust. Read the entry.",
+      "cats": [
+       {
+        "label": "Contraindicated if severe",
+        "drugs": {
+         "acamprosate": "CrCl 30 or below; lower dose at 30 to 50",
+         "nalmefene": "Selincro tablet: eGFR under 30; overdose: no change for one episode"
+        }
+       },
+       {
+        "label": "Lower dose, slower start or adjustment",
+        "drugs": {
+         "clonidine": "Consider a lower start",
+         "fentanyl": "Patch: half if mild or moderate; avoid if severe",
+         "guanfacine": "Low end of the range",
+         "lofexidine": "Lower at eGFR under 90; watch QT",
+         "methadone": "Start lower, titrate slowly",
+         "morphine": "Active metabolite builds up",
+         "tramadol": "CrCl under 30: longer gap, lower maximum",
+         "varenicline": "Lower maximum if severe or on dialysis"
+        }
+       },
+       {
+        "label": "Caution; no dose given",
+        "drugs": {
+         "disulfiram": "Nephritis",
+         "naloxone": "Not established",
+         "naltrexone": "Tablets: caution",
+         "naltrexone-er": "Moderate or severe: not studied",
+         "thiamine": "Aluminium can build up with long injection use"
+        }
+       },
+       {
+        "label": "Little or no study; no dose change given",
+        "drugs": {
+         "buprenorphine": "Small IV study on dialysis: no difference",
+         "buprenorphine-naloxone": "Naloxone effect unknown on dialysis",
+         "buprenorphine-er": "Not studied"
+        }
+       },
+       {
+        "label": "No specific dose advice",
+        "drugs": {
+         "nicotine": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "shared": "No specific advice does not mean no risk or no need to adjust. Read the entry.",
+      "cats": [
+       {
+        "label": "Contraindicated if severe",
+        "drugs": {
+         "nalmefene": "Selincro tablet; overdose: no change for one episode"
+        }
+       },
+       {
+        "label": "Avoided or not recommended for some products or stages",
+        "drugs": {
+         "buprenorphine": "Moderate: not for induction; severe: avoid combination; injections: not for moderate or severe",
+         "buprenorphine-naloxone": "Avoid if severe; moderate: not for induction",
+         "buprenorphine-er": "Not recommended if moderate or severe",
+         "fentanyl": "Patch: half if mild or moderate; avoid if severe"
+        }
+       },
+       {
+        "label": "Lower dose, slower start or adjustment",
+        "drugs": {
+         "lofexidine": "Lower by Child-Pugh score; watch QT",
+         "methadone": "Start lower, titrate slowly",
+         "morphine": "Start lower",
+         "tramadol": "Severe: lower and less often"
+        }
+       },
+       {
+        "label": "Caution",
+        "drugs": {
+         "disulfiram": "Can cause liver failure",
+         "guanfacine": "Chronic liver failure",
+         "naloxone": "Not established",
+         "naltrexone": "Tablet exposure rises 5 to 10-fold in cirrhosis"
+        }
+       },
+       {
+        "label": "No dose change stated (severe may be unstudied)",
+        "drugs": {
+         "acamprosate": "Child-Pugh A or B",
+         "naltrexone-er": "A or B; stop if acute hepatitis",
+         "thiamine": "Not formally studied",
+         "varenicline": ""
+        }
+       },
+       {
+        "label": "No specific dose advice",
+        "drugs": {
+         "clonidine": "",
+         "nicotine": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "older",
+      "label": "Older adults",
+      "shared": "The rows group what each entry says about age. A drug in a lower row is not thereby recommended.",
+      "cats": [
+       {
+        "label": "Lower dose or low start advised",
+        "drugs": {
+         "clonidine": "Consider a lower start",
+         "disulfiram": "Low end of the range",
+         "fentanyl": "Start low; breathing",
+         "guanfacine": "Start low; longer half-life",
+         "lofexidine": "Not studied over 65; consider reduced doses",
+         "methadone": "Start low, go slowly",
+         "morphine": "Low end; breathing and kidneys",
+         "tramadol": "Start low; lower maximum over 75"
+        }
+       },
+       {
+        "label": "Caution and monitoring",
+        "drugs": {
+         "buprenorphine": "Few studied",
+         "buprenorphine-naloxone": "Sedation and breathing",
+         "buprenorphine-er": "Few studied",
+         "nalmefene": "Little studied"
+        }
+       },
+       {
+        "label": "Too few studied to say",
+        "drugs": {
+         "acamprosate": "Check kidney function",
+         "naltrexone": "",
+         "naltrexone-er": "Kidney function may need checking"
+        }
+       },
+       {
+        "label": "No dose change stated",
+        "drugs": {
+         "naloxone": "",
+         "nicotine": "Check for heart disease",
+         "thiamine": "",
+         "varenicline": "Watch kidney function"
+        }
+       }
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "shared": "A labelled use at one age or for one purpose is not approval for another.",
+      "cats": [
+       {
+        "label": "Contraindicated at some ages",
+        "drugs": {
+         "tramadol": "Under 12; under 18 after tonsil or adenoid surgery; avoid at 12 to 18 with breathing risk; not for ultra-rapid metabolisers"
+        }
+       },
+       {
+        "label": "Not recommended",
+        "drugs": {
+         "varenicline": "Efficacy not shown at 16 and under"
+        }
+       },
+       {
+        "label": "Only on medical advice",
+        "drugs": {
+         "nicotine": ""
+        }
+       },
+       {
+        "label": "Labelled use in children for some forms or ages",
+        "drugs": {
+         "naloxone": "From birth; in newborns of dependent mothers withdrawal can be life-threatening",
+         "nalmefene": "Spray and auto-injector from 12; injection not established; tablet not under 18",
+         "morphine": "Some oral forms, for acute pain; IV not established; a swallowed extended-release dose can kill a child",
+         "thiamine": "Age limits differ by product"
+        }
+       },
+       {
+        "label": "Not established below a set age",
+        "drugs": {
+         "fentanyl": "Under 2; a patch can kill a child",
+         "guanfacine": "Under 12"
+        }
+       },
+       {
+        "label": "Not established",
+        "drugs": {
+         "methadone": "Under 18",
+         "buprenorphine": "",
+         "buprenorphine-naloxone": "A child swallowing it can die",
+         "buprenorphine-er": "",
+         "naltrexone": "",
+         "naltrexone-er": "",
+         "acamprosate": "",
+         "disulfiram": "",
+         "lofexidine": "",
+         "clonidine": "Small amounts can poison a child"
+        }
+       }
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "shared": "Read the full entry before drawing any conclusion. The rows group what each one says.",
+      "cats": [
+       {
+        "label": "Neonatal opioid withdrawal expected or to be watched for; dose may need changing",
+        "drugs": {
+         "methadone": "Higher or divided doses may be needed; newborn withdrawal expected and treatable",
+         "buprenorphine": "Dose may rise; newborn withdrawal expected and treatable",
+         "buprenorphine-naloxone": "Dose may rise; watch the newborn"
+        }
+       },
+       {
+        "label": "Only if benefit justifies or outweighs the risk",
+        "drugs": {
+         "acamprosate": "Harm in animals",
+         "disulfiram": "Safe use not established",
+         "buprenorphine-er": "Brixadi label; neonatal withdrawal expected, treatable",
+         "thiamine": "UK 125 mg/mL injection; US label also lists neuritis of pregnancy with severe vomiting"
+        }
+       },
+       {
+        "label": "Harm to the fetus or newborn is a stated concern",
+        "drugs": {
+         "morphine": "May harm the fetus; neonatal withdrawal",
+         "fentanyl": "Neonatal withdrawal with prolonged use; patch not around labour",
+         "tramadol": "Neonatal withdrawal; harm in animals"
+        }
+       },
+       {
+        "label": "Overdose rescue: see the fetal effects",
+        "drugs": {
+         "naloxone": "May cause fetal withdrawal; assess the fetus",
+         "nalmefene": "Do not withhold overdose treatment (spray, auto-injector); injection: only if clearly needed; tablet not recommended"
+        }
+       },
+       {
+        "label": "Only if clearly needed",
+        "drugs": {
+         "clonidine": "",
+         "guanfacine": ""
+        }
+       },
+       {
+        "label": "Medical advice first",
+        "drugs": {
+         "nicotine": "Spray label presumes fetal harm; US guidance: counselling without medicine first"
+        }
+       },
+       {
+        "label": "No or too few human data; safety not established",
+        "drugs": {
+         "lofexidine": "Pregnancy loss in animals",
+         "naltrexone": "Early fetal loss in animals",
+         "naltrexone-er": "",
+         "varenicline": "Risk neither shown nor excluded"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "cases": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "note": "A study question about drug profiles. It is not a treatment recommendation.",
+    "questions": [
+     {
+      "id": "su-case-01",
+      "pool": "part",
+      "topic": "Profiles: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "Looking only at misuse potential in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Methadone",
+        "drug": "methadone"
+       },
+       {
+        "t": "Morphine",
+        "drug": "morphine"
+       },
+       {
+        "t": "Buprenorphine",
+        "drug": "buprenorphine"
+       },
+       {
+        "t": "Naltrexone",
+        "drug": "naltrexone"
+       }
+      ],
+      "answer": 3,
+      "why": "**Naltrexone** is rated none or minimal for misuse potential. Its own danger is opioid overdose once the block fades.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "Rated moderate.",
+       ""
+      ],
+      "cmp": "abuse",
+      "from": [
+       "methadone",
+       "morphine",
+       "buprenorphine",
+       "naltrexone"
+      ]
+     },
+     {
+      "id": "su-case-02",
+      "pool": "part",
+      "topic": "Profiles: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "Looking only at misuse potential in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Extended-release buprenorphine injection",
+        "drug": "buprenorphine-er"
+       },
+       {
+        "t": "Clonidine",
+        "drug": "clonidine"
+       },
+       {
+        "t": "Methadone",
+        "drug": "methadone"
+       },
+       {
+        "t": "Varenicline",
+        "drug": "varenicline"
+       }
+      ],
+      "answer": 2,
+      "why": "**Methadone** is rated high for misuse potential. It carries the addiction, abuse and misuse box.",
+      "whyNot": [
+       "Rated low.",
+       "Rated low.",
+       "",
+       "Rated none or minimal."
+      ],
+      "cmp": "abuse",
+      "from": [
+       "buprenorphine-er",
+       "clonidine",
+       "methadone",
+       "varenicline"
+      ]
+     },
+     {
+      "id": "su-case-03",
+      "pool": "part",
+      "topic": "Profiles: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "Looking only at breathing depression in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Naltrexone",
+        "drug": "naltrexone"
+       },
+       {
+        "t": "Fentanyl",
+        "drug": "fentanyl"
+       },
+       {
+        "t": "Acamprosate",
+        "drug": "acamprosate"
+       },
+       {
+        "t": "Lofexidine",
+        "drug": "lofexidine"
+       }
+      ],
+      "answer": 1,
+      "why": "**Fentanyl** is rated high for breathing depression. A patch is for opioid-tolerant patients only.",
+      "whyNot": [
+       "Rated none or minimal.",
+       "",
+       "Rated none or minimal.",
+       "Rated low."
+      ],
+      "cmp": "resp",
+      "from": [
+       "naltrexone",
+       "fentanyl",
+       "acamprosate",
+       "lofexidine"
+      ]
+     },
+     {
+      "id": "su-case-04",
+      "pool": "part",
+      "topic": "Profiles: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "Looking only at sedation in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Clonidine",
+        "drug": "clonidine"
+       },
+       {
+        "t": "Buprenorphine",
+        "drug": "buprenorphine"
+       },
+       {
+        "t": "Varenicline",
+        "drug": "varenicline"
+       },
+       {
+        "t": "Naltrexone",
+        "drug": "naltrexone"
+       }
+      ],
+      "answer": 0,
+      "why": "**Clonidine** is rated high for sedation. Falls and driving are the worries.",
+      "whyNot": [
+       "",
+       "Rated low.",
+       "Rated low.",
+       "Rated low."
+      ],
+      "cmp": "sedation",
+      "from": [
+       "clonidine",
+       "buprenorphine",
+       "varenicline",
+       "naltrexone"
+      ]
+     },
+     {
+      "id": "su-case-05",
+      "pool": "part",
+      "topic": "Profiles: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "Looking only at sedation in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Buprenorphine–naloxone",
+        "drug": "buprenorphine-naloxone"
+       },
+       {
+        "t": "Guanfacine",
+        "drug": "guanfacine"
+       },
+       {
+        "t": "Tramadol",
+        "drug": "tramadol"
+       },
+       {
+        "t": "Acamprosate",
+        "drug": "acamprosate"
+       }
+      ],
+      "answer": 3,
+      "why": "**Acamprosate** is rated none or minimal for sedation. Watch mood and suicidal thoughts with it all the same.",
+      "whyNot": [
+       "Rated moderate.",
+       "Rated moderate.",
+       "Rated moderate.",
+       ""
+      ],
+      "cmp": "sedation",
+      "from": [
+       "buprenorphine-naloxone",
+       "guanfacine",
+       "tramadol",
+       "acamprosate"
+      ]
+     },
+     {
+      "id": "su-case-06",
+      "pool": "part",
+      "topic": "Profiles: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "Looking only at liver risk in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Acamprosate",
+        "drug": "acamprosate"
+       },
+       {
+        "t": "Methadone",
+        "drug": "methadone"
+       },
+       {
+        "t": "Disulfiram",
+        "drug": "disulfiram"
+       },
+       {
+        "t": "Lofexidine",
+        "drug": "lofexidine"
+       }
+      ],
+      "answer": 2,
+      "why": "**Disulfiram** is rated high for liver risk. Liver failure can occur even after months.",
+      "whyNot": [
+       "Rated none or minimal.",
+       "Rated low.",
+       "",
+       "Rated none or minimal."
+      ],
+      "cmp": "liver",
+      "from": [
+       "acamprosate",
+       "methadone",
+       "disulfiram",
+       "lofexidine"
+      ]
+     },
+     {
+      "id": "su-case-07",
+      "pool": "part",
+      "topic": "Profiles: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "Looking only at liver risk in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Buprenorphine",
+        "drug": "buprenorphine"
+       },
+       {
+        "t": "Acamprosate",
+        "drug": "acamprosate"
+       },
+       {
+        "t": "Naltrexone",
+        "drug": "naltrexone"
+       },
+       {
+        "t": "Disulfiram",
+        "drug": "disulfiram"
+       }
+      ],
+      "answer": 1,
+      "why": "**Acamprosate** is rated none or minimal for liver risk. Its main limit is the kidney.",
+      "whyNot": [
+       "Rated moderate.",
+       "",
+       "Rated moderate.",
+       "Rated high."
+      ],
+      "cmp": "liver",
+      "from": [
+       "buprenorphine",
+       "acamprosate",
+       "naltrexone",
+       "disulfiram"
+      ]
+     },
+     {
+      "id": "su-case-08",
+      "pool": "part",
+      "topic": "Profiles: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "Looking only at drug interactions in the app's profiles, which of these four drugs is rated lowest?",
+      "options": [
+       {
+        "t": "Acamprosate",
+        "drug": "acamprosate"
+       },
+       {
+        "t": "Methadone",
+        "drug": "methadone"
+       },
+       {
+        "t": "Disulfiram",
+        "drug": "disulfiram"
+       },
+       {
+        "t": "Morphine",
+        "drug": "morphine"
+       }
+      ],
+      "answer": 0,
+      "why": "**Acamprosate** is rated none or minimal for drug interactions. It is not metabolised.",
+      "whyNot": [
+       "",
+       "Rated high.",
+       "Rated high.",
+       "Rated moderate."
+      ],
+      "cmp": "interact",
+      "from": [
+       "acamprosate",
+       "methadone",
+       "disulfiram",
+       "morphine"
+      ]
+     },
+     {
+      "id": "su-case-09",
+      "pool": "part",
+      "topic": "Profiles: Drugs for substance use disorders",
+      "kind": "case",
+      "stem": "Looking only at drug interactions in the app's profiles, which of these four drugs is rated highest?",
+      "options": [
+       {
+        "t": "Naloxone",
+        "drug": "naloxone"
+       },
+       {
+        "t": "Thiamine",
+        "drug": "thiamine"
+       },
+       {
+        "t": "Varenicline",
+        "drug": "varenicline"
+       },
+       {
+        "t": "Methadone",
+        "drug": "methadone"
+       }
+      ],
+      "answer": 3,
+      "why": "**Methadone** is rated high for drug interactions. Several CYP enzymes and QT drugs matter.",
+      "whyNot": [
+       "Rated low.",
+       "Rated none or minimal.",
+       "Rated low.",
+       ""
+      ],
+      "cmp": "interact",
+      "from": [
+       "naloxone",
+       "thiamine",
+       "varenicline",
+       "methadone"
+      ]
+     }
+    ]
+   },
+   "mnemonics": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "items": [
+     {
+      "id": "su-mn-1",
+      "kind": "app",
+      "title": "Methadone: three things to respect",
+      "phrase": "Slow, Quiet, Mindful",
+      "letters": [
+       [
+        "S",
+        "Start low and titrate slowly: long, variable half-life"
+       ],
+       [
+        "Q",
+        "QT prolongation and torsades"
+       ],
+       [
+        "M",
+        "Mixing with benzodiazepines, other depressants or interacting drugs can kill"
+       ]
+      ],
+      "note": "Not the full list. Breathing depression, addiction, accidental ingestion and neonatal opioid withdrawal are also boxed.",
+      "from": [
+       "methadone"
+      ]
+     },
+     {
+      "id": "su-mn-2",
+      "kind": "app",
+      "title": "Before the first sublingual buprenorphine",
+      "phrase": "Wait For Signs",
+      "letters": [
+       [
+        "W",
+        "Withdrawal must be objective and moderate"
+       ],
+       [
+        "F",
+        "Formulation: after methadone or another long-acting opioid, buprenorphine without naloxone for induction"
+       ],
+       [
+        "S",
+        "Supervised start, in steps"
+       ]
+      ],
+      "note": "Not the full list. Combination labels: at least 6 hours after a short-acting opioid. Buprenorphine-alone label: at least 4 hours after short-acting and 24 after long-acting. Objective withdrawal is needed either way; too early a dose can precipitate withdrawal.",
+      "from": [
+       "buprenorphine",
+       "buprenorphine-naloxone"
+      ]
+     },
+     {
+      "id": "su-mn-3",
+      "kind": "app",
+      "title": "Naltrexone: three rules",
+      "phrase": "Free, Blocked, Warned",
+      "letters": [
+       [
+        "F",
+        "Free of opioids before the first dose (at least 7 to 10 days after short-acting opioids, up to 2 weeks after buprenorphine or methadone)"
+       ],
+       [
+        "B",
+        "Blocked painkillers: opioids are contraindicated"
+       ],
+       [
+        "W",
+        "Warned that a lapse after stopping or a missed dose can be fatal"
+       ]
+      ],
+      "note": "Not the full list. Liver, mood and injection-site checks also matter.",
+      "from": [
+       "naltrexone",
+       "naltrexone-er"
+      ]
+     },
+     {
+      "id": "su-mn-4",
+      "kind": "app",
+      "title": "Disulfiram: before and during",
+      "phrase": "Know, Dry, Liver",
+      "letters": [
+       [
+        "K",
+        "Knowledge: never without the patient's full knowledge, and never to an intoxicated patient"
+       ],
+       [
+        "D",
+        "Dry for at least 12 hours (US label) before the first dose"
+       ],
+       [
+        "L",
+        "Liver tests: liver failure can occur"
+       ]
+      ],
+      "note": "Not the full list. Severe heart muscle disease, psychoses, metronidazole and paraldehyde are contraindications; hidden alcohol counts.",
+      "from": [
+       "disulfiram"
+      ]
+     },
+     {
+      "id": "su-mn-5",
+      "kind": "app",
+      "title": "Opioid overdose: after the first antagonist",
+      "phrase": "Call, Repeat, Watch",
+      "letters": [
+       [
+        "C",
+        "Call emergency services or senior help"
+       ],
+       [
+        "R",
+        "Repeat if there is no response, or if drowsiness or slow breathing returns"
+       ],
+       [
+        "W",
+        "Watch until the opioid has worn off"
+       ]
+      ],
+      "note": "Not the full list. Airway and breathing come first; call for senior help and follow the hospital protocol or poison centre.",
+      "from": [
+       "naloxone",
+       "nalmefene",
+       "morphine"
+      ]
+     },
+     {
+      "id": "su-mn-6",
+      "kind": "app",
+      "title": "Quitting smoking and clozapine",
+      "phrase": "Smoke Leaves, Levels Climb",
+      "letters": [
+       [
+        "S",
+        "Smoke, not nicotine, induces CYP1A2"
+       ],
+       [
+        "L",
+        "Leaving tobacco raises clozapine and olanzapine levels, even on replacement"
+       ],
+       [
+        "L",
+        "Look at clozapine levels and side effects in the first week"
+       ],
+       [
+        "C",
+        "Check again if smoking restarts"
+       ]
+      ],
+      "note": "Not the full list. Other medicines, such as theophylline, can be affected too.",
+      "from": [
+       "nicotine"
+      ]
+     }
+    ]
+   }
   }
  },
  "effects": {

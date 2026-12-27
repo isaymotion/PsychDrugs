@@ -253,6 +253,30 @@ window.PD_MNEM = {
   "cg-mn-6": {
    "topic": "monitoring",
    "fact": "Lecanemab needs MRI at 1, 2, 3 and 6 months, and donanemab before infusions 2, 3, 4 and 7."
+  },
+  "su-mn-1": {
+   "topic": "boxed",
+   "fact": "Methadone is boxed for, among other things, life-threatening QT prolongation and respiratory depression, made worse by benzodiazepines and other depressants."
+  },
+  "su-mn-2": {
+   "topic": "use",
+   "fact": "Buprenorphine given before objective withdrawal can precipitate withdrawal."
+  },
+  "su-mn-3": {
+   "topic": "special",
+   "fact": "Naltrexone needs an opioid-free patient, blocks opioid painkillers and leaves tolerance low, so a lapse can be fatal."
+  },
+  "su-mn-4": {
+   "topic": "monitoring",
+   "fact": "Disulfiram needs the patient's full knowledge, at least 12 hours without alcohol and liver tests."
+  },
+  "su-mn-5": {
+   "topic": "emergency",
+   "fact": "Naloxone can wear off before the opioid does, so the person must be watched and the dose repeated if breathing slows again."
+  },
+  "su-mn-6": {
+   "topic": "interactions",
+   "fact": "Stopping smoking raised clozapine levels by a mean of 72%; nicotine replacement does not keep levels down."
   }
  },
  "items": [
@@ -3061,6 +3085,261 @@ window.PD_MNEM = {
    "note": "Figures are for methylphenidate; no rebound was seen. Other stimulant entries also warn about slowed growth.",
    "from": [
     "methylphenidate"
+   ]
+  },
+  {
+   "id": "mnsu-1",
+   "kind": "app",
+   "cls": "substance",
+   "topic": "emergency",
+   "form": "sentence",
+   "title": "Signs of opioid overdose",
+   "phrase": "Slow, Sleepy Pupils Look Cold",
+   "letters": [
+    [
+     "S",
+     "Slow or stopped breathing"
+    ],
+    [
+     "S",
+     "Stupor, coma or unresponsiveness"
+    ],
+    [
+     "P",
+     "Pinpoint pupils"
+    ],
+    [
+     "L",
+     "Low blood pressure"
+    ],
+    [
+     "C",
+     "Cold, clammy skin"
+    ]
+   ],
+   "fact": "Opioid overdose can cause slow or stopped breathing, stupor or coma, pinpoint pupils, low blood pressure and cold, clammy skin.",
+   "note": "Do not wait for every sign. Pupils may dilate with hypoxia, so wide pupils do not rule it out. Support breathing, call for senior help and follow the hospital protocol or poison centre.",
+   "from": [
+    "morphine",
+    "fentanyl"
+   ]
+  },
+  {
+   "id": "mnsu-2",
+   "kind": "app",
+   "cls": "substance",
+   "topic": "emergency",
+   "form": "acronym",
+   "title": "The disulfiram-alcohol reaction",
+   "phrase": "FLUSHED",
+   "letters": [
+    [
+     "F",
+     "Flushing"
+    ],
+    [
+     "L",
+     "Low blood pressure and fainting"
+    ],
+    [
+     "U",
+     "Upset stomach: nausea and vomiting"
+    ],
+    [
+     "S",
+     "Sweating"
+    ],
+    [
+     "H",
+     "Headache, throbbing"
+    ],
+    [
+     "E",
+     "Emergency warning: chest pain and palpitations"
+    ],
+    [
+     "D",
+     "Dyspnoea (breathlessness)"
+    ]
+   ],
+   "fact": "Alcohol on disulfiram can cause flushing, low blood pressure, vomiting, sweating, headache, breathlessness and chest symptoms.",
+   "note": "Severe cases: cardiovascular collapse, heart attack, heart failure, arrhythmia, convulsions or death. Alcohol can still cause a reaction up to 14 days after the last dose. Hidden alcohol in cough syrups and tonics counts. Call for senior help and follow the hospital protocol or poison centre.",
+   "from": [
+    "disulfiram"
+   ]
+  },
+  {
+   "id": "mnsu-3",
+   "kind": "app",
+   "cls": "substance",
+   "topic": "boxed",
+   "form": "acronym",
+   "title": "Fentanyl patch safety rules",
+   "phrase": "PATCH",
+   "letters": [
+    [
+     "P",
+     "Prior opioid tolerance is required"
+    ],
+    [
+     "A",
+     "Accidental exposure can kill, especially a child"
+    ],
+    [
+     "T",
+     "Temperature: no external heat; in fever, watch and reduce the dose"
+    ],
+    [
+     "C",
+     "Cutting is not allowed: the patch stays whole"
+    ],
+    [
+     "H",
+     "Handle used patches by folding sticky sides together and flushing"
+    ]
+   ],
+   "fact": "Fentanyl patches are only for opioid-tolerant patients; external heat raises the amount absorbed, and a child's accidental contact can kill.",
+   "note": "US label. Not the full list: the box also covers addiction, breathing depression, sedatives, CYP3A4 interactions and neonatal opioid withdrawal.",
+   "from": [
+    "fentanyl"
+   ]
+  },
+  {
+   "id": "mnsu-4",
+   "kind": "app",
+   "cls": "substance",
+   "topic": "interactions",
+   "form": "sentence",
+   "title": "Tramadol: four special points",
+   "phrase": "Shaky Serotonin, Genes Decide",
+   "letters": [
+    [
+     "S",
+     "Seizures, even at recommended doses"
+    ],
+    [
+     "S",
+     "Serotonin syndrome"
+    ],
+    [
+     "G",
+     "Genes: CYP2D6 activity sets effect and toxicity"
+    ],
+    [
+     "D",
+     "Dangerous for children: contraindicated under 12, and under 18 after tonsil or adenoid surgery"
+    ]
+   ],
+   "fact": "Tramadol can cause seizures and serotonin syndrome, its effect and toxicity depend on CYP2D6, and it is contraindicated under 12, and under 18 after tonsil or adenoid surgery.",
+   "note": "Not the full list. MAOIs are contraindicated, and the opioid risks of addiction and breathing depression still apply.",
+   "from": [
+    "tramadol"
+   ]
+  },
+  {
+   "id": "mnsu-5",
+   "kind": "app",
+   "cls": "substance",
+   "topic": "use",
+   "form": "rule",
+   "title": "Sublocade or Brixadi",
+   "phrase": "Sublocade locks solid, Brixadi goes gel",
+   "points": [
+    "Sublocade: solid mass, monthly",
+    "Brixadi: gel, weekly or monthly",
+    "Both: under the skin, under a REMS",
+    "Boxed: serious harm or death if injected into a vein",
+    "Sublocade's latest depot can be cut out within 14 days of injection"
+   ],
+   "fact": "Sublocade is a monthly depot that sets solid, while Brixadi sets into a gel and comes weekly or monthly.",
+   "note": "US labels.",
+   "from": [
+    "buprenorphine-er"
+   ]
+  },
+  {
+   "id": "mnsu-6",
+   "kind": "app",
+   "cls": "substance",
+   "topic": "special",
+   "form": "rule",
+   "title": "Acamprosate: start and kidney limits",
+   "phrase": "Dry first, thrice daily, thirty says no",
+   "points": [
+    "Dry first: abstinent when treatment starts",
+    "Three times a day",
+    "CrCl 30 to 50 mL/min: lower dose",
+    "CrCl 30 mL/min or below: contraindicated",
+    "Watch mood and suicidal thoughts"
+   ],
+   "fact": "Acamprosate is for people already abstinent, is taken three times a day and is contraindicated at CrCl 30 or below.",
+   "note": "US label. Treatment continues if the patient relapses.",
+   "from": [
+    "acamprosate"
+   ]
+  },
+  {
+   "id": "mnsu-7",
+   "kind": "app",
+   "cls": "substance",
+   "topic": "emergency",
+   "form": "rule",
+   "title": "Thiamine, glucose and Wernicke",
+   "phrase": "Low sugar never waits, thiamine is never forgotten",
+   "points": [
+    "Hypoglycaemia: glucose is not delayed for thiamine",
+    "At risk and getting glucose: thiamine too",
+    "Suspected Wernicke: parenteral first, then oral",
+    "Anaphylaxis is rare: when Wernicke is possible, fear of it is no reason to withhold",
+    "Have resuscitation facilities ready for injections"
+   ],
+   "fact": "Anyone at risk who gets glucose also needs thiamine, and glucose is never held back in hypoglycaemia.",
+   "note": "Guidelines differ on order: EFNS says thiamine before carbohydrate; ASAM 2020 (alcohol withdrawal) says either order or together. Call for senior help and follow the hospital protocol or poison centre.",
+   "from": [
+    "thiamine"
+   ]
+  },
+  {
+   "id": "mnsu-8",
+   "kind": "app",
+   "cls": "substance",
+   "topic": "use",
+   "form": "rule",
+   "title": "Varenicline: timing and cautions",
+   "phrase": "Tablets first, last cigarette about a week later",
+   "points": [
+    "Start 1 week before quitting, or quit on days 8 to 35",
+    "12 weeks, and 12 more if the patient has quit",
+    "Nausea is the main side effect",
+    "Boxed warning removed in 2016: still watch mood and behaviour",
+    "Severe kidney impairment: lower dose"
+   ],
+   "fact": "Varenicline starts a week before the quit date, or the quit date can fall between days 8 and 35.",
+   "note": "Not the full list. With agitation, low mood, behaviour change or suicidal thoughts, the advice is to stop and call the prescriber. A gradual-quit schedule over 24 weeks also exists.",
+   "from": [
+    "varenicline"
+   ]
+  },
+  {
+   "id": "mnsu-9",
+   "kind": "app",
+   "cls": "substance",
+   "topic": "interactions",
+   "form": "rule",
+   "title": "Stopping alpha-2 agonists: rebound",
+   "phrase": "Taper all three, and mind two to four",
+   "points": [
+    "Clonidine: taper over 2 to 4 days",
+    "Lofexidine: taper over 2 to 4 days",
+    "Guanfacine: taper too; rebound, if it happens, comes 2 to 4 days later and can be missed",
+    "Taper: sudden stopping can send blood pressure up"
+   ],
+   "fact": "All three are tapered: clonidine and lofexidine over 2 to 4 days; with guanfacine, rebound can appear 2 to 4 days after stopping.",
+   "note": "Clonidine and guanfacine are off-label for opioid withdrawal; lofexidine is labelled for it. With a beta-blocker and clonidine, the beta-blocker is stopped several days first.",
+   "from": [
+    "clonidine",
+    "lofexidine",
+    "guanfacine"
    ]
   },
   {
