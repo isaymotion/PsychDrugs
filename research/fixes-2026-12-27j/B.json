@@ -1,0 +1,171 @@
+[
+ {
+  "id": "flibanserin",
+  "path": "interactions",
+  "op": "replace",
+  "old": "Strong CYP2C19 inhibitors may raise levels; the label's examples include proton pump inhibitors, SSRIs, benzodiazepines and antifungals.",
+  "new": "**Strong CYP2C19 inhibitors** may raise levels (hypotension, syncope, CNS depression). The label names whole groups (proton pump inhibitors, SSRIs, benzodiazepines, antifungals), but **not every member is a strong inhibitor**. FDA's examples are **fluvoxamine, fluoxetine and fluconazole** (fluconazole is contraindicated here: it also inhibits CYP3A4).",
+  "why": "Item read as if every SSRI or benzodiazepine is a strong CYP2C19 inhibitor; label groups kept, caveat and FDA's named examples added. CNS depressants stay in their own existing item.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3819daf3-e935-2c53-c527-e1d57922f394&type=display",
+    "says": "Table 3, strong CYP2C19 inhibitors: examples are proton pump inhibitors, SSRIs, benzodiazepines, antifungals; may raise exposure and the risk of hypotension, syncope and CNS depression. Separate row, other CNS depressants: diphenhydramine, opioids, hypnotics, benzodiazepines (more CNS depression). Fluconazole is described as a moderate CYP3A4 and strong CYP2C19 inhibitor."
+   },
+   {
+    "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+    "says": "Strong CYP2C19 inhibitors listed: fluconazole, fluoxetine, fluvoxamine (page read was truncated after part of the table)."
+   },
+   {
+    "url": "https://www.fda.gov/drugs/drug-interactions-labeling/drug-development-and-drug-interactions-table-substrates-inhibitors-and-inducers",
+    "says": "Fluvoxamine is the strong CYP2C19 index inhibitor; footnotes name fluconazole and fluoxetine as strong CYP2C19 inhibitors."
+   }
+  ]
+ },
+ {
+  "id": "flibanserin",
+  "path": "boxed",
+  "op": "replace",
+  "old": "**Alcohol:** wait at least 2 hours after 1 to 2 standard drinks before the bedtime dose; **skip the dose after 3 or more**. No alcohol after the dose until the next day.",
+  "new": "**Alcohol** close to the dose can cause **severe low blood pressure and fainting**: wait at least 2 hours after 1 to 2 standard drinks before the bedtime dose, **skip the dose after 3 or more**, and drink no alcohol after the dose until the next day.",
+  "why": "Boxed item did not name the harm.",
+  "evidence": [
+   {
+    "url": "https://addyi.com/wp-content/uploads/2025/12/2025-12-11_PI_02.pdf",
+    "says": "Boxed warning (revised 12/2025): alcohol close in time raises the risk of severe hypotension and syncope; wait at least 2 hours after 1 or 2 standard drinks before the bedtime dose, skip the dose after 3 or more. Section 5.1: no alcohol after the dose until the following day."
+   }
+  ]
+ },
+ {
+  "id": "flibanserin",
+  "path": "boxed",
+  "op": "replace",
+  "old": "**Contraindicated with moderate or strong CYP3A4 inhibitors.**",
+  "new": "**Contraindicated with moderate or strong CYP3A4 inhibitors:** levels rise and can cause severe hypotension and syncope.",
+  "why": "Boxed item did not name the harm.",
+  "evidence": [
+   {
+    "url": "https://addyi.com/wp-content/uploads/2025/12/2025-12-11_PI_02.pdf",
+    "says": "Boxed warning: moderate or strong CYP3A4 inhibitors raise flibanserin concentrations, which can cause severe hypotension and syncope; contraindicated."
+   }
+  ]
+ },
+ {
+  "id": "flibanserin",
+  "path": "boxed",
+  "op": "replace",
+  "old": "**Contraindicated in hepatic impairment.**",
+  "new": "**Contraindicated in hepatic impairment:** levels rise and can cause severe hypotension and syncope.",
+  "why": "Boxed item did not name the harm.",
+  "evidence": [
+   {
+    "url": "https://addyi.com/wp-content/uploads/2025/12/2025-12-11_PI_02.pdf",
+    "says": "Boxed warning: hepatic impairment raises flibanserin concentrations, causing severe hypotension and syncope; contraindicated."
+   }
+  ]
+ },
+ {
+  "id": "flibanserin",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "FDA: examples of drugs that interact with CYP enzymes and transporters",
+   "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+   "date": "2026-12"
+  },
+  "why": "New source for the CYP2C19 examples",
+  "evidence": [
+   {
+    "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+    "says": "Lists fluconazole, fluoxetine, fluvoxamine as strong CYP2C19 inhibitors."
+   }
+  ]
+ },
+ {
+  "id": "yohimbine",
+  "path": "dose.notes",
+  "op": "replace",
+  "old": "The manufacturer's advice: avoid in older people, in people with a psychiatric diagnosis, and in heart or kidney patients with past gastric or duodenal ulcer; do not use in kidney disease.",
+  "new": "Old product labels: **contraindicated in kidney disease** or sensitivity to the drug. **Never in pregnancy.** Not meant for children, older people, psychiatric patients, or heart and kidney (cardio-renal) patients with a history of gastric or duodenal ulcer. Do not combine with antidepressants or other mood-modifying drugs. Generally not proposed for women.",
+  "why": "Garbled sentence ran two cautions together; replaced with the label's wording.",
+  "evidence": [
+   {
+    "url": "https://globalrph.com/rx-list/yocon-drug/",
+    "says": "Yocon label text: contraindicated in renal disease and in patients sensitive to the drug. Warnings: generally not proposed for females, must not be used in pregnancy; not proposed for paediatric, geriatric or cardio-renal patients with a history of gastric or duodenal ulcer; not with mood-modifying drugs such as antidepressants, or in psychiatric patients in general."
+   },
+   {
+    "url": "https://www.rxlist.com/aphrodyne-drug.htm",
+    "says": "Aphrodyne (yohimbine) label text gives the same contraindications and warnings."
+   }
+  ]
+ },
+ {
+  "id": "yohimbine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Yocon (yohimbine) product label text, GlobalRPh",
+   "url": "https://globalrph.com/rx-list/yocon-drug/",
+   "date": "2026-12"
+  },
+  "why": "Source for the label cautions",
+  "evidence": [
+   {
+    "url": "https://globalrph.com/rx-list/yocon-drug/",
+    "says": "Yocon label text: contraindicated in renal disease and in patients sensitive to the drug. Warnings: generally not proposed for females, must not be used in pregnancy; not proposed for paediatric, geriatric or cardio-renal patients with a history of gastric or duodenal ulcer; not with mood-modifying drugs such as antidepressants, or in psychiatric patients in general."
+   }
+  ]
+ },
+ {
+  "id": "yohimbine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Aphrodyne (yohimbine) product label text, RxList",
+   "url": "https://www.rxlist.com/aphrodyne-drug.htm",
+   "date": "2026-12"
+  },
+  "why": "Second copy of the label cautions",
+  "evidence": [
+   {
+    "url": "https://www.rxlist.com/aphrodyne-drug.htm",
+    "says": "Aphrodyne (yohimbine) label text gives the same contraindications and warnings."
+   }
+  ]
+ },
+ {
+  "id": "phenylephrine",
+  "path": "profile.cardiac",
+  "op": "replace",
+  "old": "M",
+  "new": "H",
+  "why": "Hypertensive crisis, severe reflex bradycardia and rhythm disturbance are direct pressor risks; with monitoring required, this is at least as high as any drug in the class.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=e1a7ab4b-0afe-4463-a039-5be0323cf2f7&type=pdf",
+    "says": "Warnings: severe bradycardia and fall in cardiac output; can precipitate angina, worsen heart failure and pulmonary arterial hypertension. Adverse reactions: hypertensive crisis, bradycardia, AV block, ventricular extrasystoles, myocardial ischaemia."
+   },
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/priapism",
+    "says": "Intracavernous phenylephrine: hypertension, reflex bradycardia, tachycardia, sporadic subarachnoid haemorrhage; check blood pressure and pulse every 15 minutes for an hour; contraindicated in cerebrovascular disease and significant, malignant or poorly controlled hypertension."
+   }
+  ]
+ },
+ {
+  "id": "phenylephrine",
+  "path": "profile.interact",
+  "op": "replace",
+  "old": "M",
+  "new": "H",
+  "why": "EAU says not to give it with MAOIs (hypertensive crisis) and the label lists many drugs that raise or block its pressor effect; comparable to the other H drugs in the class.",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=e1a7ab4b-0afe-4463-a039-5be0323cf2f7&type=pdf",
+    "says": "Section 7: pressor effect increased by MAO inhibitors, tricyclics, noradrenaline reuptake inhibitors, beta-blockers, clonidine, steroids, ergot alkaloids, guanfacine/reserpine, atropine; blocked by alpha-blockers, phenothiazines and amiodarone. Not a formal contraindication (only hypersensitivity is)."
+   },
+   {
+    "url": "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/priapism",
+    "says": "Sympathomimetics can cause hypertensive crisis with monoamine oxidase inhibitors and should not be used together."
+   }
+  ]
+ }
+]

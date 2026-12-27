@@ -1,0 +1,204 @@
+Topic titles only (no text) from the owner's study apps, used as a coverage list. Sections listed are those that mention the six drugs or their uses.
+
+SP ch09 guide
+From nociception to pain
+  What is pain?
+  Normal pain: activating nociceptive fibers
+Neuropathic pain and the pain spectrum
+  Neuropathic pain and central sensitization
+  The mood–anxiety–pain spectrum
+    Figure 9-6: one spectrum
+  Fibromyalgia and gray-matter loss
+    Fibromyalgia in brief
+How pain drugs work
+  Descending inhibition: opioids, norepinephrine and serotonin
+    Why SNRIs, not SSRIs, treat pain
+    Opiates are not the answer for chronic neuropathic pain
+    Figures 9-12 and 9-13: masking irrelevant input
+  Targeting sensitized circuits: α2δ ligands
+    Figures 9-14 and 9-15: activity-dependent nociception
+    Pay for pain early
+  Targeting ancillary symptoms in fibromyalgia
+    Second-line options for fibromyalgia pain
+    Sublingual cyclobenzaprine approved for fibromyalgia
+  Putting it together
+    Clinical vignette: everything hurts, nothing shows
+    Clinical vignette: the burning feet
+
+SP ch03 guide
+Ligand-gated ion channels
+  Drugs that act directly at ligand-gated channels
+    Dextromethorphan for depression
+Putting it together
+  Clinical vignettes: applying the chapter
+    Clinical vignette: a seizure drug for pain
+
+SP ch12 guide
+Treating memory and cognition
+  Symptom networks in dementia
+Behavioral symptoms of dementia
+  Dopamine blockers: the controversy
+    The way out
+  Networks and treatment of agitation
+    New multimodal agents
+      Dextromethorphan–bupropion (Figure 12-48)
+    Dextromethorphan–bupropion approved for Alzheimer agitation
+    Deuterated dextromethorphan–quinidine failed
+  Pseudobulbar affect, apathy and non-drug care
+  Summary and clinical vignettes
+    Take-home points
+    Clinical vignette: night-time agitation
+
+SP ch13 guide
+Substance addictions
+  Cannabis
+
+SP ch07 guide
+Drugs for unipolar depression
+  Five SNRIs compared
+  NDRIs: bupropion
+    Clinical profile
+Treatment-resistant depression
+  Second line: tricyclic antidepressants
+  Second line: MAO inhibitors
+    Two interaction types to know
+      Drug–drug interactions
+Drugs for the bipolar spectrum
+  Anticonvulsants as “mood stabilizers”
+  Valproate and carbamazepine
+  Lamotrigine and the doubtful anticonvulsants
+Future treatments
+  Oral NMDA antagonists: dextromethorphan and dextromethadone
+    Dextromethorphan–bupropion approved for depression
+    Dextromethorphan–bupropion approved for Alzheimer agitation
+    Deuterated dextromethorphan–quinidine trial failed
+  Hallucinogen-assisted psychotherapy
+    [[drug:mdma|MDMA]] (Figure 7-87)
+  Putting it together
+
+KS ch04 guide
+Cannabis
+  Comorbidity, treatment and medical use
+    Medical cannabis and cannabinoids
+Opioids
+  Clinical features and diagnosis
+    Making the rounds for codeine
+  Medically supervised withdrawal
+Sedatives, hypnotics and anxiolytics
+  Agents and patterns of misuse
+Stimulants: amphetamines and cocaine
+  Types of stimulants
+    Amphetamines
+Tobacco and caffeine
+  Tobacco use disorder and withdrawal
+  Helping smokers quit
+
+KS ch22 guide
+ECT: history, mechanism and indications
+  History of convulsive therapy and the electrophysiology of ECT
+ECT in practice: technique, course and adverse effects
+  Clinical guidelines, pretreatment evaluation and concomitant medications
+    Sort drugs by what they do to the seizure
+  Premedications, anesthesia and muscle relaxants
+  Induced seizures
+  Adverse effects, contraindications and investigations
+Other brain stimulation methods
+  Therapeutic neuromodulation: principles and mechanism
+  Magnetic seizure therapy
+
+KS ch21-0 guide
+Medication-induced movement disorders
+  Neuroleptic malignant syndrome and hyperthermic syndromes
+Combinations, special populations and regulation
+  Labeling, off-label use and placebos
+
+KS ch21-2 guide
+Selective serotonin reuptake inhibitors
+  SSRI adverse effects
+    Cardiac effects and the citalopram limits
+  Vortioxetine
+    Vortioxetine (Trintellix)
+SNRIs and bupropion
+  The SNRI class
+  Duloxetine
+    Current duloxetine label
+  Milnacipran and levomilnacipran
+  Bupropion
+    Dextromethorphan–bupropion (Auvelity)
+Tricyclic and tetracyclic antidepressants
+  TCA pharmacology
+  TCA indications
+  TCA adverse effects
+  TCA interactions, dosing and overdose
+    Interactions
+Monoamine oxidase inhibitors
+  MAOI adverse effects and the tyramine reaction
+    Why tyramine is dangerous
+  MAOI interactions and switching
+Thyroid hormones, novel agents and choosing a drug
+  Other antidepressant approvals since the 12th edition
+    Dextromethorphan–bupropion
+  Putting it together: choosing and switching
+
+KS ch21-5 guide
+Nonbenzodiazepine GABA agonists (Z drugs)
+  Z drugs: pharmacology
+Melatonin agonists, prazosin and newer hypnotics
+  Ramelteon
+
+KS ch21-7 guide
+Opioid receptor agonists
+  Drug interactions and laboratory tests
+Disulfiram and acamprosate
+  Using disulfiram
+    Prescribing disulfiram
+
+KS ch21-8 guide
+Memantine
+  Interactions and urine pH
+
+KS ch21-11 guide
+Dietary supplements and medical foods
+  Supplements for mood and anxiety
+Phytomedicines
+  Poisonous, hormonal and pregnancy-risk herbs
+
+KS ch25-1 guide
+C-L psychiatry in special settings
+  Clues to causes of delirium that need urgent attention
+
+KS ch03 guide
+Dementia (major neurocognitive disorder): diagnosis
+  Clinical features
+Medical conditions I: epilepsy, tumors, head trauma, demyelination
+  Demyelinating disorders
+    Amyotrophic lateral sclerosis
+
+KS ch07 guide
+Treat
+  Novel agents
+    Antidepressants approved since the book
+
+KS ch08 guide
+Understand the disorders
+  Neurochemistry and the fight-or-flight reaction
+
+KS ch09 guide
+Treat
+  OCD: medication
+
+KS ch19 guide
+Treatment principles and causes
+  General treatment approach and target-symptom pharmacotherapy
+
+KS ch02 guide
+Intellectual disability
+  Diagnosis and workup
+  Genetic syndromes and behavioral phenotypes
+Attention-deficit/hyperactivity disorder
+  Medication
+Motor disorders
+  Tourette disorder
+    Types of tics
+Anxiety disorders and selective mutism
+  Course, treatment and causes

@@ -1,0 +1,22 @@
+You are the independent checker of small corrections to reviewed drug pages of the PsychDrugs app (a study aid for psychiatry residents and nurses). Do NOT edit any repo file, do NOT use git. Write only /tmp/fix37/CHECK.md (save it as you go).
+
+Read: /tmp/fix37/ALL.json (patches with indices from 0: {id, path, op, old, new, why, evidence[]}; writer A first (sildenafil, tadalafil, vardenafil, avanafil), then writer B (flibanserin, yohimbine, phenylephrine)), /tmp/fix37/entries.json (current entries, whole), /tmp/fix37/TASK.md (the writers' rules), /tmp/fix37/A-task.md, B-task.md, A.md and B.md.
+
+For EVERY patch whose `new` states a fact, open the source again yourself and compare numbers, hedges, drug names and direction of effect. Fetch rule: a WebFetch goes through ONLY for a URL returned word for word by one of YOUR OWN WebSearch calls; never fetch a URL copied from a file (it stalls); never retry a stalled URL; do not get around bot checks. If you cannot open the cited page, open an equivalent (same label on DailyMed, FDA, drugs.com/pro; the same guideline in another open copy) and say which. WebFetch returns a model's reading: ask for the exact wording of the passage.
+
+Check in particular:
+1. Sildenafil cautions (Viagra label 5.2 to 5.5 or as numbered): priapism-prone conditions, penile deformity, NAION and "crowded disc", retinitis pigmentosa, bleeding disorders and active peptic ulcer: each as the label words it, nothing invented, same form as the other three pages.
+2. "Sexual stimulation is needed" lines: each label's wording; no claim beyond it.
+3. Sudden hearing loss: the label action (stop and seek prompt medical attention), identical in meaning on all four pages.
+4. Nicorandil: which source names it with PDE5 inhibitors, and is it attributed correctly (not to the US label)? Princeton IV intervals: exact figures and hedge from the paper (24 hours sildenafil, vardenafil, avanafil?; 48 hours tadalafil); is avanafil's 12-hour US label figure kept beside it; does any line read as permission to give a nitrate? It must say that the label gives no safe interval where that is so, and that a nitrate is given only by the emergency team under close monitoring.
+5. Tadalafil boxed item for Opsynvi: is there truly a boxed warning on the Opsynvi label, what for, and does the item make clear it is not on Cialis or Adcirca? The Cialis 5.1 list: every figure (90 days, 6 months, 90/50, class 2 or greater, uncontrolled hypertension with or without a figure: the label says 170/100? READ it).
+6. Sildenafil heart item: the Viagra 5.1 hedge. Women's trial figures (Nurnberg 2008 JAMA): 98 women? 72% vs 27%? Check the abstract.
+7. Sildenafil oral film: is the approval real, what is the brand name and strengths, which page shows it?
+8. Flibanserin: the label's examples of strong CYP2C19 inhibitors; is "not every member is a strong inhibitor" fair and are fluvoxamine, fluoxetine, fluconazole right (FDA table: fluconazole strong 2C19; fluvoxamine strong; fluoxetine strong)? Boxed wording against the CURRENT boxed warning (does the current label still have a boxed warning about hepatic impairment and CYP3A4 inhibitors, or only alcohol? READ the current box; if an item is not in the current box, say so: the entry may be out of date).
+9. Yohimbine caution sentence against a label copy you can open.
+10. Phenylephrine profile changes: read the entry whole; judge M or H for cardiac and interact inside this class (levels listed in B-task.md). Say agree or disagree with reasons.
+Also read every new text as a tired resident would: anything that could be misread as "safe", a missing action, a contradiction with another field of the same entry (read the whole entry), an emergency treatment dose (none allowed in NEW text), meta text, em dashes, American spelling where the entry uses British, list items over about 60 words (propose a shorter version that keeps the safety points).
+
+Output /tmp/fix37/CHECK.md: first one line per finding:
+`#<index> <drug> | <path> | ERROR / WEAK / STYLE | what is wrong, with what you opened | proposed exact replacement text`
+then "Patches with no problem" (indices), "Unused source patches", "Extra patches proposed" (JSON objects in the same shape, with evidence), "Sources opened", "Sources not opened". Be strict but do not invent problems. Final message: counts of ERROR, WEAK, STYLE and the three most important findings.
