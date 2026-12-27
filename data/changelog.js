@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.40',
+    date: '2026-12-27',
+    title: 'EPS and akathisia',
+    items: [
+      { type: 'content', text: 'New side-effect page in Learn: EPS and akathisia. Acute dystonia, akathisia and parkinsonism told apart, which drugs, who is at risk, what to check, what to do first, and when it is an emergency, with 8 questions. Treatments are named without doses.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.39',
     date: '2026-12-27',
     title: 'Supplements, medical foods and herbs, in Learn',

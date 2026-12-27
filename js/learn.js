@@ -211,7 +211,7 @@
   }
   var EMERG = [['qt', 'QT prolongation and torsades', 'Fainting or palpitations on a QT-prolonging drug'], ['nms', 'Neuroleptic malignant syndrome', 'Fever and rigidity on a dopamine blocker'], ['serotonin', 'Serotonin syndrome', 'Clonus and agitation on a serotonergic drug'], ['clozapine-fever', 'Clozapine and fever', 'Fever on clozapine: infection and the neutrophil count'], ['lithium', 'Lithium toxicity', 'Signs, causes and what to check']];
   var EFFECTS = [['qt', 'QT prolongation'], ['eps', 'EPS and akathisia'], ['weight', 'Weight and metabolic effects'], ['td', 'Tardive dyskinesia'], ['ach', 'Anticholinergic burden'], ['sodium', 'Low sodium'], ['blood', 'Blood problems'], ['rash', 'Serious rash'], ['sexual', 'Sexual side effects and priapism'], ['prolactin', 'Raised prolactin'], ['sedation', 'Sedation and breathing'], ['withdrawal', 'Withdrawal and stopping'], ['pregnancy', 'Pregnancy risk'], ['liver', 'Liver'], ['ortho', 'Dizziness on standing'], ['seizures', 'Seizures']];
-  var EFF_DIM = { qt: 'qtc' }, EFF_RE = { qt: /QT|torsad/i };
+  var EFF_DIM = { qt: 'qtc', eps: 'eps' }, EFF_RE = { qt: /QT|torsad/i };
 
   /* ---------- class status ---------- */
   function essState(cls) {
@@ -461,12 +461,12 @@
       h += '<h3>' + esc(c.label) + '</h3>' + (hi.length ? '<p>' + V.pips('H', 'Level') + ' <strong>High:</strong> ' + names(hi) + '</p>' : '') + (mo.length ? '<p>' + V.pips('M', 'Level') + ' <strong>Moderate:</strong> ' + names(mo) + '</p>' : '');
     });
     if (other.length) h += '<h3>Other classes with a boxed warning</h3><p>' + names(other) + '</p>';
-    return h ? '<section class="lrcard" id="lr-drugs"><div class="lrsplit"><h2>Which drugs, by class</h2><span class="lrrow__s"><span class="lrtag lrtag--boxed">Boxed</span> = boxed warning in the US label</span></div><p class="dnote">Levels compare drugs within one class only.</p>' + h + '</section>' : '';
+    return h ? '<section class="lrcard" id="lr-drugs"><div class="lrsplit"><h2>Which drugs, by class</h2>' + (re ? '<span class="lrrow__s"><span class="lrtag lrtag--boxed">Boxed</span> = boxed warning in the US label</span>' : '') + '</div><p class="dnote">Levels compare drugs within one class only.</p>' + h + '</section>' : '';
   }
   /* Emergency pages name their drugs by group (e.groups) and can carry one two-way table (e.contrast). */
-  function effGroups(e) {
+  function effGroups(e, more) {
     var h = (e.groups || []).map(function (g) { var ds = (g.ids || []).filter(function (i) { return BY[i]; }); return ds.length || g.note ? '<h3>' + esc(g.label) + '</h3>' + (ds.length ? '<p>' + ds.map(function (i) { return dlink(i); }).join(', ') + '</p>' : '') + (g.note ? '<p class="dnote">' + fmt(g.note) + '</p>' : '') : ''; }).join('');
-    return h ? '<section class="lrcard" id="lr-drugs"><h2>Which drugs</h2>' + h + '</section>' : '';
+    return h ? '<section class="lrcard" id="' + (more ? 'lr-drugs2' : 'lr-drugs') + '"><h2>' + (more ? 'Beyond the levels, and what is used' : 'Which drugs') + '</h2>' + h + '</section>' : '';
   }
   function effContrast(e) {
     var c = e.contrast; if (!c || !(c.rows || []).length) return '';
@@ -477,7 +477,7 @@
   function viewEffect(id) {
     var e = L.effects[id], s = e.sections || {}, nums = (e.numbers || []).filter(function (x) { return !(x.drugs || []).length || x.drugs.some(function (d) { return BY[d]; }); }), srcs = (e.sectionSources || []).slice();
     nums.forEach(function (x) { (x.sources || []).forEach(function (y) { if (!srcs.some(function (z) { return z.url === y.url; })) srcs.push(y); }); });
-    var st = e.secTitles || {}, grp = effGroups(e), ctr = effContrast(e);
+    var st = e.secTitles || {}, lev = EFF_DIM[id] ? effDrugs(id) : '', grp = lev ? lev + effGroups(e, true) : effGroups(e), ctr = effContrast(e);
     var jump = [['lr-num', 'Numbers', nums.length], ['lr-drugs', 'Which drugs', 1], ['lr-contrast', 'Tell them apart', ctr ? 1 : 0]].concat(SECS.map(function (x) { return ['lr-' + x[0], st[x[0]] || x[1], (s[x[0]] || []).length]; })).filter(function (x) { return x[2]; });
     return '<div class="wrap page lr">' + head(e.title, fmt(e.lead || ''), '#/learn', 'Learn', e) +
       '<nav class="lrchips" aria-label="Jump to">' + jump.map(function (j) { return '<button type="button" class="filter" data-act="jump" data-to="' + j[0] + '">' + esc(j[1]) + '</button>'; }).join('') + '</nav>' +

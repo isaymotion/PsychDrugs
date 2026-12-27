@@ -44985,6 +44985,688 @@ window.PD_LEARN = {
      ]
     }
    ]
+  },
+  "eps": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "title": "EPS and akathisia",
+   "lead": "Extrapyramidal side effects (EPS) are movement problems, mostly from **dopamine D2 blockade**: **acute dystonia**, **akathisia** and **parkinsonism** come early, and **tardive dyskinesia** comes late.",
+   "numbers": [
+    {
+     "label": "Dystonia onset",
+     "text": "BMJ review 1999: 95% of cases within 96 hours of starting an antipsychotic or a large dose rise. StatPearls: half within 48 hours, 90% within 5 days.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "van Harten 1999: acute dystonia induced by drugs (BMJ)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1116493"
+      },
+      {
+       "label": "StatPearls: Extrapyramidal side effects",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK534115/"
+      }
+     ]
+    },
+    {
+     "label": "Past dystonia",
+     "text": "BMJ review 1999: about 6 times the risk if it has happened before (relative risk)",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "van Harten 1999: acute dystonia induced by drugs (BMJ)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1116493"
+      }
+     ]
+    },
+    {
+     "label": "Relief by injection",
+     "text": "Response usually in 10 to 30 minutes (StatPearls, injected anticholinergics). It can come back, so a short oral course follows.",
+     "drugs": [
+      "diphenhydramine"
+     ],
+     "sources": [
+      {
+       "label": "StatPearls: Dystonic Reactions (page dated 11/19/2020)",
+       "url": "https://www.statpearls.com/articlelibrary/viewarticle/30350"
+      }
+     ]
+    },
+    {
+     "label": "Akathisia onset",
+     "text": "StatPearls: typically within 4 weeks of starting or raising the dose",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "StatPearls: Extrapyramidal side effects",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK534115/"
+      }
+     ]
+    },
+    {
+     "label": "Parkinsonism course",
+     "text": "Shin and Chung 2012 review: starts over days to weeks and usually lasts weeks to months after stopping; in 10 to 50% it may persist or progress",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Shin and Chung 2012: drug-induced parkinsonism, review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3325428/"
+      }
+     ]
+    },
+    {
+     "label": "D2 occupancy",
+     "text": "EPS became more likely above about 78% occupancy (Kapur 2000: 22 people, one drug, haloperidol). A way of thinking, not a dosing tool.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Kapur and others 2000: D2 occupancy, response and side effects",
+       "url": "https://psychiatryonline.org/doi/10.1176/appi.ajp.157.4.514"
+      }
+     ]
+    },
+    {
+     "label": "AIMS for tardive dyskinesia",
+     "text": "APA 2020: at least every 6 months in people at high risk, at least every 12 months in others, and when movements are new or worse",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "APA 2020 schizophrenia guideline: executive summary and statements (open copy)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154"
+      },
+      {
+       "label": "APA schizophrenia guideline monitoring table",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154/table/T1"
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "label": "Akathisia even where other EPS is low",
+     "ids": [
+      "aripiprazole",
+      "brexpiprazole",
+      "asenapine",
+      "olanzapine"
+     ],
+     "note": "Rated low for EPS, but their entries list akathisia. Cariprazine and lurasidone, rated moderate, cause it often too."
+    },
+    {
+     "label": "Other dopamine blockers and depleters",
+     "ids": [
+      "promethazine",
+      "amoxapine",
+      "tetrabenazine",
+      "deutetrabenazine",
+      "valbenazine"
+     ],
+     "note": "Metoclopramide does it too. The VMAT2 inhibitors treat late movements yet can cause akathisia or other EPS."
+    },
+    {
+     "label": "Antidepressants and other drugs",
+     "ids": [
+      "reboxetine",
+      "buspirone",
+      "ondansetron",
+      "kava"
+     ],
+     "note": "Not equally often: rare for buspirone and ondansetron. SSRIs can also cause akathisia."
+    },
+    {
+     "label": "Used for acute dystonia and parkinsonism",
+     "ids": [
+      "benztropine",
+      "biperiden",
+      "trihexyphenidyl",
+      "diphenhydramine",
+      "amantadine"
+     ],
+     "note": "Injected drugs for dystonia: benztropine, biperiden, diphenhydramine. Amantadine is for parkinsonism, not acute dystonia."
+    },
+    {
+     "label": "Used for akathisia",
+     "ids": [
+      "propranolol",
+      "metoprolol",
+      "nadolol",
+      "biperiden"
+     ],
+     "note": "Evidence is disputed (propranolol) or weak (metoprolol, nadolol). One Irish biperiden label includes akathisia, but APA says anticholinergics tend not to work. Low-dose mirtazapine is also used (see the study guide)."
+    }
+   ],
+   "contrast": {
+    "caption": "Tell them apart",
+    "head": [
+     "",
+     "When it starts",
+     "What you see"
+    ],
+    "rows": [
+     [
+      "Acute dystonia",
+      "Hours to days; mostly in the first 5 days",
+      "Neck, jaw, tongue, eyes or throat **pulled and held**; often painful. Stridor is an emergency"
+     ],
+     [
+      "Akathisia",
+      "Days to weeks; usually within 4 weeks",
+      "**Urge to move**: pacing, shifting legs, cannot sit"
+     ],
+     [
+      "Parkinsonism",
+      "Days to weeks",
+      "**Slow and stiff**: tremor, flat face, small steps"
+     ],
+     [
+      "Tardive dyskinesia",
+      "Months to years",
+      "**Unwanted movements**: chewing, tongue, fingers"
+     ]
+    ]
+   },
+   "secTitles": {
+    "todo": "What to do first"
+   },
+   "sections": {
+    "recognise": [
+     "**Acute dystonia:** sustained, often painful spasm. Twisted neck, locked jaw, pushed-out tongue, arched back, or eyes forced upwards (**oculogyric crisis**).",
+     "**Laryngeal dystonia:** stridor, a choking voice or trouble swallowing. Treat as an airway emergency.",
+     "**Akathisia:** inner unease and an urge to move. Pacing, rocking, crossing and uncrossing the legs; sometimes only the inner feeling.",
+     "Akathisia is easily taken for **agitation, anxiety or worse psychosis**. A higher antipsychotic dose then makes it worse.",
+     "**Parkinsonism:** slowness, rigidity, tremor, flat face, small shuffling steps, drooling. Can pass for negative symptoms or depression.",
+     "**Tardive dyskinesia** is the late form: chewing, tongue and finger movements. It has its own page."
+    ],
+    "why": [
+     "**D2 blockade in the nigrostriatal pathway** (substantia nigra to striatum, the movement pathway).",
+     "In one small haloperidol PET study (Kapur 2000), EPS became more likely above about 78% D2 occupancy.",
+     "Clozapine and quetiapine bind D2 weakly. Partial agonists pass on some signal, yet **akathisia** can still occur.",
+     "Drugs that block 5-HT2A more strongly than D2 seem to cause less akathisia. This too is a model.",
+     "A **model**: blocking dopamine lets acetylcholine gain the upper hand, which fits dystonia and parkinsonism. It is a simplification.",
+     "Akathisia is not only dopamine: noradrenaline and serotonin are proposed too.",
+     "VMAT2 inhibitors such as tetrabenazine lower dopamine release, so they too can cause parkinsonism or akathisia."
+    ],
+    "risk": [
+     "**Dystonia:** past dystonia, young age, male sex, recent cocaine use, high-potency drugs (BMJ review 1999).",
+     "**Akathisia:** high-potency drugs, **fast dose increases**, more than one dopamine blocker, sudden stopping (Musco 2020).",
+     "Akathisia is also linked with injected drugs, young age, male sex, substance use, bipolar depression, brain damage and low iron (Musco 2020).",
+     "**Parkinsonism:** older age, female sex, dementia, brain damage, HIV, high-potency drugs, higher doses and long use.",
+     "**Lewy body dementia:** antipsychotics can cause severe or fatal reactions. Haloperidol is contraindicated in it and in Parkinson disease.",
+     "**Parkinson disease:** antipsychotics can worsen movement. Beers 2023: avoid, except clozapine, pimavanserin and quetiapine.",
+     "Check the whole chart: metoclopramide and prochlorperazine block dopamine too. Long-term valproate can cause parkinsonism."
+    ],
+    "monitor": [
+     "**Examine before starting**, at each visit and after each dose change: tone, walk, tremor, face, restlessness.",
+     "**Ask directly:** \"Do you feel you have to move?\" Watch the person sitting and standing.",
+     "Scales: **BARS** for akathisia, **SAS** (Simpson-Angus) for parkinsonism, **AIMS** for tardive dyskinesia, ESRS for all of these.",
+     "**Ask about suicidal thoughts** and aggression whenever akathisia is found. Both are linked with it.",
+     "Ask about **swallowing** and falls. Antipsychotic labels warn of swallowing problems and aspiration (aripiprazole); falls are a listed harm (haloperidol).",
+     "With an anticholinergic, check bowels, urine, memory and confusion, and heat exposure."
+    ],
+    "todo": [
+     "**Name the problem and the cause:** which drug started, rose, stopped or interacted, and when. Dystonia: treat at once.",
+     "**Akathisia and parkinsonism:** lower the dose, raise it more slowly, or switch to a drug with a lower EPS level.",
+     "**Dystonia:** injected benztropine, biperiden or diphenhydramine, then a short oral course because it can return.",
+     "**Akathisia add-on:** propranolol (not with asthma, slow pulse, heart block or low blood pressure; evidence disputed; never stopped suddenly), low-dose mirtazapine (boxed warning: suicidal thoughts in young people), or a benzodiazepine.",
+     "**Parkinsonism add-on if needed:** an anticholinergic or amantadine. Sources disagree on how well they work.",
+     "Anticholinergics do little for akathisia and can worsen tardive dyskinesia. Do not give them routinely; consider cover only if dystonia risk is high.",
+     "Review any anticholinergic early and taper slowly. **Older adults:** Beers 2023 says avoid oral benztropine and trihexyphenidyl (confusion, retention, falls)."
+    ],
+    "emergency": [
+     "**Stridor, choking, cannot speak or swallow, turning blue:** airway first. Get emergency help and give oxygen.",
+     "Give **benztropine, biperiden or diphenhydramine** by injection at once: into a vein if a line is ready, otherwise into muscle. Do not wait for a line.",
+     "**Swelling, rash, wheeze or low blood pressure, or no response to the injection:** think of anaphylaxis or another airway cause, and follow the anaphylaxis protocol at once.",
+     "Keep watching after relief: the spasm can come back.",
+     "**Oculogyric crisis or severe dystonia:** treat by injection now, not later.",
+     "**Severe akathisia with suicidal thoughts or aggression** is urgent: do not leave the person alone; get senior review now.",
+     "**Rigidity with fever, confusion or unstable pulse or pressure:** treat as NMS until proven otherwise. Call senior help now. Stop dopamine blockers; restart a dopaminergic drug that was stopped. See the NMS page.",
+     "Do not stop a dopaminergic drug or trihexyphenidyl suddenly: a state like NMS can follow.",
+     "Laryngeal dystonia is a medical emergency: call for senior help and follow your hospital's protocol."
+    ]
+   },
+   "sectionSources": [
+    {
+     "label": "StatPearls: Extrapyramidal side effects",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK534115/"
+    },
+    {
+     "label": "van Harten 1999: acute dystonia induced by drugs (BMJ)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1116493"
+    },
+    {
+     "label": "Table: dopamine systems (2010)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6493805/table/t2"
+    },
+    {
+     "label": "Guzman 2016: four dopamine pathways (Psychopharmacology Institute)",
+     "url": "https://psychopharmacologyinstitute.com/?p=1199409"
+    },
+    {
+     "label": "Kapur and others 2000: D2 occupancy, response and side effects",
+     "url": "https://psychiatryonline.org/doi/10.1176/appi.ajp.157.4.514"
+    },
+    {
+     "label": "Review of tardive syndromes: definition, risk factors, evidence levels",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7851276"
+    },
+    {
+     "label": "Table after Boyer and Shannon: serotonin syndrome and its mimics",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2100123/table/T2"
+    },
+    {
+     "label": "Gupta 2021: valbenazine for tardive dyskinesia, review",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8801818"
+    },
+    {
+     "label": "Bonsi 2011: striatal cholinergic transmission in basal ganglia function (review)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3036975"
+    },
+    {
+     "label": "Musco 2020: akathisia, review and treatment approach",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7457694"
+    },
+    {
+     "label": "Shin and Chung 2012: drug-induced parkinsonism, review",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3325428/"
+    },
+    {
+     "label": "New York State Department of Health: medication-induced movement disorders",
+     "url": "https://healthweb-back.health.ny.gov/diseases/conditions/mimds/diagnosis.htm"
+    },
+    {
+     "label": "APA 2020 schizophrenia guideline: statements",
+     "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9780890424841.Schizophrenia02"
+    },
+    {
+     "label": "INTEGRATE 2025: international guidelines for the algorithmic treatment of schizophrenia",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40179920/"
+    },
+    {
+     "label": "APA 2020 schizophrenia guideline: executive summary and statements (open copy)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154"
+    },
+    {
+     "label": "AGS 2023 Beers Criteria, full tables (Hawaii Department of Health copy)",
+     "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf"
+    },
+    {
+     "label": "McKeith 2017: dementia with Lewy bodies, fourth consensus report",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/5496518"
+    },
+    {
+     "label": "DailyMed: metoclopramide tablets, US label",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=998f1782-bbfa-469b-9fe1-c612e8588f70"
+    },
+    {
+     "label": "Review 2022: parkinsonism-hyperpyrexia syndrome",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9535593"
+    },
+    {
+     "label": "Chiappini 2022: misuse of anticholinergic medicines, review",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8962297"
+    },
+    {
+     "label": "Gerolymos 2024: drugs for akathisia, network meta-analysis (JAMA Network Open)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10921255"
+    },
+    {
+     "label": "Cochrane 2004: beta-blockers for acute akathisia",
+     "url": "https://www.cochrane.org/evidence/CD001946_central-action-beta-blockers-versus-placebo-neuroleptic-induced-acute-akathisia"
+    },
+    {
+     "label": "Cochrane 2006: anticholinergics for acute akathisia",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6991157"
+    },
+    {
+     "label": "Recognition and management of antipsychotic-induced parkinsonism in older adults, narrative review (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8227528"
+    },
+    {
+     "label": "Lee and Takeshita 2015: antipsychotic-induced dysphagia, case report (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4732312"
+    },
+    {
+     "label": "StatPearls: Dystonic Reactions (page dated 11/19/2020)",
+     "url": "https://www.statpearls.com/articlelibrary/viewarticle/30350"
+    },
+    {
+     "label": "Haloperidol lactate injection, Fresenius Kabi (DailyMed)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9970612-0ab3-4a8b-ae84-231738d913a4"
+    },
+    {
+     "label": "Trihexyphenidyl tablets (NATCO / Bionpharma) professional label, Drugs.com page updated Jul 7, 2025",
+     "url": "https://www.drugs.com/pro/trihexyphenidyl.html"
+    },
+    {
+     "label": "Xenazine label, reproduced by Drugs.com (revised 8/2026)",
+     "url": "https://drugs.com/pro/xenazine.html"
+    },
+    {
+     "label": "Abilify tablets prescribing information (Otsuka)",
+     "url": "https://otsuka-us.com/media/static/Abilify-PI.pdf"
+    }
+   ],
+   "questions": [
+    {
+     "id": "eps-q-01",
+     "pool": "any",
+     "mk": null,
+     "topic": "EPS: recognise",
+     "kind": "case",
+     "stem": "In a study case, a young man's neck twists to one side and his eyes roll upwards a day after haloperidol injections. What is this?",
+     "options": [
+      {
+       "t": "Acute dystonic reaction"
+      },
+      {
+       "t": "Antipsychotic-induced akathisia"
+      },
+      {
+       "t": "Drug-induced parkinsonism"
+      },
+      {
+       "t": "Early tardive dyskinesia"
+      }
+     ],
+     "answer": 0,
+     "why": "Sustained pulling of the neck and eyes within days of a high-potency drug is acute dystonia.",
+     "whyNot": [
+      "",
+      "Akathisia is an urge to move with restlessness, not a held spasm.",
+      "Parkinsonism is slowness, rigidity and tremor, building over days to weeks.",
+      "Tardive dyskinesia is chewing and writhing movement after months to years."
+     ],
+     "sources": [
+      {
+       "label": "van Harten 1999: acute dystonia induced by drugs (BMJ)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1116493"
+      },
+      {
+       "label": "StatPearls: Extrapyramidal side effects",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK534115/"
+      }
+     ]
+    },
+    {
+     "id": "eps-q-02",
+     "pool": "any",
+     "mk": null,
+     "topic": "EPS: akathisia or agitation",
+     "kind": "case",
+     "stem": "A week after a dose rise, a patient paces and says, \"I feel I have to keep moving.\" Staff call it worse agitation. What fits best?",
+     "options": [
+      {
+       "t": "Raise the antipsychotic dose again"
+      },
+      {
+       "t": "Assess for akathisia and lower the dose"
+      },
+      {
+       "t": "Add a second antipsychotic at night"
+      },
+      {
+       "t": "Start a VMAT2 inhibitor for the pacing"
+      }
+     ],
+     "answer": 1,
+     "why": "An inner urge to move after a dose rise is akathisia; more antipsychotic would feed it.",
+     "whyNot": [
+      "A higher dose would be weighed only for a true worsening of psychosis; here it would worsen akathisia.",
+      "",
+      "More than one dopamine blocker is itself a risk factor for akathisia.",
+      "VMAT2 inhibitors are for tardive dyskinesia and can themselves cause akathisia."
+     ],
+     "sources": [
+      {
+       "label": "Musco 2020: akathisia, review and treatment approach",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7457694"
+      },
+      {
+       "label": "Gerolymos 2024: drugs for akathisia, network meta-analysis (JAMA Network Open)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10921255"
+      }
+     ]
+    },
+    {
+     "id": "eps-q-03",
+     "pool": "any",
+     "mk": null,
+     "topic": "EPS: laryngeal dystonia",
+     "kind": "case",
+     "stem": "Hours after an antipsychotic injection, a patient has stridor and cannot speak clearly. What is the priority?",
+     "options": [
+      {
+       "t": "Start oral propranolol and recheck later"
+      },
+      {
+       "t": "Offer an anticholinergic tablet to take at bedtime"
+      },
+      {
+       "t": "Airway help and an injected anticholinergic"
+      },
+      {
+       "t": "Lower the next dose and watch overnight"
+      }
+     ],
+     "answer": 2,
+     "why": "This may be laryngeal dystonia, an airway emergency: get help, give oxygen and an injected anticholinergic at once.",
+     "whyNot": [
+      "Propranolol is an add-on for akathisia and does not relieve laryngeal spasm.",
+      "A tablet suits the short course after dystonia has settled, not an airway threat.",
+      "",
+      "Lowering the dose is a later step to prevent recurrence; it does not open the airway."
+     ],
+     "sources": [
+      {
+       "label": "van Harten 1999: acute dystonia induced by drugs (BMJ)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1116493"
+      }
+     ]
+    },
+    {
+     "id": "eps-q-04",
+     "pool": "any",
+     "mk": null,
+     "topic": "EPS: who is at risk",
+     "kind": "fact",
+     "stem": "Which person is at the highest risk of acute dystonia?",
+     "options": [
+      {
+       "t": "A woman of 70 starting a low-potency drug"
+      },
+      {
+       "t": "A man of 55 on a long-stable low dose"
+      },
+      {
+       "t": "A woman of 45 whose dose was lowered"
+      },
+      {
+       "t": "A man of 19 with a past dystonic reaction"
+      }
+     ],
+     "answer": 3,
+     "why": "Past dystonia is the strongest clue, and young age and male sex add to it.",
+     "whyNot": [
+      "Older women are more prone to parkinsonism and tardive dyskinesia.",
+      "Dystonia is rare after 45 and clusters at the start or after a large rise.",
+      "Lowering a dose is not a dystonia trigger; a large rise is.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "van Harten 1999: acute dystonia induced by drugs (BMJ)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1116493"
+      },
+      {
+       "label": "StatPearls: Extrapyramidal side effects",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK534115/"
+      }
+     ]
+    },
+    {
+     "id": "eps-q-05",
+     "pool": "any",
+     "mk": null,
+     "topic": "EPS: parkinsonism or Parkinson disease",
+     "kind": "fact",
+     "stem": "Which finding best helps to separate drug-induced parkinsonism from Parkinson disease?",
+     "options": [
+      {
+       "t": "Tremor that affects both hands equally"
+      },
+      {
+       "t": "Reduced uptake on a DaT scan"
+      },
+      {
+       "t": "A slow walk with a reduced arm swing"
+      },
+      {
+       "t": "A flat face with very little expression"
+      }
+     ],
+     "answer": 1,
+     "why": "Uptake is reduced in Parkinson disease and should be normal when only the receptor is blocked.",
+     "whyNot": [
+      "Symmetry is classic for drug-induced cases but many are asymmetric, so it does not settle it.",
+      "",
+      "Slow walking is seen in both conditions.",
+      "A flat face is seen in both, and also in negative symptoms and depression."
+     ],
+     "sources": [
+      {
+       "label": "Shin and Chung 2012: drug-induced parkinsonism, review",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3325428/"
+      }
+     ]
+    },
+    {
+     "id": "eps-q-06",
+     "pool": "any",
+     "mk": null,
+     "topic": "EPS: limits of anticholinergics",
+     "kind": "fact",
+     "stem": "For which of these problems do anticholinergic drugs tend not to work?",
+     "options": [
+      {
+       "t": "Akathisia"
+      },
+      {
+       "t": "Acute dystonia"
+      },
+      {
+       "t": "Rabbit syndrome"
+      },
+      {
+       "t": "Drug-induced parkinsonism"
+      }
+     ],
+     "answer": 0,
+     "why": "APA says they tend not to work in akathisia.",
+     "whyNot": [
+      "",
+      "Acute dystonia usually responds to an injected anticholinergic.",
+      "Rabbit syndrome usually improves with an anticholinergic, though on case reports.",
+      "Parkinsonism is one of the uses of anticholinergics, although the evidence is debated."
+     ],
+     "sources": [
+      {
+       "label": "APA 2020 schizophrenia guideline: statements",
+       "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9780890424841.Schizophrenia02"
+      },
+      {
+       "label": "APA 2020 schizophrenia guideline: executive summary and statements (open copy)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154"
+      },
+      {
+       "label": "Rissardo 2024: rabbit syndrome, systematic review",
+       "url": "https://mdpi.com/1648-9144/60/8/1347"
+      }
+     ]
+    },
+    {
+     "id": "eps-q-07",
+     "pool": "any",
+     "mk": null,
+     "topic": "EPS: what to check",
+     "kind": "case",
+     "stem": "A trainee finds marked akathisia in a ward patient who looks very distressed. Which question must not be missed?",
+     "options": [
+      {
+       "t": "Whether the person has been sleeping in the day"
+      },
+      {
+       "t": "Whether there is a family history of tremor"
+      },
+      {
+       "t": "Whether the person has had a dystonia before"
+      },
+      {
+       "t": "Whether there are thoughts of suicide"
+      }
+     ],
+     "answer": 3,
+     "why": "Akathisia is linked with suicidal thoughts and aggression, so ask every time.",
+     "whyNot": [
+      "Daytime sleep is a check for sedation.",
+      "Family history bears on other tremors, such as essential tremor.",
+      "Past dystonia predicts another dystonia, not the danger in akathisia.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Musco 2020: akathisia, review and treatment approach",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7457694"
+      },
+      {
+       "label": "StatPearls: Extrapyramidal side effects",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK534115/"
+      }
+     ]
+    },
+    {
+     "id": "eps-q-08",
+     "pool": "any",
+     "mk": null,
+     "topic": "EPS: older adults",
+     "kind": "case",
+     "stem": "An older man with visions and dementia with Lewy bodies is restless at night. A colleague suggests haloperidol. What fits best?",
+     "options": [
+      {
+       "t": "Give it, then add benztropine for any stiffness"
+      },
+      {
+       "t": "Give it, then check for tremor after a month"
+      },
+      {
+       "t": "Avoid it: severe sensitivity reactions can occur"
+      },
+      {
+       "t": "Give it, since only Parkinson disease matters"
+      }
+     ],
+     "answer": 2,
+     "why": "In Lewy body disease antipsychotics can cause severe and even fatal reactions; haloperidol is contraindicated.",
+     "whyNot": [
+      "Benztropine is listed by Beers 2023 as one to avoid in older adults, and it can add confusion.",
+      "A delayed check is unsafe: a severe sensitivity reaction can occur, so the drug is avoided.",
+      "",
+      "Current haloperidol labels contraindicate both Parkinson disease and Lewy body dementia."
+     ],
+     "sources": [
+      {
+       "label": "McKeith 2017: dementia with Lewy bodies, fourth consensus report",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/5496518"
+      },
+      {
+       "label": "AGS 2023 Beers Criteria, full tables (Hawaii Department of Health copy)",
+       "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf"
+      },
+      {
+       "label": "Haloperidol lactate injection, Fresenius Kabi (DailyMed)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9970612-0ab3-4a8b-ae84-231738d913a4"
+      }
+     ]
+    }
+   ]
   }
  }
 };
