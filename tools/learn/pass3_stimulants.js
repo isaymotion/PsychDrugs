@@ -158,6 +158,7 @@ const interactions=draft({lead:'The pairs worth knowing by heart. Each drug page
  {a:'Methylphenidate drugs',b:'risperidone',text:'Watch for **extrapyramidal symptoms**.',dir:'risk',from:MPH},
  {a:'Atomoxetine',b:'paroxetine or fluoxetine',text:'Exposure **rises** about 6.5-fold with paroxetine and 6 to 8-fold with fluoxetine in extensive metabolisers.',dir:'up',from:['atomoxetine']},
  {a:'Viloxazine',b:'sensitive or narrow-therapeutic-index CYP1A2 substrates',text:'**Contraindicated**. The patient guide flags alosetron, duloxetine, ramelteon, tasimelteon, tizanidine and theophylline.',dir:'no',from:['viloxazine']},
+ {a:'Viloxazine',b:'moderately sensitive CYP1A2 substrates',text:'**Not recommended**; if used, a lower dose of the other drug may be needed.',dir:'no',from:['viloxazine']},
  {a:'Centanafadine',b:'clozapine, olanzapine or theophylline',text:'Their levels can **rise**: monitor and consider lowering their dose.',dir:'up',from:['centanafadine']},
  {a:'Centanafadine',b:'alcohol',text:'**None with the dose or for at least 2 hours after**: the drug can be released too fast.',dir:'no',from:['centanafadine']},
  {a:'Guanfacine ER',b:'CYP3A4 inhibitors or inducers',text:'Strong or moderate inhibitor: **half dose**. Strong or moderate inducer: consider up to double.',dir:'risk',from:['guanfacine-er']},
