@@ -136,7 +136,7 @@ const monitoring=draft({tracks:[
    {when:'Clonidine ER',what:'Taper by **no more than 0.1 mg** every 3 to 7 days'},
    {when:'Guanfacine ER',what:'Taper by **no more than 1 mg** every 3 to 7 days'},
    {when:'Atomoxetine',what:'**No taper** needed'},
-   {when:'Methylphenidate',what:'**No taper is stated**. This does not show that stopping suddenly is free of effects.'},
+   {when:'Methylphenidate',what:'No taper schedule is given, but stopping suddenly after long use can cause **withdrawal** (low mood, fatigue, sleep changes)'},
    {when:'Methamphetamine',what:'Interrupt now and then to see whether **symptoms return** (Desoxyn label)'},
    {when:'Caffeine',what:'Cut down **gradually**'},
    {when:'Phentermine',what:'Extreme fatigue and depression can follow **abrupt stopping** of prolonged high doses'}],from:A2.concat(['atomoxetine','methylphenidate','methamphetamine','caffeine','phentermine'])}],
@@ -202,7 +202,7 @@ const special=draft({cols:[
   ['Not recommended',{phentermine:'At 16 or younger'}],
   ['Labelled for ADHD from a set age; not below it',{amphetamine:'IR 3, XR 6, Mydayis 13',atomoxetine:'From 6; suicidality box',centanafadine:'From 6 and at least 20 kg; suicidality box','clonidine-er':'6 to 17',dexmethylphenidate:'From 6; XR not under 6',dextroamphetamine:'Tablets and liquid from 3; ER and patch from 6','guanfacine-er':'6 to 17',lisdexamfetamine:'From 6; binge eating adults only',methamphetamine:'From 6',methylphenidate:'Not under 6',serdexmethylphenidate:'From 6',viloxazine:'From 6; suicidality box'}],
   ['Labelled for another use from a set age',{caffeine:'OTC from 12; citrate for premature infants under specialist care',pitolisant:'Narcolepsy from 6'}],
-  ['Not approved or not established',{armodafinil:'Serious rash seen with modafinil in children',modafinil:'Not approved',oveporexton:'',solriamfetol:''}]]},
+  ['Not approved or not established',{armodafinil:'Serious rash seen with modafinil in children',modafinil:'Not approved; serious rash seen in children',oveporexton:'',solriamfetol:''}]]},
  {id:'pregnancy',label:'Pregnancy',shared:'Read the full entry before drawing any conclusion. The rows group what each one says.',cats:[
   ['Contraindicated',{mazindol:'Includes possible pregnancy',phentermine:'No benefit; may harm the fetus'}],
   ['Do not use (UK advice)',{armodafinil:'UK advice names modafinil; its registry covers both',modafinil:'Registry: major malformations about 15%; pregnancy test before starting'}],

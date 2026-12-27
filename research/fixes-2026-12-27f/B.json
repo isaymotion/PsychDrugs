@@ -1,0 +1,527 @@
+[
+ {
+  "id": "lecanemab",
+  "path": "effects.common",
+  "op": "replace",
+  "old": "ARIA-H (14% vs 8%) and ARIA-E (13% vs 2%)",
+  "new": "ARIA-H (**17% vs 9%** for all ARIA-H; the label's adverse reaction table shows 14% vs 8%, which matches the trial's microhaemorrhage-only figure) and ARIA-E (13% vs 2%)",
+  "why": "say which ARIA-H figure is which",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761375s001lbl.pdf",
+    "says": "Section 5.1: ARIA-H 17% (152/898) vs 9% (80/897); section 6.1 table (Study 2): ARIA-H 14 vs 8, no footnote on how it is counted"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12047478/table/tbl4",
+    "says": "Lecanemab trial: ARIA-H microhaemorrhage 14.0% vs 7.6%; superficial siderosis 5.6% vs 2.3%"
+   }
+  ]
+ },
+ {
+  "id": "lecanemab",
+  "path": "monitoring",
+  "op": "replace",
+  "old": "Extra vigilance in the first 14 weeks; urgent review and MRI for headache, confusion, vision change, focal signs or seizure",
+  "new": "Extra vigilance in the first 14 weeks. **Urgent review and MRI** for headache, confusion, vision change, dizziness, nausea, gait difficulty, focal neurological signs or seizure. Seizure or status epilepticus is an emergency: call for senior help and follow the hospital protocol.",
+  "why": "complete the label's ARIA symptom list",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761375s001lbl.pdf",
+    "says": "ARIA symptoms may include headache, confusion, visual changes, dizziness, nausea, gait difficulty; focal neurologic deficits; serious events including seizure and status epilepticus"
+   }
+  ]
+ },
+ {
+  "id": "lecanemab",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Contraindicated (EU):** starting lecanemab in a patient on an anticoagulant; uncontrolled bleeding disorder; pre-treatment MRI suggesting amyloid angiopathy. See the note on EU rules.",
+  "why": "EU contraindications",
+  "evidence": [
+   {
+    "url": "https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf",
+    "says": "4.3: should not be initiated in patients on ongoing anticoagulant therapy; uncontrolled bleeding disorders; pre-treatment MRI findings of CAA (prior ICH, >4 microhaemorrhages, superficial siderosis, vasogenic oedema)"
+   }
+  ]
+ },
+ {
+  "id": "lecanemab",
+  "path": "notes",
+  "op": "append",
+  "new": {
+   "year": "2025",
+   "title": "EU rules differ",
+   "text": "In the EU: only for ApoE4 non-carriers or heterozygotes (not homozygotes); IV only; MRI before the 3rd, 5th, 7th and 14th infusions (the US label words this as 1, 2, 3 and 6 months); stop at moderate Alzheimer disease. Do not start on anticoagulants; if one becomes necessary, pause. Avoid thrombolytics unless the need is immediately life-threatening with no alternative. Start only through a controlled access registry.",
+   "source": "https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf"
+  },
+  "why": "EU product information differs from US",
+  "evidence": [
+   {
+    "url": "https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf",
+    "says": "Indication limited to ApoE4 non-carriers or heterozygotes; 4.2 IV only, MRI prior to 3rd, 5th, 7th and 14th infusions, discontinue at moderate AD; 4.3/4.4 anticoagulants: not initiate, pause if started; thrombolytics avoided except immediately life-threatening with no alternative; central registration under controlled access programme"
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761375s001lbl.pdf",
+    "says": "US MRIs after 1 (before 3rd IV/5th SC dose), 2, 3 and 6 months"
+   }
+  ]
+ },
+ {
+  "id": "lecanemab",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Leqembi EU product information (SmPC), EMA",
+   "url": "https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf",
+   "date": "2026-12"
+  },
+  "why": "EU indication, contraindications, MRI schedule, registry",
+  "evidence": [
+   {
+    "url": "https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf",
+    "says": "EU indication, contraindications, MRI schedule, registry"
+   }
+  ]
+ },
+ {
+  "id": "lecanemab",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Comparison table of anti-amyloid trial ARIA rates (PMC12047478)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12047478/table/tbl4",
+   "date": "2026-12"
+  },
+  "why": "ARIA-H microhaemorrhage and siderosis rates in the lecanemab trial",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12047478/table/tbl4",
+    "says": "ARIA-H microhaemorrhage and siderosis rates in the lecanemab trial"
+   }
+  ]
+ },
+ {
+  "id": "donanemab",
+  "path": "effects.common",
+  "op": "replace",
+  "old": "**ARIA-E** (24% vs 2%) with the original titration",
+  "new": "**ARIA-E** 24% vs 2% placebo with the original titration; 16% at 52 weeks with the recommended titration (no placebo group)",
+  "why": "give the current-titration figure too",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa&type=display",
+    "says": "Study 1 ARIA-E 24% vs placebo 2%; Study 2 (recommended regimen) ARIA-E 16% (16.2% vs 24.9% at 52 weeks, Regimen 2 vs 1)"
+   }
+  ]
+ },
+ {
+  "id": "donanemab",
+  "path": "effects.common",
+  "op": "replace",
+  "old": "Infusion reactions (9% vs 0.5%): chills, flushing, rash, nausea, breathlessness, blood pressure change, chest pain",
+  "new": "Infusion reactions: **16% with the recommended titration** (no placebo group); 9% vs 0.5% placebo in the first trial, with the original titration. Signs include chills, flushing, rash, nausea, breathlessness, blood pressure change, chest pain",
+  "why": "label gives 16% with the recommended regimen",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa&type=display",
+    "says": "Study 1 (Regimen 1): 9% vs 0.5% placebo; Study 2 (Regimen 2, recommended): 16%, about 88% within first 4 infusions"
+   }
+  ]
+ },
+ {
+  "id": "donanemab",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Contraindicated (EU):** starting donanemab on an anticoagulant; uncontrolled bleeding disorder or hypertension; severe white matter disease; baseline MRI with haemorrhage, more than 4 microhaemorrhages, siderosis, oedema or amyloid angiopathy; unable to have MRI. See the note on EU rules.",
+  "why": "EU contraindications",
+  "evidence": [
+   {
+    "url": "https://www.ema.europa.eu/en/documents/product-information/kisunla-epar-product-information_en.pdf",
+    "says": "4.3: hypersensitivity; baseline MRI ICH, >4 microhaemorrhages, superficial siderosis, vasogenic oedema or CAA findings; uncontrolled bleeding disorders; initiation during anticoagulant therapy; severe white matter disease; poorly controlled hypertension; conditions preventing MRI"
+   }
+  ]
+ },
+ {
+  "id": "donanemab",
+  "path": "notes",
+  "op": "append",
+  "new": {
+   "year": "2025",
+   "title": "EU rules differ",
+   "text": "In the EU: only for ApoE4 non-carriers or heterozygotes (not homozygotes). Same titration as the current US one. MRI before infusions 2, 3, 4 and 7, plus before the 12th in ApoE4 heterozygotes or after earlier ARIA. Stop once plaque is cleared, never beyond 18 months. If anticoagulation becomes necessary, pause. Avoid thrombolytics unless immediately life-threatening with no alternative. Start only through a controlled access registry.",
+   "source": "https://www.ema.europa.eu/en/documents/product-information/kisunla-epar-product-information_en.pdf"
+  },
+  "why": "EU product information differs from US",
+  "evidence": [
+   {
+    "url": "https://www.ema.europa.eu/en/documents/product-information/kisunla-epar-product-information_en.pdf",
+    "says": "ApoE4 heterozygotes or non-carriers; 350, 700, 1050 then 1400 mg every 4 weeks; MRI before doses 2,3,4,7 and extra before 12th for risk factors; until clearance, max 18 months; pause if anticoagulation started; thrombolytics avoided except immediately life-threatening with no alternative; central registration, controlled access programme"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa&type=display",
+    "says": "US MRI prior to 2nd, 3rd, 4th and 7th infusions"
+   }
+  ]
+ },
+ {
+  "id": "donanemab",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Kisunla EU product information (SmPC), EMA",
+   "url": "https://www.ema.europa.eu/en/documents/product-information/kisunla-epar-product-information_en.pdf",
+   "date": "2026-12"
+  },
+  "why": "EU indication, contraindications, MRI schedule, duration, registry",
+  "evidence": [
+   {
+    "url": "https://www.ema.europa.eu/en/documents/product-information/kisunla-epar-product-information_en.pdf",
+    "says": "EU indication, contraindications, MRI schedule, duration, registry"
+   }
+  ]
+ },
+ {
+  "id": "suvorexant",
+  "path": "special.elderly",
+  "op": "replace",
+  "old": "No dose change; higher fall risk.",
+  "new": "No dose change; higher fall risk. **Alzheimer disease** (described in the US label, not a separate indication): in a 4-week trial in mild to moderate disease (285 patients, 10 mg, most raised to 20 mg), total sleep time improved **28 minutes** more than on placebo (73 vs 45); somnolence 4% vs 1%, falls 2% vs 0%.",
+  "why": "add the label study in Alzheimer disease",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951&type=display",
+    "says": "14.1: 4-week trial, 285 patients with mild to moderate AD, 10 mg with 77% raised to 20 mg; significant TST and WASO improvement; 6.1: somnolence 4% vs 1%, dry mouth 2% vs 1%, falls 2% vs 0%; section 1 and 5 do not mention Alzheimer disease"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7984350",
+    "says": "TST improvement 73 vs 45 minutes, difference 28 minutes (95% CI 11 to 45); community-dwelling, 4 weeks"
+   }
+  ]
+ },
+ {
+  "id": "suvorexant",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Herring et al., suvorexant in Alzheimer disease with insomnia, trial (PMC7984350)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7984350",
+   "date": "2026-12"
+  },
+  "why": "trial figures",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7984350",
+    "says": "trial figures"
+   }
+  ]
+ },
+ {
+  "id": "lemborexant",
+  "path": "indications.other",
+  "op": "append",
+  "new": "**Irregular sleep-wake rhythm in Alzheimer dementia (not approved):** one small 4-week phase 2 dose-finding trial (63 patients, 2.5 to 15 mg) found better activity-rhythm measures at some doses, but no significant gain in night-time sleep efficiency or total sleep time. Outcomes were not ranked as primary. Not enough to support routine use.",
+  "why": "honest line on the Alzheimer trial",
+  "evidence": [
+   {
+    "url": "https://link.springer.com/article/10.14283/jpad.2020.69",
+    "says": "Phase 2, 63 randomised to placebo or 2.5/5/10/15 mg for 4 weeks; some actigraphy rhythm measures (L5, relative amplitude, night wake bouts) improved at some doses; nighttime sleep efficiency, total sleep time, fragmentation not significant; outcomes not categorised as primary or secondary"
+   }
+  ]
+ },
+ {
+  "id": "lemborexant",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Moline et al., lemborexant in irregular sleep-wake rhythm disorder with Alzheimer dementia, J Prev Alz Dis 2021",
+   "url": "https://link.springer.com/article/10.14283/jpad.2020.69",
+   "date": "2026-12"
+  },
+  "why": "phase 2 trial result",
+  "evidence": [
+   {
+    "url": "https://link.springer.com/article/10.14283/jpad.2020.69",
+    "says": "phase 2 trial result"
+   }
+  ]
+ },
+ {
+  "id": "clozapine",
+  "path": "monitoring",
+  "op": "append",
+  "new": "**Serious infection or marked inflammation** (such as pneumonia): clozapine levels can rise. Watch for sedation, confusion, hypersalivation, low blood pressure, constipation or ileus, and seizures. Check a level where available, ask a senior to review the dose promptly, and review again as the illness settles. Follow the fever and ANC rule as well.",
+  "why": "infection can raise levels",
+  "evidence": [
+   {
+    "url": "https://www.gov.uk/drug-safety-update/clozapine-and-other-antipsychotics-monitoring-blood-concentrations-for-toxicity",
+    "says": "MHRA: check clozapine level if a patient has pneumonia or other serious infection, or toxicity is suspected"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199914",
+    "says": "Infection and inflammation can raise levels (cytokines reduce CYP1A2); sedation, hypersalivation, constipation, seizures concentration-related; monitor for intoxication; return to prior dose after it resolves"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869193",
+    "says": "Case: drowsiness, confusion, hypotension, ileus with CRP 320 during infection"
+   }
+  ]
+ },
+ {
+  "id": "clozapine",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Pneumonia**, including from aspiration (sedation and hypersalivation may add to it): linked to clozapine in observational and reporting data, and can be fatal. Assess fever, cough or breathlessness urgently.",
+  "why": "pneumonia missing",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199914",
+    "says": "de Leon et al 2020: clozapine particularly strongly associated with pneumonia; sedation and hypersalivation raise aspiration risk; VigiBase over 6,000 pneumonia reports, over 2,000 lethal"
+   }
+  ]
+ },
+ {
+  "id": "clozapine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "MHRA Drug Safety Update: clozapine blood concentrations for toxicity (August 2020)",
+   "url": "https://www.gov.uk/drug-safety-update/clozapine-and-other-antipsychotics-monitoring-blood-concentrations-for-toxicity",
+   "date": "2026-12"
+  },
+  "why": "when to check a level",
+  "evidence": [
+   {
+    "url": "https://www.gov.uk/drug-safety-update/clozapine-and-other-antipsychotics-monitoring-blood-concentrations-for-toxicity",
+    "says": "when to check a level"
+   }
+  ]
+ },
+ {
+  "id": "clozapine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "de Leon et al., clozapine, pneumonia and inflammation, Gen Psychiatr 2020",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199914",
+   "date": "2026-12"
+  },
+  "why": "infection, levels and pneumonia",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199914",
+    "says": "infection, levels and pneumonia"
+   }
+  ]
+ },
+ {
+  "id": "clozapine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Bebawi et al., clozapine intoxication during infection, case report (PMC7869193)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869193",
+   "date": "2026-12"
+  },
+  "why": "toxicity signs during infection",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869193",
+    "says": "toxicity signs during infection"
+   }
+  ]
+ },
+ {
+  "id": "lithium",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Overdose, first actions (principles, not doses):** call for senior help and the poison centre; stop lithium and check levels. **Charcoal does not bind lithium** (it may still matter for other drugs taken). The poison centre may advise whole bowel irrigation for sustained-release tablets.",
+  "why": "overdose principles missing",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4615994",
+    "says": "Activated charcoal cannot bind lithium ions, may matter with co-ingestants; whole bowel irrigation with polyethylene glycol recommended for sustained-release ingestion"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246",
+    "says": "Charcoal not favoured; whole bowel irrigation may be performed"
+   }
+  ]
+ },
+ {
+  "id": "lithium",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Dialysis (EXTRIP):** recommended for reduced consciousness, seizures or dangerous arrhythmia at any level, or impaired kidneys with level above 4.0 mEq/L; suggested above 5.0, significant confusion, or over 36 hours expected to fall below 1.0. Lower figures do not rule it out. **Levels rebound afterwards: repeat them over 12 hours or longer.**",
+  "why": "haemodialysis criteria and rebound",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246",
+    "says": "Recommended if kidney function impaired and Li >4.0 mEq/L, or decreased consciousness, seizures or life-threatening dysrhythmias irrespective of level; suggested if >5.0, significant confusion, or expected time to <1.0 is >36 h; serial levels over 12 hours after ECTR; rebound maximal after 6 to 12 hours"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4615994",
+    "says": "Rebound is the major concern; dialysis may be repeated; review also dialyses at lower levels with severe symptoms or renal impairment"
+   }
+  ]
+ },
+ {
+  "id": "lithium",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "EXTRIP workgroup: extracorporeal treatment for lithium poisoning (Decker et al., CJASN 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246",
+   "date": "2026-12"
+  },
+  "why": "haemodialysis criteria and rebound",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246",
+    "says": "haemodialysis criteria and rebound"
+   }
+  ]
+ },
+ {
+  "id": "lithium",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Review of lithium poisoning management (PMC4615994)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4615994",
+   "date": "2026-12"
+  },
+  "why": "charcoal, bowel irrigation, rebound",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4615994",
+    "says": "charcoal, bowel irrigation, rebound"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "special.pediatric",
+  "op": "replace",
+  "old": "Not approved.",
+  "new": "**Not approved**; safety and effectiveness not established. **Serious rash, including Stevens-Johnson syndrome, in children**: rash leading to stopping in about 0.8% under 17 (13 of 1,585; none of 380 on placebo). Psychiatric and nervous system effects reported, including Tourette's syndrome, hostility and suicidal ideation. A 6-week narcolepsy trial (ages 5 to 17) showed no benefit over placebo.",
+  "why": "say why it matters in children",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=457662d8-b95c-d3af-e063-6294a90a883e",
+    "says": "8.4: not established or approved; EMM and SJS; 6-week narcolepsy study, 165 aged 5 to 17, no significant benefit; Tourette's, insomnia, hostility, cataplexy, hallucinations, suicidal ideation; 5.1: rash leading to discontinuation about 0.8% (13 of 1,585) under 17, none of 380 on placebo"
+   },
+   {
+    "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "says": "Provigil 8.4: not established, not approved, SJS, narcolepsy study without significant benefit, not approved for ADHD"
+   }
+  ]
+ },
+ {
+  "id": "modafinil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Modafinil tablets US label, DailyMed (rev 1/2023), paediatric section",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=457662d8-b95c-d3af-e063-6294a90a883e",
+   "date": "2026-12"
+  },
+  "why": "paediatric safety",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=457662d8-b95c-d3af-e063-6294a90a883e",
+    "says": "paediatric safety"
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "dose.notes",
+  "op": "replace",
+  "old": "Ritalin tablet narcolepsy dosing was not in the extract reviewed. No taper is stated.",
+  "new": "Ritalin tablets: the label gives **no separate narcolepsy dose**; the adult schedule is an average of 20 to 30 mg a day in 2 or 3 divided doses, maximum 60 mg. No taper schedule is stated.",
+  "why": "replace meta text with the label fact",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/010187s094lbl.pdf",
+    "says": "Section 2: adults average 20 to 30 mg daily in 2 or 3 divided doses, maximum 60 mg; children start 5 mg twice daily; no narcolepsy-specific dose; no taper schedule"
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "indications.approved",
+  "op": "replace",
+  "old": "Ritalin LA: ADHD, ages 6 to 12 (the only label found was from 2021)",
+  "new": "Ritalin LA: ADHD, ages 6 to 12 (not recommended under 6)",
+  "why": "current label",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021284s050lbl.pdf",
+    "says": "Revised 9/2025: ADHD in pediatric patients 6 to 12 years; not recommended younger than 6"
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "notes",
+  "op": "replace",
+  "old": {
+   "year": "2025",
+   "title": "Concerta label changes",
+   "text": "The Concerta label changed its indication (September 2025) and growth-suppression warning (September 2025); the current label is dated February 2026 (dosing sections 2.3 and 2.4 revised). Ritalin LA's available label (2021) still shows the old boxed-warning wording and may be out of date.",
+   "source": "Concerta prescribing information, revised 2/2026; Ritalin LA label, revised 6/2021"
+  },
+  "new": {
+   "year": "2025",
+   "title": "Concerta and Ritalin LA label changes",
+   "text": "The Concerta label changed its indication (September 2025) and growth-suppression warning (September 2025); the current label is dated February 2026 (dosing sections 2.3 and 2.4 revised). The Ritalin LA label revised September 2025 carries the **abuse, misuse and addiction** boxed warning.",
+   "source": "Concerta prescribing information, revised 2/2026; Ritalin LA label, revised 9/2025"
+  },
+  "why": "old note says the 2021 Ritalin LA label is the available one, which is out of date",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021284s050lbl.pdf",
+    "says": "Highlights revised 09/2025; boxed warning titled abuse, misuse, and addiction"
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Ritalin tablets prescribing information, FDA (revised 2/2025)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/010187s094lbl.pdf",
+   "date": "2026-12"
+  },
+  "why": "dosing",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/010187s094lbl.pdf",
+    "says": "dosing"
+   }
+  ]
+ },
+ {
+  "id": "methylphenidate",
+  "path": "sources",
+  "op": "replace",
+  "old": {
+   "label": "Ritalin LA prescribing information (Novartis, revised 6/2021; may be superseded)",
+   "url": "https://www.novartis.com/us-en/sites/novartis_us/files/ritalin_la.pdf",
+   "date": "2026-12"
+  },
+  "new": {
+   "label": "Ritalin LA prescribing information, FDA (revised 9/2025)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021284s050lbl.pdf",
+   "date": "2026-12"
+  },
+  "why": "replace the superseded 2021 label",
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021284s050lbl.pdf",
+    "says": "Revised 09/2025; indication ages 6 to 12"
+   }
+  ]
+ }
+]

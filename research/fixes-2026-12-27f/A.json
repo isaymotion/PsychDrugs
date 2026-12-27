@@ -1,0 +1,511 @@
+[
+ {
+  "id": "donepezil",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**QT prolongation and torsade de pointes** (post-marketing reports). Take care with a personal or family history of long QT, significant heart disease, low potassium, magnesium or calcium, or other QT-prolonging drugs. Fainting needs an ECG.",
+  "why": "Entry had no QT line",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975",
+    "says": "6.2 postmarketing list includes QTc prolongation and torsade de pointes (revised 12/2021; no QT subsection in section 5)"
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/5320/smpc",
+    "says": "4.4: post-marketing QTc prolongation and TdP; caution with personal/family history, heart disease, low K or Mg; ECG monitoring may be required; syncope: consider heart block or long sinus pauses"
+   },
+   {
+    "url": "https://dhpp.hpfb-dgpsa.ca/review-documents/resource/SSR00285",
+    "says": "Health Canada 7/2022: link supported; higher risk with certain heart conditions, personal or family history of QT prolongation, low Mg, K or Ca, drugs affecting rhythm"
+   }
+  ]
+ },
+ {
+  "id": "donepezil",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Postmarketing: neuroleptic malignant syndrome, hyponatraemia, pancreatitis, hepatitis",
+  "new": "Postmarketing: neuroleptic malignant syndrome, **rhabdomyolysis**, heart block, hyponatraemia, pancreatitis, hepatitis",
+  "why": "Rhabdomyolysis missing",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975",
+    "says": "6.2 includes heart block, hepatitis, hyponatremia, NMS, pancreatitis, rhabdomyolysis, QTc prolongation, torsade de pointes"
+   }
+  ]
+ },
+ {
+  "id": "donepezil",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Overdose causes cholinergic crisis; atropine 1 to 2 mg IV is the initial treatment",
+  "new": "**Overdose causes cholinergic crisis:** severe nausea, vomiting, salivation, sweating, slow pulse, low blood pressure, slowed breathing, collapse, fits and worsening muscle weakness, which can kill if the breathing muscles are involved. Support airway and breathing, call for senior help and follow the hospital protocol or poison centre.",
+  "why": "Removes antidote dose; adds signs",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98e451e1-e4d7-4439-a675-c5457ba20975/spl-doc",
+    "says": "Section 10: cholinergic crisis with these signs; muscle weakness may be fatal if respiratory muscles involved; poison control centre; supportive care"
+   }
+  ]
+ },
+ {
+  "id": "donepezil",
+  "path": "monitoring",
+  "op": "append",
+  "new": "**ECG:** consider one if there is QT risk (long QT in the person or family, heart disease, slow rhythm, low potassium or magnesium, QT-prolonging drugs).",
+  "why": "No ECG advice",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/5320/smpc",
+    "says": "ECG monitoring may be required in at-risk patients"
+   },
+   {
+    "url": "https://www.hsa.gov.sg/announcements/qt-prolongation-and-torsades-de-pointes-with-donepezil/",
+    "says": "Consider ECG evaluation for at-risk patients: QT history, decompensated heart failure, recent MI, bradyarrhythmia, hypokalaemia, hypomagnesaemia, QT drugs"
+   }
+  ]
+ },
+ {
+  "id": "donepezil",
+  "path": "interactions",
+  "op": "append",
+  "new": "**QT-prolonging drugs** (UK label): caution, and ECG may be needed. Examples: amiodarone, sotalol, quinidine, citalopram, escitalopram, amitriptyline, pimozide, ziprasidone, phenothiazines, clarithromycin, erythromycin, levofloxacin, moxifloxacin.",
+  "why": "QT drug interaction missing",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/5320/smpc",
+    "says": "4.5: caution with QTc-prolonging medicines; lists class IA/III antiarrhythmics, citalopram, escitalopram, amitriptyline, phenothiazines, sertindole, pimozide, ziprasidone, clarithromycin, erythromycin, levofloxacin, moxifloxacin"
+   }
+  ]
+ },
+ {
+  "id": "donepezil",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Beta-blockers** (UK label): synergistic effects on heart conduction are possible. Check the pulse and ask about fainting.",
+  "why": "No beta-blocker line",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/5320/smpc",
+    "says": "4.5: possible synergistic effects with beta-blockers that affect cardiac conduction"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975",
+    "says": "US 5.2: bradycardia or heart block with or without known conduction disease; syncope reported; US section 7 names no beta-blockers"
+   }
+  ]
+ },
+ {
+  "id": "donepezil",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Contraindicated:** hypersensitivity to donepezil or to piperidine derivatives.",
+  "why": "No contraindication line",
+  "evidence": [
+   {
+    "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98e451e1-e4d7-4439-a675-c5457ba20975/spl-doc",
+    "says": "Section 4: known hypersensitivity to donepezil hydrochloride or piperidine derivatives"
+   }
+  ]
+ },
+ {
+  "id": "donepezil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Donepezil tablets SmPC (Milpharm, UK emc, revised 11/09/2026)",
+   "url": "https://www.medicines.org.uk/emc/product/5320/smpc",
+   "date": "2026-12"
+  },
+  "why": "new source",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/5320/smpc",
+    "says": "4.4 QT, 4.5 interactions"
+   }
+  ]
+ },
+ {
+  "id": "donepezil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "HSA Singapore: QT prolongation and torsades with donepezil (30/8/2022)",
+   "url": "https://www.hsa.gov.sg/announcements/qt-prolongation-and-torsades-de-pointes-with-donepezil/",
+   "date": "2026-12"
+  },
+  "why": "new source",
+  "evidence": [
+   {
+    "url": "https://www.hsa.gov.sg/announcements/qt-prolongation-and-torsades-de-pointes-with-donepezil/",
+    "says": "at-risk groups, consider ECG"
+   }
+  ]
+ },
+ {
+  "id": "donepezil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Health Canada summary safety review: cholinesterase inhibitors and QT (19/7/2022)",
+   "url": "https://dhpp.hpfb-dgpsa.ca/review-documents/resource/SSR00285",
+   "date": "2026-12"
+  },
+  "why": "new source",
+  "evidence": [
+   {
+    "url": "https://dhpp.hpfb-dgpsa.ca/review-documents/resource/SSR00285",
+    "says": "risk factors"
+   }
+  ]
+ },
+ {
+  "id": "galantamine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "**Serious skin reactions** (section 5.1 of the label)",
+  "new": "**Serious skin reactions:** Stevens-Johnson syndrome and acute generalised exanthematous pustulosis. **Stop at the first sign of rash** unless it is clearly not drug-related. If a serious reaction is suspected, do not restart and get urgent senior review.",
+  "why": "Old item named nothing",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=10497273-d907-0514-e063-6294a90a1362&type=display",
+    "says": "5.1: SJS and AGEP reported; stop at first appearance of rash unless clearly not drug-related; do not resume if serious reaction suspected"
+   }
+  ]
+ },
+ {
+  "id": "galantamine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "GI bleeding and ulcer risk; urinary outflow obstruction; seizures; worsening of lung disease",
+  "new": "GI bleeding and ulcer: watch for obvious or hidden bleeding, especially with **NSAIDs** or a past ulcer; urinary outflow obstruction; seizures; worsening of lung disease",
+  "why": "NSAID point missing",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=10497273-d907-0514-e063-6294a90a1362&type=display",
+    "says": "5.4: monitor for active or occult GI bleeding, especially with ulcer history or concurrent NSAIDs"
+   }
+  ]
+ },
+ {
+  "id": "galantamine",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Overdose causes cholinergic crisis:** vomiting, salivation, sweating, slow pulse, low blood pressure, slowed breathing, fits and muscle weakness that can kill if it reaches the breathing muscles. QT prolongation and torsade are reported: check an ECG. Call for senior help and follow the hospital protocol or poison centre.",
+  "why": "No overdose line",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=10497273-d907-0514-e063-6294a90a1362&type=display",
+    "says": "Section 10: cholinergic crisis signs; weakness may cause death if respiratory muscles involved; poison control; QT prolongation and torsade in a postmarketing overdose report"
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/1272/smpc",
+    "says": "4.9: same signs; post-marketing torsade de pointes and QT prolongation with overdose"
+   }
+  ]
+ },
+ {
+  "id": "galantamine",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Drugs that slow the heart** (UK label): additive slowing with beta-blockers, digoxin, some calcium channel blockers and amiodarone. Check the pulse and ask about fainting.",
+  "why": "No beta-blocker line",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/1272/smpc",
+    "says": "4.5: additive heart-rate reduction possible with digoxin, beta-blockers, certain calcium-channel blockers, amiodarone"
+   }
+  ]
+ },
+ {
+  "id": "galantamine",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Drugs that can cause torsade de pointes** (UK label): use caution and consider an ECG.",
+  "why": "QT interaction missing",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/1272/smpc",
+    "says": "4.5: caution with medicines that can cause torsades de pointes; ECG should be considered; 4.4: QTc prolongation reported at therapeutic doses"
+   }
+  ]
+ },
+ {
+  "id": "galantamine",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Contraindicated:** hypersensitivity to galantamine or an ingredient. The UK label also contraindicates it in severe liver impairment, CrCl under 9 mL/min, or significant kidney and liver impairment together.",
+  "why": "No contraindication line",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=10497273-d907-0514-e063-6294a90a1362&type=display",
+    "says": "Section 4: known hypersensitivity to galantamine hydrobromide or excipients"
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/1272/smpc",
+    "says": "4.3: hypersensitivity; severe hepatic impairment (Child-Pugh above 9); CrCl below 9; combined significant renal and hepatic dysfunction"
+   }
+  ]
+ },
+ {
+  "id": "galantamine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Gatalin XL (galantamine) SmPC (Aspire, UK emc, revised 11/01/2023)",
+   "url": "https://www.medicines.org.uk/emc/product/1272/smpc",
+   "date": "2026-12"
+  },
+  "why": "new source",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/1272/smpc",
+    "says": "4.3, 4.5, 4.9"
+   }
+  ]
+ },
+ {
+  "id": "rivastigmine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Other cholinergic effects: bradycardia and heart block, GI bleeding, seizures, urinary obstruction, worsening of asthma or COPD",
+  "new": "Other cholinergic effects: bradycardia and heart block, GI bleeding (watch for it, especially with **NSAIDs** or a past ulcer), seizures, urinary obstruction, worsening of asthma or COPD",
+  "why": "NSAID point missing",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c12e14-bbd5-4ec8-84e4-fbe7b5ba10e0",
+    "says": "5.x: monitor for active or occult GI bleeding, especially with ulcer history or NSAIDs"
+   }
+  ]
+ },
+ {
+  "id": "rivastigmine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Overdose: remove the patch and give no new patch for 24 hours; dialysis not indicated",
+  "new": "**Overdose can cause cholinergic crisis** (vomiting, salivation, sweating, slow pulse, low blood pressure, slowed breathing, fits, muscle weakness that can stop breathing): remove all patches, call for senior help and follow the hospital protocol or poison centre. No new patch for 24 hours, even if well. Dialysis not indicated.",
+  "why": "Overdose line had no signs or call for help",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c12e14-bbd5-4ec8-84e4-fbe7b5ba10e0",
+    "says": "Section 10: cholinergic crisis signs; weakness may be fatal; poison centre; if asymptomatic remove patch and apply none for 24 hours; dialysis not indicated"
+   }
+  ]
+ },
+ {
+  "id": "rivastigmine",
+  "path": "mechanism",
+  "op": "replace",
+  "old": "**Cholinesterase inhibitor** that is broken down",
+  "new": "**Cholinesterase inhibitor** that blocks both acetylcholinesterase and butyrylcholinesterase. The block is only slowly reversible (“pseudo-irreversible”), about 8 to 10 hours, so it outlasts the drug in blood. It is broken down",
+  "why": "Dual inhibition not stated",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5402908/",
+    "says": "2017 review: dual AChE and BuChE inhibitor, 'pseudo-irreversible', slowly reversible; AChE inhibition about 8 to 10 h oral, about 9 h patch; oral plasma half-life about 1 h"
+   }
+  ]
+ },
+ {
+  "id": "rivastigmine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Rivastigmine: dual inhibition of acetyl- and butyrylcholinesterase (review, Clin Interv Aging 2017, PMC5402908)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5402908/",
+   "date": "2026-12"
+  },
+  "why": "new source",
+  "evidence": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5402908/",
+    "says": "dual inhibitor"
+   }
+  ]
+ },
+ {
+  "id": "memantine",
+  "path": "special.renal",
+  "op": "replace",
+  "old": "Exposure (AUC) rises 4% in mild, 60% in moderate and 115% in severe impairment. **Reduce the target dose in severe impairment**; no change for mild or moderate.",
+  "new": "Exposure (AUC) rises 4% in mild, 60% in moderate and 115% in severe impairment. **Severe (CrCl 5 to 29): target 5 mg twice a day (immediate-release) or 14 mg once a day (extended-release).** US label: no change for mild or moderate. UK label: moderate (CrCl 30 to 49) 10 mg a day, up to 20 mg if tolerated after at least 7 days. No labelled dose below CrCl 5 or on dialysis: get senior advice.",
+  "why": "Figures, UK moderate rule, gap below CrCl 5",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f05e381f-850d-42ea-9dd8-6d1f8dac4f62",
+    "says": "2: severe (CrCl 5-29) target 5 mg twice daily; 8.6 no change mild/moderate; 12.3 severe group studied was CrCl 5-29; nothing on below 5 or dialysis"
+   },
+   {
+    "url": "https://www.medicines.org.uk/emc/product/8220/smpc",
+    "says": "4.2: moderate 30-49: 10 mg/day, may go to 20 mg/day after at least 7 days if tolerated; severe 5-29: 10 mg/day; nothing below 5 or on dialysis"
+   }
+  ]
+ },
+ {
+  "id": "memantine",
+  "path": "effects.serious",
+  "op": "replace",
+  "old": "Hypersensitivity is a contraindication",
+  "new": "Post-marketing: Stevens-Johnson syndrome (urgent review for a blistering rash), low blood counts including agranulocytosis and thrombotic thrombocytopenic purpura, acute kidney failure, heart failure, hepatitis, pancreatitis, suicidal ideation",
+  "why": "Replaces contraindication text with real serious effects",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa",
+    "says": "6.2 memantine: acute renal failure, agranulocytosis, congestive cardiac failure, hepatitis, leukopenia, pancreatitis, pancytopenia, SJS, suicidal ideation, thrombocytopenia, TTP"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f05e381f-850d-42ea-9dd8-6d1f8dac4f62",
+    "says": "6.2: same groups"
+   }
+  ]
+ },
+ {
+  "id": "memantine",
+  "path": "effects.serious",
+  "op": "append",
+  "new": "**Overdose:** agitation, confusion, psychosis, hallucinations, drowsiness to coma, slow pulse, raised blood pressure, ECG changes, vomiting, weakness. Check pulse, blood pressure and ECG, call for senior help and follow the hospital protocol or poison centre.",
+  "why": "No overdose line",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f05e381f-850d-42ea-9dd8-6d1f8dac4f62",
+    "says": "Section 10: confusion, coma, hallucinations, psychosis, slow heart rate, ECG changes, raised BP, vomiting, weakness; poison centre; supportive care"
+   },
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa",
+    "says": "Section 10 memantine signs include agitation, somnolence, stupor, loss of consciousness"
+   }
+  ]
+ },
+ {
+  "id": "memantine",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Contraindicated:** hypersensitivity to memantine or an ingredient.",
+  "why": "Contraindication belongs in interactions",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f05e381f-850d-42ea-9dd8-6d1f8dac4f62",
+    "says": "Section 4: known hypersensitivity to memantine or excipients"
+   }
+  ]
+ },
+ {
+  "id": "memantine",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Ebixa (memantine) SmPC (UK emc, revised 1/2021)",
+   "url": "https://www.medicines.org.uk/emc/product/8220/smpc",
+   "date": "2026-12"
+  },
+  "why": "new source",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/8220/smpc",
+    "says": "4.2 renal"
+   }
+  ]
+ },
+ {
+  "id": "memantine-donepezil",
+  "path": "special.renal",
+  "op": "append",
+  "new": "No labelled dose below CrCl 5 or on dialysis: get senior advice.",
+  "why": "Gap below CrCl 5",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa",
+    "says": "Severe defined as CrCl 5-29; no dosing below 5 or on dialysis"
+   }
+  ]
+ },
+ {
+  "id": "memantine-donepezil",
+  "path": "profile.liver",
+  "op": "replace",
+  "old": "N",
+  "new": "L",
+  "why": "Both components are L; label lists hepatitis for each",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa",
+    "says": "6.2 lists hepatitis for memantine and for donepezil"
+   }
+  ]
+ },
+ {
+  "id": "memantine-donepezil",
+  "path": "effects.common",
+  "op": "replace",
+  "old": "Memantine added to a cholinesterase inhibitor (vs placebo): headache 6% vs 5%, **dizziness 5% vs 1%**, diarrhea 5% vs 4%",
+  "new": "Memantine added to a cholinesterase inhibitor (vs placebo): headache 6% vs 5%, **dizziness 5% vs 1%**, diarrhoea 5% vs 4%",
+  "why": "British spelling",
+  "evidence": []
+ },
+ {
+  "id": "memantine-donepezil",
+  "path": "effects.common",
+  "op": "replace",
+  "old": "Nausea, vomiting and diarrhea from donepezil at the start, usually transient, sometimes lasting 1 to 3 weeks",
+  "new": "Nausea, vomiting and diarrhoea from donepezil at the start, usually transient, sometimes lasting 1 to 3 weeks",
+  "why": "British spelling",
+  "evidence": []
+ },
+ {
+  "id": "memantine-donepezil",
+  "path": "pk.notes",
+  "op": "replace",
+  "old": "**Overdose:** agitation, confusion, somnolence, coma, bradycardia; cholinergic crisis (vomiting, salivation, low blood pressure, breathing depression, seizures). Supportive care; atropine for the cholinergic signs.",
+  "new": "**Overdose:** agitation, confusion, somnolence to coma, psychosis, slow pulse, ECG changes; cholinergic crisis (vomiting, salivation, low blood pressure, slowed breathing, seizures, muscle weakness that can stop breathing). Support airway and breathing, call for senior help and follow the hospital protocol or poison centre.",
+  "why": "Removes antidote; adds weakness and call for help",
+  "evidence": [
+   {
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=90fedc32-19e5-480c-afc6-f35a5cf4b9aa",
+    "says": "Section 10: memantine signs include agitation, coma, psychosis, bradycardia, ECG changes; donepezil cholinergic crisis; weakness can be fatal if respiratory muscles involved"
+   }
+  ]
+ },
+ {
+  "id": "memantine-donepezil",
+  "path": "interactions",
+  "op": "append",
+  "new": "**QT-prolonging drugs** (UK donepezil label): caution, and ECG may be needed, for example amiodarone, sotalol, citalopram, escitalopram, pimozide, clarithromycin, moxifloxacin.",
+  "why": "Agree with donepezil",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/5320/smpc",
+    "says": "4.5: caution with QTc-prolonging medicines; ECG may be needed"
+   }
+  ]
+ },
+ {
+  "id": "memantine-donepezil",
+  "path": "interactions",
+  "op": "append",
+  "new": "**Beta-blockers** (UK donepezil label): synergistic effects on heart conduction are possible. Check the pulse and ask about fainting.",
+  "why": "Agree with donepezil",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/5320/smpc",
+    "says": "4.5: possible synergistic effects with beta-blockers"
+   }
+  ]
+ },
+ {
+  "id": "memantine-donepezil",
+  "path": "sources",
+  "op": "append",
+  "new": {
+   "label": "Donepezil tablets SmPC (Milpharm, UK emc, revised 11/09/2026)",
+   "url": "https://www.medicines.org.uk/emc/product/5320/smpc",
+   "date": "2026-12"
+  },
+  "why": "new source",
+  "evidence": [
+   {
+    "url": "https://www.medicines.org.uk/emc/product/5320/smpc",
+    "says": "4.4, 4.5"
+   }
+  ]
+ }
+]
