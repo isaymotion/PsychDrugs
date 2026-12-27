@@ -1463,7 +1463,8 @@
     "Bradycardia (1.0% vs 0.3%), syncope (1.4% vs 0.6%); heart block reported, including one patient also taking digoxin",
     "GI bleeding and ulcer: watch for obvious or hidden bleeding, especially with **NSAIDs** or a past ulcer; urinary outflow obstruction; seizures; worsening of lung disease",
     "**Higher deaths in mild cognitive impairment trials** (13 of 1026 vs 1 of 1022 on placebo); not approved for that use",
-    "**Overdose causes cholinergic crisis:** vomiting, salivation, sweating, slow pulse, low blood pressure, slowed breathing, fits and muscle weakness that can kill if it reaches the breathing muscles. QT prolongation and torsade are reported in overdose: check an ECG. Call for senior help and follow the hospital protocol or poison centre; the label names atropine as the antidote."
+    "**Overdose causes cholinergic crisis:** vomiting, salivation, sweating, slow pulse, low blood pressure, slowed breathing, fits and muscle weakness that can kill if it reaches the breathing muscles. QT prolongation and torsade are reported in overdose: check an ECG. Call for senior help and follow the hospital protocol or poison centre; the label names atropine as the antidote.",
+    "**QTc prolongation** reported at usual doses (UK label), and torsade de pointes with overdose. Take care with heart disease, low electrolytes or other QT-prolonging drugs."
    ]
   },
   "profile": {
@@ -1710,7 +1711,8 @@
     "Other cholinergic effects: bradycardia and heart block, GI bleeding (watch for it, especially with **NSAIDs** or a past ulcer), seizures, urinary obstruction, worsening of asthma or COPD",
     "Can impair driving or machinery use",
     "Postmarketing (capsules): hepatitis, aggression, Stevens-Johnson syndrome, disseminated allergic dermatitis",
-    "**Overdose can cause cholinergic crisis** (vomiting, salivation, sweating, slow pulse, low blood pressure, slowed breathing, fits, muscle weakness that can stop breathing): remove all patches, call for senior help and follow the hospital protocol or poison centre. No new patch for at least 24 hours, even if well. Dialysis not indicated."
+    "**Overdose can cause cholinergic crisis** (vomiting, salivation, sweating, slow pulse, low blood pressure, slowed breathing, fits, muscle weakness that can stop breathing): remove all patches, call for senior help and follow the hospital protocol or poison centre. No new patch for at least 24 hours, even if well. Dialysis not indicated.",
+    "Post-marketing: **QTc prolongation and torsade de pointes**. Take care with long QT, heart disease, a slow pulse, low potassium or magnesium, or other QT-prolonging drugs; fainting needs an ECG."
    ]
   },
   "profile": {
@@ -1757,6 +1759,11 @@
    {
     "label": "Rivastigmine: dual inhibition of acetyl- and butyrylcholinesterase (review, Clin Interv Aging 2017, PMC5402908)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5402908/",
+    "date": "2026-12"
+   },
+   {
+    "label": "Health Canada summary safety review: cholinesterase inhibitors and QT (19/7/2022)",
+    "url": "https://dhpp.hpfb-dgpsa.ca/review-documents/resource/SSR00285",
     "date": "2026-12"
    }
   ]

@@ -25478,7 +25478,7 @@ window.PD_LEARN = {
       "steps": [
        {
         "when": "Before starting",
-        "what": "Heart rhythm problems, fainting, **beta-blockers** and other drugs that slow the heart (such as digoxin), QT risk and QT-prolonging drugs (donepezil, galantamine), **ulcer** history, NSAIDs, asthma or COPD, seizures, urinary obstruction; **anticholinergic** drugs; hypersensitivity (carbamates for rivastigmine; piperidine derivatives for donepezil); for galantamine, **kidney and liver** function"
+        "what": "Heart rhythm problems, fainting, **beta-blockers** and other drugs that slow the heart (such as digoxin), QT risk and QT-prolonging drugs (reported with all three; UK labels warn for donepezil and galantamine), **ulcer** history, NSAIDs, asthma or COPD, seizures, urinary obstruction; **anticholinergic** drugs; hypersensitivity (carbamates for rivastigmine; piperidine derivatives for donepezil); for galantamine, **kidney and liver** function"
        },
        {
         "when": "During titration",

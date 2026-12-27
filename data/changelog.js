@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.32',
+    date: '2026-12-27',
+    title: 'Three small safety lines',
+    items: [
+      { type: 'content', text: 'Rivastigmine and galantamine pages now state QT prolongation (torsade de pointes reported). The clozapine page says that fever in the first 3 weeks is usually benign but still needs an ANC and a check for infection, myocarditis and NMS. The dementia lesson and study guide follow.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.31',
     date: '2026-12-27',
     title: 'Dementia drug page corrections',
