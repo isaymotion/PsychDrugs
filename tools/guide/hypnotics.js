@@ -162,7 +162,7 @@ parts:[
   {type:'drugs',ids:['agomelatine']},
   call('exam',`MT1 and MT2 agonist **plus** 5-HT2C antagonist, liver tests, not in the US: **agomelatine**.`)],[],['agomelatine']),
  S('oxybate','Sodium oxybate and the other oxybates',[
-  p(`[[^sodium-oxybate]] is the sodium salt of **GHB**, made as a medicine. It treats **narcolepsy**, both the daytime sleepiness and the cataplexy, from age 7. It is taken at night to make the day better. It is never a treatment for ordinary insomnia.`),
+  p(`[[^sodium-oxybate]] is the same molecule as the street drug, made and controlled as a **medicine**. It treats **narcolepsy**, both the daytime sleepiness and the cataplexy, from age 7. It is taken at night to make the day better. It is never a treatment for ordinary insomnia.`),
   tb('Three products',['','Xyrem and generics','Xywav','Lumryz'],[
    ['Doses a night','**Two**','Two. In idiopathic hypersomnia, one or two','**One**'],
    ['For','Narcolepsy from age 7','Narcolepsy from age 7, and **idiopathic hypersomnia** in adults','Narcolepsy from age 7'],
@@ -196,7 +196,7 @@ parts:[
   p(`[[^hydroxyzine]] is labelled for anxiety, itching and sedation around surgery, not for insomnia. Chloral hydrate is no longer sold commercially in the US (since 2012), though the UK still licenses it for severe insomnia.`),
   p(`Read more in [the anxiolytics and sedatives guide](#/learn/class/anxiolytics/guide), [the TCAs and MAOIs guide](#/learn/class/tca-maoi/guide), [the other antidepressants guide](#/learn/class/other-ad/guide), [the antipsychotics guide](#/learn/class/antipsychotics/guide) and [the mood stabilizers guide](#/learn/class/mood-stabilizers/guide).`)],['tmaasm','hyvainsom','hyeig'],['temazepam','triazolam','doxepin','trazodone','diphenhydramine','doxylamine','quetiapine','mirtazapine','gabapentin','hydroxyzine','chloral-hydrate']),
  S('boxed','Boxed warnings',[
-  p(`Four of the 13 carry a US boxed warning. In **April 2019** the FDA put complex sleep behaviours in a box for [[eszopiclone]], [[zaleplon]] and [[zolpidem]], and added a **contraindication** for anyone who has already had such an episode on one of them. The numbers are in part 3.`),
+  p(`Four of the 13 carry a US boxed warning. In **April 2019** the FDA put complex sleep behaviours in a box for [[eszopiclone]], [[zaleplon]] and [[zolpidem]], and added a **contraindication** to each label for anyone who has already had such an episode on that drug. The agency also advises against all three after an episode on any one. The numbers are in part 3.`),
   p(`[[^sodium-oxybate]] has a box with two halves: **depression of the brain and breathing**, and **abuse and misuse**. The second half is the reason for the restricted programme.`),
   {type:'boxed'},
   p(`**No box is not a clean bill.** The labels of the orexin antagonists and of ramelteon list complex sleep behaviours as a warning without a box. [[^zopiclone]] has no US label at all, so it has no US box, but UK information describes the same behaviours. [[^agomelatine]] can injure the liver and carries no box either, because it is not sold in the US.`),
@@ -402,7 +402,7 @@ parts:[
    ['Often asked about','[[^zaleplon]]','**Not labelled** for waking in the night. Label: falling asleep, with 7 to 8 hours left'],
    ['Prevent it at bedtime','[[^suvorexant]], [[lemborexant]], [[daridorexant]], [[eszopiclone]], zolpidem CR, low-dose [[doxepin]]','Labelled for staying asleep. Take at bedtime, never at 3 a.m.']],'',true),
   p(`**Why does zaleplon come up here at all?** Because it leaves so fast. In a study of 36 healthy volunteers woken in the night, tests of memory and performance showed no after-effect of zaleplon 10 mg, even when it was given 2 hours before getting up. Zolpidem 10 mg still impaired memory after 5 hours. Those were healthy people in a laboratory.`),
-  p(`**Sources disagree about the hours.** The label advice in the zaleplon entry is a full night, 7 to 8 hours. The FDA communication of 2019 asks for at least 4 hours in bed after zaleplon. Follow the stricter one.`),
+  p(`**Sources disagree about the hours.** The label advice in the zaleplon entry is a full night, 7 to 8 hours. The FDA communication of 2019 asks for at least 4 hours in bed after zaleplon. Follow the stricter one, the label's 7 to 8 hours.`),
   p(`**Look behind the pattern.** Broken sleep is one of the commonest findings in depression, and a body clock that runs early wakes people too soon. A longer-acting hypnotic treats neither.`),
   call('exam',`A sleep drug labelled for the middle of the night: **low-dose sublingual zolpidem**, with at least 4 hours left.`)],['hyzalez','hyfdacsb','lslp','hycrswd'],Z.concat(DORA,['doxepin'])),
  S('circadian','When the clock is wrong, not the sleep',[
@@ -489,7 +489,7 @@ parts:[
  S('special','Special groups',[
   p(`Tap a group. Each line is a short form of the drug entry.`),
   {type:'special'},
-  li(['**Kidney disease** changes few doses on this shelf. [[^zopiclone]] starts at 3.75 mg, and the **sodium** in oxybate needs thought.','**Liver disease** changes a lot. [[^agomelatine]] is contraindicated in any impairment, zopiclone in severe disease. [[^zolpidem]] is avoided in severe disease, because it may bring on encephalopathy. In cirrhosis its exposure was about 5 times higher.','**Older adults, pregnancy and breastfeeding:** see part 3.','**Under 18:** see the section on children.'],'Points to add'),
+  li(['**Kidney disease** changes few doses on this shelf. [[^zopiclone]] starts at 3.75 mg, and the **sodium** in oxybate needs thought.','**Liver disease** changes a lot. [[^agomelatine]] is contraindicated in any impairment, zopiclone in severe disease. [[^zolpidem]] is avoided in severe disease, because it may bring on encephalopathy. In cirrhosis its exposure was about 5 times higher.','**Older adults, pregnancy and breastfeeding:** more detail in part 3.','**Under 18:** see the section on children.'],'Points to add'),
   p(`Notice how often the table says "not established" or "not studied". That is not a green light. It means that nobody knows.`),
   call('key',`Bad liver? Read the page before every drug on this shelf. Bad kidneys? Think of zopiclone and of salt.`)],[],ALL)]},
 {title:'Pull it together',sections:[

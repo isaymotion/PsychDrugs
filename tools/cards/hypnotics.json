@@ -1,0 +1,2639 @@
+{
+ "cls": "hypnotics",
+ "note": "Cards for the hypnotics and sleep drugs study guide",
+ "cards": [
+  {
+   "id": "hy-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "A patient says \"I need something to sleep\". Which sleep problems should you tell apart before thinking of a drug?",
+   "a": "Trouble **falling asleep**, trouble **staying asleep**, a **body clock** at the wrong hour, **sudden sleep by day**, or **nightmares**"
+  },
+  {
+   "id": "hy-c-what-2",
+   "sec": "what",
+   "kind": "recall",
+   "q": "What do American and European guidelines put first for chronic insomnia, and when does a drug have a place?",
+   "a": "**CBT-I** comes first. A drug is for the person who cannot do it, still sleeps badly after it, or needs short-term help beside it."
+  },
+  {
+   "id": "hy-c-what-3",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Which drug on the hypnotics shelf is a blood pressure drug used off-label for trauma nightmares?",
+   "options": [
+    "Ramelteon",
+    "Zaleplon",
+    "Prazosin",
+    "Suvorexant"
+   ],
+   "answer": 2,
+   "why": "Prazosin is an alpha-1 blocker for blood pressure, used off-label for trauma nightmares.",
+   "whyNot": [
+    "Ramelteon is a melatonin-receptor drug, a group aimed at trouble falling asleep and body clock disorders.",
+    "Zaleplon is a Z drug, used short term for insomnia.",
+    "",
+    "Suvorexant is an orexin antagonist used for insomnia."
+   ]
+  },
+  {
+   "id": "hy-c-what-4",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Within the melatonin-receptor group, which drug has depression as its job?",
+   "options": [
+    "Agomelatine",
+    "Tasimelteon",
+    "Ramelteon",
+    "Melatonin"
+   ],
+   "answer": 0,
+   "why": "Agomelatine is listed in the group with depression as its job.",
+   "whyNot": [
+    "",
+    "Tasimelteon belongs to the group's sleep jobs: trouble falling asleep and body clock disorders.",
+    "Ramelteon belongs to the group's sleep jobs, not depression.",
+    "Melatonin belongs to the group's sleep jobs, not depression."
+   ]
+  },
+  {
+   "id": "hy-c-arousal-1",
+   "sec": "arousal",
+   "kind": "recall",
+   "q": "In the flip-flop switch model of sleep and wake, how do the two sides interact, and what holds the switch steady?",
+   "a": "The wake centres and the **VLPO silence each other**, so a small lead for one side shuts the other down. **Orexin** holds the switch steady."
+  },
+  {
+   "id": "hy-c-arousal-2",
+   "sec": "arousal",
+   "kind": "choice",
+   "stem": "Which wake signal comes from the tuberomammillary nucleus?",
+   "options": [
+    "Orexin",
+    "Histamine",
+    "Serotonin",
+    "Noradrenaline"
+   ],
+   "answer": 1,
+   "why": "Histamine is the wake signal of the tuberomammillary nucleus, and sedating antihistamines block it.",
+   "whyNot": [
+    "Orexin comes from the lateral and posterior hypothalamus.",
+    "",
+    "Serotonin comes from the raphe nuclei.",
+    "Noradrenaline comes from the locus coeruleus."
+   ]
+  },
+  {
+   "id": "hy-c-arousal-3",
+   "sec": "arousal",
+   "kind": "choice",
+   "stem": "Which transmitters does the ventrolateral preoptic area (VLPO) use to promote sleep?",
+   "options": [
+    "Orexin and histamine",
+    "Serotonin and dopamine",
+    "Acetylcholine and GABA",
+    "GABA and galanin"
+   ],
+   "answer": 3,
+   "why": "The sleep side of the switch is the VLPO, which uses GABA and galanin.",
+   "whyNot": [
+    "Orexin and histamine are wake signals.",
+    "Serotonin and dopamine are wake signals.",
+    "Acetylcholine is a wake signal from the basal forebrain and pons.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-arousal-4",
+   "sec": "arousal",
+   "kind": "recall",
+   "q": "Which wake signal comes from the locus coeruleus, and which drug blocks one of its receptors?",
+   "a": "**Noradrenaline**; **prazosin** blocks its alpha-1 receptor."
+  },
+  {
+   "id": "hy-c-drives-1",
+   "sec": "drives",
+   "kind": "recall",
+   "q": "Name the two processes that decide when you feel sleepy, and what drives each.",
+   "a": "**Sleep pressure** (homeostatic), which grows with time awake, adenosine being one signal; and the **body clock** (circadian), kept by the suprachiasmatic nucleus and set by light"
+  },
+  {
+   "id": "hy-c-drives-2",
+   "sec": "drives",
+   "kind": "recall",
+   "q": "How does caffeine affect sleep pressure?",
+   "a": "It blocks **adenosine receptors**, so the pressure is **hidden, not gone**."
+  },
+  {
+   "id": "hy-c-drives-3",
+   "sec": "drives",
+   "kind": "choice",
+   "stem": "Why does cutting the night short tend to cost REM sleep most?",
+   "options": [
+    "REM sleep gathers in the first cycles",
+    "REM sleep is lost with each decade",
+    "REM sleep gathers in the last cycles",
+    "REM sleep fills the first cycle alone"
+   ],
+   "answer": 2,
+   "why": "REM sleep is concentrated in the later cycles, so an early waking removes mostly REM sleep.",
+   "whyNot": [
+    "Deep sleep, not REM sleep, gathers in the first cycles.",
+    "With age, total and deep sleep fall; this does not explain why one short night costs REM sleep.",
+    "",
+    "Non-REM and REM sleep take turns, and REM gathers towards the end of the night."
+   ]
+  },
+  {
+   "id": "hy-c-drives-4",
+   "sec": "drives",
+   "kind": "choice",
+   "stem": "An older person goes to bed at 9 p.m., wakes at 5 a.m. and reports insomnia. What does the guide advise first?",
+   "options": [
+    "Start a short-term Z drug",
+    "Ask for the clock times",
+    "Add an evening sedative",
+    "Advise morning bright light"
+   ],
+   "answer": 1,
+   "why": "Bedtime and waking move earlier with age, so this may be a normal night at an early hour.",
+   "whyNot": [
+    "Z drugs are for short-term insomnia, which has not yet been established here.",
+    "",
+    "The night may be normal but early, so a sedative is premature.",
+    "Morning light pulls the clock earlier, the wrong direction for early waking."
+   ]
+  },
+  {
+   "id": "hy-c-drives-5",
+   "sec": "drives",
+   "kind": "choice",
+   "stem": "Which change in sleep is expected with normal ageing?",
+   "options": [
+    "Bedtime and waking move later",
+    "Deep sleep increases after age 60",
+    "Total sleep rises with each decade",
+    "Bedtime and waking move earlier"
+   ],
+   "answer": 3,
+   "why": "Ageing brings an earlier schedule, less total and deep sleep, and more broken sleep.",
+   "whyNot": [
+    "With age the timing shifts the other way, towards earlier hours.",
+    "Deep sleep has shrunk a great deal by about age 60.",
+    "Total sleep falls by roughly 10 to 12 minutes with each decade.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-gaba-1",
+   "sec": "gaba",
+   "kind": "recall",
+   "q": "How do Z drugs act on the GABA-A receptor?",
+   "a": "As **positive allosteric modulators** at the benzodiazepine site (or very close), between an alpha and a gamma subunit: the chloride channel opens more readily **when GABA is there**"
+  },
+  {
+   "id": "hy-c-gaba-2",
+   "sec": "gaba",
+   "kind": "recall",
+   "q": "What does the older name \"nonbenzodiazepine\" tell you about Z drugs?",
+   "a": "Only their **chemistry**. It does not mean a different receptor, or less risk."
+  },
+  {
+   "id": "hy-c-gaba-3",
+   "sec": "gaba",
+   "kind": "choice",
+   "stem": "Which pair of Z drugs is described as preferring the alpha-1 subunit in laboratory studies?",
+   "options": [
+    "Zolpidem and zaleplon",
+    "Zaleplon and zopiclone",
+    "Zolpidem and eszopiclone",
+    "Eszopiclone and zopiclone"
+   ],
+   "answer": 0,
+   "why": "Zolpidem and zaleplon prefer alpha-1, a finding from binding in cells rather than in patients.",
+   "whyNot": [
+    "",
+    "Zopiclone binds broadly across the alpha types.",
+    "Eszopiclone binds alpha-1, 2, 3 and 5 with similar strength.",
+    "These two are the broad binders."
+   ]
+  },
+  {
+   "id": "hy-c-gaba-4",
+   "sec": "gaba",
+   "kind": "choice",
+   "stem": "In the usual model, largely from mice, which alpha subunit sits mainly in the hippocampus and frontal cortex and is tied to memory?",
+   "options": [
+    "Alpha-1",
+    "Alpha-2",
+    "Alpha-3",
+    "Alpha-5"
+   ],
+   "answer": 3,
+   "why": "Alpha-5 sits mainly in the hippocampus and frontal cortex and is tied to memory, though later work has cast doubt on so neat a split.",
+   "whyNot": [
+    "The usual model gives alpha-1 the sedation.",
+    "The usual model links alpha-2 to relief of anxiety.",
+    "The usual model links alpha-3 to relief of anxiety.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-orexin-1",
+   "sec": "orexin",
+   "kind": "choice",
+   "stem": "About what share of orexin cells is lost in narcolepsy with cataplexy?",
+   "options": [
+    "About 25 to 35%",
+    "About 45 to 55%",
+    "About 85 to 95%",
+    "About 65 to 80%"
+   ],
+   "answer": 2,
+   "why": "About 85 to 95% of the orexin cells are lost, giving daytime sleepiness and REM sleep intruding into waking.",
+   "whyNot": [
+    "The loss in narcolepsy with cataplexy is far greater than this.",
+    "The loss is much more than about half of the cells.",
+    "",
+    "This range is the OX2 occupancy orexin antagonists needed to bring sleep in rats and dogs."
+   ]
+  },
+  {
+   "id": "hy-c-orexin-2",
+   "sec": "orexin",
+   "kind": "choice",
+   "stem": "Which orexin receptor seems to matter most for staying awake?",
+   "options": [
+    "OX1, preferred by orexin B",
+    "OX2, preferred by orexin B",
+    "OX1, bound by orexin A alone",
+    "OX2, bound by orexin B alone"
+   ],
+   "answer": 1,
+   "why": "OX2 seems to matter most for wakefulness; orexin A binds both receptors and orexin B prefers OX2.",
+   "whyNot": [
+    "Orexin B prefers OX2, not OX1.",
+    "",
+    "OX1 is linked more to arousal and REM control, and orexin A binds both receptors.",
+    "Orexin A binds OX2 too, since it binds both receptors."
+   ]
+  },
+  {
+   "id": "hy-c-orexin-3",
+   "sec": "orexin",
+   "kind": "recall",
+   "q": "In which condition are the orexin antagonists contraindicated, and why does that fit their mechanism?",
+   "a": "**Narcolepsy**: the orexin signal is already missing. The labels also list sleep paralysis and cataplexy-like weakness."
+  },
+  {
+   "id": "hy-c-orexin-4",
+   "sec": "orexin",
+   "kind": "choice",
+   "stem": "How do suvorexant, lemborexant and daridorexant differ in approach from Z drugs?",
+   "options": [
+    "They remove a wake signal",
+    "They boost GABA at night",
+    "They reset the body clock",
+    "They block histamine release"
+   ],
+   "answer": 0,
+   "why": "They block both orexin receptors for part of the night, taking away a wake signal instead of adding sedation.",
+   "whyNot": [
+    "",
+    "Boosting GABA is what Z drugs do.",
+    "Shifting the body clock is linked to melatonin receptors.",
+    "Blocking histamine is how sedating antihistamines act."
+   ]
+  },
+  {
+   "id": "hy-c-melatonin-how-1",
+   "sec": "melatonin-how",
+   "kind": "recall",
+   "q": "In the account drawn largely from mice, what do the MT1 and MT2 receptors do?",
+   "a": "**MT1** quietens the firing of the body clock and takes part in shifting it; **MT2** seems to favour non-REM sleep"
+  },
+  {
+   "id": "hy-c-melatonin-how-2",
+   "sec": "melatonin-how",
+   "kind": "choice",
+   "stem": "When is melatonin taken to move the body clock earlier?",
+   "options": [
+    "At the usual bedtime, just before sleeping",
+    "Near the end of the night, around waking",
+    "A few hours before natural melatonin rises",
+    "At any hour, as timing makes no difference"
+   ],
+   "answer": 2,
+   "why": "An afternoon dose, a few hours before the natural rise, moves the clock earlier.",
+   "whyNot": [
+    "At usual bedtime there is very little shift.",
+    "Around waking it moves the clock later.",
+    "",
+    "Timing decides the direction: the same dose moved the clock one way or the other depending on the hour."
+   ]
+  },
+  {
+   "id": "hy-c-melatonin-how-3",
+   "sec": "melatonin-how",
+   "kind": "choice",
+   "stem": "In healthy volunteers given melatonin for three days, how did the 0.5 mg and 3 mg doses compare for clock shift?",
+   "options": [
+    "Six times larger with 3 mg",
+    "Shifts of similar size",
+    "No shift with the lower dose",
+    "Opposite directions by dose"
+   ],
+   "answer": 1,
+   "why": "The two doses gave similar shifts; for a clock problem the hour matters more than the size.",
+   "whyNot": [
+    "The shift did not rise in proportion to the dose.",
+    "",
+    "The 0.5 mg dose also shifted the clock.",
+    "Direction depends on the hour of the dose."
+   ]
+  },
+  {
+   "id": "hy-c-melatonin-how-4",
+   "sec": "melatonin-how",
+   "kind": "choice",
+   "stem": "A patient takes melatonin close to waking time to get to sleep earlier. What is the likely effect on the clock?",
+   "options": [
+    "It moves later",
+    "It moves earlier",
+    "It barely moves",
+    "It stops running"
+   ],
+   "answer": 0,
+   "why": "A dose near the end of the night moves the clock later, up to about 1.3 hours.",
+   "whyNot": [
+    "",
+    "An earlier shift comes from an afternoon dose, before natural melatonin rises.",
+    "Very little shift is seen with a dose at usual bedtime.",
+    "Melatonin shifts the timing of the clock and does not stop it."
+   ]
+  },
+  {
+   "id": "hy-c-melatonin-how-5",
+   "sec": "melatonin-how",
+   "kind": "recall",
+   "q": "How do light's effects on the body clock line up with melatonin's?",
+   "a": "Roughly **12 hours out of step**: morning light pulls the clock **earlier**, evening light pushes it **later**."
+  },
+  {
+   "id": "hy-c-oxy-how-1",
+   "sec": "oxy-how",
+   "kind": "choice",
+   "stem": "Through which receptor is sodium oxybate thought to produce most of its effects?",
+   "options": [
+    "GABA-A",
+    "Alpha-1",
+    "OX2",
+    "GABA-B"
+   ],
+   "answer": 3,
+   "why": "Most evidence points to GABA-B as the main route; GHB also binds its own GHB receptor.",
+   "whyNot": [
+    "Benzodiazepines and Z drugs act at GABA-A.",
+    "Prazosin blocks alpha-1 receptors.",
+    "OX2 is an orexin receptor, blocked by the orexin antagonists.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-oxy-how-2",
+   "sec": "oxy-how",
+   "kind": "recall",
+   "q": "What is the leading idea for how sodium oxybate helps in narcolepsy?",
+   "a": "A **hypothesis**: it quietens thalamus, dopamine and noradrenaline neurones at night, giving more slow-wave sleep and fewer awakenings, so days improve"
+  },
+  {
+   "id": "hy-c-oxy-how-3",
+   "sec": "oxy-how",
+   "kind": "choice",
+   "stem": "Which label fact about sodium oxybate fits with its main route being GABA-B?",
+   "options": [
+    "Flumazenil fully reverses an overdose",
+    "Food does not change the drug's levels",
+    "Flumazenil does not reverse an overdose",
+    "The drug stays in the body for days"
+   ],
+   "answer": 2,
+   "why": "Flumazenil blocks the GABA-A benzodiazepine site, which is not oxybate's main route.",
+   "whyNot": [
+    "The label says the opposite; flumazenil blocks a GABA-A site.",
+    "A high-fat meal lowers and delays its peak.",
+    "",
+    "Its half-life is about 0.5 to 1 hour."
+   ]
+  },
+  {
+   "id": "hy-c-oxy-how-4",
+   "sec": "oxy-how",
+   "kind": "recall",
+   "q": "What is the trauma nightmare model behind prazosin in PTSD, and how sure is it?",
+   "a": "Noradrenaline cells fail to fall silent in REM sleep, so blocking **alpha-1** should calm the dreams. It is **unproven**, and a large trial did not show the expected benefit."
+  },
+  {
+   "id": "hy-c-pk-1",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Which of these insomnia drugs has the longest half-life?",
+   "options": [
+    "Lemborexant",
+    "Suvorexant",
+    "Daridorexant",
+    "Eszopiclone"
+   ],
+   "answer": 0,
+   "why": "Lemborexant has a half-life of about 17 to 19 hours.",
+   "whyNot": [
+    "",
+    "Suvorexant has a half-life of about 12 hours.",
+    "Daridorexant has a half-life of about 8 hours.",
+    "Eszopiclone has a half-life of about 6 hours, about 9 in the elderly."
+   ]
+  },
+  {
+   "id": "hy-c-pk-2",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Which drug leaves mainly by aldehyde oxidase, with CYP3A4 playing a lesser part?",
+   "options": [
+    "Zolpidem",
+    "Zaleplon",
+    "Zopiclone",
+    "Lemborexant"
+   ],
+   "answer": 1,
+   "why": "Zaleplon is cleared by aldehyde oxidase, with less by CYP3A4.",
+   "whyNot": [
+    "Zolpidem is handled by the liver, and CYP3A4 drugs change its level.",
+    "",
+    "Zopiclone is handled by the liver, and CYP3A4 drugs change its level.",
+    "Lemborexant's route out is CYP3A4."
+   ]
+  },
+  {
+   "id": "hy-c-pk-3",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Which of these drugs has a peak that food does not affect?",
+   "options": [
+    "Zaleplon",
+    "Ramelteon",
+    "Eszopiclone",
+    "Agomelatine"
+   ],
+   "answer": 3,
+   "why": "Food has no effect on agomelatine.",
+   "whyNot": [
+    "A high-fat meal delays zaleplon's peak by about 2 hours and lowers it by 35%.",
+    "Ramelteon is not to be taken with a high-fat meal.",
+    "A high-fat meal delays eszopiclone by about 1 hour.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-pk-4",
+   "sec": "pk",
+   "kind": "recall",
+   "q": "Why do women get a lower zolpidem dose, and which Z drugs reach higher levels in older adults?",
+   "a": "Women **clear zolpidem more slowly**. Older adults have higher levels of **zolpidem, eszopiclone and zopiclone**, and start low."
+  },
+  {
+   "id": "hy-c-pk-5",
+   "sec": "pk",
+   "kind": "recall",
+   "q": "According to the occupancy theory from animal data, why might an orexin antagonist stop working while drug is still in the blood?",
+   "a": "It needs a **high share of OX2 receptors filled** (about 65 to 80% in rats and dogs), so the effect ends once levels fall below that bar. It is a theory; next-day driving warnings still apply."
+  },
+  {
+   "id": "hy-c-z-1",
+   "sec": "z",
+   "kind": "recall",
+   "q": "At what starting doses do women and men begin **immediate-release** and **extended-release** zolpidem (US labels, adults without other limits)?",
+   "a": "**Immediate release:** women 5 mg, men 5 or 10 mg. **Extended release:** women 6.25 mg, men 6.25 or 12.5 mg."
+  },
+  {
+   "id": "hy-c-z-2",
+   "sec": "z",
+   "kind": "recall",
+   "q": "One Z drug has not worked for a patient's insomnia. What does NICE say about trying another?",
+   "a": "A non-responder **should not be given the others**. A change is allowed only for side effects clearly caused by the first drug."
+  },
+  {
+   "id": "hy-c-z-3",
+   "sec": "z",
+   "kind": "choice",
+   "stem": "What starting dose of zopiclone does Canada use for adults?",
+   "options": [
+    "3.75 mg for all",
+    "5 mg for all",
+    "7.5 mg for most",
+    "1 mg for all"
+   ],
+   "answer": 0,
+   "why": "Canada starts every adult at 3.75 mg, while the UK starts most adults at 7.5 mg.",
+   "whyNot": [
+    "",
+    "Five mg is the Canadian maximum for the elderly and some other groups.",
+    "This is the UK starting dose for most adults.",
+    "One mg is where everyone starts on eszopiclone."
+   ]
+  },
+  {
+   "id": "hy-c-dora-1",
+   "sec": "dora",
+   "kind": "recall",
+   "q": "How long before waking do all three orexin antagonists need?",
+   "a": "**At least 7 hours**"
+  },
+  {
+   "id": "hy-c-dora-2",
+   "sec": "dora",
+   "kind": "recall",
+   "q": "What is the US label advice on the three orexin antagonists in **severe liver impairment**?",
+   "a": "**None of the three** is recommended."
+  },
+  {
+   "id": "hy-c-dora-3",
+   "sec": "dora",
+   "kind": "choice",
+   "stem": "About what is daridorexant's half-life?",
+   "options": [
+    "About 1 hour",
+    "About 8 hours",
+    "About 12 hours",
+    "About 17 to 19 hours"
+   ],
+   "answer": 1,
+   "why": "Daridorexant has the shortest half-life of the three, about 8 hours.",
+   "whyNot": [
+    "About 1 hour is zaleplon's half-life.",
+    "",
+    "About 12 hours is suvorexant.",
+    "About 17 to 19 hours is lemborexant."
+   ]
+  },
+  {
+   "id": "hy-c-dora-4",
+   "sec": "dora",
+   "kind": "choice",
+   "stem": "A patient on a moderate CYP3A inhibitor needs an orexin antagonist. Which one do US labels say to avoid?",
+   "options": [
+    "Suvorexant",
+    "Daridorexant",
+    "Lemborexant",
+    "Each of them"
+   ],
+   "answer": 2,
+   "why": "Lemborexant is avoided with moderate as well as strong CYP3A inhibitors.",
+   "whyNot": [
+    "Suvorexant can be given at 5 mg, generally not above 10 mg.",
+    "Daridorexant can be given with a maximum of 25 mg.",
+    "",
+    "Suvorexant and daridorexant allow reduced doses with a moderate inhibitor."
+   ]
+  },
+  {
+   "id": "hy-c-dora-5",
+   "sec": "dora",
+   "kind": "choice",
+   "stem": "Which pair of drugs has its levels lowered by lemborexant?",
+   "options": [
+    "Bupropion and methadone",
+    "Fluvoxamine and melatonin",
+    "Fluvoxamine and ramelteon",
+    "Zolpidem and eszopiclone"
+   ],
+   "answer": 0,
+   "why": "Lemborexant lowers the levels of bupropion and methadone.",
+   "whyNot": [
+    "",
+    "Fluvoxamine is the one that raises melatonin exposure, about 17-fold.",
+    "Fluvoxamine raises ramelteon exposure and the two are contraindicated.",
+    "Their levels change with CYP3A4 drugs, but no lemborexant effect is stated."
+   ]
+  },
+  {
+   "id": "hy-c-mel-agonists-1",
+   "sec": "mel-agonists",
+   "kind": "recall",
+   "q": "How should food be handled with **ramelteon** and with **tasimelteon**?",
+   "a": "**Ramelteon:** not after a high-fat meal. **Tasimelteon:** taken without food."
+  },
+  {
+   "id": "hy-c-mel-agonists-2",
+   "sec": "mel-agonists",
+   "kind": "choice",
+   "stem": "A blind man's sleep drifts later every day. Which drug is labelled for this disorder in adults?",
+   "options": [
+    "Tasimelteon",
+    "Ramelteon",
+    "Suvorexant",
+    "Agomelatine"
+   ],
+   "answer": 0,
+   "why": "Tasimelteon is labelled for non-24-hour sleep-wake disorder in adults.",
+   "whyNot": [
+    "",
+    "Ramelteon is labelled for trouble falling asleep in adults.",
+    "Suvorexant is labelled for insomnia in adults, not a drifting sleep rhythm.",
+    "Agomelatine is a UK and European antidepressant for major depressive episodes."
+   ]
+  },
+  {
+   "id": "hy-c-mel-agonists-3",
+   "sec": "mel-agonists",
+   "kind": "choice",
+   "stem": "Which drug is contraindicated with ramelteon, raising its exposure about 190-fold?",
+   "options": [
+    "Bupropion",
+    "Fluvoxamine",
+    "Methadone",
+    "Prazosin"
+   ],
+   "answer": 1,
+   "why": "Fluvoxamine raises ramelteon exposure about 190-fold and is contraindicated.",
+   "whyNot": [
+    "Bupropion is a drug whose levels lemborexant lowers.",
+    "",
+    "Methadone is another drug whose levels lemborexant lowers.",
+    "Prazosin is an alpha-1 blocker used off-label for PTSD nightmares."
+   ]
+  },
+  {
+   "id": "hy-c-mel-agonists-4",
+   "sec": "mel-agonists",
+   "kind": "choice",
+   "stem": "When should the effect of tasimelteon be judged?",
+   "options": [
+    "After one to two nights",
+    "After 3 to 5 days",
+    "After 7 to 10 days",
+    "After weeks to months"
+   ],
+   "answer": 3,
+   "why": "Tasimelteon is judged after weeks to months.",
+   "whyNot": [
+    "No such early review point is given for either drug.",
+    "No review at 3 to 5 days is given for either drug.",
+    "Seven to 10 days is when ramelteon is judged.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-mel-agonists-5",
+   "sec": "mel-agonists",
+   "kind": "recall",
+   "q": "How strong is ramelteon's effect in the American sleep guideline of 2017?",
+   "a": "**Modest:** sleep came about **10 minutes sooner** than with placebo, and time awake during the night hardly changed."
+  },
+  {
+   "id": "hy-c-melatonin-1",
+   "sec": "melatonin",
+   "kind": "recall",
+   "q": "How does the status of melatonin differ between the **US** and the **UK**?",
+   "a": "**US:** a dietary supplement with no approved drug product. **UK:** licensed prolonged-release tablets (Circadin and Slenyto)."
+  },
+  {
+   "id": "hy-c-melatonin-2",
+   "sec": "melatonin",
+   "kind": "choice",
+   "stem": "Under its UK licence, from what age is Circadin used for primary insomnia?",
+   "options": [
+    "45 years",
+    "55 years",
+    "65 years",
+    "75 years"
+   ],
+   "answer": 1,
+   "why": "Circadin 2 mg is licensed in the UK for patients aged 55 or over.",
+   "whyNot": [
+    "The licence starts later than 45 years.",
+    "",
+    "The licensed age for Circadin is lower than 65 years.",
+    "Age 75 and over is where agomelatine is not recommended."
+   ]
+  },
+  {
+   "id": "hy-c-melatonin-3",
+   "sec": "melatonin",
+   "kind": "choice",
+   "stem": "What do the AASM 2017 and VA/DoD 2025 guidelines advise on melatonin for adult insomnia?",
+   "options": [
+    "A weak recommendation for it",
+    "A strong recommendation for it",
+    "A weak recommendation against",
+    "A strong recommendation against"
+   ],
+   "answer": 2,
+   "why": "Both give a weak recommendation against melatonin for adult insomnia.",
+   "whyNot": [
+    "The AASM 2015 weak recommendation in favour is for timed melatonin in circadian disorders.",
+    "Neither guideline gives melatonin a strong recommendation for insomnia.",
+    "",
+    "Both recommendations against are graded weak."
+   ]
+  },
+  {
+   "id": "hy-c-melatonin-4",
+   "sec": "melatonin",
+   "kind": "choice",
+   "stem": "Inhibitors of which enzyme raise melatonin levels sharply?",
+   "options": [
+    "CYP3A4",
+    "CYP2E1",
+    "CYP2D6",
+    "CYP1A2"
+   ],
+   "answer": 3,
+   "why": "Melatonin is cleared by CYP1A1 and CYP1A2, and strong CYP1A2 inhibitors raise levels sharply.",
+   "whyNot": [
+    "CYP3A4 is the main route for lemborexant and suvorexant.",
+    "CYP2E1 helps clear eszopiclone.",
+    "CYP2D6 is not named among the routes that clear melatonin.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-melatonin-5",
+   "sec": "melatonin",
+   "kind": "recall",
+   "q": "Why should you not trust the stated dose on a US melatonin supplement?",
+   "a": "Content is often far from the label: an American study found **22 of 25 gummies** wrongly labelled, and a Canadian study of 30 supplements found **83% below to 478% above**, with **serotonin** in 8."
+  },
+  {
+   "id": "hy-c-agomelatine-1",
+   "sec": "agomelatine",
+   "kind": "recall",
+   "q": "What is agomelatine's mechanism of action?",
+   "a": "**MT1 and MT2** melatonin receptor agonist and **5-HT2C antagonist**"
+  },
+  {
+   "id": "hy-c-agomelatine-2",
+   "sec": "agomelatine",
+   "kind": "recall",
+   "q": "What is agomelatine's starting dose, and when can it be raised (UK licence)?",
+   "a": "**25 mg at bedtime**, raised to **50 mg** if there is no improvement after **2 weeks**, with liver tests on the fixed calendar."
+  },
+  {
+   "id": "hy-c-agomelatine-3",
+   "sec": "agomelatine",
+   "kind": "choice",
+   "stem": "Which statement about stopping agomelatine matches the guide?",
+   "options": [
+    "No taper is needed",
+    "Taper over 2 weeks",
+    "Taper over 4 weeks",
+    "Halve it for a week"
+   ],
+   "answer": 0,
+   "why": "Agomelatine can be stopped without a taper.",
+   "whyNot": [
+    "",
+    "Two weeks is when the dose can be raised if there is no improvement.",
+    "No four-week taper is called for with agomelatine.",
+    "No halving step is called for, as it needs no tapering."
+   ]
+  },
+  {
+   "id": "hy-c-agomelatine-5",
+   "sec": "agomelatine",
+   "kind": "choice",
+   "stem": "From what age is agomelatine not for use, because no benefit was seen?",
+   "options": [
+    "55 years",
+    "65 years",
+    "85 years",
+    "75 years"
+   ],
+   "answer": 3,
+   "why": "It is not for people aged 75 and over, in whom no benefit was seen.",
+   "whyNot": [
+    "Age 55 and over is the licensed group for Circadin.",
+    "The age limit given for agomelatine is higher than 65.",
+    "The limit applies from a younger age than 85.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-oxybate-1",
+   "sec": "oxybate",
+   "kind": "recall",
+   "q": "Why is standard sodium oxybate taken in **two doses** a night, and when is the second taken?",
+   "a": "Its **half-life is 0.5 to 1 hour**, so one ordinary dose cannot cover a night. The second is taken **2.5 to 4 hours** after the first."
+  },
+  {
+   "id": "hy-c-oxybate-2",
+   "sec": "oxybate",
+   "kind": "choice",
+   "stem": "A patient with narcolepsy needs a low-sodium oxybate. Which product fits?",
+   "options": [
+    "Xywav",
+    "Xyrem",
+    "Lumryz",
+    "Generic oxybate"
+   ],
+   "answer": 0,
+   "why": "Xywav has about 131 mg of sodium at 9 g a night, against about 1,640 mg for the others.",
+   "whyNot": [
+    "",
+    "Xyrem has about 1,640 mg of sodium at 9 g a night.",
+    "Lumryz is the once-nightly product, with about 1,640 mg of sodium at 9 g.",
+    "Generics carry the same sodium load as Xyrem, about 1,640 mg at 9 g."
+   ]
+  },
+  {
+   "id": "hy-c-oxybate-4",
+   "sec": "oxybate",
+   "kind": "choice",
+   "stem": "A patient has taken an overdose of sodium oxybate. What is the priority?",
+   "options": [
+    "Give flumazenil and observe",
+    "Give naloxone and observe",
+    "Give atropine for sedation",
+    "Support airway and breathing"
+   ],
+   "answer": 3,
+   "why": "Neither naloxone nor flumazenil reverses it: support the airway and breathing.",
+   "whyNot": [
+    "Flumazenil does not reverse oxybate.",
+    "Naloxone does not reverse oxybate; the protocol still uses it if opioids may be involved.",
+    "Atropine is for bradycardia, not for the sedation.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-oxybate-5",
+   "sec": "oxybate",
+   "kind": "recall",
+   "q": "Which of the three oxybate products is also labelled for **idiopathic hypersomnia**, and in whom?",
+   "a": "**Xywav**, in **adults**"
+  },
+  {
+   "id": "hy-c-prazosin-1",
+   "sec": "prazosin",
+   "kind": "recall",
+   "q": "What is prazosin's US label, and what is its status for PTSD nightmares?",
+   "a": "Labelled only for **hypertension**. Use for PTSD nightmares is **off-label**, with **mixed** evidence."
+  },
+  {
+   "id": "hy-c-prazosin-2",
+   "sec": "prazosin",
+   "kind": "choice",
+   "stem": "For PTSD nightmares, what starting dose of prazosin does the guide give?",
+   "options": [
+    "1 mg at bedtime",
+    "2 mg at bedtime",
+    "3 mg at bedtime",
+    "1 mg three times daily"
+   ],
+   "answer": 0,
+   "why": "It starts at 1 mg at bedtime and rises slowly.",
+   "whyNot": [
+    "",
+    "A first dose of 2 mg or more carries about a 1% risk of syncope.",
+    "Three mg is the lower end of the veterans' guideline range, reached by slow titration.",
+    "One mg two or three times a day is the starting dose for hypertension."
+   ]
+  },
+  {
+   "id": "hy-c-prazosin-3",
+   "sec": "prazosin",
+   "kind": "choice",
+   "stem": "What dose range does the American veterans' guideline give for prazosin in nightmares?",
+   "options": [
+    "1 to 3 mg",
+    "3 to 20 mg",
+    "6 to 15 mg",
+    "20 to 40 mg"
+   ],
+   "answer": 1,
+   "why": "The VA/DoD range is 3 to 20 mg at bedtime.",
+   "whyNot": [
+    "One to 3 mg is the range for eszopiclone.",
+    "",
+    "Six to 15 mg a day in divided doses is the usual hypertension range.",
+    "Up to 40 mg a day is for a few patients with hypertension."
+   ]
+  },
+  {
+   "id": "hy-c-prazosin-4",
+   "sec": "prazosin",
+   "kind": "choice",
+   "stem": "Which eye complication should a patient on prazosin warn a surgeon about before cataract surgery?",
+   "options": [
+    "Retinal detachment",
+    "Angle-closure attack",
+    "Floppy iris syndrome",
+    "Corneal deposits"
+   ],
+   "answer": 2,
+   "why": "Prazosin is linked to intraoperative floppy iris syndrome.",
+   "whyNot": [
+    "Retinal detachment is not listed among prazosin's serious effects.",
+    "Angle closure is not listed among prazosin's serious effects.",
+    "",
+    "Corneal deposits are not listed among prazosin's serious effects."
+   ]
+  },
+  {
+   "id": "hy-c-prazosin-5",
+   "sec": "prazosin",
+   "kind": "recall",
+   "q": "A normotensive patient with PTSD asks if prazosin is safe for blood pressure because they do not have hypertension. What should they know?",
+   "a": "It **can lower blood pressure in anyone** who takes it, with or without hypertension. The first dose and each increase need care."
+  },
+  {
+   "id": "hy-c-other-shelves-1",
+   "sec": "other-shelves",
+   "kind": "recall",
+   "q": "What practical limits apply to low-dose doxepin for insomnia: timing with food, and contraindications?",
+   "a": "Not **within 3 hours of a meal**. Contraindicated with an **MAOI** (now or in the past 2 weeks), **untreated narrow-angle glaucoma** or **severe urinary retention**."
+  },
+  {
+   "id": "hy-c-other-shelves-2",
+   "sec": "other-shelves",
+   "kind": "recall",
+   "q": "What does the European guideline 2023 say about sedating antidepressants, antihistamines and antipsychotics for insomnia?",
+   "a": "Low doses of **sedating antidepressants** may be used for **up to 4 weeks**. **Antihistamines and antipsychotics** are not recommended."
+  },
+  {
+   "id": "hy-c-other-shelves-3",
+   "sec": "other-shelves",
+   "kind": "choice",
+   "stem": "For insomnia, which of these drugs has a weak recommendation FOR its use in both AASM 2017 and VA/DoD 2025?",
+   "options": [
+    "Temazepam",
+    "Trazodone",
+    "Low-dose doxepin",
+    "Diphenhydramine"
+   ],
+   "answer": 2,
+   "why": "Doxepin 3 or 6 mg is weak for in both: AASM 2017 for staying asleep, and VA/DoD 2025.",
+   "whyNot": [
+    "AASM 2017 is weak for temazepam, but VA/DoD 2025 is weak against the benzodiazepine group.",
+    "Trazodone has a weak recommendation against it in both guidelines.",
+    "",
+    "Diphenhydramine has a weak recommendation against it in both guidelines."
+   ]
+  },
+  {
+   "id": "hy-c-other-shelves-4",
+   "sec": "other-shelves",
+   "kind": "choice",
+   "stem": "What does AASM 2017 say about trazodone as a drug treatment for chronic insomnia?",
+   "options": [
+    "Weak recommendation against",
+    "Weak recommendation for use",
+    "No recommendation either way",
+    "Not named in the guideline"
+   ],
+   "answer": 0,
+   "why": "AASM 2017 gives a weak recommendation against trazodone, and so does VA/DoD 2025.",
+   "whyNot": [
+    "",
+    "A weak recommendation for is what AASM 2017 gives temazepam, triazolam and low-dose doxepin.",
+    "No recommendation is the AASM 2017 position on quetiapine and gabapentin.",
+    "Doxylamine and mirtazapine are the sort of drugs that AASM 2017 does not name."
+   ]
+  },
+  {
+   "id": "hy-c-boxed-1",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "What are the two halves of the US boxed warning on sodium oxybate (GHB), and what restriction follows?",
+   "a": "**Depression of the brain and breathing**, and **abuse and misuse**. It is available only through a **REMS restricted programme**."
+  },
+  {
+   "id": "hy-c-boxed-2",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which of these drugs has no US boxed warning, yet lists complex sleep behaviours as a warning?",
+   "options": [
+    "Zaleplon",
+    "Ramelteon",
+    "Eszopiclone",
+    "Zolpidem"
+   ],
+   "answer": 1,
+   "why": "Ramelteon has no box, but its label lists complex sleep behaviours. No box is not a clean bill.",
+   "whyNot": [
+    "Zaleplon is one of the three Z drugs with a boxed warning for complex sleep behaviours.",
+    "",
+    "Eszopiclone carries the boxed warning for complex sleep behaviours.",
+    "Zolpidem carries the boxed warning for complex sleep behaviours."
+   ]
+  },
+  {
+   "id": "hy-c-boxed-3",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Why does zopiclone carry no US boxed warning for complex sleep behaviours?",
+   "options": [
+    "It does not cause these events",
+    "It is not a controlled drug",
+    "Its risk was shown to be lower",
+    "It has no label in the US"
+   ],
+   "answer": 3,
+   "why": "Zopiclone has no US label, so it has no US box, although UK information describes the same behaviours.",
+   "whyNot": [
+    "UK information describes the same complex sleep behaviours with zopiclone.",
+    "Zopiclone is controlled in the UK as a class C drug.",
+    "A drug with no box can still be dangerous; no comparison of risk is the reason here.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-complex-1",
+   "sec": "complex",
+   "kind": "recall",
+   "q": "What should you ask at every review to detect complex sleep behaviours, and whom else should you ask?",
+   "a": "\"**Has anything happened at night that you do not remember?**\" Ask the **bed partner** too."
+  },
+  {
+   "id": "hy-c-complex-2",
+   "sec": "complex",
+   "kind": "recall",
+   "q": "A patient on zolpidem has one episode of sleep-walking with no injury. What do the label and the FDA say?",
+   "a": "**Stop the drug at once**; after that it is contraindicated. The FDA advises against **all three** (eszopiclone, zaleplon, zolpidem). Nobody has to be hurt first."
+  },
+  {
+   "id": "hy-c-complex-3",
+   "sec": "complex",
+   "kind": "choice",
+   "stem": "What did the FDA's 2019 case review show about the dose needed for serious complex sleep behaviours?",
+   "options": [
+    "They occurred at the lowest doses",
+    "They needed more than labelled doses",
+    "They needed alcohol to be taken too",
+    "They followed months of nightly use"
+   ],
+   "answer": 0,
+   "why": "The serious cases included events at the lowest recommended doses, sometimes after one dose.",
+   "whyNot": [
+    "",
+    "The cases were not confined to high doses: they happened at the lowest recommended ones.",
+    "They happened with or without alcohol or other sedatives.",
+    "They could come sometimes after just one dose."
+   ]
+  },
+  {
+   "id": "hy-c-complex-4",
+   "sec": "complex",
+   "kind": "choice",
+   "stem": "A patient has never sleep-walked. Based on the FDA's 2019 review, what should you tell them about risk?",
+   "options": [
+    "It is confined to past sleep-walkers",
+    "It requires a second sedative as well",
+    "It does not need a past episode",
+    "It is confined to high-dose treatment"
+   ],
+   "answer": 2,
+   "why": "The events happened in people with and without earlier episodes.",
+   "whyNot": [
+    "The events happened in people with and without earlier episodes.",
+    "They happened with or without alcohol or other sedatives.",
+    "",
+    "They happened even at the lowest recommended doses."
+   ]
+  },
+  {
+   "id": "hy-c-nextday-1",
+   "sec": "nextday",
+   "kind": "recall",
+   "q": "A patient is to take zolpidem extended-release. What do you tell them about driving the next day, and does the dose matter?",
+   "a": "**No driving or work that needs full alertness** the next day, at **any dose**."
+  },
+  {
+   "id": "hy-c-nextday-2",
+   "sec": "nextday",
+   "kind": "choice",
+   "stem": "A woman is starting immediate-release zolpidem. What starting dose did the FDA set in 2013?",
+   "options": [
+    "5 mg",
+    "10 mg",
+    "6.25 mg",
+    "12.5 mg"
+   ],
+   "answer": 0,
+   "why": "The new starting dose for women is 5 mg (6.25 mg extended-release); men were advised to consider the same.",
+   "whyNot": [
+    "",
+    "At 10 mg, about 15% of women were still above the driving threshold eight hours later.",
+    "6.25 mg is the starting dose for women of the extended-release form.",
+    "12.5 mg extended-release left about 33% of women above the threshold at eight hours."
+   ]
+  },
+  {
+   "id": "hy-c-nextday-3",
+   "sec": "nextday",
+   "kind": "choice",
+   "stem": "In the data behind the 2014 eszopiclone change, what was found after a 3 mg dose?",
+   "options": [
+    "Skills had fully recovered by 7.5 hours",
+    "Skills were still affected at 11.5 hours",
+    "Women alone showed any loss of skills",
+    "Those impaired could tell that they were"
+   ],
+   "answer": 1,
+   "why": "Skills were worst at 7.5 hours and still affected at 11.5 hours, often without the person noticing.",
+   "whyNot": [
+    "At 7.5 hours skills were at their worst, not recovered.",
+    "",
+    "Eszopiclone affected women and men alike; the sex difference applies to zolpidem.",
+    "They often did not notice the impairment."
+   ]
+  },
+  {
+   "id": "hy-c-nextday-4",
+   "sec": "nextday",
+   "kind": "choice",
+   "stem": "A patient asks to take a bedtime Z drug at 2 a.m. and get up at 6. What is the right response?",
+   "options": [
+    "Agree, at half the usual dose",
+    "Agree, if they feel awake at 6",
+    "Agree, if it is zopiclone",
+    "Say no: the night is too short"
+   ],
+   "answer": 3,
+   "why": "Z drugs need 7 to 8 hours in bed. Only one zolpidem product is made for the middle of the night, and it needs at least 4 hours.",
+   "whyNot": [
+    "Z drugs need 7 to 8 hours in bed; the one middle-of-the-night product is a specific zolpidem product.",
+    "Feeling awake does not prove being safe to drive.",
+    "UK advice for zopiclone is no driving for 12 hours, and not while still drowsy.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-nextday-5",
+   "sec": "nextday",
+   "kind": "recall",
+   "q": "What UK driving advice applies after zopiclone?",
+   "a": "**No driving for 12 hours**, and not while still drowsy."
+  },
+  {
+   "id": "hy-c-dependence-1",
+   "sec": "dependence",
+   "kind": "recall",
+   "q": "Distinguish rebound insomnia from withdrawal after stopping a hypnotic.",
+   "a": "**Rebound:** the old complaint returns, for a short time worse than before. **Withdrawal:** **new** signs after a stop or fast reduction."
+  },
+  {
+   "id": "hy-c-dependence-2",
+   "sec": "dependence",
+   "kind": "recall",
+   "q": "Who is at higher risk of dependence on hypnotics, and does short use at normal doses protect?",
+   "a": "Past or present **alcohol or drug problems**, and **psychiatric illness** such as major depression. Risk grows with dose and time, but the UK regulator warns dependence **can follow short use at normal doses**."
+  },
+  {
+   "id": "hy-c-dependence-3",
+   "sec": "dependence",
+   "kind": "choice",
+   "stem": "After stopping nightly zolpidem a patient sleeps worse for a short time than before treatment, with no new signs. What is this?",
+   "options": [
+    "Drug withdrawal",
+    "Drug tolerance",
+    "Rebound insomnia",
+    "Proof of need"
+   ],
+   "answer": 2,
+   "why": "The old complaint returning, briefly worse than before, is rebound insomnia. It is easily mistaken for proof that the drug is needed.",
+   "whyNot": [
+    "Withdrawal means new signs, such as cramps or tremor, after a stop or fast reduction.",
+    "Tolerance means that the same dose does less.",
+    "",
+    "Rebound is easily mistaken for proof that the drug is needed, but it is not proof."
+   ]
+  },
+  {
+   "id": "hy-c-dependence-4",
+   "sec": "dependence",
+   "kind": "choice",
+   "stem": "In trials, which group showed no withdrawal or clear rebound on stopping, although it is a US controlled drug?",
+   "options": [
+    "Z drugs as a group",
+    "Orexin antagonists",
+    "Sodium oxybate (GHB)",
+    "Melatonin agonists"
+   ],
+   "answer": 1,
+   "why": "Orexin antagonists are US schedule IV, yet trials showed no withdrawal or clear rebound.",
+   "whyNot": [
+    "Z drugs can cause withdrawal after a rapid reduction.",
+    "",
+    "Sodium oxybate carries dependence and withdrawal, seen mainly with illicit GHB.",
+    "Ramelteon and tasimelteon are not controlled drugs."
+   ]
+  },
+  {
+   "id": "hy-c-breathing-1",
+   "sec": "breathing",
+   "kind": "recall",
+   "q": "What should you ask about before the first hypnotic tablet, to avoid missing sleep apnoea?",
+   "a": "**Snoring, pauses in breathing and daytime sleepiness**. The European guideline estimates 30 to 40% of people with insomnia may also have sleep apnoea."
+  },
+  {
+   "id": "hy-c-breathing-2",
+   "sec": "breathing",
+   "kind": "recall",
+   "q": "A patient on a hypnotic is hard to wake, breathing slowly, with blue lips. What do you do, and what is the limit of naloxone?",
+   "a": "**Emergency:** open the airway, support breathing, call for senior help, follow hospital protocol, ask what else was taken. **Naloxone treats the opioid part only.**"
+  },
+  {
+   "id": "hy-c-breathing-3",
+   "sec": "breathing",
+   "kind": "choice",
+   "stem": "Which hypnotic is contraindicated in severe sleep apnoea and respiratory failure according to UK information?",
+   "options": [
+    "Tasimelteon",
+    "Eszopiclone",
+    "Suvorexant",
+    "Zopiclone"
+   ],
+   "answer": 3,
+   "why": "UK information contraindicates zopiclone in severe sleep apnoea, respiratory failure and myasthenia gravis.",
+   "whyNot": [
+    "Tasimelteon is labelled for non-24-hour sleep-wake disorder and for sleep problems in Smith-Magenis syndrome.",
+    "The US label for eszopiclone advises caution when breathing is compromised.",
+    "Suvorexant was not studied in severe apnoea, and its labelling advises care in lung disease.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-breathing-5",
+   "sec": "breathing",
+   "kind": "choice",
+   "stem": "What can be said about orexin antagonists in mild to moderate sleep apnoea?",
+   "options": [
+    "They are contraindicated in it",
+    "An effect cannot be ruled out",
+    "Their safety has been proved",
+    "Oxygen fell more than on placebo"
+   ],
+   "answer": 1,
+   "why": "Short studies found no important effect, but the labels say an effect cannot be ruled out.",
+   "whyNot": [
+    "A contraindication in severe sleep apnoea applies to zopiclone in UK information.",
+    "",
+    "The studies were short, and the labels do not treat safety as settled.",
+    "A greater fall in oxygen than on placebo was reported for zolpidem."
+   ]
+  },
+  {
+   "id": "hy-c-mood-1",
+   "sec": "mood",
+   "kind": "recall",
+   "q": "Sleep is no better after seven to ten days on a hypnotic. What should you do?",
+   "a": "**Do not simply raise the dose.** Look for a **missed psychiatric or medical illness**."
+  },
+  {
+   "id": "hy-c-mood-2",
+   "sec": "mood",
+   "kind": "recall",
+   "q": "A patient on an orexin antagonist has weak legs when laughing, or daytime sleep attacks. What two explanations are there, and what follows?",
+   "a": "A **side effect**, or **unrecognised narcolepsy**. Either way the drug has to be **questioned at once**."
+  },
+  {
+   "id": "hy-c-mood-3",
+   "sec": "mood",
+   "kind": "choice",
+   "stem": "A patient on a sleep drug says, \"I was awake and could not move.\" Which drug group should you suspect first?",
+   "options": [
+    "Z-type hypnotics",
+    "Melatonin agonists",
+    "Orexin antagonists",
+    "Sedating antihistamines"
+   ],
+   "answer": 2,
+   "why": "This describes sleep paralysis, a listed effect of orexin antagonists. Ask about other causes too.",
+   "whyNot": [
+    "Z drugs are suspected with disinhibition, night wandering and hallucinations.",
+    "Tasimelteon is listed among the causes of vivid dreams.",
+    "",
+    "Antihistamines block H1 and have anticholinergic effects; this complaint points to another group."
+   ]
+  },
+  {
+   "id": "hy-c-mood-4",
+   "sec": "mood",
+   "kind": "choice",
+   "stem": "What does the guide advise about supplying a hypnotic to a patient at risk of suicide?",
+   "options": [
+    "Give a 3-month stock",
+    "Raise the dose quickly",
+    "Skip the mood review",
+    "Give small quantities"
+   ],
+   "answer": 3,
+   "why": "Overdose is a danger, so small quantities are given to a person at risk, with mood asked about at start and review.",
+   "whyNot": [
+    "A large supply raises the danger of overdose in a person at risk.",
+    "If sleep is no better, the advice is not simply to raise the dose but to look for a missed illness.",
+    "Mood and suicidal thoughts are asked about before starting and again at review.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-older-1",
+   "sec": "older",
+   "kind": "recall",
+   "q": "Why do the Beers Criteria (2023) say to avoid zolpidem, zaleplon and eszopiclone in older adults?",
+   "a": "Harms like those of benzodiazepines (**delirium, falls, fractures, car crashes**) for **very little gain in sleep**"
+  },
+  {
+   "id": "hy-c-older-2",
+   "sec": "older",
+   "kind": "recall",
+   "q": "Before choosing a hypnotic for an older person, what should you ask about?",
+   "a": "**Urine at night, pain, bedtime, naps, alcohol** and the **other tablets**"
+  },
+  {
+   "id": "hy-c-older-3",
+   "sec": "older",
+   "kind": "choice",
+   "stem": "A meta-analysis linked Z drugs to hip fracture. How should that finding be read?",
+   "options": [
+    "Risk about 1.9 times, seen even with short-term use, from observational data",
+    "Risk about 1.9 times, seen after long-term use alone, from observational data",
+    "Risk about 1.9 times, seen even with short-term use, from randomised trials",
+    "Risk about 4 times, seen even with short-term use, from observational data"
+   ],
+   "answer": 0,
+   "why": "The risk was about 1.9 times and was already there with short-term use, but the studies were observational and poor sleepers may be frailer to begin with.",
+   "whyNot": [
+    "",
+    "The figure and the study type fit, but the link was already there with short-term use.",
+    "The studies behind the figure were observational, so frailty may explain part of it.",
+    "The reported risk was about 1.9 times, although the link did appear with short-term use."
+   ]
+  },
+  {
+   "id": "hy-c-older-5",
+   "sec": "older",
+   "kind": "choice",
+   "stem": "How do the Beers Criteria regard doxepin up to 6 mg in older adults?",
+   "options": [
+    "To be avoided, like the Z drugs",
+    "Comparable to placebo in safety",
+    "To be avoided, as for diphenhydramine",
+    "Little data, so start at the low end"
+   ],
+   "answer": 1,
+   "why": "The Beers Criteria call doxepin up to 6 mg comparable to placebo in safety.",
+   "whyNot": [
+    "Avoidance is the advice for zolpidem, zaleplon and eszopiclone.",
+    "",
+    "Diphenhydramine and other sedating antihistamines are the ones to avoid here.",
+    "That is what the age entry says about sodium oxybate over 65."
+   ]
+  },
+  {
+   "id": "hy-c-pregnancy-1",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "A sedative is being taken near the due date. What should happen, and what should be watched in the baby?",
+   "a": "Tell the **maternity team**, so that somebody watches the baby's **breathing and tone**."
+  },
+  {
+   "id": "hy-c-pregnancy-2",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "What does the zolpidem entry warn about when it is taken late in the third trimester?",
+   "options": [
+    "Major malformations in the newborn",
+    "No drug-related risk in reports so far",
+    "Too few human data to say anything",
+    "Newborn sleepiness and slow breathing"
+   ],
+   "answer": 3,
+   "why": "Late third-trimester zolpidem can cause sleepiness and slow breathing in the newborn, so the baby is watched.",
+   "whyNot": [
+    "First-trimester Z drug use was not linked to major malformations overall.",
+    "That wording describes ramelteon, for major defects and miscarriage.",
+    "That is the position for eszopiclone and tasimelteon in pregnancy.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-pregnancy-3",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "In about 4.3 million American pregnancies, what did first-trimester Z drug use show for major malformations overall?",
+   "options": [
+    "A doubling, relative risk 2.00",
+    "No link, relative risk 1.01",
+    "A modest rise, relative risk 1.40",
+    "A fall, relative risk 0.50"
+   ],
+   "answer": 1,
+   "why": "Use of a Z drug, almost always zolpidem, was not linked to major malformations overall (relative risk 1.01).",
+   "whyNot": [
+    "The overall relative risk was 1.01, so no doubling was found.",
+    "",
+    "Modest increases were reported for later outcomes such as preterm birth, not for malformations.",
+    "No protective effect was reported; the relative risk was 1.01."
+   ]
+  },
+  {
+   "id": "hy-c-pregnancy-4",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "A meta-analysis of zolpidem and zopiclone found modest increases in preterm birth and low birth weight. What is its main limit?",
+   "options": [
+    "It studied first-trimester exposure and recorded major malformations",
+    "It included ramelteon and melatonin, so Z drugs could not be judged",
+    "The increases disappeared once babies small for dates were included",
+    "Drug effect could not be separated from illness and other medicines"
+   ],
+   "answer": 3,
+   "why": "The authors could not separate the drug from the illness being treated and the other medicines taken.",
+   "whyNot": [
+    "That describes the American insurance records study, which looked at birth defects.",
+    "The meta-analysis was of nine studies of zolpidem and zopiclone.",
+    "Babies small for their dates were among the outcomes that were modestly increased.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-pregnancy-5",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "What does the British consensus say about treating insomnia in pregnancy?",
+   "a": "**CBT-I** is sensible. On **weak evidence**, **short-term zolpidem or zopiclone** is allowed for stubborn insomnia after discussing risks and benefits (the zopiclone product information is stricter)."
+  },
+  {
+   "id": "hy-c-overdose-1",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "A patient has slurred speech and an unsteady gait after an overdose of zolpidem. Which approach follows the guide?",
+   "options": [
+    "Observe without any tests, as a Z drug taken alone cannot cause coma or death",
+    "Give flumazenil at once as a routine step, before any other assessment or help",
+    "Call senior help, protect airway and breathing, and assume a mixed overdose until shown otherwise",
+    "Defer the paracetamol level and ECG unless the patient reports taking paracetamol"
+   ],
+   "answer": 2,
+   "why": "Care is supportive, with glucose, ECG and paracetamol level, and a mixed overdose is assumed until you know better.",
+   "whyNot": [
+    "The zolpidem label reports coma and deaths, with the drug alone or with other sedatives.",
+    "Flumazenil can set off seizures, so it is a decision for a senior, not a reflex.",
+    "",
+    "Paracetamol is always asked about, and a level is part of the Z drug principles."
+   ]
+  },
+  {
+   "id": "hy-c-overdose-2",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Which picture is most typical of oxybate (GHB) overdose?",
+   "options": [
+    "Fast coma, slow pulse and breathing, then sudden waking",
+    "Low blood pressure with drowsiness, helped by lying flat",
+    "No symptoms in most, else stomach upset and drowsiness",
+    "Sleepiness, unsteady walk and slurred speech"
+   ],
+   "answer": 0,
+   "why": "Coma comes on fast with slow pulse and breathing, then the patient wakes suddenly within hours, sometimes agitated. It is an emergency for airway and breathing: waking does not mean the danger is over.",
+   "whyNot": [
+    "",
+    "That is the picture and first principle for prazosin.",
+    "That describes melatonin ingestion in a small child.",
+    "That describes the Z drugs, where coma is possible and more so if mixed."
+   ]
+  },
+  {
+   "id": "hy-c-overdose-3",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "A patient in deep coma from GHB suddenly wakes and pulls at the tube. What is the trap, and what do naloxone and flumazenil do?",
+   "a": "**Waking does not mean the danger is over.** There is **no antidote**: neither reverses GHB (naloxone is still used, as the protocol directs, if opioids may be involved). Get senior help and keep protecting **airway and breathing**."
+  },
+  {
+   "id": "hy-c-overdose-4",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "Why is flumazenil a senior decision rather than a reflex after a Z drug overdose?",
+   "a": "It can set off **seizures** (above all in sedative dependence), **must not be given** with signs of serious tricyclic overdose, **does not reliably restore breathing**, and **sedation can come back**."
+  },
+  {
+   "id": "hy-c-overdose-5",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "In prazosin overdose with low blood pressure, what is the principle?",
+   "options": [
+    "Arrange dialysis to clear the drug quickly",
+    "Stand the patient to check for a postural drop",
+    "Lie flat first, then support the circulation",
+    "Give flumazenil to reverse the drowsiness"
+   ],
+   "answer": 2,
+   "why": "The patient is laid flat first and the circulation is then supported, with senior help and the hospital protocol or poison centre.",
+   "whyNot": [
+    "Dialysis does not help in prazosin overdose.",
+    "Standing after a dose is the moment of fainting risk, not a step in overdose care.",
+    "",
+    "Flumazenil reverses the sedation of a Z drug, and carries a seizure risk."
+   ]
+  },
+  {
+   "id": "hy-c-oxy-safety-1",
+   "sec": "oxy-safety",
+   "kind": "recall",
+   "q": "Describe the timing of the two doses of a twice-nightly oxybate, and what to do if the second is missed.",
+   "a": "Leave at least **2 hours** between the last food and the first dose; second dose **2.5 to 4 hours** later, in bed. If missed, **skip it**: never take both together."
+  },
+  {
+   "id": "hy-c-oxy-safety-2",
+   "sec": "oxy-safety",
+   "kind": "choice",
+   "stem": "A patient on sodium oxybate has heart failure. Which product point matters most here?",
+   "options": [
+    "Xywav brings far less sodium than Xyrem or Lumryz",
+    "Lumryz brings far less sodium than Xyrem or Xywav",
+    "Xyrem brings far less sodium than Xywav or Lumryz",
+    "The three products bring about the same sodium load"
+   ],
+   "answer": 0,
+   "why": "At 9 g a night Xyrem and Lumryz bring about 1,640 mg of sodium, Xywav about 131 mg.",
+   "whyNot": [
+    "",
+    "Lumryz brings about 1,640 mg of sodium at 9 g a night, like Xyrem.",
+    "Xyrem is one of the high-sodium products, at about 1,640 mg at 9 g a night.",
+    "Xywav differs greatly, at about 131 mg against about 1,640 mg."
+   ]
+  },
+  {
+   "id": "hy-c-oxy-safety-3",
+   "sec": "oxy-safety",
+   "kind": "choice",
+   "stem": "What does the guide advise for oxybate in cirrhosis?",
+   "options": [
+    "Halve the Lumryz start; do not start Xyrem or Xywav",
+    "Start any of the three products at the full dose",
+    "Cut each by at least 20% and recheck in 3 months",
+    "Halve the Xyrem or Xywav start; do not start Lumryz"
+   ],
+   "answer": 3,
+   "why": "Exposure about doubles in cirrhosis, so Xyrem or Xywav start at half the dose and Lumryz is not started.",
+   "whyNot": [
+    "It is the other way round: Lumryz is the product that is not started.",
+    "Exposure about doubles in cirrhosis, so a full starting dose is not advised.",
+    "A cut of at least 20% is what the label asks when divalproex is added to Xyrem or Xywav.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-oxy-safety-4",
+   "sec": "oxy-safety",
+   "kind": "choice",
+   "stem": "Divalproex is to be added for a patient already stable on Xyrem. What does the label ask?",
+   "options": [
+    "At least 50% less oxybate",
+    "At least 20% less oxybate",
+    "No change to the oxybate",
+    "Stopping the oxybate first"
+   ],
+   "answer": 1,
+   "why": "Valproate raises the level of Xyrem and Xywav, so the oxybate dose is cut by at least 20%.",
+   "whyNot": [
+    "Half the dose is the advice for starting Xyrem or Xywav in cirrhosis.",
+    "",
+    "With Lumryz the level change was judged too small to matter, although sedation can still add up; this patient takes Xyrem.",
+    "The combination is managed with a lower dose; it is not listed as contraindicated."
+   ]
+  },
+  {
+   "id": "hy-c-oxy-safety-5",
+   "sec": "oxy-safety",
+   "kind": "recall",
+   "q": "Name the contraindications to sodium oxybate given in the guide.",
+   "a": "**Alcohol**, **sedative hypnotics**, and **succinic semialdehyde dehydrogenase deficiency**"
+  },
+  {
+   "id": "hy-c-ago-liver-1",
+   "sec": "ago-liver",
+   "kind": "recall",
+   "q": "On which weeks are liver tests done with agomelatine (UK), and when does the schedule start again?",
+   "a": "**Before starting**, then about **3, 6, 12 and 24 weeks**, then as clinically indicated; repeat the schedule **after each dose increase**."
+  },
+  {
+   "id": "hy-c-ago-liver-2",
+   "sec": "ago-liver",
+   "kind": "choice",
+   "stem": "At week 6 of agomelatine, ALT is four times the upper limit and the patient feels better. What now?",
+   "options": [
+    "Halve the dose and retest at week 12",
+    "Continue, and repeat within 48 hours",
+    "Taper over two weeks, then retest",
+    "Stop, and repeat the tests until normal"
+   ],
+   "answer": 3,
+   "why": "Over 3 times the limit means stop, whatever the mood response; repeat within 48 hours and keep testing until normal.",
+   "whyNot": [
+    "A value over 3 times the limit calls for stopping, not a dose cut.",
+    "Repeating while continuing does not apply once the value is over 3 times the limit.",
+    "No taper is needed when agomelatine is stopped.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-ago-liver-3",
+   "sec": "ago-liver",
+   "kind": "choice",
+   "stem": "Before starting agomelatine, what is the ALT or AST cut-off above which it must not be started?",
+   "options": [
+    "The upper limit of normal",
+    "3 times the upper limit",
+    "5 times the upper limit",
+    "10 times the upper limit"
+   ],
+   "answer": 1,
+   "why": "Do not start if ALT or AST is over 3 times the upper limit; 1 to 3 times calls for caution.",
+   "whyNot": [
+    "From 1 to 3 times the limit calls for caution, not a bar to starting.",
+    "",
+    "The bar is lower than this, at over 3 times.",
+    "The bar is much lower than this, at over 3 times."
+   ]
+  },
+  {
+   "id": "hy-c-ago-liver-4",
+   "sec": "ago-liver",
+   "kind": "choice",
+   "stem": "Which of these is a contraindication to agomelatine, not just a factor that raises liver risk?",
+   "options": [
+    "Liver impairment",
+    "Obesity",
+    "Diabetes",
+    "Fatty liver"
+   ],
+   "answer": 0,
+   "why": "Any liver impairment is a contraindication, as are strong CYP1A2 inhibitors such as fluvoxamine and ciprofloxacin.",
+   "whyNot": [
+    "",
+    "Obesity is listed as raising the risk of liver injury.",
+    "Diabetes is listed as raising the risk of liver injury.",
+    "Fatty liver is listed as raising the risk of liver injury."
+   ]
+  },
+  {
+   "id": "hy-c-ago-liver-5",
+   "sec": "ago-liver",
+   "kind": "recall",
+   "q": "Which symptoms on agomelatine mean stop because of possible liver injury?",
+   "a": "**Dark urine, pale stools, jaundice, abdominal pain, new tiredness**"
+  },
+  {
+   "id": "hy-c-praz-safety-1",
+   "sec": "praz-safety",
+   "kind": "choice",
+   "stem": "When does fainting after a dose of prazosin usually occur?",
+   "options": [
+    "5 to 10 minutes afterwards",
+    "4 to 6 hours afterwards",
+    "30 to 90 minutes afterwards",
+    "12 to 24 hours afterwards"
+   ],
+   "answer": 2,
+   "why": "Fainting usually comes 30 to 90 minutes after a dose, often when the patient stands up.",
+   "whyNot": [
+    "The usual window is later than this, at 30 to 90 minutes.",
+    "Four hours is the erection duration that needs urgent care, not the fainting window.",
+    "",
+    "The usual window is much earlier, at 30 to 90 minutes."
+   ]
+  },
+  {
+   "id": "hy-c-praz-safety-2",
+   "sec": "praz-safety",
+   "kind": "recall",
+   "q": "A patient on prazosin has missed it for a few days. How should it be resumed?",
+   "a": "**Do not resume the old dose.** Start again as at the beginning (1 mg at bedtime, rising slowly)."
+  },
+  {
+   "id": "hy-c-praz-safety-4",
+   "sec": "praz-safety",
+   "kind": "choice",
+   "stem": "A patient on prazosin asks for a PDE5 inhibitor for erections. What is the concern and the advice?",
+   "options": [
+    "Added rise in pressure; start the PDE5 drug at its lowest dose",
+    "Added fall in pressure; restart prazosin at its previous dose",
+    "Added fall in pressure; start the PDE5 drug at its lowest dose",
+    "Loss of nightmare benefit; raise the prazosin dose quickly"
+   ],
+   "answer": 2,
+   "why": "PDE5 inhibitors add to the fall in blood pressure, so the PDE5 drug is started at its lowest dose.",
+   "whyNot": [
+    "The combination lowers blood pressure further; it does not raise it.",
+    "Restarting at the old dose after a gap is unsafe, and is not the advice for this combination.",
+    "",
+    "The concern is blood pressure, and prazosin is raised slowly."
+   ]
+  },
+  {
+   "id": "hy-c-praz-safety-5",
+   "sec": "praz-safety",
+   "kind": "recall",
+   "q": "Before starting prazosin in PTSD, what baseline figure do you record, and why?",
+   "a": "**Nightmares per week**: without a number, nobody can say later whether the drug helped."
+  },
+  {
+   "id": "hy-c-insomnia-dx-1",
+   "sec": "insomnia-dx",
+   "kind": "recall",
+   "q": "How often and for how long must the complaint be present for insomnia disorder (European guideline 2023)?",
+   "a": "At least **3 nights a week**, for at least **3 months**"
+  },
+  {
+   "id": "hy-c-insomnia-dx-2",
+   "sec": "insomnia-dx",
+   "kind": "choice",
+   "stem": "Each person has had the night complaint often enough and long enough. Which one still does NOT meet the definition of insomnia disorder?",
+   "options": [
+    "Wakes too early, with poor concentration by day",
+    "Awake for hours at night but fresh by day",
+    "Cannot fall asleep, with low mood by day",
+    "Depressed, with broken sleep and tiredness"
+   ],
+   "answer": 1,
+   "why": "A night complaint without a daytime price is not insomnia disorder.",
+   "whyNot": [
+    "Early waking with daytime impairment fits, if frequent and long-lasting enough.",
+    "",
+    "Trouble falling asleep with a daytime price fits the definition.",
+    "Insomnia is now diagnosed alongside depression, and both are treated."
+   ]
+  },
+  {
+   "id": "hy-c-insomnia-dx-3",
+   "sec": "insomnia-dx",
+   "kind": "choice",
+   "stem": "A man with depression has had insomnia that meets the definition. How is it now handled?",
+   "options": [
+    "Record it as a symptom and treat depression alone",
+    "Delay the diagnosis until depression has resolved",
+    "Diagnose insomnia and defer depression treatment",
+    "Diagnose it alongside depression and treat both"
+   ],
+   "answer": 3,
+   "why": "The old idea of secondary insomnia has gone: it is diagnosed alongside the other condition and both are treated.",
+   "whyNot": [
+    "That is the old secondary insomnia view.",
+    "The two feed each other, so insomnia is not left to wait.",
+    "Both conditions are treated, not one in place of the other.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-insomnia-dx-4",
+   "sec": "insomnia-dx",
+   "kind": "recall",
+   "q": "Give the Insomnia Severity Index bands.",
+   "a": "**0 to 7** no significant insomnia; **8 to 14** below threshold; **15 to 21** moderate; **22 to 28** severe"
+  },
+  {
+   "id": "hy-c-insomnia-dx-5",
+   "sec": "insomnia-dx",
+   "kind": "choice",
+   "stem": "A patient sleeps a full night yet is sleepy by day. What should you think of first?",
+   "options": [
+    "Chronic insomnia disorder",
+    "Sleep apnoea or narcolepsy",
+    "A circadian phase too early",
+    "Restless legs at bedtime"
+   ],
+   "answer": 1,
+   "why": "Sleepiness by day after a full night is a different problem from insomnia: think of apnoea or narcolepsy.",
+   "whyNot": [
+    "Insomnia disorder needs trouble falling or staying asleep, or early waking.",
+    "",
+    "A phase that is too early or late is a clock cause to check in an insomnia complaint.",
+    "Restless legs are looked for as a cause of a night complaint."
+   ]
+  },
+  {
+   "id": "hy-c-cbti-1",
+   "sec": "cbti",
+   "kind": "recall",
+   "q": "In CBT for insomnia, what are the instructions of **stimulus control**?",
+   "a": "Go to bed **only when sleepy**, get up if awake, rise at the **same hour** daily, and take **no naps**"
+  },
+  {
+   "id": "hy-c-cbti-2",
+   "sec": "cbti",
+   "kind": "recall",
+   "q": "In whom may sleep restriction be unsafe, and so have to be left out of CBT-I?",
+   "a": "**Drivers and machine operators**, people with **poorly controlled epilepsy**, and people **prone to mania**"
+  },
+  {
+   "id": "hy-c-cbti-3",
+   "sec": "cbti",
+   "kind": "choice",
+   "stem": "What did the AASM 2021 guideline say about sleep hygiene used as the only treatment for chronic insomnia?",
+   "options": [
+    "Conditional in favour",
+    "Conditional against it",
+    "Strongly in favour",
+    "Strongly against it"
+   ],
+   "answer": 1,
+   "why": "Sleep hygiene on its own drew a conditional recommendation against. A leaflet is not CBT-I.",
+   "whyNot": [
+    "Stimulus control, sleep restriction and relaxation each drew a conditional recommendation in favour.",
+    "",
+    "The strong recommendation in favour is for the whole CBT-I package.",
+    "The guide reports the advice on sleep hygiene alone as conditional, not strong."
+   ]
+  },
+  {
+   "id": "hy-c-cbti-4",
+   "sec": "cbti",
+   "kind": "choice",
+   "stem": "A patient starting sleep restriction feels sleepier and concentrates poorly in the first weeks. What does the guide say about this?",
+   "options": [
+    "It shows CBT-I has failed",
+    "It means a hypnotic is due",
+    "It is expected early on",
+    "It points to another illness"
+   ],
+   "answer": 2,
+   "why": "Sleep restriction can make things worse at first: sleepiness, poor concentration and tiredness are expected in the early weeks.",
+   "whyNot": [
+    "The guide gives a different false failure: a sleep hygiene leaflet recorded as behavioural treatment.",
+    "Every guideline read for the guide puts CBT-I ahead of drugs for chronic insomnia.",
+    "",
+    "Looking for another cause is advised when insomnia persists after 7 to 10 days on a drug."
+   ]
+  },
+  {
+   "id": "hy-c-cbti-5",
+   "sec": "cbti",
+   "kind": "choice",
+   "stem": "A patient with chronic insomnia has no access to a CBT-I therapist. What does the European guideline of 2023 accept?",
+   "options": [
+    "A sleep hygiene leaflet and a diary",
+    "A Z drug until therapy starts",
+    "Relaxation audio on its own",
+    "Digital CBT-I, best with guidance"
+   ],
+   "answer": 3,
+   "why": "The European guideline accepts CBT-I in person or digital, best with guidance.",
+   "whyNot": [
+    "A leaflet on sleep hygiene is not CBT-I, and hygiene alone is advised against.",
+    "In that guideline Z drugs may be used, but only up to 4 weeks, and CBT-I comes first.",
+    "Relaxation alone has a conditional AASM 2021 recommendation, but it is one part of the package.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-choose-insomnia-1",
+   "sec": "choose-insomnia",
+   "kind": "recall",
+   "q": "In the AASM 2017 guideline, which drugs were suggested **for falling asleep but not for staying asleep**?",
+   "a": "**Zaleplon, triazolam and ramelteon** (all weak recommendations)"
+  },
+  {
+   "id": "hy-c-choose-insomnia-2",
+   "sec": "choose-insomnia",
+   "kind": "recall",
+   "q": "How do the European 2023 and VA/DoD 2025 guidelines differ on **benzodiazepines** for chronic insomnia?",
+   "a": "**European 2023:** may be used, up to 4 weeks. **VA/DoD 2025:** weak recommendation **against**"
+  },
+  {
+   "id": "hy-c-choose-insomnia-3",
+   "sec": "choose-insomnia",
+   "kind": "choice",
+   "stem": "Which drug did the AASM 2017 guideline suggest for staying asleep, but not for falling asleep?",
+   "options": [
+    "Suvorexant",
+    "Ramelteon",
+    "Zolpidem",
+    "Temazepam"
+   ],
+   "answer": 0,
+   "why": "Suvorexant was suggested for staying asleep only, as was doxepin 3 or 6 mg.",
+   "whyNot": [
+    "",
+    "Ramelteon was suggested for falling asleep, not for staying asleep.",
+    "Zolpidem was suggested for both falling asleep and staying asleep.",
+    "Temazepam was suggested for both falling asleep and staying asleep."
+   ]
+  },
+  {
+   "id": "hy-c-choose-insomnia-4",
+   "sec": "choose-insomnia",
+   "kind": "choice",
+   "stem": "For which of these did the AASM 2017 guideline advise against use in chronic insomnia?",
+   "options": [
+    "Temazepam",
+    "Eszopiclone",
+    "Trazodone",
+    "Triazolam"
+   ],
+   "answer": 2,
+   "why": "Trazodone was suggested against: gains too small, or not outweighing harms.",
+   "whyNot": [
+    "Temazepam was suggested, for both falling and staying asleep.",
+    "Eszopiclone was suggested, for both falling and staying asleep.",
+    "",
+    "Triazolam was suggested for falling asleep, though the gain may be chance."
+   ]
+  },
+  {
+   "id": "hy-c-choose-insomnia-5",
+   "sec": "choose-insomnia",
+   "kind": "choice",
+   "stem": "Under NICE advice, when is daridorexant an option for long-term insomnia with clear daytime effects?",
+   "options": [
+    "As first choice, ahead of CBT for insomnia",
+    "When CBT-I failed or is not possible",
+    "After 4 weeks of a Z drug has not helped",
+    "When insomnia has lasted under 4 weeks"
+   ],
+   "answer": 1,
+   "why": "NICE offers daridorexant if CBT-I failed or is not possible, with symptoms 3 or more nights a week for at least 3 months, and review within 3 months.",
+   "whyNot": [
+    "CBT-I, not a drug, comes first for chronic insomnia.",
+    "",
+    "NICE advises short periods only for Z drugs; a failed Z drug is not the condition given.",
+    "NICE asks for symptoms for at least 3 months before daridorexant."
+   ]
+  },
+  {
+   "id": "hy-c-howlong-2",
+   "sec": "howlong",
+   "kind": "recall",
+   "q": "During a Z drug taper, how do you tell simple rebound from something more serious?",
+   "a": "A few bad nights are likely **rebound**. **Severe anxiety or shaking** suggests withdrawal (senior help the same day); **confusion or a seizure** is an emergency."
+  },
+  {
+   "id": "hy-c-howlong-3",
+   "sec": "howlong",
+   "kind": "choice",
+   "stem": "A hypnotic is carried on beyond 4 to 5 weeks. What does the American College of Physicians ask for?",
+   "options": [
+    "Regular review of the drug",
+    "A switch to another Z drug",
+    "Stopping it the same day",
+    "A repeat overnight sleep study"
+   ],
+   "answer": 0,
+   "why": "The College says the evidence is too thin to judge long-term use, and asks for regular review beyond 4 to 5 weeks.",
+   "whyNot": [
+    "",
+    "A switch of drug is not what the College asks for; it asks for regular review.",
+    "Rapid reduction or abrupt stopping of Z drugs can cause withdrawal effects.",
+    "An overnight sleep study is part of diagnosing narcolepsy."
+   ]
+  },
+  {
+   "id": "hy-c-howlong-5",
+   "sec": "howlong",
+   "kind": "choice",
+   "stem": "What did the British consensus find makes a Z drug taper more successful?",
+   "options": [
+    "Stopping in one step",
+    "Adding CBT for insomnia",
+    "Equal steps to the end",
+    "Switching to zaleplon"
+   ],
+   "answer": 1,
+   "why": "The British consensus found that adding CBT-I makes a taper more successful.",
+   "whyNot": [
+    "Abrupt stopping can cause withdrawal effects.",
+    "",
+    "The advice is to go in small steps, smaller towards the end.",
+    "Zaleplon is itself a Z drug, with the same caution about abrupt stopping."
+   ]
+  },
+  {
+   "id": "hy-c-middle-1",
+   "sec": "middle",
+   "kind": "recall",
+   "q": "What are the conditions for using **sublingual zolpidem** for waking in the middle of the night?",
+   "a": "At least **4 hours** left in bed, **once** a night, and not if any other sleep drug was taken that night; **1.75 mg** in women and older people (dose 1.75 or 3.5 mg)"
+  },
+  {
+   "id": "hy-c-middle-2",
+   "sec": "middle",
+   "kind": "recall",
+   "q": "A patient wakes too early most nights. Which two underlying causes, which a longer-acting hypnotic does not treat, should you look for?",
+   "a": "**Depression**, and a **body clock that runs early**"
+  },
+  {
+   "id": "hy-c-middle-3",
+   "sec": "middle",
+   "kind": "choice",
+   "stem": "What do sources say about the time needed in bed after taking zaleplon?",
+   "options": [
+    "Label and FDA both say 2 hours",
+    "Label 4 hours; FDA 7 to 8 hours",
+    "Label 7 to 8 hours; FDA at least 4",
+    "Label and FDA both say at least 5 hours"
+   ],
+   "answer": 2,
+   "why": "The sources disagree: the label advice asks for a full night of 7 to 8 hours, the FDA communication of 2019 for at least 4 hours. Follow the stricter rule, the label's 7 to 8 hours.",
+   "whyNot": [
+    "The 2 hours comes from a volunteer study of after-effects, not from label advice.",
+    "This reverses the two: the fuller night is the label advice.",
+    "",
+    "5 hours is the interval at which zolpidem 10 mg still impaired memory in a study."
+   ]
+  },
+  {
+   "id": "hy-c-middle-4",
+   "sec": "middle",
+   "kind": "choice",
+   "stem": "A patient wakes at 3 a.m. and asks for zaleplon to take then. What is its label status for this?",
+   "options": [
+    "Labelled for it, with 4 hours left in bed",
+    "Not labelled; the label is for falling asleep",
+    "Labelled for it, at half the usual dose",
+    "Not labelled; the label is for staying asleep"
+   ],
+   "answer": 1,
+   "why": "Zaleplon is not labelled for waking in the night. Its label is for falling asleep, with 7 to 8 hours left.",
+   "whyNot": [
+    "The middle-of-the-night label with 4 hours left belongs to sublingual zolpidem.",
+    "",
+    "Zaleplon is not labelled for waking in the night.",
+    "The zaleplon label is for falling asleep, not staying asleep."
+   ]
+  },
+  {
+   "id": "hy-c-circadian-1",
+   "sec": "circadian",
+   "kind": "recall",
+   "q": "What question helps separate a **body clock problem** from broken sleep?",
+   "a": "\"On holiday, when do you sleep, and how do you feel?\" **Good sleep at the wrong hour** means a clock problem."
+  },
+  {
+   "id": "hy-c-circadian-2",
+   "sec": "circadian",
+   "kind": "recall",
+   "q": "For delayed sleep phase in the young, what did the AASM 2015 guideline suggest besides timed evening melatonin?",
+   "a": "**Light after waking** plus **behavioural treatment** (weak)"
+  },
+  {
+   "id": "hy-c-circadian-3",
+   "sec": "circadian",
+   "kind": "choice",
+   "stem": "What did the AASM 2015 guideline suggest for advanced sleep phase in adults?",
+   "options": [
+    "Morning bright light",
+    "Evening melatonin",
+    "Bedtime hypnotic",
+    "Evening bright light"
+   ],
+   "answer": 3,
+   "why": "For advanced sleep phase, with early sleepiness and waking before dawn, the suggestion is evening bright light (weak).",
+   "whyNot": [
+    "Light after waking is suggested, with behavioural work, for delayed phase in the young.",
+    "Timed evening melatonin is the suggestion for delayed sleep phase.",
+    "A hypnotic does not move the clock.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-circadian-4",
+   "sec": "circadian",
+   "kind": "choice",
+   "stem": "An older person with dementia has irregular nights. What is the stance of the AASM 2015 guideline on sleep-promoting drugs?",
+   "options": [
+    "Weakly against them",
+    "Strongly against them",
+    "Weakly in favour",
+    "Strongly in favour of them"
+   ],
+   "answer": 1,
+   "why": "The 2015 guideline is strongly against sleep-promoting drugs in this group, weakly against melatonin, and suggests light.",
+   "whyNot": [
+    "The weak recommendation against is the one for melatonin.",
+    "",
+    "Light is what the guideline suggests for this group.",
+    "The guideline warns against these drugs in older people with dementia."
+   ]
+  },
+  {
+   "id": "hy-c-narcolepsy-1",
+   "sec": "narcolepsy",
+   "kind": "recall",
+   "q": "What is **cataplexy**?",
+   "a": "A **short loss of muscle tone** with the person **still awake**, set off by strong emotion, mostly a happy one such as laughing"
+  },
+  {
+   "id": "hy-c-narcolepsy-2",
+   "sec": "narcolepsy",
+   "kind": "recall",
+   "q": "Which two tests does a sleep specialist use to diagnose narcolepsy or idiopathic hypersomnia?",
+   "a": "An **overnight sleep study**, then a daytime nap test (**multiple sleep latency test**)"
+  },
+  {
+   "id": "hy-c-narcolepsy-3",
+   "sec": "narcolepsy",
+   "kind": "choice",
+   "stem": "Which finding points to narcolepsy type 1 rather than type 2?",
+   "options": [
+    "Daytime sleepiness alone",
+    "Very long sleep at night",
+    "Low orexin in spinal fluid",
+    "Normal orexin in spinal fluid"
+   ],
+   "answer": 2,
+   "why": "In type 1 the orexin cells are lost, so spinal fluid orexin is low and cataplexy occurs. In type 2 orexin is normal.",
+   "whyNot": [
+    "Sleepiness is shared: type 2 is sleepiness without the hallmark.",
+    "Very long sleep with naps that do not refresh is typical of idiopathic hypersomnia.",
+    "",
+    "Normal orexin is found in type 2 and in idiopathic hypersomnia."
+   ]
+  },
+  {
+   "id": "hy-c-narcolepsy-4",
+   "sec": "narcolepsy",
+   "kind": "choice",
+   "stem": "A young adult has very long sleep, unrefreshing naps and severe trouble waking, with no sudden loss of tone, after common causes are excluded. Which picture fits?",
+   "options": [
+    "Narcolepsy type 1",
+    "Narcolepsy type 2",
+    "Delayed sleep phase",
+    "Idiopathic hypersomnia"
+   ],
+   "answer": 3,
+   "why": "Very long sleep, naps that do not refresh and severe trouble waking are the typical picture of idiopathic hypersomnia.",
+   "whyNot": [
+    "Type 1 has cataplexy and low orexin, with sleep attacks and broken nights.",
+    "Type 2 is described as sleepiness without the hallmark of cataplexy.",
+    "In delayed sleep phase sleep is good and normal when allowed at the late hour.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-narcolepsy-5",
+   "sec": "narcolepsy",
+   "kind": "choice",
+   "stem": "In the AASM 2021 guideline, which drug has the strong recommendation in idiopathic hypersomnia in adults?",
+   "options": [
+    "Pitolisant",
+    "Modafinil",
+    "Solriamfetol",
+    "Sodium oxybate"
+   ],
+   "answer": 1,
+   "why": "In idiopathic hypersomnia the strong recommendation goes to modafinil; sodium oxybate has a conditional one.",
+   "whyNot": [
+    "Pitolisant has a strong recommendation in adult narcolepsy.",
+    "",
+    "Solriamfetol has a strong recommendation in adult narcolepsy.",
+    "Sodium oxybate is strong in adult narcolepsy but conditional in idiopathic hypersomnia."
+   ]
+  },
+  {
+   "id": "hy-c-nightmares-1",
+   "sec": "nightmares",
+   "kind": "recall",
+   "q": "How is **image rehearsal therapy** for nightmares done?",
+   "a": "While awake, the patient **rewrites the nightmare** with a new course or ending, then **rehearses it in the mind** for 10 to 20 minutes a day"
+  },
+  {
+   "id": "hy-c-nightmares-2",
+   "sec": "nightmares",
+   "kind": "recall",
+   "q": "How do the AASM 2018 and VA/DoD 2023 guidelines differ on **image rehearsal therapy**?",
+   "a": "**AASM 2018:** recommended (nightmare disorder). **VA/DoD 2023:** not enough evidence either way"
+  },
+  {
+   "id": "hy-c-nightmares-3",
+   "sec": "nightmares",
+   "kind": "choice",
+   "stem": "What did the large VA trial of prazosin in veterans (2018) find?",
+   "options": [
+    "Fewer nightmares only",
+    "Better sleep quality only",
+    "Fewer PTSD symptoms",
+    "No better than placebo"
+   ],
+   "answer": 3,
+   "why": "In 304 veterans over 26 weeks, prazosin was no better than placebo for nightmares or sleep. Unstable patients and people already on it were left out.",
+   "whyNot": [
+    "The 2019 meta-analysis found nightmares still improved, but this single trial did not.",
+    "Neither the VA trial nor the 2019 meta-analysis showed this kind of sleep gain.",
+    "The VA result given is for nightmares and sleep; in the pooled 2019 analysis PTSD symptoms did not improve.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-nightmares-4",
+   "sec": "nightmares",
+   "kind": "choice",
+   "stem": "How does the VA/DoD 2023 guideline rate prazosin for trauma nightmares, as distinct from PTSD as a whole?",
+   "options": [
+    "Weak for",
+    "Weak against",
+    "Strong against",
+    "No advice"
+   ],
+   "answer": 0,
+   "why": "VA/DoD 2023 is weak for prazosin for trauma nightmares, and weak against it for PTSD as a whole.",
+   "whyNot": [
+    "",
+    "That is its rating of prazosin for PTSD as a whole.",
+    "The strong recommendation against concerns benzodiazepines in PTSD.",
+    "It gives a rating for nightmares; not enough evidence is its view of image rehearsal therapy."
+   ]
+  },
+  {
+   "id": "hy-c-nightmares-5",
+   "sec": "nightmares",
+   "kind": "choice",
+   "stem": "A patient with PTSD has nightly trauma nightmares. According to the guide, which treatment comes first?",
+   "options": [
+    "A hypnotic drug taken at bedtime",
+    "Prazosin, raised slowly over weeks",
+    "Trauma-focused treatment of PTSD",
+    "A benzodiazepine such as clonazepam"
+   ],
+   "answer": 2,
+   "why": "Nightmares sit inside PTSD, and the trauma-focused treatment of PTSD comes first.",
+   "whyNot": [
+    "A hypnotic does not treat trauma nightmares.",
+    "Prazosin is a trial of treatment for nightmares, not the first treatment of the illness.",
+    "",
+    "Clonazepam is not recommended for nightmare disorder, and VA/DoD is strongly against benzodiazepines in PTSD."
+   ]
+  },
+  {
+   "id": "hy-c-psych-2",
+   "sec": "psych",
+   "kind": "recall",
+   "q": "A patient with mania sleeps 3 hours and feels wonderful. Why is this not insomnia?",
+   "a": "It is a **reduced need for sleep**, a sign of the illness itself. It is found in 69 to 99% of adults with mania."
+  },
+  {
+   "id": "hy-c-psych-3",
+   "sec": "psych",
+   "kind": "choice",
+   "stem": "In a pilot trial of adapted CBT-I in bipolar I disorder between episodes, which safeguard applied to time in bed?",
+   "options": [
+    "Never cut below 6.5 hours",
+    "Never cut below 4.5 hours",
+    "Held at 9 hours throughout",
+    "Cut to match total sleep time"
+   ],
+   "answer": 0,
+   "why": "Short sleep can trigger mania. In this pilot trial of 58 adults, time in bed was never cut below 6.5 hours, and there were fewer manic or hypomanic relapses over 6 months than with education.",
+   "whyNot": [
+    "",
+    "The guide gives a higher floor than this for the bipolar pilot trial.",
+    "No fixed time in bed is reported; the trial set a lower limit instead.",
+    "The trial set a floor under time in bed because short sleep can trigger mania."
+   ]
+  },
+  {
+   "id": "hy-c-psych-4",
+   "sec": "psych",
+   "kind": "choice",
+   "stem": "In a pilot trial of CBT for insomnia in people with lasting delusions or hallucinations, what was found?",
+   "options": [
+    "Voices and delusions clearly resolved",
+    "Sleep improved; psychosis effect unclear",
+    "Sleep unchanged; delusions got better",
+    "Sleep worsened and relapses went up"
+   ],
+   "answer": 1,
+   "why": "The pilot trial of 50 people found that sleep improved a lot, while the effect on voices and delusions was unclear.",
+   "whyNot": [
+    "The effect on the voices and delusions was unclear in this pilot trial.",
+    "",
+    "Sleep was what improved a lot; a benefit for delusions was not shown.",
+    "The trial reported that sleep improved a lot, not that it worsened."
+   ]
+  },
+  {
+   "id": "hy-c-psych-5",
+   "sec": "psych",
+   "kind": "choice",
+   "stem": "What did the Cochrane review find about benzodiazepines and Z drugs for sleep in dementia?",
+   "options": [
+    "About 28 minutes more sleep",
+    "Little or no effect on sleep",
+    "No placebo-controlled trials",
+    "Mixed results and misuse risk"
+   ],
+   "answer": 2,
+   "why": "Cochrane found no placebo-controlled trials of benzodiazepines or Z drugs in dementia.",
+   "whyNot": [
+    "That was suvorexant in one trial, mostly in mild Alzheimer's disease.",
+    "That is the low-certainty finding for melatonin in dementia.",
+    "",
+    "That describes gabapentin for insomnia in alcohol use disorder."
+   ]
+  },
+  {
+   "id": "hy-c-children-1",
+   "sec": "children",
+   "kind": "recall",
+   "q": "What is the first step for a child's sleep problem in the British consensus?",
+   "a": "**Behavioural strategies**, which get its highest grade."
+  },
+  {
+   "id": "hy-c-children-2",
+   "sec": "children",
+   "kind": "recall",
+   "q": "A child is on Slenyto. When is it reviewed, and what extra step applies in ADHD?",
+   "a": "Review after **3 months**, then at least every **6 months**. In ADHD, a **trial without it** at least once a year."
+  },
+  {
+   "id": "hy-c-children-3",
+   "sec": "children",
+   "kind": "choice",
+   "stem": "Zolpidem was tested in children aged 6 to 17 with ADHD and insomnia. What was the result?",
+   "options": [
+    "Better than placebo, with few harms",
+    "Better than placebo, with hallucinations",
+    "No better than placebo, with no harms seen",
+    "No better than placebo, with hallucinations"
+   ],
+   "answer": 3,
+   "why": "It did not beat placebo, and 7% had hallucinations against none on placebo.",
+   "whyNot": [
+    "Zolpidem did not beat placebo in this group.",
+    "Hallucinations did occur, but there was no benefit over placebo.",
+    "It did not beat placebo, but 7% had hallucinations.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-children-4",
+   "sec": "children",
+   "kind": "choice",
+   "stem": "For which child does UK Slenyto have a labelled use, when sleep hygiene is not enough?",
+   "options": [
+    "A 4-year-old with autism",
+    "A 4-year-old with ADHD",
+    "A 1-year-old with autism",
+    "A 7-year-old with narcolepsy"
+   ],
+   "answer": 0,
+   "why": "The labelled use covers ages 2 to 18 with autism or neurogenetic disorders, and ages 6 to 17 with ADHD.",
+   "whyNot": [
+    "",
+    "With ADHD the labelled ages are 6 to 17.",
+    "With autism the labelled ages start at 2.",
+    "Narcolepsy from age 7 is the labelled use of sodium oxybate."
+   ]
+  },
+  {
+   "id": "hy-c-children-5",
+   "sec": "children",
+   "kind": "choice",
+   "stem": "A parent plans to buy a US melatonin supplement for a child. What does the sleep academy advise looking for?",
+   "options": [
+    "The gummy formulation",
+    "The USP Verified Mark",
+    "The highest strength sold",
+    "The word natural on the pack"
+   ],
+   "answer": 1,
+   "why": "Supplement content may be far from the label, so the sleep academy advises the USP Verified Mark. Parents should also speak to a professional before buying melatonin.",
+   "whyNot": [
+    "Gummies look like sweets, so there is a risk of small children eating them.",
+    "",
+    "The concern is that content may differ from the label; a higher strength does not address it.",
+    "The advice is to look for a verification mark, because content may be far from the label."
+   ]
+  },
+  {
+   "id": "hy-c-before-1",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Before a hypnotic, which history item about events during sleep should you ask everyone?",
+   "a": "Whether they have ever **walked, eaten or driven while asleep**."
+  },
+  {
+   "id": "hy-c-before-3",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "A patient had angioedema on a hypnotic. What does the guide say about that drug?",
+   "options": [
+    "Retry it at half the dose",
+    "Retry it with antihistamine",
+    "It is not tried again",
+    "Retry it after a 4-week gap"
+   ],
+   "answer": 2,
+   "why": "Face or throat swelling and anaphylaxis have been reported with Z drugs, ramelteon, daridorexant, melatonin and agomelatine. After such a reaction the drug is not tried again.",
+   "whyNot": [
+    "A lower dose is not offered; after this reaction the drug is not given again.",
+    "Premedication is not offered; the drug is not tried again.",
+    "",
+    "A gap does not change the advice not to try the drug again."
+   ]
+  },
+  {
+   "id": "hy-c-before-5",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Unexplained menstrual, libido or fertility changes on which drug should prompt thought of prolactin and testosterone levels?",
+   "options": [
+    "Ramelteon",
+    "Tasimelteon",
+    "Suvorexant",
+    "Zopiclone"
+   ],
+   "answer": 0,
+   "why": "For ramelteon, unexplained menstrual, libido or fertility changes are a reason to consider prolactin and testosterone.",
+   "whyNot": [
+    "",
+    "For tasimelteon the guide follows a sleep diary, next-day sleepiness, smoking and interactions.",
+    "For orexin antagonists the guide lists daytime effects, sleep events, mood and breathing.",
+    "For Z drugs the follow-up covers sleep behaviours, next-day effects, mood and misuse."
+   ]
+  },
+  {
+   "id": "hy-c-interactions-1",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "Which two ideas explain nearly all the hypnotic interactions?",
+   "a": "**Sedatives add up**, whatever their receptor. And for most of them **one enzyme** decides the level: CYP3A4 or CYP1A2."
+  },
+  {
+   "id": "hy-c-interactions-2",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "Why should modafinil be avoided with lemborexant?",
+   "a": "Modafinil **speeds up the enzyme** that clears lemborexant."
+  },
+  {
+   "id": "hy-c-interactions-3",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A man on daridorexant needs a moderate CYP3A4 inhibitor. What is the maximum dose?",
+   "options": [
+    "50 mg",
+    "25 mg",
+    "10 mg",
+    "5 mg"
+   ],
+   "answer": 1,
+   "why": "With a moderate inhibitor the daridorexant maximum is 25 mg; strong inhibitors are avoided.",
+   "whyNot": [
+    "A moderate inhibitor calls for a cap below this figure.",
+    "",
+    "10 mg is the general upper figure for suvorexant with a moderate CYP3A inhibitor.",
+    "5 mg is the lemborexant maximum with a weak CYP3A inhibitor."
+   ]
+  },
+  {
+   "id": "hy-c-interactions-4",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A woman takes a potent CYP3A4 inhibitor such as ketoconazole. What is the eszopiclone maximum?",
+   "options": [
+    "5 mg",
+    "3 mg",
+    "2 mg",
+    "1 mg"
+   ],
+   "answer": 2,
+   "why": "With potent CYP3A4 inhibitors such as ketoconazole, the eszopiclone maximum is 2 mg.",
+   "whyNot": [
+    "5 mg is the zaleplon starting dose with cimetidine.",
+    "A potent inhibitor lowers the cap below this figure.",
+    "",
+    "The cap given with a potent inhibitor is higher than this."
+   ]
+  },
+  {
+   "id": "hy-c-interactions-5",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A man on tasimelteon or melatonin smokes. What may smoking do to the drug level?",
+   "options": [
+    "Raise it, through CYP1A2",
+    "Raise it, through CYP3A4",
+    "Lower it, through CYP2B6",
+    "Lower it, through CYP1A2"
+   ],
+   "answer": 3,
+   "why": "Smoking induces CYP1A2, so levels may fall; with tasimelteon exposure is about 40% lower. Fluvoxamine pushes levels up.",
+   "whyNot": [
+    "Raising CYP1A2 drug levels is what fluvoxamine and ciprofloxacin do.",
+    "Ketoconazole and clarithromycin raise CYP3A4 drug levels.",
+    "CYP2B6 is how lemborexant lowers bupropion and methadone exposure.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-special-1",
+   "sec": "special",
+   "kind": "recall",
+   "q": "Kidney disease changes few hypnotic doses. Which dose change and which other point does the guide single out?",
+   "a": "**Zopiclone** starts at **3.75 mg**, and the **sodium load** of oxybate needs thought."
+  },
+  {
+   "id": "hy-c-special-2",
+   "sec": "special",
+   "kind": "recall",
+   "q": "A table entry says a hypnotic is 'not established' or 'not studied' in a group. What does that mean?",
+   "a": "It is **not a green light**. It means that nobody knows."
+  },
+  {
+   "id": "hy-c-special-3",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Why is zolpidem avoided in severe liver disease?",
+   "options": [
+    "It may bring on encephalopathy",
+    "It may bring on renal failure",
+    "It may raise ALT and AST levels",
+    "It adds a large sodium load"
+   ],
+   "answer": 0,
+   "why": "Zolpidem may bring on encephalopathy; in cirrhosis its exposure was about 5 times higher.",
+   "whyNot": [
+    "",
+    "The stated concern is the brain, not the kidneys.",
+    "Liver tests are the monitoring issue for agomelatine.",
+    "Sodium load is the point made about sodium oxybate."
+   ]
+  },
+  {
+   "id": "hy-c-compare-1",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "Zaleplon or eszopiclone: how do they differ in half-life and use?",
+   "a": "Zaleplon: half-life about **1 hour**, falling asleep only. Eszopiclone: half-life about **6 hours**, falling and staying asleep."
+  },
+  {
+   "id": "hy-c-compare-2",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "Suvorexant or oveporexton: how do their actions and uses differ?",
+   "a": "Suvorexant **blocks** orexin receptors, for insomnia. Oveporexton **switches on** the orexin-2 receptor, for narcolepsy type 1."
+  },
+  {
+   "id": "hy-c-compare-3",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "Which hypnotic is labelled for staying asleep and works by blocking histamine H1?",
+   "options": [
+    "Oral ramelteon",
+    "Zolpidem, a Z drug",
+    "An orexin antagonist",
+    "Doxepin 3 or 6 mg"
+   ],
+   "answer": 3,
+   "why": "Low-dose doxepin blocks H1 and is labelled for staying asleep.",
+   "whyNot": [
+    "Ramelteon switches on MT1 and MT2 and is for falling asleep.",
+    "Z drugs act at the GABA-A benzodiazepine site.",
+    "Orexin antagonists block OX1 and OX2.",
+    ""
+   ]
+  },
+  {
+   "id": "hy-c-compare-4",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "In the Beers Criteria 2023, which pair of insomnia drug groups is marked 'avoid'?",
+   "options": [
+    "Z drugs and benzodiazepines",
+    "Z drugs and orexin antagonists",
+    "Ramelteon and benzodiazepines",
+    "Low-dose doxepin and Z drugs"
+   ],
+   "answer": 0,
+   "why": "Both Z drugs and benzodiazepine hypnotics are marked avoid.",
+   "whyNot": [
+    "",
+    "Orexin antagonists are not listed, which is not a sign of safety.",
+    "Ramelteon is not listed, which is not a sign of safety.",
+    "Doxepin up to 6 mg is described as having safety like placebo."
+   ]
+  },
+  {
+   "id": "hy-c-cases-2",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A student given suvorexant has slept in lectures for years, and her knees give way when she laughs. What does this suggest?",
+   "options": [
+    "A dose effect; halve the drug",
+    "Rebound insomnia; taper the drug",
+    "Depression; add a sedating drug",
+    "Narcolepsy type 1; stop the drug"
+   ],
+   "answer": 3,
+   "why": "Long-standing daytime sleep and weakness on laughing point to narcolepsy type 1, where orexin antagonists are contraindicated. She needs a sleep specialist.",
+   "whyNot": [
+    "The drug can cause cataplexy-like weakness, but the long history points to the illness.",
+    "Rebound is the old complaint worsening after stopping, which does not fit.",
+    "Daytime sleep attacks with weakness on laughing point to narcolepsy instead.",
+    ""
+   ]
+  }
+ ]
+}
