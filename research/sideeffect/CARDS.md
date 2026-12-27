@@ -1,0 +1,10 @@
+Read `/home/claude/pd-dev/tools/cards/BRIEF.md` and follow it exactly.
+Lesson id `sideeffect`, card id prefix `se` (ids like `se-c-dystonia-1`). Section texts: `/tmp/secs-sideeffect/<sec>.txt`.
+Differences from the brief for this chapter:
+- Run the checker in the private app copy, not in /home/claude/psychdrugs: `cd /tmp/se/app && node /home/claude/pd-dev/tools/cards/build_cards.js --check <your file>` until it prints CHECK PASSED.
+- Use only your own file (path in your task) and scratch files whose names start with your letter in /tmp/cards-se/. No git, no web.
+- A card may state a labelled starting dose or a taper step that the section gives, but NO treatment doses for emergencies or overdose.
+- Safety: never write a card whose answer could be read as "this is safe" or as "wait and see" in an emergency (laryngeal dystonia, NMS, serotonin syndrome, anticholinergic delirium, fever and rigidity after a stopped dopaminergic drug, clozapine ileus). A physostigmine card keeps its conditions (toxicology advice, ECG, monitor, atropine at the bedside, not after a tricyclic overdose or with a wide QRS). Where rules or guidelines differ say whose it is, as the section does.
+- Prefer cards on: which problem a drug answers and which it does not (anticholinergics and tardive dyskinesia), onset times of the movement side effects, what separates NMS, serotonin syndrome and anticholinergic toxicity at the bedside, a threshold or timing (VMAT2 dose ceilings with CYP2D6 inhibitors, MAO-B gaps, eGFR cut-offs for metformin, review time for anticholinergics, EMA hydroxyzine limits as the section states them), first step in an emergency picture, which guideline says what, a named exception. Do not make cards from the automatic tables alone (drug fold-outs, monitoring tables) when the written text has better material. No cards for the sections families, grid, mustknow, mnemonics; at most one each for boxed, receptors, compare, cases, special, interactions.
+Report back as the brief says.
+
