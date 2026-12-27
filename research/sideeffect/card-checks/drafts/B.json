@@ -1,0 +1,603 @@
+{
+ "cls": "sideeffect",
+ "cards": [
+  {
+   "id": "se-c-amantadine-1",
+   "sec": "amantadine",
+   "kind": "recall",
+   "q": "In which patients does amantadine's small anticholinergic load give it a place for drug-induced stiffness? Give examples.",
+   "a": "Someone who **cannot afford more anticholinergic load**: an older adult, a person with poor memory, or a patient on **clozapine**."
+  },
+  {
+   "id": "se-c-amantadine-2",
+   "sec": "amantadine",
+   "kind": "recall",
+   "q": "What can follow if amantadine is stopped abruptly?",
+   "a": "A picture like **neuroleptic malignant syndrome**, so it is not stopped suddenly."
+  },
+  {
+   "id": "se-c-amantadine-3",
+   "sec": "amantadine",
+   "kind": "choice",
+   "stem": "Before starting amantadine, which organ function matters most for the dose?",
+   "options": [
+    "Liver function",
+    "Lung function",
+    "Kidney function",
+    "Thyroid function"
+   ],
+   "answer": 2,
+   "why": "Amantadine leaves through the kidney, its half-life is far longer in renal failure, and the dose goes by creatinine clearance.",
+   "whyNot": [
+    "Liver function is checked before a VMAT2 inhibitor, where disease lowers the ceiling or contraindicates it.",
+    "Lung disease such as asthma is the concern with propranolol, not with amantadine.",
+    "",
+    "The thyroid is checked when a patient has a fine drug tremor."
+   ]
+  },
+  {
+   "id": "se-c-amantadine-4",
+   "sec": "amantadine",
+   "kind": "choice",
+   "stem": "Below what creatinine clearance are the extended-release forms of amantadine contraindicated?",
+   "options": [
+    "15",
+    "30",
+    "45",
+    "60"
+   ],
+   "answer": 0,
+   "why": "The extended-release forms are contraindicated below a creatinine clearance of 15.",
+   "whyNot": [
+    "",
+    "The stated contraindication for the extended-release forms sits lower than 30.",
+    "The stated contraindication for the extended-release forms sits much lower than 45.",
+    "The stated contraindication for the extended-release forms sits much lower than 60."
+   ]
+  },
+  {
+   "id": "se-c-amantadine-5",
+   "sec": "amantadine",
+   "kind": "choice",
+   "stem": "What does the guide say about amantadine for tardive dyskinesia?",
+   "options": [
+    "It is a first-line choice",
+    "The evidence for it is thin",
+    "It has Level A evidence",
+    "It is labelled for this use"
+   ],
+   "answer": 1,
+   "why": "The American Academy of Neurology placed it at Level C in 2013, and a 2019 review keeps it for when better options cannot be used or fail.",
+   "whyNot": [
+    "First-line status in the 2019 review goes to valbenazine and deutetrabenazine.",
+    "",
+    "Level A belongs to valbenazine and deutetrabenazine after the 2018 update.",
+    "Labels for tardive dyskinesia belong to valbenazine and deutetrabenazine."
+   ]
+  },
+  {
+   "id": "se-c-akathisia-1",
+   "sec": "akathisia",
+   "kind": "recall",
+   "q": "What one question do you ask a restless patient to look for akathisia, and what are its two halves?",
+   "a": "**Do you feel you have to move?** Inside, a hateful unease; outside, pacing, rocking or crossing the legs. The inside half may be all there is."
+  },
+  {
+   "id": "se-c-akathisia-2",
+   "sec": "akathisia",
+   "kind": "choice",
+   "stem": "A patient becomes more agitated after the antipsychotic dose is raised. What should you think of first?",
+   "options": [
+    "Psychosis that needs a higher dose",
+    "Tardive dyskinesia of early onset",
+    "Rabbit syndrome from the new dose",
+    "Akathisia from the higher dose"
+   ],
+   "answer": 3,
+   "why": "Akathisia looks like agitation, so the classic trap is to answer it with more antipsychotic, which brings more akathisia.",
+   "whyNot": [
+    "Treating the restlessness as agitation gives more antipsychotic and so more akathisia.",
+    "Tardive dyskinesia follows months to years of dopamine blockade and shows as movements.",
+    "Rabbit syndrome is a fast up-and-down movement of the lips and jaw.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-akathisia-3",
+   "sec": "akathisia",
+   "kind": "choice",
+   "stem": "You find akathisia on the ward. Which risk should you ask about every time?",
+   "options": [
+    "Suicidal thoughts",
+    "Gambling urges",
+    "Binge drinking",
+    "Sleep attacks"
+   ],
+   "answer": 0,
+   "why": "Akathisia is associated with suicidal thoughts, and the distress is real and treatable.",
+   "whyNot": [
+    "",
+    "Urges to gamble are a caution with amantadine and with D2 partial agonists.",
+    "Alcohol withdrawal is something to check for in a patient with a fine tremor.",
+    "Falling asleep during activities is a serious effect listed for amantadine."
+   ]
+  },
+  {
+   "id": "se-c-akathisia-4",
+   "sec": "akathisia",
+   "kind": "choice",
+   "stem": "Which of these groups of non-antipsychotic drugs can also cause akathisia?",
+   "options": [
+    "Beta-blockers and low-dose mirtazapine",
+    "Benzodiazepines and high-dose vitamin B6",
+    "SSRIs and dopamine-blocking antiemetics",
+    "Mianserin and low-dose trazodone"
+   ],
+   "answer": 2,
+   "why": "SSRIs can cause it, as can the dopamine-blocking antiemetics; tetrabenazine can as well.",
+   "whyNot": [
+    "These are used to treat akathisia.",
+    "These are listed among the add-ons tried for akathisia.",
+    "",
+    "Both were better than placebo for akathisia in the network analysis."
+   ]
+  },
+  {
+   "id": "se-c-akathisia-5",
+   "sec": "akathisia",
+   "kind": "recall",
+   "q": "How do acute, chronic and tardive akathisia differ?",
+   "a": "**Acute:** within days or weeks of a new drug or higher dose, often intense. **Chronic:** more than about 6 months, usually milder. **Tardive:** appears late or stays after the drug is stopped."
+  },
+  {
+   "id": "se-c-akathisia-drugs-1",
+   "sec": "akathisia-drugs",
+   "kind": "recall",
+   "q": "What comes before any add-on drug when treating antipsychotic akathisia?",
+   "a": "Deal with the cause: **lower the dose, slow the titration or switch** to a lower-risk drug such as quetiapine."
+  },
+  {
+   "id": "se-c-akathisia-drugs-2",
+   "sec": "akathisia-drugs",
+   "kind": "choice",
+   "stem": "A patient with akathisia has a fast pulse and tremor and no asthma. Which add-on does the guide suggest?",
+   "options": [
+    "Mirtazapine",
+    "Propranolol",
+    "Biperiden",
+    "Cyproheptadine"
+   ],
+   "answer": 1,
+   "why": "Picking by the patient: fast pulse and tremor without asthma points to propranolol, watching for low blood pressure and heart block.",
+   "whyNot": [
+    "Mirtazapine at night suits the patient with poor sleep and poor appetite.",
+    "",
+    "An anticholinergic is mostly worth a thought when parkinsonism is there too.",
+    "It showed no clear difference from placebo and is not currently recommended."
+   ]
+  },
+  {
+   "id": "se-c-akathisia-drugs-3",
+   "sec": "akathisia-drugs",
+   "kind": "choice",
+   "stem": "Trials of high-dose vitamin B6 for akathisia ran for days. Which harm is reported with long-term high intake?",
+   "options": [
+    "Liver failure",
+    "Kidney stones",
+    "Bone marrow loss",
+    "Peripheral neuropathy"
+   ],
+   "answer": 3,
+   "why": "The 600 to 1200 mg a day used in trials is far above ordinary intake, and peripheral neuropathy is reported with long-term high intake, so ask about numbness.",
+   "whyNot": [
+    "The reported long-term harm of high intake concerns the nerves.",
+    "The reported long-term harm of high intake concerns the nerves.",
+    "The reported long-term harm of high intake concerns the nerves.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-akathisia-drugs-4",
+   "sec": "akathisia-drugs",
+   "kind": "choice",
+   "stem": "According to the guide, what does the APA say about anticholinergics for akathisia?",
+   "options": [
+    "They tend not to help",
+    "They are the first choice",
+    "They are suggested at 2C",
+    "They beat the other drugs"
+   ],
+   "answer": 0,
+   "why": "APA says anticholinergics tend not to help, although biperiden beat placebo in 2024.",
+   "whyNot": [
+    "",
+    "The APA suggestions named for akathisia are a beta-blocker or a benzodiazepine.",
+    "A 2C suggestion is what the APA gives a beta-blocker and a benzodiazepine.",
+    "In the 2024 analysis no drug clearly beat another."
+   ]
+  },
+  {
+   "id": "se-c-akathisia-drugs-5",
+   "sec": "akathisia-drugs",
+   "kind": "choice",
+   "stem": "What limit does the 2024 network meta-analysis of akathisia drugs have?",
+   "options": [
+    "No drug did better than placebo",
+    "It found no trial it could include",
+    "No drug clearly beat another",
+    "It pooled beta-blocker trials"
+   ],
+   "answer": 2,
+   "why": "It pooled 15 trials and 492 people; five trials had a high risk of bias and the propranolol result was fragile.",
+   "whyNot": [
+    "Several drugs ranked above placebo, among them propranolol and mirtazapine.",
+    "That was the 2006 Cochrane review of anticholinergics.",
+    "",
+    "The three beta-blocker trials were the Cochrane review of 2004."
+   ]
+  },
+  {
+   "id": "se-c-td-1",
+   "sec": "td",
+   "kind": "choice",
+   "stem": "Which tardive syndrome is a sustained twisting, often of the neck, and is less likely to remit?",
+   "options": [
+    "Tardive akathisia",
+    "Tardive dystonia",
+    "Rabbit syndrome",
+    "Restless legs"
+   ],
+   "answer": 1,
+   "why": "Tardive dystonia shows as sustained twisting and is less likely to remit than the classic form.",
+   "whyNot": [
+    "Tardive akathisia is restlessness that arrives or stays late.",
+    "",
+    "Rabbit syndrome is a fast up-and-down movement of the lips and jaw.",
+    "Restless legs is an urge to move, worst in the evening and at rest."
+   ]
+  },
+  {
+   "id": "se-c-td-2",
+   "sec": "td",
+   "kind": "recall",
+   "q": "What is withdrawal-emergent dyskinesia, and what course does it usually take?",
+   "a": "Movements that begin when the dopamine blocker is **cut or stopped**, usually fading within **4 to 8 weeks** (one review says under a month); more common in children."
+  },
+  {
+   "id": "se-c-td-3",
+   "sec": "td",
+   "kind": "choice",
+   "stem": "Which pair of features raises the risk of tardive dyskinesia?",
+   "options": [
+    "Younger age and male sex",
+    "Short course and low dose",
+    "First episode and no smoking",
+    "Older age and female sex"
+   ],
+   "answer": 3,
+   "why": "Older age and female sex are both listed, along with mood disorder, brain damage, diabetes, a high total dose and early parkinsonism or akathisia.",
+   "whyNot": [
+    "Risk is higher with older age, 2 to 5 times the incidence, and with female sex.",
+    "A high total dose and stop-start treatment raise the risk.",
+    "Smoking and substance misuse are among the risk factors.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-td-4",
+   "sec": "td",
+   "kind": "choice",
+   "stem": "For how long does the US label say to avoid taking metoclopramide, given its risk of tardive dyskinesia?",
+   "options": [
+    "More than 12 weeks",
+    "More than 2 weeks",
+    "More than 6 months",
+    "More than 12 months"
+   ],
+   "answer": 0,
+   "why": "Metoclopramide has a boxed warning for tardive dyskinesia; the label says avoid more than 12 weeks, and it is contraindicated in anyone who has had the condition.",
+   "whyNot": [
+    "",
+    "The label limit is longer than 2 weeks.",
+    "The label limit is much shorter than 6 months.",
+    "The label limit is counted in weeks, and is far shorter than a year."
+   ]
+  },
+  {
+   "id": "se-c-td-5",
+   "sec": "td",
+   "kind": "recall",
+   "q": "Why does a patient on a dopamine blocker for depression still need checking for tardive dyskinesia?",
+   "a": "The risk **goes with the drug, not the diagnosis**."
+  },
+  {
+   "id": "se-c-td-first-1",
+   "sec": "td-first",
+   "kind": "recall",
+   "q": "Why should the antipsychotic not simply be stopped when tardive dyskinesia appears?",
+   "a": "**Psychosis may return**, and the movements may **get worse for a while** before they get better. Decide with the patient, slowly."
+  },
+  {
+   "id": "se-c-td-first-2",
+   "sec": "td-first",
+   "kind": "choice",
+   "stem": "A patient with tardive dyskinesia is also taking an anticholinergic. What does the guide advise about it?",
+   "options": [
+    "Raise it to quiet the movements",
+    "Stop it the same day and review",
+    "Reduce it gradually and watch",
+    "Keep it as the main treatment"
+   ],
+   "answer": 2,
+   "why": "It does not help and may worsen the movements, so it is reduced gradually while watching for parkinsonism.",
+   "whyNot": [
+    "An anticholinergic does not help tardive dyskinesia and may worsen the movements.",
+    "It is reduced gradually, watching for parkinsonism coming back.",
+    "",
+    "Neither the APA nor the 2019 review offers an anticholinergic as treatment."
+   ]
+  },
+  {
+   "id": "se-c-td-first-3",
+   "sec": "td-first",
+   "kind": "choice",
+   "stem": "Which treatment does the guide name when tardive dyskinesia is moderate, severe or disabling?",
+   "options": [
+    "An anticholinergic",
+    "A VMAT2 inhibitor",
+    "High-dose vitamin E",
+    "Deep brain stimulation"
+   ],
+   "answer": 1,
+   "why": "A VMAT2 inhibitor is used for moderate, severe or disabling cases, or when a milder form troubles the person.",
+   "whyNot": [
+    "An anticholinergic may worsen tardive dyskinesia.",
+    "",
+    "Cochrane found no evidence that vitamin E improves the movements.",
+    "Its evidence is rated insufficient by AAN and limited by the 2019 review."
+   ]
+  },
+  {
+   "id": "se-c-td-first-4",
+   "sec": "td-first",
+   "kind": "choice",
+   "stem": "Which two antipsychotics are the usual names when a switch is considered for tardive dyskinesia?",
+   "options": [
+    "Clozapine or quetiapine",
+    "Haloperidol or pimozide",
+    "Risperidone or aripiprazole",
+    "Cariprazine or lurasidone"
+   ],
+   "answer": 0,
+   "why": "Clozapine or quetiapine are the usual names, though the evidence for switching is modest.",
+   "whyNot": [
+    "",
+    "The usual switch names are two other drugs, clozapine and quetiapine.",
+    "The usual switch names are two other drugs, clozapine and quetiapine.",
+    "The usual switch names are two other drugs, clozapine and quetiapine."
+   ]
+  },
+  {
+   "id": "se-c-td-first-5",
+   "sec": "td-first",
+   "kind": "choice",
+   "stem": "What did the Cochrane review of 2018 conclude about vitamin E for tardive dyskinesia?",
+   "options": [
+    "It improves movements clearly",
+    "It has Level A support from AAN",
+    "It equals the VMAT2 inhibitors",
+    "No proof it improves movements"
+   ],
+   "answer": 3,
+   "why": "Across 13 trials there was no evidence of improvement, though vitamin E may slow worsening.",
+   "whyNot": [
+    "The review found no evidence that it improves the movements.",
+    "AAN rated vitamin E Level U, for insufficient data.",
+    "The strongest ratings belong to valbenazine and deutetrabenazine.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-vmat2-1",
+   "sec": "vmat2",
+   "kind": "recall",
+   "q": "How does a VMAT2 inhibitor reduce tardive movements while leaving the antipsychotic able to work?",
+   "a": "It slows the pump that **loads dopamine into vesicles**, so each signal carries less. The **D2 receptor stays free** for the antipsychotic."
+  },
+  {
+   "id": "se-c-vmat2-2",
+   "sec": "vmat2",
+   "kind": "choice",
+   "stem": "Which VMAT2 inhibitor is labelled for Huntington chorea only?",
+   "options": [
+    "Valbenazine",
+    "Deutetrabenazine",
+    "Tetrabenazine",
+    "Both newer drugs"
+   ],
+   "answer": 2,
+   "why": "Tetrabenazine is labelled only for Huntington chorea, so its use in tardive dyskinesia is off-label.",
+   "whyNot": [
+    "Valbenazine is labelled for tardive dyskinesia and Huntington chorea.",
+    "Deutetrabenazine is labelled for tardive dyskinesia and Huntington chorea.",
+    "",
+    "Both newer drugs carry the tardive dyskinesia label as well."
+   ]
+  },
+  {
+   "id": "se-c-vmat2-3",
+   "sec": "vmat2",
+   "kind": "choice",
+   "stem": "A poor metaboliser of CYP2D6 is taking valbenazine. What is the daily ceiling?",
+   "options": [
+    "80 mg",
+    "36 mg",
+    "50 mg",
+    "40 mg"
+   ],
+   "answer": 3,
+   "why": "With a strong CYP2D6 inhibitor or in a poor metaboliser, valbenazine is held at 40 mg a day.",
+   "whyNot": [
+    "80 mg is the usual maximum without the adjustments.",
+    "36 mg is the deutetrabenazine ceiling in poor metabolisers.",
+    "50 mg is the tetrabenazine ceiling in poor metabolisers.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-vmat2-4",
+   "sec": "vmat2",
+   "kind": "choice",
+   "stem": "In which of these is deutetrabenazine contraindicated?",
+   "options": [
+    "Kidney stones",
+    "Liver disease",
+    "Tardive dyskinesia",
+    "Huntington chorea"
+   ],
+   "answer": 1,
+   "why": "Deutetrabenazine and tetrabenazine are contraindicated in liver disease; valbenazine is capped at 40 mg if it is moderate or severe.",
+   "whyNot": [
+    "The stated contraindications concern the liver and, in Huntington disease, mood.",
+    "",
+    "Tardive dyskinesia in adults is one of its labelled uses.",
+    "Huntington chorea is a labelled use, barred only with suicidality or untreated depression."
+   ]
+  },
+  {
+   "id": "se-c-vmat2-5",
+   "sec": "vmat2",
+   "kind": "recall",
+   "q": "What does APA 2020 recommend for moderate to severe or disabling tardive dyskinesia, and which drugs does it prefer?",
+   "a": "A **VMAT2 inhibitor** (1B), preferring **valbenazine or deutetrabenazine** to tetrabenazine."
+  },
+  {
+   "id": "se-c-vmat2-safety-1",
+   "sec": "vmat2-safety",
+   "kind": "choice",
+   "stem": "How long must you leave between stopping an MAOI and starting a VMAT2 inhibitor?",
+   "options": [
+    "At least 14 days",
+    "At least 5 days",
+    "At least 20 days",
+    "At least 8 weeks"
+   ],
+   "answer": 0,
+   "why": "A VMAT2 inhibitor is never given with an MAOI, or within 14 days of one.",
+   "whyNot": [
+    "",
+    "5 days is the gap after the last valbenazine dose before breastfeeding.",
+    "20 days is the wait after reserpine.",
+    "8 weeks is the upper end of the usual fading time of withdrawal dyskinesia."
+   ]
+  },
+  {
+   "id": "se-c-vmat2-safety-2",
+   "sec": "vmat2-safety",
+   "kind": "choice",
+   "stem": "A patient on valbenazine develops swelling of the lips and larynx. What is the right response?",
+   "options": [
+    "Halve the dose and review next week",
+    "Continue if it began after dose one",
+    "Stop it and treat as an emergency",
+    "Switch at the next routine clinic"
+   ],
+   "answer": 2,
+   "why": "Angioedema of the larynx can be fatal: stop the drug, treat as an emergency, call for senior help and follow the hospital protocol.",
+   "whyNot": [
+    "Laryngeal swelling can be fatal, so a lower dose and later review is unsafe.",
+    "Angioedema can follow the first or a later dose and needs the drug stopped.",
+    "",
+    "Swelling of the larynx cannot wait for a routine visit."
+   ]
+  },
+  {
+   "id": "se-c-vmat2-safety-3",
+   "sec": "vmat2-safety",
+   "kind": "recall",
+   "q": "Name three strong CYP2D6 inhibitors common in psychiatry that raise VMAT2 inhibitor levels.",
+   "a": "**Paroxetine, fluoxetine and bupropion**. Check for them every time."
+  },
+  {
+   "id": "se-c-vmat2-safety-4",
+   "sec": "vmat2-safety",
+   "kind": "choice",
+   "stem": "Which partner drug is not recommended with valbenazine because it lowers the levels?",
+   "options": [
+    "Paroxetine",
+    "Carbamazepine",
+    "Fluoxetine",
+    "Bupropion"
+   ],
+   "answer": 1,
+   "why": "Strong CYP3A4 inducers such as carbamazepine are not recommended with valbenazine because levels fall.",
+   "whyNot": [
+    "Paroxetine is a strong CYP2D6 inhibitor, so it raises levels.",
+    "",
+    "Fluoxetine is a strong CYP2D6 inhibitor, so it raises levels.",
+    "Bupropion is a strong CYP2D6 inhibitor, so it raises levels."
+   ]
+  },
+  {
+   "id": "se-c-vmat2-safety-5",
+   "sec": "vmat2-safety",
+   "kind": "recall",
+   "q": "Why should mood still be asked about when a VMAT2 inhibitor is used for tardive dyskinesia, although the short trials found no excess of suicidal thoughts?",
+   "a": "The trials were **short** and **left out people at high risk** of suicide. Ask before starting and at each visit."
+  },
+  {
+   "id": "se-c-tremor-other-1",
+   "sec": "tremor-other",
+   "kind": "choice",
+   "stem": "A patient on lithium has a coarse tremor, vomiting and slurred speech. The last level was near the usual range. What now?",
+   "options": [
+    "Carry on, as that level was reassuring",
+    "Add propranolol and review in a week",
+    "Split the dose and recheck next month",
+    "Stop lithium and send an urgent level"
+   ],
+   "answer": 3,
+   "why": "This means toxicity until proved otherwise: stop lithium, send an urgent level, check kidney function and sodium, call for senior help and follow the protocol or poison centre.",
+   "whyNot": [
+    "A level near the usual range does not rule toxicity out, so go by the patient.",
+    "Propranolol is for a fine drug tremor, not for signs of lithium toxicity.",
+    "Splitting the dose smooths the peaks behind a fine tremor.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-tremor-other-2",
+   "sec": "tremor-other",
+   "kind": "choice",
+   "stem": "A fine drug tremor persists and the patient has no asthma or slow pulse. What is the usual first add-on?",
+   "options": [
+    "Propranolol",
+    "Primidone",
+    "Vitamin B6",
+    "Amantadine"
+   ],
+   "answer": 0,
+   "why": "Propranolol is the usual first choice for a fine drug tremor when there is no asthma or slow pulse.",
+   "whyNot": [
+    "",
+    "Primidone is named as a second-line add-on.",
+    "Vitamin B6 is named as a second-line add-on.",
+    "Amantadine is discussed for drug-induced stiffness rather than as the tremor add-on."
+   ]
+  },
+  {
+   "id": "se-c-tremor-other-3",
+   "sec": "tremor-other",
+   "kind": "recall",
+   "q": "How does rabbit syndrome differ from tardive dyskinesia in what it involves and how it responds to an anticholinergic?",
+   "a": "Rabbit syndrome is a **fast, up-and-down lip and jaw movement that spares the tongue**, and usually **improves** with an anticholinergic (case reports, not trials)."
+  },
+  {
+   "id": "se-c-tremor-other-4",
+   "sec": "tremor-other",
+   "kind": "recall",
+   "q": "A patient has a fine drug tremor. What do you check?",
+   "a": "**Lithium level, thyroid, caffeine**, and **alcohol or benzodiazepine withdrawal**."
+  }
+ ]
+}
