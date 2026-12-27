@@ -1,0 +1,10 @@
+# Outside facts (URLs returned by my own WebSearch and opened with WebFetch; answers are a small model's reading of the page)
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7851276 (first 100,000 of 205,481 characters): orofacial, limb, trunk, diaphragm movements; lip smacking, puckering; patients may be unaware; remission 1 to 62%; 49-patient study (36 stopped) 2% complete resolution; retrospective 108 patients withdrawn: remitted by withdrawal alone 2%, another 11% after treatment (mean 3.7 years off); 87% irreversible; tardive dystonia remission about 10%; onset after dose lowering or stopping; cases after few or 1 exposure; older age 2 to 5x, diabetes 2x; D2 hypersensitivity alone insufficient; edentulous malocclusion and Huntington in differential table.
+- https://www.ncbi.nlm.nih.gov/books/NBK448207/ and https://www.ncbi.nlm.nih.gov/sites/books/NBK448207/ (StatPearls TD): lip smacking, tongue protrusion, piano-playing fingers, rocking; irregular breathing, grunting; swallowing and speech; worse with fatigue or stress, may improve in sleep; Huntington, Wilson differentials; involuntary, repetitive, purposeless; months to years.
+- https://msdmanuals.com/professional/multimedia/table/abnormal-involuntary-movement-scale : AIMS procedure (walk, gum, dentures, chair, hands, tongue, thumb tapping).
+- https://depts.washington.edu/dbpeds/Screening%20Tools/AIMS.pdf : item examples (frowning, blinking, grimacing, puckering, foot tapping, rocking); dental status items.
+- https://ajp.psychiatryonline.org/doi/10.1176/ajp.155.11.1521 (abstract): 261 antipsychotic-naive, 55 or older, conventional drugs: 25%, 34%, 53% after 1, 2, 3 years of cumulative treatment.
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC8412148 : 108-patient study, 13% resolution, 2% without added agents.
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC6007670 (Crouse 2018): dysphagia complications include choking, asphyxia, aspiration pneumonia, weight loss (antipsychotic dysphagia, not TD specifically).
+# Opened, not used
+- PMC5472076, PMC10335907 (10-year Taiwan cohort, 74% "remission" by a visual analogue score of 3 or less: not used, different definition), PMC10901179.

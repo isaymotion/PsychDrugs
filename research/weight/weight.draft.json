@@ -1,0 +1,668 @@
+{
+ "title": "Weight and metabolic effects",
+ "lead": "Several psychiatric drugs raise **weight, glucose and lipids**, often early. Measure before starting, act early, and remember that **ketoacidosis** can occur without weight gain.",
+ "numbers": [
+  {
+   "label": "When weight rises",
+   "text": "A review: in people never treated before, the most gain comes in the first few months. It then slows but may go on for 1 to 4 years.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Review: antipsychotic-induced weight gain (PMC8546772)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8546772"
+    }
+   ]
+  },
+  {
+   "label": "Early warning",
+   "text": "Same review: a gain of more than 5% in the first month is the best predictor of long-term gain. Smaller early gains still need action.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Review: antipsychotic-induced weight gain (PMC8546772)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8546772"
+    }
+   ]
+  },
+  {
+   "label": "Olanzapine trials",
+   "text": "US label, adults: 22% on olanzapine against 3% on placebo gained 7% or more (median 6 weeks). With 48 weeks or longer, 64% did.",
+   "drugs": [
+    "olanzapine"
+   ],
+   "sources": [
+    {
+     "label": "Zyprexa, Zyprexa Zydis and Zyprexa IntraMuscular prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/20592s079lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Time to act",
+   "text": "INTEGRATE 2025: act at 5% or more in 3 months. The 2025 metformin guideline: more than 3% in the first year.",
+   "drugs": [
+    "metformin"
+   ],
+   "sources": [
+    {
+     "label": "INTEGRATE 2025: international guidelines for the algorithmic treatment of schizophrenia",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40179920/"
+    },
+    {
+     "label": "Carolan and others: metformin to prevent antipsychotic weight gain, guideline (Schizophrenia Bulletin)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12414565"
+    }
+   ]
+  },
+  {
+   "label": "Metabolic syndrome",
+   "text": "Any 3 of 5 (joint statement 2009): large waist (cut-off varies by population); triglycerides 150 mg/dL or more; HDL below 40 (men) or 50 (women) mg/dL; blood pressure 130 systolic or 85 diastolic or more; fasting glucose 100 mg/dL or more. Drug treatment for these counts.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Metabolic syndrome criteria table, after the 2009 joint interim statement (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2965027/table/T1"
+    }
+   ]
+  },
+  {
+   "label": "Asian cut-offs",
+   "text": "WHO Western Pacific (2000): BMI 23.0 to 24.9 overweight, 25 or more obese; central obesity is a waist of 90 cm or more (men), 80 cm or more (women). A 2004 WHO consultation added action points at 23.0 and 27.5.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Study using the WHO Asia-Pacific BMI and waist cut-offs (PMC8666483)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8666483"
+    },
+    {
+     "label": "WHO expert consultation 2004: BMI for Asian populations (abstract record)",
+     "url": "https://research.monash.edu/en/publications/appropriate-body-mass-index-for-asian-populations-and-its-implica/"
+    }
+   ]
+  },
+  {
+   "label": "Without weight gain",
+   "text": "Weight gain may be absent in up to 25% of new diabetes on antipsychotics (a review, from case reports). A steady weight does not rule it out.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Review: antipsychotic-induced weight gain (PMC8546772)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8546772"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "label": "Weight gain in classes without a level",
+   "ids": [
+    "cyproheptadine",
+    "alprazolam",
+    "agomelatine",
+    "memantine",
+    "memantine-donepezil"
+   ],
+   "note": "Their entries list weight gain or more appetite. Often a small effect; how often differs."
+  },
+  {
+   "label": "Glucose or lipids can rise even where weight gain is low",
+   "ids": [
+    "amisulpride",
+    "aripiprazole",
+    "blonanserin",
+    "cariprazine",
+    "lumateperone",
+    "lurasidone",
+    "perospirone",
+    "ziprasidone"
+   ],
+   "note": "Check them too: the US olanzapine label gives the glucose warning for second-generation antipsychotics as a class. Entries differ in wording; ziprasidone lists the tests."
+  },
+  {
+   "label": "Lower weight or appetite instead",
+   "ids": [
+    "methylphenidate",
+    "dexmethylphenidate",
+    "serdexmethylphenidate",
+    "amphetamine",
+    "dextroamphetamine",
+    "lisdexamfetamine",
+    "methamphetamine",
+    "atomoxetine",
+    "viloxazine",
+    "centanafadine",
+    "solriamfetol",
+    "bupropion",
+    "topiramate",
+    "zonisamide",
+    "cannabidiol",
+    "donepezil",
+    "rivastigmine",
+    "galantamine",
+    "sodium-oxybate",
+    "sertraline",
+    "paroxetine",
+    "fluvoxamine",
+    "venlafaxine",
+    "desvenlafaxine",
+    "duloxetine",
+    "reboxetine"
+   ],
+   "note": "A side effect to watch (children's growth, eating disorders, frail older people). Never a reason on this page to choose one. With SSRIs, appetite can drop early yet weight can rise later."
+  },
+  {
+   "label": "Used against drug-related weight gain",
+   "ids": [
+    "metformin",
+    "semaglutide",
+    "topiramate",
+    "olanzapine-samidorphan",
+    "phentermine-topiramate",
+    "orlistat",
+    "zonisamide"
+   ],
+   "note": "Mostly off-label. Weak or limited evidence for orlistat, zonisamide and phentermine-topiramate. Olanzapine-samidorphan replaces olanzapine; never with opioids."
+  }
+ ],
+ "contrast": {
+  "caption": "What to check and when (antipsychotics, INTEGRATE 2025)",
+  "head": [
+   "Check",
+   "Before starting",
+   "Early",
+   "Later"
+  ],
+  "rows": [
+   [
+    "Weight and BMI",
+    "Yes",
+    "Weekly to 6 wk; 3 mo",
+    "Yearly"
+   ],
+   [
+    "Waist",
+    "Yes",
+    "Weekly to 6 wk; 3 mo",
+    "Yearly"
+   ],
+   [
+    "Blood pressure",
+    "Yes",
+    "Weekly to 6 wk; 3 mo",
+    "Yearly"
+   ],
+   [
+    "Glucose or HbA1c",
+    "Yes",
+    "4 wk; 3 mo",
+    "Yearly"
+   ],
+   [
+    "Lipids",
+    "Yes",
+    "3 mo",
+    "Yearly"
+   ]
+  ]
+ },
+ "secTitles": {
+  "todo": "What to do first"
+ },
+ "sections": {
+  "recognise": [
+   "**Weigh, do not guess.** Track weight, BMI and waist from before the first dose.",
+   "Gain is often fastest in the **first weeks and months**. Ask about appetite and clothes getting tight.",
+   "**High glucose:** thirst, passing much urine, tiredness, weakness, hunger, blurred vision, infections. It can also be silent.",
+   "**Raised lipids** and high blood pressure usually cause no symptoms. Only tests find them.",
+   "Glucose can rise, even to **ketoacidosis**, without much weight gain.",
+   "**Metabolic syndrome** is a cluster: large waist, high triglycerides, low HDL, high blood pressure, high fasting glucose."
+  ],
+  "why": [
+   "**Appetite up, fullness down:** blocking histamine H1 and serotonin 5-HT2C receptors is the usual explanation. It is a model.",
+   "Some antipsychotics also seem to act on **insulin and glucose** directly: olanzapine changed metabolism within days in healthy volunteers, before weight changed (review).",
+   "**Sedation** (also from H1 blockade) can mean less movement through the day.",
+   "Illness, smoking, diet, poverty and little activity add to the risk. The cause is rarely the drug alone.",
+   "**Lithium and valproate** can raise weight; this page does not rest on one mechanism for them.",
+   "Weight gain here is a **drug effect**, not a failure of the person."
+  ],
+  "risk": [
+   "**Never treated before** or first episode: these people gain the most.",
+   "**Children and adolescents**: gain and lipid rises are larger than in adults (olanzapine).",
+   "Younger age, female sex and a **low or normal starting weight** are linked with more gain (review).",
+   "Personal or family history of **diabetes**, obesity or heart disease. High blood pressure, high lipids or prediabetes.",
+   "**Asian people** may carry risk at a lower BMI. Use Asian cut-offs.",
+   "**Combinations** add up: an antipsychotic with lithium, valproate or mirtazapine.",
+   "**Valproate:** polycystic ovary disease has been reported; ask about periods (valproate)."
+  ],
+  "monitor": [
+   "**Baseline:** history, weight, BMI, waist, blood pressure, glucose or HbA1c, lipids, smoking.",
+   "INTEGRATE: weight, waist and pressure **weekly for 6 weeks**, glucose at 4 weeks, all again at 3 months, then yearly.",
+   "Sources differ. NICE: weigh weekly to 6 weeks, at 12 weeks, at 1 year, then yearly. Olanzapine entry: monthly for 3 months, then every 3 months.",
+   "**Clozapine:** glucose and lipids at baseline and regularly. **Children:** plot weight on growth charts (aripiprazole).",
+   "**Valproate** (NICE): weight at start, 6 months, then yearly. **Lithium** (NHS): every 3 to 6 months once stable. **Mirtazapine:** weigh before starting.",
+   "Ask at visits about **thirst and passing urine**. Check sooner if weight is rising."
+  ],
+  "todo": [
+   "**Act early**, do not wait for obesity. Check glucose, lipids and blood pressure.",
+   "Offer help with **food, activity, sleep, sugary drinks and smoking** (dietitian, exercise and stop-smoking support).",
+   "**Review the drug list** for a second weight-raising drug.",
+   "**Weigh a switch** to a lower-level drug against relapse. Stopping **clozapine** is a senior decision.",
+   "**Metformin** (off-label): check kidney function first; watch stomach upset and vitamin B12; boxed lactic acidosis warning. Evidence is low certainty.",
+   "**GLP-1 drugs** (semaglutide, liraglutide): not with medullary thyroid cancer or MEN 2; treat constipation first on clozapine. Trials are few.",
+   "Treat blood pressure, lipids and diabetes **as in anyone else** and refer. Never stop the antipsychotic suddenly because of weight."
+  ],
+  "emergency": [
+   "**Ketoacidosis or hyperosmolar state:** great thirst, much urine, vomiting, belly pain, deep fast breathing, fruity breath, drowsiness or confusion.",
+   "**Check capillary glucose and ketones at once.** It can be the first sign of diabetes and can come early, without weight gain.",
+   "**Confused on clozapine or olanzapine? Always check glucose.** High glucose or ketones: get medical care now; a senior reviews the drug.",
+   "**Severe upper belly pain with vomiting:** think of pancreatitis (valproate boxed warning). Olanzapine can push triglycerides above 500 mg/dL. Get urgent medical review and check them.",
+   "**Ill patient on metformin** (failing kidneys, low oxygen, surgery, heavy drinking): suspect lactic acidosis. Stop metformin and send to hospital.",
+   "**Chest pain or stroke signs** are treated as in anyone else: call for emergency help now.",
+   "Suspected diabetic ketoacidosis is a medical emergency: call for senior help and follow your hospital's protocol."
+  ]
+ },
+ "sectionSources": [
+  {
+   "label": "NICE CG185: bipolar disorder, recommendations",
+   "url": "https://www.nice.org.uk/guidance/cg185/chapter/1-Guidance"
+  },
+  {
+   "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+  },
+  {
+   "label": "INTEGRATE 2025: international guidelines for the algorithmic treatment of schizophrenia",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40179920/"
+  },
+  {
+   "label": "Carolan and others: metformin to prevent antipsychotic weight gain, guideline (Schizophrenia Bulletin)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12414565"
+  },
+  {
+   "label": "NICE CG178: psychosis and schizophrenia in adults",
+   "url": "https://www.nice.org.uk/guidance/cg178/resources/psychosis-and-schizophrenia-in-adults-prevention-and-management-35109758952133"
+  },
+  {
+   "label": "Bak 2014: antipsychotics and weight gain, meta-analysis (abstract)",
+   "url": "https://cris.maastrichtuniversity.nl/en/publications/almost-all-antipsychotics-result-in-weight-gain-a-meta-analysis/"
+  },
+  {
+   "label": "NIMH 2011: CAMP trial of switching to aripiprazole",
+   "url": "https://www.nimh.nih.gov/news/science-updates/2011/switching-antipsychotics-may-reduce-metabolic-risks"
+  },
+  {
+   "label": "Network meta-analysis 2018: add-on drugs for antipsychotic weight gain",
+   "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2018.01393/full"
+  },
+  {
+   "label": "Larsen 2017: liraglutide with clozapine or olanzapine, randomised trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5710254"
+  },
+  {
+   "label": "CNS Drugs 2025: strategies for switching oral antipsychotics",
+   "url": "https://link.springer.com/article/10.1007/s40263-025-01206-3"
+  },
+  {
+   "label": "Review: antipsychotic-induced weight gain (PMC8546772)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8546772"
+  },
+  {
+   "label": "Metabolic syndrome criteria table, after the 2009 joint interim statement (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2965027/table/T1"
+  },
+  {
+   "label": "Study using the WHO Asia-Pacific BMI and waist cut-offs (PMC8666483)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8666483"
+  },
+  {
+   "label": "Review and case report: antipsychotic-associated diabetic ketoacidosis (PMC10910161)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10910161"
+  },
+  {
+   "label": "Zyprexa, Zyprexa Zydis and Zyprexa IntraMuscular prescribing information (FDA label)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/20592s079lbl.pdf"
+  },
+  {
+   "label": "Clozaril prescribing information (FDA label)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+  },
+  {
+   "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+  },
+  {
+   "label": "Remeron / RemeronSolTab FDA label, effective 6 August 2025 (version 8), via FDALabel",
+   "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98ad1917-a094-44f5-a28f-a64a8cfcd887/spl-doc"
+  },
+  {
+   "label": "Metformin tablets label, DailyMed (revised 04/2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2387a618-24d8-4813-aa83-9114edb35374"
+  },
+  {
+   "label": "Wegovy injection and tablets label, DailyMed (revised 6/2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+  },
+  {
+   "label": "Orlistat 120 mg capsule label (revised 9/2026), Drugs.com",
+   "url": "https://drugs.com/pro/orlistat-capsules.html"
+  },
+  {
+   "label": "Abilify tablets prescribing information (Otsuka)",
+   "url": "https://otsuka-us.com/media/static/Abilify-PI.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "id": "weight-q-01",
+   "pool": "any",
+   "mk": null,
+   "topic": "Weight: early warning",
+   "kind": "case",
+   "stem": "In a study case, a drug-naive young adult gains 6% of body weight in the first month on an antipsychotic. What does this suggest?",
+   "options": [
+    {
+     "t": "A passing effect that usually reverses by itself"
+    },
+    {
+     "t": "A high chance of further long-term weight gain"
+    },
+    {
+     "t": "A sign that the antipsychotic is not yet working"
+    },
+    {
+     "t": "A normal change that needs no extra blood tests"
+    }
+   ],
+   "answer": 1,
+   "why": "A gain of more than 5% in the first month is the best predictor of long-term gain.",
+   "whyNot": [
+    "Gain slows with time but may go on for 1 to 4 years.",
+    "",
+    "Weight change is not the test of response; symptoms are.",
+    "A rapid rise is a reason to check glucose and lipids now."
+   ],
+   "sources": [
+    {
+     "label": "Review: antipsychotic-induced weight gain (PMC8546772)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8546772"
+    }
+   ]
+  },
+  {
+   "id": "weight-q-02",
+   "pool": "any",
+   "mk": null,
+   "topic": "Weight: what to check",
+   "kind": "fact",
+   "stem": "On the INTEGRATE schedule, how often are weight, waist and blood pressure checked at the start of an antipsychotic?",
+   "options": [
+    {
+     "t": "Every week for the first 6 weeks"
+    },
+    {
+     "t": "Every month for the first 6 months"
+    },
+    {
+     "t": "Once at 12 weeks, then every year"
+    },
+    {
+     "t": "Every 3 months for the first year"
+    }
+   ],
+   "answer": 0,
+   "why": "INTEGRATE asks for weekly checks for 6 weeks, then tests again at 3 months and yearly.",
+   "whyNot": [
+    "",
+    "Monthly weight for 3 months, not 6, is what the olanzapine entry asks.",
+    "This leaves out the early weeks, when weight can rise fastest.",
+    "Every 3 months is the olanzapine entry's later weight schedule."
+   ],
+   "sources": [
+    {
+     "label": "INTEGRATE 2025: international guidelines for the algorithmic treatment of schizophrenia",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40179920/"
+    }
+   ]
+  },
+  {
+   "id": "weight-q-03",
+   "pool": "any",
+   "mk": null,
+   "topic": "Weight: ketoacidosis",
+   "kind": "case",
+   "stem": "In a study case, a patient on olanzapine whose weight is unchanged is drowsy, very thirsty and vomiting. What is the first check?",
+   "options": [
+    {
+     "t": "A fasting lipid profile the next morning"
+    },
+    {
+     "t": "Capillary glucose and ketones at once"
+    },
+    {
+     "t": "A repeat weight and waist measurement"
+    },
+    {
+     "t": "An HbA1c at the next clinic appointment"
+    }
+   ],
+   "answer": 1,
+   "why": "Ketoacidosis can occur without weight gain and can be the first sign of diabetes.",
+   "whyNot": [
+    "Lipids are part of routine monitoring and do not find ketoacidosis.",
+    "",
+    "A steady weight does not rule out high glucose.",
+    "HbA1c reflects past weeks and waiting delays emergency care."
+   ],
+   "sources": [
+    {
+     "label": "Review and case report: antipsychotic-associated diabetic ketoacidosis (PMC10910161)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10910161"
+    },
+    {
+     "label": "Zyprexa, Zyprexa Zydis and Zyprexa IntraMuscular prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/20592s079lbl.pdf"
+    }
+   ]
+  },
+  {
+   "id": "weight-q-04",
+   "pool": "any",
+   "mk": null,
+   "topic": "Weight: first action",
+   "kind": "case",
+   "stem": "In a study case, weight has risen 5% in the first 2 months on quetiapine and the person is well. What fits best?",
+   "options": [
+    {
+     "t": "Wait until the BMI reaches the obese range"
+    },
+    {
+     "t": "Stop quetiapine today and review in a month"
+    },
+    {
+     "t": "Act now: support, tests and a drug review"
+    },
+    {
+     "t": "Add a second antipsychotic with low weight gain"
+    }
+   ],
+   "answer": 2,
+   "why": "Early action is advised: lifestyle support, glucose and lipids, and a review of the drugs, including a switch or metformin.",
+   "whyNot": [
+    "Waiting for obesity loses the time when prevention works best.",
+    "Sudden stopping risks relapse and rebound.",
+    "",
+    "A cross-taper replaces one drug; leaving two antipsychotics on is not the aim."
+   ],
+   "sources": [
+    {
+     "label": "INTEGRATE 2025: international guidelines for the algorithmic treatment of schizophrenia",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40179920/"
+    },
+    {
+     "label": "Carolan and others: metformin to prevent antipsychotic weight gain, guideline (Schizophrenia Bulletin)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12414565"
+    }
+   ]
+  },
+  {
+   "id": "weight-q-05",
+   "pool": "any",
+   "mk": null,
+   "topic": "Weight: metformin",
+   "kind": "fact",
+   "stem": "Which statement about metformin for antipsychotic weight gain is right?",
+   "options": [
+    {
+     "t": "It is licensed for this use and needs no blood tests"
+    },
+    {
+     "t": "It is off-label here, and kidney function is checked first"
+    },
+    {
+     "t": "It replaces advice on food, activity and sleep"
+    },
+    {
+     "t": "It is kept for people who have already become obese"
+    }
+   ],
+   "answer": 1,
+   "why": "Metformin is off-label for this; low kidney function (eGFR) limits it, and the evidence is of low certainty.",
+   "whyNot": [
+    "It is licensed for type 2 diabetes, and eGFR is needed before it.",
+    "",
+    "It is added to lifestyle support, not used instead of it.",
+    "The 2025 guideline starts it together with olanzapine or clozapine."
+   ],
+   "sources": [
+    {
+     "label": "Metformin tablets label, DailyMed (revised 04/2026)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2387a618-24d8-4813-aa83-9114edb35374"
+    },
+    {
+     "label": "Carolan and others: metformin to prevent antipsychotic weight gain, guideline (Schizophrenia Bulletin)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12414565"
+    }
+   ]
+  },
+  {
+   "id": "weight-q-06",
+   "pool": "any",
+   "mk": null,
+   "topic": "Weight: switching",
+   "kind": "case",
+   "stem": "In a study case, a person whose psychosis finally settled on clozapine has gained much weight. Why is a switch weighed with great care?",
+   "options": [
+    {
+     "t": "Clozapine weight gain always reverses by itself"
+    },
+    {
+     "t": "Other antipsychotics cannot raise glucose or lipids"
+    },
+    {
+     "t": "Metformin cannot be given together with clozapine"
+    },
+    {
+     "t": "A switch risks relapse, which must be weighed first"
+    }
+   ],
+   "answer": 3,
+   "why": "Clozapine is often used when other drugs have failed, so stopping it risks relapse; it is a senior decision.",
+   "whyNot": [
+    "Gain may continue for years on treatment.",
+    "Lower-weight antipsychotics can still raise glucose or lipids.",
+    "The 2025 guideline advises metformin together with clozapine.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Carolan and others: metformin to prevent antipsychotic weight gain, guideline (Schizophrenia Bulletin)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12414565"
+    },
+    {
+     "label": "CNS Drugs 2025: strategies for switching oral antipsychotics",
+     "url": "https://link.springer.com/article/10.1007/s40263-025-01206-3"
+    },
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  },
+  {
+   "id": "weight-q-07",
+   "pool": "any",
+   "mk": null,
+   "topic": "Weight: combinations",
+   "kind": "fact",
+   "stem": "Adding which drug to an antipsychotic is most likely to add to weight gain?",
+   "options": [
+    {
+     "t": "Lamotrigine"
+    },
+    {
+     "t": "Topiramate"
+    },
+    {
+     "t": "Valproate"
+    },
+    {
+     "t": "Zonisamide"
+    }
+   ],
+   "answer": 2,
+   "why": "Valproate can raise weight and can add to the antipsychotic's effect.",
+   "whyNot": [
+    "Lamotrigine usually changes weight little.",
+    "Topiramate tends to lower weight.",
+    "",
+    "Zonisamide tends to lower weight and appetite."
+   ],
+   "sources": [
+    {
+     "label": "Bak 2014: antipsychotics and weight gain, meta-analysis (abstract)",
+     "url": "https://cris.maastrichtuniversity.nl/en/publications/almost-all-antipsychotics-result-in-weight-gain-a-meta-analysis/"
+    },
+    {
+     "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+    }
+   ]
+  },
+  {
+   "id": "weight-q-08",
+   "pool": "any",
+   "mk": null,
+   "topic": "Weight: lower weight instead",
+   "kind": "fact",
+   "stem": "Which antidepressant tends to lower weight rather than raise it?",
+   "options": [
+    {
+     "t": "Mirtazapine"
+    },
+    {
+     "t": "Amitriptyline"
+    },
+    {
+     "t": "Phenelzine"
+    },
+    {
+     "t": "Bupropion"
+    }
+   ],
+   "answer": 3,
+   "why": "Bupropion: weight loss was more common than on placebo in trials.",
+   "whyNot": [
+    "Mirtazapine increases appetite and weight.",
+    "Amitriptyline commonly causes weight gain.",
+    "Phenelzine is rated high for weight gain.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Wellbutrin XL FDA label, revised 11/2025",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021515s049lbl.pdf"
+    }
+   ]
+  }
+ ]
+}
