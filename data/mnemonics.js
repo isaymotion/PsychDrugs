@@ -157,6 +157,30 @@ window.PD_MNEM = {
   "ms-mn-6": {
    "topic": "sidefx",
    "fact": "Three drugs in this class are rated high for serious rash."
+  },
+  "ax-mn-1": {
+   "topic": "boxed",
+   "fact": "Twelve of the thirteen benzodiazepines here carry the same three-part US boxed warning."
+  },
+  "ax-mn-2": {
+   "topic": "interactions",
+   "fact": "Alprazolam, triazolam and estazolam are contraindicated with ketoconazole and itraconazole."
+  },
+  "ax-mn-3": {
+   "topic": "use",
+   "fact": "Four benzodiazepines have a US label for alcohol withdrawal."
+  },
+  "ax-mn-4": {
+   "topic": "special",
+   "fact": "Nadolol, propranolol and pindolol block beta-2 receptors too and are contraindicated in bronchial asthma."
+  },
+  "ax-mn-5": {
+   "topic": "sidefx",
+   "fact": "Dexmedetomidine can cause sleepiness, low blood pressure, a slow heart rate and QT prolongation."
+  },
+  "ax-mn-6": {
+   "topic": "emergency",
+   "fact": "After flumazenil, seizures and returning sedation are the dangers, and breathing still needs support."
   }
  },
  "items": [
@@ -712,6 +736,303 @@ window.PD_MNEM = {
     "risperidone",
     "paliperidone",
     "aripiprazole"
+   ]
+  },
+  {
+   "id": "mnax-1",
+   "kind": "app",
+   "cls": "anxiolytics",
+   "topic": "names",
+   "form": "sentence",
+   "title": "The long-acting benzodiazepines",
+   "phrase": "Quiet Dozy Cats Can Cuddle Forever",
+   "letters": [
+    [
+     "Q",
+     "Quazepam"
+    ],
+    [
+     "D",
+     "Diazepam"
+    ],
+    [
+     "C",
+     "Chlordiazepoxide"
+    ],
+    [
+     "C",
+     "Clonazepam"
+    ],
+    [
+     "C",
+     "Clorazepate"
+    ],
+    [
+     "F",
+     "Flurazepam"
+    ]
+   ],
+   "fact": "Quazepam, diazepam, chlordiazepoxide, clonazepam, clorazepate and flurazepam are long-acting benzodiazepines.",
+   "note": "The three C's are chlordiazepoxide, clonazepam and clorazepate. Flurazepam is long because of its metabolite; the parent drug is short-lived.",
+   "from": [
+    "quazepam",
+    "diazepam",
+    "chlordiazepoxide",
+    "clonazepam",
+    "clorazepate",
+    "flurazepam"
+   ]
+  },
+  {
+   "id": "mnax-2",
+   "kind": "app",
+   "cls": "anxiolytics",
+   "topic": "names",
+   "form": "sentence",
+   "title": "Three benzodiazepines described as short-acting",
+   "phrase": "Time Moves Away",
+   "letters": [
+    [
+     "T",
+     "Triazolam"
+    ],
+    [
+     "M",
+     "Midazolam (very short, injection)"
+    ],
+    [
+     "A",
+     "Alprazolam"
+    ]
+   ],
+   "fact": "Triazolam, midazolam and alprazolam are the benzodiazepines described here as short-acting.",
+   "note": "Not the full list. Oxazepam (about 8 hours) and temazepam (mean about 9 hours) have shorter half-lives than alprazolam (about 11 hours), though their entries do not call them short-acting.",
+   "from": [
+    "triazolam",
+    "midazolam",
+    "alprazolam"
+   ]
+  },
+  {
+   "id": "mnax-3",
+   "kind": "app",
+   "cls": "anxiolytics",
+   "topic": "sidefx",
+   "form": "rule",
+   "title": "Benzodiazepine sleeping pills and sleep-driving",
+   "phrase": "Asleep at the wheel: lean to stopping",
+   "points": [
+    "All five benzodiazepine hypnotics here warn of complex sleep behaviours",
+    "They are estazolam, flurazepam, quazepam, temazepam and triazolam",
+    "After sleep-driving: stop (flurazepam, quazepam) or strongly consider stopping (the other three)",
+    "Alcohol and other sedatives can raise the risk"
+   ],
+   "fact": "The benzodiazepine hypnotics warn of sleep-driving and other complex sleep behaviours, after which stopping is advised or strongly considered.",
+   "note": "Only the benzodiazepine hypnotics. Other sleeping pills can have stricter rules, such as stopping at once. The entries for estazolam and temazepam state the added risk with alcohol and other sedatives.",
+   "from": [
+    "estazolam",
+    "flurazepam",
+    "quazepam",
+    "temazepam",
+    "triazolam"
+   ]
+  },
+  {
+   "id": "mnax-4",
+   "kind": "app",
+   "cls": "anxiolytics",
+   "topic": "use",
+   "form": "acronym",
+   "title": "Buspirone, the bus that runs late: four points",
+   "phrase": "LATE",
+   "letters": [
+    [
+     "L",
+     "Lag of weeks before it works"
+    ],
+    [
+     "A",
+     "Absolutely not with MAOIs (contraindicated)"
+    ],
+    [
+     "T",
+     "Tapering the old benzodiazepine is still needed: buspirone does not cover its withdrawal"
+    ],
+    [
+     "E",
+     "Enzyme CYP3A4 blockers (strong ones) raise its level sharply"
+    ]
+   ],
+   "fact": "Buspirone is not habit-forming but works slowly, is contraindicated with MAOIs, does not block benzodiazepine withdrawal, and its level rises sharply with strong CYP3A4 inhibitors.",
+   "note": "The MAOI contraindication includes the 14 days after stopping one.",
+   "from": [
+    "buspirone"
+   ]
+  },
+  {
+   "id": "mnax-5",
+   "kind": "app",
+   "cls": "anxiolytics",
+   "topic": "sidefx",
+   "form": "acronym",
+   "title": "Beta-blockers: what they hide and what to watch",
+   "phrase": "HATS",
+   "letters": [
+    [
+     "H",
+     "Hypoglycaemia signs can be hidden"
+    ],
+    [
+     "A",
+     "Abrupt stop can bring rebound angina or heart attack"
+    ],
+    [
+     "T",
+     "Thyrotoxicosis signs can be hidden"
+    ],
+    [
+     "S",
+     "Slow pulse and heart block"
+    ]
+   ],
+   "fact": "All five beta-blockers here can hide hypoglycaemia and thyrotoxicosis, can slow the heart and are not to be stopped suddenly.",
+   "note": "Not the full list. Wheeze (asthma) and heart failure also matter.",
+   "from": [
+    "atenolol",
+    "metoprolol",
+    "nadolol",
+    "pindolol",
+    "propranolol"
+   ]
+  },
+  {
+   "id": "mnax-6",
+   "kind": "app",
+   "cls": "anxiolytics",
+   "topic": "special",
+   "form": "sentence",
+   "title": "Four drugs in this lesson contraindicated in porphyria",
+   "phrase": "Purple Means Prohibited, Mate",
+   "letters": [
+    [
+     "P",
+     "Phenobarbital"
+    ],
+    [
+     "M",
+     "Methohexital"
+    ],
+    [
+     "P",
+     "Pentobarbital"
+    ],
+    [
+     "M",
+     "Meprobamate"
+    ]
+   ],
+   "fact": "Phenobarbital, methohexital, pentobarbital and meprobamate are contraindicated in porphyria.",
+   "note": "Not the full list for the whole app: sulpiride is also contraindicated in acute porphyria. Purple stands for porphyria. The meprobamate entry names acute intermittent porphyria.",
+   "from": [
+    "phenobarbital",
+    "methohexital",
+    "pentobarbital",
+    "meprobamate"
+   ]
+  },
+  {
+   "id": "mnax-7",
+   "kind": "app",
+   "cls": "anxiolytics",
+   "topic": "emergency",
+   "form": "sentence",
+   "title": "Phenobarbital withdrawal: the minor signs",
+   "phrase": "Alert: Trouble Is Oncoming",
+   "letters": [
+    [
+     "A",
+     "Anxiety"
+    ],
+    [
+     "T",
+     "Tremor"
+    ],
+    [
+     "I",
+     "Insomnia"
+    ],
+    [
+     "O",
+     "Orthostasis (dizzy or low pressure on standing)"
+    ]
+   ],
+   "fact": "Anxiety, tremor, insomnia and orthostasis are minor signs of phenobarbital withdrawal, and convulsions or delirium can follow.",
+   "note": "Minor signs can lead to convulsions or delirium, and withdrawal can be fatal. A quiet start does not rule them out.",
+   "from": [
+    "phenobarbital"
+   ]
+  },
+  {
+   "id": "mnax-8",
+   "kind": "app",
+   "cls": "anxiolytics",
+   "topic": "monitoring",
+   "form": "sentence",
+   "title": "Dexmedetomidine film: when a repeat dose is skipped",
+   "phrase": "Skip Dose: Patient Swaying",
+   "letters": [
+    [
+     "S",
+     "Systolic below 90"
+    ],
+    [
+     "D",
+     "Diastolic below 60"
+    ],
+    [
+     "P",
+     "Pulse below 60"
+    ],
+    [
+     "S",
+     "Standing drop of 20 systolic or 10 diastolic, or more"
+    ]
+   ],
+   "fact": "A repeat dose of the film is skipped for systolic below 90, diastolic below 60, pulse below 60, or a standing drop of 20 systolic or 10 diastolic mmHg or more.",
+   "note": "These thresholds are for supervised repeat doses. At home there is never more than one dose in 12 hours.",
+   "from": [
+    "dexmedetomidine"
+   ]
+  },
+  {
+   "id": "mnax-9",
+   "kind": "app",
+   "cls": "anxiolytics",
+   "topic": "boxed",
+   "form": "sentence",
+   "title": "Midazolam: its own boxed warning",
+   "phrase": "Monitors On, Rescue Near",
+   "letters": [
+    [
+     "M",
+     "Monitoring of breathing and heart, continuous, with resuscitation ready"
+    ],
+    [
+     "O",
+     "Opioids and other depressants: deep sedation, coma, death"
+    ],
+    [
+     "R",
+     "Respiratory adverse events, including death or permanent neurological injury"
+    ],
+    [
+     "N",
+     "Neonates: never a rapid IV injection"
+    ]
+   ],
+   "fact": "Midazolam is boxed for monitoring needs, use with opioids or other depressants, respiratory events and rapid injection in neonates.",
+   "from": [
+    "midazolam"
    ]
   },
   {

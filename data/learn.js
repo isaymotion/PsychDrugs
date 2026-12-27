@@ -15054,6 +15054,3087 @@ window.PD_LEARN = {
      }
     ]
    }
+  },
+  "anxiolytics": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "rxActs": true,
+   "boxed": {
+    "sharedLabel": "The benzodiazepine box",
+    "shared": "12 of the 13 benzodiazepines here carry the same three boxed warnings: with **opioids**, profound sedation, respiratory depression, coma and death; **abuse, misuse and addiction**; and **dependence and withdrawal reactions**. There is **no box for the whole class**.",
+    "exceptions": [
+     {
+      "drugs": [
+       "midazolam"
+      ],
+      "text": "Its own box: **continuous breathing and heart monitoring** with resuscitation ready; **opioids** and other depressants; **respiratory events** including death; no rapid IV injection in **neonates**."
+     },
+     {
+      "drugs": [
+       "flumazenil"
+      ],
+      "text": "**Seizures**, most often after long-term benzodiazepine sedation or in overdose with serious cyclic antidepressant toxicity."
+     },
+     {
+      "drugs": [
+       "atenolol",
+       "nadolol"
+      ],
+      "text": "**Do not stop abruptly**. The box is not on every current label. Propranolol, metoprolol and pindolol have no box, but must not be stopped abruptly either."
+     },
+     {
+      "drugs": [
+       "methohexital"
+      ],
+      "text": "Only with **continuous breathing and heart monitoring**, airway equipment and trained staff."
+     },
+     {
+      "drugs": [
+       "phenobarbital"
+      ],
+      "text": "**Sezaby** (the IV product): opioids, dependence and withdrawal, abuse. The unapproved tablet labelling has no box, but the dependence risk still applies."
+     }
+    ],
+    "none": [
+     "buspirone",
+     "dexmedetomidine",
+     "meprobamate",
+     "metoprolol",
+     "pentobarbital",
+     "pindolol",
+     "propranolol"
+    ],
+    "sources": [
+     {
+      "label": "Xanax tablets (Pfizer) FDA label, revised 3/2021",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/018276s055lbl.pdf"
+     },
+     {
+      "label": "Chlordiazepoxide HCl capsules (Teva, repackaged RemedyRepack), DailyMed label, revised 9/2023",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=693972a1-cc37-4c33-8ca2-af955c09f951"
+     },
+     {
+      "label": "Klonopin tablets (H2-Pharma), DailyMed label, page updated 12/2025",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1"
+     },
+     {
+      "label": "Clorazepate dipotassium tablets (Taro; Coupler), DailyMed label, revised 9/2024",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40074ed8-0799-e3e0-e063-6394a90ad200"
+     },
+     {
+      "label": "Valium tablets (Roche), DailyMed label, revised 2/2021",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554baee5-b171-4452-a50a-41a0946f956c"
+     },
+     {
+      "label": "ATIVAN tablets (Bausch Health), DailyMed, Rev. 07/2025",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89057c93-8155-4040-acec-64e877bd2b4c"
+     },
+     {
+      "label": "Oxazepam capsule label (Epic Pharma), DailyMed, revised 9/2025",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6d9142-3647-4591-8f84-31b61b755634"
+     },
+     {
+      "label": "Estazolam tablets prescribing information, Rev. 08/2023, Drugs.com",
+      "url": "https://www.drugs.com/pro/estazolam.html"
+     },
+     {
+      "label": "Flurazepam capsules (Chartwell), DailyMed label, revised 12/2023",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8f476891-1346-4e8c-ac1b-f8cbdc64f5a1"
+     },
+     {
+      "label": "DORAL (quazepam) prescribing information, Galt, revised 1/2023",
+      "url": "https://doralrx.com/docs/Doral_PI.pdf"
+     },
+     {
+      "label": "Restoril (temazepam) label, FDA, revised 1/2023",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018163s071lbl.pdf"
+     },
+     {
+      "label": "Halcion (triazolam) prescribing information, Pfizer, revised 7/2026",
+      "url": "https://labeling.pfizer.com/showlabeling.aspx?id=586"
+     },
+     {
+      "label": "Midazolam HCl injection (Hospira/Pfizer) label, rev. 1/2023 and 2/2023",
+      "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4526"
+     },
+     {
+      "label": "Romazicon (flumazenil) label, FDA, 2/2007",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/020073s016lbl.pdf"
+     },
+     {
+      "label": "Tenormin label, DailyMed (revised 2023)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=746db603-a6e1-4dc3-c2d8-92314419098c"
+     },
+     {
+      "label": "Corgard label text, DrugCentral copy (no revision date shown)",
+      "url": "https://drugcentral.org/label/bcae071c-bd67-4fa9-be40-3325ebf04119/view"
+     },
+     {
+      "label": "Brevital Sodium prescribing information (revised 7/2024), Drugs.com",
+      "url": "https://www.drugs.com/pro/brevital-sodium.html"
+     },
+     {
+      "label": "Phenobarbital tablet label (unapproved drug), DailyMed, updated 8/2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c7189e8-949e-4ecd-bfdf-5347d4f1a387"
+     }
+    ]
+   },
+   "mustKnow": [
+    {
+     "id": "ax-mk-01",
+     "title": "The benzodiazepine boxed warning",
+     "text": "Three parts: use with {{opioids}} (profound sedation, respiratory depression, coma and death), {{abuse, misuse and addiction}}, and {{dependence and withdrawal reactions}}. {{Midazolam}} has its own box: give it only where there is continuous {{breathing and heart monitoring}}, with resuscitation staff and equipment.",
+     "drugs": [
+      "alprazolam",
+      "chlordiazepoxide",
+      "clonazepam",
+      "clorazepate",
+      "diazepam",
+      "lorazepam",
+      "oxazepam",
+      "estazolam",
+      "flurazepam",
+      "quazepam",
+      "temazepam",
+      "triazolam",
+      "midazolam"
+     ],
+     "sources": [
+      {
+       "label": "Xanax tablets (Pfizer) FDA label, revised 3/2021",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/018276s055lbl.pdf"
+      },
+      {
+       "label": "Chlordiazepoxide HCl capsules (Teva, repackaged RemedyRepack), DailyMed label, revised 9/2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=693972a1-cc37-4c33-8ca2-af955c09f951"
+      },
+      {
+       "label": "Klonopin tablets (H2-Pharma), DailyMed label, page updated 12/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1"
+      },
+      {
+       "label": "Clorazepate dipotassium tablets (Taro; Coupler), DailyMed label, revised 9/2024",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40074ed8-0799-e3e0-e063-6394a90ad200"
+      },
+      {
+       "label": "Valium tablets (Roche), DailyMed label, revised 2/2021",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554baee5-b171-4452-a50a-41a0946f956c"
+      },
+      {
+       "label": "ATIVAN tablets (Bausch Health), DailyMed, Rev. 07/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89057c93-8155-4040-acec-64e877bd2b4c"
+      },
+      {
+       "label": "Oxazepam capsule label (Epic Pharma), DailyMed, revised 9/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6d9142-3647-4591-8f84-31b61b755634"
+      },
+      {
+       "label": "Estazolam tablets prescribing information, Rev. 08/2023, Drugs.com",
+       "url": "https://www.drugs.com/pro/estazolam.html"
+      },
+      {
+       "label": "Flurazepam capsules (Chartwell), DailyMed label, revised 12/2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8f476891-1346-4e8c-ac1b-f8cbdc64f5a1"
+      },
+      {
+       "label": "DORAL (quazepam) prescribing information, Galt, revised 1/2023",
+       "url": "https://doralrx.com/docs/Doral_PI.pdf"
+      },
+      {
+       "label": "Restoril (temazepam) label, FDA, revised 1/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018163s071lbl.pdf"
+      },
+      {
+       "label": "Halcion (triazolam) prescribing information, Pfizer, revised 7/2026",
+       "url": "https://labeling.pfizer.com/showlabeling.aspx?id=586"
+      },
+      {
+       "label": "Midazolam HCl injection (Hospira/Pfizer) label, rev. 1/2023 and 2/2023",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4526"
+      }
+     ]
+    },
+    {
+     "id": "ax-mk-02",
+     "title": "Stopping a benzodiazepine",
+     "text": "Stopping suddenly or cutting fast can cause {{life-threatening}} withdrawal, including {{seizures}}. {{Taper gradually}}. If withdrawal appears, {{pause or go back}} to the last dose, then go more slowly. Protracted symptoms can last weeks to {{over 12 months}}. For alprazolam, reduce by no more than {{0.5 mg every 3 days}}; some patients need slower.",
+     "drugs": [
+      "alprazolam",
+      "clorazepate",
+      "oxazepam",
+      "temazepam",
+      "triazolam",
+      "chlordiazepoxide",
+      "lorazepam"
+     ],
+     "sources": [
+      {
+       "label": "Xanax tablets (Pfizer) FDA label, revised 3/2021",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/018276s055lbl.pdf"
+      },
+      {
+       "label": "Clorazepate dipotassium tablets (Taro; Coupler), DailyMed label, revised 9/2024",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40074ed8-0799-e3e0-e063-6394a90ad200"
+      },
+      {
+       "label": "Oxazepam capsule label (Epic Pharma), DailyMed, revised 9/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6d9142-3647-4591-8f84-31b61b755634"
+      },
+      {
+       "label": "Restoril (temazepam) label, FDA, revised 1/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018163s071lbl.pdf"
+      },
+      {
+       "label": "Halcion (triazolam) prescribing information, Pfizer, revised 7/2026",
+       "url": "https://labeling.pfizer.com/showlabeling.aspx?id=586"
+      },
+      {
+       "label": "Chlordiazepoxide HCl capsules (Teva, repackaged RemedyRepack), DailyMed label, revised 9/2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=693972a1-cc37-4c33-8ca2-af955c09f951"
+      },
+      {
+       "label": "ATIVAN tablets (Bausch Health), DailyMed, Rev. 07/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89057c93-8155-4040-acec-64e877bd2b4c"
+      }
+     ]
+    },
+    {
+     "id": "ax-mk-03",
+     "title": "How long they last, and how they leave",
+     "text": "Long examples: {{diazepam}} (terminal half-life up to 48 hours, its active metabolite up to 100), {{clorazepate}} (nordiazepam about 40 to 50 hours) and {{flurazepam}} (active metabolite 47 to 100 hours); quazepam, clonazepam and chlordiazepoxide are long-acting too. Short examples: {{midazolam}} (1.8 to 6.4 hours) and {{triazolam}} (1.5 to 5.5 hours). {{Lorazepam}}, {{oxazepam}} and {{temazepam}} leave by {{conjugation}}, as inactive products. In older adults the labels start lower.",
+     "drugs": [
+      "diazepam",
+      "clorazepate",
+      "flurazepam",
+      "midazolam",
+      "triazolam",
+      "lorazepam",
+      "oxazepam",
+      "temazepam"
+     ],
+     "sources": [
+      {
+       "label": "Valium tablets (Roche), DailyMed label, revised 2/2021",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554baee5-b171-4452-a50a-41a0946f956c"
+      },
+      {
+       "label": "Clorazepate dipotassium tablets (Taro; Coupler), DailyMed label, revised 9/2024",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40074ed8-0799-e3e0-e063-6394a90ad200"
+      },
+      {
+       "label": "Flurazepam capsules (Chartwell), DailyMed label, revised 12/2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8f476891-1346-4e8c-ac1b-f8cbdc64f5a1"
+      },
+      {
+       "label": "Midazolam HCl injection (Hospira/Pfizer) label, rev. 1/2023 and 2/2023",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4526"
+      },
+      {
+       "label": "Halcion (triazolam) prescribing information, Pfizer, revised 7/2026",
+       "url": "https://labeling.pfizer.com/showlabeling.aspx?id=586"
+      },
+      {
+       "label": "ATIVAN tablets (Bausch Health), DailyMed, Rev. 07/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89057c93-8155-4040-acec-64e877bd2b4c"
+      },
+      {
+       "label": "Oxazepam capsule label (Epic Pharma), DailyMed, revised 9/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6d9142-3647-4591-8f84-31b61b755634"
+      },
+      {
+       "label": "Restoril (temazepam) label, FDA, revised 1/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018163s071lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "ax-mk-04",
+     "title": "Interactions that change the level",
+     "text": "Alprazolam and triazolam are {{contraindicated}} with strong CYP3A inhibitors such as ketoconazole and itraconazole, and estazolam with those two. CYP3A4 inhibitors such as erythromycin and diltiazem {{prolong}} midazolam sedation. {{Valproate}} and {{probenecid}} raise lorazepam levels: the lorazepam dose is cut by about {{50%}}.",
+     "drugs": [
+      "alprazolam",
+      "triazolam",
+      "estazolam",
+      "midazolam",
+      "lorazepam"
+     ],
+     "sources": [
+      {
+       "label": "Xanax tablets (Pfizer) FDA label, revised 3/2021",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/018276s055lbl.pdf"
+      },
+      {
+       "label": "Halcion (triazolam) prescribing information, Pfizer, revised 7/2026",
+       "url": "https://labeling.pfizer.com/showlabeling.aspx?id=586"
+      },
+      {
+       "label": "Estazolam tablets prescribing information, Rev. 08/2023, Drugs.com",
+       "url": "https://www.drugs.com/pro/estazolam.html"
+      },
+      {
+       "label": "Midazolam HCl injection (Hospira/Pfizer) label, rev. 1/2023 and 2/2023",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4526"
+      },
+      {
+       "label": "ATIVAN tablets (Bausch Health), DailyMed, Rev. 07/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89057c93-8155-4040-acec-64e877bd2b4c"
+      }
+     ]
+    },
+    {
+     "id": "ax-mk-05",
+     "title": "Where benzodiazepines are used",
+     "text": "Alcohol withdrawal is a labelled use of {{chlordiazepoxide}}, {{diazepam}}, {{clorazepate}} and {{oxazepam}}. A 2020 ASAM guideline favours {{long-acting}} drugs (diazepam, chlordiazepoxide) and {{symptom-triggered}} dosing in inpatients; diazepam is contraindicated in {{severe hepatic insufficiency}}. In catatonia, an off-label use, benzodiazepines are generally {{first-line}}. A lorazepam challenge is positive with about a {{50%}} fall in signs. Lorazepam (adults) and diazepam {{injections}} are labelled for status epilepticus.",
+     "drugs": [
+      "chlordiazepoxide",
+      "diazepam",
+      "clorazepate",
+      "oxazepam",
+      "lorazepam"
+     ],
+     "sources": [
+      {
+       "label": "Chlordiazepoxide HCl capsules (Teva, repackaged RemedyRepack), DailyMed label, revised 9/2023",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=693972a1-cc37-4c33-8ca2-af955c09f951"
+      },
+      {
+       "label": "Valium tablets (Roche), DailyMed label, revised 2/2021",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554baee5-b171-4452-a50a-41a0946f956c"
+      },
+      {
+       "label": "Clorazepate dipotassium tablets (Taro; Coupler), DailyMed label, revised 9/2024",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40074ed8-0799-e3e0-e063-6394a90ad200"
+      },
+      {
+       "label": "Oxazepam capsule label (Epic Pharma), DailyMed, revised 9/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6d9142-3647-4591-8f84-31b61b755634"
+      },
+      {
+       "label": "ATIVAN tablets (Bausch Health), DailyMed, Rev. 07/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89057c93-8155-4040-acec-64e877bd2b4c"
+      },
+      {
+       "label": "BAP catatonia guideline, Rogers et al., J Psychopharmacol 2023;37(4):327-369",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10101189/"
+      },
+      {
+       "label": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management, 2020",
+       "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf"
+      }
+     ]
+    },
+    {
+     "id": "ax-mk-06",
+     "title": "Flumazenil",
+     "text": "A competitive antagonist at the {{benzodiazepine site}}, given IV. It is boxed for {{seizures}}, most often after long-term benzodiazepine sedation or in overdose with serious {{cyclic antidepressant}} toxicity. It is short-acting, so {{sedation can return}}: watch for up to {{120 minutes}}, and overdose patients {{until stable}}. It does not reliably reverse {{hypoventilation}}, so support airway and breathing. It is contraindicated when a benzodiazepine is controlling a {{life-threatening condition}} such as status epilepticus or raised intracranial pressure.",
+     "drugs": [
+      "flumazenil"
+     ],
+     "sources": [
+      {
+       "label": "Romazicon (flumazenil) label, FDA, 2/2007",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/020073s016lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "ax-mk-07",
+     "title": "Buspirone",
+     "text": "A {{5-HT1A partial agonist}} with no benzodiazepine or GABA action. It is not habit-forming and works {{slowly}}, over weeks. It does {{not}} block benzodiazepine withdrawal, so taper an earlier sedative. It starts at {{7.5 mg twice a day}}, up to 60 mg a day. {{MAOIs}} are contraindicated, and strong {{CYP3A4}} inhibitors raise its level sharply.",
+     "drugs": [
+      "buspirone"
+     ],
+     "sources": [
+      {
+       "label": "Buspirone hydrochloride tablets (Mylan, repackaged), DailyMed label, revised 8/2021",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef90af23-d97e-4094-971b-1d8114218b10"
+      }
+     ]
+    },
+    {
+     "id": "ax-mk-08",
+     "title": "Beta-blockers",
+     "text": "None here has a US-labelled psychiatric use. Propranolol is used off-label for {{akathisia}} (20 to 120 mg a day) and performance anxiety (about 40 mg 1 hour before, though evidence is {{insufficient}} for routine use). Atenolol was {{negative}} in social anxiety disorder. Never stop one {{abruptly}}. Propranolol, nadolol and pindolol are contraindicated in {{asthma}}; atenolol is generally avoided in it too. All five can hide signs of {{hypoglycaemia}} and thyrotoxicosis.",
+     "drugs": [
+      "propranolol",
+      "atenolol",
+      "metoprolol",
+      "nadolol",
+      "pindolol"
+     ],
+     "sources": [
+      {
+       "label": "Inderal LA capsules (ANI Pharmaceuticals) label, FDA PDF, Rev. 11/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018553s048s052lbl.pdf"
+      },
+      {
+       "label": "Tenormin label, DailyMed (revised 2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=746db603-a6e1-4dc3-c2d8-92314419098c"
+      },
+      {
+       "label": "Wellbutrin XL label, FDA (revised 11/2025): bupropion raises metoprolol levels",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021515s049lbl.pdf"
+      },
+      {
+       "label": "Corgard label text, DrugCentral copy (no revision date shown)",
+       "url": "https://drugcentral.org/label/bcae071c-bd67-4fa9-be40-3325ebf04119/view"
+      },
+      {
+       "label": "Pindolol tablets label, DailyMed (PD-Rx, updated 7/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79a8d97b-9461-4914-bcbb-f6f64a39e5e7"
+      }
+     ]
+    },
+    {
+     "id": "ax-mk-09",
+     "title": "Barbiturates and meprobamate",
+     "text": "Phenobarbital, pentobarbital, methohexital and meprobamate are rated {{high}} for overdose danger. The three barbiturates are contraindicated in {{porphyria}}, and meprobamate in acute intermittent porphyria. Phenobarbital and pentobarbital are {{enzyme inducers}} that weaken warfarin and {{hormonal contraceptives}} (pentobarbital: progestins as well as oestrogens). Phenobarbital lasts: half-life {{53 to 118 hours}} in adults. Abrupt withdrawal of phenobarbital, pentobarbital or meprobamate can cause {{seizures}}.",
+     "drugs": [
+      "phenobarbital",
+      "pentobarbital",
+      "methohexital",
+      "meprobamate"
+     ],
+     "sources": [
+      {
+       "label": "Phenobarbital tablet label (unapproved drug), DailyMed, updated 8/2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c7189e8-949e-4ecd-bfdf-5347d4f1a387"
+      },
+      {
+       "label": "Pentobarbital sodium injection label, Hikma, DailyMed (revised 3/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d375b92a-baa1-4d63-9ad1-1467dcfde7d5"
+      },
+      {
+       "label": "Brevital Sodium prescribing information (revised 7/2024), Drugs.com",
+       "url": "https://www.drugs.com/pro/brevital-sodium.html"
+      },
+      {
+       "label": "Meprobamate tablets US label, Cipla (DailyMed, revised 7/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17d814e2-b277-4dce-8615-e7fd7cab773f"
+      }
+     ]
+    },
+    {
+     "id": "ax-mk-10",
+     "title": "Dexmedetomidine",
+     "text": "An {{alpha-2 agonist}} that sedates without GABA-A action. The {{Igalmi}} film treats acute agitation in adults with schizophrenia, schizoaffective or bipolar disorder. Risks are sleepiness, {{low blood pressure}}, {{slow heart rate}} and {{QT}} prolongation. Check blood pressure and pulse, {{standing}} readings too, before each repeat dose. At home: never more than one dose in {{12 hours}}; home use is not recommended at 65 or over or with hepatic impairment.",
+     "drugs": [
+      "dexmedetomidine"
+     ],
+     "sources": [
+      {
+       "label": "Igalmi prescribing information, revised 11/2026 (Drugs.com copy of the label)",
+       "url": "https://drugs.com/pro/igalmi.html"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "label": "Cleared by conjugation",
+     "drugs": [
+      "lorazepam",
+      "oxazepam",
+      "temazepam"
+     ]
+    },
+    {
+     "label": "Never with ketoconazole or itraconazole",
+     "drugs": [
+      "alprazolam",
+      "triazolam",
+      "estazolam"
+     ]
+    },
+    {
+     "label": "US label for alcohol withdrawal",
+     "drugs": [
+      "chlordiazepoxide",
+      "diazepam",
+      "clorazepate",
+      "oxazepam"
+     ]
+    },
+    {
+     "label": "Beta-1 selective",
+     "drugs": [
+      "atenolol",
+      "metoprolol"
+     ]
+    },
+    {
+     "label": "Nonselective",
+     "drugs": [
+      "propranolol",
+      "nadolol",
+      "pindolol"
+     ]
+    },
+    {
+     "label": "Liver enzyme inducers",
+     "drugs": [
+      "phenobarbital",
+      "pentobarbital"
+     ]
+    }
+   ],
+   "familyRule": "**Benzodiazepines** enhance GABA-A activity and share the problems of sedation, dependence and withdrawal; they differ mainly in **speed, length of action and metabolism**. **Flumazenil** reverses their sedation, not reliably their breathing depression. **Buspirone** is slow and not habit-forming. **Beta-blockers** slow the heart, and their psychiatric uses are off-label. **Barbiturates** and **meprobamate** are older sedatives, and **dexmedetomidine** is an alpha-2 sedative.",
+   "receptors": [
+    {
+     "target": "GABA-A receptor: benzodiazepine site",
+     "effect": "Sedation that flumazenil can reverse",
+     "dim": null,
+     "note": "Benzodiazepines enhance GABA-A activity. Flumazenil is a competitive antagonist at this site.",
+     "sources": [
+      {
+       "label": "Valium tablets (Roche), DailyMed label, revised 2/2021",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554baee5-b171-4452-a50a-41a0946f956c"
+      },
+      {
+       "label": "ATIVAN tablets (Bausch Health), DailyMed, Rev. 07/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89057c93-8155-4040-acec-64e877bd2b4c"
+      },
+      {
+       "label": "Restoril (temazepam) label, FDA, revised 1/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018163s071lbl.pdf"
+      },
+      {
+       "label": "Romazicon (flumazenil) label, FDA, 2/2007",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/020073s016lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "GABA-A receptor: barbiturate action",
+     "effect": "Sedation, anaesthesia and seizure control",
+     "dim": null,
+     "note": "Methohexital and pentobarbital act at the GABA-A receptor chloride channel. Phenobarbital enhances GABA-A inhibition. Methohexital is used off-label to induce anaesthesia for ECT.",
+     "sources": [
+      {
+       "label": "Brevital Sodium prescribing information (revised 7/2024), Drugs.com",
+       "url": "https://www.drugs.com/pro/brevital-sodium.html"
+      },
+      {
+       "label": "Pentobarbital sodium injection label, Hikma, DailyMed (revised 3/2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d375b92a-baa1-4d63-9ad1-1467dcfde7d5"
+      },
+      {
+       "label": "Phenobarbital tablet label (unapproved drug), DailyMed, updated 8/2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c7189e8-949e-4ecd-bfdf-5347d4f1a387"
+      }
+     ]
+    },
+    {
+     "target": "Serotonin 5-HT1A receptor (partial agonist)",
+     "effect": "Anxiety relief that takes weeks and is not habit-forming",
+     "dim": null,
+     "note": "Buspirone. It also has moderate affinity for dopamine D2 receptors.",
+     "sources": [
+      {
+       "label": "Buspirone hydrochloride tablets (Mylan, repackaged), DailyMed label, revised 8/2021",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef90af23-d97e-4094-971b-1d8114218b10"
+      }
+     ]
+    },
+    {
+     "target": "Beta-1 adrenergic receptor",
+     "effect": "Slowing of the heart and lowering of blood pressure",
+     "dim": null,
+     "note": "Atenolol and metoprolol are beta-1 selective. Metoprolol loses selectivity as levels rise. Both can cause rebound angina if stopped suddenly.",
+     "sources": [
+      {
+       "label": "Tenormin label, DailyMed (revised 2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=746db603-a6e1-4dc3-c2d8-92314419098c"
+      },
+      {
+       "label": "Wellbutrin XL label, FDA (revised 11/2025): bupropion raises metoprolol levels",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021515s049lbl.pdf"
+      }
+     ]
+    },
+    {
+     "target": "Beta-1 and beta-2 receptors (nonselective)",
+     "effect": "A contraindication in asthma",
+     "dim": null,
+     "note": "Propranolol, nadolol and pindolol. Pindolol also has partial agonist activity.",
+     "sources": [
+      {
+       "label": "Inderal LA capsules (ANI Pharmaceuticals) label, FDA PDF, Rev. 11/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018553s048s052lbl.pdf"
+      },
+      {
+       "label": "Corgard label text, DrugCentral copy (no revision date shown)",
+       "url": "https://drugcentral.org/label/bcae071c-bd67-4fa9-be40-3325ebf04119/view"
+      },
+      {
+       "label": "Pindolol tablets label, DailyMed (PD-Rx, updated 7/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79a8d97b-9461-4914-bcbb-f6f64a39e5e7"
+      }
+     ]
+    },
+    {
+     "target": "Alpha-2 adrenergic receptor (agonist)",
+     "effect": "Calming of acute agitation without GABA-A action",
+     "dim": null,
+     "note": "Dexmedetomidine. It also lowers blood pressure and heart rate.",
+     "sources": [
+      {
+       "label": "Igalmi prescribing information, revised 11/2026 (Drugs.com copy of the label)",
+       "url": "https://drugs.com/pro/igalmi.html"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "ax-q-01",
+     "pool": "pre",
+     "topic": "Boxed warnings: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "The benzodiazepine boxed warning names which combination as a cause of coma and death?",
+     "options": [
+      {
+       "t": "With antacids"
+      },
+      {
+       "t": "With opioids"
+      },
+      {
+       "t": "With cimetidine"
+      },
+      {
+       "t": "With valproate"
+      }
+     ],
+     "answer": 1,
+     "why": "Opioids with a benzodiazepine can cause profound sedation, respiratory depression, coma and death.",
+     "whyNot": [
+      "Antacids lower the diazepam peak; they are not in the box.",
+      "",
+      "It can raise some benzodiazepine levels; it is not in the box.",
+      "It raises lorazepam levels; it is not in the box."
+     ],
+     "from": [
+      "alprazolam",
+      "diazepam",
+      "lorazepam",
+      "estazolam"
+     ],
+     "mk": "ax-mk-01"
+    },
+    {
+     "id": "ax-q-02",
+     "pool": "pre",
+     "topic": "Metabolism: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "Which of these is cleared by conjugation, leaving no active metabolites?",
+     "options": [
+      {
+       "t": "Diazepam",
+       "drug": "diazepam"
+      },
+      {
+       "t": "Flurazepam",
+       "drug": "flurazepam"
+      },
+      {
+       "t": "Temazepam",
+       "drug": "temazepam"
+      },
+      {
+       "t": "Quazepam",
+       "drug": "quazepam"
+      }
+     ],
+     "answer": 2,
+     "why": "Temazepam is cleared by conjugation.",
+     "whyNot": [
+      "It has the active desmethyldiazepam.",
+      "Its active metabolite carries the long effect.",
+      "",
+      "It has long-lived active metabolites."
+     ],
+     "from": [
+      "temazepam",
+      "diazepam",
+      "flurazepam",
+      "quazepam"
+     ],
+     "mk": "ax-mk-03"
+    },
+    {
+     "id": "ax-q-03",
+     "pool": "pre",
+     "topic": "Dependence: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "Which of these four is rated lowest for dependence?",
+     "options": [
+      {
+       "t": "Alprazolam",
+       "drug": "alprazolam"
+      },
+      {
+       "t": "Lorazepam",
+       "drug": "lorazepam"
+      },
+      {
+       "t": "Oxazepam",
+       "drug": "oxazepam"
+      },
+      {
+       "t": "Buspirone",
+       "drug": "buspirone"
+      }
+     ],
+     "answer": 3,
+     "why": "Buspirone is not habit-forming.",
+     "whyNot": [
+      "Rated high.",
+      "Rated high.",
+      "Rated high.",
+      ""
+     ],
+     "from": [
+      "buspirone",
+      "alprazolam",
+      "lorazepam",
+      "oxazepam"
+     ],
+     "mk": "ax-mk-07",
+     "cmp": "dependence"
+    },
+    {
+     "id": "ax-q-04",
+     "pool": "pre",
+     "topic": "Stopping: Anxiolytics and sedatives",
+     "kind": "case",
+     "stem": "A woman has taken alprazolam daily for a long time and wants to stop today. What does the label ask for?",
+     "options": [
+      {
+       "t": "A gradual dose taper"
+      },
+      {
+       "t": "An immediate stop"
+      },
+      {
+       "t": "A swap to buspirone"
+      },
+      {
+       "t": "A flumazenil injection"
+      }
+     ],
+     "answer": 0,
+     "why": "Stopping suddenly or cutting fast can cause life-threatening withdrawal.",
+     "whyNot": [
+      "",
+      "Abrupt stopping can cause life-threatening withdrawal.",
+      "Buspirone does not block benzodiazepine withdrawal.",
+      "Flumazenil can trigger acute withdrawal."
+     ],
+     "from": [
+      "alprazolam",
+      "buspirone",
+      "flumazenil"
+     ],
+     "mk": "ax-mk-02"
+    },
+    {
+     "id": "ax-q-05",
+     "pool": "pre",
+     "topic": "Reversal: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "Which drug is used to reverse benzodiazepine sedation?",
+     "options": [
+      {
+       "t": "Buspirone",
+       "drug": "buspirone"
+      },
+      {
+       "t": "Flumazenil",
+       "drug": "flumazenil"
+      },
+      {
+       "t": "Dexmedetomidine",
+       "drug": "dexmedetomidine"
+      },
+      {
+       "t": "Phenobarbital",
+       "drug": "phenobarbital"
+      }
+     ],
+     "answer": 1,
+     "why": "Flumazenil is a competitive antagonist at the benzodiazepine site.",
+     "whyNot": [
+      "An anxiolytic with no benzodiazepine action.",
+      "",
+      "An alpha-2 sedative; it adds sedation.",
+      "A barbiturate; it adds sedation."
+     ],
+     "from": [
+      "flumazenil",
+      "buspirone",
+      "dexmedetomidine",
+      "phenobarbital"
+     ],
+     "mk": "ax-mk-06"
+    },
+    {
+     "id": "ax-q-06",
+     "pool": "post",
+     "topic": "Boxed warnings: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "Which benzodiazepine has a boxed warning that asks for continuous breathing and heart monitoring?",
+     "options": [
+      {
+       "t": "Lorazepam",
+       "drug": "lorazepam"
+      },
+      {
+       "t": "Diazepam",
+       "drug": "diazepam"
+      },
+      {
+       "t": "Midazolam",
+       "drug": "midazolam"
+      },
+      {
+       "t": "Clonazepam",
+       "drug": "clonazepam"
+      }
+     ],
+     "answer": 2,
+     "why": "Midazolam has its own boxed warnings, led by monitoring and resuscitation.",
+     "whyNot": [
+      "It carries the three-part box.",
+      "It carries the three-part box.",
+      "",
+      "It carries the three-part box."
+     ],
+     "from": [
+      "midazolam",
+      "lorazepam",
+      "diazepam",
+      "clonazepam"
+     ],
+     "mk": "ax-mk-01"
+    },
+    {
+     "id": "ax-q-07",
+     "pool": "post",
+     "topic": "Stopping: Anxiolytics and sedatives",
+     "kind": "case",
+     "stem": "A man reducing clonazepam for panic disorder develops withdrawal. What is the next step on the label?",
+     "options": [
+      {
+       "t": "Stop the drug at once"
+      },
+      {
+       "t": "Speed up the reduction"
+      },
+      {
+       "t": "Give IV flumazenil"
+      },
+      {
+       "t": "Pause or go back a dose"
+      }
+     ],
+     "answer": 3,
+     "why": "Pause or return to the prior dose, then slow down. Call for senior help and follow your hospital protocol.",
+     "whyNot": [
+      "Abrupt stopping can be life-threatening.",
+      "Faster cuts raise the risk.",
+      "Flumazenil can trigger acute withdrawal.",
+      ""
+     ],
+     "from": [
+      "clonazepam",
+      "flumazenil"
+     ],
+     "mk": "ax-mk-02"
+    },
+    {
+     "id": "ax-q-08",
+     "pool": "post",
+     "topic": "Half-life: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "Which hypnotic has an active metabolite with a half-life of 47 to 100 hours?",
+     "options": [
+      {
+       "t": "Flurazepam",
+       "drug": "flurazepam"
+      },
+      {
+       "t": "Triazolam",
+       "drug": "triazolam"
+      },
+      {
+       "t": "Temazepam",
+       "drug": "temazepam"
+      },
+      {
+       "t": "Estazolam",
+       "drug": "estazolam"
+      }
+     ],
+     "answer": 0,
+     "why": "Desalkylflurazepam carries the long effect, so the drug accumulates and impairs the next day.",
+     "whyNot": [
+      "",
+      "Half-life 1.5 to 5.5 hours.",
+      "No active metabolites.",
+      "Half-life 10 to 24 hours; its metabolites are weak."
+     ],
+     "from": [
+      "flurazepam",
+      "triazolam",
+      "temazepam",
+      "estazolam"
+     ],
+     "mk": "ax-mk-03"
+    },
+    {
+     "id": "ax-q-09",
+     "pool": "post",
+     "topic": "CYP3A: Anxiolytics and sedatives",
+     "kind": "case",
+     "stem": "A woman who takes triazolam needs itraconazole. What does the triazolam label say about the pair?",
+     "options": [
+      {
+       "t": "Halve the triazolam"
+      },
+      {
+       "t": "It is contraindicated"
+      },
+      {
+       "t": "Take them hours apart"
+      },
+      {
+       "t": "No change is needed"
+      }
+     ],
+     "answer": 1,
+     "why": "Strong CYP3A inhibitors are contraindicated with triazolam.",
+     "whyNot": [
+      "Halving is the alprazolam advice with ritonavir.",
+      "",
+      "Spacing the doses is not offered.",
+      "Itraconazole is a strong CYP3A inhibitor."
+     ],
+     "from": [
+      "triazolam",
+      "alprazolam"
+     ],
+     "mk": "ax-mk-04"
+    },
+    {
+     "id": "ax-q-10",
+     "pool": "post",
+     "topic": "Catatonia: Anxiolytics and sedatives",
+     "kind": "case",
+     "stem": "A man with catatonia has an IV lorazepam challenge. What counts as a positive response?",
+     "options": [
+      {
+       "t": "About a 10% fall in signs"
+      },
+      {
+       "t": "Deep sleep within minutes"
+      },
+      {
+       "t": "About a 50% fall in signs"
+      },
+      {
+       "t": "A rise in blood pressure"
+      }
+     ],
+     "answer": 2,
+     "why": "A positive response is about a 50% fall in catatonic signs. After IV dosing, reassess at about 5 minutes.",
+     "whyNot": [
+      "Too small: the figure is about 50%.",
+      "Sleep is not the measure.",
+      "",
+      "Blood pressure is not the measure."
+     ],
+     "from": [
+      "lorazepam"
+     ],
+     "mk": "ax-mk-05"
+    },
+    {
+     "id": "ax-q-11",
+     "pool": "post",
+     "topic": "Flumazenil: Anxiolytics and sedatives",
+     "kind": "case",
+     "stem": "A man dependent on benzodiazepines is being considered for IV flumazenil. Which boxed risk matters most?",
+     "options": [
+      {
+       "t": "Liver failure"
+      },
+      {
+       "t": "Agranulocytosis"
+      },
+      {
+       "t": "Serotonin syndrome"
+      },
+      {
+       "t": "Seizures"
+      }
+     ],
+     "answer": 3,
+     "why": "Seizures are most likely after long-term benzodiazepine sedation or with serious cyclic antidepressant toxicity.",
+     "whyNot": [
+      "Not a flumazenil warning.",
+      "Listed with meprobamate and chlordiazepoxide, not here.",
+      "A buspirone warning.",
+      ""
+     ],
+     "from": [
+      "flumazenil",
+      "meprobamate",
+      "chlordiazepoxide",
+      "buspirone"
+     ],
+     "mk": "ax-mk-06"
+    },
+    {
+     "id": "ax-q-12",
+     "pool": "post",
+     "topic": "Buspirone: Anxiolytics and sedatives",
+     "kind": "case",
+     "stem": "A man swaps lorazepam for buspirone on one day and goes into withdrawal. What explains this?",
+     "options": [
+      {
+       "t": "Buspirone does not block it"
+      },
+      {
+       "t": "Buspirone blocks GABA-A sites"
+      },
+      {
+       "t": "Buspirone removes lorazepam"
+      },
+      {
+       "t": "Buspirone causes dependence"
+      }
+     ],
+     "answer": 0,
+     "why": "Buspirone does not block benzodiazepine withdrawal. Any earlier sedative is tapered gradually.",
+     "whyNot": [
+      "",
+      "It has no benzodiazepine or GABA action.",
+      "No such effect is listed.",
+      "It is not habit-forming."
+     ],
+     "from": [
+      "buspirone",
+      "lorazepam"
+     ],
+     "mk": "ax-mk-07"
+    },
+    {
+     "id": "ax-q-13",
+     "pool": "post",
+     "topic": "Beta-blockers: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "Which condition makes propranolol contraindicated?",
+     "options": [
+      {
+       "t": "Type 2 diabetes"
+      },
+      {
+       "t": "Bronchial asthma"
+      },
+      {
+       "t": "Renal failure"
+      },
+      {
+       "t": "Liver cirrhosis"
+      }
+     ],
+     "answer": 1,
+     "why": "Propranolol blocks beta-2 receptors too.",
+     "whyNot": [
+      "It can mask low glucose, but is not listed as a contraindication.",
+      "",
+      "Levels are higher, but it is not a listed contraindication.",
+      "Levels are higher, but it is not a listed contraindication."
+     ],
+     "from": [
+      "propranolol"
+     ],
+     "mk": "ax-mk-08"
+    },
+    {
+     "id": "ax-q-14",
+     "pool": "post",
+     "topic": "Porphyria: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "Which of these is contraindicated in porphyria?",
+     "options": [
+      {
+       "t": "Oxazepam",
+       "drug": "oxazepam"
+      },
+      {
+       "t": "Buspirone",
+       "drug": "buspirone"
+      },
+      {
+       "t": "Pentobarbital",
+       "drug": "pentobarbital"
+      },
+      {
+       "t": "Propranolol",
+       "drug": "propranolol"
+      }
+     ],
+     "answer": 2,
+     "why": "Barbiturates are contraindicated in manifest or latent porphyria.",
+     "whyNot": [
+      "Porphyria is not listed.",
+      "Porphyria is not listed.",
+      "",
+      "Porphyria is not listed."
+     ],
+     "from": [
+      "pentobarbital",
+      "oxazepam",
+      "buspirone",
+      "propranolol"
+     ],
+     "mk": "ax-mk-09"
+    },
+    {
+     "id": "ax-q-15",
+     "pool": "post",
+     "topic": "Dexmedetomidine: Anxiolytics and sedatives",
+     "kind": "case",
+     "stem": "A woman with agitation may need a repeat dose of dexmedetomidine film. What is checked first?",
+     "options": [
+      {
+       "t": "Drug level and kidney function tests"
+      },
+      {
+       "t": "Liver enzymes and serum bilirubin"
+      },
+      {
+       "t": "White cell count and platelet count"
+      },
+      {
+       "t": "Pulse and standing blood pressure"
+      }
+     ],
+     "answer": 3,
+     "why": "Hypotension and slow heart rate are the main dangers.",
+     "whyNot": [
+      "Kidney function does not change its levels much, and this is not the repeat-dose check.",
+      "Liver disease matters for dose, but this is not the repeat-dose check.",
+      "Not a check for this drug.",
+      ""
+     ],
+     "from": [
+      "dexmedetomidine"
+     ],
+     "mk": "ax-mk-10"
+    },
+    {
+     "id": "ax-q-16",
+     "pool": "retest",
+     "topic": "Flumazenil: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "Which of these drugs has a boxed warning about seizures?",
+     "options": [
+      {
+       "t": "Flumazenil",
+       "drug": "flumazenil"
+      },
+      {
+       "t": "Diazepam",
+       "drug": "diazepam"
+      },
+      {
+       "t": "Buspirone",
+       "drug": "buspirone"
+      },
+      {
+       "t": "Propranolol",
+       "drug": "propranolol"
+      }
+     ],
+     "answer": 0,
+     "why": "Flumazenil is boxed for seizures.",
+     "whyNot": [
+      "",
+      "Its box is the three-part benzodiazepine one.",
+      "No boxed warning.",
+      "No boxed warning."
+     ],
+     "from": [
+      "flumazenil",
+      "diazepam",
+      "buspirone",
+      "propranolol"
+     ],
+     "mk": "ax-mk-06"
+    },
+    {
+     "id": "ax-q-17",
+     "pool": "retest",
+     "topic": "Mechanism: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "How does dexmedetomidine sedate?",
+     "options": [
+      {
+       "t": "Benzodiazepine action"
+      },
+      {
+       "t": "Alpha-2 agonist action"
+      },
+      {
+       "t": "Barbiturate action"
+      },
+      {
+       "t": "5-HT1A agonist action"
+      }
+     ],
+     "answer": 1,
+     "why": "It is a selective alpha-2 adrenergic agonist.",
+     "whyNot": [
+      "It works without the benzodiazepine GABA-A action.",
+      "",
+      "That is phenobarbital and its group.",
+      "That is buspirone, which is not sedating."
+     ],
+     "from": [
+      "dexmedetomidine",
+      "buspirone",
+      "phenobarbital"
+     ],
+     "mk": "ax-mk-10"
+    },
+    {
+     "id": "ax-q-18",
+     "pool": "retest",
+     "topic": "Interactions: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "Which of these four is rated highest for drug interactions?",
+     "options": [
+      {
+       "t": "Oxazepam",
+       "drug": "oxazepam"
+      },
+      {
+       "t": "Temazepam",
+       "drug": "temazepam"
+      },
+      {
+       "t": "Alprazolam",
+       "drug": "alprazolam"
+      },
+      {
+       "t": "Quazepam",
+       "drug": "quazepam"
+      }
+     ],
+     "answer": 2,
+     "why": "Strong CYP3A inhibitors are contraindicated with alprazolam.",
+     "whyNot": [
+      "Rated low.",
+      "Rated low.",
+      "",
+      "Rated low."
+     ],
+     "from": [
+      "alprazolam",
+      "oxazepam",
+      "temazepam",
+      "quazepam"
+     ],
+     "mk": "ax-mk-04",
+     "cmp": "interact"
+    },
+    {
+     "id": "ax-q-19",
+     "pool": "retest",
+     "topic": "Alcohol withdrawal: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "For inpatient alcohol withdrawal, what does the 2020 ASAM guideline favour?",
+     "options": [
+      {
+       "t": "Short-acting, fixed schedule"
+      },
+      {
+       "t": "Buspirone, raised over weeks"
+      },
+      {
+       "t": "Flumazenil, repeated hourly"
+      },
+      {
+       "t": "Long-acting, symptom-triggered"
+      }
+     ],
+     "answer": 3,
+     "why": "Diazepam and chlordiazepoxide are the long-acting examples.",
+     "whyNot": [
+      "The guideline favours long-acting agents and symptom-triggered dosing.",
+      "Buspirone works slowly and has no such use here.",
+      "Flumazenil reverses benzodiazepines and can cause withdrawal.",
+      ""
+     ],
+     "from": [
+      "diazepam",
+      "chlordiazepoxide",
+      "buspirone",
+      "flumazenil"
+     ],
+     "mk": "ax-mk-05"
+    },
+    {
+     "id": "ax-q-20",
+     "pool": "retest",
+     "topic": "Flumazenil: Anxiolytics and sedatives",
+     "kind": "case",
+     "stem": "A woman wakes after flumazenil for an overdose of a long-acting benzodiazepine. What risk remains?",
+     "options": [
+      {
+       "t": "Sedation can return"
+      },
+      {
+       "t": "Dependence on flumazenil"
+      },
+      {
+       "t": "Delayed liver failure"
+      },
+      {
+       "t": "Rebound hypertension"
+      }
+     ],
+     "answer": 0,
+     "why": "Flumazenil is short-acting and a long-acting benzodiazepine can outlast it.",
+     "whyNot": [
+      "",
+      "It is rated none for dependence.",
+      "Not a listed effect.",
+      "Not a listed effect."
+     ],
+     "from": [
+      "flumazenil"
+     ],
+     "mk": "ax-mk-06"
+    },
+    {
+     "id": "ax-q-21",
+     "pool": "retest",
+     "topic": "Buspirone: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "Which of these is contraindicated with buspirone?",
+     "options": [
+      {
+       "t": "An SSRI"
+      },
+      {
+       "t": "An MAOI"
+      },
+      {
+       "t": "A triptan"
+      },
+      {
+       "t": "Rifampin"
+      }
+     ],
+     "answer": 1,
+     "why": "MAOIs are contraindicated, also within 14 days of stopping.",
+     "whyNot": [
+      "There is a serotonin syndrome risk, but it is not listed as contraindicated.",
+      "",
+      "There is a serotonin syndrome risk, but it is not listed as contraindicated.",
+      "It lowers buspirone levels; it is not a contraindication."
+     ],
+     "from": [
+      "buspirone"
+     ],
+     "mk": "ax-mk-07"
+    },
+    {
+     "id": "ax-q-22",
+     "pool": "retest",
+     "topic": "Beta-blockers: Anxiolytics and sedatives",
+     "kind": "case",
+     "stem": "A man wants to come off metoprolol. How should it be stopped?",
+     "options": [
+      {
+       "t": "Stop it on the same day"
+      },
+      {
+       "t": "Swap to the other salt form"
+      },
+      {
+       "t": "Taper over 1 to 2 weeks"
+      },
+      {
+       "t": "Double it, then stop it"
+      }
+     ],
+     "answer": 2,
+     "why": "Never stop abruptly. Restart if angina returns.",
+     "whyNot": [
+      "Angina or myocardial infarction can follow.",
+      "That changes the release form; it is not a way to stop.",
+      "",
+      "No such method is given."
+     ],
+     "from": [
+      "metoprolol"
+     ],
+     "mk": "ax-mk-08"
+    },
+    {
+     "id": "ax-q-23",
+     "pool": "retest",
+     "topic": "Enzyme induction: Anxiolytics and sedatives",
+     "kind": "fact",
+     "stem": "What can phenobarbital do to an oestrogen contraceptive?",
+     "options": [
+      {
+       "t": "Raise its blood level"
+      },
+      {
+       "t": "Leave it unchanged"
+      },
+      {
+       "t": "Make it last longer"
+      },
+      {
+       "t": "Make it work less well"
+      }
+     ],
+     "answer": 3,
+     "why": "Phenobarbital induces liver enzymes, so another method is considered.",
+     "whyNot": [
+      "An inducer lowers it.",
+      "This is a named interaction.",
+      "An inducer speeds its breakdown.",
+      ""
+     ],
+     "from": [
+      "phenobarbital"
+     ],
+     "mk": "ax-mk-09"
+    }
+   ],
+   "monitoring": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "tracks": [
+     {
+      "id": "bzd",
+      "label": "Benzodiazepines",
+      "title": "Benzodiazepines: before and during treatment",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Abuse and dependence risk**; quazepam: screen for **sleep apnoea** and lung disease"
+       },
+       {
+        "when": "During treatment",
+        "what": "**Sedation and breathing**, above all with opioids, alcohol or other sedatives; misuse; **falls** in older adults"
+       },
+       {
+        "when": "Mood",
+        "what": "**Suicidal thoughts** and worsening depression"
+       },
+       {
+        "when": "Long-term use",
+        "what": "Some entries list **blood counts and liver tests** periodically (chlordiazepoxide, clonazepam, clorazepate, diazepam, lorazepam, oxazepam)"
+       },
+       {
+        "when": "Review",
+        "what": "Is it still needed? Alprazolam needs **no routine laboratory tests**"
+       }
+      ],
+      "from": [
+       "alprazolam",
+       "chlordiazepoxide",
+       "clonazepam",
+       "clorazepate",
+       "diazepam",
+       "lorazepam",
+       "oxazepam",
+       "quazepam",
+       "temazepam"
+      ]
+     },
+     {
+      "id": "hypnotic",
+      "label": "Hypnotics",
+      "title": "Benzodiazepine hypnotics: sleep and the next day",
+      "steps": [
+       {
+        "when": "7 to 10 days",
+        "what": "If insomnia has not cleared, look for a **psychiatric or medical cause** (estazolam, quazepam, temazepam)"
+       },
+       {
+        "when": "Triazolam beyond 3 weeks",
+        "what": "**Reassess**"
+       },
+       {
+        "when": "Sleep-driving or other complex sleep behaviour",
+        "what": "**Stop** (flurazepam, quazepam); strongly consider stopping (estazolam, temazepam, triazolam)"
+       },
+       {
+        "when": "Next day",
+        "what": "**Alertness**, driving and falls"
+       }
+      ],
+      "from": [
+       "estazolam",
+       "flurazepam",
+       "quazepam",
+       "temazepam",
+       "triazolam"
+      ]
+     },
+     {
+      "id": "stop",
+      "label": "Stopping",
+      "title": "Tapering and withdrawal",
+      "steps": [
+       {
+        "when": "Any benzodiazepine",
+        "what": "**Taper**; watch for withdrawal; pause or go back a dose if it appears"
+       },
+       {
+        "when": "Alprazolam",
+        "what": "**Reduce by** no more than 0.5 mg every 3 days; some patients need slower"
+       },
+       {
+        "when": "Clonazepam in panic",
+        "what": "**Reduce by** 0.125 mg twice a day every 3 days"
+       },
+       {
+        "when": "Meprobamate after heavy use",
+        "what": "Taper over **1 to 2 weeks**"
+       },
+       {
+        "when": "Barbiturate withdrawal (label wording; phenobarbital can be later)",
+        "what": "After the last dose, minor signs may start from **8 to 12 hours** and convulsions or delirium within **16 hours**"
+       }
+      ],
+      "note": "Withdrawal can be life-threatening. Call for senior help and follow your hospital protocol.",
+      "from": [
+       "alprazolam",
+       "clonazepam",
+       "diazepam",
+       "meprobamate",
+       "phenobarbital"
+      ]
+     },
+     {
+      "id": "breathing",
+      "label": "Injections",
+      "title": "Injected sedatives: breathing and circulation",
+      "steps": [
+       {
+        "when": "Midazolam",
+        "what": "**Continuous breathing and heart monitoring**, airway support and resuscitation ready, until fully recovered"
+       },
+       {
+        "when": "Methohexital",
+        "what": "**Pulse oximetry and cardiac monitoring**, blood pressure and breathing until recovered"
+       },
+       {
+        "when": "Pentobarbital IV",
+        "what": "Breathing, blood pressure and sedation; no faster than **50 mg a minute**"
+       },
+       {
+        "when": "Diazepam IV",
+        "what": "No faster than **5 mg/min**; resuscitation equipment available"
+       },
+       {
+        "when": "Lorazepam",
+        "what": "IV no faster than **2 mg/min**; respiration; airway control in status epilepticus"
+       },
+       {
+        "when": "After flumazenil",
+        "what": "**Resedation** and breathing for up to **120 minutes**; overdose patients until stable"
+       }
+      ],
+      "from": [
+       "midazolam",
+       "methohexital",
+       "pentobarbital",
+       "diazepam",
+       "lorazepam",
+       "flumazenil"
+      ]
+     },
+     {
+      "id": "beta",
+      "label": "Beta-blockers",
+      "title": "Beta-blockers: pulse and pressure",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "Contraindicated with a **slow pulse, heart block** beyond first degree, **cardiogenic shock** or overt heart failure"
+       },
+       {
+        "when": "Before and during",
+        "what": "**Heart rate and blood pressure**"
+       },
+       {
+        "when": "During treatment",
+        "what": "Signs of **heart failure** and **wheeze**; glucose in diabetes"
+       },
+       {
+        "when": "Atenolol and nadolol",
+        "what": "**Kidney function** (sets the dose or interval)"
+       },
+       {
+        "when": "Atenolol, metoprolol",
+        "what": "**Mood**"
+       },
+       {
+        "when": "Pindolol added to an antidepressant",
+        "what": "Mood and **suicide risk**"
+       },
+       {
+        "when": "Stopping",
+        "what": "**Taper**; restart if angina returns"
+       }
+      ],
+      "from": [
+       "atenolol",
+       "metoprolol",
+       "nadolol",
+       "pindolol",
+       "propranolol"
+      ]
+     },
+     {
+      "id": "dex",
+      "label": "Dexmedetomidine",
+      "title": "Dexmedetomidine: before each dose and after",
+      "steps": [
+       {
+        "when": "Before dosing",
+        "what": "**Pulse, blood pressure including standing**, fall and fainting risk"
+       },
+       {
+        "when": "Before a repeat dose",
+        "what": "Skip the dose if systolic below 90, diastolic below 60, pulse below 60, or standing drops of 20 systolic or 10 diastolic or more"
+       },
+       {
+        "when": "Before walking",
+        "what": "**Alert** and free of dizziness"
+       },
+       {
+        "when": "For at least 8 hours",
+        "what": "Sleepiness: **no driving** or machinery"
+       },
+       {
+        "when": "Precedex infusion",
+        "what": "Continuous **ECG, blood pressure and breathing**"
+       }
+      ],
+      "note": "Avoid Igalmi with low blood pressure, advanced heart block, severe ventricular dysfunction, previous fainting, known QT prolongation, arrhythmia, symptomatic slow heart rate, or low potassium or magnesium.",
+      "from": [
+       "dexmedetomidine"
+      ]
+     },
+     {
+      "id": "other",
+      "label": "Other sedatives",
+      "title": "Buspirone, phenobarbital and meprobamate",
+      "head": [
+       "Drug",
+       "What to follow"
+      ],
+      "steps": [
+       {
+        "when": "Buspirone",
+        "what": "No routine monitoring; **reassess after 3 to 4 weeks**; serotonin syndrome with SSRIs, SNRIs or triptans"
+       },
+       {
+        "when": "Phenobarbital",
+        "what": "**Levels** (sedated therapeutic range 5 to 40 mcg/mL), breathing, sedation, mood and suicide risk; blood, kidney and liver tests in long use"
+       },
+       {
+        "when": "Meprobamate",
+        "what": "**Suicide risk**, quantity dispensed and dose escalation"
+       }
+      ],
+      "from": [
+       "buspirone",
+       "phenobarbital",
+       "meprobamate"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "ax-mon-1",
+      "pool": "part",
+      "topic": "Monitoring: Anxiolytics and sedatives",
+      "kind": "fact",
+      "stem": "Which tests are listed as periodic with prolonged chlordiazepoxide use?",
+      "options": [
+       {
+        "t": "Lithium levels and sodium"
+       },
+       {
+        "t": "Blood counts and liver tests"
+       },
+       {
+        "t": "Thyroid tests and calcium"
+       },
+       {
+        "t": "Fasting glucose and lipids"
+       }
+      ],
+      "answer": 1,
+      "why": "The entry lists blood counts and liver tests.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "chlordiazepoxide"
+      ]
+     },
+     {
+      "id": "ax-mon-2",
+      "pool": "part",
+      "topic": "Monitoring: Anxiolytics and sedatives",
+      "kind": "fact",
+      "stem": "After flumazenil, for how long is resedation watched for?",
+      "options": [
+       {
+        "t": "Up to 10 minutes"
+       },
+       {
+        "t": "Up to 7 days"
+       },
+       {
+        "t": "Up to 120 minutes"
+       },
+       {
+        "t": "No watch is needed"
+       }
+      ],
+      "answer": 2,
+      "why": "Resedation and breathing depression are watched for up to 120 minutes, and overdose patients until stable.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "flumazenil"
+      ]
+     },
+     {
+      "id": "ax-mon-3",
+      "pool": "part",
+      "topic": "Monitoring: Anxiolytics and sedatives",
+      "kind": "case",
+      "stem": "A man uses dexmedetomidine film at home for agitation. How often may he take a dose?",
+      "options": [
+       {
+        "t": "Every 2 hours if needed"
+       },
+       {
+        "t": "Three times in one hour"
+       },
+       {
+        "t": "Once a week at most"
+       },
+       {
+        "t": "Once in 12 hours at most"
+       }
+      ],
+      "answer": 3,
+      "why": "At home: never more than one dose in 12 hours.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "dexmedetomidine"
+      ]
+     },
+     {
+      "id": "ax-mon-4",
+      "pool": "part",
+      "topic": "Monitoring: Anxiolytics and sedatives",
+      "kind": "fact",
+      "stem": "Before quazepam is prescribed, which problem is screened for?",
+      "options": [
+       {
+        "t": "Sleep apnoea"
+       },
+       {
+        "t": "Porphyria"
+       },
+       {
+        "t": "Thyroid disease"
+       },
+       {
+        "t": "Gout"
+       }
+      ],
+      "answer": 0,
+      "why": "Quazepam is contraindicated in known or suspected sleep apnoea and pulmonary insufficiency.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "quazepam"
+      ]
+     },
+     {
+      "id": "ax-mon-5",
+      "pool": "part",
+      "topic": "Monitoring: Anxiolytics and sedatives",
+      "kind": "case",
+      "stem": "A woman is on atenolol. Which result decides her maximum dose?",
+      "options": [
+       {
+        "t": "Liver enzymes"
+       },
+       {
+        "t": "Kidney function"
+       },
+       {
+        "t": "Serum calcium"
+       },
+       {
+        "t": "White cell count"
+       }
+      ],
+      "answer": 1,
+      "why": "Atenolol is cleared by the kidneys, with caps below a creatinine clearance of 35.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "atenolol"
+      ]
+     },
+     {
+      "id": "ax-mon-6",
+      "pool": "part",
+      "topic": "Monitoring: Anxiolytics and sedatives",
+      "kind": "fact",
+      "stem": "What sedated therapeutic range is listed for phenobarbital levels?",
+      "options": [
+       {
+        "t": "50 to 80 mcg/mL"
+       },
+       {
+        "t": "100 to 200 mcg/mL"
+       },
+       {
+        "t": "5 to 40 mcg/mL"
+       },
+       {
+        "t": "300 to 400 mcg/mL"
+       }
+      ],
+      "answer": 2,
+      "why": "5 to 40 mcg/mL is the sedated therapeutic range; 100 to 200 mcg/mL is the usual lethal level.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "phenobarbital"
+      ]
+     }
+    ]
+   },
+   "interactions": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "lead": "The pairs worth knowing by heart. Every drug page has the full list.",
+    "pairs": [
+     {
+      "a": "Benzodiazepines",
+      "b": "opioids",
+      "text": "**Profound sedation, respiratory depression, coma and death**. Boxed.",
+      "dir": "risk",
+      "from": [
+       "alprazolam",
+       "chlordiazepoxide",
+       "clonazepam",
+       "clorazepate",
+       "diazepam",
+       "lorazepam",
+       "oxazepam",
+       "estazolam",
+       "flurazepam",
+       "quazepam",
+       "temazepam",
+       "triazolam",
+       "midazolam"
+      ]
+     },
+     {
+      "a": "Benzodiazepines",
+      "b": "alcohol and other CNS depressants",
+      "text": "**Sedation adds up**, with a risk to breathing.",
+      "dir": "risk",
+      "from": [
+       "alprazolam",
+       "diazepam",
+       "triazolam",
+       "temazepam"
+      ]
+     },
+     {
+      "a": "Alprazolam, triazolam or estazolam",
+      "b": "ketoconazole or itraconazole",
+      "text": "**Contraindicated**. Clarithromycin is also contraindicated with alprazolam and avoided with triazolam. With ritonavir the alprazolam dose is halved (back to target after 10 to 14 days), while triazolam is contraindicated.",
+      "dir": "no",
+      "from": [
+       "alprazolam",
+       "triazolam",
+       "estazolam"
+      ]
+     },
+     {
+      "a": "Midazolam",
+      "b": "erythromycin, diltiazem, verapamil or other CYP3A4 inhibitors",
+      "text": "Sedation is **prolonged**.",
+      "dir": "up",
+      "from": [
+       "midazolam"
+      ]
+     },
+     {
+      "a": "Lorazepam",
+      "b": "valproate or probenecid",
+      "text": "Lorazepam levels **rise**. The lorazepam dose is cut by about 50%.",
+      "dir": "up",
+      "from": [
+       "lorazepam"
+      ]
+     },
+     {
+      "a": "Lorazepam",
+      "b": "clozapine or haloperidol",
+      "text": "Clozapine: marked sedation, low blood pressure, delirium and **respiratory arrest** reported. Haloperidol (injection label): apnoea, coma, arrhythmia and death reported, although an ACEP 2024 policy lists the pair as an option for agitation.",
+      "dir": "risk",
+      "from": [
+       "lorazepam"
+      ]
+     },
+     {
+      "a": "Clonazepam",
+      "b": "phenytoin, carbamazepine, lamotrigine or phenobarbital",
+      "text": "Clonazepam levels **fall** by about 38%.",
+      "dir": "down",
+      "from": [
+       "clonazepam"
+      ]
+     },
+     {
+      "a": "Diazepam",
+      "b": "cimetidine, ketoconazole, fluvoxamine, fluoxetine or omeprazole",
+      "text": "Sedation may be **stronger or longer**.",
+      "dir": "up",
+      "from": [
+       "diazepam"
+      ]
+     },
+     {
+      "a": "Flumazenil",
+      "b": "serious cyclic antidepressant overdose",
+      "text": "**Contraindicated** when there are signs of it. In mixed overdose, the other drug's toxicity can emerge after reversal.",
+      "dir": "no",
+      "from": [
+       "flumazenil"
+      ]
+     },
+     {
+      "a": "Buspirone",
+      "b": "an MAOI",
+      "text": "**Contraindicated**, also within 14 days of stopping the MAOI.",
+      "dir": "no",
+      "from": [
+       "buspirone"
+      ]
+     },
+     {
+      "a": "Buspirone",
+      "b": "itraconazole, nefazodone, erythromycin, diltiazem or grapefruit juice",
+      "text": "Levels **rise sharply**. With itraconazole the label uses 2.5 mg daily.",
+      "dir": "up",
+      "from": [
+       "buspirone"
+      ]
+     },
+     {
+      "a": "Buspirone",
+      "b": "rifampin",
+      "text": "Levels **fall** by about 90%.",
+      "dir": "down",
+      "from": [
+       "buspirone"
+      ]
+     },
+     {
+      "a": "Atenolol, metoprolol or propranolol",
+      "b": "verapamil or diltiazem",
+      "text": "**Slow pulse and heart block**.",
+      "dir": "risk",
+      "from": [
+       "atenolol",
+       "metoprolol",
+       "propranolol"
+      ]
+     },
+     {
+      "a": "Atenolol, metoprolol or propranolol",
+      "b": "clonidine",
+      "text": "The atenolol and metoprolol labels withdraw the beta-blocker **several days before** clonidine is tapered. With propranolol, rebound hypertension can follow clonidine withdrawal.",
+      "dir": "risk",
+      "from": [
+       "atenolol",
+       "metoprolol",
+       "propranolol"
+      ]
+     },
+     {
+      "a": "Metoprolol or propranolol",
+      "b": "fluoxetine or paroxetine",
+      "text": "CYP2D6 inhibition **raises** the beta-blocker level. Metoprolol can double.",
+      "dir": "up",
+      "from": [
+       "metoprolol",
+       "propranolol"
+      ]
+     },
+     {
+      "a": "Pindolol",
+      "b": "thioridazine",
+      "text": "**Do not combine**: both levels rise.",
+      "dir": "no",
+      "from": [
+       "pindolol"
+      ]
+     },
+     {
+      "a": "Phenobarbital or pentobarbital",
+      "b": "warfarin, corticosteroids or hormonal contraceptives",
+      "text": "Enzyme induction makes them **work less well**. The pentobarbital page names progestins as well as oestrogens, so a progestin-only method is not a safe swap.",
+      "dir": "down",
+      "from": [
+       "phenobarbital",
+       "pentobarbital"
+      ]
+     },
+     {
+      "a": "Phenobarbital",
+      "b": "valproate",
+      "text": "Phenobarbital levels **rise**.",
+      "dir": "up",
+      "from": [
+       "phenobarbital"
+      ]
+     },
+     {
+      "a": "Dexmedetomidine film",
+      "b": "other QT-prolonging drugs",
+      "text": "**Avoid** the combination. Sedatives and opioids also add sedation.",
+      "dir": "no",
+      "from": [
+       "dexmedetomidine"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "ax-int-1",
+      "pool": "part",
+      "topic": "Interactions: Anxiolytics and sedatives",
+      "kind": "case",
+      "stem": "A man on alprazolam is started on ritonavir. What happens to the alprazolam dose?",
+      "options": [
+       {
+        "t": "Double the dose"
+       },
+       {
+        "t": "Halve the dose"
+       },
+       {
+        "t": "Keep the dose"
+       },
+       {
+        "t": "Space the doses"
+       }
+      ],
+      "answer": 1,
+      "why": "Ritonavir: halve the alprazolam dose, and return to target after 10 to 14 days.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "alprazolam"
+      ]
+     },
+     {
+      "id": "ax-int-2",
+      "pool": "part",
+      "topic": "Interactions: Anxiolytics and sedatives",
+      "kind": "fact",
+      "stem": "Which of these raises lorazepam levels?",
+      "options": [
+       {
+        "t": "Carbamazepine"
+       },
+       {
+        "t": "Phenytoin"
+       },
+       {
+        "t": "Probenecid"
+       },
+       {
+        "t": "Rifampin"
+       }
+      ],
+      "answer": 2,
+      "why": "Valproate and probenecid raise lorazepam levels.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "lorazepam"
+      ]
+     },
+     {
+      "id": "ax-int-3",
+      "pool": "part",
+      "topic": "Interactions: Anxiolytics and sedatives",
+      "kind": "fact",
+      "stem": "What does rifampin do to buspirone levels?",
+      "options": [
+       {
+        "t": "Raises them greatly"
+       },
+       {
+        "t": "Leaves them as before"
+       },
+       {
+        "t": "Doubles the half-life"
+       },
+       {
+        "t": "Lowers them greatly"
+       }
+      ],
+      "answer": 3,
+      "why": "Rifampin lowers buspirone levels by about 90%.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "buspirone"
+      ]
+     },
+     {
+      "id": "ax-int-4",
+      "pool": "part",
+      "topic": "Interactions: Anxiolytics and sedatives",
+      "kind": "fact",
+      "stem": "Which pair risks a slow pulse and heart block?",
+      "options": [
+       {
+        "t": "Atenolol and verapamil"
+       },
+       {
+        "t": "Buspirone and rifampin"
+       },
+       {
+        "t": "Lorazepam and probenecid"
+       },
+       {
+        "t": "Oxazepam and alcohol"
+       }
+      ],
+      "answer": 0,
+      "why": "Calcium channel blockers such as verapamil add to beta-blockade.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "atenolol"
+      ]
+     },
+     {
+      "id": "ax-int-5",
+      "pool": "part",
+      "topic": "Interactions: Anxiolytics and sedatives",
+      "kind": "case",
+      "stem": "A woman on clonazepam starts carbamazepine. What happens to the clonazepam level?",
+      "options": [
+       {
+        "t": "It rises"
+       },
+       {
+        "t": "It falls"
+       },
+       {
+        "t": "It stays the same"
+       },
+       {
+        "t": "It doubles"
+       }
+      ],
+      "answer": 1,
+      "why": "Enzyme inducers lower clonazepam levels by about 38%.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "clonazepam"
+      ]
+     },
+     {
+      "id": "ax-int-6",
+      "pool": "part",
+      "topic": "Interactions: Anxiolytics and sedatives",
+      "kind": "case",
+      "stem": "A man on propranolol is started on fluoxetine. What happens to the propranolol level?",
+      "options": [
+       {
+        "t": "It falls"
+       },
+       {
+        "t": "It stays the same"
+       },
+       {
+        "t": "It rises"
+       },
+       {
+        "t": "It drops to zero"
+       }
+      ],
+      "answer": 2,
+      "why": "Fluoxetine inhibits CYP2D6.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "propranolol"
+      ]
+     }
+    ]
+   },
+   "special": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "cols": [
+     {
+      "id": "kidney",
+      "label": "Kidney",
+      "cats": [
+       {
+        "label": "Not recommended if severe",
+        "drugs": {
+         "buspirone": "CrCl 10 to 70: exposure about 4-fold higher",
+         "lorazepam": "Injection: caution with repeat doses; not recommended in renal failure"
+        }
+       },
+       {
+        "label": "Lower dose or longer interval",
+        "drugs": {
+         "atenolol": "Cap the dose below CrCl 35",
+         "nadolol": "Lengthen the interval",
+         "midazolam": "Acute renal failure: smaller doses",
+         "pentobarbital": "Reduce the dose",
+         "phenobarbital": "Reduce the dose"
+        }
+       },
+       {
+        "label": "Caution or higher levels, no dose figure",
+        "drugs": {
+         "clonazepam": "Metabolites leave by the kidneys",
+         "diazepam": "Metabolites leave by the kidneys",
+         "estazolam": "Label asks for caution",
+         "meprobamate": "Can accumulate",
+         "methohexital": "Use with caution",
+         "pindolol": "Use with caution",
+         "propranolol": "Chronic renal failure: levels 2 to 3 times higher"
+        }
+       },
+       {
+        "label": "No dose change",
+        "drugs": {
+         "metoprolol": "",
+         "dexmedetomidine": "No significant change in levels",
+         "flumazenil": "Levels not significantly changed"
+        }
+       },
+       {
+        "label": "No specific dose given",
+        "drugs": {
+         "alprazolam": "",
+         "chlordiazepoxide": "Usual precautions",
+         "clorazepate": "",
+         "oxazepam": "",
+         "flurazepam": "Watch for excess sedation",
+         "quazepam": "",
+         "temazepam": "Usual precautions",
+         "triazolam": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "cats": [
+       {
+        "label": "Contraindicated",
+        "drugs": {
+         "clonazepam": "Significant liver disease",
+         "diazepam": "Severe insufficiency",
+         "phenobarbital": "Marked impairment; otherwise reduce"
+        }
+       },
+       {
+        "label": "Not recommended if severe",
+        "drugs": {
+         "buspirone": "Exposure about 13-fold higher"
+        }
+       },
+       {
+        "label": "Lower dose advised",
+        "drugs": {
+         "alprazolam": "Lower the dose",
+         "lorazepam": "Severe: lower doses may be enough. Injection not recommended in liver failure",
+         "dexmedetomidine": "Igalmi doses are lowered; no home use",
+         "pentobarbital": "Lower start; not with early hepatic coma",
+         "metoprolol": "Start low, raise slowly",
+         "flumazenil": "Same first dose; smaller or less frequent repeats"
+        }
+       },
+       {
+        "label": "Caution or higher levels, no dose figure",
+        "drugs": {
+         "midazolam": "Cirrhosis: half-life up 2.5 times",
+         "estazolam": "Label asks for caution",
+         "meprobamate": "Can accumulate",
+         "methohexital": "Severe: consider another agent",
+         "pindolol": "Use with caution",
+         "propranolol": "Cirrhosis: levels about 2.5 times higher"
+        }
+       },
+       {
+        "label": "Little or no liver metabolism",
+        "drugs": {
+         "atenolol": "",
+         "nadolol": "Not metabolised"
+        }
+       },
+       {
+        "label": "No specific dose given",
+        "drugs": {
+         "chlordiazepoxide": "Usual precautions; check liver tests in long use",
+         "clorazepate": "Check liver tests in long use",
+         "oxazepam": "No active metabolite",
+         "flurazepam": "Watch for excess sedation",
+         "quazepam": "",
+         "temazepam": "Usual precautions",
+         "triazolam": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "older",
+      "label": "Older adults",
+      "shared": "The rows show only what each drug page says. A drug outside the first row is not thereby recommended for older adults: sedatives add to falls, confusion and breathing risk.",
+      "cats": [
+       {
+        "label": "Listed as a drug to avoid",
+        "drugs": {
+         "meprobamate": "Beers criteria"
+        }
+       },
+       {
+        "label": "Start lower or go carefully",
+        "drugs": {
+         "alprazolam": "Start low",
+         "chlordiazepoxide": "Start 5 mg two to four times a day, no more than 10 mg a day at first",
+         "clonazepam": "Start low",
+         "clorazepate": "7.5 to 15 mg a day",
+         "diazepam": "2 to 2.5 mg; accumulates",
+         "lorazepam": "Start 1 to 2 mg a day",
+         "midazolam": "Lower doses; more breathing depression",
+         "oxazepam": "10 mg three times a day",
+         "estazolam": "0.5 mg if small or debilitated",
+         "flurazepam": "15 mg only",
+         "quazepam": "Start low; more sensitive",
+         "temazepam": "Start 7.5 mg",
+         "triazolam": "Start 0.125 mg, maximum 0.25 mg",
+         "atenolol": "Start low",
+         "metoprolol": "Start low",
+         "propranolol": "Low end of the range",
+         "methohexital": "Low end of the range",
+         "pentobarbital": "Lower dose",
+         "phenobarbital": "Reduce; may excite or confuse",
+         "dexmedetomidine": "Lower Igalmi doses"
+        }
+       },
+       {
+        "label": "Dose by kidney function",
+        "drugs": {
+         "nadolol": "Adjust the interval"
+        }
+       },
+       {
+        "label": "No lower dose given",
+        "drugs": {
+         "flumazenil": "Usual doses",
+         "buspirone": "Similar safety at 65 and over",
+         "pindolol": "Longer half-life"
+        }
+       }
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "shared": "A use or dose in children for one purpose is not approval for a psychiatric use.",
+      "cats": [
+       {
+        "label": "Labelled use or dose for some ages",
+        "drugs": {
+         "chlordiazepoxide": "From 6; not under 6",
+         "clonazepam": "Seizures. Panic not established",
+         "clorazepate": "Seizures from 9",
+         "diazepam": "Tablets from 6 months",
+         "midazolam": "Weight-based sedation dosing",
+         "meprobamate": "From 6",
+         "methohexital": "Over 1 month, rectal or IM",
+         "dexmedetomidine": "Precedex for procedures from 1 month. Igalmi not established",
+         "flumazenil": "Sedation reversal from 1",
+         "metoprolol": "Succinate for hypertension from 6",
+         "pentobarbital": "IM dose by weight",
+         "phenobarbital": "Seizure dosing; may excite; linked to cognitive deficits"
+        }
+       },
+       {
+        "label": "Not established or too little data",
+        "drugs": {
+         "alprazolam": "",
+         "estazolam": "",
+         "flurazepam": "",
+         "quazepam": "",
+         "temazepam": "",
+         "triazolam": "",
+         "atenolol": "",
+         "nadolol": "",
+         "pindolol": "",
+         "propranolol": "",
+         "oxazepam": "Under 6; no dose for 6 to 12",
+         "lorazepam": "Tablets under 12; injection sedation under 18"
+        }
+       },
+       {
+        "label": "No benefit in trials",
+        "drugs": {
+         "buspirone": "Ages 6 to 17"
+        }
+       }
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "shared": "Read the full entry before drawing any conclusion. The rows group what each one says.",
+      "cats": [
+       {
+        "label": "Harm to the fetus, or avoid in a stated period",
+        "drugs": {
+         "atenolol": "Can harm the fetus; small babies",
+         "pentobarbital": "Can harm the fetus",
+         "phenobarbital": "Can harm the fetus; neonatal withdrawal",
+         "meprobamate": "Almost always avoid in the first trimester",
+         "chlordiazepoxide": "Avoid in the first trimester; late use: newborn sedation and withdrawal",
+         "lorazepam": "Avoid in the first trimester; late use: newborn withdrawal and breathing depression"
+        }
+       },
+       {
+        "label": "Only if benefit outweighs risk, or clearly needed",
+        "drugs": {
+         "flumazenil": "Not recommended in labour and delivery",
+         "buspirone": "Only if clearly needed",
+         "nadolol": "Newborn slow pulse and low glucose",
+         "pindolol": "No adequate human studies",
+         "propranolol": "Growth restriction and newborn effects reported"
+        }
+       },
+       {
+        "label": "Effects on the newborn are the stated concern",
+        "drugs": {
+         "alprazolam": "Sedation and withdrawal",
+         "clonazepam": "Sedation and withdrawal",
+         "clorazepate": "Sedation and withdrawal",
+         "diazepam": "Sedation and withdrawal; animal malformations",
+         "midazolam": "Sedation and withdrawal",
+         "oxazepam": "Sedation and withdrawal",
+         "estazolam": "Sedation and withdrawal",
+         "flurazepam": "Sedation and withdrawal",
+         "quazepam": "Sedation and withdrawal",
+         "temazepam": "Sedation and withdrawal",
+         "triazolam": "Sedation and withdrawal",
+         "metoprolol": "Slow pulse, low pressure and glucose"
+        }
+       },
+       {
+        "label": "No or too few human data",
+        "drugs": {
+         "methohexital": "No harm in animals",
+         "dexmedetomidine": "No specific data for Igalmi"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "cases": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "note": "A study question about drug profiles. It is not a treatment recommendation.",
+    "questions": [
+     {
+      "id": "ax-case-01",
+      "pool": "part",
+      "topic": "Profiles: Anxiolytics and sedatives",
+      "kind": "case",
+      "stem": "A 34-year-old man drives for work and wants to stay alert. Looking only at sedation, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Alprazolam",
+        "drug": "alprazolam"
+       },
+       {
+        "t": "Lorazepam",
+        "drug": "lorazepam"
+       },
+       {
+        "t": "Temazepam",
+        "drug": "temazepam"
+       },
+       {
+        "t": "Buspirone",
+        "drug": "buspirone"
+       }
+      ],
+      "answer": 3,
+      "why": "**Buspirone** is rated low for sedation. Its effect takes weeks.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "Rated high.",
+       ""
+      ],
+      "cmp": "sedation",
+      "from": [
+       "alprazolam",
+       "lorazepam",
+       "temazepam",
+       "buspirone"
+      ]
+     },
+     {
+      "id": "ax-case-02",
+      "pool": "part",
+      "topic": "Profiles: Anxiolytics and sedatives",
+      "kind": "case",
+      "stem": "A 41-year-old man has had an alcohol use disorder. Looking only at dependence, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Diazepam",
+        "drug": "diazepam"
+       },
+       {
+        "t": "Clonazepam",
+        "drug": "clonazepam"
+       },
+       {
+        "t": "Buspirone",
+        "drug": "buspirone"
+       },
+       {
+        "t": "Phenobarbital",
+        "drug": "phenobarbital"
+       }
+      ],
+      "answer": 2,
+      "why": "**Buspirone** is rated none or minimal for dependence. It does not treat sedative withdrawal.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "",
+       "Rated high."
+      ],
+      "cmp": "dependence",
+      "from": [
+       "diazepam",
+       "clonazepam",
+       "buspirone",
+       "phenobarbital"
+      ]
+     },
+     {
+      "id": "ax-case-03",
+      "pool": "part",
+      "topic": "Profiles: Anxiolytics and sedatives",
+      "kind": "case",
+      "stem": "A team is reviewing safety for a woman with suicidal thoughts. Looking only at overdose danger, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Oxazepam",
+        "drug": "oxazepam"
+       },
+       {
+        "t": "Phenobarbital",
+        "drug": "phenobarbital"
+       },
+       {
+        "t": "Temazepam",
+        "drug": "temazepam"
+       },
+       {
+        "t": "Buspirone",
+        "drug": "buspirone"
+       }
+      ],
+      "answer": 1,
+      "why": "**Phenobarbital** is rated high for overdose danger. A lower rating does not mean safe.",
+      "whyNot": [
+       "Rated low.",
+       "",
+       "Rated low.",
+       "Rated low."
+      ],
+      "cmp": "overdose",
+      "from": [
+       "oxazepam",
+       "phenobarbital",
+       "temazepam",
+       "buspirone"
+      ]
+     },
+     {
+      "id": "ax-case-04",
+      "pool": "part",
+      "topic": "Profiles: Anxiolytics and sedatives",
+      "kind": "case",
+      "stem": "A team is comparing four drugs for a 72-year-old woman with memory complaints. Looking only at cognitive or memory effects, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Flurazepam",
+        "drug": "flurazepam"
+       },
+       {
+        "t": "Buspirone",
+        "drug": "buspirone"
+       },
+       {
+        "t": "Propranolol",
+        "drug": "propranolol"
+       },
+       {
+        "t": "Metoprolol",
+        "drug": "metoprolol"
+       }
+      ],
+      "answer": 0,
+      "why": "**Flurazepam** is rated high for cognitive or memory effects.",
+      "whyNot": [
+       "",
+       "Rated none or minimal.",
+       "Rated none or minimal.",
+       "Rated low."
+      ],
+      "cmp": "cognitive",
+      "from": [
+       "flurazepam",
+       "buspirone",
+       "propranolol",
+       "metoprolol"
+      ]
+     },
+     {
+      "id": "ax-case-05",
+      "pool": "part",
+      "topic": "Profiles: Anxiolytics and sedatives",
+      "kind": "case",
+      "stem": "A 66-year-old man takes many other medicines. Looking only at drug interactions, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Alprazolam",
+        "drug": "alprazolam"
+       },
+       {
+        "t": "Triazolam",
+        "drug": "triazolam"
+       },
+       {
+        "t": "Buspirone",
+        "drug": "buspirone"
+       },
+       {
+        "t": "Oxazepam",
+        "drug": "oxazepam"
+       }
+      ],
+      "answer": 3,
+      "why": "**Oxazepam** is rated low for drug interactions. Opioids and alcohol still add to its effect.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "Rated high.",
+       ""
+      ],
+      "cmp": "interact",
+      "from": [
+       "alprazolam",
+       "triazolam",
+       "buspirone",
+       "oxazepam"
+      ]
+     },
+     {
+      "id": "ax-case-06",
+      "pool": "part",
+      "topic": "Profiles: Anxiolytics and sedatives",
+      "kind": "case",
+      "stem": "A team is comparing how quickly four drugs begin to act. Looking only at speed of onset, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Oxazepam",
+        "drug": "oxazepam"
+       },
+       {
+        "t": "Buspirone",
+        "drug": "buspirone"
+       },
+       {
+        "t": "Diazepam",
+        "drug": "diazepam"
+       },
+       {
+        "t": "Phenobarbital",
+        "drug": "phenobarbital"
+       }
+      ],
+      "answer": 2,
+      "why": "**Diazepam** is rated high for speed of onset. Fast onset is one profile point, not a reason to choose a drug.",
+      "whyNot": [
+       "Rated low.",
+       "Rated low.",
+       "",
+       "Rated low."
+      ],
+      "cmp": "onset",
+      "from": [
+       "oxazepam",
+       "buspirone",
+       "diazepam",
+       "phenobarbital"
+      ]
+     },
+     {
+      "id": "ax-case-07",
+      "pool": "part",
+      "topic": "Profiles: Anxiolytics and sedatives",
+      "kind": "case",
+      "stem": "A 50-year-old woman is on several other medicines. Looking only at drug interactions, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Oxazepam",
+        "drug": "oxazepam"
+       },
+       {
+        "t": "Buspirone",
+        "drug": "buspirone"
+       },
+       {
+        "t": "Temazepam",
+        "drug": "temazepam"
+       },
+       {
+        "t": "Atenolol",
+        "drug": "atenolol"
+       }
+      ],
+      "answer": 1,
+      "why": "**Buspirone** is rated high for drug interactions.",
+      "whyNot": [
+       "Rated low.",
+       "",
+       "Rated low.",
+       "Rated low."
+      ],
+      "cmp": "interact",
+      "from": [
+       "oxazepam",
+       "buspirone",
+       "temazepam",
+       "atenolol"
+      ]
+     },
+     {
+      "id": "ax-case-08",
+      "pool": "part",
+      "topic": "Profiles: Anxiolytics and sedatives",
+      "kind": "case",
+      "stem": "A team is comparing four drugs before prescribing. Looking only at overdose danger, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Buspirone",
+        "drug": "buspirone"
+       },
+       {
+        "t": "Phenobarbital",
+        "drug": "phenobarbital"
+       },
+       {
+        "t": "Meprobamate",
+        "drug": "meprobamate"
+       },
+       {
+        "t": "Pentobarbital",
+        "drug": "pentobarbital"
+       }
+      ],
+      "answer": 0,
+      "why": "**Buspirone** is rated low for overdose danger. Low is not the same as safe in every case.",
+      "whyNot": [
+       "",
+       "Rated high.",
+       "Rated high.",
+       "Rated high."
+      ],
+      "cmp": "overdose",
+      "from": [
+       "buspirone",
+       "phenobarbital",
+       "meprobamate",
+       "pentobarbital"
+      ]
+     }
+    ]
+   },
+   "mnemonics": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "items": [
+     {
+      "id": "ax-mn-1",
+      "kind": "app",
+      "title": "The three parts of the benzodiazepine box",
+      "phrase": "Open A Door",
+      "letters": [
+       [
+        "O",
+        "Opioids taken with it"
+       ],
+       [
+        "A",
+        "Abuse, misuse and addiction"
+       ],
+       [
+        "D",
+        "Dependence and withdrawal reactions"
+       ]
+      ],
+      "note": "Midazolam has its own boxed wording.",
+      "from": [
+       "alprazolam",
+       "chlordiazepoxide",
+       "clonazepam",
+       "clorazepate",
+       "diazepam",
+       "lorazepam",
+       "oxazepam",
+       "estazolam",
+       "flurazepam",
+       "quazepam",
+       "temazepam",
+       "triazolam",
+       "midazolam"
+      ]
+     },
+     {
+      "id": "ax-mn-2",
+      "kind": "app",
+      "title": "Three never given with ketoconazole or itraconazole",
+      "phrase": "Always Think Enzymes",
+      "letters": [
+       [
+        "A",
+        "Alprazolam"
+       ],
+       [
+        "T",
+        "Triazolam"
+       ],
+       [
+        "E",
+        "Estazolam"
+       ]
+      ],
+      "note": "Not a list of safe ones: the effects of midazolam and diazepam can also rise with these drugs.",
+      "from": [
+       "alprazolam",
+       "triazolam",
+       "estazolam"
+      ]
+     },
+     {
+      "id": "ax-mn-3",
+      "kind": "app",
+      "title": "Benzodiazepines labelled for alcohol withdrawal",
+      "phrase": "Calm Days Coming On",
+      "letters": [
+       [
+        "C",
+        "Chlordiazepoxide"
+       ],
+       [
+        "D",
+        "Diazepam"
+       ],
+       [
+        "C",
+        "Clorazepate"
+       ],
+       [
+        "O",
+        "Oxazepam"
+       ]
+      ],
+      "note": "US labelling only. A benzodiazepine missing here is not ruled out for alcohol withdrawal.",
+      "from": [
+       "chlordiazepoxide",
+       "diazepam",
+       "clorazepate",
+       "oxazepam"
+      ]
+     },
+     {
+      "id": "ax-mn-4",
+      "kind": "app",
+      "title": "Nonselective beta-blockers: not in asthma",
+      "phrase": "No Puffing, Please",
+      "letters": [
+       [
+        "N",
+        "Nadolol"
+       ],
+       [
+        "P",
+        "Propranolol"
+       ],
+       [
+        "P",
+        "Pindolol"
+       ]
+      ],
+      "note": "Selective is not the same as safe: atenolol is generally avoided in asthma too, and metoprolol can cause bronchospasm.",
+      "from": [
+       "nadolol",
+       "propranolol",
+       "pindolol"
+      ]
+     },
+     {
+      "id": "ax-mn-5",
+      "kind": "app",
+      "title": "Dexmedetomidine: what to watch for",
+      "phrase": "Sleepy, Low, Slow, Quiet",
+      "letters": [
+       [
+        "S",
+        "Sleepiness"
+       ],
+       [
+        "L",
+        "Low blood pressure"
+       ],
+       [
+        "S",
+        "Slow heart rate"
+       ],
+       [
+        "Q",
+        "QT prolongation"
+       ]
+      ],
+      "note": "Not the full list. Standing blood pressure and fainting risk also matter.",
+      "from": [
+       "dexmedetomidine"
+      ]
+     },
+     {
+      "id": "ax-mn-6",
+      "kind": "app",
+      "title": "Flumazenil: what can still go wrong",
+      "phrase": "Stay Right Alongside",
+      "letters": [
+       [
+        "S",
+        "Seizures"
+       ],
+       [
+        "R",
+        "Resedation"
+       ],
+       [
+        "A",
+        "Airway and breathing still need support"
+       ]
+      ],
+      "from": [
+       "flumazenil"
+      ]
+     }
+    ]
+   }
   }
  },
  "effects": {

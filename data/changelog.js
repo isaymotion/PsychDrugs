@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.24',
+    date: '2026-12-27',
+    title: 'Anxiolytics and sedatives: lesson, study guide, flashcards and mnemonics',
+    items: [
+      { type: 'content', text: 'New in Learn: the anxiolytics and sedatives lesson (25 drugs, 43 questions), a study guide in 49 sections (how benzodiazepines differ, withdrawal and tapering, opioids and breathing, flumazenil, buspirone, beta-blockers, barbiturates, dexmedetomidine, and where each fits in panic, PTSD, agitation, catatonia, alcohol withdrawal and ECT), 203 flashcards and 15 new mnemonics.', href: '#/learn/class/anxiolytics' }
+    ]
+  },
+  {
     version: '0.12.23',
     date: '2026-12-27',
     title: 'Corrections to four pages',
