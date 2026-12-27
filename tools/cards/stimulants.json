@@ -1,0 +1,2889 @@
+{
+ "cls": "stimulants",
+ "note": "Cards for the stimulants study guide",
+ "cards": [
+  {
+   "id": "st-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "In the US, which schedule holds the methylphenidates and amphetamines, and which schedule holds centanafadine?",
+   "a": "Methylphenidates and amphetamines: **schedule II**, the strictest class for a medicine. Centanafadine: **schedule III**."
+  },
+  {
+   "id": "st-c-what-2",
+   "sec": "what",
+   "kind": "recall",
+   "q": "Which ADHD non-stimulant does its US label nevertheless call a central nervous system stimulant?",
+   "a": "**Centanafadine**"
+  },
+  {
+   "id": "st-c-what-3",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "According to the guide, which of these drugs is NOT a controlled substance in the US?",
+   "options": [
+    "Modafinil",
+    "Phentermine",
+    "Pitolisant",
+    "Centanafadine"
+   ],
+   "answer": 2,
+   "why": "Pitolisant is not controlled, unlike several other wake agents.",
+   "whyNot": [
+    "Modafinil is a wake agent in schedule IV.",
+    "Phentermine is an appetite suppressant in schedule IV.",
+    "",
+    "Centanafadine is an ADHD non-stimulant placed in schedule III."
+   ]
+  },
+  {
+   "id": "st-c-what-4",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Besides ADHD, which US-labelled use does the guide give lisdexamfetamine in adults?",
+   "options": [
+    "Binge-eating disorder",
+    "Obesity, short term",
+    "Shift work sleepiness",
+    "Apnoea of prematurity"
+   ],
+   "answer": 0,
+   "why": "Lisdexamfetamine treats ADHD and also binge-eating disorder in adults.",
+   "whyNot": [
+    "",
+    "Short-term obesity treatment is the job of phentermine and mazindol.",
+    "Sleepiness from shift work belongs to some of the wake agents.",
+    "Apnoea of prematurity is a use of caffeine citrate."
+   ]
+  },
+  {
+   "id": "st-c-pfc-1",
+   "sec": "pfc",
+   "kind": "recall",
+   "q": "In Arnsten's model, what does a moderate amount of noradrenaline do, and a moderate amount of dopamine?",
+   "a": "Noradrenaline at **alpha-2A**: more signal (wanted inputs grow stronger). Dopamine at **D1**: less noise (unwanted inputs weaken)."
+  },
+  {
+   "id": "st-c-pfc-2",
+   "sec": "pfc",
+   "kind": "recall",
+   "q": "What shape is the link between noradrenaline and dopamine levels and prefrontal function, and what follows from it?",
+   "a": "An **inverted U**: too little (as in fatigue) or too much (as in heavy stress) both impair prefrontal networks, so more is not better."
+  },
+  {
+   "id": "st-c-pfc-3",
+   "sec": "pfc",
+   "kind": "choice",
+   "stem": "In the prefrontal model, too much noradrenaline reduces control by reaching which receptors?",
+   "options": [
+    "Alpha-2A receptors",
+    "Dopamine D1 receptors",
+    "Adenosine receptors",
+    "Alpha-1 receptors"
+   ],
+   "answer": 3,
+   "why": "At high levels noradrenaline reaches alpha-1 receptors, which bind it less tightly, and prefrontal control drops.",
+   "whyNot": [
+    "Moderate noradrenaline at alpha-2A strengthens wanted signals.",
+    "D1 is where dopamine acts to weaken unwanted inputs.",
+    "Adenosine receptors are what caffeine blocks.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-pfc-4",
+   "sec": "pfc",
+   "kind": "choice",
+   "stem": "A parent asks whether a good response to a stimulant proves that the child has ADHD. What does the guide say?",
+   "options": [
+    "Yes, if parents and teachers both see it",
+    "No, response does not prove the diagnosis",
+    "Yes, if it appears at a low dose",
+    "Yes, it shows dopamine was too low"
+   ],
+   "answer": 1,
+   "why": "The prefrontal account is a model, not a test.",
+   "whyNot": [
+    "The guide says a good response does not prove the diagnosis, whoever notices it.",
+    "",
+    "The guide gives no dose at which a response becomes proof.",
+    "No scan or blood level shows low dopamine, and response is not proof."
+   ]
+  },
+  {
+   "id": "st-c-transporters-1",
+   "sec": "transporters",
+   "kind": "recall",
+   "q": "In one line each, how do methylphenidate and amphetamine differ at the nerve ending?",
+   "a": "Methylphenidate **blocks** DAT and NET. Amphetamine **blocks and releases**: it enters through DAT, blocks VMAT2 and drives DAT in reverse."
+  },
+  {
+   "id": "st-c-transporters-2",
+   "sec": "transporters",
+   "kind": "choice",
+   "stem": "Why can a drug that blocks only NET raise dopamine as well as noradrenaline in the prefrontal cortex?",
+   "options": [
+    "NET also clears dopamine there",
+    "It also reverses DAT in that area",
+    "It empties the dopamine vesicles",
+    "It strongly inhibits monoamine oxidase"
+   ],
+   "answer": 0,
+   "why": "Dopamine transporters are sparse in the prefrontal cortex, so NET clears dopamine too (shown in rats for atomoxetine).",
+   "whyNot": [
+    "",
+    "Running DAT in reverse is an action of amphetamine.",
+    "Emptying the stores is what amphetamine does, by blocking VMAT2.",
+    "Weak slowing of monoamine oxidase is a laboratory finding for amphetamine."
+   ]
+  },
+  {
+   "id": "st-c-transporters-4",
+   "sec": "transporters",
+   "kind": "choice",
+   "stem": "What did the review of these mechanisms conclude about using them to choose a stimulant for a patient?",
+   "options": [
+    "Release should be preferred in most patients",
+    "Blockade should be preferred in most patients",
+    "The labels explain fully which to choose",
+    "No conclusive evidence they should decide"
+   ],
+   "answer": 3,
+   "why": "The mechanisms differ, but the evidence does not show they should decide which drug a patient gets.",
+   "whyNot": [
+    "The review did not rank release above blockade for patients.",
+    "The review did not rank blockade above release for patients.",
+    "Labels are modest: one says the exact way it helps in ADHD is unknown.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-delivery-1",
+   "sec": "delivery",
+   "kind": "recall",
+   "q": "Why do snorting or injecting methylphenidate carry more risk of a high than swallowing it, even when total dopamine rise is similar?",
+   "a": "**Speed**: a fast rise in dopamine gives a reliable high and switches on a network for \"this matters\"; a slow oral rise does so much less."
+  },
+  {
+   "id": "st-c-delivery-2",
+   "sec": "delivery",
+   "kind": "recall",
+   "q": "A child on a once-daily stimulant falls apart at 3 p.m. What question does the guide suggest, and what might the answer point to?",
+   "a": "Ask **\"at what hour does it stop working?\"** The child may have the right drug in the **wrong release form**."
+  },
+  {
+   "id": "st-c-delivery-3",
+   "sec": "delivery",
+   "kind": "recall",
+   "q": "A parent wants to crush a long-acting stimulant tablet. What is the risk?",
+   "a": "**The whole dose may come out at once.** Do not crush or chew a long-acting form unless it is made to be chewed; check the label"
+  },
+  {
+   "id": "st-c-delivery-4",
+   "sec": "delivery",
+   "kind": "choice",
+   "stem": "Where is the prodrug lisdexamfetamine mainly turned into dextroamphetamine?",
+   "options": [
+    "In red blood cells",
+    "In the lower gut",
+    "In the liver by CYP2D6",
+    "In the skin under a patch"
+   ],
+   "answer": 0,
+   "why": "Lisdexamfetamine is converted mainly in red blood cells, with the active drug peaking at about 3.5 hours.",
+   "whyNot": [
+    "",
+    "The lower gut is where serdexmethylphenidate is mainly converted.",
+    "CYP2D6 is what mainly clears drugs such as atomoxetine.",
+    "Patches such as Xelstrym deliver dextroamphetamine through the skin."
+   ]
+  },
+  {
+   "id": "st-c-delivery-5",
+   "sec": "delivery",
+   "kind": "choice",
+   "stem": "A patch is being worn during hot weather. What does the guide say about heat?",
+   "options": [
+    "It lowers absorption",
+    "It delays absorption",
+    "It raises absorption",
+    "It has no real effect"
+   ],
+   "answer": 2,
+   "why": "Heat raises absorption from the methylphenidate and dextroamphetamine patches.",
+   "whyNot": [
+    "The guide states the opposite: heat increases uptake from a patch.",
+    "Delay is described for food with some oral forms, not heat on a patch.",
+    "",
+    "Heat is named on the patch row as a factor that changes uptake."
+   ]
+  },
+  {
+   "id": "st-c-nonstim-how-1",
+   "sec": "nonstim-how",
+   "kind": "recall",
+   "q": "How do guanfacine ER and clonidine ER differ in receptor selectivity and side effects?",
+   "a": "**Guanfacine ER:** selective for alpha-2A, thought to sedate less. **Clonidine ER:** alpha-2A, 2B, 2C and imidazoline sites; more sedation and a stronger fall in blood pressure."
+  },
+  {
+   "id": "st-c-nonstim-how-2",
+   "sec": "nonstim-how",
+   "kind": "recall",
+   "q": "What effect sizes does the American paediatric guideline give for stimulants and for non-stimulants in ADHD?",
+   "a": "Stimulants **about 1.0**; non-stimulants **about 0.7**"
+  },
+  {
+   "id": "st-c-nonstim-how-3",
+   "sec": "nonstim-how",
+   "kind": "choice",
+   "stem": "Which non-stimulant blocks the reuptake of noradrenaline, dopamine and serotonin?",
+   "options": [
+    "Atomoxetine",
+    "Viloxazine ER",
+    "Guanfacine ER",
+    "Centanafadine"
+   ],
+   "answer": 3,
+   "why": "Centanafadine blocks three transporters; it can be misused and is in schedule III.",
+   "whyNot": [
+    "Atomoxetine blocks the noradrenaline transporter selectively.",
+    "Viloxazine ER blocks NET, with partial agonism at 5-HT2C on the label.",
+    "Guanfacine ER is a selective alpha-2A agonist.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-nonstim-how-4",
+   "sec": "nonstim-how",
+   "kind": "choice",
+   "stem": "In practice, how does the guide say to treat viloxazine ER?",
+   "options": [
+    "As a serotonin drug that spares the liver",
+    "As a noradrenaline drug that hits CYP1A2",
+    "As a triple blocker with misuse potential",
+    "As an alpha-2 drug that lowers the pulse"
+   ],
+   "answer": 1,
+   "why": "Despite serotonin findings in a maker-funded laboratory study, treat it as a noradrenaline drug with a strong grip on CYP1A2.",
+   "whyNot": [
+    "The serotonin findings are partly a hypothesis, and it strongly inhibits CYP1A2.",
+    "",
+    "That description fits centanafadine.",
+    "Lowering pulse and pressure is what the alpha-2 agonists do."
+   ]
+  },
+  {
+   "id": "st-c-wake-how-1",
+   "sec": "wake-how",
+   "kind": "recall",
+   "q": "How does pitolisant raise wakefulness?",
+   "a": "It blocks the **H3 receptor**, the brake on histamine cells, so **more histamine** is released."
+  },
+  {
+   "id": "st-c-wake-how-2",
+   "sec": "wake-how",
+   "kind": "recall",
+   "q": "Why might a centrally acting H1 antihistamine matter in a patient taking pitolisant?",
+   "a": "It may **cancel part of the effect**, because it blocks a receptor that the extra histamine needs."
+  },
+  {
+   "id": "st-c-wake-how-3",
+   "sec": "wake-how",
+   "kind": "choice",
+   "stem": "Which wake drug replaces the signal that is lost in narcolepsy type 1?",
+   "options": [
+    "Oveporexton",
+    "Pitolisant",
+    "Solriamfetol",
+    "Armodafinil"
+   ],
+   "answer": 0,
+   "why": "Oveporexton switches on orexin receptor 2, standing in for the lost orexin signal.",
+   "whyNot": [
+    "",
+    "Pitolisant blocks H3 and so raises histamine release.",
+    "Solriamfetol probably blocks dopamine and noradrenaline reuptake.",
+    "Armodafinil binds the dopamine transporter."
+   ]
+  },
+  {
+   "id": "st-c-wake-how-4",
+   "sec": "wake-how",
+   "kind": "choice",
+   "stem": "A night worker says coffee \"removes\" his tiredness. Which explanation matches the guide?",
+   "options": [
+    "It breaks down the adenosine that built up",
+    "It switches on orexin receptors in the brain",
+    "It blocks adenosine, hiding sleep pressure",
+    "It blocks H3 receptors, releasing histamine"
+   ],
+   "answer": 2,
+   "why": "Caffeine blocks A1 and A2A adenosine receptors, so less of the built-up tiredness is felt.",
+   "whyNot": [
+    "Caffeine blocks the receptors; it does not remove sleep pressure.",
+    "Switching on orexin receptor 2 is the action of oveporexton.",
+    "",
+    "Blocking H3 is how pitolisant works."
+   ]
+  },
+  {
+   "id": "st-c-pk-1",
+   "sec": "pk",
+   "kind": "recall",
+   "q": "What does urine pH do to amphetamine levels?",
+   "a": "**Acid urine** speeds amphetamine out; **alkaline urine** keeps it in. Fruit juice and vitamin C lower the level; sodium bicarbonate raises it and is best avoided."
+  },
+  {
+   "id": "st-c-pk-2",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Atomoxetine has a half-life of about 5.2 hours. About what is it in a CYP2D6 poor metaboliser?",
+   "options": [
+    "7 hours",
+    "12.7 hours",
+    "41 hours",
+    "21.6 hours"
+   ],
+   "answer": 3,
+   "why": "Poor metabolisers have a half-life of about 21.6 hours; paroxetine and fluoxetine also change the level.",
+   "whyNot": [
+    "About 7 hours is the figure for viloxazine ER.",
+    "About 12.7 hours is the figure for clonidine ER.",
+    "Up to 41 hours is clonidine ER in severe kidney disease.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-pk-3",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Which wake agent leaves through the kidneys almost unchanged, so that kidney disease changes its level?",
+   "options": [
+    "Modafinil",
+    "Solriamfetol",
+    "Pitolisant",
+    "Oveporexton"
+   ],
+   "answer": 1,
+   "why": "Solriamfetol is excreted by the kidneys almost unchanged.",
+   "whyNot": [
+    "Modafinil is cleared by the liver and induces CYP3A.",
+    "",
+    "Pitolisant is cleared mainly by CYP2D6, less by CYP3A4.",
+    "Oveporexton is cleared by CYP3A4."
+   ]
+  },
+  {
+   "id": "st-c-pk-5",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Within how many days of an MAOI does the guide say centanafadine must never be given?",
+   "options": [
+    "7 days",
+    "21 days",
+    "14 days",
+    "28 days"
+   ],
+   "answer": 2,
+   "why": "Centanafadine is cleared by MAO-A: never with an MAOI, or within 14 days of one.",
+   "whyNot": [
+    "The interval the guide gives for centanafadine is longer than one week.",
+    "The guide gives a two-week window, not three weeks.",
+    "",
+    "The guide gives a two-week window, not four weeks."
+   ]
+  },
+  {
+   "id": "st-c-mph-1",
+   "sec": "mph",
+   "kind": "recall",
+   "q": "A patient is switching from racemic methylphenidate to dexmethylphenidate. What starting dose does the label give?",
+   "a": "**Half** the total daily dose of methylphenidate"
+  },
+  {
+   "id": "st-c-mph-2",
+   "sec": "mph",
+   "kind": "recall",
+   "q": "After how long without improvement, despite dose adjustment, do the methylphenidate labels say to stop?",
+   "a": "**A month**"
+  },
+  {
+   "id": "st-c-mph-3",
+   "sec": "mph",
+   "kind": "choice",
+   "stem": "A patient on a methylphenidate is due for surgery with a halogenated anaesthetic. What does the guide say?",
+   "options": [
+    "Give half the dose on the day of surgery",
+    "Stop the drug 14 days before the surgery",
+    "Give the usual dose and watch the pulse",
+    "Give no dose on the day of surgery"
+   ],
+   "answer": 3,
+   "why": "With halogenated anaesthetics, no dose is given on the day of surgery.",
+   "whyNot": [
+    "Halving is the rule for switching to dexmethylphenidate, not for surgery.",
+    "The 14-day interval applies to MAOIs.",
+    "The guide advises leaving the dose out when such an anaesthetic is planned.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-mph-4",
+   "sec": "mph",
+   "kind": "choice",
+   "stem": "A child stable on a methylphenidate also takes risperidone. What does the guide warn may follow a dose change in either drug?",
+   "options": [
+    "Serotonin toxicity",
+    "Extrapyramidal symptoms",
+    "Angle-closure glaucoma",
+    "Priapism and Raynaud"
+   ],
+   "answer": 1,
+   "why": "With risperidone, a dose change in either drug may bring on extrapyramidal symptoms.",
+   "whyNot": [
+    "The guide names a movement-related problem for this pair.",
+    "",
+    "Glaucoma is listed as a serious effect of methylphenidate itself.",
+    "These are serious effects of the stimulant, not the named risperidone warning."
+   ]
+  },
+  {
+   "id": "st-c-mph-5",
+   "sec": "mph",
+   "kind": "choice",
+   "stem": "A patient forgot the evening dose of Jornay PM and remembers it the next morning. What does the guide say?",
+   "options": [
+    "Take it at once",
+    "Take half of it",
+    "Skip that dose",
+    "Take it at midday"
+   ],
+   "answer": 2,
+   "why": "Jornay PM is taken in the evening to work next morning, so a dose forgotten until morning is skipped.",
+   "whyNot": [
+    "Jornay PM is an evening capsule; a morning catch-up is not advised.",
+    "Halving the dose is the rule when switching to dexmethylphenidate.",
+    "",
+    "The guide says a dose forgotten until morning is not taken later."
+   ]
+  },
+  {
+   "id": "st-c-amph-2",
+   "sec": "amph",
+   "kind": "recall",
+   "q": "From what ages are the three mixed amphetamine salts products labelled for ADHD?",
+   "a": "Immediate-release from **3**, Adderall XR from **6**, Mydayis from **13** (US labels)"
+  },
+  {
+   "id": "st-c-amph-3",
+   "sec": "amph",
+   "kind": "recall",
+   "q": "A child on the dextroamphetamine patch has swelling or blisters at the site that are spreading. What does the guide say to do?",
+   "a": "**Stop**: this suggests allergic contact sensitisation (also stop if it is not improving within 48 hours)"
+  },
+  {
+   "id": "st-c-amph-4",
+   "sec": "amph",
+   "kind": "recall",
+   "q": "For the amphetamine family, what does the guide say about serotonin syndrome, CYP2D6 inhibitors, urine pH and breastfeeding?",
+   "a": "**Serotonin syndrome** is listed, **CYP2D6 inhibitors** call for a lower start, **urine pH** moves the level, and **breastfeeding is not recommended**"
+  },
+  {
+   "id": "st-c-amph-5",
+   "sec": "amph",
+   "kind": "choice",
+   "stem": "A patient has severe kidney disease with a GFR under 15. What is the labelled maximum daily dose of lisdexamfetamine?",
+   "options": [
+    "50 mg",
+    "70 mg",
+    "30 mg",
+    "20 mg"
+   ],
+   "answer": 2,
+   "why": "The maximum is 70 mg, falling to 50 mg for GFR 15 to under 30 and 30 mg for GFR under 15.",
+   "whyNot": [
+    "50 mg is the maximum when GFR is 15 to under 30.",
+    "70 mg is the usual maximum, lowered in severe kidney disease.",
+    "",
+    "20 mg is the adult Adderall XR dose, not a lisdexamfetamine renal ceiling."
+   ]
+  },
+  {
+   "id": "st-c-mph-vs-amph-1",
+   "sec": "mph-vs-amph",
+   "kind": "recall",
+   "q": "Which stimulant family do NICE and the 2018 network meta-analysis point to first in children and in adults?",
+   "a": "**Children:** methylphenidate in both. **Adults:** NICE accepts lisdexamfetamine or methylphenidate; the 2018 analysis preferred **amphetamines**"
+  },
+  {
+   "id": "st-c-mph-vs-amph-2",
+   "sec": "mph-vs-amph",
+   "kind": "choice",
+   "stem": "A child has not responded to a first stimulant family. About what share of children does the American paediatric guideline say respond to only one of the two families?",
+   "options": [
+    "About 10%",
+    "About 20%",
+    "About 80%",
+    "About 40%"
+   ],
+   "answer": 3,
+   "why": "It says about 40% respond to both families and about 40% to only one, so the second family deserves a trial.",
+   "whyNot": [
+    "The guide gives no such figure; a second trial is advised because the share is much larger.",
+    "The guideline figure for responding to only one family is twice this.",
+    "About 40% respond to both and about 40% to one; the two groups together make about 80%.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-mph-vs-amph-3",
+   "sec": "mph-vs-amph",
+   "kind": "choice",
+   "stem": "In insurance records of patients aged 13 to 25, how did new psychosis compare between the two stimulant families?",
+   "options": [
+    "About twice as frequent on amphetamine",
+    "About twice as frequent on methylphenidate",
+    "About the same on each of the two families",
+    "About ten times as frequent on amphetamine"
+   ],
+   "answer": 0,
+   "why": "New psychosis was seen in 0.21% on amphetamine and 0.10% on methylphenidate.",
+   "whyNot": [
+    "",
+    "It is the reverse: methylphenidate had the lower figure, 0.10%.",
+    "The records showed 0.21% on one and 0.10% on the other, not equal rates.",
+    "The gap was about twofold: 0.21% against 0.10%."
+   ]
+  },
+  {
+   "id": "st-c-mph-vs-amph-4",
+   "sec": "mph-vs-amph",
+   "kind": "recall",
+   "q": "What can the 2018 network meta-analysis of ADHD medicines tell us about long-term treatment?",
+   "a": "**Nothing**: its conclusions are about the short term (about 12 weeks), as too few trials reached 26 or 52 weeks"
+  },
+  {
+   "id": "st-c-atomoxetine-2",
+   "sec": "atomoxetine",
+   "kind": "choice",
+   "stem": "A patient who is an extensive (not poor) CYP2D6 metaboliser takes atomoxetine and is started on paroxetine. What happens to the atomoxetine level?",
+   "options": [
+    "It falls by about half",
+    "It rises about 1.5-fold",
+    "It rises about 6.5-fold",
+    "It stays about the same"
+   ],
+   "answer": 2,
+   "why": "Paroxetine strongly inhibits CYP2D6, which clears atomoxetine, and raises the level about 6.5-fold in extensive metabolisers.",
+   "whyNot": [
+    "Strong CYP2D6 inhibitors raise atomoxetine levels; they do not lower them.",
+    "The rise is far larger than this, about 6.5-fold with paroxetine.",
+    "",
+    "CYP2D6 decides the level, so a strong inhibitor changes it greatly."
+   ]
+  },
+  {
+   "id": "st-c-atomoxetine-3",
+   "sec": "atomoxetine",
+   "kind": "recall",
+   "q": "How is the atomoxetine dosing system chosen?",
+   "a": "By weight and age: children and adolescents **under 70 kg** are dosed per kg; those **70 kg or more**, and adults, take fixed doses"
+  },
+  {
+   "id": "st-c-atomoxetine-4",
+   "sec": "atomoxetine",
+   "kind": "choice",
+   "stem": "Which adult side effects of atomoxetine does the guide advise asking about, as patients may not mention them?",
+   "options": [
+    "Rash and muscle pain",
+    "Tics and finger colour change",
+    "Hair loss and hives",
+    "Erectile and urinary problems"
+   ],
+   "answer": 3,
+   "why": "Erectile dysfunction (8%) and trouble starting to pass urine (6%) may not be raised unless you ask.",
+   "whyNot": [
+    "Muscle pain is worth asking about with oveporexton, which raises creatine kinase.",
+    "These are listed for stimulants: new tics and Raynaud phenomenon.",
+    "Hair loss and hives are listed among methamphetamine's common effects.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-atomoxetine-5",
+   "sec": "atomoxetine",
+   "kind": "recall",
+   "q": "By the pooled open trials in children aged 6 to 11, how quickly does atomoxetine work?",
+   "a": "**Slowly**: half had a modest improvement by about 3.7 weeks, and the share with a larger one kept rising to 12 weeks (pooled open trials, no placebo group)"
+  },
+  {
+   "id": "st-c-newer-nonstim-1",
+   "sec": "newer-nonstim",
+   "kind": "choice",
+   "stem": "A patient taking viloxazine has an eGFR under 30. What is the maximum daily dose?",
+   "options": [
+    "200 mg",
+    "600 mg",
+    "400 mg",
+    "100 mg"
+   ],
+   "answer": 0,
+   "why": "With an eGFR under 30, the viloxazine maximum is 200 mg.",
+   "whyNot": [
+    "",
+    "600 mg is the usual adult maximum for viloxazine.",
+    "400 mg is the maximum for ages 6 to 17.",
+    "100 mg is the starting dose at ages 6 to 11."
+   ]
+  },
+  {
+   "id": "st-c-newer-nonstim-2",
+   "sec": "newer-nonstim",
+   "kind": "choice",
+   "stem": "What does centanafadine's boxed warning cover that viloxazine's does not?",
+   "options": [
+    "Severe liver injury",
+    "Abuse and addiction",
+    "Suicidal thoughts",
+    "Serious skin rash"
+   ],
+   "answer": 1,
+   "why": "Both warn of suicidal thoughts; centanafadine adds abuse, misuse and addiction, and is in schedule III.",
+   "whyNot": [
+    "Severe liver injury is a serious effect listed for atomoxetine.",
+    "",
+    "Suicidal thoughts appear in the boxed warnings of both drugs.",
+    "Stop-at-first-rash advice belongs to modafinil and armodafinil."
+   ]
+  },
+  {
+   "id": "st-c-newer-nonstim-3",
+   "sec": "newer-nonstim",
+   "kind": "recall",
+   "q": "What is the alcohol rule with centanafadine?",
+   "a": "**No alcohol** with the dose or for at least **2 hours** after it"
+  },
+  {
+   "id": "st-c-alpha2-3",
+   "sec": "alpha2",
+   "kind": "choice",
+   "stem": "Under NICE, what is needed before clonidine is used for ADHD in a child?",
+   "options": [
+    "A failed trial of guanfacine alone",
+    "Nothing beyond a routine prescription",
+    "A child aged at least 12 years",
+    "Advice from a tertiary ADHD service"
+   ],
+   "answer": 3,
+   "why": "NICE has clonidine only with advice from a specialist (tertiary) ADHD service; guanfacine is an option from age 5 after stimulants.",
+   "whyNot": [
+    "The guide gives specialist advice as the condition, not a failed guanfacine trial.",
+    "NICE places clonidine further down and asks for specialist input.",
+    "The guide sets no such age; 6 to 17 is the US label range.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-alpha2-4",
+   "sec": "alpha2",
+   "kind": "recall",
+   "q": "Can immediate-release clonidine or guanfacine tablets be swapped for the ER forms mg for mg?",
+   "a": "**No.** They are different products, labelled for high blood pressure and not for ADHD"
+  },
+  {
+   "id": "st-c-alpha2-5",
+   "sec": "alpha2",
+   "kind": "choice",
+   "stem": "Which of these ADHD drugs should not be taken with a high-fat meal, and is affected by CYP3A4 drugs?",
+   "options": [
+    "Guanfacine ER",
+    "Clonidine ER",
+    "Viloxazine ER",
+    "Atomoxetine"
+   ],
+   "answer": 0,
+   "why": "Guanfacine ER interacts through CYP3A4 and should not be taken with a high-fat meal.",
+   "whyNot": [
+    "",
+    "Clonidine ER's listed cautions are other sedatives and drugs that slow the heart.",
+    "Viloxazine ER is not an alpha-2 drug; its issue is CYP1A2 inhibition.",
+    "Atomoxetine is not an alpha-2 drug; its level depends on CYP2D6."
+   ]
+  },
+  {
+   "id": "st-c-modafinils-2",
+   "sec": "modafinils",
+   "kind": "recall",
+   "q": "A patient on modafinil or armodafinil develops a rash. What is the first step?",
+   "a": "**Stop at the first sign of rash**: Stevens-Johnson syndrome and DRESS are rare but real"
+  },
+  {
+   "id": "st-c-modafinils-3",
+   "sec": "modafinils",
+   "kind": "choice",
+   "stem": "Why can hormonal contraception fail during modafinil or armodafinil treatment?",
+   "options": [
+    "The drugs inhibit CYP3A",
+    "The drugs induce CYP2C19",
+    "The drugs induce CYP3A",
+    "The drugs block gut uptake"
+   ],
+   "answer": 2,
+   "why": "Both speed up CYP3A, so extra or other contraception is needed during treatment and afterwards (1 month on US labels; 2 months for modafinil per the UK regulator).",
+   "whyNot": [
+    "Inhibition would raise levels; these drugs speed CYP3A up.",
+    "Their CYP2C19 effect can raise levels of drugs such as phenytoin.",
+    "",
+    "The guide gives enzyme induction as the reason, not absorption."
+   ]
+  },
+  {
+   "id": "st-c-modafinils-4",
+   "sec": "modafinils",
+   "kind": "recall",
+   "q": "What heart findings are reasons to avoid modafinil and armodafinil?",
+   "a": "**Left ventricular hypertrophy**, and **mitral valve prolapse** with earlier trouble on stimulants"
+  },
+  {
+   "id": "st-c-modafinils-5",
+   "sec": "modafinils",
+   "kind": "choice",
+   "stem": "Which change does the guide ask for when modafinil is used in severe liver disease?",
+   "options": [
+    "Keep the dose",
+    "Double the dose",
+    "Split the dose",
+    "Halve the dose"
+   ],
+   "answer": 3,
+   "why": "Modafinil is metabolised mainly in the liver, and the dose is halved in severe disease.",
+   "whyNot": [
+    "Severe liver disease does call for a change with modafinil.",
+    "Liver disease reduces clearance, so a higher dose would be the wrong way.",
+    "The guide asks for a lower total dose, not the same amount divided.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-newer-wake-1",
+   "sec": "newer-wake",
+   "kind": "recall",
+   "q": "A patient started on pitolisant has little benefit after two weeks. How long does the guide say to allow?",
+   "a": "**Up to 8 weeks** (the dose is raised over 3 weeks)"
+  },
+  {
+   "id": "st-c-newer-wake-2",
+   "sec": "newer-wake",
+   "kind": "choice",
+   "stem": "Which of these wake agents is never combined with an MAOI and raises blood pressure and heart rate in a dose-related way?",
+   "options": [
+    "Pitolisant",
+    "Solriamfetol",
+    "Oveporexton",
+    "Modafinil"
+   ],
+   "answer": 1,
+   "why": "Solriamfetol is never combined with an MAOI and raises blood pressure and heart rate in a dose-related way.",
+   "whyNot": [
+    "Pitolisant acts at the histamine H3 receptor, and its trap is the QT interval.",
+    "",
+    "Oveporexton is an orexin receptor 2 agonist, not a reuptake blocker.",
+    "With modafinil the MAOI advice is caution; its headline warnings are rash, contraception, mind and heart."
+   ]
+  },
+  {
+   "id": "st-c-newer-wake-3",
+   "sec": "newer-wake",
+   "kind": "recall",
+   "q": "When should solriamfetol be taken, and what timing is to be avoided?",
+   "a": "**On waking**, and **not within 9 hours of bedtime**"
+  },
+  {
+   "id": "st-c-newer-wake-4",
+   "sec": "newer-wake",
+   "kind": "recall",
+   "q": "Which two side effects affect more than half of patients on oveporexton?",
+   "a": "**Insomnia** and **urinary frequency**"
+  },
+  {
+   "id": "st-c-newer-wake-5",
+   "sec": "newer-wake",
+   "kind": "choice",
+   "stem": "A patient with narcolepsy has severe liver disease. What does the US labelling in the guide say about pitolisant?",
+   "options": [
+    "No change is needed",
+    "The dose is halved",
+    "It is contraindicated",
+    "It is the preferred drug"
+   ],
+   "answer": 2,
+   "why": "Pitolisant is contraindicated in severe liver disease.",
+   "whyNot": [
+    "Severe liver disease is a contraindication for pitolisant.",
+    "Halving in severe liver disease is the advice for modafinil.",
+    "",
+    "The guide lists severe liver disease as a contraindication, not a reason to choose it."
+   ]
+  },
+  {
+   "id": "st-c-caffeine-1",
+   "sec": "caffeine",
+   "kind": "choice",
+   "stem": "A newly admitted patient has headache and irritability on the second day, with no coffee on the ward. Before blaming caffeine withdrawal, what should be checked?",
+   "options": [
+    "The patient's response to a new sleeping tablet",
+    "A serum caffeine level, measured on admission",
+    "Stimulant intoxication, and no other explanation",
+    "Alcohol or sedative withdrawal and medical causes"
+   ],
+   "answer": 3,
+   "why": "Think of caffeine before adding a drug, but after checking for alcohol or sedative withdrawal and medical causes.",
+   "whyNot": [
+    "The guide warns against adding a drug first.",
+    "The guide asks for other causes to be excluded and gives no blood test.",
+    "The picture to exclude is alcohol or sedative withdrawal and medical illness.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-caffeine-2",
+   "sec": "caffeine",
+   "kind": "recall",
+   "q": "Within what time of stopping or cutting daily caffeine does DSM-5 withdrawal begin, and how many symptoms are needed?",
+   "a": "Within **24 hours**, with **3 or more** of headache, fatigue, low or irritable mood, poor concentration, flu-like symptoms"
+  },
+  {
+   "id": "st-c-caffeine-3",
+   "sec": "caffeine",
+   "kind": "choice",
+   "stem": "Which drug greatly lengthens the half-life of caffeine, from about 5 hours to about 56?",
+   "options": [
+    "Fluvoxamine",
+    "Clozapine",
+    "Lithium",
+    "Paroxetine"
+   ],
+   "answer": 0,
+   "why": "Fluvoxamine stretches caffeine's half-life from about 5 to 56 hours.",
+   "whyNot": [
+    "",
+    "The effect runs the other way: caffeine raises clozapine levels.",
+    "Cutting caffeine sharply can raise lithium levels.",
+    "Paroxetine is noted for raising atomoxetine levels through CYP2D6."
+   ]
+  },
+  {
+   "id": "st-c-caffeine-4",
+   "sec": "caffeine",
+   "kind": "recall",
+   "q": "A patient on clozapine gives up caffeine, and another on lithium cuts it sharply. What can happen to each level?",
+   "a": "**Clozapine falls** (caffeine raises it); **lithium can rise**"
+  },
+  {
+   "id": "st-c-caffeine-5",
+   "sec": "caffeine",
+   "kind": "recall",
+   "q": "What daily caffeine limit does the European Food Safety Authority advise in pregnancy?",
+   "a": "**No more than 200 mg** a day"
+  },
+  {
+   "id": "st-c-anorectics-1",
+   "sec": "anorectics",
+   "kind": "recall",
+   "q": "What body-weight thresholds do the phentermine label and the Japanese use of mazindol set for treating obesity?",
+   "a": "**Phentermine:** BMI 30 or higher, or 27 or higher with risk factors. **Mazindol:** BMI 35 or higher, or at least 70% above standard weight."
+  },
+  {
+   "id": "st-c-anorectics-2",
+   "sec": "anorectics",
+   "kind": "recall",
+   "q": "What limits how long mazindol is given in Japan, and when is it stopped early?",
+   "a": "**3 months at most**, and stop if there is **no effect after 1 month**."
+  },
+  {
+   "id": "st-c-anorectics-3",
+   "sec": "anorectics",
+   "kind": "choice",
+   "stem": "A man with obesity is already taking phentermine-topiramate ER. What does the guide say about adding plain phentermine?",
+   "options": [
+    "Add it once the effect fades",
+    "Do not add it to this product",
+    "Add it at half the usual dose",
+    "Add it for the first few weeks"
+   ],
+   "answer": 1,
+   "why": "The combination product already contains phentermine, so plain phentermine is never added to it.",
+   "whyNot": [
+    "When tolerance to phentermine develops, it is stopped and the dose is not raised.",
+    "",
+    "Halving applies to Lomaira tablets for people who do not need the full dose.",
+    "A few weeks is how long phentermine itself is labelled to be used for weight loss."
+   ]
+  },
+  {
+   "id": "st-c-anorectics-4",
+   "sec": "anorectics",
+   "kind": "choice",
+   "stem": "A patient on an SSRI shows you phentermine bought for antipsychotic weight gain. What does the phentermine label advise?",
+   "options": [
+    "A lower dose of the SSRI",
+    "Taking the two hours apart",
+    "Halving the phentermine",
+    "Against combining the two"
+   ],
+   "answer": 3,
+   "why": "The guide records that the phentermine label advises against combining it with SSRIs.",
+   "whyNot": [
+    "The guide gives no dose change for this pair; a 15 mg limit applies to phentermine in severe renal impairment.",
+    "Timing advice in the entry concerns breakfast, for example 1 to 2 hours after it.",
+    "Lomaira tablets can be halved for people who do not need the full dose.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-anorectics-5",
+   "sec": "anorectics",
+   "kind": "choice",
+   "stem": "Which statement about the standing of mazindol in the United States is correct?",
+   "options": [
+    "Sold as a schedule IV appetite drug",
+    "Withdrawn because of lung pressure",
+    "Sale stopped, not for safety reasons",
+    "Sold with a boxed misuse warning"
+   ],
+   "answer": 2,
+   "why": "US sale stopped in 1999, and not for safety or effectiveness. It is still sold in Japan.",
+   "whyNot": [
+    "Phentermine is the schedule IV appetite suppressant sold in the US.",
+    "Pulmonary hypertension is a grave risk of both drugs, but it was not why US sale stopped.",
+    "",
+    "Mazindol has no US box; its Japanese label opens with a dependence warning."
+   ]
+  },
+  {
+   "id": "st-c-other-shelves-1",
+   "sec": "other-shelves",
+   "kind": "recall",
+   "q": "NICE: what is needed before using an ADHD medicine that is outside its short list?",
+   "a": "**Advice from a tertiary ADHD service.**"
+  },
+  {
+   "id": "st-c-other-shelves-2",
+   "sec": "other-shelves",
+   "kind": "choice",
+   "stem": "A parent asks about desipramine for a child with ADHD. What is the main reason the guide gives against it in children?",
+   "options": [
+    "Sudden death has been reported",
+    "No short-term benefit was found",
+    "It has a boxed misuse warning",
+    "It is not sold in the US"
+   ],
+   "answer": 0,
+   "why": "Sudden death has been reported in children and it is not recommended for them, despite some short-term benefit. Overdose is especially dangerous.",
+   "whyNot": [
+    "",
+    "A Cochrane review did find short-term benefit, on low-quality evidence.",
+    "The misuse box in the borrowed-drug table belongs to sodium oxybate.",
+    "The drug described as not sold in the US is reboxetine."
+   ]
+  },
+  {
+   "id": "st-c-other-shelves-3",
+   "sec": "other-shelves",
+   "kind": "choice",
+   "stem": "An exam patient has adult ADHD and depression and wants to stop smoking. Which drug is the examiner likely to have in mind, and which risk should you name?",
+   "options": [
+    "Desipramine, with sudden death",
+    "Reboxetine, with weak evidence",
+    "Bupropion, with seizure risk",
+    "Sodium oxybate, with misuse"
+   ],
+   "answer": 2,
+   "why": "Bupropion is the expected answer, and the seizure risk should then be named. It is not FDA approved for ADHD.",
+   "whyNot": [
+    "Sudden death with desipramine is the concern reported in children with ADHD.",
+    "Reboxetine was studied for ADHD mostly without controls and is not sold in the US.",
+    "",
+    "Sodium oxybate is used for narcolepsy, with a box for breathing depression and misuse."
+   ]
+  },
+  {
+   "id": "st-c-other-shelves-4",
+   "sec": "other-shelves",
+   "kind": "choice",
+   "stem": "For cataplexy, what did the American sleep guideline say about venlafaxine, other SNRIs and SSRIs?",
+   "options": [
+    "Strong recommendation for use",
+    "No recommendation either way",
+    "Recommendation against use",
+    "Support from five case reports"
+   ],
+   "answer": 1,
+   "why": "It made no recommendation because there was too little evidence. Their use for cataplexy is off-label.",
+   "whyNot": [
+    "The strong recommendation in adults was for sodium oxybate.",
+    "",
+    "The guideline did not advise against them; it judged the evidence too thin.",
+    "Five case reports is the evidence listed for protriptyline."
+   ]
+  },
+  {
+   "id": "st-c-other-shelves-5",
+   "sec": "other-shelves",
+   "kind": "recall",
+   "q": "Which borrowed drug for narcolepsy carries a boxed warning, for what, and what must it never be taken with?",
+   "a": "**Sodium oxybate (GHB):** breathing depression and misuse; never with **alcohol or sedative hypnotics**."
+  },
+  {
+   "id": "st-c-boxed-1",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "What three things did the May 2023 FDA stimulant boxed warning ask prescribers to do?",
+   "a": "**Assess the risk** before prescribing, **teach** patient and family about safe storage and disposal, and **keep reassessing** during treatment."
+  },
+  {
+   "id": "st-c-boxed-2",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which drug's US boxed warning covers both suicidal thoughts and abuse, misuse and addiction?",
+   "options": [
+    "Centanafadine",
+    "Atomoxetine",
+    "Viloxazine ER",
+    "Lisdexamfetamine"
+   ],
+   "answer": 0,
+   "why": "Centanafadine carries both themes in its boxed warning.",
+   "whyNot": [
+    "",
+    "The atomoxetine box is about suicidal thoughts in children and adolescents.",
+    "The viloxazine ER box covers suicidal thoughts and behaviours.",
+    "The lisdexamfetamine box is about abuse, misuse and addiction."
+   ]
+  },
+  {
+   "id": "st-c-boxed-3",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which of these drugs has no US boxed warning but is barred in heart disease?",
+   "options": [
+    "Atomoxetine",
+    "Methamphetamine",
+    "Centanafadine",
+    "Phentermine"
+   ],
+   "answer": 3,
+   "why": "Phentermine has no box, yet it is contraindicated in heart disease.",
+   "whyNot": [
+    "Atomoxetine has a box, for suicidal thoughts in children and adolescents.",
+    "Methamphetamine has a box for abuse, misuse and addiction.",
+    "Centanafadine has a box covering suicidal thoughts and misuse.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-boxed-4",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which of these drugs carries a US boxed warning about suicidal thoughts?",
+   "options": [
+    "Solriamfetol",
+    "Modafinil",
+    "Viloxazine ER",
+    "Guanfacine ER"
+   ],
+   "answer": 2,
+   "why": "Viloxazine ER is boxed for suicidal thoughts and behaviours, seen at higher rates than with placebo in ADHD trials.",
+   "whyNot": [
+    "Solriamfetol has no box; it raises blood pressure.",
+    "Modafinil has no box; it can cause severe skin reactions.",
+    "",
+    "Guanfacine ER is among the drugs with no boxed warning listed."
+   ]
+  },
+  {
+   "id": "st-c-misuse-1",
+   "sec": "misuse",
+   "kind": "recall",
+   "q": "What does NICE say about immediate-release stimulants when there is a risk of misuse or diversion?",
+   "a": "**Do not offer** them, or forms that are easy to snort or inject; prefer a **once-daily long-acting** form."
+  },
+  {
+   "id": "st-c-misuse-2",
+   "sec": "misuse",
+   "kind": "recall",
+   "q": "Which three warning signs of stimulant misuse or diversion should a prescriber watch for?",
+   "a": "**Early refill requests, lost prescriptions,** and **doses above the plan**."
+  },
+  {
+   "id": "st-c-misuse-3",
+   "sec": "misuse",
+   "kind": "choice",
+   "stem": "Under US control, which of these drugs sits in schedule III?",
+   "options": [
+    "Methylphenidate",
+    "Centanafadine",
+    "Modafinil",
+    "Atomoxetine"
+   ],
+   "answer": 1,
+   "why": "Centanafadine is in schedule III.",
+   "whyNot": [
+    "Methylphenidate and the amphetamines are in schedule II, a stricter level.",
+    "",
+    "Modafinil is in schedule IV, with armodafinil, solriamfetol and others.",
+    "Atomoxetine is not a controlled substance."
+   ]
+  },
+  {
+   "id": "st-c-misuse-4",
+   "sec": "misuse",
+   "kind": "choice",
+   "stem": "A medical student says treating a child's ADHD with stimulants will make an addict. What is the best summary of the studies?",
+   "options": [
+    "They show a clearly higher risk",
+    "They prove that it protects",
+    "They show the drug is not misusable",
+    "They do not show that it does"
+   ],
+   "answer": 3,
+   "why": "Studies do not show that treatment leads to addiction, although the drug itself can still be misused.",
+   "whyNot": [
+    "Swedish registers found fewer serious drug problems, not more, although the strictest result was uncertain.",
+    "The strictest Swedish analysis was uncertain, and the MTA study found no protection by adolescence.",
+    "Stimulants can be misused; that is a separate question from whether treatment causes addiction.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-misuse-5",
+   "sec": "misuse",
+   "kind": "choice",
+   "stem": "According to the FDA, where do most people who use these drugs without a prescription get them?",
+   "options": [
+    "From friends or family",
+    "From street dealers",
+    "From online pharmacies",
+    "From several prescribers"
+   ],
+   "answer": 0,
+   "why": "About 56 to 80% get them from friends or family, usually free.",
+   "whyNot": [
+    "",
+    "Dealers are a danger because illegal pills may contain other dangerous drugs, but they are not the main source.",
+    "People are warned never to buy from unlicensed websites, but these are not the main source.",
+    "Early requests and lost prescriptions are warning signs, but this is not the main source named."
+   ]
+  },
+  {
+   "id": "st-c-heart-1",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "NICE: when are pulse and blood pressure checked during ADHD treatment, and what findings, seen twice, lead to a lower dose and referral?",
+   "a": "Before and after **every dose change** and **every 6 months**. Found twice: resting pulse **above 120**, arrhythmia, or systolic pressure **above the 95th percentile** or clearly risen. A **new irregular beat**, fainting or chest pain on effort does not wait for a second reading: **hold the drug** and get a prompt cardiac assessment."
+  },
+  {
+   "id": "st-c-heart-2",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "A patient develops chest pain on effort, fainting or a new irregular beat on a stimulant. What is the first step?",
+   "a": "**Hold the drug** and get a **prompt cardiac assessment**."
+  },
+  {
+   "id": "st-c-heart-3",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "Before a first stimulant dose, a child has no symptoms, a normal examination and no worrying family history. What does NICE say about an ECG?",
+   "options": [
+    "Required before the first dose",
+    "Required at every dose change",
+    "Not routine without a reason",
+    "Required every 6 months"
+   ],
+   "answer": 2,
+   "why": "NICE says a routine ECG is not needed without a reason. History, examination, pulse and pressure are still done.",
+   "whyNot": [
+    "NICE does not require one; further tests are tied to reasons or risk factors.",
+    "Pulse and blood pressure are what NICE checks around every dose change.",
+    "",
+    "Every 6 months is the NICE interval for pulse and blood pressure checks."
+   ]
+  },
+  {
+   "id": "st-c-heart-4",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "Which finding in the history leads NICE to ask for a cardiology opinion before starting an ADHD medicine?",
+   "options": [
+    "A past operation on the heart",
+    "A past history of motor tics",
+    "An MAOI stopped last month",
+    "A relative who died aged 70"
+   ],
+   "answer": 0,
+   "why": "Congenital heart disease or past heart surgery calls for a cardiology opinion first, as do a murmur, cardiac symptoms and certain family histories.",
+   "whyNot": [
+    "",
+    "Tics are asked about before starting, but they are not a reason for a cardiology opinion.",
+    "MAOI use in the last 14 days is the window asked about, and it is not a cardiology referral.",
+    "The family trigger is a first-degree relative dying under 40 in a way suggesting heart disease."
+   ]
+  },
+  {
+   "id": "st-c-heart-5",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "How did the large Swedish study of long-term use differ from the earlier studies that found no clear rise in serious events?",
+   "options": [
+    "It randomised the patients",
+    "It counted years of use",
+    "It studied only older adults",
+    "It counted only sudden deaths"
+   ],
+   "answer": 1,
+   "why": "It counted years of use and any recorded heart or vessel disease, above all high blood pressure, with about 4% more for each year. It was observational.",
+   "whyNot": [
+    "All four large studies were observational, so none proves cause.",
+    "",
+    "The study of new users aged 66 and over was from Ontario.",
+    "Rare disasters during current use were what the earlier studies counted."
+   ]
+  },
+  {
+   "id": "st-c-psych-1",
+   "sec": "psych",
+   "kind": "recall",
+   "q": "A patient on an ADHD medicine has an acute psychotic or manic episode. How do the US labels and NICE differ?",
+   "a": "Labels say to **consider stopping**; NICE says **stop** the ADHD medicine and weigh a restart after recovery."
+  },
+  {
+   "id": "st-c-psych-2",
+   "sec": "psych",
+   "kind": "recall",
+   "q": "Before starting an ADHD medicine, what does the guide ask you to screen for so that psychosis or mania is not missed?",
+   "a": "**Bipolar disorder**, and the **family history** of it."
+  },
+  {
+   "id": "st-c-psych-4",
+   "sec": "psych",
+   "kind": "choice",
+   "stem": "In the 2024 hospital study of first psychosis or mania, what was found about amphetamine dose?",
+   "options": [
+    "No link existed below 30 mg",
+    "Risk rose as the dose went up",
+    "The link did not vary with dose",
+    "Methylphenidate had a like link"
+   ],
+   "answer": 1,
+   "why": "The odds ratio was strongest, 5.28, above 30 mg a day of dextroamphetamine or its equivalent, and the link was still present at 15 mg or less (1.79).",
+   "whyNot": [
+    "A link was present even at 15 mg a day or less.",
+    "",
+    "The odds rose from 1.79 at low doses to 5.28 at high doses.",
+    "The study found no link with methylphenidate."
+   ]
+  },
+  {
+   "id": "st-c-psych-5",
+   "sec": "psych",
+   "kind": "choice",
+   "stem": "A child's tics worsen on a stimulant. What does NICE ask you to weigh first?",
+   "options": [
+    "Whether the drug is truly to blame",
+    "Whether to double the dose",
+    "Whether tics rule out treatment",
+    "Whether the labels are mistaken"
+   ],
+   "answer": 0,
+   "why": "Tics come and go by nature, so NICE asks whether the drug is really responsible and whether the harm outweighs the benefit. Then: lower dose, another drug or stopping.",
+   "whyNot": [
+    "",
+    "High-dose dextroamphetamine made tics worse in one small trial.",
+    "US labels ask you to check for tics; the guide describes dose changes or another drug, not a ban.",
+    "US labels warn of new or worse tics and ask you to check for them, even though trials disagree."
+   ]
+  },
+  {
+   "id": "st-c-growth-1",
+   "sec": "growth",
+   "kind": "recall",
+   "q": "What simple steps does NICE list first when a child loses weight on ADHD medication?",
+   "a": "Give the medicine **with or after food**, add a meal **early or late** in the day, and choose **calorie-rich** foods. Then consider a planned break or another drug."
+  },
+  {
+   "id": "st-c-growth-2",
+   "sec": "growth",
+   "kind": "recall",
+   "q": "How often does NICE ask for weight to be measured in a child on ADHD medication?",
+   "a": "**Up to age 10:** every 3 months. **Over 10:** at 3 and 6 months, then every 6 months. Plot on a growth chart."
+  },
+  {
+   "id": "st-c-growth-3",
+   "sec": "growth",
+   "kind": "choice",
+   "stem": "Why are extended-release stimulants not recommended under the age of 6 in the US?",
+   "options": [
+    "Poor absorption and no effect",
+    "Seizures and severe rashes",
+    "Higher exposure and weight loss",
+    "New tics and lasting anxiety"
+   ],
+   "answer": 2,
+   "why": "Children under 6 reach higher drug levels and lose more weight (FDA, June 2025).",
+   "whyNot": [
+    "The problem is the opposite of poor absorption: drug levels are higher.",
+    "Seizures are listed for some stimulants, but they are not the reason for this age limit.",
+    "",
+    "Tics are a label warning, but they are not the reason for this age limit."
+   ]
+  },
+  {
+   "id": "st-c-growth-4",
+   "sec": "growth",
+   "kind": "choice",
+   "stem": "A boy's height is clearly held back on a stimulant. What does NICE suggest?",
+   "options": [
+    "A higher and steadier daily dose",
+    "Waiting for a promised growth spurt",
+    "A switch to extended-release form",
+    "A break over the school holidays"
+   ],
+   "answer": 3,
+   "why": "NICE suggests a break over the school holidays to allow catch-up. Lost height should not be promised back.",
+   "whyNot": [
+    "Steady higher doses are linked with a larger effect on height.",
+    "The American guideline reports no catch-up spurt in the studies it cites.",
+    "Extended-release forms are a concern under age 6, and are not the step NICE gives for height.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-growth-5",
+   "sec": "growth",
+   "kind": "choice",
+   "stem": "How does the guide describe the effect of atomoxetine on a child's growth?",
+   "options": [
+    "No effect on growth at any stage",
+    "Slowing, with usual catch-up later",
+    "Lasting loss, with no catch-up seen",
+    "Faster growth in the first two years"
+   ],
+   "answer": 1,
+   "why": "Atomoxetine slows growth in the first one to two years, usually with catch-up by two to three years.",
+   "whyNot": [
+    "Atomoxetine does slow growth in the first one to two years.",
+    "",
+    "No catch-up spurt is what the American guideline reports for the stimulant studies it cites.",
+    "The first one to two years bring slower growth, not faster."
+   ]
+  },
+  {
+   "id": "st-c-sleep-effects-1",
+   "sec": "sleep-effects",
+   "kind": "recall",
+   "q": "A child is tearful for about an hour in the afternoon after a morning stimulant dose. What is this, and what may help?",
+   "a": "A wear-off **crash (rebound)**. A snack, a quiet hour, another release form, or a small late dose set by the prescriber."
+  },
+  {
+   "id": "st-c-sleep-effects-2",
+   "sec": "sleep-effects",
+   "kind": "choice",
+   "stem": "A boy on a stimulant lies awake until midnight because the drug is still active. Which change fits this?",
+   "options": [
+    "An earlier or lower dose",
+    "A small late booster dose",
+    "A longer-acting release form",
+    "A bedtime dose of zolpidem"
+   ],
+   "answer": 0,
+   "why": "If the drug is still active at bedtime, an earlier dose, a lower dose or a shorter form may help.",
+   "whyNot": [
+    "",
+    "A small late dose set by the prescriber is an option for the wear-off crash.",
+    "A drug still active at bedtime calls for a shorter form, not a longer one.",
+    "Zolpidem did not work in children and caused hallucinations in 7%."
+   ]
+  },
+  {
+   "id": "st-c-sleep-effects-3",
+   "sec": "sleep-effects",
+   "kind": "choice",
+   "stem": "What does NICE say about giving clonidine for sleep problems to a child with ADHD?",
+   "options": [
+    "First choice before behaviour work",
+    "Licensed for ages 6 to 17",
+    "Not without tertiary ADHD advice",
+    "Preferred over melatonin use"
+   ],
+   "answer": 2,
+   "why": "NICE says not to give it for sleep, an off-label use, without advice from a tertiary ADHD service.",
+   "whyNot": [
+    "Earlier guidance puts behavioural therapy first for insomnia.",
+    "The UK product licensed for ages 6 to 17 with ADHD is a melatonin, Slenyto.",
+    "",
+    "Melatonin brought sleep forward in two short trials; NICE does not prefer clonidine."
+   ]
+  },
+  {
+   "id": "st-c-sleep-effects-4",
+   "sec": "sleep-effects",
+   "kind": "recall",
+   "q": "Besides the medicine, what other causes of poor sleep are common in children with ADHD?",
+   "a": "**Late body clock, restless legs, worries at night,** and **no fixed bedtime**."
+  },
+  {
+   "id": "st-c-suicidality-1",
+   "sec": "suicidality",
+   "kind": "recall",
+   "q": "On a drug boxed for suicidal thoughts, what changes should you look for?",
+   "a": "**New agitation, irritability, poor sleep, withdrawal**, or behaviour that is **out of character**."
+  },
+  {
+   "id": "st-c-suicidality-2",
+   "sec": "suicidality",
+   "kind": "recall",
+   "q": "With the drugs boxed for suicidal thoughts, when in treatment should you look hardest for them?",
+   "a": "In the **early weeks** and at **every dose change**"
+  },
+  {
+   "id": "st-c-suicidality-3",
+   "sec": "suicidality",
+   "kind": "choice",
+   "stem": "In the atomoxetine label trials in children and adolescents, when did the cases of suicidal thoughts or behaviour occur?",
+   "options": [
+    "In the first month",
+    "After six months",
+    "After stopping it",
+    "Evenly over a year"
+   ],
+   "answer": 0,
+   "why": "All the atomoxetine cases came in the first month, in children aged 6 to 12. The warning covers adolescents as well, and every dose change is also a time to look.",
+   "whyNot": [
+    "",
+    "The atomoxetine cases all came earlier, in the first month.",
+    "The trial cases came in the first month of treatment, not after stopping.",
+    "All the cases fell in the first month, so they were not spread evenly."
+   ]
+  },
+  {
+   "id": "st-c-suicidality-4",
+   "sec": "suicidality",
+   "kind": "choice",
+   "stem": "What does the atomoxetine label want for a child or adolescent, as protection against suicidal behaviour?",
+   "options": [
+    "Weekly liver blood tests",
+    "Routine ECG each month",
+    "Daily observation at home",
+    "A school report each term"
+   ],
+   "answer": 2,
+   "why": "The label wants someone at home to watch every day. The family should be told what to look for and whom to call.",
+   "whyNot": [
+    "No routine liver tests are needed with atomoxetine; test when symptoms appear.",
+    "ECG with atomoxetine is named for overdose, not as monthly suicide monitoring.",
+    "",
+    "A teacher helps to measure symptoms when a drug is stopped."
+   ]
+  },
+  {
+   "id": "st-c-suicidality-5",
+   "sec": "suicidality",
+   "kind": "choice",
+   "stem": "A patient on viloxazine ER has a suicidal plan. Which statement about the response matches the guide?",
+   "options": [
+    "Stop the drug and review at the next visit",
+    "Lower the dose and ask the family to report",
+    "Wait to see whether sleep and mood settle",
+    "Keep them safe; stopping is not the whole plan"
+   ],
+   "answer": 3,
+   "why": "Keep the person safe and with someone, remove means, call for senior help, follow the hospital protocol, and ask whether the drug should be stopped.",
+   "whyNot": [
+    "Stopping should be considered, but safety and senior help are needed at once.",
+    "Dose changes are a time of extra risk, and a plan needs action at once.",
+    "Poor sleep and agitation are warning signs to act on, not to wait out.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-liver-skin-1",
+   "sec": "liver-skin",
+   "kind": "recall",
+   "q": "A patient on atomoxetine becomes jaundiced. What happens to the drug, what else do you do, and when did most cases of liver injury begin?",
+   "a": "**Stop and never restart**; **call for senior help** and follow the hospital protocol. Most cases began **within 120 days**, some later."
+  },
+  {
+   "id": "st-c-liver-skin-2",
+   "sec": "liver-skin",
+   "kind": "choice",
+   "stem": "In which period of treatment does severe rash with modafinil or armodafinil mostly appear?",
+   "options": [
+    "Days 1 to 3",
+    "Weeks 1 to 5",
+    "Months 2 to 4",
+    "After one year"
+   ],
+   "answer": 1,
+   "why": "Severe rash such as Stevens-Johnson syndrome or DRESS comes mostly in weeks 1 to 5. Stop at the first sign of rash.",
+   "whyNot": [
+    "The risk window runs well past the first days, through week 5.",
+    "",
+    "Severe rash comes mostly earlier, in weeks 1 to 5.",
+    "Severe rash comes mostly in the first weeks, not this late."
+   ]
+  },
+  {
+   "id": "st-c-liver-skin-3",
+   "sec": "liver-skin",
+   "kind": "choice",
+   "stem": "A patient on oveporexton has muscle pain and dark urine. Which blood test does this picture point to?",
+   "options": [
+    "Creatine kinase",
+    "Liver enzymes",
+    "Serum potassium",
+    "Blood glucose"
+   ],
+   "answer": 0,
+   "why": "Creatine kinase above 5 times normal occurred in 11% on oveporexton against 5% on placebo.",
+   "whyNot": [
+    "",
+    "Liver tests are for symptoms of liver injury, such as jaundice with atomoxetine.",
+    "Potassium is watched with pitolisant and in caffeine overdose.",
+    "Glucose is followed in diabetes with phentermine or mazindol."
+   ]
+  },
+  {
+   "id": "st-c-liver-skin-4",
+   "sec": "liver-skin",
+   "kind": "choice",
+   "stem": "A patient on phentermine develops breathlessness and swollen legs. Which danger should you think of first?",
+   "options": [
+    "Raynaud phenomenon",
+    "Anaphylactic reaction",
+    "Pulmonary hypertension",
+    "Drug-induced long QT"
+   ],
+   "answer": 2,
+   "why": "With phentermine or mazindol, breathlessness and leg swelling mean possible pulmonary hypertension: stop the drug, get an urgent medical assessment and call for senior help.",
+   "whyNot": [
+    "Raynaud causes cold, blue or sore fingers and toes.",
+    "Anaphylaxis shows as swelling of face or throat, hives or wheeze.",
+    "",
+    "Long QT is the named concern with pitolisant."
+   ]
+  },
+  {
+   "id": "st-c-liver-skin-5",
+   "sec": "liver-skin",
+   "kind": "recall",
+   "q": "When can priapism occur with methylphenidate, and what should boys be told?",
+   "a": "Not just at the start: **after a dose increase**, **during a break** or **after stopping**. Tell them beforehand, and that an erection over **4 hours** is an emergency."
+  },
+  {
+   "id": "st-c-alpha2-safety-1",
+   "sec": "alpha2-safety",
+   "kind": "recall",
+   "q": "What is the largest downward step for clonidine ER and for guanfacine ER, and how often may it be made?",
+   "a": "**Clonidine ER: 0.1 mg**; **guanfacine ER: 1 mg**; in each case **every 3 to 7 days** at most"
+  },
+  {
+   "id": "st-c-alpha2-safety-2",
+   "sec": "alpha2-safety",
+   "kind": "choice",
+   "stem": "A patient takes clonidine ER and a beta-blocker, and clonidine is to be tapered. What does the guide say?",
+   "options": [
+    "Taper the two drugs together, step by step",
+    "With senior advice, stop the beta-blocker days before",
+    "Stop clonidine first, then the beta-blocker",
+    "Raise the beta-blocker during the taper"
+   ],
+   "answer": 1,
+   "why": "Get senior advice. The beta-blocker is stopped several days before clonidine is tapered.",
+   "whyNot": [
+    "The two are not withdrawn together; senior advice is needed on the order.",
+    "",
+    "The order is the reverse: the beta-blocker goes before the clonidine taper.",
+    "Beta-blockers slow conduction too, and the label says to avoid the pairing."
+   ]
+  },
+  {
+   "id": "st-c-alpha2-safety-3",
+   "sec": "alpha2-safety",
+   "kind": "choice",
+   "stem": "A patient on guanfacine ER has missed two or more doses in a row. What does the guide say to consider?",
+   "options": [
+    "Taking the missed tablets",
+    "Stopping the drug for good",
+    "Skipping and carrying on",
+    "Building the dose up again"
+   ],
+   "answer": 3,
+   "why": "After 2 or more missed doses in a row with guanfacine ER, consider building the dose up again.",
+   "whyNot": [
+    "After a run of missed guanfacine ER doses, the advice is to consider building the dose up again.",
+    "A run of missed doses is not itself a reason to stop permanently.",
+    "Skip and take the next on time is the advice given for clonidine ER.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-alpha2-safety-4",
+   "sec": "alpha2-safety",
+   "kind": "choice",
+   "stem": "According to the American neurology guideline on tics, who needs QT monitoring on guanfacine ER?",
+   "options": [
+    "Those with heart disease or a QT risk",
+    "Children before their first dose of it",
+    "Those who report sleepiness at school",
+    "Those who also take a stimulant drug"
+   ],
+   "answer": 0,
+   "why": "The guideline names heart disease, other QT-prolonging drugs or a family history of long QT.",
+   "whyNot": [
+    "",
+    "NICE asks for no ECG before guanfacine unless there is a cardiac reason.",
+    "Sleepiness is common and calls for care with school, bicycles and cars.",
+    "A stimulant taken as well can make rebound pressure larger."
+   ]
+  },
+  {
+   "id": "st-c-alpha2-safety-5",
+   "sec": "alpha2-safety",
+   "kind": "choice",
+   "stem": "Severe headache and confusion appear some days after a child's guanfacine tablets ran out. What is the first measurement?",
+   "options": [
+    "Blood glucose",
+    "Body temperature",
+    "Blood pressure",
+    "Oxygen saturation"
+   ],
+   "answer": 2,
+   "why": "Think of rebound hypertension: measure blood pressure, call for senior help and follow the hypertensive emergency protocol.",
+   "whyNot": [
+    "Glucose is checked in overdose, but the danger here is rebound.",
+    "Temperature matters in stimulant overdose and serotonin syndrome.",
+    "",
+    "Slow breathing is a concern in severe alpha-2 overdose, not rebound."
+   ]
+  },
+  {
+   "id": "st-c-pregnancy-1",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "For a woman on modafinil who relies on hormonal contraception, how long after stopping is other cover advised in the US and in the UK?",
+   "a": "**US: 1 month.** **UK: 2 months.** Other cover is also needed during treatment."
+  },
+  {
+   "id": "st-c-pregnancy-2",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "How does the UK regulator's advice on modafinil in pregnancy read?",
+   "options": [
+    "Weigh benefit against risk",
+    "Swap to armodafinil instead",
+    "Continue at a lower dose",
+    "It should not be used"
+   ],
+   "answer": 3,
+   "why": "The MHRA says modafinil should not be used in pregnancy. Armodafinil should not be used to get round this.",
+   "whyNot": [
+    "This is the softer wording of the US label.",
+    "Armodafinil is the R-form, and the cautious reading treats the two alike.",
+    "The guide reports no UK advice that a lower dose is acceptable.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-pregnancy-3",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "Large studies found no rise in malformations with amphetamines in early pregnancy. What do the labels still warn of?",
+   "options": [
+    "A rise of about 3 heart defects per 1,000",
+    "Preterm birth, low weight and withdrawal",
+    "Failure of the mother's contraceptive pill",
+    "Contraindication throughout the pregnancy"
+   ],
+   "answer": 1,
+   "why": "A lack of malformation signal is not a clean bill: premature birth, low birth weight and newborn withdrawal are still warned of.",
+   "whyNot": [
+    "That is the possible small rise reported for methylphenidate.",
+    "",
+    "Pill failure is warned of with modafinil, armodafinil and pitolisant.",
+    "Phentermine and mazindol are the ones contraindicated in pregnancy."
+   ]
+  },
+  {
+   "id": "st-c-pregnancy-4",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "Which drug's large studies of early pregnancy suggested a possible small rise in heart defects?",
+   "options": [
+    "Amphetamines",
+    "Atomoxetine",
+    "Methylphenidate",
+    "Guanfacine ER"
+   ],
+   "answer": 2,
+   "why": "A possible small rise: relative risk 1.28 for heart defects, about 3 more per 1,000 exposed.",
+   "whyNot": [
+    "For amphetamines the heart figure was 0.96, with no rise in malformations.",
+    "No overall increase was found, and its heart result was uncertain.",
+    "",
+    "The guide reports no early-pregnancy malformation study for guanfacine ER."
+   ]
+  },
+  {
+   "id": "st-c-pregnancy-5",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "What must be said about contraception with pitolisant?",
+   "a": "Hormonal contraception **may fail**: use a **non-hormonal** method during treatment and for **at least 21 days** after."
+  },
+  {
+   "id": "st-c-overdose-1",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "Why can clonidine overdose be mistaken for opioid poisoning, and what is the limit of naloxone here?",
+   "a": "It gives **sleepiness, small pupils and slow breathing**. Naloxone may wake the patient for a **short time**; one toxicology source says a tube is more reliable than repeated doses if breathing fails. **If an opioid is possible, still treat for it** by the protocol."
+  },
+  {
+   "id": "st-c-overdose-2",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Which drug class comes first for agitation and high pulse and pressure in stimulant overdose?",
+   "options": [
+    "Benzodiazepines",
+    "Beta-blockers",
+    "Antihistamines",
+    "Opioid blockers"
+   ],
+   "answer": 0,
+   "why": "Benzodiazepines come first for agitation, seizures, pulse and pressure, with active cooling.",
+   "whyNot": [
+    "",
+    "Sources differ on them, and the choice is left to a senior.",
+    "Cyproheptadine is an add-on in serotonin syndrome, not first-line here.",
+    "Naloxone is discussed for the sleepy picture of clonidine overdose."
+   ]
+  },
+  {
+   "id": "st-c-overdose-3",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "A drowsy child has swallowed guanfacine ER tablets and now looks stable. Why should discharge not be early?",
+   "options": [
+    "Liver injury can come late",
+    "Severe rash can come late",
+    "Low pressure can come late",
+    "Muscle damage can come late"
+   ],
+   "answer": 2,
+   "why": "The guanfacine ER label says to observe a drowsy child for up to 24 hours, because low pressure can come late.",
+   "whyNot": [
+    "Liver injury is the named danger with atomoxetine treatment.",
+    "Severe rash is the danger with modafinil and armodafinil.",
+    "",
+    "Muscle breakdown is a feature of stimulant overdose."
+   ]
+  },
+  {
+   "id": "st-c-overdose-4",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Which overdose is linked with headache, seizures and visual loss from posterior reversible encephalopathy?",
+   "options": [
+    "Atomoxetine",
+    "Guanfacine ER",
+    "Caffeine powder",
+    "Centanafadine"
+   ],
+   "answer": 3,
+   "why": "With centanafadine overdose, watch for headache, confusion, seizures and visual loss.",
+   "whyNot": [
+    "Atomoxetine gives sleepiness or agitation, fast pulse and dilated pupils.",
+    "Guanfacine gives deep but rousable sleep, small pupils and slow pulse.",
+    "Caffeine gives vomiting, arrhythmia, low potassium and seizures.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-overdose-5",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Seizures follow a large intake of caffeine powder. Which plan matches the guide?",
+   "options": [
+    "Phenytoin, not benzodiazepines",
+    "Benzodiazepines, not phenytoin",
+    "Naloxone, then watch breathing",
+    "Cyproheptadine, then cooling"
+   ],
+   "answer": 1,
+   "why": "Use benzodiazepines for the seizures, check ECG and potassium, and consider dialysis if severe.",
+   "whyNot": [
+    "This reverses the advice: phenytoin is the one to leave out.",
+    "",
+    "Naloxone belongs to the opioid-like picture of clonidine overdose.",
+    "Cyproheptadine is the named add-on for serotonin syndrome."
+   ]
+  },
+  {
+   "id": "st-c-stopping-1",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "What does NICE advise about reviewing whether ADHD medicine is still needed?",
+   "a": "Review **at least once a year**, and consider a **trial of stopping** or a lower dose when the balance is in doubt."
+  },
+  {
+   "id": "st-c-stopping-2",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "For which of these drugs does the label say that no taper is needed?",
+   "options": [
+    "Atomoxetine",
+    "Clonidine ER",
+    "Guanfacine ER",
+    "Caffeine"
+   ],
+   "answer": 0,
+   "why": "The atomoxetine label says that no taper is needed. The alpha-2 agonists must be tapered because of blood pressure.",
+   "whyNot": [
+    "",
+    "Clonidine ER is tapered by no more than 0.1 mg every 3 to 7 days.",
+    "Guanfacine ER is tapered by no more than 1 mg every 3 to 7 days.",
+    "Caffeine intake should be cut down gradually."
+   ]
+  },
+  {
+   "id": "st-c-stopping-3",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "Which harms call for stopping an ADHD medicine rather than taking a planned break?",
+   "a": "**Psychosis, serious rash, liver injury** and **serious heart symptoms**: a stop, not a break."
+  },
+  {
+   "id": "st-c-stopping-4",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "The first week after stopping a stimulant goes badly. What is the best reading?",
+   "options": [
+    "It proves the drug is still needed",
+    "Rebound or withdrawal could explain it",
+    "It shows the diagnosis was mistaken",
+    "It means a taper is required by label"
+   ],
+   "answer": 1,
+   "why": "Rebound or withdrawal can look like ADHD returning. Agree beforehand what to measure, who measures it and for how long.",
+   "whyNot": [
+    "A worse first week is not proof of need.",
+    "",
+    "Nothing about a bad first week speaks against the diagnosis.",
+    "No taper is stated for methylphenidate, and none is inferred from one bad week."
+   ]
+  },
+  {
+   "id": "st-c-stopping-5",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "What can follow a sudden stop of misused amphetamines, and what risk must you watch for?",
+   "a": "Withdrawal, usually **within 24 hours**, the worst settling in about a week; poor sleep can last longer, and **depression with suicidal thoughts** can follow."
+  },
+  {
+   "id": "st-c-adhd-dx-1",
+   "sec": "adhd-dx",
+   "kind": "recall",
+   "q": "In the DSM-5-TR outline of ADHD, how many symptoms from one list are needed up to age 16, and how many from age 17?",
+   "a": "**At least 6** up to age 16; **at least 5** from 17"
+  },
+  {
+   "id": "st-c-adhd-dx-2",
+   "sec": "adhd-dx",
+   "kind": "recall",
+   "q": "Name the DSM-5-TR requirements for ADHD on duration, age of onset and settings.",
+   "a": "At least **6 months**, several symptoms **before age 12**, and symptoms in **two or more settings**"
+  },
+  {
+   "id": "st-c-adhd-dx-3",
+   "sec": "adhd-dx",
+   "kind": "choice",
+   "stem": "A rating scale for ADHD comes back strongly positive. What does NICE say about this result?",
+   "options": [
+    "It helps, but does not by itself make the diagnosis",
+    "It makes the diagnosis if two parents complete it",
+    "It replaces the history when the score is very high",
+    "It has no place in the assessment of a child or adult"
+   ],
+   "answer": 0,
+   "why": "NICE: a rating scale helps, but the diagnosis needs the history, two settings, childhood onset and impairment.",
+   "whyNot": [
+    "",
+    "Two or more settings are needed, but a scale alone never makes the diagnosis.",
+    "A high score does not remove the need for history, childhood onset and impairment.",
+    "A scale is a helpful part of the assessment, though not enough on its own."
+   ]
+  },
+  {
+   "id": "st-c-adhd-dx-4",
+   "sec": "adhd-dx",
+   "kind": "choice",
+   "stem": "Why is ADHD in girls and women often missed or read as another disorder?",
+   "options": [
+    "Symptoms tend to begin after age 12",
+    "Impairment tends to stay within school",
+    "Hyperactivity tends to be less visible",
+    "Rating scales tend to settle it early"
+   ],
+   "answer": 2,
+   "why": "Girls and women often have less visible hyperactivity, work hard to hide problems and come with anxiety or low mood.",
+   "whyNot": [
+    "The criteria require several symptoms before age 12.",
+    "The criteria require symptoms in two or more settings and clear trouble in life.",
+    "",
+    "No questionnaire settles the diagnosis of ADHD."
+   ]
+  },
+  {
+   "id": "st-c-adhd-plan-1",
+   "sec": "adhd-plan",
+   "kind": "choice",
+   "stem": "A 4-year-old meets criteria for ADHD. What comes first in both the American paediatric and the NICE guidance?",
+   "options": [
+    "Methylphenidate",
+    "Parent training",
+    "Atomoxetine",
+    "Guanfacine ER"
+   ],
+   "answer": 1,
+   "why": "Both start with parent training in a preschool child.",
+   "whyNot": [
+    "The American guideline adds it only if behavioural measures fail and impairment is moderate to severe.",
+    "",
+    "NICE uses it in children if stimulants are not tolerated or two proper trials fail.",
+    "NICE names it, with atomoxetine, after stimulants are not tolerated or have failed."
+   ]
+  },
+  {
+   "id": "st-c-adhd-plan-2",
+   "sec": "adhd-plan",
+   "kind": "choice",
+   "stem": "For a school-age child with ADHD, how do the American paediatric and NICE approaches differ?",
+   "options": [
+    "US: change surroundings first; UK: medicine with therapy from age 6",
+    "US: lisdexamfetamine first; UK: atomoxetine before any stimulant",
+    "US: parent training alone; UK: medicine straight away at this age",
+    "US: medicine with therapy from age 6; UK: change surroundings first"
+   ],
+   "answer": 3,
+   "why": "The Americans start medicine and behavioural treatment side by side; NICE changes the surroundings first and offers medicine for what is left.",
+   "whyNot": [
+    "This reverses the two: side by side is American, surroundings first is British.",
+    "NICE's first medicine in children is methylphenidate, not atomoxetine.",
+    "Parent training alone first is the preschool step; NICE offers medicine only if clear impairment remains.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-adhd-plan-3",
+   "sec": "adhd-plan",
+   "kind": "recall",
+   "q": "Under NICE, a child has had 6 weeks of methylphenidate at a proper dose without enough benefit. What is considered next, and what if that works but lasts too long?",
+   "a": "Consider **lisdexamfetamine**; if it works but lasts too long, **dextroamphetamine**"
+  },
+  {
+   "id": "st-c-adhd-plan-4",
+   "sec": "adhd-plan",
+   "kind": "choice",
+   "stem": "For adults with ADHD who need medicine after changes to surroundings, what is NICE's first choice?",
+   "options": [
+    "Atomoxetine or guanfacine ER",
+    "Dextroamphetamine or bupropion",
+    "Lisdexamfetamine or methylphenidate",
+    "Clonidine ER or guanfacine ER"
+   ],
+   "answer": 2,
+   "why": "NICE: lisdexamfetamine or methylphenidate, then the other one, then atomoxetine.",
+   "whyNot": [
+    "Atomoxetine comes after both first-choice stimulants have been tried.",
+    "Dextroamphetamine is NICE's option in children when lisdexamfetamine works but lasts too long.",
+    "",
+    "The US labels of these two for ADHD cover only ages 6 to 17."
+   ]
+  },
+  {
+   "id": "st-c-adhd-titrate-1",
+   "sec": "adhd-titrate",
+   "kind": "choice",
+   "stem": "How does the American guideline view dosing stimulants by body weight in ADHD?",
+   "options": [
+    "It has not proved helpful",
+    "It sets the starting dose",
+    "It sets the maximum dose",
+    "It matters after 6 weeks"
+   ],
+   "answer": 0,
+   "why": "Weight-based dosing has not proved helpful for stimulants; the dose is found by trying and measuring.",
+   "whyNot": [
+    "",
+    "The starting dose is the one on the drug page, then raised in steps.",
+    "Raising stops at control, side effects or the labelled maximum.",
+    "About 6 weeks at an adequate dose is what NICE counts as a trial."
+   ]
+  },
+  {
+   "id": "st-c-adhd-titrate-2",
+   "sec": "adhd-titrate",
+   "kind": "recall",
+   "q": "During stimulant titration for ADHD, how often is the dose raised, and what ends the increases?",
+   "a": "About **every 7 days**; stop when problems are **controlled**, **side effects** appear, or the **labelled maximum** is reached"
+  },
+  {
+   "id": "st-c-adhd-titrate-3",
+   "sec": "adhd-titrate",
+   "kind": "choice",
+   "stem": "A child has only a partial response to a stimulant. What is the first thing to check?",
+   "options": [
+    "Whether the other stimulant family works",
+    "Whether clonidine ER should be added",
+    "Whether a second opinion is needed",
+    "Whether the medicine is actually taken"
+   ],
+   "answer": 3,
+   "why": "The list starts with adherence: every day, at the right hour, by the right person.",
+   "whyNot": [
+    "Switching family comes after checking adherence, dose, duration and diagnosis.",
+    "Adding an alpha-2 agonist comes near the end of the list.",
+    "NICE asks for a second opinion after one stimulant and one non-stimulant have failed.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-adhd-titrate-4",
+   "sec": "adhd-titrate",
+   "kind": "choice",
+   "stem": "Which drugs are labelled to be added to a stimulant for ADHD at ages 6 to 17?",
+   "options": [
+    "Atomoxetine or viloxazine ER",
+    "Clonidine ER or guanfacine ER",
+    "Bupropion or modafinil",
+    "Modafinil or armodafinil"
+   ],
+   "answer": 1,
+   "why": "Clonidine ER and guanfacine ER are labelled together with a stimulant at ages 6 to 17.",
+   "whyNot": [
+    "For atomoxetine added to a stimulant the evidence is thin.",
+    "",
+    "Modafinil is not approved for children, and serious rash has been seen.",
+    "Modafinil is not an ADHD drug in the US."
+   ]
+  },
+  {
+   "id": "st-c-adhd-nonstim-1",
+   "sec": "adhd-nonstim",
+   "kind": "choice",
+   "stem": "Misuse of stimulants is a concern in an ADHD patient's home. Which of these does the guide exclude from the non-stimulant choices for this reason?",
+   "options": [
+    "Atomoxetine",
+    "Centanafadine",
+    "Viloxazine ER",
+    "Guanfacine ER"
+   ],
+   "answer": 1,
+   "why": "The centanafadine label calls it a stimulant and warns of abuse.",
+   "whyNot": [
+    "Atomoxetine is listed for this situation, with no or low potential for misuse.",
+    "",
+    "Viloxazine ER is listed as an option when misuse or diversion is a concern.",
+    "Alpha-2 agonists are listed as options when misuse or diversion is a concern."
+   ]
+  },
+  {
+   "id": "st-c-adhd-nonstim-2",
+   "sec": "adhd-nonstim",
+   "kind": "choice",
+   "stem": "A child with ADHD has a high pulse and raised blood pressure. Which non-stimulant class lowers both?",
+   "options": [
+    "Noradrenaline reuptake blockers",
+    "Wake-promoting medicines",
+    "Aminoketone antidepressants",
+    "Alpha-2 adrenergic agonists"
+   ],
+   "answer": 3,
+   "why": "Alpha-2 agonists lower pulse and blood pressure; they still need monitoring and a taper.",
+   "whyNot": [
+    "Atomoxetine and viloxazine raise pulse and blood pressure.",
+    "Modafinil is not an ADHD drug in the US and is not approved for children.",
+    "Bupropion beat placebo in ADHD trials, but the class named for lowering pulse and pressure is the alpha-2 agonists.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-adhd-nonstim-3",
+   "sec": "adhd-nonstim",
+   "kind": "recall",
+   "q": "Which checks and cautions still apply to ADHD non-stimulants: atomoxetine, viloxazine ER, centanafadine and the alpha-2 agonists?",
+   "a": "Atomoxetine, viloxazine ER and centanafadine carry a **boxed warning for suicidal thoughts**; atomoxetine and viloxazine **raise pulse and blood pressure**, so check them; alpha-2 agonists **lower** both and need **checks** and a **taper**"
+  },
+  {
+   "id": "st-c-adhd-comorbid-1",
+   "sec": "adhd-comorbid",
+   "kind": "choice",
+   "stem": "A patient with bipolar disorder also has ADHD. What should happen before a stimulant is considered?",
+   "options": [
+    "The mood is stabilised",
+    "An SSRI is established",
+    "A full year passes well",
+    "Atomoxetine has failed"
+   ],
+   "answer": 0,
+   "why": "Mood stabiliser before stimulant: in Swedish registers, methylphenidate alone was followed by more mania, with no rise when a mood stabiliser was given. With only firm diagnoses the rise was smaller and no longer certain, but the advice still stands.",
+   "whyNot": [
+    "",
+    "The guide asks for mood stabilisation, not an antidepressant.",
+    "No set waiting period is given; the requirement is a stable mood.",
+    "A failed atomoxetine trial is not the condition set for a stimulant here."
+   ]
+  },
+  {
+   "id": "st-c-adhd-comorbid-4",
+   "sec": "adhd-comorbid",
+   "kind": "choice",
+   "stem": "A patient has ADHD and a substance use disorder. Which approach fits the international consensus?",
+   "options": [
+    "Withhold ADHD treatment until a year of abstinence",
+    "Treat ADHD alone and expect drug use to settle",
+    "Use short-acting stimulants without psychotherapy",
+    "Start with the substance problem, ADHD soon after"
+   ],
+   "answer": 3,
+   "why": "Do not withhold treatment: address the substance problem first and ADHD soon after, with long-acting stimulants or atomoxetine plus psychotherapy.",
+   "whyNot": [
+    "The consensus says not to withhold treatment.",
+    "The consensus starts with the substance problem and always includes psychotherapy.",
+    "It favours long-acting stimulants or atomoxetine, always with psychotherapy, and watching for diversion.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-adhd-comorbid-5",
+   "sec": "adhd-comorbid",
+   "kind": "choice",
+   "stem": "In the Canadian guidance on youth with defiance or aggression, which drug is advised strongly against?",
+   "options": [
+    "Risperidone",
+    "Haloperidol",
+    "Atomoxetine",
+    "Guanfacine ER"
+   ],
+   "answer": 1,
+   "why": "Haloperidol is advised strongly against.",
+   "whyNot": [
+    "Risperidone is advised only conditionally, because of its side effects.",
+    "",
+    "Atomoxetine has weaker support, after psychosocial help and a stimulant.",
+    "Alpha-2 agonists have weaker support, but are not advised against."
+   ]
+  },
+  {
+   "id": "st-c-adhd-adults-1",
+   "sec": "adhd-adults",
+   "kind": "choice",
+   "stem": "A 35-year-old has new poor concentration, and the history shows no symptoms at all in childhood. What follows?",
+   "options": [
+    "A stimulant trial will settle it",
+    "It is the inattentive type",
+    "The ADHD criteria are not met",
+    "A high scale score confirms it"
+   ],
+   "answer": 2,
+   "why": "Symptoms must have begun in childhood; with none, look for another cause.",
+   "whyNot": [
+    "Many people feel more awake on a stimulant, so a response does not show ADHD.",
+    "Every presentation requires several symptoms before age 12.",
+    "",
+    "A rating scale alone never makes the diagnosis."
+   ]
+  },
+  {
+   "id": "st-c-adhd-adults-2",
+   "sec": "adhd-adults",
+   "kind": "recall",
+   "q": "An adult asks whether they have ADHD. How can you gather evidence about the years before age 12?",
+   "a": "**School reports**, and an account from a **parent or sibling**"
+  },
+  {
+   "id": "st-c-adhd-adults-3",
+   "sec": "adhd-adults",
+   "kind": "recall",
+   "q": "What did a 2025 review find about ADHD medicines in adults at about one year, and what favoured taking them?",
+   "a": "**No drug clearly beat placebo** and long trials are few; but there were **fewer injuries and road accidents** in periods on medicine"
+  },
+  {
+   "id": "st-c-adhd-adults-4",
+   "sec": "adhd-adults",
+   "kind": "choice",
+   "stem": "A 70-year-old reports new trouble with concentration. Which response fits the guide?",
+   "options": [
+    "Look for memory, mood or drug causes",
+    "Diagnose it as late-onset ADHD",
+    "Try a stimulant as a diagnostic test",
+    "Offer guanfacine ER as first choice"
+   ],
+   "answer": 0,
+   "why": "New trouble with concentration at 70 is not new ADHD: think of memory disorders, depression and medicines.",
+   "whyNot": [
+    "",
+    "ADHD symptoms must have begun in childhood.",
+    "New stimulant users of 66 and over had more heart and vessel events in the first month.",
+    "NICE keeps guanfacine for adults behind specialist advice."
+   ]
+  },
+  {
+   "id": "st-c-bed-2",
+   "sec": "bed",
+   "kind": "recall",
+   "q": "What labelled starting dose and target range does lisdexamfetamine have in binge-eating disorder, and when does the label say to stop?",
+   "a": "Start **30 mg** each morning, add 20 mg at about weekly intervals to **50 to 70 mg** a day (lower maximum in severe kidney disease); **stop if binges do not improve**"
+  },
+  {
+   "id": "st-c-bed-3",
+   "sec": "bed",
+   "kind": "choice",
+   "stem": "What does the US label of lisdexamfetamine say about weight loss?",
+   "options": [
+    "Not indicated or recommended for it",
+    "Indicated once binges have stopped",
+    "Indicated when obesity is also present",
+    "Recommended at the higher dose range"
+   ],
+   "answer": 0,
+   "why": "The label says it is not indicated or recommended for weight loss, and safety and effectiveness in obesity are not established.",
+   "whyNot": [
+    "",
+    "The label gives no weight-loss indication at any stage.",
+    "Safety and effectiveness in obesity are not established.",
+    "The 50 to 70 mg range is for binge-eating disorder, not weight loss."
+   ]
+  },
+  {
+   "id": "st-c-bed-4",
+   "sec": "bed",
+   "kind": "choice",
+   "stem": "In the NICE public guidance on binge-eating disorder, what is offered first?",
+   "options": [
+    "Group or individual CBT",
+    "An antidepressant drug",
+    "Lisdexamfetamine daily",
+    "Guided self-help sessions"
+   ],
+   "answer": 3,
+   "why": "NICE starts with guided self-help, usually 4 to 9 short sessions.",
+   "whyNot": [
+    "CBT follows if guided self-help has not helped after 4 weeks.",
+    "Medicine is not mentioned in the public version; the American summary adds it when indicated.",
+    "The public NICE version does not mention medicine; the drug has a US label.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-bed-5",
+   "sec": "bed",
+   "kind": "recall",
+   "q": "Name the core frequency and duration for binges in binge-eating disorder, and what separates it from bulimia.",
+   "a": "On average **at least weekly for 3 months**, with **no regular compensation** such as vomiting or laxatives"
+  },
+  {
+   "id": "st-c-offlabel-1",
+   "sec": "offlabel",
+   "kind": "choice",
+   "stem": "Lisdexamfetamine was added to an antidepressant in two phase 3 depression trials. What happened?",
+   "options": [
+    "A small gain in remission",
+    "No difference from placebo",
+    "Faster onset of response",
+    "Benefit in one trial of two"
+   ],
+   "answer": 1,
+   "why": "Both trials showed no difference from placebo, and the programme was stopped.",
+   "whyNot": [
+    "Small benefit with more remission was the pooled modafinil result.",
+    "",
+    "Faster improvement was seen with methylphenidate plus citalopram in late life.",
+    "Two of three armodafinil trials failed in bipolar depression; here both failed."
+   ]
+  },
+  {
+   "id": "st-c-offlabel-2",
+   "sec": "offlabel",
+   "kind": "choice",
+   "stem": "What does the 2024 cancer fatigue guideline say about modafinil and armodafinil?",
+   "options": [
+    "Do not use them for this fatigue",
+    "Use them during active treatment",
+    "Use them once treatment has ended",
+    "Use them if methylphenidate fails"
+   ],
+   "answer": 0,
+   "why": "They should not be used, a strong recommendation during treatment and a weaker one after.",
+   "whyNot": [
+    "",
+    "The recommendation against is strong during treatment.",
+    "After treatment the advice is still against, though weaker.",
+    "Methylphenidate is itself not to be used routinely."
+   ]
+  },
+  {
+   "id": "st-c-offlabel-3",
+   "sec": "offlabel",
+   "kind": "choice",
+   "stem": "In a 6-month trial of methylphenidate for apathy in Alzheimer disease, what was the result?",
+   "options": [
+    "Gain in apathy and in daily living",
+    "Gain in daily living, none in apathy",
+    "Gain in apathy, none in daily living",
+    "No gain in apathy or in daily living"
+   ],
+   "answer": 2,
+   "why": "There was a small to medium gain in apathy, with none in daily living.",
+   "whyNot": [
+    "Daily living did not improve in the trial.",
+    "The gain was in apathy, not in daily living.",
+    "",
+    "Apathy did improve, by a small to medium amount."
+   ]
+  },
+  {
+   "id": "st-c-offlabel-4",
+   "sec": "offlabel",
+   "kind": "recall",
+   "q": "Before any off-label use of a stimulant or wake-promoting drug, what should be checked?",
+   "a": "**Suicidal thoughts, mania, psychosis, heart disease and misuse**"
+  },
+  {
+   "id": "st-c-eds-1",
+   "sec": "eds",
+   "kind": "recall",
+   "q": "A patient complains of daytime exhaustion. How do you tell **sleepiness** from **tiredness**, and why does it matter?",
+   "a": "The **sleepy** person dozes off (waiting room, at the wheel); the **tired** person lies down and does not sleep. A wake-promoting drug is not the treatment for tiredness from pain, depression or illness."
+  },
+  {
+   "id": "st-c-eds-2",
+   "sec": "eds",
+   "kind": "recall",
+   "q": "What must you do about driving when you first see a sleepy patient?",
+   "a": "Ask about **driving and earlier accidents**. If they are dozing off, tell them **not to drive** until it is controlled, and **record** that you said so."
+  },
+  {
+   "id": "st-c-eds-3",
+   "sec": "eds",
+   "kind": "choice",
+   "stem": "By common convention, which Epworth Sleepiness Scale score starts to suggest excessive sleepiness?",
+   "options": [
+    "8 or more",
+    "11 or more",
+    "15 or more",
+    "18 or more"
+   ],
+   "answer": 1,
+   "why": "On the Epworth scale (0 to 24), 11 or more suggests excessive sleepiness. Repeat it before judging a drug.",
+   "whyNot": [
+    "A score of 8 is below the usual cut-off of 11 on a scale that runs from 0 to 24.",
+    "",
+    "A score of 15 is well past the usual cut-off, which is 11.",
+    "The scale runs to 24, but the conventional cut-off is 11."
+   ]
+  },
+  {
+   "id": "st-c-eds-4",
+   "sec": "eds",
+   "kind": "choice",
+   "stem": "A doctor wants to know whether a treated patient can now hold off sleep. Which test measures this?",
+   "options": [
+    "Multiple sleep latency test",
+    "Overnight sleep study",
+    "Epworth Sleepiness Scale",
+    "Maintenance of wakefulness test"
+   ],
+   "answer": 3,
+   "why": "The maintenance of wakefulness test measures the ability to stay awake.",
+   "whyNot": [
+    "This is a series of daytime naps that helps to diagnose narcolepsy.",
+    "This is the test that looks for sleep apnoea.",
+    "This is a score from 0 to 24 that puts a number on sleepiness.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-eds-5",
+   "sec": "eds",
+   "kind": "choice",
+   "stem": "A daytime nap test for possible narcolepsy is planned, but the patient takes a psychoactive drug. What does the guide advise?",
+   "options": [
+    "Plan any withdrawal with the sleep specialist",
+    "Stop the drug yourself on the day of the test",
+    "Skip the overnight study and go straight to naps",
+    "Use the Epworth score in place of the nap test"
+   ],
+   "answer": 0,
+   "why": "Psychoactive drugs can distort the test, so any withdrawal is planned with the sleep specialist.",
+   "whyNot": [
+    "",
+    "Drug withdrawal should be planned with the sleep specialist, never alone.",
+    "The daytime nap test follows an overnight study.",
+    "The Epworth score rates sleepiness; the nap test helps to diagnose narcolepsy."
+   ]
+  },
+  {
+   "id": "st-c-narcolepsy-rx-1",
+   "sec": "narcolepsy-rx",
+   "kind": "recall",
+   "q": "In the American guideline (AASM 2021) for adults with narcolepsy, which four drugs have a **strong** recommendation?",
+   "a": "**Modafinil, pitolisant, sodium oxybate and solriamfetol**"
+  },
+  {
+   "id": "st-c-narcolepsy-rx-2",
+   "sec": "narcolepsy-rx",
+   "kind": "recall",
+   "q": "A patient with narcolepsy already takes an antidepressant for cataplexy. Why must it not be stopped suddenly?",
+   "a": "Cataplexy can **rebound severely**. Plan any change with the sleep specialist."
+  },
+  {
+   "id": "st-c-narcolepsy-rx-3",
+   "sec": "narcolepsy-rx",
+   "kind": "choice",
+   "stem": "Which of these drugs improves sleepiness in narcolepsy but not cataplexy?",
+   "options": [
+    "Pitolisant",
+    "Sodium oxybate",
+    "Modafinil",
+    "Dextroamphetamine"
+   ],
+   "answer": 2,
+   "why": "Ask whether the problem is sleepiness, cataplexy or both. Modafinil helps the first and not the second.",
+   "whyNot": [
+    "Pitolisant improved sleepiness, cataplexy and severity in the guideline evidence.",
+    "Sodium oxybate treats both sleepiness and cataplexy.",
+    "",
+    "The guideline evidence shows dextroamphetamine improving sleepiness and cataplexy."
+   ]
+  },
+  {
+   "id": "st-c-narcolepsy-rx-4",
+   "sec": "narcolepsy-rx",
+   "kind": "recall",
+   "q": "What did the US approve pitolisant for in February 2026?",
+   "a": "**Cataplexy from age 6**"
+  },
+  {
+   "id": "st-c-narcolepsy-rx-5",
+   "sec": "narcolepsy-rx",
+   "kind": "recall",
+   "q": "In the AASM 2021 guideline, which two drugs are suggested for children with narcolepsy, and what must the family be told if modafinil is used?",
+   "a": "**Modafinil and sodium oxybate** (conditional). Modafinil has **no US label for children**: explain the off-label use, and tell them to **stop at any rash and seek care**."
+  },
+  {
+   "id": "st-c-osa-shift-1",
+   "sec": "osa-shift",
+   "kind": "recall",
+   "q": "A patient with sleep apnoea is still sleepy and asks for a wake drug. What should you ask first?",
+   "a": "**How many hours the mask is worn.** CPAP comes first and continues after a wake drug starts; better use may be the treatment."
+  },
+  {
+   "id": "st-c-osa-shift-2",
+   "sec": "osa-shift",
+   "kind": "choice",
+   "stem": "Before solriamfetol is started for sleepiness in sleep apnoea, how long should the airway have been treated?",
+   "options": [
+    "At least 1 week",
+    "At least 2 weeks",
+    "At least 3 months",
+    "At least 1 month"
+   ],
+   "answer": 3,
+   "why": "Treat the airway for at least 1 month first. The guide gives a starting dose of 37.5 mg and flags blood pressure.",
+   "whyNot": [
+    "One week is shorter than the interval given, which is at least 1 month.",
+    "Two weeks is shorter than the interval given, which is at least 1 month.",
+    "Three months is the minimum duration of symptoms for shift work disorder.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-osa-shift-3",
+   "sec": "osa-shift",
+   "kind": "choice",
+   "stem": "When is modafinil 200 mg or armodafinil 150 mg taken for shift work disorder?",
+   "options": [
+    "About 4 hours into the shift",
+    "On waking from the day sleep",
+    "About 1 hour before the shift",
+    "At the end of the night shift"
+   ],
+   "answer": 2,
+   "why": "Either drug is taken about 1 hour before the shift. Warn about the drive home.",
+   "whyNot": [
+    "The dose is timed ahead of the shift, not part way through it.",
+    "The timing is tied to the start of the shift: about 1 hour before it.",
+    "",
+    "A dose then would come after the work it is meant to cover."
+   ]
+  },
+  {
+   "id": "st-c-osa-shift-4",
+   "sec": "osa-shift",
+   "kind": "choice",
+   "stem": "Which drug for sleepiness in sleep apnoea is labelled in the European Union but off-label in the US?",
+   "options": [
+    "Modafinil",
+    "Pitolisant",
+    "Armodafinil",
+    "Solriamfetol"
+   ],
+   "answer": 1,
+   "why": "For sleep apnoea, pitolisant is EU-labelled and off-label in the US. Watch the QT interval and contraception.",
+   "whyNot": [
+    "Modafinil has a US label for adults with sleep apnoea.",
+    "",
+    "Armodafinil has a US label for adults with sleep apnoea.",
+    "Solriamfetol has a US label for adults with sleep apnoea."
+   ]
+  },
+  {
+   "id": "st-c-osa-shift-5",
+   "sec": "osa-shift",
+   "kind": "recall",
+   "q": "In idiopathic hypersomnia, which drug has a **strong** guideline recommendation?",
+   "a": "**Modafinil.** Methylphenidate, pitolisant, sodium oxybate and clarithromycin are conditional."
+  },
+  {
+   "id": "st-c-wake-compare-1",
+   "sec": "wake-compare",
+   "kind": "choice",
+   "stem": "A sleepy patient takes carbamazepine. Which wake drug should be avoided because carbamazepine lowers its levels?",
+   "options": [
+    "Oveporexton",
+    "Solriamfetol",
+    "Pitolisant",
+    "Caffeine"
+   ],
+   "answer": 0,
+   "why": "Carbamazepine drives oveporexton levels down; its main trap is CYP3A drugs.",
+   "whyNot": [
+    "",
+    "The main traps with solriamfetol are blood pressure and the kidneys.",
+    "Carbamazepine, a CYP3A4 inducer, can affect pitolisant levels too, but oveporexton is the one the guide says to avoid with it.",
+    "The main traps with caffeine are clozapine, lithium and fluvoxamine."
+   ]
+  },
+  {
+   "id": "st-c-wake-compare-3",
+   "sec": "wake-compare",
+   "kind": "choice",
+   "stem": "A patient has a long QT interval. Which wake drug does this rule out?",
+   "options": [
+    "Oveporexton",
+    "Solriamfetol",
+    "Modafinil",
+    "Pitolisant"
+   ],
+   "answer": 3,
+   "why": "Pitolisant prolongs the QT interval.",
+   "whyNot": [
+    "Oveporexton has no relevant effect on QT in the table.",
+    "QT is not listed for solriamfetol; its usual barrier is uncontrolled blood pressure.",
+    "QT is not listed for modafinil, which is not proof of safety.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-wake-compare-4",
+   "sec": "wake-compare",
+   "kind": "recall",
+   "q": "A woman wants to keep relying on the pill. With which wake drugs in the side-by-side comparison may hormonal contraception **fail**?",
+   "a": "**Modafinil or armodafinil**, and **pitolisant**"
+  },
+  {
+   "id": "st-c-before-1",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Which starting numbers should be written down before the first dose of an ADHD medicine?",
+   "a": "**Pulse, blood pressure, weight, height** (in a child) and a **scale score**"
+  },
+  {
+   "id": "st-c-before-2",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Before viloxazine ER, what does the guide ask you to check first?",
+   "a": "**Suicide and bipolar history, CYP1A2 drugs** and **kidney function**."
+  },
+  {
+   "id": "st-c-before-3",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Which of these belongs to the checks before centanafadine but not to the general stimulant checks?",
+   "options": [
+    "Clozapine or olanzapine use",
+    "Heart history and examination",
+    "Tics in patient or family",
+    "Risk of the drug being misused"
+   ],
+   "answer": 0,
+   "why": "Centanafadine adds suicidal thoughts, pheochromocytoma, age and weight limits, clozapine or olanzapine and alcohol to the stimulant checks.",
+   "whyNot": [
+    "",
+    "This is part of the stimulant checks, which centanafadine also needs.",
+    "Tics are asked of everyone and are a stimulant check.",
+    "Misuse risk is one of the stimulant checks."
+   ]
+  },
+  {
+   "id": "st-c-before-4",
+   "sec": "before",
+   "kind": "recall",
+   "q": "What minimum age and body weight does the guide check before centanafadine?",
+   "a": "**Age 6 or more** and **at least 20 kg**"
+  },
+  {
+   "id": "st-c-before-5",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Which two drugs or dyes, easily forgotten as MAOIs, should you ask about before the first dose?",
+   "a": "**Linezolid** and **methylene blue**, within the last **14 days**"
+  },
+  {
+   "id": "st-c-interactions-2",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "Which of these is contraindicated with viloxazine ER because of CYP1A2 inhibition?",
+   "options": [
+    "Itraconazole",
+    "Triazolam",
+    "Carbamazepine",
+    "Tizanidine"
+   ],
+   "answer": 3,
+   "why": "Tizanidine is a flagged CYP1A2 substrate, along with theophylline, duloxetine and others.",
+   "whyNot": [
+    "Itraconazole is a strong CYP3A inhibitor, contraindicated with oveporexton.",
+    "Triazolam is a CYP3A substrate that modafinil can make less effective.",
+    "Carbamazepine is a CYP3A inducer to avoid with oveporexton.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-interactions-3",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient on guanfacine ER is started on a strong CYP3A4 inhibitor. What does the guide give for the guanfacine dose?",
+   "options": [
+    "Halve it",
+    "Double it",
+    "Keep it",
+    "Taper it"
+   ],
+   "answer": 0,
+   "why": "Strong or moderate CYP3A4 inhibitor: half dose. Strong or moderate inducer: consider up to double.",
+   "whyNot": [
+    "",
+    "Up to double is considered with a strong or moderate inducer.",
+    "Exposure rises with an inhibitor, so the dose does not stay the same.",
+    "Tapering is for coming off; this interaction calls for a set reduction."
+   ]
+  },
+  {
+   "id": "st-c-special-1",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Under US label wording, which pair of drugs is **contraindicated** in pregnancy?",
+   "options": [
+    "Modafinil and viloxazine ER",
+    "Mazindol and phentermine",
+    "Methylphenidate and clonidine ER",
+    "Atomoxetine and solriamfetol"
+   ],
+   "answer": 1,
+   "why": "Mazindol and phentermine are contraindicated in pregnancy.",
+   "whyNot": [
+    "These sit in the group to use only if the benefit justifies the risk, though the UK regulator says modafinil should not be used.",
+    "",
+    "No drug-linked major birth defects are shown for these, which is not the same as no risk.",
+    "These have no or too few human data, with animal findings."
+   ]
+  },
+  {
+   "id": "st-c-special-2",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "What is the maximum daily dose of lisdexamfetamine when GFR is 15 to under 30?",
+   "options": [
+    "50 mg",
+    "70 mg",
+    "30 mg",
+    "15 mg"
+   ],
+   "answer": 0,
+   "why": "Lisdexamfetamine maximum: 70 mg; 50 mg at GFR 15 to under 30; 30 mg under 15.",
+   "whyNot": [
+    "",
+    "70 mg is the usual maximum, without severe kidney impairment.",
+    "30 mg is the maximum when GFR is under 15.",
+    "15 mg is the phentermine maximum at eGFR 15 to 29."
+   ]
+  },
+  {
+   "id": "st-c-special-3",
+   "sec": "special",
+   "kind": "recall",
+   "q": "How is atomoxetine adjusted in moderate and in severe liver disease (Child-Pugh B and C)?",
+   "a": "**Moderate (B):** 50% of the dose; **severe (C):** 25%"
+  },
+  {
+   "id": "st-c-special-4",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "In a CYP2D6 poor metaboliser starting atomoxetine, how does dosing differ?",
+   "options": [
+    "Half the start, then weekly steps",
+    "Double the start, with weekly steps",
+    "Lower maximum, with usual steps",
+    "Usual start, then 4 weeks between steps"
+   ],
+   "answer": 3,
+   "why": "Poor metabolisers take the usual atomoxetine start but wait 4 weeks between steps.",
+   "whyNot": [
+    "The starting dose is the usual one; it is the steps that slow down.",
+    "Poor metabolisers do not need more drug, and the steps are spaced further apart.",
+    "A lower maximum in poor metabolisers is the rule given for pitolisant.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-special-5",
+   "sec": "special",
+   "kind": "recall",
+   "q": "What does the guide say about long-acting stimulants under age 6, and what should you look up before assuming a drug is labelled for a child's age?",
+   "a": "Long-acting stimulants are **not recommended under 6**. Check the lowest labelled age **for that product**; it differs by product, not only by drug."
+  },
+  {
+   "id": "st-c-compare-1",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "In the 2018 network meta-analysis, which of these had the largest effect against placebo on clinicians' ratings in children?",
+   "options": [
+    "Methylphenidate",
+    "Atomoxetine",
+    "Amphetamine",
+    "Viloxazine"
+   ],
+   "answer": 2,
+   "why": "Clinicians' ratings in children: amphetamine 1.02, methylphenidate 0.78, atomoxetine 0.56.",
+   "whyNot": [
+    "The figure for methylphenidate was 0.78.",
+    "The figure for atomoxetine was 0.56.",
+    "",
+    "Viloxazine was not in the 2018 analysis."
+   ]
+  },
+  {
+   "id": "st-c-compare-2",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "Oveporexton and suvorexant both act on orexin. How do they differ in action and use?",
+   "a": "**Oveporexton** switches **on** orexin receptor 2, for **narcolepsy type 1**; **suvorexant blocks** orexin receptors, for **insomnia**."
+  },
+  {
+   "id": "st-c-compare-3",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "In the classic pair modafinil or armodafinil, which is the longer-lasting half of the mixture, and what usual dose goes with each?",
+   "a": "**Armodafinil** is the longer-lasting half, **150 mg**; **modafinil** is the mixture, **200 mg**."
+  },
+  {
+   "id": "st-c-compare-4",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "In the classic pair, how do guanfacine ER and clonidine ER differ in how often they are taken?",
+   "a": "**Guanfacine ER:** once a day. **Clonidine ER:** tablets **twice a day**, or a liquid **once at bedtime**."
+  },
+  {
+   "id": "st-c-compare-5",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "In the side-by-side table of ADHD treatments, which one has no boxed warning?",
+   "options": [
+    "Methylphenidate",
+    "Atomoxetine",
+    "Viloxazine ER",
+    "ER alpha-2 drug"
+   ],
+   "answer": 3,
+   "why": "The table lists no boxed warning for the extended-release alpha-2 agonists; they still need a taper.",
+   "whyNot": [
+    "Stimulants, methylphenidate among them, are boxed for misuse and addiction.",
+    "Atomoxetine is boxed for suicidal thoughts under 18.",
+    "Viloxazine is boxed for suicidal thoughts.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-cases-1",
+   "sec": "cases",
+   "kind": "recall",
+   "q": "An 8-year-old on long-acting methylphenidate leaves his lunch and has slipped from the 50th to the 25th height centile. What do you look at?",
+   "a": "**Plot height and weight**, check the **dose** and the **hour of the last meal**, and **look for other causes** of slow growth."
+  },
+  {
+   "id": "st-c-cases-2",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A 14-year-old, three weeks on atomoxetine, is irritable and wrote that she wished she were gone. What comes first?",
+   "options": [
+    "Raise the dose, as focus is unchanged",
+    "Taper slowly over several weeks",
+    "Review again after six weeks of use",
+    "Assess suicide risk now with a senior"
+   ],
+   "answer": 3,
+   "why": "Safety today, attention later: assess now with a senior, do not leave her alone, and consider stopping the drug.",
+   "whyNot": [
+    "Lack of effect at three weeks proves nothing, and safety comes before attention.",
+    "No taper is needed if atomoxetine is stopped.",
+    "Atomoxetine is slow to work, but a risk of suicide cannot wait.",
+    ""
+   ]
+  },
+  {
+   "id": "st-c-cases-3",
+   "sec": "cases",
+   "kind": "recall",
+   "q": "A student on immediate-release dextroamphetamine asks for an early refill for the second time. What does this suggest, and what do you ask?",
+   "a": "**Misuse or diversion** until shown otherwise. Ask without accusing: is he taking more, sharing, or being pressed to sell? Look for a substance use disorder."
+  },
+  {
+   "id": "st-c-cases-4",
+   "sec": "cases",
+   "kind": "recall",
+   "q": "A woman on modafinil and the combined pill has a period two weeks late. What was missed, and what are the immediate steps?",
+   "a": "**Missed:** modafinil can make the pill fail; she needed another or an extra method during treatment and for **1 month after (UK: 2 months)**. **Now:** hold modafinil and do a **pregnancy test**. If positive, do not restart, and get senior and obstetric advice at once; the UK regulator says modafinil should not be used in pregnancy. If negative, do not rely on the pill alone."
+  },
+  {
+   "id": "st-c-cases-5",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A 10-year-old runs out of clonidine ER and two days later has headache, agitation and very high blood pressure. What is this?",
+   "options": [
+    "Rebound hypertension",
+    "Serotonin syndrome",
+    "Stimulant overdose",
+    "Clonidine toxicity"
+   ],
+   "answer": 0,
+   "why": "A sudden stop causes rebound hypertension, an emergency. Call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "",
+    "The guide raises this as a danger for drugs such as stimulants taken with an MAOI.",
+    "The child ran out of clonidine; no stimulant was taken.",
+    "The problem is too little drug after a sudden stop, not too much."
+   ]
+  }
+ ]
+}

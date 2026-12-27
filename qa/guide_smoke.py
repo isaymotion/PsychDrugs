@@ -17,6 +17,7 @@ with sync_playwright() as p:
         if w==390 and s=='light':
             try: pg.screenshot(path=OUT+'/full.png',full_page=True,timeout=20000)
             except Exception: print('note full-page picture skipped (page too tall)')
+            pg.evaluate("scrollTo(0,0)"); pg.wait_for_timeout(400)
         if not side:
             pg.click('.jump summary'); pg.locator('.jump a').nth(14).click()
         else: pg.locator('.jumpnav--side a').nth(14).click()
