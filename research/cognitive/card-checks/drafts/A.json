@@ -1,0 +1,570 @@
+{
+ "cls": "cognitive",
+ "cards": [
+  {
+   "id": "cg-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "What three questions should you ask before reaching for a cognitive drug?",
+   "a": "**Is it dementia? Which one? Which stage?** The answers decide the drug, and sometimes the answer is no drug."
+  },
+  {
+   "id": "cg-c-what-2",
+   "sec": "what",
+   "kind": "recall",
+   "q": "About how large is the average gain on the MMSE after six months on donepezil 10 mg?",
+   "a": "**About 1 point** on the 30-point test."
+  },
+  {
+   "id": "cg-c-what-3",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "A son asks what an anti-amyloid antibody can be expected to do for his father, who is eligible for one. Which answer matches the guide?",
+   "options": [
+    "Improve memory, on average",
+    "Slow the decline, on average",
+    "Bring back lost brain cells",
+    "Stop the illness progressing"
+   ],
+   "answer": 1,
+   "why": "The antibodies clear amyloid and make decline slower on average; they do not improve people.",
+   "whyNot": [
+    "The antibodies do not improve people; a small average gain in thinking is described for donepezil.",
+    "",
+    "No drug on this shelf cures dementia or restores lost cells.",
+    "The antibodies make the decline slower, which is different from halting it."
+   ]
+  },
+  {
+   "id": "cg-c-what-4",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "For which group are lecanemab and donanemab labelled in the US?",
+   "options": [
+    "Moderate to severe Alzheimer",
+    "Parkinson disease with dementia",
+    "Mild disease with amyloid proved",
+    "Any dementia with loss of memory"
+   ],
+   "answer": 2,
+   "why": "The labels cover only mild cognitive impairment or mild dementia due to Alzheimer disease, with amyloid proved.",
+   "whyNot": [
+    "That is the group for memantine and the memantine ER and donepezil capsule.",
+    "Rivastigmine is the drug named for Parkinson disease dementia.",
+    "",
+    "Which dementia and which stage decide the drug, and antibodies need Alzheimer disease with amyloid."
+   ]
+  },
+  {
+   "id": "cg-c-mci-dementia-1",
+   "sec": "mci-dementia",
+   "kind": "recall",
+   "q": "What separates mild cognitive impairment from dementia?",
+   "a": "**Independence**, not a test score: in dementia, work or usual activities suffer. In MCI complex tasks are hardly affected."
+  },
+  {
+   "id": "cg-c-mci-dementia-2",
+   "sec": "mci-dementia",
+   "kind": "recall",
+   "q": "For dementia to be diagnosed, which two conditions must not explain the picture?",
+   "a": "**Delirium** and **major psychiatric illness**."
+  },
+  {
+   "id": "cg-c-mci-dementia-3",
+   "sec": "mci-dementia",
+   "kind": "choice",
+   "stem": "A woman is impaired on memory testing but still runs her household and pays the bills. What best describes her?",
+   "options": [
+    "Mild cognitive impairment",
+    "Normal cognitive ageing",
+    "Mild Alzheimer dementia",
+    "Probable Lewy body dementia"
+   ],
+   "answer": 0,
+   "why": "Impaired on testing with complex tasks hardly affected and independence kept is mild cognitive impairment.",
+   "whyNot": [
+    "",
+    "Normal ageing has no measurable loss beyond what is expected.",
+    "Dementia needs work or usual activities to suffer, as when someone else now pays the bills.",
+    "That needs dementia plus core features such as fluctuation or visual hallucinations."
+   ]
+  },
+  {
+   "id": "cg-c-mci-dementia-4",
+   "sec": "mci-dementia",
+   "kind": "choice",
+   "stem": "An older man with a worried family scores in the normal range on one MMSE in primary care. What does the guide advise?",
+   "options": [
+    "Accept it and discharge him",
+    "Diagnose mild impairment now",
+    "Exclude dementia if Mini-Cog agrees",
+    "Do not rule out dementia on it"
+   ],
+   "answer": 3,
+   "why": "NICE warns against ruling out dementia because of one normal score; primary care studies found sensitivity as low as 23%.",
+   "whyNot": [
+    "A normal MMSE reassures little, so it is not grounds for closing the matter.",
+    "Mild cognitive impairment means impairment on testing, and one score is not a verdict.",
+    "Mini-Cog and similar short tools are for the first look only.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-mci-dementia-5",
+   "sec": "mci-dementia",
+   "kind": "choice",
+   "stem": "Compared with the MMSE, what is the main limit of a MoCA score below 26 as a flag for impairment?",
+   "options": [
+    "It misses most mild cases",
+    "It is meant for a first look",
+    "It flags many healthy people",
+    "It settles the diagnosis alone"
+   ],
+   "answer": 2,
+   "why": "MoCA catches at least 94% but has a specificity of 60% or less, so many healthy people are wrongly flagged.",
+   "whyNot": [
+    "MoCA is the better tool for mild problems and catches at least 94%.",
+    "That is said of the Mini-Cog and similar short tools.",
+    "",
+    "No single screening score settles it; independence separates impairment from dementia."
+   ]
+  },
+  {
+   "id": "cg-c-reversible-1",
+   "sec": "reversible",
+   "kind": "recall",
+   "q": "What is the most common potentially reversible condition to look for when assessing dementia?",
+   "a": "**Depression**. Clues are past depression, severe low mood and little effort on testing."
+  },
+  {
+   "id": "cg-c-reversible-2",
+   "sec": "reversible",
+   "kind": "recall",
+   "q": "If you cannot tell delirium from dementia, what does NICE say to do?",
+   "a": "**Treat it as delirium first.** Delirium is an emergency on top of, or instead of, dementia."
+  },
+  {
+   "id": "cg-c-reversible-3",
+   "sec": "reversible",
+   "kind": "choice",
+   "stem": "A man has trouble walking first, then slowed thinking and bladder problems. The scan shows large ventricles. What should be suspected?",
+   "options": [
+    "Chronic subdural haematoma",
+    "Normal pressure hydrocephalus",
+    "Early Creutzfeldt-Jakob disease",
+    "Low vitamin B12 deficiency"
+   ],
+   "answer": 1,
+   "why": "Gait trouble first, then thinking and bladder, with large ventricles points to normal pressure hydrocephalus.",
+   "whyNot": [
+    "A subdural haematoma is seen as such on CT or MRI.",
+    "",
+    "This is one cause to test for when decline is fast, over weeks or months.",
+    "Low B12 often gives no clue, which is why everyone gets the blood test."
+   ]
+  },
+  {
+   "id": "cg-c-reversible-4",
+   "sec": "reversible",
+   "kind": "choice",
+   "stem": "A woman's thinking has declined quickly over a few weeks. What does NICE ask you to do?",
+   "options": [
+    "Refer to neurology promptly",
+    "Repeat the testing in one year",
+    "Start donepezil and review",
+    "Order routine bloods alone"
+   ],
+   "answer": 0,
+   "why": "Fast decline over weeks or months is not routine; NICE says to refer to neurology, as some causes can be treated.",
+   "whyNot": [
+    "",
+    "Follow-up testing suits mild impairment, not a fast decline.",
+    "Which illness it is has to be known first, and rapid decline needs investigation.",
+    "Bloods are part of the usual work-up, but a fast decline is not routine."
+   ]
+  },
+  {
+   "id": "cg-c-reversible-5",
+   "sec": "reversible",
+   "kind": "choice",
+   "stem": "A patient with memory complaints takes several medicines. Which one is named in the guide as an anticholinergic that clouds thinking?",
+   "options": [
+    "Lorazepam",
+    "Thiamine",
+    "Donepezil",
+    "Amitriptyline"
+   ],
+   "answer": 3,
+   "why": "Benztropine, diphenhydramine and amitriptyline are the anticholinergics named.",
+   "whyNot": [
+    "Lorazepam is named too, but as a benzodiazepine.",
+    "Thiamine is what to think of when alcohol raises the chance of deficiency.",
+    "Donepezil is a cholinesterase inhibitor, which raises acetylcholine.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-ad-1",
+   "sec": "ad",
+   "kind": "recall",
+   "q": "Name the two abnormal protein deposits of Alzheimer disease and where each sits.",
+   "a": "**Plaques:** amyloid-beta outside the cells. **Tangles:** phosphorylated tau inside the cells."
+  },
+  {
+   "id": "cg-c-ad-2",
+   "sec": "ad",
+   "kind": "recall",
+   "q": "What does NICE say about using ApoE4 to diagnose Alzheimer disease?",
+   "a": "**Do not use it for diagnosis.** ApoE4 is common, only raises the risk and proves nothing on its own."
+  },
+  {
+   "id": "cg-c-ad-3",
+   "sec": "ad",
+   "kind": "choice",
+   "stem": "Which FDG PET pattern is typical of Alzheimer disease?",
+   "options": [
+    "A low dopamine transporter signal",
+    "Low heart uptake of the tracer used",
+    "Temporoparietal and posterior cingulate",
+    "Scattered infarcts with white matter change"
+   ],
+   "answer": 2,
+   "why": "Glucose use is typically low in the temporal and parietal lobes and the posterior cingulate.",
+   "whyNot": [
+    "That is a supporting test for dementia with Lewy bodies, using a transporter tracer.",
+    "Low heart uptake on MIBG scan supports dementia with Lewy bodies.",
+    "",
+    "Infarcts and small vessel damage point to a vascular cause."
+   ]
+  },
+  {
+   "id": "cg-c-ad-4",
+   "sec": "ad",
+   "kind": "choice",
+   "stem": "Which of these genes, when altered, causes early Alzheimer disease that runs from parent to child?",
+   "options": [
+    "MAPT",
+    "PSEN1",
+    "ApoE4",
+    "GRN"
+   ],
+   "answer": 1,
+   "why": "Rare changes in APP, PSEN1 or PSEN2 cause early inherited disease.",
+   "whyNot": [
+    "MAPT is one of the main genes in behavioural frontotemporal dementia.",
+    "",
+    "ApoE4 is common and only raises the risk of the disease.",
+    "GRN is one of the main genes in behavioural frontotemporal dementia."
+   ]
+  },
+  {
+   "id": "cg-c-ad-5",
+   "sec": "ad",
+   "kind": "choice",
+   "stem": "Early memory loss is typical, but the MRI of the hippocampus looks normal. What is the right reading?",
+   "options": [
+    "It does not rule out the disease",
+    "It excludes Alzheimer disease",
+    "It points to a vascular cause",
+    "It proves this is normal ageing"
+   ],
+   "answer": 0,
+   "why": "Early on the MRI can look normal, and NICE does not let you rule out Alzheimer disease on CT or MRI alone.",
+   "whyNot": [
+    "",
+    "Shrinking of the hippocampus may appear, but early scans can be normal.",
+    "Vascular dementia is suggested by stroke signs and a stepwise or slow dysexecutive course.",
+    "Normal ageing is judged on thinking and daily life, not on a normal scan."
+   ]
+  },
+  {
+   "id": "cg-c-vascular-1",
+   "sec": "vascular",
+   "kind": "recall",
+   "q": "What does NICE say about cholinesterase inhibitors and memantine in vascular dementia?",
+   "a": "Consider them **only if** Alzheimer disease, Parkinson disease dementia or Lewy body disease is **suspected as well**."
+  },
+  {
+   "id": "cg-c-vascular-2",
+   "sec": "vascular",
+   "kind": "choice",
+   "stem": "Which story is most typical of vascular dementia after strokes?",
+   "options": [
+    "Slow loss of recent memory",
+    "Attention that comes and goes daily",
+    "Early change in personality",
+    "Sudden start, then steps down"
+   ],
+   "answer": 3,
+   "why": "Dementia after strokes starts suddenly and steps down, with plateaus or some recovery.",
+   "whyNot": [
+    "That is the usual story of Alzheimer disease.",
+    "Fluctuating attention is a core feature of dementia with Lewy bodies.",
+    "Personality change first is typical of frontotemporal dementia.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-vascular-3",
+   "sec": "vascular",
+   "kind": "choice",
+   "stem": "Which thinking problems are typical of the small vessel form of vascular dementia?",
+   "options": [
+    "Slowness and poor planning",
+    "Loss of recent memory first",
+    "Words that lose their meaning",
+    "Repeated visual hallucinations"
+   ],
+   "answer": 0,
+   "why": "Small vessel disease gives slowness and poor planning and attention.",
+   "whyNot": [
+    "",
+    "Recent memory going first is the usual Alzheimer story.",
+    "That describes the semantic language variant of frontotemporal dementia.",
+    "Detailed repeated hallucinations are a core Lewy body feature."
+   ]
+  },
+  {
+   "id": "cg-c-vascular-4",
+   "sec": "vascular",
+   "kind": "choice",
+   "stem": "An older person's MRI shows much white matter damage. What does NICE say about this finding?",
+   "options": [
+    "Enough alone to diagnose it",
+    "It rules out any mixed disease",
+    "Not enough alone to diagnose it",
+    "It calls for donepezil straight away"
+   ],
+   "answer": 2,
+   "why": "Vascular spots on MRI are common, so NICE says not to diagnose vascular dementia from the amount of white matter damage alone.",
+   "whyNot": [
+    "The extent of white matter change is not a diagnosis by itself.",
+    "More than one pathology is common, often Alzheimer changes plus infarcts.",
+    "",
+    "Cholinesterase inhibitors are considered only if a second dementia is suspected."
+   ]
+  },
+  {
+   "id": "cg-c-vascular-5",
+   "sec": "vascular",
+   "kind": "recall",
+   "q": "Which drugs on this shelf carry a US label for vascular dementia?",
+   "a": "**None.** Still treat vascular risks and ask the medical or stroke team about preventing further strokes."
+  },
+  {
+   "id": "cg-c-lewy-1",
+   "sec": "lewy",
+   "kind": "recall",
+   "q": "Name the four core features of dementia with Lewy bodies.",
+   "a": "**Fluctuating** attention and alertness, **visual hallucinations**, **REM sleep behaviour disorder** and **parkinsonism**."
+  },
+  {
+   "id": "cg-c-lewy-2",
+   "sec": "lewy",
+   "kind": "recall",
+   "q": "What is the one-year rule that separates dementia with Lewy bodies from Parkinson disease dementia?",
+   "a": "Dementia **before, or within a year of,** the movement problem: dementia with Lewy bodies. Parkinson disease for **more than a year** before dementia: Parkinson disease dementia."
+  },
+  {
+   "id": "cg-c-lewy-3",
+   "sec": "lewy",
+   "kind": "choice",
+   "stem": "A man with dementia with Lewy bodies becomes suddenly stiff, drowsy and confused after a new antipsychotic. What should be done first?",
+   "options": [
+    "Lower the dose and observe",
+    "Stop it and call senior help",
+    "Switch to haloperidol instead",
+    "Wait to see if it wears off"
+   ],
+   "answer": 1,
+   "why": "This is severe antipsychotic sensitivity: stop the drug, call for senior help at once, check for neuroleptic malignant syndrome and protect the airway.",
+   "whyNot": [
+    "The reaction carries a higher risk of death, so the drug is stopped, not reduced.",
+    "",
+    "Haloperidol is contraindicated in dementia with Lewy bodies on current US labels.",
+    "This is an emergency that calls for action at once under the hospital protocol."
+   ]
+  },
+  {
+   "id": "cg-c-lewy-4",
+   "sec": "lewy",
+   "kind": "choice",
+   "stem": "Cognition has declined and a transporter scan is abnormal, with no core clinical feature. Does this meet the bar for probable disease in the Lewy body criteria?",
+   "options": [
+    "Yes, the scan settles it",
+    "Yes, if the onset was slow",
+    "No, a scan adds nothing to it",
+    "No, a test alone is not enough"
+   ],
+   "answer": 3,
+   "why": "Probable disease needs two core features, or one core feature plus a supporting test.",
+   "whyNot": [
+    "A supporting test counts towards probable disease only alongside a core feature.",
+    "Speed of onset is not part of the rule for probable disease.",
+    "Such tests do count as strong support when a core feature is present.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-lewy-5",
+   "sec": "lewy",
+   "kind": "choice",
+   "stem": "Under NICE, which choice applies to mild to moderate dementia with Lewy bodies?",
+   "options": [
+    "Offer donepezil or rivastigmine",
+    "Offer galantamine as first pick",
+    "Offer memantine as first pick",
+    "Offer no drug for cognition"
+   ],
+   "answer": 0,
+   "why": "NICE says to offer donepezil or rivastigmine, with galantamine only if neither is tolerated.",
+   "whyNot": [
+    "",
+    "Galantamine is kept for when neither donepezil nor rivastigmine is tolerated.",
+    "Memantine is considered if inhibitors are not tolerated or are contraindicated.",
+    "Offering neither inhibitors nor memantine is the advice for frontotemporal dementia."
+   ]
+  },
+  {
+   "id": "cg-c-ftd-1",
+   "sec": "ftd",
+   "kind": "recall",
+   "q": "What does NICE say about cholinesterase inhibitors and memantine in frontotemporal dementia?",
+   "a": "**Do not offer them.** No drug is approved for the illness."
+  },
+  {
+   "id": "cg-c-ftd-2",
+   "sec": "ftd",
+   "kind": "recall",
+   "q": "Which language variant has long pauses for words, what usually causes it, and why does that matter?",
+   "a": "The **logopenic** type. It is usually caused by **Alzheimer disease**, which matters for treatment."
+  },
+  {
+   "id": "cg-c-ftd-3",
+   "sec": "ftd",
+   "kind": "choice",
+   "stem": "A man aged 55 has new shoplifting, a sweet tooth and no insight, with fair memory. What is the likeliest picture?",
+   "options": [
+    "Early onset dementia of Alzheimer type",
+    "Dementia with Lewy body disease",
+    "Behavioural variant frontotemporal",
+    "Small vessel vascular dementia"
+   ],
+   "answer": 2,
+   "why": "Disinhibition and changed eating with memory better kept point to the behavioural variant.",
+   "whyNot": [
+    "Alzheimer disease usually begins with loss of recent memory.",
+    "Lewy body disease shows fluctuation, hallucinations, dream enactment or parkinsonism.",
+    "",
+    "Small vessel disease gives slowness and poor planning, often with early gait change."
+   ]
+  },
+  {
+   "id": "cg-c-ftd-4",
+   "sec": "ftd",
+   "kind": "choice",
+   "stem": "In the semantic language variant, what is the speech like?",
+   "options": [
+    "Slow, effortful, poor grammar",
+    "Fluent, but words lose meaning",
+    "Long pauses to find a word",
+    "Slurred, with a shuffling gait"
+   ],
+   "answer": 1,
+   "why": "In the semantic form speech flows but words lose their meaning.",
+   "whyNot": [
+    "That describes the nonfluent form.",
+    "",
+    "Long pauses for words mark the logopenic type.",
+    "Shuffling is a sign of parkinsonism, as in Lewy body disease."
+   ]
+  },
+  {
+   "id": "cg-c-ftd-5",
+   "sec": "ftd",
+   "kind": "choice",
+   "stem": "A 2022 review finds the best evidence for behaviour symptoms in frontotemporal dementia with which drugs, used off-label?",
+   "options": [
+    "Donepezil and memantine",
+    "Lecanemab and donanemab",
+    "Rivastigmine patches",
+    "SSRIs and trazodone"
+   ],
+   "answer": 3,
+   "why": "The best evidence for behaviour is with SSRIs and trazodone, off-label, and it is thin.",
+   "whyNot": [
+    "NICE says not to offer cholinesterase inhibitors or memantine here.",
+    "The antibodies are for early Alzheimer disease with amyloid proved.",
+    "Rivastigmine is used for Alzheimer and Parkinson disease dementia.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-compare-dementias-1",
+   "sec": "compare-dementias",
+   "kind": "recall",
+   "q": "Give the usual first sign of each: Alzheimer, vascular, Lewy body and frontotemporal dementia.",
+   "a": "**Alzheimer:** recent memory. **Vascular:** slowness, poor planning, or a stroke. **Lewy body:** fluctuating attention, visions. **Frontotemporal:** personality or language."
+  },
+  {
+   "id": "cg-c-compare-dementias-2",
+   "sec": "compare-dementias",
+   "kind": "choice",
+   "stem": "Which pathology belongs to frontotemporal dementia?",
+   "options": [
+    "Tau or TDP-43 protein",
+    "Amyloid and tau tangles",
+    "Lewy bodies in neurons",
+    "Infarcts and vessel harm"
+   ],
+   "answer": 0,
+   "why": "Frontotemporal dementia shows tau or TDP-43.",
+   "whyNot": [
+    "",
+    "Amyloid plaques with tau tangles are the Alzheimer pathology.",
+    "Lewy bodies define the Lewy body dementias.",
+    "Infarcts and small vessel damage are the vascular pathology."
+   ]
+  },
+  {
+   "id": "cg-c-compare-dementias-3",
+   "sec": "compare-dementias",
+   "kind": "choice",
+   "stem": "A man with alcohol-related brain damage is admitted. Besides stopping alcohol, what must not be missed?",
+   "options": [
+    "Multiple sclerosis",
+    "Dopamine sensitivity",
+    "Wernicke encephalopathy",
+    "Amyloid positivity"
+   ],
+   "answer": 2,
+   "why": "Wernicke's encephalopathy must not be missed, and thiamine is given early.",
+   "whyNot": [
+    "Cognitive problems in multiple sclerosis are a separate matter, without cholinesterase inhibitors.",
+    "Severe antipsychotic sensitivity belongs to the Lewy body dementias.",
+    "",
+    "Amyloid is proved before an anti-amyloid antibody in early Alzheimer disease."
+   ]
+  },
+  {
+   "id": "cg-c-compare-dementias-4",
+   "sec": "compare-dementias",
+   "kind": "choice",
+   "stem": "A patient with multiple sclerosis has cognitive problems. What does NICE say about cholinesterase inhibitors and memantine?",
+   "options": [
+    "Offer an inhibitor first",
+    "Do not offer either drug",
+    "Consider memantine alone",
+    "Offer the two together"
+   ],
+   "answer": 1,
+   "why": "NICE says not to offer cholinesterase inhibitors or memantine for cognitive problems in multiple sclerosis.",
+   "whyNot": [
+    "Offering an inhibitor is the NICE advice in Parkinson disease dementia, for example.",
+    "",
+    "Memantine alone is considered in some dementias when inhibitors are not possible.",
+    "Adding memantine to an inhibitor is a step considered in Alzheimer disease."
+   ]
+  }
+ ]
+}

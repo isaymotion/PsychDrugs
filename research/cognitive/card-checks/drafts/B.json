@@ -1,0 +1,476 @@
+{
+ "cls": "cognitive",
+ "cards": [
+  {
+   "id": "cg-c-ach-1",
+   "sec": "ach",
+   "kind": "recall",
+   "q": "In Alzheimer disease, is the cholinergic damage mainly on the sending or the receiving side, and why does that matter for treatment?",
+   "a": "Mainly the **sending** side: the receiving **M1 receptors** are mostly still there, so protecting the remaining acetylcholine may bring back some signal."
+  },
+  {
+   "id": "cg-c-ach-2",
+   "sec": "ach",
+   "kind": "recall",
+   "q": "What two limits should you state when explaining the cholinergic hypothesis?",
+   "a": "It does **not explain the whole disease**, and it does **not** make the cholinergic loss the **first cause**. It is a model."
+  },
+  {
+   "id": "cg-c-ach-3",
+   "sec": "ach",
+   "kind": "choice",
+   "stem": "Degeneration of cells in which structure accounts for the cortical loss of acetylcholine in Alzheimer disease?",
+   "options": [
+    "Cerebral cortex as a whole",
+    "Small cortical blood vessels",
+    "Nucleus basalis of Meynert",
+    "Hippocampus and limbic system"
+   ],
+   "answer": 2,
+   "why": "The nucleus basalis of Meynert supplies the cortex, hippocampus and limbic system, and its cells and fibres degenerate.",
+   "whyNot": [
+    "The cortex receives acetylcholine from the nucleus basalis; its M1 receptors are mostly still there.",
+    "Amyloid in the walls of small vessels is cerebral amyloid angiopathy, linked to ARIA risk.",
+    "",
+    "These receive acetylcholine from the nucleus basalis rather than supplying the cortex."
+   ]
+  },
+  {
+   "id": "cg-c-ach-4",
+   "sec": "ach",
+   "kind": "choice",
+   "stem": "Which enzyme that makes acetylcholine falls in the cortex in Alzheimer disease?",
+   "options": [
+    "Choline acetyltransferase",
+    "Acetylcholinesterase",
+    "Butyrylcholinesterase",
+    "Gamma-secretase"
+   ],
+   "answer": 0,
+   "why": "Choline acetyltransferase makes acetylcholine in the nerve ending, and it falls in the cortex.",
+   "whyNot": [
+    "",
+    "Acetylcholinesterase breaks acetylcholine down; it is the enzyme the drugs mainly block.",
+    "Butyrylcholinesterase is a second enzyme that breaks acetylcholine down.",
+    "Gamma-secretase makes the second cut that produces amyloid-beta."
+   ]
+  },
+  {
+   "id": "cg-c-chei-how-1",
+   "sec": "chei-how",
+   "kind": "recall",
+   "q": "A family says the cholinesterase inhibitor \"is not working\" because she is still declining. What is the fair question to ask?",
+   "a": "**Would she be worse without it?** She declines on the drug too, from a slightly higher level."
+  },
+  {
+   "id": "cg-c-chei-how-2",
+   "sec": "chei-how",
+   "kind": "recall",
+   "q": "Why does the benefit of a cholinesterase inhibitor fade as Alzheimer disease advances?",
+   "a": "Fewer **nerve endings** are left to release acetylcholine, so there is less to protect. The drugs do not make acetylcholine."
+  },
+  {
+   "id": "cg-c-chei-how-3",
+   "sec": "chei-how",
+   "kind": "choice",
+   "stem": "Which cholinesterase inhibitor blocks butyrylcholinesterase as well as acetylcholinesterase?",
+   "options": [
+    "Donepezil",
+    "Rivastigmine",
+    "Galantamine",
+    "Memantine"
+   ],
+   "answer": 1,
+   "why": "Rivastigmine blocks both enzymes, with a slowly reversible grip.",
+   "whyNot": [
+    "Donepezil blocks mainly acetylcholinesterase, reversibly.",
+    "",
+    "Galantamine blocks mainly acetylcholinesterase, reversibly and competitively.",
+    "Memantine is an NMDA antagonist and is not a cholinesterase inhibitor."
+   ]
+  },
+  {
+   "id": "cg-c-chei-how-4",
+   "sec": "chei-how",
+   "kind": "choice",
+   "stem": "Which extra action, seen in laboratory work, sets galantamine apart from the other two cholinesterase inhibitors?",
+   "options": [
+    "Slowly reversible hold on the enzyme",
+    "Block of butyrylcholinesterase as well",
+    "Block of the open NMDA receptor channel",
+    "Stronger nicotinic receptor response"
+   ],
+   "answer": 3,
+   "why": "Galantamine may make nicotinic receptors respond more strongly; this is a laboratory finding and its clinical value is not proven.",
+   "whyNot": [
+    "This describes rivastigmine, often called pseudo-irreversible.",
+    "This is the second enzyme that rivastigmine blocks.",
+    "This is how memantine acts.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-chei-how-5",
+   "sec": "chei-how",
+   "kind": "choice",
+   "stem": "When donepezil is stopped, about how soon is the gain from it gone?",
+   "options": [
+    "Within about 6 weeks",
+    "Within about 9 hours",
+    "Within about 6 months",
+    "Within about 18 months"
+   ],
+   "answer": 0,
+   "why": "The guide states that the gain is gone within about 6 weeks of stopping donepezil.",
+   "whyNot": [
+    "",
+    "About 9 hours is how long rivastigmine inhibits the enzyme.",
+    "The gain is lost much sooner than this, within weeks.",
+    "18 months is when lecanemab has an option of a less intensive maintenance dose."
+   ]
+  },
+  {
+   "id": "cg-c-glutamate-1",
+   "sec": "glutamate",
+   "kind": "recall",
+   "q": "How can memantine block background glutamate noise yet spare a real signal?",
+   "a": "It enters only an **open** channel, has **low to moderate affinity** with fast on and off, and is **voltage-dependent**: a strong signal pushes it out, a weak constant one does not."
+  },
+  {
+   "id": "cg-c-glutamate-2",
+   "sec": "glutamate",
+   "kind": "recall",
+   "q": "Besides NMDA receptors, which other receptors does memantine block?",
+   "a": "**5-HT3** receptors, about as strongly as NMDA receptors, and **nicotinic** receptors more weakly"
+  },
+  {
+   "id": "cg-c-glutamate-3",
+   "sec": "glutamate",
+   "kind": "choice",
+   "stem": "Which term describes a drug that, like memantine, enters the NMDA channel only when the gate is already open?",
+   "options": [
+    "Competitive",
+    "Irreversible",
+    "Partial agonist",
+    "Uncompetitive"
+   ],
+   "answer": 3,
+   "why": "Memantine is an uncompetitive antagonist: it needs the channel to be open before it can enter.",
+   "whyNot": [
+    "Competitive is the word used for galantamine at acetylcholinesterase.",
+    "Memantine goes on and off the channel quickly and does not cling.",
+    "A partial agonist passes on some signal; memantine is an antagonist at the channel.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-glutamate-4",
+   "sec": "glutamate",
+   "kind": "choice",
+   "stem": "What does the US label of memantine say about the loss of nerve cells?",
+   "options": [
+    "It slows the loss in severe dementia",
+    "It stops the loss by blocking excitotoxicity",
+    "No evidence that it prevents or slows it",
+    "It delays the loss if started at an early stage"
+   ],
+   "answer": 2,
+   "why": "The label speaks only of a hypothesis and adds that there is no evidence that memantine prevents or slows nerve cell loss.",
+   "whyNot": [
+    "The label makes no claim of slowing cell loss at any stage.",
+    "Excitotoxicity is a hypothesis, and no protection of cells has been shown.",
+    "",
+    "The label claims no delay; its labelled dementia stage is moderate to severe."
+   ]
+  },
+  {
+   "id": "cg-c-glutamate-5",
+   "sec": "glutamate",
+   "kind": "choice",
+   "stem": "With which group of drugs does the memantine label ask for caution in combination?",
+   "options": [
+    "Donepezil, galantamine, rivastigmine",
+    "Ketamine, amantadine, dextromethorphan",
+    "Ketoconazole, quinidine, carbamazepine",
+    "Lecanemab, donanemab and other antibodies"
+   ],
+   "answer": 1,
+   "why": "These also act at the NMDA receptor, and the label names all three for caution.",
+   "whyNot": [
+    "Memantine is not a cholinesterase inhibitor, so it can be added to one.",
+    "",
+    "These change donepezil levels through liver enzyme inhibition or induction.",
+    "The antibodies are broken down like other proteins, with no enzyme interactions expected."
+   ]
+  },
+  {
+   "id": "cg-c-amyloid-1",
+   "sec": "amyloid",
+   "kind": "recall",
+   "q": "What happens when APP is cut first by alpha-secretase, compared with beta-secretase then gamma-secretase?",
+   "a": "**Alpha** cuts inside the amyloid piece, so amyloid-beta **cannot form**. **Beta then gamma** releases **amyloid-beta**."
+  },
+  {
+   "id": "cg-c-amyloid-2",
+   "sec": "amyloid",
+   "kind": "recall",
+   "q": "Give two arguments against amyloid being the whole explanation of Alzheimer disease.",
+   "a": "Any two: many older people with **normal thinking have plaques**; **tau and cell loss** match symptoms better; clearing plaque slowed decline only **slightly**; earlier antibodies and secretase drugs **failed**."
+  },
+  {
+   "id": "cg-c-amyloid-3",
+   "sec": "amyloid",
+   "kind": "choice",
+   "stem": "Which form of amyloid-beta is thought to be the most toxic?",
+   "options": [
+    "Insoluble plaques",
+    "Soluble oligomers",
+    "Single cut pieces",
+    "Intracellular tangles"
+   ],
+   "answer": 1,
+   "why": "Oligomers are small, soluble and thought to be the most toxic.",
+   "whyNot": [
+    "Plaques are the insoluble end stage; donanemab binds a modified form found there.",
+    "",
+    "These are amyloid-beta just cut from APP, before it clumps.",
+    "Tangles are made of tau, inside the cell, not of amyloid-beta."
+   ]
+  },
+  {
+   "id": "cg-c-amyloid-4",
+   "sec": "amyloid",
+   "kind": "choice",
+   "stem": "Why is ApoE4 testing done before the first dose of an anti-amyloid antibody?",
+   "options": [
+    "It confirms that plaque is present",
+    "It blocks the antibody from binding",
+    "It raises the risk of ARIA",
+    "It sets how fast the drug is cleared"
+   ],
+   "answer": 2,
+   "why": "Besides being the strongest common risk gene, ApoE4 raises the risk of ARIA from the antibodies.",
+   "whyNot": [
+    "ApoE4 is a risk gene; amyloid is proved by PET, spinal fluid or an accurate blood test.",
+    "The guide describes no effect of ApoE4 on antibody binding.",
+    "",
+    "The antibodies are broken down like other proteins, with no enzyme interactions expected."
+   ]
+  },
+  {
+   "id": "cg-c-amyloid-5",
+   "sec": "amyloid",
+   "kind": "choice",
+   "stem": "Which finding is used to support the amyloid cascade hypothesis?",
+   "options": [
+    "Many older people with normal thinking have plaques",
+    "Tau and cell loss match the symptoms more closely",
+    "Drugs against beta- and gamma-secretase have failed",
+    "Down syndrome brings Alzheimer changes early"
+   ],
+   "answer": 3,
+   "why": "Down syndrome gives a third copy of the APP gene, and most people with it show Alzheimer changes by age 40.",
+   "whyNot": [
+    "This counts against it: 30 to 40% of cognitively normal older people have plaques.",
+    "This counts against plaque being the main driver of symptoms.",
+    "These failures, some with harm, are listed against the hypothesis.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-biomarkers-1",
+   "sec": "biomarkers",
+   "kind": "recall",
+   "q": "In spinal fluid, what pattern of amyloid-beta 42 and phosphorylated tau points to Alzheimer pathology, and why is the first one so?",
+   "a": "**Amyloid-beta 42 low**, because it is stuck in the plaques; **phosphorylated tau high**"
+  },
+  {
+   "id": "cg-c-biomarkers-2",
+   "sec": "biomarkers",
+   "kind": "recall",
+   "q": "For a healthy person with a positive amyloid test, how do the 2024 Alzheimer's Association workgroup and International Working Group differ?",
+   "a": "**AA workgroup:** has the disease, at **stage 1**. **IWG:** is **at risk**, and most should not be given the label."
+  },
+  {
+   "id": "cg-c-biomarkers-3",
+   "sec": "biomarkers",
+   "kind": "choice",
+   "stem": "Under the July 2025 Alzheimer's Association guideline, what must a blood test reach to replace amyloid PET or spinal fluid testing in specialist care?",
+   "options": [
+    "90% sensitivity and 90% specificity",
+    "90% sensitivity and 75% specificity",
+    "75% sensitivity and 90% specificity",
+    "75% sensitivity and 75% specificity"
+   ],
+   "answer": 0,
+   "why": "A test with at least 90% for both can replace PET or spinal fluid; clinical assessment is still needed.",
+   "whyNot": [
+    "",
+    "At this level the test helps rule amyloid out, but does not replace PET or spinal fluid.",
+    "This pairing is not a threshold the guideline gives.",
+    "This is below both thresholds that the guideline sets."
+   ]
+  },
+  {
+   "id": "cg-c-biomarkers-4",
+   "sec": "biomarkers",
+   "kind": "choice",
+   "stem": "Which statement about the plasma p-tau217 to amyloid-beta 42 ratio cleared by the FDA in May 2025 is correct?",
+   "options": [
+    "For screening well people aged 55 or older",
+    "For use as the single test of diagnosis",
+    "For symptomatic people aged 55 or older",
+    "For people of any age with memory loss"
+   ],
+   "answer": 2,
+   "why": "It was cleared for people aged 55 or older with symptoms, in specialist care, and does not stand alone.",
+   "whyNot": [
+    "It is not a screening test, and both 2024 groups advise against clinic testing of healthy people.",
+    "It does not stand alone; the clinical assessment is still needed.",
+    "",
+    "The clearance has an age limit of 55 or older and is for specialist care."
+   ]
+  },
+  {
+   "id": "cg-c-biomarkers-5",
+   "sec": "biomarkers",
+   "kind": "choice",
+   "stem": "Which result on its own is NOT enough to define Alzheimer disease in the 2024 Alzheimer's Association workgroup criteria?",
+   "options": [
+    "Abnormal amyloid PET imaging",
+    "Accurate abnormal blood test",
+    "Accurate abnormal CSF test",
+    "Abnormal tau PET imaging"
+   ],
+   "answer": 3,
+   "why": "One abnormal early (Core 1) marker is enough, but tau PET alone is not; it helps with staging.",
+   "whyNot": [
+    "Amyloid PET is an example of a Core 1 marker that is enough on its own.",
+    "An accurate blood test counts as an early marker that is enough.",
+    "An accurate spinal fluid test counts as an early marker that is enough.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-antibody-how-1",
+   "sec": "antibody-how",
+   "kind": "recall",
+   "q": "What forms of amyloid-beta do lecanemab and donanemab each bind?",
+   "a": "**Lecanemab:** clumped amyloid-beta, soluble and insoluble, best known for **protofibrils**. **Donanemab:** a shortened **pyroglutamate** form found in plaque."
+  },
+  {
+   "id": "cg-c-antibody-how-2",
+   "sec": "antibody-how",
+   "kind": "recall",
+   "q": "Why is a \"cleared\" amyloid PET not the same as a healed brain, and what does this mean for who is treated?",
+   "a": "People **keep declining**, only more slowly: by the time memory fails, **tau has spread and cells are lost**. Hence treatment is limited to **early disease**."
+  },
+  {
+   "id": "cg-c-antibody-how-3",
+   "sec": "antibody-how",
+   "kind": "choice",
+   "stem": "For which antibody does the guide say to consider stopping once plaque has gone?",
+   "options": [
+    "Donanemab",
+    "Lecanemab",
+    "Both antibodies",
+    "Neither antibody"
+   ],
+   "answer": 0,
+   "why": "With donanemab, stopping is considered when plaque has cleared.",
+   "whyNot": [
+    "",
+    "Lecanemab goes on, with an option of less frequent or weekly small doses after 18 months.",
+    "Lecanemab treatment continues after plaque has gone.",
+    "Donanemab is one for which stopping is considered."
+   ]
+  },
+  {
+   "id": "cg-c-antibody-how-4",
+   "sec": "antibody-how",
+   "kind": "choice",
+   "stem": "People with which vessel disorder are at higher risk of ARIA from the antibodies?",
+   "options": [
+    "Atherosclerosis of the carotids",
+    "Cerebral amyloid angiopathy",
+    "Hypertensive small vessel disease",
+    "Giant cell arteritis of the scalp"
+   ],
+   "answer": 1,
+   "why": "Amyloid lies in small vessel walls, and people whose vessels are full of it are at higher risk.",
+   "whyNot": [
+    "The guide links ARIA to amyloid in small vessel walls, not to carotid disease.",
+    "",
+    "The disorder the guide names is defined by amyloid in the vessel walls.",
+    "The guide gives no link between arteritis and ARIA."
+   ]
+  },
+  {
+   "id": "cg-c-pk-1",
+   "sec": "pk",
+   "kind": "recall",
+   "q": "With many enzyme-active drugs on the chart, which cholinesterase inhibitor avoids the CYP system, and where does its trouble lie instead?",
+   "a": "**Rivastigmine** is cleared by esterases, not CYP. Watch **patches, skin, stomach** and **beta-blockers**."
+  },
+  {
+   "id": "cg-c-pk-2",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Which dementia drug has a level that is raised by alkaline urine?",
+   "options": [
+    "Donepezil",
+    "Rivastigmine",
+    "Memantine",
+    "Galantamine"
+   ],
+   "answer": 2,
+   "why": "Memantine is cleared by the kidney, about 48% unchanged, and alkaline urine or severe kidney disease changes its level.",
+   "whyNot": [
+    "Donepezil levels change with CYP3A4 and CYP2D6 inhibitors and inducers.",
+    "Rivastigmine is cleared by esterases; low body weight and liver disease change its level.",
+    "",
+    "Galantamine levels change with CYP2D6 inhibitors, ketoconazole, and kidney or liver disease."
+   ]
+  },
+  {
+   "id": "cg-c-pk-3",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "A patient has a side effect on donepezil. What does its half-life of about 70 hours imply?",
+   "options": [
+    "The effect clears within a few hours",
+    "The effect is slow to go after stopping",
+    "The drug must be taken twice each day",
+    "The level cannot be changed by others"
+   ],
+   "answer": 1,
+   "why": "Donepezil leaves slowly, so a side effect takes just as long to go.",
+   "whyNot": [
+    "A few hours fits a short half-life, such as rivastigmine at about 1.5 hours by mouth.",
+    "",
+    "Donepezil is given once a day, or as a patch every 7 days.",
+    "CYP3A4 and 2D6 inhibitors raise the level and inducers lower it."
+   ]
+  },
+  {
+   "id": "cg-c-pk-4",
+   "sec": "pk",
+   "kind": "choice",
+   "stem": "Which pair of cholinesterase inhibitor forms should be taken with meals?",
+   "options": [
+    "Donepezil tablets and memantine tablets",
+    "Rivastigmine patch and donepezil patch",
+    "Donepezil tablets and rivastigmine patch",
+    "Rivastigmine capsules and galantamine"
+   ],
+   "answer": 3,
+   "why": "Rivastigmine capsules and galantamine go down with meals.",
+   "whyNot": [
+    "Donepezil and memantine can be taken with or without food.",
+    "A patch goes on the skin, so meals are not the issue.",
+    "Neither of these needs to be taken with food.",
+    ""
+   ]
+  }
+ ]
+}

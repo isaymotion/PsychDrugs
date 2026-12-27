@@ -1,0 +1,616 @@
+{
+ "cls": "cognitive",
+ "cards": [
+  {
+   "id": "cg-c-chei-1",
+   "sec": "chei",
+   "kind": "recall",
+   "q": "A patient on galantamine or rivastigmine has missed doses for **more than 3 days**. How is it restarted?",
+   "a": "At the **lowest dose** again"
+  },
+  {
+   "id": "cg-c-chei-2",
+   "sec": "chei",
+   "kind": "recall",
+   "q": "Why does rivastigmine have few CYP interactions?",
+   "a": "It is broken down by **esterases** rather than by liver CYP enzymes"
+  },
+  {
+   "id": "cg-c-chei-3",
+   "sec": "chei",
+   "kind": "choice",
+   "stem": "Which finding in trials of galantamine concerns people with mild cognitive impairment?",
+   "options": [
+    "Prevention of later dementia",
+    "More deaths than on placebo",
+    "A clear gain in daily function",
+    "More liver failure than placebo"
+   ],
+   "answer": 1,
+   "why": "There were 13 deaths in 1,026 on galantamine against 1 in 1,022 on placebo, and it is not approved for that use.",
+   "whyNot": [
+    "Galantamine is labelled for mild to moderate dementia, not for impairment before it.",
+    "",
+    "Galantamine is not approved for mild cognitive impairment.",
+    "Liver impairment sets a dose cap for galantamine; the trial signal was deaths."
+   ]
+  },
+  {
+   "id": "cg-c-chei-4",
+   "sec": "chei",
+   "kind": "choice",
+   "stem": "How long do rivastigmine capsules wait, at least, between dose steps in Parkinson disease dementia?",
+   "options": [
+    "2 weeks",
+    "8 weeks",
+    "1 week",
+    "4 weeks"
+   ],
+   "answer": 3,
+   "why": "Capsules wait at least 2 weeks per step in Alzheimer disease and 4 in Parkinson disease dementia.",
+   "whyNot": [
+    "Two weeks is the minimum step for capsules in Alzheimer disease.",
+    "The minimum in Parkinson disease dementia is shorter, at 4 weeks.",
+    "No step in this section is as short as one week.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-chei-5",
+   "sec": "chei",
+   "kind": "choice",
+   "stem": "What did the Cochrane pooling find for donepezil 23 mg compared with 10 mg?",
+   "options": [
+    "No clear gain and more dropouts",
+    "A clear gain and fewer dropouts",
+    "A clear gain with similar nausea",
+    "A gain on the overall rating"
+   ],
+   "answer": 0,
+   "why": "Cochrane found no significant advantage on any main measure, with about twice the odds of dropping out.",
+   "whyNot": [
+    "",
+    "The pooled result showed no significant advantage, and dropouts went up.",
+    "Nausea was 12% with 23 mg against 3% with 10 mg.",
+    "Even the company trial found no gain on the overall rating."
+   ]
+  },
+  {
+   "id": "cg-c-chei-evidence-1",
+   "sec": "chei-evidence",
+   "kind": "recall",
+   "q": "In the DOMINO-AD trial (moderate or severe disease, already on donepezil), what happened over a year to those who continued compared with those who stopped?",
+   "a": "**Higher MMSE** (by 1.9 points) and **better daily tasks** (by 3.0 points); only the MMSE difference passed the trial's own mark for being worth having"
+  },
+  {
+   "id": "cg-c-chei-evidence-2",
+   "sec": "chei-evidence",
+   "kind": "choice",
+   "stem": "On which outcomes did donepezil 10 mg show no significant difference from placebo at about 6 months (Cochrane 2018)?",
+   "options": [
+    "Thinking on the ADAS-Cog scale",
+    "The score on the MMSE",
+    "Behaviour and quality of life",
+    "Overall rating by a clinician"
+   ],
+   "answer": 2,
+   "why": "There was no significant difference in behaviour or quality of life, so families should not be promised calm.",
+   "whyNot": [
+    "ADAS-Cog was about 2.67 points better with donepezil.",
+    "MMSE was about 1.05 points better with donepezil.",
+    "",
+    "The odds of improvement on the clinician's rating were 1.92 times higher."
+   ]
+  },
+  {
+   "id": "cg-c-chei-evidence-3",
+   "sec": "chei-evidence",
+   "kind": "choice",
+   "stem": "How much better was thinking on the MMSE with donepezil 10 mg than with placebo at about 6 months?",
+   "options": [
+    "About 4 points",
+    "About 7 points",
+    "About 1 point",
+    "No difference"
+   ],
+   "answer": 2,
+   "why": "The difference was 1.05 points, about one question.",
+   "whyNot": [
+    "The gain was far smaller, about one question on the MMSE.",
+    "The gain was modest, and many families will not notice it.",
+    "",
+    "MMSE did differ; behaviour and quality of life did not."
+   ]
+  },
+  {
+   "id": "cg-c-chei-evidence-4",
+   "sec": "chei-evidence",
+   "kind": "choice",
+   "stem": "A patient on donepezil now has severe Alzheimer dementia. What practical line does NICE draw?",
+   "options": [
+    "Do not stop on severity alone",
+    "Stop once the disease is severe",
+    "Stop after one year of treatment",
+    "Swap to another in the class"
+   ],
+   "answer": 0,
+   "why": "NICE says not to stop because of severity alone.",
+   "whyNot": [
+    "",
+    "DOMINO-AD found benefit from continuing in moderate or severe disease.",
+    "In DOMINO-AD, continuing for a year still did better than stopping.",
+    "It has not been shown that one inhibitor is better than another."
+   ]
+  },
+  {
+   "id": "cg-c-chei-evidence-5",
+   "sec": "chei-evidence",
+   "kind": "choice",
+   "stem": "In the DOMINO-AD follow-up, how did stopping donepezil relate to moving to a nursing home?",
+   "options": [
+    "Risk doubled across four years",
+    "No difference in the first year",
+    "Risk halved in the first year",
+    "Risk doubled in the first year"
+   ],
+   "answer": 3,
+   "why": "The hazard ratio in the first year was 2.09, with no difference in the three years after. This was an exploratory analysis.",
+   "whyNot": [
+    "There was no difference in the three years after the first.",
+    "The first year is where the difference was seen.",
+    "Stopping raised the risk; it did not lower it.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-memantine-1",
+   "sec": "memantine",
+   "kind": "recall",
+   "q": "At a creatinine clearance of **5 to 29 mL/min**, what does the memantine target dose fall to?",
+   "a": "**5 mg twice a day** (immediate-release) or **14 mg** a day (extended-release)"
+  },
+  {
+   "id": "cg-c-memantine-2",
+   "sec": "memantine",
+   "kind": "recall",
+   "q": "How should extended-release memantine and the memantine–donepezil capsule be taken by someone who has trouble swallowing capsules?",
+   "a": "**Open onto applesauce**. Never crush or chew."
+  },
+  {
+   "id": "cg-c-memantine-3",
+   "sec": "memantine",
+   "kind": "choice",
+   "stem": "Who is the fixed capsule of memantine ER with donepezil meant for?",
+   "options": [
+    "People starting a first drug",
+    "People stable on donepezil 10 mg",
+    "People with mild disease",
+    "People who cannot take donepezil"
+   ],
+   "answer": 1,
+   "why": "It is for moderate to severe Alzheimer dementia in people already stable on donepezil 10 mg, whether or not they already take memantine.",
+   "whyNot": [
+    "The fixed capsule is not a first drug.",
+    "",
+    "Memantine is not labelled for mild disease and probably does not help there.",
+    "The capsule contains donepezil; memantine alone suits those who cannot take an inhibitor."
+   ]
+  },
+  {
+   "id": "cg-c-memantine-4",
+   "sec": "memantine",
+   "kind": "choice",
+   "stem": "Which change can reduce the elimination of memantine and may raise its levels?",
+   "options": [
+    "A fall in urine pH",
+    "A rise in urine pH",
+    "CYP2D6 inhibition",
+    "CYP3A4 inhibition"
+   ],
+   "answer": 1,
+   "why": "Conditions that make the urine alkaline reduce elimination of memantine.",
+   "whyNot": [
+    "It is alkaline urine, not acid urine, that holds memantine back.",
+    "",
+    "Memantine has little CYP involvement; CYP2D6 matters for donepezil and galantamine.",
+    "Memantine has little CYP involvement; CYP3A4 matters for donepezil and galantamine."
+   ]
+  },
+  {
+   "id": "cg-c-memantine-5",
+   "sec": "memantine",
+   "kind": "choice",
+   "stem": "According to Cochrane (2019), what can memantine be expected to do in mild Alzheimer disease?",
+   "options": [
+    "A small gain in daily function",
+    "A large gain in thinking",
+    "A clear effect on agitation",
+    "Probably no better than placebo"
+   ],
+   "answer": 3,
+   "why": "The small benefit was found in moderate to severe disease. In mild disease memantine is probably no better than placebo, and it is not labelled there.",
+   "whyNot": [
+    "That small benefit was found in moderate to severe disease.",
+    "No large gain was found at any stage.",
+    "Memantine did not treat agitation.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-combination-1",
+   "sec": "combination",
+   "kind": "recall",
+   "q": "How do you test whether adding memantine to a cholinesterase inhibitor is helping one patient?",
+   "a": "Choose **two or three targets** with the carer, write them down and review them; **withdraw the second drug** if nothing has changed"
+  },
+  {
+   "id": "cg-c-combination-2",
+   "sec": "combination",
+   "kind": "choice",
+   "stem": "For moderate Alzheimer disease, already on a cholinesterase inhibitor, what does NICE NG97 say about memantine?",
+   "options": [
+    "Consider adding it",
+    "Offer to add it",
+    "Do not add it",
+    "Switch over to it"
+   ],
+   "answer": 0,
+   "why": "NICE: consider adding memantine in moderate disease, and offer it in severe disease.",
+   "whyNot": [
+    "",
+    "Offering it is the wording for severe disease.",
+    "NICE supports adding it in moderate and severe disease.",
+    "NICE speaks of adding memantine to the inhibitor, not swapping."
+   ]
+  },
+  {
+   "id": "cg-c-combination-3",
+   "sec": "combination",
+   "kind": "choice",
+   "stem": "What did the DOMINO-AD comparison find when memantine was added for people staying on donepezil for 52 weeks?",
+   "options": [
+    "A large gain in daily tasks",
+    "Faster decline on the MMSE",
+    "No significant extra benefit",
+    "Fewer nursing home moves"
+   ],
+   "answer": 2,
+   "why": "The difference was 0.8 points on the MMSE and 0.5 on daily tasks, not a significant extra benefit.",
+   "whyNot": [
+    "The difference on daily tasks was 0.5, not significant.",
+    "The MMSE difference was 0.8 points and not significant.",
+    "",
+    "The nursing home finding came from stopping donepezil, not from adding memantine."
+   ]
+  },
+  {
+   "id": "cg-c-antibodies-1",
+   "sec": "antibodies",
+   "kind": "recall",
+   "q": "What must be proved, and at what clinical stage must the patient be, before lecanemab or donanemab?",
+   "a": "**Amyloid** (PET or spinal fluid), in **mild cognitive impairment or mild dementia**"
+  },
+  {
+   "id": "cg-c-antibodies-2",
+   "sec": "antibodies",
+   "kind": "recall",
+   "q": "A patient on lecanemab or donanemab may need a clot-busting drug. What must happen first?",
+   "a": "**Exclude ARIA** first; ARIA can mimic ischaemic stroke"
+  },
+  {
+   "id": "cg-c-antibodies-3",
+   "sec": "antibodies",
+   "kind": "choice",
+   "stem": "For anticoagulated patients, what does the EU product information say about starting lecanemab or donanemab?",
+   "options": [
+    "Use great caution",
+    "Halve the infusion",
+    "Do not start",
+    "Start with more MRI"
+   ],
+   "answer": 2,
+   "why": "EU product information says do not start. US labels say use great caution, and expert groups say do not treat.",
+   "whyNot": [
+    "That is the wording of the US labels.",
+    "No reduced-dose route round the anticoagulant is given.",
+    "",
+    "Extra scanning is not offered as the answer in the EU product information."
+   ]
+  },
+  {
+   "id": "cg-c-antibodies-4",
+   "sec": "antibodies",
+   "kind": "choice",
+   "stem": "How recent an MRI does the EU product information ask for before lecanemab or donanemab?",
+   "options": [
+    "Within 6 months",
+    "Within 12 months",
+    "Within 18 months",
+    "Within 24 months"
+   ],
+   "answer": 0,
+   "why": "EU product information asks for a scan within 6 months before either drug.",
+   "whyNot": [
+    "",
+    "That is the older expert advice for lecanemab.",
+    "The EU window is shorter; 18 months is the longest EU course of donanemab.",
+    "The EU window is far shorter, at 6 months."
+   ]
+  },
+  {
+   "id": "cg-c-antibodies-5",
+   "sec": "antibodies",
+   "kind": "choice",
+   "stem": "What sets the donanemab course apart from a fixed lifelong schedule?",
+   "options": [
+    "It is given as a weekly tablet",
+    "It needs no MRI after month six",
+    "It can be given without PET proof",
+    "It can stop once plaque clears"
+   ],
+   "answer": 3,
+   "why": "Donanemab is a monthly infusion that can be stopped once plaque clears.",
+   "whyNot": [
+    "Donanemab is an infusion; the weekly option is lecanemab given under the skin.",
+    "Both antibodies need repeated MRI, and ARIA is the main risk.",
+    "Amyloid must be confirmed, by PET or spinal fluid.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-antibody-evidence-1",
+   "sec": "antibody-evidence",
+   "kind": "recall",
+   "q": "By about how much did lecanemab and donanemab each slow decline in their main trials?",
+   "a": "**Lecanemab 27%**, **donanemab 29%**; the trials differ, so do not compare them directly"
+  },
+  {
+   "id": "cg-c-antibody-evidence-2",
+   "sec": "antibody-evidence",
+   "kind": "recall",
+   "q": "In the EU, which ApoE4 group is left out of the authorisation for lecanemab and donanemab?",
+   "a": "People with **two copies**: the authorisation covers those with one or none"
+  },
+  {
+   "id": "cg-c-antibody-evidence-3",
+   "sec": "antibody-evidence",
+   "kind": "choice",
+   "stem": "What is the longest course of donanemab in the EU authorisation?",
+   "options": [
+    "6 months",
+    "18 months",
+    "12 months",
+    "36 months"
+   ],
+   "answer": 1,
+   "why": "In the EU, donanemab is for people with one or no ApoE4 copy, for at most 18 months.",
+   "whyNot": [
+    "Six months is the EU window for the MRI before treatment.",
+    "",
+    "Twelve months is the older expert advice on MRI age for lecanemab.",
+    "The EU limit is shorter than this."
+   ]
+  },
+  {
+   "id": "cg-c-antibody-evidence-4",
+   "sec": "antibody-evidence",
+   "kind": "choice",
+   "stem": "Where did NICE stand on lecanemab and donanemab as of 27 December 2026?",
+   "options": [
+    "Both finally approved",
+    "No final decision found",
+    "Lecanemab alone approved",
+    "Donanemab alone approved"
+   ],
+   "answer": 1,
+   "why": "Final guidance was held back in July 2026 during price talks, and no final decision was found by 27 December 2026.",
+   "whyNot": [
+    "The June 2025 final draft did not recommend them, and guidance is still pending.",
+    "",
+    "The position is the same for both antibodies.",
+    "The position is the same for both antibodies."
+   ]
+  },
+  {
+   "id": "cg-c-antibody-evidence-5",
+   "sec": "antibody-evidence",
+   "kind": "choice",
+   "stem": "What did the April 2026 Cochrane review of anti-amyloid antibodies conclude, and what was the main objection?",
+   "options": [
+    "Large effect; trials were too short",
+    "No ARIA risk; doses were too low",
+    "Clear benefit; price was ignored",
+    "Trivial effect; pooling hides newer drugs"
+   ],
+   "answer": 3,
+   "why": "Critics answered that pooling mostly failed older drugs with the two that work hides the result.",
+   "whyNot": [
+    "The review called the effect on thinking trivial.",
+    "The dispute was about the size of the effect on thinking.",
+    "Cost is what NICE weighs; the review called the effect trivial.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-boxed-1",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "What does the boxed warning on lecanemab and donanemab cover, and which test does it call for?",
+   "a": "**ARIA** (brain oedema and haemorrhage), which can be fatal; **ApoE4** testing before treatment"
+  },
+  {
+   "id": "cg-c-boxed-2",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which of these drugs for dementia carries a US boxed warning?",
+   "options": [
+    "Donanemab",
+    "Donepezil",
+    "Memantine",
+    "Rivastigmine"
+   ],
+   "answer": 0,
+   "why": "Only the two anti-amyloid antibodies, lecanemab and donanemab, carry a box.",
+   "whyNot": [
+    "",
+    "Donepezil has no box, though it can slow the heart.",
+    "Memantine has no boxed warning listed.",
+    "Rivastigmine has no box, though cholinesterase inhibitors can cause fainting."
+   ]
+  },
+  {
+   "id": "cg-c-boxed-3",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "A patient on a cholinesterase inhibitor has no boxed warning on that drug. Which serious risk still needs watching?",
+   "options": [
+    "Brain oedema on MRI",
+    "Liver injury like tacrine",
+    "Slow pulse with fainting",
+    "Microbleeds on MRI"
+   ],
+   "answer": 2,
+   "why": "No box is not a clean bill: these drugs can slow the heart enough to cause fainting and falls, and can cause GI bleeding.",
+   "whyNot": [
+    "That is ARIA, the boxed warning of the two antibodies.",
+    "Liver injury is what tacrine is remembered for.",
+    "",
+    "Microbleeds are part of ARIA with the antibodies."
+   ]
+  },
+  {
+   "id": "cg-c-boxed-4",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "If an antipsychotic is added for agitation in an older person with dementia, what does its own boxed warning concern?",
+   "options": [
+    "Severe liver injury",
+    "Brain oedema on MRI",
+    "A higher risk of death",
+    "Serious skin reactions"
+   ],
+   "answer": 2,
+   "why": "The antipsychotic brings its own box: a higher risk of death in older people with dementia.",
+   "whyNot": [
+    "The box in question concerns mortality, not the liver.",
+    "That is ARIA, boxed on the anti-amyloid antibodies.",
+    "",
+    "Serious skin reactions are a label warning on galantamine."
+   ]
+  },
+  {
+   "id": "cg-c-history-1",
+   "sec": "history",
+   "kind": "recall",
+   "q": "What did aducanumab's approval rest on, and what happened to it?",
+   "a": "**Plaque clearance** without proof of benefit; the maker stopped it and the FDA lists the approval as **withdrawn** (1 November 2024)"
+  },
+  {
+   "id": "cg-c-history-2",
+   "sec": "history",
+   "kind": "choice",
+   "stem": "Which early cholinesterase inhibitor is remembered for liver injury?",
+   "options": [
+    "Tacrine",
+    "Aducanumab",
+    "Physostigmine",
+    "Galantamine"
+   ],
+   "answer": 0,
+   "why": "About a quarter of patients on tacrine had liver enzymes above three times normal; it has been gone from the US market since 2013.",
+   "whyNot": [
+    "",
+    "Aducanumab was the first anti-amyloid antibody to be approved.",
+    "Physostigmine belongs to toxicology, for anticholinergic delirium.",
+    "Galantamine is still used for mild to moderate Alzheimer dementia."
+   ]
+  },
+  {
+   "id": "cg-c-history-3",
+   "sec": "history",
+   "kind": "choice",
+   "stem": "Which cholinesterase inhibitor belongs to toxicology, being used with great care for anticholinergic delirium?",
+   "options": [
+    "Rivastigmine",
+    "Tacrine",
+    "Donepezil",
+    "Physostigmine"
+   ],
+   "answer": 3,
+   "why": "Physostigmine is a cholinesterase inhibitor used, with great care, for anticholinergic delirium.",
+   "whyNot": [
+    "Rivastigmine is for Alzheimer and Parkinson disease dementia.",
+    "Tacrine was an early dementia drug, limited by liver injury.",
+    "Donepezil is the once-daily dementia drug for all stages.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-not-drugs-1",
+   "sec": "not-drugs",
+   "kind": "recall",
+   "q": "In the 2024 Lancet Commission list, which two modifiable risk factors for dementia weigh most?",
+   "a": "**High LDL cholesterol** in midlife and **hearing loss** (7% each); these are whole-population figures"
+  },
+  {
+   "id": "cg-c-not-drugs-2",
+   "sec": "not-drugs",
+   "kind": "choice",
+   "stem": "A patient on donepezil has been taking huperzine A bought as a supplement. What is the concern?",
+   "options": [
+    "A hidden anticoagulant in the bottle",
+    "A second cholinesterase inhibitor",
+    "A blocker of the action of donepezil",
+    "A sedating antihistamine in disguise"
+   ],
+   "answer": 1,
+   "why": "Huperzine A is a cholinesterase inhibitor sold as a supplement and should never be added to donepezil, galantamine or rivastigmine.",
+   "whyNot": [
+    "The bleeding reports in this section concern ginkgo.",
+    "",
+    "Huperzine A acts in the same direction, as an inhibitor.",
+    "Huperzine A is a cholinesterase inhibitor."
+   ]
+  },
+  {
+   "id": "cg-c-not-drugs-3",
+   "sec": "not-drugs",
+   "kind": "choice",
+   "stem": "What did the TEAM-AD trial find with high-dose vitamin E in mild to moderate Alzheimer disease?",
+   "options": [
+    "Better thinking, no change in function",
+    "Slower loss of function, no thinking gain",
+    "Prevention of dementia in healthy adults",
+    "No effect on function or on thinking"
+   ],
+   "answer": 1,
+   "why": "Daily function declined about 19% a year more slowly, with no gain in thinking; 42% did not finish, and NICE says do not offer it.",
+   "whyNot": [
+    "It was the other way round: function, not thinking, differed.",
+    "",
+    "TEAM-AD studied people who already had Alzheimer disease.",
+    "Functional decline was slower, though the trial has limits."
+   ]
+  },
+  {
+   "id": "cg-c-not-drugs-4",
+   "sec": "not-drugs",
+   "kind": "choice",
+   "stem": "For mild cognitive impairment, what does the American guideline recommend?",
+   "options": [
+    "Ginkgo biloba",
+    "Daily aspirin",
+    "Omega-3 capsules",
+    "Regular exercise"
+   ],
+   "answer": 3,
+   "why": "The American guideline recommends regular exercise, about twice a week.",
+   "whyNot": [
+    "The GEM trial found ginkgo did not prevent dementia.",
+    "NICE says aspirin is not to be used to slow Alzheimer disease.",
+    "Omega-3 fatty acids have shown no benefit in dementia.",
+    ""
+   ]
+  }
+ ]
+}

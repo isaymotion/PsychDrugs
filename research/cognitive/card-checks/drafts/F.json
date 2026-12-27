@@ -1,0 +1,462 @@
+{
+ "cls": "cognitive",
+ "cards": [
+  {
+   "id": "cg-c-before-1",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Before the first dose of an antidementia drug, what goes first on the list of things to take off the drug chart?",
+   "a": "**Anticholinergics and sedatives**"
+  },
+  {
+   "id": "cg-c-before-2",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Which three things from today should be written down so that benefit or harm can be judged in six months?",
+   "a": "**Pulse, weight and one score**"
+  },
+  {
+   "id": "cg-c-before-3",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Which check before starting is particular to memantine?",
+   "options": [
+    "Resting pulse",
+    "Creatinine clearance",
+    "Liver function tests",
+    "Recent brain MRI"
+   ],
+   "answer": 1,
+   "why": "Before memantine, check creatinine clearance, seizures and anything that makes the urine alkaline.",
+   "whyNot": [
+    "Pulse is the first item to check before a cholinesterase inhibitor.",
+    "",
+    "Liver function matters for galantamine; a British pharmacy service also adds liver tests before a cholinesterase inhibitor.",
+    "A recent baseline MRI is required before the anti-amyloid antibodies."
+   ]
+  },
+  {
+   "id": "cg-c-before-4",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "What must be shown before the fixed memantine ER and donepezil capsule is started?",
+   "options": [
+    "Memantine 20 mg is already tolerated",
+    "Galantamine 16 mg is already tolerated",
+    "Donepezil 10 mg is already tolerated",
+    "Rivastigmine patch is already tolerated"
+   ],
+   "answer": 2,
+   "why": "The capsule needs the memantine checks, the cholinesterase inhibitor checks and proof that donepezil 10 mg is already well tolerated.",
+   "whyNot": [
+    "The proof the guide asks for concerns the donepezil part, not memantine.",
+    "Galantamine has its own extra checks, of kidney and liver function, and is not part of the capsule.",
+    "",
+    "Before rivastigmine you ask about carbamate allergy, earlier patch reactions and low weight; it is not in the capsule."
+   ]
+  },
+  {
+   "id": "cg-c-before-5",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Which routine blood tests do the US labels require before a cholinesterase inhibitor or memantine?",
+   "options": [
+    "Liver function tests",
+    "Serum electrolytes",
+    "Kidney and liver tests",
+    "No routine blood test"
+   ],
+   "answer": 3,
+   "why": "The US labels require no routine laboratory test for cholinesterase inhibitors or memantine. Local practice may add some.",
+   "whyNot": [
+    "A British pharmacy service adds these before a cholinesterase inhibitor, but the US labels do not require them.",
+    "A British pharmacy service adds electrolytes before a cholinesterase inhibitor, not the US labels.",
+    "These organs matter for galantamine dosing, but no routine test is required by the US labels.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-choose-1",
+   "sec": "choose",
+   "kind": "recall",
+   "q": "In mild cognitive impairment, what did the American neurology guideline find about cholinesterase inhibitors, and what must a doctor who offers one say first?",
+   "a": "**No benefit** on thinking or on progress to dementia; say first that the use is **off-label and unsupported**"
+  },
+  {
+   "id": "cg-c-choose-2",
+   "sec": "choose",
+   "kind": "choice",
+   "stem": "When does NICE allow cholinesterase inhibitors or memantine in vascular dementia?",
+   "options": [
+    "When the dementia stage is severe",
+    "When a second dementia is suspected",
+    "When risk factors are treated",
+    "When memory is the main complaint"
+   ],
+   "answer": 1,
+   "why": "In vascular dementia NICE uses these drugs only if a second, suitable dementia is suspected. There is no US label.",
+   "whyNot": [
+    "Severe stage is where NICE puts memantine in Alzheimer disease.",
+    "",
+    "The guide gives no such condition; NICE's condition is a suspected second, suitable dementia.",
+    "The guide gives no such condition; NICE's condition is a suspected second, suitable dementia."
+   ]
+  },
+  {
+   "id": "cg-c-choose-3",
+   "sec": "choose",
+   "kind": "choice",
+   "stem": "What does NICE advise about cholinesterase inhibitors and memantine in frontotemporal dementia?",
+   "options": [
+    "Do not offer either",
+    "Offer donepezil first",
+    "Offer memantine first",
+    "Offer rivastigmine first"
+   ],
+   "answer": 0,
+   "why": "NICE says not to offer either in frontotemporal dementia, and there is no US label for it.",
+   "whyNot": [
+    "",
+    "Donepezil or rivastigmine comes first in Lewy body dementia, not frontotemporal dementia.",
+    "NICE puts memantine first in severe Alzheimer disease.",
+    "Rivastigmine has a US label for Parkinson disease dementia."
+   ]
+  },
+  {
+   "id": "cg-c-choose-4",
+   "sec": "choose",
+   "kind": "choice",
+   "stem": "A patient has mild Alzheimer disease. Which option fits NICE advice?",
+   "options": [
+    "Memantine on its own",
+    "A cholinesterase inhibitor",
+    "Memantine plus an inhibitor",
+    "An anti-amyloid antibody"
+   ],
+   "answer": 1,
+   "why": "NICE advises a cholinesterase inhibitor in mild Alzheimer disease, and not memantine.",
+   "whyNot": [
+    "NICE says not memantine in mild disease; memantine alone is its choice in severe disease.",
+    "",
+    "NICE speaks of adding memantine in moderate and severe disease.",
+    "NICE's June 2025 final draft did not recommend the antibodies; no final decision was found by 27 December 2026."
+   ]
+  },
+  {
+   "id": "cg-c-choose-5",
+   "sec": "choose",
+   "kind": "choice",
+   "stem": "Choosing among the cholinesterase inhibitors, which problem speaks most for rivastigmine?",
+   "options": [
+    "Nobody to help each day",
+    "A known QT problem",
+    "Kidney or liver disease",
+    "Many CYP-handled drugs"
+   ],
+   "answer": 3,
+   "why": "Many CYP drugs speak for rivastigmine.",
+   "whyNot": [
+    "With nobody to help each day, the guide favours something taken rarely, or nothing.",
+    "A QT problem is a reason against donepezil; it is not the point the guide makes for rivastigmine.",
+    "Kidney or liver disease is the point the guide makes against galantamine.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-interactions-1",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "A patient on donepezil is having surgery next week. What must the anaesthetist be told, and why?",
+   "a": "That the patient takes donepezil: **succinylcholine-type muscle relaxants** may act more strongly"
+  },
+  {
+   "id": "cg-c-interactions-2",
+   "sec": "interactions",
+   "kind": "recall",
+   "q": "Why is paroxetine a doubly poor antidepressant to add in a patient on galantamine?",
+   "a": "It **blocks CYP2D6** (galantamine exposure rises, bioavailability by about 40%) and it is **anticholinergic**"
+  },
+  {
+   "id": "cg-c-interactions-3",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "Which change in the urine makes memantine levels rise?",
+   "options": [
+    "Alkaline urine",
+    "Acidic urine",
+    "Dilute urine",
+    "Sugary urine"
+   ],
+   "answer": 0,
+   "why": "Alkalinisers such as acetazolamide and sodium bicarbonate raise levels: clearance falls about 80% at urine pH 8.",
+   "whyNot": [
+    "",
+    "The guide's warning concerns alkalinisers, which raise urine pH, not acid urine.",
+    "No memantine interaction with dilute urine is given; the listed one is with alkalinisers.",
+    "No memantine interaction with glucose in the urine is given; the listed one is with alkalinisers."
+   ]
+  },
+  {
+   "id": "cg-c-interactions-4",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "Which drug is not recommended with rivastigmine because extrapyramidal effects add up?",
+   "options": [
+    "Bethanechol",
+    "Metoclopramide",
+    "Atenolol",
+    "Amantadine"
+   ],
+   "answer": 1,
+   "why": "Rivastigmine with metoclopramide is not recommended: stiffness and tremor can add up.",
+   "whyNot": [
+    "Bethanechol adds cholinergic effects; with rivastigmine it is not recommended unless necessary.",
+    "",
+    "Atenolol with rivastigmine adds to bradycardia and syncope.",
+    "Amantadine is an NMDA antagonist that calls for caution with memantine."
+   ]
+  },
+  {
+   "id": "cg-c-interactions-5",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient on donepezil starts carbamazepine. What effect on donepezil is expected?",
+   "options": [
+    "Levels can rise",
+    "Clearance falls",
+    "Levels can fall",
+    "QT risk is added"
+   ],
+   "answer": 2,
+   "why": "Carbamazepine, phenytoin and rifampin are inducers, so donepezil levels can fall.",
+   "whyNot": [
+    "Levels can rise with CYP3A or CYP2D6 inhibitors, such as ketoconazole.",
+    "Falling clearance is what alkaline urine does to memantine, or several CYP2D6 inhibitors to galantamine.",
+    "",
+    "Added QT risk is the concern with other QT drugs such as antipsychotics or citalopram."
+   ]
+  },
+  {
+   "id": "cg-c-special-1",
+   "sec": "special",
+   "kind": "recall",
+   "q": "What limits does galantamine have at a creatinine clearance of 9 to 59 mL/min, and below 9?",
+   "a": "**9 to 59:** maximum 16 mg a day; **below 9:** not recommended"
+  },
+  {
+   "id": "cg-c-special-2",
+   "sec": "special",
+   "kind": "recall",
+   "q": "Why should you not assume that the anti-amyloid antibody labels apply to a person with Down syndrome?",
+   "a": "People with Down syndrome were **left out of the trials** and may **bleed more** (amyloid angiopathy); get specialist advice"
+  },
+  {
+   "id": "cg-c-special-3",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "According to the guide, what is the memantine target at a creatinine clearance of 5 to 29 mL/min?",
+   "options": [
+    "10 mg twice a day",
+    "5 mg once a day",
+    "5 mg twice a day",
+    "10 mg once a day"
+   ],
+   "answer": 2,
+   "why": "At a creatinine clearance of 5 to 29 mL/min the target is 5 mg twice a day, or 14 mg extended-release.",
+   "whyNot": [
+    "This is twice the lower target given for a clearance of 5 to 29 mL/min.",
+    "The lower target is given as 5 mg twice a day, not once.",
+    "",
+    "The guide states the lower immediate-release target as 5 mg twice a day."
+   ]
+  },
+  {
+   "id": "cg-c-special-4",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "Which drug is not recommended in severe liver disease?",
+   "options": [
+    "Donepezil",
+    "Memantine",
+    "Rivastigmine",
+    "Galantamine"
+   ],
+   "answer": 3,
+   "why": "Galantamine is not recommended in severe liver disease, and is capped at 16 mg a day in moderate disease.",
+   "whyNot": [
+    "The entry states no dose change for donepezil; clearance was 20% lower in alcoholic cirrhosis.",
+    "For memantine the advice in severe disease is to use caution.",
+    "For rivastigmine a lower dose is to be considered in mild to moderate disease, and there are no data in severe disease.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-special-5",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "What is the EU position on the anti-amyloid antibodies in a person with two ApoE4 copies?",
+   "options": [
+    "They are not licensed for them",
+    "They are licensed after counselling",
+    "They are licensed with extra MRI",
+    "They are licensed at a lower dose"
+   ],
+   "answer": 0,
+   "why": "In the EU the antibodies are not licensed for people with two ApoE4 copies, who have more ARIA.",
+   "whyNot": [
+    "",
+    "Testing, counselling and then deciding is the US position.",
+    "The EU does not license them for this group, whatever the scan schedule.",
+    "The guide gives no lower dose for this group; in the EU they are simply not licensed for it."
+   ]
+  },
+  {
+   "id": "cg-c-compare-1",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "Name the way out of the body for donepezil, galantamine, rivastigmine and memantine.",
+   "a": "**Donepezil:** CYP2D6, CYP3A4; **galantamine:** CYP2D6, CYP3A4, kidney; **rivastigmine:** esterases; **memantine:** kidney"
+  },
+  {
+   "id": "cg-c-compare-2",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "How do you tell Lewy body dementia from Parkinson disease dementia by timing?",
+   "a": "**Lewy body:** dementia first, or within a year of the movement disorder; **Parkinson:** movement disorder first, for **more than a year**"
+  },
+  {
+   "id": "cg-c-compare-3",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "Which anti-amyloid antibody is given every 4 weeks, with three dose increases?",
+   "options": [
+    "Lecanemab, intravenous",
+    "Donanemab, intravenous",
+    "Lecanemab, subcutaneous",
+    "Donanemab, subcutaneous"
+   ],
+   "answer": 1,
+   "why": "Donanemab is given every 4 weeks IV, with three increases and the full dose from infusion 4.",
+   "whyNot": [
+    "Intravenous lecanemab is given every 2 weeks, with no dose increases.",
+    "",
+    "Subcutaneous lecanemab is given weekly.",
+    "The guide gives donanemab as an intravenous drug only."
+   ]
+  },
+  {
+   "id": "cg-c-compare-4",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "Under the US label, before which infusions of donanemab are the follow-up MRI scans done?",
+   "options": [
+    "2, 3, 4 and 7",
+    "3, 5, 7 and 14",
+    "1, 2, 3 and 6",
+    "4, 8, 12 and 16"
+   ],
+   "answer": 0,
+   "why": "Donanemab MRI checks come before infusions 2, 3, 4 and 7.",
+   "whyNot": [
+    "",
+    "These are the infusions before which lecanemab is scanned in the EU.",
+    "Months 1, 2, 3 and 6 are the lecanemab check points in the US table.",
+    "This is not a schedule in the guide; donanemab scans come before infusions 2, 3, 4 and 7."
+   ]
+  },
+  {
+   "id": "cg-c-compare-5",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "In the classic exam pair, what does the E in ARIA-E stand for?",
+   "options": [
+    "Embolism",
+    "Erosion",
+    "Oedema",
+    "Encephalitis"
+   ],
+   "answer": 2,
+   "why": "ARIA-E is oedema (edema in US spelling) and ARIA-H is blood.",
+   "whyNot": [
+    "Embolism is not part of the ARIA pair: E is oedema and H is blood.",
+    "Erosion is not part of the ARIA pair: E is oedema and H is blood.",
+    "",
+    "Encephalitis is not part of the ARIA pair: E is oedema and H is blood."
+   ]
+  },
+  {
+   "id": "cg-c-cases-1",
+   "sec": "cases",
+   "kind": "recall",
+   "q": "A patient on donepezil and atenolol faints with a pulse of 44, and a pacemaker is being discussed. What should be asked first, and what happens to each drug?",
+   "a": "**Is it the drug?** Treat as urgent; **hold donepezil**; atenolol is for the medical team, **not stopped abruptly** without a senior decision"
+  },
+  {
+   "id": "cg-c-cases-2",
+   "sec": "cases",
+   "kind": "recall",
+   "q": "A man on donanemab has sudden arm weakness and no speech, and a thrombolytic is being prepared. What must happen before any clot-buster?",
+   "a": "Say he is on an anti-amyloid antibody; call senior stroke and neurology doctors, get an **urgent MRI** and **exclude ARIA**"
+  },
+  {
+   "id": "cg-c-cases-3",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A man on rivastigmine is vomiting, sweating and drowsy, with three patches on his back. What is the first move?",
+   "options": [
+    "Remove all but the newest patch",
+    "Take off every patch and get help",
+    "Give the next patch at half strength",
+    "Recheck him after the next patch"
+   ],
+   "answer": 1,
+   "why": "This is patch overdose with cholinergic signs: remove every patch and look for more, check airway and pulse, do an ECG, call for senior help now and follow the protocol or poison centre.",
+   "whyNot": [
+    "Leaving one on keeps drug going in while he has symptoms of overdose.",
+    "",
+    "No new patch of any strength goes on while he has symptoms until a senior says so, and never within 24 hours.",
+    "Waiting is wrong: he has cholinergic signs now and needs senior help at once."
+   ]
+  },
+  {
+   "id": "cg-c-cases-4",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A woman on lecanemab has new headache, confusion and blurred vision after her third infusion. What is the right plan?",
+   "options": [
+    "Paracetamol and review next week",
+    "Outpatient MRI within two weeks",
+    "Urgent MRI today and hold the dose",
+    "Give the next dose, then do an MRI"
+   ],
+   "answer": 2,
+   "why": "Early treatment plus new symptoms is ARIA until MRI shows otherwise: call a senior and the stroke or neurology team now, assess and scan today, and hold the next dose.",
+   "whyNot": [
+    "This delays the diagnosis of possible ARIA, which needs assessment and MRI today.",
+    "A delayed scan is wrong for new symptoms on an antibody; the MRI is needed today.",
+    "",
+    "The next dose is held; it is not given while ARIA has not been excluded."
+   ]
+  },
+  {
+   "id": "cg-c-cases-5",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A calm man with Alzheimer disease has two nights of shouting and hitting, pulling at his trousers. What comes first?",
+   "options": [
+    "Give a low-dose antipsychotic",
+    "Give a benzodiazepine at night",
+    "Restart or raise a dementia drug",
+    "Ensure safety and seek a cause"
+   ],
+   "answer": 3,
+   "why": "Keep him and the staff safe, tell a senior and look for a cause: sudden change means delirium until shown otherwise.",
+   "whyNot": [
+    "A drug comes only for severe distress or danger after the cause has been sought, with a review date.",
+    "Sedating him does not find the cause, such as retention, infection, constipation or pain.",
+    "The guide's first step is to look for a cause, not to change his dementia drugs.",
+    ""
+   ]
+  }
+ ]
+}

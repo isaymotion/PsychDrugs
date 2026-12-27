@@ -13,7 +13,7 @@
    "Galantamine and oral rivastigmine: mild to moderate"
   ],
   "fact": "Anti-amyloid antibodies are for MCI or mild dementia, memantine for moderate to severe disease and donepezil for mild to severe.",
-  "note": "US labels for Alzheimer disease. The fixed capsule is for people already stable on donepezil 10 mg. Rivastigmine is also labelled for mild to moderate Parkinson disease dementia.",
+  "note": "US labels for Alzheimer disease. Throughout means mild to severe dementia: the cholinesterase inhibitors and memantine are not labelled for mild cognitive impairment. The fixed capsule is for people already stable on donepezil 10 mg. Rivastigmine is also labelled for mild to moderate Parkinson disease dementia.",
   "from": [
    "donepezil",
    "galantamine",
@@ -50,18 +50,19 @@
   "topic": "special",
   "form": "rule",
   "title": "Galantamine limits in kidney and liver impairment",
-  "phrase": "Sixteen if moderate, none if severe",
+  "phrase": "Sixteen in the middle, none at the bottom",
   "points": [
    "Liver, Child-Pugh 7 to 9: generally not above 16 mg a day",
    "Kidney, CrCl 9 to 59: generally not above 16 mg a day",
    "Liver, Child-Pugh 10 to 15: not recommended",
    "Kidney, CrCl under 9: not recommended"
   ],
-  "fact": "Galantamine is generally capped at 16 mg a day in moderate liver impairment or CrCl 9 to 59, and not recommended in severe impairment.",
+  "fact": "Galantamine is generally capped at 16 mg a day with Child-Pugh 7 to 9 or CrCl 9 to 59, and not recommended with Child-Pugh 10 to 15 or CrCl under 9.",
   "from": [
    "galantamine"
   ],
-  "why": "dose.notes (hepatic, renal), special.renal, special.hepatic"
+  "why": "dose.notes (hepatic, renal), special.renal, special.hepatic",
+  "note": "Sixteen mg a day is a ceiling, not a starting dose. For kidneys, none applies only under CrCl 9."
  },
  {
   "id": "mncg-4",
@@ -101,7 +102,8 @@
    "lecanemab",
    "donanemab"
   ],
-  "why": "boxed, effects.common, interactions (ARIA-H grading) of each"
+  "why": "boxed, effects.common, interactions (ARIA-H grading) of each",
+  "note": "Both kinds can be serious, and both can be present without symptoms."
  },
  {
   "id": "mncg-6",
@@ -109,7 +111,7 @@
   "topic": "emergency",
   "form": "sentence",
   "title": "Symptoms that call for an ARIA check",
-  "phrase": "Have Concerns? View Films Soon",
+  "phrase": "Have Concerns? View Films Stat",
   "letters": [
    [
     "H",
@@ -133,7 +135,7 @@
    ]
   ],
   "fact": "Headache, confusion, vision change, focal signs or seizure on lecanemab call for urgent review and MRI.",
-  "note": "The symptom list is from the lecanemab entry. Donanemab also needs MRI for symptoms. ARIA can mimic a stroke.",
+  "note": "Not the full list. These signs are from the lecanemab entry; other new neurological symptoms also need review. Donanemab needs MRI for any symptoms. ARIA can mimic a stroke. No symptoms does not rule out ARIA, so scheduled MRIs still apply.",
   "from": [
    "lecanemab"
   ],
@@ -145,14 +147,14 @@
   "topic": "emergency",
   "form": "rule",
   "title": "ARIA severity: carry on or hold",
-  "phrase": "Only quiet, mild ARIA carries on",
+  "phrase": "Quiet, mild ARIA may carry on",
   "points": [
    "No symptoms and mild on MRI: may continue",
    "Moderate or severe: suspend",
    "ARIA-H with any symptoms: suspend",
    "Severe ARIA-H or bleed over 1 cm: also decide on stopping"
   ],
-  "fact": "Treatment continues in asymptomatic mild ARIA and is generally suspended when ARIA is more severe.",
+  "fact": "Treatment may continue in asymptomatic mild ARIA, and is suspended for moderate or severe ARIA and for ARIA-H with any symptoms.",
   "note": "Simplified. Mildly symptomatic ARIA-E with mild MRI changes is left to clinical judgment.",
   "from": [
    "lecanemab",
@@ -166,15 +168,15 @@
   "topic": "use",
   "form": "rule",
   "title": "Lecanemab and donanemab: schedule and stopping",
-  "phrase": "Donanemab can be done, lecanemab carries on",
+  "phrase": "Donanemab can finish, lecanemab can ease off",
   "points": [
    "Donanemab: IV every 4 weeks",
    "Donanemab: consider stopping when PET shows minimal plaque",
    "Lecanemab: IV every 2 weeks or SC weekly at the start",
-   "Lecanemab after 18 months: continue, or IV every 4 weeks or SC weekly"
+   "Lecanemab after 18 months: continue, or IV every 4 weeks or a lower weekly SC dose (360 mg, not 500 mg)"
   ],
   "fact": "Donanemab is given every 4 weeks and can be stopped once plaque is minimal, while lecanemab moves to continued or maintenance dosing.",
-  "note": "US labels.",
+  "note": "US labels. This is the planned schedule; ARIA can still mean suspending or stopping either one.",
   "from": [
    "lecanemab",
    "donanemab"

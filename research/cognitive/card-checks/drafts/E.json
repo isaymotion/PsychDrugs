@@ -1,0 +1,597 @@
+{
+ "cls": "cognitive",
+ "cards": [
+  {
+   "id": "cg-c-anticholinergic-burden-1",
+   "sec": "anticholinergic-burden",
+   "kind": "recall",
+   "q": "In the prescribing cascade with a cholinesterase inhibitor, what are the steps and why is the end result a problem?",
+   "a": "The inhibitor brings on **urgency and leaking**, someone adds a **bladder drug** that blocks acetylcholine, and the two drugs then **work against each other** in one old brain."
+  },
+  {
+   "id": "cg-c-anticholinergic-burden-2",
+   "sec": "anticholinergic-burden",
+   "kind": "recall",
+   "q": "Higher long-term exposure to anticholinergics has been linked with more dementia. Why is this not proof of cause?",
+   "a": "It is an **association**: early dementia itself brings on **symptoms that are treated** with these drugs."
+  },
+  {
+   "id": "cg-c-anticholinergic-burden-3",
+   "sec": "anticholinergic-burden",
+   "kind": "choice",
+   "stem": "What do the 2023 Beers Criteria say about strongly anticholinergic drugs?",
+   "options": [
+    "Allow one of them in dementia, with a regular medication review",
+    "Avoid them in dementia or delirium, and avoid two together",
+    "Allow them in dementia if a cholinesterase inhibitor is given",
+    "Avoid them in delirium, but allow two of them in stable dementia"
+   ],
+   "answer": 1,
+   "why": "Beers: avoid strongly anticholinergic drugs in people with dementia or delirium, and avoid giving two of them together.",
+   "whyNot": [
+    "Regular review is what NICE asks for antipsychotics in dementia; Beers says to avoid these drugs.",
+    "",
+    "An inhibitor raises acetylcholine while these drugs block it, so the two work against each other.",
+    "The criteria name dementia as well as delirium, and advise against giving two together."
+   ]
+  },
+  {
+   "id": "cg-c-anticholinergic-burden-4",
+   "sec": "anticholinergic-burden",
+   "kind": "choice",
+   "stem": "Which of these SSRIs is named as strongly anticholinergic and is on the Beers list?",
+   "options": [
+    "Sertraline",
+    "Citalopram",
+    "Paroxetine",
+    "Escitalopram"
+   ],
+   "answer": 2,
+   "why": "Paroxetine is the SSRI in the strongly anticholinergic group, and it is on the Beers list.",
+   "whyNot": [
+    "Sertraline is the antidepressant that was tried against placebo for depression in dementia.",
+    "Citalopram was tried for agitation, where the concern at 30 mg was the QTc.",
+    "",
+    "Escitalopram gave no clear benefit for agitation, with QT prolongation and more falls."
+   ]
+  },
+  {
+   "id": "cg-c-anticholinergic-burden-5",
+   "sec": "anticholinergic-burden",
+   "kind": "recall",
+   "q": "At which two points does NICE say to consider cutting anticholinergic medicines?",
+   "a": "When deciding whether to **refer someone with suspected dementia**, and at **medication reviews**."
+  },
+  {
+   "id": "cg-c-stopping-1",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "A patient with dementia is worse a week after a cholinesterase inhibitor was stopped. In what order do you think of causes?",
+   "a": "**Delirium** first, then **withdrawal**, then **the illness itself**."
+  },
+  {
+   "id": "cg-c-stopping-2",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "How does the guide step down a cholinesterase inhibitor or memantine in a planned trial of stopping?",
+   "a": "**Halve the dose**, or go down one strength, **every 4 weeks** to the lowest strength, then stop; review after about 4 weeks, sooner if worried."
+  },
+  {
+   "id": "cg-c-stopping-3",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "Galantamine has been missed for 5 days and is to be restarted. At what dose?",
+   "options": [
+    "At the lowest dose, then build up again",
+    "At the previous dose, with no build-up",
+    "At half the previous dose for four weeks",
+    "At the previous dose, doubled for one day"
+   ],
+   "answer": 0,
+   "why": "After more than 3 days off galantamine or rivastigmine, begin again at the lowest dose and build back up to the dose that worked.",
+   "whyNot": [
+    "",
+    "With rivastigmine, the same or a lower dose applies after 3 days or fewer off.",
+    "Halving every 4 weeks is how the dose is stepped down in a planned stop.",
+    "Doubling is not advised; for the fixed combination a missed dose is never doubled."
+   ]
+  },
+  {
+   "id": "cg-c-stopping-4",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "Which statement matches NICE on stopping a cholinesterase inhibitor?",
+   "options": [
+    "Severe dementia is a reason to try stopping",
+    "Stop it once twelve months have passed",
+    "Taper it even after a serious side effect",
+    "Do not stop it because of severity alone"
+   ],
+   "answer": 3,
+   "why": "NICE says not to stop a cholinesterase inhibitor because of severity alone.",
+   "whyNot": [
+    "This is the view of the Australian guideline group, not of NICE.",
+    "The Australian guideline suggests a trial after 12 months only if certain conditions are met.",
+    "For a serious side effect the advice is to stop at once, and the US labels give no taper.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-stopping-5",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "A patient has had no benefit from a cholinesterase inhibitor despite at least 6 months at an effective dose. What does the review cited allow when switching?",
+   "options": [
+    "Start the new drug next day, at the old drug's strength",
+    "Start the new drug next day, building from a low dose",
+    "Wait two weeks, then start the new drug at a full dose",
+    "Wait for one month, then add the new drug to the old one"
+   ],
+   "answer": 1,
+   "why": "For lack of benefit, the new drug may start the next day, but it is still built up from a low dose, though faster.",
+   "whyNot": [
+    "The new drug is still built up from a low dose, even though this can be faster.",
+    "",
+    "The review allows a next-day start, and the dose is still built up from low.",
+    "This is a switch; the wait that applies is for side effects to go completely."
+   ]
+  },
+  {
+   "id": "cg-c-bpsd-1",
+   "sec": "bpsd",
+   "kind": "recall",
+   "q": "What are the four steps of the DICE approach?",
+   "a": "**Describe** what happened before and after; **Investigate** body, drugs, surroundings and carer; **Create** a plan with the carer; **Evaluate** whether it was done and helped."
+  },
+  {
+   "id": "cg-c-bpsd-2",
+   "sec": "bpsd",
+   "kind": "recall",
+   "q": "In the international definition of agitation in dementia, what three kinds of behaviour count, and for how long?",
+   "a": "**Too much movement, verbal aggression or physical aggression**, with signs of distress, lasting or returning for **at least 2 weeks**, or a dramatic change from usual behaviour."
+  },
+  {
+   "id": "cg-c-bpsd-3",
+   "sec": "bpsd",
+   "kind": "choice",
+   "stem": "Behaviour in a person with dementia changes suddenly. What should the brain cause be taken to be until shown otherwise?",
+   "options": [
+    "Progression",
+    "Depression",
+    "Delirium",
+    "Apathy"
+   ],
+   "answer": 2,
+   "why": "A sudden change is treated as delirium until shown otherwise.",
+   "whyNot": [
+    "The illness itself is considered after delirium and withdrawal when someone worsens.",
+    "Depression shows as sadness, hopelessness, guilt, no pleasure and poor sleep or appetite.",
+    "",
+    "Apathy is a lack of drive and interest without sadness."
+   ]
+  },
+  {
+   "id": "cg-c-bpsd-4",
+   "sec": "bpsd",
+   "kind": "choice",
+   "stem": "What order do NICE and the American psychiatric guideline give for behavioural symptoms in dementia?",
+   "options": [
+    "Assess, including pain, then offer non-drug care",
+    "Start a low-dose drug, then assess after a week",
+    "Offer non-drug care, then stop it once a drug starts",
+    "Give a sedative first, then look for a physical cause"
+   ],
+   "answer": 0,
+   "why": "Assess first, including pain; offer non-drug care to everybody and keep it going even when a drug is added.",
+   "whyNot": [
+    "",
+    "Both guidelines put assessment before any drug.",
+    "Non-drug care is kept going even when a drug is added.",
+    "A sudden change calls for a search for delirium, pain and other causes, not sedation first."
+   ]
+  },
+  {
+   "id": "cg-c-bpsd-5",
+   "sec": "bpsd",
+   "kind": "choice",
+   "stem": "Someone with dementia is in immediate danger and is known to have Lewy body disease. Besides calling senior help and following protocol while looking for the cause, what is essential?",
+   "options": [
+    "Choose a familiar antipsychotic before the history",
+    "Finish the whole DICE cycle before calling anyone",
+    "Give haloperidol first, as it is the usual choice",
+    "Say it is Lewy body disease before a drug is chosen"
+   ],
+   "answer": 3,
+   "why": "If there is Lewy body or Parkinson disease, say so before any drug is chosen.",
+   "whyNot": [
+    "Lewy body disease can bring severe reactions to antipsychotics, so it is declared first.",
+    "Senior help is called and the protocol followed while the cause is being looked for.",
+    "Haloperidol is contraindicated in dementia with Lewy bodies.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-antipsychotics-dementia-1",
+   "sec": "antipsychotics-dementia",
+   "kind": "recall",
+   "q": "Under the American guideline (2016), what follows if there is no clear response to an antipsychotic in dementia after 4 weeks at an adequate dose?",
+   "a": "**Taper and stop** it."
+  },
+  {
+   "id": "cg-c-antipsychotics-dementia-2",
+   "sec": "antipsychotics-dementia",
+   "kind": "recall",
+   "q": "Before signing an antipsychotic order for a person with dementia, what three checks does the guide ask for?",
+   "a": "Is it **Lewy body disease**? Has the family heard about **death and stroke**? Is there a **stop date** on the chart?"
+  },
+  {
+   "id": "cg-c-antipsychotics-dementia-3",
+   "sec": "antipsychotics-dementia",
+   "kind": "choice",
+   "stem": "Under NICE, how often at least is an antipsychotic reviewed in a person with dementia?",
+   "options": [
+    "Every 4 weeks",
+    "Every 6 weeks",
+    "Every 4 months",
+    "Every 6 months"
+   ],
+   "answer": 1,
+   "why": "NICE asks for review at least every 6 weeks, and for stopping if there is no clear benefit.",
+   "whyNot": [
+    "Under the American guideline, 4 weeks without a clear response at an adequate dose means taper and stop.",
+    "",
+    "Under the American guideline, a taper is tried within 4 months when there has been a response.",
+    "At least 6 months at an effective dose is the figure used before switching a cholinesterase inhibitor."
+   ]
+  },
+  {
+   "id": "cg-c-antipsychotics-dementia-4",
+   "sec": "antipsychotics-dementia",
+   "kind": "choice",
+   "stem": "In the UK, for what may risperidone be used for up to 6 weeks in dementia?",
+   "options": [
+    "Night-time wandering in vascular dementia",
+    "Hallucinations in Lewy body dementia",
+    "Persistent aggression in Alzheimer dementia",
+    "Low mood with apathy in any dementia type"
+   ],
+   "answer": 2,
+   "why": "The UK licence covers persistent aggression in moderate to severe Alzheimer dementia, when other care failed and there is a risk of harm.",
+   "whyNot": [
+    "The label warns against using it in dementias other than Alzheimer disease.",
+    "In Lewy body disease, risperidone is to be avoided for psychosis.",
+    "",
+    "The licence is for aggression, not for mood or apathy."
+   ]
+  },
+  {
+   "id": "cg-c-antipsychotics-dementia-5",
+   "sec": "antipsychotics-dementia",
+   "kind": "choice",
+   "stem": "Which statement about antipsychotics in dementia matches the American guideline (2016)?",
+   "options": [
+    "Depot forms are preferred to help adherence",
+    "A response means the drug is continued long term",
+    "Frail people start on the younger adult dose",
+    "Haloperidol is not first choice without delirium"
+   ],
+   "answer": 3,
+   "why": "In a non-emergency without delirium, haloperidol is not first choice.",
+   "whyNot": [
+    "No depot is advised unless needed for a long-standing psychotic illness.",
+    "With a response, a taper is tried within 4 months.",
+    "In frail people the text suggests a third to a half of the younger adult dose.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-agitation-new-1",
+   "sec": "agitation-new",
+   "kind": "recall",
+   "q": "An agitated patient with Alzheimer dementia has one bad evening. Can brexpiprazole or dextromethorphan-bupropion be written 'as needed'?",
+   "a": "**No.** Both US labels for agitation in Alzheimer dementia say **not as needed**."
+  },
+  {
+   "id": "cg-c-agitation-new-2",
+   "sec": "agitation-new",
+   "kind": "choice",
+   "stem": "Which history rules out dextromethorphan-bupropion?",
+   "options": [
+    "A seizure disorder",
+    "Previous stroke",
+    "Diabetes mellitus",
+    "Frequent falls"
+   ],
+   "answer": 0,
+   "why": "Seizure disorder is on the do-not-give list for dextromethorphan-bupropion.",
+   "whyNot": [
+    "",
+    "Stroke is something to ask about before brexpiprazole.",
+    "Diabetes is something to ask about before brexpiprazole.",
+    "Falls are asked about before brexpiprazole, and are a typical trouble with the combination."
+   ]
+  },
+  {
+   "id": "cg-c-agitation-new-3",
+   "sec": "agitation-new",
+   "kind": "choice",
+   "stem": "Which boxed warning does dextromethorphan-bupropion carry for this use, compared with brexpiprazole?",
+   "options": [
+    "Death in dementia, with no box on suicidal thoughts",
+    "Suicidal thoughts, with no dementia mortality box",
+    "Suicidal thoughts, with a dementia mortality box too",
+    "Serious liver injury, with a box on blood counts too"
+   ],
+   "answer": 1,
+   "why": "Its box is about suicidal thoughts in young people; it has no dementia mortality box, whereas brexpiprazole carries both.",
+   "whyNot": [
+    "Brexpiprazole carries the dementia mortality box, together with one on suicidal thoughts.",
+    "",
+    "This pair of warnings belongs to brexpiprazole.",
+    "Neither labelled drug is described with a liver or blood count box."
+   ]
+  },
+  {
+   "id": "cg-c-agitation-new-4",
+   "sec": "agitation-new",
+   "kind": "choice",
+   "stem": "What did the CitAD trial find with citalopram 30 mg for agitation?",
+   "options": [
+    "No benefit, and seven deaths against one",
+    "No clear benefit, with QT change and more falls",
+    "Benefit, but a longer QTc and lower MMSE score",
+    "A small benefit, with more falls as the harm"
+   ],
+   "answer": 2,
+   "why": "It helped (40% clearly better against 26%), but QTc rose by 18 ms more and the MMSE fell by 1 point more than on placebo; the authors do not recommend 30 mg.",
+   "whyNot": [
+    "This describes the SYMBAD trial of mirtazapine, where the meaning of the deaths is uncertain.",
+    "This describes the S-CitAD trial of escitalopram.",
+    "",
+    "This fits the one small trial of dextromethorphan-quinidine."
+   ]
+  },
+  {
+   "id": "cg-c-agitation-new-5",
+   "sec": "agitation-new",
+   "kind": "choice",
+   "stem": "What does NICE say about valproate for agitation in dementia?",
+   "options": [
+    "Offer it when an antipsychotic has not worked",
+    "Offer it first in place of an antipsychotic",
+    "Offer it at a low dose for night-time agitation",
+    "Do not offer it unless there is another reason"
+   ],
+   "answer": 3,
+   "why": "NICE: do not offer valproate for agitation, unless there is another reason for it.",
+   "whyNot": [
+    "NICE does not offer valproate as a next step for agitation.",
+    "NICE advises against valproate for agitation itself.",
+    "No night-time exception is given; the exception is another reason for the drug.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-psychosis-pd-1",
+   "sec": "psychosis-pd",
+   "kind": "recall",
+   "q": "In Parkinson disease psychosis, in what order are the drugs that feed psychosis usually reduced?",
+   "a": "**Anticholinergics, amantadine, MAO-B inhibitors**, then **dopamine agonists**, then **COMT inhibitors**, with **levodopa last**; one at a time, tapered, with the neurologist."
+  },
+  {
+   "id": "cg-c-psychosis-pd-2",
+   "sec": "psychosis-pd",
+   "kind": "recall",
+   "q": "A person with Lewy body disease becomes suddenly stiff, drowsy, confused, falls or has fever after an antipsychotic. What is the first step?",
+   "a": "**Stop the drug**, **call for senior help** and follow the hospital protocol."
+  },
+  {
+   "id": "cg-c-psychosis-pd-3",
+   "sec": "psychosis-pd",
+   "kind": "choice",
+   "stem": "A person with Parkinson disease sees a small dog by the door, is fond of it and is not troubled. What does NICE advise?",
+   "options": [
+    "Do not treat tolerated hallucinations",
+    "Start low-dose quetiapine at night",
+    "Start clozapine with blood counts",
+    "Stop levodopa before anything else"
+   ],
+   "answer": 0,
+   "why": "NICE: do not treat hallucinations that the patient and family tolerate well.",
+   "whyNot": [
+    "",
+    "NICE says to consider quetiapine when treatment is needed and thinking is intact.",
+    "NICE offers clozapine if standard treatment fails.",
+    "Levodopa is reduced last, and drugs are tapered, not stopped suddenly."
+   ]
+  },
+  {
+   "id": "cg-c-psychosis-pd-4",
+   "sec": "psychosis-pd",
+   "kind": "choice",
+   "stem": "Which drug acts by blocking 5-HT2A rather than dopamine, has a US label for Parkinson disease psychosis and lengthens QT?",
+   "options": [
+    "Quetiapine",
+    "Pimavanserin",
+    "Clozapine",
+    "Olanzapine"
+   ],
+   "answer": 1,
+   "why": "Pimavanserin blocks 5-HT2A, not dopamine, is labelled in the US for Parkinson disease psychosis and lengthens QT.",
+   "whyNot": [
+    "Quetiapine is much used at low dose, but trials do not prove that it works.",
+    "",
+    "Clozapine works without worsening movement, at a low dose with blood counts.",
+    "NICE advises not to offer olanzapine in Parkinson disease."
+   ]
+  },
+  {
+   "id": "cg-c-psychosis-pd-5",
+   "sec": "psychosis-pd",
+   "kind": "choice",
+   "stem": "Which of these is contraindicated in Parkinson disease and dementia with Lewy bodies?",
+   "options": [
+    "Rivastigmine",
+    "Quetiapine",
+    "Haloperidol",
+    "Clozapine"
+   ],
+   "answer": 2,
+   "why": "Haloperidol is contraindicated in Parkinson disease and in dementia with Lewy bodies.",
+   "whyNot": [
+    "A cholinesterase inhibitor may ease hallucinations when there is dementia.",
+    "NICE says to consider quetiapine in Parkinson disease if thinking is intact.",
+    "",
+    "NICE offers clozapine in Parkinson disease if standard treatment fails."
+   ]
+  },
+  {
+   "id": "cg-c-depression-dementia-1",
+   "sec": "depression-dementia",
+   "kind": "recall",
+   "q": "How do depression, apathy and pseudobulbar affect differ at the bedside?",
+   "a": "**Depression:** sad, hopeless, guilty, and the patient suffers. **Apathy:** no drive but no sadness. **Pseudobulbar affect:** brief sudden laughing or crying that does not match the feeling."
+  },
+  {
+   "id": "cg-c-depression-dementia-2",
+   "sec": "depression-dementia",
+   "kind": "choice",
+   "stem": "What does NICE say about antidepressants for mild to moderate depression in mild to moderate dementia?",
+   "options": [
+    "Routine sertraline, with mirtazapine as second",
+    "Routine mirtazapine, as it helps sleep as well",
+    "Not to be given, however severe the illness",
+    "Not routine, unless there was prior severe illness"
+   ],
+   "answer": 3,
+   "why": "NICE: do not routinely offer an antidepressant, unless the person had a severe mental illness before; consider psychological treatment.",
+   "whyNot": [
+    "In HTA-SADD neither sertraline nor mirtazapine was better than placebo.",
+    "Mirtazapine was no better than placebo at 13 weeks and brought more side effects.",
+    "The advice concerns mild and moderate depression, so it does not mean never.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-depression-dementia-3",
+   "sec": "depression-dementia",
+   "kind": "choice",
+   "stem": "A person with dementia and low mood has started refusing food. What is needed?",
+   "options": [
+    "A senior today, following hospital protocol",
+    "Review again after 13 weeks of watching",
+    "Methylphenidate to restore drive and appetite",
+    "A psychological treatment at a later visit"
+   ],
+   "answer": 0,
+   "why": "Refusing food, psychosis or suicidal thoughts are severe and need a senior today.",
+   "whyNot": [
+    "",
+    "13 weeks was the time point at which antidepressants were compared in HTA-SADD.",
+    "Methylphenidate was studied for apathy, and more people on it lost weight.",
+    "Psychological treatment is for mild to moderate depression; refusing food is severe."
+   ]
+  },
+  {
+   "id": "cg-c-depression-dementia-4",
+   "sec": "depression-dementia",
+   "kind": "choice",
+   "stem": "Which of these needs checking before dextromethorphan-quinidine is used for pseudobulbar affect?",
+   "options": [
+    "Blood counts and risk of agranulocytosis",
+    "QT risk and drugs cleared by CYP2D6",
+    "PET plaque load and MRI before each dose",
+    "Seizure history and recent MAOI alone"
+   ],
+   "answer": 1,
+   "why": "It lengthens QT and blocks CYP2D6, which also clears donepezil and galantamine, so check the ECG risk, the heart and the drug list.",
+   "whyNot": [
+    "Blood counts are the check that goes with clozapine.",
+    "",
+    "PET plaque is used when deciding whether to stop donanemab.",
+    "These are on the do-not-give list for dextromethorphan-bupropion, a different product."
+   ]
+  },
+  {
+   "id": "cg-c-depression-dementia-5",
+   "sec": "depression-dementia",
+   "kind": "recall",
+   "q": "What did the ADMET 2 trial show for methylphenidate in apathy, and what do you check first?",
+   "a": "A **slightly** greater fall in apathy score than placebo with **no gain in daily activities**, and more weight loss; off-label. Check **heart disease, pulse and blood pressure**."
+  },
+  {
+   "id": "cg-c-sleep-dementia-1",
+   "sec": "sleep-dementia",
+   "kind": "recall",
+   "q": "Donepezil is taken at bedtime and the person with dementia has vivid dreams or insomnia. What simple change can be tried?",
+   "a": "**Move it to the morning.**"
+  },
+  {
+   "id": "cg-c-sleep-dementia-2",
+   "sec": "sleep-dementia",
+   "kind": "recall",
+   "q": "A person with Lewy body disease acts out dreams. What comes first, and which two drugs does the guide discuss?",
+   "a": "**Make the bedroom safe** first. **Melatonin** is well tolerated and probably the safer of the two; **low-dose clonazepam** may prevent injuries but can worsen thinking and walking."
+  },
+  {
+   "id": "cg-c-sleep-dementia-3",
+   "sec": "sleep-dementia",
+   "kind": "choice",
+   "stem": "What does NICE say about melatonin for insomnia in Alzheimer disease?",
+   "options": [
+    "Offer it first",
+    "Offer it with trazodone",
+    "Do not offer it",
+    "Offer it for two weeks"
+   ],
+   "answer": 2,
+   "why": "NICE: do not offer melatonin for insomnia in Alzheimer disease; use a sleep plan instead.",
+   "whyNot": [
+    "NICE puts a personal sleep plan forward and advises against melatonin here.",
+    "Trazodone rests on one trial of 30 people and is off-label, with falls and low pressure.",
+    "",
+    "No short trial is advised; 2 weeks was the length of one small Z drug study."
+   ]
+  },
+  {
+   "id": "cg-c-sleep-dementia-4",
+   "sec": "sleep-dementia",
+   "kind": "choice",
+   "stem": "Among drugs for insomnia in Alzheimer disease, which group has the best trial evidence, though the effect is small?",
+   "options": [
+    "Benzodiazepines",
+    "Z drugs",
+    "Melatonin agents",
+    "Orexin blockers"
+   ],
+   "answer": 3,
+   "why": "Suvorexant and lemborexant have the best trial evidence, about 28 minutes more sleep, with next-day sleepiness and falls.",
+   "whyNot": [
+    "The 2020 review found no trials of them, and Beers says to avoid them.",
+    "There is one small trial, with daytime sedation, agitation, a fall and worse test scores.",
+    "Melatonin has little or no effect on insomnia in Alzheimer disease.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-sleep-dementia-5",
+   "sec": "sleep-dementia",
+   "kind": "choice",
+   "stem": "Which daytime advice belongs to the first, non-drug step for restless nights in dementia?",
+   "options": [
+    "Light and movement, with few, short naps",
+    "Rest in bed, with long naps when tired",
+    "A dark quiet room, with little activity",
+    "An early bedtime, with twelve hours in bed"
+   ],
+   "answer": 0,
+   "why": "The first step is light and movement by day, with few and short naps.",
+   "whyNot": [
+    "",
+    "Long hours in bed break up sleep, and naps are meant to be few and short.",
+    "The NICE plan includes daylight, exercise and activities.",
+    "Twelve hours in bed is the example of what breaks up sleep."
+   ]
+  }
+ ]
+}

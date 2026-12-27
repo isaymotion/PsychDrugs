@@ -273,5 +273,52 @@
    }
   ],
   "origin": "Richard C. Christensen, MD, MA, Current Psychiatry, 2006."
+ },
+ {
+  "id": "mncl-9",
+  "kind": "published",
+  "cls": "cognitive",
+  "topic": "emergency",
+  "form": "acronym",
+  "title": "Cholinergic excess: muscarinic signs",
+  "phrase": "SLUDGE",
+  "letters": [
+   [
+    "S",
+    "Salivation"
+   ],
+   [
+    "L",
+    "Lacrimation"
+   ],
+   [
+    "U",
+    "Urination"
+   ],
+   [
+    "D",
+    "Defecation"
+   ],
+   [
+    "G",
+    "GI pain"
+   ],
+   [
+    "E",
+    "Emesis"
+   ]
+  ],
+  "fact": "Cholinergic excess can cause salivation, tearing, urination, defecation, GI pain and vomiting.",
+  "note": "Not the full list. It leaves out slow pulse, heart block, wheeze and airway secretions, small pupils, sweating, and the muscle weakness or paralysis from nicotinic effects. The source is about cholinesterase inhibitor poisoning.",
+  "sources": [
+   {
+    "label": "Cholinesterase Inhibitors: Part 4: The Cholinergic Toxidrome, Section 3: Muscarinic Acetylcholine Receptors (ATSDR, US CDC archive)",
+    "url": "https://archive.cdc.gov/www_atsdr_cdc_gov/csem/cholinesterase-inhibitors/muscarinic.html"
+   },
+   {
+    "label": "Cholinesterase Inhibitors: nicotinic and muscarinic effects (ATSDR, US CDC archive)",
+    "url": "https://archive.cdc.gov/www_atsdr_cdc_gov/csem/cholinesterase-inhibitors/nicotinic_muscarinic.html"
+   }
+  ]
  }
 ]

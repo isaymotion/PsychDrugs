@@ -182,5 +182,29 @@
  "st-mn-6": {
   "topic": "interactions",
   "fact": "Caffeine raises clozapine levels, cutting it sharply can raise lithium levels (case reports), and fluvoxamine lets caffeine build up."
+ },
+ "cg-mn-1": {
+  "topic": "sidefx",
+  "fact": "Cholinesterase inhibitors can slow the pulse and cause syncope, GI bleeding, gut upset and weight loss."
+ },
+ "cg-mn-2": {
+  "topic": "use",
+  "fact": "After more than 3 days off, galantamine and rivastigmine are restarted at the lowest dose and built up again."
+ },
+ "cg-mn-3": {
+  "topic": "use",
+  "fact": "Only one rivastigmine patch is worn at a time, on clean intact skin, and a site is not reused for 14 days."
+ },
+ "cg-mn-4": {
+  "topic": "special",
+  "fact": "Alkaline urine raises memantine levels, severe kidney impairment lowers the target and other NMDA antagonists need caution."
+ },
+ "cg-mn-5": {
+  "topic": "monitoring",
+  "fact": "Anti-amyloid antibodies need confirmed amyloid, ApoE4 testing and a baseline MRI, with great or extra care around anticoagulants, antiplatelets and thrombolytics."
+ },
+ "cg-mn-6": {
+  "topic": "monitoring",
+  "fact": "Lecanemab needs MRI at 1, 2, 3 and 6 months, and donanemab before infusions 2, 3, 4 and 7."
  }
 }

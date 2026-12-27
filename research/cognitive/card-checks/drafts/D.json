@@ -1,0 +1,597 @@
+{
+ "cls": "cognitive",
+ "cards": [
+  {
+   "id": "cg-c-gi-weight-1",
+   "sec": "gi-weight",
+   "kind": "recall",
+   "q": "Below which body weights does the guide warn of **more vomiting and weight loss, or more toxicity**, with donepezil 23 mg and with rivastigmine, and what should be done before the first dose?",
+   "a": "**Under 55 kg** on donepezil 23 mg; **under 50 kg** on rivastigmine. **Weigh the patient** first, or nobody will notice the loss."
+  },
+  {
+   "id": "cg-c-gi-weight-2",
+   "sec": "gi-weight",
+   "kind": "recall",
+   "q": "A cholinesterase inhibitor is causing vomiting in a patient who also takes a diuretic. What is the danger to watch for?",
+   "a": "**Dehydration and a fall**, so watch fluid intake."
+  },
+  {
+   "id": "cg-c-gi-weight-3",
+   "sec": "gi-weight",
+   "kind": "choice",
+   "stem": "In the US label figures, which of these showed nausea closest to its own placebo rate?",
+   "options": [
+    "Rivastigmine capsules, 6 to 12 mg",
+    "Rivastigmine patch, 9.5 mg/24 h",
+    "Galantamine at its trial doses",
+    "Donepezil 10 mg raised after 1 week"
+   ],
+   "answer": 1,
+   "why": "The patch had 7% nausea against 5% on placebo. Compare each drug with its own placebo, not across trials.",
+   "whyNot": [
+    "The capsules had nausea in 47% against 12% on placebo, a wide gap.",
+    "",
+    "Galantamine had nausea in 20.7% against 5.5% on placebo.",
+    "Donepezil raised after 1 week had nausea in 19% against 6% on placebo."
+   ]
+  },
+  {
+   "id": "cg-c-gi-weight-4",
+   "sec": "gi-weight",
+   "kind": "choice",
+   "stem": "Which pair of cholinesterase inhibitors does the guide say to give with food, where their labels say so?",
+   "options": [
+    "Donepezil and rivastigmine patch",
+    "Donepezil and galantamine capsules",
+    "Galantamine and rivastigmine capsules",
+    "Rivastigmine patch and galantamine"
+   ],
+   "answer": 2,
+   "why": "The guide names galantamine and rivastigmine capsules as the ones to give with food.",
+   "whyNot": [
+    "The patch is the option to think of when capsules are not tolerated; it goes on the skin.",
+    "Galantamine is in the food group, but the guide does not put donepezil there.",
+    "",
+    "The patch goes on the skin; the food advice concerns the capsules."
+   ]
+  },
+  {
+   "id": "cg-c-gi-weight-5",
+   "sec": "gi-weight",
+   "kind": "choice",
+   "stem": "Capsules of a cholinesterase inhibitor are causing troublesome nausea. Which change does the guide suggest considering?",
+   "options": [
+    "Raising the dose more quickly",
+    "Changing to donepezil 23 mg",
+    "Giving the doses before meals",
+    "Switching to the patch form"
+   ],
+   "answer": 3,
+   "why": "Think of the patch if capsules are not tolerated; stepping back a dose or stopping are the other options.",
+   "whyNot": [
+    "Fast dose steps are where the vomiting comes from, so the advice is to go slowly.",
+    "Donepezil 23 mg had more nausea than 10 mg in the same trial, 12% against 3%.",
+    "The advice is to give with food where the label says so.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-heart-1",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "Fainting, collapse or a very slow pulse **now** in a patient on a cholinesterase inhibitor: what are the first steps?",
+   "a": "**Hold the next dose**, take an **ECG**, call for **senior help** and follow the hospital protocol."
+  },
+  {
+   "id": "cg-c-heart-2",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "How often does the NHS pharmacy service advise checking the pulse on a cholinesterase inhibitor?",
+   "a": "**Before the first dose** and after each dose change: **monthly** after a change, then **every 6 months**."
+  },
+  {
+   "id": "cg-c-heart-3",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "On CredibleMeds, which cholinesterase inhibitor is in the group with a **known** risk of torsade de pointes?",
+   "options": [
+    "Donepezil",
+    "Galantamine",
+    "Rivastigmine",
+    "Memantine"
+   ],
+   "answer": 0,
+   "why": "Donepezil is in the known-risk group; in the case reports reviewed, patients also had two or more other risks.",
+   "whyNot": [
+    "",
+    "Galantamine is in the group with a risk under certain conditions.",
+    "Rivastigmine is in none of the groups, for lack of data.",
+    "Memantine is not a cholinesterase inhibitor; it blocks NMDA receptors."
+   ]
+  },
+  {
+   "id": "cg-c-heart-4",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "What do the 2023 Beers Criteria say about cholinesterase inhibitors and fainting?",
+   "options": [
+    "Keep them on once a pacemaker is fitted",
+    "Halve the dose if the ECG looks normal",
+    "Avoid them if a slow pulse could be why",
+    "Avoid them just in known heart disease"
+   ],
+   "answer": 2,
+   "why": "The Beers Criteria say to avoid these drugs when fainting may be due to a slow pulse.",
+   "whyNot": [
+    "The guide warns against answering with a pacemaker before asking whether the tablet is needed.",
+    "A normal set of tests does not clear the drug; suspect it early and look for other causes.",
+    "",
+    "The labels say every patient should be considered at risk, not only those with heart disease."
+   ]
+  },
+  {
+   "id": "cg-c-heart-5",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "Which statement about an ECG and cholinesterase inhibitors matches the guide?",
+   "options": [
+    "It is needed for everyone, as a pulse check is",
+    "Consider it for QT risk, heart disease or slow pulse",
+    "It is needed just once a patient has fainted",
+    "It is not needed if the drug is rivastigmine"
+   ],
+   "answer": 1,
+   "why": "Pulse is for everyone; an ECG is considered when there is a particular QT risk, heart disease or a slow pulse.",
+   "whyNot": [
+    "The pulse is checked in everyone; an ECG is not needed for all.",
+    "",
+    "An ECG is also considered beforehand for QT risk, heart disease or a slow pulse.",
+    "Rivastigmine is unlisted on CredibleMeds for lack of data, which does not remove the pulse and heart checks."
+   ]
+  },
+  {
+   "id": "cg-c-cholinergic-1",
+   "sec": "cholinergic",
+   "kind": "recall",
+   "q": "How is **allergic contact dermatitis** from the rivastigmine patch told apart from ordinary redness under it?",
+   "a": "It **spreads beyond the edge**, gets **more intense**, or has **not clearly improved 48 hours** after the patch came off. Then the drug stops."
+  },
+  {
+   "id": "cg-c-cholinergic-2",
+   "sec": "cholinergic",
+   "kind": "recall",
+   "q": "A patient on donepezil develops stiffness, fever or dark urine but takes no antipsychotic. What should you do?",
+   "a": "**Stop the drug** and call for **senior help at once**, following the hospital protocol. NMS and rhabdomyolysis are rare reports."
+  },
+  {
+   "id": "cg-c-cholinergic-3",
+   "sec": "cholinergic",
+   "kind": "choice",
+   "stem": "A patient on rivastigmine has nausea and a tremor. Which medicine does the guide say not to use with rivastigmine?",
+   "options": [
+    "Paracetamol",
+    "Amantadine",
+    "Acetazolamide",
+    "Metoclopramide"
+   ],
+   "answer": 3,
+   "why": "Under movement effects (tremor, more so in Parkinson disease) the guide says no metoclopramide with rivastigmine.",
+   "whyNot": [
+    "Paracetamol is mentioned as possible premedication before later antibody infusions.",
+    "Amantadine is an NMDA blocker, named as a caution with memantine.",
+    "Acetazolamide is named because it can make urine alkaline and affect memantine.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-cholinergic-4",
+   "sec": "cholinergic",
+   "kind": "choice",
+   "stem": "Why was galantamine **not** approved for mild cognitive impairment, according to the figures in the guide?",
+   "options": [
+    "More deaths than on placebo",
+    "More seizures than on placebo",
+    "More ulcers than on placebo",
+    "More rashes than on placebo"
+   ],
+   "answer": 0,
+   "why": "There were 13 deaths among 1,026 people on galantamine against 1 among 1,022 on placebo.",
+   "whyNot": [
+    "",
+    "Seizures are a cholinergic caution; the figures quoted for this use are deaths.",
+    "Ulcer and bleeding are cholinergic cautions, not the figures quoted here.",
+    "Serious skin reactions are a galantamine warning, not the figures quoted here."
+   ]
+  },
+  {
+   "id": "cg-c-cholinergic-5",
+   "sec": "cholinergic",
+   "kind": "choice",
+   "stem": "Before surgery, why should the anaesthetist be told that a patient takes a cholinesterase inhibitor?",
+   "options": [
+    "Atropine stops working in theatre",
+    "Succinylcholine-type block is stronger",
+    "Local anaesthetics last far less long",
+    "Muscle relaxant block becomes weaker"
+   ],
+   "answer": 1,
+   "why": "Cholinesterase inhibitors strengthen the block from succinylcholine-type relaxants.",
+   "whyNot": [
+    "Atropine is the named antidote in donepezil and galantamine overdose.",
+    "",
+    "The guide's anaesthetic concern is with muscle relaxants.",
+    "The effect on succinylcholine-type relaxants is the opposite: the block is stronger."
+   ]
+  },
+  {
+   "id": "cg-c-patch-1",
+   "sec": "patch",
+   "kind": "recall",
+   "q": "What are the four daily steps for a rivastigmine patch?",
+   "a": "**Take off** the old patch; **look** over the whole body for a forgotten one; **put on** one new patch on clean, dry, hairless, healthy skin; **write down** place and time."
+  },
+  {
+   "id": "cg-c-patch-2",
+   "sec": "patch",
+   "kind": "recall",
+   "q": "What does the UK regulator say should be in place before a rivastigmine patch is started?",
+   "a": "A **carer who can put it on and check it**."
+  },
+  {
+   "id": "cg-c-patch-3",
+   "sec": "patch",
+   "kind": "choice",
+   "stem": "Which statement correctly compares how often the rivastigmine and donepezil patches are changed?",
+   "options": [
+    "Donepezil daily, rivastigmine every 7 days",
+    "Rivastigmine daily, donepezil every 3 days",
+    "Rivastigmine daily, donepezil every 7 days",
+    "Both are changed every day at the same time"
+   ],
+   "answer": 2,
+   "why": "The rivastigmine patch is changed every day and the donepezil patch every 7 days.",
+   "whyNot": [
+    "The two rhythms are the other way round.",
+    "Rivastigmine is daily, but the donepezil patch is changed weekly.",
+    "",
+    "Only the rivastigmine patch is a daily patch."
+   ]
+  },
+  {
+   "id": "cg-c-patch-4",
+   "sec": "patch",
+   "kind": "choice",
+   "stem": "Someone on a rivastigmine patch is drowsy, vomiting, with a slow pulse. What is the right first action?",
+   "options": [
+    "Strip off the patches and get senior help",
+    "Take off one patch and recheck the pulse",
+    "Replace the patch with a lower strength one",
+    "Change the patch site and watch the pulse"
+   ],
+   "answer": 0,
+   "why": "With symptoms it is an emergency: take off all patches, call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "",
+    "Strip and look for every patch and take them all off; symptoms are an emergency.",
+    "No new patch goes on until a senior says so, and never within 24 hours.",
+    "Moving the site leaves the drug going in; the patches have to come off."
+   ]
+  },
+  {
+   "id": "cg-c-patch-5",
+   "sec": "patch",
+   "kind": "choice",
+   "stem": "A donepezil patch falls off. What does the US label advise?",
+   "options": [
+    "New patch at once, usual time next day",
+    "Wait for the next weekly changing day",
+    "Put the same patch back on with tape",
+    "New patch at once, then keep it 7 days"
+   ],
+   "answer": 3,
+   "why": "For donepezil a new patch goes on at once and then stays for 7 days.",
+   "whyNot": [
+    "That is the advice for a rivastigmine patch that falls off.",
+    "A new donepezil patch goes on straight away.",
+    "The label advice is a new patch at once.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-memantine-safety-1",
+   "sec": "memantine-safety",
+   "kind": "recall",
+   "q": "Name situations that make the urine **alkaline** and so sharply reduce memantine clearance.",
+   "a": "**Acetazolamide, topiramate, sodium bicarbonate, renal tubular acidosis, severe urinary infection** or a **sudden change of diet**."
+  },
+  {
+   "id": "cg-c-memantine-safety-2",
+   "sec": "memantine-safety",
+   "kind": "recall",
+   "q": "A patient on memantine is confused and has a urinary infection. What does the guide advise?",
+   "a": "It may be delirium, the illness and the drug together: **check creatinine**, **treat the infection**, and **ask a senior or pharmacist** whether to lower or pause memantine."
+  },
+  {
+   "id": "cg-c-memantine-safety-3",
+   "sec": "memantine-safety",
+   "kind": "choice",
+   "stem": "Which of these, found in some cough syrups, acts at the same receptor as memantine?",
+   "options": [
+    "Sodium bicarbonate",
+    "Acetazolamide",
+    "Paracetamol",
+    "Dextromethorphan"
+   ],
+   "answer": 3,
+   "why": "Dextromethorphan is an NMDA blocker, as are amantadine and ketamine; the combinations are little studied, so use caution.",
+   "whyNot": [
+    "Bicarbonate raises memantine levels by making the urine alkaline.",
+    "Acetazolamide can make urine alkaline; it is not an NMDA blocker.",
+    "The guide does not name paracetamol as an NMDA blocker.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-memantine-safety-4",
+   "sec": "memantine-safety",
+   "kind": "choice",
+   "stem": "In severe kidney impairment (CrCl 5 to 29 mL/min), what happens to memantine exposure?",
+   "options": [
+    "It falls by about 80%",
+    "It rises by about 10%",
+    "It rises by about 115%",
+    "It stays about the same"
+   ],
+   "answer": 2,
+   "why": "Exposure rises by about 115%, so the dose target is halved.",
+   "whyNot": [
+    "About 80% is the fall in clearance at urine pH 8.",
+    "10.1% is the share who stopped memantine for side effects in trials.",
+    "",
+    "Memantine depends on the kidney, and the dose target is halved here."
+   ]
+  },
+  {
+   "id": "cg-c-memantine-safety-5",
+   "sec": "memantine-safety",
+   "kind": "choice",
+   "stem": "What does the US label of memantine require by way of laboratory monitoring?",
+   "options": [
+    "Liver tests each 3 months",
+    "No routine laboratory test",
+    "A serum level after a month",
+    "An ECG before each increase"
+   ],
+   "answer": 1,
+   "why": "The label requires no laboratory monitoring, but creatinine clearance is still needed to choose the target dose.",
+   "whyNot": [
+    "The guide gives no liver monitoring; the kidney matters for this drug.",
+    "",
+    "The guide gives no blood level for memantine.",
+    "An ECG is discussed for cholinesterase inhibitors with QT or heart risk."
+   ]
+  },
+  {
+   "id": "cg-c-aria-1",
+   "sec": "aria",
+   "kind": "recall",
+   "q": "Amyloid-related imaging abnormalities come in an **E** and an **H** form. What does each show?",
+   "a": "**ARIA-E:** oedema or fluid. **ARIA-H:** blood, as **microbleeds** or **superficial siderosis**."
+  },
+  {
+   "id": "cg-c-aria-2",
+   "sec": "aria",
+   "kind": "recall",
+   "q": "Under the **EU product information**, when should **either** anti-amyloid antibody be stopped for good because of bleeding?",
+   "a": "After a **brain bleed over 1 cm** or **severe ARIA-H**."
+  },
+  {
+   "id": "cg-c-aria-3",
+   "sec": "aria",
+   "kind": "choice",
+   "stem": "On the US lecanemab label grading, how many new microbleeds make ARIA-H **severe**?",
+   "options": [
+    "10 or more",
+    "5 or more",
+    "3 or more",
+    "20 or more"
+   ],
+   "answer": 0,
+   "why": "Mild is up to 4, moderate 5 to 9 and severe 10 or more new microbleeds.",
+   "whyNot": [
+    "",
+    "5 to 9 new microbleeds is the moderate grade.",
+    "Up to 4 new microbleeds is the mild grade.",
+    "The severe grade starts well below this, at 10."
+   ]
+  },
+  {
+   "id": "cg-c-aria-4",
+   "sec": "aria",
+   "kind": "choice",
+   "stem": "Under the US labels, a routine MRI shows **mild ARIA-H** and the patient has symptoms. What happens to the antibody?",
+   "options": [
+    "It is continued",
+    "It is halved",
+    "It is suspended",
+    "It is stopped for good"
+   ],
+   "answer": 2,
+   "why": "Mild ARIA-H with symptoms is suspended, and resumed only when stable and symptoms have gone.",
+   "whyNot": [
+    "Mild ARIA-H is continued only when there are no symptoms.",
+    "Dose halving is not one of the actions; the choices are continue, suspend or stop.",
+    "",
+    "Deciding on a permanent stop is for severe ARIA-H or a bleed over 1 cm."
+   ]
+  },
+  {
+   "id": "cg-c-aria-5",
+   "sec": "aria",
+   "kind": "choice",
+   "stem": "What do the **expert groups** advise about a thrombolytic for stroke-like symptoms in someone on an anti-amyloid antibody?",
+   "options": [
+    "Give it if the sole blood thinner is aspirin",
+    "Give it once a plain CT has been reported",
+    "Give it after the first 14 weeks of treatment",
+    "Against it altogether in these patients"
+   ],
+   "answer": 3,
+   "why": "The expert groups advise against thrombolytics altogether; clot-busting drugs have been followed by fatal brain bleeding. Call for senior help and the stroke team at once.",
+   "whyNot": [
+    "Aspirin alone is accepted alongside the antibody, but that does not lift the advice against thrombolytics.",
+    "ARIA must be excluded with an urgent MRI, and the expert groups still advise against thrombolytics.",
+    "ARIA can happen at any time, not just early on.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-infusion-1",
+   "sec": "infusion",
+   "kind": "recall",
+   "q": "Swelling of the face or tongue, wheeze or collapse during an antibody infusion: what do you do, and what does it mean for later doses?",
+   "a": "Anaphylaxis: **stop the infusion**, call for **senior help** and follow the **anaphylaxis protocol**. The drug is **contraindicated** afterwards."
+  },
+  {
+   "id": "cg-c-infusion-2",
+   "sec": "infusion",
+   "kind": "recall",
+   "q": "What do the labels advise for an ordinary infusion reaction, and before later doses?",
+   "a": "**Slow or stop** the drip and treat. Before later doses consider an **antihistamine, paracetamol, anti-inflammatory or steroid**."
+  },
+  {
+   "id": "cg-c-infusion-3",
+   "sec": "infusion",
+   "kind": "choice",
+   "stem": "For at least how long should a patient be watched after a donanemab infusion?",
+   "options": [
+    "10 minutes",
+    "30 minutes",
+    "2 hours",
+    "24 hours"
+   ],
+   "answer": 1,
+   "why": "The guide says to watch for at least 30 minutes after donanemab.",
+   "whyNot": [
+    "The guide gives a longer minimum than this.",
+    "",
+    "The minimum stated for donanemab is shorter than this.",
+    "24 hours is the minimum wait before a new rivastigmine patch after overdose."
+   ]
+  },
+  {
+   "id": "cg-c-infusion-4",
+   "sec": "infusion",
+   "kind": "choice",
+   "stem": "A patient has a headache in the days after an antibody infusion. What is the right approach?",
+   "options": [
+    "Call for review, with MRI if ARIA is possible",
+    "Record it as an infusion reaction and move on",
+    "Give premedication before the next infusion",
+    "Wait for the next planned scan to look at it"
+   ],
+   "answer": 0,
+   "why": "Headache and nausea occur with both, so ARIA has to be considered.",
+   "whyNot": [
+    "",
+    "Headache belongs to both a reaction and ARIA, so it should not be written off.",
+    "Premedication is for reactions and does not exclude ARIA.",
+    "Symptoms call for urgent review and MRI, not the routine schedule."
+   ]
+  },
+  {
+   "id": "cg-c-infusion-5",
+   "sec": "infusion",
+   "kind": "choice",
+   "stem": "In the donanemab trial, which brain structure lost **less** volume than on placebo?",
+   "options": [
+    "The whole brain",
+    "The ventricles",
+    "The hippocampus",
+    "The brainstem"
+   ],
+   "answer": 2,
+   "why": "Whole-brain loss was greater and ventricles grew more, while the hippocampus lost less. The long-term meaning is unknown.",
+   "whyNot": [
+    "The whole brain lost more volume than on placebo.",
+    "The ventricles grew more than on placebo.",
+    "",
+    "The guide reports nothing about the brainstem."
+   ]
+  },
+  {
+   "id": "cg-c-overdose-1",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "In a cholinesterase inhibitor overdose, why must breathing be watched even after atropine has improved the pulse?",
+   "a": "Atropine dries the lungs and speeds the heart but **does not restore muscle strength**: respiratory muscles use **nicotinic** receptors."
+  },
+  {
+   "id": "cg-c-overdose-2",
+   "sec": "overdose",
+   "kind": "recall",
+   "q": "What are the first steps in a suspected cholinesterase inhibitor overdose?",
+   "a": "**Airway, breathing, circulation**; **remove every patch**; **ECG and monitor**; call for **senior help**, follow the protocol or **poison centre**, and ask what else was taken."
+  },
+  {
+   "id": "cg-c-overdose-3",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Which picture points to a **cholinergic** rather than an anticholinergic toxidrome?",
+   "options": [
+    "Dry, hot, fast pulse",
+    "Dry, big pupils, hot",
+    "Fast pulse, big pupils",
+    "Wet, vomiting, slow pulse"
+   ],
+   "answer": 3,
+   "why": "Wet, vomiting and a slow pulse mean cholinergic; dry, hot, fast pulse and big pupils mean anticholinergic.",
+   "whyNot": [
+    "This is the anticholinergic picture.",
+    "These are anticholinergic features.",
+    "These are anticholinergic features.",
+    ""
+   ]
+  },
+  {
+   "id": "cg-c-overdose-4",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Which drug's overdose has **no named antidote**, so care is supportive?",
+   "options": [
+    "Donepezil",
+    "Memantine",
+    "Galantamine",
+    "Donepezil patch"
+   ],
+   "answer": 1,
+   "why": "Memantine has no named antidote. Acid urine speeds it out, which is a specialist decision.",
+   "whyNot": [
+    "Atropine is named on the donepezil label.",
+    "",
+    "Atropine is named on the galantamine label.",
+    "It contains donepezil, a cholinesterase inhibitor, and atropine is named for donepezil."
+   ]
+  },
+  {
+   "id": "cg-c-overdose-5",
+   "sec": "overdose",
+   "kind": "choice",
+   "stem": "Why can toxicity from a **donepezil patch** go on for days after it is removed?",
+   "options": [
+    "Its level falls with a long half-life",
+    "Dialysis puts the drug back in blood",
+    "It keeps releasing drug once removed",
+    "Its level halves in about 3 hours"
+   ],
+   "answer": 0,
+   "why": "After removal a donepezil patch leaves over days, with a half-life of about 91 hours.",
+   "whyNot": [
+    "",
+    "What the guide says about dialysis is that the rivastigmine label finds it not useful.",
+    "A patch releases until it is taken off; after that the body still has to clear the drug.",
+    "About every 3 hours is how fast rivastigmine falls after patch removal."
+   ]
+  }
+ ]
+}
