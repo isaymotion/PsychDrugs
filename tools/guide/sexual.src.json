@@ -262,5 +262,25 @@
  "sxpdef": [
   "Scoping review 2024: PDE-5 inhibitors for sexual dysfunction in women",
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11341182/"
+ ],
+ "sxmfem": [
+  "Merck Manual: physical factors contributing to female sexual dysfunction",
+  "https://merckmanuals.com/professional/multimedia/table/some-physical-factors-contributing-to-female-sexual-dysfunction"
+ ],
+ "sxtpreg": [
+  "DailyMed: testosterone gel label, pregnancy contraindication",
+  "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28e8d504-5073-1d78-f351-bcb7c5188ee6"
+ ],
+ "sxpdeur": [
+  "Review: PDE-5 inhibitors across urological conditions",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5000795/"
+ ],
+ "sxeauejac": [
+  "European Association of Urology: disorders of ejaculation",
+  "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/disorders-of-ejaculation"
+ ],
+ "sxvgra": [
+  "Viagra (sildenafil) prescribing information, FDA 2017",
+  "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/020895s048lbl.pdf"
  ]
 }

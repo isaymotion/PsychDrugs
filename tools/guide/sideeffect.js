@@ -461,7 +461,7 @@ parts:[
    ['Sedation on an antipsychotic','Move the dose to night, lower it','[[^modafinil]]: can cause psychosis or mania','No clear effect in a Cochrane review'],
    ['Poor sleep on an SSRI or stimulant','Take it in the morning','See [the hypnotics guide](#/learn/class/hypnotics/guide)','Varies']],null,true),
   p(`**Teeth grinding** usually starts within 3 to 4 weeks of beginning or raising an SSRI, SNRI or bupropion. [[^fluoxetine]], [[venlafaxine]] and [[sertraline]] were named most.`),
-  p(`**The fast pulse on clozapine** affects about 1 in 4, mostly in the first month, and is usually harmless. Myocarditis arrives in the same weeks. So pulse, temperature, chest pain and breathlessness come first, and the beta-blocker second.`),
+  p(`**The fast pulse on clozapine** affects about 1 in 4, mostly in the first month, and is usually harmless. Myocarditis arrives in the same weeks. So look for myocarditis first: pulse, temperature, chest pain, breathlessness, and the blood tests and ECG your clozapine protocol asks for. A normal bedside check alone does not rule it out. The beta-blocker comes second, chosen with a physician.`),
   call('pearl',`Each add-on in this table brings its own side effect. If a patient now takes three drugs for the effects of one, **change the one**.`)],['sewinc','sesweat','sesweatb','ssbrux','stneg'],['clozapine','clonidine','benztropine','buspirone','lithium','modafinil','fluoxetine','venlafaxine','sertraline'])]},
 {title:'Risks, special groups and pulling it together',sections:[
  S('families','The seven groups',[

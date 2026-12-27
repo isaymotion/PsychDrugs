@@ -140,7 +140,7 @@ parts:[
  S('beta','Beta-blockers in psychiatry',[
   p('None of the five has a US-labelled psychiatric use. You will meet them for three reasons: the patient has a heart, someone needs relief from **akathisia**, or someone dreads a stage.'),
   tb('Five beta-blockers',['Drug','Blocks','Half-life and route out','Evidence in psychiatry'],[
-   ['[[^propranolol]]','Beta-1 and beta-2','3 to 6 hours (tablets). Liver: CYP2D6 and CYP1A2','**Akathisia:** 6 of 7 small placebo-controlled trials were positive. Performance anxiety: not enough for routine use'],
+   ['[[^propranolol]]','Beta-1 and beta-2','3 to 6 hours (tablets). Liver: CYP2D6 and CYP1A2','**Akathisia:** 6 of 7 small placebo-controlled trials were positive, but the evidence is disputed. Performance anxiety: not enough for routine use'],
    ['[[^metoprolol]]','Beta-1; selectivity is lost at high levels','3 to 4 hours (tartrate). Liver: **CYP2D6**','Akathisia: small studies only'],
    ['[[^atenolol]]','Beta-1','6 to 7 hours. **Kidney**','Social anxiety disorder: **negative** (30% responded, 23% on placebo)'],
    ['[[^nadolol]]','Beta-1 and beta-2','About 20 to 24 hours. **Kidney**, unchanged','Aggression: weak and mixed. Akathisia: very limited'],
@@ -419,7 +419,7 @@ parts:[
  S('movement','Akathisia, tremor and aggression',[
   p('Here the shelf helps with problems that other psychiatric drugs cause.'),
   tb('Three uses, three levels of proof',['Problem','What helps','How sure?'],[
-   ['**Akathisia** from an antipsychotic','First lower the dose or change the antipsychotic, if it is safe. Then **[[propranolol]]**','6 of 7 small trials (194 people, 2 to 12 days) were positive. Another review gives a response of only about 30%'],
+   ['**Akathisia** from an antipsychotic','First lower the dose or change the antipsychotic, if it is safe. Then **[[propranolol]]**','6 of 7 small trials (194 people, 2 to 12 days) were positive. Another review gives a response of only about 30%. **Disputed:** Cochrane 2004 (beta-blockers, 3 small trials, 51 people) found too little data'],
    ['The same, propranolol not possible','Mirtazapine is the main alternative. A **short** course of [[clonazepam]] can also be considered','Mirtazapine: two trials, 116 people. Clonazepam: two trials, 27 people. Other benzodiazepines: not enough evidence'],
    ['**Lithium tremor**','Check the level, lower the dose if possible. Then propranolol','The best-known drug for it, but the evidence is weak. A review of tremor from many drugs found 12 reports (56 people) on propranolol and no good trials'],
    ['**Aggression** after brain injury','A beta-blocker (propranolol, [[pindolol]])','Small, old trials with large doses. Cochrane: no firm conclusion']],'All off-label.',true),

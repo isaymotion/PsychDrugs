@@ -1,0 +1,2844 @@
+{
+ "cls": "sideeffect",
+ "cards": [
+  {
+   "id": "se-c-what-2",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Physostigmine is grouped with the anticholinergics in the app. What sets it apart from them?",
+   "options": [
+    "It is the oral form for long-term use",
+    "It does the opposite, as an antidote",
+    "It is the add-on for tardive dyskinesia",
+    "It is the preventive cover for dystonia"
+   ],
+   "answer": 1,
+   "why": "Physostigmine is the antidote in the group: it does the opposite of the anticholinergics. It is used for anticholinergic delirium, on specialist advice only.",
+   "whyNot": [
+    "Among the anticholinergics, trihexyphenidyl is the one that comes as tablets with no injection.",
+    "",
+    "VMAT2 inhibitors are the group that answers tardive dyskinesia.",
+    "Preventive cover against dystonia, where given, uses an anticholinergic."
+   ]
+  },
+  {
+   "id": "se-c-what-3",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Which drug on the side-effect shelf is listed as an add-on in neuroleptic malignant syndrome?",
+   "options": [
+    "Ondansetron",
+    "Tetrabenazine",
+    "Cyproheptadine",
+    "Dantrolene"
+   ],
+   "answer": 3,
+   "why": "Dantrolene, a muscle relaxant, answers malignant hyperthermia and is an add-on in neuroleptic malignant syndrome.",
+   "whyNot": [
+    "Ondansetron is listed for vomiting, mostly from cancer treatment.",
+    "Tetrabenazine is a VMAT2 inhibitor, listed for tardive dyskinesia.",
+    "Cyproheptadine is the antihistamine listed for serotonin syndrome.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-first-steps-1",
+   "sec": "first-steps",
+   "kind": "recall",
+   "q": "For a side effect that is not an emergency, what are the four steps, in order, before and when adding a drug?",
+   "a": "**Is it the drug? How bad is it? Can the cause go?** Only then **add**: one add-on, a named target symptom and a review date."
+  },
+  {
+   "id": "se-c-first-steps-2",
+   "sec": "first-steps",
+   "kind": "choice",
+   "stem": "In the APA 2020 guideline, which statement is worded as a recommendation rather than a suggestion?",
+   "options": [
+    "A VMAT2 inhibitor for disabling tardive dyskinesia",
+    "An anticholinergic for drug-induced parkinsonism",
+    "A lower antipsychotic dose for disabling akathisia",
+    "A switch of antipsychotic for marked parkinsonism"
+   ],
+   "answer": 0,
+   "why": "APA recommends a VMAT2 inhibitor for moderate to severe or disabling tardive dyskinesia (1B), and an anticholinergic for acute dystonia (1C).",
+   "whyNot": [
+    "",
+    "For parkinsonism APA only suggests a list of options (2C).",
+    "Lowering the dose is in the akathisia list, which APA only suggests (2C).",
+    "Switching is in the parkinsonism list, which APA only suggests (2C)."
+   ]
+  },
+  {
+   "id": "se-c-first-steps-3",
+   "sec": "first-steps",
+   "kind": "choice",
+   "stem": "For which problem should you NOT wait to try a lower dose before treating?",
+   "options": [
+    "Parkinsonism",
+    "Akathisia",
+    "Serotonin syndrome",
+    "Postural tremor"
+   ],
+   "answer": 2,
+   "why": "Serotonin syndrome is an emergency, like acute dystonia, neuroleptic malignant syndrome and anticholinergic delirium: stop or hold the likely cause (or restart a dopaminergic drug that was stopped or missed) and treat now. Call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "In parkinsonism, lowering or switching the causing drug is the main treatment.",
+    "For akathisia the first answer is to lower or switch, then use an add-on.",
+    "",
+    "For postural tremor you check the level and caffeine and lower the dose."
+   ]
+  },
+  {
+   "id": "se-c-motor-map-1",
+   "sec": "motor-map",
+   "kind": "recall",
+   "q": "When do the main movement side effects tend to appear: dystonia, akathisia and parkinsonism, tardive dyskinesia?",
+   "a": "**Dystonia:** hours to days; **akathisia and parkinsonism:** days to weeks; **tardive dyskinesia:** months to years"
+  },
+  {
+   "id": "se-c-motor-map-2",
+   "sec": "motor-map",
+   "kind": "choice",
+   "stem": "Which time course fits neuroleptic malignant syndrome?",
+   "options": [
+    "After months, building over further months",
+    "Within 96 hours, as a sustained posture",
+    "Days to weeks, as pacing and restlessness",
+    "Within about 2 weeks, building over days"
+   ],
+   "answer": 3,
+   "why": "It usually starts within 2 weeks of a start or dose rise, nearly all within 30 days, and builds over 1 to 3 days. It is an emergency: call for senior help and follow the hospital protocol.",
+   "whyNot": [
+    "Months to years is the time course of tardive dyskinesia.",
+    "Within 96 hours, with muscles pulled and held, describes most acute dystonia.",
+    "Days to weeks with pacing and a need to move is akathisia.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-motor-map-4",
+   "sec": "motor-map",
+   "kind": "recall",
+   "q": "Before blaming an antipsychotic alone for a movement side effect, which other dopamine blockers should you look for on the drug chart?",
+   "a": "**Metoclopramide** and **prochlorperazine**"
+  },
+  {
+   "id": "se-c-balance-2",
+   "sec": "balance",
+   "kind": "recall",
+   "q": "On the seesaw model, why does an anticholinergic help drug-induced dystonia and parkinsonism?",
+   "a": "Dopamine and acetylcholine pull opposite ways in the striatum. Block dopamine and **acetylcholine gains weight**; the anticholinergic takes weight off that side. It is a model, not proof."
+  },
+  {
+   "id": "se-c-balance-3",
+   "sec": "balance",
+   "kind": "choice",
+   "stem": "The use of mirtazapine in akathisia fits which observation?",
+   "options": [
+    "Too little dopamine effect leaves excess acetylcholine",
+    "Drugs blocking 5-HT2A more than D2 seem to cause less of it",
+    "Long D2 blockade leaves receptors more sensitive",
+    "Overactive noradrenaline arises in the locus coeruleus"
+   ],
+   "answer": 1,
+   "why": "Drugs that block 5-HT2A more than D2 seem to cause less akathisia, which fits the use of mirtazapine and mianserin.",
+   "whyNot": [
+    "This is the model for dystonia and parkinsonism, where an anticholinergic helps.",
+    "",
+    "This is the proposed model for tardive dyskinesia.",
+    "This proposal fits the use of propranolol rather than mirtazapine."
+   ]
+  },
+  {
+   "id": "se-c-balance-4",
+   "sec": "balance",
+   "kind": "recall",
+   "q": "Which late-appearing movement problems can improve with an anticholinergic, against the simple model, and what is the catch?",
+   "a": "**Rabbit syndrome** and **tardive dystonia**; the same drug can **worsen a mouth and face dyskinesia** beside them."
+  },
+  {
+   "id": "se-c-scales-1",
+   "sec": "scales",
+   "kind": "recall",
+   "q": "Which scale goes with each: tardive dyskinesia, akathisia, parkinsonism?",
+   "a": "**Tardive dyskinesia:** AIMS; **akathisia:** BARS (Barnes); **parkinsonism:** SAS (Simpson-Angus)"
+  },
+  {
+   "id": "se-c-scales-2",
+   "sec": "scales",
+   "kind": "choice",
+   "stem": "Under APA 2020, how often should a structured scale such as AIMS be used in a person at high risk of tardive dyskinesia?",
+   "options": [
+    "At least every 6 months",
+    "At least every 12 months",
+    "At least every 3 months",
+    "At least every 24 months"
+   ],
+   "answer": 0,
+   "why": "APA asks for a structured scale at least every 6 months in high-risk people, and at least every 12 months in others; abnormal movements are looked for at every visit.",
+   "whyNot": [
+    "",
+    "Every 12 months is the minimum for people who are not at high risk.",
+    "Three months is the minimum antipsychotic exposure in the Schooler-Kane research criteria.",
+    "The longest interval the section gives is 12 months, for people not at high risk."
+   ]
+  },
+  {
+   "id": "se-c-scales-3",
+   "sec": "scales",
+   "kind": "choice",
+   "stem": "Which single scale covers parkinsonism, akathisia, dystonia and tardive dyskinesia?",
+   "options": [
+    "AIMS",
+    "BARS",
+    "ESRS",
+    "SAS"
+   ],
+   "answer": 2,
+   "why": "The Extrapyramidal Symptom Rating Scale uses questions plus an examination to cover all four.",
+   "whyNot": [
+    "AIMS rates tardive dyskinesia of the face and mouth, limbs and trunk.",
+    "BARS rates akathisia, both what is seen and what the person feels.",
+    "",
+    "The Simpson-Angus Scale rates parkinsonism with 10 items."
+   ]
+  },
+  {
+   "id": "se-c-scales-4",
+   "sec": "scales",
+   "kind": "choice",
+   "stem": "During the AIMS, why is the patient asked to tap thumb to fingers?",
+   "options": [
+    "Tapping speed is often the main score for tardive dyskinesia",
+    "Movement often shows elsewhere when the mind is busy",
+    "Rigidity at the wrist is measured by how fingers tap",
+    "Akathisia is scored from how long the tapping lasts"
+   ],
+   "answer": 1,
+   "why": "Watch the face and feet during tapping, because movement often shows elsewhere when the mind is busy.",
+   "whyNot": [
+    "AIMS items are rated from 0 (none) to 4 (severe) across body areas, with global items.",
+    "",
+    "Testing the wrists for rigidity helps tell parkinsonism from negative symptoms.",
+    "Akathisia is rated with BARS, which records what is seen and what is felt."
+   ]
+  },
+  {
+   "id": "se-c-dystonia-1",
+   "sec": "dystonia",
+   "kind": "choice",
+   "stem": "A patient on a new antipsychotic has neck twisting, a choking voice and stridor. No IV line is in place. What is the right first step?",
+   "options": [
+    "Place an IV line first, then give the anticholinergic",
+    "Give an oral anticholinergic and review in an hour",
+    "Lower the antipsychotic dose and watch the breathing",
+    "Get airway help, give oxygen and an IM anticholinergic now"
+   ],
+   "answer": 3,
+   "why": "Stridor or a choking voice means the larynx may be involved. It is an airway emergency: get airway help, give oxygen and inject an anticholinergic at once, into muscle if no line is ready. Call for senior help and follow the hospital protocol.",
+   "whyNot": [
+    "The IV route is used if a line is ready; do not wait for one.",
+    "A short oral course follows after the acute reaction has been treated.",
+    "Lowering the dose is a main answer for parkinsonism and akathisia, not for an emergency.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-dystonia-2",
+   "sec": "dystonia",
+   "kind": "choice",
+   "stem": "In the 1999 BMJ review, which factor was the strongest clue to risk of acute dystonia?",
+   "options": [
+    "Recent cocaine use",
+    "Teenage years",
+    "Previous dystonia",
+    "Male sex"
+   ],
+   "answer": 2,
+   "why": "Previous dystonia raised the risk about 6 times.",
+   "whyNot": [
+    "Recent cocaine use raised the risk 3 to 4 times.",
+    "Age 10 to 19, compared with 30 to 39, raised the risk 2 to 3 times.",
+    "",
+    "Male sex raised the risk about 2 times."
+   ]
+  },
+  {
+   "id": "se-c-dystonia-3",
+   "sec": "dystonia",
+   "kind": "recall",
+   "q": "An acute dystonia has resolved after an injection. Why is a short oral course given afterwards?",
+   "a": "It can **come back**, because the antipsychotic outlasts the antidote. Sources differ on how long the course lasts."
+  },
+  {
+   "id": "se-c-dystonia-4",
+   "sec": "dystonia",
+   "kind": "recall",
+   "q": "An injected antidote for suspected acute dystonia usually works within what time, and what should no response at all make you do?",
+   "a": "Usually **10 to 30 minutes**. No response at all should make you **doubt the diagnosis** (get senior help; a choking voice or stridor is an airway emergency)."
+  },
+  {
+   "id": "se-c-parkinsonism-1",
+   "sec": "parkinsonism",
+   "kind": "recall",
+   "q": "What can a DaT scan show when drug-induced parkinsonism and Parkinson disease are hard to tell apart?",
+   "a": "Uptake **falls** in Parkinson disease and should be **normal** when only the receptor is blocked."
+  },
+  {
+   "id": "se-c-parkinsonism-2",
+   "sec": "parkinsonism",
+   "kind": "recall",
+   "q": "Does symmetry on examination separate drug-induced parkinsonism from Parkinson disease?",
+   "a": "**No.** Drug-induced disease is classically symmetrical, but **30 to 50%** of patients are asymmetric with tremor at rest."
+  },
+  {
+   "id": "se-c-parkinsonism-4",
+   "sec": "parkinsonism",
+   "kind": "choice",
+   "stem": "Why is carbidopa–levodopa not used as routine for antipsychotic-induced parkinsonism?",
+   "options": [
+    "It adds anticholinergic load and can impair memory",
+    "It can worsen tardive dyskinesia by blocking muscarine",
+    "It needs regular blood monitoring for low white cells",
+    "It can worsen psychosis, and its receptor is blocked"
+   ],
+   "answer": 3,
+   "why": "Levodopa and dopamine agonists can cause or worsen psychosis, and the antipsychotic blocks the receptor they need.",
+   "whyNot": [
+    "Memory problems and confusion are costs of the anticholinergics.",
+    "Anticholinergics are the drugs that block muscarinic receptors and can worsen tardive dyskinesia.",
+    "Blood monitoring is the reason clozapine is kept for its own indications.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-anticholinergics-1",
+   "sec": "anticholinergics",
+   "kind": "choice",
+   "stem": "Which of these drugs comes as tablets with no injection, so cannot be injected for acute dystonia?",
+   "options": [
+    "Benztropine",
+    "Trihexyphenidyl",
+    "Biperiden",
+    "Diphenhydramine"
+   ],
+   "answer": 1,
+   "why": "Trihexyphenidyl is tablets only; benztropine can be given IM or IV and biperiden IM or slow IV.",
+   "whyNot": [
+    "Benztropine can be injected, into muscle or a vein.",
+    "",
+    "Biperiden has an injectable European product, IM or slow IV.",
+    "Diphenhydramine is an antihistamine that can be given IV or deep IM for dystonia."
+   ]
+  },
+  {
+   "id": "se-c-anticholinergics-2",
+   "sec": "anticholinergics",
+   "kind": "choice",
+   "stem": "Why can a patient on benztropine and chlorpromazine be in danger during hot weather?",
+   "options": [
+    "Sweating is increased, so dehydration can follow",
+    "Sweating is stopped, so fatal heat stroke can follow",
+    "Eye pressure falls, so vision can suddenly fail",
+    "The pulse slows, so fainting and falls can follow"
+   ],
+   "answer": 1,
+   "why": "Anticholinergics stop sweating, and heat stroke can be fatal.",
+   "whyNot": [
+    "Anticholinergics have the opposite effect on sweating: they reduce it.",
+    "",
+    "The eye risk is angle-closure glaucoma, which is why trihexyphenidyl needs pressure checks.",
+    "A fast pulse is the usual cost; bradycardia is listed for biperiden."
+   ]
+  },
+  {
+   "id": "se-c-anticholinergics-4",
+   "sec": "anticholinergics",
+   "kind": "recall",
+   "q": "A patient repeatedly asks for \"the small white tablets\" (trihexyphenidyl). What two explanations should you keep in mind?",
+   "a": "**Misuse** (for a lift, calm or hallucinations) and **real stiffness**. Ask calmly rather than accuse."
+  },
+  {
+   "id": "se-c-anticholinergic-how-long-1",
+   "sec": "anticholinergic-how-long",
+   "kind": "choice",
+   "stem": "According to the benztropine entry, when should its need be reviewed in early drug-induced movement problems?",
+   "options": [
+    "After 4 to 7 days",
+    "After 3 months",
+    "After 6 to 12 months",
+    "After 1 to 2 weeks"
+   ],
+   "answer": 3,
+   "why": "The benztropine entry says review after 1 to 2 weeks; no open guideline was found with one firm end date.",
+   "whyNot": [
+    "4 to 7 days is the usual length of preventive or follow-on cover for dystonia in the BMJ review.",
+    "At least 3 months of antipsychotic exposure is part of the Schooler-Kane research criteria.",
+    "6 and 12 months are the APA intervals for a structured scale such as AIMS.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-anticholinergic-how-long-2",
+   "sec": "anticholinergic-how-long",
+   "kind": "choice",
+   "stem": "What do the 2023 Beers Criteria say about oral benztropine and trihexyphenidyl in older adults?",
+   "options": [
+    "Avoid them altogether",
+    "Use them for prevention",
+    "Halve the usual dose",
+    "Review them each year"
+   ],
+   "answer": 0,
+   "why": "The criteria say to avoid oral benztropine and trihexyphenidyl in older adults, and not to use them to prevent or treat antipsychotic movement effects.",
+   "whyNot": [
+    "",
+    "The criteria say they are not recommended for preventing antipsychotic movement effects.",
+    "In a four-clinic study, stable patients stopped or at least halved their anticholinergic dose.",
+    "A year is the APA minimum interval for a structured movement scale in lower-risk people."
+   ]
+  },
+  {
+   "id": "se-c-anticholinergic-how-long-3",
+   "sec": "anticholinergic-how-long",
+   "kind": "recall",
+   "q": "When stepping down a long-term anticholinergic, what do you examine after each step, and what do you consider first if stiffness returns?",
+   "a": "Examine **tone, gait and restlessness**. If stiffness returns, first ask whether the **antipsychotic** could come down."
+  },
+  {
+   "id": "se-c-anticholinergic-how-long-4",
+   "sec": "anticholinergic-how-long",
+   "kind": "recall",
+   "q": "Which symptoms are described after abrupt stopping of an anticholinergic, and which further risk does the trihexyphenidyl label report?",
+   "a": "**Anxiety, poor sleep and irritability**; the label reports **neuroleptic malignant syndrome** after a cut or a stop (an emergency: call for senior help)."
+  },
+  {
+   "id": "se-c-amantadine-1",
+   "sec": "amantadine",
+   "kind": "recall",
+   "q": "In which patients does amantadine's small anticholinergic load give it a place for drug-induced stiffness? Give examples.",
+   "a": "Someone who **cannot afford more anticholinergic load**: an older adult, a person with poor memory, or a patient on **clozapine**. It can still cause hallucinations and psychosis, and the dose follows kidney function."
+  },
+  {
+   "id": "se-c-amantadine-2",
+   "sec": "amantadine",
+   "kind": "recall",
+   "q": "What can follow if amantadine is stopped abruptly?",
+   "a": "A picture like **neuroleptic malignant syndrome**, so it is not stopped suddenly."
+  },
+  {
+   "id": "se-c-amantadine-3",
+   "sec": "amantadine",
+   "kind": "choice",
+   "stem": "Before starting amantadine, which organ function matters most for the dose?",
+   "options": [
+    "Liver function",
+    "Lung function",
+    "Kidney function",
+    "Thyroid function"
+   ],
+   "answer": 2,
+   "why": "Amantadine leaves through the kidney, its half-life is far longer in renal failure, and the dose goes by creatinine clearance.",
+   "whyNot": [
+    "Liver function is checked before a VMAT2 inhibitor, where disease lowers the ceiling or contraindicates it.",
+    "Lung disease such as asthma is the concern with propranolol, not with amantadine.",
+    "",
+    "The thyroid is checked when a patient has a fine drug tremor."
+   ]
+  },
+  {
+   "id": "se-c-amantadine-4",
+   "sec": "amantadine",
+   "kind": "choice",
+   "stem": "Below what creatinine clearance are the extended-release forms of amantadine contraindicated?",
+   "options": [
+    "15",
+    "30",
+    "45",
+    "60"
+   ],
+   "answer": 0,
+   "why": "The extended-release forms are contraindicated below a creatinine clearance of 15. Above that the dose still goes by creatinine clearance.",
+   "whyNot": [
+    "",
+    "The stated contraindication for the extended-release forms sits lower than 30.",
+    "The stated contraindication for the extended-release forms sits much lower than 45.",
+    "The stated contraindication for the extended-release forms sits much lower than 60."
+   ]
+  },
+  {
+   "id": "se-c-amantadine-5",
+   "sec": "amantadine",
+   "kind": "choice",
+   "stem": "What does the guide say about amantadine for tardive dyskinesia?",
+   "options": [
+    "It is a first-line choice",
+    "The evidence for it is thin",
+    "It has Level A evidence",
+    "It is labelled for this use"
+   ],
+   "answer": 1,
+   "why": "The American Academy of Neurology placed it at Level C in 2013, and a 2019 review keeps it for when better options cannot be used or fail.",
+   "whyNot": [
+    "First-line status in the 2019 review goes to valbenazine and deutetrabenazine.",
+    "",
+    "Level A belongs to valbenazine and deutetrabenazine after the 2018 update.",
+    "Labels for tardive dyskinesia belong to valbenazine and deutetrabenazine."
+   ]
+  },
+  {
+   "id": "se-c-akathisia-1",
+   "sec": "akathisia",
+   "kind": "recall",
+   "q": "What one question do you ask a restless patient to look for akathisia, and what are its two halves?",
+   "a": "**Do you feel you have to move?** Inside, a hateful unease; outside, pacing, rocking or crossing the legs. The inside half may be all there is."
+  },
+  {
+   "id": "se-c-akathisia-2",
+   "sec": "akathisia",
+   "kind": "choice",
+   "stem": "A patient becomes more agitated after the antipsychotic dose is raised. What should you think of first?",
+   "options": [
+    "Psychosis that needs a higher dose",
+    "Tardive dyskinesia of early onset",
+    "Rabbit syndrome from the new dose",
+    "Akathisia from the higher dose"
+   ],
+   "answer": 3,
+   "why": "Akathisia looks like agitation, so the classic trap is to answer it with more antipsychotic, which brings more akathisia.",
+   "whyNot": [
+    "Treating the restlessness as agitation gives more antipsychotic and so more akathisia.",
+    "Tardive dyskinesia follows months to years of dopamine blockade and shows as movements.",
+    "Rabbit syndrome is a fast up-and-down movement of the lips and jaw.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-akathisia-3",
+   "sec": "akathisia",
+   "kind": "choice",
+   "stem": "You find akathisia on the ward. Which risk should you ask about every time?",
+   "options": [
+    "Suicidal thoughts",
+    "Gambling urges",
+    "Binge drinking",
+    "Sleep attacks"
+   ],
+   "answer": 0,
+   "why": "Akathisia is associated with suicidal thoughts, and the distress is real and treatable.",
+   "whyNot": [
+    "",
+    "Urges to gamble are listed with amantadine and with dopamine agonists, not with akathisia.",
+    "Alcohol withdrawal is something to check for in a patient with a fine tremor.",
+    "Falling asleep during activities is a serious effect listed for amantadine."
+   ]
+  },
+  {
+   "id": "se-c-akathisia-4",
+   "sec": "akathisia",
+   "kind": "choice",
+   "stem": "Which of these groups of non-antipsychotic drugs can also cause akathisia?",
+   "options": [
+    "Beta-blockers and low-dose mirtazapine",
+    "Benzodiazepines and high-dose vitamin B6",
+    "SSRIs and dopamine-blocking antiemetics",
+    "Mianserin and low-dose trazodone"
+   ],
+   "answer": 2,
+   "why": "SSRIs can cause it, as can the dopamine-blocking antiemetics; tetrabenazine can as well.",
+   "whyNot": [
+    "These are used to treat akathisia.",
+    "These are listed among the add-ons tried for akathisia.",
+    "",
+    "Both were better than placebo for akathisia in the network analysis."
+   ]
+  },
+  {
+   "id": "se-c-akathisia-5",
+   "sec": "akathisia",
+   "kind": "recall",
+   "q": "How do acute, chronic and tardive akathisia differ?",
+   "a": "**Acute:** within days or weeks of a new drug or higher dose, often intense. **Chronic:** more than about 6 months, usually milder. **Tardive:** appears late or stays after the drug is stopped."
+  },
+  {
+   "id": "se-c-akathisia-drugs-1",
+   "sec": "akathisia-drugs",
+   "kind": "recall",
+   "q": "What comes before any add-on drug when treating antipsychotic akathisia?",
+   "a": "Deal with the cause: **lower the dose, slow the titration or switch** to a lower-risk drug such as quetiapine."
+  },
+  {
+   "id": "se-c-akathisia-drugs-2",
+   "sec": "akathisia-drugs",
+   "kind": "choice",
+   "stem": "A patient with akathisia has a fast pulse and tremor and no asthma. Which add-on does the guide suggest?",
+   "options": [
+    "Mirtazapine",
+    "Propranolol",
+    "Biperiden",
+    "Cyproheptadine"
+   ],
+   "answer": 1,
+   "why": "Picking by the patient: fast pulse and tremor without asthma points to propranolol, watching for low blood pressure and heart block. On clozapine, exclude myocarditis before a beta-blocker.",
+   "whyNot": [
+    "Mirtazapine at night suits the patient with poor sleep and poor appetite.",
+    "",
+    "An anticholinergic is mostly worth a thought when parkinsonism is there too.",
+    "It showed no clear difference from placebo and is not currently recommended."
+   ]
+  },
+  {
+   "id": "se-c-akathisia-drugs-3",
+   "sec": "akathisia-drugs",
+   "kind": "choice",
+   "stem": "Trials of high-dose vitamin B6 for akathisia ran for days. Which harm is reported with long-term high intake?",
+   "options": [
+    "Liver failure",
+    "Kidney stones",
+    "Bone marrow loss",
+    "Peripheral neuropathy"
+   ],
+   "answer": 3,
+   "why": "The 600 to 1200 mg a day used in trials is trial data, not advice: it is far above ordinary intake, and peripheral neuropathy is reported with long-term high intake, so ask about numbness.",
+   "whyNot": [
+    "The reported long-term harm of high intake concerns the nerves.",
+    "The reported long-term harm of high intake concerns the nerves.",
+    "The reported long-term harm of high intake concerns the nerves.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-akathisia-drugs-4",
+   "sec": "akathisia-drugs",
+   "kind": "choice",
+   "stem": "According to the guide, what does the APA say about anticholinergics for akathisia?",
+   "options": [
+    "They tend not to help",
+    "They are the first choice",
+    "They are suggested at 2C",
+    "They beat the other drugs"
+   ],
+   "answer": 0,
+   "why": "APA says anticholinergics tend not to help, although biperiden beat placebo in 2024.",
+   "whyNot": [
+    "",
+    "The APA suggestions named for akathisia are a beta-blocker or a benzodiazepine.",
+    "A 2C suggestion is what the APA gives a beta-blocker and a benzodiazepine.",
+    "In the 2024 analysis no drug clearly beat another."
+   ]
+  },
+  {
+   "id": "se-c-akathisia-drugs-5",
+   "sec": "akathisia-drugs",
+   "kind": "choice",
+   "stem": "What limit does the 2024 network meta-analysis of akathisia drugs have?",
+   "options": [
+    "No drug did better than placebo",
+    "It found no trial it could include",
+    "No drug clearly beat another",
+    "It was limited to beta-blocker trials"
+   ],
+   "answer": 2,
+   "why": "It pooled 15 trials and 492 people; five trials had a high risk of bias and the propranolol result was fragile.",
+   "whyNot": [
+    "Several drugs ranked above placebo, among them propranolol and mirtazapine.",
+    "That was the 2006 Cochrane review of anticholinergics.",
+    "",
+    "It ranked several drugs above placebo, mirtazapine among them, so it was not limited to beta-blockers."
+   ]
+  },
+  {
+   "id": "se-c-td-1",
+   "sec": "td",
+   "kind": "choice",
+   "stem": "Which tardive syndrome is a sustained twisting, often of the neck, and is less likely to remit?",
+   "options": [
+    "Tardive akathisia",
+    "Tardive dystonia",
+    "Rabbit syndrome",
+    "Restless legs"
+   ],
+   "answer": 1,
+   "why": "Tardive dystonia shows as sustained twisting and is less likely to remit than the classic form.",
+   "whyNot": [
+    "Tardive akathisia is restlessness that arrives or stays late.",
+    "",
+    "Rabbit syndrome is a fast up-and-down movement of the lips and jaw.",
+    "Restless legs is an urge to move, worst in the evening and at rest."
+   ]
+  },
+  {
+   "id": "se-c-td-2",
+   "sec": "td",
+   "kind": "recall",
+   "q": "What is withdrawal-emergent dyskinesia, and what course does it usually take?",
+   "a": "Movements that begin when the dopamine blocker is **cut or stopped**, usually fading within **4 to 8 weeks** (one review says under a month); more common in children."
+  },
+  {
+   "id": "se-c-td-3",
+   "sec": "td",
+   "kind": "choice",
+   "stem": "Which pair of features raises the risk of tardive dyskinesia?",
+   "options": [
+    "Younger age and male sex",
+    "Short course and low dose",
+    "First episode and no smoking",
+    "Older age and female sex"
+   ],
+   "answer": 3,
+   "why": "Older age and female sex are both listed, along with mood disorder, brain damage, diabetes, a high total dose and early parkinsonism or akathisia.",
+   "whyNot": [
+    "Risk is higher with older age, 2 to 5 times the incidence, and with female sex.",
+    "A high total dose and stop-start treatment raise the risk.",
+    "Smoking and substance misuse are among the risk factors.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-td-4",
+   "sec": "td",
+   "kind": "choice",
+   "stem": "For how long does the US label say to avoid taking metoclopramide, given its risk of tardive dyskinesia?",
+   "options": [
+    "More than 12 weeks",
+    "More than 2 weeks",
+    "More than 6 months",
+    "More than 12 months"
+   ],
+   "answer": 0,
+   "why": "Metoclopramide has a boxed warning for tardive dyskinesia. Keep courses short: the label says avoid more than 12 weeks, and it is contraindicated in anyone who has had the condition.",
+   "whyNot": [
+    "",
+    "The label limit is longer than 2 weeks.",
+    "The label limit is much shorter than 6 months.",
+    "The label limit is counted in weeks, and is far shorter than a year."
+   ]
+  },
+  {
+   "id": "se-c-td-5",
+   "sec": "td",
+   "kind": "recall",
+   "q": "Why does a patient on a dopamine blocker for depression still need checking for tardive dyskinesia?",
+   "a": "The risk **goes with the drug, not the diagnosis**."
+  },
+  {
+   "id": "se-c-td-first-1",
+   "sec": "td-first",
+   "kind": "recall",
+   "q": "Why should the antipsychotic not simply be stopped when tardive dyskinesia appears?",
+   "a": "**Psychosis may return**, and the movements may **get worse for a while** before they get better. Decide with the patient, slowly."
+  },
+  {
+   "id": "se-c-td-first-2",
+   "sec": "td-first",
+   "kind": "choice",
+   "stem": "A patient with tardive dyskinesia is also taking an anticholinergic. What does the guide advise about it?",
+   "options": [
+    "Raise it to quiet the movements",
+    "Stop it the same day and review",
+    "Reduce it gradually and watch",
+    "Keep it as the main treatment"
+   ],
+   "answer": 2,
+   "why": "It does not help and may worsen the movements, so it is reduced gradually while watching for parkinsonism.",
+   "whyNot": [
+    "An anticholinergic does not help tardive dyskinesia and may worsen the movements.",
+    "It is reduced gradually, watching for parkinsonism coming back.",
+    "",
+    "Neither the APA nor the 2019 review offers an anticholinergic as treatment."
+   ]
+  },
+  {
+   "id": "se-c-td-first-4",
+   "sec": "td-first",
+   "kind": "choice",
+   "stem": "Which two antipsychotics are the usual names when a switch is considered for tardive dyskinesia?",
+   "options": [
+    "Clozapine or quetiapine",
+    "Haloperidol or pimozide",
+    "Risperidone or aripiprazole",
+    "Cariprazine or lurasidone"
+   ],
+   "answer": 0,
+   "why": "Clozapine or quetiapine are the usual names, though the evidence for switching is modest.",
+   "whyNot": [
+    "",
+    "The usual switch names are two other drugs, clozapine and quetiapine.",
+    "The usual switch names are two other drugs, clozapine and quetiapine.",
+    "The usual switch names are two other drugs, clozapine and quetiapine."
+   ]
+  },
+  {
+   "id": "se-c-td-first-5",
+   "sec": "td-first",
+   "kind": "choice",
+   "stem": "What did the Cochrane review of 2018 conclude about vitamin E for tardive dyskinesia?",
+   "options": [
+    "It improves movements clearly",
+    "It has Level A support from AAN",
+    "It equals the VMAT2 inhibitors",
+    "No proof it improves movements"
+   ],
+   "answer": 3,
+   "why": "Across 13 trials there was no evidence of improvement, though vitamin E may slow worsening.",
+   "whyNot": [
+    "The review found no evidence that it improves the movements.",
+    "AAN rated vitamin E Level U, for insufficient data.",
+    "The strongest ratings belong to valbenazine and deutetrabenazine.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-vmat2-1",
+   "sec": "vmat2",
+   "kind": "recall",
+   "q": "How does a VMAT2 inhibitor reduce tardive movements while leaving the antipsychotic able to work?",
+   "a": "It slows the pump that **loads dopamine into vesicles**, so each signal carries less. The **D2 receptor stays free** for the antipsychotic."
+  },
+  {
+   "id": "se-c-vmat2-2",
+   "sec": "vmat2",
+   "kind": "choice",
+   "stem": "Under the US labels, which VMAT2 inhibitor is labelled for Huntington chorea only?",
+   "options": [
+    "Valbenazine",
+    "Deutetrabenazine",
+    "Tetrabenazine",
+    "Both newer drugs"
+   ],
+   "answer": 2,
+   "why": "Tetrabenazine is labelled only for Huntington chorea, so its use in tardive dyskinesia is off-label.",
+   "whyNot": [
+    "Valbenazine is labelled for tardive dyskinesia and Huntington chorea.",
+    "Deutetrabenazine is labelled for tardive dyskinesia and Huntington chorea.",
+    "",
+    "Both newer drugs carry the tardive dyskinesia label as well."
+   ]
+  },
+  {
+   "id": "se-c-vmat2-3",
+   "sec": "vmat2",
+   "kind": "choice",
+   "stem": "Under the US label, a poor metaboliser of CYP2D6 is taking valbenazine. What is the daily ceiling?",
+   "options": [
+    "80 mg",
+    "36 mg",
+    "50 mg",
+    "40 mg"
+   ],
+   "answer": 3,
+   "why": "With a strong CYP2D6 inhibitor or in a poor metaboliser, valbenazine is held at 40 mg a day.",
+   "whyNot": [
+    "80 mg is the usual maximum without the adjustments.",
+    "36 mg is the deutetrabenazine ceiling in poor metabolisers.",
+    "50 mg is the tetrabenazine ceiling in poor metabolisers.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-vmat2-5",
+   "sec": "vmat2",
+   "kind": "recall",
+   "q": "What does APA 2020 recommend for moderate to severe or disabling tardive dyskinesia, and which drugs does it prefer?",
+   "a": "A **VMAT2 inhibitor** (1B), preferring **valbenazine or deutetrabenazine** to tetrabenazine."
+  },
+  {
+   "id": "se-c-vmat2-safety-1",
+   "sec": "vmat2-safety",
+   "kind": "choice",
+   "stem": "How long must you leave between stopping an MAOI and starting a VMAT2 inhibitor?",
+   "options": [
+    "At least 14 days",
+    "At least 5 days",
+    "At least 20 days",
+    "At least 8 weeks"
+   ],
+   "answer": 0,
+   "why": "A VMAT2 inhibitor is never given with an MAOI, or within 14 days of one.",
+   "whyNot": [
+    "",
+    "5 days is the gap after the last valbenazine dose before breastfeeding.",
+    "20 days is the wait after reserpine.",
+    "8 weeks is the upper end of the usual fading time of withdrawal dyskinesia."
+   ]
+  },
+  {
+   "id": "se-c-vmat2-safety-2",
+   "sec": "vmat2-safety",
+   "kind": "choice",
+   "stem": "A patient on valbenazine develops swelling of the lips and larynx. What is the right response?",
+   "options": [
+    "Halve the dose and review next week",
+    "Continue if it began after dose one",
+    "Stop it and treat as an emergency",
+    "Switch at the next routine clinic"
+   ],
+   "answer": 2,
+   "why": "Angioedema of the larynx can be fatal: stop the drug, treat as an emergency, call for senior help and follow the hospital protocol.",
+   "whyNot": [
+    "Laryngeal swelling can be fatal, so a lower dose and later review is unsafe.",
+    "Angioedema can follow the first or a later dose and needs the drug stopped.",
+    "",
+    "Swelling of the larynx cannot wait for a routine visit."
+   ]
+  },
+  {
+   "id": "se-c-vmat2-safety-3",
+   "sec": "vmat2-safety",
+   "kind": "recall",
+   "q": "Name three strong CYP2D6 inhibitors common in psychiatry that raise VMAT2 inhibitor levels.",
+   "a": "**Paroxetine, fluoxetine and bupropion**. Check for them every time."
+  },
+  {
+   "id": "se-c-vmat2-safety-4",
+   "sec": "vmat2-safety",
+   "kind": "choice",
+   "stem": "Which partner drug is not recommended with valbenazine because it lowers the levels?",
+   "options": [
+    "Paroxetine",
+    "Carbamazepine",
+    "Fluoxetine",
+    "Bupropion"
+   ],
+   "answer": 1,
+   "why": "Strong CYP3A4 inducers such as carbamazepine are not recommended with valbenazine because levels fall.",
+   "whyNot": [
+    "Paroxetine is a strong CYP2D6 inhibitor, so it raises levels.",
+    "",
+    "Fluoxetine is a strong CYP2D6 inhibitor, so it raises levels.",
+    "Bupropion is a strong CYP2D6 inhibitor, so it raises levels."
+   ]
+  },
+  {
+   "id": "se-c-vmat2-safety-5",
+   "sec": "vmat2-safety",
+   "kind": "recall",
+   "q": "Why should mood still be asked about when a VMAT2 inhibitor is used for tardive dyskinesia, although the short trials found no excess of suicidal thoughts?",
+   "a": "The trials were **short** and **left out people at high risk** of suicide. Ask before starting and at each visit."
+  },
+  {
+   "id": "se-c-tremor-other-1",
+   "sec": "tremor-other",
+   "kind": "choice",
+   "stem": "A patient on lithium has a coarse tremor, vomiting and slurred speech. The last level was near the usual range. What now?",
+   "options": [
+    "Carry on, as that level was reassuring",
+    "Add propranolol and review in a week",
+    "Split the dose and recheck next month",
+    "Stop lithium and send an urgent level"
+   ],
+   "answer": 3,
+   "why": "This means toxicity until proved otherwise: stop lithium, send an urgent level, check kidney function and sodium, call for senior help and follow the protocol or poison centre.",
+   "whyNot": [
+    "A level near the usual range does not rule toxicity out, so go by the patient.",
+    "Propranolol is for a fine drug tremor, not for signs of lithium toxicity.",
+    "Splitting the dose smooths the peaks behind a fine tremor.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-tremor-other-2",
+   "sec": "tremor-other",
+   "kind": "choice",
+   "stem": "A fine drug tremor persists and the patient has no asthma or slow pulse. What is the usual first add-on?",
+   "options": [
+    "Propranolol",
+    "Primidone",
+    "Vitamin B6",
+    "Amantadine"
+   ],
+   "answer": 0,
+   "why": "Propranolol is the usual first choice for a fine drug tremor when there is no asthma or slow pulse.",
+   "whyNot": [
+    "",
+    "Primidone is named as a second-line add-on.",
+    "Vitamin B6 is named as a second-line add-on.",
+    "Amantadine is discussed for drug-induced stiffness rather than as the tremor add-on."
+   ]
+  },
+  {
+   "id": "se-c-tremor-other-3",
+   "sec": "tremor-other",
+   "kind": "recall",
+   "q": "How does rabbit syndrome differ from tardive dyskinesia in what it involves and how it responds to an anticholinergic?",
+   "a": "Rabbit syndrome is a **fast, up-and-down lip and jaw movement that spares the tongue**, and usually **improves** with an anticholinergic (case reports, not trials)."
+  },
+  {
+   "id": "se-c-tremor-other-4",
+   "sec": "tremor-other",
+   "kind": "recall",
+   "q": "A patient has a fine drug tremor. What do you check?",
+   "a": "**Lithium level, thyroid, caffeine**, and **alcohol or benzodiazepine withdrawal**."
+  },
+  {
+   "id": "se-c-dopamine-drugs-1",
+   "sec": "dopamine-drugs",
+   "kind": "recall",
+   "q": "A patient with Parkinson disease is on a dopamine agonist. How should you ask about impulse control problems?",
+   "a": "**Ask in plain words** about gambling, sex, shopping and eating, and **ask the partner** too, because patients hide it."
+  },
+  {
+   "id": "se-c-dopamine-drugs-2",
+   "sec": "dopamine-drugs",
+   "kind": "recall",
+   "q": "In Parkinson disease, which three antipsychotics do the 2023 Beers Criteria leave outside their advice to avoid all antipsychotics?",
+   "a": "**Quetiapine, clozapine and pimavanserin**"
+  },
+  {
+   "id": "se-c-dopamine-drugs-3",
+   "sec": "dopamine-drugs",
+   "kind": "choice",
+   "stem": "A man with Parkinson disease spends hours sorting screws and taking apart radios to no purpose. What is this called?",
+   "options": [
+    "Punding",
+    "Akathisia",
+    "Augmentation",
+    "Dysregulation"
+   ],
+   "answer": 0,
+   "why": "Punding is hours of pointless sorting or taking things apart, and is more frequent at high doses.",
+   "whyNot": [
+    "",
+    "Akathisia is an inner restlessness that follows a drug, not pointless repetitive sorting.",
+    "Augmentation is restless legs becoming earlier, stronger and more widespread on a dopaminergic drug.",
+    "Dopamine dysregulation is taking more and more of the drug, like an addiction."
+   ]
+  },
+  {
+   "id": "se-c-dopamine-drugs-4",
+   "sec": "dopamine-drugs",
+   "kind": "recall",
+   "q": "Which three anti-nausea drugs do the 2023 Beers Criteria say to avoid in Parkinson disease?",
+   "a": "**Metoclopramide, prochlorperazine and promethazine**"
+  },
+  {
+   "id": "se-c-dopamine-drugs-5",
+   "sec": "dopamine-drugs",
+   "kind": "choice",
+   "stem": "In the DOMINION study of people with Parkinson disease, how did dopamine agonists relate to impulse control disorders?",
+   "options": [
+    "About 7% with one, about 17% without",
+    "About 17% with one, about 7% without",
+    "About 14% with one, about 14% without",
+    "About 40% with one, about 7% without"
+   ],
+   "answer": 1,
+   "why": "Impulse control disorders were found in 17.1% of those on a dopamine agonist and 6.9% of those not on one.",
+   "whyNot": [
+    "This reverses the finding: the higher rate was in people taking an agonist.",
+    "",
+    "About 13.6% was the overall rate, and the two groups were far from equal.",
+    "The rate on an agonist was far lower than this, at 17.1% in the study."
+   ]
+  },
+  {
+   "id": "se-c-da-withdrawal-1",
+   "sec": "da-withdrawal",
+   "kind": "recall",
+   "q": "A patient with Parkinson disease becomes febrile and rigid after missed doses. What is the central drug step in this emergency?",
+   "a": "**Restart the dopaminergic drug** by any route that works, such as a nasogastric tube, with cooling, fluids, a search for infection, and intensive care and the neurology or Parkinson team at once. No dopamine blocker for agitation. **Call for senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "se-c-da-withdrawal-2",
+   "sec": "da-withdrawal",
+   "kind": "choice",
+   "stem": "During a taper of a dopamine agonist, a patient has panic, low mood, sweating, pain and craving. What relieved this in the first series?",
+   "options": [
+    "Adding or increasing levodopa",
+    "Changing to a dopamine blocker",
+    "Speeding up the planned taper",
+    "Going back up on the agonist"
+   ],
+   "answer": 3,
+   "why": "Only going back up on the agonist relieved the withdrawal syndrome; levodopa and other drugs did not.",
+   "whyNot": [
+    "Levodopa did not relieve dopamine agonist withdrawal syndrome.",
+    "A dopamine blocker cancels the treatment and stiffens a patient with Parkinson disease.",
+    "Stopping an agonist on purpose is done as a slow taper with a neurologist.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-da-withdrawal-3",
+   "sec": "da-withdrawal",
+   "kind": "choice",
+   "stem": "Which patients are picked out as the ones who get dopamine agonist withdrawal syndrome?",
+   "options": [
+    "Those with an impulse control disorder",
+    "Those with a flat brain-stimulator battery",
+    "Those who have a current chest infection",
+    "Those taking levodopa without an agonist"
+   ],
+   "answer": 0,
+   "why": "The syndrome affects people with an impulse control disorder, and more drug over time meant worse symptoms.",
+   "whyNot": [
+    "",
+    "A flat stimulator battery is a trigger of parkinsonism-hyperpyrexia.",
+    "Infection is one of the things that can set off parkinsonism-hyperpyrexia.",
+    "The withdrawal syndrome is set off by tapering a dopamine agonist."
+   ]
+  },
+  {
+   "id": "se-c-da-withdrawal-4",
+   "sec": "da-withdrawal",
+   "kind": "choice",
+   "stem": "According to the NICE quality standard, how should levodopa be timed for a person in hospital or a care home?",
+   "options": [
+    "Within 2 hours of the ward's drug round time",
+    "At the standard times on the hospital chart",
+    "Within 30 minutes of their own usual time",
+    "Once the next ward round has reviewed them"
+   ],
+   "answer": 2,
+   "why": "The standard asks for levodopa within 30 minutes of the person's own usual time.",
+   "whyNot": [
+    "The standard counts from the person's own usual time, and allows 30 minutes, not 2 hours.",
+    "The times to write are the ones the patient uses at home, not standard ward times.",
+    "",
+    "Waiting on a late ward round is one of the ways hospitals cause this emergency."
+   ]
+  },
+  {
+   "id": "se-c-da-withdrawal-5",
+   "sec": "da-withdrawal",
+   "kind": "recall",
+   "q": "Before the first dose cut when a dopamine agonist is being stopped for gambling, what should be in place?",
+   "a": "A **slow taper with a neurologist**, a **warning to patient and family** about withdrawal, and close follow-up of **mood and suicide risk**"
+  },
+  {
+   "id": "se-c-da-psych-uses-1",
+   "sec": "da-psych-uses",
+   "kind": "choice",
+   "stem": "What is the standing of pramipexole in bipolar depression under CANMAT and ISBD?",
+   "options": [
+    "A first-line add-on",
+    "A third-line add-on",
+    "A second-line monotherapy",
+    "A drug that is not advised"
+   ],
+   "answer": 1,
+   "why": "CANMAT and ISBD place pramipexole as a third-line add-on; it is off-label, so watch for a switch in mood.",
+   "whyNot": [
+    "It is off-label and placed well below first choice for bipolar depression.",
+    "",
+    "The guidance places it as an add-on treatment and not on its own.",
+    "It is included as an option, with a watch for a switch in mood."
+   ]
+  },
+  {
+   "id": "se-c-da-psych-uses-2",
+   "sec": "da-psych-uses",
+   "kind": "recall",
+   "q": "What did the PAX-D trial (2025) find for pramipexole added in resistant unipolar depression?",
+   "a": "**Better than placebo at 12 weeks**, but **20% stopped** for side effects against 5%. Use is off-label and specialist."
+  },
+  {
+   "id": "se-c-da-psych-uses-4",
+   "sec": "da-psych-uses",
+   "kind": "recall",
+   "q": "Both ergot agonists can scar heart valves and lung lining. What extra contraindication does cabergoline have?",
+   "a": "**Uncontrolled hypertension**"
+  },
+  {
+   "id": "se-c-rls-1",
+   "sec": "rls",
+   "kind": "recall",
+   "q": "How does restless legs syndrome differ from akathisia?",
+   "a": "**Restless legs:** an urge that comes with rest, eases with movement and is **worst in the evening**. **Akathisia:** follows a drug, is an inner restlessness and **does not wait for night**."
+  },
+  {
+   "id": "se-c-rls-2",
+   "sec": "rls",
+   "kind": "recall",
+   "q": "What is augmentation in restless legs syndrome, and what makes it worse?",
+   "a": "On pramipexole or ropinirole, symptoms come **earlier, stronger** and **spread to the arms**. **Raising the dose feeds it.**"
+  },
+  {
+   "id": "se-c-rls-3",
+   "sec": "rls",
+   "kind": "choice",
+   "stem": "At what iron results does the AASM advise iron for adults with restless legs?",
+   "options": [
+    "Ferritin 15 or less, or saturation below 10%",
+    "Ferritin 30 or less, or saturation below 16%",
+    "Ferritin 75 or less, or saturation below 20%",
+    "Ferritin 200 or less, or saturation below 45%"
+   ],
+   "answer": 2,
+   "why": "Iron is advised at a ferritin of 75 ng/mL or lower, or transferrin saturation below 20%.",
+   "whyNot": [
+    "The AASM threshold is set well above a usual laboratory lower limit.",
+    "The AASM threshold is higher than this, by expert consensus.",
+    "",
+    "The threshold is far lower; between 75 and 100 only intravenous iron is advised."
+   ]
+  },
+  {
+   "id": "se-c-rls-4",
+   "sec": "rls",
+   "kind": "choice",
+   "stem": "Which of these has a strong AASM 2025 recommendation FOR use in adults with restless legs?",
+   "options": [
+    "Pramipexole",
+    "Pregabalin",
+    "Clonazepam",
+    "Cabergoline"
+   ],
+   "answer": 1,
+   "why": "Gabapentin, pregabalin and gabapentin enacarbil are strongly recommended.",
+   "whyNot": [
+    "Pramipexole now has a conditional recommendation against standard use.",
+    "",
+    "Clonazepam has a conditional recommendation against.",
+    "Cabergoline has a strong recommendation against."
+   ]
+  },
+  {
+   "id": "se-c-rls-5",
+   "sec": "rls",
+   "kind": "choice",
+   "stem": "Among antidepressants, which has the strongest link with causing restless legs?",
+   "options": [
+    "Sertraline",
+    "Venlafaxine",
+    "Bupropion",
+    "Mirtazapine"
+   ],
+   "answer": 3,
+   "why": "Mirtazapine has the strongest link among antidepressants.",
+   "whyNot": [
+    "SSRIs can cause it too, but another antidepressant has the strongest link.",
+    "SNRIs can cause it too, but another antidepressant has the strongest link.",
+    "Bupropion appears as a treatment with a conditional recommendation against.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-maob-1",
+   "sec": "maob",
+   "kind": "recall",
+   "q": "A patient on rasagiline or safinamide develops sweating, clonus, fever and agitation after a new partner drug. What is it, and what do you do?",
+   "a": "**Serotonin syndrome** until proved otherwise: an emergency. **Stop the drugs**, call for senior help and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "se-c-maob-2",
+   "sec": "maob",
+   "kind": "choice",
+   "stem": "Under the US labels, how does safinamide differ from rasagiline with SSRIs?",
+   "options": [
+    "Allowed: low dose, watched closely",
+    "Contraindicated, as SNRIs are with it",
+    "Not recommended in any circumstances",
+    "Allowed freely without extra checking"
+   ],
+   "answer": 0,
+   "why": "Safinamide allows SSRIs at the lowest effective dose with close watching; rasagiline says they are not recommended.",
+   "whyNot": [
+    "",
+    "SNRIs are contraindicated with safinamide, but SSRIs are treated differently.",
+    "Not recommended is the rasagiline label's wording for SSRIs.",
+    "The safinamide label allows SSRIs with close watching."
+   ]
+  },
+  {
+   "id": "se-c-maob-3",
+   "sec": "maob",
+   "kind": "choice",
+   "stem": "Under the US label, rasagiline is to be started in a patient who has just stopped fluoxetine. How long should the wait be?",
+   "options": [
+    "At least 14 days",
+    "At least 1 week",
+    "At least 5 weeks",
+    "No gap is needed"
+   ],
+   "answer": 2,
+   "why": "The rasagiline label asks for at least 5 weeks after fluoxetine.",
+   "whyNot": [
+    "14 days is the gap after stopping rasagiline before an antidepressant or certain opioids.",
+    "One week is the time at 50 mg when coming down from safinamide 100 mg.",
+    "",
+    "The rasagiline label gives a long wait after fluoxetine."
+   ]
+  },
+  {
+   "id": "se-c-maob-4",
+   "sec": "maob",
+   "kind": "choice",
+   "stem": "Which monitoring point is specific to safinamide, because of findings in animals?",
+   "options": [
+    "Heart valves, by echocardiogram",
+    "Vision, if there is eye disease",
+    "Skin checks, for new melanoma",
+    "Vitamin B6 level, for seizures"
+   ],
+   "answer": 1,
+   "why": "Safinamide damaged the retina in animals, so watch vision in people with eye disease.",
+   "whyNot": [
+    "An echocardiogram is asked for with the ergots bromocriptine and cabergoline.",
+    "",
+    "Skin checks for melanoma are listed for levodopa.",
+    "Vitamin B6 deficiency with seizures is listed for levodopa."
+   ]
+  },
+  {
+   "id": "se-c-maob-5",
+   "sec": "maob",
+   "kind": "recall",
+   "q": "Why is no routine diet needed with rasagiline or safinamide, and what is the limit of that reassurance?",
+   "a": "They **mostly spare MAO-A** at labelled doses, but selectivity falls above the recommended dose. **Avoid very tyramine-rich foods** (more than about 150 mg in a meal)."
+  },
+  {
+   "id": "se-c-nms-drugs-1",
+   "sec": "nms-drugs",
+   "kind": "recall",
+   "q": "In neuroleptic malignant syndrome, which steps come before the extra drugs such as dantrolene or bromocriptine?",
+   "a": "**Stop the likely causing drugs**, restart a stopped or missed dopaminergic drug, **cool**, give **fluids** and move to **intensive care**. **Call for senior help**; the extras are chosen by seniors."
+  },
+  {
+   "id": "se-c-nms-drugs-2",
+   "sec": "nms-drugs",
+   "kind": "choice",
+   "stem": "If bromocriptine is used for neuroleptic malignant syndrome caused by a depot, how long do reviews continue it?",
+   "options": [
+    "Until the fever falls",
+    "2 to 3 days",
+    "At least 10 days",
+    "2 to 3 weeks"
+   ],
+   "answer": 3,
+   "why": "Reviews continue it at least 10 days after an oral antipsychotic, and 2 to 3 weeks after a depot.",
+   "whyNot": [
+    "It should not be stopped as soon as the fever falls.",
+    "Reviews continue bromocriptine for far longer than a few days.",
+    "At least 10 days is the figure given after an oral antipsychotic.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-nms-drugs-3",
+   "sec": "nms-drugs",
+   "kind": "choice",
+   "stem": "After neuroleptic malignant syndrome has fully resolved, what is the minimum wait before any antipsychotic?",
+   "options": [
+    "2 weeks after oral, 6 weeks after depot",
+    "2 days after oral, 6 days after depot",
+    "6 weeks after oral, 2 weeks after depot",
+    "1 week after oral, 2 weeks after depot"
+   ],
+   "answer": 0,
+   "why": "Wait at least 2 weeks after full resolution for an oral drug and at least 6 weeks after a depot; restarting is a senior decision.",
+   "whyNot": [
+    "",
+    "The minimum waits are counted in weeks, not days.",
+    "This reverses the two: the longer wait follows a depot.",
+    "Both of these are shorter than the minimum waits given."
+   ]
+  },
+  {
+   "id": "se-c-nms-drugs-5",
+   "sec": "nms-drugs",
+   "kind": "recall",
+   "q": "How does the place of intravenous dantrolene differ between malignant hyperthermia and neuroleptic malignant syndrome?",
+   "a": "**Malignant hyperthermia:** the labelled treatment and **must not wait** (call the anaesthetist and senior help). **NMS:** off-label, weakly supported, an extra chosen by seniors."
+  },
+  {
+   "id": "se-c-hot-and-stiff-1",
+   "sec": "hot-and-stiff",
+   "kind": "recall",
+   "q": "At the bedside, how do the skin and bowel sounds separate serotonin syndrome from anticholinergic toxicity?",
+   "a": "**Serotonin:** sweating skin, **loud** bowel sounds. **Anticholinergic:** hot, **dry**, red skin, **quiet or absent** bowel sounds. Both have wide pupils."
+  },
+  {
+   "id": "se-c-hot-and-stiff-2",
+   "sec": "hot-and-stiff",
+   "kind": "choice",
+   "stem": "A confused, febrile patient has lead-pipe rigidity everywhere, reduced reflexes and normal pupils, building over two days. Which state fits best?",
+   "options": [
+    "Serotonin toxicity syndrome",
+    "Neuroleptic malignant syndrome",
+    "Anticholinergic toxicity",
+    "Malignant hyperthermia"
+   ],
+   "answer": 1,
+   "why": "Rigidity like a lead pipe with slow reflexes, developing over 1 to 3 days, points to neuroleptic malignant syndrome. It is an emergency: call for senior help.",
+   "whyNot": [
+    "Serotonin syndrome has wide pupils, brisk reflexes with clonus and onset under 12 hours.",
+    "",
+    "Anticholinergic toxicity has wide pupils, dry skin and normal muscle tone.",
+    "Malignant hyperthermia follows anaesthetic gas or succinylcholine within 30 minutes to 24 hours."
+   ]
+  },
+  {
+   "id": "se-c-hot-and-stiff-3",
+   "sec": "hot-and-stiff",
+   "kind": "choice",
+   "stem": "In which hot or stiff state is muscle tone raised mostly in the legs?",
+   "options": [
+    "Neuroleptic malignant syndrome",
+    "Anticholinergic toxicity",
+    "Malignant hyperthermia",
+    "Serotonin toxicity syndrome"
+   ],
+   "answer": 3,
+   "why": "In serotonin syndrome tone is raised mostly in the legs, with brisk reflexes and clonus.",
+   "whyNot": [
+    "NMS gives lead-pipe rigidity everywhere, with reduced reflexes.",
+    "Muscle tone is normal in anticholinergic toxicity.",
+    "Malignant hyperthermia gives rigidity like rigor mortis, after anaesthetic triggers.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-hot-and-stiff-4",
+   "sec": "hot-and-stiff",
+   "kind": "recall",
+   "q": "You suspect malignant catatonia, which can look just like neuroleptic malignant syndrome. Which drugs are withheld, and what comes first?",
+   "a": "An emergency needing senior help: **no antipsychotic**; **benzodiazepines first**, and **ECT early** if they do not work quickly."
+  },
+  {
+   "id": "se-c-anticholinergic-toxicity-1",
+   "sec": "anticholinergic-toxicity",
+   "kind": "recall",
+   "q": "A patient on olanzapine or clozapine is confused with a fast heart. Why can the usual anticholinergic signs mislead?",
+   "a": "**Olanzapine** overdose often gives **small pupils** and **clozapine causes drooling**, so neither sign rules toxicity out."
+  },
+  {
+   "id": "se-c-anticholinergic-toxicity-3",
+   "sec": "anticholinergic-toxicity",
+   "kind": "recall",
+   "q": "After the ABC and stopping every anticholinergic drug, which checks and actions belong to anticholinergic poisoning?",
+   "a": "**ECG** (QRS and QT), **cooling**, **bladder scan** and drain if full, **glucose**, **paracetamol level** after overdose, **CK**, benzodiazepine for agitation or seizures, and senior or poison centre help."
+  },
+  {
+   "id": "se-c-anticholinergic-toxicity-4",
+   "sec": "anticholinergic-toxicity",
+   "kind": "choice",
+   "stem": "A patient with schizophrenia becomes muddled and talks to people who are not there. Which findings favour anticholinergic delirium over relapse?",
+   "options": [
+    "Persecutory ideas and poor sleep",
+    "A dry mouth and a silent bowel",
+    "Low mood and social withdrawal",
+    "Hearing voices and suspicion"
+   ],
+   "answer": 1,
+   "why": "Relapse does not dry the mouth or silence the bowel.",
+   "whyNot": [
+    "These can come with a relapse and do not point to an antimuscarinic cause.",
+    "",
+    "These features do not show an antimuscarinic effect on the body.",
+    "Relapse itself can produce these, so they do not separate the two."
+   ]
+  },
+  {
+   "id": "se-c-anticholinergic-toxicity-5",
+   "sec": "anticholinergic-toxicity",
+   "kind": "choice",
+   "stem": "What is the main limit of anticholinergic burden scales such as the ACB score?",
+   "options": [
+    "They leave out antipsychotics",
+    "They apply just to overdose",
+    "They need a blood level test",
+    "They mostly ignore the dose"
+   ],
+   "answer": 3,
+   "why": "The scales are crude: they mostly ignore dose and the lists differ, so use them to notice a problem, not to measure one.",
+   "whyNot": [
+    "Antipsychotics such as clozapine and olanzapine are among the usual culprits.",
+    "The scales are a way to notice the added load of ordinary prescriptions.",
+    "The scales give each drug points and need no blood test.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-physostigmine-1",
+   "sec": "physostigmine",
+   "kind": "recall",
+   "q": "Why does physostigmine clear anticholinergic delirium when neostigmine does not?",
+   "a": "Physostigmine is a **tertiary amine** and **crosses into the brain**; neostigmine cannot."
+  },
+  {
+   "id": "se-c-physostigmine-2",
+   "sec": "physostigmine",
+   "kind": "choice",
+   "stem": "Which finding rules out physostigmine for an anticholinergic delirium?",
+   "options": [
+    "A QRS over 100 ms",
+    "Dry, red skin",
+    "Wide pupils",
+    "A fast heart rate"
+   ],
+   "answer": 0,
+   "why": "It is not used after a tricyclic overdose or with a QRS over 100 ms, because of the risk of asystole.",
+   "whyNot": [
+    "",
+    "Dry red skin is part of the anticholinergic picture itself.",
+    "Wide pupils are expected in anticholinergic toxicity.",
+    "A racing heart is part of the anticholinergic picture itself."
+   ]
+  },
+  {
+   "id": "se-c-physostigmine-3",
+   "sec": "physostigmine",
+   "kind": "recall",
+   "q": "What conditions should be in place when physostigmine is given for anticholinergic poisoning?",
+   "a": "An emergency use: **toxicology advice**, **ECG first**, a **monitored bed**, **atropine at the bedside**, given **slowly**; not after a tricyclic overdose, with a QRS over 100 ms, or against a label contraindication such as **asthma** or succinylcholine. Call for senior help."
+  },
+  {
+   "id": "se-c-physostigmine-4",
+   "sec": "physostigmine",
+   "kind": "choice",
+   "stem": "Delirium cleared with physostigmine and has now come back. What is the most likely explanation?",
+   "options": [
+    "It has caused a lasting cholinergic crisis",
+    "Its action is shorter than the poison's",
+    "It cannot cross the blood-brain barrier",
+    "It has been blocked by succinylcholine"
+   ],
+   "answer": 1,
+   "why": "Physostigmine lasts only about 45 to 60 minutes, and the poison lasts longer.",
+   "whyNot": [
+    "Too much gives drooling, vomiting and a slow heart, not a return of delirium.",
+    "",
+    "As a tertiary amine physostigmine does cross into the brain.",
+    "Succinylcholine is a contraindication at intubation, not a reason for relapse."
+   ]
+  },
+  {
+   "id": "se-c-physostigmine-5",
+   "sec": "physostigmine",
+   "kind": "choice",
+   "stem": "Some poison centres use a stand-in when physostigmine is unavailable. Which is it, and what limits it?",
+   "options": [
+    "Neostigmine, which acts quickly",
+    "Lorazepam, which reverses it",
+    "Atropine, which wears off fast",
+    "Rivastigmine, which acts slowly"
+   ],
+   "answer": 3,
+   "why": "Rivastigmine by mouth or patch is off-label and slow, and the oral form needs a patient who can swallow.",
+   "whyNot": [
+    "Neostigmine does not cross into the brain, so it does nothing for delirium.",
+    "In the small trial lorazepam calmed patients but did not clear the delirium.",
+    "Atropine is the drug that reverses too much physostigmine.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-antihistamines-1",
+   "sec": "antihistamines",
+   "kind": "recall",
+   "q": "The sedating antihistamines have two actions. Which one makes people sleepy, and which one loosens a dystonic neck?",
+   "a": "**H1 block** makes people sleepy. **Muscarinic block** dries them out and also loosens a dystonic neck."
+  },
+  {
+   "id": "se-c-antihistamines-2",
+   "sec": "antihistamines",
+   "kind": "choice",
+   "stem": "In the Rio de Janeiro trial of haloperidol with or without promethazine, what happened with acute dystonia?",
+   "options": [
+    "Cases came with haloperidol alone",
+    "Most cases were on the combined pair",
+    "Cases were split evenly between arms",
+    "No dystonia was seen in the trial"
+   ],
+   "answer": 0,
+   "why": "All 10 cases of acute dystonia happened with haloperidol alone, and the trial was stopped early. More people on the pair were also calm or asleep at 20 minutes.",
+   "whyNot": [
+    "",
+    "All 10 cases of acute dystonia happened in people given haloperidol without promethazine.",
+    "The arms were not alike: the trial was stopped early because of dystonia with haloperidol alone.",
+    "There were 10 cases of acute dystonia, and the trial was stopped early."
+   ]
+  },
+  {
+   "id": "se-c-antihistamines-3",
+   "sec": "antihistamines",
+   "kind": "choice",
+   "stem": "An agitated person with no ECG available needs an injection. What does the British advice quoted in the guide prefer to haloperidol with promethazine?",
+   "options": [
+    "Haloperidol",
+    "Hydroxyzine",
+    "Lorazepam",
+    "Doxylamine"
+   ],
+   "answer": 2,
+   "why": "With heart disease, a long QT, no ECG, or a person never given an antipsychotic, British advice is lorazepam by injection instead.",
+   "whyNot": [
+    "Haloperidol with promethazine is the pair that calls for an ECG first; haloperidol without it gave all the dystonia in the Rio trial.",
+    "Hydroxyzine is labelled in the US for anxiety, and it can prolong the QT interval.",
+    "",
+    "Doxylamine is an over-the-counter sleep aid, also used with pyridoxine for nausea in pregnancy."
+   ]
+  },
+  {
+   "id": "se-c-antihistamines-4",
+   "sec": "antihistamines",
+   "kind": "choice",
+   "stem": "What does the AASM 2017 guidance quoted in the guide say about diphenhydramine for insomnia?",
+   "options": [
+    "It backs it as a first choice",
+    "It suggests against using it",
+    "It backs it for short courses",
+    "It takes no position on it"
+   ],
+   "answer": 1,
+   "why": "AASM 2017 suggests against diphenhydramine for insomnia. The Beers panel adds that tolerance to the sleep effect develops.",
+   "whyNot": [
+    "The AASM suggests against diphenhydramine for insomnia; its standard place in psychiatry is acute dystonia.",
+    "",
+    "No such backing is given. Tolerance to the sleep effect develops and next-day drowsiness is common.",
+    "The AASM does take a position: it suggests against diphenhydramine for insomnia."
+   ]
+  },
+  {
+   "id": "se-c-antihistamines-5",
+   "sec": "antihistamines",
+   "kind": "recall",
+   "q": "A patient uses doxylamine from the shop for sleep. When does the label say to see a doctor, and what should you ask every patient?",
+   "a": "If sleeplessness lasts **more than 2 weeks**. Ask **what they buy without a prescription**, as they will not think of it as a drug."
+  },
+  {
+   "id": "se-c-antihistamine-risks-1",
+   "sec": "antihistamine-risks",
+   "kind": "recall",
+   "q": "What top daily dose of hydroxyzine did the European regulator set in March 2015 for adults, and for older people if it cannot be avoided?",
+   "a": "Adults: **100 mg a day**. Older people: use advised against, and **no more than 50 mg a day** if it cannot be avoided."
+  },
+  {
+   "id": "se-c-antihistamine-risks-2",
+   "sec": "antihistamine-risks",
+   "kind": "choice",
+   "stem": "What does the US label for hydroxyzine say about a long QT and a maximum dose, unlike the European 2015 advice on dose?",
+   "options": [
+    "Cautioned in long QT, with a 100 mg daily maximum",
+    "Contraindicated in long QT, with a 50 mg daily maximum",
+    "Cautioned in long QT, with no maximum stated on it",
+    "Contraindicated in long QT, with no maximum stated"
+   ],
+   "answer": 3,
+   "why": "The US label contraindicates hydroxyzine with a long QT but states no maximum, and allows doses well above the European limit.",
+   "whyNot": [
+    "The US label contraindicates it with a long QT; 100 mg a day is the European top dose for adults.",
+    "50 mg a day is the European ceiling for older people when use cannot be avoided.",
+    "The US label goes further than a caution: it contraindicates hydroxyzine with a long QT.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-antihistamine-risks-3",
+   "sec": "antihistamine-risks",
+   "kind": "choice",
+   "stem": "Which route for promethazine injection does the FDA advice of December 2023 prefer?",
+   "options": [
+    "Under the skin",
+    "Into an artery",
+    "Deep into a muscle",
+    "Fast into a vein"
+   ],
+   "answer": 2,
+   "why": "Deep intramuscular injection is preferred. A vein is used only if unavoidable, diluted and slow; never under the skin or into an artery.",
+   "whyNot": [
+    "Promethazine is never to be given under the skin, because of severe tissue injury.",
+    "Intra-arterial injection is never to be used; the boxed warning covers severe tissue injury and gangrene.",
+    "",
+    "A vein is for use only if unavoidable, with the drug diluted and given slowly."
+   ]
+  },
+  {
+   "id": "se-c-antihistamine-risks-4",
+   "sec": "antihistamine-risks",
+   "kind": "recall",
+   "q": "**Emergency:** after a diphenhydramine overdose the QRS is widening. What is the treatment under expert advice, and which antidote is not given?",
+   "a": "Call for senior help and the poison centre. **Sodium bicarbonate** for the wide QRS (a benzodiazepine for seizures). **Physostigmine is not given.**"
+  },
+  {
+   "id": "se-c-antihistamine-risks-5",
+   "sec": "antihistamine-risks",
+   "kind": "choice",
+   "stem": "A patient has taken a large overdose of doxylamine. Besides seizures, which danger does the guide tell you to check for?",
+   "options": [
+    "Muscle breakdown with kidney failure",
+    "Tissue gangrene with loss of a limb",
+    "Fatal rash with widespread pustules",
+    "Bone marrow failure with low platelets"
+   ],
+   "answer": 0,
+   "why": "Doxylamine overdose can cause seizures, muscle breakdown and kidney failure, so check CK and kidneys, call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "",
+    "Gangrene is the boxed danger of promethazine given by injection.",
+    "Acute generalised exanthematous pustulosis is listed for hydroxyzine, not as a doxylamine overdose danger.",
+    "Haemolytic anaemia, low platelets and agranulocytosis are listed as serious effects of diphenhydramine."
+   ]
+  },
+  {
+   "id": "se-c-cyproheptadine-1",
+   "sec": "cyproheptadine",
+   "kind": "recall",
+   "q": "**Serotonin syndrome:** what comes before cyproheptadine is considered?",
+   "a": "**Stop every serotonergic drug**, support, cool and give a **benzodiazepine**, with senior help and the poison centre or protocol. Cyproheptadine is an add-on if signs continue."
+  },
+  {
+   "id": "se-c-cyproheptadine-2",
+   "sec": "cyproheptadine",
+   "kind": "choice",
+   "stem": "A patient on an SSRI asks about cyproheptadine for sexual side effects. Which named risk makes this a poor bargain?",
+   "options": [
+    "Prolactin may rise",
+    "Depression may return",
+    "White cells may rise",
+    "Weight may fall away"
+   ],
+   "answer": 1,
+   "why": "The evidence for SSRI sexual dysfunction is thin, and cyproheptadine can undo the antidepressant: relapse has been reported.",
+   "whyNot": [
+    "Raised prolactin is not listed as a risk of cyproheptadine in the guide.",
+    "",
+    "The label lists agranulocytosis, a fall in white cells, among the serious effects.",
+    "Appetite and weight go up with cyproheptadine in most studies."
+   ]
+  },
+  {
+   "id": "se-c-cyproheptadine-3",
+   "sec": "cyproheptadine",
+   "kind": "choice",
+   "stem": "For which off-label use of cyproheptadine did a meta-analysis find no significant effect?",
+   "options": [
+    "Drooling on clozapine",
+    "Low appetite or weight",
+    "Sexual effects of SSRIs",
+    "Nightmares in PTSD"
+   ],
+   "answer": 3,
+   "why": "For nightmares in PTSD a meta-analysis found no significant effect, so the use is not supported.",
+   "whyNot": [
+    "It ranked well for clozapine drooling in a network analysis, with low confidence.",
+    "Appetite and weight go up in most studies, which some doctors use on purpose.",
+    "The evidence there is thin and relapse has been reported; the meta-analysis verdict was about nightmares.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-cyproheptadine-4",
+   "sec": "cyproheptadine",
+   "kind": "choice",
+   "stem": "Which of these is a contraindication to cyproheptadine?",
+   "options": [
+    "Current treatment with an MAOI",
+    "Current treatment with an SSRI",
+    "Current treatment with clozapine",
+    "Current treatment with mirtazapine"
+   ],
+   "answer": 0,
+   "why": "It is contraindicated with MAOIs, in breastfeeding, in angle-closure glaucoma and with a blocked bladder or stomach outlet. If an MAOI is part of serotonin syndrome, ask the poison centre before deciding.",
+   "whyNot": [
+    "",
+    "With an SSRI the concern is that it may undo the antidepressant effect; this is not listed as a contraindication.",
+    "With clozapine it has been tried for drooling, though it adds sedation and anticholinergic load.",
+    "With mirtazapine the point to remember is that both can add to weight."
+   ]
+  },
+  {
+   "id": "se-c-saliva-1",
+   "sec": "saliva",
+   "kind": "recall",
+   "q": "How can drooling on clozapine, an anticholinergic drug, be explained?",
+   "a": "Clozapine blocks most muscarinic receptors, but **norclozapine stimulates M1** in the salivary glands. This is one model."
+  },
+  {
+   "id": "se-c-saliva-2",
+   "sec": "saliva",
+   "kind": "choice",
+   "stem": "A patient on clozapine who drools at night develops a fever and cough. What is the right response?",
+   "options": [
+    "Add a tablet anticholinergic today",
+    "Same-day look: possible pneumonia",
+    "Review at the next routine clinic",
+    "Advise a towel and sugar-free gum"
+   ],
+   "answer": 1,
+   "why": "Fever or a cough on clozapine needs a same-day look: it may be pneumonia, and infection can push clozapine levels up. Ask a senior about the dose and check a level.",
+   "whyNot": [
+    "A systemic anticholinergic on clozapine stops the bowel, and it does not assess a possible pneumonia.",
+    "",
+    "Clozapine is linked with pneumonia that can be fatal, so this cannot wait for routine review.",
+    "These are simple measures for drooling itself, not for fever or cough."
+   ]
+  },
+  {
+   "id": "se-c-saliva-3",
+   "sec": "saliva",
+   "kind": "choice",
+   "stem": "Once simple measures and a dose review have been tried for clozapine drooling, which option does the guide put next?",
+   "options": [
+    "Glycopyrronium tablets by mouth",
+    "Botulinum toxin into the glands",
+    "Atropine drops under the tongue",
+    "Metoclopramide as a regular add-on"
+   ],
+   "answer": 2,
+   "why": "Local drugs come next, such as atropine drops under the tongue or ipratropium spray in the mouth, because little reaches the gut. Trial support is weak: ipratropium did not beat placebo, nor did atropine for drooling at night.",
+   "whyNot": [
+    "A systemic anticholinergic dries the mouth and stops the bowel; glycopyrronium also did not beat placebo.",
+    "Botulinum toxin is a further, specialist choice after local drugs.",
+    "",
+    "It ranked first in one network analysis, but it causes tardive dyskinesia and a ranking is not a recommendation."
+   ]
+  },
+  {
+   "id": "se-c-saliva-4",
+   "sec": "saliva",
+   "kind": "choice",
+   "stem": "Metoclopramide ranked first for clozapine drooling in a 2023 network analysis. Why is that not a recommendation?",
+   "options": [
+    "It did not beat placebo",
+    "It adds anticholinergic load",
+    "Its trials were not analysed",
+    "It causes tardive dyskinesia"
+   ],
+   "answer": 3,
+   "why": "Metoclopramide causes tardive dyskinesia, and its US label says to avoid it with antipsychotics. The confidence in the analysis was also low.",
+   "whyNot": [
+    "It was better than placebo in the analysis; glycopyrronium and ipratropium were the ones that did not beat it.",
+    "Adding anticholinergic load is the concern noted for cyproheptadine.",
+    "It was part of the analysis of 33 trials, although the authors call the confidence low.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-saliva-5",
+   "sec": "saliva",
+   "kind": "recall",
+   "q": "Drooling is one problem; dry mouth is the commoner one with the other drugs. What are the steps for dry mouth?",
+   "a": "**Lower the anticholinergic load**, then sugar-free gum, sips of water, saliva substitutes and a **dentist**."
+  },
+  {
+   "id": "se-c-bowel-1",
+   "sec": "bowel",
+   "kind": "choice",
+   "stem": "Why is asking \"any problems with your bowels?\" not enough for a patient on clozapine?",
+   "options": [
+    "Reports did not match the scan findings",
+    "Constipation starts after years of use",
+    "Stool changes come after the pain does",
+    "Laxatives hide the signs of a blockage"
+   ],
+   "answer": 0,
+   "why": "In transit studies, what patients said about their bowels did not match the scans. Ask when they last went, how often and whether it is hard.",
+   "whyNot": [
+    "",
+    "The 10 serious cases began 3 days to 6 months after the start, with a median of 46 days.",
+    "Infrequent, hard or dry stools are among the warning signs to report; the issue is that patients may not complain.",
+    "The problem described is that what patients said did not match what transit scans showed."
+   ]
+  },
+  {
+   "id": "se-c-bowel-2",
+   "sec": "bowel",
+   "kind": "recall",
+   "q": "**Emergency:** what are the red flags of clozapine bowel obstruction or ileus, and what do you do?",
+   "a": "Swollen or painful abdomen, vomiting, no stool and no wind, silent abdomen or sepsis. **Hold clozapine and any anticholinergic**, get a **surgical opinion now**, call senior help."
+  },
+  {
+   "id": "se-c-bowel-3",
+   "sec": "bowel",
+   "kind": "choice",
+   "stem": "A patient on clozapine with a painful swollen belly now passes watery stool. How should this be read?",
+   "options": [
+    "Ordinary diarrhoea from an infection",
+    "A sign that the laxatives have worked",
+    "Possible overflow round a blockage",
+    "Recovery of normal transit in the colon"
+   ],
+   "answer": 2,
+   "why": "Watery stool can be overflow round a blockage. With a swollen painful abdomen this is an emergency: hold clozapine and any anticholinergic, get a surgical opinion now and call for senior help.",
+   "whyNot": [
+    "Treating it as ordinary diarrhoea is the trap the guide warns against.",
+    "With a painful swollen belly, watery stool does not show that the bowel is clear.",
+    "",
+    "A painful swollen abdomen is a red flag, not a sign of recovery."
+   ]
+  },
+  {
+   "id": "se-c-bowel-4",
+   "sec": "bowel",
+   "kind": "choice",
+   "stem": "Which laxative approach does New York State advice say to avoid for constipation on clozapine?",
+   "options": [
+    "Stool softener drugs",
+    "Stimulant laxatives",
+    "Osmotic laxatives",
+    "Bulk-forming laxatives"
+   ],
+   "answer": 3,
+   "why": "New York State advice also starts with docusate and says to avoid bulk-forming laxatives.",
+   "whyNot": [
+    "New York State advice starts with docusate, which is a softener.",
+    "The Porirua protocol uses senna, a stimulant, together with docusate.",
+    "The Porirua protocol adds macrogol, an osmotic, if docusate with senna fails.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-weight-why-1",
+   "sec": "weight-why",
+   "kind": "recall",
+   "q": "How often does NICE ask for weight to be checked after starting an antipsychotic?",
+   "a": "**Weekly for 6 weeks**, then at **12 weeks**, at **1 year**, then **yearly**. Plot it."
+  },
+  {
+   "id": "se-c-weight-why-2",
+   "sec": "weight-why",
+   "kind": "choice",
+   "stem": "In the order of answers to antipsychotic weight gain, when should support with food, movement, sleep and smoking be offered?",
+   "options": [
+    "From the first day of treatment",
+    "After a gain of about 10 kg",
+    "After the 12-week weight check",
+    "After metformin has not worked"
+   ],
+   "answer": 0,
+   "why": "Offer support from day one, not after 10 kg. Prevention beats repair.",
+   "whyNot": [
+    "",
+    "The guide says to offer it from day one, not after 10 kg.",
+    "Weighing continues at 12 weeks, but support is not held back until then.",
+    "Support comes before adding a drug in the order of answers."
+   ]
+  },
+  {
+   "id": "se-c-weight-why-3",
+   "sec": "weight-why",
+   "kind": "choice",
+   "stem": "In the CAMP trial, what was the trade-off for people switched to aripiprazole?",
+   "options": [
+    "More weight lost, but more relapse was seen",
+    "Better lipids, but no weight difference seen",
+    "More weight lost, but more stopped treatment",
+    "Fewer stopped, but cholesterol got worse"
+   ],
+   "answer": 2,
+   "why": "After 24 weeks switchers had lost about 3.6 kg against 0.7 kg, with better cholesterol and no more relapse, but 44% stopped the new treatment against 24.5%.",
+   "whyNot": [
+    "There was no more relapse; the cost was that more people stopped the new treatment.",
+    "Switchers lost about 3.6 kg against 0.7 kg, with better cholesterol.",
+    "",
+    "Cholesterol was better after switching, and 44% stopped the new treatment against 24.5%."
+   ]
+  },
+  {
+   "id": "se-c-weight-why-4",
+   "sec": "weight-why",
+   "kind": "choice",
+   "stem": "A meta-analysis found little weight change with only three antipsychotics. Which group is it?",
+   "options": [
+    "Clozapine, olanzapine, quetiapine",
+    "Amisulpride, aripiprazole, ziprasidone",
+    "Aripiprazole, quetiapine, risperidone",
+    "Amisulpride, risperidone, olanzapine"
+   ],
+   "answer": 1,
+   "why": "Little change was found only with amisulpride, aripiprazole and ziprasidone. Nearly all others cause gain if taken long enough.",
+   "whyNot": [
+    "Clozapine and olanzapine lead the list for weight gain.",
+    "",
+    "Only aripiprazole here is in the little-change group; nearly all other antipsychotics cause gain if taken long enough.",
+    "Olanzapine is one of the two that lead for weight gain."
+   ]
+  },
+  {
+   "id": "se-c-weight-why-5",
+   "sec": "weight-why",
+   "kind": "recall",
+   "q": "A woman of 24 has gone from 58 kg to 60.5 kg in three weeks on olanzapine. Why should this not wait three months?",
+   "a": "She is already **over 4% up**. The 2025 guideline acts at more than 3% in the first year, and would have started **metformin with the olanzapine**. Weigh weekly, check glucose and lipids."
+  },
+  {
+   "id": "se-c-metformin-1",
+   "sec": "metformin",
+   "kind": "choice",
+   "stem": "Under the 2025 international guideline, with which antipsychotics is metformin started on day one without needing a risk factor?",
+   "options": [
+    "Quetiapine and risperidone",
+    "Paliperidone and quetiapine",
+    "Aripiprazole and ziprasidone",
+    "Olanzapine and clozapine"
+   ],
+   "answer": 3,
+   "why": "With olanzapine and clozapine, start metformin together with the antipsychotic. With any antipsychotic, start when weight rises more than 3% in the first year.",
+   "whyNot": [
+    "These get metformin from the start if there is a cardiometabolic risk factor or age 10 to 25.",
+    "These need a cardiometabolic risk factor or age 10 to 25 for a start with the drug.",
+    "The guideline does not name these for a day-one start; they cause little weight change.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-metformin-2",
+   "sec": "metformin",
+   "kind": "recall",
+   "q": "What are the eGFR rules for starting metformin?",
+   "a": "**Below 30:** contraindicated. **30 to 45:** do not start. Check eGFR first."
+  },
+  {
+   "id": "se-c-metformin-3",
+   "sec": "metformin",
+   "kind": "recall",
+   "q": "**Emergency:** when should you suspect lactic acidosis in a patient on metformin, and what is the first action?",
+   "a": "When they become **seriously ill**, above all with failing kidneys, low oxygen, surgery or heavy drinking. **Stop metformin and send to hospital**; call senior help. Dialysis may be needed."
+  },
+  {
+   "id": "se-c-metformin-4",
+   "sec": "metformin",
+   "kind": "choice",
+   "stem": "A patient on long-term metformin reports numb feet and low mood. What should be checked before calling this psychiatric?",
+   "options": [
+    "Vitamin B12 level",
+    "Serum lactate level",
+    "Liver enzyme levels",
+    "Serum prolactin level"
+   ],
+   "answer": 0,
+   "why": "Vitamin B12 falls with long use. Check it every 2 to 3 years (INTEGRATE 2025 says yearly), and sooner with symptoms.",
+   "whyNot": [
+    "",
+    "Lactate concerns lactic acidosis, which is suspected when the patient becomes seriously ill.",
+    "Liver disease is a reason not to use metformin, but long use lowers vitamin B12.",
+    "Prolactin is not part of metformin follow-up in the guide."
+   ]
+  },
+  {
+   "id": "se-c-metformin-5",
+   "sec": "metformin",
+   "kind": "choice",
+   "stem": "A patient on metformin with an eGFR of 45 needs a scan with iodinated contrast. What does the guide say?",
+   "options": [
+    "Continue it, and check eGFR in a week",
+    "Halve the dose for the day of the scan",
+    "Stop it, and recheck eGFR at 48 hours",
+    "Stop it, and do not restart it again"
+   ],
+   "answer": 2,
+   "why": "Stop at or before the scan when the eGFR is 30 to 60, and recheck eGFR after 48 hours before restarting.",
+   "whyNot": [
+    "With an eGFR of 30 to 60, metformin is stopped at or before the scan.",
+    "The rule is to stop it, not reduce it, at or before the scan.",
+    "",
+    "It can be restarted after the eGFR has been rechecked at 48 hours."
+   ]
+  },
+  {
+   "id": "se-c-glp1-1",
+   "sec": "glp1",
+   "kind": "choice",
+   "stem": "On the FDA review of January 2026 of GLP-1 drugs and suicidal thoughts, in trials that often left out serious mental illness, which statement is correct?",
+   "options": [
+    "A causal link was confirmed in pooled trials",
+    "No increased risk was found in pooled trials",
+    "A new boxed warning was added to the labels",
+    "The question was left open for lack of cases"
+   ],
+   "answer": 1,
+   "why": "The FDA pooled 91 trials, found no increased risk and asked for the warning to come off weight-loss labels. Trials often leave out serious mental illness, so go on asking about mood.",
+   "whyNot": [
+    "No increased risk was found across 91 pooled trials with 107,910 patients.",
+    "",
+    "The FDA asked for the warning to come off the weight-loss labels.",
+    "Too few cases to be sure was the first look in January 2024."
+   ]
+  },
+  {
+   "id": "se-c-glp1-2",
+   "sec": "glp1",
+   "kind": "recall",
+   "q": "Which history contraindicates semaglutide under its boxed warning?",
+   "a": "A personal or family history of **medullary thyroid cancer** or **MEN 2** (C-cell tumours seen in rodents)."
+  },
+  {
+   "id": "se-c-glp1-3",
+   "sec": "glp1",
+   "kind": "choice",
+   "stem": "A patient on lithium starts semaglutide and then has repeated vomiting and diarrhoea. What does the guide say to check?",
+   "options": [
+    "Calcitonin and thyroid scan",
+    "Liver enzymes and bilirubin",
+    "Prolactin and a full blood count",
+    "Kidneys and the lithium level"
+   ],
+   "answer": 3,
+   "why": "Watch fluids and kidneys for acute kidney injury, and on lithium check the level.",
+   "whyNot": [
+    "The thyroid C-cell warning is about medullary cancer history, not about fluid loss.",
+    "Liver symptoms are the thing to follow with orlistat.",
+    "Neither is named for fluid loss on a GLP-1 drug.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-glp1-4",
+   "sec": "glp1",
+   "kind": "choice",
+   "stem": "Before an operation under anaesthetic, why must the anaesthetist know about semaglutide?",
+   "options": [
+    "A slow stomach risks aspiration",
+    "It raises the risk of a long QT",
+    "It deepens the block of muscles",
+    "It brings on seizures on waking"
+   ],
+   "answer": 0,
+   "why": "Semaglutide slows gastric emptying, so there is a risk of aspiration.",
+   "whyNot": [
+    "",
+    "A long QT is not listed as a semaglutide danger in the guide.",
+    "No effect on muscle block is described; the concern is the stomach.",
+    "Seizures are not listed; the concern is aspiration."
+   ]
+  },
+  {
+   "id": "se-c-glp1-5",
+   "sec": "glp1",
+   "kind": "recall",
+   "q": "What should you discuss before the first GLP-1 pen, given what happens on stopping?",
+   "a": "**Weight comes back** after stopping (STEP 1 extension), so ask about **cost, supply and the plan for year two**."
+  },
+  {
+   "id": "se-c-weight-others-1",
+   "sec": "weight-others",
+   "kind": "recall",
+   "q": "An antidepressant, antipsychotic or lithium may work less after which weight-loss drug is added, and what should you check for lithium?",
+   "a": "**Orlistat** stays in the gut and can reduce absorption of other medicines; check a **lithium level**."
+  },
+  {
+   "id": "se-c-weight-others-2",
+   "sec": "weight-others",
+   "kind": "choice",
+   "stem": "A patient who uses opioids is offered a change from olanzapine to olanzapine/samidorphan to limit weight gain. What does the guide say?",
+   "options": [
+    "Contraindicated, as it blocks opioids",
+    "Allowed, with a lower opioid dose",
+    "Preferred, as it also treats cravings",
+    "Allowed, if liver tests stay normal"
+   ],
+   "answer": 0,
+   "why": "Samidorphan blocks opioids, so the combination is contraindicated in anyone using them.",
+   "whyNot": [
+    "",
+    "The combination blocks opioids, so its use in anyone taking them is contraindicated.",
+    "It is described as a way to gain less weight than on olanzapine, and people still gain.",
+    "The catch given for this product is opioid blockade; it is not a matter of liver tests."
+   ]
+  },
+  {
+   "id": "se-c-weight-others-3",
+   "sec": "weight-others",
+   "kind": "choice",
+   "stem": "Which statement fits the UK rule of June 2024 on topiramate in a person who could become pregnant?",
+   "options": [
+    "Allowed with a test before each script",
+    "Allowed at doses used for weight loss",
+    "Barred unless on a prevention programme",
+    "Barred even with a prevention programme"
+   ],
+   "answer": 2,
+   "why": "In June 2024 the UK regulator barred topiramate in anyone who could become pregnant unless a pregnancy prevention programme is in place.",
+   "whyNot": [
+    "Monthly pregnancy testing is part of the US safety programme for phentermine-topiramate.",
+    "The UK rule as given turns on a pregnancy prevention programme; it offers no weight-loss dose as a way round it.",
+    "",
+    "The UK rule leaves a route open: a pregnancy prevention programme in place."
+   ]
+  },
+  {
+   "id": "se-c-weight-others-4",
+   "sec": "weight-others",
+   "kind": "choice",
+   "stem": "Which weight option carries the catch that one of its parts can cause psychosis, and that it must be stopped slowly?",
+   "options": [
+    "Naltrexone with bupropion",
+    "Phentermine-topiramate ER",
+    "Olanzapine with samidorphan",
+    "Zonisamide with olanzapine"
+   ],
+   "answer": 1,
+   "why": "Phentermine can cause psychosis, and the combination must be stopped slowly; it is also contraindicated in pregnancy.",
+   "whyNot": [
+    "Its catches are seizures, high blood pressure, eating disorders, opioids and a suicidality box.",
+    "",
+    "Its main catch is that samidorphan blocks opioids, and people still gain weight.",
+    "The catch noted for zonisamide is more cognitive complaints."
+   ]
+  },
+  {
+   "id": "se-c-nausea-1",
+   "sec": "nausea",
+   "kind": "recall",
+   "q": "A patient on lithium has nausea. What feature should make you check a level?",
+   "a": "**New vomiting**; ordinary nausea can occur on lithium, but new vomiting means check a level."
+  },
+  {
+   "id": "se-c-nausea-2",
+   "sec": "nausea",
+   "kind": "recall",
+   "q": "Why can ondansetron be a hazard in a patient on clozapine, despite causing no parkinsonism to speak of?",
+   "a": "It can **hide a blocked bowel** (it also causes constipation)."
+  },
+  {
+   "id": "se-c-nausea-3",
+   "sec": "nausea",
+   "kind": "choice",
+   "stem": "A patient on an antipsychotic has nausea. What does the US label of metoclopramide say about this pair?",
+   "options": [
+    "Limit the pair to 12 weeks",
+    "Halve the antipsychotic dose",
+    "Add an anticholinergic as cover",
+    "Avoid using the two together"
+   ],
+   "answer": 3,
+   "why": "The US label says to avoid metoclopramide with an antipsychotic. Prochlorperazine also blocks dopamine, so it is no safe swap.",
+   "whyNot": [
+    "The 12-week limit concerns how long metoclopramide is used, because of its tardive dyskinesia box.",
+    "The label advice is to avoid the combination, not to adjust the other drug.",
+    "The label advice is avoidance; anticholinergic cover is not offered as a way round it.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-nausea-4",
+   "sec": "nausea",
+   "kind": "choice",
+   "stem": "What did the FDA change about intravenous ondansetron in December 2012?",
+   "options": [
+    "No more than 8 mg in any day",
+    "No single dose over 16 mg",
+    "No single dose over 32 mg",
+    "No use alongside a QT drug"
+   ],
+   "answer": 1,
+   "why": "The 32 mg intravenous dose was removed, so no single intravenous dose should be more than 16 mg.",
+   "whyNot": [
+    "8 mg a day is the maximum given for severe hepatic impairment.",
+    "",
+    "32 mg was the intravenous dose that the FDA removed.",
+    "QT drugs are a reason for care and an ECG; this was not the change made."
+   ]
+  },
+  {
+   "id": "se-c-nausea-5",
+   "sec": "nausea",
+   "kind": "choice",
+   "stem": "Which history makes domperidone unsuitable under the European restriction of April 2014?",
+   "options": [
+    "A previous tardive dyskinesia",
+    "A past episode of psychosis",
+    "A cardiac conduction problem",
+    "A current course of disulfiram"
+   ],
+   "answer": 2,
+   "why": "Domperidone prolongs QT: it is not for people with heart disease or conduction problems, significant liver impairment, strong CYP3A4 inhibitors or other QT drugs.",
+   "whyNot": [
+    "That rules out metoclopramide; little domperidone reaches the brain.",
+    "A history of psychosis is a reason to avoid dronabinol.",
+    "",
+    "Disulfiram clashes with the alcohol-containing dronabinol oral solution."
+   ]
+  },
+  {
+   "id": "se-c-prolactin-sexual-1",
+   "sec": "prolactin-sexual",
+   "kind": "recall",
+   "q": "Before blaming an antipsychotic for high prolactin, what should you consider, and when may a pituitary scan be needed?",
+   "a": "**Pregnancy** and other causes first; a scan if the level is **very high** or the **symptoms do not fit**."
+  },
+  {
+   "id": "se-c-prolactin-sexual-3",
+   "sec": "prolactin-sexual",
+   "kind": "choice",
+   "stem": "Which three antipsychotics raise prolactin the most?",
+   "options": [
+    "Risperidone, paliperidone, amisulpride",
+    "Aripiprazole, quetiapine, risperidone",
+    "Paliperidone, clozapine, aripiprazole",
+    "Amisulpride, olanzapine, quetiapine"
+   ],
+   "answer": 0,
+   "why": "These strong D2 blockers raise prolactin the most, because dopamine normally holds it down.",
+   "whyNot": [
+    "",
+    "Aripiprazole is used as an add-on to bring a raised prolactin down.",
+    "Of these, the guide names paliperidone as a high prolactin raiser; aripiprazole lowers it.",
+    "Of these, the guide names amisulpride among the three that raise it most."
+   ]
+  },
+  {
+   "id": "se-c-prolactin-sexual-4",
+   "sec": "prolactin-sexual",
+   "kind": "choice",
+   "stem": "A stable patient cannot switch from a prolactin-raising antipsychotic. Which add-on does the guide call possibly the most suitable?",
+   "options": [
+    "Bromocriptine",
+    "Metformin",
+    "Cyproheptadine",
+    "Aripiprazole"
+   ],
+   "answer": 3,
+   "why": "Aripiprazole brought prolactin to normal in about 79% in one very low-quality meta-analysis; about 5 mg a day may be enough.",
+   "whyNot": [
+    "A dopamine agonist needs specialist advice, and bromocriptine is not recommended in severe psychotic disorders.",
+    "It lowered prolactin in one meta-analysis of very low quality, and more trials are needed.",
+    "It comes up for sexual side effects, where it is a poor choice.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-prolactin-sexual-5",
+   "sec": "prolactin-sexual",
+   "kind": "choice",
+   "stem": "A man on a nitrate for angina reports erection problems on his antidepressant. Which add-on is ruled out?",
+   "options": [
+    "Bupropion",
+    "Mirtazapine",
+    "Sildenafil",
+    "Aripiprazole"
+   ],
+   "answer": 2,
+   "why": "Sildenafil and tadalafil must never be combined with nitrates.",
+   "whyNot": [
+    "Bupropion is named as a switch with less effect on sex.",
+    "Mirtazapine is named as a switch with less effect on sex.",
+    "",
+    "Aripiprazole is the add-on discussed for raised prolactin."
+   ]
+  },
+  {
+   "id": "se-c-other-fixes-1",
+   "sec": "other-fixes",
+   "kind": "recall",
+   "q": "A patient on clozapine has a fast pulse in the first month. What serious cause arrives in the same weeks, and where does the beta-blocker come in the order?",
+   "a": "**Myocarditis**. **Exclude it**, above all in the first 4 weeks, before a beta-blocker, which is chosen with a physician."
+  },
+  {
+   "id": "se-c-other-fixes-2",
+   "sec": "other-fixes",
+   "kind": "choice",
+   "stem": "Which serious effect makes desmopressin for bed-wetting on clozapine a specialist drug?",
+   "options": [
+    "Low white cell count",
+    "Low blood sodium",
+    "High blood potassium",
+    "A long QT interval"
+   ],
+   "answer": 1,
+   "why": "Desmopressin can cause dangerously low blood sodium.",
+   "whyNot": [
+    "The guide links desmopressin with a salt disturbance, not a blood count problem.",
+    "",
+    "The danger named is to sodium, and it is a fall, not a rise in potassium.",
+    "QT prolongation is described for drugs such as ondansetron and domperidone."
+   ]
+  },
+  {
+   "id": "se-c-other-fixes-3",
+   "sec": "other-fixes",
+   "kind": "choice",
+   "stem": "A patient on lithium passes large amounts of urine. What is the first step?",
+   "options": [
+    "Check level, sodium and kidneys",
+    "Start amiloride the same day",
+    "Start desmopressin at bedtime",
+    "Restrict fluids in the evening"
+   ],
+   "answer": 0,
+   "why": "The level, sodium and kidney function come first; amiloride may then be considered with specialist advice.",
+   "whyNot": [
+    "",
+    "Amiloride may be considered as an add-on, with specialist advice, after the checks.",
+    "Desmopressin is mentioned for bed-wetting on clozapine, given by specialists.",
+    "Less fluid at night is advice given for bed-wetting on clozapine."
+   ]
+  },
+  {
+   "id": "se-c-other-fixes-4",
+   "sec": "other-fixes",
+   "kind": "choice",
+   "stem": "A patient on an SSRI began grinding their teeth about a month after a dose rise. Which add-on is named?",
+   "options": [
+    "Terazosin",
+    "Modafinil",
+    "Buspirone",
+    "Amiloride"
+   ],
+   "answer": 2,
+   "why": "Lower or stop the drug first; buspirone is the named add-on, on case reports only.",
+   "whyNot": [
+    "Terazosin is one of the add-ons for sweating on an antidepressant.",
+    "Modafinil is named for sedation on an antipsychotic.",
+    "",
+    "Amiloride is named for passing much urine on lithium."
+   ]
+  },
+  {
+   "id": "se-c-other-fixes-5",
+   "sec": "other-fixes",
+   "kind": "choice",
+   "stem": "Which add-on for antidepressant sweating carries the caution that it lowers blood pressure?",
+   "options": [
+    "Glycopyrronium",
+    "Benztropine",
+    "Buspirone",
+    "Terazosin"
+   ],
+   "answer": 3,
+   "why": "Terazosin lowers blood pressure, while glycopyrronium and benztropine can cause overheating.",
+   "whyNot": [
+    "Its caution is that it can cause overheating.",
+    "Its caution is overheating, and its support is a single case.",
+    "Buspirone is the add-on named for teeth grinding.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-burden-1",
+   "sec": "burden",
+   "kind": "recall",
+   "q": "For people aged 65 and over, what does Beers 2023 say about anticholinergic drugs taken together?",
+   "a": "**Avoid two** anticholinergics together, and keep the number **as low as you can**."
+  },
+  {
+   "id": "se-c-burden-2",
+   "sec": "burden",
+   "kind": "choice",
+   "stem": "When lightening a patient's anticholinergic load, which drug is often the easiest one to start with?",
+   "options": [
+    "The clozapine that is taken at night",
+    "The antiparkinsonian drug, if not stiff",
+    "Whichever drug was started first",
+    "The whole group at the same visit"
+   ],
+   "answer": 1,
+   "why": "Often the easiest start is the antiparkinsonian drug in a patient without stiffness, or the sleep tablet.",
+   "whyNot": [
+    "Clozapine adds to the load, but the easiest start is a drug whose reason has gone.",
+    "",
+    "The choice rests on whether the reason is still there, not on the order of starting.",
+    "The advice is one at a time and slowly, watching for rebound and returning symptoms."
+   ]
+  },
+  {
+   "id": "se-c-burden-3",
+   "sec": "burden",
+   "kind": "choice",
+   "stem": "How should anticholinergic drugs be withdrawn when reducing the total burden?",
+   "options": [
+    "Together, over one week",
+    "Fastest for the oldest drug",
+    "Abruptly, then restart if needed",
+    "One at a time and slowly"
+   ],
+   "answer": 3,
+   "why": "Reduce one at a time, slowly, looking for rebound and returning symptoms, then check memory, bowels and mood.",
+   "whyNot": [
+    "Stopping several at once hides which one caused rebound or returning symptoms.",
+    "The pace advised is slow for each drug, whatever its age on the chart.",
+    "Each drug is taken off slowly, with a watch for rebound.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-heart-1",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "A patient faints or has a run of broad, twisting beats on a QT drug. What are the first steps?",
+   "a": "Treat it as possible **torsade de pointes**: **call the resuscitation team**, **stop the QT drugs**, call for senior help and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "se-c-heart-2",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "What heart monitoring goes with bromocriptine, and why?",
+   "a": "An **echocardiogram before**, then **every 6 to 12 months**, for valve disease and fibrosis (it can also lower blood pressure)."
+  },
+  {
+   "id": "se-c-heart-3",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "Which heart caution goes with the VMAT2 inhibitors?",
+   "options": [
+    "Echocardiogram before starting",
+    "Atropine ready at the bedside",
+    "Avoid in congenital long QT",
+    "Look for oedema at each review"
+   ],
+   "answer": 2,
+   "why": "VMAT2 inhibitors cause a small QT rise, so they should be avoided in congenital long QT.",
+   "whyNot": [
+    "An echocardiogram before and during treatment is the advice for bromocriptine.",
+    "Atropine ready, after an ECG, is the advice for physostigmine.",
+    "",
+    "Ankle swelling and heart failure are the concern with amantadine."
+   ]
+  },
+  {
+   "id": "se-c-heart-4",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "Which drug from this shelf calls for a question about heart failure and a look for ankle oedema?",
+   "options": [
+    "Amantadine",
+    "Semaglutide",
+    "Hydroxyzine",
+    "Benztropine"
+   ],
+   "answer": 0,
+   "why": "Amantadine is linked with heart failure and ankle swelling.",
+   "whyNot": [
+    "",
+    "The heart line for semaglutide is a small rise in pulse, so check the pulse.",
+    "Hydroxyzine carries a risk of QT prolongation and torsade.",
+    "Benztropine gives a fast pulse, so take care in heart disease."
+   ]
+  },
+  {
+   "id": "se-c-psych-effects-1",
+   "sec": "psych-effects",
+   "kind": "recall",
+   "q": "Name the three questions that screen for most mental effects of side-effect remedies.",
+   "a": "**Any urges** you cannot explain? Anything **strange seen or heard**? **How dark** has it been?"
+  },
+  {
+   "id": "se-c-psych-effects-2",
+   "sec": "psych-effects",
+   "kind": "choice",
+   "stem": "A stable woman hears voices again two weeks after a dopamine agonist was started for restless legs. What is the better first move?",
+   "options": [
+    "Raise the antipsychotic dose straight away",
+    "Review the agonist and taper it if to blame",
+    "Stop the agonist at once on the same day",
+    "Add an anticholinergic and watch for a week"
+   ],
+   "answer": 1,
+   "why": "Timing points to the agonist: review it and, if it is the cause, lower it step by step.",
+   "whyNot": [
+    "She does not first need more antipsychotic; the timing points to the new drug.",
+    "",
+    "If the agonist is the cause it is lowered step by step, not stopped at once.",
+    "Anticholinergics can themselves cause confusion and visual hallucinations."
+   ]
+  },
+  {
+   "id": "se-c-psych-effects-3",
+   "sec": "psych-effects",
+   "kind": "choice",
+   "stem": "Which drug group is the one to ask about gambling, shopping, sex and food?",
+   "options": [
+    "Levodopa and dopamine agonists",
+    "Anticholinergic antiparkinsonians",
+    "VMAT2 inhibitors for dyskinesia",
+    "Serotonin blockers for nausea"
+   ],
+   "answer": 0,
+   "why": "Levodopa, agonists and MAO-B inhibitors can cause urges, psychosis and sudden sleep.",
+   "whyNot": [
+    "",
+    "These call for questions on memory, confusion and taking extra doses.",
+    "These call for a question about mood since the capsule was started.",
+    "Impulse control urges are linked here with dopaminergic drugs, not antiemetics."
+   ]
+  },
+  {
+   "id": "se-c-older-1",
+   "sec": "older",
+   "kind": "recall",
+   "q": "What two risks does the guide note for semaglutide at age 75 and over?",
+   "a": "**More serious reactions** and **hip and pelvis fractures**; weigh whether weight loss helps at all."
+  },
+  {
+   "id": "se-c-older-2",
+   "sec": "older",
+   "kind": "choice",
+   "stem": "Why does metformin need more frequent eGFR checks in an older person?",
+   "options": [
+    "It damages the kidneys directly",
+    "It causes falls in blood pressure",
+    "Kidney function falls unnoticed",
+    "It has a half-life of 29 hours"
+   ],
+   "answer": 2,
+   "why": "Lactic acidosis becomes more likely as kidney function quietly falls.",
+   "whyNot": [
+    "The concern is build-up and acidosis as function falls, not direct kidney injury.",
+    "Falls in pressure on standing are noted for levodopa and dopamine agonists.",
+    "",
+    "A half-life of about 29 hours is given for amantadine."
+   ]
+  },
+  {
+   "id": "se-c-older-3",
+   "sec": "older",
+   "kind": "choice",
+   "stem": "In dementia with Lewy bodies, what is the particular danger of antipsychotics?",
+   "options": [
+    "Severe sensitivity and risk of death",
+    "Sudden sleep and gambling urges",
+    "Lactic acidosis and weight loss",
+    "Hip fracture and gallbladder pain"
+   ],
+   "answer": 0,
+   "why": "Antipsychotics can cause severe sensitivity reactions and carry a risk of death, so they are avoided whenever possible.",
+   "whyNot": [
+    "",
+    "Urges and sudden sleep belong to dopaminergic drugs.",
+    "Lactic acidosis is the concern with metformin as kidney function falls.",
+    "Hip and pelvis fractures are noted for semaglutide at 75 and over."
+   ]
+  },
+  {
+   "id": "se-c-older-4",
+   "sec": "older",
+   "kind": "choice",
+   "stem": "An older man on an antipsychotic is on benztropine. Following Beers 2023, what is the better approach to his stiffness?",
+   "options": [
+    "Swap benztropine for trihexyphenidyl",
+    "Lower or change the antipsychotic",
+    "Add diphenhydramine in the evening",
+    "Keep benztropine and add donepezil"
+   ],
+   "answer": 1,
+   "why": "Beers 2023 says to avoid benztropine and trihexyphenidyl in older people; lower or change the antipsychotic.",
+   "whyNot": [
+    "Trihexyphenidyl is on the same Beers line: avoid.",
+    "",
+    "First-generation antihistamines are also to be avoided under Beers 2023.",
+    "Anticholinergics work against donepezil and its relatives."
+   ]
+  },
+  {
+   "id": "se-c-receptors-1",
+   "sec": "receptors",
+   "kind": "recall",
+   "q": "Why does dantrolene relax muscle in neuroleptic malignant syndrome without treating the cause?",
+   "a": "It acts at the **ryanodine receptor** in skeletal muscle (less calcium release) and touches **no neurotransmitter**."
+  },
+  {
+   "id": "se-c-boxed-1",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "Among the VMAT2 inhibitors, how do the Huntington disease boxed warnings differ on contraindications?",
+   "a": "**Deutetrabenazine and tetrabenazine** are contraindicated if the patient is suicidal (tetrabenazine: actively suicidal) or depression is untreated or inadequately treated. The **valbenazine** box states **no contraindication**. Its box still warns of depression and suicidal thoughts: weigh this and monitor closely."
+  },
+  {
+   "id": "se-c-special-1",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "For which drug is any degree of hepatic impairment a contraindication?",
+   "options": [
+    "Valbenazine",
+    "Rasagiline",
+    "Deutetrabenazine",
+    "Trihexyphenidyl"
+   ],
+   "answer": 2,
+   "why": "Deutetrabenazine is contraindicated in any hepatic impairment, as is tetrabenazine.",
+   "whyNot": [
+    "Valbenazine has a lower dose limit in moderate or severe hepatic impairment.",
+    "Rasagiline is not recommended in moderate or severe impairment, and has a lower maximum in mild.",
+    "",
+    "Trihexyphenidyl calls for close monitoring in liver disease."
+   ]
+  },
+  {
+   "id": "se-c-interactions-1",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient needs intravenous dantrolene for malignant hyperthermia. Which drug should not be given with it?",
+   "options": [
+    "Verapamil",
+    "Ondansetron",
+    "Valproate",
+    "Paroxetine"
+   ],
+   "answer": 0,
+   "why": "Malignant hyperthermia is an emergency: call the anaesthetist and senior help. Intravenous dantrolene with verapamil or another calcium channel blocker can cause cardiovascular collapse with high potassium.",
+   "whyNot": [
+    "",
+    "Ondansetron's listed concerns are apomorphine, serotonergic or QT-prolonging drugs, and clozapine.",
+    "Valproate is listed with phentermine-topiramate: high ammonia and low body temperature.",
+    "Paroxetine is a CYP2D6 inhibitor that raises VMAT2 inhibitor levels."
+   ]
+  },
+  {
+   "id": "se-c-compare-1",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "Atropine drops are put under the tongue for clozapine drooling. What must you still check, and why?",
+   "a": "**The bowels**: some of the atropine may still reach the gut, and missed constipation can become **ileus**."
+  },
+  {
+   "id": "se-c-pregnancy-1",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "A woman taking semaglutide for weight plans a pregnancy. How long before it should semaglutide be stopped?",
+   "options": [
+    "1 week",
+    "2 weeks",
+    "6 months",
+    "2 months"
+   ],
+   "answer": 3,
+   "why": "The entry says to stop 2 months before a planned pregnancy, and once pregnancy is recognised.",
+   "whyNot": [
+    "One week is the break in deutetrabenazine treatment beyond which the dose steps start again.",
+    "Two weeks is the gap needed after a nonselective MAOI before carbidopa-levodopa.",
+    "Six months is not the interval given; the entry asks for 2 months.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-pregnancy-2",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "Why should bromocriptine never be used to stop breast milk?",
+   "a": "It has been linked with **stroke, fits and heart attack**. The guide says to avoid it in breastfeeding."
+  },
+  {
+   "id": "se-c-pregnancy-3",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "Under the US safety programme for phentermine-topiramate ER, how often is a pregnancy test done?",
+   "options": [
+    "Before starting and monthly",
+    "Once, before the first dose",
+    "Before each rise in the dose",
+    "Before starting and yearly"
+   ],
+   "answer": 0,
+   "why": "It is contraindicated in pregnancy because of oral clefts, so test before starting and then monthly.",
+   "whyNot": [
+    "",
+    "A single test misses a pregnancy that begins during treatment; testing continues monthly.",
+    "Testing follows a monthly timetable, not the dose steps.",
+    "A yearly test is far too seldom; the interval given is monthly."
+   ]
+  },
+  {
+   "id": "se-c-pregnancy-4",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "A pregnant woman develops malignant hyperthermia. What does the guide say about intravenous dantrolene?",
+   "options": [
+    "Delay it until the baby is delivered",
+    "Give it: it is not to be held back",
+    "Replace it with dantrolene capsules",
+    "Hold it, as human data are too few"
+   ],
+   "answer": 1,
+   "why": "Malignant hyperthermia is an emergency: call the anaesthetist and senior help. Intravenous dantrolene is given, pregnant or not, and is not held back.",
+   "whyNot": [
+    "Delay is what the guide warns against: an emergency drug is not held back.",
+    "",
+    "Capsules are the form reserved for pregnancy only if clearly needed, not an emergency substitute.",
+    "Sparse human data are not a reason to hold back this emergency treatment."
+   ]
+  },
+  {
+   "id": "se-c-pregnancy-5",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "You are switching drugs to treat high prolactin in a woman. What should you raise that same day, and why?",
+   "a": "**Contraception**: periods can return and **pregnancy may become possible again**."
+  },
+  {
+   "id": "se-c-before-1",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Phentermine-topiramate has been taken for 12 weeks at the top dose. Below what weight loss should it be stopped?",
+   "options": [
+    "2%",
+    "10%",
+    "5%",
+    "15%"
+   ],
+   "answer": 2,
+   "why": "The guide says to stop if less than 5% has gone after 12 weeks on the top dose. Do not stop at once: take the top dose every other day for at least a week, because of seizure risk.",
+   "whyNot": [
+    "A loss of 2% is under the line, but the stopping threshold is set higher, at 5%.",
+    "A patient who has lost between 5% and 10% has passed the stated threshold.",
+    "",
+    "A loss of 15% is not required to carry on; the threshold is 5%."
+   ]
+  },
+  {
+   "id": "se-c-before-3",
+   "sec": "before",
+   "kind": "recall",
+   "q": "You add a drug for akathisia. By when, at the latest, should you judge whether it works?",
+   "a": "Within **4 weeks** at most."
+  },
+  {
+   "id": "se-c-stopping-1",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "Treatment has been interrupted. After which gaps must the VMAT2 dose steps be started again?",
+   "options": [
+    "Deutetrabenazine over 5 days; tetrabenazine over 1 week",
+    "Deutetrabenazine over 1 week; tetrabenazine over 5 days",
+    "Deutetrabenazine over 1 week; tetrabenazine over 20 days",
+    "Deutetrabenazine over 20 days; tetrabenazine over 5 days"
+   ],
+   "answer": 1,
+   "why": "Restart the steps after more than 1 week off deutetrabenazine, or more than 5 days off tetrabenazine.",
+   "whyNot": [
+    "The two gaps are swapped here: 5 days belongs to tetrabenazine.",
+    "",
+    "Twenty days is the wait after reserpine; the tetrabenazine gap is 5 days.",
+    "Twenty days is the wait after reserpine; the deutetrabenazine gap is 1 week."
+   ]
+  },
+  {
+   "id": "se-c-stopping-3",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "How is safinamide 100 mg stopped?",
+   "options": [
+    "Halt it at once with no step down first",
+    "Take 100 mg on alternate days for a month",
+    "Take 50 mg for a week before stopping",
+    "Take 50 mg for a day before stopping"
+   ],
+   "answer": 2,
+   "why": "Stopping suddenly carries a state like neuroleptic malignant syndrome, so step down to 50 mg for a week first.",
+   "whyNot": [
+    "Sudden stopping carries the same warning as with levodopa; a step down is given.",
+    "Alternate-day dosing for at least a week is how the top dose of phentermine-topiramate is stopped.",
+    "",
+    "The lower dose is held for a week, not a single day."
+   ]
+  },
+  {
+   "id": "se-c-stopping-4",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "Why is the top dose of phentermine-topiramate ER tapered rather than stopped at once?",
+   "options": [
+    "Risk of chorea",
+    "Risk of fever",
+    "Risk of psychosis",
+    "Risk of seizure"
+   ],
+   "answer": 3,
+   "why": "Sudden withdrawal carries a seizure risk, so the top dose goes to every other day for at least a week.",
+   "whyNot": [
+    "Chorea may return within hours of stopping tetrabenazine.",
+    "Fever with rigidity is the danger after stopping a dopaminergic drug or trihexyphenidyl.",
+    "Psychosis is linked with increased dopamine action, not with stopping this drug.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-stopping-5",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "The antipsychotic has just been changed. Why not stop the long-standing benztropine on the same day?",
+   "a": "The **old antipsychotic lingers**, above all a **depot**. Check for stiffness, then **taper**."
+  }
+ ]
+}

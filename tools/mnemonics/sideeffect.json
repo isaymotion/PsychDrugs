@@ -27,7 +27,7 @@
   "title": "Hydroxyzine: three contraindications",
   "phrase": "Rhythm, Womb, Allergy",
   "fact": "Hydroxyzine is contraindicated with a prolonged QT interval, in early pregnancy and with allergy to it, cetirizine or levocetirizine.",
-  "note": "US labels. They also say it should not be given to nursing mothers.",
+  "note": "US labels. They also say it should not be given to nursing mothers. EU and UK also contraindicate it with any QT risk factor.",
   "from": [
    "hydroxyzine"
   ],
@@ -215,7 +215,7 @@
    "Deutetrabenazine and tetrabenazine: MAOIs and reserpine contraindicated",
    "Both: contraindicated in liver impairment",
    "Both: in Huntington disease, contraindicated if suicidal or depression is untreated or inadequately treated",
-   "Valbenazine: avoid MAOIs; 40 mg in moderate or severe liver impairment",
+   "Valbenazine: avoid MAOIs; not with reserpine or a tetrabenazine; 40 mg in moderate or severe liver impairment",
    "Valbenazine: its Huntington box states no contraindication"
   ],
   "fact": "Deutetrabenazine and tetrabenazine carry contraindications that valbenazine does not list; valbenazine instead has cautions and dose limits.",
