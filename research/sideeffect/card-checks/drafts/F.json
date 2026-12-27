@@ -1,0 +1,308 @@
+{
+ "cls": "sideeffect",
+ "cards": [
+  {
+   "id": "se-c-receptors-1",
+   "sec": "receptors",
+   "kind": "recall",
+   "q": "Why does dantrolene relax muscle in neuroleptic malignant syndrome without treating the cause?",
+   "a": "It acts at the **ryanodine receptor** in skeletal muscle (less calcium release) and touches **no neurotransmitter**."
+  },
+  {
+   "id": "se-c-boxed-1",
+   "sec": "boxed",
+   "kind": "recall",
+   "q": "Among the VMAT2 inhibitors, how do the Huntington disease boxed warnings differ on contraindications?",
+   "a": "**Deutetrabenazine and tetrabenazine** are contraindicated if the patient is suicidal (tetrabenazine: actively suicidal) or depression is untreated or inadequately treated. The **valbenazine** box states **no contraindication**."
+  },
+  {
+   "id": "se-c-special-1",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "For which drug is any degree of hepatic impairment a contraindication?",
+   "options": [
+    "Valbenazine",
+    "Rasagiline",
+    "Deutetrabenazine",
+    "Trihexyphenidyl"
+   ],
+   "answer": 2,
+   "why": "Deutetrabenazine is contraindicated in any hepatic impairment, as is tetrabenazine.",
+   "whyNot": [
+    "Valbenazine has a lower dose limit in moderate or severe hepatic impairment.",
+    "Rasagiline is not recommended in moderate or severe impairment, and has a lower maximum in mild.",
+    "",
+    "Trihexyphenidyl calls for close monitoring in liver disease."
+   ]
+  },
+  {
+   "id": "se-c-interactions-1",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient needs intravenous dantrolene for malignant hyperthermia. Which drug should not be given with it?",
+   "options": [
+    "Verapamil",
+    "Ondansetron",
+    "Valproate",
+    "Paroxetine"
+   ],
+   "answer": 0,
+   "why": "Intravenous dantrolene with verapamil or another calcium channel blocker can cause cardiovascular collapse with high potassium.",
+   "whyNot": [
+    "",
+    "Ondansetron's listed concerns are apomorphine, serotonergic or QT-prolonging drugs, and clozapine.",
+    "Valproate is listed with phentermine-topiramate: high ammonia and low body temperature.",
+    "Paroxetine is a CYP2D6 inhibitor that raises VMAT2 inhibitor levels."
+   ]
+  },
+  {
+   "id": "se-c-compare-1",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "Atropine drops are put under the tongue for clozapine drooling. What must you still check, and why?",
+   "a": "**The bowels**: some of the atropine may still reach the gut, and missed constipation can become **ileus**."
+  },
+  {
+   "id": "se-c-cases-1",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A girl of 16 is flushed, dry and mumbling with huge pupils after a diphenhydramine overdose. The ECG shows a wide QRS. Which named treatment is for the QRS?",
+   "options": [
+    "Physostigmine",
+    "Sodium bicarbonate",
+    "Haloperidol",
+    "Dantrolene"
+   ],
+   "answer": 1,
+   "why": "This is an emergency with sodium channel block: call for senior help and the poison centre and follow the protocol. Sodium bicarbonate is the named treatment for the QRS.",
+   "whyNot": [
+    "Physostigmine is the cholinesterase inhibitor for anticholinergic delirium, and it is not for a wide QRS.",
+    "",
+    "Haloperidol is a dopamine blocker that is best avoided in this picture.",
+    "Dantrolene acts on skeletal muscle and is an extra in neuroleptic malignant syndrome."
+   ]
+  },
+  {
+   "id": "se-c-pregnancy-1",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "A woman taking semaglutide for weight plans a pregnancy. How long before it should semaglutide be stopped?",
+   "options": [
+    "1 week",
+    "2 weeks",
+    "6 months",
+    "2 months"
+   ],
+   "answer": 3,
+   "why": "The entry says to stop 2 months before a planned pregnancy, and once pregnancy is recognised.",
+   "whyNot": [
+    "One week is the break in deutetrabenazine treatment beyond which the dose steps start again.",
+    "Two weeks is the gap needed after a nonselective MAOI before carbidopa-levodopa.",
+    "Six months is not the interval given; the entry asks for 2 months.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-pregnancy-2",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "Why should bromocriptine never be used to stop breast milk?",
+   "a": "It has been linked with **stroke, fits and heart attack**. The guide says to avoid it in breastfeeding."
+  },
+  {
+   "id": "se-c-pregnancy-3",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "How often does the guide say to test for pregnancy with phentermine-topiramate ER?",
+   "options": [
+    "Before starting and monthly",
+    "Once, before the first dose",
+    "Before each rise in the dose",
+    "Before starting and yearly"
+   ],
+   "answer": 0,
+   "why": "It is contraindicated in pregnancy because of oral clefts, so test before starting and then monthly.",
+   "whyNot": [
+    "",
+    "A single test misses a pregnancy that begins during treatment; testing continues monthly.",
+    "Testing follows a monthly timetable, not the dose steps.",
+    "A yearly test is far too seldom; the interval given is monthly."
+   ]
+  },
+  {
+   "id": "se-c-pregnancy-4",
+   "sec": "pregnancy",
+   "kind": "choice",
+   "stem": "A pregnant woman develops malignant hyperthermia. What does the guide say about intravenous dantrolene?",
+   "options": [
+    "Delay it until the baby is delivered",
+    "Give it: it is not to be held back",
+    "Replace it with dantrolene capsules",
+    "Hold it, as human data are too few"
+   ],
+   "answer": 1,
+   "why": "Intravenous dantrolene is an emergency drug and is given in malignant hyperthermia, pregnant or not.",
+   "whyNot": [
+    "Delay is what the guide warns against: an emergency drug is not held back.",
+    "",
+    "Capsules are the form reserved for pregnancy only if clearly needed, not an emergency substitute.",
+    "Sparse human data are not a reason to hold back this emergency treatment."
+   ]
+  },
+  {
+   "id": "se-c-pregnancy-5",
+   "sec": "pregnancy",
+   "kind": "recall",
+   "q": "You are switching drugs to treat high prolactin in a woman. What should you raise that same day, and why?",
+   "a": "**Contraception**: periods can return and **pregnancy may become possible again**."
+  },
+  {
+   "id": "se-c-before-1",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Phentermine-topiramate has been taken for 12 weeks at the top dose. Below what weight loss should it be stopped?",
+   "options": [
+    "2%",
+    "10%",
+    "5%",
+    "15%"
+   ],
+   "answer": 2,
+   "why": "The guide says to stop if less than 5% has gone after 12 weeks on the top dose.",
+   "whyNot": [
+    "A loss of 2% is under the line, but the stopping threshold is set higher, at 5%.",
+    "A patient who has lost between 5% and 10% has passed the stated threshold.",
+    "",
+    "A loss of 15% is not required to carry on; the threshold is 5%."
+   ]
+  },
+  {
+   "id": "se-c-before-2",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "Benztropine has been started for a drug-induced movement effect. When should it be reviewed?",
+   "options": [
+    "After 3 months",
+    "After 1 to 2 days",
+    "After 6 months",
+    "After 1 to 2 weeks"
+   ],
+   "answer": 3,
+   "why": "The date to write down for benztropine in drug-induced movement effects is a review after 1 to 2 weeks.",
+   "whyNot": [
+    "Three months leaves an add-on running well past its first review date.",
+    "One to two days is earlier than the review interval given.",
+    "Six months is how an add-on drifts into being permanent.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-before-3",
+   "sec": "before",
+   "kind": "recall",
+   "q": "You add a drug for akathisia. By when, at the latest, should you judge whether it works?",
+   "a": "Within **4 weeks** at most."
+  },
+  {
+   "id": "se-c-before-4",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "What should be compared to judge whether a VMAT2 inhibitor is working?",
+   "options": [
+    "AIMS scores",
+    "Body weight",
+    "QT intervals",
+    "Prolactin levels"
+   ],
+   "answer": 0,
+   "why": "Compare AIMS scores, using the same scale as before.",
+   "whyNot": [
+    "",
+    "Body weight is what is followed for drugs against weight gain, such as phentermine-topiramate.",
+    "The QT interval is a safety concern with VMAT2 inhibitors, not the measure of benefit.",
+    "Prolactin is checked to confirm high prolactin, not to measure abnormal movements."
+   ]
+  },
+  {
+   "id": "se-c-before-5",
+   "sec": "before",
+   "kind": "recall",
+   "q": "Before adding a drug for a side effect, what two things must you settle about the problem and its cause?",
+   "a": "Is it **truly a side effect**? Can the causing drug be **lowered, switched or stopped**?"
+  },
+  {
+   "id": "se-c-stopping-1",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "Treatment has been interrupted. After which gaps must the VMAT2 dose steps be started again?",
+   "options": [
+    "Deutetrabenazine over 5 days; tetrabenazine over 1 week",
+    "Deutetrabenazine over 1 week; tetrabenazine over 5 days",
+    "Deutetrabenazine over 1 week; tetrabenazine over 20 days",
+    "Deutetrabenazine over 20 days; tetrabenazine over 5 days"
+   ],
+   "answer": 1,
+   "why": "Restart the steps after more than 1 week off deutetrabenazine, or more than 5 days off tetrabenazine.",
+   "whyNot": [
+    "The two gaps are swapped here: 5 days belongs to tetrabenazine.",
+    "",
+    "Twenty days is the wait after reserpine; the tetrabenazine gap is 5 days.",
+    "Twenty days is the wait after reserpine; the deutetrabenazine gap is 1 week."
+   ]
+  },
+  {
+   "id": "se-c-stopping-2",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "Fever, rigidity or confusion appear days after a dopaminergic drug or trihexyphenidyl was stopped. What do you do?",
+   "a": "Treat as an **emergency like NMS**: senior help and the protocol or poison centre. The stopped drug **usually has to be restarted**, by another route if needed. **No dopamine blocker**."
+  },
+  {
+   "id": "se-c-stopping-3",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "How is safinamide 100 mg stopped?",
+   "options": [
+    "Halt it at once with no step down first",
+    "Take 100 mg on alternate days for a month",
+    "Take 50 mg for a week before stopping",
+    "Take 50 mg for a day before stopping"
+   ],
+   "answer": 2,
+   "why": "Stopping suddenly carries a state like neuroleptic malignant syndrome, so step down to 50 mg for a week first.",
+   "whyNot": [
+    "Sudden stopping carries the same warning as with levodopa; a step down is given.",
+    "Alternate-day dosing for at least a week is how the top dose of phentermine-topiramate is stopped.",
+    "",
+    "The lower dose is held for a week, not a single day."
+   ]
+  },
+  {
+   "id": "se-c-stopping-4",
+   "sec": "stopping",
+   "kind": "choice",
+   "stem": "Why is the top dose of phentermine-topiramate ER tapered rather than stopped at once?",
+   "options": [
+    "Risk of chorea",
+    "Risk of fever",
+    "Risk of psychosis",
+    "Risk of seizure"
+   ],
+   "answer": 3,
+   "why": "Sudden withdrawal carries a seizure risk, so the top dose goes to every other day for at least a week.",
+   "whyNot": [
+    "Chorea may return within hours of stopping tetrabenazine.",
+    "Fever with rigidity is the danger after stopping a dopaminergic drug or trihexyphenidyl.",
+    "Psychosis is linked with increased dopamine action, not with stopping this drug.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-stopping-5",
+   "sec": "stopping",
+   "kind": "recall",
+   "q": "The antipsychotic has just been changed. Why not stop the long-standing benztropine on the same day?",
+   "a": "The **old antipsychotic lingers**, above all a **depot**. Check for stiffness, then **taper**."
+  }
+ ]
+}

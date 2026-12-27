@@ -1,0 +1,503 @@
+{
+ "cls": "sideeffect",
+ "cards": [
+  {
+   "id": "se-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "A second drug is being considered to treat a side effect. What question comes first, and why?",
+   "a": "Can the causing drug be **lowered, switched or stopped**? Every added drug brings side effects of its own, and may soon need a third."
+  },
+  {
+   "id": "se-c-what-2",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Physostigmine is grouped with the anticholinergics in the app. What sets it apart from them?",
+   "options": [
+    "It is the oral form for long-term use",
+    "It does the opposite, as an antidote",
+    "It is the add-on for tardive dyskinesia",
+    "It is the preventive cover for dystonia"
+   ],
+   "answer": 1,
+   "why": "Physostigmine is the antidote in the group: it does the opposite of the anticholinergics and is used for anticholinergic delirium.",
+   "whyNot": [
+    "Among the anticholinergics, trihexyphenidyl is the one that comes as tablets with no injection.",
+    "",
+    "VMAT2 inhibitors are the group that answers tardive dyskinesia.",
+    "Preventive cover against dystonia, where given, uses an anticholinergic."
+   ]
+  },
+  {
+   "id": "se-c-what-3",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Which drug on the side-effect shelf is listed as an add-on in neuroleptic malignant syndrome?",
+   "options": [
+    "Ondansetron",
+    "Tetrabenazine",
+    "Cyproheptadine",
+    "Dantrolene"
+   ],
+   "answer": 3,
+   "why": "Dantrolene, a muscle relaxant, answers malignant hyperthermia and is an add-on in neuroleptic malignant syndrome.",
+   "whyNot": [
+    "Ondansetron is listed for vomiting, mostly from cancer treatment.",
+    "Tetrabenazine is a VMAT2 inhibitor, listed for tardive dyskinesia.",
+    "Cyproheptadine is the antihistamine listed for serotonin syndrome.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-first-steps-1",
+   "sec": "first-steps",
+   "kind": "recall",
+   "q": "What are the four questions, in order, before adding a drug for a side effect?",
+   "a": "**Is it the drug? How bad is it? Can the cause go?** Only then **add**: one add-on, a named target symptom and a review date."
+  },
+  {
+   "id": "se-c-first-steps-2",
+   "sec": "first-steps",
+   "kind": "choice",
+   "stem": "In the APA 2020 guideline, which statement is worded as a recommendation rather than a suggestion?",
+   "options": [
+    "A VMAT2 inhibitor for disabling tardive dyskinesia",
+    "An anticholinergic for drug-induced parkinsonism",
+    "A lower antipsychotic dose for disabling akathisia",
+    "A switch of antipsychotic for marked parkinsonism"
+   ],
+   "answer": 0,
+   "why": "APA recommends a VMAT2 inhibitor for moderate to severe or disabling tardive dyskinesia (1B), and an anticholinergic for acute dystonia (1C).",
+   "whyNot": [
+    "",
+    "For parkinsonism APA only suggests a list of options (2C).",
+    "Lowering the dose is in the akathisia list, which APA only suggests (2C).",
+    "Switching is in the parkinsonism list, which APA only suggests (2C)."
+   ]
+  },
+  {
+   "id": "se-c-first-steps-3",
+   "sec": "first-steps",
+   "kind": "choice",
+   "stem": "For which problem should you NOT wait to try a lower dose before treating?",
+   "options": [
+    "Parkinsonism",
+    "Akathisia",
+    "Serotonin syndrome",
+    "Postural tremor"
+   ],
+   "answer": 2,
+   "why": "Serotonin syndrome is an emergency, like acute dystonia, neuroleptic malignant syndrome and anticholinergic delirium: stop or hold the likely cause and treat now.",
+   "whyNot": [
+    "In parkinsonism, lowering or switching the causing drug is the main treatment.",
+    "For akathisia the first answer is to lower or switch, then use an add-on.",
+    "",
+    "For postural tremor you check the level and caffeine and lower the dose."
+   ]
+  },
+  {
+   "id": "se-c-motor-map-1",
+   "sec": "motor-map",
+   "kind": "recall",
+   "q": "When do the main movement side effects tend to appear: dystonia, akathisia and parkinsonism, tardive dyskinesia?",
+   "a": "**Dystonia:** hours to days; **akathisia and parkinsonism:** days to weeks; **tardive dyskinesia:** months to years"
+  },
+  {
+   "id": "se-c-motor-map-2",
+   "sec": "motor-map",
+   "kind": "choice",
+   "stem": "Which time course fits neuroleptic malignant syndrome?",
+   "options": [
+    "After months, building over further months",
+    "Within 96 hours, as a sustained posture",
+    "Days to weeks, as pacing and restlessness",
+    "Within about 2 weeks, building over days"
+   ],
+   "answer": 3,
+   "why": "It usually starts within 2 weeks of a start or dose rise, nearly all within 30 days, and builds over 1 to 3 days.",
+   "whyNot": [
+    "Months to years is the time course of tardive dyskinesia.",
+    "Within 96 hours, with muscles pulled and held, describes most acute dystonia.",
+    "Days to weeks with pacing and a need to move is akathisia.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-motor-map-3",
+   "sec": "motor-map",
+   "kind": "choice",
+   "stem": "A patient on lithium has developed a coarse tremor of the outstretched hands. What does the coarseness suggest?",
+   "options": [
+    "Lithium toxicity",
+    "Caffeine excess",
+    "Rabbit syndrome",
+    "Tardive dyskinesia"
+   ],
+   "answer": 0,
+   "why": "A coarse tremor on lithium suggests toxicity; a postural tremor is usually a fine shake.",
+   "whyNot": [
+    "",
+    "Caffeine is something to check with a fine postural tremor.",
+    "Rabbit syndrome appears late and can improve with an anticholinergic.",
+    "Tardive dyskinesia shows as chewing, tongue and finger movements after months to years."
+   ]
+  },
+  {
+   "id": "se-c-motor-map-4",
+   "sec": "motor-map",
+   "kind": "recall",
+   "q": "Before blaming an antipsychotic alone for a movement side effect, which other dopamine blockers should you look for on the drug chart?",
+   "a": "**Metoclopramide** and **prochlorperazine**"
+  },
+  {
+   "id": "se-c-balance-1",
+   "sec": "balance",
+   "kind": "choice",
+   "stem": "On the three models of movement side effects, how is a VMAT2 inhibitor thought to help tardive dyskinesia?",
+   "options": [
+    "D2 receptors are blocked more completely",
+    "Acetylcholine is removed from the striatum",
+    "Less dopamine is released onto the D2 receptors",
+    "Noradrenaline from the brainstem is damped"
+   ],
+   "answer": 2,
+   "why": "It loads less dopamine into the vesicles, so less is released onto the sensitive D2 receptors, without blocking them.",
+   "whyNot": [
+    "Blocking D2 is what causes the dopamine side of the imbalance; long blockade is thought to make receptors more sensitive.",
+    "Countering the cholinergic side is how anticholinergics are thought to work.",
+    "",
+    "Overactive noradrenaline is a proposed part of akathisia, which fits the use of propranolol."
+   ]
+  },
+  {
+   "id": "se-c-balance-2",
+   "sec": "balance",
+   "kind": "recall",
+   "q": "On the seesaw model, why does an anticholinergic help drug-induced dystonia and parkinsonism?",
+   "a": "Dopamine and acetylcholine pull opposite ways in the striatum. Block dopamine and **acetylcholine gains weight**; the anticholinergic takes weight off that side. It is a model, not proof."
+  },
+  {
+   "id": "se-c-balance-3",
+   "sec": "balance",
+   "kind": "choice",
+   "stem": "The use of mirtazapine in akathisia fits which observation?",
+   "options": [
+    "Too little dopamine effect leaves excess acetylcholine",
+    "Drugs blocking 5-HT2A more than D2 seem to cause less of it",
+    "Long D2 blockade leaves receptors more sensitive",
+    "Overactive noradrenaline arises in the locus coeruleus"
+   ],
+   "answer": 1,
+   "why": "Drugs that block 5-HT2A more than D2 seem to cause less akathisia, which fits the use of mirtazapine and mianserin.",
+   "whyNot": [
+    "This is the model for dystonia and parkinsonism, where an anticholinergic helps.",
+    "",
+    "This is the proposed model for tardive dyskinesia.",
+    "This proposal fits the use of propranolol rather than mirtazapine."
+   ]
+  },
+  {
+   "id": "se-c-balance-4",
+   "sec": "balance",
+   "kind": "recall",
+   "q": "Which late-appearing movement problems can improve with an anticholinergic, against the simple model, and what is the catch?",
+   "a": "**Rabbit syndrome** and **tardive dystonia**; the same drug can **worsen a mouth and face dyskinesia** beside them."
+  },
+  {
+   "id": "se-c-scales-1",
+   "sec": "scales",
+   "kind": "recall",
+   "q": "Which scale goes with each: tardive dyskinesia, akathisia, parkinsonism?",
+   "a": "**Tardive dyskinesia:** AIMS; **akathisia:** BARS (Barnes); **parkinsonism:** SAS (Simpson-Angus)"
+  },
+  {
+   "id": "se-c-scales-2",
+   "sec": "scales",
+   "kind": "choice",
+   "stem": "Under APA 2020, how often should a structured scale such as AIMS be used in a person at high risk of tardive dyskinesia?",
+   "options": [
+    "At least every 6 months",
+    "At least every 12 months",
+    "At least every 3 months",
+    "At least every 24 months"
+   ],
+   "answer": 0,
+   "why": "APA asks for a structured scale at least every 6 months in high-risk people, and at least every 12 months in others; abnormal movements are looked for at every visit.",
+   "whyNot": [
+    "",
+    "Every 12 months is the minimum for people who are not at high risk.",
+    "Three months is the minimum antipsychotic exposure in the Schooler-Kane research criteria.",
+    "The longest interval the section gives is 12 months, for people not at high risk."
+   ]
+  },
+  {
+   "id": "se-c-scales-3",
+   "sec": "scales",
+   "kind": "choice",
+   "stem": "Which single scale covers parkinsonism, akathisia, dystonia and tardive dyskinesia?",
+   "options": [
+    "AIMS",
+    "BARS",
+    "ESRS",
+    "SAS"
+   ],
+   "answer": 2,
+   "why": "The Extrapyramidal Symptom Rating Scale uses questions plus an examination to cover all four.",
+   "whyNot": [
+    "AIMS rates tardive dyskinesia of the face and mouth, limbs and trunk.",
+    "BARS rates akathisia, both what is seen and what the person feels.",
+    "",
+    "The Simpson-Angus Scale rates parkinsonism with 10 items."
+   ]
+  },
+  {
+   "id": "se-c-scales-4",
+   "sec": "scales",
+   "kind": "choice",
+   "stem": "During the AIMS, why is the patient asked to tap thumb to fingers?",
+   "options": [
+    "Tapping speed is often the main score for tardive dyskinesia",
+    "Movement often shows elsewhere when the mind is busy",
+    "Rigidity at the wrist is measured by how fingers tap",
+    "Akathisia is scored from how long the tapping lasts"
+   ],
+   "answer": 1,
+   "why": "Watch the face and feet during tapping, because movement often shows elsewhere when the mind is busy.",
+   "whyNot": [
+    "AIMS items are rated from 0 (none) to 4 (severe) across body areas, with global items.",
+    "",
+    "Testing the wrists for rigidity helps tell parkinsonism from negative symptoms.",
+    "Akathisia is rated with BARS, which records what is seen and what is felt."
+   ]
+  },
+  {
+   "id": "se-c-dystonia-1",
+   "sec": "dystonia",
+   "kind": "choice",
+   "stem": "A patient on a new antipsychotic has neck twisting, a choking voice and stridor. No IV line is in place. What is the right first step?",
+   "options": [
+    "Place an IV line first, then give the anticholinergic",
+    "Give an oral anticholinergic and review in an hour",
+    "Lower the antipsychotic dose and watch the breathing",
+    "Get airway help, give oxygen and an IM anticholinergic now"
+   ],
+   "answer": 3,
+   "why": "Stridor or a choking voice means the larynx may be involved. It is an airway emergency: get airway help, give oxygen and inject an anticholinergic at once, into muscle if no line is ready. Call for senior help and follow the hospital protocol.",
+   "whyNot": [
+    "The IV route is used if a line is ready; do not wait for one.",
+    "A short oral course follows after the acute reaction has been treated.",
+    "Lowering the dose is a main answer for parkinsonism and akathisia, not for an emergency.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-dystonia-2",
+   "sec": "dystonia",
+   "kind": "choice",
+   "stem": "In the 1999 BMJ review, which factor was the strongest clue to risk of acute dystonia?",
+   "options": [
+    "Recent cocaine use",
+    "Teenage years",
+    "Previous dystonia",
+    "Male sex"
+   ],
+   "answer": 2,
+   "why": "Previous dystonia raised the risk about 6 times.",
+   "whyNot": [
+    "Recent cocaine use raised the risk 3 to 4 times.",
+    "Age 10 to 19, compared with 30 to 39, raised the risk 2 to 3 times.",
+    "",
+    "Male sex raised the risk about 2 times."
+   ]
+  },
+  {
+   "id": "se-c-dystonia-3",
+   "sec": "dystonia",
+   "kind": "recall",
+   "q": "An acute dystonia has resolved after an injection. Why is a short oral course given afterwards?",
+   "a": "It can **come back**, because the antipsychotic outlasts the antidote. Sources differ on how long the course lasts."
+  },
+  {
+   "id": "se-c-dystonia-4",
+   "sec": "dystonia",
+   "kind": "recall",
+   "q": "An injected antidote for suspected acute dystonia usually works within what time, and what should no response at all make you do?",
+   "a": "Usually **10 to 30 minutes**. No response at all should make you **doubt the diagnosis** (get senior help; a choking voice or stridor is an airway emergency)."
+  },
+  {
+   "id": "se-c-parkinsonism-1",
+   "sec": "parkinsonism",
+   "kind": "recall",
+   "q": "What can a DaT scan show when drug-induced parkinsonism and Parkinson disease are hard to tell apart?",
+   "a": "Uptake **falls** in Parkinson disease and should be **normal** when only the receptor is blocked."
+  },
+  {
+   "id": "se-c-parkinsonism-2",
+   "sec": "parkinsonism",
+   "kind": "recall",
+   "q": "Does symmetry on examination separate drug-induced parkinsonism from Parkinson disease?",
+   "a": "**No.** Drug-induced disease is classically symmetrical, but **30 to 50%** of patients are asymmetric with tremor at rest."
+  },
+  {
+   "id": "se-c-parkinsonism-3",
+   "sec": "parkinsonism",
+   "kind": "choice",
+   "stem": "The anticholinergic load must stay low in a patient with drug-induced parkinsonism who needs an add-on. Which option does the guide name?",
+   "options": [
+    "Amantadine",
+    "Biperiden",
+    "Pramipexole",
+    "Levodopa"
+   ],
+   "answer": 0,
+   "why": "Amantadine is the add-on named for when the anticholinergic load must stay low, after lowering or switching has been considered.",
+   "whyNot": [
+    "",
+    "Biperiden is itself an anticholinergic and adds to the load.",
+    "Dopamine agonists are not a routine treatment: they can cause or worsen psychosis.",
+    "Carbidopa–levodopa is not a routine treatment here, as the antipsychotic blocks the receptor it needs."
+   ]
+  },
+  {
+   "id": "se-c-parkinsonism-4",
+   "sec": "parkinsonism",
+   "kind": "choice",
+   "stem": "Why is carbidopa–levodopa not used as routine for antipsychotic-induced parkinsonism?",
+   "options": [
+    "It adds anticholinergic load and can impair memory",
+    "It can worsen tardive dyskinesia by blocking muscarine",
+    "It needs regular blood monitoring for low white cells",
+    "It can worsen psychosis, and its receptor is blocked"
+   ],
+   "answer": 3,
+   "why": "Levodopa and dopamine agonists can cause or worsen psychosis, and the antipsychotic blocks the receptor they need.",
+   "whyNot": [
+    "Memory problems and confusion are costs of the anticholinergics.",
+    "Anticholinergics are the drugs that block muscarinic receptors and can worsen tardive dyskinesia.",
+    "Blood monitoring is the reason clozapine is kept for its own indications.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-anticholinergics-1",
+   "sec": "anticholinergics",
+   "kind": "choice",
+   "stem": "Which of these anticholinergics comes as tablets with no injection, so cannot be injected for acute dystonia?",
+   "options": [
+    "Benztropine",
+    "Trihexyphenidyl",
+    "Biperiden",
+    "Diphenhydramine"
+   ],
+   "answer": 1,
+   "why": "Trihexyphenidyl is tablets only; benztropine can be given IM or IV and biperiden IM or slow IV.",
+   "whyNot": [
+    "Benztropine can be injected, into muscle or a vein.",
+    "",
+    "Biperiden has an injectable European product, IM or slow IV.",
+    "Diphenhydramine is an antihistamine that can be given IV or deep IM for dystonia."
+   ]
+  },
+  {
+   "id": "se-c-anticholinergics-2",
+   "sec": "anticholinergics",
+   "kind": "choice",
+   "stem": "Why can a patient on benztropine and chlorpromazine be in danger during hot weather?",
+   "options": [
+    "Sweating is increased, so dehydration can follow",
+    "Sweating is stopped, so fatal heat stroke can follow",
+    "Eye pressure falls, so vision can suddenly fail",
+    "The pulse slows, so fainting and falls can follow"
+   ],
+   "answer": 1,
+   "why": "Anticholinergics stop sweating, and heat stroke can be fatal.",
+   "whyNot": [
+    "Anticholinergics have the opposite effect on sweating: they reduce it.",
+    "",
+    "The eye risk is angle-closure glaucoma, which is why trihexyphenidyl needs pressure checks.",
+    "A fast pulse is the usual cost; bradycardia is listed for biperiden."
+   ]
+  },
+  {
+   "id": "se-c-anticholinergics-3",
+   "sec": "anticholinergics",
+   "kind": "choice",
+   "stem": "An antipsychotic-treated patient has tardive dyskinesia. What may an anticholinergic do to it?",
+   "options": [
+    "Settle it in minutes",
+    "Prevent it long term",
+    "Make it worse",
+    "Relieve it in weeks"
+   ],
+   "answer": 2,
+   "why": "Anticholinergics do not help tardive dyskinesia and can worsen it.",
+   "whyNot": [
+    "Settling within minutes describes an acute dystonic reaction after an injection.",
+    "Routine long-term cover is not advised; the trihexyphenidyl entry advises against routine prevention of parkinsonism.",
+    "",
+    "Acute dystonia, parkinsonism and rabbit syndrome are what these drugs help."
+   ]
+  },
+  {
+   "id": "se-c-anticholinergics-4",
+   "sec": "anticholinergics",
+   "kind": "recall",
+   "q": "A patient repeatedly asks for \"the small white tablets\" (trihexyphenidyl). What two explanations should you keep in mind?",
+   "a": "**Misuse** (for a lift, calm or hallucinations) and **real stiffness**. Ask calmly rather than accuse."
+  },
+  {
+   "id": "se-c-anticholinergic-how-long-1",
+   "sec": "anticholinergic-how-long",
+   "kind": "choice",
+   "stem": "According to the benztropine entry, when should its need be reviewed in early drug-induced movement problems?",
+   "options": [
+    "After 4 to 7 days",
+    "After 3 months",
+    "After 6 to 12 months",
+    "After 1 to 2 weeks"
+   ],
+   "answer": 3,
+   "why": "The benztropine entry says review after 1 to 2 weeks; no open guideline was found with one firm end date.",
+   "whyNot": [
+    "4 to 7 days is the usual length of preventive or follow-on cover for dystonia in the BMJ review.",
+    "At least 3 months of antipsychotic exposure is part of the Schooler-Kane research criteria.",
+    "6 and 12 months are the APA intervals for a structured scale such as AIMS.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-anticholinergic-how-long-2",
+   "sec": "anticholinergic-how-long",
+   "kind": "choice",
+   "stem": "What do the 2023 Beers Criteria say about oral benztropine and trihexyphenidyl in older adults?",
+   "options": [
+    "Avoid them altogether",
+    "Use them for prevention",
+    "Halve the usual dose",
+    "Review them each year"
+   ],
+   "answer": 0,
+   "why": "The criteria say to avoid oral benztropine and trihexyphenidyl in older adults, and not to use them to prevent or treat antipsychotic movement effects.",
+   "whyNot": [
+    "",
+    "The criteria say they are not recommended for preventing antipsychotic movement effects.",
+    "In a four-clinic study, stable patients stopped or at least halved their anticholinergic dose.",
+    "A year is the APA minimum interval for a structured movement scale in lower-risk people."
+   ]
+  },
+  {
+   "id": "se-c-anticholinergic-how-long-3",
+   "sec": "anticholinergic-how-long",
+   "kind": "recall",
+   "q": "When stepping down a long-term anticholinergic, what do you examine after each step, and what do you consider first if stiffness returns?",
+   "a": "Examine **tone, gait and restlessness**. If stiffness returns, first ask whether the **antipsychotic** could come down."
+  },
+  {
+   "id": "se-c-anticholinergic-how-long-4",
+   "sec": "anticholinergic-how-long",
+   "kind": "recall",
+   "q": "Which symptoms are described after abrupt stopping of an anticholinergic, and which further risk does the trihexyphenidyl label report?",
+   "a": "**Anxiety, poor sleep and irritability**; the label reports **neuroleptic malignant syndrome** after a cut or a stop (an emergency)."
+  }
+ ]
+}

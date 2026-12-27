@@ -1,0 +1,542 @@
+{
+ "cls": "sideeffect",
+ "cards": [
+  {
+   "id": "se-c-weight-others-1",
+   "sec": "weight-others",
+   "kind": "recall",
+   "q": "An antidepressant, antipsychotic or lithium may work less after which weight-loss drug is added, and what should you check for lithium?",
+   "a": "**Orlistat** stays in the gut and can reduce absorption of other medicines; check a **lithium level**."
+  },
+  {
+   "id": "se-c-weight-others-2",
+   "sec": "weight-others",
+   "kind": "choice",
+   "stem": "A patient who uses opioids is offered a change from olanzapine to olanzapine/samidorphan to limit weight gain. What does the guide say?",
+   "options": [
+    "Contraindicated, as it blocks opioids",
+    "Allowed, with a lower opioid dose",
+    "Preferred, as it also treats cravings",
+    "Allowed, if liver tests stay normal"
+   ],
+   "answer": 0,
+   "why": "Samidorphan blocks opioids, so the combination is contraindicated in anyone using them.",
+   "whyNot": [
+    "",
+    "The combination blocks opioids, so its use in anyone taking them is contraindicated.",
+    "It is described as a way to gain less weight than on olanzapine, and people still gain.",
+    "The catch given for this product is opioid blockade; it is not a matter of liver tests."
+   ]
+  },
+  {
+   "id": "se-c-weight-others-3",
+   "sec": "weight-others",
+   "kind": "choice",
+   "stem": "Which statement fits the UK rule of June 2024 on topiramate in a person who could become pregnant?",
+   "options": [
+    "Allowed with a test before each script",
+    "Allowed at doses used for weight loss",
+    "Barred unless on a prevention programme",
+    "Barred even with a prevention programme"
+   ],
+   "answer": 2,
+   "why": "In June 2024 the UK regulator barred topiramate in anyone who could become pregnant unless a pregnancy prevention programme is in place.",
+   "whyNot": [
+    "Monthly pregnancy testing is part of the US safety programme for phentermine-topiramate.",
+    "The UK rule bars it without a programme, and gives no exception by dose.",
+    "",
+    "The UK rule leaves a route open: a pregnancy prevention programme in place."
+   ]
+  },
+  {
+   "id": "se-c-weight-others-4",
+   "sec": "weight-others",
+   "kind": "choice",
+   "stem": "Which weight option carries the catch that one of its parts can cause psychosis, and that it must be stopped slowly?",
+   "options": [
+    "Naltrexone with bupropion",
+    "Phentermine-topiramate ER",
+    "Olanzapine with samidorphan",
+    "Zonisamide with olanzapine"
+   ],
+   "answer": 1,
+   "why": "Phentermine can cause psychosis, and the combination must be stopped slowly; it is also contraindicated in pregnancy.",
+   "whyNot": [
+    "Its catches are seizures, high blood pressure, eating disorders, opioids and a suicidality box.",
+    "",
+    "Its main catch is that samidorphan blocks opioids, and people still gain weight.",
+    "The catch noted for zonisamide is more cognitive complaints."
+   ]
+  },
+  {
+   "id": "se-c-nausea-1",
+   "sec": "nausea",
+   "kind": "recall",
+   "q": "A patient on lithium has nausea. What feature should make you check a level?",
+   "a": "**New vomiting**; ordinary nausea can occur on lithium, but new vomiting means check a level."
+  },
+  {
+   "id": "se-c-nausea-2",
+   "sec": "nausea",
+   "kind": "recall",
+   "q": "Why can ondansetron be a hazard in a patient on clozapine, despite causing no parkinsonism to speak of?",
+   "a": "It can **hide a blocked bowel** (it also causes constipation)."
+  },
+  {
+   "id": "se-c-nausea-3",
+   "sec": "nausea",
+   "kind": "choice",
+   "stem": "A patient on an antipsychotic has nausea. What does the US label of metoclopramide say about this pair?",
+   "options": [
+    "Limit the pair to 12 weeks",
+    "Halve the antipsychotic dose",
+    "Add an anticholinergic as cover",
+    "Avoid using the two together"
+   ],
+   "answer": 3,
+   "why": "The US label says to avoid metoclopramide with an antipsychotic. Prochlorperazine also blocks dopamine, so it is no safe swap.",
+   "whyNot": [
+    "The 12-week limit concerns how long metoclopramide is used, because of its tardive dyskinesia box.",
+    "The label advice is to avoid the combination, not to adjust the other drug.",
+    "The label advice is avoidance; anticholinergic cover is not offered as a way round it.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-nausea-4",
+   "sec": "nausea",
+   "kind": "choice",
+   "stem": "What did the FDA change about intravenous ondansetron in December 2012?",
+   "options": [
+    "No more than 8 mg in any day",
+    "No single dose over 16 mg",
+    "No single dose over 32 mg",
+    "No use alongside a QT drug"
+   ],
+   "answer": 1,
+   "why": "The 32 mg intravenous dose was removed, so no single intravenous dose should be more than 16 mg.",
+   "whyNot": [
+    "8 mg a day is the maximum given for severe hepatic impairment.",
+    "",
+    "32 mg was the intravenous dose that the FDA removed.",
+    "QT drugs are a reason for care and an ECG; this was not the change made."
+   ]
+  },
+  {
+   "id": "se-c-nausea-5",
+   "sec": "nausea",
+   "kind": "choice",
+   "stem": "Which history makes domperidone unsuitable under the European restriction of April 2014?",
+   "options": [
+    "A previous tardive dyskinesia",
+    "A past episode of psychosis",
+    "A cardiac conduction problem",
+    "A current course of disulfiram"
+   ],
+   "answer": 2,
+   "why": "Domperidone prolongs QT: it is not for people with heart disease or conduction problems, significant liver impairment, strong CYP3A4 inhibitors or other QT drugs.",
+   "whyNot": [
+    "That rules out metoclopramide; little domperidone reaches the brain.",
+    "A history of psychosis is a reason to avoid dronabinol.",
+    "",
+    "Disulfiram clashes with the alcohol-containing dronabinol oral solution."
+   ]
+  },
+  {
+   "id": "se-c-prolactin-sexual-1",
+   "sec": "prolactin-sexual",
+   "kind": "recall",
+   "q": "Before blaming an antipsychotic for high prolactin, what should you consider, and when may a pituitary scan be needed?",
+   "a": "**Pregnancy** and other causes first; a scan if the level is **very high** or the **symptoms do not fit**."
+  },
+  {
+   "id": "se-c-prolactin-sexual-2",
+   "sec": "prolactin-sexual",
+   "kind": "recall",
+   "q": "Why is cyproheptadine a poor choice for antidepressant sexual side effects?",
+   "a": "It can **undo the antidepressant** effect."
+  },
+  {
+   "id": "se-c-prolactin-sexual-3",
+   "sec": "prolactin-sexual",
+   "kind": "choice",
+   "stem": "Which three antipsychotics raise prolactin the most?",
+   "options": [
+    "Risperidone, paliperidone, amisulpride",
+    "Aripiprazole, quetiapine, risperidone",
+    "Paliperidone, clozapine, aripiprazole",
+    "Amisulpride, olanzapine, quetiapine"
+   ],
+   "answer": 0,
+   "why": "These strong D2 blockers raise prolactin the most, because dopamine normally holds it down.",
+   "whyNot": [
+    "",
+    "Aripiprazole is used as an add-on to bring a raised prolactin down.",
+    "Of these, the guide names paliperidone as a high prolactin raiser; aripiprazole lowers it.",
+    "Of these, the guide names amisulpride among the three that raise it most."
+   ]
+  },
+  {
+   "id": "se-c-prolactin-sexual-4",
+   "sec": "prolactin-sexual",
+   "kind": "choice",
+   "stem": "A stable patient cannot switch from a prolactin-raising antipsychotic. Which add-on does the guide call possibly the most suitable?",
+   "options": [
+    "Bromocriptine",
+    "Metformin",
+    "Cyproheptadine",
+    "Aripiprazole"
+   ],
+   "answer": 3,
+   "why": "Aripiprazole brought prolactin to normal in about 79% in one very low-quality meta-analysis; about 5 mg a day may be enough.",
+   "whyNot": [
+    "A dopamine agonist needs specialist advice, and bromocriptine is not recommended in severe psychotic disorders.",
+    "It lowered prolactin in one meta-analysis of very low quality, and more trials are needed.",
+    "It comes up for sexual side effects, where it is a poor choice.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-prolactin-sexual-5",
+   "sec": "prolactin-sexual",
+   "kind": "choice",
+   "stem": "A man on a nitrate for angina reports erection problems on his antidepressant. Which add-on is ruled out?",
+   "options": [
+    "Bupropion",
+    "Mirtazapine",
+    "Sildenafil",
+    "Aripiprazole"
+   ],
+   "answer": 2,
+   "why": "Sildenafil and tadalafil must never be combined with nitrates.",
+   "whyNot": [
+    "Bupropion is named as a switch with less effect on sex.",
+    "Mirtazapine is named as a switch with less effect on sex.",
+    "",
+    "Aripiprazole is the add-on discussed for raised prolactin."
+   ]
+  },
+  {
+   "id": "se-c-other-fixes-1",
+   "sec": "other-fixes",
+   "kind": "recall",
+   "q": "A patient on clozapine has a fast pulse in the first month. What must be checked before a beta-blocker is considered?",
+   "a": "**Pulse, temperature, chest pain and breathlessness**, to exclude **myocarditis**, which arrives in the same weeks."
+  },
+  {
+   "id": "se-c-other-fixes-2",
+   "sec": "other-fixes",
+   "kind": "choice",
+   "stem": "Which serious effect makes desmopressin for bed-wetting on clozapine a specialist drug?",
+   "options": [
+    "Low white cell count",
+    "Low blood sodium",
+    "High blood potassium",
+    "A long QT interval"
+   ],
+   "answer": 1,
+   "why": "Desmopressin can cause dangerously low blood sodium.",
+   "whyNot": [
+    "The guide links desmopressin with a salt disturbance, not a blood count problem.",
+    "",
+    "The danger named is to sodium, and it is a fall, not a rise in potassium.",
+    "QT prolongation is described for drugs such as ondansetron and domperidone."
+   ]
+  },
+  {
+   "id": "se-c-other-fixes-3",
+   "sec": "other-fixes",
+   "kind": "choice",
+   "stem": "A patient on lithium passes large amounts of urine. What is the first step?",
+   "options": [
+    "Check level, sodium and kidneys",
+    "Start amiloride the same day",
+    "Start desmopressin at bedtime",
+    "Restrict fluids in the evening"
+   ],
+   "answer": 0,
+   "why": "The level, sodium and kidney function come first; amiloride may then be considered with specialist advice.",
+   "whyNot": [
+    "",
+    "Amiloride may be considered as an add-on, with specialist advice, after the checks.",
+    "Desmopressin is mentioned for bed-wetting on clozapine, given by specialists.",
+    "Less fluid at night is advice given for bed-wetting on clozapine."
+   ]
+  },
+  {
+   "id": "se-c-other-fixes-4",
+   "sec": "other-fixes",
+   "kind": "choice",
+   "stem": "A patient on an SSRI began grinding their teeth about a month after a dose rise. Which add-on is named?",
+   "options": [
+    "Terazosin",
+    "Modafinil",
+    "Buspirone",
+    "Amiloride"
+   ],
+   "answer": 2,
+   "why": "Lower or stop the drug first; buspirone is the named add-on, on case reports only.",
+   "whyNot": [
+    "Terazosin is one of the add-ons for sweating on an antidepressant.",
+    "Modafinil is named for sedation on an antipsychotic.",
+    "",
+    "Amiloride is named for passing much urine on lithium."
+   ]
+  },
+  {
+   "id": "se-c-other-fixes-5",
+   "sec": "other-fixes",
+   "kind": "choice",
+   "stem": "Which add-on for antidepressant sweating carries the caution that it lowers blood pressure?",
+   "options": [
+    "Glycopyrronium",
+    "Benztropine",
+    "Buspirone",
+    "Terazosin"
+   ],
+   "answer": 3,
+   "why": "Terazosin lowers blood pressure, while glycopyrronium and benztropine can cause overheating.",
+   "whyNot": [
+    "Its caution is that it can cause overheating.",
+    "Its caution is overheating, and its support is a single case.",
+    "Buspirone is the add-on named for teeth grinding.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-burden-1",
+   "sec": "burden",
+   "kind": "recall",
+   "q": "For people aged 65 and over, what does Beers 2023 say about anticholinergic drugs taken together?",
+   "a": "**Avoid two** anticholinergics together, and keep the number **as low as you can**."
+  },
+  {
+   "id": "se-c-burden-2",
+   "sec": "burden",
+   "kind": "choice",
+   "stem": "When lightening a patient's anticholinergic load, which drug is often the easiest one to start with?",
+   "options": [
+    "The clozapine that is taken at night",
+    "An unneeded antiparkinsonian drug",
+    "Whichever drug was started first",
+    "The whole group at the same visit"
+   ],
+   "answer": 1,
+   "why": "Often the easiest start is the antiparkinsonian drug in a patient without stiffness, or the sleep tablet.",
+   "whyNot": [
+    "Clozapine adds to the load, but the easiest start is a drug whose reason has gone.",
+    "",
+    "The choice rests on whether the reason is still there, not on the order of starting.",
+    "The advice is one at a time and slowly, watching for rebound and returning symptoms."
+   ]
+  },
+  {
+   "id": "se-c-burden-3",
+   "sec": "burden",
+   "kind": "choice",
+   "stem": "How should anticholinergic drugs be withdrawn when reducing the total burden?",
+   "options": [
+    "Together, over one week",
+    "Fastest for the oldest drug",
+    "Abruptly, then restart if needed",
+    "One at a time and slowly"
+   ],
+   "answer": 3,
+   "why": "Reduce one at a time, slowly, looking for rebound and returning symptoms, then check memory, bowels and mood.",
+   "whyNot": [
+    "Stopping several at once hides which one caused rebound or returning symptoms.",
+    "The pace advised is slow for each drug, whatever its age on the chart.",
+    "Each drug is taken off slowly, with a watch for rebound.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-heart-1",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "A patient faints or has a run of broad, twisting beats on a QT drug. What are the first steps?",
+   "a": "Treat it as possible **torsade de pointes**: **call the resuscitation team**, **stop the QT drugs**, call for senior help and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "se-c-heart-2",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "What heart monitoring goes with bromocriptine, and why?",
+   "a": "An **echocardiogram before**, then **every 6 to 12 months**, for valve disease and fibrosis (it can also lower blood pressure)."
+  },
+  {
+   "id": "se-c-heart-3",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "Which heart caution goes with the VMAT2 inhibitors?",
+   "options": [
+    "Echocardiogram before starting",
+    "Atropine ready at the bedside",
+    "Avoid in congenital long QT",
+    "Look for oedema at each review"
+   ],
+   "answer": 2,
+   "why": "VMAT2 inhibitors cause a small QT rise, so they should be avoided in congenital long QT.",
+   "whyNot": [
+    "An echocardiogram before and during treatment is the advice for bromocriptine.",
+    "Atropine ready, after an ECG, is the advice for physostigmine.",
+    "",
+    "Ankle swelling and heart failure are the concern with amantadine."
+   ]
+  },
+  {
+   "id": "se-c-heart-4",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "Which drug from this shelf calls for a question about heart failure and a look for ankle oedema?",
+   "options": [
+    "Amantadine",
+    "Semaglutide",
+    "Hydroxyzine",
+    "Benztropine"
+   ],
+   "answer": 0,
+   "why": "Amantadine is linked with heart failure and ankle swelling.",
+   "whyNot": [
+    "",
+    "The heart line for semaglutide is a small rise in pulse, so check the pulse.",
+    "Hydroxyzine carries a risk of QT prolongation and torsade.",
+    "Benztropine gives a fast pulse, so take care in heart disease."
+   ]
+  },
+  {
+   "id": "se-c-psych-effects-1",
+   "sec": "psych-effects",
+   "kind": "recall",
+   "q": "Name the three questions that screen for most mental effects of side-effect remedies.",
+   "a": "**Any urges** you cannot explain? Anything **strange seen or heard**? **How dark** has it been?"
+  },
+  {
+   "id": "se-c-psych-effects-2",
+   "sec": "psych-effects",
+   "kind": "choice",
+   "stem": "A stable patient hears voices again two weeks after a dopamine agonist was started for restless legs. What is the better first move?",
+   "options": [
+    "Raise the antipsychotic dose straight away",
+    "Review the agonist and taper it if to blame",
+    "Stop the agonist at once on the same day",
+    "Add an anticholinergic and watch for a week"
+   ],
+   "answer": 1,
+   "why": "Timing points to the agonist: review it and, if it is the cause, lower it step by step.",
+   "whyNot": [
+    "She does not first need more antipsychotic; the timing points to the new drug.",
+    "",
+    "If the agonist is the cause it is lowered step by step, not stopped at once.",
+    "Anticholinergics can themselves cause confusion and visual hallucinations."
+   ]
+  },
+  {
+   "id": "se-c-psych-effects-3",
+   "sec": "psych-effects",
+   "kind": "choice",
+   "stem": "Which drug group is the one to ask about gambling, shopping, sex and food?",
+   "options": [
+    "Levodopa and dopamine agonists",
+    "Anticholinergic antiparkinsonians",
+    "VMAT2 inhibitors for dyskinesia",
+    "Serotonin blockers for nausea"
+   ],
+   "answer": 0,
+   "why": "Levodopa, agonists and MAO-B inhibitors can cause urges, psychosis and sudden sleep.",
+   "whyNot": [
+    "",
+    "These call for questions on memory, confusion and taking extra doses.",
+    "These call for a question about mood since the capsule was started.",
+    "Impulse control urges are linked here with dopaminergic drugs, not antiemetics."
+   ]
+  },
+  {
+   "id": "se-c-psych-effects-4",
+   "sec": "psych-effects",
+   "kind": "choice",
+   "stem": "Depression returns in a patient on an SSRI after a remedy was added. Which of these is the listed culprit?",
+   "options": [
+    "Semaglutide",
+    "Amantadine",
+    "Dronabinol",
+    "Cyproheptadine"
+   ],
+   "answer": 3,
+   "why": "Cyproheptadine can bring back depression on an SSRI, so ask about mood at every visit.",
+   "whyNot": [
+    "The FDA analysis of January 2026 found no raised suicide risk with it.",
+    "Its listed effects are hallucinations, insomnia and suicidal thoughts.",
+    "Its listed effects are euphoria, paranoia and worse psychosis or mania.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-older-1",
+   "sec": "older",
+   "kind": "recall",
+   "q": "What two risks does the guide note for semaglutide at age 75 and over?",
+   "a": "**More serious reactions** and **hip and pelvis fractures**; weigh whether weight loss helps at all."
+  },
+  {
+   "id": "se-c-older-2",
+   "sec": "older",
+   "kind": "choice",
+   "stem": "Why does metformin need more frequent eGFR checks in an older person?",
+   "options": [
+    "It damages the kidneys directly",
+    "It causes falls in blood pressure",
+    "Kidney function falls unnoticed",
+    "It has a half-life of 29 hours"
+   ],
+   "answer": 2,
+   "why": "Lactic acidosis becomes more likely as kidney function quietly falls.",
+   "whyNot": [
+    "The concern is build-up and acidosis as function falls, not direct kidney injury.",
+    "Falls in pressure on standing are noted for levodopa and dopamine agonists.",
+    "",
+    "A half-life of about 29 hours is given for amantadine."
+   ]
+  },
+  {
+   "id": "se-c-older-3",
+   "sec": "older",
+   "kind": "choice",
+   "stem": "In dementia with Lewy bodies, what is the particular danger of antipsychotics?",
+   "options": [
+    "Severe sensitivity and risk of death",
+    "Sudden sleep and gambling urges",
+    "Lactic acidosis and weight loss",
+    "Hip fracture and gallbladder pain"
+   ],
+   "answer": 0,
+   "why": "Antipsychotics can cause severe sensitivity reactions and carry a risk of death, so they are avoided whenever possible.",
+   "whyNot": [
+    "",
+    "Urges and sudden sleep belong to dopaminergic drugs.",
+    "Lactic acidosis is the concern with metformin as kidney function falls.",
+    "Hip and pelvis fractures are noted for semaglutide at 75 and over."
+   ]
+  },
+  {
+   "id": "se-c-older-4",
+   "sec": "older",
+   "kind": "choice",
+   "stem": "An older man on an antipsychotic is on benztropine. Following Beers 2023, what is the better approach to his stiffness?",
+   "options": [
+    "Swap benztropine for trihexyphenidyl",
+    "Lower or change the antipsychotic",
+    "Add diphenhydramine in the evening",
+    "Keep benztropine and add donepezil"
+   ],
+   "answer": 1,
+   "why": "Beers 2023 says to avoid benztropine and trihexyphenidyl in older people; lower or change the antipsychotic.",
+   "whyNot": [
+    "Trihexyphenidyl is on the same Beers line: avoid.",
+    "",
+    "First-generation antihistamines are also to be avoided under Beers 2023.",
+    "Anticholinergics work against donepezil and its relatives."
+   ]
+  }
+ ]
+}

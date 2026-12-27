@@ -1,0 +1,651 @@
+{
+ "cls": "sideeffect",
+ "cards": [
+  {
+   "id": "se-c-dopamine-drugs-1",
+   "sec": "dopamine-drugs",
+   "kind": "recall",
+   "q": "A patient with Parkinson disease is on a dopamine agonist. How should you ask about impulse control problems?",
+   "a": "**Ask in plain words** about gambling, sex, shopping and eating, and **ask the partner** too, because patients hide it."
+  },
+  {
+   "id": "se-c-dopamine-drugs-2",
+   "sec": "dopamine-drugs",
+   "kind": "recall",
+   "q": "In Parkinson disease, which three antipsychotics do the 2023 Beers Criteria leave outside their advice to avoid all antipsychotics?",
+   "a": "**Quetiapine, clozapine and pimavanserin**"
+  },
+  {
+   "id": "se-c-dopamine-drugs-3",
+   "sec": "dopamine-drugs",
+   "kind": "choice",
+   "stem": "A man with Parkinson disease spends hours sorting screws and taking apart radios to no purpose. What is this called?",
+   "options": [
+    "Punding",
+    "Akathisia",
+    "Augmentation",
+    "Dysregulation"
+   ],
+   "answer": 0,
+   "why": "Punding is hours of pointless sorting or taking things apart, and is more frequent at high doses.",
+   "whyNot": [
+    "",
+    "Akathisia is an inner restlessness that follows a drug, not pointless repetitive sorting.",
+    "Augmentation is restless legs becoming earlier, stronger and more widespread on a dopaminergic drug.",
+    "Dopamine dysregulation is taking more and more of the drug, like an addiction."
+   ]
+  },
+  {
+   "id": "se-c-dopamine-drugs-4",
+   "sec": "dopamine-drugs",
+   "kind": "choice",
+   "stem": "A patient with Parkinson disease needs something for nausea. Which of these do the 2023 Beers Criteria NOT list among the drugs to avoid for this?",
+   "options": [
+    "Metoclopramide",
+    "Promethazine",
+    "Ondansetron",
+    "Prochlorperazine"
+   ],
+   "answer": 2,
+   "why": "The list to avoid for nausea is metoclopramide, prochlorperazine and promethazine.",
+   "whyNot": [
+    "Metoclopramide is one of the anti-nausea drugs listed to avoid in Parkinson disease.",
+    "Promethazine is one of the anti-nausea drugs listed to avoid in Parkinson disease.",
+    "",
+    "Prochlorperazine is one of the anti-nausea drugs listed to avoid in Parkinson disease."
+   ]
+  },
+  {
+   "id": "se-c-dopamine-drugs-5",
+   "sec": "dopamine-drugs",
+   "kind": "choice",
+   "stem": "In the DOMINION study of people with Parkinson disease, how did dopamine agonists relate to impulse control disorders?",
+   "options": [
+    "About 7% with one, about 17% without",
+    "About 17% with one, about 7% without",
+    "About 14% with one, about 14% without",
+    "About 40% with one, about 7% without"
+   ],
+   "answer": 1,
+   "why": "Impulse control disorders were found in 17.1% of those on a dopamine agonist and 6.9% of those not on one.",
+   "whyNot": [
+    "This reverses the finding: the higher rate was in people taking an agonist.",
+    "",
+    "About 13.6% was the overall rate, and the two groups were far from equal.",
+    "The rate on an agonist was far lower than this, at 17.1% in the study."
+   ]
+  },
+  {
+   "id": "se-c-da-withdrawal-1",
+   "sec": "da-withdrawal",
+   "kind": "recall",
+   "q": "A patient with Parkinson disease becomes febrile and rigid after missed doses. What is the central drug step in this emergency?",
+   "a": "**Restart the dopaminergic drug** by any route that works, such as a nasogastric tube, with cooling, fluids, urgent intensive care and neurology or Parkinson team help. No dopamine blocker for agitation."
+  },
+  {
+   "id": "se-c-da-withdrawal-2",
+   "sec": "da-withdrawal",
+   "kind": "choice",
+   "stem": "During a taper of a dopamine agonist, a patient has panic, low mood, sweating, pain and craving. What relieved this in the first series?",
+   "options": [
+    "Adding or increasing levodopa",
+    "Changing to a dopamine blocker",
+    "Speeding up the planned taper",
+    "Going back up on the agonist"
+   ],
+   "answer": 3,
+   "why": "Only going back up on the agonist relieved the withdrawal syndrome; levodopa and other drugs did not.",
+   "whyNot": [
+    "Levodopa did not relieve dopamine agonist withdrawal syndrome.",
+    "A dopamine blocker cancels the treatment and stiffens a patient with Parkinson disease.",
+    "Stopping an agonist on purpose is done as a slow taper with a neurologist.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-da-withdrawal-3",
+   "sec": "da-withdrawal",
+   "kind": "choice",
+   "stem": "Which patients are picked out as the ones who get dopamine agonist withdrawal syndrome?",
+   "options": [
+    "Those with an impulse control disorder",
+    "Those with a flat brain-stimulator battery",
+    "Those who have a current chest infection",
+    "Those taking levodopa without an agonist"
+   ],
+   "answer": 0,
+   "why": "The syndrome affects people with an impulse control disorder, and more drug over time meant worse symptoms.",
+   "whyNot": [
+    "",
+    "A flat stimulator battery is a trigger of parkinsonism-hyperpyrexia.",
+    "Infection is one of the things that can set off parkinsonism-hyperpyrexia.",
+    "The withdrawal syndrome is set off by tapering a dopamine agonist."
+   ]
+  },
+  {
+   "id": "se-c-da-withdrawal-4",
+   "sec": "da-withdrawal",
+   "kind": "choice",
+   "stem": "According to the NICE quality standard, how should levodopa be timed for a person in hospital or a care home?",
+   "options": [
+    "Within 2 hours of the ward's drug round time",
+    "At the standard times on the hospital chart",
+    "Within 30 minutes of their own usual time",
+    "Once the next ward round has reviewed them"
+   ],
+   "answer": 2,
+   "why": "The standard asks for levodopa within 30 minutes of the person's own usual time.",
+   "whyNot": [
+    "Late ward rounds are named as one way that hospitals cause missed doses.",
+    "The times to write are the ones the patient uses at home, not standard ward times.",
+    "",
+    "Waiting on a late ward round is one of the ways hospitals cause this emergency."
+   ]
+  },
+  {
+   "id": "se-c-da-withdrawal-5",
+   "sec": "da-withdrawal",
+   "kind": "recall",
+   "q": "Before the first dose cut when a dopamine agonist is being stopped for gambling, what should be in place?",
+   "a": "A **slow taper with a neurologist**, a **warning to patient and family** about withdrawal, and close follow-up of **mood and suicide risk**"
+  },
+  {
+   "id": "se-c-da-psych-uses-1",
+   "sec": "da-psych-uses",
+   "kind": "choice",
+   "stem": "What is the standing of pramipexole in bipolar depression under CANMAT and ISBD?",
+   "options": [
+    "A first-line add-on",
+    "A third-line add-on",
+    "A second-line monotherapy",
+    "A drug that is not advised"
+   ],
+   "answer": 1,
+   "why": "CANMAT and ISBD place pramipexole as a third-line add-on; it is off-label, so watch for a switch in mood.",
+   "whyNot": [
+    "It is off-label and placed well below first choice for bipolar depression.",
+    "",
+    "The guidance places it as an add-on treatment and not on its own.",
+    "It is included as an option, with a watch for a switch in mood."
+   ]
+  },
+  {
+   "id": "se-c-da-psych-uses-2",
+   "sec": "da-psych-uses",
+   "kind": "recall",
+   "q": "What did the PAX-D trial (2025) find for pramipexole added in resistant unipolar depression?",
+   "a": "**Better than placebo at 12 weeks**, but **20% stopped** for side effects against 5%. Use is off-label and specialist."
+  },
+  {
+   "id": "se-c-da-psych-uses-3",
+   "sec": "da-psych-uses",
+   "kind": "choice",
+   "stem": "A man with schizophrenia has high prolactin from his antipsychotic. Short of changing the antipsychotic, what does the guide favour before a dopamine agonist?",
+   "options": [
+    "Adding bromocriptine",
+    "Adding cabergoline",
+    "Adding pramipexole",
+    "Adding aripiprazole"
+   ],
+   "answer": 3,
+   "why": "The advice is to change the antipsychotic or add aripiprazole first, because an agonist pushes against the antipsychotic.",
+   "whyNot": [
+    "The bromocriptine label warns of worsening psychosis, and it is not labelled for this cause as such.",
+    "Cabergoline has the most evidence among the agonists, but the reviews were low quality.",
+    "Pramipexole appears in the guide for depression rather than for raised prolactin.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-da-psych-uses-4",
+   "sec": "da-psych-uses",
+   "kind": "recall",
+   "q": "Besides scarring of heart valves and lung lining, what use of bromocriptine is ruled out, and what extra contraindication does cabergoline have?",
+   "a": "Bromocriptine must **never be used to stop milk after childbirth**; cabergoline is also contraindicated with **uncontrolled hypertension**."
+  },
+  {
+   "id": "se-c-rls-1",
+   "sec": "rls",
+   "kind": "recall",
+   "q": "How does restless legs syndrome differ from akathisia?",
+   "a": "**Restless legs:** an urge that comes with rest, eases with movement and is **worst in the evening**. **Akathisia:** follows a drug, is an inner restlessness and **does not wait for night**."
+  },
+  {
+   "id": "se-c-rls-2",
+   "sec": "rls",
+   "kind": "recall",
+   "q": "What is augmentation in restless legs syndrome, and what makes it worse?",
+   "a": "On pramipexole or ropinirole, symptoms come **earlier, stronger** and **spread to the arms**. **Raising the dose feeds it.**"
+  },
+  {
+   "id": "se-c-rls-3",
+   "sec": "rls",
+   "kind": "choice",
+   "stem": "At what iron results does the AASM advise iron for adults with restless legs?",
+   "options": [
+    "Ferritin 15 or less, or saturation below 10%",
+    "Ferritin 30 or less, or saturation below 16%",
+    "Ferritin 75 or less, or saturation below 20%",
+    "Ferritin 200 or less, or saturation below 45%"
+   ],
+   "answer": 2,
+   "why": "Iron is advised at a ferritin of 75 ng/mL or lower, or transferrin saturation below 20%.",
+   "whyNot": [
+    "The AASM threshold is set well above a usual laboratory lower limit.",
+    "The AASM threshold is higher than this, by expert consensus.",
+    "",
+    "The threshold is far lower; between 75 and 100 only intravenous iron is advised."
+   ]
+  },
+  {
+   "id": "se-c-rls-4",
+   "sec": "rls",
+   "kind": "choice",
+   "stem": "Which of these has a strong AASM 2025 recommendation FOR use in adults with restless legs?",
+   "options": [
+    "Pramipexole",
+    "Pregabalin",
+    "Clonazepam",
+    "Cabergoline"
+   ],
+   "answer": 1,
+   "why": "Gabapentin, pregabalin and gabapentin enacarbil are strongly recommended.",
+   "whyNot": [
+    "Pramipexole now has a conditional recommendation against standard use.",
+    "",
+    "Clonazepam has a conditional recommendation against.",
+    "Cabergoline has a strong recommendation against."
+   ]
+  },
+  {
+   "id": "se-c-rls-5",
+   "sec": "rls",
+   "kind": "choice",
+   "stem": "Among antidepressants, which has the strongest link with causing restless legs?",
+   "options": [
+    "Sertraline",
+    "Venlafaxine",
+    "Bupropion",
+    "Mirtazapine"
+   ],
+   "answer": 3,
+   "why": "Mirtazapine has the strongest link among antidepressants.",
+   "whyNot": [
+    "SSRIs can cause it too, but another antidepressant has the strongest link.",
+    "SNRIs can cause it too, but another antidepressant has the strongest link.",
+    "Bupropion appears as a treatment with a conditional recommendation against.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-maob-1",
+   "sec": "maob",
+   "kind": "recall",
+   "q": "A patient on rasagiline or safinamide develops sweating, clonus, fever and agitation after a new partner drug. What is it, and what do you do?",
+   "a": "**Serotonin syndrome** until proved otherwise: an emergency. **Stop the drugs**, call for senior help and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "se-c-maob-2",
+   "sec": "maob",
+   "kind": "choice",
+   "stem": "Under the US labels, how does safinamide differ from rasagiline with SSRIs?",
+   "options": [
+    "Allowed at the lowest effective dose",
+    "Contraindicated, as SNRIs are with it",
+    "Not recommended in any circumstances",
+    "Allowed freely without extra checking"
+   ],
+   "answer": 0,
+   "why": "Safinamide allows SSRIs at the lowest effective dose with close watching; rasagiline says they are not recommended.",
+   "whyNot": [
+    "",
+    "SNRIs are contraindicated with safinamide, but SSRIs are treated differently.",
+    "Not recommended is the rasagiline label's wording for SSRIs.",
+    "The safinamide label allows SSRIs with close watching."
+   ]
+  },
+  {
+   "id": "se-c-maob-3",
+   "sec": "maob",
+   "kind": "choice",
+   "stem": "Rasagiline is to be started in a patient who has just stopped fluoxetine. How long should the wait be?",
+   "options": [
+    "At least 14 days",
+    "At least 1 week",
+    "At least 5 weeks",
+    "No gap is needed"
+   ],
+   "answer": 2,
+   "why": "The rasagiline label asks for at least 5 weeks after fluoxetine.",
+   "whyNot": [
+    "14 days is the gap after stopping rasagiline before an antidepressant or certain opioids.",
+    "One week is the time at 50 mg when coming down from safinamide 100 mg.",
+    "",
+    "The rasagiline label gives a long wait after fluoxetine."
+   ]
+  },
+  {
+   "id": "se-c-maob-4",
+   "sec": "maob",
+   "kind": "choice",
+   "stem": "Which monitoring point is specific to safinamide, because of findings in animals?",
+   "options": [
+    "Heart valves, by echocardiogram",
+    "Vision, if there is eye disease",
+    "Skin checks, for new melanoma",
+    "Vitamin B6 level, for seizures"
+   ],
+   "answer": 1,
+   "why": "Safinamide damaged the retina in animals, so watch vision in people with eye disease.",
+   "whyNot": [
+    "An echocardiogram is asked for with the ergots bromocriptine and cabergoline.",
+    "",
+    "Skin checks for melanoma are listed for levodopa.",
+    "Vitamin B6 deficiency with seizures is listed for levodopa."
+   ]
+  },
+  {
+   "id": "se-c-maob-5",
+   "sec": "maob",
+   "kind": "recall",
+   "q": "Why is no routine diet needed with rasagiline or safinamide, and what is the limit of that reassurance?",
+   "a": "They **mostly spare MAO-A** at labelled doses, but selectivity falls above the recommended dose. **Avoid very tyramine-rich foods** (more than about 150 mg in a meal)."
+  },
+  {
+   "id": "se-c-nms-drugs-1",
+   "sec": "nms-drugs",
+   "kind": "recall",
+   "q": "In neuroleptic malignant syndrome, which steps come before the extra drugs such as dantrolene or bromocriptine?",
+   "a": "**Stop the likely causing drugs**, restart a stopped dopaminergic drug, **cool**, give **fluids** and move to **intensive care**. Extras are chosen by seniors."
+  },
+  {
+   "id": "se-c-nms-drugs-2",
+   "sec": "nms-drugs",
+   "kind": "choice",
+   "stem": "If bromocriptine is used for neuroleptic malignant syndrome caused by a depot, how long do reviews continue it?",
+   "options": [
+    "Until the fever falls",
+    "2 to 3 days",
+    "At least 10 days",
+    "2 to 3 weeks"
+   ],
+   "answer": 3,
+   "why": "Reviews continue it at least 10 days after an oral antipsychotic, and 2 to 3 weeks after a depot.",
+   "whyNot": [
+    "It should not be stopped as soon as the fever falls.",
+    "Reviews continue bromocriptine for far longer than a few days.",
+    "At least 10 days is the figure given after an oral antipsychotic.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-nms-drugs-3",
+   "sec": "nms-drugs",
+   "kind": "choice",
+   "stem": "After neuroleptic malignant syndrome has fully resolved, what is the minimum wait before any antipsychotic?",
+   "options": [
+    "2 weeks after oral, 6 weeks after depot",
+    "2 days after oral, 6 days after depot",
+    "6 weeks after oral, 2 weeks after depot",
+    "1 week after oral, 2 weeks after depot"
+   ],
+   "answer": 0,
+   "why": "Wait at least 2 weeks after full resolution for an oral drug and at least 6 weeks after a depot; restarting is a senior decision.",
+   "whyNot": [
+    "",
+    "The minimum waits are counted in weeks, not days.",
+    "This reverses the two: the longer wait follows a depot.",
+    "Both of these are shorter than the minimum waits given."
+   ]
+  },
+  {
+   "id": "se-c-nms-drugs-4",
+   "sec": "nms-drugs",
+   "kind": "choice",
+   "stem": "Which danger of intravenous dantrolene applies when it is given with verapamil?",
+   "options": [
+    "Seizures with low serum sodium",
+    "Crisis with very high pressure",
+    "Collapse with high potassium",
+    "Coma with very low blood sugar"
+   ],
+   "answer": 2,
+   "why": "With verapamil or another calcium channel blocker, intravenous dantrolene can cause collapse with high potassium.",
+   "whyNot": [
+    "The described interaction with calcium channel blockers concerns potassium, not sodium.",
+    "A hypertensive crisis is a danger described with MAO-B inhibitor combinations.",
+    "",
+    "Low blood sugar is not the described danger of this combination."
+   ]
+  },
+  {
+   "id": "se-c-nms-drugs-5",
+   "sec": "nms-drugs",
+   "kind": "recall",
+   "q": "How does the place of intravenous dantrolene differ between malignant hyperthermia and neuroleptic malignant syndrome?",
+   "a": "**Malignant hyperthermia:** the labelled treatment and **must not wait** (call the anaesthetist and senior help). **NMS:** off-label, weakly supported, an extra chosen by seniors."
+  },
+  {
+   "id": "se-c-hot-and-stiff-1",
+   "sec": "hot-and-stiff",
+   "kind": "recall",
+   "q": "At the bedside, how do the skin and bowel sounds separate serotonin syndrome from anticholinergic toxicity?",
+   "a": "**Serotonin:** sweating skin, **loud** bowel sounds. **Anticholinergic:** hot, **dry**, red skin, **quiet or absent** bowel sounds. Both have wide pupils."
+  },
+  {
+   "id": "se-c-hot-and-stiff-2",
+   "sec": "hot-and-stiff",
+   "kind": "choice",
+   "stem": "A confused, febrile patient has lead-pipe rigidity everywhere, reduced reflexes and normal pupils, building over two days. Which state fits best?",
+   "options": [
+    "Serotonin toxicity syndrome",
+    "Neuroleptic malignant syndrome",
+    "Anticholinergic toxicity",
+    "Malignant hyperthermia"
+   ],
+   "answer": 1,
+   "why": "Rigidity like a lead pipe with slow reflexes, developing over 1 to 3 days, points to neuroleptic malignant syndrome.",
+   "whyNot": [
+    "Serotonin syndrome has wide pupils, brisk reflexes with clonus and onset under 12 hours.",
+    "",
+    "Anticholinergic toxicity has wide pupils, dry skin and normal muscle tone.",
+    "Malignant hyperthermia follows anaesthetic gas or succinylcholine within 30 minutes to 24 hours."
+   ]
+  },
+  {
+   "id": "se-c-hot-and-stiff-3",
+   "sec": "hot-and-stiff",
+   "kind": "choice",
+   "stem": "In which hot or stiff state is muscle tone raised mostly in the legs?",
+   "options": [
+    "Neuroleptic malignant syndrome",
+    "Anticholinergic toxicity",
+    "Malignant hyperthermia",
+    "Serotonin toxicity syndrome"
+   ],
+   "answer": 3,
+   "why": "In serotonin syndrome tone is raised mostly in the legs, with brisk reflexes and clonus.",
+   "whyNot": [
+    "NMS gives lead-pipe rigidity everywhere, with reduced reflexes.",
+    "Muscle tone is normal in anticholinergic toxicity.",
+    "Malignant hyperthermia gives rigidity like rigor mortis, after anaesthetic triggers.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-hot-and-stiff-4",
+   "sec": "hot-and-stiff",
+   "kind": "recall",
+   "q": "You suspect malignant catatonia, which can look just like neuroleptic malignant syndrome. Which drugs are withheld, and what comes first?",
+   "a": "An emergency needing senior help: **no antipsychotic**; **benzodiazepines first**, and **ECT early** if they do not work quickly."
+  },
+  {
+   "id": "se-c-hot-and-stiff-5",
+   "sec": "hot-and-stiff",
+   "kind": "choice",
+   "stem": "Why does an anticholinergic drug make heat stroke easier to get?",
+   "options": [
+    "The patient cannot sweat",
+    "The muscles stay rigid",
+    "The bowel sounds are loud",
+    "The pupils become small"
+   ],
+   "answer": 0,
+   "why": "Without sweating the body cannot lose heat in hot weather or hard effort.",
+   "whyNot": [
+    "",
+    "Muscle tone is normal in anticholinergic toxicity.",
+    "Loud bowel sounds belong to serotonin syndrome.",
+    "The pupils are typically wide with anticholinergic drugs."
+   ]
+  },
+  {
+   "id": "se-c-anticholinergic-toxicity-1",
+   "sec": "anticholinergic-toxicity",
+   "kind": "recall",
+   "q": "A patient on olanzapine or clozapine is confused with a fast heart. Why can the usual anticholinergic signs mislead?",
+   "a": "**Olanzapine** overdose often gives **small pupils** and **clozapine causes drooling**, so neither sign rules toxicity out."
+  },
+  {
+   "id": "se-c-anticholinergic-toxicity-2",
+   "sec": "anticholinergic-toxicity",
+   "kind": "choice",
+   "stem": "In anticholinergic poisoning, which treatment addresses a wide QRS, on senior or poison centre advice?",
+   "options": [
+    "Physostigmine",
+    "A benzodiazepine",
+    "Sodium bicarbonate",
+    "Haloperidol"
+   ],
+   "answer": 2,
+   "why": "A wide QRS is a sign of severe poisoning and is treated with sodium bicarbonate on advice.",
+   "whyNot": [
+    "Physostigmine is not given when the QRS is over 100 ms.",
+    "A benzodiazepine is for agitation or seizures, not for a wide QRS.",
+    "",
+    "Haloperidol is best avoided, as it can add to the load and affect the heart."
+   ]
+  },
+  {
+   "id": "se-c-anticholinergic-toxicity-3",
+   "sec": "anticholinergic-toxicity",
+   "kind": "recall",
+   "q": "After the ABC and stopping every anticholinergic drug, which checks and actions belong to anticholinergic poisoning?",
+   "a": "**ECG** (QRS and QT), **cooling**, **bladder scan** and drain if full, **glucose**, **paracetamol level** after overdose, **CK**, benzodiazepine for agitation or seizures, and senior or poison centre help."
+  },
+  {
+   "id": "se-c-anticholinergic-toxicity-4",
+   "sec": "anticholinergic-toxicity",
+   "kind": "choice",
+   "stem": "A patient with schizophrenia becomes muddled and talks to people who are not there. Which findings favour anticholinergic delirium over relapse?",
+   "options": [
+    "Persecutory ideas and poor sleep",
+    "A dry mouth and a silent bowel",
+    "Low mood and social withdrawal",
+    "Hearing voices and suspicion"
+   ],
+   "answer": 1,
+   "why": "Relapse does not dry the mouth or silence the bowel.",
+   "whyNot": [
+    "These can come with a relapse and do not point to an antimuscarinic cause.",
+    "",
+    "These features do not show an antimuscarinic effect on the body.",
+    "Relapse itself can produce these, so they do not separate the two."
+   ]
+  },
+  {
+   "id": "se-c-anticholinergic-toxicity-5",
+   "sec": "anticholinergic-toxicity",
+   "kind": "choice",
+   "stem": "What is the main limit of anticholinergic burden scales such as the ACB score?",
+   "options": [
+    "They leave out antipsychotics",
+    "They apply just to overdose",
+    "They need a blood level test",
+    "They mostly ignore the dose"
+   ],
+   "answer": 3,
+   "why": "The scales are crude: they mostly ignore dose and the lists differ, so use them to notice a problem, not to measure one.",
+   "whyNot": [
+    "Antipsychotics such as clozapine and olanzapine are among the usual culprits.",
+    "The scales are a way to notice the added load of ordinary prescriptions.",
+    "The scales give each drug points and need no blood test.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-physostigmine-1",
+   "sec": "physostigmine",
+   "kind": "recall",
+   "q": "Why does physostigmine clear anticholinergic delirium when neostigmine does not?",
+   "a": "Physostigmine is a **tertiary amine** and **crosses into the brain**; neostigmine cannot."
+  },
+  {
+   "id": "se-c-physostigmine-2",
+   "sec": "physostigmine",
+   "kind": "choice",
+   "stem": "Which finding rules out physostigmine for an anticholinergic delirium?",
+   "options": [
+    "A QRS over 100 ms",
+    "Dry, red skin",
+    "Wide pupils",
+    "A full bladder"
+   ],
+   "answer": 0,
+   "why": "It is not used after a tricyclic overdose or with a QRS over 100 ms, because of the risk of asystole.",
+   "whyNot": [
+    "",
+    "Dry red skin is part of the anticholinergic picture itself.",
+    "Wide pupils are expected in anticholinergic toxicity.",
+    "A full bladder is part of the picture, and is scanned and drained."
+   ]
+  },
+  {
+   "id": "se-c-physostigmine-3",
+   "sec": "physostigmine",
+   "kind": "recall",
+   "q": "What conditions should be in place when physostigmine is given for anticholinergic poisoning?",
+   "a": "An emergency use: **toxicology advice**, **ECG first**, a **monitored bed**, **atropine at the bedside**, given **slowly**; not after a tricyclic overdose or with a QRS over 100 ms. Call senior help."
+  },
+  {
+   "id": "se-c-physostigmine-4",
+   "sec": "physostigmine",
+   "kind": "choice",
+   "stem": "Delirium cleared with physostigmine and has now come back. What is the most likely explanation?",
+   "options": [
+    "It has caused a lasting cholinergic crisis",
+    "Its action is shorter than the poison's",
+    "It cannot cross the blood-brain barrier",
+    "It has been blocked by succinylcholine"
+   ],
+   "answer": 1,
+   "why": "Physostigmine lasts only about 45 to 60 minutes, and the poison lasts longer.",
+   "whyNot": [
+    "Too much gives drooling, vomiting and a slow heart, not a return of delirium.",
+    "",
+    "As a tertiary amine physostigmine does cross into the brain.",
+    "Succinylcholine is a contraindication at intubation, not a reason for relapse."
+   ]
+  },
+  {
+   "id": "se-c-physostigmine-5",
+   "sec": "physostigmine",
+   "kind": "choice",
+   "stem": "Some poison centres use a stand-in when physostigmine is unavailable. Which is it, and what limits it?",
+   "options": [
+    "Neostigmine, which acts quickly",
+    "Lorazepam, which reverses it",
+    "Atropine, which wears off fast",
+    "Rivastigmine, which acts slowly"
+   ],
+   "answer": 3,
+   "why": "Rivastigmine by mouth or patch is off-label and slow, and the oral form needs a patient who can swallow.",
+   "whyNot": [
+    "Neostigmine does not cross into the brain, so it does nothing for delirium.",
+    "In the small trial lorazepam calmed patients but did not clear the delirium.",
+    "Atropine is the drug that reverses too much physostigmine.",
+    ""
+   ]
+  }
+ ]
+}

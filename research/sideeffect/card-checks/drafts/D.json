@@ -1,0 +1,610 @@
+{
+ "cls": "sideeffect",
+ "cards": [
+  {
+   "id": "se-c-antihistamines-1",
+   "sec": "antihistamines",
+   "kind": "recall",
+   "q": "The sedating antihistamines have two actions. Which one makes people sleepy, and which one loosens a dystonic neck?",
+   "a": "**H1 block** makes people sleepy. **Muscarinic block** dries them out and also loosens a dystonic neck."
+  },
+  {
+   "id": "se-c-antihistamines-2",
+   "sec": "antihistamines",
+   "kind": "choice",
+   "stem": "In the Rio de Janeiro trial of haloperidol with or without promethazine, what happened with acute dystonia?",
+   "options": [
+    "Cases came with haloperidol alone",
+    "Most cases were on the combined pair",
+    "Cases were split evenly between arms",
+    "No dystonia was seen in the trial"
+   ],
+   "answer": 0,
+   "why": "All 10 cases of acute dystonia happened with haloperidol alone, and the trial was stopped early. More people on the pair were also calm or asleep at 20 minutes.",
+   "whyNot": [
+    "",
+    "All 10 cases of acute dystonia happened in people given haloperidol without promethazine.",
+    "The arms were not alike: the trial was stopped early because of dystonia with haloperidol alone.",
+    "There were 10 cases of acute dystonia, and the trial was stopped early."
+   ]
+  },
+  {
+   "id": "se-c-antihistamines-3",
+   "sec": "antihistamines",
+   "kind": "choice",
+   "stem": "An agitated person with no ECG available needs an injection. What does the British advice quoted in the guide prefer to haloperidol with promethazine?",
+   "options": [
+    "Haloperidol",
+    "Hydroxyzine",
+    "Lorazepam",
+    "Doxylamine"
+   ],
+   "answer": 2,
+   "why": "With heart disease, a long QT, no ECG, or a person never given an antipsychotic, British advice is lorazepam by injection instead.",
+   "whyNot": [
+    "Haloperidol with promethazine is the pair that calls for an ECG first; haloperidol without it gave all the dystonia in the Rio trial.",
+    "Hydroxyzine is labelled in the US for anxiety, and it can prolong the QT interval.",
+    "",
+    "Doxylamine is an over-the-counter sleep aid, also used with pyridoxine for nausea in pregnancy."
+   ]
+  },
+  {
+   "id": "se-c-antihistamines-4",
+   "sec": "antihistamines",
+   "kind": "choice",
+   "stem": "What does the AASM 2017 guidance quoted in the guide say about diphenhydramine for insomnia?",
+   "options": [
+    "It backs it as a first choice",
+    "It suggests against using it",
+    "It backs it for short courses",
+    "It takes no position on it"
+   ],
+   "answer": 1,
+   "why": "AASM 2017 suggests against diphenhydramine for insomnia. The Beers panel adds that tolerance to the sleep effect develops.",
+   "whyNot": [
+    "The AASM suggests against diphenhydramine for insomnia; its standard place in psychiatry is acute dystonia.",
+    "",
+    "No such backing is given. Tolerance to the sleep effect develops and next-day drowsiness is common.",
+    "The AASM does take a position: it suggests against diphenhydramine for insomnia."
+   ]
+  },
+  {
+   "id": "se-c-antihistamines-5",
+   "sec": "antihistamines",
+   "kind": "recall",
+   "q": "A patient uses doxylamine from the shop for sleep. When does the label say to see a doctor, and what should you ask every patient?",
+   "a": "If sleeplessness lasts **more than 2 weeks**. Ask **what they buy without a prescription**, as they will not think of it as a drug."
+  },
+  {
+   "id": "se-c-antihistamine-risks-1",
+   "sec": "antihistamine-risks",
+   "kind": "recall",
+   "q": "What top daily dose of hydroxyzine did the European regulator set in March 2015 for adults, and for older people if it cannot be avoided?",
+   "a": "Adults: **100 mg a day**. Older people: use advised against, and **no more than 50 mg a day** if it cannot be avoided."
+  },
+  {
+   "id": "se-c-antihistamine-risks-2",
+   "sec": "antihistamine-risks",
+   "kind": "choice",
+   "stem": "How does the US label for hydroxyzine differ from the European 2015 advice on a long QT and dose?",
+   "options": [
+    "Cautioned in long QT, with a 100 mg daily maximum",
+    "Contraindicated in long QT, with a 50 mg daily maximum",
+    "Cautioned in long QT, with no maximum stated on it",
+    "Contraindicated in long QT, with no maximum stated"
+   ],
+   "answer": 3,
+   "why": "The US label contraindicates hydroxyzine with a long QT but states no maximum, and allows doses well above the European limit.",
+   "whyNot": [
+    "The US label contraindicates it with a long QT; 100 mg a day is the European top dose for adults.",
+    "50 mg a day is the European ceiling for older people when use cannot be avoided.",
+    "The US label goes further than a caution: it contraindicates hydroxyzine with a long QT.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-antihistamine-risks-3",
+   "sec": "antihistamine-risks",
+   "kind": "choice",
+   "stem": "Which route for promethazine injection does the FDA advice of December 2023 prefer?",
+   "options": [
+    "Under the skin",
+    "Into an artery",
+    "Deep into a muscle",
+    "Fast into a vein"
+   ],
+   "answer": 2,
+   "why": "Deep intramuscular injection is preferred. A vein is used only if unavoidable, diluted and slow; never under the skin or into an artery.",
+   "whyNot": [
+    "Promethazine is never to be given under the skin, because of severe tissue injury.",
+    "Intra-arterial injection is never to be used; the boxed warning covers severe tissue injury and gangrene.",
+    "",
+    "A vein is for use only if unavoidable, with the drug diluted and given slowly."
+   ]
+  },
+  {
+   "id": "se-c-antihistamine-risks-4",
+   "sec": "antihistamine-risks",
+   "kind": "recall",
+   "q": "**Emergency:** after a diphenhydramine overdose the QRS is widening. What is the treatment under expert advice, and which antidote is not given?",
+   "a": "Call for senior help and the poison centre. **Sodium bicarbonate** for the wide QRS (a benzodiazepine for seizures). **Physostigmine is not given.**"
+  },
+  {
+   "id": "se-c-antihistamine-risks-5",
+   "sec": "antihistamine-risks",
+   "kind": "choice",
+   "stem": "A patient has taken a large overdose of doxylamine. Besides seizures, which danger does the guide tell you to check for?",
+   "options": [
+    "Muscle breakdown with kidney failure",
+    "Tissue gangrene with loss of a limb",
+    "Fatal rash with widespread pustules",
+    "Bone marrow failure with low platelets"
+   ],
+   "answer": 0,
+   "why": "Doxylamine overdose can cause seizures, muscle breakdown and kidney failure, so check CK and kidneys.",
+   "whyNot": [
+    "",
+    "Gangrene is the boxed danger of promethazine given by injection.",
+    "Acute generalised exanthematous pustulosis is listed for hydroxyzine, not as a doxylamine overdose danger.",
+    "Haemolytic anaemia, low platelets and agranulocytosis are listed as serious effects of diphenhydramine."
+   ]
+  },
+  {
+   "id": "se-c-cyproheptadine-1",
+   "sec": "cyproheptadine",
+   "kind": "recall",
+   "q": "**Serotonin syndrome:** what comes before cyproheptadine is considered?",
+   "a": "**Stop every serotonergic drug**, support, cool and give a **benzodiazepine**, with senior help and the poison centre or protocol. Cyproheptadine is an add-on if signs continue."
+  },
+  {
+   "id": "se-c-cyproheptadine-2",
+   "sec": "cyproheptadine",
+   "kind": "choice",
+   "stem": "A patient on an SSRI asks about cyproheptadine for sexual side effects. Which named risk makes this a poor bargain?",
+   "options": [
+    "Prolactin may rise",
+    "Depression may return",
+    "White cells may rise",
+    "Weight may fall away"
+   ],
+   "answer": 1,
+   "why": "The evidence for SSRI sexual dysfunction is thin, and cyproheptadine can undo the antidepressant: relapse has been reported.",
+   "whyNot": [
+    "Raised prolactin is not listed as a risk of cyproheptadine in the guide.",
+    "",
+    "The label lists agranulocytosis, a fall in white cells, among the serious effects.",
+    "Appetite and weight go up with cyproheptadine in most studies."
+   ]
+  },
+  {
+   "id": "se-c-cyproheptadine-3",
+   "sec": "cyproheptadine",
+   "kind": "choice",
+   "stem": "For which off-label use of cyproheptadine did a meta-analysis find no significant effect?",
+   "options": [
+    "Drooling on clozapine",
+    "Low appetite or weight",
+    "Sexual effects of SSRIs",
+    "Nightmares in PTSD"
+   ],
+   "answer": 3,
+   "why": "For nightmares in PTSD a meta-analysis found no significant effect, so the use is not supported.",
+   "whyNot": [
+    "It ranked well for clozapine drooling in a network analysis, with low confidence.",
+    "Appetite and weight go up in most studies, which some doctors use on purpose.",
+    "The evidence there is thin and relapse has been reported; the meta-analysis verdict was about nightmares.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-cyproheptadine-4",
+   "sec": "cyproheptadine",
+   "kind": "choice",
+   "stem": "Which of these is a contraindication to cyproheptadine?",
+   "options": [
+    "Current treatment with an MAOI",
+    "Current treatment with an SSRI",
+    "Current treatment with clozapine",
+    "Current treatment with mirtazapine"
+   ],
+   "answer": 0,
+   "why": "It is contraindicated with MAOIs, in breastfeeding, in angle-closure glaucoma and with a blocked bladder or stomach outlet. If an MAOI is part of serotonin syndrome, ask the poison centre before deciding.",
+   "whyNot": [
+    "",
+    "With an SSRI the concern is that it may undo the antidepressant effect; this is not listed as a contraindication.",
+    "With clozapine it has been tried for drooling, though it adds sedation and anticholinergic load.",
+    "With mirtazapine the point to remember is that both can add to weight."
+   ]
+  },
+  {
+   "id": "se-c-cyproheptadine-5",
+   "sec": "cyproheptadine",
+   "kind": "recall",
+   "q": "In serotonin syndrome, how is cyproheptadine given to a very sick patient, and why?",
+   "a": "It exists **only by mouth**, so it goes **down a tube**."
+  },
+  {
+   "id": "se-c-saliva-1",
+   "sec": "saliva",
+   "kind": "recall",
+   "q": "How can drooling on clozapine, an anticholinergic drug, be explained?",
+   "a": "Clozapine blocks most muscarinic receptors, but **norclozapine stimulates M1** in the salivary glands. This is one model."
+  },
+  {
+   "id": "se-c-saliva-2",
+   "sec": "saliva",
+   "kind": "choice",
+   "stem": "A patient on clozapine who drools at night develops a fever and cough. What is the right response?",
+   "options": [
+    "Add a tablet anticholinergic today",
+    "Same-day assessment for pneumonia",
+    "Review at the next routine clinic",
+    "Advise a towel and sugar-free gum"
+   ],
+   "answer": 1,
+   "why": "Fever or a cough on clozapine needs a same-day look: it may be pneumonia, and infection can push clozapine levels up. Ask a senior about the dose and check a level.",
+   "whyNot": [
+    "A systemic anticholinergic on clozapine stops the bowel, and it does not assess a possible pneumonia.",
+    "",
+    "Clozapine is linked with pneumonia that can be fatal, so this cannot wait for routine review.",
+    "These are simple measures for drooling itself, not for fever or cough."
+   ]
+  },
+  {
+   "id": "se-c-saliva-3",
+   "sec": "saliva",
+   "kind": "choice",
+   "stem": "Once simple measures and a dose review have been tried for clozapine drooling, which option does the guide put next?",
+   "options": [
+    "Glycopyrronium tablets by mouth",
+    "Botulinum toxin into the glands",
+    "Atropine drops under the tongue",
+    "Metoclopramide as a regular add-on"
+   ],
+   "answer": 2,
+   "why": "Local drugs come next, such as atropine drops under the tongue or ipratropium spray in the mouth, because little reaches the gut.",
+   "whyNot": [
+    "A systemic anticholinergic dries the mouth and stops the bowel; glycopyrronium also did not beat placebo.",
+    "Botulinum toxin is a further, specialist choice after local drugs.",
+    "",
+    "It ranked first in one network analysis, but it causes tardive dyskinesia and a ranking is not a recommendation."
+   ]
+  },
+  {
+   "id": "se-c-saliva-4",
+   "sec": "saliva",
+   "kind": "choice",
+   "stem": "Metoclopramide ranked first for clozapine drooling in a 2023 network analysis. Why is that not a recommendation?",
+   "options": [
+    "It did not beat placebo",
+    "It adds anticholinergic load",
+    "Its trials were not analysed",
+    "It causes tardive dyskinesia"
+   ],
+   "answer": 3,
+   "why": "Metoclopramide causes tardive dyskinesia, and its US label says to avoid it with antipsychotics. The confidence in the analysis was also low.",
+   "whyNot": [
+    "It was better than placebo in the analysis; glycopyrronium and ipratropium were the ones that did not beat it.",
+    "Adding anticholinergic load is the concern noted for cyproheptadine.",
+    "It was part of the analysis of 33 trials, although the authors call the confidence low.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-saliva-5",
+   "sec": "saliva",
+   "kind": "recall",
+   "q": "Drooling is one problem; dry mouth is the commoner one with the other drugs. What are the steps for dry mouth?",
+   "a": "**Lower the anticholinergic load**, then sugar-free gum, sips of water, saliva substitutes and a **dentist**."
+  },
+  {
+   "id": "se-c-bowel-1",
+   "sec": "bowel",
+   "kind": "choice",
+   "stem": "Why is asking \"any problems with your bowels?\" not enough for a patient on clozapine?",
+   "options": [
+    "Reports did not match the scan findings",
+    "Constipation starts after years of use",
+    "Stool changes come after the pain does",
+    "Laxatives hide the signs of a blockage"
+   ],
+   "answer": 0,
+   "why": "In transit studies, what patients said about their bowels did not match the scans. Ask when they last went, how often and whether it is hard.",
+   "whyNot": [
+    "",
+    "The 10 serious cases began 3 days to 6 months after the start, with a median of 46 days.",
+    "Infrequent, hard or dry stools are among the warning signs to report; the issue is that patients may not complain.",
+    "The problem described is that what patients said did not match what transit scans showed."
+   ]
+  },
+  {
+   "id": "se-c-bowel-2",
+   "sec": "bowel",
+   "kind": "recall",
+   "q": "**Emergency:** what are the red flags of clozapine bowel obstruction or ileus, and what do you do?",
+   "a": "Swollen or painful abdomen, vomiting, no stool and no wind, silent abdomen or sepsis. **Hold clozapine and any anticholinergic**, get a **surgical opinion now**, call senior help."
+  },
+  {
+   "id": "se-c-bowel-3",
+   "sec": "bowel",
+   "kind": "choice",
+   "stem": "A patient on clozapine with a painful swollen belly now passes watery stool. How should this be read?",
+   "options": [
+    "Ordinary diarrhoea from an infection",
+    "A sign that the laxatives have worked",
+    "Possible overflow round a blockage",
+    "Recovery of normal transit in the colon"
+   ],
+   "answer": 2,
+   "why": "Watery stool can be overflow round a blockage. With a swollen painful abdomen this is an emergency: hold clozapine and any anticholinergic and get a surgical opinion now.",
+   "whyNot": [
+    "Treating it as ordinary diarrhoea is the trap the guide warns against.",
+    "With a painful swollen belly, watery stool does not show that the bowel is clear.",
+    "",
+    "A painful swollen abdomen is a red flag, not a sign of recovery."
+   ]
+  },
+  {
+   "id": "se-c-bowel-4",
+   "sec": "bowel",
+   "kind": "choice",
+   "stem": "Which laxative approach does New York State advice say to avoid for constipation on clozapine?",
+   "options": [
+    "Stool softener drugs",
+    "Stimulant laxatives",
+    "Osmotic laxatives",
+    "Bulk-forming laxatives"
+   ],
+   "answer": 3,
+   "why": "New York State advice also starts with docusate and says to avoid bulk-forming laxatives.",
+   "whyNot": [
+    "New York State advice starts with docusate, which is a softener.",
+    "The Porirua protocol uses senna, a stimulant, together with docusate.",
+    "The Porirua protocol adds macrogol, an osmotic, if docusate with senna fails.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-bowel-5",
+   "sec": "bowel",
+   "kind": "choice",
+   "stem": "Which antiemetic is named as making clozapine constipation worse and able to hide an ileus?",
+   "options": [
+    "Semaglutide",
+    "Ondansetron",
+    "Benztropine",
+    "Docusate"
+   ],
+   "answer": 1,
+   "why": "Ondansetron constipates and can hide an ileus.",
+   "whyNot": [
+    "Semaglutide is a GLP-1 drug that slows the stomach, so check the bowels before starting it.",
+    "",
+    "Benztropine is an anticholinergic that worsens constipation, and is not the antiemetic.",
+    "Docusate is a stool softener used to treat the constipation."
+   ]
+  },
+  {
+   "id": "se-c-weight-why-1",
+   "sec": "weight-why",
+   "kind": "recall",
+   "q": "How often does NICE ask for weight to be checked after starting an antipsychotic?",
+   "a": "**Weekly for 6 weeks**, then at **12 weeks**, at **1 year**, then **yearly**. Plot it."
+  },
+  {
+   "id": "se-c-weight-why-2",
+   "sec": "weight-why",
+   "kind": "choice",
+   "stem": "In the order of answers to antipsychotic weight gain, when should support with food, movement, sleep and smoking be offered?",
+   "options": [
+    "From the first day of treatment",
+    "After a gain of about 10 kg",
+    "After the 12-week weight check",
+    "After metformin has not worked"
+   ],
+   "answer": 0,
+   "why": "Offer support from day one, not after 10 kg. Prevention beats repair.",
+   "whyNot": [
+    "",
+    "The guide says to offer it from day one, not after 10 kg.",
+    "Weighing continues at 12 weeks, but support is not held back until then.",
+    "Support comes before adding a drug in the order of answers."
+   ]
+  },
+  {
+   "id": "se-c-weight-why-3",
+   "sec": "weight-why",
+   "kind": "choice",
+   "stem": "In the CAMP trial, what was the trade-off for people switched to aripiprazole?",
+   "options": [
+    "More weight lost, but more relapse was seen",
+    "Better lipids, but no weight difference seen",
+    "More weight lost, but more stopped treatment",
+    "Fewer stopped, but cholesterol got worse"
+   ],
+   "answer": 2,
+   "why": "After 24 weeks switchers had lost about 3.6 kg against 0.7 kg, with better cholesterol and no more relapse, but 44% stopped the new treatment against 24.5%.",
+   "whyNot": [
+    "There was no more relapse; the cost was that more people stopped the new treatment.",
+    "Switchers lost about 3.6 kg against 0.7 kg, with better cholesterol.",
+    "",
+    "Cholesterol was better after switching, and 44% stopped the new treatment against 24.5%."
+   ]
+  },
+  {
+   "id": "se-c-weight-why-4",
+   "sec": "weight-why",
+   "kind": "choice",
+   "stem": "A meta-analysis found little weight change with only three antipsychotics. Which group is it?",
+   "options": [
+    "Clozapine, olanzapine, quetiapine",
+    "Amisulpride, aripiprazole, ziprasidone",
+    "Aripiprazole, quetiapine, risperidone",
+    "Amisulpride, risperidone, olanzapine"
+   ],
+   "answer": 1,
+   "why": "Little change was found only with amisulpride, aripiprazole and ziprasidone. Nearly all others cause gain if taken long enough.",
+   "whyNot": [
+    "Clozapine and olanzapine lead the list for weight gain.",
+    "",
+    "Quetiapine and risperidone were the drugs people in CAMP moved away from, along with olanzapine.",
+    "Olanzapine is one of the two that lead for weight gain."
+   ]
+  },
+  {
+   "id": "se-c-weight-why-5",
+   "sec": "weight-why",
+   "kind": "recall",
+   "q": "A woman of 24 has gone from 58 kg to 60.5 kg in three weeks on olanzapine. Why should this not wait three months?",
+   "a": "She is already **over 4% up**. The 2025 guideline acts at more than 3% in the first year, and would have started **metformin with the olanzapine**. Weigh weekly, check glucose and lipids."
+  },
+  {
+   "id": "se-c-metformin-1",
+   "sec": "metformin",
+   "kind": "choice",
+   "stem": "Under the 2025 international guideline, with which antipsychotics is metformin started on day one without needing a risk factor?",
+   "options": [
+    "Quetiapine and risperidone",
+    "Paliperidone and quetiapine",
+    "Aripiprazole and ziprasidone",
+    "Olanzapine and clozapine"
+   ],
+   "answer": 3,
+   "why": "With olanzapine and clozapine, start metformin together with the antipsychotic. With any antipsychotic, start when weight rises more than 3% in the first year.",
+   "whyNot": [
+    "These get metformin from the start if there is a cardiometabolic risk factor or age 10 to 25.",
+    "These need a cardiometabolic risk factor or age 10 to 25 for a start with the drug.",
+    "The guideline does not name these for a day-one start; they cause little weight change.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-metformin-2",
+   "sec": "metformin",
+   "kind": "recall",
+   "q": "What are the eGFR rules for starting metformin?",
+   "a": "**Below 30:** contraindicated. **30 to 45:** do not start. Check eGFR first."
+  },
+  {
+   "id": "se-c-metformin-3",
+   "sec": "metformin",
+   "kind": "recall",
+   "q": "**Emergency:** when should you suspect lactic acidosis in a patient on metformin, and what is the first action?",
+   "a": "When they become **seriously ill**, above all with failing kidneys, low oxygen, surgery or heavy drinking. **Stop metformin and send to hospital**; call senior help. Dialysis may be needed."
+  },
+  {
+   "id": "se-c-metformin-4",
+   "sec": "metformin",
+   "kind": "choice",
+   "stem": "A patient on long-term metformin reports numb feet and low mood. What should be checked before calling this psychiatric?",
+   "options": [
+    "Vitamin B12 level",
+    "Serum lactate level",
+    "Liver enzyme levels",
+    "Serum prolactin level"
+   ],
+   "answer": 0,
+   "why": "Vitamin B12 falls with long use. Check it every 2 to 3 years (INTEGRATE 2025 says yearly), and sooner with symptoms.",
+   "whyNot": [
+    "",
+    "Lactate concerns lactic acidosis, which is suspected when the patient becomes seriously ill.",
+    "Liver disease is a reason not to use metformin, but long use lowers vitamin B12.",
+    "Prolactin is not part of metformin follow-up in the guide."
+   ]
+  },
+  {
+   "id": "se-c-metformin-5",
+   "sec": "metformin",
+   "kind": "choice",
+   "stem": "A patient on metformin with an eGFR of 45 needs a scan with iodinated contrast. What does the guide say?",
+   "options": [
+    "Continue it, and check eGFR in a week",
+    "Halve the dose for the day of the scan",
+    "Stop it, and recheck eGFR at 48 hours",
+    "Stop it, and do not restart it again"
+   ],
+   "answer": 2,
+   "why": "Stop at or before the scan when the eGFR is 30 to 60, and recheck eGFR after 48 hours before restarting.",
+   "whyNot": [
+    "With an eGFR of 30 to 60, metformin is stopped at or before the scan.",
+    "The rule is to stop it, not reduce it, at or before the scan.",
+    "",
+    "It can be restarted after the eGFR has been rechecked at 48 hours."
+   ]
+  },
+  {
+   "id": "se-c-glp1-1",
+   "sec": "glp1",
+   "kind": "choice",
+   "stem": "On the FDA review of January 2026 of GLP-1 drugs and suicidal thoughts, which statement is correct?",
+   "options": [
+    "A causal link was confirmed in pooled trials",
+    "No increased risk was found in pooled trials",
+    "A new boxed warning was added to the labels",
+    "The question was left open for lack of cases"
+   ],
+   "answer": 1,
+   "why": "The FDA pooled 91 trials, found no increased risk and asked for the warning to come off weight-loss labels. Trials often leave out serious mental illness, so go on asking about mood.",
+   "whyNot": [
+    "No increased risk was found across 91 pooled trials with 107,910 patients.",
+    "",
+    "The FDA asked for the warning to come off the weight-loss labels.",
+    "Too few cases to be sure was the first look in January 2024."
+   ]
+  },
+  {
+   "id": "se-c-glp1-2",
+   "sec": "glp1",
+   "kind": "recall",
+   "q": "Which history contraindicates semaglutide under its boxed warning?",
+   "a": "A personal or family history of **medullary thyroid cancer** or **MEN 2** (C-cell tumours seen in rodents)."
+  },
+  {
+   "id": "se-c-glp1-3",
+   "sec": "glp1",
+   "kind": "choice",
+   "stem": "A patient on lithium starts semaglutide and then has repeated vomiting and diarrhoea. What does the guide say to check?",
+   "options": [
+    "Calcitonin and thyroid scan",
+    "Liver enzymes and bilirubin",
+    "Prolactin and a full blood count",
+    "Kidneys and the lithium level"
+   ],
+   "answer": 3,
+   "why": "Watch fluids and kidneys for acute kidney injury, and on lithium check the level.",
+   "whyNot": [
+    "The thyroid C-cell warning is about medullary cancer history, not about fluid loss.",
+    "Liver symptoms are the thing to follow with orlistat.",
+    "Neither is named for fluid loss on a GLP-1 drug.",
+    ""
+   ]
+  },
+  {
+   "id": "se-c-glp1-4",
+   "sec": "glp1",
+   "kind": "choice",
+   "stem": "Before an operation under anaesthetic, why must the anaesthetist know about semaglutide?",
+   "options": [
+    "A slow stomach risks aspiration",
+    "It raises the risk of a long QT",
+    "It deepens the block of muscles",
+    "It brings on seizures on waking"
+   ],
+   "answer": 0,
+   "why": "Semaglutide slows gastric emptying, so there is a risk of aspiration.",
+   "whyNot": [
+    "",
+    "A long QT is not listed as a semaglutide danger in the guide.",
+    "No effect on muscle block is described; the concern is the stomach.",
+    "Seizures are not listed; the concern is aspiration."
+   ]
+  },
+  {
+   "id": "se-c-glp1-5",
+   "sec": "glp1",
+   "kind": "recall",
+   "q": "What should you discuss before the first GLP-1 pen, given what happens on stopping?",
+   "a": "**Weight comes back** after stopping (STEP 1 extension), so ask about **cost, supply and the plan for year two**."
+  }
+ ]
+}
