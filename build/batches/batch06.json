@@ -1169,7 +1169,7 @@
    "dependence": "N",
    "complex": "N",
    "onset": "L",
-   "interact": "M"
+   "interact": "H"
   },
   "monitoring": [
    "No laboratory tests required",
@@ -1183,7 +1183,7 @@
    "Slenyto label also says to avoid thioridazine and imipramine.",
    "Caution with CYP1A2 inhibitors (quinolones such as ciprofloxacin), cimetidine, methoxypsoralens and oestrogens.",
    "CYP1A2 inducers (carbamazepine, rifampicin) and smoking lower levels.",
-   "Evening NSAIDs may suppress natural melatonin by up to 75%. Give beta-blockers in the morning."
+   "Natural (own) melatonin: the Slenyto label says evening NSAIDs such as aspirin or ibuprofen may suppress it by up to 75% early in the night (avoid them in the evening if possible), and that beta-blockers may suppress its night-time release and should be taken in the morning."
   ],
   "pk": {
    "half": "About 3.5 to 4 hours (terminal)",
@@ -1237,13 +1237,13 @@
     "Ambien (immediate-release)",
     "Ambien CR (extended-release)",
     "Edluar (sublingual)",
-    "Intermezzo-type sublingual 1.75 and 3.5 mg (generic)",
+    "Zolpidem sublingual 1.75 and 3.5 mg (generic; Intermezzo brand discontinued)",
     "Generic zolpidem tablets"
    ],
    "ph": []
   },
   "summary": "Short-acting sleeping pill for short-term insomnia. **Women get lower doses than men (5 mg IR, 6.25 mg CR). Boxed warning: complex sleep behaviours such as sleep-walking and sleep-driving; stop at once if one occurs.**",
-  "mechanism": "Z-drug hypnotic. The label do not describe its receptor action. It has inactive metabolites and is cleared by the kidneys. CYP3A4 inducers and inhibitors change its levels (see interactions). Women clear it more slowly than men, which is the basis of sex-specific dosing.",
+  "mechanism": "Z-drug hypnotic. A **positive modulator of GABA-A receptors**, presumed to work at the benzodiazepine site of receptors with an α1 subunit (greater affinity for α1 than for α2 and α3); this opens chloride channels more often and inhibits neurons. The liver metabolises it to inactive metabolites that leave mainly in urine. CYP3A4 inducers and inhibitors change its levels (see interactions). Women clear it more slowly than men, which is the basis of sex-specific dosing.",
   "ind": [
    "onset",
    "maint",
@@ -1263,7 +1263,7 @@
    "**Complex sleep behaviours:** sleep-walking, sleep-driving and other activities while not fully awake (for example preparing or eating food, phone calls, sex). Some caused serious injury, including death. **Stop at once if a complex sleep behaviour occurs.** Applies to all four products.",
    "Zolpidem is **contraindicated** after any previous complex sleep behaviour with zolpidem."
   ],
-  "forms": "Ambien: 5 mg (pink) and 10 mg (white) film-coated, not scored. Ambien CR: 6.25 mg (pink) and 12.5 mg (blue) bilayer, not scored; swallow whole. Edluar: 5 mg and 10 mg sublingual. Sublingual 1.75 mg and 3.5 mg",
+  "forms": "Ambien: 5 mg (pink) and 10 mg (white) film-coated, not scored. Ambien CR: 6.25 mg (pink) and 12.5 mg (blue) bilayer, not scored; swallow whole. Edluar: 5 mg and 10 mg sublingual. Zolpidem sublingual tablets 1.75 and 3.5 mg (generic; Intermezzo brand discontinued)",
   "dose": {
    "start": "IR: **women 5 mg; men 5 or 10 mg.** CR: women 6.25 mg; men 6.25 or 12.5 mg. Edluar: women 5 mg; men 5 or 10 mg. Sublingual 1.75/3.5 mg: women 1.75 mg; men 3.5 mg",
    "titration": "IR: if 5 mg does not work, may raise to 10 mg. Use the lowest effective dose",
@@ -1286,7 +1286,7 @@
    "lactation": "Present in breast milk. Monitor the infant for excess sedation, low tone and breathing depression. The label mentions pumping and discarding milk for 23 hours after a dose as an option.",
    "renal": "In 11 haemodialysis patients (mean CrCl 6.5 mL/min) given 10 mg daily for 14 to 21 days there was no accumulation. Not removed by dialysis. No dose change.",
    "hepatic": "Cirrhosis (IR 20 mg, n=8): peak about 2 times higher, exposure about 5 times higher, half-life 9.9 vs 2.2 hours. **Use the lower dose in mild to moderate impairment; avoid in severe.**",
-   "elderly": "Use the lower dose. In older adults (over 70, IR 20 mg) peak was 50% higher and half-life 32% longer. In non-US trials, falls 1.5% (93% of those in patients 70 or older) and confusion 1.2%.",
+   "elderly": "Use the lower dose. In older adults (over 70, IR 20 mg) peak was 50% higher and half-life 32% longer. In non-US trials, falls 1.5% (93% of those in patients 70 or older) and confusion 1.2%. The 2023 Beers Criteria advise **avoiding** Z-drugs (zolpidem, zaleplon, eszopiclone) in adults 65 and older, because of delirium, falls, fractures, more emergency visits and hospital admissions, and motor vehicle crashes, with only minimal gain in time to fall asleep or sleep length (strong recommendation, moderate-quality evidence).",
    "pediatric": "Not established. In ages 6 to 17 with ADHD-associated insomnia, 0.25 mg/kg did not beat placebo. Dizziness 23.5% vs 1.5%, headache 12.5% vs 9.2%, hallucinations 7% vs 0%."
   },
   "effects": {
@@ -1302,9 +1302,10 @@
     "Next-day impairment and CNS depression; impaired driving",
     "Abnormal thinking and behaviour changes; worsening depression",
     "Severe anaphylactic or anaphylactoid reactions",
-    "Respiratory depression in susceptible patients; may precipitate hepatic encephalopathy",
+    "**Respiratory depression:** weigh this risk before prescribing with impaired breathing, sleep apnoea, myasthenia gravis, opioids or other CNS depressants. In mild to moderate sleep apnoea, compared with placebo, it **lowered oxygen saturation** (lower minimum, more time below 90% and 80%) and reduced arousal from sleep (Total Arousal Index). Respiratory insufficiency has been reported with 10 mg, mostly with existing breathing impairment (studies of 10 mg in mild to moderate COPD showed no depressant effect). May precipitate hepatic encephalopathy",
     "Withdrawal effects after rapid dose reduction or abrupt stop",
-    "Anxiety (6.3% vs 2.6% in 6-month CR data)"
+    "Anxiety (6.3% vs 2.6% in 6-month CR data)",
+    "**Overdose:** sleepiness to coma, heart or breathing compromise, deaths reported (alone or with other CNS depressants). Get poison centre advice; **monitor breathing, pulse and blood pressure**; give general supportive care; gastric lavage at once where appropriate; IV fluids as needed; treat low blood pressure and CNS depression; **no sedatives, even if excited**; think of mixed overdose. Flumazenil may be useful but **may contribute to convulsions**. The value of dialysis in overdose is not established; haemodialysis did not remove zolpidem in patients with renal failure."
    ]
   },
   "profile": {
@@ -1322,6 +1323,7 @@
    "Signs of tolerance, abuse or dependence; mood and thinking changes"
   ],
   "interactions": [
+   "**Contraindicated:** previous complex sleep behaviour with zolpidem; hypersensitivity to zolpidem (anaphylaxis, angioedema; **never rechallenge** after angioedema). FDA (2019) advises not prescribing eszopiclone, zaleplon or zolpidem to anyone who has had a complex sleep behaviour.",
    "**Alcohol and other CNS depressants:** additive effects. Opioids: more respiratory depression.",
    "**Rifampin** (AUC down 73%) and **St. John's wort** (CYP3A4 inducers): not recommended.",
    "Ketoconazole raises exposure about 70%; consider a lower zolpidem dose. Itraconazole raises exposure 34% without a change in effect. Fluvoxamine and ciprofloxacin are likely to raise exposure.",
@@ -1366,6 +1368,26 @@
    {
     "label": "Zolpidem sublingual tablets 1.75/3.5 mg, Lupin, effective Nov 18, 2020 (FDALabel mirror)",
     "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/6db679f6-b1f8-4fbf-9e87-9cef4650c45a/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Drug Safety Communication: boxed warning for eszopiclone, zaleplon and zolpidem (April 2019)",
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia",
+    "date": "2026-12"
+   },
+   {
+    "label": "Zolpidem tartrate 10 mg tablets SmPC, emc",
+    "url": "https://www.medicines.org.uk/emc/product/3975/smpc",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA determination on Intermezzo (not withdrawn for safety or effectiveness reasons), Federal Register, 13 November 2026",
+    "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23141/determination-that-dibenzyline-phenoxybenzamine-hydrochloride-oral-capsule-10-milligrams-and-other",
+    "date": "2026-12"
+   },
+   {
+    "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
     "date": "2026-12"
    }
   ]

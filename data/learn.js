@@ -18202,7 +18202,7 @@ window.PD_LEARN = {
     {
      "id": "hy-mk-01",
      "title": "Complex sleep behaviours",
-     "text": "Sleep-walking, sleep-driving and other acts while {{not fully awake}} can cause serious injury or death. Zolpidem, zaleplon and eszopiclone carry a {{boxed warning}}: {{stop at once}}. A past episode on the drug is a {{contraindication}}, for zopiclone too. UK information for zopiclone says they can happen from the {{first dose}}. The {{orexin antagonists}} and ramelteon list them too; after an episode on an orexin antagonist, {{stop}} it.",
+     "text": "Sleep-walking, sleep-driving and other acts while {{not fully awake}} can cause serious injury or death. Zolpidem, zaleplon and eszopiclone carry a {{boxed warning}}: {{stop at once}}. A past episode on the drug is a {{contraindication}}, for zopiclone too; the FDA advises against all three boxed drugs after an episode on any. UK information for zopiclone says they can happen from the {{first dose}}. The {{orexin antagonists}} and ramelteon list them too; after an episode on an orexin antagonist, {{stop}} it.",
      "drugs": [
       "zolpidem",
       "zaleplon",
@@ -18512,7 +18512,7 @@ window.PD_LEARN = {
      "target": "GABA-A receptor complex (Z drugs)",
      "effect": "Sleep, with next-day impairment and complex sleep behaviours listed",
      "dim": null,
-     "note": "Eszopiclone is thought to act at or near benzodiazepine sites; the exact mechanism is not fully understood. Zaleplon acts at the GABA-A receptor complex. No receptor action is described here for zolpidem or zopiclone.",
+     "note": "Zolpidem is a positive modulator, presumed to act at the benzodiazepine site of receptors with an alpha-1 subunit. Eszopiclone is thought to act at or near benzodiazepine sites; the exact mechanism is not fully understood. Zaleplon acts at the GABA-A receptor complex. No receptor action is described here for zopiclone.",
      "sources": [
       {
        "label": "Lunesta label, DailyMed (revised 7/2023)",
@@ -20368,7 +20368,7 @@ window.PD_LEARN = {
      {
       "id": "older",
       "label": "Older adults",
-      "shared": "The rows group what each entry says about age. A drug in a lower row is not thereby recommended.",
+      "shared": "The rows group what each entry says about age. A drug in a lower row is not thereby recommended. The 2023 Beers Criteria advise avoiding zolpidem, zaleplon and eszopiclone at 65 and older.",
       "cats": [
        {
         "label": "Not for people aged 75 and over",
@@ -20379,10 +20379,10 @@ window.PD_LEARN = {
        {
         "label": "Lower dose or maximum",
         "drugs": {
-         "eszopiclone": "Maximum 2 mg",
-         "zaleplon": "5 mg; not over 10 mg",
-         "zolpidem": "Lower dose, such as IR 5 mg",
-         "zopiclone": "Start 3.75 mg",
+         "eszopiclone": "Maximum 2 mg. Beers 2023: avoid",
+         "zaleplon": "5 mg; not over 10 mg. Beers 2023: avoid",
+         "zolpidem": "Lower dose, such as IR 5 mg. Beers 2023: avoid",
+         "zopiclone": "Start 3.75 mg. Not named by Beers; avoid like the others",
          "sodium-oxybate": "Start at the low end; little data"
         }
        },
@@ -20393,7 +20393,7 @@ window.PD_LEARN = {
          "lemborexant": "Caution above 5 mg",
          "suvorexant": "Higher fall risk",
          "tasimelteon": "Levels about 2 times higher",
-         "prazosin": "Dizziness and falls"
+         "prazosin": "Dizziness and falls. Beers 2023: avoid for blood pressure"
         }
        },
        {

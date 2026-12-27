@@ -429,7 +429,7 @@
    "max": "**20 mg**; elderly or debilitated, doses over 10 mg not recommended",
    "notes": [
     "Take right before bed, or once in bed and unable to sleep.",
-    "**Only with a full night (7 to 8 hours) available** before being active.",
+    "**Only with a full night (7 to 8 hours) available** before being active. The FDA 2019 notice says to stay in bed at least 4 hours; do not treat 4 hours as enough.",
     "Not with or right after a heavy, high-fat meal.",
     "Insomnia still there after 7 to 10 days: reassess.",
     "Avoid rapid reduction or abrupt stopping (withdrawal effects)."
@@ -441,7 +441,7 @@
    "lactation": "Small amounts in milk; do not take while breastfeeding.",
    "renal": "No change for mild or moderate impairment; severe not adequately studied.",
    "hepatic": "Mild to moderate: **5 mg**. Severe: not recommended.",
-   "elderly": "**5 mg**; do not exceed 10 mg. Watch for falls.",
+   "elderly": "**5 mg**; do not exceed 10 mg. Watch for falls. The 2023 Beers Criteria advise **avoiding** Z-drugs (zolpidem, zaleplon, eszopiclone) in adults 65 and older, because of delirium, falls, fractures, more emergency visits and hospital admissions, and motor vehicle crashes, with only minimal gain in time to fall asleep or sleep length (strong recommendation, moderate-quality evidence).",
    "pediatric": "Not established."
   },
   "effects": {
@@ -475,7 +475,7 @@
    "No specific laboratory tests are recommended"
   ],
   "interactions": [
-   "**Contraindicated:** **previous complex sleep behaviour** on zaleplon; hypersensitivity to zaleplon or any excipient.",
+   "**Contraindicated:** **previous complex sleep behaviour** on zaleplon; hypersensitivity to zaleplon or any excipient. FDA (2019) advises not prescribing eszopiclone, zaleplon or zolpidem to anyone who has had a complex sleep behaviour.",
    "**Cimetidine** raises exposure about 85%: start at 5 mg.",
    "**Rifampin** cuts exposure about 80%; with CYP3A4 inducers, consider a hypnotic not handled by CYP3A4.",
    "Erythromycin raises peak level by about 34%; no routine dose change.",
@@ -501,6 +501,16 @@
    {
     "label": "Zaleplon prescribing information, Drugs.com (revised 10/2021)",
     "url": "https://www.drugs.com/pro/zaleplon.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Drug Safety Communication: boxed warning for eszopiclone, zaleplon and zolpidem (April 2019)",
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia",
+    "date": "2026-12"
+   },
+   {
+    "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
     "date": "2026-12"
    }
   ]

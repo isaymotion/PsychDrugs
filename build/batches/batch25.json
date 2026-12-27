@@ -1537,7 +1537,7 @@
    "lactation": "Avoid.",
    "renal": "Start at 3.75 mg.",
    "hepatic": "Mild to moderate: start at 3.75 mg. **Severe: contraindicated.**",
-   "elderly": "Start at 3.75 mg (Canada: max 5 mg). More paradoxical reactions, falls and next-day impairment.",
+   "elderly": "Start at 3.75 mg (Canada: max 5 mg). More paradoxical reactions, falls and next-day impairment. The US 2023 Beers Criteria do not name zopiclone (not sold in the US), but advise **avoiding** zolpidem, zaleplon and eszopiclone (the active isomer of zopiclone) in adults 65 and older (delirium, falls, fractures, motor vehicle crashes). Treat zopiclone the same way: **avoid it** at 65 and older.",
    "pediatric": "Not for under 18."
   },
   "effects": {
@@ -1570,7 +1570,7 @@
    "Daytime drowsiness, falls, sleep behaviours"
   ],
   "interactions": [
-   "**Contraindicated conditions:** myasthenia gravis, respiratory failure, severe sleep apnoea, severe hepatic insufficiency, previous complex sleep behaviour.",
+   "**Contraindicated conditions:** myasthenia gravis, respiratory failure, severe sleep apnoea, severe hepatic insufficiency, **hypersensitivity** to zopiclone or any excipient, previous complex sleep behaviour.",
    "**Alcohol: avoid.** Other CNS depressants add sedation and raise the risk of complex sleep behaviours.",
    "**Opioids:** sedation, respiratory depression, coma, death.",
    "CYP3A4 inhibitors (erythromycin, clarithromycin, ketoconazole, ritonavir) raise levels.",
@@ -1625,6 +1625,11 @@
    {
     "label": "NICE TA77: zolpidem and zopiclone for insomnia, recommendations",
     "url": "https://www.nice.org.uk/guidance/ta77/chapter/1-Recommendations",
+    "date": "2026-12"
+   },
+   {
+    "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
     "date": "2026-12"
    }
   ],

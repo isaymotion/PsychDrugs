@@ -883,7 +883,7 @@
    "lactation": "No data on presence in milk.",
    "renal": "No dose change.",
    "hepatic": "Mild or moderate: no change. Severe: exposure doubled, max 2 mg.",
-   "elderly": "Max 2 mg; exposure 41% higher at 65 and older.",
+   "elderly": "Max 2 mg; exposure 41% higher at 65 and older. The 2023 Beers Criteria advise **avoiding** Z-drugs (zolpidem, zaleplon, eszopiclone) in adults 65 and older, because of delirium, falls, fractures, more emergency visits and hospital admissions, and motor vehicle crashes, with only minimal gain in time to fall asleep or sleep length (strong recommendation, moderate-quality evidence).",
    "pediatric": "Safety and effectiveness not established."
   },
   "effects": {
@@ -918,7 +918,7 @@
    "Breathing: caution with compromised respiratory function"
   ],
   "interactions": [
-   "**Contraindicated:** previous complex sleep behaviour with eszopiclone; hypersensitivity to eszopiclone (anaphylaxis, angioedema).",
+   "**Contraindicated:** previous complex sleep behaviour with eszopiclone; hypersensitivity to eszopiclone (anaphylaxis, angioedema). FDA (2019) advises not prescribing eszopiclone, zaleplon or zolpidem to anyone who has had a complex sleep behaviour.",
    "**Alcohol and other CNS depressants:** additive impairment (olanzapine also lowered psychomotor test scores).",
    "**Potent CYP3A4 inhibitors** (ketoconazole): max 2 mg.",
    "**CYP3A4 inducers** (rifampicin): may reduce effect."
@@ -935,6 +935,16 @@
    {
     "label": "Lunesta label, DailyMed (revised 7/2023)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3821f4b7-a3c8-4920-ba80-18aa96532c09",
+    "date": "2026-12"
+   },
+   {
+    "label": "FDA Drug Safety Communication: boxed warning for eszopiclone, zaleplon and zolpidem (April 2019)",
+    "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia",
+    "date": "2026-12"
+   },
+   {
+    "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
     "date": "2026-12"
    }
   ]

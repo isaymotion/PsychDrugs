@@ -1259,7 +1259,7 @@
    "sedation": "L",
    "dependence": "N",
    "complex": "N",
-   "onset": "H",
+   "onset": "L",
    "interact": "H"
   },
   "monitoring": [

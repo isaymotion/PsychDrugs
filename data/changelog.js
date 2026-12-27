@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.27',
+    date: '2026-12-27',
+    title: 'Sleep drug pages corrected',
+    items: [
+      { type: 'content', text: 'Nine sleep drug pages corrected from current labels: zolpidem (how it acts, contraindications, overdose, breathing), the 2023 Beers Criteria advice for older adults on the Z drugs and prazosin, FDA advice after a complex sleep behaviour, ramelteon, zaleplon, zopiclone, melatonin and tasimelteon.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.26',
     date: '2026-12-27',
     title: 'Hypnotics and sleep drugs: lesson, study guide, flashcards and mnemonics',

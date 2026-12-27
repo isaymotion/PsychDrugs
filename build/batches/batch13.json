@@ -24,7 +24,7 @@
    "other": []
   },
   "boxed": [],
-  "forms": "Tablets 8 mg",
+  "forms": "Tablets 8 mg. Not a controlled substance",
   "dose": {
    "start": "8 mg within 30 minutes of going to bed",
    "titration": "None",
@@ -69,7 +69,7 @@
    "Mood and suicidal thoughts",
    "Ask about complex sleep behaviour",
    "Unexplained menstrual, libido or fertility changes: consider prolactin and testosterone",
-   "Not for severe sleep apnea"
+   "Severe obstructive sleep apnoea: not studied and **not recommended**; ask about it before prescribing"
   ],
   "interactions": [
    "**Contraindicated:** **fluvoxamine** (raises ramelteon exposure about 190-fold); previous angioedema with ramelteon.",
@@ -141,7 +141,7 @@
    "lactation": "Small amounts in milk; use caution.",
    "renal": "No specific dose guidance established. Not removed by dialysis.",
    "hepatic": "No specific dose guidance established.",
-   "elderly": "No specific label guidance; watch for dizziness and falls from low blood pressure.",
+   "elderly": "No specific label guidance; watch for dizziness and falls from low blood pressure. For **blood pressure** treatment, the 2023 Beers Criteria advise avoiding prazosin in adults 65 and older, because of a high risk of orthostatic hypotension (strong recommendation, moderate-quality evidence). That advice does not address use for nightmares, but the hypotension risk still applies: check standing blood pressure. Whatever the reason for use, the criteria also advise **avoiding** it in older people with a **history of syncope** and in older women with urinary incontinence.",
    "pediatric": "Not established."
   },
   "effects": {
@@ -209,6 +209,11 @@
    {
     "label": "VA Research Currents: large VA trial of prazosin (2018)",
     "url": "https://www.research.va.gov/currents/0218-Drug-used-for-PTSD-nightmares-falls-short-in-large-VA-trial.cfm",
+    "date": "2026-12"
+   },
+   {
+    "label": "2023 American Geriatrics Society Beers Criteria, J Am Geriatr Soc 2023 (copy hosted by the University of Missouri)",
+    "url": "https://geriatrictoolkit.missouri.edu/drug/Beers-Criteria-AGS-2023.pdf",
     "date": "2026-12"
    }
   ]
