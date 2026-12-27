@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.26',
+    date: '2026-12-27',
+    title: 'Hypnotics and sleep drugs: lesson, study guide, flashcards and mnemonics',
+    items: [
+      { type: 'content', text: 'New in Learn: the hypnotics and sleep drugs lesson (13 drugs, 43 questions), a study guide in 47 sections (how sleep is switched on and off, Z drugs, orexin antagonists, melatonin and its relatives, agomelatine and the liver, sodium oxybate, prazosin for nightmares, complex sleep behaviours, next-day driving, older adults, overdose, CBT for insomnia first, what the guidelines say and where they disagree, body clock disorders, narcolepsy), 183 flashcards and 15 new mnemonics.', href: '#/learn/class/hypnotics' }
+    ]
+  },
+  {
     version: '0.12.25',
     date: '2026-12-27',
     title: 'Drug page corrections: olanzapine, beta-blockers, sedatives',

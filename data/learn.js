@@ -18144,6 +18144,2862 @@ window.PD_LEARN = {
      }
     ]
    }
+  },
+  "hypnotics": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "rxActs": true,
+   "boxed": {
+    "sharedLabel": "No shared box",
+    "shared": "There is **no box for the whole class**. 4 of the 13 drugs here have a US boxed warning: three Z drugs and sodium oxybate. A drug with no box can still be dangerous: zopiclone (no US label), the orexin antagonists and ramelteon also list complex sleep behaviours.",
+    "exceptions": [
+     {
+      "drugs": [
+       "eszopiclone",
+       "zaleplon",
+       "zolpidem"
+      ],
+      "text": "**Complex sleep behaviours** (such as sleep-walking and sleep-driving while not fully awake) that can cause **serious injury or death**. **Stop at once** if one occurs."
+     },
+     {
+      "drugs": [
+       "sodium-oxybate"
+      ],
+      "text": "**Central nervous system depression**, with clinically significant **respiratory depression** and obtundation. **Abuse and misuse**: it is GHB. Available only through a **REMS** restricted programme."
+     }
+    ],
+    "none": [
+     "agomelatine",
+     "daridorexant",
+     "lemborexant",
+     "melatonin",
+     "prazosin",
+     "ramelteon",
+     "suvorexant",
+     "tasimelteon",
+     "zopiclone"
+    ],
+    "sources": [
+     {
+      "label": "Lunesta label, DailyMed (revised 7/2023)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3821f4b7-a3c8-4920-ba80-18aa96532c09"
+     },
+     {
+      "label": "Zaleplon capsules label, DailyMed (updated 10/2025)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c83b71e-8344-4c77-b7f6-a9c862f9e7dd"
+     },
+     {
+      "label": "AMBIEN (zolpidem tartrate) tablets, Cosette, label effective 2025-02-07 (FDALabel mirror)",
+      "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/747949c5-2c91-4909-8a07-71b6826f8e97/spl-doc"
+     },
+     {
+      "label": "Xyrem label (revised 7/2025), DailyMed",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=926eb076-a4a8-45e4-91ef-411f0aa4f3ca"
+     }
+    ]
+   },
+   "mustKnow": [
+    {
+     "id": "hy-mk-01",
+     "title": "Complex sleep behaviours",
+     "text": "Sleep-walking, sleep-driving and other acts while {{not fully awake}} can cause serious injury or death. Zolpidem, zaleplon and eszopiclone carry a {{boxed warning}}: {{stop at once}}. A past episode on the drug is a {{contraindication}}, for zopiclone too. UK information for zopiclone says they can happen from the {{first dose}}. The {{orexin antagonists}} and ramelteon list them too; after an episode on an orexin antagonist, {{stop}} it.",
+     "drugs": [
+      "zolpidem",
+      "zaleplon",
+      "eszopiclone",
+      "zopiclone",
+      "suvorexant",
+      "lemborexant",
+      "daridorexant",
+      "ramelteon"
+     ],
+     "sources": [
+      {
+       "label": "AMBIEN (zolpidem tartrate) tablets, Cosette, label effective 2025-02-07 (FDALabel mirror)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/747949c5-2c91-4909-8a07-71b6826f8e97/spl-doc"
+      },
+      {
+       "label": "Zaleplon capsules label, DailyMed (updated 10/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c83b71e-8344-4c77-b7f6-a9c862f9e7dd"
+      },
+      {
+       "label": "Lunesta label, DailyMed (revised 7/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3821f4b7-a3c8-4920-ba80-18aa96532c09"
+      },
+      {
+       "label": "Zopiclone 7.5 mg tablets SmPC, emc (Milpharm, revised April 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/10590/smpc"
+      },
+      {
+       "label": "Belsomra label, DailyMed (revised 3/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951"
+      },
+      {
+       "label": "Dayvigo label, DailyMed (revised 2/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=7074cb65-77b3-45d2-8e8d-da8dc0f70bfd&type=display"
+      },
+      {
+       "label": "QUVIVIQ label, FDALabel (effective 2/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/3a2d1503-b816-40c9-9fac-7e03c5a3bcef/spl-doc"
+      },
+      {
+       "label": "ROZEREM label, FDALabel (effective April 2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/9de82310-70e8-47b9-b1fc-6c6848b99455/spl-doc"
+      }
+     ]
+    },
+    {
+     "id": "hy-mk-02",
+     "title": "Next-day impairment and lower doses",
+     "text": "Z drugs need a full night: {{7 to 8 hours}} (middle-of-the-night zolpidem {{4 hours}}). {{Women}} get less zolpidem (IR 5 mg, CR 6.25 mg): levels run higher. Eszopiclone starts at {{1 mg}}; after 3 mg, warn against next-day driving: impairment can last {{11.5 hours}} without sleepiness. Next-day impairment is listed at 2 mg as well. UK zopiclone: no driving for {{12 hours}} after a dose, and not at all if still drowsy. No {{second dose}} the same night (bedtime zolpidem, zopiclone). {{Older}} or debilitated: lower Z drug doses.",
+     "drugs": [
+      "zolpidem",
+      "zaleplon",
+      "eszopiclone",
+      "zopiclone"
+     ],
+     "sources": [
+      {
+       "label": "AMBIEN (zolpidem tartrate) tablets, Cosette, label effective 2025-02-07 (FDALabel mirror)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/747949c5-2c91-4909-8a07-71b6826f8e97/spl-doc"
+      },
+      {
+       "label": "Zaleplon capsules label, DailyMed (updated 10/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c83b71e-8344-4c77-b7f6-a9c862f9e7dd"
+      },
+      {
+       "label": "Lunesta label, DailyMed (revised 7/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3821f4b7-a3c8-4920-ba80-18aa96532c09"
+      },
+      {
+       "label": "Zopiclone 7.5 mg tablets SmPC, emc (Milpharm, revised April 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/10590/smpc"
+      }
+     ]
+    },
+    {
+     "id": "hy-mk-03",
+     "title": "How the Z drugs differ",
+     "text": "Half-lives: {{zaleplon}} about 1 hour, zolpidem about 2.5 to 3, zopiclone about 5, {{eszopiclone}} about 6 (about 9 in the elderly). Zaleplon is labelled for trouble {{falling asleep}}. A {{sublingual}} zolpidem (1.75 and 3.5 mg) is for {{middle-of-the-night}} waking. Zopiclone is {{not sold in the US}}; eszopiclone is its active isomer.",
+     "drugs": [
+      "zolpidem",
+      "zaleplon",
+      "eszopiclone",
+      "zopiclone"
+     ],
+     "sources": [
+      {
+       "label": "AMBIEN (zolpidem tartrate) tablets, Cosette, label effective 2025-02-07 (FDALabel mirror)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/747949c5-2c91-4909-8a07-71b6826f8e97/spl-doc"
+      },
+      {
+       "label": "Zaleplon capsules label, DailyMed (updated 10/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c83b71e-8344-4c77-b7f6-a9c862f9e7dd"
+      },
+      {
+       "label": "Lunesta label, DailyMed (revised 7/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3821f4b7-a3c8-4920-ba80-18aa96532c09"
+      },
+      {
+       "label": "Zopiclone 7.5 mg tablets SmPC, emc (Milpharm, revised April 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/10590/smpc"
+      }
+     ]
+    },
+    {
+     "id": "hy-mk-04",
+     "title": "Short courses and stopping",
+     "text": "Insomnia still there after {{7 to 10 days}} calls for a search for another cause. Long-term zolpidem is {{not recommended}}. UK zopiclone: no longer than {{4 weeks}}, taper included. Rapid reduction or abrupt stopping can cause {{withdrawal}} effects with zolpidem, zaleplon and eszopiclone. Zopiclone also lists withdrawal and {{rebound insomnia}}. For long-term insomnia, {{CBT for insomnia}} comes first (NICE).",
+     "drugs": [
+      "zolpidem",
+      "zaleplon",
+      "eszopiclone",
+      "zopiclone"
+     ],
+     "sources": [
+      {
+       "label": "AMBIEN (zolpidem tartrate) tablets, Cosette, label effective 2025-02-07 (FDALabel mirror)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/747949c5-2c91-4909-8a07-71b6826f8e97/spl-doc"
+      },
+      {
+       "label": "Zaleplon capsules label, DailyMed (updated 10/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c83b71e-8344-4c77-b7f6-a9c862f9e7dd"
+      },
+      {
+       "label": "Lunesta label, DailyMed (revised 7/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3821f4b7-a3c8-4920-ba80-18aa96532c09"
+      },
+      {
+       "label": "Zopiclone 7.5 mg tablets SmPC, emc (Milpharm, revised April 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/10590/smpc"
+      }
+     ]
+    },
+    {
+     "id": "hy-mk-05",
+     "title": "Orexin antagonists",
+     "text": "Suvorexant, lemborexant and daridorexant block {{OX1 and OX2}} receptors, which reduces wake drive. All are {{contraindicated in narcolepsy}} and can cause {{sleep paralysis}}, hallucinations and {{cataplexy-like}} symptoms. All are cleared mainly by {{CYP3A}}. Strong CYP3A inhibitors are {{avoided or not recommended}}; with lemborexant, moderate ones are avoided too. All are {{schedule IV}} (a move to V was only proposed).",
+     "drugs": [
+      "suvorexant",
+      "lemborexant",
+      "daridorexant"
+     ],
+     "sources": [
+      {
+       "label": "Belsomra label, DailyMed (revised 3/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951"
+      },
+      {
+       "label": "Dayvigo label, DailyMed (revised 2/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=7074cb65-77b3-45d2-8e8d-da8dc0f70bfd&type=display"
+      },
+      {
+       "label": "QUVIVIQ label, FDALabel (effective 2/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/3a2d1503-b816-40c9-9fac-7e03c5a3bcef/spl-doc"
+      }
+     ]
+    },
+    {
+     "id": "hy-mk-06",
+     "title": "Fluvoxamine and the melatonin-receptor drugs",
+     "text": "Fluvoxamine blocks {{CYP1A2}}. It is {{contraindicated}} with {{ramelteon}} (exposure about 190-fold) and {{agomelatine}} (about 60-fold), and avoided with {{melatonin}} (about 17-fold) and {{tasimelteon}} (about 7-fold). Ramelteon treats trouble {{falling asleep}}; tasimelteon, {{non-24-hour}} sleep-wake disorder and Smith-Magenis sleep disturbance. Both act at {{MT1 and MT2}}. Ramelteon is rated {{none}} for dependence. Ramelteon is not taken with or right after a {{high-fat meal}}.",
+     "drugs": [
+      "ramelteon",
+      "melatonin",
+      "tasimelteon",
+      "agomelatine"
+     ],
+     "sources": [
+      {
+       "label": "ROZEREM label, FDALabel (effective April 2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/9de82310-70e8-47b9-b1fc-6c6848b99455/spl-doc"
+      },
+      {
+       "label": "Circadin 2 mg prolonged-release tablets SmPC (emc, UK), text revised 07/12/2026",
+       "url": "https://www.medicines.org.uk/emc/product/2809/smpc"
+      },
+      {
+       "label": "Hetlioz and Hetlioz LQ prescribing information, FDA (revised 1/2024)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/205677Orig1s013lbl.pdf"
+      },
+      {
+       "label": "Valdoxan 25 mg film-coated tablets SmPC (emc, UK), text revised 15/04/2026. No US label exists.",
+       "url": "https://www.medicines.org.uk/emc/product/6564/smpc"
+      }
+     ]
+    },
+    {
+     "id": "hy-mk-07",
+     "title": "Melatonin",
+     "text": "In the US it is a {{dietary supplement}} with no approved product. In the UK, prolonged-release Circadin is for insomnia at age {{55 and over}}, short term, and Slenyto for some {{children}}. The AASM 2017 guideline gives a {{weak recommendation against}} it for adult insomnia. A 2023 study found {{22 of 25}} over-the-counter gummies mislabelled.",
+     "drugs": [
+      "melatonin"
+     ],
+     "sources": [
+      {
+       "label": "Circadin 2 mg prolonged-release tablets SmPC (emc, UK), text revised 07/12/2026",
+       "url": "https://www.medicines.org.uk/emc/product/2809/smpc"
+      },
+      {
+       "label": "AASM clinical practice guideline for pharmacologic treatment of chronic insomnia (Sateia et al., J Clin Sleep Med 2017)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/"
+      },
+      {
+       "label": "NCCIH: Melatonin, What You Need To Know (US supplement status), updated May 2024",
+       "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know"
+      }
+     ]
+    },
+    {
+     "id": "hy-mk-08",
+     "title": "Agomelatine and the liver",
+     "text": "A UK and European antidepressant, {{not approved in the US}}. Check liver tests before starting, at about {{3, 6, 12 and 24 weeks}}, and after a dose increase. Do not start if ALT or AST is over {{3 times}} the upper limit of normal; {{stop}} if it rises above that or liver injury symptoms appear. Contraindicated in {{hepatic impairment}} and with potent CYP1A2 inhibitors; not for people aged {{75}} and over.",
+     "drugs": [
+      "agomelatine"
+     ],
+     "sources": [
+      {
+       "label": "Valdoxan 25 mg film-coated tablets SmPC (emc, UK), text revised 15/04/2026. No US label exists.",
+       "url": "https://www.medicines.org.uk/emc/product/6564/smpc"
+      }
+     ]
+    },
+    {
+     "id": "hy-mk-09",
+     "title": "Sodium oxybate (GHB)",
+     "text": "For narcolepsy from age 7; Xywav also for {{idiopathic hypersomnia}} in adults. Boxed for {{breathing and CNS depression}} and {{abuse}}; supplied only through a {{REMS}} programme. {{Alcohol and sedative hypnotics}} are contraindicated, as is succinic semialdehyde dehydrogenase deficiency. Take it {{in bed}}; with twice-nightly products {{never take both doses together}}. At 9 g a night, Xyrem and Lumryz carry about {{1,640 mg}} of sodium; Xywav far less. {{Naloxone and flumazenil}} do not reverse an overdose: support airway and breathing.",
+     "drugs": [
+      "sodium-oxybate"
+     ],
+     "sources": [
+      {
+       "label": "Xyrem label (revised 7/2025), DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=926eb076-a4a8-45e4-91ef-411f0aa4f3ca"
+      }
+     ]
+    },
+    {
+     "id": "hy-mk-10",
+     "title": "Prazosin for nightmares",
+     "text": "An {{alpha-1 blocker}} labelled only for {{hypertension}}; use for PTSD nightmares is {{off-label}}. VA/DoD 2023 gives a weak recommendation {{for}} nightmares but against it for PTSD overall. A 26-week VA trial found {{no significant difference}} from placebo. Watch for {{first-dose fainting}}: the nightmare start is {{1 mg at bedtime}}. An erection lasting over {{4 hours}} (priapism) needs urgent care.",
+     "drugs": [
+      "prazosin"
+     ],
+     "sources": [
+      {
+       "label": "MINIPRESS prescribing information, Pfizer (revised 11/2023)",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=637"
+      },
+      {
+       "label": "VA/DoD PTSD Clinical Practice Guideline, provider summary (2023)",
+       "url": "https://www.healthquality.va.gov/guidelines/MH/ptsd/VA-DoD-CPG-PTSD-Provider-Summary.pdf"
+      },
+      {
+       "label": "VA Research Currents: large VA trial of prazosin (2018)",
+       "url": "https://www.research.va.gov/currents/0218-Drug-used-for-PTSD-nightmares-falls-short-in-large-VA-trial.cfm"
+      }
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "label": "US box for complex sleep behaviours",
+     "drugs": [
+      "eszopiclone",
+      "zaleplon",
+      "zolpidem"
+     ]
+    },
+    {
+     "label": "Contraindicated in narcolepsy",
+     "drugs": [
+      "suvorexant",
+      "lemborexant",
+      "daridorexant"
+     ]
+    },
+    {
+     "label": "Act on melatonin receptors",
+     "drugs": [
+      "ramelteon",
+      "melatonin",
+      "tasimelteon",
+      "agomelatine"
+     ]
+    },
+    {
+     "label": "Rated none for dependence",
+     "drugs": [
+      "agomelatine",
+      "melatonin",
+      "prazosin",
+      "ramelteon",
+      "tasimelteon"
+     ]
+    },
+    {
+     "label": "No FDA-approved product",
+     "drugs": [
+      "agomelatine",
+      "melatonin",
+      "zopiclone"
+     ]
+    }
+   ],
+   "familyRule": "**Z drugs** are thought to act around the GABA-A receptor and bring complex sleep behaviours, next-day impairment and withdrawal. **Orexin antagonists** turn down wake drive and are not for narcolepsy. **Melatonin-receptor drugs** have little dependence risk, but never combine ramelteon or agomelatine with fluvoxamine, and avoid it with melatonin and tasimelteon. **Sodium oxybate** is a restricted, strong depressant for narcolepsy (Xywav also for idiopathic hypersomnia in adults), not a general sleeping pill. **Prazosin** is a blood pressure drug used off-label for nightmares.",
+   "receptors": [
+    {
+     "target": "GABA-A receptor complex (Z drugs)",
+     "effect": "Sleep, with next-day impairment and complex sleep behaviours listed",
+     "dim": null,
+     "note": "Eszopiclone is thought to act at or near benzodiazepine sites; the exact mechanism is not fully understood. Zaleplon acts at the GABA-A receptor complex. No receptor action is described here for zolpidem or zopiclone.",
+     "sources": [
+      {
+       "label": "Lunesta label, DailyMed (revised 7/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3821f4b7-a3c8-4920-ba80-18aa96532c09"
+      },
+      {
+       "label": "Zaleplon capsules label, DailyMed (updated 10/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c83b71e-8344-4c77-b7f6-a9c862f9e7dd"
+      },
+      {
+       "label": "Zopiclone 7.5 mg tablets SmPC, emc (Milpharm, revised April 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/10590/smpc"
+      },
+      {
+       "label": "AMBIEN (zolpidem tartrate) tablets, Cosette, label effective 2025-02-07 (FDALabel mirror)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/747949c5-2c91-4909-8a07-71b6826f8e97/spl-doc"
+      }
+     ]
+    },
+    {
+     "target": "Orexin OX1 and OX2 receptors (blocked)",
+     "effect": "Less wake drive",
+     "dim": null,
+     "note": "Suvorexant, lemborexant and daridorexant. Sleep paralysis and cataplexy-like symptoms are listed for all three.",
+     "sources": [
+      {
+       "label": "Belsomra label, DailyMed (revised 3/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5b72731-1acb-45b7-9c13-290ad12d3951"
+      },
+      {
+       "label": "Dayvigo label, DailyMed (revised 2/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=7074cb65-77b3-45d2-8e8d-da8dc0f70bfd&type=display"
+      },
+      {
+       "label": "QUVIVIQ label, FDALabel (effective 2/2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/3a2d1503-b816-40c9-9fac-7e03c5a3bcef/spl-doc"
+      }
+     ]
+    },
+    {
+     "target": "Melatonin MT1 and MT2 receptors (agonist)",
+     "effect": "Action on the sleep-wake rhythm",
+     "dim": null,
+     "note": "Ramelteon, melatonin, tasimelteon (more affinity for MT2) and agomelatine.",
+     "sources": [
+      {
+       "label": "ROZEREM label, FDALabel (effective April 2026)",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/9de82310-70e8-47b9-b1fc-6c6848b99455/spl-doc"
+      },
+      {
+       "label": "Circadin 2 mg prolonged-release tablets SmPC (emc, UK), text revised 07/12/2026",
+       "url": "https://www.medicines.org.uk/emc/product/2809/smpc"
+      },
+      {
+       "label": "Hetlioz and Hetlioz LQ prescribing information, FDA (revised 1/2024)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/205677Orig1s013lbl.pdf"
+      },
+      {
+       "label": "Valdoxan 25 mg film-coated tablets SmPC (emc, UK), text revised 15/04/2026. No US label exists.",
+       "url": "https://www.medicines.org.uk/emc/product/6564/smpc"
+      }
+     ]
+    },
+    {
+     "target": "Serotonin 5-HT2C receptor (blocked)",
+     "effect": "Part of the action of an antidepressant",
+     "dim": null,
+     "note": "Agomelatine, which also acts at MT1 and MT2.",
+     "sources": [
+      {
+       "label": "Valdoxan 25 mg film-coated tablets SmPC (emc, UK), text revised 15/04/2026. No US label exists.",
+       "url": "https://www.medicines.org.uk/emc/product/6564/smpc"
+      }
+     ]
+    },
+    {
+     "target": "Gamma-hydroxybutyrate (GHB) itself",
+     "effect": "Strong central nervous system depression",
+     "dim": null,
+     "note": "Sodium oxybate is the sodium salt of GHB. The entry names no receptor.",
+     "sources": [
+      {
+       "label": "Xyrem label (revised 7/2025), DailyMed",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=926eb076-a4a8-45e4-91ef-411f0aa4f3ca"
+      }
+     ]
+    },
+    {
+     "target": "Alpha-1 adrenergic receptor (blocked)",
+     "effect": "Lower blood pressure and first-dose fainting",
+     "dim": null,
+     "note": "Prazosin. Its use for PTSD nightmares is off-label.",
+     "sources": [
+      {
+       "label": "MINIPRESS prescribing information, Pfizer (revised 11/2023)",
+       "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=637"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "hy-q-01",
+     "pool": "pre",
+     "topic": "Boxed warnings: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "The boxed warning on eszopiclone, zaleplon and zolpidem is about which problem?",
+     "options": [
+      {
+       "t": "Serious liver injury"
+      },
+      {
+       "t": "Complex sleep behaviours"
+      },
+      {
+       "t": "Fainting on first dose"
+      },
+      {
+       "t": "Abuse of a GHB salt"
+      }
+     ],
+     "answer": 1,
+     "why": "Sleep-walking, sleep-driving and other acts while not fully awake can cause serious injury or death.",
+     "whyNot": [
+      "Liver injury is the main concern with agomelatine.",
+      "",
+      "First-dose fainting is listed for prazosin.",
+      "That is part of the sodium oxybate box."
+     ],
+     "from": [
+      "eszopiclone",
+      "zaleplon",
+      "zolpidem"
+     ],
+     "mk": "hy-mk-01"
+    },
+    {
+     "id": "hy-q-02",
+     "pool": "pre",
+     "topic": "Contraindications: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "Which of these drugs is contraindicated in narcolepsy?",
+     "options": [
+      {
+       "t": "Ramelteon",
+       "drug": "ramelteon"
+      },
+      {
+       "t": "Eszopiclone",
+       "drug": "eszopiclone"
+      },
+      {
+       "t": "Lemborexant",
+       "drug": "lemborexant"
+      },
+      {
+       "t": "Prazosin",
+       "drug": "prazosin"
+      }
+     ],
+     "answer": 2,
+     "why": "The orexin antagonists are contraindicated in narcolepsy.",
+     "whyNot": [
+      "Its contraindications are fluvoxamine and past angioedema on it.",
+      "Its contraindications are a past complex sleep behaviour and hypersensitivity.",
+      "",
+      "Its contraindication is sensitivity to quinazolines or ingredients."
+     ],
+     "from": [
+      "lemborexant",
+      "ramelteon",
+      "eszopiclone",
+      "prazosin"
+     ],
+     "mk": "hy-mk-05"
+    },
+    {
+     "id": "hy-q-03",
+     "pool": "pre",
+     "topic": "Dependence: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "Which of these four is rated lowest for dependence?",
+     "options": [
+      {
+       "t": "Zolpidem",
+       "drug": "zolpidem"
+      },
+      {
+       "t": "Zopiclone",
+       "drug": "zopiclone"
+      },
+      {
+       "t": "Sodium oxybate (GHB)",
+       "drug": "sodium-oxybate"
+      },
+      {
+       "t": "Ramelteon",
+       "drug": "ramelteon"
+      }
+     ],
+     "answer": 3,
+     "why": "Ramelteon is rated none for dependence.",
+     "whyNot": [
+      "Rated moderate.",
+      "Rated moderate.",
+      "Rated high.",
+      ""
+     ],
+     "from": [
+      "ramelteon",
+      "zolpidem",
+      "zopiclone",
+      "sodium-oxybate"
+     ],
+     "mk": "hy-mk-06",
+     "cmp": "dependence"
+    },
+    {
+     "id": "hy-q-04",
+     "pool": "pre",
+     "topic": "Interactions: Hypnotics and sleep drugs",
+     "kind": "case",
+     "stem": "A man who takes fluvoxamine has trouble falling asleep. Which of these is contraindicated with it?",
+     "options": [
+      {
+       "t": "Ramelteon",
+       "drug": "ramelteon"
+      },
+      {
+       "t": "Zaleplon",
+       "drug": "zaleplon"
+      },
+      {
+       "t": "Suvorexant",
+       "drug": "suvorexant"
+      },
+      {
+       "t": "Prazosin",
+       "drug": "prazosin"
+      }
+     ],
+     "answer": 0,
+     "why": "Fluvoxamine raises ramelteon exposure about 190-fold.",
+     "whyNot": [
+      "",
+      "No fluvoxamine interaction is listed for it.",
+      "Its limits are for drugs that act on CYP3A.",
+      "Its listed interactions add to low blood pressure."
+     ],
+     "from": [
+      "ramelteon",
+      "zaleplon",
+      "suvorexant",
+      "prazosin"
+     ],
+     "mk": "hy-mk-06"
+    },
+    {
+     "id": "hy-q-05",
+     "pool": "pre",
+     "topic": "Monitoring: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "Which of these drugs needs scheduled liver tests before and during treatment?",
+     "options": [
+      {
+       "t": "Melatonin",
+       "drug": "melatonin"
+      },
+      {
+       "t": "Agomelatine",
+       "drug": "agomelatine"
+      },
+      {
+       "t": "Ramelteon",
+       "drug": "ramelteon"
+      },
+      {
+       "t": "Daridorexant",
+       "drug": "daridorexant"
+      }
+     ],
+     "answer": 1,
+     "why": "Rare serious liver injury is the reason.",
+     "whyNot": [
+      "No laboratory tests are required.",
+      "",
+      "Not recommended in severe liver disease; no test schedule.",
+      "Liver disease changes the dose, with no test schedule."
+     ],
+     "from": [
+      "agomelatine",
+      "melatonin",
+      "ramelteon",
+      "daridorexant"
+     ],
+     "mk": "hy-mk-08"
+    },
+    {
+     "id": "hy-q-06",
+     "pool": "post",
+     "topic": "Boxed warnings: Hypnotics and sleep drugs",
+     "kind": "case",
+     "stem": "A woman on zolpidem has driven while not fully awake. What does the boxed warning say to do?",
+     "options": [
+      {
+       "t": "Lower the zolpidem dose"
+      },
+      {
+       "t": "Move to the CR tablet"
+      },
+      {
+       "t": "Stop the drug at once"
+      },
+      {
+       "t": "Add a dose on waking"
+      }
+     ],
+     "answer": 2,
+     "why": "Stop at once. Zolpidem is then contraindicated.",
+     "whyNot": [
+      "The box says to stop, not to reduce.",
+      "The box applies to all four zolpidem products.",
+      "",
+      "A second dose the same night is not for use with IR, CR or Edluar."
+     ],
+     "from": [
+      "zolpidem"
+     ],
+     "mk": "hy-mk-01"
+    },
+    {
+     "id": "hy-q-07",
+     "pool": "post",
+     "topic": "Dosing: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "What starting dose of immediate-release zolpidem does the label give for women?",
+     "options": [
+      {
+       "t": "10 mg at bedtime"
+      },
+      {
+       "t": "1.75 mg at bedtime"
+      },
+      {
+       "t": "12.5 mg at bedtime"
+      },
+      {
+       "t": "5 mg at bedtime"
+      }
+     ],
+     "answer": 3,
+     "why": "Women clear zolpidem more slowly, so the dose is lower.",
+     "whyNot": [
+      "Men may start at 5 or 10 mg; women start at 5 mg.",
+      "That is the sublingual dose for women who wake in the night.",
+      "That is the higher CR dose for men.",
+      ""
+     ],
+     "from": [
+      "zolpidem"
+     ],
+     "mk": "hy-mk-02"
+    },
+    {
+     "id": "hy-q-08",
+     "pool": "post",
+     "topic": "Half-life: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "Which Z drug has a half-life of about 1 hour?",
+     "options": [
+      {
+       "t": "Zaleplon",
+       "drug": "zaleplon"
+      },
+      {
+       "t": "Zolpidem",
+       "drug": "zolpidem"
+      },
+      {
+       "t": "Zopiclone",
+       "drug": "zopiclone"
+      },
+      {
+       "t": "Eszopiclone",
+       "drug": "eszopiclone"
+      }
+     ],
+     "answer": 0,
+     "why": "Zaleplon is very short-acting.",
+     "whyNot": [
+      "",
+      "About 2.5 to 3 hours.",
+      "About 5 hours.",
+      "About 6 hours."
+     ],
+     "from": [
+      "zaleplon",
+      "zolpidem",
+      "zopiclone",
+      "eszopiclone"
+     ],
+     "mk": "hy-mk-03"
+    },
+    {
+     "id": "hy-q-09",
+     "pool": "post",
+     "topic": "Duration: Hypnotics and sleep drugs",
+     "kind": "case",
+     "stem": "A man in the UK is starting zopiclone. What is the longest course in the product information?",
+     "options": [
+      {
+       "t": "4 weeks, then a taper"
+      },
+      {
+       "t": "4 weeks, taper included"
+      },
+      {
+       "t": "3 months, then review"
+      },
+      {
+       "t": "6 months at the least"
+      }
+     ],
+     "answer": 1,
+     "why": "The stop plan is agreed before starting. Canadian advice is usually shorter.",
+     "whyNot": [
+      "The taper falls inside the 4 weeks.",
+      "",
+      "3 months is when a Slenyto melatonin response is assessed.",
+      "At least 6 months is the agomelatine advice for depression."
+     ],
+     "from": [
+      "zopiclone",
+      "melatonin",
+      "agomelatine"
+     ],
+     "mk": "hy-mk-04"
+    },
+    {
+     "id": "hy-q-10",
+     "pool": "post",
+     "topic": "CYP3A: Hypnotics and sleep drugs",
+     "kind": "case",
+     "stem": "A woman on suvorexant needs a strong CYP3A inhibitor. What does the label say about the pair?",
+     "options": [
+      {
+       "t": "Limit the dose to 5 mg"
+      },
+      {
+       "t": "No change is needed"
+      },
+      {
+       "t": "It is not recommended"
+      },
+      {
+       "t": "Raise the dose to 20 mg"
+      }
+     ],
+     "answer": 2,
+     "why": "With a strong CYP3A inhibitor suvorexant is not recommended.",
+     "whyNot": [
+      "5 mg is for a moderate inhibitor.",
+      "Suvorexant is cleared mainly by CYP3A.",
+      "",
+      "20 mg is the usual maximum, and an inhibitor raises exposure."
+     ],
+     "from": [
+      "suvorexant"
+     ],
+     "mk": "hy-mk-05"
+    },
+    {
+     "id": "hy-q-11",
+     "pool": "post",
+     "topic": "Fluvoxamine: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "Fluvoxamine raises the exposure to which of these the most?",
+     "options": [
+      {
+       "t": "Agomelatine",
+       "drug": "agomelatine"
+      },
+      {
+       "t": "Melatonin",
+       "drug": "melatonin"
+      },
+      {
+       "t": "Tasimelteon",
+       "drug": "tasimelteon"
+      },
+      {
+       "t": "Ramelteon",
+       "drug": "ramelteon"
+      }
+     ],
+     "answer": 3,
+     "why": "Ramelteon exposure rises about 190-fold.",
+     "whyNot": [
+      "About 60-fold, and still contraindicated.",
+      "About 17-fold.",
+      "About 7-fold.",
+      ""
+     ],
+     "from": [
+      "ramelteon",
+      "agomelatine",
+      "melatonin",
+      "tasimelteon"
+     ],
+     "mk": "hy-mk-06"
+    },
+    {
+     "id": "hy-q-12",
+     "pool": "post",
+     "topic": "Regulation: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "How is melatonin sold in the US?",
+     "options": [
+      {
+       "t": "As a dietary supplement"
+      },
+      {
+       "t": "As a schedule IV drug"
+      },
+      {
+       "t": "As a licensed hypnotic"
+      },
+      {
+       "t": "As a REMS-only product"
+      }
+     ],
+     "answer": 0,
+     "why": "US supplements are regulated less strictly than drugs.",
+     "whyNot": [
+      "",
+      "Z drugs such as zaleplon and the orexin antagonists are schedule IV.",
+      "There is no US-approved melatonin drug.",
+      "The restricted programme is for sodium oxybate."
+     ],
+     "from": [
+      "melatonin",
+      "zaleplon",
+      "sodium-oxybate"
+     ],
+     "mk": "hy-mk-07"
+    },
+    {
+     "id": "hy-q-13",
+     "pool": "post",
+     "topic": "Liver tests: Hypnotics and sleep drugs",
+     "kind": "case",
+     "stem": "A man on agomelatine has an ALT four times the upper limit of normal. What is the next step?",
+     "options": [
+      {
+       "t": "Wait for the week 24 test"
+      },
+      {
+       "t": "Stop the drug at once"
+      },
+      {
+       "t": "Raise the dose to 50 mg"
+      },
+      {
+       "t": "Halve the nightly dose"
+      }
+     ],
+     "answer": 1,
+     "why": "Stop if ALT or AST rises over 3 times the upper limit.",
+     "whyNot": [
+      "The scheduled tests do not delay stopping.",
+      "",
+      "A dose increase is for poor response and needs strict liver monitoring.",
+      "The rule is to stop, not to reduce."
+     ],
+     "from": [
+      "agomelatine"
+     ],
+     "mk": "hy-mk-08"
+    },
+    {
+     "id": "hy-q-14",
+     "pool": "post",
+     "topic": "Sodium oxybate: Hypnotics and sleep drugs",
+     "kind": "case",
+     "stem": "A woman on sodium oxybate asks about adding nightly zolpidem. What is the status of the pair?",
+     "options": [
+      {
+       "t": "It is fine at half dose"
+      },
+      {
+       "t": "It is fine hours apart"
+      },
+      {
+       "t": "It is contraindicated"
+      },
+      {
+       "t": "It is fine with Xywav only"
+      }
+     ],
+     "answer": 2,
+     "why": "Alcohol and sedative hypnotics are contraindicated with sodium oxybate.",
+     "whyNot": [
+      "Halving is the Xyrem and Xywav start in cirrhosis.",
+      "No spacing rule makes the pair acceptable.",
+      "",
+      "Xywav is the lower-sodium oxybate; the contraindication still applies."
+     ],
+     "from": [
+      "sodium-oxybate",
+      "zolpidem"
+     ],
+     "mk": "hy-mk-09"
+    },
+    {
+     "id": "hy-q-15",
+     "pool": "post",
+     "topic": "Prazosin: Hypnotics and sleep drugs",
+     "kind": "case",
+     "stem": "A man is starting prazosin for PTSD nightmares. Which first-dose danger is he warned about?",
+     "options": [
+      {
+       "t": "Slowed breathing"
+      },
+      {
+       "t": "Liver injury"
+      },
+      {
+       "t": "Sleep-driving"
+      },
+      {
+       "t": "Fainting"
+      }
+     ],
+     "answer": 3,
+     "why": "Syncope usually comes 30 to 90 minutes after a dose.",
+     "whyNot": [
+      "That is in the sodium oxybate box.",
+      "That is the agomelatine concern.",
+      "That is in the Z drug box; prazosin is rated none for it.",
+      ""
+     ],
+     "from": [
+      "prazosin"
+     ],
+     "mk": "hy-mk-10"
+    },
+    {
+     "id": "hy-q-16",
+     "pool": "retest",
+     "topic": "Complex behaviours: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "Which of these four is rated highest for complex sleep behaviours?",
+     "options": [
+      {
+       "t": "Zaleplon",
+       "drug": "zaleplon"
+      },
+      {
+       "t": "Suvorexant",
+       "drug": "suvorexant"
+      },
+      {
+       "t": "Melatonin",
+       "drug": "melatonin"
+      },
+      {
+       "t": "Ramelteon",
+       "drug": "ramelteon"
+      }
+     ],
+     "answer": 0,
+     "why": "Zaleplon carries the boxed warning.",
+     "whyNot": [
+      "",
+      "Rated low.",
+      "Rated none.",
+      "Rated low."
+     ],
+     "from": [
+      "zaleplon",
+      "suvorexant",
+      "melatonin",
+      "ramelteon"
+     ],
+     "mk": "hy-mk-01",
+     "cmp": "complex"
+    },
+    {
+     "id": "hy-q-17",
+     "pool": "retest",
+     "topic": "Next day: Hypnotics and sleep drugs",
+     "kind": "case",
+     "stem": "A woman takes eszopiclone 3 mg. Which warning goes with this dose?",
+     "options": [
+      {
+       "t": "Take it after a large meal"
+      },
+      {
+       "t": "Do not drive the next day"
+      },
+      {
+       "t": "Repeat it if awake at night"
+      },
+      {
+       "t": "Driving is safe if alert"
+      }
+     ],
+     "answer": 1,
+     "why": "Impairment can persist to 11.5 hours.",
+     "whyNot": [
+      "A heavy, high-fat meal slows absorption.",
+      "",
+      "The dose is once a night, 3 mg at most.",
+      "Impairment can be present without feeling sleepy."
+     ],
+     "from": [
+      "eszopiclone"
+     ],
+     "mk": "hy-mk-02"
+    },
+    {
+     "id": "hy-q-18",
+     "pool": "retest",
+     "topic": "Forms: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "Which zolpidem form is for waking in the middle of the night?",
+     "options": [
+      {
+       "t": "5 or 10 mg IR tablet"
+      },
+      {
+       "t": "6.25 or 12.5 mg CR tablet"
+      },
+      {
+       "t": "1.75 or 3.5 mg sublingual tablet"
+      },
+      {
+       "t": "5 or 10 mg Edluar tablet"
+      }
+     ],
+     "answer": 2,
+     "why": "Take it in bed only if at least 4 hours remain.",
+     "whyNot": [
+      "Taken at bedtime with 7 to 8 hours left.",
+      "Taken at bedtime with 7 to 8 hours left.",
+      "",
+      "Sublingual, but taken at bedtime with 7 to 8 hours left."
+     ],
+     "from": [
+      "zolpidem"
+     ],
+     "mk": "hy-mk-03"
+    },
+    {
+     "id": "hy-q-19",
+     "pool": "retest",
+     "topic": "Mechanism: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "How does Quviviq work?",
+     "options": [
+      {
+       "t": "Activates melatonin receptors"
+      },
+      {
+       "t": "Blocks alpha-1 receptors"
+      },
+      {
+       "t": "Acts on GABA-A receptors"
+      },
+      {
+       "t": "Blocks orexin receptors"
+      }
+     ],
+     "answer": 3,
+     "why": "It blocks OX1 and OX2, reducing wake drive.",
+     "whyNot": [
+      "That is ramelteon and its group.",
+      "That is prazosin.",
+      "That is how the Z drugs are thought to act.",
+      ""
+     ],
+     "from": [
+      "daridorexant",
+      "ramelteon",
+      "prazosin",
+      "eszopiclone"
+     ],
+     "mk": "hy-mk-05"
+    },
+    {
+     "id": "hy-q-20",
+     "pool": "retest",
+     "topic": "Uses: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "Which of these is labelled for non-24-hour sleep-wake disorder?",
+     "options": [
+      {
+       "t": "Tasimelteon",
+       "drug": "tasimelteon"
+      },
+      {
+       "t": "Ramelteon",
+       "drug": "ramelteon"
+      },
+      {
+       "t": "Suvorexant",
+       "drug": "suvorexant"
+      },
+      {
+       "t": "Zaleplon",
+       "drug": "zaleplon"
+      }
+     ],
+     "answer": 0,
+     "why": "Tasimelteon is labelled for it in adults.",
+     "whyNot": [
+      "",
+      "Labelled for trouble falling asleep.",
+      "Labelled for insomnia.",
+      "Labelled for short-term insomnia."
+     ],
+     "from": [
+      "tasimelteon",
+      "ramelteon",
+      "suvorexant",
+      "zaleplon"
+     ],
+     "mk": "hy-mk-06"
+    },
+    {
+     "id": "hy-q-21",
+     "pool": "retest",
+     "topic": "Liver: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "Which of these is contraindicated in hepatic impairment?",
+     "options": [
+      {
+       "t": "Tasimelteon",
+       "drug": "tasimelteon"
+      },
+      {
+       "t": "Agomelatine",
+       "drug": "agomelatine"
+      },
+      {
+       "t": "Suvorexant",
+       "drug": "suvorexant"
+      },
+      {
+       "t": "Daridorexant",
+       "drug": "daridorexant"
+      }
+     ],
+     "answer": 1,
+     "why": "Agomelatine exposure rises very greatly in liver impairment.",
+     "whyNot": [
+      "Not recommended in severe impairment only.",
+      "",
+      "Not recommended in severe impairment only.",
+      "Lower maximum if moderate; not recommended if severe."
+     ],
+     "from": [
+      "agomelatine",
+      "tasimelteon",
+      "suvorexant",
+      "daridorexant"
+     ],
+     "mk": "hy-mk-08"
+    },
+    {
+     "id": "hy-q-22",
+     "pool": "retest",
+     "topic": "Overdose: Hypnotics and sleep drugs",
+     "kind": "case",
+     "stem": "A man has taken too much sodium oxybate. What is true of naloxone and flumazenil?",
+     "options": [
+      {
+       "t": "Only naloxone reverses it"
+      },
+      {
+       "t": "Only flumazenil reverses it"
+      },
+      {
+       "t": "Neither one reverses it"
+      },
+      {
+       "t": "The pair together reverses it"
+      }
+     ],
+     "answer": 2,
+     "why": "Support the airway and breathing, and call poison control.",
+     "whyNot": [
+      "Naloxone does not reverse sodium oxybate.",
+      "Flumazenil does not reverse sodium oxybate.",
+      "",
+      "Neither drug reverses it."
+     ],
+     "from": [
+      "sodium-oxybate"
+     ],
+     "mk": "hy-mk-09"
+    },
+    {
+     "id": "hy-q-23",
+     "pool": "retest",
+     "topic": "Prazosin: Hypnotics and sleep drugs",
+     "kind": "fact",
+     "stem": "What did the 26-week VA trial of prazosin in veterans find?",
+     "options": [
+      {
+       "t": "A large gain over placebo"
+      },
+      {
+       "t": "A cure of PTSD as a whole"
+      },
+      {
+       "t": "Worse results than placebo"
+      },
+      {
+       "t": "No significant difference"
+      }
+     ],
+     "answer": 3,
+     "why": "The evidence conflicts, and the use is off-label.",
+     "whyNot": [
+      "The trial found no significant difference.",
+      "VA/DoD suggests against it for PTSD overall.",
+      "The trial did not report it as worse.",
+      ""
+     ],
+     "from": [
+      "prazosin"
+     ],
+     "mk": "hy-mk-10"
+    }
+   ],
+   "monitoring": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "tracks": [
+     {
+      "id": "z",
+      "label": "Z drugs",
+      "title": "Z drugs: the night and the next day",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "Any **past complex sleep behaviour**; alcohol and other sedatives; a **full night** for sleep; breathing problems. Zopiclone is contraindicated in **myasthenia gravis, respiratory failure and severe sleep apnoea**"
+       },
+       {
+        "when": "At each review",
+        "what": "**Ask about complex sleep behaviours**; stop at once if one is reported"
+       },
+       {
+        "when": "Next day",
+        "what": "**Alertness**, driving, memory and falls"
+       },
+       {
+        "when": "During treatment",
+        "what": "**Mood and suicidal thoughts**; misuse and dependence; supply small quantities of zopiclone where there is a risk of depression or suicide"
+       },
+       {
+        "when": "Allergy",
+        "what": "Anaphylaxis or angioedema on **eszopiclone or zaleplon**: do not give that drug again"
+       },
+       {
+        "when": "Laboratory tests",
+        "what": "None specific recommended for zaleplon; no laboratory monitoring for zolpidem"
+       }
+      ],
+      "from": [
+       "zolpidem",
+       "zaleplon",
+       "eszopiclone",
+       "zopiclone"
+      ]
+     },
+     {
+      "id": "dora",
+      "label": "Orexin antagonists",
+      "title": "Orexin antagonists: daytime effects and sleep events",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Narcolepsy** is a contraindication; review **CYP3A** drugs, alcohol and liver function"
+       },
+       {
+        "when": "Next day",
+        "what": "**Sleepiness**, driving and falls"
+       },
+       {
+        "when": "During treatment",
+        "what": "**Sleep paralysis**, hallucinations; **stop** if a complex sleep behaviour occurs"
+       },
+       {
+        "when": "Mood",
+        "what": "**Depression and suicidal thoughts**"
+       },
+       {
+        "when": "Lung disease or sleep apnoea",
+        "what": "**Breathing**"
+       },
+       {
+        "when": "Suvorexant with digoxin",
+        "what": "**Digoxin levels**"
+       },
+       {
+        "when": "Lemborexant with bupropion or methadone",
+        "what": "Watch their **effect**"
+       }
+      ],
+      "from": [
+       "suvorexant",
+       "lemborexant",
+       "daridorexant"
+      ]
+     },
+     {
+      "id": "mel",
+      "label": "Melatonin-type",
+      "title": "Ramelteon, tasimelteon and melatonin",
+      "head": [
+       "Drug",
+       "What to follow"
+      ],
+      "steps": [
+       {
+        "when": "Ramelteon",
+        "what": "Response at **7 to 10 days**; mood; complex sleep behaviour; if menstrual, libido or fertility changes are unexplained, consider **prolactin and testosterone**; not for severe sleep apnoea; after angioedema, never again"
+       },
+       {
+        "when": "Tasimelteon",
+        "what": "**Sleep diary** over weeks to months; next-day sleepiness; **smoking** and interacting drugs"
+       },
+       {
+        "when": "Melatonin",
+        "what": "No laboratory tests; daytime drowsiness; keep supplements **out of reach of children**"
+       },
+       {
+        "when": "Slenyto (melatonin)",
+        "what": "Assess at **3 months**, review at least every **6 months**"
+       }
+      ],
+      "from": [
+       "ramelteon",
+       "tasimelteon",
+       "melatonin"
+      ]
+     },
+     {
+      "id": "ago",
+      "label": "Agomelatine",
+      "title": "Agomelatine: liver tests and mood",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "**Liver tests**; do not start if ALT or AST is over 3 times the upper limit of normal"
+       },
+       {
+        "when": "About 3, 6, 12 and 24 weeks",
+        "what": "**Liver tests**, then as clinically indicated"
+       },
+       {
+        "when": "After a dose increase",
+        "what": "**Repeat the same schedule**"
+       },
+       {
+        "when": "Any raised transaminase",
+        "what": "Repeat **within 48 hours**"
+       },
+       {
+        "when": "Over 3 times the limit, or symptoms of liver injury",
+        "what": "**Stop**"
+       },
+       {
+        "when": "Throughout",
+        "what": "**Suicidality** and a switch to mania"
+       }
+      ],
+      "from": [
+       "agomelatine"
+      ]
+     },
+     {
+      "id": "oxy",
+      "label": "Sodium oxybate",
+      "title": "Sodium oxybate: breathing, misuse and sodium",
+      "steps": [
+       {
+        "when": "Before and during",
+        "what": "Alcohol or substance use, **sleep-related breathing disorder**, other CNS depressants"
+       },
+       {
+        "when": "REMS review",
+        "what": "Within the **first 3 months**, then about every 3 months"
+       },
+       {
+        "when": "Throughout",
+        "what": "**Mood**, confusion, parasomnias, misuse and diversion"
+       },
+       {
+        "when": "Heart failure, hypertension or kidney disease",
+        "what": "Take care with the **sodium load**"
+       },
+       {
+        "when": "After a dose",
+        "what": "No driving or hazardous activity for **at least 6 hours**"
+       }
+      ],
+      "from": [
+       "sodium-oxybate"
+      ]
+     },
+     {
+      "id": "praz",
+      "label": "Prazosin",
+      "title": "Prazosin: blood pressure and benefit",
+      "steps": [
+       {
+        "when": "Before starting",
+        "what": "Planned **cataract surgery** and **PDE5 inhibitor** use"
+       },
+       {
+        "when": "Start and each increase",
+        "what": "**Blood pressure, including standing**"
+       },
+       {
+        "when": "During treatment",
+        "what": "**Dizziness, fainting** and falls"
+       },
+       {
+        "when": "Review",
+        "what": "**Nightmare frequency** and sleep, to judge benefit"
+       }
+      ],
+      "from": [
+       "prazosin"
+      ]
+     },
+     {
+      "id": "stop",
+      "label": "Review and stopping",
+      "title": "How long, and how to stop",
+      "head": [
+       "Drug",
+       "What the entry says"
+      ],
+      "steps": [
+       {
+        "when": "Zolpidem, zaleplon, eszopiclone, orexin antagonists, ramelteon",
+        "what": "Insomnia after **7 to 10 days**: look for another cause or reassess"
+       },
+       {
+        "when": "Zopiclone",
+        "what": "**No longer than 4 weeks**, taper included"
+       },
+       {
+        "when": "Z drugs",
+        "what": "Rapid reduction or abrupt stopping can cause **withdrawal effects**; zopiclone information lists delirium and, rarely, seizures"
+       },
+       {
+        "when": "Slenyto (melatonin)",
+        "what": "**Down-titrate** before stopping"
+       },
+       {
+        "when": "Agomelatine",
+        "what": "**No taper** needed"
+       }
+      ],
+      "from": [
+       "zolpidem",
+       "zaleplon",
+       "eszopiclone",
+       "zopiclone",
+       "suvorexant",
+       "lemborexant",
+       "daridorexant",
+       "ramelteon",
+       "melatonin",
+       "agomelatine"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "hy-mon-1",
+      "pool": "part",
+      "topic": "Monitoring: Hypnotics and sleep drugs",
+      "kind": "fact",
+      "stem": "At which weeks are agomelatine liver tests repeated after the start?",
+      "options": [
+       {
+        "t": "Weeks 1, 2, 3 and 4"
+       },
+       {
+        "t": "Weeks 3, 6, 12 and 24"
+       },
+       {
+        "t": "Weeks 26, 52, 78 and 104"
+       },
+       {
+        "t": "Only if jaundice shows"
+       }
+      ],
+      "answer": 1,
+      "why": "Liver tests are done before starting, at about 3, 6, 12 and 24 weeks, then as clinically indicated.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "agomelatine"
+      ]
+     },
+     {
+      "id": "hy-mon-2",
+      "pool": "part",
+      "topic": "Monitoring: Hypnotics and sleep drugs",
+      "kind": "fact",
+      "stem": "About how much sodium is in 9 g a night of Xyrem?",
+      "options": [
+       {
+        "t": "About 820 mg"
+       },
+       {
+        "t": "About 131 mg"
+       },
+       {
+        "t": "About 1,640 mg"
+       },
+       {
+        "t": "About 87 mg"
+       }
+      ],
+      "answer": 2,
+      "why": "Xyrem and Lumryz carry about 1,640 mg at 9 g; Xywav about 87 to 131 mg at 6 to 9 g.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "sodium-oxybate"
+      ]
+     },
+     {
+      "id": "hy-mon-3",
+      "pool": "part",
+      "topic": "Monitoring: Hypnotics and sleep drugs",
+      "kind": "case",
+      "stem": "A man takes sodium oxybate. For how long after a dose should he not drive?",
+      "options": [
+       {
+        "t": "At least 1 hour"
+       },
+       {
+        "t": "At least 2 hours"
+       },
+       {
+        "t": "At least 24 hours"
+       },
+       {
+        "t": "At least 6 hours"
+       }
+      ],
+      "answer": 3,
+      "why": "No driving or hazardous activity for at least 6 hours after a dose.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "sodium-oxybate"
+      ]
+     },
+     {
+      "id": "hy-mon-4",
+      "pool": "part",
+      "topic": "Monitoring: Hypnotics and sleep drugs",
+      "kind": "fact",
+      "stem": "What is checked at the start and with each increase of prazosin?",
+      "options": [
+       {
+        "t": "Standing blood pressure"
+       },
+       {
+        "t": "Fasting blood glucose"
+       },
+       {
+        "t": "Serum liver enzymes"
+       },
+       {
+        "t": "White cell count"
+       }
+      ],
+      "answer": 0,
+      "why": "Blood pressure, including standing.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "prazosin"
+      ]
+     },
+     {
+      "id": "hy-mon-5",
+      "pool": "part",
+      "topic": "Monitoring: Hypnotics and sleep drugs",
+      "kind": "fact",
+      "stem": "When does ongoing insomnia on a hypnotic call for a look for another cause?",
+      "options": [
+       {
+        "t": "After one night"
+       },
+       {
+        "t": "After 7 to 10 days"
+       },
+       {
+        "t": "After 3 months"
+       },
+       {
+        "t": "After 6 months"
+       }
+      ],
+      "answer": 1,
+      "why": "Several entries give 7 to 10 days.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "zolpidem",
+       "eszopiclone",
+       "suvorexant",
+       "ramelteon"
+      ]
+     },
+     {
+      "id": "hy-mon-6",
+      "pool": "part",
+      "topic": "Monitoring: Hypnotics and sleep drugs",
+      "kind": "case",
+      "stem": "A woman starts suvorexant. Which of her other medicines needs its level followed?",
+      "options": [
+       {
+        "t": "Lithium"
+       },
+       {
+        "t": "Valproate"
+       },
+       {
+        "t": "Digoxin"
+       },
+       {
+        "t": "Clozapine"
+       }
+      ],
+      "answer": 2,
+      "why": "Suvorexant slightly raises digoxin levels.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "suvorexant"
+      ]
+     }
+    ]
+   },
+   "interactions": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "lead": "The pairs worth knowing by heart. Every drug page has the full list.",
+    "pairs": [
+     {
+      "a": "Z drugs",
+      "b": "alcohol and other CNS depressants",
+      "text": "**Sedation and impairment add up**. The zopiclone entry says to avoid alcohol and notes more risk of complex sleep behaviours.",
+      "dir": "risk",
+      "from": [
+       "zolpidem",
+       "zaleplon",
+       "eszopiclone",
+       "zopiclone"
+      ]
+     },
+     {
+      "a": "Orexin antagonists or ramelteon",
+      "b": "alcohol",
+      "text": "**Avoid** with daridorexant, lemborexant and ramelteon. With suvorexant effects add up and lower doses may be needed.",
+      "dir": "risk",
+      "from": [
+       "daridorexant",
+       "lemborexant",
+       "suvorexant",
+       "ramelteon"
+      ]
+     },
+     {
+      "a": "Zolpidem, zaleplon or zopiclone",
+      "b": "opioids",
+      "text": "**Respiratory depression** with zolpidem and zopiclone; the zopiclone entry also lists sedation, coma and death. With zaleplon, sedation adds up.",
+      "dir": "risk",
+      "from": [
+       "zolpidem",
+       "zaleplon",
+       "zopiclone"
+      ]
+     },
+     {
+      "a": "Zolpidem",
+      "b": "rifampin or St John's wort",
+      "text": "Not recommended. Rifampin **lowers** zolpidem exposure by 73%.",
+      "dir": "down",
+      "from": [
+       "zolpidem"
+      ]
+     },
+     {
+      "a": "Zaleplon",
+      "b": "cimetidine",
+      "text": "Exposure **rises** about 85%: start at 5 mg.",
+      "dir": "up",
+      "from": [
+       "zaleplon"
+      ]
+     },
+     {
+      "a": "Eszopiclone",
+      "b": "potent CYP3A4 inhibitors such as ketoconazole",
+      "text": "**Maximum 2 mg**.",
+      "dir": "up",
+      "from": [
+       "eszopiclone"
+      ]
+     },
+     {
+      "a": "Sodium oxybate",
+      "b": "alcohol or sedative hypnotics",
+      "text": "**Contraindicated**.",
+      "dir": "no",
+      "from": [
+       "sodium-oxybate"
+      ]
+     },
+     {
+      "a": "Sodium oxybate (Xyrem or Xywav)",
+      "b": "divalproex",
+      "text": "Exposure **rises**. Cut the oxybate dose by at least 20% when adding divalproex, or start lower if already on it.",
+      "dir": "up",
+      "from": [
+       "sodium-oxybate"
+      ]
+     },
+     {
+      "a": "Ramelteon",
+      "b": "fluvoxamine",
+      "text": "**Contraindicated**: exposure rises about 190-fold.",
+      "dir": "no",
+      "from": [
+       "ramelteon"
+      ]
+     },
+     {
+      "a": "Agomelatine",
+      "b": "fluvoxamine or ciprofloxacin",
+      "text": "**Contraindicated** (potent CYP1A2 inhibitors). Fluvoxamine raises exposure about 60-fold.",
+      "dir": "no",
+      "from": [
+       "agomelatine"
+      ]
+     },
+     {
+      "a": "Melatonin or tasimelteon",
+      "b": "fluvoxamine",
+      "text": "**Avoid**: exposure rises about 17-fold with melatonin and 7-fold with tasimelteon.",
+      "dir": "no",
+      "from": [
+       "melatonin",
+       "tasimelteon"
+      ]
+     },
+     {
+      "a": "Ramelteon or tasimelteon",
+      "b": "rifampin",
+      "text": "Exposure **falls**, by about 80% with ramelteon and 90% with tasimelteon. Rifampin is **avoided** with tasimelteon.",
+      "dir": "down",
+      "from": [
+       "ramelteon",
+       "tasimelteon"
+      ]
+     },
+     {
+      "a": "Tasimelteon, melatonin or agomelatine",
+      "b": "smoking",
+      "text": "Levels **may fall**. With tasimelteon, exposure is about 40% lower.",
+      "dir": "down",
+      "from": [
+       "tasimelteon",
+       "melatonin",
+       "agomelatine"
+      ]
+     },
+     {
+      "a": "Suvorexant",
+      "b": "CYP3A inhibitors",
+      "text": "Strong: **not recommended**. Moderate: 5 mg, generally not above 10 mg.",
+      "dir": "no",
+      "from": [
+       "suvorexant"
+      ]
+     },
+     {
+      "a": "Lemborexant",
+      "b": "strong or moderate CYP3A inhibitors or inducers",
+      "text": "**Avoid**. With weak inhibitors the maximum is 5 mg.",
+      "dir": "no",
+      "from": [
+       "lemborexant"
+      ]
+     },
+     {
+      "a": "Daridorexant",
+      "b": "strong CYP3A4 inhibitors, or strong or moderate inducers",
+      "text": "**Avoid**. With a moderate inhibitor the maximum is 25 mg.",
+      "dir": "no",
+      "from": [
+       "daridorexant"
+      ]
+     },
+     {
+      "a": "Lemborexant",
+      "b": "bupropion or methadone",
+      "text": "Their exposure **falls** (CYP2B6): monitor.",
+      "dir": "down",
+      "from": [
+       "lemborexant"
+      ]
+     },
+     {
+      "a": "Suvorexant",
+      "b": "digoxin",
+      "text": "Digoxin levels **rise slightly**: monitor.",
+      "dir": "up",
+      "from": [
+       "suvorexant"
+      ]
+     },
+     {
+      "a": "Prazosin",
+      "b": "PDE5 inhibitors, diuretics, other antihypertensives or propranolol",
+      "text": "**Low blood pressure** adds up. A PDE5 inhibitor is started at its lowest dose.",
+      "dir": "risk",
+      "from": [
+       "prazosin"
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "hy-int-1",
+      "pool": "part",
+      "topic": "Interactions: Hypnotics and sleep drugs",
+      "kind": "case",
+      "stem": "A woman stable on Xyrem is started on divalproex. What happens to the oxybate dose?",
+      "options": [
+       {
+        "t": "Raise it by 20% or more"
+       },
+       {
+        "t": "Cut it by 20% or more"
+       },
+       {
+        "t": "Keep it just as before"
+       },
+       {
+        "t": "Take both doses at once"
+       }
+      ],
+      "answer": 1,
+      "why": "Divalproex raises exposure: cut the oxybate dose by at least 20%.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "sodium-oxybate"
+      ]
+     },
+     {
+      "id": "hy-int-2",
+      "pool": "part",
+      "topic": "Interactions: Hypnotics and sleep drugs",
+      "kind": "fact",
+      "stem": "What does rifampin do to ramelteon exposure?",
+      "options": [
+       {
+        "t": "Raises it greatly"
+       },
+       {
+        "t": "Leaves it unchanged"
+       },
+       {
+        "t": "Lowers it greatly"
+       },
+       {
+        "t": "Raises it slightly"
+       }
+      ],
+      "answer": 2,
+      "why": "Rifampin cuts ramelteon exposure by about 80%.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "ramelteon"
+      ]
+     },
+     {
+      "id": "hy-int-3",
+      "pool": "part",
+      "topic": "Interactions: Hypnotics and sleep drugs",
+      "kind": "fact",
+      "stem": "Which drug raises zaleplon exposure enough to call for a 5 mg start?",
+      "options": [
+       {
+        "t": "Rifampin"
+       },
+       {
+        "t": "Erythromycin"
+       },
+       {
+        "t": "Digoxin"
+       },
+       {
+        "t": "Cimetidine"
+       }
+      ],
+      "answer": 3,
+      "why": "Cimetidine raises exposure about 85%.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "zaleplon"
+      ]
+     },
+     {
+      "id": "hy-int-4",
+      "pool": "part",
+      "topic": "Interactions: Hypnotics and sleep drugs",
+      "kind": "case",
+      "stem": "A man on itraconazole is being considered for lemborexant. What does the entry say?",
+      "options": [
+       {
+        "t": "Avoid the pair"
+       },
+       {
+        "t": "Use 10 mg"
+       },
+       {
+        "t": "No change needed"
+       },
+       {
+        "t": "Raise the dose"
+       }
+      ],
+      "answer": 0,
+      "why": "Strong or moderate CYP3A inhibitors are avoided with lemborexant.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "lemborexant"
+      ]
+     },
+     {
+      "id": "hy-int-5",
+      "pool": "part",
+      "topic": "Interactions: Hypnotics and sleep drugs",
+      "kind": "fact",
+      "stem": "Which pair adds to low blood pressure?",
+      "options": [
+       {
+        "t": "Suvorexant and digoxin"
+       },
+       {
+        "t": "Prazosin and a PDE5 inhibitor"
+       },
+       {
+        "t": "Zaleplon and cimetidine"
+       },
+       {
+        "t": "Ramelteon and rifampin"
+       }
+      ],
+      "answer": 1,
+      "why": "PDE5 inhibitors add to the fall in pressure with prazosin.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "prazosin"
+      ]
+     },
+     {
+      "id": "hy-int-6",
+      "pool": "part",
+      "topic": "Interactions: Hypnotics and sleep drugs",
+      "kind": "case",
+      "stem": "A woman takes agomelatine and needs an antibiotic. Which of these is contraindicated?",
+      "options": [
+       {
+        "t": "Rifampicin"
+       },
+       {
+        "t": "Erythromycin"
+       },
+       {
+        "t": "Ciprofloxacin"
+       },
+       {
+        "t": "Clarithromycin"
+       }
+      ],
+      "answer": 2,
+      "why": "Ciprofloxacin is a potent CYP1A2 inhibitor.",
+      "whyNot": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "from": [
+       "agomelatine"
+      ]
+     }
+    ]
+   },
+   "special": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "cols": [
+     {
+      "id": "kidney",
+      "label": "Kidney",
+      "cats": [
+       {
+        "label": "Lower starting dose",
+        "drugs": {
+         "zopiclone": "Start at 3.75 mg"
+        }
+       },
+       {
+        "label": "Caution, or sodium load, no dose figure",
+        "drugs": {
+         "agomelatine": "Moderate or severe: limited data",
+         "melatonin": "Not studied",
+         "sodium-oxybate": "Consider the sodium load"
+        }
+       },
+       {
+        "label": "No dose change",
+        "drugs": {
+         "daridorexant": "Includes CrCl under 30, not on dialysis",
+         "eszopiclone": "",
+         "lemborexant": "Severe: higher exposure, maybe more sleepiness",
+         "ramelteon": "Includes haemodialysis",
+         "suvorexant": "",
+         "tasimelteon": "Includes severe impairment and haemodialysis",
+         "zaleplon": "Mild or moderate; severe not adequately studied",
+         "zolpidem": "No build-up in haemodialysis patients"
+        }
+       },
+       {
+        "label": "No specific dose guidance",
+        "drugs": {
+         "prazosin": "Not removed by dialysis"
+        }
+       }
+      ]
+     },
+     {
+      "id": "liver",
+      "label": "Liver",
+      "cats": [
+       {
+        "label": "Contraindicated",
+        "drugs": {
+         "agomelatine": "Hepatic impairment",
+         "zopiclone": "Severe; mild to moderate: start 3.75 mg"
+        }
+       },
+       {
+        "label": "Not recommended with any impairment",
+        "drugs": {
+         "melatonin": "No experience"
+        }
+       },
+       {
+        "label": "Not recommended or avoided if severe",
+        "drugs": {
+         "daridorexant": "Moderate: maximum 25 mg",
+         "lemborexant": "Moderate: maximum 5 mg",
+         "ramelteon": "Moderate: caution",
+         "suvorexant": "Severe: not studied",
+         "tasimelteon": "Mild or moderate: no change",
+         "zaleplon": "Mild to moderate: 5 mg",
+         "zolpidem": "Mild to moderate: lower dose"
+        }
+       },
+       {
+        "label": "Lower dose advised",
+        "drugs": {
+         "eszopiclone": "Severe: maximum 2 mg",
+         "sodium-oxybate": "Xyrem and Xywav: half the start. Do not start Lumryz"
+        }
+       },
+       {
+        "label": "No specific dose guidance",
+        "drugs": {
+         "prazosin": ""
+        }
+       }
+      ]
+     },
+     {
+      "id": "older",
+      "label": "Older adults",
+      "shared": "The rows group what each entry says about age. A drug in a lower row is not thereby recommended.",
+      "cats": [
+       {
+        "label": "Not for people aged 75 and over",
+        "drugs": {
+         "agomelatine": "No benefit seen; higher exposure"
+        }
+       },
+       {
+        "label": "Lower dose or maximum",
+        "drugs": {
+         "eszopiclone": "Maximum 2 mg",
+         "zaleplon": "5 mg; not over 10 mg",
+         "zolpidem": "Lower dose, such as IR 5 mg",
+         "zopiclone": "Start 3.75 mg",
+         "sodium-oxybate": "Start at the low end; little data"
+        }
+       },
+       {
+        "label": "Caution: falls, sleepiness or higher levels",
+        "drugs": {
+         "daridorexant": "No dose change; watch for falls",
+         "lemborexant": "Caution above 5 mg",
+         "suvorexant": "Higher fall risk",
+         "tasimelteon": "Levels about 2 times higher",
+         "prazosin": "Dizziness and falls"
+        }
+       },
+       {
+        "label": "No overall difference reported",
+        "drugs": {
+         "ramelteon": "Exposure still higher"
+        }
+       },
+       {
+        "label": "Has a licence for older adults (UK)",
+        "drugs": {
+         "melatonin": "Circadin from age 55"
+        }
+       }
+      ]
+     },
+     {
+      "id": "children",
+      "label": "Under 18",
+      "shared": "A use in children for one purpose is not approval for another.",
+      "cats": [
+       {
+        "label": "Labelled use for some ages",
+        "drugs": {
+         "melatonin": "UK Slenyto, for some conditions; US has no approved drug",
+         "sodium-oxybate": "Narcolepsy from 7",
+         "tasimelteon": "Smith-Magenis syndrome from 3"
+        }
+       },
+       {
+        "label": "Not recommended or not for use",
+        "drugs": {
+         "agomelatine": "More hepatic events in adolescents",
+         "zopiclone": "Not for under 18"
+        }
+       },
+       {
+        "label": "Not established",
+        "drugs": {
+         "daridorexant": "",
+         "eszopiclone": "",
+         "lemborexant": "",
+         "prazosin": "",
+         "ramelteon": "",
+         "suvorexant": "",
+         "zaleplon": "",
+         "zolpidem": "ADHD insomnia trial: no benefit; more dizziness and hallucinations"
+        }
+       }
+      ]
+     },
+     {
+      "id": "pregnancy",
+      "label": "Pregnancy",
+      "shared": "Read the full entry before drawing any conclusion. The rows group what each one says.",
+      "cats": [
+       {
+        "label": "Not recommended, or avoid as a precaution",
+        "drugs": {
+         "agomelatine": "Fewer than 300 outcomes",
+         "melatonin": "UK licensed products",
+         "zaleplon": "No studies",
+         "zopiclone": "Late use can affect the newborn"
+        }
+       },
+       {
+        "label": "Only if benefit justifies risk",
+        "drugs": {
+         "prazosin": "No adequate studies"
+        }
+       },
+       {
+        "label": "Effects on the newborn are the stated concern",
+        "drugs": {
+         "zolpidem": "Late third trimester: may cause breathing depression and sedation in the newborn"
+        }
+       },
+       {
+        "label": "Human data show no drug-related risk",
+        "drugs": {
+         "ramelteon": "Major birth defects or miscarriage, postmarketing data"
+        }
+       },
+       {
+        "label": "No or too few human data",
+        "drugs": {
+         "daridorexant": "No animal fetal toxicity seen",
+         "eszopiclone": "Toxicity in rat pups",
+         "lemborexant": "Animal toxicity only at high multiples",
+         "sodium-oxybate": "More rat stillbirths at the highest dose",
+         "suvorexant": "Animal effects only at high multiples",
+         "tasimelteon": "Rabbit embryo death and fetal toxicity at the highest dose"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "cases": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "note": "A study question about drug profiles. It is not a treatment recommendation.",
+    "questions": [
+     {
+      "id": "hy-case-01",
+      "pool": "part",
+      "topic": "Profiles: Hypnotics and sleep drugs",
+      "kind": "case",
+      "stem": "A team is comparing four drugs for a woman who drives early each morning. Looking only at next-day sedation, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Melatonin",
+        "drug": "melatonin"
+       },
+       {
+        "t": "Ramelteon",
+        "drug": "ramelteon"
+       },
+       {
+        "t": "Zaleplon",
+        "drug": "zaleplon"
+       },
+       {
+        "t": "Sodium oxybate (GHB)",
+        "drug": "sodium-oxybate"
+       }
+      ],
+      "answer": 3,
+      "why": "**Sodium oxybate (GHB)** is rated high for next-day sedation. No driving for at least 6 hours after a dose.",
+      "whyNot": [
+       "Rated low.",
+       "Rated low.",
+       "Rated low.",
+       ""
+      ],
+      "cmp": "sedation",
+      "from": [
+       "melatonin",
+       "ramelteon",
+       "zaleplon",
+       "sodium-oxybate"
+      ]
+     },
+     {
+      "id": "hy-case-02",
+      "pool": "part",
+      "topic": "Profiles: Hypnotics and sleep drugs",
+      "kind": "case",
+      "stem": "A 44-year-old man has had an alcohol use disorder. Looking only at dependence, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Zolpidem",
+        "drug": "zolpidem"
+       },
+       {
+        "t": "Eszopiclone",
+        "drug": "eszopiclone"
+       },
+       {
+        "t": "Ramelteon",
+        "drug": "ramelteon"
+       },
+       {
+        "t": "Sodium oxybate (GHB)",
+        "drug": "sodium-oxybate"
+       }
+      ],
+      "answer": 2,
+      "why": "**Ramelteon** is rated none or minimal for dependence. It is still contraindicated with fluvoxamine.",
+      "whyNot": [
+       "Rated moderate.",
+       "Rated moderate.",
+       "",
+       "Rated high."
+      ],
+      "cmp": "dependence",
+      "from": [
+       "zolpidem",
+       "eszopiclone",
+       "ramelteon",
+       "sodium-oxybate"
+      ]
+     },
+     {
+      "id": "hy-case-03",
+      "pool": "part",
+      "topic": "Profiles: Hypnotics and sleep drugs",
+      "kind": "case",
+      "stem": "A team is reviewing four drugs after a ward incident at night. Looking only at complex sleep behaviours, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Suvorexant",
+        "drug": "suvorexant"
+       },
+       {
+        "t": "Zaleplon",
+        "drug": "zaleplon"
+       },
+       {
+        "t": "Melatonin",
+        "drug": "melatonin"
+       },
+       {
+        "t": "Tasimelteon",
+        "drug": "tasimelteon"
+       }
+      ],
+      "answer": 1,
+      "why": "**Zaleplon** is rated high for complex sleep behaviours. A short half-life does not remove this risk.",
+      "whyNot": [
+       "Rated low.",
+       "",
+       "Rated none or minimal.",
+       "Rated none or minimal."
+      ],
+      "cmp": "complex",
+      "from": [
+       "suvorexant",
+       "zaleplon",
+       "melatonin",
+       "tasimelteon"
+      ]
+     },
+     {
+      "id": "hy-case-04",
+      "pool": "part",
+      "topic": "Profiles: Hypnotics and sleep drugs",
+      "kind": "case",
+      "stem": "A team is comparing four profiles. Looking only at complex sleep behaviours, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Melatonin",
+        "drug": "melatonin"
+       },
+       {
+        "t": "Zolpidem",
+        "drug": "zolpidem"
+       },
+       {
+        "t": "Zopiclone",
+        "drug": "zopiclone"
+       },
+       {
+        "t": "Eszopiclone",
+        "drug": "eszopiclone"
+       }
+      ],
+      "answer": 0,
+      "why": "**Melatonin** is rated none or minimal for complex sleep behaviours.",
+      "whyNot": [
+       "",
+       "Rated high.",
+       "Rated high.",
+       "Rated high."
+      ],
+      "cmp": "complex",
+      "from": [
+       "melatonin",
+       "zolpidem",
+       "zopiclone",
+       "eszopiclone"
+      ]
+     },
+     {
+      "id": "hy-case-05",
+      "pool": "part",
+      "topic": "Profiles: Hypnotics and sleep drugs",
+      "kind": "case",
+      "stem": "A team is comparing how quickly four drugs act. Looking only at speed of onset, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Agomelatine",
+        "drug": "agomelatine"
+       },
+       {
+        "t": "Melatonin",
+        "drug": "melatonin"
+       },
+       {
+        "t": "Prazosin",
+        "drug": "prazosin"
+       },
+       {
+        "t": "Zolpidem",
+        "drug": "zolpidem"
+       }
+      ],
+      "answer": 3,
+      "why": "**Zolpidem** is rated high for speed of onset. Fast onset is one profile point, not a reason to choose a drug.",
+      "whyNot": [
+       "Rated low.",
+       "Rated low.",
+       "Rated low.",
+       ""
+      ],
+      "cmp": "onset",
+      "from": [
+       "agomelatine",
+       "melatonin",
+       "prazosin",
+       "zolpidem"
+      ]
+     },
+     {
+      "id": "hy-case-06",
+      "pool": "part",
+      "topic": "Profiles: Hypnotics and sleep drugs",
+      "kind": "case",
+      "stem": "A second team is looking for the slowest of four. Looking only at speed of onset, which of these four is rated lowest?",
+      "options": [
+       {
+        "t": "Ramelteon",
+        "drug": "ramelteon"
+       },
+       {
+        "t": "Zolpidem",
+        "drug": "zolpidem"
+       },
+       {
+        "t": "Melatonin",
+        "drug": "melatonin"
+       },
+       {
+        "t": "Zaleplon",
+        "drug": "zaleplon"
+       }
+      ],
+      "answer": 2,
+      "why": "**Melatonin** is rated low for speed of onset.",
+      "whyNot": [
+       "Rated high.",
+       "Rated high.",
+       "",
+       "Rated high."
+      ],
+      "cmp": "onset",
+      "from": [
+       "ramelteon",
+       "zolpidem",
+       "melatonin",
+       "zaleplon"
+      ]
+     },
+     {
+      "id": "hy-case-07",
+      "pool": "part",
+      "topic": "Profiles: Hypnotics and sleep drugs",
+      "kind": "case",
+      "stem": "A team is reviewing misuse risk before prescribing. Looking only at dependence, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Daridorexant",
+        "drug": "daridorexant"
+       },
+       {
+        "t": "Sodium oxybate (GHB)",
+        "drug": "sodium-oxybate"
+       },
+       {
+        "t": "Ramelteon",
+        "drug": "ramelteon"
+       },
+       {
+        "t": "Melatonin",
+        "drug": "melatonin"
+       }
+      ],
+      "answer": 1,
+      "why": "**Sodium oxybate (GHB)** is rated high for dependence. It is supplied only through a REMS programme.",
+      "whyNot": [
+       "Rated low.",
+       "",
+       "Rated none or minimal.",
+       "Rated none or minimal."
+      ],
+      "cmp": "dependence",
+      "from": [
+       "daridorexant",
+       "sodium-oxybate",
+       "ramelteon",
+       "melatonin"
+      ]
+     },
+     {
+      "id": "hy-case-08",
+      "pool": "part",
+      "topic": "Profiles: Hypnotics and sleep drugs",
+      "kind": "case",
+      "stem": "A man asks about acts done while asleep. Looking only at complex sleep behaviours, which of these four is rated highest?",
+      "options": [
+       {
+        "t": "Eszopiclone",
+        "drug": "eszopiclone"
+       },
+       {
+        "t": "Lemborexant",
+        "drug": "lemborexant"
+       },
+       {
+        "t": "Ramelteon",
+        "drug": "ramelteon"
+       },
+       {
+        "t": "Prazosin",
+        "drug": "prazosin"
+       }
+      ],
+      "answer": 0,
+      "why": "**Eszopiclone** is rated high for complex sleep behaviours. Lemborexant and ramelteon still list the problem.",
+      "whyNot": [
+       "",
+       "Rated low.",
+       "Rated low.",
+       "Rated none or minimal."
+      ],
+      "cmp": "complex",
+      "from": [
+       "eszopiclone",
+       "lemborexant",
+       "ramelteon",
+       "prazosin"
+      ]
+     }
+    ]
+   },
+   "mnemonics": {
+    "status": "reviewed",
+    "reviewed": "2026-12-27",
+    "items": [
+     {
+      "id": "hy-mn-1",
+      "kind": "app",
+      "title": "Melatonin-receptor drugs: keep fluvoxamine away",
+      "phrase": "Moon And Rooster Time",
+      "letters": [
+       [
+        "M",
+        "Melatonin"
+       ],
+       [
+        "A",
+        "Agomelatine"
+       ],
+       [
+        "R",
+        "Ramelteon"
+       ],
+       [
+        "T",
+        "Tasimelteon"
+       ]
+      ],
+      "note": "Contraindicated with ramelteon and agomelatine; avoided with melatonin and tasimelteon.",
+      "from": [
+       "ramelteon",
+       "melatonin",
+       "tasimelteon",
+       "agomelatine"
+      ]
+     },
+     {
+      "id": "hy-mn-2",
+      "kind": "app",
+      "title": "Z drugs and complex sleep behaviours",
+      "phrase": "Stop Night Wandering",
+      "letters": [
+       [
+        "S",
+        "Stop the drug at once if one occurs"
+       ],
+       [
+        "N",
+        "Never again: a past episode is a contraindication"
+       ],
+       [
+        "W",
+        "Walking, driving and other acts while not fully awake"
+       ]
+      ],
+      "note": "The US box covers zolpidem, zaleplon and eszopiclone. Zopiclone follows UK information. Other sleep drugs can list this too.",
+      "from": [
+       "zolpidem",
+       "zaleplon",
+       "eszopiclone",
+       "zopiclone"
+      ]
+     },
+     {
+      "id": "hy-mn-3",
+      "kind": "app",
+      "title": "Z drugs from shortest to longest half-life",
+      "phrase": "Zip, Zoom, Zzz, Eventually",
+      "letters": [
+       [
+        "Z",
+        "Zaleplon, about 1 hour"
+       ],
+       [
+        "Z",
+        "Zolpidem, about 2.5 to 3 hours"
+       ],
+       [
+        "Z",
+        "Zopiclone, about 5 hours"
+       ],
+       [
+        "E",
+        "Eszopiclone, about 6 hours"
+       ]
+      ],
+      "note": "Figures are for adults and can be longer in older people. Half-life alone does not tell how long impairment lasts.",
+      "from": [
+       "zolpidem",
+       "zaleplon",
+       "eszopiclone",
+       "zopiclone"
+      ]
+     },
+     {
+      "id": "hy-mn-4",
+      "kind": "app",
+      "title": "Orexin antagonists: one bar and three sleep events",
+      "phrase": "No Sleepers Can Hurry",
+      "letters": [
+       [
+        "N",
+        "Narcolepsy is a contraindication"
+       ],
+       [
+        "S",
+        "Sleep paralysis"
+       ],
+       [
+        "C",
+        "Cataplexy-like symptoms"
+       ],
+       [
+        "H",
+        "Hallucinations"
+       ]
+      ],
+      "note": "Not the full list. Daytime impairment, mood change and complex sleep behaviours also matter.",
+      "from": [
+       "suvorexant",
+       "lemborexant",
+       "daridorexant"
+      ]
+     },
+     {
+      "id": "hy-mn-5",
+      "kind": "app",
+      "title": "Agomelatine liver test rules",
+      "phrase": "Bloods When Dose Steps",
+      "letters": [
+       [
+        "B",
+        "Before starting; not above 3 times the upper limit"
+       ],
+       [
+        "W",
+        "Weeks about 3, 6, 12 and 24"
+       ],
+       [
+        "D",
+        "Dose increase: repeat the same schedule"
+       ],
+       [
+        "S",
+        "Stop if over 3 times the limit or liver symptoms appear"
+       ]
+      ],
+      "note": "Any raised transaminase is also repeated within 48 hours. UK product information.",
+      "from": [
+       "agomelatine"
+      ]
+     },
+     {
+      "id": "hy-mn-6",
+      "kind": "app",
+      "title": "Sodium oxybate: four things to remember",
+      "phrase": "SALT",
+      "letters": [
+       [
+        "S",
+        "Slowed breathing and CNS depression (boxed)"
+       ],
+       [
+        "A",
+        "Alcohol and sedative hypnotics are contraindicated"
+       ],
+       [
+        "L",
+        "Load of sodium each night"
+       ],
+       [
+        "T",
+        "Tightly restricted: abuse warning and REMS"
+       ]
+      ],
+      "note": "Not the full list. Mood, parasomnias and another contraindication are on the drug page.",
+      "from": [
+       "sodium-oxybate"
+      ]
+     }
+    ]
+   }
   }
  },
  "effects": {

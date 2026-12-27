@@ -181,6 +181,30 @@ window.PD_MNEM = {
   "ax-mn-6": {
    "topic": "emergency",
    "fact": "After flumazenil, seizures and returning sedation are the dangers, and breathing still needs support."
+  },
+  "hy-mn-1": {
+   "topic": "interactions",
+   "fact": "Fluvoxamine is contraindicated with ramelteon and agomelatine, and avoided with melatonin and tasimelteon."
+  },
+  "hy-mn-2": {
+   "topic": "boxed",
+   "fact": "After a complex sleep behaviour the Z drug is stopped at once, and a past episode on it is a contraindication."
+  },
+  "hy-mn-3": {
+   "topic": "names",
+   "fact": "Half-life rises from zaleplon (about 1 hour) through zolpidem and zopiclone to eszopiclone (about 6 hours)."
+  },
+  "hy-mn-4": {
+   "topic": "sidefx",
+   "fact": "Orexin antagonists are contraindicated in narcolepsy and can cause sleep paralysis, cataplexy-like symptoms and hallucinations."
+  },
+  "hy-mn-5": {
+   "topic": "monitoring",
+   "fact": "Agomelatine needs liver tests before starting, at about 3, 6, 12 and 24 weeks, and again after a dose increase."
+  },
+  "hy-mn-6": {
+   "topic": "boxed",
+   "fact": "Sodium oxybate is boxed for breathing and CNS depression and for abuse, is contraindicated with alcohol and sedative hypnotics, carries a sodium load and is supplied only through a REMS programme."
   }
  },
  "items": [
@@ -1309,6 +1333,249 @@ window.PD_MNEM = {
     }
    ],
    "origin": "Richard C. Christensen, MD, MA, Current Psychiatry, 2006."
+  },
+  {
+   "id": "mnhy-1",
+   "kind": "app",
+   "cls": "hypnotics",
+   "topic": "special",
+   "form": "acronym",
+   "title": "Who gets the lower zolpidem dose",
+   "phrase": "HEW",
+   "letters": [
+    [
+     "H",
+     "Hepatic impairment, mild to moderate (avoid if severe)"
+    ],
+    [
+     "E",
+     "Elderly or debilitated people"
+    ],
+    [
+     "W",
+     "Women, who reach higher levels than men"
+    ]
+   ],
+   "fact": "The label lists lower zolpidem doses for women, older or debilitated people and those with mild to moderate liver impairment.",
+   "note": "US labels. To hew is to chop: picture chopping the dose. A lower dose may also be needed with ketoconazole or other CNS depressants. With other depressants the 1.75 and 3.5 mg sublingual product is 1.75 mg for men too.",
+   "from": [
+    "zolpidem"
+   ]
+  },
+  {
+   "id": "mnhy-2",
+   "kind": "app",
+   "cls": "hypnotics",
+   "topic": "use",
+   "form": "rule",
+   "title": "Sleep time needed after a sleeping pill",
+   "phrase": "Seven to start the night, four to rescue it",
+   "points": [
+    "Bedtime Z drugs: a full night of 7 to 8 hours",
+    "Middle-of-the-night sublingual zolpidem (1.75 or 3.5 mg): at least 4 hours left",
+    "Orexin antagonists: at least 7 hours before waking"
+   ],
+   "fact": "Bedtime Z drugs need 7 to 8 hours and orexin antagonists at least 7, while middle-of-the-night zolpidem needs at least 4.",
+   "note": "Minimum times from US labels (UK information for zopiclone). They are not a driving all-clear: UK zopiclone advice is no driving for 12 hours, and eszopiclone 3 mg can impair for up to 11.5 hours.",
+   "from": [
+    "zolpidem",
+    "zaleplon",
+    "eszopiclone",
+    "zopiclone",
+    "suvorexant",
+    "lemborexant",
+    "daridorexant"
+   ]
+  },
+  {
+   "id": "mnhy-3",
+   "kind": "app",
+   "cls": "hypnotics",
+   "topic": "names",
+   "form": "sentence",
+   "title": "Orexin antagonists from shortest to longest half-life",
+   "phrase": "Dawn Sneaks in Late",
+   "letters": [
+    [
+     "D",
+     "Daridorexant, about 8 hours"
+    ],
+    [
+     "S",
+     "Suvorexant, about 12 hours"
+    ],
+    [
+     "L",
+     "Lemborexant, about 17 to 19 hours"
+    ]
+   ],
+   "fact": "Half-life rises from daridorexant to suvorexant to lemborexant.",
+   "note": "A shorter half-life does not rule out next-day impairment.",
+   "from": [
+    "daridorexant",
+    "suvorexant",
+    "lemborexant"
+   ]
+  },
+  {
+   "id": "mnhy-4",
+   "kind": "app",
+   "cls": "hypnotics",
+   "topic": "interactions",
+   "form": "rule",
+   "title": "Orexin antagonists with a moderate CYP3A inhibitor",
+   "phrase": "Moderate inhibitor: two shrink, Lem leaves",
+   "points": [
+    "Suvorexant shrinks: 5 mg, generally not above 10 mg",
+    "Daridorexant shrinks: maximum 25 mg",
+    "Lemborexant leaves: avoid the combination"
+   ],
+   "fact": "With a moderate CYP3A inhibitor, the suvorexant and daridorexant doses are lowered and lemborexant is avoided.",
+   "note": "US labels. With strong inhibitors all three are avoided or not recommended.",
+   "from": [
+    "suvorexant",
+    "daridorexant",
+    "lemborexant"
+   ]
+  },
+  {
+   "id": "mnhy-5",
+   "kind": "app",
+   "cls": "hypnotics",
+   "topic": "names",
+   "form": "rule",
+   "title": "Telling the three oxybate products apart",
+   "phrase": "Wav has less salt, Lum is once",
+   "points": [
+    "Xyrem and generics: two doses a night",
+    "Xywav: far less sodium; twice nightly in narcolepsy; also labelled for idiopathic hypersomnia in adults",
+    "Lumryz: extended-release, once at bedtime"
+   ],
+   "fact": "Xywav is the lower-sodium oxybate and Lumryz is the extended-release once-nightly one; in narcolepsy, Xyrem and Xywav are taken twice a night.",
+   "note": "US products. In idiopathic hypersomnia, Xywav may be taken once or twice a night.",
+   "from": [
+    "sodium-oxybate"
+   ]
+  },
+  {
+   "id": "mnhy-6",
+   "kind": "app",
+   "cls": "hypnotics",
+   "topic": "emergency",
+   "form": "rule",
+   "title": "Sodium oxybate overdose",
+   "phrase": "Neither key fits, so guard the breath",
+   "points": [
+    "Naloxone does not reverse it",
+    "Flumazenil does not reverse it",
+    "Support the airway and breathing",
+    "Atropine is for bradycardia; poison control is called"
+   ],
+   "fact": "Sodium oxybate overdose is managed with airway and breathing support, because naloxone and flumazenil do not reverse it.",
+   "note": "The two keys are naloxone and flumazenil. Other drugs taken with it are a separate question.",
+   "from": [
+    "sodium-oxybate"
+   ]
+  },
+  {
+   "id": "mnhy-7",
+   "kind": "app",
+   "cls": "hypnotics",
+   "topic": "sidefx",
+   "form": "acronym",
+   "title": "Prazosin: warnings to recognise",
+   "phrase": "DIP",
+   "letters": [
+    [
+     "D",
+     "Dizziness, and fainting especially with the first dose"
+    ],
+    [
+     "I",
+     "Iris turns floppy during cataract surgery"
+    ],
+    [
+     "P",
+     "Priapism: urgent care if over 4 hours"
+    ]
+   ],
+   "fact": "Prazosin can cause first-dose fainting, floppy iris syndrome at cataract surgery and priapism.",
+   "note": "Blood pressure dips, hence the word. Not the full list of side effects.",
+   "from": [
+    "prazosin"
+   ]
+  },
+  {
+   "id": "mnhy-8",
+   "kind": "app",
+   "cls": "hypnotics",
+   "topic": "use",
+   "form": "acronym",
+   "title": "Ramelteon: what to keep it away from",
+   "phrase": "FLASH",
+   "letters": [
+    [
+     "F",
+     "Fluvoxamine (contraindicated)"
+    ],
+    [
+     "L",
+     "Liver impairment, severe (not recommended)"
+    ],
+    [
+     "A",
+     "Angioedema on ramelteon before (contraindicated)"
+    ],
+    [
+     "S",
+     "Sleep apnoea, severe (not for use)"
+    ],
+    [
+     "H",
+     "High-fat meal: not with it or right after"
+    ]
+   ],
+   "fact": "Ramelteon is contraindicated with fluvoxamine and after angioedema on it, is not for severe liver impairment or severe sleep apnoea, and is not taken with a high-fat meal.",
+   "note": "Only the F and A lines are contraindications; the meal line is about timing. Alcohol is also avoided. Not the full list of cautions or interactions.",
+   "from": [
+    "ramelteon"
+   ]
+  },
+  {
+   "id": "mnhy-9",
+   "kind": "app",
+   "cls": "hypnotics",
+   "topic": "special",
+   "form": "sentence",
+   "title": "Zopiclone contraindications",
+   "phrase": "My Rest Stops Here, Please",
+   "letters": [
+    [
+     "M",
+     "Myasthenia gravis"
+    ],
+    [
+     "R",
+     "Respiratory failure"
+    ],
+    [
+     "S",
+     "Sleep apnoea, severe"
+    ],
+    [
+     "H",
+     "Hepatic insufficiency, severe"
+    ],
+    [
+     "P",
+     "Previous complex sleep behaviour"
+    ]
+   ],
+   "fact": "Zopiclone is contraindicated in myasthenia gravis, respiratory failure, severe sleep apnoea, severe liver insufficiency and after complex sleep behaviour.",
+   "note": "UK product information; zopiclone is not sold in the US. Age under 18 is also ruled out.",
+   "from": [
+    "zopiclone"
+   ]
   },
   {
    "id": "mnms-1",
