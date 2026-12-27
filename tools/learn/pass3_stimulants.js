@@ -109,7 +109,7 @@ const monitoring=draft({tracks:[
    {when:'Symptoms of liver injury',what:'**Liver tests**; stop and do not restart after jaundice or laboratory evidence of injury'},
    {when:'Throughout',what:'Height and weight in children; urinary symptoms and priapism; new psychosis, mania or aggression'}],from:['atomoxetine']},
  {id:'newer',label:'Viloxazine, centanafadine',title:'Viloxazine and centanafadine',steps:[
-   {when:'Before starting',what:'**Bipolar or mania risk**; with centanafadine also misuse risk, heart disease, pulse, blood pressure and family history of tics'},
+   {when:'Before starting',what:'**Bipolar or mania risk**; no MAOI in the last 14 days; with viloxazine no sensitive or narrow-therapeutic-index CYP1A2 substrate; with centanafadine also misuse risk, heart disease, pheochromocytoma, pulse, blood pressure and family history of tics'},
    {when:'First months and dose changes',what:'**Suicidal thoughts**; with viloxazine insomnia, irritability and agitation may be early signs'},
    {when:'Before, after increases, then periodically',what:'**Pulse and blood pressure**; weight with viloxazine'},
    {when:'Viloxazine sleepiness',what:'No driving or hazardous tasks until effects are known'},
