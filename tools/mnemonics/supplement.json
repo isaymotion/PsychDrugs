@@ -5,7 +5,7 @@
   "topic": "use",
   "form": "rule",
   "title": "CANMAT 2023 depression lines for four products",
-  "phrase": "Wort first, folate second, SAMe and fish third",
+  "phrase": "Mild: wort first, methylfolate second, SAMe and fish third",
   "points": [
    "St. John's wort: first line for mild, second line for moderate depression",
    "L-methylfolate: second-line add-on, mild to moderate",
@@ -13,7 +13,7 @@
    "Omega-3: third line, mild depression only"
   ],
   "fact": "CANMAT 2023 rates St. John's wort first line (mild), L-methylfolate second-line add-on, and SAMe and omega-3 third line.",
-  "note": "CANMAT 2023 only; other guidelines grade some of these differently, omega-3 especially. None is an FDA-approved drug in supplement form. St. John's wort interactions must be checked first.",
+  "note": "CANMAT 2023 only; other guidelines grade some of these differently, omega-3 especially. No data support St. John's wort for severe depression or maintenance. Plain folic acid is not recommended. None is an FDA-approved drug in supplement form. St. John's wort interactions must be checked first.",
   "from": [
    "st-johns-wort",
    "l-methylfolate",
@@ -27,8 +27,8 @@
   "cls": "supplement",
   "topic": "use",
   "form": "rule",
-  "title": "Common uses that are not supported",
-  "phrase": "Calm, sleep, memory, mood: not supported",
+  "title": "Four uses that are not supported",
+  "phrase": "Kava calm, valerian sleep, ginkgo prevention, ginseng mood: not supported",
   "points": [
    "Calm: kava for generalised anxiety disorder",
    "Sleep: valerian for chronic insomnia",
@@ -51,7 +51,7 @@
   "topic": "sidefx",
   "form": "rule",
   "title": "Supplements with mania reports: ask about bipolar",
-  "phrase": "Ask about past highs before the bottle",
+  "phrase": "Ask about past mania before any supplement",
   "points": [
    "SAMe: mania or hypomania, mainly in bipolar disorder",
    "St. John's wort: case reports of mania or worse psychosis",
@@ -60,7 +60,7 @@
    "L-methylfolate: one trial patient withdrew with manic symptoms"
   ],
   "fact": "Mania or manic symptoms are reported with SAMe, St. John's wort, ginseng, 5-HTP and L-methylfolate, so ask about bipolar disorder.",
-  "note": "For other products in this lesson, no report does not mean no risk.",
+  "note": "For the other products in this lesson, mania risk is unknown or not recorded. It is not ruled out.",
   "from": [
    "s-adenosylmethionine",
    "st-johns-wort",
@@ -76,16 +76,16 @@
   "topic": "sidefx",
   "form": "rule",
   "title": "Usual liver injury timing: three herbs",
-  "phrase": "Kratom by 8, valerian by 12, kava by 24",
+  "phrase": "Usual weeks, not limits: kratom 1-8, valerian 3-12, kava 2-24",
   "points": [
-   "Kratom: usually within 1-8 weeks, mainly cholestatic",
+   "Kratom: usually within 1-8 weeks, mainly cholestatic; rare, but transplants reported",
    "Valerian: rare, usually 3-12 weeks, mostly with mixed herbal products",
    "Kava: usually 2-24 weeks; can end in liver failure; do not restart after injury",
-   "Jaundice: stop and get urgent medical review",
+   "Jaundice, nausea or unusual tiredness: stop and get urgent medical review",
    "Liver failure is an emergency: call for senior help and follow the hospital protocol or poison centre advice"
   ],
   "fact": "Liver injury usually appears within 1-8 weeks on kratom, 3-12 weeks on valerian and 2-24 weeks on kava.",
-  "note": "These are usual windows, not limits. Not the full list: liver injury is also reported with ginseng and huperzine A.",
+  "note": "These are usual windows, not limits: injury outside them is not ruled out. Not the full list: liver injury is also reported with ginseng and huperzine A.",
   "from": [
    "kratom",
    "valerian",
@@ -135,14 +135,14 @@
   "topic": "special",
   "form": "rule",
   "title": "St. John's wort and contraception",
-  "phrase": "Go intrauterine, or add condoms plus 28 days",
+  "phrase": "Best not combined; else intrauterine, or add condoms to 28 days after",
   "points": [
    "Advise against combining St. John's wort with hormonal contraception, implants included",
    "If it is continued: use an intrauterine method",
    "With any other hormonal method: add condoms during use",
    "Keep the condoms for 28 days after stopping it"
   ],
-  "fact": "If St. John's wort is continued, use an intrauterine method, or add condoms to another hormonal method during use and for 28 days after.",
+  "fact": "Advise against combining; if St. John's wort is continued, use an intrauterine method, or add condoms to another hormonal method during use and for 28 days after.",
   "from": [
    "st-johns-wort"
   ],
