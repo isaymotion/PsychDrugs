@@ -1,0 +1,651 @@
+{
+ "cls": "othermed",
+ "cards": [
+  {
+   "id": "om-c-cyp2d6-1",
+   "sec": "cyp2d6",
+   "kind": "recall",
+   "q": "Before judging the level of a drug cleared by **CYP2D6**, which two questions should you ask about the chart?",
+   "a": "**Which antidepressant** is on it, and **was one stopped lately**? Fluoxetine keeps the enzyme blocked for weeks after the last dose."
+  },
+  {
+   "id": "om-c-cyp2d6-2",
+   "sec": "cyp2d6",
+   "kind": "recall",
+   "q": "How does a CYP2D6 poor metaboliser differ in handling dextromethorphan?",
+   "a": "The half-life is about **15 to 20 hours** instead of about 2 to 3, with more parent drug: more **nausea, low mood and sedation**, and perhaps less of the high."
+  },
+  {
+   "id": "om-c-cyp2d6-3",
+   "sec": "cyp2d6",
+   "kind": "choice",
+   "stem": "A patient takes a strong CYP2D6 blocker. What happens with codeine or tramadol?",
+   "options": [
+    "Pain relief is much stronger",
+    "Pain relief tends to fail",
+    "The daily maximum is doubled",
+    "Seizure risk is abolished"
+   ],
+   "answer": 1,
+   "why": "Both need CYP2D6 to become active, so a blocked enzyme means poor pain relief.",
+   "whyNot": [
+    "Very fast metabolisers are the dangerous group, not people whose enzyme is blocked.",
+    "",
+    "Tetrabenazine and deutetrabenazine have a lower daily maximum; none is doubled.",
+    "With tramadol more parent drug remains, which carries serotonin and seizure risk."
+   ]
+  },
+  {
+   "id": "om-c-cyp2d6-4",
+   "sec": "cyp2d6",
+   "kind": "choice",
+   "stem": "Which of these is a **moderate** rather than strong CYP2D6 blocker on the FDA list?",
+   "options": [
+    "Paroxetine",
+    "Bupropion",
+    "Fluoxetine",
+    "Duloxetine"
+   ],
+   "answer": 3,
+   "why": "Duloxetine is moderate: it roughly halves the enzyme score in guidelines.",
+   "whyNot": [
+    "Paroxetine is a strong blocker, in effect making a normal metaboliser a poor one.",
+    "Bupropion is listed as a strong CYP2D6 blocker.",
+    "Fluoxetine is a strong blocker and its effect lasts for weeks after stopping.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-cyp2d6-5",
+   "sec": "cyp2d6",
+   "kind": "choice",
+   "stem": "Which pair is contraindicated with a strong CYP2D6 blocker because of QT danger?",
+   "options": [
+    "Thioridazine and pimozide",
+    "Aripiprazole and brexpiprazole",
+    "Desipramine and nortriptyline",
+    "Codeine and oral tramadol"
+   ],
+   "answer": 0,
+   "why": "Their levels rise when the enzyme is blocked, with a risk of QT prolongation.",
+   "whyNot": [
+    "",
+    "These usually need half the dose, not when added for depression.",
+    "Their levels rise several-fold: lower the dose and check levels.",
+    "With these the problem is failed activation and lost pain relief."
+   ]
+  },
+  {
+   "id": "om-c-dxm-products-1",
+   "sec": "dxm-products",
+   "kind": "recall",
+   "q": "In the two dextromethorphan combination tablets, what job do quinidine and bupropion share, and how do they differ?",
+   "a": "Both **block CYP2D6** so dextromethorphan is not cleared. Quinidine has no other job at this dose; **bupropion is also an antidepressant**."
+  },
+  {
+   "id": "om-c-dxm-products-2",
+   "sec": "dxm-products",
+   "kind": "recall",
+   "q": "A patient on dextromethorphan-quinidine or dextromethorphan-bupropion has a cough. What do you advise?",
+   "a": "**Leave dextromethorphan cough products alone**: never two of these at once. Ask the pharmacist for another remedy."
+  },
+  {
+   "id": "om-c-dxm-products-3",
+   "sec": "dxm-products",
+   "kind": "choice",
+   "stem": "Why can cough syrup not stand in for a dextromethorphan combination?",
+   "options": [
+    "Syrup contains a different opioid molecule",
+    "Syrup dextromethorphan cannot reach the brain",
+    "Unblocked, the drug is cleared within hours",
+    "Syrup is safe to use alongside an MAOI"
+   ],
+   "answer": 2,
+   "why": "Without a CYP2D6 blocker most people clear it quickly, and drinking more means more dextrorphan and other ingredients.",
+   "whyNot": [
+    "It is the same drug in all three products; the partner differs.",
+    "Misuse is a named danger of the cough medicine, so it does act on the brain.",
+    "",
+    "All three are never used with an MAOI or within 14 days of one."
+   ]
+  },
+  {
+   "id": "om-c-dxm-products-4",
+   "sec": "dxm-products",
+   "kind": "choice",
+   "stem": "Which dextromethorphan product carries a boxed warning for suicidal thoughts?",
+   "options": [
+    "The quinidine combination",
+    "The bupropion combination",
+    "The plain cough medicine",
+    "Each of the three products"
+   ],
+   "answer": 1,
+   "why": "Dextromethorphan-bupropion has its own dangers: seizures, blood pressure and suicidal thoughts (boxed).",
+   "whyNot": [
+    "Its named dangers are QT prolongation and low platelets.",
+    "",
+    "Its named dangers are misuse and hidden ingredients.",
+    "What all three share is the MAOI rule and the serotonin syndrome watch."
+   ]
+  },
+  {
+   "id": "om-c-pba-1",
+   "sec": "pba",
+   "kind": "recall",
+   "q": "Which two questions help separate **pseudobulbar affect** from depression?",
+   "a": "**Does the crying match what you feel**, in kind and strength? **How is your mood between the bouts?** Both conditions can be present."
+  },
+  {
+   "id": "om-c-pba-2",
+   "sec": "pba",
+   "kind": "recall",
+   "q": "What is the CNS-LS, and what can it not do?",
+   "a": "A **7-question** scale scored 7 to 35, usual cut-off **13**. It finds candidates but **does not make the diagnosis**."
+  },
+  {
+   "id": "om-c-pba-3",
+   "sec": "pba",
+   "kind": "choice",
+   "stem": "In which groups has the CNS-LS been validated?",
+   "options": [
+    "Stroke and Alzheimer dementia",
+    "Brain injury and Parkinson disease",
+    "Major depression and mania",
+    "ALS and multiple sclerosis"
+   ],
+   "answer": 3,
+   "why": "It was validated in ALS and multiple sclerosis, not in stroke, brain injury or dementia.",
+   "whyNot": [
+    "It was not validated in either stroke or dementia.",
+    "Brain injury is named as a group where it was not validated.",
+    "These are conditions to tell apart from pseudobulbar affect.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-pba-4",
+   "sec": "pba",
+   "kind": "choice",
+   "stem": "Sudden laughing comes with loss of awareness and confusion afterwards. What should you think of?",
+   "options": [
+    "Seizures: ask neurology",
+    "PBA: start the capsule",
+    "Mania: check sleep need",
+    "Low mood: screen again"
+   ],
+   "answer": 0,
+   "why": "Such features suggest gelastic or dacrystic seizures.",
+   "whyNot": [
+    "",
+    "Pseudobulbar affect has no loss of awareness or confusion afterwards in its description.",
+    "Mania lasts days to weeks, with little need for sleep and much energy.",
+    "Depression lasts weeks to months, with a sad or empty mood most of the day."
+   ]
+  },
+  {
+   "id": "om-c-pba-5",
+   "sec": "pba",
+   "kind": "choice",
+   "stem": "Which feature points to pseudobulbar affect rather than a depressive episode?",
+   "options": [
+    "Low mood lasting through most of the day",
+    "Changed sleep, appetite and energy levels",
+    "Sudden bouts lasting seconds to minutes",
+    "Feelings that stay hidden for a while"
+   ],
+   "answer": 2,
+   "why": "Pseudobulbar affect starts and stops suddenly and is brief; depression lasts weeks to months.",
+   "whyNot": [
+    "Low mood that lasts between bouts points to depression.",
+    "These are often changed in depression and not changed by pseudobulbar affect.",
+    "",
+    "Depression can often be hidden for a while; pseudobulbar bouts cannot be held back."
+   ]
+  },
+  {
+   "id": "om-c-dxq-1",
+   "sec": "dxq",
+   "kind": "recall",
+   "q": "What is the quinidine doing in the dextromethorphan-quinidine capsule, and which of its dangers remain?",
+   "a": "It is an **enzyme (CYP2D6) blocker, not an antiarrhythmic** at this dose. It still carries **QT, platelet, liver and lupus-like** dangers."
+  },
+  {
+   "id": "om-c-dxq-2",
+   "sec": "dxq",
+   "kind": "choice",
+   "stem": "For which condition is dextromethorphan-quinidine approved in US adults?",
+   "options": [
+    "Major depression",
+    "Pseudobulbar affect",
+    "Dementia agitation",
+    "Persistent cough"
+   ],
+   "answer": 1,
+   "why": "It treats pseudobulbar affect only, not depression or emotional patients in general.",
+   "whyNot": [
+    "Dextromethorphan-bupropion is the combination approved for major depression.",
+    "",
+    "Brexpiprazole and dextromethorphan-bupropion hold this approval.",
+    "Plain dextromethorphan is the cough medicine."
+   ]
+  },
+  {
+   "id": "om-c-dxq-3",
+   "sec": "dxq",
+   "kind": "choice",
+   "stem": "What happened to the European Union licence for dextromethorphan-quinidine?",
+   "options": [
+    "Withdrawn after deaths from torsades",
+    "Refused because the trials failed",
+    "Still current and widely marketed",
+    "Withdrawn for commercial reasons"
+   ],
+   "answer": 3,
+   "why": "It was licensed from 2013, never sold, and withdrawn in February 2016 for commercial reasons, not safety.",
+   "whyNot": [
+    "The withdrawal was not for safety, although QT risk is a real warning.",
+    "A licence was granted in 2013, so it was not refused.",
+    "It was never sold there and the licence was withdrawn.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-dxq-4",
+   "sec": "dxq",
+   "kind": "choice",
+   "stem": "A patient on dextromethorphan-quinidine develops thrombocytopenia from it. What does the label advise?",
+   "options": [
+    "Stop and do not give it again",
+    "Halve the dose and recheck later",
+    "Continue and watch the platelets",
+    "Pause, then restart once recovered"
+   ],
+   "answer": 0,
+   "why": "Thrombocytopenia and other immune reactions mean stopping and not restarting.",
+   "whyNot": [
+    "",
+    "An immune reaction is not handled by dose reduction.",
+    "Continuing exposes the patient to a further immune reaction.",
+    "Re-exposure is what the warning rules out."
+   ]
+  },
+  {
+   "id": "om-c-dxq-5",
+   "sec": "dxq",
+   "kind": "recall",
+   "q": "Why should each review of a patient on dextromethorphan-quinidine ask whether to continue it?",
+   "a": "**Pseudobulbar affect can fade by itself**, so the capsule should still earn its place."
+  },
+  {
+   "id": "om-c-dxq-evidence-1",
+   "sec": "dxq-evidence",
+   "kind": "recall",
+   "q": "What did the main 12-week trial (STAR) of dextromethorphan-quinidine show, and in whom?",
+   "a": "About **49% fewer attacks** than placebo in people with **ALS or multiple sclerosis**; 51.4% against 29.4% had none in the last 14 days."
+  },
+  {
+   "id": "om-c-dxq-evidence-2",
+   "sec": "dxq-evidence",
+   "kind": "choice",
+   "stem": "How strong is the evidence for dextromethorphan-quinidine in pseudobulbar affect after stroke or dementia?",
+   "options": [
+    "Large placebo-controlled trial",
+    "Head-to-head trial with an SSRI",
+    "Open study without placebo",
+    "Negative phase 3 trial programme"
+   ],
+   "answer": 2,
+   "why": "PRISM II was open, uncontrolled and paid for by the maker, so the drug's share of the improvement is unknown.",
+   "whyNot": [
+    "The placebo-controlled main trial took people with ALS or multiple sclerosis.",
+    "No trial comparing the capsule with an SSRI was found.",
+    "",
+    "The negative phase 3 programme was AVP-786 for agitation in Alzheimer dementia."
+   ]
+  },
+  {
+   "id": "om-c-dxq-evidence-3",
+   "sec": "dxq-evidence",
+   "kind": "choice",
+   "stem": "What did the 2022 Cochrane review conclude about antidepressants for emotionalism after stroke?",
+   "options": [
+    "They clearly stop laughing outbursts",
+    "They probably reduce tearfulness",
+    "They work worse than the capsule does",
+    "They have no measurable effect on mood"
+   ],
+   "answer": 1,
+   "why": "Tearfulness probably falls (moderate certainty), while the effect on outbursts is uncertain; the use is off-label.",
+   "whyNot": [
+    "Whether they reduce outbursts of crying or laughing is uncertain.",
+    "",
+    "No trial that set the capsule against an SSRI was found.",
+    "The review found a probable reduction in tearfulness."
+   ]
+  },
+  {
+   "id": "om-c-dxq-evidence-4",
+   "sec": "dxq-evidence",
+   "kind": "choice",
+   "stem": "For emotional lability in multiple sclerosis, which drug does NICE (2022) say to consider?",
+   "options": [
+    "Fluoxetine",
+    "Citalopram",
+    "Sertraline",
+    "Amitriptyline"
+   ],
+   "answer": 3,
+   "why": "NICE, for multiple sclerosis, says to consider amitriptyline, an off-label use.",
+   "whyNot": [
+    "It appears in small or uncontrolled PBA trials, not as the NICE suggestion.",
+    "It reported benefit in small or uncontrolled trials in PBA reviews.",
+    "It reported benefit in small or uncontrolled trials in PBA reviews.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-dxq-evidence-5",
+   "sec": "dxq-evidence",
+   "kind": "recall",
+   "q": "Name one reason an SSRI (off-label) might still be chosen over the capsule for pseudobulbar affect.",
+   "a": "It **also treats depression**, which is often present, and it is what remains where the capsule is not sold. The capsule has the better proof and the approval."
+  },
+  {
+   "id": "om-c-dxq-heart-1",
+   "sec": "dxq-heart",
+   "kind": "recall",
+   "q": "When are the ECGs done for a patient at QT risk starting dextromethorphan-quinidine?",
+   "a": "**Before** the first dose and **3 to 4 hours after** it; repeat when a drug or a risk changes."
+  },
+  {
+   "id": "om-c-dxq-heart-2",
+   "sec": "dxq-heart",
+   "kind": "recall",
+   "q": "A patient on dextromethorphan-quinidine faints or has palpitations. What is the concern and the first action?",
+   "a": "**Torsades de pointes: an emergency.** Stop the capsule and every other QT-prolonging drug, **call the resuscitation team** and senior help; no pulse means CPR and defibrillation."
+  },
+  {
+   "id": "om-c-dxq-heart-3",
+   "sec": "dxq-heart",
+   "kind": "choice",
+   "stem": "Which neurological condition can dextromethorphan-quinidine worsen?",
+   "options": [
+    "Myasthenia gravis",
+    "Parkinson disease",
+    "Multiple sclerosis",
+    "Motor neurone disease"
+   ],
+   "answer": 0,
+   "why": "Worsening of myasthenia gravis is one of the capsule's harms, alongside dizziness and falls.",
+   "whyNot": [
+    "",
+    "The guide does not list worsening of Parkinson disease for the capsule.",
+    "Pseudobulbar affect in multiple sclerosis is what the main trial treated.",
+    "People with ALS were in the main trial of the capsule."
+   ]
+  },
+  {
+   "id": "om-c-dxq-heart-4",
+   "sec": "dxq-heart",
+   "kind": "choice",
+   "stem": "A patient on the capsule has bruises, nosebleeds and tiny red spots. What should you do first?",
+   "options": [
+    "Continue and repeat bloods next month",
+    "Halve the dose and watch the skin signs",
+    "Stop the capsule and get senior help",
+    "Add potassium and continue the capsule"
+   ],
+   "answer": 2,
+   "why": "This suggests low platelets: stop first, get senior help, check platelets and liver tests the same day and do not restart.",
+   "whyNot": [
+    "Waiting risks a worsening immune reaction; checks are needed the same day.",
+    "The capsule is stopped and not restarted, not reduced.",
+    "",
+    "Potassium is corrected for QT risk, not for low platelets."
+   ]
+  },
+  {
+   "id": "om-c-dxq-heart-5",
+   "sec": "dxq-heart",
+   "kind": "choice",
+   "stem": "What should be corrected before the first dose of dextromethorphan-quinidine?",
+   "options": [
+    "Low sodium and chloride",
+    "Low potassium and magnesium",
+    "Low calcium and phosphate",
+    "Low vitamin D and folate"
+   ],
+   "answer": 1,
+   "why": "Both raise the QT risk, so they are corrected first and kept right.",
+   "whyNot": [
+    "The guide names potassium and magnesium as the salts to correct.",
+    "",
+    "These are not the pair the guide asks you to correct.",
+    "These are not part of the heart checks before the capsule."
+   ]
+  },
+  {
+   "id": "om-c-dxq-interactions-1",
+   "sec": "dxq-interactions",
+   "kind": "recall",
+   "q": "A patient's dextromethorphan-quinidine is being stopped and their aripiprazole had been halved for it. What must be planned?",
+   "a": "The **way back up** in aripiprazole dose, because levels fall; plan it with the psychiatrist who knows the patient **before the last capsule**."
+  },
+  {
+   "id": "om-c-dxq-interactions-2",
+   "sec": "dxq-interactions",
+   "kind": "choice",
+   "stem": "A patient on tamoxifen is about to start dextromethorphan-quinidine. What should happen first?",
+   "options": [
+    "Raise the tamoxifen",
+    "Check digoxin level",
+    "Stop the tamoxifen",
+    "Tell the oncologist"
+   ],
+   "answer": 3,
+   "why": "Quinidine lowers the active metabolite endoxifen, so the oncologist needs to know before the first capsule.",
+   "whyNot": [
+    "The guide asks for the oncologist to be told, not for a dose change by you.",
+    "A level check applies to digoxin, which may double.",
+    "Stopping a cancer treatment is not what the guide advises.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-dxq-interactions-3",
+   "sec": "dxq-interactions",
+   "kind": "choice",
+   "stem": "Which drug on the chart may have its level double when dextromethorphan-quinidine starts?",
+   "options": [
+    "Digoxin",
+    "Codeine",
+    "Lithium",
+    "Tamoxifen"
+   ],
+   "answer": 0,
+   "why": "Digoxin levels may double, so check the level.",
+   "whyNot": [
+    "",
+    "Codeine is not turned into its active form, so pain relief may fail.",
+    "Lithium is not among the interactions the guide lists for the capsule.",
+    "Tamoxifen yields less of its active metabolite, endoxifen."
+   ]
+  },
+  {
+   "id": "om-c-dxq-interactions-4",
+   "sec": "dxq-interactions",
+   "kind": "choice",
+   "stem": "For dextromethorphan-quinidine, what do the 2023 Beers Criteria say for older adults with heart failure?",
+   "options": [
+    "List it as a preferred choice",
+    "Allow it with a yearly ECG",
+    "Put it on the avoid list",
+    "Caution, as for dementia alone"
+   ],
+   "answer": 2,
+   "why": "It is on the avoid list in heart failure, and on the caution list for behavioural symptoms of dementia.",
+   "whyNot": [
+    "The Criteria flag it for concern and do not prefer it.",
+    "A yearly ECG rule is not what the Criteria are reported to say.",
+    "",
+    "Caution is the rating for behavioural symptoms of dementia; heart failure is avoid."
+   ]
+  },
+  {
+   "id": "om-c-dxq-interactions-5",
+   "sec": "dxq-interactions",
+   "kind": "recall",
+   "q": "An SSRI or tricyclic is on the chart with dextromethorphan-quinidine and signs of serotonin syndrome appear. What do you do?",
+   "a": "It is an emergency: **stop the capsule, call for senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "om-c-dxq-agitation-1",
+   "sec": "dxq-agitation",
+   "kind": "recall",
+   "q": "What is the story of dextromethorphan-quinidine and its deuterated version (AVP-786) for agitation in Alzheimer dementia?",
+   "a": "A **positive phase 2** trial (2015), then mixed and **negative phase 3** results with AVP-786; development **stopped in May 2024**. Dextromethorphan-quinidine is not approved for agitation."
+  },
+  {
+   "id": "om-c-dxq-agitation-2",
+   "sec": "dxq-agitation",
+   "kind": "choice",
+   "stem": "Which two drugs held US approval for agitation in Alzheimer dementia as of December 2026?",
+   "options": [
+    "Brexpiprazole and dextromethorphan-quinidine",
+    "Brexpiprazole and dextromethorphan-bupropion",
+    "Risperidone and dextromethorphan-bupropion",
+    "Aripiprazole and dextromethorphan-quinidine"
+   ],
+   "answer": 1,
+   "why": "Both are approved, each with limits of its own, and neither is for as-needed use.",
+   "whyNot": [
+    "The quinidine combination is not approved for agitation.",
+    "",
+    "Risperidone is not one of the two US approvals the guide names.",
+    "Neither is named as a US approval for this agitation."
+   ]
+  },
+  {
+   "id": "om-c-dxq-agitation-3",
+   "sec": "dxq-agitation",
+   "kind": "choice",
+   "stem": "What did the third phase 3 trial of AVP-786 in Alzheimer agitation find?",
+   "options": [
+    "Clear benefit at each dose that was tested",
+    "Benefit that led to FDA approval in 2026",
+    "Fewer falls but no change in agitation",
+    "No better than placebo, with more falls"
+   ],
+   "answer": 3,
+   "why": "The February 2024 trial of about 550 people was negative, and development then stopped.",
+   "whyNot": [
+    "Even the first phase 3 trial had only one of two doses work.",
+    "The 2026 approval went to dextromethorphan-bupropion, from other trials.",
+    "Falls were more frequent with the drug, not fewer.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-dxq-agitation-4",
+   "sec": "dxq-agitation",
+   "kind": "recall",
+   "q": "Before any tablet for agitation in dementia, what should be looked for?",
+   "a": "**Pain, infection, constipation, fear, noise, a new drug.**"
+  },
+  {
+   "id": "om-c-screens-1",
+   "sec": "screens",
+   "kind": "recall",
+   "q": "What should you do when an unexpected urine screen result would change custody, discharge or a diagnosis?",
+   "a": "Send it for **confirmation by chromatography with mass spectrometry**, and write **'screen, unconfirmed'** in the notes."
+  },
+  {
+   "id": "om-c-screens-2",
+   "sec": "screens",
+   "kind": "choice",
+   "stem": "A patient with back pain on a new tablet screens positive for tricyclics. Which drug should you ask about?",
+   "options": [
+    "Cyclobenzaprine",
+    "Dextromethorphan",
+    "Efavirenz",
+    "Ibuprofen"
+   ],
+   "answer": 0,
+   "why": "Cyclobenzaprine can give a false positive tricyclic screen; still do an ECG and do not rule out a true tricyclic yet.",
+   "whyNot": [
+    "",
+    "Dextromethorphan can give a false positive PCP screen.",
+    "Efavirenz can give a false positive cannabis screen.",
+    "Ibuprofen is listed among causes of a false positive PCP screen."
+   ]
+  },
+  {
+   "id": "om-c-screens-3",
+   "sec": "screens",
+   "kind": "choice",
+   "stem": "A patient taking quetiapine has an unexpected positive urine screen. Which false positive fits?",
+   "options": [
+    "Phencyclidine (PCP)",
+    "Cannabinoid (THC)",
+    "Tricyclic antidepressant",
+    "Synthetic cannabinoid"
+   ],
+   "answer": 2,
+   "why": "Quetiapine is among the drugs that can trigger the tricyclic antibody, which recognises a shape and not a name.",
+   "whyNot": [
+    "Dextromethorphan, venlafaxine and tramadol are among causes of this one.",
+    "Efavirenz and proton pump inhibitors can cause this one.",
+    "",
+    "The ordinary screen does not detect synthetic cannabinoids at all."
+   ]
+  },
+  {
+   "id": "om-c-screens-4",
+   "sec": "screens",
+   "kind": "choice",
+   "stem": "A patient on nabiximols has a positive urine cannabis screen. How should it be read?",
+   "options": [
+    "It proves illicit use",
+    "It reflects real THC",
+    "It is a false positive",
+    "It points to synthetics"
+   ],
+   "answer": 1,
+   "why": "Nabiximols contains THC, so the result is a true positive and does not by itself show illicit use.",
+   "whyNot": [
+    "Prescribed THC gives the same result, so illicit use is not proven.",
+    "",
+    "The drug contains THC, so the antibody is detecting what it should.",
+    "The ordinary screen does not detect synthetic cannabinoids."
+   ]
+  },
+  {
+   "id": "om-c-screens-5",
+   "sec": "screens",
+   "kind": "recall",
+   "q": "Why does a negative ordinary urine screen not mean 'no drug'?",
+   "a": "It **does not detect dextromethorphan or synthetic cannabinoids**."
+  },
+  {
+   "id": "om-c-compare-1",
+   "sec": "compare",
+   "kind": "choice",
+   "stem": "Which of these drugs has its clash listed as fluvoxamine and smoking?",
+   "options": [
+    "Nabiximols",
+    "Lidocaine",
+    "Cyclobenzaprine",
+    "Riluzole"
+   ],
+   "answer": 3,
+   "why": "Fluvoxamine and smoking are the interactions to catch with riluzole.",
+   "whyNot": [
+    "Its clashes are sedatives, alcohol and carbamazepine.",
+    "Its clashes are other local anaesthetics and, by the vein, fluvoxamine.",
+    "Its clashes are an MAOI, or an SSRI with tramadol.",
+    ""
+   ]
+  }
+ ]
+}

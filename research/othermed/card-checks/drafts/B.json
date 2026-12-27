@@ -1,0 +1,631 @@
+{
+ "cls": "othermed",
+ "cards": [
+  {
+   "id": "om-c-cyclobenzaprine-1",
+   "sec": "cyclobenzaprine",
+   "kind": "recall",
+   "q": "A psychiatrist reads \"cyclobenzaprine\" on a chart. What drug class should it bring to mind, and what follows from that?",
+   "a": "A **tricyclic** in all but name: sedating, anticholinergic, risky for a sick heart and **forbidden with MAOIs**. It is not an antidepressant"
+  },
+  {
+   "id": "om-c-cyclobenzaprine-2",
+   "sec": "cyclobenzaprine",
+   "kind": "recall",
+   "q": "How long are cyclobenzaprine tablets or ER capsules meant to be used for acute muscle spasm, and with what?",
+   "a": "**2 to 3 weeks at most**, with rest and physiotherapy"
+  },
+  {
+   "id": "om-c-cyclobenzaprine-3",
+   "sec": "cyclobenzaprine",
+   "kind": "choice",
+   "stem": "What is the low-dose sublingual cyclobenzaprine product (Tonmya) labelled for?",
+   "options": [
+    "Acute painful muscle spasm",
+    "Spasticity after a stroke",
+    "Fibromyalgia in adults",
+    "Major depressive disorder"
+   ],
+   "answer": 2,
+   "why": "Tonmya is taken under the tongue every night for fibromyalgia; it does not share doses or liver rules with the tablets or capsules.",
+   "whyNot": [
+    "Tablets and extended-release capsules are the products for acute muscle spasm.",
+    "Cyclobenzaprine does not help the spasticity of stroke or multiple sclerosis.",
+    "",
+    "Despite its tricyclic-like structure it has no approved use in mood."
+   ]
+  },
+  {
+   "id": "om-c-cyclobenzaprine-4",
+   "sec": "cyclobenzaprine",
+   "kind": "choice",
+   "stem": "A man with spasticity from multiple sclerosis asks for cyclobenzaprine. What does the guide say?",
+   "options": [
+    "It does not treat spasticity",
+    "It is labelled for spasticity",
+    "Its sublingual form treats it",
+    "It works if taken for months"
+   ],
+   "answer": 0,
+   "why": "Cyclobenzaprine does not treat spasticity arising from brain or spinal cord disease.",
+   "whyNot": [
+    "",
+    "The labelled uses are acute muscle spasm (tablets, ER capsules) and fibromyalgia (Tonmya).",
+    "The sublingual tablet, Tonmya, is labelled for fibromyalgia.",
+    "Months of this sedating, anticholinergic drug bring harm without proof of gain."
+   ]
+  },
+  {
+   "id": "om-c-cyclo-safety-1",
+   "sec": "cyclo-safety",
+   "kind": "choice",
+   "stem": "A woman stopped rasagiline 5 days ago and is now prescribed cyclobenzaprine. What is the correct reading?",
+   "options": [
+    "Acceptable, as rasagiline is for Parkinson disease",
+    "Acceptable at half the usual daily maximum dose",
+    "Contraindicated until 5 weeks have passed",
+    "Contraindicated until 14 days have passed"
+   ],
+   "answer": 3,
+   "why": "Cyclobenzaprine is contraindicated with MAOIs and for 14 days after the last dose, rasagiline and safinamide included.",
+   "whyNot": [
+    "Rasagiline and safinamide are named among the MAOIs covered by the contraindication.",
+    "A lower dose is the rule for mild liver impairment with tablets and Tonmya, not for MAOIs.",
+    "The gap the guide gives after stopping an MAOI is 14 days.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-cyclo-safety-2",
+   "sec": "cyclo-safety",
+   "kind": "recall",
+   "q": "A urine screen is positive for tricyclics in a patient on no antidepressant. Which drug should you ask about, and how?",
+   "a": "**Cyclobenzaprine**, which can cause a false positive. **Ask about back pain** before assuming amitriptyline"
+  },
+  {
+   "id": "om-c-cyclo-safety-3",
+   "sec": "cyclo-safety",
+   "kind": "choice",
+   "stem": "In a Texas poison-centre study of cyclobenzaprine taken alone, no wide QRS was found. How should this be used at the bedside?",
+   "options": [
+    "The ECG adds nothing if the patient is awake",
+    "Reassuring on average, but still record an ECG",
+    "Cardiac monitoring is needed for children",
+    "It shows mixed overdoses carry no heart risk"
+   ],
+   "answer": 1,
+   "why": "The study left out mixed overdoses, the label still warns of tricyclic-like effects, and an ECG is quick.",
+   "whyNot": [
+    "The guide is explicit that the average finding is not a bedside guarantee.",
+    "",
+    "Overdose care includes cardiac monitoring and repeated ECGs, for adults as much as children.",
+    "The study excluded mixed overdoses, so it says nothing to reassure about them."
+   ]
+  },
+  {
+   "id": "om-c-cyclo-safety-4",
+   "sec": "cyclo-safety",
+   "kind": "choice",
+   "stem": "Which statement about cyclobenzaprine in older adults matches the 2023 Beers Criteria?",
+   "options": [
+    "Preferred over other muscle relaxants at night",
+    "Avoid it: harms are clear and benefit doubtful",
+    "Acceptable long term if the dose is kept low",
+    "Avoid it when the kidney function is impaired"
+   ],
+   "answer": 1,
+   "why": "Sedation, anticholinergic effects and fractures, with doubtful benefit at tolerable doses, lead Beers to say avoid.",
+   "whyNot": [
+    "Beers lists cyclobenzaprine to avoid, along with methocarbamol, carisoprodol and orphenadrine.",
+    "",
+    "Beers doubts that there is benefit at the doses older people can stand.",
+    "The kidney threshold in this guide belongs to baclofen (eGFR below 60)."
+   ]
+  },
+  {
+   "id": "om-c-cyclo-safety-5",
+   "sec": "cyclo-safety",
+   "kind": "recall",
+   "q": "Emergency: a cyclobenzaprine overdose arrives drowsy with a fast pulse. What are the first steps, short of specific drug treatment?",
+   "a": "An **emergency**: call for **senior help** and follow the hospital protocol or poison centre. Protect the airway, monitor the heart, repeat the ECG, ask what else was taken, check **paracetamol**; suicide risk assessment once awake"
+  },
+  {
+   "id": "om-c-relaxants-1",
+   "sec": "relaxants",
+   "kind": "choice",
+   "stem": "A patient has been taking carisoprodol for months. Why does this matter to a psychiatrist?",
+   "options": [
+    "It blocks CYP1A2 and raises clozapine levels",
+    "It is an MAO inhibitor, so SSRIs are forbidden",
+    "It becomes dextrorphan, which causes psychosis",
+    "It becomes meprobamate, which causes dependence"
+   ],
+   "answer": 3,
+   "why": "Carisoprodol turns into meprobamate, an old sedative; stopping can bring agitation, insomnia, twitching and seizures.",
+   "whyNot": [
+    "No such effect is given for carisoprodol; CYP1A2 matters here because tizanidine depends on it.",
+    "The MAO inhibitors named in this chapter include linezolid and methylene blue, not carisoprodol.",
+    "Dextrorphan is the product of dextromethorphan.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-relaxants-2",
+   "sec": "relaxants",
+   "kind": "choice",
+   "stem": "A patient on fluvoxamine for OCD is offered tizanidine for neck spasm. What is the rule?",
+   "options": [
+    "Contraindicated, as CYP1A2 is blocked",
+    "Allowed if tizanidine is given at night",
+    "Contraindicated, as CYP2D6 is blocked",
+    "Allowed, with a routine check in a month"
+   ],
+   "answer": 0,
+   "why": "Fluvoxamine blocks CYP1A2 and raised tizanidine exposure about 33-fold; ciprofloxacin is contraindicated for the same reason.",
+   "whyNot": [
+    "",
+    "This is a contraindication, so timing the dose does not solve it.",
+    "CYP2D6 is the enzyme that matters for dextromethorphan.",
+    "Tizanidine with fluvoxamine is contraindicated, not a pair to monitor."
+   ]
+  },
+  {
+   "id": "om-c-relaxants-3",
+   "sec": "relaxants",
+   "kind": "recall",
+   "q": "A patient's baclofen pump may be failing and there is new confusion, fever and stiffness. What is this, and what is the key step?",
+   "a": "**Baclofen withdrawal, an emergency**: call for **senior help** and follow the hospital protocol or poison centre. **Restore baclofen by the same route**; get the pump team urgently, as tablets may not be enough"
+  },
+  {
+   "id": "om-c-relaxants-4",
+   "sec": "relaxants",
+   "kind": "recall",
+   "q": "Which psychiatric or medical emergencies can sudden baclofen withdrawal imitate?",
+   "a": "**Sepsis**, **neuroleptic malignant syndrome** and **serotonin syndrome**. Ask about a missed refill, an unwritten admission order or a failing pump"
+  },
+  {
+   "id": "om-c-relaxants-5",
+   "sec": "relaxants",
+   "kind": "choice",
+   "stem": "What did a 2021 BMJ meta-analysis find for non-benzodiazepine antispasmodics in low back pain?",
+   "options": [
+    "A large and lasting gain in pain",
+    "A gain that appeared after 3 months",
+    "An early gain too small to matter",
+    "Less pain with fewer side effects"
+   ],
+   "answer": 2,
+   "why": "About 8 points less pain out of 100 in the first two weeks (very low certainty), more side effects, and no gain at 3 to 13 weeks.",
+   "whyNot": [
+    "At 3 to 13 weeks the analysis found no gain at all.",
+    "The only difference reported was in the first two weeks.",
+    "",
+    "Side effects were more frequent in the first two weeks (low certainty)."
+   ]
+  },
+  {
+   "id": "om-c-lidocaine-1",
+   "sec": "lidocaine",
+   "kind": "recall",
+   "q": "What are the dosing time and number limits for the lidocaine patch for post-herpetic neuralgia?",
+   "a": "No more than **3 patches**, for no more than **12 hours in any 24**, on intact skin. Check the chart has an off time"
+  },
+  {
+   "id": "om-c-lidocaine-2",
+   "sec": "lidocaine",
+   "kind": "choice",
+   "stem": "About how much of the lidocaine in a skin patch is absorbed?",
+   "options": [
+    "About 30% of the dose",
+    "About 60% of the dose",
+    "About 3% of the dose",
+    "About 90% of the dose"
+   ],
+   "answer": 2,
+   "why": "Very little reaches the blood from the patch, about 3% of the dose, so the used patch still holds much of the drug.",
+   "whyNot": [
+    "The absorption is about ten times smaller than this.",
+    "Most of the drug stays in the patch, which is why used patches are folded away.",
+    "",
+    "The intravenous route is the one that delivers plenty to the brain."
+   ]
+  },
+  {
+   "id": "om-c-lidocaine-3",
+   "sec": "lidocaine",
+   "kind": "choice",
+   "stem": "Which use of lidocaine for nerve pain does the guide call off-label?",
+   "options": [
+    "Patch for local nerve pain other than after shingles",
+    "Patch for pain that persists after an attack of shingles",
+    "Injection to numb the skin or a nerve before a procedure",
+    "Intravenous use for life-threatening ventricular arrhythmia"
+   ],
+   "answer": 0,
+   "why": "The patch is approved for pain after shingles; other local nerve pain is an off-label, second-line use.",
+   "whyNot": [
+    "",
+    "Post-herpetic neuralgia is the approved use of the patch.",
+    "Local anaesthesia for procedures and nerve blocks is a standard use of the injection.",
+    "This is a labelled use of the intravenous form, given in a monitored bed."
+   ]
+  },
+  {
+   "id": "om-c-lidocaine-4",
+   "sec": "lidocaine",
+   "kind": "recall",
+   "q": "What should a patient be told about heat and used lidocaine patches?",
+   "a": "**No heating pad or hot-water bottle** on top. **Fold** the used patch and keep it from **children and pets**, as much of the drug is still inside"
+  },
+  {
+   "id": "om-c-lidocaine-5",
+   "sec": "lidocaine",
+   "kind": "choice",
+   "stem": "Which pair of drugs does the guide name as slowing lidocaine clearance?",
+   "options": [
+    "Fluoxetine and paroxetine",
+    "Rasagiline and safinamide",
+    "Tramadol and pethidine",
+    "Fluvoxamine and propranolol"
+   ],
+   "answer": 3,
+   "why": "Both slow its clearance, which matters for intravenous lidocaine and much less for the patch.",
+   "whyNot": [
+    "These matter most with dextromethorphan, because they raise its level.",
+    "These are MAO-B drugs that matter with dextromethorphan and cyclobenzaprine.",
+    "These are named with cyclobenzaprine for serotonin syndrome.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-last-1",
+   "sec": "last",
+   "kind": "choice",
+   "stem": "Shortly after a nerve block a patient is suddenly anxious and talking nonsense, with a metallic taste. What comes to mind first?",
+   "options": [
+    "A first-episode panic attack",
+    "Local anaesthetic systemic toxicity",
+    "Neuroleptic malignant syndrome",
+    "Dextromethorphan intoxication"
+   ],
+   "answer": 1,
+   "why": "Tingling round the mouth, odd taste, tinnitus, agitation and confusion are early signs; this is an emergency needing senior help.",
+   "whyNot": [
+    "Anxiety straight after a block must be read as possible toxicity, especially with a metallic taste.",
+    "",
+    "This is one of the pictures that baclofen withdrawal can imitate.",
+    "Its clues include nystagmus, ataxia and wide pupils after cough medicine."
+   ]
+  },
+  {
+   "id": "om-c-last-2",
+   "sec": "last",
+   "kind": "recall",
+   "q": "Emergency: new twitching and confusion during a lidocaine infusion. What are the first steps?",
+   "a": "**Stop the lidocaine**, call the **resuscitation team** and **senior help**, follow the protocol or poison centre. Airway and oxygen, ECG and blood pressure, **benzodiazepines** for seizures, early **IV lipid emulsion**; CPR if no pulse"
+  },
+  {
+   "id": "om-c-last-3",
+   "sec": "last",
+   "kind": "choice",
+   "stem": "A parent asks for viscous lidocaine for a teething infant. What does the guide report?",
+   "options": [
+    "It is suitable if wiped on in small amounts",
+    "It is not for teething; a boxed warning",
+    "It is suitable below a 4% lidocaine strength",
+    "It is replaced by the 5% prescription patch"
+   ],
+   "answer": 1,
+   "why": "The FDA had at least 22 reports of serious harm, deaths included, in infants and young children given viscous lidocaine.",
+   "whyNot": [
+    "The FDA advice is that it is not for teething.",
+    "",
+    "The 4% figure belongs to the 2024 warning on over-the-counter skin products.",
+    "The 5% patch is a different product, approved for pain after shingles."
+   ]
+  },
+  {
+   "id": "om-c-last-4",
+   "sec": "last",
+   "kind": "recall",
+   "q": "Can local anaesthetic toxicity be ruled out if a patient has no early brain signs, or if the injection was over an hour ago?",
+   "a": "**No.** About **one case in five** shows heart signs alone; it can be **delayed an hour or more**, and with an infusion can appear **days** later"
+  },
+  {
+   "id": "om-c-last-5",
+   "sec": "last",
+   "kind": "choice",
+   "stem": "Methaemoglobinaemia is suspected. Which history must the team hear before methylene blue is considered?",
+   "options": [
+    "Asthma or an ACE inhibitor prescription",
+    "Glaucoma or a blocked urinary bladder",
+    "Weak kidneys or a baclofen prescription",
+    "G6PD deficiency or a serotonergic drug"
+   ],
+   "answer": 3,
+   "why": "Methylene blue is not for people with G6PD deficiency, and it is an MAO inhibitor, so serotonergic drugs matter.",
+   "whyNot": [
+    "These matter when you assess a long-lasting cough.",
+    "These are cautions for anticholinergic relaxants such as orphenadrine.",
+    "Weak kidneys are a reason to avoid baclofen, because of encephalopathy.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-dxm-1",
+   "sec": "dxm",
+   "kind": "recall",
+   "q": "Which receptor action explains dissociation and hallucinations with dextromethorphan misuse, and which metabolite is stronger at it?",
+   "a": "**NMDA receptor block**; its CYP2D6 product **dextrorphan** is the stronger blocker"
+  },
+  {
+   "id": "om-c-dxm-2",
+   "sec": "dxm",
+   "kind": "choice",
+   "stem": "A patient on paroxetine, a CYP2D6 blocker, takes dextromethorphan. What does the guide say about serotonin risk?",
+   "options": [
+    "The blocker does not make the pair safer",
+    "The blocker removes the serotonin risk",
+    "The blocker lowers dextromethorphan levels",
+    "The pair is formally contraindicated"
+   ],
+   "answer": 0,
+   "why": "Dextromethorphan adds serotonin effect, and whatever the mechanism, a CYP2D6 blocker does not make the combination safer.",
+   "whyNot": [
+    "",
+    "Serotonin syndrome remains a named risk with other serotonergic drugs.",
+    "Fluoxetine and paroxetine raise the dextromethorphan level.",
+    "With SSRIs and SNRIs the pair is not forbidden, but needs watching."
+   ]
+  },
+  {
+   "id": "om-c-dxm-3",
+   "sec": "dxm",
+   "kind": "choice",
+   "stem": "About how long is the half-life of dextromethorphan in a CYP2D6 poor metaboliser?",
+   "options": [
+    "2 to 3 hours",
+    "8 to 10 hours",
+    "15 to 20 hours",
+    "40 to 50 hours"
+   ],
+   "answer": 2,
+   "why": "It is about 2 to 3 hours in most people but about 15 to 20 hours in poor metabolisers.",
+   "whyNot": [
+    "This is the half-life in most people.",
+    "The figure for poor metabolisers is longer than this.",
+    "",
+    "The figure given for poor metabolisers is about 15 to 20 hours."
+   ]
+  },
+  {
+   "id": "om-c-dxm-4",
+   "sec": "dxm",
+   "kind": "recall",
+   "q": "Why can two different cold remedies be a problem even when each is taken as labelled?",
+   "a": "Both may contain dextromethorphan: the **daily maximum counts all products together** (120 mg in 24 hours from age 12), so the dose can quietly double"
+  },
+  {
+   "id": "om-c-cough-1",
+   "sec": "cough",
+   "kind": "choice",
+   "stem": "What did the Cochrane review of over-the-counter cough medicines conclude?",
+   "options": [
+    "Clear benefit in adults and in children",
+    "Clear proof that they do not work at all",
+    "No good evidence for or against them",
+    "Benefit in children but none in adults"
+   ],
+   "answer": 2,
+   "why": "Across 29 trials and 4,835 people there was no good evidence either way; adult results for dextromethorphan were mixed.",
+   "whyNot": [
+    "In children the small trials showed no benefit over placebo.",
+    "Some adult reports did find fewer coughs than placebo, so the evidence is mixed.",
+    "",
+    "The pattern leans the other way: adult results were mixed, child trials negative."
+   ]
+  },
+  {
+   "id": "om-c-cough-2",
+   "sec": "cough",
+   "kind": "recall",
+   "q": "A smoker has a lasting cough. At what age or smoking history does the guide say he needs a chest X-ray rather than a syrup?",
+   "a": "**Over 45**, or with **20 pack-years**"
+  },
+  {
+   "id": "om-c-cough-3",
+   "sec": "cough",
+   "kind": "choice",
+   "stem": "Which medicine class causes cough in 5 to 35% of users, leaving within a week to 3 months of stopping?",
+   "options": [
+    "ACE inhibitors",
+    "Beta blockers",
+    "Decongestants",
+    "Antihistamines"
+   ],
+   "answer": 0,
+   "why": "ACE inhibitor cough is common, and stopping it is a job for the prescriber.",
+   "whyNot": [
+    "",
+    "Propranolol appears in this chapter for slowing lidocaine clearance.",
+    "Pseudoephedrine in cough products can cause a hypertensive crisis with an MAOI.",
+    "In dextromethorphan products they add a dry, hot, confused picture."
+   ]
+  },
+  {
+   "id": "om-c-cough-4",
+   "sec": "cough",
+   "kind": "choice",
+   "stem": "A man on clozapine has a new cough with fever of 38.5 °C. What does the guide say?",
+   "options": [
+    "Give a cough syrup and review him next week",
+    "Continue clozapine unless the cough persists",
+    "Stop the ACE inhibitor and wait three months",
+    "Hold clozapine, check neutrophils, tell a senior"
+   ],
+   "answer": 3,
+   "why": "This needs an urgent same-day look, with a neutrophil count and a thought of myocarditis; at 38.5 °C or more the drug is held.",
+   "whyNot": [
+    "These features must not be suppressed; he needs to be seen the same day.",
+    "At 38.5 °C or more the clozapine entry says hold the drug and check the count.",
+    "That timing belongs to ACE inhibitor cough, not fever in a man on clozapine.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-cough-5",
+   "sec": "cough",
+   "kind": "recall",
+   "q": "Which cough features should not be suppressed but sent on for assessment?",
+   "a": "Fever, weight loss, **blood in the sputum**, marked breathlessness, hoarseness, much sputum, repeated pneumonia; tell a senior"
+  },
+  {
+   "id": "om-c-dxm-maoi-1",
+   "sec": "dxm-maoi",
+   "kind": "choice",
+   "stem": "A patient stopped phenelzine last week and wants a dextromethorphan syrup. What is the gap required?",
+   "options": [
+    "5 days after stopping the MAOI",
+    "14 days after stopping the MAOI",
+    "7 days after stopping the MAOI",
+    "No gap once the drug is stopped"
+   ],
+   "answer": 1,
+   "why": "The gap is 14 days, so stopping last week is not safe.",
+   "whyNot": [
+    "A week is already too short, so five days cannot be enough.",
+    "",
+    "The guide says that having stopped last week is not safe.",
+    "The MAO block outlasts the last dose, hence the 14 days."
+   ]
+  },
+  {
+   "id": "om-c-dxm-maoi-2",
+   "sec": "dxm-maoi",
+   "kind": "choice",
+   "stem": "A cough syrup holds dextromethorphan and pseudoephedrine. In a patient on an MAOI, what are the two dangers in that order?",
+   "options": [
+    "Hypertensive crisis and serotonin syndrome",
+    "Serotonin syndrome and hypertensive crisis",
+    "Liver failure and anticholinergic delirium",
+    "Respiratory depression and hyponatraemia"
+   ],
+   "answer": 1,
+   "why": "Dextromethorphan brings serotonin syndrome and pseudoephedrine a hypertensive crisis: two different emergencies.",
+   "whyNot": [
+    "The order is reversed: the pressure danger comes from the decongestant.",
+    "",
+    "Those belong to paracetamol and antihistamine ingredients.",
+    "Neither is the MAOI interaction the guide describes for these ingredients."
+   ]
+  },
+  {
+   "id": "om-c-dxm-maoi-3",
+   "sec": "dxm-maoi",
+   "kind": "recall",
+   "q": "Which MAO inhibitors are met in infection care or theatre and so are easily missed before a cough medicine?",
+   "a": "**Linezolid** and **methylene blue**"
+  },
+  {
+   "id": "om-c-dxm-maoi-4",
+   "sec": "dxm-maoi",
+   "kind": "recall",
+   "q": "Emergency: a patient on an MAOI takes a cough mixture and now has fever, agitation and clonus. What do you do first?",
+   "a": "**Stop both drugs** without waiting for more signs; vital signs, temperature, ECG, clonus; call for **senior help** and follow the protocol or poison centre. Rising temperature or stiffness needs **intensive care**; keep the bottle"
+  },
+  {
+   "id": "om-c-dxm-maoi-5",
+   "sec": "dxm-maoi",
+   "kind": "choice",
+   "stem": "Which two SSRIs matter most with dextromethorphan, because they also raise its level?",
+   "options": [
+    "Sertraline and citalopram",
+    "Fluvoxamine and sertraline",
+    "Citalopram and escitalopram",
+    "Fluoxetine and paroxetine"
+   ],
+   "answer": 3,
+   "why": "The pair with SSRIs is not forbidden, but these two also raise the dextromethorphan level.",
+   "whyNot": [
+    "The guide singles out the two SSRIs that raise the dextromethorphan level, and these are not them.",
+    "Fluvoxamine is the one to remember for tizanidine, through CYP1A2.",
+    "These are not the pair named for raising the dextromethorphan level.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-dxm-misuse-1",
+   "sec": "dxm-misuse",
+   "kind": "choice",
+   "stem": "A young man has sudden psychosis. Which finding points most towards dextromethorphan?",
+   "options": [
+    "Nystagmus and ataxia",
+    "Gradual social withdrawal",
+    "Pinpoint pupils and calm",
+    "Cough and blood in sputum"
+   ],
+   "answer": 0,
+   "why": "Sudden onset, nystagmus, ataxia, sweating, high blood pressure and wide pupils are the clues.",
+   "whyNot": [
+    "",
+    "The clue given is sudden onset, not a slow decline.",
+    "The pupils described are wide, and the picture is restless.",
+    "These are warning features of a cough that must be sent on."
+   ]
+  },
+  {
+   "id": "om-c-dxm-misuse-2",
+   "sec": "dxm-misuse",
+   "kind": "choice",
+   "stem": "How should urine drug testing be read when dextromethorphan misuse is suspected?",
+   "options": [
+    "A negative screen can rule it out",
+    "Standard screens can detect it well",
+    "A PCP assay can turn falsely positive",
+    "A tricyclic result can confirm it"
+   ],
+   "answer": 2,
+   "why": "Ordinary screens do not detect dextromethorphan, while some PCP assays turn falsely positive; neither result settles anything.",
+   "whyNot": [
+    "Ordinary urine screens do not detect dextromethorphan at all.",
+    "The ordinary urine screen does not detect the drug.",
+    "",
+    "The false tricyclic positive belongs to cyclobenzaprine."
+   ]
+  },
+  {
+   "id": "om-c-dxm-misuse-3",
+   "sec": "dxm-misuse",
+   "kind": "recall",
+   "q": "In suspected dextromethorphan overdose, which level is checked in everyone, and why?",
+   "a": "**Paracetamol**, often in the same bottle: liver damage can **show late**, when the patient feels fine"
+  },
+  {
+   "id": "om-c-dxm-misuse-4",
+   "sec": "dxm-misuse",
+   "kind": "recall",
+   "q": "What does the guide say about antipsychotics for dextromethorphan intoxication?",
+   "a": "**Advice differs**: the drug page says avoid them in overdose; some sources allow a second-generation drug if psychosis persists, on weak evidence. **Leave it to a senior or the poison centre**"
+  },
+  {
+   "id": "om-c-dxm-misuse-5",
+   "sec": "dxm-misuse",
+   "kind": "choice",
+   "stem": "Psychosis attributed to dextromethorphan has not cleared although the drug should have. What is the next step?",
+   "options": [
+    "Put it down to the drug and discharge",
+    "Start the established withdrawal drug",
+    "Review the diagnosis and medical causes",
+    "Repeat the urine screen until positive"
+   ],
+   "answer": 2,
+   "why": "It usually passes as the drug clears; if it does not, look again at the diagnosis, other substances and medical causes.",
+   "whyNot": [
+    "The guide says not to put persisting psychosis down to the drug.",
+    "No drug treatment is established for the days after stopping.",
+    "",
+    "Ordinary urine screens do not detect dextromethorphan."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "cls": "othermed",
+ "cards": [
+  {
+   "id": "om-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "The six drugs in this chapter are not a family. What **three reasons** bring a drug into it?",
+   "a": "They **interact with psychiatric drugs**, they **cause psychiatric symptoms**, or they were **tried in a psychiatric illness**."
+  },
+  {
+   "id": "om-c-what-2",
+   "sec": "what",
+   "kind": "recall",
+   "q": "For every medicine from another clinic, which **three things** should you ask?",
+   "a": "**Does it clash** with what I prescribe? **Could it be causing** what I see? **Has the patient told anyone** about it?"
+  },
+  {
+   "id": "om-c-what-3",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Which drug from another clinic does the guide describe as a muscle relaxant built like a tricyclic?",
+   "options": [
+    "Cyclobenzaprine",
+    "Dextromethorphan",
+    "Riluzole",
+    "Lidocaine"
+   ],
+   "answer": 0,
+   "why": "Cyclobenzaprine is the muscle relaxant built like a tricyclic, so MAOIs, serotonin and the heart matter.",
+   "whyNot": [
+    "",
+    "Dextromethorphan is the cough drug that is forbidden with MAOIs and can be misused.",
+    "Riluzole is used for ALS and has been tried in OCD and depression without proof.",
+    "Lidocaine is the drug that causes confusion, psychosis and seizures when too much reaches the brain."
+   ]
+  },
+  {
+   "id": "om-c-medlist-1",
+   "sec": "medlist",
+   "kind": "choice",
+   "stem": "In a study of older hospital patients on many medicines, what was the commonest kind of mismatch in the medicine list?",
+   "options": [
+    "A wrong dose",
+    "A drug left out",
+    "A drug listed twice",
+    "A wrong timing"
+   ],
+   "answer": 1,
+   "why": "90% of the patients had at least one mismatch, and most mismatches were drugs left out.",
+   "whyNot": [
+    "Dose is one of the items to write down, but omissions made up most mismatches.",
+    "",
+    "The same drug twice is a clash to check for, but it was not the commonest mismatch.",
+    "How often a medicine is taken should be written down, but omissions led the mismatches."
+   ]
+  },
+  {
+   "id": "om-c-medlist-2",
+   "sec": "medlist",
+   "kind": "choice",
+   "stem": "A family brings the box of a cold remedy for a patient on an MAOI. What should you read on it?",
+   "options": [
+    "The brand name",
+    "The maker's name",
+    "The active ingredients",
+    "The front-label claim"
+   ],
+   "answer": 2,
+   "why": "Read the active ingredients and not the brand, because one cold product can hold four drugs.",
+   "whyNot": [
+    "The brand can hide what is inside: one cold product can hold four drugs.",
+    "The maker does not tell you which drugs could clash with the MAOI.",
+    "",
+    "A claim about colds or sleep does not list the hidden drugs that matter."
+   ]
+  },
+  {
+   "id": "om-c-medlist-3",
+   "sec": "medlist",
+   "kind": "recall",
+   "q": "Which question does the guide say to ask **everyone on an MAOI**, and when?",
+   "a": "\"**What do you take when you catch a cold?**\" Ask it **before the cold comes**."
+  },
+  {
+   "id": "om-c-medlist-4",
+   "sec": "medlist",
+   "kind": "choice",
+   "stem": "Which hidden drug in cough and cold mixtures matters for the liver?",
+   "options": [
+    "Doxylamine",
+    "Pseudoephedrine",
+    "Diphenhydramine",
+    "Paracetamol"
+   ],
+   "answer": 3,
+   "why": "The guide lists paracetamol among the hidden drugs in cough and cold mixtures, and the liver is the concern.",
+   "whyNot": [
+    "Doxylamine is a sedating antihistamine, a concern for confusion.",
+    "Pseudoephedrine is a hidden ingredient where blood pressure is the concern.",
+    "Diphenhydramine is a sedating antihistamine, a concern for confusion.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-psych-from-drugs-1",
+   "sec": "psych-from-drugs",
+   "kind": "recall",
+   "q": "New psychiatric symptoms follow a change in medicines. Which **three clues** help to show the drug is the cause?",
+   "a": "The **timing**, a **body sign that does not fit** a primary psychiatric illness, and an **unusual age** for a first episode."
+  },
+  {
+   "id": "om-c-psych-from-drugs-2",
+   "sec": "psych-from-drugs",
+   "kind": "choice",
+   "stem": "A young person has dissociation and delusions with nystagmus, an unsteady gait and empty blister packs. Which drug does this picture point to?",
+   "options": [
+    "Cyclobenzaprine",
+    "Nabiximols",
+    "Dextromethorphan",
+    "Riluzole"
+   ],
+   "answer": 2,
+   "why": "Youth, nystagmus, unsteady gait and empty blister packs point to dextromethorphan. It needs senior help and the hospital protocol or poison centre.",
+   "whyNot": [
+    "Suspect cyclobenzaprine with dry mouth, full bladder and fast pulse, often in an older person.",
+    "Suspect nabiximols in the first weeks of the spray or after a rise in sprays.",
+    "",
+    "Riluzole is rarely the first suspect and causes drowsiness or poor sleep."
+   ]
+  },
+  {
+   "id": "om-c-psych-from-drugs-3",
+   "sec": "psych-from-drugs",
+   "kind": "choice",
+   "stem": "A patient becomes agitated and psychotic after many lidocaine patches, and the skin looks blue-grey. What comes first?",
+   "options": [
+    "Emergency: remove each source, get senior help",
+    "Start an antipsychotic and review at the next ward round",
+    "Take off one patch and reassess the mood later that week",
+    "Arrange an outpatient skin and psychiatry review soon"
+   ],
+   "answer": 0,
+   "why": "This is an emergency, with possible methaemoglobinaemia: remove every source, call for senior help and follow the hospital protocol or poison centre.",
+   "whyNot": [
+    "",
+    "The picture may be drug toxicity, which is an emergency and not a new psychosis to treat routinely.",
+    "Every source has to be removed at once, and waiting is unsafe.",
+    "Blue or grey skin with psychosis needs emergency action now, not a referral."
+   ]
+  },
+  {
+   "id": "om-c-psych-from-drugs-4",
+   "sec": "psych-from-drugs",
+   "kind": "recall",
+   "q": "Confusion with **nystagmus and ataxia**: what two things should you think of, and which needs thiamine at once?",
+   "a": "**Intoxication** (for example dextromethorphan, PCP, ketamine, lithium, anticonvulsants) and **Wernicke encephalopathy**, which needs **thiamine at once**."
+  },
+  {
+   "id": "om-c-psych-from-drugs-5",
+   "sec": "psych-from-drugs",
+   "kind": "choice",
+   "stem": "A confused patient has clonus and sweating after a new medicine. Which picture should you think of first?",
+   "options": [
+    "Anticholinergic toxicity",
+    "Serotonin syndrome",
+    "Wernicke encephalopathy",
+    "Ketamine intoxication"
+   ],
+   "answer": 1,
+   "why": "Clonus and sweating point to serotonin toxicity; call for senior help the same moment.",
+   "whyNot": [
+    "Anticholinergic toxicity is suggested by dry skin and a full bladder.",
+    "",
+    "Wernicke encephalopathy is suggested by confusion with nystagmus and ataxia.",
+    "Ketamine is among the intoxications to think of with nystagmus and ataxia."
+   ]
+  },
+  {
+   "id": "om-c-serotonin-1",
+   "sec": "serotonin",
+   "kind": "choice",
+   "stem": "An infection team wants to start an antibiotic that blocks monoamine oxidase A in a patient on an SSRI. Which drug is it?",
+   "options": [
+    "Tramadol",
+    "Methylene blue",
+    "Ondansetron",
+    "Linezolid"
+   ],
+   "answer": 3,
+   "why": "Linezolid reversibly blocks monoamine oxidase A; most cases the FDA reported were with SSRIs or SNRIs.",
+   "whyNot": [
+    "Tramadol is a pain clinic drug that also lowers the seizure threshold.",
+    "Methylene blue is also an MAO inhibitor, but it is met in theatre.",
+    "Ondansetron is an anti-nausea drug whose link is listed but disputed.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-serotonin-2",
+   "sec": "serotonin",
+   "kind": "choice",
+   "stem": "According to the FDA in 2011, when may linezolid be given with a serotonergic drug?",
+   "options": [
+    "Whenever the SSRI dose is in the low range",
+    "After the patient has been stable on an SSRI",
+    "In life-threatening or urgent infection",
+    "If cyproheptadine is given alongside as cover"
+   ],
+   "answer": 2,
+   "why": "It should generally not be combined except in life-threatening or urgent infection; then the serotonergic drug is stopped and the patient watched.",
+   "whyNot": [
+    "A low dose is not the exception that the FDA statement gives.",
+    "Being stable on an SSRI is not an exception, and most reported cases were with SSRIs or SNRIs.",
+    "",
+    "Cyproheptadine is named for treating the syndrome, not as cover for the combination."
+   ]
+  },
+  {
+   "id": "om-c-serotonin-3",
+   "sec": "serotonin",
+   "kind": "recall",
+   "q": "Which serotonergic pairing should be **feared most**, and what do two other serotonin drugs together need?",
+   "a": "An **MAO inhibitor plus a serotonin drug**, which the labels forbid. Two other serotonin drugs need a **warning, a start date and a plan**."
+  },
+  {
+   "id": "om-c-serotonin-4",
+   "sec": "serotonin",
+   "kind": "choice",
+   "stem": "A patient with serotonin syndrome is feverish. Why do antipyretics not help?",
+   "options": [
+    "The fever comes from muscle work itself",
+    "The heat comes from a hidden infection",
+    "The drugs stop antipyretics being absorbed",
+    "The fever settles by itself without any care"
+   ],
+   "answer": 0,
+   "why": "Fever here comes from muscle activity. Care is cooling, fluids and senior help, with intensive care for rising temperature or stiff muscles.",
+   "whyNot": [
+    "",
+    "The guide gives muscle work, not infection, as the source of this fever.",
+    "No absorption problem is described; the fever has a muscular source.",
+    "This is an emergency that needs cooling, supportive care and senior help."
+   ]
+  },
+  {
+   "id": "om-c-serotonin-5",
+   "sec": "serotonin",
+   "kind": "recall",
+   "q": "Serotonin syndrome is suspected on the ward. What are the **first actions** before and around supportive care?",
+   "a": "This is an **emergency**: **stop all serotonergic drugs**, check temperature, pulse, blood pressure, clonus and rigidity, **call for senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "om-c-pain-how-1",
+   "sec": "pain-how",
+   "kind": "recall",
+   "q": "Name the **three IASP kinds of pain** and what lies behind each.",
+   "a": "**Nociceptive:** tissue outside the nervous system is hurt. **Neuropathic:** sensory pathways are damaged or diseased. **Nociplastic:** processing is altered with no damage or lesion found that explains it."
+  },
+  {
+   "id": "om-c-pain-how-2",
+   "sec": "pain-how",
+   "kind": "choice",
+   "stem": "Which is the usual example of nociplastic pain?",
+   "options": [
+    "Shingles",
+    "Fibromyalgia",
+    "Arthritis",
+    "Diabetic nerves"
+   ],
+   "answer": 1,
+   "why": "Fibromyalgia is the usual example: processing is altered without explaining damage, and the pain is real.",
+   "whyNot": [
+    "Shingles damages nerves and is an example of neuropathic pain.",
+    "",
+    "Arthritis hurts tissue and is an example of nociceptive pain.",
+    "Diabetic nerve damage is an example of neuropathic pain."
+   ]
+  },
+  {
+   "id": "om-c-pain-how-3",
+   "sec": "pain-how",
+   "kind": "choice",
+   "stem": "In the descending inhibition model, through which spinal receptor does brainstem noradrenaline quieten pain?",
+   "options": [
+    "Alpha-1",
+    "Beta-1",
+    "Beta-2",
+    "Alpha-2"
+   ],
+   "answer": 3,
+   "why": "Noradrenaline acts on alpha-2 receptors in the spinal cord, which is why tricyclics and SNRIs can relieve pain.",
+   "whyNot": [
+    "The guide names a different alpha receptor subtype for this effect.",
+    "The model does not use a beta receptor to damp the spinal signal.",
+    "The model does not use a beta receptor to damp the spinal signal.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-pain-how-4",
+   "sec": "pain-how",
+   "kind": "recall",
+   "q": "What limit should you state when explaining **central sensitisation** to a colleague?",
+   "a": "It is described in nerve cells; in a living person it can **only be inferred**, not measured directly."
+  },
+  {
+   "id": "om-c-pain-how-5",
+   "sec": "pain-how",
+   "kind": "choice",
+   "stem": "What does the guide say about the timing of pain relief from antidepressants compared with mood?",
+   "options": [
+    "Pain relief follows after the mood has lifted",
+    "Pain relief and mood lift arrive at the same time",
+    "Pain relief tends to start before mood lifts",
+    "A week without relief shows the drug has failed"
+   ],
+   "answer": 2,
+   "why": "Relief can start within days to a week, while mood takes about two to four weeks; one week is still not a fair trial.",
+   "whyNot": [
+    "People who are not depressed benefit too, so relief does not wait for mood.",
+    "The guide gives days to a week for pain and about two to four weeks for mood.",
+    "",
+    "One week is not a fair trial: the dose and several weeks still matter."
+   ]
+  },
+  {
+   "id": "om-c-pain-mood-1",
+   "sec": "pain-mood",
+   "kind": "recall",
+   "q": "In a 2023 meta-analysis of people with chronic pain, about what share had **thought of suicide** and had **made an attempt**, and what limit applies?",
+   "a": "**28.9%** had thought of it and **10.8%** had attempted it, at some time. Studies differed widely and there was **no comparison with the general population**."
+  },
+  {
+   "id": "om-c-pain-mood-2",
+   "sec": "pain-mood",
+   "kind": "choice",
+   "stem": "A patient with chronic pain discloses current suicidal thoughts and has tablets at home. What is the right response?",
+   "options": [
+    "Do not leave them alone; get senior help the same day",
+    "Send them home with a routine clinic review next month",
+    "Add an antidepressant and ask again at the next visit",
+    "Reassure them that pain brings on such thoughts"
+   ],
+   "answer": 0,
+   "why": "With risk present, do not leave the person alone or send them home before a senior has seen them, and follow the hospital suicide protocol.",
+   "whyNot": [
+    "",
+    "A senior has to see the person before they go home.",
+    "Treating depression does not replace same-day senior assessment of risk.",
+    "Reassurance does not address thoughts, plan and means."
+   ]
+  },
+  {
+   "id": "om-c-pain-mood-3",
+   "sec": "pain-mood",
+   "kind": "choice",
+   "stem": "Which single drug is approved in the US for depression, generalised anxiety and several kinds of pain?",
+   "options": [
+    "Amitriptyline",
+    "Duloxetine",
+    "Pregabalin",
+    "Citalopram"
+   ],
+   "answer": 1,
+   "why": "Duloxetine can do two jobs at once, with US approval for depression, generalised anxiety and several pains.",
+   "whyNot": [
+    "Amitriptyline is a tricyclic used for nerve pain; it is named among treatments that are also means.",
+    "",
+    "Pregabalin is used for nerve pain, but it is not the drug named for this combination.",
+    "Citalopram is not recommended for nerve pain."
+   ]
+  },
+  {
+   "id": "om-c-pain-mood-4",
+   "sec": "pain-mood",
+   "kind": "recall",
+   "q": "Asking about means in a patient with chronic pain: which **medicines at home** are both treatment and means?",
+   "a": "**Tricyclics, opioids and muscle relaxants**. Ask what tablets are at home and how many."
+  },
+  {
+   "id": "om-c-neuropathic-drugs-1",
+   "sec": "neuropathic-drugs",
+   "kind": "choice",
+   "stem": "Under the 2025 NeuPSIG recommendations, which of these is a first-line treatment for neuropathic pain?",
+   "options": [
+    "Capsaicin 8% patch",
+    "Botulinum toxin A",
+    "Gabapentin",
+    "Tramadol"
+   ],
+   "answer": 2,
+   "why": "First line is tricyclics, SNRIs and gabapentin, pregabalin or mirogabalin.",
+   "whyNot": [
+    "The capsaicin 8% patch is a second-line treatment.",
+    "Botulinum toxin A is third line despite a low NNT.",
+    "",
+    "Tramadol sits with the opioids in third line."
+   ]
+  },
+  {
+   "id": "om-c-neuropathic-drugs-2",
+   "sec": "neuropathic-drugs",
+   "kind": "choice",
+   "stem": "Botulinum toxin A has a lower NNT than tricyclics, yet NeuPSIG ranks it third. Why?",
+   "options": [
+    "A lower NNT means that the drug works less well",
+    "Its trials showed no real benefit over placebo",
+    "NeuPSIG ranks treatments by their year of approval",
+    "Rank also weighs certainty, harm and access"
+   ],
+   "answer": 3,
+   "why": "The line depends on certainty, harm and access as well as the NNT.",
+   "whyNot": [
+    "A lower NNT means fewer people need treatment for one to benefit.",
+    "Its NNT was 2.7 with moderate certainty, so benefit was found.",
+    "Year of approval is not how NeuPSIG sets the line.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-neuropathic-drugs-3",
+   "sec": "neuropathic-drugs",
+   "kind": "recall",
+   "q": "When does NeuPSIG say the **lidocaine 5% patch** may be a first choice, and how certain is the evidence?",
+   "a": "For **pain in one place** in a **vulnerable person**, such as an older one on many drugs, because it is well tolerated. Certainty is **very low**."
+  },
+  {
+   "id": "om-c-neuropathic-drugs-4",
+   "sec": "neuropathic-drugs",
+   "kind": "choice",
+   "stem": "Which drug does NICE CG173 name first for trigeminal neuralgia?",
+   "options": [
+    "Carbamazepine",
+    "Amitriptyline",
+    "Duloxetine",
+    "Lamotrigine"
+   ],
+   "answer": 0,
+   "why": "NICE treats trigeminal neuralgia separately, with carbamazepine first.",
+   "whyNot": [
+    "",
+    "Amitriptyline is one of the four drugs NICE puts side by side for other neuropathic pain.",
+    "Duloxetine is one of the four drugs NICE puts side by side for other neuropathic pain.",
+    "NICE says not to start lamotrigine outside specialist clinics."
+   ]
+  },
+  {
+   "id": "om-c-neuropathic-drugs-5",
+   "sec": "neuropathic-drugs",
+   "kind": "recall",
+   "q": "A chart shows a tricyclic for nerve pain beside **fluoxetine or paroxetine**. What is the catch?",
+   "a": "Both **block CYP2D6** and can **raise the tricyclic level** a lot. Tricyclics are also dangerous in overdose, so ask about suicide."
+  },
+  {
+   "id": "om-c-fibro-drugs-1",
+   "sec": "fibro-drugs",
+   "kind": "choice",
+   "stem": "Which single treatment for fibromyalgia has EULAR 2016's \"strong for\" rating?",
+   "options": [
+    "Duloxetine",
+    "Exercise",
+    "Pregabalin",
+    "Amitriptyline"
+   ],
+   "answer": 1,
+   "why": "Exercise is the only treatment with a strong recommendation in EULAR 2016.",
+   "whyNot": [
+    "EULAR 2016 gives duloxetine a weak recommendation for use.",
+    "",
+    "EULAR 2016 gives pregabalin a weak recommendation for use.",
+    "EULAR 2016 gives low-dose amitriptyline a weak recommendation for use."
+   ]
+  },
+  {
+   "id": "om-c-fibro-drugs-2",
+   "sec": "fibro-drugs",
+   "kind": "choice",
+   "stem": "How do NICE (2021) and HAS in France (2025) differ on pregabalin for fibromyalgia-type pain?",
+   "options": [
+    "NICE says to consider it; HAS says not to use it",
+    "NICE puts it first; HAS puts it behind duloxetine",
+    "NICE says not to start it; HAS prefers gabapentin",
+    "Both give it a strong recommendation for daily use"
+   ],
+   "answer": 2,
+   "why": "NICE says do not start pregabalin; HAS puts gabapentin before pregabalin because of misuse.",
+   "whyNot": [
+    "NICE says do not start it, and HAS ranks it behind gabapentin.",
+    "NICE does not put it first; it advises against starting it.",
+    "",
+    "Neither gives it a strong recommendation; EULAR's is weak."
+   ]
+  },
+  {
+   "id": "om-c-fibro-drugs-3",
+   "sec": "fibro-drugs",
+   "kind": "recall",
+   "q": "What did the trials of **sublingual cyclobenzaprine** in fibromyalgia show?",
+   "a": "RELIEF and RESILIENT were **positive** over 14 weeks, but the average gain over placebo was **small** (0.4 and 0.7 points on 0 to 10). **RALLY showed no benefit** and was stopped early."
+  },
+  {
+   "id": "om-c-fibro-drugs-4",
+   "sec": "fibro-drugs",
+   "kind": "choice",
+   "stem": "Which fibromyalgia drug class or drug does EULAR 2016 advise against with a strong recommendation?",
+   "options": [
+    "SSRIs",
+    "Tramadol",
+    "Milnacipran",
+    "Strong opioids"
+   ],
+   "answer": 3,
+   "why": "Strong opioids are strongly advised against, and NICE and HAS are also against them.",
+   "whyNot": [
+    "EULAR 2016 gives SSRIs a weak recommendation against.",
+    "EULAR 2016 gives tramadol a weak recommendation for use.",
+    "EULAR 2016 gives milnacipran a weak recommendation for use.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-fibro-drugs-5",
+   "sec": "fibro-drugs",
+   "kind": "recall",
+   "q": "What does the **2016 ACR revision** ask for to diagnose fibromyalgia, and does depression exclude it?",
+   "a": "Pain in **at least 4 of 5 body regions** for **at least 3 months**, with enough points on the widespread pain index and symptom severity scale. It **can be diagnosed beside** depression."
+  }
+ ]
+}

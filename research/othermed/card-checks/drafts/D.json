@@ -1,0 +1,630 @@
+{
+ "cls": "othermed",
+ "cards": [
+  {
+   "id": "om-c-als-1",
+   "sec": "als",
+   "kind": "recall",
+   "q": "In someone with ALS, how does the guide suggest telling apathy from depression, and which depressive features carry more weight?",
+   "a": "As a rough guide, **apathy troubles the family more, depression the person**; both can occur, so ask about mood and suicidal thoughts either way. Ask about **guilt, hopelessness and pleasure**, since ALS itself causes weight loss, fatigue and poor sleep."
+  },
+  {
+   "id": "om-c-als-2",
+   "sec": "als",
+   "kind": "recall",
+   "q": "A person with ALS says they want to die sooner and has a plan. What does the guide say to do?",
+   "a": "Do not argue or agree. **Stay with the person or arrange someone, get senior help the same day** and follow the hospital protocol. The same applies if you are unsure about intent."
+  },
+  {
+   "id": "om-c-als-3",
+   "sec": "als",
+   "kind": "choice",
+   "stem": "A man with ALS has weak hands and slurred speech. Which cognitive screen does the guide name as made for ALS, with scoring that allows for this?",
+   "options": [
+    "The MMSE",
+    "The ECAS",
+    "The MoCA",
+    "The FAB"
+   ],
+   "answer": 1,
+   "why": "The ECAS is a screen made for ALS whose scores allow for slow writing or speech.",
+   "whyNot": [
+    "The guide's screen made for ALS is the ECAS; it does not offer this one for weak hands and speech.",
+    "",
+    "The guide names the ECAS, not this test, as the screen whose scores allow for slow writing or speech.",
+    "This test is not the ALS-specific screen described, which is the ECAS."
+   ]
+  },
+  {
+   "id": "om-c-als-4",
+   "sec": "als",
+   "kind": "choice",
+   "stem": "A patient with ALS has a normal total score on the ECAS, but the family report a change in character. What follows from the guide?",
+   "options": [
+    "Cognitive change is now excluded",
+    "The change is due to low mood alone",
+    "A problem is not ruled out",
+    "Capacity is now established"
+   ],
+   "answer": 2,
+   "why": "A normal ECAS total does not rule out a problem: in one newer study 15% had a normal total but an abnormal second screen.",
+   "whyNot": [
+    "One newer study found patients with a normal ECAS total but an abnormal second screen.",
+    "Apathy is the commonest change in behaviour in ALS, so a family report is not proof of depression.",
+    "",
+    "Capacity belongs to a particular decision and moment, not to a screening score or a diagnosis."
+   ]
+  },
+  {
+   "id": "om-c-als-5",
+   "sec": "als",
+   "kind": "choice",
+   "stem": "Which is the commonest change in behaviour in ALS?",
+   "options": [
+    "Aggression",
+    "Compulsions",
+    "Disinhibition",
+    "Apathy"
+   ],
+   "answer": 3,
+   "why": "Apathy is the commonest change in behaviour in ALS.",
+   "whyNot": [
+    "The guide names apathy, not this, as the commonest behaviour change in ALS.",
+    "The commonest behaviour change given for ALS is apathy.",
+    "The guide singles out apathy as the commonest behaviour change.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-riluzole-1",
+   "sec": "riluzole",
+   "kind": "recall",
+   "q": "How much extra survival did riluzole give in the Cochrane review of trials, and what should the patient be told to expect in strength?",
+   "a": "About **2 to 3 months longer median survival** (58% against 49% alive at one year). It **slows ALS a little**, cures nothing and gives no strength you can see."
+  },
+  {
+   "id": "om-c-riluzole-2",
+   "sec": "riluzole",
+   "kind": "recall",
+   "q": "Clinic studies of riluzole report far larger survival gains than the trials. Why does the guide trust the trials more?",
+   "a": "The clinic studies had **no random allocation**: those given riluzole may have been **less ill or better cared for**."
+  },
+  {
+   "id": "om-c-riluzole-3",
+   "sec": "riluzole",
+   "kind": "choice",
+   "stem": "A family asks about tofersen. For whom did the FDA give it accelerated approval?",
+   "options": [
+    "ALS with an SOD1 mutation",
+    "Any newly diagnosed ALS",
+    "ALS with dementia",
+    "ALS worse on riluzole"
+   ],
+   "answer": 0,
+   "why": "Tofersen had FDA accelerated approval in April 2023 only for SOD1 ALS, based on a blood marker.",
+   "whyNot": [
+    "",
+    "Riluzole is the drug described as used for ALS in adults without a gene restriction.",
+    "The guide ties tofersen to a gene mutation, not to the dementia that overlaps with ALS.",
+    "The approval is defined by the SOD1 mutation, not by how riluzole has gone."
+   ]
+  },
+  {
+   "id": "om-c-riluzole-4",
+   "sec": "riluzole",
+   "kind": "choice",
+   "stem": "Which ALS treatment was taken off the US and Canadian markets in April 2024 after failing its phase 3 trial?",
+   "options": [
+    "Edaravone by intravenous infusion",
+    "Sodium phenylbutyrate with taurursodiol",
+    "Tofersen for SOD1 gene mutations",
+    "Riluzole as an oral suspension"
+   ],
+   "answer": 1,
+   "why": "Sodium phenylbutyrate with taurursodiol (Relyvrio) failed phase 3 and was withdrawn from those markets.",
+   "whyNot": [
+    "Edaravone is approved in the US and Japan; its EU application was withdrawn.",
+    "",
+    "Tofersen received FDA accelerated approval in April 2023 for SOD1 ALS.",
+    "Riluzole remains in use, and has a US label for its oral suspension."
+   ]
+  },
+  {
+   "id": "om-c-riluzole-5",
+   "sec": "riluzole",
+   "kind": "choice",
+   "stem": "What was the result of the European ADORE trial of another oral form of edaravone, reported in December 2026?",
+   "options": [
+    "Survival was doubled",
+    "Strength was restored",
+    "No benefit was found",
+    "It won EU approval"
+   ],
+   "answer": 2,
+   "why": "ADORE, with 313 people, found no benefit.",
+   "whyNot": [
+    "The guide reports a negative trial; even riluzole adds only a few months.",
+    "No treatment in the guide is said to restore strength, and ADORE was negative.",
+    "",
+    "The EU application for edaravone was in fact withdrawn."
+   ]
+  },
+  {
+   "id": "om-c-riluzole-safety-1",
+   "sec": "riluzole-safety",
+   "kind": "recall",
+   "q": "Give the riluzole liver monitoring schedule in US labels and in UK product information.",
+   "a": "**US labels:** aminotransferases before and during treatment, and check for signs and symptoms of liver injury **monthly for 3 months**, then from time to time. **UK product information:** **ALT monthly for 3 months, every 3 months to the end of year one**, then from time to time."
+  },
+  {
+   "id": "om-c-riluzole-safety-2",
+   "sec": "riluzole-safety",
+   "kind": "recall",
+   "q": "A person on riluzole develops fever and a sore mouth. What is the first step, and what if neutrophils are low?",
+   "a": "**Neutrophil count at once, with a senior.** If low, **stop riluzole and treat as an emergency**."
+  },
+  {
+   "id": "om-c-riluzole-safety-3",
+   "sec": "riluzole-safety",
+   "kind": "choice",
+   "stem": "A person on riluzole has a new dry cough and breathlessness. What does the guide advise?",
+   "options": [
+    "Blame ALS and review next month",
+    "Check liver tests and carry on",
+    "Halve the dose, recheck in a week",
+    "Same-day X-ray and senior review"
+   ],
+   "answer": 3,
+   "why": "Riluzole can cause interstitial lung disease: same-day X-ray and senior review, and stop at once if it is found or strongly suspected.",
+   "whyNot": [
+    "The guide warns not to blame ALS alone for new breathlessness or cough.",
+    "Liver tests address liver injury, not the lung disease that these signs suggest.",
+    "If interstitial lung disease is found or strongly suspected, the drug is stopped at once.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-riluzole-safety-4",
+   "sec": "riluzole-safety",
+   "kind": "choice",
+   "stem": "A person with ALS on riluzole needs an antidepressant. Which one does the guide say to avoid, choosing something else?",
+   "options": [
+    "Fluvoxamine",
+    "Sertraline",
+    "Citalopram",
+    "Mirtazapine"
+   ],
+   "answer": 0,
+   "why": "Fluvoxamine blocks CYP1A2 and raises riluzole.",
+   "whyNot": [
+    "",
+    "The CYP1A2 blocker that the guide tells you to avoid with riluzole is fluvoxamine.",
+    "The guide singles out fluvoxamine, a CYP1A2 blocker, not this drug.",
+    "The guide's warning for depression in ALS on riluzole concerns fluvoxamine."
+   ]
+  },
+  {
+   "id": "om-c-riluzole-safety-5",
+   "sec": "riluzole-safety",
+   "kind": "choice",
+   "stem": "Under UK product information, above what multiple of the upper limit of liver tests is riluzole not started?",
+   "options": [
+    "2 times",
+    "3 times",
+    "5 times",
+    "10 times"
+   ],
+   "answer": 1,
+   "why": "The UK rule is not to start above 3 times the upper limit, or with liver disease; the US-based threshold is 5 times.",
+   "whyNot": [
+    "No threshold of this size is given; the UK figure is 3 times the upper limit.",
+    "",
+    "This is the general starting threshold given, and the level at which to stop on treatment, not the UK start rule.",
+    "The guide gives 3 times for the UK and 5 times otherwise, never a level this high."
+   ]
+  },
+  {
+   "id": "om-c-glutamate-psych-1",
+   "sec": "glutamate-psych",
+   "kind": "recall",
+   "q": "What is the standing of riluzole for OCD or treatment-resistant depression?",
+   "a": "**Tested, negative on the main outcomes, not proven.** Its only approved use is ALS."
+  },
+  {
+   "id": "om-c-glutamate-psych-2",
+   "sec": "glutamate-psych",
+   "kind": "recall",
+   "q": "A 2021 meta-analysis called riluzole positive in OCD. Why does the guide not rely on it?",
+   "a": "It pooled **two small studies** of only fair quality; the **later, larger** company programme (troriluzole) found no signal."
+  },
+  {
+   "id": "om-c-glutamate-psych-3",
+   "sec": "glutamate-psych",
+   "kind": "choice",
+   "stem": "What did the add-on trial of riluzole in treatment-resistant depression (104 adults, 8 weeks) find?",
+   "options": [
+    "Riluzole doubled the rate of response",
+    "Benefit appeared in outpatients alone",
+    "A quarter responded in each arm",
+    "Depression worsened on riluzole"
+   ],
+   "answer": 2,
+   "why": "The trial was negative: about a quarter responded on riluzole and on placebo alike.",
+   "whyNot": [
+    "Response was about the same on the drug and on placebo.",
+    "Positive secondary results in outpatients were reported in the OCD trial in adults.",
+    "",
+    "The guide reports a negative result, not worsening, for this trial."
+   ]
+  },
+  {
+   "id": "om-c-glutamate-psych-4",
+   "sec": "glutamate-psych",
+   "kind": "choice",
+   "stem": "Troriluzole, which turns into riluzole in the body, was studied in OCD. What happened?",
+   "options": [
+    "It won US approval in October 2026",
+    "It was licensed for children alone",
+    "It is used with an SSRI by approval",
+    "It failed, and the programme ended"
+   ],
+   "answer": 3,
+   "why": "Phase 2/3 and phase 3 work failed, and the OCD programme ended in August 2025.",
+   "whyNot": [
+    "In October 2026 the FDA accepted a resubmission for spinocerebellar ataxia, with no decision yet.",
+    "Riluzole in childhood OCD showed no benefit, and no such licence is described.",
+    "No approval in OCD is described for troriluzole or riluzole.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-glutamate-psych-5",
+   "sec": "glutamate-psych",
+   "kind": "choice",
+   "stem": "Which glutamate-acting drug does the guide list as used off-label in depression?",
+   "options": [
+    "Ketamine",
+    "Esketamine",
+    "Memantine",
+    "Riluzole"
+   ],
+   "answer": 0,
+   "why": "Ketamine is off-label in depression.",
+   "whyNot": [
+    "",
+    "Esketamine is approved for treatment-resistant depression, with monitoring.",
+    "Memantine is listed as approved for moderate to severe Alzheimer dementia.",
+    "Riluzole was tested in depression and was negative; its only approved use is ALS."
+   ]
+  },
+  {
+   "id": "om-c-ms-spasticity-1",
+   "sec": "ms-spasticity",
+   "kind": "recall",
+   "q": "A person with MS develops new mania. Which early question does the guide tell you to ask, and what else is still needed?",
+   "a": "**High-dose steroids for a relapse in the past few weeks, by drip or tablets?** Still **assess risk** and look for other causes."
+  },
+  {
+   "id": "om-c-ms-spasticity-2",
+   "sec": "ms-spasticity",
+   "kind": "recall",
+   "q": "Why must baclofen not be stopped suddenly?",
+   "a": "Sudden withdrawal can cause **hallucinations and seizures**."
+  },
+  {
+   "id": "om-c-ms-spasticity-3",
+   "sec": "ms-spasticity",
+   "kind": "choice",
+   "stem": "Under NICE (2022), which is the first drug for spasticity in multiple sclerosis?",
+   "options": [
+    "Gabapentin (off-label)",
+    "Baclofen by mouth",
+    "THC and CBD spray",
+    "Cyclobenzaprine"
+   ],
+   "answer": 1,
+   "why": "Oral baclofen is the first step.",
+   "whyNot": [
+    "Gabapentin is the second step, if baclofen fails or is not tolerated.",
+    "",
+    "Nabiximols comes later, for moderate to severe spasticity.",
+    "Cyclobenzaprine is made for a sore, tight back, not for spasticity from brain or cord damage."
+   ]
+  },
+  {
+   "id": "om-c-ms-spasticity-4",
+   "sec": "ms-spasticity",
+   "kind": "choice",
+   "stem": "A person with MS on interferon beta has become depressed. What does the guide advise?",
+   "options": [
+    "Stop the interferon yourself that same day",
+    "Reassure her, as interferon cannot cause it",
+    "Treat it and refer any change promptly",
+    "Swap to glatiramer before assessing risk"
+   ],
+   "answer": 2,
+   "why": "Treat the depression, watch the risk and leave any change of interferon to the neurologist, promptly. The Avonex label still warns of depression and suicide.",
+   "whyNot": [
+    "Any change of interferon is left to the neurologist.",
+    "One US label still warns of depression and suicide and says to consider stopping.",
+    "",
+    "The trial found no difference in mood scores from glatiramer, and risk still needs watching."
+   ]
+  },
+  {
+   "id": "om-c-ms-spasticity-5",
+   "sec": "ms-spasticity",
+   "kind": "choice",
+   "stem": "When after starting high-dose steroids do psychiatric effects often appear?",
+   "options": [
+    "After about three months",
+    "After a year of use",
+    "After the taper is over",
+    "In the first five days"
+   ],
+   "answer": 3,
+   "why": "They often come within the first five days, and in most reports within two weeks or so; sources differ. Risk climbs steeply with dose.",
+   "whyNot": [
+    "Most reports place onset within two weeks or so, far earlier than this.",
+    "Onset is early in the course, often within days.",
+    "The guide describes early onset during the course, often within the first five days.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-nabiximols-1",
+   "sec": "nabiximols",
+   "kind": "recall",
+   "q": "What is the NICE (UK) rule for continuing nabiximols after the first trial?",
+   "a": "Offer a **4-week** trial, and continue only if the patient's own 0 to 10 spasticity rating improves by **at least 20%**. A specialist in MS spasticity starts and supervises it."
+  },
+  {
+   "id": "om-c-nabiximols-2",
+   "sec": "nabiximols",
+   "kind": "recall",
+   "q": "What is nabiximols licensed for in the UK, and what is its US status?",
+   "a": "**Moderate to severe MS spasticity** not relieved by other drugs. It is **not approved in the US**."
+  },
+  {
+   "id": "om-c-nabiximols-3",
+   "sec": "nabiximols",
+   "kind": "choice",
+   "stem": "What does NICE (2019) say about THC for chronic pain?",
+   "options": [
+    "Not to offer it, even with CBD",
+    "To offer it if CBD is added",
+    "To offer a 4-week trial of it",
+    "To offer it after baclofen"
+   ],
+   "answer": 0,
+   "why": "NICE says not to offer THC for chronic pain, with or without CBD.",
+   "whyNot": [
+    "",
+    "The advice is against THC whether or not CBD is added.",
+    "The 4-week, 20% rule applies to MS spasticity, not to chronic pain.",
+    "Those steps belong to MS spasticity, where the spray comes later."
+   ]
+  },
+  {
+   "id": "om-c-nabiximols-4",
+   "sec": "nabiximols",
+   "kind": "choice",
+   "stem": "Why does nabiximols carry a 4-week trial rule?",
+   "options": [
+    "Its benefit fades after a month",
+    "The average effect is small",
+    "Liver injury starts at one month",
+    "The US label demands a review"
+   ],
+   "answer": 1,
+   "why": "The average effect is small, so the rule spares people a drug that does nothing for them.",
+   "whyNot": [
+    "In one withdrawal study more responders kept their gain on the spray than on placebo after 12 more weeks.",
+    "",
+    "Liver injury with monitoring is a concern of riluzole, not the reason for this rule.",
+    "Nabiximols is not approved in the US, so there is no US label rule."
+   ]
+  },
+  {
+   "id": "om-c-nabiximols-5",
+   "sec": "nabiximols",
+   "kind": "choice",
+   "stem": "What happened in the US phase 3 trial of nabiximols reported in June 2022?",
+   "options": [
+    "It led to FDA approval",
+    "It showed a large benefit",
+    "It missed its main goal",
+    "It was stopped for suicides"
+   ],
+   "answer": 2,
+   "why": "The 68-person trial missed its main goal, a measure of leg muscle tone.",
+   "whyNot": [
+    "Nabiximols is not approved in the United States.",
+    "The guide describes the average effect as small and this trial as negative.",
+    "",
+    "The guide reports a missed primary endpoint, not a stop for suicide."
+   ]
+  },
+  {
+   "id": "om-c-cannabinoid-psych-1",
+   "sec": "cannabinoid-psych",
+   "kind": "recall",
+   "q": "A person on a cannabinoid medicine develops hallucinations or paranoia. How is it handled first?",
+   "a": "An **emergency**: **stop it**, quiet room with someone there, vital signs, glucose (ECG if chest pain or fast pulse), ask about suicide, other drugs and sprays, **call for senior help** and follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "om-c-cannabinoid-psych-2",
+   "sec": "cannabinoid-psych",
+   "kind": "recall",
+   "q": "Why is 'it has CBD in it, so it is safe' wrong?",
+   "a": "THC alone brought on **psychotic and other psychiatric symptoms** in healthy adults, and **CBD's protection against THC is unproven** (one of four small studies)."
+  },
+  {
+   "id": "om-c-cannabinoid-psych-3",
+   "sec": "cannabinoid-psych",
+   "kind": "choice",
+   "stem": "Which history contraindicates nabiximols even though the patient has never been unwell?",
+   "options": [
+    "Depression in a friend",
+    "Migraine in the family",
+    "Asthma in the person",
+    "Psychosis in the family"
+   ],
+   "answer": 3,
+   "why": "Schizophrenia or any psychosis in the person or the family is a contraindication.",
+   "whyNot": [
+    "The contraindication concerns psychosis in the person or family.",
+    "Migraine is not among the checks before nabiximols; psychosis is.",
+    "Asthma is not listed; serious heart disease and epilepsy are the physical checks.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-cannabinoid-psych-4",
+   "sec": "cannabinoid-psych",
+   "kind": "choice",
+   "stem": "How long should contraception continue after stopping nabiximols, for men and women?",
+   "options": [
+    "For 3 months",
+    "For 2 weeks",
+    "For 1 year",
+    "Not needed"
+   ],
+   "answer": 0,
+   "why": "Reliable contraception is advised during use and for 3 months after, with a barrier added to hormonal methods.",
+   "whyNot": [
+    "",
+    "Two weeks after stopping is the interval given for cyclobenzaprine under the tongue (Tonmya).",
+    "The period given for nabiximols is 3 months after use.",
+    "Contraception is advised for both men and women during use and afterwards."
+   ]
+  },
+  {
+   "id": "om-c-cannabinoid-psych-5",
+   "sec": "cannabinoid-psych",
+   "kind": "choice",
+   "stem": "What did Cochrane (2025) find for THC products as treatment for cannabis use disorder?",
+   "options": [
+    "A clear gain over placebo in abstinence",
+    "No gain over placebo in abstinence",
+    "Enough gain for US approval in dependence",
+    "More days of cannabis use than on placebo"
+   ],
+   "answer": 1,
+   "why": "Cochrane found THC products no better than placebo for abstinence; the evidence overall is mixed.",
+   "whyNot": [
+    "One 12-week nabiximols trial cut days of use but gave no clear gain in abstinence.",
+    "",
+    "No approval for this use is described, and cannabis has no approved psychiatric use.",
+    "A 12-week trial of nabiximols found fewer days of use."
+   ]
+  },
+  {
+   "id": "om-c-boxed-1",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which two of these drugs carry no box, yet are contraindicated in heart failure?",
+   "options": [
+    "Lidocaine and riluzole, by their usual routes",
+    "Nabiximols, and dextromethorphan taken by itself",
+    "Cyclobenzaprine, dextromethorphan–quinidine",
+    "Riluzole and nabiximols, as used in neurology"
+   ],
+   "answer": 2,
+   "why": "Neither has a boxed warning in the products reviewed, yet both are contraindicated in heart failure.",
+   "whyNot": [
+    "Riluzole's serious risks are liver, white cells, lungs and pancreas; lidocaine's is toxicity at high levels.",
+    "Nabiximols is to be avoided in serious heart disease; the named heart failure pair is different.",
+    "",
+    "Neither is named as contraindicated in heart failure."
+   ]
+  },
+  {
+   "id": "om-c-special-1",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "A person has mild liver disease. Which product is not to be used at any degree of liver impairment?",
+   "options": [
+    "Cyclobenzaprine tablet",
+    "Dextromethorphan alone",
+    "Lidocaine skin patch",
+    "Cyclobenzaprine ER capsule"
+   ],
+   "answer": 3,
+   "why": "The extended-release capsule is not used in liver disease of any degree; tablets in mild disease need a lower dose given less often.",
+   "whyNot": [
+    "In mild disease the tablet is given at a lower dose, less often.",
+    "No label dose adjustment for liver disease is listed for it.",
+    "The caution is that severe liver disease raises the risk of toxic lidocaine levels.",
+    ""
+   ]
+  },
+  {
+   "id": "om-c-before-1",
+   "sec": "before",
+   "kind": "choice",
+   "stem": "A two-week course of a medicine for spasm has run for two years. Which of the seven routine questions catches this?",
+   "options": [
+    "Is it still needed?",
+    "Any MAOI in 14 days?",
+    "Is pregnancy planned?",
+    "Any sedatives or drink?"
+   ],
+   "answer": 0,
+   "why": "The first of the seven questions is whether the drug is still needed.",
+   "whyNot": [
+    "",
+    "This question catches a recent MAOI, not a course that has run too long.",
+    "This question covers pregnancy or plans for one.",
+    "This question catches added sedation, not the length of a course."
+   ]
+  },
+  {
+   "id": "om-c-interactions-1",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A person's nabiximols spray has 'stopped working'. Which new tablet could explain it?",
+   "options": [
+    "Ketoconazole",
+    "Carbamazepine",
+    "Fluconazole",
+    "Propranolol"
+   ],
+   "answer": 1,
+   "why": "Carbamazepine and other strong inducers, including St John's wort, lower nabiximols levels.",
+   "whyNot": [
+    "Ketoconazole raises THC levels, so it would not weaken the spray.",
+    "",
+    "Fluconazole raises THC levels, and stopping or starting it may need re-titration.",
+    "Propranolol is listed as raising lidocaine levels."
+   ]
+  },
+  {
+   "id": "om-c-receptors-1",
+   "sec": "receptors",
+   "kind": "recall",
+   "q": "What are dextromethorphan's two receptor actions, and which drug-misuse picture can it resemble?",
+   "a": "**NMDA blockade and sigma-1 stimulation**; misuse can resemble **PCP or ketamine**."
+  },
+  {
+   "id": "om-c-cases-1",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A woman with multiple sclerosis has schizophrenia and is stable on aripiprazole. She cannot sit still two weeks after dextromethorphan–quinidine was added. What was missed?",
+   "options": [
+    "Quinidine lowered her aripiprazole level",
+    "A steroid course had caused a new mania",
+    "Quinidine raised her aripiprazole level",
+    "Baclofen withdrawal had caused agitation"
+   ],
+   "answer": 2,
+   "why": "Quinidine blocks CYP2D6, so aripiprazole rose and the restlessness is probably akathisia; the label advises half the usual dose. Agree it with a senior, check the QT plan and ask about suicidal thoughts.",
+   "whyNot": [
+    "Quinidine blocks the CYP2D6 enzyme, so the level goes up.",
+    "Steroids are asked about in new mania with MS, but the change here was the new capsule.",
+    "",
+    "No baclofen is involved; its sudden stop causes hallucinations and seizures."
+   ]
+  }
+ ]
+}

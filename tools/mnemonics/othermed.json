@@ -9,8 +9,9 @@
   "points": [
    "Mind: agitation, confusion, hallucinations or psychosis, drowsiness or twitching",
    "Fits: then seizures and coma",
-   "Breathing: breathing arrest; blue or grey skin points to methaemoglobinaemia",
-   "An emergency: call for senior help and follow the hospital protocol or poison centre advice"
+   "Breathing: breathing arrest",
+   "Separate from that order: blue or grey skin or breathlessness can mean methaemoglobinaemia",
+   "An emergency: stop or remove the lidocaine, call for senior help and follow the hospital protocol or poison centre advice"
   ],
   "fact": "Too much lidocaine can cause agitation, confusion and psychosis, then seizures, coma and breathing arrest, and it can also cause methaemoglobinaemia.",
   "note": "A simplification: signs do not always come in this order, and low blood pressure, slow heart rate or heart block can also occur, mainly with IV use.",
@@ -27,10 +28,10 @@
   "title": "Cyclobenzaprine overdose",
   "phrase": "Overdose? Think tricyclic, watch the ECG",
   "points": [
-   "Early picture: drowsiness and fast heart rate",
+   "Picture: drowsiness and fast heart rate",
    "Danger: arrhythmias, seizures, low blood pressure",
    "ECG and cardiac monitoring, protect the airway",
-   "Call for senior help and a poison centre, and before any physostigmine"
+   "An emergency: call for senior help and follow the hospital protocol or poison centre advice; call a poison centre before any physostigmine"
   ],
   "fact": "Cyclobenzaprine overdose can cause drowsiness, fast heart rate, arrhythmias, seizures and low blood pressure, and needs ECG and cardiac monitoring, airway protection and poison centre advice.",
   "from": [
@@ -43,15 +44,15 @@
   "cls": "othermed",
   "topic": "monitoring",
   "form": "rule",
-  "title": "Two false-positive urine drug screens",
+  "title": "False-positive urine screens: two in this lesson",
   "phrase": "Cough mimics PCP, relaxant mimics tricyclic",
   "points": [
    "Dextromethorphan: can give a false-positive phencyclidine (PCP) result",
    "Cyclobenzaprine: can give a false-positive tricyclic result",
-   "Confirm an unexpected screen result before acting on it"
+   "Confirm an unexpected result, but never delay care for signs of overdose while waiting"
   ],
   "fact": "Dextromethorphan can cause a false-positive PCP urine screen and cyclobenzaprine a false-positive tricyclic screen.",
-  "note": "The entry for dextromethorphan states that the result needs confirming; applying this to any unexpected screen is general practice.",
+  "note": "Not the full list: these are the two in this lesson, and other drugs can also cause false-positive screens.",
   "from": [
    "dextromethorphan",
    "cyclobenzaprine"
@@ -115,14 +116,14 @@
   "topic": "sidefx",
   "form": "rule",
   "title": "Dextromethorphan-quinidine: warning signs",
-  "phrase": "Faint, bruise, yellow: act at once",
+  "phrase": "Faint: stop. Bruise: check platelets. Yellow: check liver",
   "points": [
-   "Faint or palpitations: QT risk, stop",
-   "Bruise: low platelets or another immune reaction, stop and do not give again",
-   "Yellow: hepatitis, check liver tests, usually a problem of the first weeks"
+   "Faint: fainting or palpitations (QT risk): stop",
+   "Bruise: low platelets or another immune reaction means stop and do not give again; check platelets",
+   "Yellow: jaundice: check liver tests; hepatitis is usually in the first weeks"
   ],
   "fact": "With dextromethorphan-quinidine, stop for fainting or palpitations, stop and never repeat it for thrombocytopenia or other immune reactions, and check the liver if jaundice appears.",
-  "note": "Not the full list: serotonin syndrome, falls and worsening of myasthenia gravis are also listed.",
+  "note": "Not the full list: serotonin syndrome, falls and worsening of myasthenia gravis are also listed, and fever also calls for platelet and liver tests.",
   "from": [
    "dextromethorphan-quinidine"
   ],

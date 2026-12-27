@@ -278,5 +278,29 @@
  "sx-mn-6": {
   "topic": "sidefx",
   "fact": "Yohimbine can cause anxiety and panic and raise blood pressure, and supplement content is unreliable."
+ },
+ "om-mn-1": {
+  "topic": "special",
+  "fact": "Cyclobenzaprine is contraindicated with MAOIs and several heart problems, and as a tricyclic-like drug it carries serotonin syndrome, anticholinergic and sedation risks."
+ },
+ "om-mn-2": {
+  "topic": "interactions",
+  "fact": "Dextromethorphan must not be used with or within 2 weeks of an MAOI, can cause serotonin syndrome with serotonergic drugs, and its misuse can look like psychosis."
+ },
+ "om-mn-3": {
+  "topic": "special",
+  "fact": "Before dextromethorphan-quinidine, rule out its heart and drug contraindications, do an ECG where QT risk or interacting drugs call for it, and correct low potassium and magnesium."
+ },
+ "om-mn-4": {
+  "topic": "use",
+  "fact": "The lidocaine patch is limited to 3 patches on intact skin for 12 hours in 24 with no heat over them, and new drowsiness, confusion or agitation is possible toxicity and an emergency: stop or remove the lidocaine, check all sources, call for senior help and follow the hospital protocol or poison centre advice."
+ },
+ "om-mn-5": {
+  "topic": "monitoring",
+  "fact": "On riluzole, watch for liver injury, interstitial lung disease, severe neutropenia and pancreatitis."
+ },
+ "om-mn-6": {
+  "topic": "special",
+  "fact": "Nabiximols needs checks on psychiatric history, contraception and breastfeeding, and driving, and is stopped for hallucinations, paranoia, delusions or psychosis."
  }
 }

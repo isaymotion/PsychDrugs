@@ -72,5 +72,19 @@
  "omthc": ["Hindley 2020: psychiatric symptoms caused by THC and CBD, meta-analysis","https://pmc.ncbi.nlm.nih.gov/articles/PMC7738353"],
  "ompcp": ["Medicines and false-positive PCP screens, hospital study (abstract)","https://pubmed.ncbi.nlm.nih.gov/23697457/"],
  "omphcan": ["ABS-CBN News, 24 February 2026: House panels approve medical cannabis bill","https://www.abs-cbn.com/news/health-science/2026/2/24/house-panels-ok-consolidated-bill-to-medicalize-cannabis-1151"],
- "omsyn": ["Merck Manual Professional: synthetic cannabinoids","https://merckmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/cannabinoids-synthetic"]
+ "omsyn": ["Merck Manual Professional: synthetic cannabinoids","https://merckmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/cannabinoids-synthetic"],
+ "omwern": ["Merck Manual Professional: Wernicke encephalopathy","https://www.merckmanuals.com/professional/neurologic-disorders/delirium-and-dementia/wernicke-encephalopathy"],
+ "omcensus": ["US Census Bureau 2025: population aged 65 and over","https://www.census.gov/newsroom/press-releases/2025/older-adults-outnumber-children.html"],
+ "omneufull": ["NeuPSIG 2025: full paper, Lancet Neurology (author repository copy)","https://discovery.dundee.ac.uk/ws/files/148738944/1-s2.0-S1474442225000687-main.pdf"],
+ "omtonlab": ["FDA label 2025: Tonmya (sublingual cyclobenzaprine)","https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219428s000lbl.pdf"],
+ "omcyclbl": ["DailyMed: cyclobenzaprine tablets, US label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4eddf137-fd00-43d0-96ed-16f057806d4e"],
+ "omprovblue": ["FDA label 2024: ProvayBlue (methylene blue)","https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/204630Orig1s023correctedlbl.pdf"],
+ "omrilemc": ["UK product information (emc): riluzole 50 mg tablets (revised April 2026)","https://www.medicines.org.uk/emc/product/5185/smpc"],
+ "omng42": ["NICE NG42: motor neurone disease, recommendations (UK)","https://www.nice.org.uk/guidance/NG42/chapter/Recommendations"],
+ "omtroresub": ["NeurologyLive, October 2026: FDA accepts troriluzole resubmission for spinocerebellar ataxia","https://www.neurologylive.com/view/fda-accepts-troriluzole-nda-resubmission-spinocerebellar-ataxia"],
+ "ombaclab": ["DailyMed: baclofen tablets, US label","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32525b4e-6384-49e1-a66d-abe45484ab86"],
+ "omng220rec": ["NICE NG220: multiple sclerosis, recommendations (UK, 2022)","https://nice.org.uk/guidance/ng220/chapter/recommendations"],
+ "omavonex": ["Drugs.com: Avonex (interferon beta-1a) US prescribing information","https://www.drugs.com/pro/avonex.html"],
+ "omddb": ["Inquirer, February 2020: Dangerous Drugs Board and cannabidiol medicines","https://newsinfo.inquirer.net/1229309"],
+ "omrilutek": ["Rilutek label, FDA (revised 3/2020)","https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020599s019lbl.pdf"]
 }
