@@ -80,7 +80,7 @@ const receptors=[
 
 const monitoring=draft({tracks:[
  {id:'chei',label:'Cholinesterase inhibitors',title:'Cholinesterase inhibitors: gut, heart and bleeding',steps:[
-   {when:'Before starting',what:'Heart rhythm problems, fainting, **beta-blockers** and other drugs that slow the heart (such as digoxin), QT risk and QT-prolonging drugs (donepezil, galantamine), **ulcer** history, NSAIDs, asthma or COPD, seizures, urinary obstruction; **anticholinergic** drugs; hypersensitivity (carbamates for rivastigmine; piperidine derivatives for donepezil); for galantamine, **kidney and liver** function'},
+   {when:'Before starting',what:'Heart rhythm problems, fainting, **beta-blockers** and other drugs that slow the heart (such as digoxin), QT risk and QT-prolonging drugs (reported with all three; UK labels warn for donepezil and galantamine), **ulcer** history, NSAIDs, asthma or COPD, seizures, urinary obstruction; **anticholinergic** drugs; hypersensitivity (carbamates for rivastigmine; piperidine derivatives for donepezil); for galantamine, **kidney and liver** function'},
    {when:'During titration',what:'**Nausea, vomiting**, appetite, **weight** and fluid intake'},
    {when:'At each review',what:'**Pulse**; fainting, dizziness and **falls**; **ECG** if heart disease, QT risk or bradycardia'},
    {when:'Throughout',what:'**Black stools** or anaemia, especially with NSAIDs or past ulcer'},
@@ -246,7 +246,7 @@ same('piperidine derivatives',ALL.filter(i=>has(i,'interactions',/piperidine der
 same('cholinomimetics not recommended',ALL.filter(i=>has(i,'interactions',/cholinomimetic.*not recommended unless necessary/i)),['rivastigmine']);
 same('NSAIDs',ALL.filter(i=>/NSAID/.test(BY[i].effects.serious.concat(BY[i].monitoring).join(' '))),CHOL);
 same('under 18 not recommended',ALL.filter(i=>/not recommended/i.test(BY[i].special.pediatric)),['rivastigmine']);
-same('QT',ALL.filter(i=>/QTc? prolongation/.test(BY[i].effects.serious.join(' '))),['donepezil','galantamine',FIX]);
+same('QT',ALL.filter(i=>/QTc? prolongation/.test(BY[i].effects.serious.join(' '))),['donepezil','galantamine','rivastigmine',FIX]);
 const old=L.classes[ID];if(old&&!process.argv.includes('--force')&&[old].concat(Object.values(old)).some(x=>x&&x.status==='reviewed'))err.push('reviewed content; use --force');
 if(err.length){console.error(err.join('\n'));process.exit(1);}
 // --keep (with --force): a correction Isay has approved keeps the status and review date already in data/learn.js

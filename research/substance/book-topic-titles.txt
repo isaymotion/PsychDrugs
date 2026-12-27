@@ -1,0 +1,424 @@
+KAPLAN 21.7 guide: Opioid receptor agonists
+  Opioid agonists and the opioid receptors
+  µ- and κ-opioid receptors (Table 21-52)
+  Off-label psychiatric uses
+  Methadone and buprenorphine pharmacology
+  Methadone versus buprenorphine
+  Methadone maintenance
+  Stepwise detoxification used by some programs
+  New federal rules for opioid treatment programs
+  Pregnancy and neonatal withdrawal
+  Methadone in pregnancy
+  Neonatal withdrawal
+  Buprenorphine–naloxone in pregnancy
+  Buprenorphine: induction and maintenance
+  Induction (book)
+  Probuphine implants withdrawn
+  Long-acting injectable buprenorphine
+  Fentanyl and buprenorphine induction
+  Dental problems with buprenorphine dissolved in the mouth
+  Tramadol
+  Not for children
+  Adverse effects, overdose and withdrawal
+  Overdose and withdrawal
+  Drug interactions and laboratory tests
+  Dosing methadone and buprenorphine
+  Methadone dosing (book)
+  Buprenorphine (book)
+  Correction: no special waiver needed
+KAPLAN 21.7 guide: Opioid receptor antagonists
+  Naltrexone, nalmefene and naloxone
+  Antagonist pharmacology
+  Correction: nalmefene's history in the US
+  Making sure the patient is opioid-free
+  Naloxone challenge test (Table 21-53)
+  Antagonists for opioid dependence and rapid detoxification
+  Rapid detoxification with naltrexone (book protocol)
+  Correction: LAAM is no longer available
+  Extended-release naltrexone versus buprenorphine
+  Antagonists for alcohol use disorder
+  Nalmefene versus naltrexone for alcohol (book)
+  Antagonist adverse effects, interactions and dosing
+  Interactions and laboratory tests
+  Naltrexone dosing (book)
+  Naltrexone liver warning softened
+  Reversing an opioid overdose
+  Naloxone over the counter
+KAPLAN 21.7 guide: Disulfiram and acamprosate
+  Disulfiram and the disulfiram–alcohol reaction
+  Using disulfiram
+  Prescribing disulfiram
+  Acamprosate
+  Choosing an alcohol use disorder medication
+  Alcohol use disorder medications at a glance
+  APA guideline: first-line choices
+KAPLAN 21.7 guide: Clonidine and guanfacine
+  α2-agonist pharmacology
+  α2-adrenergic agonists used in psychiatry (Table 21-54)
+  Clonidine for withdrawal syndromes
+  Oral clonidine protocols for opioid detoxification (Table 21-55, ASAM)
+  Lofexidine: an approved α2 agonist for opioid withdrawal
+  Tics, ADHD, aggression, PTSD and other uses
+  α2-agonist safety and dosing
+  Dosing (book)
+KAPLAN 21.7 guide: Putting it together
+  Matching the medicine to the goal
+  Goal-based summary of section 21.7
+KAPLAN 21.7 visual summaries
+  Visual summary: opioid receptor actions of the treatment drugs
+  Visual summary: treatment milestones
+KAPLAN 21.7 high-yield topics
+  Opioid agonists: methadone and buprenorphine
+  Pregnancy, tramadol and safety
+  Opioid antagonists
+  Disulfiram and acamprosate
+  Clonidine and guanfacine
+  Post-publication updates
+KAPLAN 21.7 drug reference (group titles)
+  Opioid agonists and partial agonists
+  Opioid antagonists
+  Alcohol use disorder drugs
+  α2-adrenergic agonists
+KAPLAN ch 4 guide: General features of substance-related disorders
+  Scope and terminology
+  Diagnostic categories
+  Substance use disorder (DSM-5)
+  Intoxication and withdrawal thresholds
+  Perceptual disturbance specifier
+  Comorbidity
+  Treatment approach
+  Stages of change
+  Epidemiology and etiology
+  Epidemiology
+  Neurobiology
+  Psychology
+KAPLAN ch 4 guide: Alcohol: intoxication, withdrawal and induced disorders
+  Recognizing alcohol use disorder
+  Patterns that strongly suggest alcohol use disorder
+  Confused, tremulous and misidentifying
+  Alcohol intoxication
+  Blood alcohol concentration and impairment
+  Alcohol withdrawal, seizures and delirium tremens
+  Usual progression (can skip stages)
+  Features
+  Bugs on the bedsheets
+  Shaky hands after a week-long binge
+  Alcohol-induced disorders
+  Psychiatric syndromes
+  Threatening voices in a clear mind
+  Depression that lifted with abstinence
+  New panic attacks at 48
+  Medical and neurologic complications
+  Neurologic and medical complications of alcohol
+  Alcoholic pellagra encephalopathy
+  State markers of heavy drinking
+KAPLAN ch 4 guide: Alcohol: comorbidity, treatment and biology
+  Comorbidity, course and prognosis
+  Course and prognosis
+  Intervention and detoxification
+  Example chlordiazepoxide regimen
+  Long- versus short-acting
+  Severe withdrawal and protracted symptoms
+  Family intervention
+  Rehabilitation and medications
+  Three components of rehabilitation
+  Avoid routine psychotropics after detox
+  Medications for alcohol use disorder
+  Alcoholics Anonymous
+  Treating alcohol-related disorders
+  Specific treatments
+  Epidemiology
+  Alcohol epidemiology (approximate)
+  Pharmacology and effects of alcohol
+  Pharmacokinetics
+  Brain effects
+  Body effects and interactions
+  Etiology
+KAPLAN ch 4 guide: Cannabis
+  Intoxication, withdrawal and use disorder
+  Faces three times their size
+  Cannabis-induced disorders
+  Two joints smoked like cigarettes
+  Comorbidity, treatment and medical use
+  Medical cannabis and cannabinoids
+  Epidemiology and pharmacology
+  Epidemiology
+KAPLAN ch 4 guide: Opioids
+  Clinical features and diagnosis
+  Making the rounds for codeine
+  Opioid withdrawal
+  Signs and symptoms
+  Time course
+  Rarely fatal
+  Overdose and medical complications
+  The overdose triad
+  Overdose treatment
+  Effects and adverse effects
+  Comorbidity
+  Medically supervised withdrawal
+  Receptor actions of treatment drugs
+  Methadone-assisted withdrawal
+  Buprenorphine-assisted withdrawal
+  Nonopioid symptom treatment
+  Correction: no DEA waiver needed for buprenorphine
+  Maintenance treatment and psychosocial care
+  Maintenance medications
+  Psychosocial treatment
+  Pregnancy
+  Epidemiology, pharmacology and etiology
+  Epidemiology
+  Receptors and endogenous opioids
+  Tolerance and withdrawal mechanism
+  Etiology
+KAPLAN ch 4 guide: Sedatives, hypnotics and anxiolytics
+  Agents and patterns of misuse
+  Patterns
+  Overdose and intoxication
+  Overdose lethality
+  Benzodiazepine and Z-drug equivalents (approximate)
+  Intoxication
+  Withdrawal and induced disorders
+  Induced disorders
+  Treatment of withdrawal
+  Benzodiazepine withdrawal
+  Pentobarbital test dose (200 mg orally) for barbiturate withdrawal
+  Barbiturate detoxification
+  Epidemiology and pharmacology
+KAPLAN ch 4 guide: Stimulants: amphetamines and cocaine
+  Types of stimulants
+  Amphetamines
+  Cocaine
+  Substituted amphetamines, cathinones and club drugs
+  Use disorder, intoxication and withdrawal
+  Recognizing stimulant use disorder
+  Prescribed for narcolepsy
+  Singing in the ED
+  Stimulant-induced disorders
+  Methamphetamine paranoia after quitting
+  Finals week cocaine
+  Comorbidity and treatment
+  Comorbidity
+  Detoxification and early treatment
+  Psychosocial therapies
+  Medication research (none reliably reduces stimulant use)
+  Epidemiology, effects and neurobiology
+  Epidemiology
+  Adverse effects
+  Neuropharmacology
+  Etiology
+KAPLAN ch 4 guide: Tobacco and caffeine
+  Tobacco use disorder and withdrawal
+  Helping smokers quit
+  The 5 A's
+  Psychosocial therapies
+  Nicotine replacement (all roughly double quit rates)
+  Non-nicotine medications
+  Second attempt succeeds
+  Epidemiology, harms and pharmacology
+  Epidemiology
+  Smoking in psychiatric patients
+  Harms
+  Neuropharmacology
+  Caffeine intoxication, withdrawal and induced disorders
+  Caffeine dose and effects
+  Weekend headaches
+  Crescendo anxiety in the lab
+  The morning hit
+  Caffeine: treatment, epidemiology and pharmacology
+  Treatment
+  Pharmacology
+KAPLAN ch 4 guide: Hallucinogens, PCP and ketamine
+  Effects and agents
+  Psychological effects
+  LSD
+  Other hallucinogens
+  Phencyclidine and ketamine
+  PCP intoxication is a psychiatric emergency
+  Rotatory nystagmus on the street
+  Hallucinogen-related diagnoses
+  Seeing the air
+  Mushrooms and broadcast thoughts
+  Sirens after acid
+  Treatment
+  Epidemiology and pharmacology
+KAPLAN ch 4 guide: Inhalants and anabolic-androgenic steroids
+  Inhalants: clinical features and diagnosis
+  Eight cans of spray paint a day
+  Inhalants: treatment, epidemiology and pathology
+  Treatment
+  Treatment goals
+  Epidemiology
+  Pharmacology and pathology
+  Anabolic-androgenic steroids
+  Psychiatric effects
+  Six cycles and a broken car window
+  Epidemiology, pharmacology and harms
+KAPLAN ch 4 guide: Gambling disorder and other addictive behaviors
+  Gambling disorder
+  Clinical picture
+  Gambling disorder (DSM-5)
+  Four phases of pathologic gambling
+  Differential and comorbidity
+  Car dealer's spiral
+  Gambling: course, treatment and causes
+  Course and treatment
+  Epidemiology and etiology
+  Other addiction-like behaviors
+KAPLAN ch 4 visual summaries
+  Visual summary: medicines for alcohol use disorder compared
+KAPLAN ch 4 high-yield topics
+  Substance use disorders: general features
+  Alcohol intoxication and withdrawal
+  Alcohol treatment and biology
+  Cannabis
+  Opioids
+  Sedatives, hypnotics and anxiolytics
+  Stimulants
+  Tobacco
+  Caffeine
+  Hallucinogens, PCP and ketamine
+  Inhalants
+  Anabolic-androgenic steroids
+  Gambling and other addictive behaviors
+KAPLAN ch 4 card tags
+  General
+  Alcohol
+  Cannabis
+  Opioids
+  Sedatives
+  Stimulants
+  Tobacco
+  Caffeine
+  Hallucinogens
+  Inhalants
+  Steroids
+  Gambling
+STAHL ch 13 guide: Impulsivity, compulsivity and reward
+  What are impulsivity and compulsivity?
+  Goal-directed behavior versus habit
+  Addiction as a Pavlovian dog
+  Ventral and dorsal loops: from impulse to compulsion
+  Figure 13-3: how an impulse becomes a compulsion
+  Table 13-1 (abridged): the impulsive–compulsive disorders
+  Where the brake fails
+  A chapter cross-reference
+  The dopamine theory of addiction
+  Figure 13-5: the brain’s own pharmacy of reward
+  From fun to habit
+  What treatment needs to do
+STAHL ch 13 guide: Substance addictions
+  Stimulants
+  Speed of entry = size of the high
+  Intranasal cocaine is not faster than IV
+  Stimulant mechanisms
+  Dose-related toxicity
+  Figure 13-8: progression of stimulant abuse
+  Naltrexone plus bupropion for methamphetamine use disorder
+  Nicotine
+  How common is smoking?
+  Figure 13-9: three ways nicotine releases dopamine
+  Figure 13-10: why cigarettes and packs are the size they are
+  From pleasure to preventing craving
+  Ventral to dorsal, not the reverse
+  Treatments for nicotine addiction
+  Figure 13-11: three ways to act on a nicotinic channel
+  The numbers on quitting
+  Cytisinicline: complete response letter
+  Alcohol
+  Figure 13-15: alcohol’s hypothesized actions in the VTA
+  Alcohol in one line
+  Treatments for alcohol use disorder
+  Integrate care
+  Sedative hypnotics and GHB
+  Figure 13-14: different GABA-A receptors, different drugs
+  Why barbiturates are rarely used
+  Opioids: the endogenous system and addiction
+  Figure 13-18: three endogenous opioid systems
+  The opioid epidemic (book’s figures)
+  Naloxone does reverse fentanyl
+  The opioid experience
+  Naloxone over the counter; nalmefene nasal spray
+  Overdose deaths falling
+  Treating opioid addiction
+  Substitution: avoiding withdrawal with a known, non-IV opioid
+  Why tapering to abstinence usually fails
+  Figure 13-19: withdrawal follows half-life
+  Improving detoxification (Figures 13-20, 13-21)
+  The best treatments are underused
+  Easier buprenorphine prescribing; weekly and monthly injections
+  Cannabis
+  Figure 13-23: endocannabinoid receptors and ligands
+  Figure 13-25: THC vs CBD
+  Potency and psychosis
+  Effects
+  Tables 13-2 and 13-4 (selected): evidence and approved products
+  Why “medical marijuana” isn’t a prescription drug
+  Partial rescheduling of marijuana
+  Hallucinogens, empathogens and dissociatives
+  Three classes of mind-altering drugs
+  Hallucinogens
+  Psilocybin and psilocin chemistry
+  Figure 13-28: MDMA at the serotonin terminal (like amphetamine at DA)
+  MDMA
+  Dissociatives
+STAHL ch 13 guide: Rethinking addiction treatment
+  Abuse your way to abstinence?
+  Figure 13-29A: liking, wanting and habit
+  You’re not a rider until you’ve fallen off seven times
+  Pharmacological extinction
+  Craving outlasts detox
+  “Therapeutic” dissociation, hallucinations and empathy
+  Three drug-assisted psychotherapies
+  MDMA-assisted therapy not approved
+  Psilocybin (COMP360) nears an FDA filing
+STAHL ch 13 guide: Behavioral addictions and related disorders
+  Binge eating disorder and other behavioral addictions
+  BED facts
+  Obsessive–compulsive and related disorders
+  After several SSRIs fail
+  Related disorders
+  Impulse control disorders and violence
+  Figure 13-31: the heterogeneity of violence
+  Violence as habit
+  Summary and clinical vignettes
+  Take-home points
+  Clinical vignette: the smoker with schizophrenia
+  Clinical vignette: heavy drinking, not ready to stop
+  Clinical vignette: opioid relapse after rehab
+  Clinical vignette: the binges he never mentions
+  Clinical vignette: the new gambler
+STAHL ch 13 high-yield topics
+  Impulsivity vs compulsivity
+  Ventral and dorsal loops
+  Stimulants
+  Nicotine
+  Alcohol
+  Sedative hypnotics and GHB
+  Opioids
+  Cannabis
+  Hallucinogens, empathogens, dissociatives
+  Extinction and assisted therapy
+  BED, OCD, violence
+  Post-2021 updates
+STAHL ch 13 card tags
+  Concepts
+  Circuits
+  Reward
+  Stimulants
+  Nicotine
+  Alcohol
+  Sedatives
+  Opioids
+  Cannabis
+  Hallucinogens
+  Empathogens
+  Dissociatives
+  Extinction
+  Assisted
+  BED
+  Behavioral
+  OCD
+  Violence
+  Gambling
+  Updates
+  Binge eating

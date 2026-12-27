@@ -1,0 +1,6 @@
+[
+{"id":"rivastigmine","path":"effects.serious","op":"append","old":null,"new":"Post-marketing: **QTc prolongation and torsade de pointes**. Take care with long QT, heart disease, a slow pulse, low potassium or magnesium, or other QT-prolonging drugs; fainting needs an ECG.","why":"Exelon patch label 5/2024, 6.2; risk groups from the Health Canada class review"},
+{"id":"rivastigmine","path":"sources","op":"append","new":{"label":"Health Canada summary safety review: cholinesterase inhibitors and QT (19/7/2022)","url":"https://dhpp.hpfb-dgpsa.ca/review-documents/resource/SSR00285","date":"2026-12"},"why":"new source"},
+{"id":"galantamine","path":"effects.serious","op":"append","old":null,"new":"**QTc prolongation** reported at usual doses (UK label), and torsade de pointes with overdose. Take care with heart disease, low electrolytes or other QT-prolonging drugs.","why":"UK SmPC 4.4"},
+{"id":"clozapine","path":"effects.common","op":"replace","old":"Benign fever in the first 3 weeks","new":"Fever in the first 3 weeks, usually benign: **still check ANC** and rule out infection, myocarditis and NMS","why":"label 5.13"}
+]
