@@ -901,7 +901,7 @@
     "Stopped for side effects: 3% of children and 11.3% of adults (vs 1.4% and 3% on placebo)"
    ],
    "serious": [
-    "**Suicidal ideation** in children and adolescents (boxed warning)",
+    "**Suicidal ideation** in children and adolescents (boxed warning): 0.4% (5 of 1,357) vs 0 of 851 on placebo in short trials; one attempt, no suicides. Trial cases were aged 6 to 12, in month one, but the warning covers adolescents too. **Monitor closely** for suicidal thoughts and behaviour change",
     "**Severe liver injury**: stop and do not restart after jaundice or laboratory evidence of liver injury",
     "Serious cardiovascular reactions; increases in blood pressure and heart rate",
     "New psychotic or manic symptoms; aggression and hostility",
@@ -990,14 +990,14 @@
   "boxed": [
    "**Abuse, misuse and addiction** (wording updated 2023): high potential for abuse and misuse, which can lead to a substance use disorder including addiction. Misuse and abuse can cause overdose and death, with higher risk at higher doses or when snorted or injected. Assess risk before prescribing, educate the patient and family, and reassess throughout treatment."
   ],
-  "forms": "Ritalin tablets 5, 10, 20 mg. Ritalin LA capsules 10, 20, 30, 40 mg. Concerta ER tablets 18, 27, 36, 54 mg (72 mg by dosing table). Daytrana patch 10, 15, 20, 30 mg per 9 hours. Jornay PM capsules 20, 40, 60, 80, 100 mg. QuilliChew ER chewable tablets 20, 30, 40 mg",
+  "forms": "Ritalin tablets 5, 10, 20 mg. Ritalin LA capsules 10, 20, 30, 40 mg. Concerta ER tablets 18, 27, 36, 54 mg (72 mg by dosing table). Daytrana patch 10, 15, 20, 30 mg per 9 hours. Jornay PM capsules 20, 40, 60, 80, 100 mg. QuilliChew ER chewable tablets 20, 30, 40 mg (all forms are Schedule II controlled drugs in the US)",
   "dose": {
    "start": "Ritalin, children: 5 mg twice a day before breakfast and lunch. Concerta: 18 mg every morning (adults 18 or 36 mg). Ritalin LA: 20 mg every morning (10 mg may be used). Jornay PM: 20 mg in the evening. QuilliChew ER: 20 mg every morning. Daytrana: 10 mg patch",
    "titration": "Ritalin, children: add 5 to 10 mg a week. Concerta: add 18 mg a week. Ritalin LA: add 10 mg a week. Jornay PM, QuilliChew ER and Daytrana: weekly steps (Jornay 20 mg; QuilliChew 10, 15 or 20 mg; Daytrana 10, 15, 20, 30 mg patch)",
    "range": "Ritalin, adults: usual average 20 to 30 mg a day in 2 or 3 divided doses. Concerta: 18 to 54 mg (ages 6 to 12); 18 to 72 mg (ages 13 to 65)",
-   "max": "Ritalin: 60 mg a day (not recommended above 60 mg in children). Ritalin LA: 60 mg. Concerta: 54 mg (6 to 12), 72 mg (12 to 65); adolescents also 2 mg/kg a day. Jornay PM: 100 mg. QuilliChew ER: 60 mg a day",
+   "max": "Ritalin: 60 mg a day (not recommended above 60 mg in children). Ritalin LA: 60 mg. Concerta: 54 mg (6 to 12), 72 mg (13 to 65); adolescents also 2 mg/kg a day. Jornay PM: 100 mg. QuilliChew ER: 60 mg a day",
    "notes": [
-    "**Products are not mg-for-mg interchangeable.** Jornay PM and QuilliChew ER carry their own conversion advice; Concerta from immediate-release: 5 mg twice or three times a day to 18 mg, 10 mg to 36 mg, 15 mg to 54 mg, 20 mg to 72 mg (ages 12 to 65).",
+    "**Products are not mg-for-mg interchangeable.** Jornay PM and QuilliChew ER carry their own conversion advice; Concerta from immediate-release: 5 mg twice or three times a day to 18 mg, 10 mg to 36 mg, 15 mg to 54 mg, 20 mg to 72 mg (the table allows 72 mg from age 12, but ages 6 to 12 are capped at 54 mg: use 72 mg from 13).",
     "Ritalin: give 30 to 45 minutes before meals; last dose before 6 pm; stop if no improvement after about 1 month.",
     "Concerta: every morning, swallow whole. Ritalin LA: may be sprinkled on cool applesauce.",
     "**Jornay PM**: take between 6:30 and 9:30 pm; skip a missed dose if it is already the next morning. Alcohol may speed its release.",
@@ -1012,7 +1012,7 @@
    "renal": "Not stated in the label.",
    "hepatic": "Not stated in the label.",
    "elderly": "Not studied; Concerta is not indicated over 65.",
-   "pediatric": "Not recommended under 6 (higher exposure, weight loss). Growth suppression: about 2 cm and 2.7 kg less over 3 years (Concerta, ages 7 to 13)."
+   "pediatric": "Not recommended under 6 (higher exposure, weight loss). **Growth suppression:** methylphenidate 7 days a week from ages 7 to 10 slowed growth, about **2 cm** less height and **2.7 kg** less weight gain over 3 years than with no medication; no rebound seen. **Monitor height and weight**; interrupt if growth lags."
   },
   "effects": {
    "common": [
@@ -1025,7 +1025,7 @@
    "serious": [
     "**Abuse, misuse and addiction** (boxed warning), overdose and death",
     "Serious cardiac events in those with heart disease; raised BP (average 2 to 4 mm Hg) and heart rate (3 to 6 bpm)",
-    "New psychosis or mania (about 0.1% on Concerta)",
+    "New psychosis or mania (about 0.1% on Concerta); **aggression** and anger also reported with Concerta in trials (under 2%)",
     "Priapism; peripheral vasculopathy including Raynaud",
     "Long-term growth suppression",
     "Angle-closure glaucoma; raised intraocular pressure",
@@ -1041,6 +1041,7 @@
    "interact": "L"
   },
   "monitoring": [
+   "**Before starting:** cardiac history, family history of sudden death or ventricular arrhythmia, physical exam; family history of tics or Tourette's and an assessment for tics; risk of abuse, misuse and addiction",
    "Blood pressure and pulse at baseline and during treatment",
    "Children: height and weight",
    "Reassess abuse, misuse and diversion risk throughout; counsel on safe storage and disposal",
@@ -1054,7 +1055,8 @@
    "Antihypertensives: monitor blood pressure.",
    "Halogenated anaesthetics: avoid methylphenidate on the day of surgery.",
    "Risperidone: monitor for extrapyramidal symptoms.",
-   "Alcohol can speed release of Jornay PM."
+   "Alcohol can speed release of Jornay PM.",
+   "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease)."
   ],
   "pk": {
    "half": "About 3.5 hours in adults for immediate-release; about 2.5 hours in children. Long-acting forms vary (Jornay PM about 5.9 hours; Daytrana 4 to 5 hours)",
@@ -1135,7 +1137,7 @@
    ],
    "ph": []
   },
-  "summary": "Wake-promoting tablet for sleepiness in narcolepsy, sleep apnoea and shift work. Headache and nausea are common. **Stop at the first sign of rash**, and it can weaken hormonal contraceptives.",
+  "summary": "Wake-promoting tablet for sleepiness in narcolepsy, sleep apnoea and shift work. Headache and nausea are common. **Stop at the first sign of rash**, it can weaken hormonal contraceptives, and it is **not for use in pregnancy** (UK).",
   "mechanism": "**Wake-promoting agent**, not an amphetamine. The exact mechanism is unknown; it binds the dopamine transporter and inhibits dopamine reuptake. Metabolised mainly in the liver (about 90%); modafinil induces CYP3A4/5 and may raise levels of CYP2C19 substrates.",
   "ind": [
    "narcolepsy",
@@ -1151,7 +1153,7 @@
    "other": []
   },
   "boxed": [],
-  "forms": "Tablets 100 mg and 200 mg",
+  "forms": "Tablets 100 mg and 200 mg (Schedule IV controlled drug in the US)",
   "dose": {
    "start": "Narcolepsy and sleep apnoea: 200 mg once a day in the morning. Shift work disorder: 200 mg about 1 hour before the shift",
    "titration": "None needed",
@@ -1165,8 +1167,8 @@
   },
   "lai": null,
   "special": {
-   "pregnancy": "Animal developmental toxicity; use only if the benefit justifies the risk. Pregnancy registry: 1-866-404-4106.",
-   "lactation": "Unknown; use caution.",
+   "pregnancy": "**Do not use (UK, MHRA 2020).** Interim US registry: major malformations about **15%** (9 of 61 live births; general population 3%), including heart defects about 5% (3 of 61; general 1%). **Pregnancy test before starting**; effective contraception until **2 months** after stopping (UK). US label: use only if benefit justifies risk; growth restriction and miscarriage reported. Registry: 1-866-404-4106. If pregnant, review urgently.",
+   "lactation": "Not known whether it passes into human milk. The UK label says **do not use while breastfeeding** (it enters milk in animals). The US label advises caution.",
    "renal": "Not stated in the label.",
    "hepatic": "**Halve the dose in severe impairment.** In cirrhosis clearance falls by about 60% and steady-state levels double.",
    "elderly": "Clearance may be lower; consider lower doses.",
@@ -1184,7 +1186,7 @@
     "**Serious rash including Stevens-Johnson syndrome**: mostly in weeks 1 to 5; stop at the first sign. Also TEN and DRESS mentioned in the label",
     "Angioedema and anaphylaxis; multi-organ hypersensitivity (median onset 13 days, range 4 to 33)",
     "Persistent sleepiness; driving and machinery risk",
-    "Psychiatric symptoms",
+    "**Psychiatric symptoms**: mania, delusions, hallucinations, aggression, suicidal thoughts (some admitted; not only with a psychiatric history); depression in trials. **Consider stopping**, and check suicide risk",
     "Cardiovascular events; avoid in left ventricular hypertrophy or mitral valve prolapse syndrome"
    ]
   },
@@ -1201,10 +1203,11 @@
    "Psychiatric symptoms",
    "BP and heart rate in cardiovascular disease",
    "INR with warfarin; cyclosporine levels",
-   "Continue CPAP in sleep apnoea"
+   "Continue CPAP in sleep apnoea",
+   "**Pregnancy test before starting**; check contraception at each prescription"
   ],
   "interactions": [
-   "**Hormonal contraceptives may be less effective** (CYP3A4/5 induction): use alternative or additional contraception during treatment and for 1 month after.",
+   "**Hormonal contraceptives may fail** and modafinil may harm the fetus: **pregnancy test before starting**; contraception until **2 months** after stopping (UK; US label 1 month). Suitable: copper IUD, levonorgestrel IUS, depot progestogen injection. **Not reliable:** combined pill, patch, ring, progestogen-only pill or implant. Emergency: copper IUD (if unsuitable, double-dose levonorgestrel), not ulipristal.",
    "May lower cyclosporine, midazolam and triazolam levels.",
    "CYP2C19 substrates (phenytoin, diazepam, propranolol, omeprazole, clomipramine) may rise.",
    "Warfarin: monitor INR. MAOIs: caution. Strong CYP3A inducers or inhibitors may change modafinil levels.",
@@ -1226,6 +1229,21 @@
    {
     "label": "Provigil prescribing information PDF (Teva, revised 11/2018)",
     "url": "https://tevaproducts.tevapharm.com/globalassets/provigil-pregnancy/prescribing-info-provigil.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "MHRA Drug Safety Update: modafinil and congenital malformations (November 2020)",
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "MHRA Drug Safety Update: teratogenic medicines, contraception and pregnancy testing (March 2019)",
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "date": "2026-12"
+   },
+   {
+    "label": "Modafinil 100 mg tablets SmPC, Milpharm (revised 2/2024)",
+    "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
     "date": "2026-12"
    }
   ]

@@ -13,7 +13,7 @@
    "ph": []
   },
   "summary": "Once-daily capsule for **ADHD from age 6** (at least 20 kg). Blocks reuptake of noradrenaline, dopamine and serotonin. **Schedule III**, with boxed warnings for **suicidal thoughts in children and misuse**. FDA approved July 2026; on sale since December 2026.",
-  "mechanism": "**Noradrenaline, dopamine and serotonin reuptake inhibitor**. How this helps ADHD is not known.",
+  "mechanism": "**Noradrenaline, dopamine and serotonin reuptake inhibitor**. The US label also classes it as a **central nervous system stimulant**. How this helps ADHD is not known.",
   "ind": [
    "adhd"
   ],
@@ -27,7 +27,7 @@
    "**Suicidal thoughts and behaviour:** more frequent than with placebo in children aged 6 to 12 in a 6-week study.",
    "**Abuse, misuse and addiction**, which can lead to overdose and death."
   ],
-  "forms": "ER capsules 140, 210, 280 mg",
+  "forms": "ER capsules 140, 210, 280 mg (Schedule III controlled drug in the US)",
   "dose": {
    "start": "Adults **210 mg in the morning**. Ages 13 to 17: 280 mg. Ages 6 to 12 by weight: 20 to under 35 kg 140 mg; 35 to 50 kg 210 mg; over 50 kg 280 mg",
    "titration": "Adults may increase to 280 mg. The child and adolescent doses are fixed",
@@ -72,7 +72,7 @@
    "abuse": "M",
    "appetite": "M",
    "insomnia": "L",
-   "cardio": "L",
+   "cardio": "M",
    "interact": "M"
   },
   "monitoring": [
@@ -134,6 +134,11 @@
    {
     "label": "Australian Prescriber: CYP1A2 substrates (clozapine, olanzapine)",
     "url": "https://australianprescriber.tg.org.au/articles/smoking-and-drug-interactions.html",
+    "date": "2026-12"
+   },
+   {
+    "label": "DEA interim final rule: centanafadine in Schedule III (30 October 2026)",
+    "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22208/schedules-of-controlled-substances-placement-of-centanafadine-in-schedule-iii",
     "date": "2026-12"
    }
   ]

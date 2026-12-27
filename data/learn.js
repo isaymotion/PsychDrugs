@@ -21148,7 +21148,7 @@ window.PD_LEARN = {
     {
      "id": "st-mk-02",
      "title": "Heart and blood pressure",
-     "text": "Stimulant entries ask before starting about cardiac history, family {{sudden death}} or ventricular arrhythmia, and an exam. Average rises: about {{2 to 4 mm Hg}} and {{3 to 6 bpm}}, some much more; follow both. Deaths are reported with {{serious heart disease}}. Dexmethylphenidate, lisdexamfetamine and centanafadine say {{avoid}} them with structural heart abnormality, cardiomyopathy, serious arrhythmia or coronary disease. Some methamphetamine labels contraindicate symptomatic heart disease, moderate to severe hypertension, glaucoma, hyperthyroidism, agitated states and past drug abuse; generic immediate-release amphetamine adds {{pheochromocytoma}}. Atomoxetine and viloxazine also raise pulse or pressure; atomoxetine is contraindicated in severe cardiac or vascular disorders.",
+     "text": "Before a stimulant, check cardiac history, family {{sudden death}} or ventricular arrhythmia, and examine. Average rises: about {{2 to 4 mm Hg}} and {{3 to 6 bpm}}; follow both. Deaths are reported with {{serious heart disease}}. Stimulant and centanafadine entries say {{avoid}} them with serious cardiac disease. Some methamphetamine labels contraindicate symptomatic heart disease, moderate to severe hypertension, glaucoma, hyperthyroidism, agitated states and past drug abuse; generic immediate-release amphetamine adds {{pheochromocytoma}}. Atomoxetine and viloxazine raise pulse or pressure; atomoxetine is contraindicated in severe cardiovascular disorders.",
      "drugs": [
       "methylphenidate",
       "dexmethylphenidate",
@@ -21207,7 +21207,7 @@ window.PD_LEARN = {
     {
      "id": "st-mk-03",
      "title": "Mind, tics and growth",
-     "text": "Stimulants can cause new or worse {{psychosis or mania}} and worsen {{tics}} and Tourette syndrome. Atomoxetine lists psychosis, mania, {{aggression}} and hostility; centanafadine psychosis, mania and tics; viloxazine mania. Screen for {{bipolar disorder}} before atomoxetine or viloxazine. Children lose appetite and growth: with Concerta about {{2 cm}} and 2.7 kg less over 3 years. Follow height and weight. Extended-release stimulants are not recommended under {{6}}. Ritalin tablets and methamphetamine are not established then either; centanafadine is not for under 6 or under 20 kg.",
+     "text": "Stimulants can cause new or worse {{psychosis or mania}} and worsen {{tics}}; several stimulant entries and atomoxetine add {{aggression}}. Atomoxetine also lists psychosis and mania; centanafadine psychosis, mania, tics; viloxazine mania. Screen for {{bipolar disorder}} before atomoxetine or viloxazine. Methylphenidate from ages 7 to 10: about {{2 cm}} and 2.7 kg less over 3 years than with no medication. Follow growth. Under {{6}}, extended-release stimulants are not recommended; Ritalin tablets and methamphetamine are not established; centanafadine is not for under 6 or 20 kg.",
      "drugs": [
       "methylphenidate",
       "dexmethylphenidate",
@@ -21427,7 +21427,7 @@ window.PD_LEARN = {
     {
      "id": "st-mk-08",
      "title": "Wake agents",
-     "text": "Modafinil and armodafinil: stop at the first sign of {{rash}}. Hormonal contraception may fail, during treatment and for {{1 month}} after. With pitolisant use a non-hormonal method during treatment and for at least {{21 days}} after stopping; watch the {{QT interval}}. Solriamfetol raises {{blood pressure}} and heart rate. Oveporexton is contraindicated with strong {{CYP3A inhibitors}} and often causes {{insomnia}} and urinary frequency.",
+     "text": "Modafinil and armodafinil: stop at the first sign of {{rash}}; do not use in pregnancy (UK). Hormonal contraception may fail: other cover during treatment and until {{2 months}} after (UK; US label 1 month). With pitolisant use a non-hormonal method during treatment and for at least {{21 days}} after stopping; watch the {{QT interval}}. Solriamfetol raises {{blood pressure}} and heart rate. Oveporexton is contraindicated with strong {{CYP3A inhibitors}} and often causes {{insomnia}} and urinary frequency.",
      "drugs": [
       "modafinil",
       "armodafinil",
@@ -21582,7 +21582,7 @@ window.PD_LEARN = {
      "target": "Noradrenaline and dopamine reuptake (blocked)",
      "effect": "Stimulant action for attention and wake",
      "dim": null,
-     "note": "Methylphenidate; dexmethylphenidate and serdexmethylphenidate are methylphenidate-type. Solriamfetol probably acts this way, but its mechanism is not fully known. The amphetamine entries here name no target.",
+     "note": "Methylphenidate; dexmethylphenidate and serdexmethylphenidate are methylphenidate-type. The amphetamines block reuptake and also increase the release of both. Solriamfetol probably blocks reuptake, but its mechanism is not fully known.",
      "sources": [
       {
        "label": "Ritalin tablets (Sandoz/Novartis), DailyMed, revised 2/2025",
@@ -21597,6 +21597,22 @@ window.PD_LEARN = {
        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b5e716-5564-4bbd-acaf-df2bc45a5663"
       },
       {
+       "label": "Mixed amphetamine salts tablets (generic IR) label, DailyMed (revised 07/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acd27181-a3f3-4c38-85d8-029a4a82e7c2"
+      },
+      {
+       "label": "DEXEDRINE Spansule label, DailyMed (updated 9/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc717b9b-22ea-4c60-a1d4-ee38a40bce78"
+      },
+      {
+       "label": "VYVANSE prescribing information, FDA (revised 09/2025)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021977s054%2C208510s011lbl.pdf"
+      },
+      {
+       "label": "Methamphetamine hydrochloride tablets label (Hikma, revised 9/2024), FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/90c02ac6-e5e2-4c97-8c68-81e4e389a195/spl-doc"
+      },
+      {
        "label": "Sunosi label, DailyMed (revised 5/2026)",
        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=362f206b-73e7-4009-8c34-5a9df55679ab"
       }
@@ -21606,7 +21622,7 @@ window.PD_LEARN = {
      "target": "Noradrenaline reuptake (selective blocker)",
      "effect": "ADHD treatment that is not a CNS stimulant",
      "dim": null,
-     "note": "Atomoxetine and viloxazine. Both have a suicidality box.",
+     "note": "Atomoxetine and viloxazine. Both have a suicidality box. Viloxazine is also a partial agonist at serotonin 5-HT2C receptors.",
      "sources": [
       {
        "label": "Strattera prescribing information (Lilly, FDA label PDF, revised 6/2026)",
@@ -21828,28 +21844,28 @@ window.PD_LEARN = {
      "pool": "pre",
      "topic": "Contraception: Stimulants and wake-promoting drugs",
      "kind": "case",
-     "stem": "A woman on a hormonal pill starts modafinil. What does the entry advise?",
+     "stem": "A woman on a hormonal pill starts modafinil. After stopping it, how long do the UK regulator and the US label say contraception must continue?",
      "options": [
       {
-       "t": "Extra cover until 1 month after stopping"
+       "t": "UK 2 months, US 1 month"
       },
       {
-       "t": "Extra cover until 21 days after stopping"
+       "t": "UK 1 month, US 2 months"
       },
       {
-       "t": "Extra cover for the first week only"
+       "t": "Both say 21 days"
       },
       {
-       "t": "No extra cover is needed at all"
+       "t": "Neither asks for any cover"
       }
      ],
      "answer": 0,
-     "why": "Use alternative or added contraception during treatment and for 1 month after.",
+     "why": "The combined pill, patch, ring, progestogen-only pill and implant are not reliable with it.",
      "whyNot": [
       "",
+      "This swaps the two figures.",
       "21 days is the figure for pitolisant.",
-      "The risk lasts through treatment and after it.",
-      "Induction of CYP3A4/5 may weaken the pill."
+      "Induction of CYP3A4/5 may make the pill fail, and the drug may harm the fetus."
      ],
      "from": [
       "modafinil",
@@ -21973,7 +21989,7 @@ window.PD_LEARN = {
      "pool": "post",
      "topic": "Growth: Stimulants and wake-promoting drugs",
      "kind": "fact",
-     "stem": "Over 3 years on Concerta, about how much less did children grow and gain?",
+     "stem": "Methylphenidate 7 days a week from ages 7 to 10: over 3 years, about how much less did children grow and gain than with no medication?",
      "options": [
       {
        "t": "2 cm and 2.7 kg"
@@ -21989,7 +22005,7 @@ window.PD_LEARN = {
       }
      ],
      "answer": 0,
-     "why": "The figure is for ages 7 to 13.",
+     "why": "No rebound was seen. Monitor height and weight.",
      "whyNot": [
       "",
       "This is far smaller than the entry figure.",
@@ -22408,7 +22424,7 @@ window.PD_LEARN = {
      "pool": "retest",
      "topic": "Contraception: Stimulants and wake-promoting drugs",
      "kind": "fact",
-     "stem": "Which of these calls for non-hormonal contraception until at least 21 days after stopping?",
+     "stem": "For which of these is 21 days the minimum time to keep non-hormonal contraception after stopping?",
      "options": [
       {
        "t": "Pitolisant",
@@ -22431,7 +22447,7 @@ window.PD_LEARN = {
      "why": "Pitolisant is a weak CYP3A4 inducer.",
      "whyNot": [
       "",
-      "Extra contraception lasts 1 month after.",
+      "Its figure is 2 months (UK; US label 1 month).",
       "Its entry lists no contraception interaction.",
       "Its entry lists no contraception interaction."
      ],
@@ -22565,7 +22581,7 @@ window.PD_LEARN = {
        },
        {
         "when": "During treatment",
-        "what": "**Blood pressure and pulse**; new psychosis or mania; tics"
+        "what": "**Blood pressure and pulse**; new psychosis, mania or aggression; tics"
        },
        {
         "when": "Throughout",
@@ -22585,7 +22601,7 @@ window.PD_LEARN = {
        },
        {
         "when": "Any time",
-        "what": "**Priapism** (listed for methylphenidate, dexmethylphenidate and serdexmethylphenidate; atomoxetine lists it too)"
+        "what": "**Priapism** (listed for methylphenidate, dexmethylphenidate and serdexmethylphenidate; atomoxetine lists it too). The amphetamine entries list **frequent or prolonged erections**: a prolonged or painful one needs immediate medical attention"
        },
        {
         "when": "If a seizure happens",
@@ -22621,8 +22637,8 @@ window.PD_LEARN = {
         "what": "Extended-release stimulants are **not recommended**: higher exposure and weight loss"
        },
        {
-        "when": "Over 3 years (Concerta, ages 7 to 13)",
-        "what": "About **2 cm and 2.7 kg** less"
+        "when": "Over 3 years (methylphenidate 7 days a week from ages 7 to 10)",
+        "what": "About **2 cm and 2.7 kg** less than with no medication; no rebound seen"
        }
       ],
       "from": [
@@ -22740,7 +22756,7 @@ window.PD_LEARN = {
       "steps": [
        {
         "when": "Modafinil, armodafinil",
-        "what": "**Rash**; mood, psychosis, mania and suicidal thoughts; blood pressure; sleepiness and driving; contraception; INR with warfarin; ciclosporin levels"
+        "what": "**Rash**; mood, psychosis, mania and suicidal thoughts; blood pressure; sleepiness and driving; **pregnancy test before starting** and contraception at each prescription; INR with warfarin; ciclosporin levels"
        },
        {
         "when": "Solriamfetol",
@@ -23199,7 +23215,7 @@ window.PD_LEARN = {
      {
       "a": "Modafinil or armodafinil",
       "b": "hormonal contraceptives",
-      "text": "The contraceptive **may fail**: add cover during treatment and for 1 month after.",
+      "text": "The contraceptive **may fail**: pregnancy test first; other cover during treatment and until 2 months after (UK; US label 1 month).",
       "dir": "down",
       "from": [
        "modafinil",
@@ -23697,10 +23713,16 @@ window.PD_LEARN = {
         }
        },
        {
+        "label": "Do not use (UK advice)",
+        "drugs": {
+         "armodafinil": "UK advice names modafinil; its registry covers both",
+         "modafinil": "Registry: major malformations about 15%; pregnancy test before starting"
+        }
+       },
+       {
         "label": "Only if benefit justifies the risk",
         "drugs": {
          "dextroamphetamine": "Premature delivery and low birth weight",
-         "modafinil": "Animal developmental toxicity",
          "viloxazine": "Stop when pregnancy is recognised unless benefit outweighs risk"
         }
        },
@@ -23709,8 +23731,7 @@ window.PD_LEARN = {
         "drugs": {
          "amphetamine": "Premature delivery, low birth weight; withdrawal if the mother is dependent",
          "lisdexamfetamine": "Premature delivery, low birth weight",
-         "methamphetamine": "Premature birth, low birth weight, neonatal withdrawal",
-         "armodafinil": "Growth restriction and miscarriage reported"
+         "methamphetamine": "Premature birth, low birth weight, neonatal withdrawal"
         }
        },
        {
@@ -24044,8 +24065,8 @@ window.PD_LEARN = {
         "drug": "methylphenidate"
        },
        {
-        "t": "Phentermine",
-        "drug": "phentermine"
+        "t": "Serdexmethylphenidate–dexmethylphenidate",
+        "drug": "serdexmethylphenidate"
        },
        {
         "t": "Solriamfetol",
@@ -24064,7 +24085,7 @@ window.PD_LEARN = {
       "from": [
        "viloxazine",
        "methylphenidate",
-       "phentermine",
+       "serdexmethylphenidate",
        "solriamfetol"
       ]
      },
@@ -24084,8 +24105,8 @@ window.PD_LEARN = {
         "drug": "pitolisant"
        },
        {
-        "t": "Armodafinil",
-        "drug": "armodafinil"
+        "t": "Viloxazine ER",
+        "drug": "viloxazine"
        },
        {
         "t": "Methylphenidate",
@@ -24104,7 +24125,7 @@ window.PD_LEARN = {
       "from": [
        "atomoxetine",
        "pitolisant",
-       "armodafinil",
+       "viloxazine",
        "methylphenidate"
       ]
      }
@@ -24220,7 +24241,7 @@ window.PD_LEARN = {
         "Mind: psychiatric symptoms"
        ]
       ],
-      "note": "Not the full list. Contraception cover applies during treatment and for 1 month after. The armodafinil entry names mania, psychosis, depression and suicidal thoughts; the modafinil entry says psychiatric symptoms.",
+      "note": "Not the full list. Do not use in pregnancy (UK). Contraception cover applies during treatment and until 2 months after stopping (UK; US label 1 month). Both entries name mania, hallucinations, aggression, depression and suicidal thoughts.",
       "from": [
        "modafinil",
        "armodafinil"
@@ -24750,6 +24771,2472 @@ window.PD_LEARN = {
       {
        "label": "Haloperidol lactate injection, Fresenius Kabi (DailyMed)",
        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9970612-0ab3-4a8b-ae84-231738d913a4"
+      }
+     ]
+    }
+   ]
+  },
+  "clozapine-fever": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "title": "Clozapine and fever",
+   "lead": "Fever on clozapine is **never routine**: check the same day for **severe neutropenia and infection, myocarditis and neuroleptic malignant syndrome** before calling it harmless.",
+   "numbers": [
+    {
+     "label": "Fever limit",
+     "text": "At 38.5 °C or more the US label says interrupt clozapine and get an absolute neutrophil count (ANC)",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "ANC limits",
+     "text": "General population: 500 to 999/µL interrupt and get haematology advice; below 500/µL stop",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "ANC in BEN",
+     "text": "Benign ethnic neutropenia: 500 to 999/µL continue with haematology advice and test 3 times a week; below 500/µL stop",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Myocarditis timing",
+     "text": "Mostly in the first 2 months (label), but it can happen at any time",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Troponin and CRP",
+     "text": "Ronaldson protocol (not the US label): stop if troponin is over twice the upper limit or CRP over 100 mg/L; a smaller rise needs daily tests. If myocarditis is suspected clinically, stop whatever the figures (label)",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "Ronaldson 2011: monitoring protocol for clozapine-induced myocarditis (abstract)",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/21524186/"
+      },
+      {
+       "label": "Clozapine-induced myocarditis: two cases and review (Mental Health Clinician 2018)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6213891"
+      },
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Benign fever",
+     "text": "Usually in the first 3 weeks; WA Health says up to 20% of patients and generally self-limiting within 3 days. Exclude dangerous causes first",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      },
+      {
+       "label": "WA Health: common side effects related to clozapine",
+       "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/general%20documents/Quality/PDF/Common-side-effects-related-to-clozapine.pdf"
+      }
+     ]
+    },
+    {
+     "label": "After missed doses",
+     "text": "June 2025 label: 1 day missed, resume at 40 to 50% of the previous dose; 2 days, about 25%; longer, go back to the starting dose and re-titrate (not after a stop for myocarditis or severe neutropenia)",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "label": "The drug",
+     "ids": [
+      "clozapine"
+     ]
+    },
+    {
+     "label": "Can raise clozapine levels",
+     "ids": [
+      "fluvoxamine",
+      "fluoxetine",
+      "caffeine",
+      "centanafadine",
+      "paroxetine",
+      "sertraline",
+      "bupropion"
+     ],
+     "note": "Also ciprofloxacin. Ask what was started, stopped or changed, including smoking."
+    }
+   ],
+   "secTitles": {
+    "monitor": "What to check",
+    "todo": "What to do first"
+   },
+   "sections": {
+    "recognise": [
+     "**Infection or severe neutropenia**: fever, chills, mouth sores, flu-like feeling, or skin, throat, urine or chest infection (label).",
+     "**Myocarditis**: chest pain, fast pulse, palpitations, breathlessness, low blood pressure, ECG changes or flu-like illness (label).",
+     "**Neuroleptic malignant syndrome**: high fever, muscle rigidity, altered mental state and unstable pulse or blood pressure (label).",
+     "**Pneumonia**: cough or breathlessness; drooling, sedation and poor swallowing may raise the risk of aspiration.",
+     "**Bowel**: constipation, nausea, vomiting, abdominal pain or distension can mean ileus, obstruction or perforation, which can kill (label).",
+     "**Pulmonary embolism**: sudden breathlessness, chest pain or a swollen leg; consider it too (clozapine).",
+     "**Benign fever** is accepted only after neutropenia, infection, myocarditis and NMS are excluded. A normal white count does not prove it."
+    ],
+    "why": [
+     "Clozapine can cause **severe neutropenia**, so an infection can become fatal (clozapine).",
+     "It can cause **myocarditis** and cardiomyopathy (clozapine).",
+     "**Infection or inflammation can RAISE clozapine levels**, partly because CYP1A2 works less.",
+     "Watch for toxicity: drowsiness, confusion, low blood pressure, ileus and seizures. One case report suggests toxicity can blunt fever and the white cell rise.",
+     "Pneumonia is strongly linked with clozapine."
+    ],
+    "risk": [
+     "**The first weeks and months**: neutropenia risk is highest in the first 18 weeks; myocarditis is mostly in the first 2 months (clozapine).",
+     "**Sedation and drooling**, which may add to aspiration and pneumonia.",
+     "**Constipation** and other anticholinergic drugs, such as benztropine and diphenhydramine (clozapine).",
+     "**Stopping smoking** or adding a strong CYP1A2 inhibitor such as fluvoxamine or ciprofloxacin (clozapine).",
+     "Past clozapine myocarditis or cardiomyopathy: **generally do not rechallenge** (label)."
+    ],
+    "monitor": [
+     "**Examine now**: temperature, pulse, blood pressure, breathing, oxygen level, chest, mouth, abdomen, bowels, rigidity and mental state.",
+     "**Full blood count with ANC now** (same day at the latest) (clozapine).",
+     "In the first 2 months especially: **troponin, CRP and ECG**; echocardiogram if the heart is in question.",
+     "**CK** and kidney function if neuroleptic malignant syndrome is possible.",
+     "Look for infection: urine, chest X-ray and blood cultures as the picture suggests.",
+     "**Clozapine level** if infection, inflammation or toxicity is suspected."
+    ],
+    "todo": [
+     "**Do not just give an antipyretic and wait.** WA Health says no paracetamol until a doctor knows and agranulocytosis and myocarditis are excluded.",
+     "At 38.5 °C or more, **interrupt clozapine** and check ANC (clozapine).",
+     "**Below 38.5 °C is not an all-clear**: still examine and check blood count, troponin and CRP the same day (WA Health acts above 38 °C).",
+     "Suspected myocarditis or cardiomyopathy: **stop clozapine** and get cardiology (clozapine).",
+     "ANC below the label limits: follow them and call **haematology** (clozapine).",
+     "In pneumonia or other inflammation, ask a senior today about **lowering the dose, or holding it if toxic signs are present**, and check the level (de Leon 2020).",
+     "After a break, do not restart at the old dose without checking the restart rule (clozapine)."
+    ],
+    "emergency": [
+     "**Fever with ANC below 1,000/µL** (general population), or below 500 in benign ethnic neutropenia: interrupt clozapine (discontinue below 500), start infection work-up and treatment at once, and call haematology (label).",
+     "**Low blood pressure, low oxygen or new drowsiness with fever**: treat as possible sepsis and call the emergency team now.",
+     "**Suspected myocarditis** (chest pain, breathlessness, new or persisting fast pulse or flu-like illness, especially with raised troponin or CRP): stop clozapine and get urgent cardiac care (label).",
+     "**Rigidity and confusion with fever**: stop antipsychotics and treat as neuroleptic malignant syndrome with intensive supportive care (clozapine).",
+     "**Abdominal pain or distension with constipation**: get an urgent surgical or medical review.",
+     "This is a medical emergency: call for senior help and follow your hospital's protocol or the poison centre."
+    ]
+   },
+   "sectionSources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    },
+    {
+     "label": "Ronaldson 2011: monitoring protocol for clozapine-induced myocarditis (abstract)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21524186/"
+    },
+    {
+     "label": "Clozapine-induced myocarditis: two cases and review (Mental Health Clinician 2018)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6213891"
+    },
+    {
+     "label": "WA Health: common side effects related to clozapine",
+     "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/general%20documents/Quality/PDF/Common-side-effects-related-to-clozapine.pdf"
+    },
+    {
+     "label": "Driver 2014: management of clozapine-induced fever (case and discussion)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6594396"
+    },
+    {
+     "label": "de Leon 2020: clozapine, pneumonia and inflammation",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199914"
+    },
+    {
+     "label": "Bebawi 2021: clozapine toxicity during infection (case report)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869193"
+    },
+    {
+     "label": "Clozapine, fever and low level cardiotoxicity (case report)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5354140"
+    }
+   ],
+   "questions": [
+    {
+     "id": "cf-q-01",
+     "pool": "any",
+     "mk": null,
+     "topic": "Clozapine fever: first step",
+     "kind": "case",
+     "stem": "In week 3 of clozapine a patient has a temperature of 38.7 °C. What should happen first?",
+     "options": [
+      {
+       "t": "Give an antipyretic and recheck tomorrow"
+      },
+      {
+       "t": "Continue clozapine and repeat the ANC next week"
+      },
+      {
+       "t": "Interrupt clozapine and check the ANC today"
+      },
+      {
+       "t": "Halve the dose and wait for it to settle"
+      }
+     ],
+     "answer": 2,
+     "why": "At 38.5 °C or more the label says interrupt clozapine and obtain an ANC.",
+     "whyNot": [
+      "An antipyretic treats the temperature only and can delay finding neutropenia or myocarditis.",
+      "Weekly counts are the routine early schedule for a well patient.",
+      "",
+      "A lower dose is one thing considered for raised levels, not a substitute for urgent checks."
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      },
+      {
+       "label": "WA Health: common side effects related to clozapine",
+       "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/general%20documents/Quality/PDF/Common-side-effects-related-to-clozapine.pdf"
+      }
+     ]
+    },
+    {
+     "id": "cf-q-02",
+     "pool": "any",
+     "mk": null,
+     "topic": "Clozapine fever: ANC limits",
+     "kind": "fact",
+     "stem": "In a general-population patient, at which ANC does the label say to stop clozapine?",
+     "options": [
+      {
+       "t": "Below 500/µL"
+      },
+      {
+       "t": "Below 1,500/µL"
+      },
+      {
+       "t": "Below 1,000/µL"
+      },
+      {
+       "t": "Below 2,000/µL"
+      }
+     ],
+     "answer": 0,
+     "why": "An ANC below 500/µL is severe neutropenia: stop.",
+     "whyNot": [
+      "",
+      "1,500/µL is the baseline needed to start in the general population.",
+      "From 500 to 999/µL the label says interrupt and get haematology advice.",
+      "This is not a label stop limit."
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "cf-q-03",
+     "pool": "any",
+     "mk": null,
+     "topic": "Clozapine fever: myocarditis",
+     "kind": "case",
+     "stem": "Two weeks into clozapine a man has fever, a fast pulse and chest pain. Which tests matter most with the blood count?",
+     "options": [
+      {
+       "t": "Prolactin and fasting lipids"
+      },
+      {
+       "t": "Troponin, CRP and an ECG"
+      },
+      {
+       "t": "Thyroid function and HbA1c"
+      },
+      {
+       "t": "Liver enzymes and vitamin B12"
+      }
+     ],
+     "answer": 1,
+     "why": "This picture in the early weeks suggests myocarditis.",
+     "whyNot": [
+      "These belong to metabolic and endocrine monitoring.",
+      "",
+      "These check thyroid and glucose, not heart injury.",
+      "These do not look for heart muscle inflammation."
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      },
+      {
+       "label": "Clozapine-induced myocarditis: two cases and review (Mental Health Clinician 2018)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6213891"
+      }
+     ]
+    },
+    {
+     "id": "cf-q-04",
+     "pool": "any",
+     "mk": null,
+     "topic": "Clozapine fever: troponin and CRP",
+     "kind": "fact",
+     "stem": "Under the Ronaldson protocol, which result says to stop clozapine?",
+     "options": [
+      {
+       "t": "CRP over 10 mg/L"
+      },
+      {
+       "t": "Any rise in heart rate"
+      },
+      {
+       "t": "Troponin just above normal"
+      },
+      {
+       "t": "CRP over 100 mg/L"
+      }
+     ],
+     "answer": 3,
+     "why": "Stop if CRP is over 100 mg/L or troponin is more than twice the upper limit of normal.",
+     "whyNot": [
+      "This is far below the protocol's stop figure.",
+      "A persistently fast pulse calls for daily testing, not stopping on its own.",
+      "A mild rise calls for daily troponin and CRP.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Ronaldson 2011: monitoring protocol for clozapine-induced myocarditis (abstract)",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/21524186/"
+      }
+     ]
+    },
+    {
+     "id": "cf-q-05",
+     "pool": "any",
+     "mk": null,
+     "topic": "Clozapine fever: benign fever",
+     "kind": "fact",
+     "stem": "Which statement about benign fever on clozapine is correct?",
+     "options": [
+      {
+       "t": "It can be assumed in any fever in month one"
+      },
+      {
+       "t": "It is proven by a high white cell count"
+      },
+      {
+       "t": "It usually begins after a year of treatment"
+      },
+      {
+       "t": "It is accepted only after other causes are excluded"
+      }
+     ],
+     "answer": 3,
+     "why": "Benign fever is a diagnosis of exclusion.",
+     "whyNot": [
+      "The first month is also when myocarditis and neutropenia occur.",
+      "The count may rise or fall, and a high count also occurs with infection.",
+      "It mostly occurs in the first 3 weeks.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      },
+      {
+       "label": "Driver 2014: management of clozapine-induced fever (case and discussion)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6594396"
+      }
+     ]
+    },
+    {
+     "id": "cf-q-06",
+     "pool": "any",
+     "mk": null,
+     "topic": "Clozapine fever: levels",
+     "kind": "case",
+     "stem": "A stable patient on clozapine gets pneumonia and becomes very drowsy. What is the best explanation to check?",
+     "options": [
+      {
+       "t": "Infection has lowered the clozapine level"
+      },
+      {
+       "t": "Inflammation has raised the clozapine level"
+      },
+      {
+       "t": "The clozapine has suddenly lost all its effect"
+      },
+      {
+       "t": "The drowsiness shows a relapse of the psychosis"
+      }
+     ],
+     "answer": 1,
+     "why": "Infection and inflammation can raise clozapine levels, so check the level and review the dose.",
+     "whyNot": [
+      "Inflammation tends to reduce clearance, not speed it.",
+      "",
+      "Sedation suggests more drug effect, not less.",
+      "Drowsiness with infection points to toxicity or illness first."
+     ],
+     "sources": [
+      {
+       "label": "de Leon 2020: clozapine, pneumonia and inflammation",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199914"
+      },
+      {
+       "label": "Bebawi 2021: clozapine toxicity during infection (case report)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869193"
+      }
+     ]
+    },
+    {
+     "id": "cf-q-07",
+     "pool": "any",
+     "mk": null,
+     "topic": "Clozapine fever: neuroleptic malignant syndrome",
+     "kind": "case",
+     "stem": "A patient on clozapine has fever, muscle rigidity, confusion and swinging blood pressure. What is most urgent to consider?",
+     "options": [
+      {
+       "t": "Benign clozapine fever"
+      },
+      {
+       "t": "Common hypersalivation"
+      },
+      {
+       "t": "Neuroleptic malignant syndrome"
+      },
+      {
+       "t": "Ordinary sedation from the dose"
+      }
+     ],
+     "answer": 2,
+     "why": "These are the signs of neuroleptic malignant syndrome: stop the antipsychotic and give intensive supportive care.",
+     "whyNot": [
+      "Benign fever does not cause rigidity or a changed mental state.",
+      "Drooling is common and does not cause fever with rigidity.",
+      "",
+      "Sedation does not cause rigidity or unstable blood pressure."
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      },
+      {
+       "label": "Driver 2014: management of clozapine-induced fever (case and discussion)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6594396"
+      }
+     ]
+    },
+    {
+     "id": "cf-q-08",
+     "pool": "any",
+     "mk": null,
+     "topic": "Clozapine fever: rechallenge",
+     "kind": "fact",
+     "stem": "After confirmed clozapine myocarditis, what does the US label say about rechallenge?",
+     "options": [
+      {
+       "t": "Generally do not rechallenge"
+      },
+      {
+       "t": "Rechallenge after two weeks"
+      },
+      {
+       "t": "Rechallenge at the old dose"
+      },
+      {
+       "t": "Rechallenge once fever has gone"
+      }
+     ],
+     "answer": 0,
+     "why": "The label says these patients should generally not be rechallenged; any exception needs a cardiologist and a clear benefit.",
+     "whyNot": [
+      "",
+      "No set waiting period makes it acceptable in the label.",
+      "Returning at the old dose is not allowed here or after long breaks.",
+      "Settled fever does not remove the risk of myocarditis returning."
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  "lithium": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "title": "Lithium toxicity",
+   "lead": "Lithium toxicity can start **close to the therapeutic level**, so treat the **patient, not the number**: hold lithium and check a level urgently when the signs appear.",
+   "numbers": [
+    {
+     "label": "Label targets",
+     "text": "Current US labels: acute 0.8 to 1.2 mEq/L, maintenance 0.8 to 1.0 mEq/L, sampled 12 hours after the last dose",
+     "drugs": [
+      "lithium"
+     ],
+     "sources": [
+      {
+       "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+      }
+     ]
+    },
+    {
+     "label": "NICE range",
+     "text": "NICE: 0.6 to 0.8 mmol/L as the usual optimum; above 0.8 carries more toxicity",
+     "drugs": [
+      "lithium"
+     ],
+     "sources": [
+      {
+       "label": "NICE QS95 quality statement 5: maintaining plasma lithium levels (from CG185)",
+       "url": "https://www.nice.org.uk/guidance/qs95/chapter/Quality-statement-5-Maintaining-plasma-lithium-levels"
+      }
+     ]
+    },
+    {
+     "label": "Toxic level",
+     "text": "Toxic from about 1.5 mEq/L (label), but sensitive patients can be toxic below 1.0 mEq/L",
+     "drugs": [
+      "lithium"
+     ],
+     "sources": [
+      {
+       "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+      },
+      {
+       "label": "Lithium carbonate ER tablets 450 mg (Hikma), DailyMed, older-format label, updated 11/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d276da3c-9952-4674-a54d-b1258df71b8a"
+      }
+     ]
+    },
+    {
+     "label": "Brain damage",
+     "text": "Above 3 mEq/L seizures, coma and irreversible brain damage are possible (label); lower levels do not rule out lasting harm",
+     "drugs": [
+      "lithium"
+     ],
+     "sources": [
+      {
+       "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+      }
+     ]
+    },
+    {
+     "label": "Dialysis: recommended",
+     "text": "EXTRIP 2015: kidney function impaired and level over 4.0 mEq/L; or reduced consciousness, seizures or life-threatening arrhythmia at any level",
+     "drugs": [
+      "lithium"
+     ],
+     "sources": [
+      {
+       "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+      }
+     ]
+    },
+    {
+     "label": "Dialysis: suggested",
+     "text": "EXTRIP 2015: level over 5.0 mEq/L, significant confusion, or more than 36 hours expected to fall below 1.0 mEq/L",
+     "drugs": [
+      "lithium"
+     ],
+     "sources": [
+      {
+       "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+      }
+     ]
+    },
+    {
+     "label": "After dialysis",
+     "text": "EXTRIP: stop when clinically better or level below 1.0 mEq/L (at least 6 hours if levels are not readily available); then check levels serially over 12 hours for rebound",
+     "drugs": [
+      "lithium"
+     ],
+     "sources": [
+      {
+       "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "label": "The drug",
+     "ids": [
+      "lithium"
+     ]
+    },
+    {
+     "label": "Can change the lithium level",
+     "ids": [
+      "caffeine",
+      "topiramate",
+      "verapamil",
+      "orlistat"
+     ],
+     "note": "Topiramate can raise it; cutting caffeine can raise it; verapamil may raise or lower it; orlistat has been reported to weaken its effect. Also raised by NSAIDs, ACE inhibitors, ARBs, diuretics such as thiazides, and metronidazole."
+    },
+    {
+     "label": "Combination linked to brain toxicity in their entries",
+     "ids": [
+      "haloperidol",
+      "chlorpromazine",
+      "fluphenazine",
+      "flupenthixol",
+      "zuclopenthixol",
+      "trifluoperazine",
+      "prochlorperazine",
+      "sulpiride",
+      "carbamazepine",
+      "verapamil"
+     ],
+     "note": "Any antipsychotic may add risk. Watch for new confusion or movement signs even at an ordinary level."
+    }
+   ],
+   "secTitles": {
+    "why": "Why the level can mislead",
+    "monitor": "What to check",
+    "todo": "What to do first"
+   },
+   "sections": {
+    "recognise": [
+     "**Early**: diarrhoea, vomiting, drowsiness, muscle weakness, poor coordination and **coarse tremor** (lithium).",
+     "**Getting worse**: slurred speech, unsteadiness, muscle twitching, brisk reflexes, blurred vision, tinnitus (lithium).",
+     "**Severe**: confusion, myoclonus or clonus, seizures, coma, arrhythmia (lithium).",
+     "**Acute** overdose (no lithium before): stomach and bowel symptoms first; brain signs may come later.",
+     "**Chronic** toxicity: mainly brain signs, often with few gut symptoms. It is the most common form.",
+     "**Acute-on-chronic**: an extra large dose on top of long-term lithium; dangerous because the tissues already hold lithium.",
+     "Lasting brain damage, especially cerebellar, may follow; one name is **SILENT** (syndrome of irreversible lithium-effectuated neurotoxicity)."
+    ],
+    "why": [
+     "Lithium enters the brain slowly, so brain levels can lag blood levels by up to 24 hours (lithium).",
+     "In **acute** overdose there may be few signs at first despite a high level: **signs can appear up to 24 hours later**.",
+     "In **chronic** toxicity serious signs can occur at modest levels, even about 1.5 mEq/L.",
+     "A single level is not enough: **repeat it**, and note the time of the last dose and the preparation (lithium).",
+     "Signs can occur at a normal level, so do not let one reassure you (lithium)."
+    ],
+    "risk": [
+     "**Low fluid or salt**: dehydration, vomiting, diarrhoea, fever, heat or a low-salt diet.",
+     "**Kidney disease** or nephrogenic diabetes insipidus.",
+     "**NSAIDs, ACE inhibitors, ARBs, thiazides and other diuretics**, and metronidazole (lithium).",
+     "**Older age**, because kidney clearance falls (lithium).",
+     "Hypothyroidism, and any recent overdose."
+    ],
+    "monitor": [
+     "**Lithium level now, then repeated**, with time of last dose and whether it is sustained release.",
+     "**Creatinine, electrolytes** (watch sodium) and urine output.",
+     "**ECG and cardiac monitoring**: long QT, slow rhythms or a Brugada pattern.",
+     "**Thyroid function** and blood glucose.",
+     "The **whole drug list**, including painkillers bought over the counter.",
+     "In overdose, check for other drugs, including paracetamol.",
+     "If the overdose may be deliberate, keep close observation and **assess suicide risk** as soon as the patient is able."
+    ],
+    "todo": [
+     "**Check airway, breathing, circulation and conscious level**; from a psychiatric ward, transfer to emergency medical care now.",
+     "**Hold lithium** and the interacting drug, and take a level and electrolytes **at once; do not wait for the 12-hour time** (lithium).",
+     "Restore fluid with **isotonic saline** under close watch of sodium and fluid balance.",
+     "**Do not use thiazide or loop diuretics** to flush lithium out; forced diuresis is not recommended.",
+     "**Activated charcoal does not bind lithium**; ask the poison centre if other drugs may have been taken.",
+     "Large sustained-release overdose: consider **whole bowel irrigation**.",
+     "Speak early to kidney specialists and the poison centre about **haemodialysis**."
+    ],
+    "emergency": [
+     "**Reduced consciousness, seizures or dangerous arrhythmia**: arrange urgent haemodialysis, whatever the level (EXTRIP).",
+     "**Also call kidney specialists urgently** for significant confusion, level over 5.0 mEq/L, or over 4.0 with impaired kidneys (EXTRIP).",
+     "**Intermittent haemodialysis** is preferred; continuous therapy is an alternative. Peritoneal dialysis is not recommended.",
+     "**Levels can rebound** after dialysis, more so with sustained release: keep checking and repeat dialysis if needed.",
+     "Do not discharge or stop watching because the first level is modest or the patient looks well: repeat levels, especially with sustained release.",
+     "This is a medical emergency: call for senior help and follow your hospital's protocol or the poison centre."
+    ]
+   },
+   "sectionSources": [
+    {
+     "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+    },
+    {
+     "label": "Lithium carbonate ER tablets 450 mg (Hikma), DailyMed, older-format label, updated 11/2025",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d276da3c-9952-4674-a54d-b1258df71b8a"
+    },
+    {
+     "label": "NHS Specialist Pharmacy Service: lithium monitoring, Dec 2024",
+     "url": "https://www.sps.nhs.uk/monitorings/lithium-monitoring/"
+    },
+    {
+     "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+    },
+    {
+     "label": "Haussmann 2015: treatment of lithium intoxication (Int J Bipolar Disord)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4615994"
+    },
+    {
+     "label": "LITFL: lithium toxicity",
+     "url": "https://litfl.com/lithium-toxicity"
+    },
+    {
+     "label": "EMCrit Internet Book of Critical Care: lithium",
+     "url": "https://cmefix.emcrit.org/ibcc/lithium/"
+    }
+   ],
+   "questions": [
+    {
+     "id": "li-q-01",
+     "pool": "any",
+     "mk": null,
+     "topic": "Lithium toxicity: recognise",
+     "kind": "fact",
+     "stem": "Which tremor points towards lithium toxicity rather than a common side effect?",
+     "options": [
+      {
+       "t": "A fine tremor"
+      },
+      {
+       "t": "A coarse tremor"
+      },
+      {
+       "t": "A tremor only when anxious"
+      },
+      {
+       "t": "A tremor that stops on movement"
+      }
+     ],
+     "answer": 1,
+     "why": "A coarse or worsening tremor points to toxicity.",
+     "whyNot": [
+      "A fine tremor is also a common side effect at usual levels.",
+      "",
+      "Tremor with anxiety alone is not the toxicity sign described.",
+      "A rest tremor that eases on movement suggests parkinsonism."
+     ],
+     "sources": [
+      {
+       "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+      }
+     ]
+    },
+    {
+     "id": "li-q-02",
+     "pool": "any",
+     "mk": null,
+     "topic": "Lithium toxicity: level and patient",
+     "kind": "case",
+     "stem": "A woman on long-term lithium is confused and unsteady after days of diarrhoea. Her level is 1.6 mEq/L. What is the best reading?",
+     "options": [
+      {
+       "t": "The level is mild, so continue lithium"
+      },
+      {
+       "t": "The level excludes lithium as the cause"
+      },
+      {
+       "t": "This is a harmless absorption peak"
+      },
+      {
+       "t": "This may be serious chronic toxicity"
+      }
+     ],
+     "answer": 3,
+     "why": "In chronic toxicity, serious signs can occur at levels about 1.5 mEq/L.",
+     "whyNot": [
+      "Continuing lithium would add to toxicity in a symptomatic patient.",
+      "A modest level does not exclude toxicity.",
+      "An early high level with few signs is typical of acute overdose, not this picture.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+      },
+      {
+       "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+      }
+     ]
+    },
+    {
+     "id": "li-q-03",
+     "pool": "any",
+     "mk": null,
+     "topic": "Lithium toxicity: causes",
+     "kind": "case",
+     "stem": "A man stable on lithium starts a new painkiller for his knee and becomes toxic. Which is the most likely drug?",
+     "options": [
+      {
+       "t": "An NSAID"
+      },
+      {
+       "t": "Paracetamol"
+      },
+      {
+       "t": "Codeine"
+      },
+      {
+       "t": "A lidocaine patch"
+      }
+     ],
+     "answer": 0,
+     "why": "NSAIDs raise lithium levels.",
+     "whyNot": [
+      "",
+      "Paracetamol is not among the drugs that raise lithium levels here.",
+      "Codeine is not listed as raising lithium levels.",
+      "A topical local anaesthetic is not listed as raising lithium levels."
+     ],
+     "sources": [
+      {
+       "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+      }
+     ]
+    },
+    {
+     "id": "li-q-04",
+     "pool": "any",
+     "mk": null,
+     "topic": "Lithium toxicity: decontamination",
+     "kind": "fact",
+     "stem": "Which statement about activated charcoal in lithium overdose is correct?",
+     "options": [
+      {
+       "t": "It removes most of the lithium"
+      },
+      {
+       "t": "It replaces the need for dialysis"
+      },
+      {
+       "t": "It does not bind lithium"
+      },
+      {
+       "t": "It works only on sustained release"
+      }
+     ],
+     "answer": 2,
+     "why": "Charcoal does not adsorb lithium.",
+     "whyNot": [
+      "Little lithium is taken up by charcoal.",
+      "Severe poisoning still needs assessment for haemodialysis.",
+      "",
+      "Whole bowel irrigation is what is considered for sustained release."
+     ],
+     "sources": [
+      {
+       "label": "Haussmann 2015: treatment of lithium intoxication (Int J Bipolar Disord)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4615994"
+      },
+      {
+       "label": "LITFL: lithium toxicity",
+       "url": "https://litfl.com/lithium-toxicity"
+      }
+     ]
+    },
+    {
+     "id": "li-q-05",
+     "pool": "any",
+     "mk": null,
+     "topic": "Lithium toxicity: dialysis",
+     "kind": "fact",
+     "stem": "Under EXTRIP 2015, when is dialysis recommended whatever the lithium level?",
+     "options": [
+      {
+       "t": "Seizures or reduced consciousness"
+      },
+      {
+       "t": "Fine tremor with thirst"
+      },
+      {
+       "t": "Mild nausea after a dose"
+      },
+      {
+       "t": "A raised TSH without symptoms"
+      }
+     ],
+     "answer": 0,
+     "why": "Reduced consciousness, seizures or life-threatening arrhythmia are recommended indications at any level.",
+     "whyNot": [
+      "",
+      "These are common effects at usual levels.",
+      "Nausea alone is a common early effect.",
+      "A raised TSH is a thyroid effect managed separately."
+     ],
+     "sources": [
+      {
+       "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+      }
+     ]
+    },
+    {
+     "id": "li-q-06",
+     "pool": "any",
+     "mk": null,
+     "topic": "Lithium toxicity: dialysis threshold",
+     "kind": "fact",
+     "stem": "With impaired kidney function, above which level does EXTRIP recommend dialysis?",
+     "options": [
+      {
+       "t": "1.0 mEq/L"
+      },
+      {
+       "t": "1.5 mEq/L"
+      },
+      {
+       "t": "4.0 mEq/L"
+      },
+      {
+       "t": "8.0 mEq/L"
+      }
+     ],
+     "answer": 2,
+     "why": "Dialysis is recommended if kidney function is impaired and the level is over 4.0 mEq/L.",
+     "whyNot": [
+      "Below 1.0 mEq/L is a point at which dialysis may stop.",
+      "About 1.5 mEq/L is where toxicity is generally said to begin.",
+      "",
+      "This is far above the recommended threshold."
+     ],
+     "sources": [
+      {
+       "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+      }
+     ]
+    },
+    {
+     "id": "li-q-07",
+     "pool": "any",
+     "mk": null,
+     "topic": "Lithium toxicity: fluids and diuretics",
+     "kind": "case",
+     "stem": "A dehydrated patient with lithium toxicity has a falling urine output. Which plan fits?",
+     "options": [
+      {
+       "t": "Start a thiazide to flush the kidneys"
+      },
+      {
+       "t": "Restrict fluids and recheck next week"
+      },
+      {
+       "t": "Give a loop diuretic to force diuresis"
+      },
+      {
+       "t": "Give isotonic saline and watch sodium"
+      }
+     ],
+     "answer": 3,
+     "why": "Restore volume with isotonic saline and monitor sodium; diuretics are not used to force lithium out.",
+     "whyNot": [
+      "Thiazides raise lithium levels.",
+      "Fluid restriction worsens lithium retention.",
+      "Forced diuresis is not recommended and can deplete volume.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Haussmann 2015: treatment of lithium intoxication (Int J Bipolar Disord)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4615994"
+      },
+      {
+       "label": "Lithium carbonate capsules 150/300/600 mg (Hetero/Camber), DailyMed, full PI rev 11/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=582697c1-063f-366f-e063-6294a90a8d1b"
+      }
+     ]
+    },
+    {
+     "id": "li-q-08",
+     "pool": "any",
+     "mk": null,
+     "topic": "Lithium toxicity: rebound",
+     "kind": "fact",
+     "stem": "Why are lithium levels checked again after haemodialysis stops?",
+     "options": [
+      {
+       "t": "The kidneys stop for good"
+      },
+      {
+       "t": "The level can rebound"
+      },
+      {
+       "t": "Dialysis removes no lithium"
+      },
+      {
+       "t": "The first sample is always wrong"
+      }
+     ],
+     "answer": 1,
+     "why": "Lithium moves back from tissues, and ongoing absorption can add more.",
+     "whyNot": [
+      "Dialysis does not cause permanent loss of kidney function here.",
+      "",
+      "Haemodialysis removes lithium well.",
+      "Earlier samples are not assumed wrong; the change afterwards matters."
+     ],
+     "sources": [
+      {
+       "label": "EXTRIP 2015: extracorporeal treatment for lithium poisoning (systematic review and recommendations)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+      }
+     ]
+    }
+   ]
+  },
+  "nms": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "title": "Neuroleptic malignant syndrome",
+   "lead": "NMS is a rare, life-threatening reaction to **dopamine blockade** or to sudden loss of dopaminergic drugs, with **fever, rigidity, altered mental state and unstable vital signs**.",
+   "numbers": [
+    {
+     "label": "Onset",
+     "text": "Berman 2011 review: most cases start within 2 weeks of exposure and nearly all within 30 days",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+      }
+     ]
+    },
+    {
+     "label": "Temperature",
+     "text": "2011 international consensus criteria: above 38.0 °C by mouth on at least 2 occasions (an aid to diagnosis, not yet validated). A lower reading does not rule NMS out.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Gurrera et al. 2011, international consensus study of NMS diagnostic criteria, J Clin Psychiatry",
+       "url": "https://psychiatrist.com/PublishingImages/v72n0909.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Creatine kinase",
+     "text": "Same consensus criteria: at least 4 times the upper limit of normal. A lower level does not rule NMS out.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Gurrera et al. 2011, international consensus study of NMS diagnostic criteria, J Clin Psychiatry",
+       "url": "https://psychiatrist.com/PublishingImages/v72n0909.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Exposure window",
+     "text": "Consensus criteria: the person was exposed to a dopamine blocker, or lost a dopamine agonist, in the 72 hours before symptoms. A long-standing drug still counts; a depot keeps acting long after the injection.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Gurrera et al. 2011, international consensus study of NMS diagnostic criteria, J Clin Psychiatry",
+       "url": "https://psychiatrist.com/PublishingImages/v72n0909.pdf"
+      },
+      {
+       "label": "Ware et al. 2018, neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+       "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/"
+      }
+     ]
+    },
+    {
+     "label": "Recovery",
+     "text": "Berman 2011: with early recognition most recover in 2 to 14 days; delay can mean weeks or longer",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+      }
+     ]
+    },
+    {
+     "label": "Restarting",
+     "text": "Wait at least 2 weeks after NMS resolves (Ware 2018); Berman 2011 gives about 2 weeks for oral and at least 6 weeks for depot drugs",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Ware et al. 2018, neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+       "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/"
+      },
+      {
+       "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+      }
+     ]
+    },
+    {
+     "label": "Deaths",
+     "text": "Closer to 10% (Berman 2011); MSD Manual: about 5% at 30 days and 15% at 1 year in treated cases",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+      },
+      {
+       "label": "MSD Manual Professional: neuroleptic malignant syndrome",
+       "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/neuroleptic-malignant-syndrome"
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "label": "Antipsychotics (entries that list NMS)",
+     "ids": [
+      "haloperidol",
+      "fluphenazine",
+      "flupenthixol",
+      "zuclopenthixol",
+      "pipothiazine",
+      "trifluoperazine",
+      "thiothixene",
+      "pimozide",
+      "perphenazine",
+      "loxapine",
+      "molindone",
+      "chlorpromazine",
+      "levomepromazine",
+      "cyamemazine",
+      "thioridazine",
+      "sulpiride",
+      "risperidone",
+      "paliperidone",
+      "olanzapine",
+      "olanzapine-samidorphan",
+      "quetiapine",
+      "clozapine",
+      "aripiprazole",
+      "brexpiprazole",
+      "cariprazine",
+      "ziprasidone",
+      "lurasidone",
+      "iloperidone",
+      "lumateperone",
+      "asenapine",
+      "amisulpride",
+      "sertindole",
+      "zotepine",
+      "perospirone",
+      "blonanserin"
+     ],
+     "note": "First and second generation. A lower risk is still a risk."
+    },
+    {
+     "label": "Other dopamine blockers: antiemetics and sedation",
+     "ids": [
+      "prochlorperazine",
+      "promethazine",
+      "droperidol"
+     ],
+     "note": "Metoclopramide is also a cause."
+    },
+    {
+     "label": "Dopamine-depleting drugs for movement disorders",
+     "ids": [
+      "tetrabenazine",
+      "deutetrabenazine",
+      "valbenazine"
+     ]
+    },
+    {
+     "label": "When stopped or cut suddenly",
+     "ids": [
+      "carbidopa-levodopa",
+      "pramipexole",
+      "ropinirole",
+      "amantadine",
+      "trihexyphenidyl",
+      "rasagiline",
+      "safinamide"
+     ],
+     "note": "Restart a withdrawn dopaminergic drug promptly. Trihexyphenidyl (anticholinergic): NMS reported on stopping it."
+    },
+    {
+     "label": "Other entries that list NMS",
+     "ids": [
+      "amoxapine",
+      "clomipramine",
+      "donepezil",
+      "memantine-donepezil",
+      "lithium"
+     ],
+     "note": "Lithium: with antipsychotics."
+    }
+   ],
+   "contrast": {
+    "caption": "NMS or serotonin syndrome",
+    "head": [
+     "",
+     "NMS",
+     "Serotonin syndrome"
+    ],
+    "rows": [
+     [
+      "Trigger",
+      "Dopamine blocker, or a dopaminergic drug stopped suddenly",
+      "Serotonergic drug started or raised, overdose, or a combination"
+     ],
+     [
+      "Onset",
+      "Slower: over days",
+      "Often within 6 hours of a new drug, change or overdose; can be later than 24 hours after slow dose changes"
+     ],
+     [
+      "Muscles",
+      "**Lead-pipe rigidity** all over",
+      "Raised tone, mostly in the legs; tremor, myoclonus"
+     ],
+     [
+      "Reflexes",
+      "Often reduced; no clonus",
+      "**Brisk, with clonus** (rigidity can hide it)"
+     ],
+     [
+      "Pupils",
+      "Usually normal",
+      "Dilated"
+     ],
+     [
+      "Gut",
+      "Bowel sounds normal or reduced",
+      "Overactive bowel sounds; diarrhoea"
+     ],
+     [
+      "Blood tests",
+      "CK and white cells often raised",
+      "CK can be raised too, so it does not separate them; severe cases have rhabdomyolysis"
+     ],
+     [
+      "Named drug treatments",
+      "Benzodiazepine, bromocriptine, amantadine, dantrolene",
+      "Benzodiazepine, cyproheptadine (not bromocriptine: it can make it worse)"
+     ],
+     [
+      "Course after stopping",
+      "With early treatment often 2 to 14 days; can be weeks, longer with depots",
+      "Often within 24 hours; mild to moderate cases 1 to 3 days; longer with long-acting drugs"
+     ]
+    ]
+   },
+   "secTitles": {
+    "monitor": "What to check",
+    "todo": "What to do first"
+   },
+   "sections": {
+    "recognise": [
+     "**Fever, lead-pipe rigidity, altered mental state and autonomic instability** (fast pulse, fast breathing, sweating, swinging blood pressure).",
+     "Confusion or rigidity may appear first (sources differ) and fever follows. **Do not wait for the full picture**, which can take days.",
+     "Mental change ranges from drowsiness, agitation or confusion to mutism, stupor or coma.",
+     "**Raised creatine kinase** and white cells support it, but neither is specific or always present.",
+     "Exclude: infection (including of the brain), serotonin syndrome, anticholinergic toxicity, heat stroke, malignant catatonia, malignant hyperthermia, and alcohol or sedative withdrawal."
+    ],
+    "why": [
+     "A sudden fall in **dopamine D2 activity** in the brain, although the full mechanism is still debated.",
+     "Block in the nigrostriatal pathway is linked to rigidity, and in the hypothalamus to fever.",
+     "Loss of control over the sympathetic nervous system may drive the unstable vital signs.",
+     "The same happens when levodopa or a dopamine agonist is stopped or cut suddenly (carbidopa-levodopa, pramipexole, ropinirole)."
+    ],
+    "risk": [
+     "**High-potency** drugs, high doses and **rapid dose increases**.",
+     "**Intramuscular, intravenous or depot** drugs, and more than one antipsychotic or lithium with one.",
+     "**Dehydration**, exhaustion, malnutrition, heat, agitation, low sodium or low iron.",
+     "**Past NMS**: Ware 2018 reports recurrence in 17% to 30% on rechallenge.",
+     "Depot episodes may last about twice as long (Ware 2018).",
+     "It can happen at **ordinary doses** and with any antipsychotic."
+    ],
+    "monitor": [
+     "**Temperature, pulse, blood pressure, breathing, oxygen and consciousness**, repeatedly.",
+     "**Creatine kinase**, repeated, with full blood count.",
+     "**Kidney function and urine myoglobin**: muscle breakdown can injure the kidneys.",
+     "**Electrolytes**, calcium, magnesium and glucose.",
+     "Look for infection; cultures, brain imaging, lumbar puncture or EEG as the picture needs."
+    ],
+    "todo": [
+     "**STOP every dopamine blocker**, including antiemetics and as-needed antipsychotics. If a dopaminergic drug was withdrawn, restart it promptly.",
+     "**No antipsychotic for the agitation**, including as-needed doses.",
+     "**Call senior medical help and arrange intensive care.**",
+     "Cool actively, give fluids, protect the airway and correct electrolytes.",
+     "Benzodiazepines (for example lorazepam) for agitation and milder cases.",
+     "Specialist options: **bromocriptine, amantadine or dantrolene**, all off-label. Evidence for dantrolene is weak (dantrolene); bromocriptine can worsen psychosis (bromocriptine).",
+     "**ECT** is an option for cases that do not respond, or if malignant catatonia cannot be ruled out.",
+     "Afterwards: record NMS in the notes. A senior decides on any restart: after the waiting period, usually a different drug, slow titration and close checks."
+    ],
+    "emergency": [
+     "Suspected NMS is an emergency now: **do not wait** for the CK result to stop the drug and call for help.",
+     "Danger signs: very high or rising temperature, unstable pulse or blood pressure, falling consciousness, breathing or swallowing problems.",
+     "Watch for kidney failure, arrhythmia, clotting failure (DIC) and breathing failure.",
+     "Do not give the next depot or \"as needed\" antipsychotic dose: cross it off the chart.",
+     "This is a medical emergency: call for senior help and follow your hospital's protocol or the poison centre."
+    ]
+   },
+   "sectionSources": [
+    {
+     "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+    },
+    {
+     "label": "Ware et al. 2018, neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+     "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/"
+    },
+    {
+     "label": "MSD Manual Professional: neuroleptic malignant syndrome",
+     "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/neuroleptic-malignant-syndrome"
+    },
+    {
+     "label": "Gurrera et al. 2011, international consensus study of NMS diagnostic criteria, J Clin Psychiatry",
+     "url": "https://psychiatrist.com/PublishingImages/v72n0909.pdf"
+    },
+    {
+     "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+    },
+    {
+     "label": "Tousi 2008, Movement disorder emergencies in the elderly, Cleve Clin J Med",
+     "url": "https://www.ccjm.org/content/ccjom/75/6/449.full.pdf"
+    },
+    {
+     "label": "Wang et al. 2016, Serotonin syndrome: preventing, recognizing, and treating it, Cleve Clin J Med",
+     "url": "https://www.ccjm.org/content/83/11/810.full.pdf"
+    },
+    {
+     "label": "Talton 2020, Serotonin syndrome/serotonin toxicity, Federal Practitioner (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7592898"
+    },
+    {
+     "label": "StatPearls: serotonin syndrome",
+     "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482377/"
+    },
+    {
+     "label": "MSD Manual Professional: serotonin syndrome",
+     "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+    },
+    {
+     "label": "Ables and Nagubilli, serotonin syndrome, American Family Physician 2010",
+     "url": "https://www.aafp.org/pubs/afp/issues/2010/0501/p1139.html"
+    },
+    {
+     "label": "Reulbach 2007, dantrolene in NMS: reanalysis of case reports (Critical Care)",
+     "url": "https://link.springer.com/doi/10.1186/cc5148"
+    },
+    {
+     "label": "Parlodel prescribing information (revised 6/2026)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017962s080s089lbl.pdf"
+    },
+    {
+     "label": "Amantadine hydrochloride capsules label, DailyMed (updated 7/2025)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8e578f11-6112-4a1f-8de4-a76870bb62c7"
+    },
+    {
+     "label": "Sinemet tablets label, DailyMed (revised 7/2026)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b17b028-964a-473c-823d-81423535bd66"
+    },
+    {
+     "label": "Pramipexole tablets label, Drugs.com copy (revised 3/2026)",
+     "url": "https://drugs.com/pro/pramipexole.html"
+    },
+    {
+     "label": "Ropinirole tablets label, DailyMed (revised 1/2022)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=febd4b37-6039-5522-e053-6394a90a855f"
+    },
+    {
+     "label": "Trihexyphenidyl tablets (NATCO / Bionpharma) professional label, Drugs.com page updated Jul 7, 2025",
+     "url": "https://www.drugs.com/pro/trihexyphenidyl.html"
+    }
+   ],
+   "questions": [
+    {
+     "id": "nms-q-01",
+     "pool": "any",
+     "mk": null,
+     "topic": "NMS: recognise",
+     "kind": "case",
+     "stem": "A man started haloperidol injections 5 days ago. He now has fever, stiff limbs, confusion and a swinging blood pressure. Which is the most likely cause?",
+     "options": [
+      {
+       "t": "Serotonin syndrome"
+      },
+      {
+       "t": "Neuroleptic malignant syndrome"
+      },
+      {
+       "t": "Acute dystonic reaction"
+      },
+      {
+       "t": "Anticholinergic drug toxicity syndrome"
+      }
+     ],
+     "answer": 1,
+     "why": "A dopamine blocker followed by fever, rigidity, altered mental state and autonomic instability is the NMS picture.",
+     "whyNot": [
+      "Serotonin syndrome follows serotonergic drugs and shows brisk reflexes and clonus.",
+      "",
+      "Acute dystonia is sustained muscle spasm, without this fever and confusion.",
+      "Anticholinergic toxicity gives dry skin and large pupils without lead-pipe rigidity."
+     ],
+     "sources": [
+      {
+       "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+      },
+      {
+       "label": "Tousi 2008, Movement disorder emergencies in the elderly, Cleve Clin J Med",
+       "url": "https://www.ccjm.org/content/ccjom/75/6/449.full.pdf"
+      },
+      {
+       "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+      }
+     ]
+    },
+    {
+     "id": "nms-q-02",
+     "pool": "any",
+     "mk": null,
+     "topic": "NMS: first step",
+     "kind": "case",
+     "stem": "A patient on a depot antipsychotic has suspected NMS. What comes first?",
+     "options": [
+      {
+       "t": "Stop dopamine blockers and get urgent help"
+      },
+      {
+       "t": "Give the next depot dose a little early"
+      },
+      {
+       "t": "Give paracetamol and review next morning"
+      },
+      {
+       "t": "Wait for the creatine kinase result first"
+      }
+     ],
+     "answer": 0,
+     "why": "Stop the cause, call senior help and start supportive care at once.",
+     "whyNot": [
+      "",
+      "More dopamine blocker makes NMS worse.",
+      "Fever with rigidity on an antipsychotic cannot wait, and physical cooling is the main way to lower it.",
+      "CK helps the diagnosis but must not delay stopping the drug."
+     ],
+     "sources": [
+      {
+       "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+      },
+      {
+       "label": "MSD Manual Professional: neuroleptic malignant syndrome",
+       "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/neuroleptic-malignant-syndrome"
+      }
+     ]
+    },
+    {
+     "id": "nms-q-03",
+     "pool": "any",
+     "mk": null,
+     "topic": "NMS: risk",
+     "kind": "fact",
+     "stem": "Which of these raises the risk of NMS?",
+     "options": [
+      {
+       "t": "A long-stable, low dose taken by mouth"
+      },
+      {
+       "t": "Good fluid and food intake"
+      },
+      {
+       "t": "Slow and careful dose titration"
+      },
+      {
+       "t": "A rapid rise in antipsychotic dose"
+      }
+     ],
+     "answer": 3,
+     "why": "Starting or rapidly increasing the dose is a recognised risk factor.",
+     "whyNot": [
+      "This is not a listed risk factor; NMS can still occur on it.",
+      "Dehydration and malnutrition are the risk factors, not good intake.",
+      "Slow titration is what is advised to lower the risk on restarting.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+      },
+      {
+       "label": "Ware et al. 2018, neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+       "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/"
+      }
+     ]
+    },
+    {
+     "id": "nms-q-04",
+     "pool": "any",
+     "mk": null,
+     "topic": "NMS: withdrawal",
+     "kind": "case",
+     "stem": "A woman with Parkinson disease has her levodopa stopped suddenly, then develops fever, rigidity and confusion. What has probably happened?",
+     "options": [
+      {
+       "t": "An NMS-like syndrome from withdrawal"
+      },
+      {
+       "t": "Serotonin syndrome from the levodopa"
+      },
+      {
+       "t": "Expected tremor of Parkinson disease"
+      },
+      {
+       "t": "Liver injury from the missed doses"
+      }
+     ],
+     "answer": 0,
+     "why": "Sudden withdrawal of dopaminergic drugs can cause an NMS-like syndrome.",
+     "whyNot": [
+      "",
+      "Serotonin syndrome comes from too much serotonergic effect.",
+      "Parkinson tremor alone does not bring fever and confusion.",
+      "Missed levodopa doses are not a cause of liver injury here."
+     ],
+     "sources": [
+      {
+       "label": "Sinemet tablets label, DailyMed (revised 7/2026)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b17b028-964a-473c-823d-81423535bd66"
+      },
+      {
+       "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+      }
+     ]
+    },
+    {
+     "id": "nms-q-05",
+     "pool": "any",
+     "mk": null,
+     "topic": "NMS: tests",
+     "kind": "fact",
+     "stem": "Which pair of tests looks for muscle breakdown and the harm it does to the kidneys?",
+     "options": [
+      {
+       "t": "Prolactin and thyroid function"
+      },
+      {
+       "t": "Amylase and lipase levels"
+      },
+      {
+       "t": "Creatine kinase and kidney function"
+      },
+      {
+       "t": "Lipid profile and glycated haemoglobin"
+      }
+     ],
+     "answer": 2,
+     "why": "Check CK, kidney function and urine myoglobin.",
+     "whyNot": [
+      "These are endocrine tests, not tests of muscle breakdown.",
+      "These look at the pancreas.",
+      "",
+      "These are long-term metabolic checks on antipsychotics."
+     ],
+     "sources": [
+      {
+       "label": "MSD Manual Professional: neuroleptic malignant syndrome",
+       "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/neuroleptic-malignant-syndrome"
+      },
+      {
+       "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+      }
+     ]
+    },
+    {
+     "id": "nms-q-06",
+     "pool": "any",
+     "mk": null,
+     "topic": "NMS: compare",
+     "kind": "fact",
+     "stem": "Which finding points to serotonin syndrome more than NMS?",
+     "options": [
+      {
+       "t": "Lead-pipe rigidity in all limbs"
+      },
+      {
+       "t": "Onset over several days"
+      },
+      {
+       "t": "Reduced tendon reflexes"
+      },
+      {
+       "t": "Clonus with brisk reflexes"
+      }
+     ],
+     "answer": 3,
+     "why": "Clonus and hyperreflexia are typical of serotonin syndrome.",
+     "whyNot": [
+      "Lead-pipe rigidity all over is typical of NMS.",
+      "A build-up over days is typical of NMS.",
+      "Reduced reflexes are described in NMS.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Tousi 2008, Movement disorder emergencies in the elderly, Cleve Clin J Med",
+       "url": "https://www.ccjm.org/content/ccjom/75/6/449.full.pdf"
+      },
+      {
+       "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+      },
+      {
+       "label": "MSD Manual Professional: neuroleptic malignant syndrome",
+       "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/neuroleptic-malignant-syndrome"
+      }
+     ]
+    },
+    {
+     "id": "nms-q-07",
+     "pool": "any",
+     "mk": null,
+     "topic": "NMS: restarting",
+     "kind": "fact",
+     "stem": "After NMS has resolved, how long should you wait at least before restarting an oral antipsychotic?",
+     "options": [
+      {
+       "t": "About 24 hours"
+      },
+      {
+       "t": "About 3 days"
+      },
+      {
+       "t": "About 2 weeks"
+      },
+      {
+       "t": "About 1 year"
+      }
+     ],
+     "answer": 2,
+     "why": "Ware 2018 and Berman 2011 give about 2 weeks; Berman gives at least 6 weeks for depot drugs.",
+     "whyNot": [
+      "This is far too soon and invites recurrence.",
+      "This is still shorter than the advised wait.",
+      "",
+      "A year is not the advised minimum; waiting about 2 weeks is."
+     ],
+     "sources": [
+      {
+       "label": "Ware et al. 2018, neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+       "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/"
+      },
+      {
+       "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+      }
+     ]
+    },
+    {
+     "id": "nms-q-08",
+     "pool": "any",
+     "mk": null,
+     "topic": "NMS: treatment",
+     "kind": "case",
+     "stem": "A patient with NMS stays very unwell despite stopping the drug and full supportive care. Which is a recognised further option?",
+     "options": [
+      {
+       "t": "A second antipsychotic"
+      },
+      {
+       "t": "Electroconvulsive therapy"
+      },
+      {
+       "t": "A serotonergic antidepressant"
+      },
+      {
+       "t": "An anticholinergic depot"
+      }
+     ],
+     "answer": 1,
+     "why": "ECT is reported to help cases that do not respond to standard care, and a team should decide.",
+     "whyNot": [
+      "Another dopamine blocker would worsen NMS.",
+      "",
+      "An antidepressant does not treat NMS.",
+      "This is not a treatment for NMS."
+     ],
+     "sources": [
+      {
+       "label": "Berman 2011, Neuroleptic malignant syndrome: a review for neurohospitalists (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726098"
+      },
+      {
+       "label": "Ware et al. 2018, neuroleptic malignant syndrome review, Prim Care Companion CNS Disord",
+       "url": "https://www.psychiatrist.com/pcc/neuroleptic-malignant-syndrome/"
+      }
+     ]
+    }
+   ]
+  },
+  "serotonin": {
+   "status": "reviewed",
+   "reviewed": "2026-12-27",
+   "title": "Serotonin syndrome",
+   "lead": "Serotonin syndrome is **too much serotonergic effect**, usually soon after a new drug, a higher dose, an overdose or a combination: look for **clonus, agitation and sweating**.",
+   "numbers": [
+    {
+     "label": "Onset",
+     "text": "About 60% present within 6 hours of taking the drug (Scotton 2019 review; MSD: usually within 24 hours). After slow dose increases or cross-tapers it can start later than a day.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+      },
+      {
+       "label": "MSD Manual Professional: serotonin syndrome",
+       "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+      }
+     ]
+    },
+    {
+     "label": "Hunter temperature",
+     "text": "One Hunter rule: hypertonia with temperature above 38 °C plus ocular or inducible clonus",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Ables and Nagubilli, serotonin syndrome, American Family Physician 2010",
+       "url": "https://www.aafp.org/pubs/afp/issues/2010/0501/p1139.html"
+      }
+     ]
+    },
+    {
+     "label": "Extreme fever",
+     "text": "Above 41.1 °C: paralyse and intubate at once (Scotton 2019). Do not wait for this figure: a fast-rising temperature or severe rigidity needs intensive care now.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+      }
+     ]
+    },
+    {
+     "label": "After an MAOI",
+     "text": "Often at least 14 days after stopping an MAOI; some need longer (isocarboxazid: NHS advises 21 days before clomipramine or imipramine). Check both drugs.",
+     "drugs": [
+      "phenelzine",
+      "sertraline",
+      "clomipramine",
+      "isocarboxazid"
+     ],
+     "sources": [
+      {
+       "label": "Nardil prescribing information (Pfizer, revised 11/2026)",
+       "url": "https://labeling.pfizer.com/showlabeling.aspx?id=638"
+      },
+      {
+       "label": "Zoloft prescribing information, revised 8/2023 (FDA); page notes it may not be the latest",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf"
+      },
+      {
+       "label": "Anafranil (clomipramine) capsules, Mallinckrodt, FDA label revised 03/2019 (may not be latest)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/019906s043lbl.pdf"
+      },
+      {
+       "label": "NHS Specialist Pharmacy Service: switching from an MAOI",
+       "url": "https://sps.nhs.uk/articles/maoi-to-other-antidepressants-switching-in-adults/"
+      }
+     ]
+    },
+    {
+     "label": "Fluoxetine washout",
+     "text": "At least 5 weeks after stopping fluoxetine before an MAOI",
+     "drugs": [
+      "fluoxetine",
+      "phenelzine",
+      "tranylcypromine"
+     ],
+     "sources": [
+      {
+       "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+      },
+      {
+       "label": "PARNATE prescribing information, DailyMed (revised 11/2023; page updated 7/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b72d8187-dfcc-4ea0-b5e9-c0be95b69a27"
+      }
+     ]
+    },
+    {
+     "label": "Vortioxetine washout",
+     "text": "At least 21 days after stopping vortioxetine before an MAOI",
+     "drugs": [
+      "vortioxetine"
+     ],
+     "sources": [
+      {
+       "label": "Trintellix (Takeda) label, DailyMed, revised 2/2025",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a5b68e2-14d0-419d-9ec6-1ca97145e838"
+      }
+     ]
+    },
+    {
+     "label": "Settling",
+     "text": "Often settles within 24 hours (MSD, Scotton); mild to moderate cases can take 1 to 3 days (Talton); longer with long half-life drugs or active metabolites.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "MSD Manual Professional: serotonin syndrome",
+       "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+      },
+      {
+       "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+      },
+      {
+       "label": "Talton 2020, Serotonin syndrome/serotonin toxicity, Federal Practitioner (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7592898"
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "label": "MAOIs (the most dangerous partner)",
+     "ids": [
+      "phenelzine",
+      "tranylcypromine",
+      "isocarboxazid",
+      "moclobemide",
+      "selegiline-td",
+      "rasagiline",
+      "safinamide"
+     ],
+     "note": "Linezolid and methylene blue also act as MAOIs."
+    },
+    {
+     "label": "SSRIs, SNRIs and other antidepressants",
+     "ids": [
+      "citalopram",
+      "escitalopram",
+      "fluoxetine",
+      "fluvoxamine",
+      "paroxetine",
+      "sertraline",
+      "vilazodone",
+      "vortioxetine",
+      "venlafaxine",
+      "desvenlafaxine",
+      "duloxetine",
+      "levomilnacipran",
+      "milnacipran",
+      "mirtazapine",
+      "trazodone",
+      "reboxetine",
+      "gepirone",
+      "dextromethorphan-bupropion",
+      "mianserin"
+     ],
+     "note": "Mianserin: in overdose."
+    },
+    {
+     "label": "Tricyclics and related",
+     "ids": [
+      "clomipramine",
+      "imipramine",
+      "amitriptyline",
+      "nortriptyline",
+      "desipramine",
+      "doxepin",
+      "dothiepin",
+      "lofepramine",
+      "trimipramine",
+      "cyclobenzaprine"
+     ],
+     "note": "Clomipramine and imipramine are dangerous with an MAOI."
+    },
+    {
+     "label": "Opioids and cough medicines",
+     "ids": [
+      "tramadol",
+      "fentanyl",
+      "methadone",
+      "morphine",
+      "buprenorphine",
+      "buprenorphine-naloxone",
+      "buprenorphine-er",
+      "dextromethorphan",
+      "dextromethorphan-quinidine"
+     ],
+     "note": "Pethidine (meperidine) is a high-risk opioid."
+    },
+    {
+     "label": "Stimulants and appetite suppressants",
+     "ids": [
+      "amphetamine",
+      "dextroamphetamine",
+      "lisdexamfetamine",
+      "methamphetamine",
+      "centanafadine",
+      "mazindol"
+     ],
+     "note": "MDMA (ecstasy) is a cause too."
+    },
+    {
+     "label": "Others",
+     "ids": [
+      "lithium",
+      "buspirone",
+      "ondansetron",
+      "ziprasidone",
+      "lumateperone"
+     ],
+     "note": "Triptans are also listed; the size of that risk is not known."
+    },
+    {
+     "label": "Supplements and herbs",
+     "ids": [
+      "st-johns-wort",
+      "hydroxytryptophan",
+      "s-adenosylmethionine"
+     ],
+     "note": "Ask about these: patients may not mention them."
+    }
+   ],
+   "contrast": {
+    "caption": "NMS or serotonin syndrome",
+    "head": [
+     "",
+     "NMS",
+     "Serotonin syndrome"
+    ],
+    "rows": [
+     [
+      "Trigger",
+      "Dopamine blocker, or a dopaminergic drug stopped suddenly",
+      "Serotonergic drug started or raised, overdose, or a combination"
+     ],
+     [
+      "Onset",
+      "Slower: over days",
+      "Often within 6 hours of a new drug, change or overdose; can be later than 24 hours after slow dose changes"
+     ],
+     [
+      "Muscles",
+      "**Lead-pipe rigidity** all over",
+      "Raised tone, mostly in the legs; tremor, myoclonus"
+     ],
+     [
+      "Reflexes",
+      "Often reduced; no clonus",
+      "**Brisk, with clonus** (rigidity can hide it)"
+     ],
+     [
+      "Pupils",
+      "Usually normal",
+      "Dilated"
+     ],
+     [
+      "Gut",
+      "Bowel sounds normal or reduced",
+      "Overactive bowel sounds; diarrhoea"
+     ],
+     [
+      "Blood tests",
+      "CK and white cells often raised",
+      "CK can be raised too, so it does not separate them; severe cases have rhabdomyolysis"
+     ],
+     [
+      "Named drug treatments",
+      "Benzodiazepine, bromocriptine, amantadine, dantrolene",
+      "Benzodiazepine, cyproheptadine (not bromocriptine: it can make it worse)"
+     ],
+     [
+      "Course after stopping",
+      "With early treatment often 2 to 14 days; can be weeks, longer with depots",
+      "Often within 24 hours; mild to moderate cases 1 to 3 days; longer with long-acting drugs"
+     ]
+    ]
+   },
+   "secTitles": {
+    "monitor": "What to check",
+    "todo": "What to do first"
+   },
+   "sections": {
+    "recognise": [
+     "**Clonus, brisk reflexes and tremor**, mostly in the legs; also myoclonus and raised tone.",
+     "**Agitation, restlessness or delirium**, with sweating, fast pulse, raised blood pressure, fever, shivering, diarrhoea and dilated pupils.",
+     "**Hunter criteria**: a serotonergic drug has been taken, **plus any one** of the next rules.",
+     "Spontaneous clonus; or inducible clonus with agitation or sweating; or ocular clonus with agitation or sweating.",
+     "Or tremor with brisk reflexes; or hypertonia, temperature above 38 °C, and ocular or inducible clonus.",
+     "**Do not wait to meet the rules**: they miss some cases, and severe rigidity can hide clonus.",
+     "Also consider NMS, anticholinergic toxicity, stimulant toxicity, withdrawal and infection."
+    ],
+    "why": [
+     "Excess serotonin activity, with **5-HT2A receptors** contributing substantially.",
+     "The heat comes from **muscle activity**, so fever medicines do not work.",
+     "**MAOIs** stop serotonin breaking down; with another serotonergic drug this causes the most severe cases.",
+     "**Linezolid and methylene blue** act as MAOIs and are contraindicated or need the other drug stopped (vortioxetine, sertraline)."
+    ],
+    "risk": [
+     "**MAOI plus an SSRI, SNRI, clomipramine, imipramine, pethidine or dextromethorphan**: the most dangerous mixes.",
+     "A new drug, a dose rise, an overdose, or two serotonergic drugs together, for example an SSRI with tramadol.",
+     "**Switching too fast**: allow the washout; fluoxetine needs 5 weeks before an MAOI (fluoxetine).",
+     "Drugs that block metabolism, such as fluoxetine or paroxetine with dextromethorphan (dextromethorphan).",
+     "Hidden sources: cough and cold products, opioids, St John's wort, MDMA."
+    ],
+    "monitor": [
+     "**Temperature, pulse, blood pressure** and oxygen, often: patients can worsen suddenly.",
+     "**Clonus, reflexes, muscle tone**, pupils, sweating, bowel sounds and mental state.",
+     "A full drug list: prescribed, over the counter, herbal and recreational, with times of last doses.",
+     "In severe illness: creatine kinase, kidney function, electrolytes and acid-base state."
+    ],
+    "todo": [
+     "**STOP all serotonergic drugs** and take advice from a senior or a poison centre.",
+     "Supportive care: fluids, oxygen and monitoring; **benzodiazepines** for agitation.",
+     "**Add nothing serotonergic** while treating, for example fentanyl, tramadol, ondansetron, linezolid or methylene blue (fentanyl, ondansetron, tramadol).",
+     "**Cyproheptadine** is the usual antidote, but its efficacy is not proven; its label lists MAOIs as a contraindication, so a specialist decides (cyproheptadine).",
+     "**Avoid physical restraint**: straining against it raises heat; use sedation.",
+     "**No antipyretics**: cool the body physically.",
+     "**Do not give bromocriptine**: it can make this worse. Dantrolene has not been shown to help."
+    ],
+    "emergency": [
+     "Severe signs: **high or rising temperature**, marked rigidity, unstable pulse or blood pressure, delirium, seizures. It can worsen quickly: call early, do not wait for tests.",
+     "Severe hyperthermia needs **intensive care, cooling, paralysis and ventilation**.",
+     "Watch for muscle breakdown, kidney injury and metabolic acidosis.",
+     "Longer-acting drugs (fluoxetine, irreversible MAOIs) can prolong it: keep observing.",
+     "This is a medical emergency: call for senior help and follow your hospital's protocol or the poison centre."
+    ]
+   },
+   "sectionSources": [
+    {
+     "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+    },
+    {
+     "label": "Wang et al. 2016, Serotonin syndrome: preventing, recognizing, and treating it, Cleve Clin J Med",
+     "url": "https://www.ccjm.org/content/83/11/810.full.pdf"
+    },
+    {
+     "label": "Tousi 2008, Movement disorder emergencies in the elderly, Cleve Clin J Med",
+     "url": "https://www.ccjm.org/content/ccjom/75/6/449.full.pdf"
+    },
+    {
+     "label": "StatPearls: serotonin syndrome",
+     "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482377/"
+    },
+    {
+     "label": "MSD Manual Professional: serotonin syndrome",
+     "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+    },
+    {
+     "label": "Ables and Nagubilli, serotonin syndrome, American Family Physician 2010",
+     "url": "https://www.aafp.org/pubs/afp/issues/2010/0501/p1139.html"
+    },
+    {
+     "label": "Talton 2020, Serotonin syndrome/serotonin toxicity, Federal Practitioner (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7592898"
+    },
+    {
+     "label": "American Headache Society position paper on triptans with SSRIs or SNRIs, 2010 (PubMed abstract)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20618823/"
+    },
+    {
+     "label": "Trintellix (Takeda) label, DailyMed, revised 2/2025",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a5b68e2-14d0-419d-9ec6-1ca97145e838"
+    },
+    {
+     "label": "Zoloft prescribing information, revised 8/2023 (FDA); page notes it may not be the latest",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf"
+    },
+    {
+     "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+    },
+    {
+     "label": "StatPearls: dextromethorphan",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK538216/"
+    },
+    {
+     "label": "Cyproheptadine tablets label, DailyMed (revised 10/2024)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c0b47c0-ecd2-450f-9dcb-c262db92866e"
+    },
+    {
+     "label": "Serotonin syndrome treated with cyproheptadine: retrospective series",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11142004"
+    }
+   ],
+   "questions": [
+    {
+     "id": "sero-q-01",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serotonin syndrome: recognise",
+     "kind": "case",
+     "stem": "Hours after tramadol is added to sertraline, a woman is agitated and sweating, with ankle clonus and diarrhoea. What is most likely?",
+     "options": [
+      {
+       "t": "Neuroleptic malignant syndrome"
+      },
+      {
+       "t": "Serotonin syndrome"
+      },
+      {
+       "t": "Sertraline withdrawal"
+      },
+      {
+       "t": "Acute akathisia"
+      }
+     ],
+     "answer": 1,
+     "why": "Two serotonergic drugs, fast onset, clonus and agitation point to serotonin syndrome.",
+     "whyNot": [
+      "NMS follows dopamine blockers, builds over days and causes lead-pipe rigidity.",
+      "",
+      "Withdrawal follows stopping or cutting a drug, not adding one.",
+      "Akathisia is restlessness without clonus or diarrhoea."
+     ],
+     "sources": [
+      {
+       "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+      },
+      {
+       "label": "Tousi 2008, Movement disorder emergencies in the elderly, Cleve Clin J Med",
+       "url": "https://www.ccjm.org/content/ccjom/75/6/449.full.pdf"
+      },
+      {
+       "label": "MSD Manual Professional: serotonin syndrome",
+       "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+      }
+     ]
+    },
+    {
+     "id": "sero-q-02",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serotonin syndrome: Hunter criteria",
+     "kind": "fact",
+     "stem": "With a serotonergic drug on board, which finding, on its own, meets the Hunter criteria?",
+     "options": [
+      {
+       "t": "Mild tremor"
+      },
+      {
+       "t": "Heavy sweating"
+      },
+      {
+       "t": "Spontaneous clonus"
+      },
+      {
+       "t": "Persistent nausea"
+      }
+     ],
+     "answer": 2,
+     "why": "Spontaneous clonus is enough on its own.",
+     "whyNot": [
+      "Tremor counts when there is also hyperreflexia.",
+      "Sweating counts alongside inducible or ocular clonus.",
+      "",
+      "Nausea is not part of the Hunter rules."
+     ],
+     "sources": [
+      {
+       "label": "Ables and Nagubilli, serotonin syndrome, American Family Physician 2010",
+       "url": "https://www.aafp.org/pubs/afp/issues/2010/0501/p1139.html"
+      }
+     ]
+    },
+    {
+     "id": "sero-q-03",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serotonin syndrome: interactions",
+     "kind": "fact",
+     "stem": "Which combination is among the most dangerous?",
+     "options": [
+      {
+       "t": "A statin with an SSRI"
+      },
+      {
+       "t": "A thyroid hormone with an SNRI"
+      },
+      {
+       "t": "An MAOI with an SSRI"
+      },
+      {
+       "t": "An antacid with an SSRI"
+      }
+     ],
+     "answer": 2,
+     "why": "MAOIs with other serotonergic drugs cause the most severe cases.",
+     "whyNot": [
+      "A statin is not a serotonergic drug.",
+      "Thyroid hormone is not the serotonergic partner of concern.",
+      "",
+      "An antacid is not a serotonergic drug."
+     ],
+     "sources": [
+      {
+       "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+      },
+      {
+       "label": "Talton 2020, Serotonin syndrome/serotonin toxicity, Federal Practitioner (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7592898"
+      }
+     ]
+    },
+    {
+     "id": "sero-q-04",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serotonin syndrome: washout",
+     "kind": "case",
+     "stem": "A patient has stopped fluoxetine and is due to start an MAOI. What is the minimum gap?",
+     "options": [
+      {
+       "t": "1 week"
+      },
+      {
+       "t": "2 weeks"
+      },
+      {
+       "t": "3 weeks"
+      },
+      {
+       "t": "5 weeks"
+      }
+     ],
+     "answer": 3,
+     "why": "Fluoxetine and its metabolite last a long time, so wait at least 5 weeks.",
+     "whyNot": [
+      "One week is far too short after fluoxetine.",
+      "Two weeks is the usual gap after stopping an MAOI, not after fluoxetine.",
+      "Three weeks (21 days) is the vortioxetine gap.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sero-q-05",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serotonin syndrome: first step",
+     "kind": "case",
+     "stem": "A man on venlafaxine started linezolid today and now has clonus and agitation. What is the first action?",
+     "options": [
+      {
+       "t": "Add a second antidepressant to settle him"
+      },
+      {
+       "t": "Restrain him firmly until it wears off"
+      },
+      {
+       "t": "Give paracetamol and review next morning"
+      },
+      {
+       "t": "Stop serotonergic drugs and call for help"
+      }
+     ],
+     "answer": 3,
+     "why": "Stop both serotonergic drugs, including linezolid, get senior help and start supportive care; the team chooses another antibiotic.",
+     "whyNot": [
+      "Another antidepressant may add serotonergic effect.",
+      "Physical restraint adds muscle heat and is ill-advised.",
+      "He can worsen quickly, and antipyretics do not work here.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+      },
+      {
+       "label": "Wang et al. 2016, Serotonin syndrome: preventing, recognizing, and treating it, Cleve Clin J Med",
+       "url": "https://www.ccjm.org/content/83/11/810.full.pdf"
+      },
+      {
+       "label": "MSD Manual Professional: serotonin syndrome",
+       "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+      }
+     ]
+    },
+    {
+     "id": "sero-q-06",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serotonin syndrome: fever",
+     "kind": "fact",
+     "stem": "Why are antipyretics not used for the fever of serotonin syndrome?",
+     "options": [
+      {
+       "t": "The heat is made by muscle activity"
+      },
+      {
+       "t": "They always cause a severe skin rash"
+      },
+      {
+       "t": "The fever is a sign of bacterial infection"
+      },
+      {
+       "t": "They block the effect of benzodiazepines"
+      }
+     ],
+     "answer": 0,
+     "why": "The temperature rise comes from muscle activity, so antipyretics are not indicated.",
+     "whyNot": [
+      "",
+      "This is not the reason given.",
+      "The fever here is drug-related, not from infection.",
+      "This is not a recognised reason."
+     ],
+     "sources": [
+      {
+       "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+      },
+      {
+       "label": "Wang et al. 2016, Serotonin syndrome: preventing, recognizing, and treating it, Cleve Clin J Med",
+       "url": "https://www.ccjm.org/content/83/11/810.full.pdf"
+      },
+      {
+       "label": "StatPearls: serotonin syndrome",
+       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482377/"
+      }
+     ]
+    },
+    {
+     "id": "sero-q-07",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serotonin syndrome: treatment",
+     "kind": "fact",
+     "stem": "Which drug is the usual named antidote, although its efficacy is not proven?",
+     "options": [
+      {
+       "t": "Bromocriptine"
+      },
+      {
+       "t": "Cyproheptadine"
+      },
+      {
+       "t": "Dantrolene"
+      },
+      {
+       "t": "Haloperidol"
+      }
+     ],
+     "answer": 1,
+     "why": "Cyproheptadine blocks serotonin receptors and is used off-label alongside supportive care.",
+     "whyNot": [
+      "Bromocriptine is used in NMS; it can make serotonin syndrome worse.",
+      "",
+      "Dantrolene acts on muscle and is used in malignant hyperthermia and sometimes NMS.",
+      "Haloperidol is an antipsychotic and not the antidote."
+     ],
+     "sources": [
+      {
+       "label": "Serotonin syndrome treated with cyproheptadine: retrospective series",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11142004"
+      },
+      {
+       "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+      }
+     ]
+    },
+    {
+     "id": "sero-q-08",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serotonin syndrome: course",
+     "kind": "case",
+     "stem": "A patient with mild serotonin syndrome stopped a short-acting drug this morning. Which course is typical?",
+     "options": [
+      {
+       "t": "Settles within seconds"
+      },
+      {
+       "t": "Often settles in one to three days"
+      },
+      {
+       "t": "Usually lasts for several months or more"
+      },
+      {
+       "t": "Usually leaves fixed rigidity"
+      }
+     ],
+     "answer": 1,
+     "why": "Mild cases usually settle in 1 to 3 days, often within 24 hours; keep observing.",
+     "whyNot": [
+      "Recovery takes hours at least.",
+      "",
+      "Months is not the expected course.",
+      "Lasting rigidity is not the typical outcome."
+     ],
+     "sources": [
+      {
+       "label": "Scotton et al. 2019, Serotonin syndrome: pathophysiology, clinical features and management, Int J Tryptophan Res (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734608"
+      },
+      {
+       "label": "MSD Manual Professional: serotonin syndrome",
+       "url": "https://www.msdmanuals.com/en-gb/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+      },
+      {
+       "label": "Talton 2020, Serotonin syndrome/serotonin toxicity, Federal Practitioner (PMC)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7592898"
       }
      ]
     }

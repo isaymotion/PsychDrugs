@@ -892,7 +892,7 @@
    "ph": []
   },
   "summary": "Schedule II stimulant for **ADHD from age 6**. One form only, 5 mg tablets (Desoxyn and generics). **Boxed warning: abuse, misuse and addiction.**",
-  "mechanism": "**CNS stimulant** of the amphetamine family. How it helps in ADHD is not fully known.",
+  "mechanism": "**CNS stimulant** of the amphetamine family. Amphetamines block noradrenaline and dopamine reuptake and increase their release. How it helps in ADHD is not fully known.",
   "ind": [
    "adhd"
   ],
@@ -937,12 +937,13 @@
    "serious": [
     "**Abuse, addiction and overdose** (boxed warning)",
     "**Sudden death** with structural heart abnormality or serious heart disease; heart attack, cardiomyopathy",
-    "New or worse psychosis or mania (new symptoms 0.1% on stimulants vs 0% on placebo)",
+    "New or worse psychosis or mania (new symptoms 0.1% on stimulants vs 0% on placebo); **aggression** and anger reported. **Watch for new or worse aggression or hostility** when treatment starts (Desoxyn label; no systematic evidence that stimulants cause it)",
     "Seizures (stop the drug); **serotonin syndrome**",
     "Tics and worsening of Tourette's; growth suppression; Raynaud and other peripheral vasculopathy",
     "Anaphylaxis, angioedema, Stevens-Johnson syndrome or toxic epidermal necrolysis, rhabdomyolysis",
     "Overdose: hyperthermia (above 104°F, about 40°C) and rhabdomyolysis; the label notes d-amphetamine is not dialysable",
-    "Intestinal ischaemia"
+    "Intestinal ischaemia",
+    "**Frequent or prolonged erections** reported; a prolonged or painful erection needs immediate medical attention"
    ]
   },
   "profile": {
@@ -969,7 +970,8 @@
    "Tricyclic antidepressants may increase its effects; monitor.",
    "Drugs that change stomach pH can bring the peak sooner.",
    "May blunt the BP-lowering effect of guanethidine; insulin needs may change.",
-   "Can interfere with urinary steroid tests."
+   "Can interfere with urinary steroid tests.",
+   "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease)."
   ],
   "pk": {
    "half": "About 4 to 5 hours (longer with alkaline urine)",
@@ -1072,7 +1074,7 @@
    "appetite": "H",
    "insomnia": "M",
    "cardio": "M",
-   "interact": "L"
+   "interact": "M"
   },
   "monitoring": [
    "Cardiac history before starting; blood pressure and pulse (caution even with mild hypertension)",

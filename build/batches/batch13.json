@@ -232,7 +232,7 @@
    "ph": []
   },
   "summary": "Once-daily prodrug of dextroamphetamine for ADHD (age 6 and older) and adult binge-eating disorder; 70 mg ceiling, lower in severe renal disease.",
-  "mechanism": "**Prodrug:** converted mainly in red blood cells to **dextroamphetamine** (a CNS stimulant) and l-lysine. No cytochrome P450 step in that conversion.",
+  "mechanism": "**Prodrug:** converted mainly in red blood cells to **dextroamphetamine** (a CNS stimulant) and l-lysine. No cytochrome P450 step in that conversion. Amphetamines block noradrenaline and dopamine reuptake and increase their release; how this helps in ADHD and binge eating is not fully known.",
   "ind": [
    "adhd",
    "bed"
@@ -240,7 +240,7 @@
   "indications": {
    "approved": [
     "ADHD: adults and children 6 years and older",
-    "Moderate to severe binge-eating disorder: adults"
+    "Moderate to severe binge-eating disorder: adults. **Not indicated or recommended for weight loss**: other sympathomimetic drugs used for weight loss have been associated with serious cardiovascular adverse events; safety and effectiveness for obesity are not established"
    ],
    "other": []
   },
@@ -279,11 +279,12 @@
    ],
    "serious": [
     "Sudden death with serious heart disease; higher blood pressure (about 2 to 4 mm Hg) and heart rate (about 3 to 6 bpm)",
-    "Psychosis or mania",
+    "Psychosis or mania; **aggression** (after marketing) and anger (child trial) also reported",
     "Long-term growth suppression in children",
     "Peripheral vasculopathy, including Raynaud phenomenon",
     "Serotonin syndrome",
-    "New or worse tics or Tourette syndrome"
+    "New or worse tics or Tourette syndrome",
+    "**Frequent or prolonged erections** reported; a prolonged or painful erection needs immediate medical attention"
    ]
   },
   "profile": {
@@ -358,7 +359,7 @@
    "ph": []
   },
   "summary": "Dextro- and levoamphetamine salts in three products (immediate-release, XR, Mydayis) with different ages, doses and maxima; not mg-for-mg interchangeable without checking.",
-  "mechanism": "**CNS stimulant:** amphetamine salts, about 3 parts dextro- to 1 part levoamphetamine.",
+  "mechanism": "**CNS stimulant:** amphetamine salts, about 3 parts dextro- to 1 part levoamphetamine. Blocks noradrenaline and dopamine reuptake and increases their release; how this helps in ADHD is not known.",
   "ind": [
    "adhd",
    "narcolepsy"
@@ -407,11 +408,12 @@
    ],
    "serious": [
     "Sudden death with serious heart disease; raised blood pressure and heart rate",
-    "Psychosis or mania",
+    "Psychosis or mania; **aggression** and anger also reported after marketing",
     "Growth suppression in children",
     "Seizures",
     "Peripheral vasculopathy, including Raynaud phenomenon",
-    "Serotonin syndrome; new or worse tics"
+    "Serotonin syndrome; new or worse tics",
+    "**Frequent or prolonged erections** reported; a prolonged or painful erection needs immediate medical attention"
    ]
   },
   "profile": {
@@ -434,7 +436,8 @@
    "Gut or urinary alkalinisers raise levels: avoid; acidifiers lower them.",
    "Tricyclics enhance effects. Proton pump inhibitors bring the peak earlier.",
    "Haloperidol and chlorpromazine blunt the stimulant effect.",
-   "Can interfere with ioflupane (I-123) dopamine transporter scans."
+   "Can interfere with ioflupane (I-123) dopamine transporter scans.",
+   "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease)."
   ],
   "pk": {
    "half": "About 9 to 14 hours, depending on isomer and age",
@@ -510,7 +513,7 @@
    "other": []
   },
   "boxed": [],
-  "forms": "Extended-release tablets 1, 2, 3, 4 mg",
+  "forms": "Extended-release tablets 1, 2, 3, 4 mg (not a controlled substance in the US)",
   "dose": {
    "start": "1 mg once daily, morning or evening, same time each day",
    "titration": "Increase by no more than 1 mg a week",
@@ -610,7 +613,7 @@
    "other": []
   },
   "boxed": [],
-  "forms": "ER tablets 0.1, 0.2 mg (not scored); ER oral suspension (Onyda XR) 0.1 mg/mL",
+  "forms": "ER tablets 0.1, 0.2 mg (not scored); ER oral suspension (Onyda XR) 0.1 mg/mL (not a controlled substance in the US)",
   "dose": {
    "start": "0.1 mg at bedtime",
    "titration": "Add 0.1 mg to the total daily dose once a week",
@@ -721,7 +724,7 @@
    "ph": []
   },
   "summary": "Non-stimulant norepinephrine reuptake inhibitor for ADHD from age 6; suicidality boxed warning; strong CYP1A2 inhibitor with key contraindications.",
-  "mechanism": "**Selective norepinephrine reuptake inhibitor**; not a CNS stimulant.",
+  "mechanism": "**Selective norepinephrine reuptake inhibitor**; not a CNS stimulant. How it works in ADHD is unclear; it is thought to act through that reuptake block. It is also a partial agonist at serotonin 5-HT2C receptors.",
   "ind": [
    "adhd"
   ],
@@ -734,7 +737,7 @@
   "boxed": [
    "**Suicidal thoughts and behaviours:** higher rates than with placebo in ADHD trials. Monitor closely for worsening and for new suicidal thoughts and behaviours."
   ],
-  "forms": "Extended-release capsules 100, 150, 200 mg",
+  "forms": "Extended-release capsules 100, 150, 200 mg (not a controlled substance in the US)",
   "dose": {
    "start": "6 to 11 years: 100 mg once daily. 12 to 17 and adults: 200 mg once daily",
    "titration": "6 to 11: by 100 mg weekly. 12 to 17: by 200 mg after 1 week. Adults: by 200 mg weekly",
@@ -763,7 +766,7 @@
     "Headache, fatigue, dry mouth, constipation (adults)"
    ],
    "serious": [
-    "Suicidal thoughts and behaviour",
+    "**Suicidal thoughts and behaviour** (boxed warning). Short-term trials: ages 6 to 17, 0.9% (9 of 1,019) vs 0.4% (2 of 463) on placebo; adults, 1.6% (3 of 189) vs 0 of 183. No completed suicides. **Monitor closely** for new or worse suicidal thoughts and behaviour",
     "Raised heart rate and diastolic blood pressure",
     "Mania or hypomania"
    ]
@@ -806,6 +809,11 @@
    {
     "label": "QELBREE label, FDALabel (effective September 2026)",
     "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/aedf408d-0f84-418d-9416-7c39ddb0d29a/spl-doc",
+    "date": "2026-12"
+   },
+   {
+    "label": "QELBREE label, DailyMed (revised 1/2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aedf408d-0f84-418d-9416-7c39ddb0d29a",
     "date": "2026-12"
    }
   ]

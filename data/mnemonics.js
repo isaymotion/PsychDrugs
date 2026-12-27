@@ -2699,12 +2699,13 @@ window.PD_MNEM = {
    "topic": "special",
    "form": "rule",
    "title": "Wake drugs that can make hormonal contraception fail",
-   "phrase": "A month for finils, three weeks for pitolisant",
+   "phrase": "Two months for finils, three weeks for pitolisant",
    "points": [
-    "Modafinil and armodafinil: add a barrier or use a non-hormonal method, during and for 1 month after",
+    "Modafinil and armodafinil: other cover during and until 2 months after (UK; US label 1 month)",
+    "For the finils: copper IUD, levonorgestrel IUS or depot progestogen injection",
     "Pitolisant: non-hormonal method during and for at least 21 days after"
    ],
-   "fact": "Modafinil, armodafinil and pitolisant can make hormonal contraceptives fail, with cover continued for 1 month or at least 21 days after stopping.",
+   "fact": "Modafinil, armodafinil and pitolisant can make hormonal contraceptives fail, with cover continued until 2 months (UK; US label 1 month) or for at least 21 days after stopping.",
    "from": [
     "modafinil",
     "armodafinil",
@@ -2741,11 +2742,11 @@ window.PD_MNEM = {
    "points": [
     "Schedule II: methylphenidate family and amphetamine family",
     "Schedule III: centanafadine",
-    "Schedule IV: armodafinil, solriamfetol, oveporexton, phentermine",
-    "Not controlled: atomoxetine, pitolisant"
+    "Schedule IV: modafinil, armodafinil, solriamfetol, oveporexton, phentermine, mazindol",
+    "Not controlled: atomoxetine, viloxazine, clonidine ER, guanfacine ER, pitolisant"
    ],
-   "fact": "The classic stimulants are Schedule II, centanafadine is Schedule III, and armodafinil, solriamfetol, oveporexton and phentermine are Schedule IV in the US.",
-   "note": "Not the full list. US schedules; other countries differ. No schedule is stated on the pages of modafinil, viloxazine, clonidine ER, guanfacine ER, caffeine or mazindol, which does not mean they are uncontrolled: the study guide gives modafinil as Schedule IV, like armodafinil.",
+   "fact": "The classic stimulants are Schedule II, centanafadine is Schedule III, and modafinil, armodafinil, solriamfetol, oveporexton, phentermine and mazindol are Schedule IV in the US.",
+   "note": "Not the full list. US schedules; other countries differ. Mazindol is not sold in the US. Caffeine is sold over the counter, and its page states no schedule.",
    "from": [
     "dexmethylphenidate",
     "serdexmethylphenidate",
@@ -2759,7 +2760,13 @@ window.PD_MNEM = {
     "oveporexton",
     "phentermine",
     "atomoxetine",
-    "pitolisant"
+    "pitolisant",
+    "methylphenidate",
+    "modafinil",
+    "mazindol",
+    "viloxazine",
+    "clonidine-er",
+    "guanfacine-er"
    ]
   },
   {
@@ -2792,11 +2799,11 @@ window.PD_MNEM = {
    "points": [
     "About 2 cm less height",
     "About 2.7 kg less weight",
-    "Over 3 years, ages 7 to 13 (Concerta)",
+    "Over 3 years, taken 7 days a week from ages 7 to 10, against no medication",
     "Follow height and weight in children"
    ],
-   "fact": "Children on Concerta grew about 2 cm and 2.7 kg less over 3 years.",
-   "note": "Figures are from Concerta only. Other stimulant entries also warn about slowed growth.",
+   "fact": "Methylphenidate from ages 7 to 10 meant about 2 cm and 2.7 kg less growth over 3 years than no medication.",
+   "note": "Figures are for methylphenidate; no rebound was seen. Other stimulant entries also warn about slowed growth.",
    "from": [
     "methylphenidate"
    ]

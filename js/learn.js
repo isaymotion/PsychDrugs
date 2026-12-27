@@ -43,7 +43,7 @@
   function dimLabel(cls, k) { var p = (CLS[cls] && CLS[cls].profile) || []; for (var i = 0; i < p.length; i++) if (p[i][0] === k) return p[i][1].replace(' and metabolic', ''); return k; }
   function dlink(id, bold) { var n = esc(nm(id)); return BY[id] ? '<a href="#/drugs/d/' + esc(id) + '">' + (bold ? '<strong>' + n + '</strong>' : n) + '</a>' : n; }
   var LEVELS = ['H', 'M', 'L', 'N'], LNAME = { H: 'High', M: 'Moderate', L: 'Low', N: 'None or minimal' }, LV = { N: 0, L: 1, M: 2, H: 3 };
-  var ABBR = { weight: 'Wt', sedation: 'Sed', eps: 'EPS', prolactin: 'Prl', qtc: 'QT', ach: 'ACh', ortho: 'BP', sexual: 'Sex', overdose: 'OD', interact: 'Int', cognitive: 'Cog', rash: 'Rash', blood: 'Bld', liver: 'Liv', renal: 'Kid', teratogen: 'Preg', dependence: 'Dep', onset: 'Ons', complex: 'Cx', abuse: 'Abu', appetite: 'App', insomnia: 'Ins', cardio: 'CV', resp: 'Resp' };
+  var ABBR = { weight: 'Wt', sedation: 'Sed', eps: 'EPS', prolactin: 'Prl', qtc: 'QT', ach: 'ACh', ortho: 'BP', sexual: 'Sex', overdose: 'OD', interact: 'Int', cognitive: 'Cog', rash: 'Rash', blood: 'Bld', liver: 'Liv', renal: 'Kid', teratogen: 'Preg', dependence: 'Dep', onset: 'Ons', complex: 'Cx', abuse: 'Abu', appetite: 'App', insomnia: 'Ins', cardio: 'CV', resp: 'Resp', gi: 'GI', cardiac: 'HR', burden: 'Mon' };
   function abbr(k) { return ABBR[k] || k.slice(0, 3); }
 
   /* ---------- progress ---------- */
@@ -209,8 +209,8 @@
     var parts = []; if (m.own) parts.push(m.own + (m.own === 1 ? ' card of your own' : ' cards of your own')); if (m.deck) parts.push('your ' + m.deck + ' due Deck card' + (m.deck === 1 ? '' : 's')); if (m.q.length) parts.push(m.q.length + ' weak spot' + (m.q.length === 1 ? '' : 's') + ' and missed question' + (m.q.length === 1 ? '' : 's'));
     return '<button type="button" class="lrtoday" data-act="mixed"><span class="lrtoday__n">' + m.total + '</span><span class="lrrow__b"><span class="lrtoday__k">Today, one queue</span><span class="lrtoday__t">Mixed ' + m.total + '</span><span class="lrrow__s">' + esc(parts.join(' plus ').replace(/^y/, 'Y')) + '</span></span><span class="lrtoday__go">Start</span></button>';
   }
-  var EMERG = [['qt', 'QT prolongation and torsades', 'Fainting or palpitations on a QT-prolonging drug'], ['nms', 'Neuroleptic malignant syndrome', 'Taught side by side with serotonin syndrome'], ['serotonin', 'Serotonin syndrome', 'Taught side by side with NMS'], ['clozapine-fever', 'Clozapine and fever', 'Fever on clozapine: infection and the neutrophil count'], ['lithium', 'Lithium toxicity', 'Signs, causes and what to check']];
-  var EFFECTS = [['qt', 'QT prolongation'], ['eps', 'EPS and akathisia'], ['nms-ss', 'NMS and serotonin syndrome'], ['weight', 'Weight and metabolic effects'], ['td', 'Tardive dyskinesia'], ['ach', 'Anticholinergic burden'], ['sodium', 'Low sodium'], ['blood', 'Blood problems'], ['rash', 'Serious rash'], ['sexual', 'Sexual side effects and priapism'], ['prolactin', 'Raised prolactin'], ['sedation', 'Sedation and breathing'], ['withdrawal', 'Withdrawal and stopping'], ['pregnancy', 'Pregnancy risk'], ['liver', 'Liver'], ['ortho', 'Dizziness on standing'], ['seizures', 'Seizures']];
+  var EMERG = [['qt', 'QT prolongation and torsades', 'Fainting or palpitations on a QT-prolonging drug'], ['nms', 'Neuroleptic malignant syndrome', 'Fever and rigidity on a dopamine blocker'], ['serotonin', 'Serotonin syndrome', 'Clonus and agitation on a serotonergic drug'], ['clozapine-fever', 'Clozapine and fever', 'Fever on clozapine: infection and the neutrophil count'], ['lithium', 'Lithium toxicity', 'Signs, causes and what to check']];
+  var EFFECTS = [['qt', 'QT prolongation'], ['eps', 'EPS and akathisia'], ['weight', 'Weight and metabolic effects'], ['td', 'Tardive dyskinesia'], ['ach', 'Anticholinergic burden'], ['sodium', 'Low sodium'], ['blood', 'Blood problems'], ['rash', 'Serious rash'], ['sexual', 'Sexual side effects and priapism'], ['prolactin', 'Raised prolactin'], ['sedation', 'Sedation and breathing'], ['withdrawal', 'Withdrawal and stopping'], ['pregnancy', 'Pregnancy risk'], ['liver', 'Liver'], ['ortho', 'Dizziness on standing'], ['seizures', 'Seizures']];
   var EFF_DIM = { qt: 'qtc' }, EFF_RE = { qt: /QT|torsad/i };
 
   /* ---------- class status ---------- */
@@ -463,16 +463,27 @@
     if (other.length) h += '<h3>Other classes with a boxed warning</h3><p>' + names(other) + '</p>';
     return h ? '<section class="lrcard" id="lr-drugs"><div class="lrsplit"><h2>Which drugs, by class</h2><span class="lrrow__s"><span class="lrtag lrtag--boxed">Boxed</span> = boxed warning in the US label</span></div><p class="dnote">Levels compare drugs within one class only.</p>' + h + '</section>' : '';
   }
+  /* Emergency pages name their drugs by group (e.groups) and can carry one two-way table (e.contrast). */
+  function effGroups(e) {
+    var h = (e.groups || []).map(function (g) { var ds = (g.ids || []).filter(function (i) { return BY[i]; }); return ds.length || g.note ? '<h3>' + esc(g.label) + '</h3>' + (ds.length ? '<p>' + ds.map(function (i) { return dlink(i); }).join(', ') + '</p>' : '') + (g.note ? '<p class="dnote">' + fmt(g.note) + '</p>' : '') : ''; }).join('');
+    return h ? '<section class="lrcard" id="lr-drugs"><h2>Which drugs</h2>' + h + '</section>' : '';
+  }
+  function effContrast(e) {
+    var c = e.contrast; if (!c || !(c.rows || []).length) return '';
+    return '<section class="lrcard" id="lr-contrast"><h2>' + esc(c.caption || 'Tell them apart') + '</h2><div class="table-wrap lrctr" tabindex="0" role="region" aria-label="' + esc(c.caption || 'Comparison') + '"><table><thead><tr>' + c.head.map(function (x) { return '<th scope="col">' + esc(x) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+      c.rows.map(function (r) { return '<tr>' + r.map(function (x, i) { return i ? '<td>' + fmt(x) + '</td>' : '<th scope="row">' + fmt(x) + '</th>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div></section>';
+  }
   var SECS = [['recognise', 'Recognise it'], ['why', 'Why it happens'], ['risk', 'Who is at risk'], ['monitor', 'What to monitor'], ['todo', 'What the labels ask'], ['emergency', 'When it is an emergency']];
   function viewEffect(id) {
     var e = L.effects[id], s = e.sections || {}, nums = (e.numbers || []).filter(function (x) { return !(x.drugs || []).length || x.drugs.some(function (d) { return BY[d]; }); }), srcs = (e.sectionSources || []).slice();
     nums.forEach(function (x) { (x.sources || []).forEach(function (y) { if (!srcs.some(function (z) { return z.url === y.url; })) srcs.push(y); }); });
-    var jump = [['lr-num', 'Numbers', nums.length], ['lr-drugs', 'Which drugs', 1]].concat(SECS.map(function (x) { return ['lr-' + x[0], x[1], (s[x[0]] || []).length]; })).filter(function (x) { return x[2]; });
+    var st = e.secTitles || {}, grp = effGroups(e), ctr = effContrast(e);
+    var jump = [['lr-num', 'Numbers', nums.length], ['lr-drugs', 'Which drugs', 1], ['lr-contrast', 'Tell them apart', ctr ? 1 : 0]].concat(SECS.map(function (x) { return ['lr-' + x[0], st[x[0]] || x[1], (s[x[0]] || []).length]; })).filter(function (x) { return x[2]; });
     return '<div class="wrap page lr">' + head(e.title, fmt(e.lead || ''), '#/learn', 'Learn', e) +
       '<nav class="lrchips" aria-label="Jump to">' + jump.map(function (j) { return '<button type="button" class="filter" data-act="jump" data-to="' + j[0] + '">' + esc(j[1]) + '</button>'; }).join('') + '</nav>' +
       (nums.length ? '<section class="lrcard lrcard--table" id="lr-num"><h2>Numbers to know</h2>' + nums.map(function (x) { return '<div class="lrrx"><span class="lrrx__a">' + esc(x.label) + '</span><span class="lrrx__b">' + fmt(x.text) + '</span></div>'; }).join('') + '</section>' : '') +
-      effDrugs(id) +
-      SECS.map(function (x) { var a = s[x[0]] || []; return a.length ? '<section class="lrcard' + (x[0] === 'emergency' ? ' lrcard--red' : '') + '" id="lr-' + x[0] + '"><h2>' + x[1] + '</h2><ul class="dlist">' + a.map(function (t) { return '<li>' + fmt(t) + '</li>'; }).join('') + '</ul></section>' : ''; }).join('') +
+      (grp || effDrugs(id)) + ctr +
+      SECS.map(function (x) { var a = s[x[0]] || []; return a.length ? '<section class="lrcard' + (x[0] === 'emergency' ? ' lrcard--red' : '') + '" id="lr-' + x[0] + '"><h2>' + esc(st[x[0]] || x[1]) + '</h2><ul class="dlist">' + a.map(function (t) { return '<li>' + fmt(t) + '</li>'; }).join('') + '</ul></section>' : ''; }).join('') +
       '<div class="lracts"><button type="button" class="btn btn--solid" data-act="start-eff" data-eff="' + esc(id) + '">Test yourself: 5 questions</button><a class="btn" href="#/learn/notes/eff:' + esc(id) + '">My notes</a></div>' + srcList(srcs) +
       '<p class="dnote">Follow your hospital’s protocol. A study aid, not a prescribing tool.</p></div>';
   }

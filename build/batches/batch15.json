@@ -1198,7 +1198,7 @@
    ],
    "ph": []
   },
-  "summary": "Wake-promoting drug (R-modafinil) for sleepiness in narcolepsy, sleep apnoea and shift work. **Stop at the first rash.** Weakens hormonal contraception.",
+  "summary": "Wake-promoting drug (R-modafinil) for sleepiness in narcolepsy, sleep apnoea and shift work. **Stop at the first rash.** Weakens hormonal contraception. **Do not use in pregnancy** (UK modafinil advice; registry covers both).",
   "mechanism": "**R-enantiomer of modafinil**, a wakefulness-promoting agent. The exact mechanism of its wake effect is not established.",
   "ind": [
    "narcolepsy",
@@ -1228,8 +1228,8 @@
   },
   "lai": null,
   "special": {
-   "pregnancy": "Human data are insufficient. Growth restriction and miscarriage have been reported with armodafinil or modafinil; animal studies show developmental toxicity. Registry: 1-866-404-4106.",
-   "lactation": "No human data.",
+   "pregnancy": "**Do not use.** MHRA 2020 names modafinil; its registry covers armodafinil too. Interim, both drugs together: major malformations about **15%** (general 3%), heart defects about 5% (1%). **Pregnancy test before starting**; contraception until **2 months** after stopping (UK). US label: human data insufficient; growth restriction, miscarriage reported. Registry: 1-866-404-4106. If pregnant, review urgently.",
+   "lactation": "No human data. The UK modafinil label says **do not use while breastfeeding** (it enters milk in animals); treat armodafinil (its R-enantiomer) the same way.",
    "renal": "Severe renal failure barely changed modafinil levels, but an acid metabolite rose about 9-fold.",
    "hepatic": "Severe impairment: reduce dose (cirrhosis roughly halves clearance).",
    "elderly": "Clearance may be lower; use lower doses and monitor.",
@@ -1253,19 +1253,19 @@
   "profile": {
    "abuse": "L",
    "appetite": "L",
-   "insomnia": "M",
+   "insomnia": "L",
    "cardio": "L",
-   "interact": "H"
+   "interact": "M"
   },
   "monitoring": [
    "**Rash** and hypersensitivity signs",
    "Mood, psychosis, mania and suicidality, especially with a psychiatric history",
    "Blood pressure and pulse",
    "Persisting sleepiness and fitness to drive",
-   "Misuse; pregnancy and contraception"
+   "Misuse. **Pregnancy test before starting**; check contraception at each prescription"
   ],
   "interactions": [
-   "**Hormonal contraceptives:** less effective during treatment and for **1 month after**. Add a barrier or use a non-hormonal method.",
+   "**Hormonal contraceptives may fail** and armodafinil may harm the fetus: **pregnancy test before starting**; contraception until **2 months** after stopping (UK modafinil advice; US label 1 month). Suitable: copper IUD, levonorgestrel IUS, depot progestogen injection. **Not reliable:** combined pill, patch, ring, progestogen-only pill or implant. Emergency: copper IUD (if unsuitable, double-dose levonorgestrel), not ulipristal.",
    "**CYP3A induction:** lowers ciclosporin, midazolam, triazolam and quetiapine (about 29% at 250 mg).",
    "**CYP2C19 inhibition:** raises phenytoin, diazepam, propranolol, omeprazole and clomipramine; lower doses may be needed.",
    "Warfarin: check INR more often.",
@@ -1296,6 +1296,21 @@
    {
     "label": "Frye et al., adjunctive armodafinil in bipolar I depression, Int J Bipolar Disord 2015",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4556715",
+    "date": "2026-12"
+   },
+   {
+    "label": "MHRA Drug Safety Update: modafinil and congenital malformations (November 2020)",
+    "url": "https://assets.publishing.service.gov.uk/media/5fb672eb8fa8f54ab280c829/Nov-2020-DSU-PDF-1.pdf",
+    "date": "2026-12"
+   },
+   {
+    "label": "MHRA Drug Safety Update: teratogenic medicines, contraception and pregnancy testing (March 2019)",
+    "url": "https://www.gov.uk/drug-safety-update/medicines-with-teratogenic-potential-what-is-effective-contraception-and-how-often-is-pregnancy-testing-needed",
+    "date": "2026-12"
+   },
+   {
+    "label": "Modafinil 100 mg tablets SmPC, Milpharm (revised 2/2024)",
+    "url": "https://www.medicines.org.uk/emc/product/4319/smpc",
     "date": "2026-12"
    }
   ]

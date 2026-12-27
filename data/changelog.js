@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.29',
+    date: '2026-12-27',
+    title: 'Four emergency pages, and stimulant page corrections',
+    items: [
+      { type: 'content', text: 'Emergencies now has all five pages: neuroleptic malignant syndrome, serotonin syndrome (with a table that tells the two apart), clozapine and fever, and lithium toxicity join QT prolongation. Each has numbers to know, which drugs, what to check, what to do first and 8 questions; no treatment doses. Drug pages corrected: modafinil and armodafinil in pregnancy (UK: do not use; contraception until 2 months after stopping, US label 1 month), controlled-drug status on seven pages, methylphenidate checks before starting, growth and Concerta ages, amphetamine mechanism, heart and aggression lines, atomoxetine and viloxazine trial figures. The stimulants lesson, guide, cards and mnemonics follow.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.28',
     date: '2026-12-27',
     title: 'Stimulants and wake-promoting drugs: lesson, study guide, flashcards and mnemonics',

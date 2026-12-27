@@ -1196,7 +1196,7 @@
    "appetite": "H",
    "insomnia": "M",
    "cardio": "M",
-   "interact": "M"
+   "interact": "L"
   },
   "monitoring": [
    "Blood pressure and pulse",
@@ -1211,7 +1211,8 @@
    "Also contraindicated: allergy to methylphenidate or serdexmethylphenidate.",
    "Antihypertensives: effect may be reduced; monitor BP.",
    "Halogenated anaesthetics: do not take it on the day of surgery.",
-   "Risperidone: watch for extrapyramidal symptoms."
+   "Risperidone: watch for extrapyramidal symptoms.",
+   "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease)."
   ],
   "pk": {
    "half": "Dexmethylphenidate about 11.7 hours; serdexmethylphenidate about 5.7 hours",

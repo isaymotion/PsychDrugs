@@ -141,7 +141,7 @@
    "ph": []
   },
   "summary": "d-Amphetamine for ADHD and narcolepsy as tablets, liquid, ER capsules or a 9-hour patch. Ages and maxima differ by form.",
-  "mechanism": "**CNS stimulant** (amphetamine, d-isomer).",
+  "mechanism": "**CNS stimulant** (amphetamine, d-isomer). Amphetamines block noradrenaline and dopamine reuptake and increase their release; how this helps in ADHD is not fully known.",
   "ind": [
    "adhd",
    "narcolepsy",
@@ -193,13 +193,14 @@
    ],
    "serious": [
     "Sudden death with serious heart disease",
-    "Psychotic or manic symptoms",
+    "Psychotic or manic symptoms; **aggression** and anger also reported with the patch",
     "**Seizures**",
     "**Serotonin syndrome**",
     "Long-term growth suppression in children",
     "Peripheral vasculopathy, including Raynaud phenomenon",
     "New or worse tics or Tourette syndrome",
-    "Patch: allergic contact sensitisation (swelling or blisters not improving within 48 hours, or spreading: stop)"
+    "Patch: allergic contact sensitisation (swelling or blisters not improving within 48 hours, or spreading: stop)",
+    "**Frequent or prolonged erections** reported; a prolonged or painful erection needs immediate medical attention"
    ]
   },
   "profile": {
@@ -223,7 +224,8 @@
    "**Alkalinisers raise levels** (sodium bicarbonate: avoid; acetazolamide reduces urinary loss).",
    "**Acidifiers lower levels** (ascorbic acid, fruit juice, ammonium chloride, methenamine).",
    "Tricyclics (desipramine, protriptyline) raise brain levels and add cardiac effects.",
-   "Also check: chlorpromazine, haloperidol, lithium, meperidine, noradrenaline, antihypertensives, antihistamines, phenytoin, phenobarbital, ethosuximide. PPIs speed the peak of ER capsules."
+   "Also check: chlorpromazine, haloperidol, lithium, meperidine, noradrenaline, antihypertensives, antihistamines, phenytoin, phenobarbital, ethosuximide. PPIs speed the peak of ER capsules.",
+   "Avoid with serious cardiac disease (structural abnormality, cardiomyopathy, serious arrhythmia, coronary disease)."
   ],
   "pk": {
    "half": "About 12 hours (oral); patch 6.4 hours in children to 11.5 hours in adults",
