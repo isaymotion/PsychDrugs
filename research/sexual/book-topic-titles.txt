@@ -1,0 +1,265 @@
+Topic titles only (no text) from the owner's study apps, used as a coverage list.
+
+KAPLAN 21.9 guide
+Phosphodiesterase-5 inhibitors
+  PDE-5 inhibitors and how erection works
+    The erectile cascade
+  Pharmacokinetics
+    Shared features
+  Therapeutic indications
+    Organic causes
+    Evidence in women with antidepressant-associated dysfunction
+  Cardiac risk and nitrates
+    Correction and additions: nitrites, riociguat and timing
+  Adverse effects
+    Rare but serious
+    Correction: hearing loss labeling and priapism warnings
+  Treating priapism
+    Intracavernosal phenylephrine (book protocol)
+    Urology guideline doses
+  Drug interactions
+  Dosage and clinical guidelines
+    Avanafil and other approvals
+Yohimbine
+  Yohimbine: pharmacology and uses
+    Pharmacology
+    Indications
+  Yohimbine: precautions, interactions and dosing
+    Dosing (book)
+    Yohimbe supplements
+Since the book
+  Drugs for low sexual desire in women
+    Flibanserin and alcohol
+    Bremelanotide approval
+Putting it together
+  Matching the drug to the problem
+
+KAPLAN 16 guide (sexual dysfunctions; drug-related parts matter)
+What sexual dysfunctions are and how to assess them
+  What a sexual dysfunction is
+    DSM-5 sexual dysfunctions
+    Know the DSM-5 list
+    How the labels are used
+    The vicious circle
+    ICD-11 moved sexual dysfunctions out of the mental disorders chapter
+  Taking a sex history
+    Ask about the dysfunction in a set order
+    Questions that sort out a dysfunction (Table 16-1, section II)
+    Do not skip the special issues
+Desire, interest and arousal disorders
+  Male hypoactive sexual desire disorder
+    Distress is required
+    Women are different
+  Female sexual interest/arousal disorder
+    Count the symptoms
+    Do not rely on lubrication
+    Inadequate stimulation
+  Erectile disorder: presentation, types and epidemiology
+    Types
+    Numbers to remember
+    Fear is common, failure is less so
+  Erectile disorder: psychological causes and the history
+    Three findings that point away from an organic cause
+    History beats the lab
+    Look for the unspoken anger
+    Mr. Y, erections that fail with his wife
+    Do not stop at the symptom
+Orgasm disorders
+  Female orgasmic disorder
+    Clitoral versus vaginal orgasm
+    Course specifiers
+    How common is it
+    A nonorgasmic woman can have body complaints
+    Do not assume distress
+  Delayed ejaculation
+    Prevalence
+    Think of drugs and pornography first in a new case
+    Mr. D, who could not climax in his marriage
+  Premature (early) ejaculation
+    Numbers to know
+    Who and why
+    Two kinds of premature ejaculator
+    Do not rely on the patient's clock
+    The ISSM definition of premature ejaculation
+  Orgasmic anhedonia, premature female orgasm and postcoital headache
+    Causes
+    How it is coded
+    Spontaneous orgasm in a woman
+    Why it is not a pain disorder
+    Keep the categories straight
+Genito-pelvic pain/penetration disorder
+  The DSM-5 category
+    Key points for the exam
+    How the old terms map to the new one
+    Why merge them
+    Rule out medical causes
+  Dyspareunia
+    Prevalence
+    Pain begets avoidance
+    Believe the pain
+  Vaginismus
+    Definition in one line
+    Who gets it
+    Causes
+    Wanting sex and being unable are different
+    Miss B, unable to have intercourse
+    Coding
+Sexual dysfunction due to medical conditions and substances
+  Erectile disorder due to a medical condition
+    Know the numbers
+    Tests used to sort out the cause
+    Invasive tests are for surgical candidates
+    Blood flow and nerves are tested separately
+  Dyspareunia, desire, ejaculation and orgasm problems due to medical conditions
+    Organic causes of dyspareunia and vaginismus
+    Dyspareunia in men
+    Tolerance can develop to the MAOI effect
+    Retrograde means look for a cause
+  Substance/medication-induced sexual dysfunction
+    Specified substances
+    Two stages in men using stimulants
+    Direction of effect
+    Individual substances
+    Abstinence alone may not fix it
+    Sedatives plus alcohol
+  Antipsychotics, antidepressants and lithium
+    Ejaculation only
+    Mr. W, no orgasm since starting an antidepressant
+    Antidotes to know
+    Sort drug effect from illness
+  Other drug classes
+    Drug classes and their sexual effects
+    Same class, opposite effects
+    Women on anticholinergic drugs
+Treating sexual dysfunction
+  Treatment principles
+    Why talk therapy alone fails
+    How the treatments are grouped
+    Think of the drug as a bridge
+    Quick map of this part
+  PDE-5 inhibitors and other drugs for erection and arousal
+    Never combine with organic nitrates
+    Tadalafil stands out
+    Match the drug to the arousal problem
+    Since then: more drugs for low desire in women
+  Other medications and hormones
+    Using a side effect as a treatment
+    Recreational drugs
+    Androgens
+    Estrogens
+    Two opposite uses of hormones
+    Dapoxetine: an on-demand SSRI for premature ejaculation
+    Testosterone for women: one evidence-based indication
+  Devices, prostheses and surgery
+    Pelvic steal
+    Choose the right candidate
+    Counsel the partner
+  Dual-sex therapy
+    Who is the patient?
+    Typical sequence of dual-sex therapy
+    Spectatoring
+  Specific techniques and exercises
+    The squeeze technique
+    Circumcision is irrelevant
+    Order of management
+    Squeeze versus stop-start
+  Behavior therapy, mindfulness, group therapy, hypnosis and analytically oriented sex therapy
+    Prognostic factors in sex therapy
+    Ways to build a group
+    When a group is not indicated
+    Hypnotherapy sequence
+    Pick the method
+Paraphilic disorders
+  What a paraphilic disorder is
+    The eight paraphilic disorders with full DSM-5 criteria
+    When is a paraphilia a disorder?
+    Experiment or paraphilia?
+  Exhibitionism, voyeurism and frotteurism
+    Specifiers to remember
+    A professional who stopped drinking
+    Passive person, aggressive act
+    Correction: the voyeuristic disorder age rule
+  Fetishism and transvestism
+    Erectile trouble with his wife, but not in bars
+    Know the specifiers
+    Do not confuse the two conditions
+  Pedophilia
+    Age rules
+    Features of people with pedophilia
+    A former teacher referred by his family
+    Safety and reporting
+    Victim sex depends on the offense
+    Correction: the pedophilic disorder age rules
+  Sexual masochism and sexual sadism
+    ICD-10 versus DSM-5
+    A job interview
+    Look for associated illness
+    Rape is not the same as sadism
+  Other specified and unspecified paraphilic disorders
+    Examples of other specified paraphilias
+    Quick matches
+    Ask about online behavior
+    ICD-10 placement
+  Differential diagnosis, course, prognosis and epidemiology
+    Poor prognosis
+    Most patients versus most acts
+  Treatment of paraphilic disorders
+    The five interventions
+    List the five
+    Components
+    Realistic expectations
+    Match treatment to the whole picture
+    WFSBP 2020: a risk-graded drug algorithm
+  Etiology of paraphilias
+    Erections only when tied up
+    Other psychosocial routes
+    Learning theory
+    Correlation, not cause
+    Plethysmography limits
+Sex addiction and compulsivity
+  The concept of sex addiction and its signs
+    Not a DSM-5 diagnosis
+    Signs of sexual addiction (Table 16-24)
+    A story like this needs a cause
+    Do not assume the sex is about sex
+    ICD-11 now has a diagnosis: compulsive sexual behaviour disorder
+  Comorbidity and treatment of sex addiction
+    Most common comorbidity
+    Reasons to admit to an inpatient unit
+    Antiandrogens are controversial
+    A 42-year-old businessman with a secret life
+    Treat the whole picture
+Normal sexuality
+  Normal sexuality, psychosexual factors and childhood sexuality
+    Healthy sexual behavior
+    How parents treat boys and girls differently
+    Genital play is normal
+    Sexuality rests on four linked factors
+    Do not confuse the four factors
+  Sexual identity and intersex conditions
+    Key genes
+    Default pathway
+    Match syndrome to karyotype
+    Assignment can fail
+    Current terms: disorders of sex development
+  Gender identity, gender role and sexual orientation
+    Who said what
+    How gender role is built
+    Role is not identity
+    Respect the self-label
+  The biology of sexual behavior
+    Serotonin and sex
+    Hormone effects on sexual behavior
+    Mismatch of mind and body
+    Serotonergic drugs
+  The sexual response cycle
+    Phases of the cycle
+    Overlap and subjectivity
+    No orgasm means slow resolution
+    Do not memorize every number
+  Masturbation and coitus
+    Masturbation by stage
+    Coital fantasies
+    Technique and medical points
+    Reassure, then screen
+    Contraception counseling
