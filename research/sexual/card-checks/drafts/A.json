@@ -1,0 +1,678 @@
+{
+ "cls": "sexual",
+ "cards": [
+  {
+   "id": "sx-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "Which three questions come before any drug for a sexual problem?",
+   "a": "**Is it a problem** for this person? **What is causing it?** Can the cause **be changed**?"
+  },
+  {
+   "id": "sx-c-what-2",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "Which drug in this chapter's groups has no approved use?",
+   "options": [
+    "Avanafil",
+    "Yohimbine",
+    "Flibanserin",
+    "Bremelanotide"
+   ],
+   "answer": 1,
+   "why": "Yohimbine is listed among the two others and has no approved use.",
+   "whyNot": [
+    "Avanafil is a PDE-5 inhibitor used for erections.",
+    "",
+    "Flibanserin is labelled in the US for distressing low sexual desire in women.",
+    "Bremelanotide is labelled in the US for distressing low sexual desire in women."
+   ]
+  },
+  {
+   "id": "sx-c-what-3",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "By US label, whom are flibanserin and bremelanotide for?",
+   "options": [
+    "Women with low desire that causes distress",
+    "Men with low desire that causes distress",
+    "Women with late or absent orgasm from an SSRI",
+    "Men and women with any loss of sexual desire"
+   ],
+   "answer": 0,
+   "why": "The US label covers low sexual desire that causes distress, in women only.",
+   "whyNot": [
+    "",
+    "The US label for these two drugs covers women only, not men.",
+    "That is an antidepressant side effect; the two drugs are labelled for distressing low desire.",
+    "The label is narrower: the low desire must cause distress, and it covers women only."
+   ]
+  },
+  {
+   "id": "sx-c-cycle-1",
+   "sec": "cycle",
+   "kind": "recall",
+   "q": "In Basson's circular model, what comes first, desire or arousal, and why does this matter clinically?",
+   "a": "**Arousal first, desire follows.** A person may start neutral, so not thinking of sex but enjoying it once started **need not be an illness**."
+  },
+  {
+   "id": "sx-c-cycle-2",
+   "sec": "cycle",
+   "kind": "recall",
+   "q": "Which transmitter starts an erection in the penis, and which ends it?",
+   "a": "**Nitric oxide** starts it; **noradrenaline** ends it"
+  },
+  {
+   "id": "sx-c-cycle-3",
+   "sec": "cycle",
+   "kind": "choice",
+   "stem": "What can alpha-1 block do to ejaculation?",
+   "options": [
+    "Make ejaculation premature",
+    "Delay it by raising serotonin",
+    "Raise prolactin and end desire",
+    "Send semen backwards"
+   ],
+   "answer": 3,
+   "why": "Alpha-1 block can send semen backwards, because noradrenaline helps to close the bladder neck.",
+   "whyNot": [
+    "Stimulating 5-HT1A receptors is the example given of something that can speed ejaculation.",
+    "Delay through serotonin is the effect of serotonin drugs such as SSRIs.",
+    "Raised prolactin with less desire is the road taken by strong D2 blockers.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-cycle-4",
+   "sec": "cycle",
+   "kind": "choice",
+   "stem": "A strong D2 blocker lowers sexual desire. By which road, according to the guide's map?",
+   "options": [
+    "More serotonin and late orgasm",
+    "Alpha-1 block and backward flow",
+    "Less dopamine and more prolactin",
+    "Less nitric oxide in the penis"
+   ],
+   "answer": 2,
+   "why": "A strong D2 blocker takes away dopamine and lets prolactin rise, and desire falls.",
+   "whyNot": [
+    "A rise in serotonin is how an SSRI lowers desire and delays orgasm.",
+    "Alpha-1 block disturbs ejaculation or can hold an erection too long.",
+    "",
+    "Nitric oxide is the transmitter that opens the vessels at arousal."
+   ]
+  },
+  {
+   "id": "sx-c-dysfunctions-1",
+   "sec": "dysfunctions",
+   "kind": "recall",
+   "q": "Under the DSM-5-TR shared rules, what must be true of a sexual dysfunction besides not being better explained by something else?",
+   "a": "Present for about **6 months** and causing **distress** to the person"
+  },
+  {
+   "id": "sx-c-dysfunctions-2",
+   "sec": "dysfunctions",
+   "kind": "choice",
+   "stem": "Which DSM-5-TR sexual dysfunction does not need the 6-month duration?",
+   "options": [
+    "Delayed ejaculation",
+    "Drug-induced dysfunction",
+    "Erectile disorder",
+    "Female orgasmic disorder"
+   ],
+   "answer": 1,
+   "why": "The substance/medication-induced form starts soon after a drug is begun or on withdrawal and does not need the 6 months.",
+   "whyNot": [
+    "Delayed ejaculation is late, rare or absent ejaculation and follows the shared 6-month rule.",
+    "",
+    "Erectile disorder is trouble getting or keeping an erection, with the usual duration rule.",
+    "Female orgasmic disorder is late, rare, absent or weaker orgasm, with the usual duration rule."
+   ]
+  },
+  {
+   "id": "sx-c-dysfunctions-3",
+   "sec": "dysfunctions",
+   "kind": "choice",
+   "stem": "A man's erection problem began after years of typical function and happens only with some partners. How is it specified?",
+   "options": [
+    "Acquired and situational",
+    "Acquired and generalised",
+    "Lifelong and situational",
+    "Lifelong and generalised"
+   ],
+   "answer": 0,
+   "why": "Acquired means it began after a time of typical function; situational means only with some partners, settings or kinds of stimulation.",
+   "whyNot": [
+    "",
+    "Generalised means it is not limited to certain partners, settings or stimulation.",
+    "Lifelong means present since the person became sexually active.",
+    "Lifelong and generalised would mean present from the start of sexual activity and not limited by setting."
+   ]
+  },
+  {
+   "id": "sx-c-dysfunctions-4",
+   "sec": "dysfunctions",
+   "kind": "choice",
+   "stem": "How does ICD-11 place sexual dysfunctions?",
+   "options": [
+    "Among the mental disorders",
+    "Split into organic and not",
+    "With the substance disorders",
+    "In a chapter on sexual health"
+   ],
+   "answer": 3,
+   "why": "ICD-11 moved them out of the mental disorders into conditions related to sexual health, as the organic/non-organic split did not fit the evidence.",
+   "whyNot": [
+    "That was the earlier placing, which ICD-11 moved them away from.",
+    "ICD-11 dropped that split because it did not fit the evidence.",
+    "Substance-induced dysfunction is a DSM-5-TR diagnosis, not the ICD-11 home for the group.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-dysfunctions-5",
+   "sec": "dysfunctions",
+   "kind": "recall",
+   "q": "What DSM-5-TR timing describes premature (early) ejaculation?",
+   "a": "Within about **1 minute** of vaginal penetration, and before the person wishes"
+  },
+  {
+   "id": "sx-c-ask-1",
+   "sec": "ask",
+   "kind": "recall",
+   "q": "At which points should you ask about sexual function when starting and continuing an antidepressant?",
+   "a": "**Before** the drug (baseline), **at each review**, and once more **after it has been stopped**"
+  },
+  {
+   "id": "sx-c-ask-2",
+   "sec": "ask",
+   "kind": "choice",
+   "stem": "In 344 outpatients on SSRIs, 14% mentioned a sexual problem unprompted. What was the figure when the doctor asked directly?",
+   "options": [
+    "24%",
+    "42%",
+    "58%",
+    "81%"
+   ],
+   "answer": 2,
+   "why": "Direct questioning raised the figure from 14% to 58%.",
+   "whyNot": [
+    "24% is the figure for sexual problems in people without depression in a long study.",
+    "About 42% of men in a British survey reported at least one sexual response problem.",
+    "",
+    "81.4% is the share who did not improve at all within 6 months on SSRIs."
+   ]
+  },
+  {
+   "id": "sx-c-ask-3",
+   "sec": "ask",
+   "kind": "choice",
+   "stem": "A clinician did not ask about sexual side effects at review. What should the note say?",
+   "options": [
+    "No side effects",
+    "Not asked",
+    "Nothing reported",
+    "Not a problem"
+   ],
+   "answer": 1,
+   "why": "If you did not ask, write 'not asked', never that there were none.",
+   "whyNot": [
+    "Writing that there are none claims a finding that was never sought.",
+    "",
+    "Few patients mention it unprompted, so silence is not a negative finding.",
+    "Whether it is a problem can be known only by asking if it bothers the person."
+   ]
+  },
+  {
+   "id": "sx-c-ask-4",
+   "sec": "ask",
+   "kind": "choice",
+   "stem": "Which list matches the five items of the ASEX scale?",
+   "options": [
+    "Desire, arousal, erection or lubrication, orgasm, orgasm satisfaction",
+    "Desire, arousal, erection or lubrication, pain, partner satisfaction",
+    "Desire, arousal, ejaculation volume, orgasm, relationship quality",
+    "Interest, frequency of sex, erection or lubrication, pain, orgasm"
+   ],
+   "answer": 0,
+   "why": "The ASEX covers desire, arousal, erection or lubrication, reaching orgasm and satisfaction with orgasm.",
+   "whyNot": [
+    "",
+    "Pain is one of the phases to ask about at interview, but it is not an ASEX item.",
+    "Relationship matters when sorting the cause, but it is not an ASEX item.",
+    "Interest, erection or lubrication, orgasm and pain are the phases to ask about at interview."
+   ]
+  },
+  {
+   "id": "sx-c-ask-5",
+   "sec": "ask",
+   "kind": "recall",
+   "q": "According to 2025 expert recommendations, how may oestrogen and testosterone affect sexual function in trans and gender-diverse people?",
+   "a": "**Oestrogen** may lower desire at first and weaken erections; **testosterone** may raise desire but can bring vaginal discomfort"
+  },
+  {
+   "id": "sx-c-causes-1",
+   "sec": "causes",
+   "kind": "choice",
+   "stem": "Erections are normal alone and on waking but fail with a partner. What does this pattern suggest first?",
+   "options": [
+    "Diseased arteries or damaged nerves",
+    "A side effect of a newly started drug",
+    "Low testosterone from any body cause",
+    "Anxiety, stress or the relationship"
+   ],
+   "answer": 3,
+   "why": "Fine alone or on waking but not with a partner points to anxiety, stress or the relationship.",
+   "whyNot": [
+    "A problem that is always present and with everyone points to body or drug.",
+    "A drug is suspected when the problem is always present and began within weeks of a new drug or higher dose.",
+    "Testosterone is linked to the desire phase and is checked in the morning in men with erection trouble.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-causes-2",
+   "sec": "causes",
+   "kind": "recall",
+   "q": "Why does a man of 50 with new erection trouble need more than a tablet?",
+   "a": "It can be the first sign of **diseased arteries**, years before heart symptoms: check **heart risk and diabetes**"
+  },
+  {
+   "id": "sx-c-causes-3",
+   "sec": "causes",
+   "kind": "recall",
+   "q": "Which blood tests and measurements does the guide suggest when looking for a physical cause of erection trouble?",
+   "a": "**Blood pressure** and heart risk; **glucose and lipids**; **morning testosterone** in men; **prolactin and thyroid** tests when the story points there"
+  },
+  {
+   "id": "sx-c-causes-4",
+   "sec": "causes",
+   "kind": "choice",
+   "stem": "Which of these non-psychiatric medicines are listed as causes of sexual problems?",
+   "options": [
+    "Metformin and paracetamol",
+    "Amoxicillin and cetirizine",
+    "Finasteride and spironolactone",
+    "Levothyroxine and antacids"
+   ],
+   "answer": 2,
+   "why": "Finasteride and spironolactone are both on the list of other medicines to look for.",
+   "whyNot": [
+    "Neither is on the guide's list; the illness being treated, such as diabetes, is itself a listed cause.",
+    "Neither is on the guide's list, which includes thiazides, beta-blockers and opioids.",
+    "",
+    "Neither is on the guide's list; thyroid disease itself is listed as a cause in women."
+   ]
+  },
+  {
+   "id": "sx-c-causes-5",
+   "sec": "causes",
+   "kind": "choice",
+   "stem": "A sexual problem appeared within weeks of a dose increase. What should you suspect first?",
+   "options": [
+    "The partner",
+    "The drug",
+    "The arteries",
+    "The thyroid"
+   ],
+   "answer": 1,
+   "why": "Onset within weeks of a new drug or a higher dose makes the drug the suspect.",
+   "whyNot": [
+    "Relationship causes are considered when it predates the drug or happens only in some situations.",
+    "",
+    "Vascular disease is a body cause, considered especially when the problem predates the drug.",
+    "Thyroid tests are done when the story points that way."
+   ]
+  },
+  {
+   "id": "sx-c-drug-causes-1",
+   "sec": "drug-causes",
+   "kind": "choice",
+   "stem": "In the 2001 study that asked 1,022 outpatients directly, which antidepressant had the lowest rate of sexual dysfunction?",
+   "options": [
+    "Moclobemide",
+    "Mirtazapine",
+    "Fluoxetine",
+    "Citalopram"
+   ],
+   "answer": 0,
+   "why": "Moclobemide had 3.9%, though the group was small (26 people) and the study was not randomised.",
+   "whyNot": [
+    "",
+    "Mirtazapine had 24.4%, well below the SSRIs but not the lowest.",
+    "Fluoxetine had 57.7%, among the higher rates.",
+    "Citalopram had 72.7%, the highest rate in that study."
+   ]
+  },
+  {
+   "id": "sx-c-drug-causes-2",
+   "sec": "drug-causes",
+   "kind": "recall",
+   "q": "Which antidepressants does CANMAT 2023 list as having lower rates of sexual dysfunction?",
+   "a": "**Bupropion, mirtazapine, vilazodone, vortioxetine, agomelatine, desvenlafaxine** (lower is not none)"
+  },
+  {
+   "id": "sx-c-drug-causes-3",
+   "sec": "drug-causes",
+   "kind": "choice",
+   "stem": "Which antidepressant has a label figure of failure to ejaculate in 42% of men, against 2% on placebo?",
+   "options": [
+    "Imipramine",
+    "Phenelzine",
+    "Moclobemide",
+    "Clomipramine"
+   ],
+   "answer": 3,
+   "why": "The clomipramine label reports failure to ejaculate in 42% of men.",
+   "whyNot": [
+    "Imipramine was worse than placebo in the meta-analysis, but is not the source of this label figure.",
+    "Phenelzine, an MAOI, was worse than placebo, but is not the source of this label figure.",
+    "Moclobemide was not worse than placebo, though the numbers were small.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-drug-causes-4",
+   "sec": "drug-causes",
+   "kind": "choice",
+   "stem": "Which mood stabilizer is described as not linked to sexual dysfunction, on weak evidence?",
+   "options": [
+    "Lithium",
+    "Carbamazepine",
+    "Lamotrigine",
+    "Valproate"
+   ],
+   "answer": 2,
+   "why": "Lamotrigine is not linked, although the studies of mood stabilizers are weak throughout.",
+   "whyNot": [
+    "About one third of patients on lithium are affected.",
+    "Carbamazepine lowers sex hormones and desire.",
+    "",
+    "Less desire and orgasm have been reported in women on valproate."
+   ]
+  },
+  {
+   "id": "sx-c-drug-causes-5",
+   "sec": "drug-causes",
+   "kind": "recall",
+   "q": "Which antidepressant do the sources disagree on, and how?",
+   "a": "**Mirtazapine:** CANMAT and a 2009 meta-analysis (fewer than 100 patients) place it with the kinder drugs; a 2020 Australian review puts it in the middle, beside the tricyclics"
+  },
+  {
+   "id": "sx-c-first-steps-1",
+   "sec": "first-steps",
+   "kind": "choice",
+   "stem": "A patient asks to wait for an SSRI sexual side effect to wear off. What does the study of 344 patients suggest?",
+   "options": [
+    "Most recover fully by 6 months",
+    "Few recover fully by 6 months",
+    "Half are much better by 6 months",
+    "Improvement is usual by 6 weeks"
+   ],
+   "answer": 1,
+   "why": "Only 5.8% of those affected recovered fully within 6 months, and 81.4% did not improve at all.",
+   "whyNot": [
+    "Only 5.8% recovered fully, so full recovery was the exception.",
+    "",
+    "81.4% did not improve at all within 6 months.",
+    "Waiting helps only a little, and the patient should be told the truth about that."
+   ]
+  },
+  {
+   "id": "sx-c-first-steps-2",
+   "sec": "first-steps",
+   "kind": "choice",
+   "stem": "For whom do reviewers keep lowering the antidepressant dose to treat a sexual side effect?",
+   "options": [
+    "Full remission, continuation phase done",
+    "Partial response, early in treatment",
+    "Anyone affected, from the first week",
+    "Relapse within the past few weeks"
+   ],
+   "answer": 0,
+   "why": "Dose reduction can bring relapse, so reviewers keep it for people in full remission who have finished the continuation phase.",
+   "whyNot": [
+    "",
+    "Lowering the dose before full remission risks relapse, which is the largest price.",
+    "Reviewers restrict it because it can bring relapse.",
+    "A person who has just relapsed is not in full remission, which dose reduction requires."
+   ]
+  },
+  {
+   "id": "sx-c-first-steps-3",
+   "sec": "first-steps",
+   "kind": "recall",
+   "q": "Before adding sildenafil or tadalafil for antidepressant-related erection trouble, what must you ask about, and what is the labelling status of this use?",
+   "a": "Ask about **nitrates and heart health** first; the use is **off-label**"
+  },
+  {
+   "id": "sx-c-first-steps-4",
+   "sec": "first-steps",
+   "kind": "choice",
+   "stem": "What is the guide's view of weekend drug holidays for sexual side effects?",
+   "options": [
+    "Proven by randomised trials to be safe",
+    "The preferred first step for all SSRIs",
+    "Useful mainly to prevent relapse on SSRIs",
+    "Risky, and helps only some drugs and people"
+   ],
+   "answer": 3,
+   "why": "They invite withdrawal symptoms and low mood and teach that doses are optional; one expert review calls them potentially hazardous.",
+   "whyNot": [
+    "The Cochrane review found no randomised trial of drug holidays.",
+    "The order given is dose, switch, add, and a sudden stop is never a step.",
+    "Skipping doses does not protect against relapse; it can bring low mood.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-first-steps-5",
+   "sec": "first-steps",
+   "kind": "recall",
+   "q": "For antidepressant-related sexual problems in women, what is the best lead for an added drug, and how strong is it?",
+   "a": "**Bupropion at the higher dose studied**, off-label, on **limited evidence**; it carries a seizure risk at higher doses and blocks CYP2D6"
+  },
+  {
+   "id": "sx-c-erection-how-1",
+   "sec": "erection-how",
+   "kind": "recall",
+   "q": "Trace the chemical steps from sexual stimulation to smooth muscle relaxation in the penis.",
+   "a": "Nerves release **nitric oxide**, which switches on **guanylate cyclase** to make **cGMP**; cGMP lowers calcium in smooth muscle, so arteries open"
+  },
+  {
+   "id": "sx-c-erection-how-2",
+   "sec": "erection-how",
+   "kind": "choice",
+   "stem": "Why does a PDE-5 inhibitor fail without sexual stimulation?",
+   "options": [
+    "PDE-5 is switched off until arousal",
+    "The veins cannot be pressed shut by it",
+    "Too little nitric oxide is released",
+    "The tablet needs arousal to be absorbed"
+   ],
+   "answer": 2,
+   "why": "The drug only slows cGMP breakdown, so it needs a signal: without stimulation there is too little nitric oxide to build on.",
+   "whyNot": [
+    "PDE-5 is the enzyme that breaks cGMP down and ends the erection; the drug blocks it.",
+    "The veins are pressed shut by the swelling itself, once arteries open and tissue fills.",
+    "",
+    "Food affects how fast these drugs peak; arousal is needed for the signal, not for absorption."
+   ]
+  },
+  {
+   "id": "sx-c-erection-how-3",
+   "sec": "erection-how",
+   "kind": "choice",
+   "stem": "Why do nitrates and PDE-5 inhibitors make a dangerous pair?",
+   "options": [
+    "Both block the same enzyme",
+    "More cGMP from both ends",
+    "Nitrates slow drug clearance",
+    "Noradrenaline is released"
+   ],
+   "answer": 1,
+   "why": "Nitrates supply nitric oxide, which makes more cGMP, while the PDE-5 inhibitor stops its breakdown; blood pressure can fall.",
+   "whyNot": [
+    "Nitrates supply nitric oxide; it is the PDE-5 inhibitor that blocks the enzyme.",
+    "",
+    "Slowed clearance is the concern with strong CYP3A4 inhibitors, not with nitrates.",
+    "Noradrenaline tightens the muscle and ends an erection; it is not how this pair harms."
+   ]
+  },
+  {
+   "id": "sx-c-erection-how-4",
+   "sec": "erection-how",
+   "kind": "choice",
+   "stem": "Which drug drives guanylate cyclase and so must not be combined with a PDE-5 inhibitor?",
+   "options": [
+    "Riociguat",
+    "Sertraline",
+    "Yohimbine",
+    "Bosentan"
+   ],
+   "answer": 0,
+   "why": "Riociguat drives guanylate cyclase, so cGMP rises from both ends when it is combined with a PDE-5 inhibitor.",
+   "whyNot": [
+    "",
+    "Sertraline can lower desire, which a PDE-5 inhibitor does not restore.",
+    "Yohimbine has no approved use and is not named as acting on guanylate cyclase.",
+    "Bosentan is mentioned only in relation to tadalafil's half-life in pulmonary hypertension."
+   ]
+  },
+  {
+   "id": "sx-c-erection-how-5",
+   "sec": "erection-how",
+   "kind": "recall",
+   "q": "Will sildenafil restore sexual desire lost on sertraline?",
+   "a": "**No.** PDE-5 inhibitors do not raise desire; they amplify the response to stimulation"
+  },
+  {
+   "id": "sx-c-pde5-1",
+   "sec": "pde5",
+   "kind": "choice",
+   "stem": "In the UK, which PDE-5 inhibitor products can be bought from a pharmacist without a prescription?",
+   "options": [
+    "Avanafil 100 mg and sildenafil 100 mg",
+    "Vardenafil 10 mg and avanafil 50 mg",
+    "Tadalafil 20 mg and vardenafil 20 mg",
+    "Sildenafil 50 mg and tadalafil 10 mg"
+   ],
+   "answer": 3,
+   "why": "Sildenafil 50 mg became a pharmacy medicine in 2017 and tadalafil 10 mg in 2023; in the US both still need a prescription, so ask what the patient buys.",
+   "whyNot": [
+    "Only the 50 mg sildenafil product is named; avanafil 100 mg is its labelled starting dose.",
+    "These are doses from the labels, and neither is named as a UK pharmacy medicine.",
+    "20 mg is an as-needed maximum for each, not a pharmacy product named here.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-pde5-2",
+   "sec": "pde5",
+   "kind": "choice",
+   "stem": "Which PDE-5 inhibitor's profile lists QT prolongation and advises avoiding it with QT risk?",
+   "options": [
+    "Sildenafil",
+    "Tadalafil",
+    "Vardenafil",
+    "Avanafil"
+   ],
+   "answer": 2,
+   "why": "Vardenafil prolongs QT by about 4 to 8 ms at 10 mg, depending on the correction used.",
+   "whyNot": [
+    "Sildenafil's listed features include abnormal vision, dose-related headache and dyspepsia.",
+    "Tadalafil is the long-acting one, with serious skin reactions among its serious effects.",
+    "",
+    "Avanafil is the fast-acting one, with a half-life of about 5 hours."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-3",
+   "sec": "pde5",
+   "kind": "recall",
+   "q": "Which serious effects of PDE-5 inhibitors should every patient be warned about?",
+   "a": "**Priapism** (urgent care if over **4 hours**), **sudden vision loss** (possible NAION: stop and seek care), **sudden hearing loss**, **hypotension**"
+  },
+  {
+   "id": "sx-c-pde5-4",
+   "sec": "pde5",
+   "kind": "choice",
+   "stem": "What are the labelled limits for sildenafil (Viagra) for erectile dysfunction?",
+   "options": [
+    "200 mg, once a day",
+    "100 mg, once a day",
+    "20 mg, once a day",
+    "80 mg, three a day"
+   ],
+   "answer": 1,
+   "why": "Viagra is taken at most once a day, with a maximum of 100 mg.",
+   "whyNot": [
+    "200 mg once a day is the maximum for avanafil.",
+    "",
+    "20 mg is the as-needed maximum for tadalafil in erectile dysfunction.",
+    "80 mg three times a day is the adult Revatio maximum, for pulmonary hypertension."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-5",
+   "sec": "pde5",
+   "kind": "recall",
+   "q": "Is the vardenafil orally disintegrating tablet interchangeable with the film-coated tablet, and what is its limit?",
+   "a": "**Not equal** to the film-coated tablet; the ODT comes as **10 mg only**, at most **one a day**"
+  },
+  {
+   "id": "sx-c-pde5-compare-1",
+   "sec": "pde5-compare",
+   "kind": "choice",
+   "stem": "A man wants an erection drug that can work soonest before sex. Which fits this wish?",
+   "options": [
+    "Avanafil",
+    "Sildenafil",
+    "Tadalafil",
+    "Vardenafil"
+   ],
+   "answer": 0,
+   "why": "Avanafil may be taken as early as 15 minutes before sex (100 or 200 mg).",
+   "whyNot": [
+    "",
+    "Sildenafil is taken about 1 hour before, with a window of 30 minutes to 4 hours.",
+    "Tadalafil is the longest acting, and suits someone who wants to plan nothing.",
+    "Vardenafil is taken about 1 hour before sex."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-compare-2",
+   "sec": "pde5-compare",
+   "kind": "choice",
+   "stem": "Which PDE-5 inhibitor's effect is not affected by a high-fat meal?",
+   "options": [
+    "Sildenafil",
+    "Avanafil",
+    "Vardenafil",
+    "Tadalafil"
+   ],
+   "answer": 3,
+   "why": "For tadalafil a high-fat meal does not matter.",
+   "whyNot": [
+    "A high-fat meal delays sildenafil by about an hour.",
+    "A high-fat meal delays avanafil's peak by just over an hour.",
+    "A high-fat meal lowers vardenafil's peak.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-pde5-compare-3",
+   "sec": "pde5-compare",
+   "kind": "recall",
+   "q": "A man carries a nitrate and uses it only now and then. Which PDE-5 inhibitor may he have?",
+   "a": "**None of the four.** The same applies to nicorandil or riociguat"
+  },
+  {
+   "id": "sx-c-pde5-compare-4",
+   "sec": "pde5-compare",
+   "kind": "recall",
+   "q": "The first PDE-5 inhibitor had a weak effect. May a second, different one be added the same day?",
+   "a": "**No.** At most once a day is on all four erection labels; two different ones on one day is never the answer"
+  }
+ ]
+}

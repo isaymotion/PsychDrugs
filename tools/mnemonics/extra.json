@@ -254,5 +254,29 @@
  "se-mn-6": {
   "topic": "boxed",
   "fact": "Semaglutide is contraindicated with medullary thyroid carcinoma or MEN 2 and needs watching for pancreas, anaesthesia and eye problems."
+ },
+ "sx-mn-1": {
+  "topic": "monitoring",
+  "fact": "Before a PDE-5 inhibitor, check fitness for sexual activity, past NAION or retinitis pigmentosa, and medicines such as nitrates, recreational nitrites, riociguat, alpha-blockers and CYP3A4 inhibitors."
+ },
+ "sx-mn-2": {
+  "topic": "emergency",
+  "fact": "On a PDE-5 inhibitor, sudden loss of sight or hearing, or an erection over 4 hours, is an emergency: call for senior help."
+ },
+ "sx-mn-3": {
+  "topic": "interactions",
+  "fact": "Nitrates are contraindicated with all four PDE-5 inhibitors; even in a life-threatening emergency US labels say at least 12 hours after avanafil and 48 after tadalafil, with no safe interval established for sildenafil or vardenafil, and no wait makes a nitrate safe."
+ },
+ "sx-mn-4": {
+  "topic": "boxed",
+  "fact": "Flibanserin's box covers alcohol timing, moderate or strong CYP3A4 inhibitors and liver impairment."
+ },
+ "sx-mn-5": {
+  "topic": "sidefx",
+  "fact": "Bremelanotide commonly causes nausea, briefly raises blood pressure and can darken the skin."
+ },
+ "sx-mn-6": {
+  "topic": "sidefx",
+  "fact": "Yohimbine can cause anxiety and panic and raise blood pressure, and supplement content is unreliable."
  }
 }

@@ -1,0 +1,577 @@
+{
+ "cls": "sexual",
+ "cards": [
+  {
+   "id": "sx-c-pde5-evidence-1",
+   "sec": "pde5-evidence",
+   "kind": "recall",
+   "q": "For which psychiatric picture is the proof for a PDE-5 inhibitor best, and what is the label status of that use?",
+   "a": "**Sildenafil**, in **men** with erection trouble from an **antidepressant**, with depression in remission. The use is **off-label**."
+  },
+  {
+   "id": "sx-c-pde5-evidence-2",
+   "sec": "pde5-evidence",
+   "kind": "recall",
+   "q": "Why should the guide's table of improved erections on the four PDE-5 inhibitors not be used to rank them?",
+   "a": "The figures come from **separate trials** with **different measures**."
+  },
+  {
+   "id": "sx-c-pde5-evidence-3",
+   "sec": "pde5-evidence",
+   "kind": "choice",
+   "stem": "What did the sildenafil trial in men with antidepressant sexual problems find at 6 weeks?",
+   "options": [
+    "Much more improvement than on placebo",
+    "Better erections, but orgasm not scored",
+    "A mixed result in a group of 16 people",
+    "More improvement, with very wide error"
+   ],
+   "answer": 0,
+   "why": "In 90 men, 54.5% were much or very much improved on sildenafil, against 4.4% on placebo.",
+   "whyNot": [
+    "",
+    "Erection, ejaculation, orgasm and satisfaction were all scored in that trial.",
+    "A mixed result in 16 patients describes the tadalafil trial in men on an antipsychotic.",
+    "A very wide margin of error describes the one tadalafil trial of 54 men on antidepressants."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-evidence-4",
+   "sec": "pde5-evidence",
+   "kind": "choice",
+   "stem": "What is the evidence for sildenafil in men with erection trouble on an antipsychotic?",
+   "options": [
+    "Three trials pooled by Cochrane",
+    "One trial with a mixed result",
+    "One small, short crossover trial",
+    "No trial in this group yet"
+   ],
+   "answer": 2,
+   "why": "One crossover trial of 32 men over 2 weeks showed better erections and more satisfactory intercourse.",
+   "whyNot": [
+    "The three pooled sildenafil trials (255 men) concern antidepressant sexual problems.",
+    "The mixed result was with tadalafil, in one trial of 16 patients on antipsychotics.",
+    "",
+    "There is a trial: a small crossover study of sildenafil in 32 men."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-evidence-5",
+   "sec": "pde5-evidence",
+   "kind": "choice",
+   "stem": "After prostate cancer surgery, what does the guide say about early use of a PDE-5 inhibitor?",
+   "options": [
+    "It reliably restores natural erections",
+    "It does not ensure unaided erections",
+    "It does not help erections in this group",
+    "It is the main reason for failed tablets"
+   ],
+   "answer": 1,
+   "why": "The tablet can help, but early use may not bring back erections without it.",
+   "whyNot": [
+    "The guide says the opposite: erections without the tablet may not come back.",
+    "",
+    "The guide says the drugs can help after this surgery.",
+    "Wrong use or poor information is named as the main cause of failure."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-women-1",
+   "sec": "pde5-women",
+   "kind": "recall",
+   "q": "What is the label status of PDE-5 inhibitors for sexual problems in women, and what must be thought of first if one is used?",
+   "a": "**None is labelled** for this (Viagra's label says it is not for women), so use is **off-label**. Think of **pregnancy** first."
+  },
+  {
+   "id": "sx-c-pde5-women-2",
+   "sec": "pde5-women",
+   "kind": "recall",
+   "q": "What did the 2008 trial of sildenafil in women with sexual problems from serotonin reuptake inhibitors find?",
+   "a": "**No improvement** was reported by **28%** on sildenafil against **73%** on placebo, so more women improved on the drug. Depression was in remission."
+  },
+  {
+   "id": "sx-c-pde5-women-3",
+   "sec": "pde5-women",
+   "kind": "choice",
+   "stem": "How did Cochrane (2013) judge sildenafil for women with antidepressant sexual dysfunction?",
+   "options": [
+    "Proven better than placebo",
+    "Proven no better than placebo",
+    "Better than higher-dose bupropion",
+    "Still uncertain against placebo"
+   ],
+   "answer": 3,
+   "why": "Cochrane found it still uncertain whether sildenafil beats placebo in women.",
+   "whyNot": [
+    "One trial in 2008 was positive, but Cochrane did not treat the question as settled.",
+    "Uncertain is not the same as shown to fail; one good trial was positive.",
+    "Cochrane said higher-dose bupropion looked the most promising option.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-pde5-women-4",
+   "sec": "pde5-women",
+   "kind": "choice",
+   "stem": "What did the 2024 scoping review conclude about PDE-5 inhibitors across female sexual dysfunction?",
+   "options": [
+    "Clear overall benefit",
+    "Clear lack of benefit",
+    "Inconclusive evidence",
+    "Low-certainty benefit"
+   ],
+   "answer": 2,
+   "why": "Of 6 trials with 1,188 women, four found benefit and two did not, and the verdict was inconclusive.",
+   "whyNot": [
+    "Four of the 6 trials found benefit, but the review still did not call it proven.",
+    "Only two of the 6 trials found no benefit.",
+    "",
+    "Low certainty was how a 2025 meta-analysis rated its pooled evidence for bupropion."
+   ]
+  },
+  {
+   "id": "sx-c-nitrates-1",
+   "sec": "nitrates",
+   "kind": "recall",
+   "q": "**Emergency:** chest pain in someone who may have taken a PDE-5 inhibitor. What are the first steps?",
+   "a": "It is an **emergency**: stop sexual activity, sit or lie the person down and call the **emergency or resuscitation team**. Say which drug, how much and when, and that **nitrates must not be given**. Ask about poppers, take blood pressure and ECG without delay, get **senior help** and follow hospital protocol."
+  },
+  {
+   "id": "sx-c-nitrates-2",
+   "sec": "nitrates",
+   "kind": "recall",
+   "q": "If a nitrate is needed to save a life, what waiting times does **Princeton IV** give after a PDE-5 inhibitor, and on what condition is the nitrate then given?",
+   "a": "At least **24 hours** after sildenafil, vardenafil or avanafil, **48 hours** after tadalafil. Even then it is given **only under close medical supervision** with monitoring; the time does not make it safe."
+  },
+  {
+   "id": "sx-c-nitrates-3",
+   "sec": "nitrates",
+   "kind": "choice",
+   "stem": "According to the **US label**, after which drug is at least 12 hours required before a life-saving nitrate, given with close monitoring?",
+   "options": [
+    "Avanafil",
+    "Tadalafil",
+    "Sildenafil",
+    "Vardenafil"
+   ],
+   "answer": 0,
+   "why": "The US label figure is at least 12 hours for avanafil, and the nitrate is then given with close monitoring.",
+   "whyNot": [
+    "",
+    "For tadalafil the US label figure is at least 48 hours, with close monitoring.",
+    "For sildenafil the US label says no safe interval has been established.",
+    "For vardenafil the US label says no safe interval has been established."
+   ]
+  },
+  {
+   "id": "sx-c-nitrates-4",
+   "sec": "nitrates",
+   "kind": "choice",
+   "stem": "A man with no nitrate on his drug chart asks for sildenafil. Which further question targets a hidden source of the same deadly interaction?",
+   "options": [
+    "Whether he drinks alcohol",
+    "Whether he uses poppers",
+    "Whether he takes rifampin",
+    "Whether he uses ritonavir"
+   ],
+   "answer": 1,
+   "why": "Poppers are inhaled nitrites; with a PDE-5 inhibitor they can cause severe low blood pressure and death.",
+   "whyNot": [
+    "Alcohol matters for dizziness and blood pressure, but it is not a hidden nitrite.",
+    "",
+    "Rifampin is an inducer that lowers PDE-5 inhibitor levels.",
+    "Ritonavir is a strong CYP3A4 inhibitor that raises levels of these drugs."
+   ]
+  },
+  {
+   "id": "sx-c-nitrates-5",
+   "sec": "nitrates",
+   "kind": "choice",
+   "stem": "Which angina drug with a nitrate action does the European guideline ban with PDE-5 inhibitors?",
+   "options": [
+    "Propranolol",
+    "Clonidine",
+    "Prazosin",
+    "Nicorandil"
+   ],
+   "answer": 3,
+   "why": "The European guideline bans nicorandil in the same way as nitrates.",
+   "whyNot": [
+    "With propranolol the concern given is a further fall in blood pressure.",
+    "With clonidine the concern given is a further fall in blood pressure.",
+    "With prazosin, the person is stable on it first and then takes the lowest dose.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-heart-1",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "About how much effort does sex cost, and what everyday activities come close to it?",
+   "a": "About **2 to 3 METs**: close to climbing **two flights of stairs**, or walking a mile in 20 minutes."
+  },
+  {
+   "id": "sx-c-heart-2",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "Which two heart pictures does the guide give as reasons to stop and refer before a PDE-5 inhibitor, apart from blood pressure limits?",
+   "a": "**Unstable angina** and **angina during sex**. In unstable angina, defer both sex and the tablet."
+  },
+  {
+   "id": "sx-c-heart-3",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "In Princeton IV, what is advised for a person in the intermediate risk group who asks about sex?",
+   "options": [
+    "Treat without testing",
+    "Wait and refer at once",
+    "Exercise testing first",
+    "Refuse the tablet for good"
+   ],
+   "answer": 2,
+   "why": "Intermediate risk means testing first, for example about 4 minutes of the Bruce treadmill test without trouble.",
+   "whyNot": [
+    "Treating straight away is the advice for the low-risk group.",
+    "Stabilising and sending to cardiology is the advice for the high-risk group.",
+    "",
+    "No group is described as barred for good; high risk means stabilise first."
+   ]
+  },
+  {
+   "id": "sx-c-heart-4",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "For which drug do the labels draw the line after a heart attack at 90 days rather than 6 months?",
+   "options": [
+    "Avanafil",
+    "Tadalafil",
+    "Sildenafil",
+    "Vardenafil"
+   ],
+   "answer": 1,
+   "why": "After a heart attack the line is 90 days for tadalafil and 6 months for the other three.",
+   "whyNot": [
+    "For avanafil the line after a heart attack is 6 months.",
+    "",
+    "For sildenafil the line after a heart attack is 6 months.",
+    "For vardenafil the line after a heart attack is 6 months."
+   ]
+  },
+  {
+   "id": "sx-c-heart-5",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "A man with class II heart failure falls in Princeton's low-risk group. What should you still check?",
+   "options": [
+    "Whether the drug's label excludes him",
+    "Nothing more, since Princeton overrides",
+    "Whether he has had a testosterone test",
+    "Whether he could take two of the drugs"
+   ],
+   "answer": 0,
+   "why": "Labels draw their own lines: avanafil and tadalafil do not recommend use at some class II pictures, so low risk can still fall outside a label.",
+   "whyNot": [
+    "",
+    "The guide says a low-risk patient can still fall outside a label.",
+    "A morning testosterone is a step when the tablet fails.",
+    "Two PDE-5 inhibitors are never combined."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-risks-1",
+   "sec": "pde5-risks",
+   "kind": "recall",
+   "q": "**Emergency:** sudden loss of vision in a man taking a PDE-5 inhibitor. What is done?",
+   "a": "**Stop** the drug and get **same-day emergency care** (possible **NAION**); call for **senior help** and follow the hospital protocol."
+  },
+  {
+   "id": "sx-c-pde5-risks-2",
+   "sec": "pde5-risks",
+   "kind": "recall",
+   "q": "Which person who loses hearing on sildenafil should seek care at once but **not** stop the drug on their own?",
+   "a": "Someone taking it for **pulmonary hypertension** (Revatio)."
+  },
+  {
+   "id": "sx-c-pde5-risks-3",
+   "sec": "pde5-risks",
+   "kind": "choice",
+   "stem": "Which group of features raises the risk of NAION?",
+   "options": [
+    "Retinitis pigmentosa, youth, low weight",
+    "Sickle cell disease, myeloma, leukaemia",
+    "Alpha-blockers, heavy drinking, fainting",
+    "Crowded optic disc, age over 50, diabetes"
+   ],
+   "answer": 3,
+   "why": "A crowded optic disc, age over 50, diabetes and smoking raise the risk.",
+   "whyNot": [
+    "Retinitis pigmentosa is a reason some of these drugs are not recommended, not a listed NAION risk.",
+    "These call for caution, linked here with the drugs as a group.",
+    "Alpha-blockers and heavy drinking are linked with low blood pressure.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-pde5-risks-4",
+   "sec": "pde5-risks",
+   "kind": "choice",
+   "stem": "An erection has lasted over 4 hours after a PDE-5 inhibitor. What is the right advice?",
+   "options": [
+    "Emergency department now",
+    "Clinic review next week",
+    "Lie down and wait at home",
+    "Stop the drug and observe"
+   ],
+   "answer": 0,
+   "why": "It is an emergency needing urgent urology care; in hospital call for senior help and follow the protocol.",
+   "whyNot": [
+    "",
+    "This is an emergency, so a delayed review is wrong.",
+    "Lying down and calling for help is the advice for collapse, and waiting at home is wrong here.",
+    "Stopping the drug is not enough; urgent care is needed for this erection."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-risks-5",
+   "sec": "pde5-risks",
+   "kind": "choice",
+   "stem": "Which common effect does the guide single out for tadalafil?",
+   "options": [
+    "Abnormal vision",
+    "A longer QT",
+    "Back pain",
+    "Hair loss"
+   ],
+   "answer": 2,
+   "why": "Back pain occurs in 3 to 6% on tadalafil.",
+   "whyNot": [
+    "Abnormal vision stands out with sildenafil, 11% at 100 mg.",
+    "A slightly longer QT is picked out for vardenafil.",
+    "",
+    "Hair loss is not among the common effects given for these drugs."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-interactions-1",
+   "sec": "pde5-interactions",
+   "kind": "recall",
+   "q": "A man is stable on an alpha-blocker such as prazosin and needs a PDE-5 inhibitor. How does the guide say to start?",
+   "a": "Be **stable on the alpha-blocker first**, then use the **lowest dose**. With tadalafil for the prostate, the pair is **not recommended**."
+  },
+  {
+   "id": "sx-c-pde5-interactions-2",
+   "sec": "pde5-interactions",
+   "kind": "recall",
+   "q": "Which psychiatric drug and herbal remedy are named as strong CYP3A4 inducers that weaken PDE-5 inhibitors?",
+   "a": "**Carbamazepine** and **St. John's wort**"
+  },
+  {
+   "id": "sx-c-pde5-interactions-3",
+   "sec": "pde5-interactions",
+   "kind": "choice",
+   "stem": "Which PDE-5 inhibitor must not be used at all with nefazodone?",
+   "options": [
+    "Sildenafil",
+    "Tadalafil",
+    "Avanafil",
+    "Vardenafil"
+   ],
+   "answer": 2,
+   "why": "Nefazodone is a strong CYP3A4 inhibitor, and avanafil is not used with strong inhibitors.",
+   "whyNot": [
+    "With a strong inhibitor, sildenafil is started at 25 mg instead.",
+    "With a strong inhibitor, tadalafil is limited to 10 mg in 72 hours, or 2.5 mg daily.",
+    "",
+    "With a strong inhibitor, vardenafil is limited to 2.5 or 5 mg in 24 hours."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-interactions-4",
+   "sec": "pde5-interactions",
+   "kind": "choice",
+   "stem": "A patient's HIV treatment contains ritonavir. What does the US label give as the limit for sildenafil for erections?",
+   "options": [
+    "10 mg in 72 hours",
+    "25 mg in 48 hours",
+    "2.5 mg in 72 hours",
+    "50 mg in 24 hours"
+   ],
+   "answer": 1,
+   "why": "With ritonavir, which raises sildenafil levels 11-fold, the limit is 25 mg in 48 hours.",
+   "whyNot": [
+    "At most 10 mg in 72 hours is the tadalafil limit with strong inhibitors.",
+    "",
+    "At most 2.5 mg in 72 hours is the vardenafil limit with ritonavir.",
+    "At most 50 mg in 24 hours is the avanafil limit with moderate inhibitors."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-interactions-5",
+   "sec": "pde5-interactions",
+   "kind": "choice",
+   "stem": "Which PDE-5 inhibitor is avoided in congenital long QT syndrome and with class IA or III antiarrhythmics?",
+   "options": [
+    "Avanafil",
+    "Sildenafil",
+    "Tadalafil",
+    "Vardenafil"
+   ],
+   "answer": 3,
+   "why": "Vardenafil lengthens the QT interval, so it is avoided there; count drugs such as ziprasidone in the review.",
+   "whyNot": [
+    "Avanafil stands out for not being used with strong CYP3A4 inhibitors.",
+    "Sildenafil stands out for abnormal vision at higher dose.",
+    "Tadalafil stands out for its long action and back pain.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-pde5-other-uses-1",
+   "sec": "pde5-other-uses",
+   "kind": "recall",
+   "q": "A woman with lung disease takes 'Adcirca'. Which drug is this, and what follows for nitrates?",
+   "a": "**Tadalafil** for pulmonary arterial hypertension. **Nitrates are contraindicated** for her too."
+  },
+  {
+   "id": "sx-c-pde5-other-uses-2",
+   "sec": "pde5-other-uses",
+   "kind": "recall",
+   "q": "Which approved uses does tadalafil have besides erectile dysfunction?",
+   "a": "**Prostate symptoms (BPH)** and **pulmonary arterial hypertension**"
+  },
+  {
+   "id": "sx-c-pde5-other-uses-3",
+   "sec": "pde5-other-uses",
+   "kind": "choice",
+   "stem": "A child with pulmonary arterial hypertension is treated with sildenafil. Under which brand?",
+   "options": [
+    "Viagra",
+    "Tadliq",
+    "Cialis",
+    "Revatio"
+   ],
+   "answer": 3,
+   "why": "Revatio is the sildenafil brand for pulmonary arterial hypertension, in adults and children from 1 year.",
+   "whyNot": [
+    "Viagra is the sildenafil brand for erectile dysfunction.",
+    "Tadliq is a tadalafil brand for pulmonary arterial hypertension.",
+    "Cialis is the tadalafil brand for erections, prostate symptoms or both.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-pde5-other-uses-4",
+   "sec": "pde5-other-uses",
+   "kind": "choice",
+   "stem": "Before tadalafil is started for urinary symptoms put down to the prostate, what does the label ask?",
+   "options": [
+    "Consider prostate cancer first",
+    "Try sildenafil for a month first",
+    "Check a morning cortisol level",
+    "Stop antihypertensives first"
+   ],
+   "answer": 0,
+   "why": "The label asks for prostate cancer and other causes to be considered before treating.",
+   "whyNot": [
+    "",
+    "Sildenafil has no prostate use in the brand table.",
+    "No cortisol test is asked for; a morning testosterone comes up when tablets fail.",
+    "Other pressure drugs call for care about low pressure, not automatic stopping."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-other-uses-5",
+   "sec": "pde5-other-uses",
+   "kind": "choice",
+   "stem": "A patient on Revatio wants to buy sildenafil for weekends. What is the main problem?",
+   "options": [
+    "The two brands cancel out",
+    "The same drug is taken twice",
+    "Revatio blocks the erection",
+    "The second brand is a nitrate"
+   ],
+   "answer": 1,
+   "why": "Revatio is sildenafil, so adding more doubles up and blood pressure falls.",
+   "whyNot": [
+    "They are the same drug, so their effects add rather than cancel.",
+    "",
+    "Revatio is sildenafil itself and does not oppose an erection.",
+    "Neither brand is a nitrate; both are PDE-5 inhibitors."
+   ]
+  },
+  {
+   "id": "sx-c-ed-next-1",
+   "sec": "ed-next",
+   "kind": "recall",
+   "q": "What does the European guideline name as the main cause of PDE-5 inhibitor failure?",
+   "a": "**Wrong use or poor information**; teaching can rescue some apparent non-responders."
+  },
+  {
+   "id": "sx-c-ed-next-2",
+   "sec": "ed-next",
+   "kind": "recall",
+   "q": "Name the checks on how the tablet was taken when a patient says it does not work.",
+   "a": "**Timing** (too soon or too late), a **heavy meal**, and **lack of sexual stimulation**"
+  },
+  {
+   "id": "sx-c-ed-next-3",
+   "sec": "ed-next",
+   "kind": "choice",
+   "stem": "A tablet has been taught and titrated well but still fails in a man who is truly testosterone deficient. What may help?",
+   "options": [
+    "Adding a second PDE-5 inhibitor",
+    "Starting platelet injections",
+    "Treating the testosterone deficiency",
+    "Starting shock wave therapy"
+   ],
+   "answer": 2,
+   "why": "In truly deficient men, treating low testosterone can make the tablet work better.",
+   "whyNot": [
+    "Two PDE-5 inhibitors are never taken together.",
+    "Platelet injections are called investigational or experimental.",
+    "",
+    "Shock waves are not proven and are called investigational or experimental."
+   ]
+  },
+  {
+   "id": "sx-c-ed-next-4",
+   "sec": "ed-next",
+   "kind": "choice",
+   "stem": "Which specialist option is injected into the penis and is effective in more than 70%?",
+   "options": [
+    "Alprostadil",
+    "Sildenafil",
+    "Stem cells",
+    "Platelets"
+   ],
+   "answer": 0,
+   "why": "Alprostadil injection is effective in more than 70%; the first dose is given in the clinic.",
+   "whyNot": [
+    "",
+    "Sildenafil is a tablet, not a penile injection.",
+    "Stem cells are not proven and are called investigational.",
+    "Platelet injections are not proven and are called experimental."
+   ]
+  },
+  {
+   "id": "sx-c-ed-next-5",
+   "sec": "ed-next",
+   "kind": "choice",
+   "stem": "A patient will use erection injections at home. Which warning must go with him?",
+   "options": [
+    "The 12-hour nitrate wait",
+    "The high-fat meal delay",
+    "The QT warning for vardenafil",
+    "The 4-hour rule for priapism"
+   ],
+   "answer": 3,
+   "why": "Erection injections can cause priapism, so the 4-hour rule goes home with the patient.",
+   "whyNot": [
+    "Waiting times before a nitrate concern PDE-5 inhibitor tablets.",
+    "Meals delay the peak of some PDE-5 tablets, not an injection into the penis.",
+    "The QT warning belongs to vardenafil, a tablet.",
+    ""
+   ]
+  }
+ ]
+}

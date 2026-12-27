@@ -1,0 +1,489 @@
+{
+ "cls": "sexual",
+ "cards": [
+  {
+   "id": "sx-c-yohimbine-1",
+   "sec": "yohimbine",
+   "kind": "recall",
+   "q": "By what mechanism does yohimbine raise blood pressure and alertness, and provoke fear?",
+   "a": "It **blocks alpha-2 receptors**, the brake on noradrenaline, so **noradrenaline release rises**."
+  },
+  {
+   "id": "sx-c-yohimbine-2",
+   "sec": "yohimbine",
+   "kind": "recall",
+   "q": "Where does a resident now mostly meet yohimbine, and why can the label not settle the dose taken?",
+   "a": "As a **supplement** (sold for sex, muscle or weight loss). In 49 US brands one serving held from none to 12.1 mg, and the few labels giving a figure were **often wrong**."
+  },
+  {
+   "id": "sx-c-yohimbine-3",
+   "sec": "yohimbine",
+   "kind": "choice",
+   "stem": "A man with panic disorder asks about yohimbine for erections. Which statement matches the guide?",
+   "options": [
+    "It is FDA-approved and calms anxious arousal",
+    "It is backed by the American Urological Association",
+    "It provokes panic and has no FDA-approved use",
+    "It is contraindicated in severe liver disease"
+   ],
+   "answer": 2,
+   "why": "Yohimbine provoked panic in 37 of 68 people with panic disorder or agoraphobia in a challenge study, and it has no FDA-approved use.",
+   "whyNot": [
+    "Calm and low pressure go with the alpha-2 agonist clonidine; yohimbine has no FDA-approved use.",
+    "The 2018 urology guideline lists it among ineffective, unsafe or too little studied treatments.",
+    "",
+    "The listed contraindication is kidney disease; in the liver there are no dosing data."
+   ]
+  },
+  {
+   "id": "sx-c-yohimbine-4",
+   "sec": "yohimbine",
+   "kind": "choice",
+   "stem": "Which medicine group must not be combined with yohimbine because of hypertensive crisis?",
+   "options": [
+    "Monoamine oxidase inhibitors",
+    "Alpha-2 receptor agonists",
+    "Serotonin reuptake inhibitors",
+    "Tricyclic antidepressants"
+   ],
+   "answer": 0,
+   "why": "Yohimbine with an MAOI, methylene blue included, can cause hypertensive crisis: do not combine.",
+   "whyNot": [
+    "",
+    "Clonidine, guanfacine and guanabenz are opposed by yohimbine.",
+    "SSRIs with yohimbine are listed as usually not recommended (Drugs.com).",
+    "With tricyclics the listed problem is an excess rise in blood pressure."
+   ]
+  },
+  {
+   "id": "sx-c-yohimbine-5",
+   "sec": "yohimbine",
+   "kind": "choice",
+   "stem": "Seizures, psychosis, fever and very high blood pressure follow a yohimbine overdose. What does the guide say?",
+   "options": [
+    "Emergency: clonidine is its proven antidote; use it alone",
+    "Observe at home, since its half-life is under an hour",
+    "Treat as panic disorder and review at the next clinic",
+    "Emergency: supportive care, no antidote; call senior help"
+   ],
+   "answer": 3,
+   "why": "It is an emergency with no antidote: supportive care, senior help, the hospital protocol and the poison centre.",
+   "whyNot": [
+    "Clonidine opposes yohimbine in the interaction list, but the guide states there is no antidote.",
+    "The half-life is about 0.6 hours, yet collapse and death are reported, and poor metabolisers clear it far more slowly.",
+    "Panic is one effect, but these signs are an emergency needing airway, ECG and temperature checks.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-antidotes-1",
+   "sec": "antidotes",
+   "kind": "recall",
+   "q": "For antidepressant sexual side effects, which three add-on drugs does the trial evidence narrow the long list to?",
+   "a": "**Sildenafil, tadalafil and bupropion** (all off-label)"
+  },
+  {
+   "id": "sx-c-antidotes-2",
+   "sec": "antidotes",
+   "kind": "recall",
+   "q": "Why is cyproheptadine a trap when used for an SSRI-related absent orgasm?",
+   "a": "It **blocks serotonin receptors**: this may free the orgasm but may also **bring the depression back** (case-level evidence; drowsiness; never with an MAOI)."
+  },
+  {
+   "id": "sx-c-antidotes-3",
+   "sec": "antidotes",
+   "kind": "choice",
+   "stem": "Which bupropion add-on regimen beat placebo in trials of antidepressant sexual dysfunction?",
+   "options": [
+    "150 mg once a day",
+    "150 mg twice a day",
+    "150 mg as needed",
+    "150 mg twice a week"
+   ],
+   "answer": 1,
+   "why": "150 mg twice a day beat placebo in three trials; 150 mg once a day did not. It is off-label.",
+   "whyNot": [
+    "150 mg once a day did not beat placebo.",
+    "",
+    "Occasional dosing is what a drug fact sheet accepts for cyproheptadine.",
+    "The trial regimens described are once or twice a day, and only twice a day beat placebo."
+   ]
+  },
+  {
+   "id": "sx-c-antidotes-4",
+   "sec": "antidotes",
+   "kind": "choice",
+   "stem": "A man on an SSRI has new erection trouble and the guide's order has reached an add-on. What comes first?",
+   "options": [
+    "Cyproheptadine, taken each night",
+    "A PDE-5 inhibitor, after a heart check",
+    "Yohimbine, after a blood pressure check",
+    "Ropinirole, after asking about gambling"
+   ],
+   "answer": 1,
+   "why": "For erection trouble in a man, a PDE-5 inhibitor after the heart check (off-label); nitrates rule it out.",
+   "whyNot": [
+    "Cyproheptadine has case-level evidence, mainly for absent orgasm, and can undo the antidepressant.",
+    "",
+    "Yohimbine was no better than placebo in controlled trials and brings panic and pressure.",
+    "Ropinirole rests on a single study and brings compulsive urges and sleep attacks."
+   ]
+  },
+  {
+   "id": "sx-c-antidotes-5",
+   "sec": "antidotes",
+   "kind": "choice",
+   "stem": "Which add-on was no better than placebo in women on fluoxetine but did give more energy?",
+   "options": [
+    "Sildenafil",
+    "Mirtazapine",
+    "Bupropion",
+    "Amantadine"
+   ],
+   "answer": 3,
+   "why": "Amantadine was no better than placebo in the fluoxetine trial, though energy was greater.",
+   "whyNot": [
+    "Sildenafil in women has one positive trial, which is disputed.",
+    "Mirtazapine as an add-on in women was no better than placebo; as a switch, small open studies look good.",
+    "A 2025 meta-analysis puts bupropion first for women, with low certainty.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-antipsychotic-sexual-1",
+   "sec": "antipsychotic-sexual",
+   "kind": "recall",
+   "q": "Which four antipsychotics does the rule of thumb name as raising prolactin most, so that desire falls?",
+   "a": "**Risperidone, paliperidone, amisulpride and haloperidol**"
+  },
+  {
+   "id": "sx-c-antipsychotic-sexual-2",
+   "sec": "antipsychotic-sexual",
+   "kind": "recall",
+   "q": "Why is prolactin not the whole explanation for antipsychotic sexual dysfunction?",
+   "a": "**Clozapine** hardly raises prolactin, yet had a high pooled rate (**52%**). Illness, sedation, weight and low mood also play a part."
+  },
+  {
+   "id": "sx-c-antipsychotic-sexual-3",
+   "sec": "antipsychotic-sexual",
+   "kind": "choice",
+   "stem": "In pooled studies of sexual dysfunction, which antipsychotic had the lowest rate?",
+   "options": [
+    "Quetiapine",
+    "Risperidone",
+    "Olanzapine",
+    "Haloperidol"
+   ],
+   "answer": 0,
+   "why": "Quetiapine had 16%, the lowest listed, though the studies differed too much for a true ranking.",
+   "whyNot": [
+    "",
+    "Risperidone was among the higher rates, at 43%.",
+    "Olanzapine was among the higher rates, at 40%.",
+    "Haloperidol was among the higher rates, at 45%."
+   ]
+  },
+  {
+   "id": "sx-c-antipsychotic-sexual-4",
+   "sec": "antipsychotic-sexual",
+   "kind": "choice",
+   "stem": "What has a network meta-analysis of 31 studies shown about adding aripiprazole?",
+   "options": [
+    "It restores sexual function in most people",
+    "It has no effect on a high prolactin level",
+    "It lowers prolactin; sex was not measured",
+    "It was proven superior in the Cochrane trials"
+   ],
+   "answer": 2,
+   "why": "The analysis showed a fall in prolactin and did not measure sexual function, so ask the patient again.",
+   "whyNot": [
+    "The analysis measured prolactin, not sex, so this is not shown.",
+    "A low dose lowers prolactin reliably, more so when the level is clearly high.",
+    "",
+    "The Cochrane review found four small trials, none of them on aripiprazole."
+   ]
+  },
+  {
+   "id": "sx-c-antipsychotic-sexual-5",
+   "sec": "antipsychotic-sexual",
+   "kind": "choice",
+   "stem": "A stable man on risperidone has sexual side effects and aripiprazole is being considered. Which risks should be watched?",
+   "options": [
+    "QT prolongation with any erection drug",
+    "A further rise in the prolactin level",
+    "Akathisia and compulsive sexual behaviour",
+    "Retrograde ejaculation from alpha-1 block"
+   ],
+   "answer": 2,
+   "why": "Aripiprazole can cause akathisia or compulsive sexual behaviour, and any switch can wake the psychosis.",
+   "whyNot": [
+    "The QT caution is for avoiding vardenafil with QT drugs.",
+    "Added aripiprazole lowers prolactin.",
+    "",
+    "The alpha-1 list includes risperidone, paliperidone, clozapine, quetiapine and olanzapine."
+   ]
+  },
+  {
+   "id": "sx-c-orgasm-ejaculation-1",
+   "sec": "orgasm-ejaculation",
+   "kind": "recall",
+   "q": "A man says he reaches orgasm but nothing comes out. What is this called, what mechanism is behind the drug cause, and what proves it?",
+   "a": "**Retrograde ejaculation**: **alpha-1 block** leaves the bladder neck open. **Sperm in the urine after orgasm** proves it."
+  },
+  {
+   "id": "sx-c-orgasm-ejaculation-2",
+   "sec": "orgasm-ejaculation",
+   "kind": "recall",
+   "q": "Besides delay, which ordinary warnings does an SSRI keep when used off-label for premature ejaculation?",
+   "a": "**Suicidal thoughts** in the young, a **switch to mania** and **serotonin syndrome**"
+  },
+  {
+   "id": "sx-c-orgasm-ejaculation-3",
+   "sec": "orgasm-ejaculation",
+   "kind": "choice",
+   "stem": "Which drug is linked in the guide to retrograde ejaculation through alpha-1 block?",
+   "options": [
+    "Tamsulosin",
+    "Sertraline",
+    "Clomipramine",
+    "Dapoxetine"
+   ],
+   "answer": 0,
+   "why": "Tamsulosin blocks alpha-1, leaving the bladder neck open so that semen goes backwards.",
+   "whyNot": [
+    "",
+    "SSRIs such as sertraline delay or stop orgasm and are used off-label for premature ejaculation.",
+    "Clomipramine is listed with delayed or absent orgasm.",
+    "Dapoxetine is a short-acting SSRI made to treat premature ejaculation."
+   ]
+  },
+  {
+   "id": "sx-c-orgasm-ejaculation-4",
+   "sec": "orgasm-ejaculation",
+   "kind": "choice",
+   "stem": "For lifelong premature ejaculation, what does the European (EAU) guideline put first?",
+   "options": [
+    "A daily SSRI such as paroxetine or sertraline",
+    "Behaviour therapy such as stop-start alone",
+    "Bupropion, then a PDE-5 inhibitor if needed",
+    "Dapoxetine or a lidocaine/prilocaine spray"
+   ],
+   "answer": 3,
+   "why": "The EAU guideline puts dapoxetine or lidocaine/prilocaine spray first and off-label daily SSRIs second.",
+   "whyNot": [
+    "The EAU places off-label daily SSRIs second for the lifelong form.",
+    "Behaviour therapy together with medicine is its advice for the acquired form.",
+    "Bupropion belongs to the plan for late orgasm from an SSRI.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-orgasm-ejaculation-5",
+   "sec": "orgasm-ejaculation",
+   "kind": "choice",
+   "stem": "A man with bipolar disorder asks a clinic for something to make sex last longer, and an SSRI is suggested. What does the guide advise?",
+   "options": [
+    "Proceed, since an as-needed dose carries no warnings",
+    "Psychiatric opinion first, given the mania risk",
+    "Use dapoxetine, which is not a serotonergic drug",
+    "Use clomipramine, which avoids the risks of an SSRI"
+   ],
+   "answer": 1,
+   "why": "An SSRI for premature ejaculation keeps its warnings, including a switch to mania, so your opinion is needed first.",
+   "whyNot": [
+    "An SSRI for this use keeps all its ordinary warnings.",
+    "",
+    "Dapoxetine is itself a short-acting SSRI.",
+    "Clomipramine is another listed option; the guide does not present it as free of risk."
+   ]
+  },
+  {
+   "id": "sx-c-pssd-and-more-1",
+   "sec": "pssd-and-more",
+   "kind": "recall",
+   "q": "What is PSSD, and what do we know about its frequency, cause and treatment?",
+   "a": "**Post-SSRI sexual dysfunction**: sexual problems reported to go on after an SSRI or SNRI is stopped. How common, why and how to treat it are **not known**; no treatment is established."
+  },
+  {
+   "id": "sx-c-pssd-and-more-2",
+   "sec": "pssd-and-more",
+   "kind": "choice",
+   "stem": "A patient has had numb genitals and weak orgasm for months since stopping an SSRI. Which response fits the guide?",
+   "options": [
+    "Reassure that it is psychological and will pass within weeks",
+    "Believe, check mood and suicide risk, seek other causes, report",
+    "Explain that regulators have found no reports of the problem",
+    "Start a proven drug treatment and give a date for recovery"
+   ],
+   "answer": 1,
+   "why": "Believe the patient, ask about mood and suicidal thoughts, look for other causes, promise no recovery date and report the case.",
+   "whyNot": [
+    "The guide promises no recovery date; a 2024 editorial argues that calling it purely psychological is wrong.",
+    "",
+    "European, Canadian and UK regulators have all addressed it.",
+    "No treatment is established and recovery should not be promised by a date."
+   ]
+  },
+  {
+   "id": "sx-c-pssd-and-more-3",
+   "sec": "pssd-and-more",
+   "kind": "choice",
+   "stem": "What did Health Canada conclude in 2021 about lasting sexual dysfunction after SSRIs and SNRIs?",
+   "options": [
+    "A causal link was proven by large controlled trials",
+    "A causal link was excluded after review of reports",
+    "The problem belongs to the older tricyclics",
+    "A causal link could not be confirmed or ruled out"
+   ],
+   "answer": 3,
+   "why": "It found 58 case reports, 43 possibly linked, could neither confirm nor rule out causality, and asked that patients be told.",
+   "whyNot": [
+    "It worked from case reports and did not confirm a causal link.",
+    "It did not rule out a causal link.",
+    "Its review concerned SSRIs and SNRIs.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-pssd-and-more-4",
+   "sec": "pssd-and-more",
+   "kind": "choice",
+   "stem": "What did the May 2016 FDA warning about aripiprazole concern?",
+   "options": [
+    "Compulsive urges, mostly gambling",
+    "Lasting loss of sexual function",
+    "Orgasms that arrive unasked",
+    "Priapism needing urology care"
+   ],
+   "answer": 0,
+   "why": "The FDA had 184 case reports of compulsive urges, 164 gambling and 9 sexual; they ended within days to weeks of a lower dose or stopping.",
+   "whyNot": [
+    "",
+    "Lasting problems after stopping are reported with SSRIs and SNRIs (PSSD).",
+    "Spontaneous orgasms are a rare side effect of serotonergic drugs.",
+    "Trazodone, through alpha-1 block, is the priapism example in the guide."
+   ]
+  },
+  {
+   "id": "sx-c-pssd-and-more-5",
+   "sec": "pssd-and-more",
+   "kind": "recall",
+   "q": "A patient on an antidepressant has new high sexual desire with little sleep and big plans. What is this until shown otherwise?",
+   "a": "**Mania**"
+  },
+  {
+   "id": "sx-c-boxed-1",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which of the eight drugs in the sexual-function group has its own US boxed warning?",
+   "options": [
+    "Sildenafil",
+    "Bremelanotide",
+    "Flibanserin",
+    "Yohimbine"
+   ],
+   "answer": 2,
+   "why": "Flibanserin is boxed for low blood pressure and fainting, with alcohol, CYP3A4 inhibitor and liver rules.",
+   "whyNot": [
+    "No box; PDE-5 inhibitors are contraindicated with nitrates and riociguat.",
+    "No box; it raises blood pressure and is contraindicated in uncontrolled hypertension.",
+    "",
+    "No box, yet it can provoke panic and must never be taken with an MAOI."
+   ]
+  },
+  {
+   "id": "sx-c-special-1",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "A woman with mild liver impairment and low desire asks for flibanserin. What applies?",
+   "options": [
+    "Halve the usual dose",
+    "Give it on alternate days",
+    "It is contraindicated",
+    "No change for mild disease"
+   ],
+   "answer": 2,
+   "why": "Flibanserin is contraindicated in any degree of hepatic impairment; this is not a dose reduction.",
+   "whyNot": [
+    "A lower starting dose in liver disease is a sildenafil point, not a flibanserin one.",
+    "No such schedule is given; any liver impairment rules it out.",
+    "",
+    "No dose change stated applies to some entries on age, not to flibanserin in liver disease."
+   ]
+  },
+  {
+   "id": "sx-c-before-1",
+   "sec": "before",
+   "kind": "recall",
+   "q": "The guide suggests writing an emergency line such as \"takes tadalafil at weekends\" in the notes. What is it protecting against?",
+   "a": "Someone later **giving a nitrate**, which is contraindicated with PDE-5 inhibitors."
+  },
+  {
+   "id": "sx-c-interactions-1",
+   "sec": "interactions",
+   "kind": "choice",
+   "stem": "A patient takes oral naltrexone for alcohol use disorder. Which drug should be avoided because naltrexone exposure may fall markedly?",
+   "options": [
+    "Bremelanotide",
+    "Flibanserin",
+    "Sildenafil",
+    "Yohimbine"
+   ],
+   "answer": 0,
+   "why": "Bremelanotide can markedly lower oral naltrexone exposure, risking treatment failure: avoid.",
+   "whyNot": [
+    "",
+    "With flibanserin the key problems are alcohol and CYP3A4 inhibitors.",
+    "Sildenafil's key pairs include nitrates, riociguat, alpha-blockers and ritonavir.",
+    "Yohimbine's key pair is with MAOIs, giving hypertensive crisis."
+   ]
+  },
+  {
+   "id": "sx-c-receptors-1",
+   "sec": "receptors",
+   "kind": "choice",
+   "stem": "Which pairing of drug and receptor action is correct?",
+   "options": [
+    "Yohimbine: alpha-2 agonist",
+    "Trazodone: alpha-1 agonist",
+    "Flibanserin: 5-HT2A agonist",
+    "Phenylephrine: alpha-1 agonist"
+   ],
+   "answer": 3,
+   "why": "Phenylephrine stimulates alpha-1, which constricts penile smooth muscle and lets an erection drain.",
+   "whyNot": [
+    "Yohimbine is an alpha-2 antagonist; clonidine is the alpha-2 agonist.",
+    "Trazodone blocks alpha-1, which is how it can cause priapism.",
+    "Flibanserin blocks 5-HT2A and stimulates 5-HT1A.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-compare-1",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "Substance-induced sexual dysfunction or erectile disorder: what is the question that separates them?",
+   "a": "**Timing**: did it start with the drug, and does it leave with it?"
+  },
+  {
+   "id": "sx-c-cases-1",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A man with chest pain says he took tadalafil yesterday evening, and a nurse holds a nitrate spray. What must be said?",
+   "options": [
+    "Give the spray, as one night has now passed",
+    "No nitrate; call senior help and resuscitation",
+    "Give half a spray and then watch him closely",
+    "Wait and see if the pain settles by itself"
+   ],
+   "answer": 1,
+   "why": "Emergency. The US label and Princeton IV both say at least 48 hours for tadalafil, and even then a nitrate is given only in a life-threatening emergency, under close medical supervision. Follow the chest pain protocol without nitrates.",
+   "whyNot": [
+    "The wait for tadalafil is at least 48 hours, by the US label and Princeton IV.",
+    "",
+    "No amount or interval makes a nitrate safe here.",
+    "Crushing chest pain is an emergency needing the resuscitation team, ECG and blood pressure."
+   ]
+  }
+ ]
+}

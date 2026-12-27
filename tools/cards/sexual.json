@@ -1,0 +1,2168 @@
+{
+ "cls": "sexual",
+ "cards": [
+  {
+   "id": "sx-c-what-1",
+   "sec": "what",
+   "kind": "recall",
+   "q": "Which three questions come before any drug for a sexual problem?",
+   "a": "**Is it a problem** for this person? **What is causing it?** Can the cause **be changed**?"
+  },
+  {
+   "id": "sx-c-what-3",
+   "sec": "what",
+   "kind": "choice",
+   "stem": "By US label, whom are flibanserin and bremelanotide for?",
+   "options": [
+    "Women with low desire that causes distress",
+    "Men with low desire that causes distress",
+    "Women with late or absent orgasm from an SSRI",
+    "Men and women with any loss of sexual desire"
+   ],
+   "answer": 0,
+   "why": "The US label covers low sexual desire that causes distress, in women only.",
+   "whyNot": [
+    "",
+    "The US label for these two drugs covers women only, not men.",
+    "That is an antidepressant side effect; the two drugs are labelled for distressing low desire.",
+    "The label is narrower: the low desire must cause distress, and it covers women only."
+   ]
+  },
+  {
+   "id": "sx-c-cycle-1",
+   "sec": "cycle",
+   "kind": "recall",
+   "q": "In Basson's circular model, what comes first, desire or arousal, and why does this matter clinically?",
+   "a": "**Arousal first, desire follows.** A person may start neutral, so not thinking of sex but enjoying it once started **need not be an illness**."
+  },
+  {
+   "id": "sx-c-cycle-2",
+   "sec": "cycle",
+   "kind": "recall",
+   "q": "Which transmitter starts an erection in the penis, and which ends it?",
+   "a": "**Nitric oxide** starts it; **noradrenaline** ends it"
+  },
+  {
+   "id": "sx-c-cycle-4",
+   "sec": "cycle",
+   "kind": "choice",
+   "stem": "A strong D2 blocker lowers sexual desire. By which road, according to the guide's map?",
+   "options": [
+    "More serotonin and late orgasm",
+    "Alpha-1 block and backward flow",
+    "Less dopamine and more prolactin",
+    "Less nitric oxide in the penis"
+   ],
+   "answer": 2,
+   "why": "A strong D2 blocker takes away dopamine and lets prolactin rise, and desire falls.",
+   "whyNot": [
+    "A rise in serotonin is how an SSRI lowers desire and delays orgasm.",
+    "Alpha-1 block disturbs ejaculation or can hold an erection too long.",
+    "",
+    "Nitric oxide is the transmitter that opens the vessels at arousal."
+   ]
+  },
+  {
+   "id": "sx-c-dysfunctions-1",
+   "sec": "dysfunctions",
+   "kind": "recall",
+   "q": "Under the DSM-5-TR shared rules, what must be true of a sexual dysfunction besides not being better explained by something else?",
+   "a": "Present for about **6 months** and causing **distress** to the person"
+  },
+  {
+   "id": "sx-c-dysfunctions-2",
+   "sec": "dysfunctions",
+   "kind": "choice",
+   "stem": "Which DSM-5-TR sexual dysfunction does not need the 6-month duration?",
+   "options": [
+    "Genito-pelvic pain/penetration disorder",
+    "Substance/medication-induced dysfunction",
+    "Female sexual interest/arousal disorder",
+    "Male hypoactive sexual desire disorder"
+   ],
+   "answer": 1,
+   "why": "The substance/medication-induced form starts soon after a drug is begun or on withdrawal and does not need the 6 months.",
+   "whyNot": [
+    "Genito-pelvic pain/penetration disorder is pain, fear of pain or pelvic floor tensing, under the shared 6-month rule.",
+    "",
+    "Female sexual interest/arousal disorder needs at least 3 of 6 signs, under the shared 6-month rule.",
+    "Male hypoactive sexual desire disorder is few or no sexual thoughts or desire, under the shared 6-month rule."
+   ]
+  },
+  {
+   "id": "sx-c-dysfunctions-3",
+   "sec": "dysfunctions",
+   "kind": "choice",
+   "stem": "A man's erection problem began after years of typical function and happens only with some partners. How is it specified?",
+   "options": [
+    "Acquired and situational",
+    "Acquired and generalised",
+    "Lifelong and situational",
+    "Lifelong and generalised"
+   ],
+   "answer": 0,
+   "why": "Acquired means it began after a time of typical function; situational means only with some partners, settings or kinds of stimulation.",
+   "whyNot": [
+    "",
+    "Generalised means it is not limited to certain partners, settings or stimulation.",
+    "Lifelong means present since the person became sexually active.",
+    "Lifelong and generalised would mean present from the start of sexual activity and not limited by setting."
+   ]
+  },
+  {
+   "id": "sx-c-dysfunctions-4",
+   "sec": "dysfunctions",
+   "kind": "choice",
+   "stem": "How does ICD-11 place sexual dysfunctions?",
+   "options": [
+    "Among the mental disorders",
+    "Split into organic and not",
+    "With the substance disorders",
+    "In a chapter on sexual health"
+   ],
+   "answer": 3,
+   "why": "ICD-11 moved them out of the mental disorders into conditions related to sexual health, as the organic/non-organic split did not fit the evidence.",
+   "whyNot": [
+    "That was the earlier placing, which ICD-11 moved them away from.",
+    "ICD-11 dropped that split because it did not fit the evidence.",
+    "Substance-induced dysfunction is a DSM-5-TR diagnosis, not the ICD-11 home for the group.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-dysfunctions-5",
+   "sec": "dysfunctions",
+   "kind": "recall",
+   "q": "What DSM-5-TR timing describes premature (early) ejaculation?",
+   "a": "Within about **1 minute** of vaginal penetration, and before the person wishes"
+  },
+  {
+   "id": "sx-c-ask-1",
+   "sec": "ask",
+   "kind": "recall",
+   "q": "At which points should you ask about sexual function when starting and continuing an antidepressant?",
+   "a": "**Before** the drug (baseline), **at each review**, and once more **after it has been stopped**"
+  },
+  {
+   "id": "sx-c-ask-2",
+   "sec": "ask",
+   "kind": "choice",
+   "stem": "In 344 outpatients on SSRIs, 14% mentioned a sexual problem unprompted. What was the figure when the doctor asked directly?",
+   "options": [
+    "24%",
+    "42%",
+    "58%",
+    "81%"
+   ],
+   "answer": 2,
+   "why": "Direct questioning raised the figure from 14% to 58%.",
+   "whyNot": [
+    "24% is the figure for sexual problems in people without depression in a long study.",
+    "About 42% of men in a British survey reported at least one sexual response problem.",
+    "",
+    "81.4% is the share who did not improve at all within 6 months on SSRIs."
+   ]
+  },
+  {
+   "id": "sx-c-ask-3",
+   "sec": "ask",
+   "kind": "choice",
+   "stem": "A clinician did not ask about sexual side effects at review. What should the note say?",
+   "options": [
+    "No side effects",
+    "Not asked",
+    "Patient denies it",
+    "Not a problem"
+   ],
+   "answer": 1,
+   "why": "If you did not ask, write 'not asked', never that there were none.",
+   "whyNot": [
+    "Writing that there are none claims a finding that was never sought.",
+    "",
+    "Nothing was asked, so there was no denial to record.",
+    "Whether it is a problem can be known only by asking if it bothers the person."
+   ]
+  },
+  {
+   "id": "sx-c-ask-4",
+   "sec": "ask",
+   "kind": "choice",
+   "stem": "Which list matches the five items of the ASEX scale?",
+   "options": [
+    "Desire, arousal, erection or lubrication, orgasm, orgasm satisfaction",
+    "Desire, arousal, erection or lubrication, pain, partner satisfaction",
+    "Desire, arousal, ejaculation volume, orgasm, relationship quality",
+    "Interest, frequency of sex, erection or lubrication, pain, orgasm"
+   ],
+   "answer": 0,
+   "why": "The ASEX covers desire, arousal, erection or lubrication, reaching orgasm and satisfaction with orgasm.",
+   "whyNot": [
+    "",
+    "Pain is one of the phases to ask about at interview, but it is not an ASEX item.",
+    "Relationship matters when sorting the cause, but it is not an ASEX item.",
+    "Interest, erection or lubrication, orgasm and pain are the phases to ask about at interview."
+   ]
+  },
+  {
+   "id": "sx-c-ask-5",
+   "sec": "ask",
+   "kind": "recall",
+   "q": "According to 2025 expert recommendations, how may oestrogen and testosterone affect sexual function in trans and gender-diverse people?",
+   "a": "**Oestrogen** may lower desire at first and weaken erections; **testosterone** may raise desire but can bring vaginal discomfort"
+  },
+  {
+   "id": "sx-c-causes-1",
+   "sec": "causes",
+   "kind": "choice",
+   "stem": "Erections are normal alone and on waking but fail with a partner. What does this pattern suggest first?",
+   "options": [
+    "Diseased arteries or damaged nerves",
+    "A side effect of a newly started drug",
+    "Low testosterone from any body cause",
+    "Anxiety, stress or the relationship"
+   ],
+   "answer": 3,
+   "why": "Fine alone or on waking but not with a partner points to anxiety, stress or the relationship.",
+   "whyNot": [
+    "A problem that is always present and with everyone points to body or drug.",
+    "A drug is suspected when the problem is always present and began within weeks of a new drug or higher dose.",
+    "Testosterone is linked to the desire phase and is checked in the morning in men with erection trouble.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-causes-2",
+   "sec": "causes",
+   "kind": "recall",
+   "q": "Why does a man of 50 with new erection trouble need more than a tablet?",
+   "a": "It can be the first sign of **diseased arteries**, years before heart symptoms: check **heart risk and diabetes**"
+  },
+  {
+   "id": "sx-c-causes-3",
+   "sec": "causes",
+   "kind": "recall",
+   "q": "Which blood tests and measurements does the guide suggest when looking for a physical cause of erection trouble?",
+   "a": "**Blood pressure** and heart risk; **glucose and lipids**; **morning testosterone** in men; **prolactin and thyroid** tests when the story points there"
+  },
+  {
+   "id": "sx-c-causes-4",
+   "sec": "causes",
+   "kind": "choice",
+   "stem": "Which of these non-psychiatric medicines are listed as causes of sexual problems?",
+   "options": [
+    "Metformin and paracetamol",
+    "Amoxicillin and cetirizine",
+    "Finasteride and spironolactone",
+    "Levothyroxine and folic acid"
+   ],
+   "answer": 2,
+   "why": "Finasteride and spironolactone are both on the list of other medicines to look for.",
+   "whyNot": [
+    "Neither is on the guide's list; the illness being treated, such as diabetes, is itself a listed cause.",
+    "Neither is on the guide's list, which includes thiazides, beta-blockers and opioids.",
+    "",
+    "Neither is on the guide's list; thyroid disease itself is listed as a cause in women."
+   ]
+  },
+  {
+   "id": "sx-c-causes-5",
+   "sec": "causes",
+   "kind": "recall",
+   "q": "How does the timing of onset help you sort a sexual problem?",
+   "a": "**Before the drug**: think illness, body, relationship. **Within weeks of a new drug or a higher dose**: suspect the drug."
+  },
+  {
+   "id": "sx-c-drug-causes-1",
+   "sec": "drug-causes",
+   "kind": "choice",
+   "stem": "In the 2001 study that asked 1,022 outpatients directly, which antidepressant had the lowest rate of sexual dysfunction?",
+   "options": [
+    "Moclobemide",
+    "Mirtazapine",
+    "Fluoxetine",
+    "Citalopram"
+   ],
+   "answer": 0,
+   "why": "Moclobemide had 3.9%, though the group was small (26 people) and the study was not randomised.",
+   "whyNot": [
+    "",
+    "Mirtazapine had 24.4%, well below the SSRIs but not the lowest.",
+    "Fluoxetine had 57.7%, far above moclobemide.",
+    "Citalopram had 72.7%, the highest rate in that study."
+   ]
+  },
+  {
+   "id": "sx-c-drug-causes-2",
+   "sec": "drug-causes",
+   "kind": "recall",
+   "q": "Which antidepressants does CANMAT 2023 list as having lower rates of sexual dysfunction?",
+   "a": "**Bupropion, mirtazapine, vilazodone, vortioxetine, agomelatine, desvenlafaxine** (lower is not none)"
+  },
+  {
+   "id": "sx-c-drug-causes-3",
+   "sec": "drug-causes",
+   "kind": "choice",
+   "stem": "Which antidepressant has a label figure of failure to ejaculate in 42% of men, against 2% on placebo?",
+   "options": [
+    "Imipramine",
+    "Phenelzine",
+    "Moclobemide",
+    "Clomipramine"
+   ],
+   "answer": 3,
+   "why": "The clomipramine label reports failure to ejaculate in 42% of men.",
+   "whyNot": [
+    "Imipramine was worse than placebo in the meta-analysis, but is not the source of this label figure.",
+    "Phenelzine, an MAOI, was worse than placebo, but is not the source of this label figure.",
+    "Moclobemide was not worse than placebo, though the numbers were small.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-drug-causes-4",
+   "sec": "drug-causes",
+   "kind": "choice",
+   "stem": "Which mood stabilizer is described as not linked to sexual dysfunction, on weak evidence?",
+   "options": [
+    "Lithium",
+    "Carbamazepine",
+    "Lamotrigine",
+    "Valproate"
+   ],
+   "answer": 2,
+   "why": "Lamotrigine is not linked, although the studies of mood stabilizers are weak throughout.",
+   "whyNot": [
+    "About one third of patients on lithium are affected.",
+    "Carbamazepine lowers sex hormones and desire.",
+    "",
+    "Less desire and orgasm have been reported in women on valproate."
+   ]
+  },
+  {
+   "id": "sx-c-drug-causes-5",
+   "sec": "drug-causes",
+   "kind": "recall",
+   "q": "Sources disagree on the sexual side effects of one antidepressant. Which, and how?",
+   "a": "**Mirtazapine:** CANMAT and a 2009 meta-analysis (fewer than 100 patients) place it with the kinder drugs; a 2020 Australian review puts it in the middle, beside the tricyclics"
+  },
+  {
+   "id": "sx-c-first-steps-1",
+   "sec": "first-steps",
+   "kind": "choice",
+   "stem": "A patient asks to wait for an SSRI sexual side effect to wear off. What does the study of 344 patients suggest?",
+   "options": [
+    "Most recover fully by 6 months",
+    "Few recover fully by 6 months",
+    "Half are much better by 6 months",
+    "Improvement is usual by 6 weeks"
+   ],
+   "answer": 1,
+   "why": "Only 5.8% of those affected recovered fully within 6 months, and 81.4% did not improve at all.",
+   "whyNot": [
+    "Only 5.8% recovered fully, so full recovery was the exception.",
+    "",
+    "81.4% did not improve at all within 6 months.",
+    "Waiting helps only a little, and the patient should be told the truth about that."
+   ]
+  },
+  {
+   "id": "sx-c-first-steps-2",
+   "sec": "first-steps",
+   "kind": "choice",
+   "stem": "Reviewers reserve lowering the antidepressant dose for a sexual side effect to which patients?",
+   "options": [
+    "Full remission, continuation phase done",
+    "Partial response, early in treatment",
+    "Anyone affected, from the first week",
+    "Relapse within the past few weeks"
+   ],
+   "answer": 0,
+   "why": "Dose reduction can bring relapse, so reviewers keep it for people in full remission who have finished the continuation phase.",
+   "whyNot": [
+    "",
+    "Lowering the dose before full remission risks relapse, which is the largest price.",
+    "Reviewers restrict it because it can bring relapse.",
+    "A person who has just relapsed is not in full remission, which dose reduction requires."
+   ]
+  },
+  {
+   "id": "sx-c-first-steps-3",
+   "sec": "first-steps",
+   "kind": "recall",
+   "q": "Before adding sildenafil or tadalafil for antidepressant-related erection trouble, what must you ask about, and what is the labelling status of this use?",
+   "a": "Ask about **nitrates and heart health** first; the use is **off-label**"
+  },
+  {
+   "id": "sx-c-first-steps-4",
+   "sec": "first-steps",
+   "kind": "choice",
+   "stem": "What is the guide's view of weekend drug holidays for sexual side effects?",
+   "options": [
+    "Proven by randomised trials to be safe",
+    "The preferred first step for all SSRIs",
+    "Useful mainly to prevent relapse on SSRIs",
+    "Risky, and helps only with some drugs and people"
+   ],
+   "answer": 3,
+   "why": "They invite withdrawal symptoms and low mood and teach that doses are optional; one expert review calls them potentially hazardous.",
+   "whyNot": [
+    "The Cochrane review found no randomised trial of drug holidays.",
+    "The order given is dose, switch, add, and a sudden stop is never a step.",
+    "Skipping doses invites withdrawal symptoms and low mood; it is not offered as a way to prevent relapse.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-first-steps-5",
+   "sec": "first-steps",
+   "kind": "recall",
+   "q": "For antidepressant-related sexual problems in women, what is the best lead for an added drug, and how strong is it?",
+   "a": "**Bupropion at the higher dose studied**, off-label, on **limited evidence**; it carries a seizure risk at higher doses and blocks CYP2D6"
+  },
+  {
+   "id": "sx-c-erection-how-1",
+   "sec": "erection-how",
+   "kind": "recall",
+   "q": "Trace the chemical steps from sexual stimulation to smooth muscle relaxation in the penis.",
+   "a": "Nerves release **nitric oxide**, which switches on **guanylate cyclase** to make **cGMP**; cGMP lowers calcium in smooth muscle, so arteries open"
+  },
+  {
+   "id": "sx-c-erection-how-2",
+   "sec": "erection-how",
+   "kind": "choice",
+   "stem": "Why does a PDE-5 inhibitor fail without sexual stimulation?",
+   "options": [
+    "PDE-5 is switched off until arousal",
+    "The veins cannot be pressed shut by it",
+    "Too little nitric oxide is released",
+    "The tablet needs arousal to be absorbed"
+   ],
+   "answer": 2,
+   "why": "The drug only slows cGMP breakdown, so it needs a signal: without stimulation there is too little nitric oxide to build on.",
+   "whyNot": [
+    "PDE-5 is the enzyme that breaks cGMP down and ends the erection; the drug blocks it.",
+    "The veins are pressed shut by the swelling itself, once arteries open and tissue fills.",
+    "",
+    "A heavy meal affects the peak of some of these drugs; arousal is needed for the signal, not for absorption."
+   ]
+  },
+  {
+   "id": "sx-c-erection-how-3",
+   "sec": "erection-how",
+   "kind": "choice",
+   "stem": "Why do nitrates and PDE-5 inhibitors make a dangerous pair?",
+   "options": [
+    "Both block the same enzyme",
+    "More cGMP from both ends",
+    "Nitrates slow drug clearance",
+    "Noradrenaline is released"
+   ],
+   "answer": 1,
+   "why": "Nitrates supply nitric oxide, which makes more cGMP, while the PDE-5 inhibitor stops its breakdown; blood pressure can fall.",
+   "whyNot": [
+    "Nitrates supply nitric oxide; it is the PDE-5 inhibitor that blocks the enzyme.",
+    "",
+    "Slowed clearance is the concern with strong CYP3A4 inhibitors, not with nitrates.",
+    "Noradrenaline tightens the muscle and ends an erection; it is not how this pair harms."
+   ]
+  },
+  {
+   "id": "sx-c-erection-how-4",
+   "sec": "erection-how",
+   "kind": "choice",
+   "stem": "Which drug drives guanylate cyclase and so must not be combined with a PDE-5 inhibitor?",
+   "options": [
+    "Riociguat",
+    "Sertraline",
+    "Yohimbine",
+    "Bosentan"
+   ],
+   "answer": 0,
+   "why": "Riociguat drives guanylate cyclase, so cGMP rises from both ends when it is combined with a PDE-5 inhibitor.",
+   "whyNot": [
+    "",
+    "Sertraline can lower desire, which a PDE-5 inhibitor does not restore.",
+    "Yohimbine has no approved use and is not named as acting on guanylate cyclase.",
+    "Bosentan is mentioned only in relation to tadalafil's half-life in pulmonary hypertension."
+   ]
+  },
+  {
+   "id": "sx-c-erection-how-5",
+   "sec": "erection-how",
+   "kind": "recall",
+   "q": "Will sildenafil restore sexual desire lost on sertraline?",
+   "a": "**No.** PDE-5 inhibitors do not raise desire; they amplify the response to stimulation"
+  },
+  {
+   "id": "sx-c-pde5-1",
+   "sec": "pde5",
+   "kind": "recall",
+   "q": "A man says he has no prescription for erection tablets. Why still ask what he takes?",
+   "a": "Some are sold without one: in the UK, **sildenafil 50 mg and tadalafil 10 mg** are pharmacy medicines (in the US both still need a prescription), and people also buy online. **Ask what he buys.**"
+  },
+  {
+   "id": "sx-c-pde5-3",
+   "sec": "pde5",
+   "kind": "recall",
+   "q": "Which serious effects of PDE-5 inhibitors should every patient be warned about?",
+   "a": "**Erection over 4 hours** (emergency department now); **sudden loss of vision** (possible NAION) **or hearing** (stop the drug, same-day emergency care by an eye or ear specialist); **low blood pressure** or fainting; **chest pain** (emergency: say what was taken, no nitrates). Get **senior help**."
+  },
+  {
+   "id": "sx-c-pde5-4",
+   "sec": "pde5",
+   "kind": "choice",
+   "stem": "What are the labelled limits for sildenafil (Viagra) for erectile dysfunction?",
+   "options": [
+    "200 mg, once a day",
+    "100 mg, once a day",
+    "20 mg, once a day",
+    "80 mg, three a day"
+   ],
+   "answer": 1,
+   "why": "Viagra is taken at most once a day, with a maximum of 100 mg.",
+   "whyNot": [
+    "200 mg once a day is the maximum for avanafil.",
+    "",
+    "20 mg is the as-needed maximum for tadalafil in erectile dysfunction.",
+    "80 mg three times a day is the adult Revatio maximum, for pulmonary hypertension."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-5",
+   "sec": "pde5",
+   "kind": "recall",
+   "q": "Is the vardenafil orally disintegrating tablet interchangeable with the film-coated tablet, and what is its limit?",
+   "a": "**Not equal** to the film-coated tablet; the ODT comes as **10 mg only**, at most **one a day**"
+  },
+  {
+   "id": "sx-c-pde5-compare-1",
+   "sec": "pde5-compare",
+   "kind": "choice",
+   "stem": "A man wants an erection drug that can work soonest before sex. Which fits this wish?",
+   "options": [
+    "Avanafil",
+    "Sildenafil",
+    "Tadalafil",
+    "Vardenafil"
+   ],
+   "answer": 0,
+   "why": "Avanafil may be taken as early as 15 minutes before sex (100 or 200 mg).",
+   "whyNot": [
+    "",
+    "Sildenafil is taken about 1 hour before, with a window of 30 minutes to 4 hours.",
+    "Tadalafil is the longest acting, and suits someone who wants to plan nothing.",
+    "Vardenafil is taken about 1 hour before sex."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-compare-2",
+   "sec": "pde5-compare",
+   "kind": "choice",
+   "stem": "Which PDE-5 inhibitor's effect is not affected by a high-fat meal?",
+   "options": [
+    "Sildenafil",
+    "Avanafil",
+    "Vardenafil",
+    "Tadalafil"
+   ],
+   "answer": 3,
+   "why": "For tadalafil a high-fat meal does not matter.",
+   "whyNot": [
+    "A high-fat meal delays sildenafil by about an hour.",
+    "A high-fat meal delays avanafil's peak by just over an hour.",
+    "A high-fat meal lowers vardenafil's peak.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-pde5-compare-3",
+   "sec": "pde5-compare",
+   "kind": "recall",
+   "q": "A man carries a nitrate and uses it only now and then. Which PDE-5 inhibitor may he have?",
+   "a": "**None of the four.** The same applies to nicorandil or riociguat"
+  },
+  {
+   "id": "sx-c-pde5-compare-4",
+   "sec": "pde5-compare",
+   "kind": "recall",
+   "q": "The first PDE-5 inhibitor had a weak effect. May a second, different one be added the same day?",
+   "a": "**No.** At most once a day is on all four erection labels; two different ones on one day is never the answer"
+  },
+  {
+   "id": "sx-c-pde5-evidence-1",
+   "sec": "pde5-evidence",
+   "kind": "recall",
+   "q": "For which psychiatric picture is the proof for a PDE-5 inhibitor best, and what is the label status of that use?",
+   "a": "**Sildenafil**, in **men** with erection trouble from an **antidepressant**, with depression in remission. The use is **off-label**."
+  },
+  {
+   "id": "sx-c-pde5-evidence-2",
+   "sec": "pde5-evidence",
+   "kind": "recall",
+   "q": "Why should the guide's table of improved erections on the four PDE-5 inhibitors not be used to rank them?",
+   "a": "The figures come from **separate trials** with **different measures**."
+  },
+  {
+   "id": "sx-c-pde5-evidence-3",
+   "sec": "pde5-evidence",
+   "kind": "choice",
+   "stem": "What did the sildenafil trial in men with antidepressant sexual problems find at 6 weeks?",
+   "options": [
+    "Much more improvement than on placebo",
+    "Better erections, but orgasm not scored",
+    "A mixed result in a group of 16 people",
+    "More improvement, with very wide error"
+   ],
+   "answer": 0,
+   "why": "In 90 men, 54.5% were much or very much improved on sildenafil, against 4.4% on placebo. This use is off-label.",
+   "whyNot": [
+    "",
+    "Erection, ejaculation, orgasm and satisfaction were all scored in that trial.",
+    "A mixed result in 16 patients describes the tadalafil trial in men on an antipsychotic.",
+    "A very wide margin of error describes the one tadalafil trial of 54 men on antidepressants."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-evidence-4",
+   "sec": "pde5-evidence",
+   "kind": "choice",
+   "stem": "What is the evidence for sildenafil in men with erection trouble on an antipsychotic?",
+   "options": [
+    "Three trials pooled by Cochrane",
+    "One trial with a mixed result",
+    "One small, short crossover trial",
+    "No trial in this group yet"
+   ],
+   "answer": 2,
+   "why": "One crossover trial of 32 men over 2 weeks showed better erections and more satisfactory intercourse. This use is off-label.",
+   "whyNot": [
+    "The three pooled sildenafil trials (255 men) concern antidepressant sexual problems.",
+    "The mixed result was with tadalafil, in one trial of 16 patients on antipsychotics.",
+    "",
+    "There is a trial: a small crossover study of sildenafil in 32 men."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-evidence-5",
+   "sec": "pde5-evidence",
+   "kind": "choice",
+   "stem": "After prostate cancer surgery, what does the guide say about early use of a PDE-5 inhibitor?",
+   "options": [
+    "It reliably restores natural erections",
+    "It does not ensure unaided erections",
+    "It does not help erections in this group",
+    "It is the main reason for failed tablets"
+   ],
+   "answer": 1,
+   "why": "The tablet can help, but early use may not bring back erections without it.",
+   "whyNot": [
+    "The guide says the opposite: erections without the tablet may not come back.",
+    "",
+    "The guide says the drugs can help after this surgery.",
+    "Wrong use or poor information is named as the main cause of failure."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-women-1",
+   "sec": "pde5-women",
+   "kind": "recall",
+   "q": "What is the label status of PDE-5 inhibitors for sexual problems in women, and what must be thought of first if one is used?",
+   "a": "**None is labelled** for this (Viagra's label says it is not for women), so use is **off-label**. Think of **pregnancy** first."
+  },
+  {
+   "id": "sx-c-pde5-women-2",
+   "sec": "pde5-women",
+   "kind": "recall",
+   "q": "What did the 2008 trial of sildenafil in women with sexual problems from serotonin reuptake inhibitors find?",
+   "a": "**No improvement** was reported by **28%** on sildenafil against **73%** on placebo, so more women improved on the drug. Depression was in remission. The use is **off-label**."
+  },
+  {
+   "id": "sx-c-pde5-women-3",
+   "sec": "pde5-women",
+   "kind": "choice",
+   "stem": "How did Cochrane (2013) judge sildenafil for women with antidepressant sexual dysfunction?",
+   "options": [
+    "Proven better than placebo",
+    "Proven no better than placebo",
+    "Better than higher-dose bupropion",
+    "Still uncertain against placebo"
+   ],
+   "answer": 3,
+   "why": "Cochrane found it still uncertain whether sildenafil beats placebo in women; this use is off-label.",
+   "whyNot": [
+    "One trial in 2008 was positive, but Cochrane did not treat the question as settled.",
+    "Uncertain is not the same as shown to fail; one good trial was positive.",
+    "Cochrane said higher-dose bupropion looked the most promising option.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-nitrates-1",
+   "sec": "nitrates",
+   "kind": "recall",
+   "q": "**Emergency:** chest pain in someone who may have taken a PDE-5 inhibitor. What are the first steps?",
+   "a": "It is an **emergency**: stop sexual activity, sit or lie the person down and call the **emergency or resuscitation team**. Say which drug, how much and when, and that **nitrates must not be given**. Ask about poppers, take blood pressure and ECG without delay, get **senior help** and follow hospital protocol."
+  },
+  {
+   "id": "sx-c-nitrates-2",
+   "sec": "nitrates",
+   "kind": "recall",
+   "q": "If a nitrate is needed to save a life, what waiting times does **Princeton IV** give after a PDE-5 inhibitor, and on what condition is the nitrate then given?",
+   "a": "At least **24 hours** after sildenafil, vardenafil or avanafil, **48 hours** after tadalafil. Even then it is given **only under close medical supervision** with monitoring; the time does not make it safe. The US label gives **no safe interval** for sildenafil or vardenafil; the **emergency or cardiology team decides**."
+  },
+  {
+   "id": "sx-c-nitrates-3",
+   "sec": "nitrates",
+   "kind": "choice",
+   "stem": "According to the **US label**, after which drug is at least 12 hours required before a life-saving nitrate, given with close monitoring?",
+   "options": [
+    "Avanafil",
+    "Tadalafil",
+    "Sildenafil",
+    "Vardenafil"
+   ],
+   "answer": 0,
+   "why": "The US label figure for avanafil is at least 12 hours (Princeton IV keeps 24 hours). No time makes a nitrate safe: it is then given only under close medical supervision with monitoring, and the emergency or cardiology team decides.",
+   "whyNot": [
+    "",
+    "For tadalafil the US label figure is at least 48 hours, with close monitoring.",
+    "For sildenafil the US label says no safe interval has been established.",
+    "For vardenafil the US label says no safe interval has been established."
+   ]
+  },
+  {
+   "id": "sx-c-nitrates-4",
+   "sec": "nitrates",
+   "kind": "choice",
+   "stem": "A man with no nitrate on his drug chart asks for sildenafil. Which further question targets a hidden source of the same deadly interaction?",
+   "options": [
+    "Whether he drinks alcohol",
+    "Whether he uses poppers",
+    "Whether he takes rifampin",
+    "Whether he uses ritonavir"
+   ],
+   "answer": 1,
+   "why": "Poppers are inhaled nitrites; with a PDE-5 inhibitor they can cause severe low blood pressure and death.",
+   "whyNot": [
+    "Alcohol matters for dizziness and blood pressure, but it is not a hidden nitrite.",
+    "",
+    "Rifampin is an inducer that lowers PDE-5 inhibitor levels.",
+    "Ritonavir is a strong CYP3A4 inhibitor that raises levels of these drugs."
+   ]
+  },
+  {
+   "id": "sx-c-nitrates-5",
+   "sec": "nitrates",
+   "kind": "choice",
+   "stem": "Which angina drug with a nitrate action does the European guideline ban with PDE-5 inhibitors?",
+   "options": [
+    "Propranolol",
+    "Clonidine",
+    "Prazosin",
+    "Nicorandil"
+   ],
+   "answer": 3,
+   "why": "The European guideline bans nicorandil in the same way as nitrates.",
+   "whyNot": [
+    "With propranolol the concern given is a further fall in blood pressure.",
+    "With clonidine the concern given is a further fall in blood pressure.",
+    "With prazosin, the person is stable on it first and then takes the lowest dose.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-heart-1",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "About how much effort does sex cost, and what everyday activities come close to it?",
+   "a": "About **2 to 3 METs**: close to climbing **two flights of stairs**, or walking a mile in 20 minutes."
+  },
+  {
+   "id": "sx-c-heart-2",
+   "sec": "heart",
+   "kind": "recall",
+   "q": "Which heart pictures does Princeton IV put in the high-risk group, and what is done?",
+   "a": "**Unstable angina, uncontrolled blood pressure, class IV heart failure, recent untreated heart attack, dangerous arrhythmia**. **Wait**: stabilise and send to cardiology. Angina during sex is also a reason to stop and refer."
+  },
+  {
+   "id": "sx-c-heart-3",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "In Princeton IV, what is advised for a person in the intermediate risk group who asks about sex?",
+   "options": [
+    "Treat without testing",
+    "Wait and refer at once",
+    "Exercise testing first",
+    "Refuse the tablet for good"
+   ],
+   "answer": 2,
+   "why": "Intermediate risk means testing first, for example about 4 minutes of the Bruce treadmill test without trouble.",
+   "whyNot": [
+    "Treating straight away is the advice for the low-risk group.",
+    "Stabilising and sending to cardiology is the advice for the high-risk group.",
+    "",
+    "No group is described as barred for good; high risk means stabilise first."
+   ]
+  },
+  {
+   "id": "sx-c-heart-4",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "For which drug do the labels draw the line after a heart attack at 90 days rather than 6 months?",
+   "options": [
+    "Avanafil",
+    "Tadalafil",
+    "Sildenafil",
+    "Vardenafil"
+   ],
+   "answer": 1,
+   "why": "After a heart attack the line is 90 days for tadalafil and 6 months for the other three.",
+   "whyNot": [
+    "For avanafil the line after a heart attack is 6 months.",
+    "",
+    "For sildenafil the line after a heart attack is 6 months.",
+    "For vardenafil the line after a heart attack is 6 months."
+   ]
+  },
+  {
+   "id": "sx-c-heart-5",
+   "sec": "heart",
+   "kind": "choice",
+   "stem": "A man with class II heart failure falls in Princeton's low-risk group. What should you still check?",
+   "options": [
+    "Whether the drug's label excludes him",
+    "Nothing more, since Princeton overrides",
+    "Whether he has had a testosterone test",
+    "Whether he could take two of the drugs"
+   ],
+   "answer": 0,
+   "why": "Labels draw their own lines: avanafil and tadalafil do not recommend use at some class II pictures, so low risk can still fall outside a label.",
+   "whyNot": [
+    "",
+    "The guide says a low-risk patient can still fall outside a label.",
+    "A morning testosterone is a step when the tablet fails.",
+    "Two PDE-5 inhibitors are never combined."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-risks-1",
+   "sec": "pde5-risks",
+   "kind": "recall",
+   "q": "**Emergency:** sudden loss of vision in a man taking a PDE-5 inhibitor. What is done?",
+   "a": "**Stop** the drug and get **same-day emergency care (eye or ear specialist)** (possible **NAION**); call for **senior help** and follow the hospital protocol."
+  },
+  {
+   "id": "sx-c-pde5-risks-2",
+   "sec": "pde5-risks",
+   "kind": "recall",
+   "q": "Which person who loses hearing on sildenafil should seek care at once but **not** stop the drug on their own?",
+   "a": "Someone taking it for **pulmonary hypertension** (Revatio): **same-day emergency care (eye or ear specialist)**, sought at once, with **senior help**, without stopping the drug on their own."
+  },
+  {
+   "id": "sx-c-pde5-risks-3",
+   "sec": "pde5-risks",
+   "kind": "choice",
+   "stem": "Which group of features raises the risk of NAION?",
+   "options": [
+    "Retinitis pigmentosa, youth, low weight",
+    "Sickle cell disease, myeloma, leukaemia",
+    "Alpha-blockers, heavy drinking, fainting",
+    "Crowded optic disc, age over 50, diabetes"
+   ],
+   "answer": 3,
+   "why": "A crowded optic disc, age over 50, diabetes and smoking raise the risk.",
+   "whyNot": [
+    "Retinitis pigmentosa is a reason some of these drugs are not recommended, not a listed NAION risk.",
+    "These call for caution with all four drugs, but are not listed as NAION risks.",
+    "Alpha-blockers and heavy drinking are linked with low blood pressure.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-pde5-risks-5",
+   "sec": "pde5-risks",
+   "kind": "choice",
+   "stem": "Which common effect does the guide single out for tadalafil?",
+   "options": [
+    "Abnormal vision",
+    "A longer QT",
+    "Back pain",
+    "Hair loss"
+   ],
+   "answer": 2,
+   "why": "Back pain occurs in 3 to 6% on tadalafil.",
+   "whyNot": [
+    "Abnormal vision stands out with sildenafil, 11% at 100 mg.",
+    "A slightly longer QT is picked out for vardenafil.",
+    "",
+    "Hair loss is not among the common effects given for these drugs."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-interactions-1",
+   "sec": "pde5-interactions",
+   "kind": "recall",
+   "q": "A man takes prazosin for nightmares and asks for a PDE-5 inhibitor. How does the guide say to start?",
+   "a": "Be **stable on the alpha-blocker first**, then use the **lowest dose**. With tadalafil for the prostate, the pair is **not recommended**."
+  },
+  {
+   "id": "sx-c-pde5-interactions-2",
+   "sec": "pde5-interactions",
+   "kind": "recall",
+   "q": "Which psychiatric drug and herbal remedy are named as strong CYP3A4 inducers that weaken PDE-5 inhibitors?",
+   "a": "**Carbamazepine** and **St. John's wort**"
+  },
+  {
+   "id": "sx-c-pde5-interactions-3",
+   "sec": "pde5-interactions",
+   "kind": "choice",
+   "stem": "Which PDE-5 inhibitor must not be used at all with nefazodone?",
+   "options": [
+    "Sildenafil",
+    "Tadalafil",
+    "Avanafil",
+    "Vardenafil"
+   ],
+   "answer": 2,
+   "why": "Nefazodone is a strong CYP3A4 inhibitor: avanafil is not used with it, and the other three need the strong-inhibitor limits.",
+   "whyNot": [
+    "With a strong inhibitor, sildenafil is started at 25 mg instead.",
+    "With a strong inhibitor, tadalafil is limited to 10 mg in 72 hours, or 2.5 mg daily.",
+    "",
+    "With a strong inhibitor, vardenafil is limited to 2.5 or 5 mg in 24 hours."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-interactions-4",
+   "sec": "pde5-interactions",
+   "kind": "choice",
+   "stem": "A patient's HIV treatment contains ritonavir. What does the US label give as the limit for sildenafil for erections?",
+   "options": [
+    "10 mg in 72 hours",
+    "25 mg in 48 hours",
+    "2.5 mg in 72 hours",
+    "50 mg in 24 hours"
+   ],
+   "answer": 1,
+   "why": "With ritonavir, which raises sildenafil levels 11-fold, the limit is 25 mg in 48 hours.",
+   "whyNot": [
+    "At most 10 mg in 72 hours is the tadalafil limit with strong inhibitors.",
+    "",
+    "At most 2.5 mg in 72 hours is the vardenafil limit with ritonavir.",
+    "At most 50 mg in 24 hours is the avanafil limit with moderate inhibitors."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-interactions-5",
+   "sec": "pde5-interactions",
+   "kind": "choice",
+   "stem": "Which PDE-5 inhibitor is avoided in congenital long QT syndrome and with class IA or III antiarrhythmics?",
+   "options": [
+    "Avanafil",
+    "Sildenafil",
+    "Tadalafil",
+    "Vardenafil"
+   ],
+   "answer": 3,
+   "why": "Vardenafil lengthens the QT interval, so it is avoided there; count drugs such as ziprasidone in the review.",
+   "whyNot": [
+    "Avanafil stands out for not being used with strong CYP3A4 inhibitors.",
+    "Sildenafil stands out for abnormal vision at higher dose.",
+    "Tadalafil stands out for its long action and back pain.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-pde5-other-uses-1",
+   "sec": "pde5-other-uses",
+   "kind": "recall",
+   "q": "A woman with lung disease takes 'Adcirca'. Which drug is this, and what follows for nitrates?",
+   "a": "**Tadalafil** for pulmonary arterial hypertension. **Nitrates are contraindicated** for her too."
+  },
+  {
+   "id": "sx-c-pde5-other-uses-2",
+   "sec": "pde5-other-uses",
+   "kind": "recall",
+   "q": "Which approved uses does tadalafil have besides erectile dysfunction?",
+   "a": "**Prostate symptoms (BPH)** and **pulmonary arterial hypertension**"
+  },
+  {
+   "id": "sx-c-pde5-other-uses-3",
+   "sec": "pde5-other-uses",
+   "kind": "choice",
+   "stem": "A child with pulmonary arterial hypertension is treated with sildenafil. Under which brand?",
+   "options": [
+    "Viagra",
+    "Tadliq",
+    "Cialis",
+    "Revatio"
+   ],
+   "answer": 3,
+   "why": "Revatio is the sildenafil brand for pulmonary arterial hypertension, in adults and children from 1 year.",
+   "whyNot": [
+    "Viagra is the sildenafil brand for erectile dysfunction.",
+    "Tadliq is a tadalafil brand for pulmonary arterial hypertension.",
+    "Cialis is the tadalafil brand for erections, prostate symptoms or both.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-pde5-other-uses-4",
+   "sec": "pde5-other-uses",
+   "kind": "choice",
+   "stem": "Before tadalafil is started for urinary symptoms put down to the prostate, what does the label ask?",
+   "options": [
+    "Consider prostate cancer first",
+    "Try sildenafil for a month first",
+    "Check a morning cortisol level",
+    "Stop antihypertensives first"
+   ],
+   "answer": 0,
+   "why": "The label asks for prostate cancer and other causes to be considered before treating.",
+   "whyNot": [
+    "",
+    "Sildenafil has no prostate use in the brand table.",
+    "No cortisol test is asked for; a morning testosterone comes up when tablets fail.",
+    "Other pressure drugs call for care about low pressure, not automatic stopping."
+   ]
+  },
+  {
+   "id": "sx-c-pde5-other-uses-5",
+   "sec": "pde5-other-uses",
+   "kind": "choice",
+   "stem": "A patient on Revatio wants to buy sildenafil for weekends. What is the main problem?",
+   "options": [
+    "The two brands cancel out",
+    "The same drug is taken twice",
+    "Revatio blocks the erection",
+    "The second brand is a nitrate"
+   ],
+   "answer": 1,
+   "why": "Revatio is sildenafil, so adding more doubles up and blood pressure falls.",
+   "whyNot": [
+    "They are the same drug, so their effects add rather than cancel.",
+    "",
+    "Revatio is sildenafil itself and does not oppose an erection.",
+    "Neither brand is a nitrate; both are PDE-5 inhibitors."
+   ]
+  },
+  {
+   "id": "sx-c-ed-next-1",
+   "sec": "ed-next",
+   "kind": "recall",
+   "q": "What does the European guideline name as the main cause of PDE-5 inhibitor failure?",
+   "a": "**Wrong use or poor information**; teaching can rescue some apparent non-responders."
+  },
+  {
+   "id": "sx-c-ed-next-2",
+   "sec": "ed-next",
+   "kind": "recall",
+   "q": "Name the checks on how the tablet was taken when a patient says it does not work.",
+   "a": "**Timing** (too soon or too late), a **heavy meal**, and **lack of sexual stimulation**"
+  },
+  {
+   "id": "sx-c-ed-next-3",
+   "sec": "ed-next",
+   "kind": "recall",
+   "q": "The tablet was taught and titrated well but still fails. Which morning test is worth doing, and why?",
+   "a": "**Testosterone**: in truly deficient men, treating it can make the tablet work better."
+  },
+  {
+   "id": "sx-c-ed-next-4",
+   "sec": "ed-next",
+   "kind": "choice",
+   "stem": "Which specialist option is injected into the penis and is effective in more than 70%?",
+   "options": [
+    "Alprostadil",
+    "Sildenafil",
+    "Stem cells",
+    "Platelets"
+   ],
+   "answer": 0,
+   "why": "Alprostadil injection is effective in more than 70%; the first dose is given in the clinic.",
+   "whyNot": [
+    "",
+    "Sildenafil is a tablet, not a penile injection.",
+    "Stem cells are not proven and are called investigational.",
+    "Platelet injections are not proven and are called experimental."
+   ]
+  },
+  {
+   "id": "sx-c-ed-next-5",
+   "sec": "ed-next",
+   "kind": "choice",
+   "stem": "A patient will use erection injections at home. Which warning must go with him?",
+   "options": [
+    "The 12-hour nitrate wait",
+    "The high-fat meal delay",
+    "The QT warning for vardenafil",
+    "The 4-hour rule for priapism"
+   ],
+   "answer": 3,
+   "why": "Erection injections can cause priapism: an erection over 4 hours means the emergency department now, with urology and senior help.",
+   "whyNot": [
+    "Waiting times before a nitrate concern PDE-5 inhibitor tablets.",
+    "Meals delay the peak of some PDE-5 tablets, not an injection into the penis.",
+    "The QT warning belongs to vardenafil, a tablet.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-priapism-1",
+   "sec": "priapism",
+   "kind": "recall",
+   "q": "Past what duration is an erection an emergency, and does the cause or the absence of pain change that?",
+   "a": "Past **4 hours** it is an emergency, **whatever the cause**, painful or not: send to an emergency department now and call urology, with senior help."
+  },
+  {
+   "id": "sx-c-priapism-2",
+   "sec": "priapism",
+   "kind": "recall",
+   "q": "Repeated short painful erections, often at night: what do they warn of?",
+   "a": "A **long priapism** to come."
+  },
+  {
+   "id": "sx-c-priapism-3",
+   "sec": "priapism",
+   "kind": "choice",
+   "stem": "Which picture points to ischaemic priapism?",
+   "options": [
+    "Painless half-hard shaft with red blood",
+    "Painful rigid shaft with dark blood",
+    "Painless erection after a crossbar fall",
+    "Partly firm shaft with arterial blood"
+   ],
+   "answer": 1,
+   "why": "Ischaemic (low flow) priapism traps blood: it is usually painful, the shaft is fully hard and the aspirated blood is dark. It is an emergency: call urology and senior help.",
+   "whyNot": [
+    "This is the picture of non-ischaemic (high flow) priapism, which still needs urology.",
+    "",
+    "An injury such as a fall on a bicycle crossbar points to non-ischaemic priapism.",
+    "Too much arterial blood and a shaft that is not fully hard describe the high flow kind."
+   ]
+  },
+  {
+   "id": "sx-c-priapism-4",
+   "sec": "priapism",
+   "kind": "choice",
+   "stem": "A child has priapism. Which underlying condition is the leading cause at this age?",
+   "options": [
+    "Acute leukaemia",
+    "Multiple myeloma",
+    "Sickle cell disease",
+    "Perineal trauma"
+   ],
+   "answer": 2,
+   "why": "Sickle cell disease is the leading cause in children. It is still an emergency: call urology and senior help, and haematology as well, without urology waiting for them.",
+   "whyNot": [
+    "Leukaemia is a condition to ask about, but it is not named as the leading cause in children.",
+    "Myeloma is a condition to ask about, but it is not named as the leading cause in children.",
+    "",
+    "Injury is the usual setting of the non-ischaemic kind, which is about 5% of priapism."
+   ]
+  },
+  {
+   "id": "sx-c-priapism-5",
+   "sec": "priapism",
+   "kind": "choice",
+   "stem": "A man has had a rigid, painful erection for 5 hours. What is the right step?",
+   "options": [
+    "Ice and gentle exercise at home first",
+    "Stop the drug and review next morning",
+    "Haematology opinion before urology",
+    "Emergency department and urology now"
+   ],
+   "answer": 3,
+   "why": "This is an emergency: send him now, call urology and senior help, and stop the suspected drug.",
+   "whyNot": [
+    "He should not be sent home to try exercise or ice for a rigid, painful erection.",
+    "Stopping the suspected drug is right, but waiting loses function with every hour.",
+    "In sickle cell disease haematology is called as well, but urology does not wait for them.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-priapism-drugs-1",
+   "sec": "priapism-drugs",
+   "kind": "recall",
+   "q": "What is the usual explanation for priapism with psychiatric drugs, and what is one gap in it?",
+   "a": "**Alpha-1 block**: the muscle cannot tighten again, so the erection cannot end. Gap: olanzapine and aripiprazole bind alpha-1 **weakly**, yet appear in reports."
+  },
+  {
+   "id": "sx-c-priapism-drugs-2",
+   "sec": "priapism-drugs",
+   "kind": "recall",
+   "q": "Before starting an antipsychotic or trazodone, what piece of history is the best warning sign of priapism?",
+   "a": "**Earlier long, painless erections**. So ask."
+  },
+  {
+   "id": "sx-c-priapism-drugs-3",
+   "sec": "priapism-drugs",
+   "kind": "choice",
+   "stem": "Which single drug is the most often reported cause of drug-related priapism in the guide?",
+   "options": [
+    "Trazodone",
+    "Ziprasidone",
+    "Chlorpromazine",
+    "Methylphenidate"
+   ],
+   "answer": 0,
+   "why": "Trazodone accounts for 16% of drug-related reports, although priapism is still rare among its users.",
+   "whyNot": [
+    "",
+    "Ziprasidone is a strong alpha-1 blocker that fits the theory, but it is not the most reported drug.",
+    "Chlorpromazine is a strong alpha-1 blocker that fits the theory, but it is not the most reported drug.",
+    "Methylphenidate carries a label warning, but is not named as the most reported drug."
+   ]
+  },
+  {
+   "id": "sx-c-priapism-drugs-4",
+   "sec": "priapism-drugs",
+   "kind": "choice",
+   "stem": "After an ischaemic priapism a patient still needs an antipsychotic. What does the guide say?",
+   "options": [
+    "Aripiprazole removes the risk, so it is the set choice",
+    "The same drug is restarted once the erection settles",
+    "No guideline is agreed; decide with urology and a senior",
+    "A long-acting injection is preferred for steady levels"
+   ],
+   "answer": 2,
+   "why": "There is no agreed guideline. Choose with urology, a senior and the patient, and write down why; the causing drug is not restarted without senior review.",
+   "whyNot": [
+    "Aripiprazole is called a fair choice, but one published patient had a second episode on it.",
+    "The causing drug is not restarted without a senior review, as it can bring the priapism back.",
+    "",
+    "A long-acting injection cannot be taken back, so symptoms may last until it fades."
+   ]
+  },
+  {
+   "id": "sx-c-priapism-drugs-5",
+   "sec": "priapism-drugs",
+   "kind": "choice",
+   "stem": "A man on trazodone is told what to do about an erection that will not go down. Which advice is right?",
+   "options": [
+    "Watch a painless one until morning",
+    "Over 4 hours: stop it and go to emergency",
+    "Halve the dose and ring the clinic next day",
+    "Seek help if it is painful after 12 hours"
+   ],
+   "answer": 1,
+   "why": "An erection lasting more than 4 hours, painful or not, is an emergency: stop the tablet and go to an emergency department without waiting for morning. In hospital, urology and senior help are called.",
+   "whyNot": [
+    "The 4-hour rule applies whether the erection is painful or not, and he should not wait.",
+    "",
+    "The advice is to stop the tablet and go in at once, not to adjust the dose and wait.",
+    "Lasting damage becomes more likely with every hour; the cut-off is 4 hours."
+   ]
+  },
+  {
+   "id": "sx-c-phenylephrine-1",
+   "sec": "phenylephrine",
+   "kind": "recall",
+   "q": "How does phenylephrine injected into the penis end an ischaemic priapism, and what is its licensing status for this?",
+   "a": "It stimulates **alpha-1** receptors, so muscle and vessels contract and blood can leave. The use is **off-label**. Priapism over 4 hours is an emergency: urology and senior help."
+  },
+  {
+   "id": "sx-c-phenylephrine-2",
+   "sec": "phenylephrine",
+   "kind": "recall",
+   "q": "After phenylephrine is injected for priapism, which features suggest a hypertensive crisis, and what do you do?",
+   "a": "**Severe headache, very high blood pressure, slow or irregular pulse, or chest pain.** Emergency: stop the injections, **call senior help** at once, follow the hospital protocol."
+  },
+  {
+   "id": "sx-c-phenylephrine-3",
+   "sec": "phenylephrine",
+   "kind": "choice",
+   "stem": "Which psychiatric drug, taken by the patient, would raise the pressor effect of intracavernosal phenylephrine and is a 'do not combine' in the European guideline?",
+   "options": [
+    "Trazodone",
+    "Chlorpromazine",
+    "Atomoxetine",
+    "Phenelzine"
+   ],
+   "answer": 3,
+   "why": "MAOIs such as phenelzine give a stronger rise in pressure. Europe says do not combine; America allows low, careful doses with monitoring.",
+   "whyNot": [
+    "Trazodone causes priapism through alpha-1 block; it is not the named interaction for a pressure rise.",
+    "Chlorpromazine blocks alpha-1, so phenylephrine may work less well.",
+    "Atomoxetine gives a stronger rise too, but the European do-not-combine advice is stated for MAOIs.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-phenylephrine-4",
+   "sec": "phenylephrine",
+   "kind": "choice",
+   "stem": "A patient with priapism takes chlorpromazine. What might this do to intracavernosal phenylephrine?",
+   "options": [
+    "Make it work less well",
+    "Cause a far bigger pressure rise",
+    "Make its action last much longer",
+    "Remove the need for monitoring"
+   ],
+   "answer": 0,
+   "why": "Antipsychotics that block alpha-1, such as chlorpromazine, oppose the receptor that phenylephrine stimulates. Tell the urology team; priapism over 4 hours remains an emergency: call urology and senior help.",
+   "whyNot": [
+    "",
+    "A stronger rise in pressure is the concern with MAOIs, tricyclics and atomoxetine.",
+    "No prolonged action is described; the stated concern is reduced effect.",
+    "Blood pressure and pulse are watched during and after the injection."
+   ]
+  },
+  {
+   "id": "sx-c-phenylephrine-5",
+   "sec": "phenylephrine",
+   "kind": "choice",
+   "stem": "A man with priapism bought decongestant tablets containing phenylephrine. What should he be told?",
+   "options": [
+    "Take them and wait an hour for an effect",
+    "They work if the blood pressure is normal",
+    "Tablets do not treat it; go to emergency",
+    "They replace aspiration in early cases"
+   ],
+   "answer": 2,
+   "why": "Decongestant tablets containing phenylephrine do not treat priapism. It is an emergency: urology and senior help, and nobody should wait at home.",
+   "whyNot": [
+    "Nobody should wait at home for decongestant tablets to work.",
+    "The tablets do not treat priapism at any blood pressure; the treatment is given by specialists.",
+    "",
+    "In hospital the pathway is aspiration with an injection into the shaft, not tablets."
+   ]
+  },
+  {
+   "id": "sx-c-hsdd-1",
+   "sec": "hsdd",
+   "kind": "recall",
+   "q": "What two things turn low desire into a diagnosis?",
+   "a": "It **lasts**, and it **distresses the woman herself**."
+  },
+  {
+   "id": "sx-c-hsdd-2",
+   "sec": "hsdd",
+   "kind": "recall",
+   "q": "What do 'acquired' and 'generalised' mean in the HSDD labels?",
+   "a": "**Acquired:** desire was once normal. **Generalised:** low in every situation and with every partner."
+  },
+  {
+   "id": "sx-c-hsdd-3",
+   "sec": "hsdd",
+   "kind": "choice",
+   "stem": "What does DSM-5-TR require for female sexual interest/arousal disorder?",
+   "options": [
+    "3 of 6 signs, about 6 months, distress",
+    "2 of 6 signs, about 3 months, distress",
+    "3 of 6 signs, about 1 month, distress",
+    "4 of 6 signs, about 6 months, any mood"
+   ],
+   "answer": 0,
+   "why": "DSM-5-TR asks for reduced interest or arousal with at least 3 of 6 signs, for about 6 months, with distress.",
+   "whyNot": [
+    "",
+    "Both the number of signs and the duration here fall short of the DSM-5-TR requirement.",
+    "The sign count matches, but the duration asked for is about 6 months.",
+    "The threshold is at least 3 signs, and distress is required."
+   ]
+  },
+  {
+   "id": "sx-c-hsdd-4",
+   "sec": "hsdd",
+   "kind": "choice",
+   "stem": "Which statement about blood tests in HSDD matches the guide?",
+   "options": [
+    "Low testosterone confirms the diagnosis",
+    "A hormone panel is needed before talking",
+    "Prolactin settles the diagnosis in women",
+    "Testosterone is not used to diagnose it"
+   ],
+   "answer": 3,
+   "why": "Blood tests rarely decide, and a testosterone level must not be used to diagnose HSDD.",
+   "whyNot": [
+    "A testosterone level must not be used to diagnose HSDD.",
+    "Blood tests rarely decide; the first questions are about distress, partner, mood, drugs, body and safety.",
+    "No blood test settles it; the diagnosis rests on lasting low desire with distress.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-hsdd-5",
+   "sec": "hsdd",
+   "kind": "choice",
+   "stem": "A woman's desire fell after she started paroxetine. Her depression has lifted and she is distressed. How is this classed?",
+   "options": [
+    "Acquired HSDD, inside flibanserin's label",
+    "Medication-induced, outside drug labels",
+    "Acquired HSDD, inside bremelanotide's label",
+    "Normal variation, needing no discussion"
+   ],
+   "answer": 1,
+   "why": "Low desire since an SSRI is medication-induced; neither flibanserin nor bremelanotide is labelled for her.",
+   "whyNot": [
+    "The labels exclude low desire explained by a medicine or drug.",
+    "",
+    "HSDD explained by a drug is outside the label.",
+    "It is distressing and lasting, so it needs discussion of its cause and options."
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-1",
+   "sec": "flibanserin",
+   "kind": "recall",
+   "q": "How does flibanserin act on serotonin receptors, and how does that improve desire?",
+   "a": "**5-HT1A agonist and 5-HT2A antagonist.** How this improves desire is **not known**."
+  },
+  {
+   "id": "sx-c-flibanserin-2",
+   "sec": "flibanserin",
+   "kind": "choice",
+   "stem": "How is flibanserin taken?",
+   "options": [
+    "One tablet about an hour before sex",
+    "One tablet each morning with food",
+    "One tablet nightly at bedtime",
+    "One injection before sex when needed"
+   ],
+   "answer": 2,
+   "why": "It is a daily bedtime tablet, not taken before sex, because it causes sleepiness and lowers blood pressure.",
+   "whyNot": [
+    "It is not an as-needed drug; bremelanotide is the one used before expected sex.",
+    "Morning dosing is not used, as it makes people sleepy and lowers blood pressure.",
+    "",
+    "An as-needed injection describes bremelanotide."
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-3",
+   "sec": "flibanserin",
+   "kind": "choice",
+   "stem": "Which woman falls within flibanserin's US label as widened in December 2025?",
+   "options": [
+    "Aged 58, after menopause, acquired generalised HSDD",
+    "Aged 70, after menopause, acquired generalised HSDD",
+    "Aged 40, low desire with a single partner",
+    "Aged 35, low desire caused by an SSRI"
+   ],
+   "answer": 0,
+   "why": "Since December 2025 the label covers women under 65, before or after the menopause, with acquired, generalised HSDD not explained by another cause.",
+   "whyNot": [
+    "",
+    "The label covers women under 65.",
+    "The disorder must be generalised: low in every situation and with every partner.",
+    "HSDD caused by an SSRI is outside the label."
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-4",
+   "sec": "flibanserin",
+   "kind": "choice",
+   "stem": "A woman on flibanserin reports no improvement. After how long should it be stopped?",
+   "options": [
+    "2 weeks",
+    "6 months",
+    "24 weeks",
+    "8 weeks"
+   ],
+   "answer": 3,
+   "why": "Flibanserin is stopped after 8 weeks if nothing has improved.",
+   "whyNot": [
+    "Two weeks is the wait before restarting it after a CYP3A4 inhibitor ends.",
+    "Six months without benefit is the stopping point for testosterone after the menopause.",
+    "Twenty-four weeks was the length of the bremelanotide trials.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-5",
+   "sec": "flibanserin",
+   "kind": "choice",
+   "stem": "What does the guide say about driving after a flibanserin dose?",
+   "options": [
+    "Allowed after 2 hours if no alcohol taken",
+    "Not for at least 6 hours, and until effect is known",
+    "Allowed at once if she does not feel sleepy",
+    "Not for 24 hours after each bedtime dose"
+   ],
+   "answer": 1,
+   "why": "No driving for at least 6 hours after a dose, and not until she knows how it affects her.",
+   "whyNot": [
+    "Two hours is the wait after 1 or 2 drinks before the bedtime dose, not a driving rule.",
+    "",
+    "Feeling alert does not shorten the wait of at least 6 hours.",
+    "The stated wait is at least 6 hours, together with knowing its effect on her."
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-safety-1",
+   "sec": "flibanserin-safety",
+   "kind": "recall",
+   "q": "Which three things bring on severe low blood pressure and fainting with flibanserin?",
+   "a": "**Alcohol** at the wrong time, **moderate or strong CYP3A4 inhibitors**, and **liver impairment**."
+  },
+  {
+   "id": "sx-c-flibanserin-safety-2",
+   "sec": "flibanserin-safety",
+   "kind": "choice",
+   "stem": "Which drug taken with flibanserin works against it through CYP3A4 and is not recommended?",
+   "options": [
+    "Fluoxetine",
+    "Cimetidine",
+    "Carbamazepine",
+    "Nefazodone"
+   ],
+   "answer": 2,
+   "why": "Carbamazepine and St John's wort work the other way from the inhibitors and are not recommended with flibanserin.",
+   "whyNot": [
+    "Fluoxetine is a weak CYP3A4 inhibitor, which adds to exposure.",
+    "Cimetidine is a weak CYP3A4 inhibitor, which adds to exposure.",
+    "",
+    "Nefazodone is among the moderate or strong inhibitors, which are contraindicated."
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-safety-3",
+   "sec": "flibanserin-safety",
+   "kind": "choice",
+   "stem": "A woman on flibanserin needs fluconazole for thrush. What applies?",
+   "options": [
+    "Separate the two tablets by 12 hours",
+    "Continue, and avoid alcohol meanwhile",
+    "Stop on the day, restart next day",
+    "Contraindicated: stop 2 days before"
+   ],
+   "answer": 3,
+   "why": "Fluconazole is a moderate or strong CYP3A4 inhibitor. Stop flibanserin 2 days before, and restart 2 weeks after the inhibitor ends.",
+   "whyNot": [
+    "Spacing does not deal with the enzyme inhibition; the pair is contraindicated.",
+    "Avoiding alcohol does not remove the CYP3A4 contraindication.",
+    "The label rule is to stop 2 days before and restart 2 weeks after.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-safety-4",
+   "sec": "flibanserin-safety",
+   "kind": "choice",
+   "stem": "Which statement about flibanserin's REMS programme and boxed warning is current?",
+   "options": [
+    "The REMS ended; the box remains",
+    "The box went; the REMS remains",
+    "Both the REMS and the box ended",
+    "Both the REMS and the box remain"
+   ],
+   "answer": 0,
+   "why": "The REMS ended in January 2025; the boxed warning and Medication Guide remain.",
+   "whyNot": [
+    "",
+    "It is the restricted programme that ended, while the box stayed.",
+    "The boxed warning was not removed.",
+    "The REMS was ended in January 2025."
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-safety-5",
+   "sec": "flibanserin-safety",
+   "kind": "recall",
+   "q": "A woman on flibanserin faints. What are the first steps?",
+   "a": "**Emergency.** Lie her down, check airway, breathing, pulse and blood pressure, **call senior help**; ask about alcohol, CYP3A4 inhibitors and liver disease; no more doses; follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "sx-c-bremelanotide-1",
+   "sec": "bremelanotide",
+   "kind": "recall",
+   "q": "Why should bremelanotide not be combined with oral naltrexone?",
+   "a": "It **slows the stomach**, so exposure to oral naltrexone can fall markedly, losing protection against drinking or opioids."
+  },
+  {
+   "id": "sx-c-bremelanotide-2",
+   "sec": "bremelanotide",
+   "kind": "choice",
+   "stem": "Which receptors does bremelanotide stimulate?",
+   "options": [
+    "Serotonin 5-HT1A",
+    "Melanocortin",
+    "Dopamine D2 type",
+    "Adrenergic alpha-1"
+   ],
+   "answer": 1,
+   "why": "Bremelanotide is a melanocortin receptor agonist; the same family of receptors darkens skin.",
+   "whyNot": [
+    "Stimulating 5-HT1A is part of how flibanserin acts.",
+    "",
+    "Dopamine receptors are not how bremelanotide is described as acting.",
+    "Alpha-1 stimulation is how phenylephrine acts in priapism."
+   ]
+  },
+  {
+   "id": "sx-c-bremelanotide-3",
+   "sec": "bremelanotide",
+   "kind": "choice",
+   "stem": "In which patient is bremelanotide contraindicated?",
+   "options": [
+    "Any liver impairment",
+    "Use of fluconazole",
+    "Uncontrolled hypertension",
+    "Evening alcohol use"
+   ],
+   "answer": 2,
+   "why": "It raises blood pressure briefly, so it is contraindicated in uncontrolled hypertension and in heart or vessel disease.",
+   "whyNot": [
+    "Any liver impairment is a contraindication of flibanserin.",
+    "Moderate or strong CYP3A4 inhibitors such as fluconazole are a flibanserin contraindication.",
+    "",
+    "Alcohol is the focus of flibanserin's boxed warning."
+   ]
+  },
+  {
+   "id": "sx-c-bremelanotide-4",
+   "sec": "bremelanotide",
+   "kind": "choice",
+   "stem": "Which adverse effect of bremelanotide may not fade, and became far more frequent with daily dosing?",
+   "options": [
+    "Facial and body flushing",
+    "Injection-site reactions",
+    "Acne and new body hair",
+    "Focal hyperpigmentation"
+   ],
+   "answer": 3,
+   "why": "Dark patches on skin, gums or face: 1% when used as advised, 38% after 8 days of daily use. Consider stopping if they appear.",
+   "whyNot": [
+    "Flushing occurs in about 20%, but it is not described as permanent.",
+    "These occur in about 13%, but are not the lasting skin change described.",
+    "These are possible effects of testosterone through the skin.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-bremelanotide-5",
+   "sec": "bremelanotide",
+   "kind": "recall",
+   "q": "When is bremelanotide injected, and what are the limits on how often?",
+   "a": "Under the skin of the abdomen or thigh **at least 45 minutes** before expected sex; **one dose in 24 hours**, and more than **8 a month** is not recommended."
+  },
+  {
+   "id": "sx-c-desire-evidence-1",
+   "sec": "desire-evidence",
+   "kind": "choice",
+   "stem": "In the US label's premenopausal trials, about how many extra satisfying sexual events in 28 days did flibanserin give over placebo?",
+   "options": [
+    "0.6 to 1.0",
+    "2.0 to 3.0",
+    "4.0 to 5.0",
+    "0.0 to 0.1"
+   ],
+   "answer": 0,
+   "why": "The gain was 0.6 to 1.0 events in 28 days, from a start of about 3.",
+   "whyNot": [
+    "",
+    "This is far larger than the label's figure; the starting count itself was about 3.",
+    "This is far larger than the label's figure of about one event or less.",
+    "Flibanserin did beat placebo on events, by more than this."
+   ]
+  },
+  {
+   "id": "sx-c-desire-evidence-2",
+   "sec": "desire-evidence",
+   "kind": "choice",
+   "stem": "What did bremelanotide change against placebo in the RECONNECT trials?",
+   "options": [
+    "Event counts, but not desire or distress",
+    "Desire and distress scores, not event counts",
+    "Desire, distress and event counts alike",
+    "Neither the scores nor the event counts"
+   ],
+   "answer": 1,
+   "why": "Desire improved by 0.35 points and distress by 0.33 points, with no difference in the number of satisfying sexual events.",
+   "whyNot": [
+    "It was the other way round: the scores moved and the number of events did not.",
+    "",
+    "The number of satisfying sexual events did not differ from placebo.",
+    "Desire and distress scores both improved."
+   ]
+  },
+  {
+   "id": "sx-c-desire-evidence-3",
+   "sec": "desire-evidence",
+   "kind": "recall",
+   "q": "What did the 2016 Dutch meta-analysis find for flibanserin?",
+   "a": "About **0.5 more** satisfying events a month; minimal or no change in women's overall rating; dizziness and sleepiness about **4 times** as likely; **very low** quality evidence."
+  },
+  {
+   "id": "sx-c-desire-evidence-4",
+   "sec": "desire-evidence",
+   "kind": "recall",
+   "q": "Give a fair one or two sentence summary for a woman asking how well flibanserin or bremelanotide works.",
+   "a": "Some women notice a gain; **on average it is small**, and a dummy pill helps many too. If nothing has changed in **8 weeks**, stop."
+  },
+  {
+   "id": "sx-c-desire-other-1",
+   "sec": "desire-other",
+   "kind": "choice",
+   "stem": "For whom does the 2019 Global Consensus give an evidence-based use of testosterone in women?",
+   "options": [
+    "Premenopausal women with HSDD",
+    "Women with low mood and fatigue",
+    "Postmenopausal women with HSDD",
+    "Any woman with a low blood level"
+   ],
+   "answer": 2,
+   "why": "The one evidence-based use is HSDD in postmenopausal women, after a full assessment. It is off-label where no women's product is approved.",
+   "whyNot": [
+    "Data before the menopause are insufficient.",
+    "Testosterone does not lift mood or general wellbeing.",
+    "",
+    "A blood level is not a diagnosis."
+   ]
+  },
+  {
+   "id": "sx-c-desire-other-2",
+   "sec": "desire-other",
+   "kind": "choice",
+   "stem": "What does the guide say about bupropion for HSDD in women?",
+   "options": [
+    "Labelled for HSDD before the menopause",
+    "Shown to raise desire well over placebo",
+    "Advised against, like pellet implants",
+    "Off-label, with small studies behind it"
+   ],
+   "answer": 3,
+   "why": "Use is off-label. There were two small studies; against placebo, one showed better arousal and orgasm but no clear gain in desire. The other had no placebo comparison.",
+   "whyNot": [
+    "Bupropion has no label for HSDD; the use is off-label.",
+    "There was no clear gain in desire against placebo.",
+    "Pellets, injections and compounded testosterone mixtures are the things advised against.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-desire-other-3",
+   "sec": "desire-other",
+   "kind": "recall",
+   "q": "When should testosterone for HSDD after the menopause be stopped, and over what period is safety known?",
+   "a": "Stop at **6 months without benefit**. Safety is known only up to **2 years**."
+  },
+  {
+   "id": "sx-c-desire-other-4",
+   "sec": "desire-other",
+   "kind": "recall",
+   "q": "In a man with low desire, what must be shown before testosterone is considered?",
+   "a": "**Symptoms** and **repeated low morning levels**, together proving a deficiency (and no contraindication, such as wanting a child soon)."
+  },
+  {
+   "id": "sx-c-desire-other-5",
+   "sec": "desire-other",
+   "kind": "recall",
+   "q": "May testosterone be used for low desire in a woman who is pregnant or could become pregnant, and why?",
+   "a": "**No.** Never in pregnancy or when pregnancy is possible: it can **virilise a female fetus**."
+  },
+  {
+   "id": "sx-c-yohimbine-1",
+   "sec": "yohimbine",
+   "kind": "recall",
+   "q": "By what mechanism does yohimbine raise blood pressure and alertness, and provoke fear?",
+   "a": "It **blocks alpha-2 receptors**, the brake on noradrenaline, so **noradrenaline release rises**."
+  },
+  {
+   "id": "sx-c-yohimbine-2",
+   "sec": "yohimbine",
+   "kind": "recall",
+   "q": "Where does a resident now mostly meet yohimbine, and why can the label not settle the dose taken?",
+   "a": "As a **supplement** (sold for sex, muscle or weight loss). In 49 US brands one serving held from none to 12.1 mg, and the few labels giving a figure were **often wrong**."
+  },
+  {
+   "id": "sx-c-yohimbine-3",
+   "sec": "yohimbine",
+   "kind": "choice",
+   "stem": "A man with panic disorder asks about yohimbine for erections. Which statement matches the guide?",
+   "options": [
+    "It is FDA-approved and calms anxious arousal",
+    "It is backed by the American Urological Association",
+    "It provokes panic and has no FDA-approved use",
+    "It is contraindicated in severe liver disease"
+   ],
+   "answer": 2,
+   "why": "Yohimbine provoked panic in 37 of 68 people with panic disorder or agoraphobia in a challenge study, and it has no FDA-approved use.",
+   "whyNot": [
+    "Calm and low pressure go with the alpha-2 agonist clonidine; yohimbine has no FDA-approved use.",
+    "The 2018 urology guideline lists it among ineffective, unsafe or too little studied treatments.",
+    "",
+    "The listed contraindication is kidney disease; in the liver there are no dosing data."
+   ]
+  },
+  {
+   "id": "sx-c-yohimbine-4",
+   "sec": "yohimbine",
+   "kind": "choice",
+   "stem": "Which medicine group must not be combined with yohimbine because of hypertensive crisis?",
+   "options": [
+    "Monoamine oxidase inhibitors",
+    "Alpha-2 receptor agonists",
+    "Serotonin reuptake inhibitors",
+    "Tricyclic antidepressants"
+   ],
+   "answer": 0,
+   "why": "Yohimbine with an MAOI, methylene blue included, can cause hypertensive crisis: do not combine.",
+   "whyNot": [
+    "",
+    "Clonidine, guanfacine and guanabenz are opposed by yohimbine.",
+    "SSRIs with yohimbine are listed as usually not recommended (Drugs.com).",
+    "With tricyclics the listed problem is an excess rise in blood pressure."
+   ]
+  },
+  {
+   "id": "sx-c-yohimbine-5",
+   "sec": "yohimbine",
+   "kind": "choice",
+   "stem": "Seizures, psychosis, fever and very high blood pressure follow a yohimbine overdose. What does the guide say?",
+   "options": [
+    "Emergency: clonidine is its proven antidote; use it alone",
+    "Observe at home, since its half-life is under an hour",
+    "Treat as panic disorder and review at the next clinic",
+    "Emergency: supportive care, no antidote; call senior help"
+   ],
+   "answer": 3,
+   "why": "It is an emergency with no antidote: supportive care, senior help, the hospital protocol and the poison centre.",
+   "whyNot": [
+    "Clonidine opposes yohimbine in the interaction list, but the guide states there is no antidote.",
+    "The half-life is about 0.6 hours, yet collapse and death are reported, and poor metabolisers clear it far more slowly.",
+    "Panic is one effect, but these signs are an emergency needing airway, ECG and temperature checks.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-antidotes-1",
+   "sec": "antidotes",
+   "kind": "recall",
+   "q": "For antidepressant sexual side effects, which three add-on drugs does the trial evidence narrow the long list to?",
+   "a": "**Sildenafil, tadalafil and bupropion** (all off-label)"
+  },
+  {
+   "id": "sx-c-antidotes-2",
+   "sec": "antidotes",
+   "kind": "recall",
+   "q": "Why is cyproheptadine a trap when used for an SSRI-related absent orgasm?",
+   "a": "It **blocks serotonin receptors**: this may free the orgasm but may also **bring the depression back**. The use is **off-label** (case-level evidence; drowsiness; never with an MAOI)."
+  },
+  {
+   "id": "sx-c-antidotes-3",
+   "sec": "antidotes",
+   "kind": "choice",
+   "stem": "Which bupropion add-on regimen beat placebo in trials of antidepressant sexual dysfunction?",
+   "options": [
+    "150 mg once a day",
+    "150 mg twice a day",
+    "150 mg as needed",
+    "150 mg twice a week"
+   ],
+   "answer": 1,
+   "why": "150 mg twice a day beat placebo in three trials; 150 mg once a day did not. It is off-label.",
+   "whyNot": [
+    "150 mg once a day did not beat placebo.",
+    "",
+    "Occasional dosing is what a drug fact sheet accepts for cyproheptadine.",
+    "The trial regimens described are once or twice a day, and only twice a day beat placebo."
+   ]
+  },
+  {
+   "id": "sx-c-antidotes-5",
+   "sec": "antidotes",
+   "kind": "recall",
+   "q": "Why is amantadine a poor add-on for antidepressant sexual side effects in a psychiatric patient?",
+   "a": "It was **no better than placebo** in the fluoxetine trial in women, and it can cause **confusion, psychosis and urges** (off-label)."
+  },
+  {
+   "id": "sx-c-antipsychotic-sexual-1",
+   "sec": "antipsychotic-sexual",
+   "kind": "recall",
+   "q": "Which four antipsychotics does the rule of thumb name as raising prolactin most, so that desire falls?",
+   "a": "**Risperidone, paliperidone, amisulpride and haloperidol**"
+  },
+  {
+   "id": "sx-c-antipsychotic-sexual-2",
+   "sec": "antipsychotic-sexual",
+   "kind": "recall",
+   "q": "Why is prolactin not the whole explanation for antipsychotic sexual dysfunction?",
+   "a": "**Clozapine** hardly raises prolactin, yet had a high pooled rate (**52%**). Illness, sedation, weight and low mood also play a part."
+  },
+  {
+   "id": "sx-c-antipsychotic-sexual-3",
+   "sec": "antipsychotic-sexual",
+   "kind": "choice",
+   "stem": "In pooled studies of sexual dysfunction, which antipsychotic had the lowest rate?",
+   "options": [
+    "Quetiapine",
+    "Risperidone",
+    "Olanzapine",
+    "Haloperidol"
+   ],
+   "answer": 0,
+   "why": "Quetiapine had 16%, the lowest listed, though the studies differed too much for a true ranking.",
+   "whyNot": [
+    "",
+    "Risperidone was among the higher rates, at 43%.",
+    "Olanzapine was among the higher rates, at 40%.",
+    "Haloperidol was among the higher rates, at 45%."
+   ]
+  },
+  {
+   "id": "sx-c-antipsychotic-sexual-4",
+   "sec": "antipsychotic-sexual",
+   "kind": "choice",
+   "stem": "What has a network meta-analysis of 31 studies shown about adding aripiprazole?",
+   "options": [
+    "It restores sexual function in most people",
+    "It has no effect on a high prolactin level",
+    "It lowers prolactin; sex was not measured",
+    "It was proven superior in the Cochrane trials"
+   ],
+   "answer": 2,
+   "why": "The analysis showed a fall in prolactin and did not measure sexual function, so ask the patient again. Adding aripiprazole for this is off-label.",
+   "whyNot": [
+    "The analysis measured prolactin, not sex, so this is not shown.",
+    "A low dose lowers prolactin reliably, more so when the level is clearly high.",
+    "",
+    "The Cochrane review found four small trials, none of them on aripiprazole."
+   ]
+  },
+  {
+   "id": "sx-c-antipsychotic-sexual-5",
+   "sec": "antipsychotic-sexual",
+   "kind": "choice",
+   "stem": "A stable man on risperidone has sexual side effects and aripiprazole is being considered. Which risks should be watched?",
+   "options": [
+    "QT prolongation with any erection drug",
+    "A further rise in the prolactin level",
+    "Akathisia and compulsive urges",
+    "Retrograde ejaculation from alpha-1 block"
+   ],
+   "answer": 2,
+   "why": "Aripiprazole can cause akathisia or compulsive urges, such as gambling or sexual behaviour, and any switch can wake the psychosis.",
+   "whyNot": [
+    "The QT caution is for avoiding vardenafil with QT drugs.",
+    "Added aripiprazole lowers prolactin.",
+    "",
+    "The alpha-1 list includes risperidone, paliperidone, clozapine, quetiapine and olanzapine."
+   ]
+  },
+  {
+   "id": "sx-c-orgasm-ejaculation-1",
+   "sec": "orgasm-ejaculation",
+   "kind": "recall",
+   "q": "A man says he reaches orgasm but nothing comes out. What is this called, what mechanism is behind the drug cause, and what proves it?",
+   "a": "**Retrograde ejaculation**: **alpha-1 block** leaves the bladder neck open. **Sperm in the urine after orgasm** proves it."
+  },
+  {
+   "id": "sx-c-orgasm-ejaculation-2",
+   "sec": "orgasm-ejaculation",
+   "kind": "recall",
+   "q": "Besides delay, which ordinary warnings does an SSRI keep when used off-label for premature ejaculation?",
+   "a": "**Suicidal thoughts** in the young, a **switch to mania** and **serotonin syndrome**"
+  },
+  {
+   "id": "sx-c-orgasm-ejaculation-3",
+   "sec": "orgasm-ejaculation",
+   "kind": "choice",
+   "stem": "Which drug does the guide link to retrograde ejaculation through alpha-1 block?",
+   "options": [
+    "Risperidone",
+    "Sertraline",
+    "Finasteride",
+    "Dapoxetine"
+   ],
+   "answer": 0,
+   "why": "Risperidone blocks alpha-1, leaving the bladder neck open so that semen goes backwards.",
+   "whyNot": [
+    "",
+    "SSRIs such as sertraline delay or stop orgasm and are used off-label for premature ejaculation.",
+    "Finasteride is listed as a cause of sexual problems, but not of retrograde ejaculation through alpha-1 block.",
+    "Dapoxetine is a short-acting SSRI made to treat premature ejaculation."
+   ]
+  },
+  {
+   "id": "sx-c-orgasm-ejaculation-4",
+   "sec": "orgasm-ejaculation",
+   "kind": "choice",
+   "stem": "For lifelong premature ejaculation, what does the European (EAU) guideline put first?",
+   "options": [
+    "A daily SSRI such as paroxetine or sertraline",
+    "Behaviour therapy such as stop-start alone",
+    "Bupropion, then a PDE-5 inhibitor if needed",
+    "Dapoxetine or a lidocaine/prilocaine spray"
+   ],
+   "answer": 3,
+   "why": "The EAU guideline puts dapoxetine or lidocaine/prilocaine spray first and off-label daily SSRIs second.",
+   "whyNot": [
+    "The EAU places off-label daily SSRIs second for the lifelong form.",
+    "Behaviour therapy together with medicine is its advice for the acquired form.",
+    "Bupropion belongs to the plan for late orgasm from an SSRI.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-orgasm-ejaculation-5",
+   "sec": "orgasm-ejaculation",
+   "kind": "choice",
+   "stem": "A man with bipolar disorder asks a clinic for something to make sex last longer, and an SSRI is suggested. What does the guide advise?",
+   "options": [
+    "Proceed, since an as-needed dose carries no warnings",
+    "Psychiatric opinion first, given the mania risk",
+    "Use dapoxetine, which is not a serotonergic drug",
+    "Use clomipramine, which avoids the risks of an SSRI"
+   ],
+   "answer": 1,
+   "why": "An SSRI for premature ejaculation keeps its warnings, including a switch to mania, so your opinion is needed first.",
+   "whyNot": [
+    "An SSRI for this use keeps all its ordinary warnings.",
+    "",
+    "Dapoxetine is itself a short-acting SSRI.",
+    "Clomipramine is another listed option; the guide does not present it as free of risk."
+   ]
+  },
+  {
+   "id": "sx-c-pssd-and-more-1",
+   "sec": "pssd-and-more",
+   "kind": "recall",
+   "q": "What is PSSD, and what do we know about its frequency, cause and treatment?",
+   "a": "**Post-SSRI sexual dysfunction**: sexual problems reported to go on after an SSRI or SNRI is stopped. How common, why and how to treat it are **not known**; no treatment is established."
+  },
+  {
+   "id": "sx-c-pssd-and-more-2",
+   "sec": "pssd-and-more",
+   "kind": "choice",
+   "stem": "A patient has had numb genitals and weak orgasm for months since stopping an SSRI. Which response fits the guide?",
+   "options": [
+    "Reassure that it is psychological and will pass within weeks",
+    "Believe, check mood and suicide risk, seek other causes, report",
+    "Explain that regulators have found no reports of the problem",
+    "Start a proven drug treatment and give a date for recovery"
+   ],
+   "answer": 1,
+   "why": "Believe the patient, ask about mood and suicidal thoughts, look for other causes, promise no recovery date and report the case.",
+   "whyNot": [
+    "The guide promises no recovery date; editorial authors in 2024, who declare links to a website collecting such reports, argue that calling it purely psychological is wrong.",
+    "",
+    "European, Canadian and UK regulators have all addressed it.",
+    "No treatment is established and recovery should not be promised by a date."
+   ]
+  },
+  {
+   "id": "sx-c-pssd-and-more-3",
+   "sec": "pssd-and-more",
+   "kind": "choice",
+   "stem": "What did Health Canada conclude in 2021 about lasting sexual dysfunction after SSRIs and SNRIs?",
+   "options": [
+    "A causal link was proven by large controlled trials",
+    "A causal link was excluded after review of reports",
+    "The problem belongs to the older tricyclics",
+    "A causal link could not be confirmed or ruled out"
+   ],
+   "answer": 3,
+   "why": "It found 58 case reports, 43 possibly linked, could neither confirm nor rule out causality, and asked that patients be told.",
+   "whyNot": [
+    "It worked from case reports and did not confirm a causal link.",
+    "It did not rule out a causal link.",
+    "Its review concerned SSRIs and SNRIs.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-pssd-and-more-4",
+   "sec": "pssd-and-more",
+   "kind": "choice",
+   "stem": "What did the May 2016 FDA warning about aripiprazole concern?",
+   "options": [
+    "Compulsive urges, mostly gambling",
+    "Lasting loss of sexual function",
+    "Orgasms that arrive unasked",
+    "Priapism needing urology care"
+   ],
+   "answer": 0,
+   "why": "The FDA had 184 case reports of compulsive urges, 164 gambling and 9 sexual; they ended within days to weeks of a lower dose or stopping.",
+   "whyNot": [
+    "",
+    "Lasting problems after stopping are reported with SSRIs and SNRIs (PSSD).",
+    "Spontaneous orgasms are a rare side effect of serotonergic drugs.",
+    "Trazodone, through alpha-1 block, is the priapism example in the guide."
+   ]
+  },
+  {
+   "id": "sx-c-pssd-and-more-5",
+   "sec": "pssd-and-more",
+   "kind": "recall",
+   "q": "A patient on an antidepressant has new high sexual desire with little sleep and big plans. What is this until shown otherwise?",
+   "a": "**Mania**"
+  },
+  {
+   "id": "sx-c-boxed-1",
+   "sec": "boxed",
+   "kind": "choice",
+   "stem": "Which of the eight drugs in the sexual-function group has its own US boxed warning?",
+   "options": [
+    "Sildenafil",
+    "Bremelanotide",
+    "Flibanserin",
+    "Yohimbine"
+   ],
+   "answer": 2,
+   "why": "Flibanserin is boxed for low blood pressure and fainting, with alcohol, CYP3A4 inhibitor and liver rules.",
+   "whyNot": [
+    "No box; PDE-5 inhibitors are contraindicated with nitrates and riociguat.",
+    "No box; it raises blood pressure and is contraindicated in uncontrolled hypertension.",
+    "",
+    "No box, yet it can provoke panic and must never be taken with an MAOI."
+   ]
+  },
+  {
+   "id": "sx-c-special-1",
+   "sec": "special",
+   "kind": "choice",
+   "stem": "A woman with mild liver impairment and low desire asks for flibanserin. What applies?",
+   "options": [
+    "Halve the usual dose",
+    "Give it on alternate days",
+    "It is contraindicated",
+    "No change for mild disease"
+   ],
+   "answer": 2,
+   "why": "Flibanserin is contraindicated in any degree of hepatic impairment; this is not a dose reduction.",
+   "whyNot": [
+    "A lower starting dose in liver disease is a sildenafil point, not a flibanserin one.",
+    "No such schedule is given; any liver impairment rules it out.",
+    "",
+    "Mild disease still counts: flibanserin is contraindicated in any degree of hepatic impairment."
+   ]
+  },
+  {
+   "id": "sx-c-before-1",
+   "sec": "before",
+   "kind": "recall",
+   "q": "The guide suggests writing an emergency line such as \"takes tadalafil at weekends\" in the notes. What is it protecting against?",
+   "a": "Someone later **giving a nitrate**, which is contraindicated with PDE-5 inhibitors."
+  },
+  {
+   "id": "sx-c-compare-1",
+   "sec": "compare",
+   "kind": "recall",
+   "q": "Substance-induced sexual dysfunction or erectile disorder: what is the question that separates them?",
+   "a": "**Timing**: did it start with the drug, and does it leave with it?"
+  },
+  {
+   "id": "sx-c-cases-1",
+   "sec": "cases",
+   "kind": "choice",
+   "stem": "A man with chest pain says he took tadalafil yesterday evening, and a nurse holds a nitrate spray. What must be said?",
+   "options": [
+    "Give the spray, as one night has now passed",
+    "No nitrate; call senior help and resuscitation",
+    "Give half a spray and then watch him closely",
+    "Wait and see if the pain settles by itself"
+   ],
+   "answer": 1,
+   "why": "Emergency. The US label and Princeton IV both say at least 48 hours for tadalafil, and even then a nitrate is given only in a life-threatening emergency, under close medical supervision. Follow the chest pain protocol without nitrates.",
+   "whyNot": [
+    "The wait for tadalafil is at least 48 hours, by the US label and Princeton IV.",
+    "",
+    "No amount or interval makes a nitrate safe here.",
+    "Crushing chest pain is an emergency needing the resuscitation team, ECG and blood pressure."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,664 @@
+{
+ "cls": "sexual",
+ "cards": [
+  {
+   "id": "sx-c-priapism-1",
+   "sec": "priapism",
+   "kind": "recall",
+   "q": "Past what duration is an erection an emergency, and does the cause or the absence of pain change that?",
+   "a": "Past **4 hours** it is an emergency, **whatever the cause**, painful or not: send to an emergency department now and call urology, with senior help."
+  },
+  {
+   "id": "sx-c-priapism-2",
+   "sec": "priapism",
+   "kind": "recall",
+   "q": "Repeated short painful erections, often at night: what do they warn of?",
+   "a": "A **long priapism** to come."
+  },
+  {
+   "id": "sx-c-priapism-3",
+   "sec": "priapism",
+   "kind": "choice",
+   "stem": "Which picture points to ischaemic priapism?",
+   "options": [
+    "Painless half-hard shaft with red blood",
+    "Painful rigid shaft with dark blood",
+    "Painless erection after a crossbar fall",
+    "Partly firm shaft with arterial blood"
+   ],
+   "answer": 1,
+   "why": "Ischaemic (low flow) priapism traps blood: it is usually painful, the shaft is fully hard and the aspirated blood is dark. It is an emergency: call urology and senior help.",
+   "whyNot": [
+    "This is the picture of non-ischaemic (high flow) priapism, which still needs urology.",
+    "",
+    "An injury such as a fall on a bicycle crossbar points to non-ischaemic priapism.",
+    "Too much arterial blood and a shaft that is not fully hard describe the high flow kind."
+   ]
+  },
+  {
+   "id": "sx-c-priapism-4",
+   "sec": "priapism",
+   "kind": "choice",
+   "stem": "A child has priapism. Which underlying condition is the leading cause at this age?",
+   "options": [
+    "Acute leukaemia",
+    "Multiple myeloma",
+    "Sickle cell disease",
+    "Perineal trauma"
+   ],
+   "answer": 2,
+   "why": "Sickle cell disease is the leading cause in children. It is still an emergency: call urology and senior help, and haematology as well, without urology waiting for them.",
+   "whyNot": [
+    "Leukaemia is a condition to ask about, but it is not named as the leading cause in children.",
+    "Myeloma is a condition to ask about, but it is not named as the leading cause in children.",
+    "",
+    "Injury is the usual setting of the non-ischaemic kind, which is about 5% of priapism."
+   ]
+  },
+  {
+   "id": "sx-c-priapism-5",
+   "sec": "priapism",
+   "kind": "choice",
+   "stem": "A man has had a rigid, painful erection for 5 hours. What is the right step?",
+   "options": [
+    "Ice and gentle exercise at home first",
+    "Stop the drug and review next morning",
+    "Haematology opinion before urology",
+    "Emergency department and urology now"
+   ],
+   "answer": 3,
+   "why": "This is an emergency: send him now, call urology and senior help, and stop the suspected drug.",
+   "whyNot": [
+    "He should not be sent home to try exercise or ice for a rigid, painful erection.",
+    "Stopping the suspected drug is right, but waiting loses function with every hour.",
+    "In sickle cell disease haematology is called as well, but urology does not wait for them.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-priapism-drugs-1",
+   "sec": "priapism-drugs",
+   "kind": "recall",
+   "q": "Why do many psychiatric drugs cause priapism, and what is one gap in that explanation?",
+   "a": "**Alpha-1 block**: the muscle cannot tighten again, so the erection cannot end. Gap: olanzapine and aripiprazole bind alpha-1 **weakly**, yet appear in reports."
+  },
+  {
+   "id": "sx-c-priapism-drugs-2",
+   "sec": "priapism-drugs",
+   "kind": "recall",
+   "q": "Before starting an antipsychotic or trazodone, what piece of history is the best warning sign of priapism?",
+   "a": "**Earlier long, painless erections**. So ask."
+  },
+  {
+   "id": "sx-c-priapism-drugs-3",
+   "sec": "priapism-drugs",
+   "kind": "choice",
+   "stem": "Which single drug is the most often reported cause of drug-related priapism in the guide?",
+   "options": [
+    "Trazodone",
+    "Ziprasidone",
+    "Chlorpromazine",
+    "Methylphenidate"
+   ],
+   "answer": 0,
+   "why": "Trazodone accounts for 16% of drug-related reports, although priapism is still rare among its users.",
+   "whyNot": [
+    "",
+    "Ziprasidone is a strong alpha-1 blocker that fits the theory, but it is not the most reported drug.",
+    "Chlorpromazine is a strong alpha-1 blocker that fits the theory, but it is not the most reported drug.",
+    "Methylphenidate carries a label warning, but is not named as the most reported drug."
+   ]
+  },
+  {
+   "id": "sx-c-priapism-drugs-4",
+   "sec": "priapism-drugs",
+   "kind": "choice",
+   "stem": "After an ischaemic priapism a patient still needs an antipsychotic. What does the guide say?",
+   "options": [
+    "Aripiprazole removes the risk, so it is the set choice",
+    "The same drug is restarted once the erection settles",
+    "No guideline is agreed; decide with urology and a senior",
+    "A long-acting injection is preferred for steady levels"
+   ],
+   "answer": 2,
+   "why": "There is no agreed guideline. Choose with urology, a senior and the patient, and write down why; the causing drug is not restarted without senior review.",
+   "whyNot": [
+    "Aripiprazole is called a fair choice, but one published patient had a second episode on it.",
+    "The causing drug is not restarted without a senior review, as it can bring the priapism back.",
+    "",
+    "A long-acting injection cannot be taken back, so symptoms may last until it fades."
+   ]
+  },
+  {
+   "id": "sx-c-priapism-drugs-5",
+   "sec": "priapism-drugs",
+   "kind": "choice",
+   "stem": "A man on trazodone is told what to do about an erection that will not go down. Which advice is right?",
+   "options": [
+    "Watch a painless one until morning",
+    "Over 4 hours: stop it and go to emergency",
+    "Halve the dose and ring the clinic next day",
+    "Seek help if it is painful after 12 hours"
+   ],
+   "answer": 1,
+   "why": "An erection lasting more than 4 hours, painful or not, is an emergency: stop the tablet and go to an emergency department without waiting for morning.",
+   "whyNot": [
+    "The 4-hour rule applies whether the erection is painful or not, and he should not wait.",
+    "",
+    "The advice is to stop the tablet and go in at once, not to adjust the dose and wait.",
+    "Lasting damage becomes more likely with every hour; the cut-off is 4 hours."
+   ]
+  },
+  {
+   "id": "sx-c-phenylephrine-1",
+   "sec": "phenylephrine",
+   "kind": "recall",
+   "q": "How does phenylephrine injected into the penis end an ischaemic priapism, and what is its licensing status for this?",
+   "a": "It stimulates **alpha-1** receptors, so muscle and vessels contract and blood can leave. The use is **off-label**. Priapism over 4 hours is an emergency: urology and senior help."
+  },
+  {
+   "id": "sx-c-phenylephrine-2",
+   "sec": "phenylephrine",
+   "kind": "recall",
+   "q": "After phenylephrine is injected for priapism, which features suggest a hypertensive crisis, and what do you do?",
+   "a": "**Severe headache, very high blood pressure, slow or irregular pulse, or chest pain.** Emergency: stop the injections, **call senior help** at once, follow the hospital protocol."
+  },
+  {
+   "id": "sx-c-phenylephrine-3",
+   "sec": "phenylephrine",
+   "kind": "choice",
+   "stem": "Which psychiatric drug, taken by the patient, would raise the pressor effect of intracavernosal phenylephrine and is a 'do not combine' in the European guideline?",
+   "options": [
+    "Trazodone",
+    "Chlorpromazine",
+    "Atomoxetine",
+    "Phenelzine"
+   ],
+   "answer": 3,
+   "why": "MAOIs such as phenelzine give a stronger rise in pressure. Europe says do not combine; America allows low, careful doses with monitoring.",
+   "whyNot": [
+    "Trazodone causes priapism through alpha-1 block; it is not the named interaction for a pressure rise.",
+    "Chlorpromazine blocks alpha-1, so phenylephrine may work less well.",
+    "Atomoxetine gives a stronger rise too, but the European do-not-combine advice is stated for MAOIs.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-phenylephrine-4",
+   "sec": "phenylephrine",
+   "kind": "choice",
+   "stem": "A patient with priapism takes chlorpromazine. What might this do to intracavernosal phenylephrine?",
+   "options": [
+    "Make it work less well",
+    "Cause a far bigger pressure rise",
+    "Make its action last much longer",
+    "Remove the need for monitoring"
+   ],
+   "answer": 0,
+   "why": "Antipsychotics that block alpha-1, such as chlorpromazine, oppose the receptor that phenylephrine stimulates. Tell the urology team; priapism over 4 hours remains an emergency.",
+   "whyNot": [
+    "",
+    "A stronger rise in pressure is the concern with MAOIs, tricyclics and atomoxetine.",
+    "No prolonged action is described; the stated concern is reduced effect.",
+    "Blood pressure and pulse are watched during and after the injection."
+   ]
+  },
+  {
+   "id": "sx-c-phenylephrine-5",
+   "sec": "phenylephrine",
+   "kind": "choice",
+   "stem": "A man with priapism bought decongestant tablets containing phenylephrine. What should he be told?",
+   "options": [
+    "Take them and wait an hour for an effect",
+    "They work if the blood pressure is normal",
+    "Tablets do not treat it; go to emergency",
+    "They replace aspiration in early cases"
+   ],
+   "answer": 2,
+   "why": "Decongestant tablets containing phenylephrine do not treat priapism. It is an emergency: urology and senior help, and nobody should wait at home.",
+   "whyNot": [
+    "Nobody should wait at home for decongestant tablets to work.",
+    "The tablets do not treat priapism at any blood pressure; the treatment is given by specialists.",
+    "",
+    "In hospital the pathway is aspiration with an injection into the shaft, not tablets."
+   ]
+  },
+  {
+   "id": "sx-c-hsdd-1",
+   "sec": "hsdd",
+   "kind": "recall",
+   "q": "What two things turn low desire into a diagnosis?",
+   "a": "It **lasts**, and it **distresses the woman herself**."
+  },
+  {
+   "id": "sx-c-hsdd-2",
+   "sec": "hsdd",
+   "kind": "recall",
+   "q": "What do 'acquired' and 'generalised' mean in the HSDD labels?",
+   "a": "**Acquired:** desire was once normal. **Generalised:** low in every situation and with every partner."
+  },
+  {
+   "id": "sx-c-hsdd-3",
+   "sec": "hsdd",
+   "kind": "choice",
+   "stem": "What does DSM-5-TR require for female sexual interest/arousal disorder?",
+   "options": [
+    "3 of 6 signs, about 6 months, distress",
+    "2 of 6 signs, about 3 months, distress",
+    "3 of 6 signs, about 1 month, distress",
+    "4 of 6 signs, about 6 months, any mood"
+   ],
+   "answer": 0,
+   "why": "DSM-5-TR asks for reduced interest or arousal with at least 3 of 6 signs, for about 6 months, with distress.",
+   "whyNot": [
+    "",
+    "Both the number of signs and the duration here fall short of the DSM-5-TR requirement.",
+    "The sign count matches, but the duration asked for is about 6 months.",
+    "The threshold is at least 3 signs, and distress is required."
+   ]
+  },
+  {
+   "id": "sx-c-hsdd-4",
+   "sec": "hsdd",
+   "kind": "choice",
+   "stem": "Which statement about blood tests in HSDD matches the guide?",
+   "options": [
+    "Low testosterone confirms the diagnosis",
+    "A hormone panel is needed before talking",
+    "Prolactin settles the diagnosis in women",
+    "Testosterone is not used to diagnose it"
+   ],
+   "answer": 3,
+   "why": "Blood tests rarely decide, and a testosterone level must not be used to diagnose HSDD.",
+   "whyNot": [
+    "A testosterone level must not be used to diagnose HSDD.",
+    "Blood tests rarely decide; the first questions are about distress, partner, mood, drugs, body and safety.",
+    "No blood test settles it; the diagnosis rests on lasting low desire with distress.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-hsdd-5",
+   "sec": "hsdd",
+   "kind": "choice",
+   "stem": "A woman's desire fell after she started paroxetine. Her depression has lifted and she is distressed. How is this classed?",
+   "options": [
+    "Acquired HSDD, inside flibanserin's label",
+    "Medication-induced, outside drug labels",
+    "Acquired HSDD, inside bremelanotide's label",
+    "Normal variation, needing no discussion"
+   ],
+   "answer": 1,
+   "why": "Low desire since an SSRI is medication-induced; neither flibanserin nor bremelanotide is labelled for her.",
+   "whyNot": [
+    "The labels exclude low desire explained by a medicine or drug.",
+    "",
+    "HSDD explained by a drug is outside the label.",
+    "It is distressing and lasting, so it needs discussion of its cause and options."
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-1",
+   "sec": "flibanserin",
+   "kind": "recall",
+   "q": "How does flibanserin act on serotonin receptors, and how does that improve desire?",
+   "a": "**5-HT1A agonist and 5-HT2A antagonist.** How this improves desire is **not known**."
+  },
+  {
+   "id": "sx-c-flibanserin-2",
+   "sec": "flibanserin",
+   "kind": "choice",
+   "stem": "How is flibanserin taken?",
+   "options": [
+    "One tablet about an hour before sex",
+    "One tablet each morning with food",
+    "One tablet nightly at bedtime",
+    "One injection before sex when needed"
+   ],
+   "answer": 2,
+   "why": "It is a daily bedtime tablet, not taken before sex, because it causes sleepiness and lowers blood pressure.",
+   "whyNot": [
+    "It is not an as-needed drug; bremelanotide is the one used before expected sex.",
+    "Morning dosing is not used, as it makes people sleepy and lowers blood pressure.",
+    "",
+    "An as-needed injection describes bremelanotide."
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-3",
+   "sec": "flibanserin",
+   "kind": "choice",
+   "stem": "Which woman falls within flibanserin's US label as widened in December 2025?",
+   "options": [
+    "Aged 58, postmenopausal, acquired HSDD",
+    "Aged 70, postmenopausal, acquired HSDD",
+    "Aged 40, low desire for one partner",
+    "Aged 35, low desire caused by an SSRI"
+   ],
+   "answer": 0,
+   "why": "Since December 2025 the label covers women under 65, before or after the menopause, with acquired, generalised HSDD not explained by another cause.",
+   "whyNot": [
+    "",
+    "The label covers women under 65.",
+    "The disorder must be generalised: low in every situation and with every partner.",
+    "HSDD caused by an SSRI is outside the label."
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-4",
+   "sec": "flibanserin",
+   "kind": "choice",
+   "stem": "A woman on flibanserin reports no improvement. After how long should it be stopped?",
+   "options": [
+    "2 weeks",
+    "6 months",
+    "24 weeks",
+    "8 weeks"
+   ],
+   "answer": 3,
+   "why": "Flibanserin is stopped after 8 weeks if nothing has improved.",
+   "whyNot": [
+    "Two weeks is the wait before restarting it after a CYP3A4 inhibitor ends.",
+    "Six months without benefit is the stopping point for testosterone after the menopause.",
+    "Twenty-four weeks was the length of the bremelanotide trials.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-5",
+   "sec": "flibanserin",
+   "kind": "choice",
+   "stem": "What does the guide say about driving after a flibanserin dose?",
+   "options": [
+    "Allowed after 2 hours if no alcohol taken",
+    "Not for 6 hours, and until effect is known",
+    "Allowed at once if she does not feel sleepy",
+    "Not for 24 hours after each bedtime dose"
+   ],
+   "answer": 1,
+   "why": "No driving for at least 6 hours after a dose, and not until she knows how it affects her.",
+   "whyNot": [
+    "Two hours is the wait after 1 or 2 drinks before the bedtime dose, not a driving rule.",
+    "",
+    "Feeling alert does not shorten the wait of at least 6 hours.",
+    "The stated wait is at least 6 hours, together with knowing its effect on her."
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-safety-1",
+   "sec": "flibanserin-safety",
+   "kind": "recall",
+   "q": "Which three things bring on severe low blood pressure and fainting with flibanserin?",
+   "a": "**Alcohol** at the wrong time, **moderate or strong CYP3A4 inhibitors**, and **liver impairment**."
+  },
+  {
+   "id": "sx-c-flibanserin-safety-2",
+   "sec": "flibanserin-safety",
+   "kind": "choice",
+   "stem": "Which drug taken with flibanserin works against it through CYP3A4 and is not recommended?",
+   "options": [
+    "Fluoxetine",
+    "Cimetidine",
+    "Carbamazepine",
+    "Nefazodone"
+   ],
+   "answer": 2,
+   "why": "Carbamazepine and St John's wort work the other way from the inhibitors and are not recommended with flibanserin.",
+   "whyNot": [
+    "Fluoxetine is a weak CYP3A4 inhibitor, which adds to exposure.",
+    "Cimetidine is a weak CYP3A4 inhibitor, which adds to exposure.",
+    "",
+    "Nefazodone is among the moderate or strong inhibitors, which are contraindicated."
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-safety-3",
+   "sec": "flibanserin-safety",
+   "kind": "choice",
+   "stem": "A woman on flibanserin needs fluconazole for thrush. What applies?",
+   "options": [
+    "Separate the two tablets by 12 hours",
+    "Continue, and avoid alcohol meanwhile",
+    "Stop on the day, restart next day",
+    "Contraindicated: stop 2 days before"
+   ],
+   "answer": 3,
+   "why": "Fluconazole is a moderate or strong CYP3A4 inhibitor. Stop flibanserin 2 days before, and restart 2 weeks after the inhibitor ends.",
+   "whyNot": [
+    "Spacing does not deal with the enzyme inhibition; the pair is contraindicated.",
+    "Avoiding alcohol does not remove the CYP3A4 contraindication.",
+    "The label rule is to stop 2 days before and restart 2 weeks after.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-safety-4",
+   "sec": "flibanserin-safety",
+   "kind": "choice",
+   "stem": "Which statement about flibanserin's REMS programme and boxed warning is current?",
+   "options": [
+    "The REMS ended; the box remains",
+    "The box went; the REMS remains",
+    "Both the REMS and the box ended",
+    "Both the REMS and the box remain"
+   ],
+   "answer": 0,
+   "why": "The REMS ended in January 2025; the boxed warning and Medication Guide remain.",
+   "whyNot": [
+    "",
+    "It is the restricted programme that ended, while the box stayed.",
+    "The boxed warning was not removed.",
+    "The REMS was ended in January 2025."
+   ]
+  },
+  {
+   "id": "sx-c-flibanserin-safety-5",
+   "sec": "flibanserin-safety",
+   "kind": "recall",
+   "q": "A woman on flibanserin faints. What are the first steps?",
+   "a": "**Emergency.** Lie her down, check airway, breathing, pulse and blood pressure, **call senior help**; ask about alcohol, CYP3A4 inhibitors and liver disease; no more doses; follow the hospital protocol or poison centre."
+  },
+  {
+   "id": "sx-c-bremelanotide-1",
+   "sec": "bremelanotide",
+   "kind": "recall",
+   "q": "Why should bremelanotide not be combined with oral naltrexone?",
+   "a": "It **slows the stomach**, so exposure to oral naltrexone can fall markedly, losing protection against drinking or opioids."
+  },
+  {
+   "id": "sx-c-bremelanotide-2",
+   "sec": "bremelanotide",
+   "kind": "choice",
+   "stem": "Which receptors does bremelanotide stimulate?",
+   "options": [
+    "Serotonin 5-HT1A",
+    "Melanocortin",
+    "Dopamine D2 type",
+    "Adrenergic alpha-1"
+   ],
+   "answer": 1,
+   "why": "Bremelanotide is a melanocortin receptor agonist; the same family of receptors darkens skin.",
+   "whyNot": [
+    "Stimulating 5-HT1A is part of how flibanserin acts.",
+    "",
+    "Dopamine receptors are not how bremelanotide is described as acting.",
+    "Alpha-1 stimulation is how phenylephrine acts in priapism."
+   ]
+  },
+  {
+   "id": "sx-c-bremelanotide-3",
+   "sec": "bremelanotide",
+   "kind": "choice",
+   "stem": "In which patient is bremelanotide contraindicated?",
+   "options": [
+    "Any liver impairment",
+    "Use of fluconazole",
+    "Uncontrolled hypertension",
+    "Evening alcohol use"
+   ],
+   "answer": 2,
+   "why": "It raises blood pressure briefly, so it is contraindicated in uncontrolled hypertension and in heart or vessel disease.",
+   "whyNot": [
+    "Any liver impairment is a contraindication of flibanserin.",
+    "Moderate or strong CYP3A4 inhibitors such as fluconazole are a flibanserin contraindication.",
+    "",
+    "Alcohol is the focus of flibanserin's boxed warning."
+   ]
+  },
+  {
+   "id": "sx-c-bremelanotide-4",
+   "sec": "bremelanotide",
+   "kind": "choice",
+   "stem": "Which adverse effect of bremelanotide is more likely in darker skin and may not fade?",
+   "options": [
+    "Facial and body flushing",
+    "Injection-site reactions",
+    "Acne and new body hair",
+    "Focal hyperpigmentation"
+   ],
+   "answer": 3,
+   "why": "Dark patches on skin, gums or face: 1% when used as advised, 38% after 8 days of daily use. Consider stopping if they appear.",
+   "whyNot": [
+    "Flushing occurs in about 20%, but it is not described as permanent.",
+    "These occur in about 13%, but are not the lasting skin change described.",
+    "These are possible effects of testosterone through the skin.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-bremelanotide-5",
+   "sec": "bremelanotide",
+   "kind": "recall",
+   "q": "When is bremelanotide injected, and what are the limits on how often?",
+   "a": "Under the skin of the abdomen or thigh **at least 45 minutes** before expected sex; **one dose in 24 hours**, and more than **8 a month** is not recommended."
+  },
+  {
+   "id": "sx-c-desire-evidence-1",
+   "sec": "desire-evidence",
+   "kind": "choice",
+   "stem": "In the US label's premenopausal trials, about how many extra satisfying sexual events in 28 days did flibanserin give over placebo?",
+   "options": [
+    "0.6 to 1.0",
+    "2.0 to 3.0",
+    "4.0 to 5.0",
+    "0.0 to 0.1"
+   ],
+   "answer": 0,
+   "why": "The gain was 0.6 to 1.0 events in 28 days, from a start of about 3.",
+   "whyNot": [
+    "",
+    "This is far larger than the label's figure; the starting count itself was about 3.",
+    "This is far larger than the label's figure of about one event or less.",
+    "Flibanserin did beat placebo on events, by more than this."
+   ]
+  },
+  {
+   "id": "sx-c-desire-evidence-2",
+   "sec": "desire-evidence",
+   "kind": "choice",
+   "stem": "What did bremelanotide change against placebo in the RECONNECT trials?",
+   "options": [
+    "Event counts, but not desire or distress",
+    "Desire and distress scores, not event counts",
+    "Desire, distress and event counts alike",
+    "Neither the scores nor the event counts"
+   ],
+   "answer": 1,
+   "why": "Desire improved by 0.35 points and distress by 0.33 points, with no difference in the number of satisfying sexual events.",
+   "whyNot": [
+    "It was the other way round: the scores moved and the number of events did not.",
+    "",
+    "The number of satisfying sexual events did not differ from placebo.",
+    "Desire and distress scores both improved."
+   ]
+  },
+  {
+   "id": "sx-c-desire-evidence-3",
+   "sec": "desire-evidence",
+   "kind": "recall",
+   "q": "What did the 2016 Dutch meta-analysis find for flibanserin?",
+   "a": "About **0.5 more** satisfying events a month; minimal or no change in women's overall rating; dizziness and sleepiness about **4 times** as likely; **very low** quality evidence."
+  },
+  {
+   "id": "sx-c-desire-evidence-4",
+   "sec": "desire-evidence",
+   "kind": "recall",
+   "q": "Give a fair one or two sentence summary for a woman asking how well flibanserin or bremelanotide works.",
+   "a": "Some women notice a gain; **on average it is small**, and a dummy pill helps many too. If nothing has changed in **8 weeks**, stop."
+  },
+  {
+   "id": "sx-c-desire-other-1",
+   "sec": "desire-other",
+   "kind": "choice",
+   "stem": "For whom does the 2019 Global Consensus give an evidence-based use of testosterone in women?",
+   "options": [
+    "Premenopausal women with HSDD",
+    "Women with low mood and fatigue",
+    "Postmenopausal women with HSDD",
+    "Any woman with a low blood level"
+   ],
+   "answer": 2,
+   "why": "The one evidence-based use is HSDD in postmenopausal women, after a full assessment. It is off-label where no women's product is approved.",
+   "whyNot": [
+    "Data before the menopause are insufficient.",
+    "Testosterone does not lift mood or general wellbeing.",
+    "",
+    "A blood level is not a diagnosis."
+   ]
+  },
+  {
+   "id": "sx-c-desire-other-2",
+   "sec": "desire-other",
+   "kind": "choice",
+   "stem": "What does the guide say about bupropion for HSDD in women?",
+   "options": [
+    "Labelled for HSDD before the menopause",
+    "Shown to raise desire well over placebo",
+    "Advised against, like pellet implants",
+    "Off-label, with small studies behind it"
+   ],
+   "answer": 3,
+   "why": "Use is off-label. In two small studies, the placebo comparison showed better arousal and orgasm but no clear gain in desire.",
+   "whyNot": [
+    "Bupropion has no label for HSDD; the use is off-label.",
+    "There was no clear gain in desire against placebo.",
+    "Pellets, injections and compounded testosterone mixtures are the things advised against.",
+    ""
+   ]
+  },
+  {
+   "id": "sx-c-desire-other-3",
+   "sec": "desire-other",
+   "kind": "recall",
+   "q": "When should testosterone for HSDD after the menopause be stopped, and over what period is safety known?",
+   "a": "Stop at **6 months without benefit**. Safety is known only up to **2 years**."
+  },
+  {
+   "id": "sx-c-desire-other-4",
+   "sec": "desire-other",
+   "kind": "recall",
+   "q": "In a man with low desire, what must be shown before testosterone is considered?",
+   "a": "**Symptoms** and **repeated low morning levels**, together proving a deficiency (and no contraindication, such as wanting a child soon)."
+  },
+  {
+   "id": "sx-c-desire-other-5",
+   "sec": "desire-other",
+   "kind": "choice",
+   "stem": "What is the guide's warning about testosterone and pregnancy?",
+   "options": [
+    "Risk of virilising a female fetus",
+    "Advised in the first trimester",
+    "Acceptable as a skin preparation",
+    "Acceptable at a small female dose"
+   ],
+   "answer": 0,
+   "why": "Testosterone is never used in pregnancy or when pregnancy is possible, because it can virilise a female fetus.",
+   "whyNot": [
+    "",
+    "It is never used in pregnancy.",
+    "The rule covers testosterone through the skin as well.",
+    "Even the small dose adapted for women is not used in pregnancy."
+   ]
+  }
+ ]
+}
