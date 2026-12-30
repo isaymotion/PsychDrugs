@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.42',
+    date: '2026-12-30',
+    title: 'New ways to study: Quiz me, mock exam, drills, and two side-effect pages',
+    items: [
+      { type: 'content', text: 'New in Learn: Quiz me on any drug page, a 50-question mock exam with your score by class, an interaction drill, a numbers drill, My progress, and Report a problem under every question and card. Two new side-effect pages: Anticholinergic burden and Low sodium.', href: '#/learn' }
+    ]
+  },
+  {
     version: '0.12.41',
     date: '2026-12-28',
     title: 'Weight and tardive dyskinesia pages; akathisia and parkinsonism lines',

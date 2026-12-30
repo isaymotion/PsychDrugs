@@ -47104,6 +47104,1392 @@ window.PD_LEARN = {
      ]
     }
    ]
+  },
+  "ach": {
+   "status": "reviewed",
+   "reviewed": "2026-12-30",
+   "title": "Anticholinergic burden",
+   "lead": "Anticholinergic burden is the **combined effect** of every drug that blocks acetylcholine's muscarinic receptors. Drugs that seem mild alone can **add up** to confusion, a blocked bowel or retention.",
+   "numbers": [
+    {
+     "label": "Two together",
+     "text": "Beers 2023, age 65 and over: avoid using **two or more** anticholinergics together, and keep the number as low as possible.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "AGS 2023 Beers Criteria, full tables (Hawaii Department of Health copy)",
+       "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf"
+      }
+     ]
+    },
+    {
+     "label": "ACB score",
+     "text": "NHS leaflet: an ACB (Anticholinergic Cognitive Burden) total of **3 or more** may raise the risk of poorer thinking, falls and death in older adults. Scales disagree, so a low score does not clear the chart.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Hull University Teaching Hospitals NHS: anticholinergic burden (ACB), patient leaflet",
+       "url": "https://hey.nhs.uk/patient-leaflet/anticholinergic-burden-acb"
+      },
+      {
+       "label": "Comparison of anticholinergic burden scales (open article)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4377853"
+      },
+      {
+       "label": "Scottish Government: polypharmacy guidance 2026 to 2029, anticholinergic burden",
+       "url": "https://www.gov.scot/publications/polypharmacy-guidance-appropriate-prescribing-making-medicines-safe-effective-sustainable-2026-2029/pages/6/"
+      }
+     ]
+    },
+    {
+     "label": "Dementia link",
+     "text": "Coupland 2019, English records, people aged 55 and over: the highest exposure over years went with more dementia (odds ratio **1.49**). An association, not proof of cause.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Coupland 2019: anticholinergic drugs and risk of dementia",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6593623"
+      }
+     ]
+    },
+    {
+     "label": "Clozapine gut",
+     "text": "Of **102** suspected life-threatening cases of clozapine gut slowing, **27.5%** died (Palmer 2008).",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "Palmer 2008: 102 cases of clozapine gut hypomotility (abstract)",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/18452342/"
+      }
+     ]
+    },
+    {
+     "label": "Silent slowing",
+     "text": "On clozapine, median colon transit was **110 hours**, over four times normal, and what patients reported did not match (14 inpatients, Every-Palmer).",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "Every-Palmer 2017: Porirua Protocol, colonic transit on clozapine",
+       "url": "https://link.springer.com/article/10.1007/s40263-016-0391-y"
+      }
+     ]
+    },
+    {
+     "label": "When it starts",
+     "text": "FDA 2020, 10 serious bowel cases on clozapine (5 fatal): they began **3 days to 6 months** after starting, median 46 days. The risk is not only in week one.",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "FDA January 2020: clozapine and untreated constipation",
+       "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can"
+      }
+     ]
+    },
+    {
+     "label": "Antidote wears off",
+     "text": "Physostigmine acts for only about **45 to 60 minutes**; the poisoning often lasts longer, so delirium can come back.",
+     "drugs": [
+      "physostigmine"
+     ],
+     "sources": [
+      {
+       "label": "Physostigmine salicylate label, HealthFirst repackager (updated 1/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a448a78-356c-50f7-e053-2995a90adefa"
+      },
+      {
+       "label": "Utah Poison Control Center: physostigmine or rivastigmine (February 2024)",
+       "url": "https://poisoncontrol.utah.edu/news/2024/02/physostigmine-or-rivastigmine-anticholinergic-toxicity"
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "label": "Anticholinergic, but no level shown",
+     "ids": [
+      "cyclobenzaprine"
+     ],
+     "note": "A muscle relaxant built like a tricyclic. Easy to miss because another doctor may prescribe it."
+    },
+    {
+     "label": "Constipation that can kill",
+     "ids": [
+      "clozapine",
+      "olanzapine",
+      "olanzapine-samidorphan",
+      "loxapine",
+      "perphenazine",
+      "thioridazine",
+      "levomepromazine",
+      "cyamemazine",
+      "zotepine",
+      "blonanserin",
+      "perospirone",
+      "amitriptyline",
+      "imipramine",
+      "nortriptyline",
+      "trimipramine",
+      "protriptyline",
+      "lofepramine",
+      "amoxapine",
+      "benztropine",
+      "trihexyphenidyl",
+      "morphine",
+      "fentanyl"
+     ],
+     "note": "These entries warn of ileus or severe gut slowing. **Not a full list:** any strongly anticholinergic drug above can block the bowel, and opioids add to it."
+    },
+    {
+     "label": "Work the other way (cholinergic)",
+     "ids": [
+      "donepezil",
+      "rivastigmine",
+      "galantamine",
+      "memantine-donepezil",
+      "huperzine-a"
+     ],
+     "note": "An anticholinergic given with one of these works against it."
+    },
+    {
+     "label": "Used for anticholinergic delirium",
+     "ids": [
+      "physostigmine",
+      "rivastigmine"
+     ],
+     "note": "Toxicology or poison centre advice, an ECG and a monitor first, with atropine ready. Physostigmine never with a wide QRS or tricyclic overdose. Rivastigmine here is off-label, and not with a slow pulse or heart block."
+    }
+   ],
+   "contrast": {
+    "caption": "From dry mouth to delirium",
+    "chip": "Body by body",
+    "head": [
+     "Where",
+     "What you see",
+     "Danger sign"
+    ],
+    "rows": [
+     [
+      "Mouth and gut",
+      "Dry mouth, constipation",
+      "Swollen belly, vomiting"
+     ],
+     [
+      "Bladder",
+      "Slow or weak stream",
+      "Cannot pass urine"
+     ],
+     [
+      "Eyes",
+      "Blurred near vision, wide pupils",
+      "Painful red eye, haloes"
+     ],
+     [
+      "Heart",
+      "Fast pulse",
+      "Wide QRS: tricyclic overdose"
+     ],
+     [
+      "Skin and heat",
+      "Dry, flushed, less sweat",
+      "High temperature"
+     ],
+     [
+      "Brain",
+      "Poor memory and attention",
+      "Delirium, seizures"
+     ]
+    ]
+   },
+   "secTitles": {
+    "todo": "What to do first"
+   },
+   "sections": {
+    "recognise": [
+     "**Body signs:** dry mouth, blurred near vision, wide pupils, constipation, slow or no urine, fast pulse.",
+     "**Skin and heat:** dry, flushed skin, less sweating, then overheating.",
+     "**Brain signs:** poor memory and attention, confusion, agitation, seeing things, **delirium**, picking at the air or sheets.",
+     "In an older person it may look like **forgetfulness or falls**, and be put down to **age or illness**.",
+     "In schizophrenia it can look like **relapse**. Relapse does not dry the mouth or silence the bowel.",
+     "Clozapine causes **drooling**, and olanzapine overdose often gives small pupils. Neither sign rules toxicity out."
+    ],
+    "why": [
+     "The drugs **block muscarinic receptors** for acetylcholine: in the brain (memory), gut, bladder, eyes, heart and sweat glands.",
+     "**The load adds up.** Several modest drugs can act like one strong one.",
+     "Count drugs from **every prescriber** and the pharmacy counter: antihistamines, sleep aids, bladder drugs, some gut and travel-sickness medicines.",
+     "Also listed as culprits: carbamazepine, oxybutynin, hyoscine and datura (angel's trumpet).",
+     "**Burden scales** such as ACB give each drug points. They are crude, mostly ignore dose and disagree with each other."
+    ],
+    "risk": [
+     "**Older adults**, and anyone with **dementia** or delirium: Beers 2023 says avoid strongly anticholinergic drugs in dementia or delirium.",
+     "**Older adults on an antipsychotic:** Beers 2023 says not to use benztropine or trihexyphenidyl to prevent or treat EPS (benztropine, trihexyphenidyl).",
+     "**Parkinson disease:** these drugs can worsen memory, confusion and hallucinations (a review).",
+     "**Enlarged prostate** or past urine retention; **narrow angles** or glaucoma.",
+     "**Constipation or bowel disease**, and **clozapine** above all, especially with other anticholinergics or opioids.",
+     "**Hot weather and hard effort:** less sweating makes heat stroke easier, so take care in Philippine heat.",
+     "**Children:** sedating antihistamines may excite instead of calm.",
+     "**Several such drugs at once**, such as a tricyclic, an antipsychotic and an antiparkinson drug."
+    ],
+    "monitor": [
+     "Bowels, at every visit: **\"When did you last go? How often? Is it hard?\"** On clozapine, check before starting and at every visit.",
+     "Ondansetron constipates and can **hide an ileus** (ondansetron): ask about the bowels all the more.",
+     "Ask about a weak stream, a feeling of not emptying, dry mouth and blurred vision.",
+     "Review the **whole drug list**, including shop-bought and other doctors' medicines.",
+     "In older people, check memory, attention, confusion and falls.",
+     "Anticholinergic for EPS: **is it still needed?** The benztropine label says to reassess after 1 to 2 weeks in drug-induced EPS.",
+     "Dry mouth: look at the **teeth** and arrange dental care. One small study linked a higher anticholinergic load with more decay.",
+     "Check temperature and sweating in hot weather."
+    ],
+    "todo": [
+     "Screen for the emergencies below first. Then find the **newest** drug and the **heaviest** one.",
+     "With the prescriber, stop or lower the **least needed** one, one at a time. Taper antiparkinson drugs; do not stop them suddenly.",
+     "**Do not stop clozapine or another antipsychotic suddenly for this** unless it is an emergency. Changes are a senior decision; a lower-level switch is weighed against relapse.",
+     "Dry mouth: sips of water, sugar-free gum, saliva substitutes, dentist.",
+     "Constipation on clozapine: **first check for the red flags** of a blocked bowel (see the emergency section). None: treat at once. A New Zealand protocol uses **docusate with senna**, then adds **macrogol**. New York advice: no bulk-forming laxatives.",
+     "Do not add an anticholinergic **just in case** (routine cover is not advised: trihexyphenidyl label), or a cholinergic drug to fight a side effect without senior advice."
+    ],
+    "emergency": [
+     "**Anticholinergic delirium or toxicity** (hot, dry, flushed, wide pupils, fast pulse, agitated, retention): stop the cause; airway, breathing, circulation; cool; drain a full bladder; ECG, glucose, CK, electrolytes.",
+     "Think **overdose**: check paracetamol. Benzodiazepine for agitation or seizures. **Avoid haloperidol, droperidol** and other drugs that add to the load. Coma, seizures, wide QRS or low blood pressure mean severe poisoning.",
+     "**Wide QRS** (tricyclics, diphenhydramine): sodium bicarbonate on senior or poison centre advice. **Physostigmine** only on toxicology advice, never with a wide QRS or tricyclic overdose.",
+     "**Blocked bowel or ileus** (no stool or wind, swollen or painful belly, vomiting, silent abdomen, signs of sepsis; watery stool may be overflow): hold clozapine and anticholinergics; **surgical opinion now**. Do not simply restart clozapine.",
+     "**Urine retention:** drain the bladder and stop the cause. **Angle closure** (sudden painful red eye, haloes, vomiting): **emergency eye care now** to save sight.",
+     "**Heat stroke:** cool at once and get emergency help.",
+     "Anticholinergic delirium, a blocked bowel, a bladder that will not empty, a painful red eye and heat stroke are emergencies: call for senior help and follow your hospital's protocol or poison centre advice."
+    ]
+   },
+   "sectionSources": [
+    {
+     "label": "Royal Children's Hospital Melbourne: anticholinergic syndrome",
+     "url": "https://rch.org.au/clinicalguide/guideline_index/anticholinergic_syndrome"
+    },
+    {
+     "label": "MSD Manual: common toxic syndromes, table",
+     "url": "https://www.msdmanuals.com/professional/multimedia/table/common-toxic-syndromes"
+    },
+    {
+     "label": "University of Calgary: toxic hyperthermia, comparison table",
+     "url": "https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20pearl%20of%20the%20week%20tox%20hyperthermia%20part%201.pdf"
+    },
+    {
+     "label": "Table after Boyer and Shannon: serotonin syndrome and its mimics",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2100123/table/T2"
+    },
+    {
+     "label": "LITFL: olanzapine toxicity",
+     "url": "https://litfl.com/olanzapine-toxicity/"
+    },
+    {
+     "label": "Jang 2010: seizures and wide QRS after diphenhydramine overdose",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4091778"
+    },
+    {
+     "label": "StatPearls: anticholinergic toxicity",
+     "url": "https://statpearls.com/point-of-care/30306"
+    },
+    {
+     "label": "Hull University Teaching Hospitals NHS: anticholinergic burden (ACB), patient leaflet",
+     "url": "https://hey.nhs.uk/patient-leaflet/anticholinergic-burden-acb"
+    },
+    {
+     "label": "AGS 2023 Beers Criteria, full tables (Hawaii Department of Health copy)",
+     "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf"
+    },
+    {
+     "label": "AGS 2023: Beers Criteria for older adults",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568"
+    },
+    {
+     "label": "North East and North Cumbria NHS: anticholinergic medicines",
+     "url": "https://northeastnorthcumbria.nhs.uk/here-to-help-you/health-advice-and-support/anticholinergic-medicines/"
+    },
+    {
+     "label": "Comparison of anticholinergic burden scales (open article)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4377853"
+    },
+    {
+     "label": "Scottish Government: polypharmacy guidance 2026 to 2029, anticholinergic burden",
+     "url": "https://www.gov.scot/publications/polypharmacy-guidance-appropriate-prescribing-making-medicines-safe-effective-sustainable-2026-2029/pages/6/"
+    },
+    {
+     "label": "KFF Health News: common medications can masquerade as dementia in seniors",
+     "url": "https://kffhealthnews.org/news/common-medications-can-masquerade-as-dementia-in-seniors/"
+    },
+    {
+     "label": "Retrospective study: anticholinergic burden, dry mouth and caries in adults 18 to 44",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10548045"
+    },
+    {
+     "label": "Patient.info: acute angle-closure glaucoma",
+     "url": "https://patient.info/health/acute-angle-closure-glaucoma"
+    },
+    {
+     "label": "Palmer 2008: 102 cases of clozapine gut hypomotility (abstract)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18452342/"
+    },
+    {
+     "label": "Every-Palmer 2017: Porirua Protocol, colonic transit on clozapine",
+     "url": "https://link.springer.com/article/10.1007/s40263-016-0391-y"
+    },
+    {
+     "label": "FDA January 2020: clozapine and untreated constipation",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can"
+    },
+    {
+     "label": "New York State Office of Mental Health: constipation on clozapine",
+     "url": "https://omh.ny.gov/omhweb/guidance/clozapine-managing-constipation.pdf"
+    },
+    {
+     "label": "Australian Prescriber 2017: clozapine in primary care",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5768594"
+    },
+    {
+     "label": "StatPearls: Tricyclic antidepressants",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK557791/"
+    },
+    {
+     "label": "APA 2020 schizophrenia guideline: executive summary and statements (open copy)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154"
+    },
+    {
+     "label": "Benztropine mesylate tablets (Par, DailyMed, updated January 2024)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53b134eb-b341-4fe4-a3ca-90a7da011974"
+    },
+    {
+     "label": "Trihexyphenidyl tablets (NATCO / Bionpharma) professional label, Drugs.com page updated Jul 7, 2025",
+     "url": "https://www.drugs.com/pro/trihexyphenidyl.html"
+    },
+    {
+     "label": "Aricept / Aricept ODT prescribing information (Eisai, DailyMed, revised 12/2021)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975"
+    },
+    {
+     "label": "Utah Poison Control Center: physostigmine or rivastigmine (February 2024)",
+     "url": "https://poisoncontrol.utah.edu/news/2024/02/physostigmine-or-rivastigmine-anticholinergic-toxicity"
+    },
+    {
+     "label": "Physostigmine salicylate label, HealthFirst repackager (updated 1/2023)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a448a78-356c-50f7-e053-2995a90adefa"
+    },
+    {
+     "label": "Greene 2023: rivastigmine for antimuscarinic delirium",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10293131"
+    },
+    {
+     "label": "Coupland 2019: anticholinergic drugs and risk of dementia",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6593623"
+    },
+    {
+     "label": "Anticholinergic drugs in Parkinson disease (review)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8564829"
+    }
+   ],
+   "questions": [
+    {
+     "id": "ach-q-01",
+     "pool": "any",
+     "mk": null,
+     "topic": "Anticholinergic burden: adding up",
+     "kind": "case",
+     "stem": "A man takes clozapine, paroxetine and benztropine, and buys diphenhydramine to sleep. He is now muddled and constipated. What best explains this?",
+     "options": [
+      {
+       "t": "Each drug being too mild to matter together"
+      },
+      {
+       "t": "One of them causing an allergy to all the others"
+      },
+      {
+       "t": "The anticholinergic loads of all four adding up"
+      },
+      {
+       "t": "Too much acetylcholine from the combined drugs"
+      }
+     ],
+     "answer": 2,
+     "why": "Each blocks muscarinic receptors to some degree, and the effects add.",
+     "whyNot": [
+      "Several modest drugs together can make a heavy load.",
+      "An allergy does not explain this pattern of constipation and confusion.",
+      "",
+      "Too much acetylcholine gives drooling, sweating and a slow pulse."
+     ],
+     "sources": [
+      {
+       "label": "AGS 2023 Beers Criteria, full tables (Hawaii Department of Health copy)",
+       "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf"
+      },
+      {
+       "label": "AGS 2023: Beers Criteria for older adults",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568"
+      }
+     ]
+    },
+    {
+     "id": "ach-q-02",
+     "pool": "any",
+     "mk": null,
+     "topic": "Anticholinergic burden: older adult",
+     "kind": "case",
+     "stem": "An 80-year-old becomes newly confused a week after a sedating antihistamine is added for sleep. What should be done first?",
+     "options": [
+      {
+       "t": "Review the new drug and look for medical causes"
+      },
+      {
+       "t": "Add an antipsychotic at night to settle the confusion"
+      },
+      {
+       "t": "Put it down to age and recheck in six months"
+      },
+      {
+       "t": "Start a cholinesterase inhibitor for dementia"
+      }
+     ],
+     "answer": 0,
+     "why": "A new drug is a likely cause of new confusion; review it and look for other medical causes.",
+     "whyNot": [
+      "",
+      "An antipsychotic can add to the load and is not the first step in delirium.",
+      "Slow change over years may be ageing; sudden confusion a week after a new drug is delirium until proved otherwise.",
+      "A cholinesterase inhibitor is for diagnosed dementia, not for new, sudden confusion after a drug was added."
+     ],
+     "sources": [
+      {
+       "label": "AGS 2023 Beers Criteria, full tables (Hawaii Department of Health copy)",
+       "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf"
+      },
+      {
+       "label": "NICE CG103: delirium, recommendations",
+       "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations"
+      }
+     ]
+    },
+    {
+     "id": "ach-q-03",
+     "pool": "any",
+     "mk": null,
+     "topic": "Anticholinergic burden: clozapine bowel",
+     "kind": "case",
+     "stem": "A woman on clozapine has a swollen, painful belly, is vomiting and has passed little but watery stool. What is the right reading?",
+     "options": [
+      {
+       "t": "Gastroenteritis, so give an antidiarrhoeal"
+      },
+      {
+       "t": "Ordinary constipation, so add bran and review"
+      },
+      {
+       "t": "A sign of low clozapine levels, so raise the dose"
+      },
+      {
+       "t": "Possible blockage with overflow, so act urgently"
+      }
+     ],
+     "answer": 3,
+     "why": "Watery stool can be overflow round a blockage. Hold clozapine and any anticholinergic and get a surgical opinion.",
+     "whyNot": [
+      "Gastroenteritis gives loose stool without a swollen belly; here an antidiarrhoeal would slow a gut that may be blocked.",
+      "Bulk-forming laxatives are advised against, and these are red flags.",
+      "Gut slowing is linked with clozapine itself, and more would be dangerous.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "FDA January 2020: clozapine and untreated constipation",
+       "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can"
+      },
+      {
+       "label": "New York State Office of Mental Health: constipation on clozapine",
+       "url": "https://omh.ny.gov/omhweb/guidance/clozapine-managing-constipation.pdf"
+      },
+      {
+       "label": "Palmer 2008: 102 cases of clozapine gut hypomotility (abstract)",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/18452342/"
+      }
+     ]
+    },
+    {
+     "id": "ach-q-04",
+     "pool": "any",
+     "mk": null,
+     "topic": "Anticholinergic burden: cholinergic clash",
+     "kind": "fact",
+     "stem": "What happens when benztropine is given to a patient taking donepezil?",
+     "options": [
+      {
+       "t": "Donepezil makes benztropine's level in blood fall"
+      },
+      {
+       "t": "The two work against each other, blunting both"
+      },
+      {
+       "t": "Donepezil turns into an anticholinergic in the gut"
+      },
+      {
+       "t": "The pair protects memory better than donepezil alone"
+      }
+     ],
+     "answer": 1,
+     "why": "Donepezil raises acetylcholine and benztropine blocks its muscarinic action. The donepezil label says cholinesterase inhibitors can interfere with anticholinergics.",
+     "whyNot": [
+      "The clash described is at the receptor, not a fall in blood level.",
+      "",
+      "Donepezil is a cholinesterase inhibitor and does not become a blocker.",
+      "Anticholinergics can harm memory."
+     ],
+     "sources": [
+      {
+       "label": "Aricept / Aricept ODT prescribing information (Eisai, DailyMed, revised 12/2021)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975"
+      },
+      {
+       "label": "Gill 2005: prescribing cascade with cholinesterase inhibitors (abstract)",
+       "url": "https://experts.mcmaster.ca/scholarly-works/184447"
+      }
+     ]
+    },
+    {
+     "id": "ach-q-05",
+     "pool": "any",
+     "mk": null,
+     "topic": "Anticholinergic burden: danger sign",
+     "kind": "case",
+     "stem": "A man on amitriptyline has sudden pain in one red eye, haloes round lights and vomiting. What should be suspected?",
+     "options": [
+      {
+       "t": "Dry eye that will settle with some rest"
+      },
+      {
+       "t": "Acute angle closure of the affected eye"
+      },
+      {
+       "t": "Ordinary blurred near vision from the drug"
+      },
+      {
+       "t": "A migraine to treat now and review later"
+      }
+     ],
+     "answer": 1,
+     "why": "A painful red eye with haloes and vomiting suggests acute angle closure; sight is at risk.",
+     "whyNot": [
+      "Dry eye gives grit and mild blur, not sudden severe pain with vomiting.",
+      "",
+      "Blurred near vision is common on a tricyclic, but it is painless and the eye stays white.",
+      "Migraine can give visual haloes and vomiting, but not a red, painful eye; waiting risks permanent loss of vision."
+     ],
+     "sources": [
+      {
+       "label": "Patient.info: acute angle-closure glaucoma",
+       "url": "https://patient.info/health/acute-angle-closure-glaucoma"
+      },
+      {
+       "label": "StatPearls: Tricyclic antidepressants",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK557791/"
+      }
+     ]
+    },
+    {
+     "id": "ach-q-06",
+     "pool": "any",
+     "mk": null,
+     "topic": "Anticholinergic burden: telling apart",
+     "kind": "case",
+     "stem": "A hot, agitated patient has dry flushed skin, wide pupils, a quiet abdomen and normal muscle tone. Which fits best?",
+     "options": [
+      {
+       "t": "Serotonin syndrome"
+      },
+      {
+       "t": "Malignant hyperthermia"
+      },
+      {
+       "t": "Neuroleptic malignant syndrome"
+      },
+      {
+       "t": "Anticholinergic toxicity"
+      }
+     ],
+     "answer": 3,
+     "why": "Dry skin, wide pupils, quiet bowel and no rigidity point to anticholinergic toxicity.",
+     "whyNot": [
+      "Serotonin syndrome tends to give sweating, loud bowel sounds and clonus.",
+      "Malignant hyperthermia follows anaesthetic triggers and causes rigidity.",
+      "NMS tends to give rigidity, sweating and normal pupils.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Table after Boyer and Shannon: serotonin syndrome and its mimics",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2100123/table/T2"
+      },
+      {
+       "label": "University of Calgary: toxic hyperthermia, comparison table",
+       "url": "https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20pearl%20of%20the%20week%20tox%20hyperthermia%20part%201.pdf"
+      }
+     ]
+    },
+    {
+     "id": "ach-q-07",
+     "pool": "any",
+     "mk": null,
+     "topic": "Anticholinergic burden: antiparkinson review",
+     "kind": "case",
+     "stem": "A patient on haloperidol and benztropine is now constipated and forgetful, with no stiffness. What is reviewed first?",
+     "options": [
+      {
+       "t": "Whether benztropine is still needed"
+      },
+      {
+       "t": "Whether to double the haloperidol at once"
+      },
+      {
+       "t": "Whether to add a second anticholinergic"
+      },
+      {
+       "t": "Whether to add a drug to raise heart rate"
+      }
+     ],
+     "answer": 0,
+     "why": "With no stiffness, the antiparkinson drug is often the easiest to reduce, gradually and with the prescriber.",
+     "whyNot": [
+      "",
+      "A higher antipsychotic dose may bring back EPS and adds no help for bowels.",
+      "A second anticholinergic is never the answer to anticholinergic effects: it adds to the harm.",
+      "Anticholinergics already speed the pulse; the problem here is the load, not a slow heart."
+     ],
+     "sources": [
+      {
+       "label": "Benztropine mesylate tablets (Par, DailyMed, updated January 2024)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53b134eb-b341-4fe4-a3ca-90a7da011974"
+      },
+      {
+       "label": "AGS 2023 Beers Criteria, full tables (Hawaii Department of Health copy)",
+       "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf"
+      }
+     ]
+    },
+    {
+     "id": "ach-q-08",
+     "pool": "any",
+     "mk": null,
+     "topic": "Anticholinergic burden: physostigmine",
+     "kind": "fact",
+     "stem": "What should be in place before physostigmine is given for anticholinergic delirium?",
+     "options": [
+      {
+       "t": "A dose of haloperidol to settle the agitation first"
+      },
+      {
+       "t": "A wide QRS on the ECG to confirm the diagnosis"
+      },
+      {
+       "t": "Toxicology advice, an ECG, a monitor and atropine"
+      },
+      {
+       "t": "A succinylcholine infusion ready for any seizures"
+      }
+     ],
+     "answer": 2,
+     "why": "It is a specialist or poison-centre decision: ECG first, a monitored bed and atropine at hand. Asystole has been reported, and its effect lasts under an hour.",
+     "whyNot": [
+      "Haloperidol adds to the load and is avoided in anticholinergic toxicity.",
+      "A wide QRS or a possible tricyclic overdose rules physostigmine out.",
+      "",
+      "Succinylcholine is contraindicated with physostigmine (its entry); seizures are treated with a benzodiazepine."
+     ],
+     "sources": [
+      {
+       "label": "Utah Poison Control Center: physostigmine or rivastigmine (February 2024)",
+       "url": "https://poisoncontrol.utah.edu/news/2024/02/physostigmine-or-rivastigmine-anticholinergic-toxicity"
+      },
+      {
+       "label": "Physostigmine salicylate label, HealthFirst repackager (updated 1/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a448a78-356c-50f7-e053-2995a90adefa"
+      }
+     ]
+    }
+   ]
+  },
+  "sodium": {
+   "status": "reviewed",
+   "reviewed": "2026-12-30",
+   "title": "Low sodium",
+   "lead": "Several psychiatric drugs can **lower blood sodium** (hyponatraemia), often early and quietly. New **confusion, falls or a seizure** should make you check it.",
+   "numbers": [
+    {
+     "label": "Three levels",
+     "text": "European guideline 2014, serum sodium in mmol/L: **mild** 130 to 135, **moderate** 125 to 129, **profound** under 125. Symptoms matter as much as the number.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "European clinical practice guideline on hyponatraemia, 2014 (European Journal of Endocrinology)",
+       "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      }
+     ]
+    },
+    {
+     "label": "When it starts",
+     "text": "Danish register (638,352 people): the antidepressant link was strongest in the first 2 weeks. A US and Canadian expert group: suspect a drug 2 to 4 weeks after a start or a big dose rise. Later cases occur.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Leth-Moller 2016: antidepressants and hyponatraemia, Danish registers",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4874104"
+      },
+      {
+       "label": "Pinkhasov 2021: psychotropic drugs and SIADH, expert consensus (PMC10911096)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911096"
+      }
+     ]
+    },
+    {
+     "label": "Label figures",
+     "text": "Sodium under 125 mmol/L in trials. Oxcarbazepine: 2.5% (38 of 1,524), mostly in the first 3 months, some after 1 year. Eslicarbazepine: 1.0% to 1.5%, against 0% on placebo.",
+     "drugs": [
+      "oxcarbazepine",
+      "eslicarbazepine"
+     ],
+     "sources": [
+      {
+       "label": "Trileptal (Novartis) label, FDA PDF, rev. 9/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021014s049%2C021285s041lbl.pdf"
+      },
+      {
+       "label": "DailyMed: Aptiom (labeling revised 11/2023)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?name=3d0c9554-eaeb-4694-8089-00133fcadce3&setid=3d0c9554-eaeb-4694-8089-00133fcadce3"
+      },
+      {
+       "label": "Aptiom label (revised 3/2019), Drugs.com copy",
+       "url": "https://drugs.com/pro/aptiom.html"
+      }
+     ]
+    },
+    {
+     "label": "Oxcarbazepine or carbamazepine",
+     "text": "A 2024 review, any low sodium: oxcarbazepine 25 to 75%, carbamazepine 5 to 40%. A 2021 expert review: 30 to 46% against 14 to 26%. Studies count it differently; both drugs need checks.",
+     "drugs": [
+      "oxcarbazepine",
+      "carbamazepine"
+     ],
+     "sources": [
+      {
+       "label": "Review 2024: hyponatraemia with anticonvulsants",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11066697"
+      },
+      {
+       "label": "Pinkhasov 2021: psychotropic drugs and SIADH, expert consensus (PMC10911096)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911096"
+      }
+     ]
+    },
+    {
+     "label": "SSRI with a thiazide",
+     "text": "US Medicare study, age 65 and over: low sodium in 9.0% on an SSRI alone, 10.4% on a thiazide alone, about 13.0% on both. An association, not proof of cause.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Matsuura 2025: hyponatraemia with SSRIs and thiazides in older adults",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11905335/"
+      }
+     ]
+    },
+    {
+     "label": "Heavy water drinking",
+     "text": "Polydipsia: about 7% of people with schizophrenia in one review; other reports give higher figures. Weight rising through the day is a warning: check sodium, at any weight.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Pinkhasov 2021: psychotropic drugs and SIADH, expert consensus (PMC10911096)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911096"
+      },
+      {
+       "label": "Ahmadi and Goldman 2020: primary polydipsia, review (PMC7683824)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7683824"
+      }
+     ]
+    },
+    {
+     "label": "Speed limit for correction",
+     "text": "Most rise in 24 hours. European guideline (severe symptoms): 10 mmol/L in the first day, then 8 a day. US advice: 8 to 12 (6 to 8 if high risk). US lithium label: 10 to 12, and 18 in 48 hours.",
+     "drugs": [
+      "lithium"
+     ],
+     "sources": [
+      {
+       "label": "European clinical practice guideline on hyponatraemia, 2014 (European Journal of Endocrinology)",
+       "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      {
+       "label": "Martin-Grace 2022: hyponatraemia and SIAD, review (PMC9282351)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9282351"
+      },
+      {
+       "label": "Lithium carbonate 300 mg tablet (PD-Rx), DailyMed, rev 10/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d20ed2aa-aa56-4709-9e7a-9243c71465c9"
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "label": "Antidepressants",
+     "ids": [
+      "citalopram",
+      "escitalopram",
+      "fluoxetine",
+      "fluvoxamine",
+      "paroxetine",
+      "sertraline",
+      "vilazodone",
+      "vortioxetine",
+      "venlafaxine",
+      "desvenlafaxine",
+      "duloxetine",
+      "levomilnacipran",
+      "milnacipran",
+      "amitriptyline",
+      "clomipramine",
+      "desipramine",
+      "dothiepin",
+      "imipramine",
+      "lofepramine",
+      "trimipramine",
+      "mirtazapine",
+      "mianserin",
+      "trazodone",
+      "nefazodone",
+      "reboxetine",
+      "tianeptine",
+      "moclobemide",
+      "tranylcypromine",
+      "dextromethorphan-bupropion"
+     ],
+     "note": "Their entries name it. SSRIs had a stronger link than SNRIs in the Danish study; many tricyclic labels list it. A drug not listed is not proven free of risk."
+    },
+    {
+     "label": "Antiseizure drugs used as mood stabilizers",
+     "ids": [
+      "oxcarbazepine",
+      "eslicarbazepine",
+      "carbamazepine"
+     ],
+     "note": "Not all are proven for bipolar disorder: read each drug page."
+    },
+    {
+     "label": "Antipsychotics and others",
+     "ids": [
+      "blonanserin",
+      "perospirone",
+      "sulpiride",
+      "zotepine",
+      "tramadol",
+      "donepezil",
+      "melatonin"
+     ],
+     "note": "Reviews link older and newer antipsychotics to low sodium, so an unlisted one can still do it. Also think of heavy water drinking. Rare with melatonin."
+    },
+    {
+     "label": "The opposite problem: high sodium",
+     "ids": [
+      "lithium",
+      "dexmedetomidine"
+     ],
+     "note": "Diabetes insipidus: much dilute urine; sodium can rise if water is not replaced (dexmedetomidine: during intravenous sedation). Lithium can also lower sodium, and losing sodium or water raises toxicity risk."
+    }
+   ],
+   "contrast": {
+    "caption": "Tell the causes apart",
+    "chip": "Tell them apart",
+    "head": [
+     "Cause",
+     "Urine",
+     "Clue"
+    ],
+    "rows": [
+     [
+      "Drug-related SIADH",
+      "Over 100; Na over 30",
+      "New drug; not dry or swollen"
+     ],
+     [
+      "Heavy water drinking",
+      "Dilute: 100 or less",
+      "Drinks a lot; weight up by day"
+     ],
+     [
+      "Diuretic or fluid loss",
+      "Na high on diuretic; low with gut loss",
+      "Thiazide, vomiting, diarrhoea"
+     ],
+     [
+      "Glucose or lab error",
+      "Check blood first",
+      "Glucose: water dilutes. Lipids, protein: false low"
+     ]
+    ],
+    "note": "Urine: osmolality in mOsm/kg, sodium (Na) in mmol/L. These are clues only. Sorting needs paired blood and urine tests and belongs to the medical team."
+   },
+   "secTitles": {
+    "todo": "What to do first"
+   },
+   "sections": {
+    "recognise": [
+     "A mild or slow drop in sodium may cause no symptoms, so only a test finds it.",
+     "Early: **headache, nausea, tiredness**, poor concentration or memory, weakness, cramps, unsteadiness and **falls**.",
+     "**Act now:** new confusion, drowsiness, hallucinations, fainting or vomiting.",
+     "Severe: **seizures, coma, breathing failure** and death.",
+     "Older adult with new confusion or a fall after a new antidepressant: **check sodium**, do not assume the depression is worse.",
+     "Water intoxication: unsteadiness, nausea, confusion, sedation, then seizures or coma. **Stop the drinking and call the doctor at once.**"
+    ],
+    "why": [
+     "**SIADH:** the body holds on to water and the sodium is diluted. SSRIs and SNRIs can cause it.",
+     "Carbamazepine and oxcarbazepine: SIADH or something like it is the model; carbamazepine may make the kidney more sensitive to vasopressin.",
+     "**Primary polydipsia:** drinking far too much without true thirst, seen especially in psychotic illness.",
+     "Antipsychotics can also impair water excretion, which adds to heavy drinking.",
+     "**Losses and illness:** vomiting, diarrhoea, sweating, heart failure, cirrhosis, kidney disease and diuretics. The team also rules out **adrenal and thyroid** disease before blaming a drug.",
+     "Lithium can lower sodium: the kidney takes back less of it (lithium)."
+    ],
+    "risk": [
+     "**Age** (65 and over above all), female sex, low body weight.",
+     "**Thiazide diuretics**, heart failure, cirrhosis, poor kidney function.",
+     "**Low sodium before**, or a low starting value.",
+     "The **first weeks** after starting or raising the dose.",
+     "**More than one** such drug: for example an SSRI, antiseizure drugs, diuretics or NSAIDs.",
+     "**Higher doses**, above all of antiseizure drugs.",
+     "Vomiting, diarrhoea, sweating or low food intake.",
+     "**Hot weather**, or drinking large amounts of fluid. A Berlin hospital study found more cases in heat, especially over age 65."
+    ],
+    "monitor": [
+     "Labels set **no fixed test date** for antidepressants. The Danish authors suggest a sodium **soon after any antidepressant starts**.",
+     "An expert group advises a **baseline sodium** in higher-risk people (its risk score is not trial-tested).",
+     "Age 65 and over on an SSRI with a thiazide: a US study team advises monitoring sodium.",
+     "Carbamazepine (NHS pharmacy advice): sodium before starting, 2 weeks after a start or dose change, then monthly for 3 months. CANMAT: at least yearly.",
+     "Oxcarbazepine (label): consider checks during treatment, above all if older or on other sodium-lowering drugs; check if symptoms appear.",
+     "Eslicarbazepine (label): consider sodium checks during treatment; always check if symptoms appear or seizures increase.",
+     "Ask about **confusion, falls, headache and cramps** at each review.",
+     "Known heavy water drinkers in monitored care: **weigh morning and afternoon**, and whenever warning signs appear."
+    ],
+    "todo": [
+     "Picture fits? **Check serum sodium the same day.** With any emergency sign, do not wait: call now.",
+     "If low: tell the doctor in charge and a senior. Repeat it, check **glucose**, and send **paired serum and urine** osmolality and urine sodium as the team asks.",
+     "**Review every drug** that can cause it, including the newest one and any diuretic.",
+     "The causing drug is **usually stopped or changed**: the prescriber and a senior decide. Plan the replacement for a seizure medicine; do not just stop it.",
+     "**Fluid restriction** is a medical decision.",
+     "Mirtazapine or bupropion **may** carry a lower risk (limited evidence), not none. Older people on mirtazapine still need checks. Recheck sodium after any change.",
+     "Record the drug. Avoid giving it again unless there is no other choice; take care with any new psychotropic, as low sodium may return."
+    ],
+    "emergency": [
+     "**Seizure, coma, drowsiness, new confusion, hallucinations, fainting, vomiting, breathing trouble, or sodium under 125:** get the medical team or emergency transfer at once.",
+     "**Protect the airway** and check **glucose** too.",
+     "**Stop extra water and non-essential fluids**; the team holds the drugs that may be causing it.",
+     "Severe symptoms need an **urgent first rise** with strong salt solution by the medical team; fluid limits alone are not enough. The total rise is limited: too fast can cause **osmotic demyelination**. Risk is higher with liver disease, low potassium, alcohol excess or malnutrition.",
+     "After water intoxication or stopping the cause, sodium can **rise fast by itself**. A sudden rush of urine is a warning: keep monitoring closely.",
+     "On lithium with vomiting, diarrhoea, heavy sweating or low sodium: think **lithium toxicity**, stop lithium, check a level and treat as urgent (lithium).",
+     "Low sodium with a seizure, confusion or drowsiness is a medical emergency: call for senior help and follow your hospital's protocol."
+    ]
+   },
+   "sectionSources": [
+    {
+     "label": "European clinical practice guideline on hyponatraemia, 2014 (European Journal of Endocrinology)",
+     "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+    },
+    {
+     "label": "Martin-Grace 2022: hyponatraemia and SIAD, review (PMC9282351)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9282351"
+    },
+    {
+     "label": "Pinkhasov 2021: psychotropic drugs and SIADH, expert consensus (PMC10911096)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911096"
+    },
+    {
+     "label": "Ahmadi and Goldman 2020: primary polydipsia, review (PMC7683824)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7683824"
+    },
+    {
+     "label": "Review 2024: hyponatraemia with anticonvulsants",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11066697"
+    },
+    {
+     "label": "Leth-Moller 2016: antidepressants and hyponatraemia, Danish registers",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4874104"
+    },
+    {
+     "label": "Matsuura 2025: hyponatraemia with SSRIs and thiazides in older adults",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11905335/"
+    },
+    {
+     "label": "DailyMed: sertraline tablets, US label (hyponatraemia warning)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7"
+    },
+    {
+     "label": "CANMAT/ISBD 2018: guidelines for the management of patients with bipolar disorder",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/"
+    },
+    {
+     "label": "Heat and hyponatraemia in Berlin hospital admissions, 2000 to 2023 (PMC11650395)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11650395/"
+    },
+    {
+     "label": "MedlinePlus: low blood sodium",
+     "url": "https://medlineplus.gov/ency/article/000394.htm"
+    },
+    {
+     "label": "Lithium carbonate 300 mg tablet (PD-Rx), DailyMed, rev 10/2022",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d20ed2aa-aa56-4709-9e7a-9243c71465c9"
+    },
+    {
+     "label": "Qian 2019: hypernatraemia, review (PMC6419289)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6419289"
+    },
+    {
+     "label": "Case report and review: lithium nephrogenic diabetes insipidus (PMC4954314)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4954314"
+    },
+    {
+     "label": "Trileptal (Novartis) label, FDA PDF, rev. 9/2025",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021014s049%2C021285s041lbl.pdf"
+    },
+    {
+     "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+    },
+    {
+     "label": "DailyMed: Aptiom (labeling revised 11/2023)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?name=3d0c9554-eaeb-4694-8089-00133fcadce3&setid=3d0c9554-eaeb-4694-8089-00133fcadce3"
+    },
+    {
+     "label": "Aptiom label (revised 3/2019), Drugs.com copy",
+     "url": "https://drugs.com/pro/aptiom.html"
+    },
+    {
+     "label": "NHS Specialist Pharmacy Service: carbamazepine monitoring",
+     "url": "https://sps.nhs.uk/monitorings/carbamazepine-monitoring/"
+    },
+    {
+     "label": "Precedex (dexmedetomidine injection) prescribing information, FDA 2026",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021038s061lbl.pdf"
+    }
+   ],
+   "questions": [
+    {
+     "id": "sodium-q-01",
+     "pool": "any",
+     "mk": null,
+     "topic": "Low sodium: risk",
+     "kind": "fact",
+     "stem": "Which patient and time point carry the most concern for low sodium after an SSRI is started?",
+     "options": [
+      {
+       "t": "A young man in the second year"
+      },
+      {
+       "t": "A young woman in the sixth month of use"
+      },
+      {
+       "t": "An older woman in the first two weeks"
+      },
+      {
+       "t": "An older man after five stable years"
+      }
+     ],
+     "answer": 2,
+     "why": "Older age and female sex raise the risk, and the link with antidepressants is strongest in the first 2 weeks.",
+     "whyNot": [
+      "Young age is lower risk, though low sodium can still happen late.",
+      "Female sex adds risk, but the strongest period is the first weeks.",
+      "",
+      "Older age adds risk, and late cases occur, but it is not the peak period."
+     ],
+     "sources": [
+      {
+       "label": "Leth-Moller 2016: antidepressants and hyponatraemia, Danish registers",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4874104"
+      },
+      {
+       "label": "Pinkhasov 2021: psychotropic drugs and SIADH, expert consensus (PMC10911096)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911096"
+      }
+     ]
+    },
+    {
+     "id": "sodium-q-02",
+     "pool": "any",
+     "mk": null,
+     "topic": "Low sodium: recognise",
+     "kind": "case",
+     "stem": "In a study case, a 79-year-old woman started escitalopram 12 days ago. She is now more tired, muddled and has fallen. Her family thinks the depression is worse. What fits best?",
+     "options": [
+      {
+       "t": "Check her serum sodium today"
+      },
+      {
+       "t": "Raise the escitalopram dose now"
+      },
+      {
+       "t": "Add a sleeping tablet at night"
+      },
+      {
+       "t": "Review her again in one month"
+      }
+     ],
+     "answer": 0,
+     "why": "New confusion and a fall soon after an antidepressant in an older adult call for a sodium test the same day.",
+     "whyNot": [
+      "",
+      "A dose rise is for persisting depression, and it can add to low sodium.",
+      "A sleeping tablet treats insomnia and can add to falls.",
+      "A later review suits a stable patient, not new confusion."
+     ],
+     "sources": [
+      {
+       "label": "Leth-Moller 2016: antidepressants and hyponatraemia, Danish registers",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4874104"
+      },
+      {
+       "label": "DailyMed: sertraline tablets, US label (hyponatraemia warning)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7"
+      }
+     ]
+    },
+    {
+     "id": "sodium-q-03",
+     "pool": "any",
+     "mk": null,
+     "topic": "Low sodium: first checks",
+     "kind": "case",
+     "stem": "A study patient on sertraline has a sodium of 127 mmol/L. Which blood test helps exclude a low reading caused by water shifting out of cells?",
+     "options": [
+      {
+       "t": "Serum prolactin"
+      },
+      {
+       "t": "Serum amylase"
+      },
+      {
+       "t": "Serum troponin"
+      },
+      {
+       "t": "Serum glucose"
+      }
+     ],
+     "answer": 3,
+     "why": "The European guideline recommends excluding high blood glucose, which draws water out of cells and lowers the sodium.",
+     "whyNot": [
+      "Prolactin is for effects such as galactorrhoea on dopamine blockers.",
+      "Amylase is for suspected pancreatitis.",
+      "Troponin is for suspected heart muscle injury.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "European clinical practice guideline on hyponatraemia, 2014 (European Journal of Endocrinology)",
+       "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      }
+     ]
+    },
+    {
+     "id": "sodium-q-04",
+     "pool": "any",
+     "mk": null,
+     "topic": "Low sodium: antiseizure drugs",
+     "kind": "fact",
+     "stem": "How do oxcarbazepine and carbamazepine compare for low sodium in published reviews?",
+     "options": [
+      {
+       "t": "Only carbamazepine can cause it"
+      },
+      {
+       "t": "Oxcarbazepine causes it more often"
+      },
+      {
+       "t": "Both carry the same measured rate of it"
+      },
+      {
+       "t": "Carbamazepine causes it far more"
+      }
+     ],
+     "answer": 1,
+     "why": "Reviews give higher rates with oxcarbazepine, although both can cause it and both need checks.",
+     "whyNot": [
+      "Both can: the carbamazepine entry lists hyponatraemia and SIADH.",
+      "",
+      "Published rates differ, with oxcarbazepine higher.",
+      "The direction is the other way round in the reviews."
+     ],
+     "sources": [
+      {
+       "label": "Review 2024: hyponatraemia with anticonvulsants",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11066697"
+      },
+      {
+       "label": "Pinkhasov 2021: psychotropic drugs and SIADH, expert consensus (PMC10911096)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911096"
+      },
+      {
+       "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "sodium-q-05",
+     "pool": "any",
+     "mk": null,
+     "topic": "Low sodium: water drinking",
+     "kind": "case",
+     "stem": "In a study case, a man with schizophrenia drinks water all day. He is unsteady, sodium is 123 mmol/L and urine osmolality is 70 mOsm/kg. What does the urine suggest?",
+     "options": [
+      {
+       "t": "SIADH from a new drug"
+      },
+      {
+       "t": "Loss of salt through the kidney"
+      },
+      {
+       "t": "Excess water intake"
+      },
+      {
+       "t": "A false result from high lipids"
+      }
+     ],
+     "answer": 2,
+     "why": "Urine osmolality of 100 or less points to relatively too much water intake. With symptoms and a sodium under 125, he needs urgent medical care.",
+     "whyNot": [
+      "SIADH gives concentrated urine, above 100.",
+      "Kidney salt loss, as with diuretics, usually comes with higher urine sodium and less dilute urine.",
+      "",
+      "High lipids cause a laboratory artefact and do not explain very dilute urine."
+     ],
+     "sources": [
+      {
+       "label": "European clinical practice guideline on hyponatraemia, 2014 (European Journal of Endocrinology)",
+       "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      }
+     ]
+    },
+    {
+     "id": "sodium-q-06",
+     "pool": "any",
+     "mk": null,
+     "topic": "Low sodium: correction",
+     "kind": "fact",
+     "stem": "Why is chronic low sodium not corrected as fast as possible?",
+     "options": [
+      {
+       "t": "Osmotic demyelination may follow"
+      },
+      {
+       "t": "Serotonin syndrome may then follow"
+      },
+      {
+       "t": "Agranulocytosis may follow"
+      },
+      {
+       "t": "Lasting diabetes may follow"
+      }
+     ],
+     "answer": 0,
+     "why": "A rise that is too fast can damage nerve cells, so specialists set limits and check often.",
+     "whyNot": [
+      "",
+      "Serotonin syndrome comes from serotonergic drugs, not from the speed of sodium correction.",
+      "Agranulocytosis is a drug reaction, for example to clozapine or carbamazepine.",
+      "Diabetes is a metabolic effect of some drugs, such as antipsychotics."
+     ],
+     "sources": [
+      {
+       "label": "European clinical practice guideline on hyponatraemia, 2014 (European Journal of Endocrinology)",
+       "url": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      {
+       "label": "Martin-Grace 2022: hyponatraemia and SIAD, review (PMC9282351)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9282351"
+      }
+     ]
+    },
+    {
+     "id": "sodium-q-07",
+     "pool": "any",
+     "mk": null,
+     "topic": "Low sodium: lithium",
+     "kind": "case",
+     "stem": "A study patient on lithium has had two days of diarrhoea and heavy sweating in hot weather. What is the main concern?",
+     "options": [
+      {
+       "t": "Lower lithium levels and then a relapse"
+      },
+      {
+       "t": "High white cell count only"
+      },
+      {
+       "t": "A false rise in the sodium only"
+      },
+      {
+       "t": "Lithium toxicity with sodium loss"
+      }
+     ],
+     "answer": 3,
+     "why": "Fluid and sodium loss raise the risk of lithium toxicity: get a level and urgent senior review.",
+     "whyNot": [
+      "Lower levels occur with drugs such as acetazolamide or sodium bicarbonate.",
+      "Lithium can raise the white count, but that is not the danger here.",
+      "A false reading comes from lipids or proteins, and it is falsely low.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Lithium carbonate 300 mg tablet (PD-Rx), DailyMed, rev 10/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d20ed2aa-aa56-4709-9e7a-9243c71465c9"
+      }
+     ]
+    },
+    {
+     "id": "sodium-q-08",
+     "pool": "any",
+     "mk": null,
+     "topic": "Low sodium: the causing drug",
+     "kind": "case",
+     "stem": "A study patient has symptomatic low sodium soon after starting sertraline. What usually happens to the drug?",
+     "options": [
+      {
+       "t": "It is doubled to treat the confusion"
+      },
+      {
+       "t": "The prescriber and a senior stop it"
+      },
+      {
+       "t": "It continues with no further blood test"
+      },
+      {
+       "t": "The family decides at home what to do"
+      }
+     ],
+     "answer": 1,
+     "why": "The sertraline label says to stop it and treat when low sodium causes symptoms; the prescriber and a senior make and record the plan.",
+     "whyNot": [
+      "A higher dose treats persisting depression, and it can worsen low sodium.",
+      "",
+      "Continuing may be weighed when a needed seizure drug cannot be switched, with close sodium checks.",
+      "Families report symptoms, but drug changes belong to the clinical team."
+     ],
+     "sources": [
+      {
+       "label": "DailyMed: sertraline tablets, US label (hyponatraemia warning)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7"
+      },
+      {
+       "label": "Pinkhasov 2021: psychotropic drugs and SIADH, expert consensus (PMC10911096)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911096"
+      }
+     ]
+    }
+   ]
   }
  }
 };
