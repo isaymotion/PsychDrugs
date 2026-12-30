@@ -32,6 +32,8 @@ window.HOWTO = {
         '**Quiz me** on a drug page starts ten questions, flashcards and mnemonics that name that drug, new ones first.',
         '**Mock exam** (Learn, **My study**) is one timed paper of 50 questions from every class. At the end you see your score by class, weakest first.',
         '**Interaction drill** and **Numbers drill** (also in **My study**) show a pair of drugs or a figure from a side-effect page. Say the answer, tap **Show answer**, then rate yourself.',
+        '**My progress** (in **My study**) shows every class and side-effect page on one screen, with what is weak and what is due.',
+        'Found a mistake? After you answer a question or turn a card, tap **Report a problem** and write a line. Reports stay on your device; send them from **My study**, **My reports**.',
         'The Learn page shows one list at a time. Tap **Classes**, **Guides**, **Side effects** or **My study** under the top card. Tap a class to open its page: the lesson, the study guide, **Compared**, **Exam mode** and the other tools are all there.',
         '**Study guides** are also in the menu: tap **More** on a phone, or use the menu on the left on a wide screen.',
         '**My notes** keeps your own words for a class, drug or side effect. Add a card there and it comes back in Mixed 10. Do not write patient details in notes.',

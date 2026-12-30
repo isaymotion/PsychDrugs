@@ -213,3 +213,7 @@
 
 /* emergency pages: two-way table */
 .lrctr{margin:4px 0 2px}.lrctr table{font-size:.88rem;table-layout:fixed;width:100%;min-width:0}.lrctr th:first-child{width:27%}.lrctr tbody th{overflow-wrap:normal;font-size:.84rem}.lrctr th,.lrctr td{overflow-wrap:anywhere}.lrctr th,.lrctr td{padding:8px 8px;text-align:left;vertical-align:top;border-top:1px solid var(--rule)}.lrctr thead th{border-top:0;font-weight:700;white-space:normal}.lrctr tbody th{font-weight:600;color:var(--ink-2);min-width:5.5em}
+
+/* report a problem (0.12.42) */
+.lrrep{margin-top:10px}
+.lrrep__t{display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:400 1rem/1.45 var(--sans)}
