@@ -187,6 +187,7 @@
     var nDeck = deckCards('drug-' + d.id).length;
     var acts = '<p class="dacts">' + (nDeck ? '<a class="btn btn--solid btn--small" href="#/drugs/deck/drug-' + esc(d.id) + '">Drill ' + nDeck + ' card' + (nDeck === 1 ? '' : 's') + '</a>' : '') +
       (d.kind ? '' : '<a class="btn btn--small" href="#/drugs/compare/' + esc(d.id) + '">Compare with…</a>') +
+      (window.PDLearn && PDLearn.quizCount && PDLearn.quizCount(d.id) ? '<a class="btn btn--small" href="#/learn/quiz/' + esc(d.id) + '">Quiz me: ' + PDLearn.quizCount(d.id) + '</a>' : '') +
       (window.PDLearn ? '<a class="btn btn--small" href="#/learn/notes/drug:' + esc(d.id) + '">My notes</a>' : '') +
       (window.PDLearn && PDLearn.mnCount && PDLearn.hasDrug(d.id) ? '<a class="btn btn--small" href="#/learn/mnemonics/drug/' + esc(d.id) + '">Mnemonics</a>' : '') +
       (window.PDNative && (PDNative.isNative || navigator.share) ? '<button type="button" class="btn btn--small" data-share>Share</button>' : '') +
