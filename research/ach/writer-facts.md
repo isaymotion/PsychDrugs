@@ -1,0 +1,14 @@
+# Outside facts (opened this session; WebFetch returns a small-model reading, not verbatim text)
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC4377853 : burden scales differ in which drugs they list and their ranks; effects are dose-dependent; most scales sum scores as if linear. (First 100,000 characters read.) Its ACB point wording was inconsistent, so point meanings are not on the page.
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7803697 : results differ across scales (opened; not cited).
+- https://hey.nhs.uk/patient-leaflet/anticholinergic-burden-acb : ACB total 3 or more may raise risk of cognitive and functional impairment, falls, death in older adults; used in motion sickness, bladder drugs etc.
+- https://www.gov.scot/publications/polypharmacy-guidance-appropriate-prescribing-making-medicines-safe-effective-sustainable-2026-2029/pages/6/ : no commonly accepted measure of cumulative burden.
+- https://northeastnorthcumbria.nhs.uk/here-to-help-you/health-advice-and-support/anticholinergic-medicines/ : bladder, allergy and sleep medicines; non-prescription diphenhydramine and promethazine.
+- https://kffhealthnews.org/news/common-medications-can-masquerade-as-dementia-in-seniors/ : anticholinergic symptoms often put down to ageing or illness (journalism quoting a review).
+- https://statpearls.com/point-of-care/30306 : signs; causes include antihistamines, antispasmodics, mydriatics, hyoscine patches; ECG, glucose, paracetamol level; benzodiazepine; physostigmine reserved for severe cases.
+- https://rch.org.au/clinicalguide/guideline_index/anticholinergic_syndrome : picking, seizures rare; ECG, glucose, paracetamol; cool; catheterise; physostigmine after toxicology discussion.
+- https://patient.info/health/acute-angle-closure-glaucoma : sudden severe eye pain, red eye, haloes, nausea, vomiting; emergency; triggers include tricyclics, SSRIs, antihistamines.
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC6253313 : same picture (opened; not cited).
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC10548045 : anticholinergic burden and dry mouth associated with caries (retrospective, adults 18 to 44, no controls).
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC4057530 : case report (opened; not cited).
+- https://www.ncbi.nlm.nih.gov/books/NBK482318/ : returned a browser check (reCAPTCHA). Not retried, not used.

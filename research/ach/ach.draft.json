@@ -1,0 +1,713 @@
+{
+ "title": "Anticholinergic burden",
+ "lead": "Anticholinergic burden is the **combined effect** of every drug that blocks acetylcholine's muscarinic receptors. Drugs that seem mild alone can **add up** to confusion, a blocked bowel or retention.",
+ "numbers": [
+  {
+   "label": "Two together",
+   "text": "Beers 2023, age 65 and over: avoid using **two or more** anticholinergics together, and keep the number as low as possible.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "AGS 2023 Beers Criteria, full tables (Hawaii Department of Health copy)",
+     "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf"
+    }
+   ]
+  },
+  {
+   "label": "ACB score",
+   "text": "An NHS leaflet: on the Anticholinergic Cognitive Burden (ACB) scale, a total of **3 or more** may raise the risk of poorer thinking and function, falls and death in older adults. Scales disagree, so a low score does not clear the chart.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Hull University Teaching Hospitals NHS: anticholinergic burden (ACB), patient leaflet",
+     "url": "https://hey.nhs.uk/patient-leaflet/anticholinergic-burden-acb"
+    },
+    {
+     "label": "Comparison of anticholinergic burden scales (open article)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4377853"
+    },
+    {
+     "label": "Scottish Government: polypharmacy guidance 2026 to 2029, anticholinergic burden",
+     "url": "https://www.gov.scot/publications/polypharmacy-guidance-appropriate-prescribing-making-medicines-safe-effective-sustainable-2026-2029/pages/6/"
+    }
+   ]
+  },
+  {
+   "label": "Dementia link",
+   "text": "Coupland 2019, English records: the highest exposure over years went with more dementia (odds ratio **1.49**). An association, not proof of cause.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Coupland 2019: anticholinergic drugs and risk of dementia",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6593623"
+    }
+   ]
+  },
+  {
+   "label": "Clozapine gut",
+   "text": "Of **102** suspected life-threatening cases of clozapine gut slowing, **27.5%** died (Palmer 2008).",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "Palmer 2008: 102 cases of clozapine gut hypomotility (abstract)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18452342/"
+    }
+   ]
+  },
+  {
+   "label": "Silent slowing",
+   "text": "On clozapine, median colon transit was **110 hours**, over four times normal, and what patients reported did not match (14 inpatients, Every-Palmer).",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "Every-Palmer 2017: Porirua Protocol, colonic transit on clozapine",
+     "url": "https://link.springer.com/article/10.1007/s40263-016-0391-y"
+    }
+   ]
+  },
+  {
+   "label": "When it starts",
+   "text": "FDA 2020, 10 serious bowel cases on clozapine (5 fatal): they began **3 days to 6 months** after starting, median 46 days. The risk is not only in week one.",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "FDA January 2020: clozapine and untreated constipation",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can"
+    }
+   ]
+  },
+  {
+   "label": "Antidote wears off",
+   "text": "Physostigmine acts for only about **45 to 60 minutes**; the poisoning often lasts longer, so delirium can come back.",
+   "drugs": [
+    "physostigmine"
+   ],
+   "sources": [
+    {
+     "label": "Physostigmine salicylate label, HealthFirst repackager (updated 1/2023)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a448a78-356c-50f7-e053-2995a90adefa"
+    },
+    {
+     "label": "Utah Poison Control Center: physostigmine or rivastigmine (February 2024)",
+     "url": "https://poisoncontrol.utah.edu/news/2024/02/physostigmine-or-rivastigmine-anticholinergic-toxicity"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "label": "Anticholinergic, but no level shown",
+   "ids": [
+    "cyclobenzaprine"
+   ],
+   "note": "A muscle relaxant built like a tricyclic. Easy to miss because another doctor may prescribe it."
+  },
+  {
+   "label": "Constipation that can kill",
+   "ids": [
+    "clozapine",
+    "olanzapine",
+    "olanzapine-samidorphan",
+    "loxapine",
+    "perphenazine",
+    "thioridazine",
+    "levomepromazine",
+    "cyamemazine",
+    "zotepine",
+    "blonanserin",
+    "perospirone",
+    "amitriptyline",
+    "imipramine",
+    "nortriptyline",
+    "trimipramine",
+    "protriptyline",
+    "lofepramine",
+    "benztropine",
+    "trihexyphenidyl",
+    "morphine",
+    "fentanyl",
+    "ondansetron"
+   ],
+   "note": "Entries warn of ileus or severe gut slowing, or that ondansetron can hide it. Other drugs can constipate too."
+  },
+  {
+   "label": "Work the other way (cholinergic)",
+   "ids": [
+    "donepezil",
+    "rivastigmine",
+    "galantamine",
+    "memantine-donepezil",
+    "huperzine-a"
+   ],
+   "note": "An anticholinergic given with one of these works against it."
+  },
+  {
+   "label": "Used for anticholinergic delirium",
+   "ids": [
+    "physostigmine",
+    "rivastigmine"
+   ],
+   "note": "Toxicology or poison centre advice and an ECG first. Physostigmine never with a wide QRS or tricyclic overdose. Rivastigmine here is off-label."
+  }
+ ],
+ "contrast": {
+  "caption": "From dry mouth to delirium",
+  "chip": "Body by body",
+  "head": [
+   "Where",
+   "What you see",
+   "Danger sign"
+  ],
+  "rows": [
+   [
+    "Mouth and gut",
+    "Dry mouth, constipation",
+    "Swollen belly, vomiting"
+   ],
+   [
+    "Bladder",
+    "Slow or weak stream",
+    "Cannot pass urine"
+   ],
+   [
+    "Eyes",
+    "Blurred near vision, wide pupils",
+    "Painful red eye, haloes"
+   ],
+   [
+    "Heart",
+    "Fast pulse",
+    "Wide QRS in overdose"
+   ],
+   [
+    "Skin and heat",
+    "Dry, flushed, less sweat",
+    "High temperature"
+   ],
+   [
+    "Brain",
+    "Poor memory and attention",
+    "Delirium, seizures"
+   ]
+  ]
+ },
+ "secTitles": {
+  "todo": "What to do first"
+ },
+ "sections": {
+  "recognise": [
+   "**Body signs:** dry mouth, blurred near vision, wide pupils, constipation, slow or no urine, fast pulse.",
+   "**Skin and heat:** dry, flushed skin, less sweating, then overheating.",
+   "**Brain signs:** poor memory and attention, confusion, agitation, seeing things, **delirium**, picking at the air or sheets.",
+   "In an older person, forgetfulness or falls may show first. These are easily put down to **age or illness**.",
+   "In schizophrenia it can look like **relapse**. Relapse does not dry the mouth or silence the bowel.",
+   "Clozapine causes **drooling**, and olanzapine overdose often gives small pupils. Neither sign rules toxicity out."
+  ],
+  "why": [
+   "The drugs **block muscarinic receptors** for acetylcholine: in the brain (memory), gut, bladder, eyes, heart and sweat glands.",
+   "**The load adds up.** Several modest drugs can act like one strong one.",
+   "Count drugs from **every prescriber** and the pharmacy counter: antihistamines, sleep aids, bladder drugs, some gut and travel-sickness medicines.",
+   "Also on the guide's list: carbamazepine, oxybutynin, hyoscine and datura (angel's trumpet).",
+   "**Burden scales** such as ACB give each drug points. They are crude, mostly ignore dose and disagree with each other."
+  ],
+  "risk": [
+   "**Older adults**, and anyone with **dementia** or delirium: Beers 2023 says avoid strongly anticholinergic drugs in dementia or delirium.",
+   "**Enlarged prostate** or past urine retention; **narrow angles** or glaucoma.",
+   "**Constipation or bowel disease**, and **clozapine** above all, especially with other anticholinergics or opioids.",
+   "**Hot weather and hard effort:** no sweat means heat stroke, a real danger in Philippine heat.",
+   "**Children:** sedating antihistamines may excite instead of calm.",
+   "**Several such drugs at once**, such as a tricyclic, an antipsychotic and an antiparkinson drug."
+  ],
+  "monitor": [
+   "Bowels, at every visit: **\"When did you last go? How often? Is it hard?\"** On clozapine, check before starting and at every visit.",
+   "Ask about a weak stream, a feeling of not emptying, dry mouth and blurred vision.",
+   "Review the **whole drug list**, including shop-bought and other doctors' medicines.",
+   "In older people, check memory, attention, confusion and falls.",
+   "Anticholinergic for EPS: **is it still needed?** The benztropine label says to reassess after 1 to 2 weeks in drug-induced EPS.",
+   "Long dry mouth: look at the **teeth** and arrange dental care; it has been linked with caries.",
+   "Check temperature and sweating in hot weather."
+  ],
+  "todo": [
+   "Screen for the emergencies below first. Then find the **newest** drug and the **heaviest** one.",
+   "With the prescriber, stop or lower the **least needed** one, one at a time. Taper antiparkinson drugs; do not stop them suddenly.",
+   "**Do not stop clozapine or another antipsychotic suddenly for this** unless it is an emergency. Changes are a senior decision; a lower-level switch is weighed against relapse.",
+   "Dry mouth: sips of water, sugar-free gum, saliva substitutes, dentist.",
+   "Constipation on clozapine: treat at once. A New Zealand protocol uses **docusate with senna**, adding **macrogol**; avoid bulk-forming laxatives (New York advice).",
+   "Do not add an anticholinergic **just in case** (routine cover is not advised: trihexyphenidyl label), or a cholinergic drug to fight a side effect without senior advice."
+  ],
+  "emergency": [
+   "**Anticholinergic delirium or toxicity** (hot, dry, flushed, wide pupils, fast pulse, agitated, retention, seizures): stop the cause, support airway and circulation, cool, scan and drain the bladder; ECG, glucose, CK, electrolytes; think **overdose** and check paracetamol. Benzodiazepine for agitation or seizures.",
+   "**Wide QRS** (tricyclics, diphenhydramine): sodium bicarbonate on senior or poison centre advice. **Physostigmine** only on toxicology advice, never with a wide QRS or tricyclic overdose.",
+   "**Blocked bowel or ileus** (no stool or wind, swollen painful belly, vomiting; watery stool may be overflow): hold clozapine and anticholinergics, **urgent surgical opinion**. Do not simply restart clozapine.",
+   "**Urine retention:** drain the bladder. **Angle closure** (sudden painful red eye, haloes, vomiting): urgent eye care to save sight.",
+   "**Heat stroke:** cool at once and get emergency help.",
+   "Anticholinergic delirium, a blocked bowel, a bladder that will not empty and a painful red eye are emergencies: call for senior help and follow your hospital's protocol."
+  ]
+ },
+ "sectionSources": [
+  {
+   "label": "Royal Children's Hospital Melbourne: anticholinergic syndrome",
+   "url": "https://rch.org.au/clinicalguide/guideline_index/anticholinergic_syndrome"
+  },
+  {
+   "label": "MSD Manual: common toxic syndromes, table",
+   "url": "https://www.msdmanuals.com/professional/multimedia/table/common-toxic-syndromes"
+  },
+  {
+   "label": "University of Calgary: toxic hyperthermia, comparison table",
+   "url": "https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20pearl%20of%20the%20week%20tox%20hyperthermia%20part%201.pdf"
+  },
+  {
+   "label": "Table after Boyer and Shannon: serotonin syndrome and its mimics",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2100123/table/T2"
+  },
+  {
+   "label": "LITFL: olanzapine toxicity",
+   "url": "https://litfl.com/olanzapine-toxicity/"
+  },
+  {
+   "label": "Jang 2010: seizures and wide QRS after diphenhydramine overdose",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4091778"
+  },
+  {
+   "label": "StatPearls: anticholinergic toxicity",
+   "url": "https://statpearls.com/point-of-care/30306"
+  },
+  {
+   "label": "Hull University Teaching Hospitals NHS: anticholinergic burden (ACB), patient leaflet",
+   "url": "https://hey.nhs.uk/patient-leaflet/anticholinergic-burden-acb"
+  },
+  {
+   "label": "AGS 2023 Beers Criteria, full tables (Hawaii Department of Health copy)",
+   "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf"
+  },
+  {
+   "label": "AGS 2023: Beers Criteria for older adults",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568"
+  },
+  {
+   "label": "North East and North Cumbria NHS: anticholinergic medicines",
+   "url": "https://northeastnorthcumbria.nhs.uk/here-to-help-you/health-advice-and-support/anticholinergic-medicines/"
+  },
+  {
+   "label": "Comparison of anticholinergic burden scales (open article)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4377853"
+  },
+  {
+   "label": "Scottish Government: polypharmacy guidance 2026 to 2029, anticholinergic burden",
+   "url": "https://www.gov.scot/publications/polypharmacy-guidance-appropriate-prescribing-making-medicines-safe-effective-sustainable-2026-2029/pages/6/"
+  },
+  {
+   "label": "KFF Health News: common medications can masquerade as dementia in seniors",
+   "url": "https://kffhealthnews.org/news/common-medications-can-masquerade-as-dementia-in-seniors/"
+  },
+  {
+   "label": "Retrospective study: anticholinergic burden, dry mouth and caries in adults 18 to 44",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10548045"
+  },
+  {
+   "label": "Patient.info: acute angle-closure glaucoma",
+   "url": "https://patient.info/health/acute-angle-closure-glaucoma"
+  },
+  {
+   "label": "Palmer 2008: 102 cases of clozapine gut hypomotility (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18452342/"
+  },
+  {
+   "label": "Every-Palmer 2017: Porirua Protocol, colonic transit on clozapine",
+   "url": "https://link.springer.com/article/10.1007/s40263-016-0391-y"
+  },
+  {
+   "label": "FDA January 2020: clozapine and untreated constipation",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can"
+  },
+  {
+   "label": "New York State Office of Mental Health: constipation on clozapine",
+   "url": "https://omh.ny.gov/omhweb/guidance/clozapine-managing-constipation.pdf"
+  },
+  {
+   "label": "Australian Prescriber 2017: clozapine in primary care",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5768594"
+  },
+  {
+   "label": "Psychopharmacology Institute: managing clozapine-related drooling",
+   "url": "https://psychopharmacologyinstitute.com/section/managing-clozapine-related-sialorrhea-2688-5329/"
+  },
+  {
+   "label": "Network meta-analysis 2023: drugs for clozapine drooling (Molecular Psychiatry)",
+   "url": "https://www.nature.com/articles/s41380-023-02266-x.pdf"
+  },
+  {
+   "label": "StatPearls: Tricyclic antidepressants",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557791/"
+  },
+  {
+   "label": "APA 2020 schizophrenia guideline: executive summary and statements (open copy)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725154"
+  },
+  {
+   "label": "Benztropine mesylate tablets (Par, DailyMed, updated January 2024)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53b134eb-b341-4fe4-a3ca-90a7da011974"
+  },
+  {
+   "label": "Trihexyphenidyl tablets (NATCO / Bionpharma) professional label, Drugs.com page updated Jul 7, 2025",
+   "url": "https://www.drugs.com/pro/trihexyphenidyl.html"
+  },
+  {
+   "label": "Akineton 2 mg tablets, Irish HPRA SmPC (PA1253/001/001, December 2020)",
+   "url": "https://assets.hpra.ie/products/Human/25753/Licence_PA1253-001-001_17122020173233.pdf"
+  },
+  {
+   "label": "Aricept / Aricept ODT prescribing information (Eisai, DailyMed, revised 12/2021)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975"
+  },
+  {
+   "label": "Utah Poison Control Center: physostigmine or rivastigmine (February 2024)",
+   "url": "https://poisoncontrol.utah.edu/news/2024/02/physostigmine-or-rivastigmine-anticholinergic-toxicity"
+  },
+  {
+   "label": "Physostigmine salicylate label, HealthFirst repackager (updated 1/2023)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a448a78-356c-50f7-e053-2995a90adefa"
+  },
+  {
+   "label": "Greene 2023: rivastigmine for antimuscarinic delirium",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10293131"
+  },
+  {
+   "label": "Coupland 2019: anticholinergic drugs and risk of dementia",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6593623"
+  }
+ ],
+ "questions": [
+  {
+   "id": "ach-q-01",
+   "pool": "any",
+   "mk": null,
+   "topic": "Anticholinergic burden: adding up",
+   "kind": "case",
+   "stem": "A man takes clozapine, paroxetine and benztropine, and buys diphenhydramine to sleep. He is now muddled and constipated. What best explains this?",
+   "options": [
+    {
+     "t": "The anticholinergic loads of all four adding up"
+    },
+    {
+     "t": "One of them causing an allergy to all the others"
+    },
+    {
+     "t": "Each drug being too mild to matter together"
+    },
+    {
+     "t": "Too much acetylcholine from the combined drugs"
+    }
+   ],
+   "answer": 0,
+   "why": "Each blocks muscarinic receptors to some degree, and the effects add.",
+   "whyNot": [
+    "",
+    "An allergy does not explain this pattern of constipation and confusion.",
+    "Several modest drugs together can make a heavy load.",
+    "Too much acetylcholine gives drooling, sweating and a slow pulse."
+   ],
+   "sources": [
+    {
+     "label": "AGS 2023 Beers Criteria, full tables (Hawaii Department of Health copy)",
+     "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf"
+    },
+    {
+     "label": "AGS 2023: Beers Criteria for older adults",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568"
+    }
+   ]
+  },
+  {
+   "id": "ach-q-02",
+   "pool": "any",
+   "mk": null,
+   "topic": "Anticholinergic burden: older adult",
+   "kind": "case",
+   "stem": "An 80-year-old becomes newly confused a week after a sedating antihistamine is added for sleep. What should be done first?",
+   "options": [
+    {
+     "t": "Add an antipsychotic at night to settle the confusion"
+    },
+    {
+     "t": "Review the new drug and look for medical causes"
+    },
+    {
+     "t": "Put it down to age and recheck in six months"
+    },
+    {
+     "t": "Start a cholinesterase inhibitor for dementia"
+    }
+   ],
+   "answer": 1,
+   "why": "A new drug is a likely cause of new confusion; review it and look for other medical causes.",
+   "whyNot": [
+    "An antipsychotic can add to the load and is not the first step in delirium.",
+    "",
+    "Sudden confusion after a new drug needs attention now.",
+    "A new, sudden confusion is not a reason to diagnose dementia."
+   ],
+   "sources": [
+    {
+     "label": "AGS 2023 Beers Criteria, full tables (Hawaii Department of Health copy)",
+     "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf"
+    },
+    {
+     "label": "NICE CG103: delirium, recommendations",
+     "url": "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations"
+    }
+   ]
+  },
+  {
+   "id": "ach-q-03",
+   "pool": "any",
+   "mk": null,
+   "topic": "Anticholinergic burden: clozapine bowel",
+   "kind": "case",
+   "stem": "A woman on clozapine has a swollen, painful belly, is vomiting and has passed little but watery stool. What is the right reading?",
+   "options": [
+    {
+     "t": "Gastroenteritis, so give an antidiarrhoeal"
+    },
+    {
+     "t": "Ordinary constipation, so add bran and review"
+    },
+    {
+     "t": "Possible blockage with overflow, so act urgently"
+    },
+    {
+     "t": "A sign of low clozapine levels, so raise the dose"
+    }
+   ],
+   "answer": 2,
+   "why": "Watery stool can be overflow round a blockage. Hold clozapine and any anticholinergic and get a surgical opinion.",
+   "whyNot": [
+    "An antidiarrhoeal would slow a gut that may already be blocked.",
+    "Bulk-forming laxatives are advised against, and these are red flags.",
+    "",
+    "Gut slowing is linked with clozapine itself, and more would be dangerous."
+   ],
+   "sources": [
+    {
+     "label": "FDA January 2020: clozapine and untreated constipation",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can"
+    },
+    {
+     "label": "New York State Office of Mental Health: constipation on clozapine",
+     "url": "https://omh.ny.gov/omhweb/guidance/clozapine-managing-constipation.pdf"
+    },
+    {
+     "label": "Palmer 2008: 102 cases of clozapine gut hypomotility (abstract)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18452342/"
+    }
+   ]
+  },
+  {
+   "id": "ach-q-04",
+   "pool": "any",
+   "mk": null,
+   "topic": "Anticholinergic burden: cholinergic clash",
+   "kind": "fact",
+   "stem": "What happens when benztropine is given to a patient taking donepezil?",
+   "options": [
+    {
+     "t": "Donepezil makes benztropine's level in blood fall"
+    },
+    {
+     "t": "The pair protects memory better than donepezil alone"
+    },
+    {
+     "t": "Donepezil turns into an anticholinergic in the gut"
+    },
+    {
+     "t": "The two work against each other, so benefit is lost"
+    }
+   ],
+   "answer": 3,
+   "why": "Donepezil raises acetylcholine and benztropine blocks its muscarinic action.",
+   "whyNot": [
+    "The clash described is at the receptor, not a fall in blood level.",
+    "Anticholinergics can harm memory.",
+    "Donepezil is a cholinesterase inhibitor and does not become a blocker.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Aricept / Aricept ODT prescribing information (Eisai, DailyMed, revised 12/2021)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975"
+    },
+    {
+     "label": "Gill 2005: prescribing cascade with cholinesterase inhibitors (abstract)",
+     "url": "https://experts.mcmaster.ca/scholarly-works/184447"
+    }
+   ]
+  },
+  {
+   "id": "ach-q-05",
+   "pool": "any",
+   "mk": null,
+   "topic": "Anticholinergic burden: danger sign",
+   "kind": "case",
+   "stem": "A man on amitriptyline has sudden pain in one red eye, haloes round lights and vomiting. What should be suspected?",
+   "options": [
+    {
+     "t": "Acute angle closure, an eye emergency"
+    },
+    {
+     "t": "Dry eye that will settle with rest"
+    },
+    {
+     "t": "Ordinary blurred near vision"
+    },
+    {
+     "t": "A migraine to treat now and review later on"
+    }
+   ],
+   "answer": 0,
+   "why": "A painful red eye with haloes and vomiting suggests acute angle closure; sight is at risk.",
+   "whyNot": [
+    "",
+    "Dry eye does not explain sudden severe pain with vomiting.",
+    "Simple blurred near vision is not painful and red.",
+    "Waiting risks permanent loss of vision."
+   ],
+   "sources": [
+    {
+     "label": "Patient.info: acute angle-closure glaucoma",
+     "url": "https://patient.info/health/acute-angle-closure-glaucoma"
+    },
+    {
+     "label": "StatPearls: Tricyclic antidepressants",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK557791/"
+    }
+   ]
+  },
+  {
+   "id": "ach-q-06",
+   "pool": "any",
+   "mk": null,
+   "topic": "Anticholinergic burden: telling apart",
+   "kind": "case",
+   "stem": "A hot, agitated patient has dry flushed skin, wide pupils, a quiet abdomen and normal muscle tone. Which fits best?",
+   "options": [
+    {
+     "t": "Serotonin syndrome"
+    },
+    {
+     "t": "Anticholinergic toxicity"
+    },
+    {
+     "t": "Neuroleptic malignant syndrome"
+    },
+    {
+     "t": "Malignant hyperthermia"
+    }
+   ],
+   "answer": 1,
+   "why": "Dry skin, wide pupils, quiet bowel and no rigidity point to anticholinergic toxicity.",
+   "whyNot": [
+    "Serotonin syndrome tends to give sweating, loud bowel sounds and clonus.",
+    "",
+    "NMS tends to give rigidity, sweating and normal pupils.",
+    "Malignant hyperthermia follows anaesthetic triggers and causes rigidity."
+   ],
+   "sources": [
+    {
+     "label": "Table after Boyer and Shannon: serotonin syndrome and its mimics",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2100123/table/T2"
+    },
+    {
+     "label": "University of Calgary: toxic hyperthermia, comparison table",
+     "url": "https://cumming.ucalgary.ca/sites/default/files/teams/127/CPT%20pearl%20of%20the%20week%20tox%20hyperthermia%20part%201.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ach-q-07",
+   "pool": "any",
+   "mk": null,
+   "topic": "Anticholinergic burden: antiparkinson review",
+   "kind": "case",
+   "stem": "A patient on haloperidol and benztropine is now constipated and forgetful, with no stiffness. What is reviewed first?",
+   "options": [
+    {
+     "t": "Whether to add a second anticholinergic"
+    },
+    {
+     "t": "Whether to double the haloperidol at once"
+    },
+    {
+     "t": "Whether benztropine is still needed"
+    },
+    {
+     "t": "Whether to add a drug to raise heart rate"
+    }
+   ],
+   "answer": 2,
+   "why": "With no stiffness, the antiparkinson drug is often the easiest to reduce, gradually and with the prescriber.",
+   "whyNot": [
+    "A second anticholinergic adds to the harm.",
+    "A higher antipsychotic dose may bring back EPS and adds no help for bowels.",
+    "",
+    "The problem is the anticholinergic load, not a slow heart."
+   ],
+   "sources": [
+    {
+     "label": "Benztropine mesylate tablets (Par, DailyMed, updated January 2024)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53b134eb-b341-4fe4-a3ca-90a7da011974"
+    },
+    {
+     "label": "AGS 2023 Beers Criteria, full tables (Hawaii Department of Health copy)",
+     "url": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ach-q-08",
+   "pool": "any",
+   "mk": null,
+   "topic": "Anticholinergic burden: physostigmine",
+   "kind": "fact",
+   "stem": "When must physostigmine not be given for anticholinergic delirium?",
+   "options": [
+    {
+     "t": "When the pupils are wide and the skin is dry"
+    },
+    {
+     "t": "When the patient is an adult over the age of eighteen"
+    },
+    {
+     "t": "When the bowel sounds are quieter than usual"
+    },
+    {
+     "t": "When a tricyclic overdose or wide QRS is possible"
+    }
+   ],
+   "answer": 3,
+   "why": "Asystole has been reported; a tricyclic overdose or wide QRS rules it out.",
+   "whyNot": [
+    "These are expected signs of the toxicity itself.",
+    "Adult age alone does not rule it out.",
+    "Quiet bowels are expected; a mechanical blockage is a different matter.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Utah Poison Control Center: physostigmine or rivastigmine (February 2024)",
+     "url": "https://poisoncontrol.utah.edu/news/2024/02/physostigmine-or-rivastigmine-anticholinergic-toxicity"
+    },
+    {
+     "label": "Physostigmine salicylate label, HealthFirst repackager (updated 1/2023)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a448a78-356c-50f7-e053-2995a90adefa"
+    }
+   ]
+  }
+ ]
+}
