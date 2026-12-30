@@ -1,0 +1,715 @@
+{
+ "title": "Blood problems",
+ "lead": "Some psychiatric drugs can lower **white cells, platelets** or every blood count. **Fever, sore throat or unusual bleeding** need a **full blood count the same day**.",
+ "numbers": [
+  {
+   "label": "Clozapine: to start",
+   "text": "US label: ANC at least 1,500/µL (1.5 x10^9/L), or 1,000/µL in benign ethnic neutropenia (BEN), with at least two baseline counts in BEN.",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Clozapine ANC, general",
+   "text": "US label, ANC per µL: 1,000 to 1,499 continue, test 3 times a week. 500 to 999 interrupt, haematology, test daily, resume at 1,000. Below 500 stop. EU rules (2025) stop below 1,000.",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    },
+    {
+     "label": "EMA 2025: letter to professionals on clozapine blood monitoring",
+     "url": "https://www.ema.europa.eu/en/documents/dhpc/direct-healthcare-professional-communication-dhpc-clozapine-revised-recommendations-routine-blood-count-monitoring-risk-agranulocytosis_en.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Clozapine ANC in BEN",
+   "text": "US label, ANC per µL: normal is 1,000 or more and at least the person's baseline. 500 to 999: haematology, continue, test 3 times a week. Below 500: stop.",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Clozapine: how often",
+   "text": "US label: ANC weekly for 6 months, every 2 weeks in months 7 to 12, then monthly. Weekly again after a break of 30 days or more. Risk is greatest in the first 18 weeks.",
+   "drugs": [
+    "clozapine"
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Valproate platelets",
+   "text": "US label: low-platelet risk rises significantly at trough levels of 110 mcg/mL or more (women) and 135 or more (men). 27% of people on valproate alone had platelets of 75 x10^9/L or less at some point.",
+   "drugs": [
+    "valproate"
+   ],
+   "sources": [
+    {
+     "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+    }
+   ]
+  },
+  {
+   "label": "Carbamazepine",
+   "text": "US label: aplastic anaemia and agranulocytosis are 5 to 8 times as likely as in the general population, though still rare. A fall in white cells or platelets is not uncommon.",
+   "drugs": [
+    "carbamazepine"
+   ],
+   "sources": [
+    {
+     "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+    },
+    {
+     "label": "Medsafe 1999: carbamazepine and blood dyscrasias",
+     "url": "https://www.medsafe.govt.nz/profs/puarticles/carbam.htm"
+    }
+   ]
+  },
+  {
+   "label": "Mirtazapine, mianserin",
+   "text": "Mirtazapine trials (US label): agranulocytosis in 2 of 2,796, severe neutropenia in 1 more, on days 9, 14 and 61. Mianserin (UK): count every 4 weeks for the first 3 months.",
+   "drugs": [
+    "mirtazapine",
+    "mianserin"
+   ],
+   "sources": [
+    {
+     "label": "Remeron / RemeronSolTab FDA label, effective 6 August 2025 (version 8), via FDALabel",
+     "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98ad1917-a094-44f5-a28f-a64a8cfcd887/spl-doc"
+    },
+    {
+     "label": "Mianserin 30 mg tablets SmPC, emc (Viatris, revised September 2026)",
+     "url": "https://www.medicines.org.uk/emc/product/2741/smpc"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "label": "Clozapine: its own rules",
+   "ids": [
+    "clozapine"
+   ],
+   "note": "Boxed warning for severe neutropenia: check the ANC before and throughout treatment."
+  },
+  {
+   "label": "Other antipsychotics: low white cells",
+   "ids": [
+    "amisulpride",
+    "aripiprazole",
+    "asenapine",
+    "blonanserin",
+    "brexpiprazole",
+    "cariprazine",
+    "chlorpromazine",
+    "cyamemazine",
+    "flupenthixol",
+    "fluphenazine",
+    "haloperidol",
+    "iloperidone",
+    "levomepromazine",
+    "loxapine",
+    "lumateperone",
+    "lurasidone",
+    "molindone",
+    "olanzapine",
+    "olanzapine-samidorphan",
+    "paliperidone",
+    "perospirone",
+    "perphenazine",
+    "pimozide",
+    "pipothiazine",
+    "prochlorperazine",
+    "quetiapine",
+    "risperidone",
+    "sulpiride",
+    "thioridazine",
+    "thiothixene",
+    "trifluoperazine",
+    "ziprasidone",
+    "zotepine",
+    "zuclopenthixol"
+   ],
+   "note": "Check counts often early on if white cells were low before or a drug has lowered them. Many labels say stop below an ANC of 1,000/mm³, some at the first unexplained fall."
+  },
+  {
+   "label": "Antidepressants and others: low white cells",
+   "ids": [
+    "mirtazapine",
+    "mianserin",
+    "amitriptyline",
+    "amoxapine",
+    "desipramine",
+    "dothiepin",
+    "doxepin",
+    "imipramine",
+    "lofepramine",
+    "nortriptyline",
+    "protriptyline",
+    "trimipramine",
+    "phenelzine",
+    "tranylcypromine",
+    "oxcarbazepine",
+    "eslicarbazepine",
+    "zonisamide",
+    "chlordiazepoxide",
+    "lorazepam",
+    "oxazepam",
+    "meprobamate",
+    "cyproheptadine",
+    "diphenhydramine",
+    "promethazine",
+    "memantine",
+    "melatonin",
+    "riluzole"
+   ],
+   "note": "Mostly rare reports. Fever or sore throat: get a count. An unlisted drug is not proven free of risk."
+  },
+  {
+   "label": "Low platelets",
+   "ids": [
+    "amitriptyline",
+    "desipramine",
+    "imipramine",
+    "lofepramine",
+    "nortriptyline",
+    "protriptyline",
+    "trimipramine",
+    "dextromethorphan-quinidine",
+    "diphenhydramine",
+    "melatonin",
+    "memantine",
+    "meprobamate",
+    "pregabalin"
+   ],
+   "note": "Their entries name low platelets or a platelet purpura. New bruises or red spots: get a count."
+  },
+  {
+   "label": "Bleeding without a low count",
+   "ids": [
+    "citalopram",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "paroxetine",
+    "sertraline",
+    "vilazodone",
+    "vortioxetine",
+    "venlafaxine",
+    "desvenlafaxine",
+    "duloxetine",
+    "levomilnacipran",
+    "milnacipran",
+    "trazodone",
+    "ginkgo",
+    "n-acetylcysteine"
+   ],
+   "note": "Ask about NSAIDs, aspirin and anticoagulants: they add to the bleeding risk."
+  },
+  {
+   "label": "The opposite: a high white count",
+   "ids": [
+    "lithium"
+   ],
+   "note": "Usually no illness behind it, but look for infection first. Never use lithium to explain away a fever."
+  }
+ ],
+ "contrast": {
+  "caption": "Which count is low, and what it looks like",
+  "chip": "Which count",
+  "head": [
+   "Count",
+   "Think of",
+   "Clue"
+  ],
+  "rows": [
+   [
+    "Neutrophils",
+    "Clozapine, carbamazepine",
+    "Fever, sore throat, or none"
+   ],
+   [
+    "Platelets",
+    "Valproate, carbamazepine",
+    "Bruises, red spots, bleeding"
+   ],
+   [
+    "All three lines",
+    "Carbamazepine (marrow failure)",
+    "Pale, tired, infections, bleeds"
+   ],
+   [
+    "Eosinophils high",
+    "Clozapine; DRESS",
+    "DRESS: rash, fever, glands"
+   ]
+  ],
+  "note": "One full blood count with differential answers which count is low. A normal count does not rule out infection."
+ },
+ "secTitles": {
+  "todo": "What to do first"
+ },
+ "sections": {
+  "recognise": [
+   "Often there are **no symptoms**: a routine count finds it first.",
+   "Low neutrophils: **fever, chills, sore throat, mouth ulcers**, flu-like illness or any infection.",
+   "Low platelets: **bruises, tiny red spots**, nose or gum bleeds. Ask about heavy periods.",
+   "Low red cells or all lines: pallor, tiredness, fast pulse, breathlessness, with infections or bleeding.",
+   "**Fever on clozapine is an emergency question** until the ANC is known.",
+   "High eosinophils with rash, fever or swollen glands: think of **DRESS**. Clozapine can raise them too."
+  ],
+  "why": [
+   "The marrow makes too few cells, or cells are destroyed, sometimes by the immune system. Often the exact cause is unknown.",
+   "Clozapine: severe neutropenia risk appears greatest in the **first 18 weeks**; testing goes on after that (clozapine).",
+   "Carbamazepine: white cells may fall, often early. Most falls do not progress, but **marrow failure** is a rare, boxed danger.",
+   "Valproate: platelets fall as the **level rises** (valproate).",
+   "SSRIs: less serotonin inside platelets is one reason for bleeding; this is a problem of how platelets work.",
+   "Lithium can **raise** the white count for a time."
+  ],
+  "risk": [
+   "**Clozapine in the first 18 weeks** (clozapine).",
+   "A **low count before**, or a past drug-induced low count.",
+   "**Two drugs that harm the marrow**: avoid carbamazepine with clozapine. Chemotherapy and others add risk too.",
+   "**Older age**: linked to drug-induced agranulocytosis in a review; take extra care with mianserin.",
+   "Valproate: **high trough levels** (valproate).",
+   "**BEN** (Duffy-null) means a lower starting ANC, not a higher risk of clozapine neutropenia (US label)."
+  ],
+  "monitor": [
+   "Clozapine: ANC **weekly for 6 months**, 2-weekly to month 12, then monthly. Weekly again after a break of 30 days or more (clozapine).",
+   "Carbamazepine: full count with platelets **before**, then periodically; no fixed interval is given (carbamazepine).",
+   "Valproate: count with platelets and **clotting** before, then periodically, and think of it before surgery.",
+   "Other antipsychotics: **frequent counts in the first months** if white cells were low before, or a drug has lowered them.",
+   "Mianserin: count every 4 weeks for 3 months (UK). Mirtazapine: no set counts; test for fever, sore throat or mouth ulcers.",
+   "**Teach patient and carer:** report fever, sore throat, mouth ulcers, bruises or bleeding the same day."
+  ],
+  "todo": [
+   "**Full blood count with differential today.** Check temperature, pulse, blood pressure and breathing now.",
+   "**Tell the doctor in charge and a senior** the same day. Do not wait for the next routine test.",
+   "Clozapine with **38.5 °C or more**: interrupt it and get the ANC now. A lower temperature is not an all-clear.",
+   "Review **every drug** that can lower counts. Stopping or changing is for the prescriber and a senior.",
+   "Do not stop an antiseizure drug suddenly without a senior's plan: seizures can follow.",
+   "Low platelets: **ask before any aspirin, NSAID or anticoagulant**, and take care with intramuscular injections.",
+   "Clozapine bands: call **haematology** as above. After severe neutropenia, generally **do not restart**; only specialists weigh an exception."
+  ],
+  "emergency": [
+   "**Fever (38.5 °C or more on clozapine) or any sign of infection with low neutrophils**, or on clozapine with the count unknown: get the medical team now.",
+   "Possible **neutropenic sepsis**: antibiotics must not wait. Cancer guidance (NICE) counts over 38 °C with neutrophils 0.5 x10^9/L or lower.",
+   "**Bleeding that will not stop, black stools, blood in vomit or urine**: emergency care at once.",
+   "Low platelets with a **new severe headache, blurred vision, confusion or a knock to the head**: emergency care at once.",
+   "**Breathlessness, chest pain or collapse**: call the emergency team.",
+   "**Stop the suspected drug** as its entry and a senior direct (mianserin: at once). Start infection precautions by protocol.",
+   "Fever with a low white count, or bleeding with low platelets, is a medical emergency: call for senior help and follow your hospital's protocol."
+  ]
+ },
+ "sectionSources": [
+  {
+   "label": "Clozaril prescribing information (FDA label)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+  },
+  {
+   "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+  },
+  {
+   "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+  },
+  {
+   "label": "Remeron / RemeronSolTab FDA label, effective 6 August 2025 (version 8), via FDALabel",
+   "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98ad1917-a094-44f5-a28f-a64a8cfcd887/spl-doc"
+  },
+  {
+   "label": "Mianserin 30 mg tablets SmPC, emc (Viatris, revised September 2026)",
+   "url": "https://www.medicines.org.uk/emc/product/2741/smpc"
+  },
+  {
+   "label": "Lybalvi prescribing information (FDA, revised 1/2026)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213378s011lbl.pdf"
+  },
+  {
+   "label": "Medsafe 1999: carbamazepine and blood dyscrasias",
+   "url": "https://www.medsafe.govt.nz/profs/puarticles/carbam.htm"
+  },
+  {
+   "label": "Outpatient study: white cell counts and psychotropic drugs",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366915"
+  },
+  {
+   "label": "EMA 2025: letter to professionals on clozapine blood monitoring",
+   "url": "https://www.ema.europa.eu/en/documents/dhpc/direct-healthcare-professional-communication-dhpc-clozapine-revised-recommendations-routine-blood-count-monitoring-risk-agranulocytosis_en.pdf"
+  },
+  {
+   "label": "NICE CG151: neutropenic sepsis (people having anticancer treatment), recommendations",
+   "url": "https://www.nice.org.uk/guidance/CG151/chapter/recommendations"
+  },
+  {
+   "label": "MedlinePlus: drug-induced thrombocytopenia",
+   "url": "https://medlineplus.gov/ency/article/000556.htm"
+  },
+  {
+   "label": "MedlinePlus: aplastic anaemia",
+   "url": "https://medlineplus.gov/ency/article/000554.htm"
+  },
+  {
+   "label": "UMass Memorial Health: thrombocytopenia",
+   "url": "https://www.ummhealth.org/health-library/thrombocytopenia"
+  },
+  {
+   "label": "Vivitrol prescribing information (Alkermes, revised 5/2026)",
+   "url": "https://labeling.alkermes.com/uspi_vivitrol.pdf"
+  },
+  {
+   "label": "American Cancer Society: what to do for low platelet counts",
+   "url": "https://www.cancer.org/content/dam/cancer-org/cancer-control/en/what-to-do/what-to-do-for-low-platelet-counts.pdf"
+  },
+  {
+   "label": "Review of drug-induced agranulocytosis reports (PMC12484221)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12484221"
+  },
+  {
+   "label": "SSRIs and bleeding risk, review (PMC11709445)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11709445/"
+  },
+  {
+   "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+  },
+  {
+   "label": "Haldol and Haldol Decanoate prescribing information (FDA label)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/015923s095,018701s073lbl.pdf"
+  },
+  {
+   "label": "Chlorpromazine hydrochloride tablets label, DailyMed (updated Jan 2026)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e8cebc0-7fcf-dca8-e053-2a95a90a3369"
+  }
+ ],
+ "questions": [
+  {
+   "id": "blood-q-01",
+   "pool": "any",
+   "mk": null,
+   "topic": "Blood problems: fever on clozapine",
+   "kind": "case",
+   "stem": "In a study case, a man in week 6 of clozapine has a sore throat and a temperature of 38.6 °C. What is done first?",
+   "options": [
+    {
+     "t": "Give an antipyretic and recheck tonight"
+    },
+    {
+     "t": "Keep the dose and wait for the weekly count"
+    },
+    {
+     "t": "Interrupt clozapine and get an ANC now"
+    },
+    {
+     "t": "Halve the dose and review him tomorrow"
+    }
+   ],
+   "answer": 2,
+   "why": "At 38.5 °C or more the US label says to interrupt clozapine and obtain an ANC.",
+   "whyNot": [
+    "An antipyretic treats the temperature and can hide a fever while the cause is unknown.",
+    "The weekly count is for a well patient, not one with fever.",
+    "",
+    "A lower dose may suit some side effects, but it does not answer whether neutrophils are low."
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  },
+  {
+   "id": "blood-q-02",
+   "pool": "any",
+   "mk": null,
+   "topic": "Blood problems: clozapine ANC bands",
+   "kind": "case",
+   "stem": "A study patient without benign ethnic neutropenia is on clozapine. The ANC is 800/µL. Which action matches the US label?",
+   "options": [
+    {
+     "t": "Interrupt, ask haematology, test daily"
+    },
+    {
+     "t": "Continue, and test three times a week"
+    },
+    {
+     "t": "Continue, with the usual weekly counts"
+    },
+    {
+     "t": "Stop clozapine for good, and test once a month"
+    }
+   ],
+   "answer": 0,
+   "why": "An ANC of 500 to 999/µL in the general population means interrupt, haematology consult and daily tests.",
+   "whyNot": [
+    "",
+    "This fits an ANC of 1,000 to 1,499 in the general population, or 500 to 999 in BEN.",
+    "Weekly counts fit a normal ANC in the first 6 months.",
+    "Stopping is for an ANC below 500, and it needs close follow-up rather than a monthly test."
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  },
+  {
+   "id": "blood-q-03",
+   "pool": "any",
+   "mk": null,
+   "topic": "Blood problems: benign ethnic neutropenia",
+   "kind": "case",
+   "stem": "A study patient with benign ethnic neutropenia has an ANC of 800/µL on clozapine and is well. What does the US label advise?",
+   "options": [
+    {
+     "t": "Stop clozapine for good and do not try it again later"
+    },
+    {
+     "t": "Continue, ask haematology, test 3 times a week"
+    },
+    {
+     "t": "Interrupt clozapine and test every day"
+    },
+    {
+     "t": "Continue, with no extra counts or advice"
+    }
+   ],
+   "answer": 1,
+   "why": "In BEN, 500 to 999/µL means haematology consult, continue and test 3 times a week.",
+   "whyNot": [
+    "Stopping in BEN is for an ANC below 500.",
+    "",
+    "Interrupting with daily tests is the general-population action at 500 to 999.",
+    "An ANC in this band still needs haematology advice and more frequent counts."
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    }
+   ]
+  },
+  {
+   "id": "blood-q-04",
+   "pool": "any",
+   "mk": null,
+   "topic": "Blood problems: carbamazepine and white cells",
+   "kind": "fact",
+   "stem": "Which statement about a fall in white cells on carbamazepine is correct?",
+   "options": [
+    {
+     "t": "Nearly every such fall goes on to aplastic anaemia"
+    },
+    {
+     "t": "A fall is expected and needs no more counts"
+    },
+    {
+     "t": "A fall proves that HLA-B*1502 is present"
+    },
+    {
+     "t": "Most falls do not progress, but need follow-up"
+    }
+   ],
+   "answer": 3,
+   "why": "Falls are not uncommon and most do not progress, but the rare marrow failure is boxed, so follow the count and tell a senior.",
+   "whyNot": [
+    "Aplastic anaemia is rare, at 5 to 8 times the general population's low risk.",
+    "A falling count needs a repeat and senior advice, because a few are serious.",
+    "HLA-B*1502 is linked with serious skin reactions, not with this blood count change.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+    },
+    {
+     "label": "Medsafe 1999: carbamazepine and blood dyscrasias",
+     "url": "https://www.medsafe.govt.nz/profs/puarticles/carbam.htm"
+    }
+   ]
+  },
+  {
+   "id": "blood-q-05",
+   "pool": "any",
+   "mk": null,
+   "topic": "Blood problems: bedside check on valproate",
+   "kind": "case",
+   "stem": "In a study case, a nurse finds new bruises and tiny red spots on a person taking valproate. What is the best next step?",
+   "options": [
+    {
+     "t": "Check observations, tell the doctor, get a platelet count"
+    },
+    {
+     "t": "Note it in the chart and mention it at the next ward review"
+    },
+    {
+     "t": "Give ibuprofen for any soreness and watch the spots"
+    },
+    {
+     "t": "Wait for the next routine valproate level before acting"
+    }
+   ],
+   "answer": 0,
+   "why": "New bruises and petechiae can mean low platelets, so assess now and get a full blood count and clotting tests.",
+   "whyNot": [
+    "",
+    "Charting is needed, but waiting for a review can delay care for active bleeding risk.",
+    "Ibuprofen is an NSAID and can add to bleeding.",
+    "A level helps with dose questions, but it does not count platelets."
+   ],
+   "sources": [
+    {
+     "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+    },
+    {
+     "label": "American Cancer Society: what to do for low platelet counts",
+     "url": "https://www.cancer.org/content/dam/cancer-org/cancer-control/en/what-to-do/what-to-do-for-low-platelet-counts.pdf"
+    }
+   ]
+  },
+  {
+   "id": "blood-q-06",
+   "pool": "any",
+   "mk": null,
+   "topic": "Blood problems: mianserin and a sore throat",
+   "kind": "case",
+   "stem": "A study patient in week 5 of mianserin has a sore throat and mouth ulcers. Which action fits the UK product information?",
+   "options": [
+    {
+     "t": "Continue and book the count for next month"
+    },
+    {
+     "t": "Give lozenges and ask her to return if worse"
+    },
+    {
+     "t": "Stop mianserin and check a blood count at once"
+    },
+    {
+     "t": "Halve the dose and check the count in a week"
+    }
+   ],
+   "answer": 2,
+   "why": "Fever, sore throat, mouth ulcers or other infection mean stop and check a count at once.",
+   "whyNot": [
+    "The 4-weekly count is for well patients, not for symptoms.",
+    "Symptom relief misses a possible agranulocytosis.",
+    "",
+    "A lower dose does not remove the risk while the count is unknown."
+   ],
+   "sources": [
+    {
+     "label": "Mianserin 30 mg tablets SmPC, emc (Viatris, revised September 2026)",
+     "url": "https://www.medicines.org.uk/emc/product/2741/smpc"
+    }
+   ]
+  },
+  {
+   "id": "blood-q-07",
+   "pool": "any",
+   "mk": null,
+   "topic": "Blood problems: two marrow-suppressing drugs",
+   "kind": "fact",
+   "stem": "Why is carbamazepine generally not added to clozapine?",
+   "options": [
+    {
+     "t": "It can triple the level of clozapine in the bloodstream"
+    },
+    {
+     "t": "It adds marrow risk and lowers clozapine levels"
+    },
+    {
+     "t": "It hides fever by blocking all white cells"
+    },
+    {
+     "t": "It stops the ANC from being measured correctly"
+    }
+   ],
+   "answer": 1,
+   "why": "Carbamazepine adds bone marrow risk and, as a strong inducer, lowers the clozapine level.",
+   "whyNot": [
+    "Fluvoxamine is the drug that can triple clozapine levels.",
+    "",
+    "Carbamazepine can lower white cells, but it does not block them all or simply hide fever.",
+    "Carbamazepine does not interfere with the laboratory count."
+   ],
+   "sources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    },
+    {
+     "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+    }
+   ]
+  },
+  {
+   "id": "blood-q-08",
+   "pool": "any",
+   "mk": null,
+   "topic": "Blood problems: lithium and white cells",
+   "kind": "case",
+   "stem": "A study patient on lithium has a raised white count, with a cough and fever. What is the best approach?",
+   "options": [
+    {
+     "t": "Put it down to lithium and review the count in a month"
+    },
+    {
+     "t": "Stop lithium and call it agranulocytosis"
+    },
+    {
+     "t": "Ignore the count, since lithium makes it useless"
+    },
+    {
+     "t": "Look for infection before blaming lithium"
+    }
+   ],
+   "answer": 3,
+   "why": "Lithium can raise the white count, but fever and cough still need a search for infection, and a lithium level if the person is unwell.",
+   "whyNot": [
+    "Lithium can raise the count, but it does not explain a cough and fever.",
+    "Agranulocytosis is a very low neutrophil count, the opposite of this.",
+    "The count and differential still help, read together with the clinical picture.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Outpatient study: white cell counts and psychotropic drugs",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366915"
+    },
+    {
+     "label": "Lithium carbonate 300 mg tablet (PD-Rx), DailyMed, rev 10/2022",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d20ed2aa-aa56-4709-9e7a-9243c71465c9"
+    }
+   ]
+  }
+ ]
+}
