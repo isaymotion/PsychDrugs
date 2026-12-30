@@ -48490,6 +48490,1363 @@ window.PD_LEARN = {
      ]
     }
    ]
+  },
+  "blood": {
+   "status": "reviewed",
+   "reviewed": "2026-12-30",
+   "title": "Blood problems",
+   "lead": "Some psychiatric drugs can lower **white cells, platelets** or every blood count. **Fever, sore throat or unusual bleeding** need a **full blood count at once**. Fever on clozapine is never left for later.",
+   "numbers": [
+    {
+     "label": "Clozapine: to start",
+     "text": "US label: ANC at least 1,500/µL (1.5 x10^9/L), or 1,000/µL in benign ethnic neutropenia (BEN), with at least two baseline counts in BEN.",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Clozapine ANC, general",
+     "text": "US label, ANC per µL: 1,000 to 1,499: continue, test 3 times a week until 1,500 or more. 500 to 999: interrupt, haematology, test daily, resume at 1,000 or more. Below 500: stop, haematology, test daily. EU rules (2025) stop below 1,000 (BEN: below 500).",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      },
+      {
+       "label": "EMA 2025: letter to professionals on clozapine blood monitoring",
+       "url": "https://www.ema.europa.eu/en/documents/dhpc/direct-healthcare-professional-communication-dhpc-clozapine-revised-recommendations-routine-blood-count-monitoring-risk-agranulocytosis_en.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Clozapine ANC in BEN",
+     "text": "US label, ANC per µL: normal is 1,000 or more and at least the person's baseline. 500 to 999: haematology, continue, test 3 times a week until 1,000 or more and at least baseline. Below 500: stop, haematology, test daily.",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Clozapine: how often",
+     "text": "US label: ANC weekly for 6 months, every 2 weeks in months 7 to 12, then monthly. Weekly again after a break of 30 days or more. EU (2025) differs: weekly for 18 weeks, monthly to 1 year, then less often. Follow your local protocol.",
+     "drugs": [
+      "clozapine"
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      },
+      {
+       "label": "EMA 2025: letter to professionals on clozapine blood monitoring",
+       "url": "https://www.ema.europa.eu/en/documents/dhpc/direct-healthcare-professional-communication-dhpc-clozapine-revised-recommendations-routine-blood-count-monitoring-risk-agranulocytosis_en.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Valproate platelets",
+     "text": "US label: low-platelet risk rises significantly at trough levels of 110 mcg/mL or more (women) and 135 or more (men). In a high-dose epilepsy trial, 27% had platelets of 75 x10^9/L or less at some point.",
+     "drugs": [
+      "valproate"
+     ],
+     "sources": [
+      {
+       "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+      }
+     ]
+    },
+    {
+     "label": "Carbamazepine",
+     "text": "US label: aplastic anaemia and agranulocytosis are 5 to 8 times as likely as in the general population, though still rare. A fall in white cells or platelets is not uncommon.",
+     "drugs": [
+      "carbamazepine"
+     ],
+     "sources": [
+      {
+       "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+      },
+      {
+       "label": "Medsafe 1999: carbamazepine and blood dyscrasias",
+       "url": "https://www.medsafe.govt.nz/profs/puarticles/carbam.htm"
+      }
+     ]
+    },
+    {
+     "label": "Mirtazapine, mianserin",
+     "text": "Mirtazapine trials (US label): agranulocytosis in 2 of 2,796, severe neutropenia in 1 more, on days 9, 14 and 61. Mianserin (UK): count every 4 weeks for the first 3 months.",
+     "drugs": [
+      "mirtazapine",
+      "mianserin"
+     ],
+     "sources": [
+      {
+       "label": "Remeron / RemeronSolTab FDA label, effective 6 August 2025 (version 8), via FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98ad1917-a094-44f5-a28f-a64a8cfcd887/spl-doc"
+      },
+      {
+       "label": "Mianserin 30 mg tablets SmPC, emc (Viatris, revised September 2026)",
+       "url": "https://www.medicines.org.uk/emc/product/2741/smpc"
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "label": "Clozapine: its own rules",
+     "ids": [
+      "clozapine"
+     ],
+     "note": "Boxed warning: severe neutropenia. ANC before and throughout treatment. Any fever or sign of infection: ANC now."
+    },
+    {
+     "label": "Other antipsychotics: low white cells",
+     "ids": [],
+     "note": "Nearly every antipsychotic page in the app carries this class warning (low white cells, neutropenia, agranulocytosis). Fever or sore throat: get a count. Count often in the first months if white cells were low before or a drug has lowered them. Many labels stop below an ANC of 1,000/µL, some at the first unexplained fall."
+    },
+    {
+     "label": "Antidepressants, antiseizure and other drugs: low counts",
+     "ids": [
+      "mirtazapine",
+      "mianserin",
+      "amitriptyline",
+      "amoxapine",
+      "desipramine",
+      "dothiepin",
+      "doxepin",
+      "imipramine",
+      "lofepramine",
+      "nortriptyline",
+      "protriptyline",
+      "trimipramine",
+      "phenelzine",
+      "tranylcypromine",
+      "oxcarbazepine",
+      "eslicarbazepine",
+      "zonisamide",
+      "lamotrigine",
+      "levetiracetam",
+      "chlordiazepoxide",
+      "meprobamate",
+      "cyproheptadine",
+      "diphenhydramine",
+      "promethazine",
+      "memantine",
+      "riluzole"
+     ],
+     "note": "Watch mianserin, mirtazapine and riluzole most; many others are rare reports. Fever or sore throat: get a count at once. An unlisted drug is not proven free of risk."
+    },
+    {
+     "label": "Low platelets",
+     "ids": [
+      "amitriptyline",
+      "desipramine",
+      "imipramine",
+      "lofepramine",
+      "nortriptyline",
+      "protriptyline",
+      "trimipramine",
+      "dextromethorphan-quinidine",
+      "diphenhydramine",
+      "melatonin",
+      "memantine",
+      "meprobamate",
+      "pregabalin"
+     ],
+     "note": "Their pages name low platelets or a platelet purpura; most can also lower white cells. Memantine reports include thrombotic thrombocytopenic purpura, an emergency. New bruises or red spots: get a count the same day."
+    },
+    {
+     "label": "Bleeding without a low count",
+     "ids": [
+      "citalopram",
+      "escitalopram",
+      "fluoxetine",
+      "fluvoxamine",
+      "paroxetine",
+      "sertraline",
+      "vilazodone",
+      "vortioxetine",
+      "venlafaxine",
+      "desvenlafaxine",
+      "duloxetine",
+      "levomilnacipran",
+      "milnacipran",
+      "trazodone",
+      "ginkgo",
+      "n-acetylcysteine",
+      "omega-3"
+     ],
+     "note": "Ask about NSAIDs, aspirin and anticoagulants: they add to the bleeding risk."
+    },
+    {
+     "label": "The opposite: a high white count",
+     "ids": [
+      "lithium"
+     ],
+     "note": "The study guide notes that lithium can raise white cells, usually with no illness behind it (the lithium drug page does not list this). Look for infection first. Never use lithium to explain away a fever."
+    }
+   ],
+   "contrast": {
+    "caption": "Which count is low, and what it looks like",
+    "chip": "Which count",
+    "head": [
+     "Count",
+     "Think of",
+     "Clue"
+    ],
+    "rows": [
+     [
+      "Neutrophils",
+      "Clozapine, carbamazepine",
+      "Fever, sore throat, or none"
+     ],
+     [
+      "Platelets",
+      "Valproate, carbamazepine",
+      "Bruises, red spots, bleeding"
+     ],
+     [
+      "All three lines",
+      "Carbamazepine (marrow failure)",
+      "Pale, tired, infections, bleeds"
+     ],
+     [
+      "Eosinophils high",
+      "Clozapine; DRESS",
+      "DRESS: rash, fever, glands"
+     ]
+    ],
+    "note": "One full blood count with differential answers which count is low. A normal count does not rule out infection."
+   },
+   "secTitles": {
+    "todo": "What to do first"
+   },
+   "sections": {
+    "recognise": [
+     "Often there are **no symptoms**: a routine count finds it first.",
+     "Low neutrophils: **fever, chills, sore throat, mouth ulcers**, flu-like illness or any infection.",
+     "Low platelets: **bruises, tiny red spots**, nose or gum bleeds. Ask about heavy periods.",
+     "Low red cells or all lines: pallor, tiredness, fast pulse, breathlessness, with infections or bleeding.",
+     "**Fever on clozapine is an emergency** until the ANC is known. Get it now.",
+     "High eosinophils with rash, fever or swollen glands: think of **DRESS**.",
+     "**Eosinophils above 700/µL on clozapine**: look for myocarditis and other organ harm now (US label)."
+    ],
+    "why": [
+     "The marrow makes too few cells, or cells are destroyed, sometimes by the immune system. Often the exact cause is unknown.",
+     "Clozapine: severe neutropenia risk appears greatest in the **first 18 weeks**; testing goes on after that (clozapine).",
+     "Carbamazepine: white cells may fall, often early. Most falls do not progress, but **marrow failure** is a rare, boxed danger.",
+     "Valproate: platelets fall as the **level rises** (valproate).",
+     "SSRIs: less serotonin inside platelets is one reason for bleeding; this is a problem of how platelets work.",
+     "Lithium is reported to **raise** the white count (study guide; its drug page does not list this)."
+    ],
+    "risk": [
+     "**Clozapine in the first 18 weeks** (clozapine).",
+     "A **low count before**, or a past drug-induced low count.",
+     "**Two drugs that harm the marrow**: avoid carbamazepine with clozapine. Chemotherapy and others add risk too. If a pair cannot be avoided, count more often (US clozapine label).",
+     "**Older age**: linked to drug-induced agranulocytosis in a review; take extra care with mianserin.",
+     "Valproate: **high trough levels** (valproate).",
+     "**BEN** (Duffy-null) means a lower starting ANC, not a higher risk of clozapine neutropenia (US label)."
+    ],
+    "monitor": [
+     "Clozapine: ANC **weekly for 6 months**, 2-weekly to month 12, then monthly. Weekly again after a break of 30 days or more (clozapine).",
+     "Carbamazepine: full count with platelets **before**, then periodically; no fixed interval is given (carbamazepine).",
+     "Valproate: count with platelets and **clotting** before, then periodically, and before planned surgery (US label).",
+     "Other antipsychotics: **frequent counts in the first months** if white cells were low before, or a drug has lowered them.",
+     "Mianserin: count every 4 weeks for 3 months (UK). Mirtazapine: no set counts; test for fever, sore throat or mouth ulcers.",
+     "**Teach patient and carer:** report fever, sore throat, mouth ulcers, bruises or bleeding the same day."
+    ],
+    "todo": [
+     "**Full blood count with differential now.** Check temperature, pulse, blood pressure and breathing.",
+     "**Tell the doctor in charge and a senior**: at once with fever or bleeding, otherwise the same day. Do not wait for the next routine test.",
+     "Clozapine with **any fever or sign of infection**: get the ANC now. At 38.5 °C or more the US label says interrupt clozapine. A lower temperature is not an all-clear.",
+     "Review **every drug** that can lower counts. Stopping or changing is for the prescriber and a senior.",
+     "Do not stop an antiseizure drug suddenly without a senior's plan: seizures can follow.",
+     "Carbamazepine count falling: **repeat it and get senior advice early**. An older New Zealand article stops or reduces below white cells 3,000 or neutrophils 1,000 per mm³: outer limits, not a safe zone.",
+     "Valproate with bruising or bleeding: count and clotting today; the prescriber lowers the dose or withdraws it (US label).",
+     "Low platelets: **ask before any aspirin, NSAID, anticoagulant or intramuscular injection**.",
+     "Clozapine ANC below the limits: follow the bands and call **haematology**. Repeat a first ANC below 1,500 within 24 hours, but never wait for the repeat if the person is unwell (US label).",
+     "After severe neutropenia on clozapine, generally **do not restart**; only specialists weigh an exception (EU rules: no re-exposure)."
+    ],
+    "emergency": [
+     "**Any fever or sign of infection with low neutrophils, or on clozapine while the ANC is unknown**: get the medical team now. Do not wait for 38.5 °C.",
+     "Possible **neutropenic sepsis**: antibiotics must not wait. Cancer guidance (NICE): neutrophils 0.5 x10^9/L or lower with over 38 °C **or other signs of sepsis, even without fever**.",
+     "**Transfer to medical or emergency care now**: blood count, blood cultures and lactate, without delaying antibiotics (NICE).",
+     "**Bleeding that will not stop, black stools, blood in vomit or urine**: emergency care at once.",
+     "Low platelets with a **new severe headache, blurred vision, confusion or a knock to the head**: emergency care at once.",
+     "**Breathlessness, chest pain or collapse**: call the emergency team.",
+     "**Fever with low neutrophils: stop the suspected drug** and call a senior at once (antiseizure drug: the senior plans cover against seizures). Start infection precautions by protocol.",
+     "**Rash with fever, swollen glands or high eosinophils** (possible DRESS): stop the suspected drug with senior help and get the medical team now.",
+     "Fever with a low white count, or bleeding with low platelets, is a medical emergency: call for senior help and follow your hospital's protocol."
+    ]
+   },
+   "sectionSources": [
+    {
+     "label": "Clozaril prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+    },
+    {
+     "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+    },
+    {
+     "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+    },
+    {
+     "label": "Remeron / RemeronSolTab FDA label, effective 6 August 2025 (version 8), via FDALabel",
+     "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98ad1917-a094-44f5-a28f-a64a8cfcd887/spl-doc"
+    },
+    {
+     "label": "Mianserin 30 mg tablets SmPC, emc (Viatris, revised September 2026)",
+     "url": "https://www.medicines.org.uk/emc/product/2741/smpc"
+    },
+    {
+     "label": "Lybalvi prescribing information (FDA, revised 1/2026)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213378s011lbl.pdf"
+    },
+    {
+     "label": "Medsafe 1999: carbamazepine and blood dyscrasias",
+     "url": "https://www.medsafe.govt.nz/profs/puarticles/carbam.htm"
+    },
+    {
+     "label": "Outpatient study: white cell counts and psychotropic drugs",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366915"
+    },
+    {
+     "label": "EMA 2025: letter to professionals on clozapine blood monitoring",
+     "url": "https://www.ema.europa.eu/en/documents/dhpc/direct-healthcare-professional-communication-dhpc-clozapine-revised-recommendations-routine-blood-count-monitoring-risk-agranulocytosis_en.pdf"
+    },
+    {
+     "label": "NICE CG151: neutropenic sepsis (people having anticancer treatment), recommendations",
+     "url": "https://www.nice.org.uk/guidance/CG151/chapter/recommendations"
+    },
+    {
+     "label": "MedlinePlus: drug-induced thrombocytopenia",
+     "url": "https://medlineplus.gov/ency/article/000556.htm"
+    },
+    {
+     "label": "MedlinePlus: aplastic anaemia",
+     "url": "https://medlineplus.gov/ency/article/000554.htm"
+    },
+    {
+     "label": "UMass Memorial Health: thrombocytopenia",
+     "url": "https://www.ummhealth.org/health-library/thrombocytopenia"
+    },
+    {
+     "label": "Vivitrol prescribing information (Alkermes, revised 5/2026)",
+     "url": "https://labeling.alkermes.com/uspi_vivitrol.pdf"
+    },
+    {
+     "label": "American Cancer Society: what to do for low platelet counts",
+     "url": "https://www.cancer.org/content/dam/cancer-org/cancer-control/en/what-to-do/what-to-do-for-low-platelet-counts.pdf"
+    },
+    {
+     "label": "Review of drug-induced agranulocytosis reports (PMC12484221)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12484221"
+    },
+    {
+     "label": "SSRIs and bleeding risk, review (PMC11709445)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11709445/"
+    },
+    {
+     "label": "Prozac prescribing information (FDA label PDF), revised 8/2023",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/018936%20s112lbl.pdf"
+    },
+    {
+     "label": "Haldol and Haldol Decanoate prescribing information (FDA label)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/015923s095,018701s073lbl.pdf"
+    },
+    {
+     "label": "Chlorpromazine hydrochloride tablets label, DailyMed (updated Jan 2026)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e8cebc0-7fcf-dca8-e053-2a95a90a3369"
+    }
+   ],
+   "questions": [
+    {
+     "id": "blood-q-01",
+     "pool": "any",
+     "mk": null,
+     "topic": "Blood problems: what to do first",
+     "kind": "case",
+     "stem": "In a study case, a man on clozapine has mouth ulcers and a sore throat. His temperature is 37.4 °C. What is done first?",
+     "options": [
+      {
+       "t": "Wait for the next routine weekly count"
+      },
+      {
+       "t": "Recheck only if the fever reaches 38.5 °C"
+      },
+      {
+       "t": "Get an ANC now and tell the doctor"
+      },
+      {
+       "t": "Give lozenges and review him tomorrow"
+      }
+     ],
+     "answer": 2,
+     "why": "Signs of infection on clozapine need a count now. A temperature below 38.5 °C is not an all-clear.",
+     "whyNot": [
+      "The weekly count is for a well patient, not one with signs of infection.",
+      "38.5 °C is where the US label says to interrupt clozapine; infection signs need a count at any temperature.",
+      "",
+      "Symptom relief misses a possible severe neutropenia."
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "blood-q-02",
+     "pool": "any",
+     "mk": null,
+     "topic": "Blood problems: clozapine ANC bands",
+     "kind": "case",
+     "stem": "A study patient without benign ethnic neutropenia is on clozapine. The ANC is 800/µL. Which action matches the US label?",
+     "options": [
+      {
+       "t": "Interrupt, ask haematology, test daily"
+      },
+      {
+       "t": "Continue, and test three times a week"
+      },
+      {
+       "t": "Continue, with the usual weekly counts"
+      },
+      {
+       "t": "Stop, ask haematology, no further tests"
+      }
+     ],
+     "answer": 0,
+     "why": "An ANC of 500 to 999/µL in the general population means interrupt, haematology consult and daily tests.",
+     "whyNot": [
+      "",
+      "This fits an ANC of 1,000 to 1,499 in the general population, or 500 to 999 in BEN.",
+      "Weekly counts fit a normal ANC in the first 6 months.",
+      "Stopping is for an ANC below 500, and it needs daily counts."
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "blood-q-03",
+     "pool": "any",
+     "mk": null,
+     "topic": "Blood problems: benign ethnic neutropenia",
+     "kind": "case",
+     "stem": "A study patient with benign ethnic neutropenia has an ANC of 800/µL on clozapine and is well. What does the US label advise?",
+     "options": [
+      {
+       "t": "Stop clozapine and do not restart it"
+      },
+      {
+       "t": "Continue, ask haematology, test 3 times a week"
+      },
+      {
+       "t": "Interrupt, ask haematology, test daily"
+      },
+      {
+       "t": "Continue, with no extra counts or advice"
+      }
+     ],
+     "answer": 1,
+     "why": "In BEN, 500 to 999/µL means haematology consult, continue and test 3 times a week.",
+     "whyNot": [
+      "Stopping in BEN is for an ANC below 500.",
+      "",
+      "Interrupting with daily tests is the general-population action at 500 to 999.",
+      "An ANC in this band still needs haematology advice and more frequent counts."
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "blood-q-04",
+     "pool": "any",
+     "mk": null,
+     "topic": "Blood problems: carbamazepine and white cells",
+     "kind": "fact",
+     "stem": "Which statement about a fall in white cells on carbamazepine is correct?",
+     "options": [
+      {
+       "t": "Nearly every such fall goes on to aplastic anaemia"
+      },
+      {
+       "t": "A fall is expected and needs no more counts"
+      },
+      {
+       "t": "A fall proves that HLA-B*1502 is present"
+      },
+      {
+       "t": "Most falls do not progress, but need follow-up"
+      }
+     ],
+     "answer": 3,
+     "why": "Falls are not uncommon and most do not progress, but the rare marrow failure is boxed, so follow the count and tell a senior.",
+     "whyNot": [
+      "Aplastic anaemia is rare, at 5 to 8 times the general population's low risk.",
+      "A falling count needs a repeat and senior advice, because a few are serious.",
+      "HLA-B*1502 is linked with serious skin reactions, not with this blood count change.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+      },
+      {
+       "label": "Medsafe 1999: carbamazepine and blood dyscrasias",
+       "url": "https://www.medsafe.govt.nz/profs/puarticles/carbam.htm"
+      }
+     ]
+    },
+    {
+     "id": "blood-q-05",
+     "pool": "any",
+     "mk": null,
+     "topic": "Blood problems: bedside check on valproate",
+     "kind": "case",
+     "stem": "In a study case, a nurse finds new bruises and tiny red spots on a person taking valproate. What is the best next step?",
+     "options": [
+      {
+       "t": "Check observations, tell the doctor, get a platelet count"
+      },
+      {
+       "t": "Note it in the chart and mention it at the next ward review"
+      },
+      {
+       "t": "Give ibuprofen for any soreness and watch the spots"
+      },
+      {
+       "t": "Wait for the next routine valproate level before acting"
+      }
+     ],
+     "answer": 0,
+     "why": "New bruises and petechiae can mean low platelets, so assess now and get a full blood count and clotting tests.",
+     "whyNot": [
+      "",
+      "Charting is needed, but waiting for a review can delay care for active bleeding risk.",
+      "Ibuprofen is an NSAID and can add to bleeding.",
+      "A level helps with dose questions, but it does not count platelets."
+     ],
+     "sources": [
+      {
+       "label": "Depakote (divalproex) delayed-release tablets, AbbVie, DailyMed, rev 3/2026",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+      },
+      {
+       "label": "American Cancer Society: what to do for low platelet counts",
+       "url": "https://www.cancer.org/content/dam/cancer-org/cancer-control/en/what-to-do/what-to-do-for-low-platelet-counts.pdf"
+      }
+     ]
+    },
+    {
+     "id": "blood-q-06",
+     "pool": "any",
+     "mk": null,
+     "topic": "Blood problems: mirtazapine",
+     "kind": "case",
+     "stem": "A study patient on mirtazapine has a sore throat and a fever. Which action fits its US label?",
+     "options": [
+      {
+       "t": "Continue, since no routine counts are set"
+      },
+      {
+       "t": "Wait a week and see if it settles"
+      },
+      {
+       "t": "Check a white count now, stop if it is low"
+      },
+      {
+       "t": "Count once a month for three months"
+      }
+     ],
+     "answer": 2,
+     "why": "The mirtazapine label sets no routine counts, but sore throat, fever or mouth ulcers mean a white count now, and stopping if it is low.",
+     "whyNot": [
+      "No routine counts are set, but symptoms still need a count at once.",
+      "Waiting can miss agranulocytosis, which was seen in the trials.",
+      "",
+      "Four-weekly counts for 3 months is the UK schedule for mianserin in well patients."
+     ],
+     "sources": [
+      {
+       "label": "Remeron / RemeronSolTab FDA label, effective 6 August 2025 (version 8), via FDALabel",
+       "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/98ad1917-a094-44f5-a28f-a64a8cfcd887/spl-doc"
+      }
+     ]
+    },
+    {
+     "id": "blood-q-07",
+     "pool": "any",
+     "mk": null,
+     "topic": "Blood problems: two marrow-suppressing drugs",
+     "kind": "fact",
+     "stem": "Why is carbamazepine generally not added to clozapine?",
+     "options": [
+      {
+       "t": "It can triple the level of clozapine in the bloodstream"
+      },
+      {
+       "t": "It adds marrow risk and lowers clozapine levels"
+      },
+      {
+       "t": "It hides fever by blocking all white cells"
+      },
+      {
+       "t": "It stops the ANC from being measured correctly"
+      }
+     ],
+     "answer": 1,
+     "why": "Carbamazepine adds bone marrow risk and, as a strong inducer, lowers the clozapine level.",
+     "whyNot": [
+      "Fluvoxamine is the drug that can triple clozapine levels.",
+      "",
+      "Carbamazepine can lower white cells, but it does not block them all or simply hide fever.",
+      "Carbamazepine does not interfere with the laboratory count."
+     ],
+     "sources": [
+      {
+       "label": "Clozaril prescribing information (FDA label)",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf"
+      },
+      {
+       "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "blood-q-08",
+     "pool": "any",
+     "mk": null,
+     "topic": "Blood problems: lithium and white cells",
+     "kind": "case",
+     "stem": "A study patient on lithium has a raised white count, with a cough and fever. What is the best approach?",
+     "options": [
+      {
+       "t": "Put it down to lithium and review the count in a month"
+      },
+      {
+       "t": "Stop lithium and call it agranulocytosis"
+      },
+      {
+       "t": "Ignore the count, since lithium makes it useless"
+      },
+      {
+       "t": "Look for infection before blaming lithium"
+      }
+     ],
+     "answer": 3,
+     "why": "Lithium is reported to raise the white count, but fever and cough still need a search for infection, and a lithium level if the person is unwell.",
+     "whyNot": [
+      "Lithium is reported to raise the count, but it does not explain a cough and fever.",
+      "Agranulocytosis is a very low neutrophil count, the opposite of this.",
+      "The count and differential still help, read together with the clinical picture.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Outpatient study: white cell counts and psychotropic drugs",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366915"
+      },
+      {
+       "label": "Lithium carbonate 300 mg tablet (PD-Rx), DailyMed, rev 10/2022",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d20ed2aa-aa56-4709-9e7a-9243c71465c9"
+      }
+     ]
+    }
+   ]
+  },
+  "rash": {
+   "status": "reviewed",
+   "reviewed": "2026-12-30",
+   "title": "Serious rash",
+   "lead": "Most drug rashes are mild, but a few psychiatric medicines can cause **Stevens-Johnson syndrome (SJS), toxic epidermal necrolysis (TEN) or DRESS**, which can kill. At the start **you cannot be sure which is which**, so act early.",
+   "numbers": [
+    {
+     "label": "Lamotrigine: how often",
+     "text": "US label: serious rash in about **0.3 to 0.8% of children** (2 to 17 years) and **0.08 to 0.3% of adults**. Nearly all life-threatening ones start within **2 to 8 weeks**; a few after 6 months.",
+     "drugs": [
+      "lamotrigine"
+     ],
+     "sources": [
+      {
+       "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Lamotrigine with valproate",
+     "text": "US label, epilepsy trials: serious rash with and without valproate was 1.2% against 0.6% in children, and 1% against 0.16% in adults.",
+     "drugs": [
+      "lamotrigine",
+      "valproate"
+     ],
+     "sources": [
+      {
+       "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "Carbamazepine: how often",
+     "text": "US label: SJS/TEN in about **1 to 6 per 10,000** new users in mainly Caucasian countries, roughly **10 times higher** in some Asian countries.",
+     "drugs": [
+      "carbamazepine"
+     ],
+     "sources": [
+      {
+       "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "HLA-B*1502 carriers",
+     "text": "US label: more than 15% in Hong Kong, Thailand, Malaysia and **parts of the Philippines**; about 10% Taiwan, 4% North China, 2 to 4% South Asia, under 1% Japan and Korea.",
+     "drugs": [
+      "carbamazepine"
+     ],
+     "sources": [
+      {
+       "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "SJS and TEN: when",
+     "text": "UK guideline: most likely **5 to 28 days** after starting. CPIC, carbamazepine: about 4 to 28 days. Phenytoin label: usually within 28 days. Oxcarbazepine label: median 19 days.",
+     "drugs": [
+      "carbamazepine",
+      "phenytoin",
+      "oxcarbazepine"
+     ],
+     "sources": [
+      {
+       "label": "UK guidelines for SJS/TEN in adults, 2016 (British Journal of Dermatology)",
+       "url": "https://academic.oup.com/bjd/article/174/6/1194/6617016"
+      },
+      {
+       "label": "CPIC 2017: HLA genes with carbamazepine and oxcarbazepine",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474"
+      },
+      {
+       "label": "Dilantin capsules prescribing information, DailyMed (revised 10/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83"
+      },
+      {
+       "label": "Trileptal (Novartis) label, FDA PDF, rev. 9/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021014s049%2C021285s041lbl.pdf"
+      }
+     ]
+    },
+    {
+     "label": "DRESS: when",
+     "text": "A 2023 review: rash and fever usually 3 weeks to 3 months after starting; check drugs begun 2 to 8 weeks before. Levetiracetam: usually 2 to 8 weeks. Modafinil label: median 13 days (range 4 to 33).",
+     "drugs": [
+      "modafinil",
+      "levetiracetam"
+     ],
+     "sources": [
+      {
+       "label": "Drug reaction with eosinophilia and systemic symptoms: a review, Cureus 2023 (PMC10066790)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066790"
+      },
+      {
+       "label": "Provigil prescribing information, DailyMed (Cephalon/Teva, revised 12/2022)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e16c26ad-7bc2-d155-3a5d-da83ad6492c8"
+      }
+     ]
+    },
+    {
+     "label": "How deadly",
+     "text": "TEN: a New Zealand safety article gives a death rate of **30 to 35%**. DRESS: a 2023 review gives about 3%.",
+     "drugs": [],
+     "sources": [
+      {
+       "label": "Medsafe 2005: severe skin reactions to medicines",
+       "url": "https://medsafe.govt.nz/profs/puarticles/scars.htm"
+      },
+      {
+       "label": "Drug reaction with eosinophilia and systemic symptoms: a review, Cureus 2023 (PMC10066790)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066790"
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "label": "Wake-promoting drugs and stimulants",
+     "ids": [
+      "modafinil",
+      "armodafinil",
+      "dextroamphetamine",
+      "methamphetamine"
+     ],
+     "note": "Modafinil: mostly weeks 1 to 5, and seen in children (not approved for them). Stop at the first sign. SJS is also reported with amphetamines."
+    },
+    {
+     "label": "Barbiturates and other antiseizure drugs",
+     "ids": [
+      "phenobarbital",
+      "eslicarbazepine",
+      "levetiracetam",
+      "gabapentin",
+      "valproate",
+      "tiagabine"
+     ],
+     "note": "Their entries name SJS, TEN or DRESS (tiagabine: one SJS case, cause uncertain). A lower level is not no risk."
+    },
+    {
+     "label": "Other classes: SJS, TEN or DRESS named",
+     "ids": [
+      "olanzapine",
+      "olanzapine-samidorphan",
+      "ziprasidone",
+      "cyamemazine",
+      "bupropion",
+      "mirtazapine",
+      "clomipramine",
+      "galantamine",
+      "rivastigmine",
+      "memantine",
+      "propranolol",
+      "meprobamate",
+      "tadalafil",
+      "n-acetylcysteine",
+      "phentermine-topiramate"
+     ],
+     "note": "Rare, several from post-marketing reports. Not a full list: an unlisted drug can still do it."
+    },
+    {
+     "label": "Angioedema or anaphylaxis: a different emergency",
+     "ids": [
+      "modafinil",
+      "armodafinil",
+      "methamphetamine",
+      "centanafadine",
+      "pitolisant",
+      "zolpidem",
+      "zaleplon",
+      "eszopiclone",
+      "ramelteon",
+      "daridorexant",
+      "estazolam",
+      "flurazepam",
+      "quazepam",
+      "temazepam",
+      "triazolam",
+      "asenapine",
+      "bupropion",
+      "gabapentin",
+      "pregabalin",
+      "valproate",
+      "levetiracetam",
+      "eslicarbazepine",
+      "valbenazine",
+      "xanomeline-trospium",
+      "varenicline",
+      "naltrexone",
+      "naltrexone-er",
+      "thiamine",
+      "cannabidiol",
+      "lecanemab",
+      "donanemab",
+      "flibanserin",
+      "semaglutide",
+      "phentermine-topiramate",
+      "buprenorphine",
+      "ketamine"
+     ],
+     "note": "Swelling of lips, tongue or throat, or wheeze: stop the drug and call for help. Some drugs above are repeated here: they can do both. Oxcarbazepine and phenytoin can too. Not a full list. Thiamine: do not withhold it from someone who may have Wernicke encephalopathy."
+    }
+   ],
+   "contrast": {
+    "caption": "Tell the rashes apart",
+    "chip": "Tell them apart",
+    "head": [
+     "Reaction",
+     "When",
+     "Clue"
+    ],
+    "rows": [
+     [
+      "Simple drug rash",
+      "Often 1 to 2 weeks",
+      "Pink, itchy; no sores or blisters"
+     ],
+     [
+      "SJS and TEN",
+      "Often 5 to 28 days",
+      "Fever first; skin pain, sores, peeling"
+     ],
+     [
+      "DRESS",
+      "About 2 weeks to 3 months",
+      "Fever, swollen face and glands, organs"
+     ],
+     [
+      "Angioedema, anaphylaxis",
+      "Very quickly",
+      "Lips, tongue, throat; wheeze; faint"
+     ]
+    ],
+    "note": "Early SJS or DRESS can look like a simple rash. A rash with fever is an emergency. Any rash on a high-risk drug is seen the same day. Do not try to tell them apart alone."
+   },
+   "secTitles": {
+    "todo": "What to do first"
+   },
+   "sections": {
+    "recognise": [
+     "**Before the rash:** fever, feeling ill, sore throat or cough, or burning eyes can come days ahead of SJS or TEN.",
+     "**Skin:** pain or tenderness, a fast-spreading rash, dusky or purple patches, blisters or peeling.",
+     "**Linings:** sores or soreness in the mouth, eyes, nose or genitals.",
+     "**DRESS** (drug reaction with eosinophilia and systemic symptoms): later, with fever, rash, facial swelling and swollen glands. Fever and glands may come first, and **there may be no rash at all**.",
+     "DRESS also harms organs: most often the liver; also kidneys, lungs, **heart (myocarditis)**, blood and muscle. Eosinophils are often high, sometimes late.",
+     "**On lamotrigine**, lasting fever and rash can also be haemophagocytic lymphohistiocytosis (low blood counts, very high ferritin): send to hospital at once and stop it unless another cause is clear.",
+     "A simple drug rash is usually pink, itchy, starting on the trunk. **A first-year cannot call it simple alone.**"
+    ],
+    "why": [
+     "These reactions involve the immune system. DRESS is a delayed reaction driven by T cells, and it is not fully understood.",
+     "Some people carry HLA types that raise the risk: HLA-B*1502 for SJS and TEN, HLA-A*3101 for DRESS and other carbamazepine reactions.",
+     "Lamotrigine: risk rises with a high starting dose or fast steps. The schedule lowers the risk but does not remove it (lamotrigine).",
+     "**Valproate** blocks lamotrigine breakdown and raises its level a little more than 2-fold (lamotrigine).",
+     "Cross-reaction: **25 to 30%** (oxcarbazepine) to **about a third** (Tegretol label) of people allergic to carbamazepine also react to oxcarbazepine."
+    ],
+    "risk": [
+     "**The first weeks.** Lamotrigine: mostly weeks 2 to 8. Carbamazepine: over 90% of SJS and TEN in the first few months (US label). Later cases happen: no time point is risk-free.",
+     "**Children:** higher rash rate (lamotrigine); serious rash including SJS has occurred (modafinil).",
+     "Lamotrigine: **valproate**, a starting dose that is too high, or steps that are too fast. It can happen without any of these (lamotrigine).",
+     "**A gap in lamotrigine** of more than 5 half-lives (half-life about 25 hours alone, 70 with valproate, 13 with inducers): restart from the first step, never at the old dose.",
+     "**HLA-B*1502** (carbamazepine, oxcarbazepine, phenytoin), above all with Asian ancestry, Filipinos included; **HLA-A*3101**, described in European, Korean and Japanese people among others (carbamazepine).",
+     "**A past rash or allergy to another antiseizure drug** (lamotrigine, carbamazepine labels) or to the same drug."
+    ],
+    "monitor": [
+     "**No routine blood test finds it early.** Teach the patient and family the danger signs at every start and dose rise.",
+     "**Before carbamazepine:** test HLA-B*1502 in at-risk ancestry, which includes parts of the Philippines. Positive: do not start unless benefit clearly outweighs risk.",
+     "Oxcarbazepine in at-risk ancestry: consider the test; if positive, avoid unless benefit clearly outweighs risk. Phenytoin: in HLA-B*1502 carriers, consider not using it instead of carbamazepine.",
+     "Testing may not be routine here (a Filipino case report said so in 2018). **Ask your laboratory how to get it, and do not start untested without a senior decision.**",
+     "A negative test does not rule out rash, and HLA-B*1502 does not predict DRESS or a simple rash. Keep watching.",
+     "Follow the lamotrigine schedule exactly. Ask about missed days, and about **starting valproate or stopping an inducer or oestrogen pill**: each raises the lamotrigine level.",
+     "At each early visit, **look at the skin and mouth** and ask about fever and sore eyes."
+    ],
+    "todo": [
+     "**Any danger sign: emergency now** (see below).",
+     "Other rash on lamotrigine, carbamazepine or phenytoin: **stop it unless clearly not drug-related, and get a doctor to see the patient the same day.** Their US labels say stop at the first rash.",
+     "Rash on modafinil, armodafinil or galantamine: **stop at the first sign** and get a doctor the same day (their pages).",
+     "Check temperature, mouth, eyes, genitals, lymph nodes, skin pain, blisters and **how much skin** is involved. Photograph it.",
+     "Possible DRESS: **full blood count with differential** (eosinophils), liver and kidney tests. Repeat as the team asks.",
+     "Tell the doctor in charge and a senior. List every medicine with its start date.",
+     "A serious rash is a reason to stop at once, even for an antiseizure drug. **Seizure or mood cover is a senior decision**, the same day.",
+     "After SJS, TEN or DRESS: **never give it again.** Record the allergy and tell the patient in writing which drugs to avoid.",
+     "After a severe reaction to one aromatic antiseizure drug (carbamazepine family, phenytoin, lamotrigine), CPIC advises avoiding the others."
+    ],
+    "emergency": [
+     "**Blisters, peeling or painful skin; dusky, purple or fast-spreading rash; sore mouth, eyes or genitals; rash with fever, facial swelling or swollen glands:** stop the suspected drug and arrange emergency transfer at once.",
+     "**Rash with jaundice, dark urine, breathlessness or chest pain**, or fever with swollen glands, even before any rash, with no other clear cause: same emergency action.",
+     "**Swelling of lips, tongue or throat, noisy breathing, wheeze or fainting:** stop the drug, call for emergency help and give adrenaline as the hospital anaphylaxis protocol sets out. Lie the person flat (sit up if breathing is hard) and watch the airway.",
+     "Over 10% of the skin lost: **burns unit or intensive care**. In every SJS or TEN, an **eye doctor** at the first assessment (within 24 hours).",
+     "Do not start steroids or another new medicine on your own. Specialists decide; for SJS and TEN the evidence for any drug treatment is weak.",
+     "A rash with fever, blisters, mouth sores or facial swelling is a medical emergency: stop the suspected drug, call for senior help and follow your hospital's protocol."
+    ]
+   },
+   "sectionSources": [
+    {
+     "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+    },
+    {
+     "label": "DailyMed: lamotrigine tablets, US label",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b0f0209-edbd-46f3-9bed-762cbea0d737"
+    },
+    {
+     "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+    },
+    {
+     "label": "Dilantin capsules prescribing information, DailyMed (revised 10/2025)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83"
+    },
+    {
+     "label": "Trileptal (Novartis) label, FDA PDF, rev. 9/2025",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021014s049%2C021285s041lbl.pdf"
+    },
+    {
+     "label": "Provigil prescribing information, DailyMed (Cephalon/Teva, revised 12/2022)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e16c26ad-7bc2-d155-3a5d-da83ad6492c8"
+    },
+    {
+     "label": "CPIC 2017: HLA genes with carbamazepine and oxcarbazepine",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474"
+    },
+    {
+     "label": "Korean registry 2019: severe skin reactions to antiepileptic drugs",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6658409"
+    },
+    {
+     "label": "UK guidelines for SJS/TEN in adults, 2016 (British Journal of Dermatology)",
+     "url": "https://academic.oup.com/bjd/article/174/6/1194/6617016"
+    },
+    {
+     "label": "Drug reaction with eosinophilia and systemic symptoms: a review, Cureus 2023 (PMC10066790)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066790"
+    },
+    {
+     "label": "DermNet: morbilliform drug reaction",
+     "url": "https://dermnetnz.org/topics/morbilliform-drug-reaction"
+    },
+    {
+     "label": "NHS: anaphylaxis",
+     "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+    },
+    {
+     "label": "Capule 2018: carbamazepine SJS/TEN in a Filipino, case report (BMJ Case Reports, PMC6058113)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6058113"
+    }
+   ],
+   "questions": [
+    {
+     "id": "rash-q-01",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serious rash: first weeks of lamotrigine",
+     "kind": "case",
+     "stem": "In a study case, a woman in her third week of lamotrigine has a new itchy rash on her chest. She has no fever and no sores. What is done first?",
+     "options": [
+      {
+       "t": "Give an antihistamine and keep the same dose"
+      },
+      {
+       "t": "Stop it and have a doctor see her today"
+      },
+      {
+       "t": "Halve the dose and look again at the next visit"
+      },
+      {
+       "t": "Keep the dose and ask her to report any blisters"
+      }
+     ],
+     "answer": 1,
+     "why": "The label says stop at the first sign of rash unless it is clearly not drug-related. Early serious rash can look mild.",
+     "whyNot": [
+      "An antihistamine eases itch in a rash already judged to have another cause; it can hide a warning.",
+      "",
+      "Lower doses suit dose-related effects such as sedation, not a new rash.",
+      "Teaching about blisters belongs at the start and at each dose rise, before any rash."
+     ],
+     "sources": [
+      {
+       "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+      },
+      {
+       "label": "DermNet: morbilliform drug reaction",
+       "url": "https://dermnetnz.org/topics/morbilliform-drug-reaction"
+      }
+     ]
+    },
+    {
+     "id": "rash-q-02",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serious rash: restart after a gap",
+     "kind": "case",
+     "stem": "In a study case, a man stopped lamotrigine three weeks ago and asks to restart at his old dose. He does not take any interacting medicine. What fits best?",
+     "options": [
+      {
+       "t": "Restart the old dose, as he had no rash before"
+      },
+      {
+       "t": "Restart at half the old dose for a few days"
+      },
+      {
+       "t": "Restart the old dose with a steroid cover"
+      },
+      {
+       "t": "Begin the starting schedule again from step one"
+      }
+     ],
+     "answer": 3,
+     "why": "After more than 5 half-lives without it (about 25 hours each when taken alone), the label says to titrate again from the start.",
+     "whyNot": [
+      "No rash before does not protect him after a long gap.",
+      "Halving is a rule for some other changes, such as adding valproate; it is not the restart rule.",
+      "Steroids do not replace slow titration and are a specialist decision.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+      },
+      {
+       "label": "DailyMed: lamotrigine tablets, US label",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b0f0209-edbd-46f3-9bed-762cbea0d737"
+      }
+     ]
+    },
+    {
+     "id": "rash-q-03",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serious rash: lamotrigine with valproate",
+     "kind": "case",
+     "stem": "In a study case, lamotrigine is planned for a patient who already takes valproate. Which plan lowers the risk of serious rash best?",
+     "options": [
+      {
+       "t": "Use the slower valproate schedule"
+      },
+      {
+       "t": "Use the usual starting schedule"
+      },
+      {
+       "t": "Use the faster inducer schedule"
+      },
+      {
+       "t": "Start high, then lower on rash"
+      }
+     ],
+     "answer": 0,
+     "why": "Valproate raises the lamotrigine level slightly more than 2-fold, so the slower schedule for people on valproate is used (lamotrigine).",
+     "whyNot": [
+      "",
+      "The usual schedule is for people on neither valproate nor an inducer.",
+      "The faster schedule is for enzyme inducers without valproate.",
+      "A high start raises the risk, and a rash means stop."
+     ],
+     "sources": [
+      {
+       "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+      }
+     ]
+    },
+    {
+     "id": "rash-q-04",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serious rash: after a positive test",
+     "kind": "case",
+     "stem": "In a study case, a patient tests positive for HLA-B*1502. Which other antiseizure drug may need to be avoided for the same reason?",
+     "options": [
+      {
+       "t": "Valproate"
+      },
+      {
+       "t": "Phenytoin"
+      },
+      {
+       "t": "Gabapentin"
+      },
+      {
+       "t": "Clonazepam"
+      }
+     ],
+     "answer": 1,
+     "why": "HLA-B*1502 also predicts SJS and TEN with phenytoin, less strongly, so consider avoiding it as a swap for carbamazepine; oxcarbazepine needs the same care.",
+     "whyNot": [
+      "Valproate is not tied to HLA-B*1502, though its page lists DRESS and serious skin reactions.",
+      "",
+      "Gabapentin is not tied to this gene test, though its own entry lists DRESS.",
+      "Clonazepam is a benzodiazepine, watched for sedation and dependence."
+     ],
+     "sources": [
+      {
+       "label": "Dilantin capsules prescribing information, DailyMed (revised 10/2025)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83"
+      },
+      {
+       "label": "CPIC 2017: HLA genes with carbamazepine and oxcarbazepine",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474"
+      }
+     ]
+    },
+    {
+     "id": "rash-q-05",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serious rash: DRESS",
+     "kind": "case",
+     "stem": "In a study case, five weeks after starting carbamazepine a patient has fever, a puffy face, swollen neck glands, a mild rash and raised liver enzymes. What is most likely?",
+     "options": [
+      {
+       "t": "A simple drug rash"
+      },
+      {
+       "t": "Stevens-Johnson syndrome"
+      },
+      {
+       "t": "DRESS"
+      },
+      {
+       "t": "Anaphylaxis"
+      }
+     ],
+     "answer": 2,
+     "why": "Late onset with fever, facial swelling, glands and organ injury fits DRESS. It is an emergency: stop the drug and check the eosinophils.",
+     "whyNot": [
+      "A simple rash does not injure the liver or swell the glands.",
+      "SJS is marked by painful, blistering skin and sores of the linings.",
+      "",
+      "Anaphylaxis comes quickly with airway or circulation signs."
+     ],
+     "sources": [
+      {
+       "label": "Drug reaction with eosinophilia and systemic symptoms: a review, Cureus 2023 (PMC10066790)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066790"
+      },
+      {
+       "label": "CPIC 2017: HLA genes with carbamazepine and oxcarbazepine",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474"
+      }
+     ]
+    },
+    {
+     "id": "rash-q-06",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serious rash: modafinil and armodafinil",
+     "kind": "case",
+     "stem": "In a study case, modafinil was stopped for a serious rash. A colleague suggests armodafinil instead. What fits?",
+     "options": [
+      {
+       "t": "Give armodafinil at a lower dose"
+      },
+      {
+       "t": "Give armodafinil after a week off"
+      },
+      {
+       "t": "Do not give armodafinil either"
+      },
+      {
+       "t": "Give armodafinil with an antihistamine"
+      }
+     ],
+     "answer": 2,
+     "why": "Armodafinil is the R-form of modafinil and is contraindicated after hypersensitivity to modafinil (armodafinil).",
+     "whyNot": [
+      "A lower dose does not remove an allergy.",
+      "A gap does not remove an allergy.",
+      "",
+      "An antihistamine can hide an early sign; it does not prevent SJS."
+     ],
+     "sources": [
+      {
+       "label": "Provigil prescribing information, DailyMed (Cephalon/Teva, revised 12/2022)",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e16c26ad-7bc2-d155-3a5d-da83ad6492c8"
+      }
+     ]
+    },
+    {
+     "id": "rash-q-07",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serious rash: early warning signs",
+     "kind": "case",
+     "stem": "In a study case, a patient on a new antiseizure drug has had fever and sore eyes for two days, and now has mouth ulcers and painful red patches. What fits?",
+     "options": [
+      {
+       "t": "Treat it as flu and review in one week"
+      },
+      {
+       "t": "Possible SJS: stop the drug, send now"
+      },
+      {
+       "t": "A simple rash: add an antihistamine"
+      },
+      {
+       "t": "Thrush: keep the drug and use a gel"
+      }
+     ],
+     "answer": 1,
+     "why": "Fever and sore eyes before painful skin and mouth sores are the warning pattern of SJS or TEN.",
+     "whyNot": [
+      "Flu does not explain painful skin patches after a new drug.",
+      "",
+      "A simple rash does not cause mouth ulcers or skin pain.",
+      "Thrush does not cause painful red skin patches or sore eyes."
+     ],
+     "sources": [
+      {
+       "label": "UK guidelines for SJS/TEN in adults, 2016 (British Journal of Dermatology)",
+       "url": "https://academic.oup.com/bjd/article/174/6/1194/6617016"
+      },
+      {
+       "label": "DermNet: morbilliform drug reaction",
+       "url": "https://dermnetnz.org/topics/morbilliform-drug-reaction"
+      }
+     ]
+    },
+    {
+     "id": "rash-q-08",
+     "pool": "any",
+     "mk": null,
+     "topic": "Serious rash: no rechallenge",
+     "kind": "fact",
+     "stem": "A study patient recovered from SJS caused by carbamazepine. What is the plan for that drug later?",
+     "options": [
+      {
+       "t": "Restart slowly if seizures come back"
+      },
+      {
+       "t": "Restart with a negative gene test"
+      },
+      {
+       "t": "Restart under steroid cover in hospital"
+      },
+      {
+       "t": "Never give it again and record it"
+      }
+     ],
+     "answer": 3,
+     "why": "A repeat exposure can bring a faster reaction. The drug is recorded as an allergy, the patient is told which drugs to avoid, and seniors choose another.",
+     "whyNot": [
+      "Slow titration lowers some risk before a first reaction; it does not make a second exposure acceptable.",
+      "A negative test does not undo a reaction that has already happened.",
+      "Steroid cover is not a proven way to prevent SJS.",
+      ""
+     ],
+     "sources": [
+      {
+       "label": "UK guidelines for SJS/TEN in adults, 2016 (British Journal of Dermatology)",
+       "url": "https://academic.oup.com/bjd/article/174/6/1194/6617016"
+      },
+      {
+       "label": "CPIC 2017: HLA genes with carbamazepine and oxcarbazepine",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474"
+      }
+     ]
+    }
+   ]
   }
  }
 };

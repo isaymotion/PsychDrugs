@@ -4,6 +4,14 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '0.12.43',
+    date: '2026-12-30',
+    title: 'Side-effect pages: Blood problems and Serious rash',
+    items: [
+      { type: 'content', text: 'Two new side-effect pages in Learn: Blood problems (clozapine ANC rules, carbamazepine, valproate and platelets, other drugs, what to do first) and Serious rash (SJS, TEN, DRESS, HLA tests, lamotrigine rules, angioedema). Each has numbers to know, a tell-them-apart table and 8 questions.', href: '#/drugs' }
+    ]
+  },
+  {
     version: '0.12.42',
     date: '2026-12-30',
     title: 'New ways to study: Quiz me, mock exam, drills, and two side-effect pages',

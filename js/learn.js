@@ -333,7 +333,7 @@
   }
   var EMERG = [['qt', 'QT prolongation and torsades', 'Fainting or palpitations on a QT-prolonging drug'], ['nms', 'Neuroleptic malignant syndrome', 'Fever and rigidity on a dopamine blocker'], ['serotonin', 'Serotonin syndrome', 'Clonus and agitation on a serotonergic drug'], ['clozapine-fever', 'Clozapine and fever', 'Fever on clozapine: infection and the neutrophil count'], ['lithium', 'Lithium toxicity', 'Signs, causes and what to check']];
   var EFFECTS = [['qt', 'QT prolongation'], ['eps', 'EPS and akathisia'], ['weight', 'Weight and metabolic effects'], ['td', 'Tardive dyskinesia'], ['ach', 'Anticholinergic burden'], ['sodium', 'Low sodium'], ['blood', 'Blood problems'], ['rash', 'Serious rash'], ['sexual', 'Sexual side effects and priapism'], ['prolactin', 'Raised prolactin'], ['sedation', 'Sedation and breathing'], ['withdrawal', 'Withdrawal and stopping'], ['pregnancy', 'Pregnancy risk'], ['liver', 'Liver'], ['ortho', 'Dizziness on standing'], ['seizures', 'Seizures']];
-  var EFF_DIM = { qt: 'qtc', eps: 'eps', weight: 'weight', ach: ['ach', 'anticholinergic'] }, EFF_RE = { qt: /QT|torsad/i };
+  var EFF_DIM = { qt: 'qtc', eps: 'eps', weight: 'weight', ach: ['ach', 'anticholinergic'], blood: 'blood', rash: 'rash' }, EFF_RE = { qt: /QT|torsad/i };
 
   /* ---------- class status ---------- */
   function essState(cls) {
