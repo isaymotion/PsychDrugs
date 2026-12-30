@@ -1,0 +1,665 @@
+{
+ "title": "Serious rash",
+ "lead": "Most drug rashes are mild, but a few psychiatric medicines can cause **SJS, TEN or DRESS**, which can kill. At the start **you cannot be sure which is which**, so act early.",
+ "numbers": [
+  {
+   "label": "Lamotrigine: how often",
+   "text": "US label: serious rash in about **0.3 to 0.8% of children** (2 to 17 years) and **0.08 to 0.3% of adults**.",
+   "drugs": [
+    "lamotrigine"
+   ],
+   "sources": [
+    {
+     "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Lamotrigine with valproate",
+   "text": "US label, epilepsy trials: serious rash with and without valproate was 1.2% against 0.6% in children, and 1% against 0.16% in adults.",
+   "drugs": [
+    "lamotrigine",
+    "valproate"
+   ],
+   "sources": [
+    {
+     "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "Carbamazepine: how often",
+   "text": "US label: SJS/TEN in about **1 to 6 per 10,000** new users in mainly Caucasian countries, roughly **10 times higher** in some Asian countries.",
+   "drugs": [
+    "carbamazepine"
+   ],
+   "sources": [
+    {
+     "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "HLA-B*1502 carriers",
+   "text": "US label: more than 15% in Hong Kong, Thailand, Malaysia and **parts of the Philippines**; about 10% Taiwan, 4% North China, 2 to 4% South Asia, under 1% Japan and Korea.",
+   "drugs": [
+    "carbamazepine"
+   ],
+   "sources": [
+    {
+     "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "SJS and TEN: when",
+   "text": "UK guideline: most likely **5 to 28 days** after starting. CPIC, carbamazepine: about 4 to 28 days. Phenytoin label: usually within 28 days. Oxcarbazepine label: median 19 days.",
+   "drugs": [
+    "carbamazepine",
+    "phenytoin",
+    "oxcarbazepine"
+   ],
+   "sources": [
+    {
+     "label": "UK guidelines for SJS/TEN in adults, 2016 (British Journal of Dermatology)",
+     "url": "https://academic.oup.com/bjd/article/174/6/1194/6617016"
+    },
+    {
+     "label": "CPIC 2017: HLA genes with carbamazepine and oxcarbazepine",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474"
+    },
+    {
+     "label": "Dilantin capsules prescribing information, DailyMed (revised 10/2025)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83"
+    },
+    {
+     "label": "Trileptal (Novartis) label, FDA PDF, rev. 9/2025",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021014s049%2C021285s041lbl.pdf"
+    }
+   ]
+  },
+  {
+   "label": "DRESS: when",
+   "text": "A 2023 review: usually 3 weeks to 3 months after starting; check drugs begun 2 to 8 weeks before. It can be sooner: modafinil label median 13 days (range 4 to 33).",
+   "drugs": [
+    "modafinil"
+   ],
+   "sources": [
+    {
+     "label": "Drug reaction with eosinophilia and systemic symptoms: a review, Cureus 2023 (PMC10066790)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066790"
+    },
+    {
+     "label": "Provigil prescribing information, DailyMed (Cephalon/Teva, revised 12/2022)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e16c26ad-7bc2-d155-3a5d-da83ad6492c8"
+    }
+   ]
+  },
+  {
+   "label": "How deadly",
+   "text": "TEN: a New Zealand safety article gives a death rate of **30 to 35%**. DRESS: a 2023 review gives about 3%.",
+   "drugs": [],
+   "sources": [
+    {
+     "label": "Medsafe 2005: severe skin reactions to medicines",
+     "url": "https://medsafe.govt.nz/profs/puarticles/scars.htm"
+    },
+    {
+     "label": "Drug reaction with eosinophilia and systemic symptoms: a review, Cureus 2023 (PMC10066790)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066790"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "label": "Wake-promoting drugs and stimulants",
+   "ids": [
+    "modafinil",
+    "armodafinil",
+    "dextroamphetamine",
+    "methamphetamine"
+   ],
+   "note": "Modafinil: mostly weeks 1 to 5, and seen in children (not approved for them). Stop at the first sign. SJS is also reported with amphetamines."
+  },
+  {
+   "label": "Barbiturates and other antiseizure drugs",
+   "ids": [
+    "phenobarbital",
+    "eslicarbazepine",
+    "levetiracetam",
+    "gabapentin",
+    "valproate",
+    "tiagabine"
+   ],
+   "note": "Their entries name SJS, TEN or DRESS (tiagabine: one SJS case, cause uncertain). A lower level is not no risk."
+  },
+  {
+   "label": "Other classes: SJS, TEN or DRESS named",
+   "ids": [
+    "olanzapine",
+    "olanzapine-samidorphan",
+    "ziprasidone",
+    "cyamemazine",
+    "bupropion",
+    "mirtazapine",
+    "clomipramine",
+    "galantamine",
+    "rivastigmine",
+    "memantine",
+    "propranolol",
+    "meprobamate",
+    "tadalafil",
+    "n-acetylcysteine",
+    "phentermine-topiramate"
+   ],
+   "note": "Rare, several from post-marketing reports. Not a full list: an unlisted drug can still do it."
+  },
+  {
+   "label": "Angioedema or anaphylaxis: a different emergency",
+   "ids": [
+    "modafinil",
+    "armodafinil",
+    "methamphetamine",
+    "centanafadine",
+    "pitolisant",
+    "zolpidem",
+    "zaleplon",
+    "eszopiclone",
+    "ramelteon",
+    "daridorexant",
+    "melatonin",
+    "agomelatine",
+    "estazolam",
+    "flurazepam",
+    "quazepam",
+    "temazepam",
+    "triazolam",
+    "asenapine",
+    "cyamemazine",
+    "bupropion",
+    "gabapentin",
+    "pregabalin",
+    "valproate",
+    "levetiracetam",
+    "eslicarbazepine",
+    "valbenazine",
+    "xanomeline-trospium",
+    "varenicline",
+    "naltrexone",
+    "naltrexone-er",
+    "n-acetylcysteine",
+    "thiamine",
+    "cannabidiol",
+    "lecanemab",
+    "donanemab",
+    "flibanserin",
+    "semaglutide",
+    "phentermine-topiramate"
+   ],
+   "note": "Swelling of lips, tongue or throat, or wheeze: airway first. Not a full list. Do not withhold thiamine from someone who may have Wernicke encephalopathy."
+  }
+ ],
+ "contrast": {
+  "caption": "Tell the rashes apart",
+  "chip": "Tell them apart",
+  "head": [
+   "Reaction",
+   "When",
+   "Clue"
+  ],
+  "rows": [
+   [
+    "Simple drug rash",
+    "Often 1 to 2 weeks",
+    "Pink, itchy; no sores or blisters"
+   ],
+   [
+    "SJS and TEN",
+    "Often 5 to 28 days",
+    "Skin pain, sores, blisters, peeling"
+   ],
+   [
+    "DRESS",
+    "Often 3 weeks to 3 months",
+    "Fever, swollen face and glands, organs"
+   ],
+   [
+    "Angioedema, anaphylaxis",
+    "Very quickly",
+    "Lips, tongue, throat; wheeze; faint"
+   ]
+  ],
+  "note": "Early SJS or DRESS can look like a simple rash, which can also bring mild fever. Any rash on a high-risk drug is seen the same day. Nobody at the bedside is asked to tell them apart alone."
+ },
+ "secTitles": {
+  "todo": "What to do first"
+ },
+ "sections": {
+  "recognise": [
+   "**Before the rash:** fever, feeling ill, sore throat or cough, or burning eyes can come days ahead of SJS or TEN.",
+   "**Skin:** pain or tenderness, a fast-spreading rash, dusky or purple patches, blisters or peeling.",
+   "**Linings:** sores or soreness in the mouth, eyes, nose or genitals.",
+   "**DRESS** (drug reaction with eosinophilia and systemic symptoms): later, with fever, rash, facial swelling and swollen glands. Fever and glands may come first.",
+   "DRESS also inflames organs: most often the liver, also kidneys and lungs. Blood tests often show high eosinophils, sometimes late.",
+   "A simple drug rash is usually pink, itchy, starting on the trunk. **A first-year cannot call it simple alone.**"
+  ],
+  "why": [
+   "These reactions involve the immune system. DRESS is a delayed reaction driven by T cells, and it is not fully understood.",
+   "Some people carry HLA types that raise the risk: HLA-B*1502 for SJS and TEN, HLA-A*3101 for DRESS and other carbamazepine reactions.",
+   "Lamotrigine: risk rises with a high starting dose or fast steps, so the schedule is the protection (lamotrigine).",
+   "**Valproate** blocks lamotrigine breakdown and raises its level a little more than 2-fold (lamotrigine).",
+   "Cross-reaction: 25 to 30% of people with an allergic reaction to carbamazepine also react to oxcarbazepine (oxcarbazepine)."
+  ],
+  "risk": [
+   "**The first weeks.** Lamotrigine and carbamazepine reactions usually start early, but can come later. No time point is risk-free.",
+   "**Children:** higher rash rate with lamotrigine; serious rash including SJS with modafinil (both entries).",
+   "Lamotrigine: **valproate**, a starting dose that is too high, or steps that are too fast. It can happen without any of these (lamotrigine).",
+   "**A gap in lamotrigine** of more than 5 half-lives: restart from the first step, never at the old dose.",
+   "**HLA-B*1502** (carbamazepine, oxcarbazepine, phenytoin), above all with Asian ancestry, Filipinos included; **HLA-A*3101** in European, Korean and Japanese people (carbamazepine).",
+   "**A past drug rash**, above all to the same or a related drug."
+  ],
+  "monitor": [
+   "**No routine blood test finds it early.** Teach the patient and family the danger signs at every start and dose rise.",
+   "**Before carbamazepine:** test HLA-B*1502 in at-risk ancestry, which includes parts of the Philippines. Positive: do not start unless benefit clearly outweighs risk.",
+   "Oxcarbazepine: consider the test. Phenytoin: in carriers, consider not using it in place of carbamazepine.",
+   "A 2018 case report says testing before prescribing was **not yet practised in the Philippines**. Ask your laboratory how to get it.",
+   "A negative test does not rule out rash, and HLA-B*1502 does not predict DRESS or a simple rash. Keep watching.",
+   "Follow the lamotrigine schedule exactly. Ask about missed days, **new medicines** (valproate) and oestrogen pills, which change lamotrigine levels.",
+   "At each early visit, **look at the skin and mouth** and ask about fever and sore eyes."
+  ],
+  "todo": [
+   "Rash on lamotrigine, carbamazepine or phenytoin: **hold the next dose and get a doctor to see the patient the same day.** Lamotrigine and phenytoin labels say stop at the first rash unless clearly unrelated.",
+   "Check temperature, mouth, eyes, genitals, lymph nodes, skin pain, blisters and **how much skin** is involved. Photograph it.",
+   "Possible DRESS: **full blood count with differential** (eosinophils), liver and kidney tests. Repeat as the team asks.",
+   "Tell the doctor in charge and a senior. List every medicine with its start date.",
+   "A serious rash is a reason to stop at once, even for an antiseizure drug. **Seizure or mood cover is a senior decision**, the same day.",
+   "After SJS, TEN or DRESS: **never give it again.** Record the allergy and tell the patient in writing which drugs to avoid.",
+   "After a severe reaction to one aromatic antiseizure drug (carbamazepine family, phenytoin, lamotrigine), CPIC advises avoiding the others."
+  ],
+  "emergency": [
+   "**Blisters, peeling or painful skin; sores in mouth, eyes or genitals; fever with rash; facial swelling:** stop the suspected drug and arrange emergency transfer at once.",
+   "**Rash with jaundice, dark urine, breathlessness or chest pain**, or fever with swollen glands and no other cause: same emergency action.",
+   "**Swelling of lips, tongue or throat, noisy breathing, wheeze or fainting:** airway first, call for emergency help and follow the hospital anaphylaxis protocol.",
+   "SJS and TEN with much skin loss (over 10% of body surface) need a **burns unit or intensive care**; an **eye doctor** should see the patient within a day of admission.",
+   "Do not start steroids or another new medicine on your own. Specialists decide; for SJS and TEN the evidence for any drug treatment is weak.",
+   "A rash with fever, blisters, mouth sores or facial swelling is a medical emergency: stop the suspected drug, call for senior help and follow your hospital's protocol."
+  ]
+ },
+ "sectionSources": [
+  {
+   "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+  },
+  {
+   "label": "DailyMed: lamotrigine tablets, US label",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b0f0209-edbd-46f3-9bed-762cbea0d737"
+  },
+  {
+   "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+  },
+  {
+   "label": "Dilantin capsules prescribing information, DailyMed (revised 10/2025)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83"
+  },
+  {
+   "label": "Trileptal (Novartis) label, FDA PDF, rev. 9/2025",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021014s049%2C021285s041lbl.pdf"
+  },
+  {
+   "label": "Provigil prescribing information, DailyMed (Cephalon/Teva, revised 12/2022)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e16c26ad-7bc2-d155-3a5d-da83ad6492c8"
+  },
+  {
+   "label": "CPIC 2017: HLA genes with carbamazepine and oxcarbazepine",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474"
+  },
+  {
+   "label": "Korean registry 2019: severe skin reactions to antiepileptic drugs",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6658409"
+  },
+  {
+   "label": "UK guidelines for SJS/TEN in adults, 2016 (British Journal of Dermatology)",
+   "url": "https://academic.oup.com/bjd/article/174/6/1194/6617016"
+  },
+  {
+   "label": "Drug reaction with eosinophilia and systemic symptoms: a review, Cureus 2023 (PMC10066790)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066790"
+  },
+  {
+   "label": "DermNet: morbilliform drug reaction",
+   "url": "https://dermnetnz.org/topics/morbilliform-drug-reaction"
+  },
+  {
+   "label": "NHS: anaphylaxis",
+   "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+  },
+  {
+   "label": "Capule 2018: carbamazepine SJS/TEN in a Filipino, case report (BMJ Case Reports, PMC6058113)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6058113"
+  }
+ ],
+ "questions": [
+  {
+   "id": "rash-q-01",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serious rash: first weeks of lamotrigine",
+   "kind": "case",
+   "stem": "In a study case, a woman in her third week of lamotrigine has a new itchy rash on her chest. She has no fever and no sores. What is done first?",
+   "options": [
+    {
+     "t": "Give an antihistamine and keep the same dose"
+    },
+    {
+     "t": "Hold the next dose and have a doctor see her today"
+    },
+    {
+     "t": "Halve the dose and look again at the next visit"
+    },
+    {
+     "t": "Keep the dose and ask her to report any blisters"
+    }
+   ],
+   "answer": 1,
+   "why": "The label says stop at the first sign of rash unless it is clearly not drug-related. Early serious rash can look mild.",
+   "whyNot": [
+    "An antihistamine eases itch in a rash already judged to have another cause; it can hide a warning.",
+    "",
+    "Lower doses suit dose-related effects such as sedation, not a new rash.",
+    "Teaching about blisters belongs at the start and at each dose rise, before any rash."
+   ],
+   "sources": [
+    {
+     "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+    },
+    {
+     "label": "DermNet: morbilliform drug reaction",
+     "url": "https://dermnetnz.org/topics/morbilliform-drug-reaction"
+    }
+   ]
+  },
+  {
+   "id": "rash-q-02",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serious rash: restart after a gap",
+   "kind": "case",
+   "stem": "In a study case, a man stopped lamotrigine three weeks ago and asks to restart at his old dose. He does not take any interacting medicine. What fits best?",
+   "options": [
+    {
+     "t": "Restart the old dose, as he had no rash before"
+    },
+    {
+     "t": "Restart at half the old dose for a few days"
+    },
+    {
+     "t": "Restart the old dose with a steroid cover"
+    },
+    {
+     "t": "Begin the starting schedule again from step one"
+    }
+   ],
+   "answer": 3,
+   "why": "After more than 5 half-lives without it (about 25 hours each when taken alone), the label says to titrate again from the start.",
+   "whyNot": [
+    "No rash before does not protect him after a long gap.",
+    "Halving is a rule for some other changes, such as adding valproate; it is not the restart rule.",
+    "Steroids do not replace slow titration and are a specialist decision.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "Lamictal combined label (GSK), FDA PDF, rev 10/2025",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020241s068s069%2C020764s061s062%2C022251s032s033lbl.pdf"
+    },
+    {
+     "label": "DailyMed: lamotrigine tablets, US label",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b0f0209-edbd-46f3-9bed-762cbea0d737"
+    }
+   ]
+  },
+  {
+   "id": "rash-q-03",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serious rash: who is tested",
+   "kind": "case",
+   "stem": "In a study case, carbamazepine is planned for a Filipino man who has never taken it. What is done before the first dose?",
+   "options": [
+    {
+     "t": "Test for HLA-B*1502"
+    },
+    {
+     "t": "Test for HLA-A*3101 only"
+    },
+    {
+     "t": "Wait for a rash to appear"
+    },
+    {
+     "t": "Check a carbamazepine level"
+    }
+   ],
+   "answer": 0,
+   "why": "The US label asks for HLA-B*1502 testing in at-risk ancestry and names parts of the Philippines, with more than 15% carriers.",
+   "whyNot": [
+    "",
+    "HLA-A*3101 matters for DRESS and other reactions, mainly described in European, Korean and Japanese people.",
+    "Waiting loses the chance to prevent SJS or TEN.",
+    "A level guides dosing and toxicity after the drug has started."
+   ],
+   "sources": [
+    {
+     "label": "Tegretol and Tegretol-XR (Novartis) label, FDA PDF, rev 7/2026",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020234s57lbl.pdf"
+    },
+    {
+     "label": "CPIC 2017: HLA genes with carbamazepine and oxcarbazepine",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474"
+    }
+   ]
+  },
+  {
+   "id": "rash-q-04",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serious rash: after a positive test",
+   "kind": "case",
+   "stem": "In a study case, a patient tests positive for HLA-B*1502. Which other antiseizure drug may need to be avoided for the same reason?",
+   "options": [
+    {
+     "t": "Lithium"
+    },
+    {
+     "t": "Phenytoin"
+    },
+    {
+     "t": "Gabapentin"
+    },
+    {
+     "t": "Clonazepam"
+    }
+   ],
+   "answer": 1,
+   "why": "HLA-B*1502 also predicts SJS and TEN with phenytoin, less strongly, so avoid it as a swap for carbamazepine; oxcarbazepine needs the same care.",
+   "whyNot": [
+    "Lithium is not tied to HLA-B*1502; its watch is levels, kidneys and thyroid.",
+    "",
+    "Gabapentin is not tied to this gene test, though its own entry lists DRESS.",
+    "Clonazepam is a benzodiazepine, watched for sedation and dependence."
+   ],
+   "sources": [
+    {
+     "label": "Dilantin capsules prescribing information, DailyMed (revised 10/2025)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=db8c69b0-4697-433e-98c7-b0b2d2c52a83"
+    },
+    {
+     "label": "CPIC 2017: HLA genes with carbamazepine and oxcarbazepine",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474"
+    }
+   ]
+  },
+  {
+   "id": "rash-q-05",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serious rash: DRESS",
+   "kind": "case",
+   "stem": "In a study case, five weeks after starting carbamazepine a patient has fever, a puffy face, swollen neck glands, a mild rash and raised liver enzymes. What is most likely?",
+   "options": [
+    {
+     "t": "A simple drug rash"
+    },
+    {
+     "t": "Angioedema alone"
+    },
+    {
+     "t": "DRESS"
+    },
+    {
+     "t": "A viral cold only"
+    }
+   ],
+   "answer": 2,
+   "why": "Late onset with fever, facial swelling, glands and organ injury fits DRESS. It is an emergency: stop the drug and check the eosinophils.",
+   "whyNot": [
+    "A simple rash does not injure the liver or swell the glands.",
+    "Angioedema comes quickly with deep swelling, not with liver injury.",
+    "",
+    "A cold does not explain liver injury and facial swelling after a new high-risk drug."
+   ],
+   "sources": [
+    {
+     "label": "Drug reaction with eosinophilia and systemic symptoms: a review, Cureus 2023 (PMC10066790)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066790"
+    },
+    {
+     "label": "CPIC 2017: HLA genes with carbamazepine and oxcarbazepine",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474"
+    }
+   ]
+  },
+  {
+   "id": "rash-q-06",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serious rash: modafinil",
+   "kind": "fact",
+   "stem": "A study patient on modafinil notices a new rash in the second week. What does the drug label advise?",
+   "options": [
+    {
+     "t": "Continue unless blisters later appear"
+    },
+    {
+     "t": "Take it every other day and watch it"
+    },
+    {
+     "t": "Stop at the first sign of rash"
+    },
+    {
+     "t": "Change straight to armodafinil"
+    }
+   ],
+   "answer": 2,
+   "why": "Serious rash including SJS is reported with modafinil, mostly in weeks 1 to 5, so it is stopped at the first sign.",
+   "whyNot": [
+    "Blisters are a late, severe sign; waiting for them is unsafe.",
+    "Spacing doses is a way of adjusting exposure, not an answer to rash.",
+    "",
+    "Armodafinil is closely related and is contraindicated after hypersensitivity to modafinil."
+   ],
+   "sources": [
+    {
+     "label": "Provigil prescribing information, DailyMed (Cephalon/Teva, revised 12/2022)",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e16c26ad-7bc2-d155-3a5d-da83ad6492c8"
+    }
+   ]
+  },
+  {
+   "id": "rash-q-07",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serious rash: early warning signs",
+   "kind": "case",
+   "stem": "In a study case, a patient on a new antiseizure drug has had fever and sore eyes for two days, and now has mouth ulcers and painful red patches. What fits?",
+   "options": [
+    {
+     "t": "Treat it as flu and review in one week"
+    },
+    {
+     "t": "Possible SJS: stop the drug, send now"
+    },
+    {
+     "t": "A simple rash: add an antihistamine"
+    },
+    {
+     "t": "Thrush: keep the drug and use a gel"
+    }
+   ],
+   "answer": 1,
+   "why": "Fever and sore eyes before painful skin and mouth sores are the warning pattern of SJS or TEN.",
+   "whyNot": [
+    "Flu does not explain painful skin patches after a new drug.",
+    "",
+    "A simple rash does not cause mouth ulcers or skin pain.",
+    "Thrush does not cause painful red skin patches or sore eyes."
+   ],
+   "sources": [
+    {
+     "label": "UK guidelines for SJS/TEN in adults, 2016 (British Journal of Dermatology)",
+     "url": "https://academic.oup.com/bjd/article/174/6/1194/6617016"
+    },
+    {
+     "label": "DermNet: morbilliform drug reaction",
+     "url": "https://dermnetnz.org/topics/morbilliform-drug-reaction"
+    }
+   ]
+  },
+  {
+   "id": "rash-q-08",
+   "pool": "any",
+   "mk": null,
+   "topic": "Serious rash: no rechallenge",
+   "kind": "fact",
+   "stem": "A study patient recovered from SJS caused by carbamazepine. What is the plan for that drug later?",
+   "options": [
+    {
+     "t": "Restart slowly if seizures come back"
+    },
+    {
+     "t": "Restart with a negative gene test"
+    },
+    {
+     "t": "Restart under steroid cover in hospital"
+    },
+    {
+     "t": "Never give it again and record it"
+    }
+   ],
+   "answer": 3,
+   "why": "A repeat exposure can bring a faster reaction. The drug is recorded as an allergy, the patient is told which drugs to avoid, and seniors choose another.",
+   "whyNot": [
+    "Slow titration lowers some risk before a first reaction; it does not make a second exposure acceptable.",
+    "A negative test does not undo a reaction that has already happened.",
+    "Steroid cover is not a proven way to prevent SJS.",
+    ""
+   ],
+   "sources": [
+    {
+     "label": "UK guidelines for SJS/TEN in adults, 2016 (British Journal of Dermatology)",
+     "url": "https://academic.oup.com/bjd/article/174/6/1194/6617016"
+    },
+    {
+     "label": "CPIC 2017: HLA genes with carbamazepine and oxcarbazepine",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474"
+    }
+   ]
+  }
+ ]
+}
